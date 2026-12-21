@@ -51637,3 +51637,38 @@
 1797884823	cmd	DaBotTwo	25	40039	dungeon.are	fighting	67	0	fight	kick		Your kick grazes a hunter.	-	-
 1797884824	coin	DaBotTwo	25	40039	dungeon.are	+1	loot	autoloot	corpse of a hunter	9413926428
 1797884824	coin	DaBotTwo	25	40039	dungeon.are	+50	loot	(violence)	corpse of a hunter	9413926478
+1797884826	cmd	DaBotTwo	25	40039	dungeon.are	standing	67	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (7/20 cleared), 235 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884826	cmd	DaBotTwo	25	40040	dungeon.are	standing	67	0	-	east		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.	-	+
+1797884826	cmd	DaBotTwo	25	40041	dungeon.are	standing	67	0	-	east		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797884827	cmd	DaBotTwo	25	40041	dungeon.are	standing	67	0	-	kill	foe	Your slash mauls the captain. // Your slash MASSACRES the captain! // The captain parries your attack.	-	-
+1797884830	cmd	DaBotTwo	25	40041	dungeon.are	fighting	66	0	fight	kick		Your kick scratches the captain.	-	-
+1797884830	skill	DaBotTwo	25	40041	dungeon.are	axe	90	91	success	(violence)
+1797884833	cmd	DaBotTwo	25	40041	dungeon.are	fighting	67	0	fight	kick		Your kick scratches the captain.	-	-
+1797884833	got	DaBotTwo	25	40041	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of the captain
+1797884833	got	DaBotTwo	25	40041	dungeon.are	39837	a mana draught	potion	25	127600	autoloot	corpse of the captain
+1797884833	coin	DaBotTwo	25	40041	dungeon.are	+1	loot	autoloot	corpse of the captain	9413926479
+1797884833	coin	DaBotTwo	25	40041	dungeon.are	+44	loot	(violence)	corpse of the captain	9413926523
+1797884836	cmd	DaBotTwo	25	40041	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (8/20 cleared), 235 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884836	cmd	DaBotTwo	25	40042	dungeon.are	standing	68	0	-	east		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.  Tripwires	-	+
+1797884836	cmd	DaBotTwo	25	40042	dungeon.are	standing	67	0	-	east		Alas, you cannot go that way.	-	-
+1797884838	got	DaBotTwo	25	40042	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797884838	cmd	DaBotTwo	25	40042	dungeon.are	standing	67	0	-	get	key	You get a tarnished vault key.	-	-
+1797884839	cmd	DaBotTwo	25	40043	dungeon.are	standing	67	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A barracks of filthy cots	-	+
+1797884840	cmd	DaBotTwo	25	40044	dungeon.are	standing	67	0	-	west		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797884842	cmd	DaBotTwo	25	40044	dungeon.are	standing	67	0	-	kill	foe	A dog faced warrior dodges your attack. // Your slash MUTILATES A dog faced warrior! // A dog faced warrior dodges your attack.	-	-
+1797884844	cmd	DaBotTwo	25	40044	dungeon.are	fighting	68	0	fight	kick		Your kick grazes A dog faced warrior.	-	-
+1797884847	cmd	DaBotTwo	25	40044	dungeon.are	fighting	68	0	fight	kick		Your kick scratches A dog faced warrior.	-	-
+1797884848	coin	DaBotTwo	25	40044	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	9413926524
+1797884848	coin	DaBotTwo	25	40044	dungeon.are	+42	loot	(violence)	corpse of A dog faced warrior	9413926566
+1797884850	cmd	DaBotTwo	25	40044	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (9/20 cleared), 235 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884850	cmd	DaBotTwo	25	40045	dungeon.are	standing	68	0	-	west		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797884851	cmd	DaBotTwo	25	40045	dungeon.are	standing	68	0	-	west		Alas, you cannot go that way.	-	-
+1797884852	cmd	DaBotTwo	25	40045	dungeon.are	standing	68	0	-	kill	foe	A dog faced warrior parries your attack. // A dog faced warrior parries your attack. // A dog faced warrior dodges your attack.	-	-
+1797884854	cmd	DaBotTwo	25	40045	dungeon.are	fighting	68	0	fight	kick		Your kick hits A dog faced warrior.	-	-
+1797884857	cmd	DaBotTwo	25	40045	dungeon.are	fighting	67	0	fight	kick		Your kick grazes A dog faced warrior.	-	-
+1797884860	cmd	DaBotTwo	25	40045	dungeon.are	fighting	68	0	fight	kick		Your kick misses A dog faced warrior.	-	-
+1797884863	cmd	DaBotTwo	25	40045	dungeon.are	fighting	67	0	fight	kick		Your kick misses A dog faced warrior.	-	-
+1797884866	cmd	DaBotTwo	25	40045	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A dog faced warrior.	-	-
+1797884866	got	DaBotTwo	25	40045	dungeon.are	39837	a mana draught	potion	25	127600	autoloot	corpse of A dog faced warrior
+1797884866	coin	DaBotTwo	25	40045	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	9413926567
+1797884866	coin	DaBotTwo	25	40045	dungeon.are	+42	loot	(violence)	corpse of A dog faced warrior	9413926609
