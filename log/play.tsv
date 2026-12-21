@@ -59491,3 +59491,38 @@
 1797820503	coin	DaBotTwo	20	40196	dungeon.are	+38	loot	(violence)	corpse of the snake	8729219875
 1797820505	cmd	DaBotTwo	20	40196	dungeon.are	standing	70	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (4/22 cleared), 232 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
 1797820505	cmd	DaBotTwo	20	40196	dungeon.are	standing	70	0	-	wear	'oakcuff bracer'	You stop using a Champion's cuff. // You wear Oakcuff, a bracer around your left wrist.	-	-
+1797820505	cmd	DaBotTwo	20	40196	dungeon.are	standing	70	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820507	cmd	DaBotTwo	20	40197	dungeon.are	standing	70	0	-	east		A corridor of loose flagstones //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Bright birds scatter from the shadows, shrieking, and settle again.  Some	-	+
+1797820508	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797820511	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'frayed armguards'	A) Frayed armguards -- Junk, item level 20 // B) vambraces -- Magic, item level 5 (worn) //                        A            B	-	+
+1797820513	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'fine pendant'	A) a Fine pendant -- Common, item level 20 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797820515	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'glaive abyss'	A) a glaive of the Abyss -- Magic, item level 20 // B) a shortsword of Valhalla -- Magic, item level 15 (worn) //                        A            B	-	+
+1797820516	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 19 // B) Champion's gloves -- Magic, item level 16 (worn) //                        A            B	-	+
+1797820518	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'moth-eaten greaves'	A) Moth-eaten greaves -- Junk, item level 19 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797820519	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'rusted kite shield'	A) a Rusted kite shield -- Junk, item level 19 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797820521	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'grim cudgel'	A) a Grim cudgel -- Magic, item level 19 // B) a shortsword of Valhalla -- Magic, item level 15 (worn) //                        A            B	-	+
+1797820523	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	compare	'champions cuff'	A) a Champion's cuff -- Magic, item level 3 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797820524	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	wear	upgrade	You stop using Oakcuff, a bracer. // You wear a Champion's cuff around your left wrist. // You stop using a Champion's cuff.	-	+
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39828	Frayed armguards	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39834	a Fine pendant	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39821	a glaive of the Abyss	type=weapon level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39827	Fine gauntlets	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39825	Moth-eaten greaves	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39829	a Rusted kite shield	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39820	a Grim cudgel	type=weapon level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39832	a Champion's cuff	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797820525	coin	DaBotTwo	20	39800	dungeon.are	+1301526	other	salvage	-	8730521401
+1797820525	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 1p 30g 15s 26c.	-	-
+1797820525	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	remove	'oakcuff bracer'	You stop using Oakcuff, a bracer.	-	-
+1797820525	item	DaBotTwo	20	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797820525	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	socket	'flawed emerald' 'oakcuff bracer'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Oakcuff, a bracer has 1 socket: //   1) a flawed emerald	-	-
+1797820525	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	wear	'oakcuff bracer'	You wear Oakcuff, a bracer around your left wrist.	-	-
+1797820528	cmd	DaBotTwo	20	39800	dungeon.are	standing	70	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797820528	area	DaBotTwo	20	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	469	walkto
+1797820534	coin	DaBotTwo	20	4208	dresden_xmas.are	-750000	spent	heal	-	8729771401
+1797820534	cmd	DaBotTwo	20	4208	dresden_xmas.are	standing	70	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797820538	cmd	DaBotTwo	20	4207	dresden_xmas.are	standing	70	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797820539	cmd	DaBotTwo	20	4202	dresden_xmas.are	standing	71	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797820541	cmd	DaBotTwo	20	4201	dresden_xmas.are	standing	71	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797820542	cmd	DaBotTwo	20	2427	dresden_xmas.are	standing	71	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797820544	cmd	DaBotTwo	20	2404	dresden_xmas.are	standing	71	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
