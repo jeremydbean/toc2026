@@ -51597,3 +51597,26 @@
 1797884759	cmd	DaBotTwo	25	40035	dungeon.are	standing	69	0	-	kill	foe	A rogue noble dodges your attack. // Your slash scratches a rogue noble. // Your slash devastates a rogue noble!	-	-
 1797884762	cmd	DaBotTwo	25	40035	dungeon.are	fighting	70	0	fight	kick		Your kick injures a rogue noble.	-	-
 1797884764	cmd	DaBotTwo	25	40035	dungeon.are	fighting	70	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797884767	cmd	DaBotTwo	25	40035	dungeon.are	fighting	72	0	fight	kick		Your kick wounds a rogue noble.	-	-
+1797884767	got	DaBotTwo	25	40035	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of a rogue noble
+1797884767	coin	DaBotTwo	25	40035	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	9413926287
+1797884767	coin	DaBotTwo	25	40035	dungeon.are	+46	loot	(violence)	corpse of a rogue noble	9413926333
+1797884770	cmd	DaBotTwo	25	40035	dungeon.are	standing	70	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (4/20 cleared), 236 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884770	cmd	DaBotTwo	25	40036	dungeon.are	standing	70	0	-	south		A rigged corridor //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1797884771	cmd	DaBotTwo	25	40036	dungeon.are	standing	70	0	-	south		Alas, you cannot go that way.	-	-
+1797884772	cmd	DaBotTwo	25	40036	dungeon.are	standing	70	0	-	kill	foe	The captain parries your attack. // Your slash MUTILATES the captain! // Your slash grazes the captain.	-	-
+1797884774	cmd	DaBotTwo	25	40036	dungeon.are	fighting	70	0	fight	kick		Your kick injures the captain.	-	-
+1797884777	cmd	DaBotTwo	25	40036	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the captain.	-	-
+1797884780	cmd	DaBotTwo	25	40036	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the captain.	-	-
+1797884783	cmd	DaBotTwo	25	40036	dungeon.are	fighting	70	0	fight	kick		Your kick injures the captain.	-	-
+1797884786	cmd	DaBotTwo	25	40036	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the captain.	-	-
+1797884789	got	DaBotTwo	25	40036	dungeon.are	39832	a Fine cuff	armor	25	255200	autoloot	corpse of the captain
+1797884789	coin	DaBotTwo	25	40036	dungeon.are	+1	loot	autoloot	corpse of the captain	9413926334
+1797884789	coin	DaBotTwo	25	40036	dungeon.are	+48	loot	kick	corpse of the captain	9413926382
+1797884789	cmd	DaBotTwo	25	40036	dungeon.are	fighting	71	2	fight	kick		Your kick mauls the captain. // The captain is DEAD!! // You receive 100 experience points.	-	+
+1797884792	cmd	DaBotTwo	25	40036	dungeon.are	standing	71	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (5/20 cleared), 236 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884792	cmd	DaBotTwo	25	40037	dungeon.are	standing	71	0	-	east		You choke and gag on noxious fumes that fill the air. // A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797884792	cmd	DaBotTwo	25	40038	dungeon.are	standing	71	0	-	east		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1797884794	cmd	DaBotTwo	25	40038	dungeon.are	standing	71	0	-	kill	foe	Your slash MUTILATES A dog faced warrior! // Your slash scratches A dog faced warrior. // A dog faced warrior parries your attack.	-	+
+1797884796	cmd	DaBotTwo	25	40038	dungeon.are	fighting	71	0	fight	kick		Your kick grazes A dog faced warrior.	-	-
+1797884799	cmd	DaBotTwo	25	40038	dungeon.are	fighting	71	0	fight	cast	'cause light'	Your spell injures A dog faced warrior.	-	-
