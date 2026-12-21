@@ -41069,3 +41069,9 @@
 1797862522	item	DaBotTwo	52	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797862522	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797862522	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797862529	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	0	-	compare	'plain robe'	A) a Plain robe -- Common, item level 52 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797862530	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	0	-	compare	'sound helm'	A) a Sound helm -- Common, item level 52 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797862531	cmd	DaBotTwo	52	39800	dungeon.are	standing	67	0	-	compare	'sturdy cloak'	A) a Sturdy cloak -- Common, item level 52 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797862533	cmd	DaBotTwo	52	39800	dungeon.are	standing	68	0	-	compare	'sound mantle'	A) a Sound mantle -- Common, item level 52 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797862535	cmd	DaBotTwo	52	39800	dungeon.are	standing	68	0	-	compare	'plain legguards'	A) Plain legguards -- Common, item level 52 // B) Ravenmarch legguards -- Rare, item level 48 (worn) //                        A            B	-	+
+1797862536	cmd	DaBotTwo	52	39800	dungeon.are	standing	68	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 51 // B) a pendant of Valhalla -- Magic, item level 52 (worn) //                        A            B	-	+
