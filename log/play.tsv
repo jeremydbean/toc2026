@@ -32618,3 +32618,42 @@
 1797825235	cmd	DaBotTwo	32	40061	dungeon.are	standing	90	0	-	compare	'grimmantle mantle'	A) Grimmantle, a mantle -- Rare, item level 32 // B) Bonemantle, a cloak -- Rare, item level 24 (worn) //                        A            B	-	+
 1797825235	cmd	DaBotTwo	32	40062	dungeon.are	standing	90	0	-	east		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
 1797825237	cmd	DaBotTwo	32	40062	dungeon.are	standing	90	0	-	kill	foe	The banshee parries your attack. // Your slash *** DEMOLISHES *** the banshee! // Your slash ^^^ DESTROYS ^^^ the banshee!	-	+
+1797825239	got	DaBotTwo	32	40062	dungeon.are	39834	a Sound amulet	armor	32	489792	autoloot	corpse of the banshee
+1797825239	coin	DaBotTwo	32	40062	dungeon.are	+1	loot	autoloot	corpse of the banshee	8760851975
+1797825239	coin	DaBotTwo	32	40062	dungeon.are	+56	loot	sweep	corpse of the banshee	8760852031
+1797825239	cmd	DaBotTwo	32	40062	dungeon.are	fighting	91	2	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ the banshee! // The banshee is DEAD!!	-	+
+1797825245	cmd	DaBotTwo	32	40062	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (2/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 5751 experience, 238 quest points.	-	+
+1797825246	cmd	DaBotTwo	32	40063	dungeon.are	standing	92	0	-	east		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.  This	-	+
+1797825246	cmd	DaBotTwo	32	40063	dungeon.are	standing	92	0	-	fill	skin spring	Your container is full.	-	-
+1797825247	cmd	DaBotTwo	32	40064	dungeon.are	standing	92	0	-	east		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797825248	cmd	DaBotTwo	32	40064	dungeon.are	standing	92	0	-	kill	foe	The wight parries your attack. // Your slash DISMEMBERS the wight! // Your slash *** DEVASTATES *** the wight!	-	-
+1797825251	cmd	DaBotTwo	32	40064	dungeon.are	fighting	92	0	fight	kick		Your kick scratches the wight.	-	-
+1797825254	skill	DaBotTwo	32	40064	dungeon.are	sweeping strike	75	76	success	sweep
+1797825254	cmd	DaBotTwo	32	40064	dungeon.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // The wight parries your attack.	-	-
+1797825260	cmd	DaBotTwo	32	40064	dungeon.are	fighting	92	0	fight	kick		Your kick hits the wight.	-	-
+1797825262	cmd	DaBotTwo	32	40064	dungeon.are	fighting	92	0	fight	kick		Your kick scratches the wight.	-	-
+1797825263	coin	DaBotTwo	32	40064	dungeon.are	+1	loot	autoloot	corpse of the wight	8760852032
+1797825263	coin	DaBotTwo	32	40064	dungeon.are	+62	loot	(violence)	corpse of the wight	8760852094
+1797825265	cmd	DaBotTwo	32	40064	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1797825265	cmd	DaBotTwo	32	40064	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (3/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 5926 experience, 238 quest points.	-	+
+1797825266	cmd	DaBotTwo	32	40065	dungeon.are	standing	92	0	-	east		A collapsed ossuary //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797825266	cmd	DaBotTwo	32	40065	dungeon.are	standing	92	0	-	east		The wraith lunges into your path before you can get away! // You block the wraith's attack with your shield.	-	-
+1797825267	cmd	DaBotTwo	32	40065	dungeon.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ the wraith!	-	-
+1797825273	cmd	DaBotTwo	32	40065	dungeon.are	fighting	94	0	fight	kick		Your kick scratches the wraith.	-	-
+1797825275	coin	DaBotTwo	32	40065	dungeon.are	+1	loot	autoloot	corpse of the wraith	8760852095
+1797825275	coin	DaBotTwo	32	40065	dungeon.are	+60	loot	(violence)	corpse of the wraith	8760852155
+1797825275	cmd	DaBotTwo	32	40065	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797825276	cmd	DaBotTwo	32	40065	dungeon.are	standing	94	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (4/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 6076 experience, 238 quest points.	-	+
+1797825276	cmd	DaBotTwo	32	40066	dungeon.are	standing	94	0	-	east		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.	-	+
+1797825278	cmd	DaBotTwo	32	40066	dungeon.are	standing	94	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a tortured soul! // Your slash DISEMBOWELS a tortured soul! // A tortured soul parries your attack.	-	+
+1797825281	cmd	DaBotTwo	32	40066	dungeon.are	fighting	95	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797825284	level	DaBotTwo	33	40066	dungeon.are	32	33	W	2	66023	162	(violence)
+1797825284	coin	DaBotTwo	33	40066	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	8760852156
+1797825284	coin	DaBotTwo	33	40066	dungeon.are	+64	loot	(violence)	corpse of a tortured soul	8760852220
+1797825286	cmd	DaBotTwo	33	40066	dungeon.are	standing	93	0	-	kick		You aren't fighting anyone.	-	-
+1797825287	cmd	DaBotTwo	33	40066	dungeon.are	standing	93	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (5/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 6281 experience, 238 quest points.	-	+
+1797825287	cmd	DaBotTwo	33	40066	dungeon.are	standing	93	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797825287	cmd	DaBotTwo	33	40066	dungeon.are	standing	93	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                 1%  cause critical      75%   // cause light         75%  cause serious       75%  cure critical       75%  	-	+
+1797825287	cmd	DaBotTwo	33	40067	dungeon.are	standing	93	0	-	east		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1797825288	cmd	DaBotTwo	33	40068	dungeon.are	standing	93	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1797825289	cmd	DaBotTwo	33	40068	dungeon.are	standing	93	0	-	kill	foe	The banshee parries your attack. // Your slash DISMEMBERS the banshee! // Your slash ^^^ DESTROYS ^^^ the banshee!	-	-
