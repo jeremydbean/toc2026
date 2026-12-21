@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797879386
+LogO 1797879424
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 278164
+Plyd 278202
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 10 15 6
 MeleeRatio 1047 15
 Scro 22
-Room 4649
+Room 30209
 Dungeon 0 1797874270 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 144 100 320 100 180
+HMV  160 160 310 320 156 180
 NewGold 5000
 NewPlat 9355
 NewCopp 7330
@@ -197,11 +197,11 @@ AchCount dungeon-legendaries 3
 AchCount gems-combined 44
 AchCount dungeon-bounties 13
 AchSet areas 1098047782 1103516333 1368665472 1674073230 1838852532 ~
-AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3772 3795 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 15000-15004 15010-15013 15038 15068 30200 30223-30224 30240 30256 30271-30272 30400-30403 30405-30406 30409-30417 ~
+AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3772 3795 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 15000-15004 15010-15013 15038 15068 30200 30208-30209 30223-30224 30240 30256 30271-30272 30400-30403 30405-30406 30409-30417 ~
 AchSet bestiary-slain 30222 31110 31120 31140 32010 ~
-AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15012 15015 15018 15029 30222 31000 31002 31010 31060 31110 31120 31140 32000 32010 32210 ~
+AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15012-15013 15015 15018 15021 15029 30222 31000 31002 31010 31051 31060 31110 31120 31140 32000 32010 32210 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797879386
+LastOut  1797879424
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -248,12 +248,13 @@ Trai 10
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -6
+Save  -9
 Alig  -996
-Hit   6
-ACs 100 100 100 100
+Hit   7
+Dam   1
+ACs 44 44 44 44
 Attr 19 16 16 16 18 8
-AMod 0 0 0 4 0 0
+AMod 3 0 0 4 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -261,7 +262,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 144 320 180
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 75 'aid'
 Sk 75 'armor'
@@ -369,10 +370,11 @@ Sk 75 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  50  11  -6  24          0          0
-AffD 'bless'  41  11   6  18          0          0
-AffD 'haste'  42  21   4   2    2097152          0
-AffD 'sanctuary'   0  21   0   0        128          0
+AffD 'armor'  11  23 -20  17          0          0
+AffD 'bless'  50  10  -6  24          0          0
+AffD 'bless'  40  10   6  18          0          0
+AffD 'haste'  42  20   4   2    2097152          0
+AffD 'sanctuary'   0  20   0   0        128          0
 End
 
 #O
@@ -683,7 +685,7 @@ End
 #O
 Vnum 3042
 Nest 0
-Wear -1
+Wear 17
 Cost 10000
 Cond 99
 Repd 0
@@ -697,7 +699,7 @@ Name stout cudgel bear magic~
 ShD  a Stout cudgel of the Bear~
 Desc A Stout cudgel of the Bear lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  11
 Cost 112288
 Cond 100
@@ -718,7 +720,7 @@ Name buckler magic~
 ShD  a buckler~
 Desc A buckler lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  11
 Cost 112288
 Cond 100
@@ -738,7 +740,7 @@ Name superior hood bear magic~
 ShD  a Superior hood of the Bear~
 Desc A Superior hood of the Bear lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  11
 Cost 112288
 Cond 100
@@ -759,7 +761,7 @@ Name hauberk branani magic~
 ShD  a hauberk of Branani~
 Desc A hauberk of Branani lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  11
 Cost 112288
 Cond 100
@@ -779,7 +781,7 @@ Name leggings magic~
 ShD  leggings~
 Desc Leggings lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  11
 Cost 112288
 Cond 100
@@ -799,7 +801,7 @@ Name sandals magic~
 ShD  sandals~
 Desc Sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  11
 Cost 112288
 Cond 100
@@ -819,7 +821,7 @@ Name lucky gloves draga magic~
 ShD  Lucky gloves of Draga~
 Desc Lucky gloves of Draga lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  11
 Cost 112288
 Cond 100
@@ -841,7 +843,7 @@ Name vambraces magic~
 ShD  vambraces~
 Desc Vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  11
 Cost 112288
 Cond 100
@@ -860,7 +862,7 @@ Name cloak breas magic~
 ShD  a cloak of Breas~
 Desc A cloak of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  11
 Cost 112288
 Cond 100
@@ -881,7 +883,7 @@ Name girdle magic~
 ShD  a girdle~
 Desc A girdle lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  11
 Cost 112288
 Cond 100
@@ -900,7 +902,7 @@ Name lucky bracer magic~
 ShD  a Lucky bracer~
 Desc A Lucky bracer lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  11
 Cost 112288
 Cond 100
@@ -920,7 +922,7 @@ Name keen cuff breas magic~
 ShD  a Keen cuff of Breas~
 Desc A Keen cuff of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  11
 Cost 112288
 Cond 100
@@ -940,7 +942,7 @@ Name signet boar magic~
 ShD  a signet of the Boar~
 Desc A signet of the Boar lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  11
 Cost 112288
 Cond 100
@@ -961,7 +963,7 @@ Name ring magic~
 ShD  a ring~
 Desc A ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  11
 Cost 112288
 Cond 100
@@ -981,7 +983,7 @@ Name champions amulet magic~
 ShD  a Champion's amulet~
 Desc A Champion's amulet lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  11
 Cost 112288
 Cond 100
@@ -999,7 +1001,7 @@ Name champions amulet magic~
 ShD  a Champion's amulet~
 Desc A Champion's amulet lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  11
 Cost 112288
 Cond 100
@@ -1008,6 +1010,39 @@ ExDe champions amulet magic provenance~ a Champion's amulet, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797879382003.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear -1
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
 End
 
 #STASH
