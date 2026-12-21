@@ -53425,3 +53425,15 @@
 1797890022	cmd	DaBotTwo	31	40022	dungeon.are	standing	90	0	-	east		A hall of shelf fungus //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1797890022	cmd	DaBotTwo	31	40022	dungeon.are	standing	90	0	-	east		The giant zombie lunges into your path before you can get away! // The giant zombie's crush wounds you.	-	-
 1797890023	cmd	DaBotTwo	31	40022	dungeon.are	fighting	87	0	fight	cast	'icicle'	Your icicle MUTILATES the giant zombie!	-	-
+1797890026	cmd	DaBotTwo	31	40022	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims the giant zombie!	-	-
+1797890032	cmd	DaBotTwo	31	40022	dungeon.are	fighting	87	0	fight	kick		Your kick misses the giant zombie.	-	-
+1797890035	cmd	DaBotTwo	31	40022	dungeon.are	fighting	84	0	fight	kick		Your kick scratches the giant zombie.	-	-
+1797890038	got	DaBotTwo	31	40022	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of the giant zombie
+1797890038	coin	DaBotTwo	31	40022	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	9424940869
+1797890038	coin	DaBotTwo	31	40022	dungeon.are	+56	loot	kick	corpse of the giant zombie	9424940925
+1797890038	cmd	DaBotTwo	31	40022	dungeon.are	fighting	82	1	fight	kick		Your kick hits the giant zombie. // The giant zombie is DEAD!! // You receive 100 experience points.	-	+
+1797890041	cmd	DaBotTwo	31	40022	dungeon.are	standing	82	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (19/24 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1900 experience, 0 quest points.	-	+
+1797890041	cmd	DaBotTwo	31	40023	dungeon.are	standing	82	0	-	east		A grotto of giant toadstools //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797890041	cmd	DaBotTwo	31	40024	dungeon.are	standing	82	0	-	east		A tunnel furred with mould //   The air is warm and wet, thick with a sweet, rotten smell.  Old mining // timbers have rotted to sponge, bearded with grey mould.  A faint draught	-	+
+1797890042	cmd	DaBotTwo	31	40024	dungeon.are	standing	82	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797890044	cmd	DaBotTwo	31	40024	dungeon.are	standing	82	0	-	kill	foe	A champion drow taskmaster parries your attack. // Your slash MASSACRES a champion drow taskmaster! // Your slash hits a champion drow taskmaster.	-	-
