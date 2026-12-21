@@ -49544,3 +49544,7 @@
 1797881337	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	wear	'ironcharm amulet'	You wear Ironcharm, an amulet around your neck.	-	-
 1797881339	cmd	DaBotTwo	17	39800	dungeon.are	standing	100	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797881339	area	DaBotTwo	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	32	walkto
+1797881348	cmd	DaBotTwo	17	2490	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // night vision       2      // skill              cost  skill              cost  skill              cost 	-	+
+1797881349	cmd	DaBotTwo	17	2490	dresden_xmas.are	standing	100	0	-	gain	night vision	The dwarven blacksmith trains you in the art of night vision	-	-
+1797881350	cmd	DaBotTwo	17	2490	dresden_xmas.are	standing	100	0	-	practice		shield block        78%  parry               78%  kick                78%   // rescue              78%  disarm              78%  infravision         78%   // You have 35 practice sessions left.	-	-
+1797881352	cmd	DaBotTwo	17	2490	dresden_xmas.are	standing	100	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
