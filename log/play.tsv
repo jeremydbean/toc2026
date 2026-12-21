@@ -30354,3 +30354,52 @@
 1797821847	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'frayed legguards'	A) Frayed legguards -- Junk, item level 21 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
 1797821848	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 22 // B) Champion's gloves -- Magic, item level 16 (worn) //                        A            B	-	+
 1797821850	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'cracked band'	A) a Cracked band -- Junk, item level 22 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797821851	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'stout boots branani'	A) Stout boots of Branani -- Magic, item level 22 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797821853	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'fine sandals'	A) Fine sandals -- Common, item level 22 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797821854	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'battleworn robe'	A) a Battleworn robe -- Junk, item level 22 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797821856	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'frayed signet'	A) a Frayed signet -- Junk, item level 22 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797821857	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'battleworn torc'	A) a Battleworn torc -- Junk, item level 22 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797821859	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39834	an amulet of the Boar	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39825	Frayed legguards	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39827	Sturdy gloves	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39833	a Cracked band	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39826	Stout boots of Branani	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39826	Fine sandals	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39823	a Battleworn robe	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39833	a Frayed signet	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39825	Moth-eaten leggings	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39834	a Battleworn torc	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	item	DaBotTwo	23	39800	dungeon.are	39826	sandals of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821859	coin	DaBotTwo	23	39800	dungeon.are	+3358432	other	salvage	-	8737203655
+1797821859	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 3p 35g 84s 32c.	-	-
+1797821859	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	remove	'sound shield'	You stop using a Sound shield.	-	-
+1797821860	item	DaBotTwo	23	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797821860	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	socket	'cut ruby' 'sound shield'	Mirabel sets a cut ruby with a few quick turns of her pliers. // A Sound shield has 1 socket: //   1) a cut ruby	-	-
+1797821860	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	wear	'sound shield'	You wear a Sound shield as a shield.	-	-
+1797821861	state	DaBotTwo	23	39800	dungeon.are	lvl=23 hp=461/720 mana=1069/1465 mv=560/560 align=-796 exp=46797 coin=8737203655 bank=0 qp=6492 prac=16 train=4 stash=2/50 remorts=2
+1797821861	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	score		| Name:     DaBotTwo | Level:           23 | Class:     Warrior | // | Played:   61 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797821861	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	practice		aid                  1%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797821863	area	DaBotTwo	23	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	610	west
+1797821863	cmd	DaBotTwo	23	4649	dresden_xmas.are	standing	64	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797821865	cmd	DaBotTwo	23	2401	dresden_xmas.are	standing	64	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797821866	cmd	DaBotTwo	23	2402	dresden_xmas.are	standing	64	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1797821867	cmd	DaBotTwo	23	2415	dresden_xmas.are	standing	64	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797821868	cmd	DaBotTwo	23	2485	dresden_xmas.are	standing	64	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797821869	item	Alaric	57	2497	dresden_xmas.are	2299	a tarnished gold key	type=key level=45 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797821870	cmd	DaBotTwo	23	2494	dresden_xmas.are	standing	65	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1797821871	coin	DaBotTwo	23	2494	dresden_xmas.are	-10	spent	repair	-	8737203645
+1797821871	outcome	DaBotTwo	23	2494	dresden_xmas.are	repair	success	-	-	vnum=39831 cond=99 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=10
+1797821871	coin	DaBotTwo	23	2494	dresden_xmas.are	-10	spent	repair	-	8737203635
+1797821871	outcome	DaBotTwo	23	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=99 ac=2/2/2/2 -> cond=100 ac=2/2/2/2 cost=10
+1797821871	coin	DaBotTwo	23	2494	dresden_xmas.are	-10	spent	repair	-	8737203625
+1797821871	outcome	DaBotTwo	23	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1797821871	coin	DaBotTwo	23	2494	dresden_xmas.are	-305	spent	repair	-	8737203320
+1797821871	outcome	DaBotTwo	23	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=98 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=305
+1797821871	coin	DaBotTwo	23	2494	dresden_xmas.are	-224362	spent	repair	-	8736978958
+1797821871	outcome	DaBotTwo	23	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=0 ac=0/0/0/0 -> cond=100 ac=1/1/1/1 cost=224362
+1797821871	cmd	DaBotTwo	23	2494	dresden_xmas.are	standing	65	0	-	repair	all	The weaponsmith repairs your a belt of Draga. // It cost you 10c to repair a belt of Draga.  It's been repaired 1 times now. // The weaponsmith repairs your a Superior ring.	success:-	+
+1797821871	cmd	DaBotTwo	23	2494	dresden_xmas.are	standing	65	0	-	wear	upgrade	You stop using a Sound shield. // You wear Mirewall, a kite shield as a shield.	-	-
+1797821873	cmd	DaBotTwo	23	2485	dresden_xmas.are	standing	65	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1797821874	cmd	DaBotTwo	23	2415	dresden_xmas.are	standing	65	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
