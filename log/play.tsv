@@ -55320,3 +55320,54 @@
 1797892739	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	practice		armor               75%  bless               75%  cause light         75%   // cause serious       75%  continual light     75%  create food         75%   // cure blindness      75%  cure light          75%  cure serious        75%  	-	+
 1797892739	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) four bombs	-	-
 1797892740	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    a Superior ring // <worn on finger>    a signet	-	+
+1797892740	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797892740	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797892740	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797892741	cmd	DaBotTwo	11	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797892742	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797892746	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797892747	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797892747	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797892748	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
+1797892752	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'haste'	You don't know any spells of that name.	-	-
+1797892753	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'sanctuary'	You don't know any spells of that name.	-	-
+1797892753	area	DaBotTwo	11	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	26	west
+1797892753	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797892754	rare-seen	DaBotTwo	11	2401	dresden_xmas.are	hermie	98	952	arrive
+1797892754	cmd	DaBotTwo	11	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797892755	rare-passed	DaBotTwo	11	2404	dresden_xmas.are	hermie	98	952	1	left
+1797892755	cmd	DaBotTwo	11	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797892756	cmd	DaBotTwo	11	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797892757	cmd	DaBotTwo	11	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797892758	cmd	DaBotTwo	11	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797892759	cmd	DaBotTwo	11	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797892760	area	DaBotTwo	11	3700	school.are	dresden_xmas.are	school.are	7	up
+1797892760	cmd	DaBotTwo	11	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797892761	cmd	DaBotTwo	11	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797892762	cmd	DaBotTwo	11	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797892763	area	DaBotTwo	11	15000	campus.are	school.are	campus.are	3	enter
+1797892763	cmd	DaBotTwo	11	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1797892764	cmd	DaBotTwo	11	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797892765	cmd	DaBotTwo	11	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797892766	cmd	DaBotTwo	11	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797892767	refused	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797892768	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'acid blast'	You don't know any spells of that name.	-	-
+1797892768	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'vortex'	You don't know any spells of that name.	-	-
+1797892769	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'geyser'	You don't know any spells of that name.	-	-
+1797892769	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'shocking grasp'	You don't know any spells of that name.	-	-
+1797892769	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'burning hands'	Your not skilled enough yet, best go practice some more.	-	-
+1797892769	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'harm'	You don't know any spells of that name.	-	-
+1797892770	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'dust devil'	You don't know any spells of that name.	-	-
+1797892770	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'sunray'	You don't know any spells of that name.	-	-
+1797892770	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'lightning bolt'	You don't know any spells of that name.	-	-
+1797892770	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'flamestrike'	You don't know any spells of that name.	-	-
+1797892771	cmd	DaBotTwo	11	15003	campus.are	fighting	74	0	fight	cast	'water burst'	You don't know any spells of that name.	-	-
+1797892771	cmd	DaBotTwo	11	15003	campus.are	fighting	56	0	fight	cast	'chill touch'	Your not skilled enough yet, best go practice some more.	-	-
+1797892771	cmd	DaBotTwo	11	15003	campus.are	fighting	56	0	fight	cast	'cause critical'	You don't know any spells of that name.	-	-
+1797892771	cmd	DaBotTwo	11	15003	campus.are	fighting	56	0	fight	cast	'spiritual hammer'	You don't know any spells of that name.	-	-
+1797892772	cmd	DaBotTwo	11	15003	campus.are	fighting	56	0	fight	cast	'vampiric touch'	You don't know any spells of that name.	-	-
+1797892772	cmd	DaBotTwo	11	15003	campus.are	fighting	56	0	fight	cast	'magic missile'	Your not skilled enough yet, best go practice some more.	-	-
+1797892772	cmd	DaBotTwo	11	15003	campus.are	fighting	56	0	fight	cast	'cause light'	Your spell scratches Security.	-	-
+1797892772	laid	-	0	0	-	953	herb	39	a chervil leaf	10286	tritia.are	scatter
+1797892772	laid	-	0	0	-	954	herb	49	a pomegranate	10206	tritia.are	scatter
+1797892775	cmd	DaBotTwo	11	15003	campus.are	fighting	51	0	fight	cast	'cause light'	Your spell grazes Security.	-	-

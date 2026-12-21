@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797892737
+LogO 1797892772
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 291514
+Plyd 291549
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 18 7 6
 MeleeRatio 999 7
 Scro 22
-Room 39800
+Room 15003
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 154 100 340 100 180
+HMV  110 181 290 340 180 180
 NewGold 5000
 NewPlat 9424
 NewCopp 2783
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15013 15015-15016 15018 15020-15021 15029 15045 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797892737
+LastOut  1797892772
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -253,9 +253,11 @@ Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -985
-ACs 100 100 100 100
+Hit   1
+Dam   3
+ACs 51 51 51 51
 Attr 19 16 16 16 18 8
-AMod 0 0 0 0 0 0
+AMod 1 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -263,7 +265,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 154 340 180
-Cond 0 48 100
+Cond 0 -1 -1
 Alias / who~
 Sk 75 'aid'
 Sk 75 'armor'
@@ -371,6 +373,7 @@ Sk 75 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'armor'  11  23 -20  17          0          0
 End
 
 #O
@@ -380,7 +383,7 @@ Name broadsword wastes magic~
 ShD  a broadsword of the Wastes~
 Desc A broadsword of the Wastes lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  11
 Cost 112288
 Cond 100
@@ -399,7 +402,7 @@ Name shield hawk magic~
 ShD  a shield of the Hawk~
 Desc A shield of the Hawk lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  11
 Cost 112288
 Cond 100
@@ -418,7 +421,7 @@ Name superior circlet magic~
 ShD  a Superior circlet~
 Desc A Superior circlet lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  11
 Cost 112288
 Cond 100
@@ -438,7 +441,7 @@ Name champions breastplate draga magic~
 ShD  a Champion's breastplate of Draga~
 Desc A Champion's breastplate of Draga lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  11
 Cost 112288
 Cond 100
@@ -458,7 +461,7 @@ Name leggings valhalla magic~
 ShD  leggings of Valhalla~
 Desc Leggings of Valhalla lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  11
 Cost 112288
 Cond 100
@@ -477,7 +480,7 @@ Name sandals magic~
 ShD  sandals~
 Desc Sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  11
 Cost 112288
 Cond 100
@@ -497,7 +500,7 @@ Name stout gauntlets bear magic~
 ShD  Stout gauntlets of the Bear~
 Desc Stout gauntlets of the Bear lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  11
 Cost 112288
 Cond 100
@@ -519,7 +522,7 @@ Name stout vambraces magic~
 ShD  Stout vambraces~
 Desc Stout vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  11
 Cost 112288
 Cond 100
@@ -538,7 +541,7 @@ Name grim mantle magic~
 ShD  a Grim mantle~
 Desc A Grim mantle lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  11
 Cost 112288
 Cond 100
@@ -559,7 +562,7 @@ Name girdle magic~
 ShD  a girdle~
 Desc A girdle lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  11
 Cost 112288
 Cond 100
@@ -578,7 +581,7 @@ Name stout armband magic~
 ShD  a Stout armband~
 Desc A Stout armband lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  11
 Cost 112288
 Cond 100
@@ -598,7 +601,7 @@ Name warding bracer breas magic~
 ShD  a Warding bracer of Breas~
 Desc A Warding bracer of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  11
 Cost 112288
 Cond 100
@@ -618,7 +621,7 @@ Name signet magic~
 ShD  a signet~
 Desc A signet lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  11
 Cost 112288
 Cond 100
@@ -638,7 +641,7 @@ Name superior ring magic~
 ShD  a Superior ring~
 Desc A Superior ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  11
 Cost 112288
 Cond 100
@@ -658,7 +661,7 @@ Name pendant magic~
 ShD  a pendant~
 Desc A pendant lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  11
 Cost 112288
 Cond 100
@@ -676,7 +679,7 @@ Name torc magic~
 ShD  a torc~
 Desc A torc lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  11
 Cost 112288
 Cond 100
@@ -685,6 +688,39 @@ ExDe torc magic provenance~ a torc, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797892734001.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
 End
 
 #STASH
