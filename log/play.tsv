@@ -40173,3 +40173,15 @@
 1797857853	cmd	DaBotTwo	51	40043	dungeon.are	standing	80	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (9/19 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3196 experience, 16 quest points.	-	+
 1797857853	item	DaBotTwo	51	40043	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797857853	cmd	DaBotTwo	51	40043	dungeon.are	standing	80	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1797857855	cmd	DaBotTwo	51	40044	dungeon.are	standing	82	0	-	east		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797857856	cmd	DaBotTwo	51	40044	dungeon.are	standing	82	0	-	kill	foe	The warrior-woman parries your attack. // Your slash *** DEVASTATES *** the warrior-woman! // Your slash maims the warrior-woman!	-	-
+1797857858	skill	DaBotTwo	51	40044	dungeon.are	shield block	90	91	success	(violence)
+1797857859	cmd	DaBotTwo	51	40044	dungeon.are	fighting	83	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797857861	skill	DaBotTwo	51	40044	dungeon.are	sweeping strike	81	82	success	sweep
+1797857861	cmd	DaBotTwo	51	40044	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // The warrior-woman dodges your attack.	-	-
+1797857867	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	kick		Your kick grazes the warrior-woman.	-	-
+1797857870	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	kick		Your kick hits the warrior-woman.	-	-
+1797857873	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797857874	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	sweep		You sweep your weapon round at every foe! // The warrior-woman dodges your attack.	-	-
+1797857880	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	kick		Your kick wounds the warrior-woman.	-	-
+1797857883	cmd	DaBotTwo	51	40044	dungeon.are	fighting	82	0	fight	kick		Your kick hits the warrior-woman.	-	-
