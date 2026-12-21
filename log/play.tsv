@@ -57103,3 +57103,15 @@
 1797896728	laid	-	0	0	-	1198	herb	43	a sprig of hyssop	16039	pirate.are	scatter
 1797896731	cmd	DaBotTwo	17	30443	hyrule.are	fighting	39	0	fight	kick		Your kick scratches a red darknut.	-	-
 1797896734	cmd	DaBotTwo	17	30443	hyrule.are	fighting	39	0	fight	kick		Your kick grazes a red darknut.	-	-
+1797896737	cmd	DaBotTwo	17	30443	hyrule.are	fighting	30	0	fight	kick		Your kick misses a red darknut.	-	-
+1797896740	cmd	DaBotTwo	17	30443	hyrule.are	fighting	30	0	fight	kick		Your kick misses a red darknut.	-	-
+1797896741	got	DaBotTwo	17	30443	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red darknut
+1797896741	got	DaBotTwo	17	30443	hyrule.are	30602	a recovery heart	potion	14	60000	autoloot	corpse of a red darknut
+1797896741	coin	DaBotTwo	17	30443	hyrule.are	+1600	loot	autoloot	corpse of a red darknut	9481959983
+1797896741	coin	DaBotTwo	17	30443	hyrule.are	+10	loot	autoloot	corpse of a red darknut	9481959993
+1797896741	coin	DaBotTwo	17	30443	hyrule.are	+160000	loot	autoloot	corpse of a red darknut	9482119993
+1797896741	coin	DaBotTwo	17	30443	hyrule.are	+38	loot	(violence)	corpse of a red darknut	9482120031
+1797896744	item	DaBotTwo	17	30443	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797896744	cmd	DaBotTwo	17	30443	hyrule.are	standing	30	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797896744	cmd	DaBotTwo	17	30443	hyrule.are	standing	35	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797896744	cmd	DaBotTwo	17	30443	hyrule.are	standing	35	0	-	sleep		You go to sleep.	-	-
