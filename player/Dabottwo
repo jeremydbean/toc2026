@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797821217
+LogO 1797821290
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 21
+Levl 22
 Tru  70
-Plyd 219997
+Plyd 220070
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 45 260 21
-MeleeRatio 1161 260
+SkillDamage 43 264 21
+MeleeRatio 1229 264
 Scro 22
 Room 39800
 Dungeon 172 1797821212 20807 760 577
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  449 690 1036 1360 544 544
-NewGold 37
-NewPlat 8731
-NewCopp 355
-NewSilv 8
+HMV  411 704 1039 1413 532 552
+NewGold 12
+NewPlat 8732
+NewCopp 142
+NewSilv 17
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3169
+AchKills 3172
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797821217
+LastOut  1797821290
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6347
-Exp  43698
+Exp  44098
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -230,25 +230,25 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 8
-Trai 2
+Prac 12
+Trai 3
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  -796
 Hit   6
-Dam   12
-ACs 47 47 47 47
+Dam   11
+ACs 48 48 48 48
 Attr 15 13 13 13 13 8
-AMod 4 10 10 4 10 0
+AMod 3 10 10 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 675 1355 544
+HMVP 689 1408 552
 Cond 0 -1 -1
 Alias / who~
 Sk 1 'aid'
@@ -314,11 +314,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  21   9   2   2    2097152          0
-AffD 'bless'  19  21  -2  24          0          0
-AffD 'bless'  20  21   2  18          0          0
-AffD 'infravision'  14  17   0   0        512          0
-AffD 'sanctuary'   1  59   0   0        128          0
+AffD 'haste'  21   8   2   2    2097152          0
+AffD 'bless'  19  20  -2  24          0          0
+AffD 'bless'  19  20   2  18          0          0
+AffD 'infravision'  14  16   0   0        512          0
+AffD 'sanctuary'   1  58   0   0        128          0
 End
 
 #O
@@ -1327,13 +1327,13 @@ Nest 0
 Name mirewall kite shield rare~
 ShD  Mirewall, a kite shield~
 Desc Mirewall, a kite shield lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  10
 Cost 204160
-Cond 100
+Cond 0
 Repd 1
-Val  1 1 1 1 0
+ArmorLost 1 1 1 1
 Affect -1 10 -1 1 1 0 0
 Affect -1 10 -1 1 19 0 0
 ExDe mirewall kite shield rare provenance~ Mirewall, a kite shield, item level 10.
@@ -1962,26 +1962,6 @@ Repd 0
 End
 
 #O
-Vnum 39825
-Nest 0
-Name legguards valhalla magic~
-ShD  legguards of Valhalla~
-Desc Legguards of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 21 -1 1 19 0 0
-ExDe legguards valhalla magic provenance~ legguards of Valhalla, item level 21.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797821062000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1994,27 +1974,6 @@ Cond 100
 Repd 0
 Val  21 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name champions shield bear magic~
-ShD  a Champion's shield of the Bear~
-Desc A Champion's shield of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 21 -1 1 1 0 0
-ExDe champions shield bear magic provenance~ a Champion's shield of the Bear, item level 21.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797821152000.
-~
 End
 
 #O
@@ -2043,26 +2002,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name sandals valhalla magic~
-ShD  sandals of Valhalla~
-Desc Sandals of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 21 -1 1 19 0 0
-ExDe sandals valhalla magic provenance~ sandals of Valhalla, item level 21.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797821203000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2075,6 +2014,21 @@ Cond 100
 Repd 0
 Val  21 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  21
+Cost 107184
+Cond 100
+Repd 0
+Val  21 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH

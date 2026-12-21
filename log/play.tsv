@@ -59978,3 +59978,19 @@
 1797821280	cmd	DaBotTwo	21	40254	dungeon.are	standing	60	0	-	kill	foe	A horrible asp parries your attack. // Your slash grazes A horrible asp. // A horrible asp parries your attack.	-	-
 1797821282	cmd	DaBotTwo	21	40254	dungeon.are	fighting	60	0	fight	kick		Your kick hits A horrible asp.	-	-
 1797821285	cmd	DaBotTwo	21	40254	dungeon.are	fighting	60	0	fight	kick		Your kick hits A horrible asp.	-	-
+1797821288	cmd	DaBotTwo	21	40254	dungeon.are	fighting	60	0	fight	kick		Your kick scratches A horrible asp.	-	-
+1797821290	level	DaBotTwo	22	40254	dungeon.are	21	22	W	2	44098	541	(violence)
+1797821290	got	DaBotTwo	22	40254	dungeon.are	39834	a Battleworn torc	armor	22	224576	autoloot	corpse of A horrible asp
+1797821290	got	DaBotTwo	22	40254	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of A horrible asp
+1797821290	got	DaBotTwo	22	40254	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of A horrible asp
+1797821290	coin	DaBotTwo	22	40254	dungeon.are	+1	loot	autoloot	corpse of A horrible asp	8732121843
+1797821290	coin	DaBotTwo	22	40254	dungeon.are	+38	loot	(violence)	corpse of A horrible asp	8732121881
+1797821291	cmd	DaBotTwo	22	40254	dungeon.are	standing	58	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (6/27 cleared), 219 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821291	cmd	DaBotTwo	22	40254	dungeon.are	standing	58	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797821291	cmd	DaBotTwo	22	40254	dungeon.are	standing	58	0	-	practice		aid                  1%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797821292	cmd	DaBotTwo	22	40255	dungeon.are	standing	58	0	-	east		A root-split chamber //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797821293	cmd	DaBotTwo	22	40255	dungeon.are	standing	58	0	-	cast	'cause critical' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797821293	cmd	DaBotTwo	22	40255	dungeon.are	standing	58	0	-	kill	foe	The deadly asp dodges your attack. // Your slash wounds the deadly asp. // The deadly asp dodges your attack.	-	-
+1797821296	cmd	DaBotTwo	22	40255	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797821296	cmd	DaBotTwo	22	40255	dungeon.are	fighting	56	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797821296	cmd	DaBotTwo	22	40255	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the deadly asp.	-	-
