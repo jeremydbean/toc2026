@@ -35491,3 +35491,25 @@
 1797841564	cmd	DaBotTwo	41	40006	dungeon.are	standing	80	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 41 (5/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 506 experience, 0 quest points.	-	+
 1797841564	cmd	DaBotTwo	41	40006	dungeon.are	standing	80	0	-	cast	'energy drain' foe	They aren't here.	-	-
 1797841565	cmd	DaBotTwo	41	40007	dungeon.are	standing	80	0	-	east		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797841566	cmd	DaBotTwo	41	40007	dungeon.are	standing	80	0	-	cast	'energy drain' foe	You lost your concentration. // You parry a Shadow Daemon's attack.	-	-
+1797841569	cmd	DaBotTwo	41	40007	dungeon.are	fighting	78	0	fight	cast	'energy drain'		-	-
+1797841572	cmd	DaBotTwo	41	40007	dungeon.are	fighting	78	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a Shadow Daemon.	-	-
+1797841575	cmd	DaBotTwo	41	40007	dungeon.are	fighting	79	0	fight	cast	'energy drain'		-	-
+1797841577	skill	DaBotTwo	41	40007	dungeon.are	energy drain	75	76	success	cast
+1797841577	cmd	DaBotTwo	41	40007	dungeon.are	fighting	79	0	fight	cast	'energy drain'	You have become better at energy drain!	-	-
+1797841580	cmd	DaBotTwo	41	40007	dungeon.are	fighting	79	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain wounds a Shadow Daemon.	-	-
+1797841583	cmd	DaBotTwo	41	40007	dungeon.are	fighting	80	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain devastates a Shadow Daemon!	-	-
+1797841586	cmd	DaBotTwo	41	40007	dungeon.are	fighting	82	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a Shadow Daemon.	-	-
+1797841589	cmd	DaBotTwo	41	40007	dungeon.are	fighting	81	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1797841592	cmd	DaBotTwo	41	40007	dungeon.are	fighting	81	0	fight	cast	'energy drain'		-	-
+1797841595	cmd	DaBotTwo	41	40007	dungeon.are	fighting	81	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a Shadow Daemon.	-	-
+1797841595	got	DaBotTwo	41	40007	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a Shadow Daemon
+1797841595	got	DaBotTwo	41	40007	dungeon.are	39837	a strong mana draught	potion	41	313773	autoloot	corpse of a Shadow Daemon
+1797841595	coin	DaBotTwo	41	40007	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	8796825535
+1797841595	coin	DaBotTwo	41	40007	dungeon.are	+76	loot	(violence)	corpse of a Shadow Daemon	8796825611
+1797841598	cmd	DaBotTwo	41	40007	dungeon.are	standing	82	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 41 (6/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 606 experience, 0 quest points.	-	+
+1797841598	cmd	DaBotTwo	41	40007	dungeon.are	standing	82	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797841599	cmd	DaBotTwo	41	40008	dungeon.are	standing	82	0	-	east		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
+1797841600	cmd	DaBotTwo	41	40008	dungeon.are	standing	82	0	-	kill	foe	Your slash wounds The Demi-Lich. // Your slash *** DEVASTATES *** The Demi-Lich! // Your slash grazes The Demi-Lich.	-	-
+1797841603	cmd	DaBotTwo	41	40008	dungeon.are	fighting	81	0	fight	cast	'cause light'	Your spell injures The Demi-Lich.	-	-
+1797841605	cmd	DaBotTwo	41	40008	dungeon.are	fighting	81	0	fight	cast	'cause light'	Your spell hits The Demi-Lich.	-	-
