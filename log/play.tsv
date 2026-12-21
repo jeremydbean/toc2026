@@ -50120,3 +50120,17 @@
 1797882453	cmd	DaBotTwo	19	40073	dungeon.are	fighting	82	0	fight	kick		Your kick hits Morwen the Faithful.	-	-
 1797882456	cmd	DaBotTwo	19	40073	dungeon.are	fighting	84	0	fight	kick		Your kick scratches Morwen the Faithful.	-	-
 1797882459	cmd	DaBotTwo	19	40073	dungeon.are	fighting	85	0	fight	kick		Your kick scratches Morwen the Faithful.	-	-
+1797882462	level	DaBotTwo	20	40073	dungeon.are	19	20	W	2	40160	335	kick
+1797882462	got	DaBotTwo	20	40073	dungeon.are	39834	a Sound torc	armor	20	204160	autoloot	corpse of Morwen the Faithful
+1797882462	coin	DaBotTwo	20	40073	dungeon.are	+2	loot	autoloot	corpse of Morwen the Faithful	9406327171
+1797882462	coin	DaBotTwo	20	40073	dungeon.are	+38	loot	kick	corpse of Morwen the Faithful	9406327209
+1797882462	cmd	DaBotTwo	20	40073	dungeon.are	fighting	85	41	fight	kick		Your kick scratches Morwen the Faithful. // Morwen the Faithful is DEAD!! // You receive 245 experience points.	-	+
+1797882465	cmd	DaBotTwo	20	40073	dungeon.are	standing	80	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (11/18 cleared), 224 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1797882466	cmd	DaBotTwo	20	40073	dungeon.are	standing	80	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797882466	cmd	DaBotTwo	20	40073	dungeon.are	standing	80	0	-	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  cancellation        78%  cause critical      78%   // cause light         78%  cause serious       78%  continual light     78%  	-	+
+1797882466	cmd	DaBotTwo	20	40090	dungeon.are	standing	80	0	-	down		Found for you: a shield of the Fox. // Upgrade: +4% toughness over Ironward, a buckler. // Hrimvald the Frozen Jarl waits on this floor: Extra Strong.	-	+
+1797882466	cmd	DaBotTwo	20	40090	dungeon.are	standing	80	0	-	wear	'shield fox'	You do not have that item.	-	-
+1797882468	cmd	DaBotTwo	20	40090	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797882469	cmd	DaBotTwo	20	40091	dungeon.are	standing	80	0	-	east		The shore of a frozen lake //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.	-	+
+1797882470	cmd	DaBotTwo	20	40091	dungeon.are	standing	80	0	-	kill	foe	Your slash grazes the giant troll. // Your slash grazes the giant troll. // Your slash MUTILATES the giant troll!	-	-
+1797882473	cmd	DaBotTwo	20	40091	dungeon.are	fighting	80	0	fight	kick		Your kick misses the giant troll.	-	-
