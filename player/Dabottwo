@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797816617
+LogO 1797816662
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 215397
+Plyd 215442
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 85 10
-MeleeRatio 1062 85
+SkillDamage 16 88 11
+MeleeRatio 1073 88
 Scro 22
 Room 39800
 Dungeon 169 1797817260 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  382 518 735 825 455 464
+HMV  380 518 740 825 463 464
 NewGold 31
 NewPlat 8723
-NewCopp 516
+NewCopp 584
 NewSilv 59
 BankCP 0
 IntTime 1797734458
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2986
+AchKills 2990
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797816617
+LastOut  1797816662
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4923
-Exp  22067
+Exp  22377
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -310,10 +310,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'giant strength'   7   4   1  19          0          0
-AffD 'giant strength'   9   4   1   1          0          0
-AffD 'sanctuary'  18  59   0   0        128          0
-AffD 'haste'  19  59   3   2    2097152          0
+AffD 'giant strength'   7   3   1  19          0          0
+AffD 'giant strength'   9   3   1   1          0          0
+AffD 'sanctuary'  18  58   0   0        128          0
+AffD 'haste'  18  58   3   2    2097152          0
 End
 
 #O
@@ -1619,6 +1619,81 @@ ExDe cracked sleeves junk provenance~ Cracked sleeves, item level 10.
 Quality: junk; made for a warrior.
 Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816587000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name frayed armband junk~
+ShD  a Frayed armband~
+Desc A Frayed armband lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe frayed armband junk provenance~ a Frayed armband, item level 11.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816632000.
+~
+End
+
+#O
+Vnum 39920
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound torc common~
+ShD  a Sound torc~
+Desc A Sound torc lies here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+ExDe sound torc common provenance~ a Sound torc, item level 11.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 3 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797816662000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
