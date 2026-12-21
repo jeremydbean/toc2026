@@ -36536,3 +36536,27 @@
 1797844797	cmd	DaBotTwo	44	40010	dungeon.are	fighting	92	0	fight	headsman		An Orgeem Imp is not weak enough yet for the headsman's blow.	-	-
 1797844799	cmd	DaBotTwo	44	40010	dungeon.are	fighting	92	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
 1797844802	cmd	DaBotTwo	44	40010	dungeon.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates an Orgeem Imp!	-	-
+1797844807	cmd	DaBotTwo	44	40010	dungeon.are	fighting	93	0	fight	kick		Your kick hits an Orgeem Imp.	-	-
+1797844810	cmd	DaBotTwo	44	40010	dungeon.are	fighting	93	0	fight	kick		Your kick grazes an Orgeem Imp.	-	-
+1797844813	cmd	DaBotTwo	44	40010	dungeon.are	fighting	94	0	fight	kick		Your kick hits an Orgeem Imp.	-	-
+1797844816	cmd	DaBotTwo	44	40010	dungeon.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // An Orgeem Imp dodges your attack.	-	-
+1797844821	cmd	DaBotTwo	44	40010	dungeon.are	fighting	95	0	fight	kick		Your kick mauls an Orgeem Imp.	-	-
+1797844824	cmd	DaBotTwo	44	40010	dungeon.are	fighting	95	0	fight	kick		Your kick scratches an Orgeem Imp.	-	-
+1797844827	got	DaBotTwo	44	40010	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of an Orgeem Imp
+1797844827	got	DaBotTwo	44	40010	dungeon.are	39837	a draught of second wind	potion	44	336732	autoloot	corpse of an Orgeem Imp
+1797844827	coin	DaBotTwo	44	40010	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	8813956591
+1797844827	coin	DaBotTwo	44	40010	dungeon.are	+80	loot	kick	corpse of an Orgeem Imp	8813956671
+1797844827	cmd	DaBotTwo	44	40010	dungeon.are	fighting	96	1	fight	kick		Your kick mauls an Orgeem Imp. // An Orgeem Imp is DEAD!! // You receive 100 experience points.	-	+
+1797844830	cmd	DaBotTwo	44	40010	dungeon.are	standing	96	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797844830	cmd	DaBotTwo	44	40010	dungeon.are	standing	96	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 44 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 708 experience, 0 quest points.	-	+
+1797844830	cmd	DaBotTwo	44	40020	dungeon.are	standing	96	0	-	east		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1797844831	cmd	DaBotTwo	44	39800	dungeon.are	standing	95	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797844834	cmd	DaBotTwo	44	39800	dungeon.are	standing	95	1	-	wear	upgrade	You stop using a cuff of the Hawk. // You wear Oakcuff, a bracer around your left wrist. // You stop using Oakcuff, a bracer.	-	+
+1797844834	cmd	DaBotTwo	44	39800	dungeon.are	standing	95	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797844835	cmd	DaBotTwo	44	39800	dungeon.are	standing	95	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797844835	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	205	walkto
+1797844839	spotted	DaBotTwo	44	4207	dresden_xmas.are	1350	herb	51	a piece of kelp	56794	8	scatter	arrive
+1797844840	passed	DaBotTwo	44	4208	dresden_xmas.are	1350	herb	51	a piece of kelp	56795	1	8	scatter	4207	left
+1797844842	coin	DaBotTwo	44	4208	dresden_xmas.are	-750000	spent	heal	-	8813206671
+1797844842	cmd	DaBotTwo	44	4208	dresden_xmas.are	standing	96	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797844846	cmd	DaBotTwo	44	4207	dresden_xmas.are	standing	96	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
