@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797821633
+LogO 1797821694
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 22
+Levl 23
 Tru  70
-Plyd 220413
+Plyd 220474
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,12 +69,12 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 36 279 22
-MeleeRatio 1047 279
+SkillDamage 36 283 22
+MeleeRatio 1079 283
 Scro 22
 Room 39800
 Dungeon 172 1797821212 20807 760 577
-DRenown 1470 1470 0 20808 97 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
+DRenown 1474 1474 0 20808 101 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 4
@@ -85,10 +85,10 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  532 704 1060 1413 552 552
+HMV  411 719 1063 1465 560 560
 NewGold 12
 NewPlat 8732
-NewCopp 779
+NewCopp 935
 NewSilv 10810
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3188
+AchKills 3192
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -178,7 +178,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 38
 AchCount dungeon-runs 40
-AchCount dungeon-floors 110
+AchCount dungeon-floors 111
 AchCount dungeon-bosses 40
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797821633
+LastOut  1797821694
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6347
-Exp  45624
+QuestPnts 6492
+Exp  46024
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -230,8 +230,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 12
-Trai 3
+Prac 16
+Trai 4
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
@@ -248,7 +248,7 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 689 1408 552
+HMVP 704 1460 560
 Cond 0 -1 -1
 Alias / who~
 Sk 1 'aid'
@@ -314,11 +314,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  20   3   2   2    2097152          0
-AffD 'bless'  19  15  -2  24          0          0
-AffD 'bless'  17  15   2  18          0          0
-AffD 'infravision'  14  11   0   0        512          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  20   2   2   2    2097152          0
+AffD 'bless'  18  14  -2  24          0          0
+AffD 'bless'  17  14   2  18          0          0
+AffD 'infravision'  14  10   0   0        512          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -2280,6 +2280,55 @@ Cond 100
 Repd 0
 Val  22 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gloves common~
+ShD  Sturdy gloves~
+Desc Sturdy gloves lie here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gloves common provenance~ Sturdy gloves, item level 22.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 4 of The Sunken Sanctum of Itzal (run 172), 2026-12-21; serial 1797821656000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
