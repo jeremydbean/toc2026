@@ -47120,3 +47120,30 @@
 1797878999	cmd	DaBotTwo	6	30410	hyrule.are	standing	95	0	-	get	small	You already carry a small boomerang; this one is for somebody else.	-	-
 1797878999	cmd	DaBotTwo	6	30410	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
 1797879000	cmd	DaBotTwo	6	30410	hyrule.are	standing	95	0	-	wear	all	You must be level 8 to use a quiver of arrows. // You must be level 55 to use Gloommail of Devota. // You must be level 25 to use Runecinch of Breas.	-	+
+1797879000	cmd	DaBotTwo	6	30411	hyrule.are	standing	95	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1797879001	cmd	DaBotTwo	6	30411	hyrule.are	standing	95	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797879002	cmd	DaBotTwo	6	30411	hyrule.are	standing	95	0	-	open	north	Ok.	-	-
+1797879002	cmd	DaBotTwo	6	30413	hyrule.are	standing	95	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1797879003	cmd	DaBotTwo	6	30413	hyrule.are	standing	95	0	-	kill	aquamentus	Your slash scratches Aquamentus. // Aquamentus dodges your attack. // Your slash scratches Aquamentus.	-	-
+1797879005	cmd	DaBotTwo	6	30413	hyrule.are	fighting	94	0	fight	bash		Bashing? What's that?	-	-
+1797879007	cmd	DaBotTwo	6	30413	hyrule.are	fighting	90	0	fight	kick		Your kick misses Aquamentus.	-	-
+1797879016	cmd	DaBotTwo	6	30413	hyrule.are	fighting	84	0	fight	bash		Bashing? What's that?	-	-
+1797879016	cmd	DaBotTwo	6	30413	hyrule.are	fighting	84	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797879019	cmd	DaBotTwo	6	30413	hyrule.are	fighting	84	0	fight	bash		Bashing? What's that?	-	-
+1797879020	cmd	DaBotTwo	6	30413	hyrule.are	fighting	80	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797879023	cmd	DaBotTwo	6	30413	hyrule.are	fighting	77	0	fight	berserk		You turn red in the face, but nothing happens.	-	-
+1797879026	cmd	DaBotTwo	6	30413	hyrule.are	fighting	75	0	fight	bash		Bashing? What's that?	-	-
+1797879029	cmd	DaBotTwo	6	30413	hyrule.are	fighting	71	0	fight	kick		Your kick misses Aquamentus.	-	-
+1797879037	cmd	DaBotTwo	6	30413	hyrule.are	fighting	63	0	fight	bash		Bashing? What's that?	-	-
+1797879037	cmd	DaBotTwo	6	30413	hyrule.are	fighting	63	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797879040	cmd	DaBotTwo	6	30413	hyrule.are	fighting	61	0	fight	bash		Bashing? What's that?	-	-
+1797879041	cmd	DaBotTwo	6	30413	hyrule.are	fighting	61	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797879044	cmd	DaBotTwo	6	30413	hyrule.are	fighting	58	0	fight	bash		Bashing? What's that?	-	-
+1797879047	cmd	DaBotTwo	6	30413	hyrule.are	fighting	58	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797879050	cmd	DaBotTwo	6	30413	hyrule.are	fighting	57	0	fight	bash		Bashing? What's that?	-	-
+1797879053	cmd	DaBotTwo	6	30413	hyrule.are	fighting	54	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797879055	skill	DaBotTwo	6	30413	hyrule.are	sword	75	76	success	(violence)
+1797879056	cmd	DaBotTwo	6	30413	hyrule.are	fighting	54	0	fight	bash		Bashing? What's that?	-	-
+1797879059	cmd	DaBotTwo	6	30413	hyrule.are	fighting	54	0	fight	kick		Your kick misses Aquamentus.	-	-
+1797879062	cmd	DaBotTwo	6	30413	hyrule.are	fighting	51	0	fight	bash		Bashing? What's that?	-	-
+1797879065	cmd	DaBotTwo	6	30413	hyrule.are	fighting	48	0	fight	kick		Your kick scratches Aquamentus.	-	-
