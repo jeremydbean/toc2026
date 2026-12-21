@@ -51564,3 +51564,17 @@
 1797884701	cmd	DaBotTwo	25	40030	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797884703	cmd	DaBotTwo	25	40031	dungeon.are	standing	67	0	-	west		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.  This is a healing	-	+
 1797884704	cmd	DaBotTwo	25	40031	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
+1797884706	cmd	DaBotTwo	25	40032	dungeon.are	standing	67	0	-	west		A torchlit tunnel //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797884707	cmd	DaBotTwo	25	40032	dungeon.are	standing	67	0	-	kill	foe	The sailor dodges your attack. // The sailor dodges your attack. // The sailor parries your attack.	-	+
+1797884710	cmd	DaBotTwo	25	40032	dungeon.are	fighting	67	0	fight	kick		Your kick scratches The sailor.	-	-
+1797884712	cmd	DaBotTwo	25	40032	dungeon.are	fighting	67	0	fight	kick		Your kick grazes The sailor.	-	-
+1797884715	cmd	DaBotTwo	25	40032	dungeon.are	fighting	68	0	fight	kick		Your kick wounds The sailor.	-	-
+1797884718	cmd	DaBotTwo	25	40032	dungeon.are	fighting	67	0	fight	kick		Your kick scratches The sailor.	-	-
+1797884721	cmd	DaBotTwo	25	40032	dungeon.are	fighting	67	0	fight	kick		Your kick scratches The sailor.	-	-
+1797884722	coin	DaBotTwo	25	40032	dungeon.are	+1	loot	autoloot	corpse of The sailor	9413926142
+1797884722	coin	DaBotTwo	25	40032	dungeon.are	+50	loot	(violence)	corpse of The sailor	9413926192
+1797884724	cmd	DaBotTwo	25	40032	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (1/20 cleared), 237 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds	-	+
+1797884725	cmd	DaBotTwo	25	40033	dungeon.are	standing	68	0	-	south		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797884725	cmd	DaBotTwo	25	40033	dungeon.are	standing	68	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797884727	cmd	DaBotTwo	25	40033	dungeon.are	standing	70	0	-	kill	foe	Your slash grazes a champion captain. // Your slash hits a champion captain. // A champion captain parries your attack.	-	+
+1797884729	cmd	DaBotTwo	25	40033	dungeon.are	fighting	71	0	fight	kick		Your kick hits a champion captain.	-	-
