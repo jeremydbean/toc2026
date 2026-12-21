@@ -54136,3 +54136,41 @@
 1797891614	laid	-	0	0	-	873	component	57	a trolls fingernail	5252	oldthalo.are	scatter
 1797891615	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
 1797891618	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797891621	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1797891624	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1797891626	coin	DaBotTwo	6	30402	hyrule.are	+6	loot	autoloot	corpse of a stalfos	9480281495
+1797891626	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	(violence)	corpse of a stalfos	9480281503
+1797891627	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	all	Small: you can't carry that many items. // Guts: you can't carry that many items.	-	-
+1797891628	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797891628	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797891628	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
+1797891629	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797891630	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1797891630	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797891630	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797891631	got	DaBotTwo	6	30401	hyrule.are	30227	a small key	key	1	0	load	-
+1797891631	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1797891631	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797891631	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1797891631	cmd	DaBotTwo	6	30403	hyrule.are	standing	100	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1797891632	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1797891633	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	kill	stalfos	Your slash scratches a stalfos. // Your slash grazes a stalfos. // Your slash misses a stalfos.	-	+
+1797891636	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797891639	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797891642	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797891645	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797891648	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797891651	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a stalfos.	-	-
+1797891654	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797891657	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797891660	coin	DaBotTwo	6	30405	hyrule.are	+6	loot	autoloot	corpse of a stalfos	9480281509
+1797891660	coin	DaBotTwo	6	30405	hyrule.are	+8	loot	(violence)	corpse of a stalfos	9480281517
+1797891660	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	all	Small: you can't carry that many items. // Head: you can't carry that many items.	-	-
+1797891661	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797891661	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797891661	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
+1797891662	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	east		Level 1: Keese-Fouled Gallery //   The vaulted ceiling of this gallery vanishes into darkness, and the stale // air is thick with the musk of roosting bats. Droppings crust the floor	-	+
+1797891663	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1797891664	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1797891664	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1797891665	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	kill	wallmaster	Your slash scratches a wallmaster. // Your slash misses a wallmaster. // Your slash scratches a wallmaster.	-	-
