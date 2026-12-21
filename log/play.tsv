@@ -59930,3 +59930,51 @@
 1797821221	coin	DaBotTwo	21	40252	dungeon.are	+34	loot	(violence)	corpse of the fanatic priest	8731371190
 1797821221	cmd	DaBotTwo	21	40252	dungeon.are	standing	64	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (3/27 cleared), 220 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
 1797821222	cmd	DaBotTwo	21	40253	dungeon.are	standing	64	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A courtyard swallowed by trees	-	+
+1797821223	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1797821227	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'frayed breastplate'	A) a Frayed breastplate -- Junk, item level 21 // B) Oakhide, a jerkin -- Rare, item level 18 (worn) (+1 hidden) //                        A            B	-	+
+1797821228	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'sandals valhalla'	A) sandals of Valhalla -- Magic, item level 21 // B) sandals of Valhalla -- Magic, item level 21 (worn) //                        A            B	-	+
+1797821230	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'champions shield bear'	A) a Champion's shield of the Bear -- Magic, item level 21 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797821231	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	compare	'legguards valhalla'	A) legguards of Valhalla -- Magic, item level 21 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797821233	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797821233	item	DaBotTwo	21	39800	dungeon.are	39823	a Frayed breastplate	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821233	item	DaBotTwo	21	39800	dungeon.are	39826	sandals of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821233	item	DaBotTwo	21	39800	dungeon.are	39829	a Champion's shield of the Bear	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821233	item	DaBotTwo	21	39800	dungeon.are	39825	legguards of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797821233	coin	DaBotTwo	21	39800	dungeon.are	+1500576	other	salvage	-	8732871766
+1797821233	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 1p 50g 5s 76c.	-	-
+1797821234	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797821234	area	DaBotTwo	21	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	226	walkto
+1797821240	coin	DaBotTwo	21	4208	dresden_xmas.are	-750000	spent	heal	-	8732121766
+1797821240	cmd	DaBotTwo	21	4208	dresden_xmas.are	standing	64	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797821244	cmd	DaBotTwo	21	4207	dresden_xmas.are	standing	64	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797821245	cmd	DaBotTwo	21	4202	dresden_xmas.are	standing	64	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797821246	cmd	DaBotTwo	21	4201	dresden_xmas.are	standing	64	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797821248	cmd	DaBotTwo	21	2427	dresden_xmas.are	standing	64	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797821249	cmd	DaBotTwo	21	2404	dresden_xmas.are	standing	64	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797821250	cmd	DaBotTwo	21	2401	dresden_xmas.are	standing	64	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797821251	cmd	DaBotTwo	21	4649	dresden_xmas.are	standing	64	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797821253	area	DaBotTwo	21	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797821253	cmd	DaBotTwo	21	39800	dungeon.are	standing	64	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797821254	cmd	DaBotTwo	21	40253	dungeon.are	standing	64	0	-	dungeon	return	You step back through your portal. // A courtyard swallowed by trees //   Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797821257	cmd	DaBotTwo	21	40253	dungeon.are	standing	64	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797821258	cmd	DaBotTwo	21	40253	dungeon.are	standing	64	0	-	kill	foe	The snake parries your attack. // Your slash wounds the snake. // Your slash scratches the snake.	-	+
+1797821261	cmd	DaBotTwo	21	40253	dungeon.are	fighting	63	0	fight	kick		Your kick scratches the snake.	-	-
+1797821264	got	DaBotTwo	21	40253	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797821264	got	DaBotTwo	21	40253	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797821264	cmd	DaBotTwo	21	40253	dungeon.are	fighting	62	0	fight	get	all	You get a tarnished vault key. // You get a tarnished vault key.	-	-
+1797821264	cmd	DaBotTwo	21	40253	dungeon.are	fighting	62	0	fight	kick		Your kick grazes the snake.	-	-
+1797821266	coin	DaBotTwo	21	40253	dungeon.are	+1	loot	autoloot	corpse of the snake	8732121767
+1797821266	coin	DaBotTwo	21	40253	dungeon.are	+38	loot	(violence)	corpse of the snake	8732121805
+1797821267	cmd	DaBotTwo	21	40253	dungeon.are	standing	61	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (4/27 cleared), 220 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821268	cmd	DaBotTwo	21	40253	dungeon.are	standing	61	0	-	kill	foe	Your slash grazes The acolyte. // Your slash grazes The acolyte. // Your slash decimates The acolyte!	-	-
+1797821270	cmd	DaBotTwo	21	40253	dungeon.are	fighting	61	0	fight	kick		Your kick scratches The acolyte.	-	-
+1797821273	cmd	DaBotTwo	21	40253	dungeon.are	fighting	61	0	fight	kick		Your kick hits The acolyte.	-	-
+1797821275	coin	DaBotTwo	21	40253	dungeon.are	+1	loot	autoloot	corpse of The acolyte	8732121806
+1797821275	coin	DaBotTwo	21	40253	dungeon.are	+36	loot	(violence)	corpse of The acolyte	8732121842
+1797821276	cmd	DaBotTwo	21	40253	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1797821276	cmd	DaBotTwo	21	40253	dungeon.are	standing	60	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (5/27 cleared), 219 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821276	cmd	DaBotTwo	21	40253	dungeon.are	standing	60	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797821278	cmd	DaBotTwo	21	40254	dungeon.are	standing	60	0	-	east		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Light falls // in green shafts through holes in the broken roof.  A faint draught stirs	-	+
+1797821280	cmd	DaBotTwo	21	40254	dungeon.are	standing	60	0	-	kill	foe	A horrible asp parries your attack. // Your slash grazes A horrible asp. // A horrible asp parries your attack.	-	-
+1797821282	cmd	DaBotTwo	21	40254	dungeon.are	fighting	60	0	fight	kick		Your kick hits A horrible asp.	-	-
+1797821285	cmd	DaBotTwo	21	40254	dungeon.are	fighting	60	0	fight	kick		Your kick hits A horrible asp.	-	-
