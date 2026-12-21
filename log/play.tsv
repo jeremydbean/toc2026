@@ -46188,3 +46188,24 @@
 1797878189	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
 1797878190	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	equipment		You are using: // <worn on head>      (Glowing) a jaunty felt elf hat // <wielded>           a sub issue sword	-	+
 1797878190	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	1	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797878192	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1797878193	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your slash scratches a keese. // Your slash misses a keese. // Your slash scratches a keese.	-	-
+1797878196	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797878199	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797878201	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	9405010872
+1797878201	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	kick	corpse of a keese	9405010876
+1797878201	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	1	fight	kick		Your kick scratches a keese. // A keese is DEAD!! // You receive 68 experience points.	-	+
+1797878202	achieved	DaBotTwo	6	30400	hyrule.are	tutorial-done	10	1010	(tutorial)
+1797878204	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	Small: you can't carry that many items. // Leg: you can't carry that many items.	-	-
+1797878205	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797878205	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797878205	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all	You must be level 53 to use a draught of deep healing. // You must be level 53 to use Plain sleeves. // You must be level 53 to use a draught of deep mana.	-	+
+1797878205	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797878206	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1797878206	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your slash scratches a stalfos. // Your slash scratches a stalfos. // Your slash misses a stalfos.	-	+
+1797878209	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797878211	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797878214	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878217	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797878220	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878223	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
