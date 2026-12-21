@@ -50755,3 +50755,21 @@
 1797883410	cmd	DaBotTwo	22	40186	dungeon.are	fighting	85	0	fight	kick		Your kick grazes Saskia the Cold.	-	-
 1797883413	cmd	DaBotTwo	22	40186	dungeon.are	fighting	86	0	fight	cast	'cause light'	Your spell grazes Saskia the Cold.	-	-
 1797883413	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=48 mobs_fought=37 secs=900
+1797883416	cmd	DaBotTwo	22	40186	dungeon.are	fighting	86	0	fight	kick		Your kick scratches Saskia the Cold.	-	-
+1797883419	cmd	DaBotTwo	22	40186	dungeon.are	fighting	87	0	fight	kick		Your kick scratches Saskia the Cold.	-	-
+1797883422	cmd	DaBotTwo	22	40186	dungeon.are	fighting	87	0	fight	kick		Your kick misses Saskia the Cold.	-	-
+1797883426	skill	DaBotTwo	22	40186	dungeon.are	kick	82	83	success	kick
+1797883426	cmd	DaBotTwo	22	40186	dungeon.are	fighting	83	0	fight	kick		Your kick hits Saskia the Cold. // You have become better at kick!	-	-
+1797883428	skill	DaBotTwo	22	40186	dungeon.are	axe	86	87	success	(violence)
+1797883429	cmd	DaBotTwo	22	40186	dungeon.are	fighting	83	0	fight	kick		Your kick injures Saskia the Cold.	-	-
+1797883431	got	DaBotTwo	22	40186	dungeon.are	39829	a Fine kite shield	armor	22	224576	autoloot	corpse of Saskia the Cold
+1797883431	coin	DaBotTwo	22	40186	dungeon.are	+2	loot	autoloot	corpse of Saskia the Cold	9408431766
+1797883431	coin	DaBotTwo	22	40186	dungeon.are	+42	loot	(violence)	corpse of Saskia the Cold	9408431808
+1797883432	cmd	DaBotTwo	22	40186	dungeon.are	standing	84	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 21 (20/22 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +1.1 levels (cap 0), 2110 experience, 139 quest points.	-	+
+1797883432	cmd	DaBotTwo	22	40190	dungeon.are	standing	84	0	-	down		Found for you: Sturdy gloves. // Not an upgrade: -3% damage per round over Thorngrip gauntlets. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797883434	cmd	DaBotTwo	22	40190	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797883435	cmd	DaBotTwo	22	40191	dungeon.are	standing	84	0	-	east		A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797883436	cmd	DaBotTwo	22	40191	dungeon.are	standing	84	0	-	kill	foe	A sailor parries your attack. // A sailor dodges your attack. // Your slash injures a sailor.	-	-
+1797883439	cmd	DaBotTwo	22	40191	dungeon.are	fighting	85	0	fight	kick		Your kick scratches a sailor.	-	-
+1797883442	cmd	DaBotTwo	22	40191	dungeon.are	fighting	84	0	fight	kick		Your kick scratches a sailor.	-	-
+1797883445	cmd	DaBotTwo	22	40191	dungeon.are	fighting	84	0	fight	kick		Your kick injures a sailor.	-	-
