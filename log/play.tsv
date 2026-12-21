@@ -59470,3 +59470,24 @@
 1797820470	cmd	DaBotTwo	20	40194	dungeon.are	standing	76	0	-	compare	'ravenreaver lance'	A) Ravenreaver, a lance -- Rare, item level 8 // B) a shortsword of Valhalla -- Magic, item level 15 (worn) //                        A            B	-	+
 1797820470	cmd	DaBotTwo	20	40194	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797820470	cmd	DaBotTwo	20	40195	dungeon.are	standing	76	0	-	south		A narrow priests' stair //   Flowers the size of shields open slowly, breathing out a heavy perfume. // The stones here are carved with a calendar that ends in a picture of	-	+
+1797820471	cmd	DaBotTwo	20	40195	dungeon.are	standing	76	0	-	kill	foe	A baby Roc parries your attack. // Your slash hits a baby Roc. // Your slash injures a baby Roc.	-	+
+1797820474	cmd	DaBotTwo	20	40195	dungeon.are	fighting	75	0	fight	kick		Your kick scratches a baby Roc.	-	-
+1797820477	cmd	DaBotTwo	20	40195	dungeon.are	fighting	75	0	fight	kick		Your kick wounds a baby Roc.	-	-
+1797820480	cmd	DaBotTwo	20	40195	dungeon.are	fighting	72	0	fight	kick		Your kick scratches a baby Roc.	-	-
+1797820483	cmd	DaBotTwo	20	40195	dungeon.are	fighting	72	0	fight	kick		Your kick misses a baby Roc.	-	-
+1797820486	cmd	DaBotTwo	20	40195	dungeon.are	fighting	72	0	fight	kick		Your kick scratches a baby Roc.	-	-
+1797820489	cmd	DaBotTwo	20	40195	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a baby Roc.	-	-
+1797820491	coin	DaBotTwo	20	40195	dungeon.are	+1	loot	autoloot	corpse of a baby Roc	8729219796
+1797820491	coin	DaBotTwo	20	40195	dungeon.are	+40	loot	(violence)	corpse of a baby Roc	8729219836
+1797820492	cmd	DaBotTwo	20	40195	dungeon.are	standing	71	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (3/22 cleared), 232 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
+1797820492	cmd	DaBotTwo	20	40196	dungeon.are	standing	71	0	-	east		A chamber of fallen idols //   The stones here are carved with a calendar that ends in a picture of // fangs.  Water drips everywhere and runs down the steps in little green	-	+
+1797820494	cmd	DaBotTwo	20	40196	dungeon.are	standing	71	0	-	kill	foe	Your slash mauls the snake. // Your slash grazes the snake. // Your slash mauls the snake.	-	+
+1797820496	cmd	DaBotTwo	20	40196	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the snake.	-	-
+1797820499	cmd	DaBotTwo	20	40196	dungeon.are	fighting	70	0	fight	kick		Your kick hits the snake.	-	-
+1797820502	cmd	DaBotTwo	20	40196	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the snake.	-	-
+1797820503	got	DaBotTwo	20	40196	dungeon.are	39832	Oakcuff, a bracer	armor	20	816640	autoloot	corpse of the snake
+1797820503	got	DaBotTwo	20	40196	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of the snake
+1797820503	coin	DaBotTwo	20	40196	dungeon.are	+1	loot	autoloot	corpse of the snake	8729219837
+1797820503	coin	DaBotTwo	20	40196	dungeon.are	+38	loot	(violence)	corpse of the snake	8729219875
+1797820505	cmd	DaBotTwo	20	40196	dungeon.are	standing	70	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (4/22 cleared), 232 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
+1797820505	cmd	DaBotTwo	20	40196	dungeon.are	standing	70	0	-	wear	'oakcuff bracer'	You stop using a Champion's cuff. // You wear Oakcuff, a bracer around your left wrist.	-	-
