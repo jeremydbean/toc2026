@@ -59526,3 +59526,15 @@
 1797820541	cmd	DaBotTwo	20	4201	dresden_xmas.are	standing	71	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
 1797820542	cmd	DaBotTwo	20	2427	dresden_xmas.are	standing	71	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797820544	cmd	DaBotTwo	20	2404	dresden_xmas.are	standing	71	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797820545	cmd	DaBotTwo	20	2401	dresden_xmas.are	standing	71	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797820546	cmd	DaBotTwo	20	4649	dresden_xmas.are	standing	71	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797820548	area	DaBotTwo	20	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797820548	cmd	DaBotTwo	20	39800	dungeon.are	standing	71	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797820549	cmd	DaBotTwo	20	40197	dungeon.are	standing	71	0	-	dungeon	return	You step back through your portal. // A corridor of loose flagstones //   Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797820552	cmd	DaBotTwo	20	40197	dungeon.are	standing	71	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797820554	cmd	DaBotTwo	20	40197	dungeon.are	standing	71	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820556	cmd	DaBotTwo	20	40198	dungeon.are	standing	71	0	-	south		You choke and gag on noxious fumes that fill the air. // A steaming, overgrown passage //   Roots as thick as a man have split the floor stones apart.  The air is	-	+
+1797820558	cmd	DaBotTwo	20	40198	dungeon.are	standing	71	0	-	kill	foe	Your slash injures a killer frog. // Your slash grazes a killer frog. // Your slash grazes a killer frog.	-	+
+1797820560	skill	DaBotTwo	20	40198	dungeon.are	sword	90	91	success	(violence)
+1797820561	cmd	DaBotTwo	20	40198	dungeon.are	fighting	71	0	fight	kick		Your kick injures a killer frog.	-	-
+1797820563	cmd	DaBotTwo	20	40198	dungeon.are	fighting	71	0	fight	kick		Your kick scratches a killer frog.	-	-
