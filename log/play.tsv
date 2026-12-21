@@ -56482,3 +56482,30 @@
 1797816317	cmd	DaBotTwo	9	40031	dungeon.are	standing	89	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 9 (1/16 cleared), 236 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1797816317	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	north		A sulphur-choked passage //   Embers drift past on a hot wind from somewhere deeper.  Black glass // crunches underfoot where the rock once ran like water.	-	+
 1797816317	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	north		Alas, you cannot go that way.	-	-
+1797816318	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	kill	foe	Your slash scratches a fire newt leader. // Your slash scratches a fire newt leader. // Your slash scratches a fire newt leader.	-	+
+1797816321	cmd	DaBotTwo	9	40032	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a fire newt leader.	-	-
+1797816324	cmd	DaBotTwo	9	40032	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a fire newt leader.	-	-
+1797816326	cmd	DaBotTwo	9	40032	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a fire newt leader.	-	-
+1797816329	cmd	DaBotTwo	9	40032	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a fire newt leader.	-	-
+1797816332	cmd	DaBotTwo	9	40032	dungeon.are	fighting	89	0	fight	kick		Your kick misses a fire newt leader.	-	-
+1797816334	coin	DaBotTwo	9	40032	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	8723316119
+1797816334	coin	DaBotTwo	9	40032	dungeon.are	+18	loot	(violence)	corpse of a fire newt leader	8723316137
+1797816335	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 9 (2/16 cleared), 236 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797816336	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797816338	cmd	DaBotTwo	9	40033	dungeon.are	standing	89	0	-	east		A Healing Room //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.  This is a healing room.  Nothing is	-	+
+1797816339	cmd	DaBotTwo	9	40033	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
+1797816340	cmd	DaBotTwo	9	40034	dungeon.are	standing	89	0	-	east		A cinder-strewn gallery //   The stink of sulphur hangs heavy here.  The stone underfoot is warm, and // in places hot to the touch.	-	+
+1797816342	cmd	DaBotTwo	9	40034	dungeon.are	standing	89	0	-	kill	foe	Your slash scratches a fire newt priest. // Your slash scratches a fire newt priest. // Your slash scratches a fire newt priest.	-	-
+1797816344	cmd	DaBotTwo	9	40034	dungeon.are	fighting	89	0	fight	kick		Your kick misses a fire newt priest.	-	-
+1797816347	cmd	DaBotTwo	9	40034	dungeon.are	fighting	89	0	fight	kick		Your kick grazes a fire newt priest.	-	-
+1797816350	cmd	DaBotTwo	9	40034	dungeon.are	fighting	89	0	fight	kick		Your kick misses a fire newt priest.	-	-
+1797816353	cmd	DaBotTwo	9	40034	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a fire newt priest.	-	-
+1797816356	level	DaBotTwo	10	40034	dungeon.are	9	10	W	2	20085	935	kick
+1797816356	coin	DaBotTwo	10	40034	dungeon.are	+1	loot	autoloot	corpse of a fire newt priest	8723316138
+1797816356	coin	DaBotTwo	10	40034	dungeon.are	+18	loot	kick	corpse of a fire newt priest	8723316156
+1797816356	cmd	DaBotTwo	10	40034	dungeon.are	fighting	89	42	fight	kick		Your kick grazes a fire newt priest. // A fire newt priest is DEAD!! // You receive 137 experience points.	-	+
+1797816359	cmd	DaBotTwo	10	40034	dungeon.are	standing	87	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 9 (3/16 cleared), 236 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797816360	cmd	DaBotTwo	10	40034	dungeon.are	standing	87	0	-	spells		Level  3: cause light          13 mana  cure light           11 mana   // Level  7: armor                20 mana  refresh              20 mana   // Level 10: cause serious        50 mana  cure serious         50 mana  	-	+
+1797816360	cmd	DaBotTwo	10	40034	dungeon.are	standing	87	0	-	practice		armor                1%  cause light          1%  cause serious        1%   // cure light          75%  cure serious         1%  refresh              1%   // axe                 30%  dagger              30%  flail               25%  	-	+
+1797816360	cmd	DaBotTwo	10	40035	dungeon.are	standing	87	0	-	south		A ruined forge //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1797816360	cmd	DaBotTwo	10	40035	dungeon.are	standing	87	0	-	south		A fire newt mother lunges into your path before you can get away! // A fire newt mother's claw misses you. // You block a fire newt mother's attack with your shield.	-	-
