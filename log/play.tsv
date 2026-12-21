@@ -48792,3 +48792,17 @@
 1797880274	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
 1797880274	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
 1797880275	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	100	0	-	cast	'giant strength'	Your not skilled enough yet, best go practice some more.	-	-
+1797880277	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797880281	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	100	0	-	psionic		Do what?	-	-
+1797880281	cmd	DaBotTwo	17	4649	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: //      a quiver of arrows // ( 2) four bombs	-	+
+1797880281	cmd	DaBotTwo	17	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797880282	cmd	DaBotTwo	17	2410	dresden_xmas.are	standing	100	0	-	up		It is pitch black ... 	-	-
+1797880282	cmd	DaBotTwo	17	2410	dresden_xmas.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797880282	anomaly	DaBotTwo	17	2410	dresden_xmas.are	experience jump	11561 experience in one tick, 2000 a level
+1797880283	cmd	DaBotTwo	17	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797880285	area	DaBotTwo	17	3700	school.are	dresden_xmas.are	school.are	25	up
+1797880285	cmd	DaBotTwo	17	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797880286	cmd	DaBotTwo	17	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797880287	cmd	DaBotTwo	17	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797880288	area	DaBotTwo	17	15000	campus.are	school.are	campus.are	3	enter
+1797880288	cmd	DaBotTwo	17	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
