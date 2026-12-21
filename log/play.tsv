@@ -44331,3 +44331,7 @@
 1797872529	cmd	DaBotTwo	53	40096	dungeon.are	standing	76	0	-	north		A Healing Room //   Bright birds scatter from the shadows, shrieking, and settle again.  The // stones here are carved with a calendar that ends in a picture of fangs.	-	+
 1797872531	cmd	DaBotTwo	53	40096	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
 1797872572	moved	-	0	0	-	1199	component	73	a roper's tentacle	86450	0	24559	abyss.are	4041	moria.are
+1797872613	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=18 secs=900
+1797872640	cmd	DaBotTwo	53	40096	dungeon.are	sleeping	91	0	-	restore	self		-	-
+1797872642	cmd	DaBotTwo	53	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797872643	cmd	DaBotTwo	53	40096	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
