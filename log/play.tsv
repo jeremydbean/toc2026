@@ -55282,3 +55282,76 @@
 1797813602	coin	DaBotTwo	5	40094	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8724294173
 1797813602	coin	DaBotTwo	5	40094	dungeon.are	+4	loot	kill	corpse of a gnome guard	8724294177
 1797813602	cmd	DaBotTwo	5	40094	dungeon.are	standing	77	1	-	kill	foe	Your slash scratches a gnome guard. // Your slash grazes a gnome guard. // Your slash grazes a gnome guard.	-	+
+1797813606	cmd	DaBotTwo	5	40095	dungeon.are	standing	77	0	-	east		A gallery of iron statues //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797813607	cmd	DaBotTwo	5	40095	dungeon.are	standing	77	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1797813608	cmd	Alaric	57	19106	rome.are	standing	100	0	-	look	i cor	Corpse of A slave contains: //      Nothing.	-	-
+1797813609	cmd	Alaric	57	19106	rome.are	standing	100	0	-	list		You can't do that here -- there is no shopkeeper.	-	-
+1797813609	cmd	DaBotTwo	5	40095	dungeon.are	standing	77	0	-	kill	foe	Your slash scratches the dwarven peon. // Your slash scratches the dwarven peon. // The dwarven peon dodges your attack.	-	-
+1797813610	cmd	Alaric	57	19106	rome.are	standing	100	0	-	look		Swords 'R  Us //   Welcome to the weaponshop of Titus Andronicus!!  Rare halberds, whips, swords // and other instruments of death are proudly displayed on the walls and in	-	+
+1797813612	cmd	DaBotTwo	5	40095	dungeon.are	fighting	76	0	fight	kick		Your kick misses the dwarven peon.	-	-
+1797813614	passed	Alaric	57	19105	rome.are	1441	herb	40	a clove	23510	25	1	scatter	19106	left
+1797813614	cmd	Alaric	57	19105	rome.are	standing	100	0	-	north		The Abandoned Gate //   This used to be a gateway to and from western Rome.  There is an iron gate // blocking your way.  Judging by the amount of rust and foliage growing on the	-	+
+1797813614	cmd	Alaric	57	19105	rome.are	standing	100	0	-	scan		A citizen                          -to the East. // A citizen                          -to the far East. // Titus's shopkeeper                 -to the South.	-	-
+1797813614	cmd	DaBotTwo	5	40095	dungeon.are	fighting	76	0	fight	kick		Your kick misses the dwarven peon.	-	-
+1797813616	cmd	Alaric	57	19105	rome.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797813616	got	DaBotTwo	5	40095	dungeon.are	39823	a Moth-eaten breastplate	armor	5	510	autoloot	corpse of the dwarven peon
+1797813616	coin	DaBotTwo	5	40095	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8724294178
+1797813616	coin	DaBotTwo	5	40095	dungeon.are	+10	loot	(violence)	corpse of the dwarven peon	8724294188
+1797813617	cmd	DaBotTwo	5	40095	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797813617	cmd	DaBotTwo	5	40095	dungeon.are	standing	76	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 5 (4/21 cleared), 234 min left. // Below waits Kessa Coalheart the Furnace Queen. // This run: +2.3 levels (cap 0), 4585 experience, 275 quest points.	-	+
+1797813618	cmd	DaBotTwo	5	40095	dungeon.are	standing	76	0	-	wear	'moth-eaten breastplate'	You stop using a sub issue vest. // You wear a Moth-eaten breastplate on your body.	-	-
+1797813618	got	DaBotTwo	5	40095	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the dwarven peon
+1797813618	coin	DaBotTwo	5	40095	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8724294189
+1797813618	coin	DaBotTwo	5	40095	dungeon.are	+2	loot	kill	corpse of the dwarven peon	8724294191
+1797813618	cmd	DaBotTwo	5	40095	dungeon.are	standing	76	1	-	kill	foe	Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon. // Your slash scratches the dwarven peon.	-	+
+1797813620	cmd	Alaric	57	19106	rome.are	standing	100	0	-	south		Swords 'R  Us //   Welcome to the weaponshop of Titus Andronicus!!  Rare halberds, whips, swords // and other instruments of death are proudly displayed on the walls and in	-	+
+1797813620	cmd	Alaric	57	19106	rome.are	standing	100	0	-	kill	sh	Your punch decimates Titus's shopkeeper! [-27] // Your punch MASSACRES Titus's shopkeeper! [-52] // Your punch ^^^ DESTROYS ^^^ Titus's shopkeeper! [-85]	-	-
+1797813622	cmd	DaBotTwo	5	40096	dungeon.are	standing	76	0	-	east		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797813623	got	DaBotTwo	5	40096	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the dwarven miner
+1797813623	coin	DaBotTwo	5	40096	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8724294192
+1797813623	coin	DaBotTwo	5	40096	dungeon.are	+2	loot	kill	corpse of the dwarven miner	8724294194
+1797813623	cmd	DaBotTwo	5	40096	dungeon.are	standing	76	1	-	kill	foe	Your slash scratches the dwarven miner. // Your slash grazes the dwarven miner. // The dwarven miner is DEAD!!	-	+
+1797813624	cmd	Alaric	57	19106	rome.are	fighting	98	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Titus's shopkeeper. // Your tentacle injures Titus's shopkeeper. [-14]	-	+
+1797813627	coin	Alaric	57	19106	rome.are	+1000000	loot	autogold	corpse of Titus's shopkeeper	34928530221
+1797813627	coin	Alaric	57	19106	rome.are	+4900	loot	autogold	corpse of Titus's shopkeeper	34928535121
+1797813627	coin	Alaric	57	19106	rome.are	+44	loot	autogold	corpse of Titus's shopkeeper	34928535165
+1797813627	coin	Alaric	57	19106	rome.are	+710000	loot	autogold	corpse of Titus's shopkeeper	34929245165
+1797813627	cmd	Alaric	57	19106	rome.are	fighting	98	1	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Titus's shopkeeper. // Your tentacle wounds Titus's shopkeeper. [-17]	-	+
+1797813628	cmd	DaBotTwo	5	40097	dungeon.are	standing	76	0	-	east		A collapsed smelting room //   The air is hot and dry and tastes of iron and old coal smoke.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1797813629	coin	DaBotTwo	5	40097	dungeon.are	+1	loot	autoloot	corpse of the dwarven worker	8724294195
+1797813629	coin	DaBotTwo	5	40097	dungeon.are	+4	loot	kill	corpse of the dwarven worker	8724294199
+1797813629	cmd	DaBotTwo	5	40097	dungeon.are	standing	76	1	-	kill	foe	Your slash grazes the dwarven worker. // Your slash grazes the dwarven worker. // The dwarven worker is DEAD!!	-	+
+1797813631	cmd	Alaric	57	19106	rome.are	standing	98	0	-	look	i cor	Corpse of Titus's shopkeeper contains: //      a double sided key //      a pair of leather sandals	-	-
+1797813633	cmd	DaBotTwo	5	40096	dungeon.are	standing	76	0	-	west		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797813634	got	Alaric	57	19106	rome.are	19152	a double sided key	key	3	120	get	corpse of Titus's shopkeeper
+1797813634	cmd	Alaric	57	19106	rome.are	standing	98	0	-	get	key cor	You get a double sided key from corpse of Titus's shopkeeper.	-	-
+1797813634	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	north		A narrow ore chute //   Runes of oath and warning are cut deep into the stone above the doors. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797813636	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	kill	foe	Your slash scratches a champion dwarven miner. // Your slash scratches a champion dwarven miner. // Your slash scratches a champion dwarven miner.	-	-
+1797813636	cmd	Alaric	57	19106	rome.are	standing	98	0	-	open	south	It's locked.	-	-
+1797813638	cmd	DaBotTwo	5	40108	dungeon.are	fighting	76	0	fight	kick		Your kick misses a champion dwarven miner.	-	-
+1797813639	cmd	Alaric	57	19106	rome.are	standing	98	0	-	unlock	south	*Click*	-	-
+1797813639	cmd	Alaric	57	19106	rome.are	standing	98	0	-	open		Ok.	-	-
+1797813640	cmd	Alaric	57	19107	rome.are	standing	98	0	-	south		The Back Room  //   If you thought that there were a lot of weapons in the front of the store, // you haven't seen anything yet!!  There is barely enough room to walk amongst	-	+
+1797813641	cmd	Alaric	57	19107	rome.are	standing	98	0	-	exits		Obvious exits: // North - Swords 'R  Us	-	-
+1797813641	cmd	DaBotTwo	5	40108	dungeon.are	fighting	76	0	fight	kick		Your kick misses a champion dwarven miner.	-	-
+1797813643	cmd	Alaric	57	19107	rome.are	standing	98	0	-	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Titus Andronicus. // Your tentacle mauls Titus Andronicus. [-24]	-	+
+1797813643	got	DaBotTwo	5	40108	dungeon.are	39820	a Moth-eaten hatchet	weapon	5	510	autoloot	corpse of a champion dwarven miner
+1797813643	got	DaBotTwo	5	40108	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of a champion dwarven miner
+1797813643	got	DaBotTwo	5	40108	dungeon.are	39823	a Rusted jerkin	armor	5	510	autoloot	corpse of a champion dwarven miner
+1797813643	coin	DaBotTwo	5	40108	dungeon.are	+1	loot	autoloot	corpse of a champion dwarven miner	8724294200
+1797813643	coin	DaBotTwo	5	40108	dungeon.are	+6	loot	(violence)	corpse of a champion dwarven miner	8724294206
+1797813644	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797813644	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 5 (8/21 cleared), 233 min left. // Below waits Kessa Coalheart the Furnace Queen. // This run: +2.5 levels (cap 0), 4985 experience, 275 quest points.	-	+
+1797813645	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	kill	foe	Your slash misses a gnome scientist. // Your slash grazes a gnome scientist. // Your slash scratches a gnome scientist.	-	-
+1797813647	cmd	DaBotTwo	5	40108	dungeon.are	fighting	76	0	fight	kick		Your kick misses a gnome scientist.	-	-
+1797813649	cmd	Alaric	57	19107	rome.are	fighting	98	0	fight	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Titus Andronicus. // Your tentacle wounds Titus Andronicus. [-19]	-	+
+1797813649	coin	Alaric	57	19107	rome.are	+1000000	loot	autogold	corpse of Titus Andronicus	34930245165
+1797813649	coin	Alaric	57	19107	rome.are	+6100	loot	autogold	corpse of Titus Andronicus	34930251265
+1797813649	coin	Alaric	57	19107	rome.are	+92	loot	autogold	corpse of Titus Andronicus	34930251357
+1797813649	coin	Alaric	57	19107	rome.are	+770000	loot	autogold	corpse of Titus Andronicus	34931021357
+1797813649	got	DaBotTwo	5	40108	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of a gnome scientist
+1797813649	coin	DaBotTwo	5	40108	dungeon.are	+1	loot	autoloot	corpse of a gnome scientist	8724294207
+1797813649	coin	DaBotTwo	5	40108	dungeon.are	+6	loot	(violence)	corpse of a gnome scientist	8724294213
+1797813650	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797813650	cmd	DaBotTwo	5	40108	dungeon.are	standing	76	0	-	dungeon		The Deepforge of Khazrun, floor 4 of 4 at level 5 (9/21 cleared), 233 min left. // Below waits Kessa Coalheart the Furnace Queen. // This run: +2.5 levels (cap 0), 5085 experience, 275 quest points.	-	+
+1797813651	cmd	DaBotTwo	5	40109	dungeon.are	standing	76	0	-	north		A gallery of iron statues //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Slag has run and set in black glassy puddles across the floor.	-	+
