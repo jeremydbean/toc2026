@@ -39142,3 +39142,61 @@
 1797854454	cmd	DaBotTwo	51	40037	dungeon.are	fighting	64	0	fight	kick		Your kick injures An iron golem.	-	-
 1797854457	cmd	DaBotTwo	51	40037	dungeon.are	fighting	64	0	fight	kick		Your kick grazes An iron golem.	-	-
 1797854460	cmd	DaBotTwo	51	40037	dungeon.are	fighting	64	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797854466	cmd	DaBotTwo	51	40037	dungeon.are	fighting	66	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797854466	cmd	DaBotTwo	51	40037	dungeon.are	fighting	66	0	fight	kick		Your kick injures An iron golem.	-	-
+1797854470	cmd	DaBotTwo	51	40037	dungeon.are	fighting	66	0	fight	kick		Your kick hits An iron golem.	-	-
+1797854473	cmd	DaBotTwo	51	40037	dungeon.are	fighting	64	0	fight	sweep		You sweep your weapon round at every foe! // An iron golem parries your attack.	-	-
+1797854473	got	DaBotTwo	51	40037	dungeon.are	39824	a Sturdy coif	armor	51	13790502	autoloot	corpse of An iron golem
+1797854473	got	DaBotTwo	51	40037	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of An iron golem
+1797854473	coin	DaBotTwo	51	40037	dungeon.are	+1	loot	autoloot	corpse of An iron golem	8848557576
+1797854473	coin	DaBotTwo	51	40037	dungeon.are	+98	loot	(violence)	corpse of An iron golem	8848557674
+1797854479	cmd	DaBotTwo	51	40037	dungeon.are	standing	64	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (6/19 cleared), 211 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797854479	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1797854479	cmd	DaBotTwo	51	39801	dungeon.are	standing	64	0	-	north		The Sealed Stair //   A landing of worn stone before a door of black iron.  The door is warm to // the touch and hums faintly, as if something far below were breathing.	-	+
+1797854480	cmd	DaBotTwo	51	39801	dungeon.are	standing	64	0	-	north		Alas, you cannot go that way.	-	-
+1797854480	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	south		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797854482	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'sturdy coif'	A) a Sturdy coif -- Common, item level 51 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797854484	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'legguards hawk'	A) legguards of the Hawk -- Magic, item level 51 // B) Ravenmarch legguards -- Rare, item level 48 (worn) //                        A            B	-	+
+1797854486	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'sound helm'	A) a Sound helm -- Common, item level 51 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797854488	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'lucky hauberk ox'	A) a Lucky hauberk of the Ox -- Magic, item level 51 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797854490	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'cracked shortsword'	A) a Cracked shortsword -- Junk, item level 51 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797854491	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'champions greaves draga'	A) Champion's greaves of Draga -- Magic, item level 51 // B) Ravenmarch legguards -- Rare, item level 48 (worn) //                        A            B	-	+
+1797854493	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'greaves bear'	A) greaves of the Bear -- Magic, item level 51 // B) Ravenmarch legguards -- Rare, item level 48 (worn) //                        A            B	-	+
+1797854495	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'rusted mantle'	A) a Rusted mantle -- Junk, item level 51 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797854496	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'keen gauntlets'	A) Keen gauntlets -- Magic, item level 51 // B) Stout gauntlets of Draga -- Magic, item level 48 (worn) //                        A            B	-	+
+1797854498	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	compare	'grim belt'	A) a Grim belt -- Magic, item level 25 // B) Ironbinding, a belt -- Rare, item level 51 (worn) (+1 hidden) //                        A            B	-	+
+1797854500	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	4	-	wear	upgrade	You stop using a cuff of the Hawk. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39824	a Sturdy coif	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39825	legguards of the Hawk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39824	a Sound helm	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39823	a Lucky hauberk of the Ox	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39820	a Cracked shortsword	type=weapon level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39825	Champion's greaves of Draga	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39825	greaves of the Bear	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39830	a Rusted mantle	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39823	a Plain robe	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39827	Keen gauntlets	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39831	a Grim belt	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797854500	coin	DaBotTwo	51	39800	dungeon.are	+10841950	other	salvage	-	8859399624
+1797854500	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 10p 84g 19s 50c.	-	-
+1797854500	coin	DaBotTwo	51	39800	dungeon.are	-2449920	spent	combine	-	8856949704
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797854500	item	DaBotTwo	51	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797854500	got	DaBotTwo	51	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	combine	-
+1797854500	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	combine	all emerald	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear emeralds into a flawless emerald	-	-
+1797854501	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	remove	'ironbinding belt'	You stop using Ironbinding, a belt.	-	-
+1797854502	item	DaBotTwo	51	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797854502	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	socket	'flawless emerald' 'ironbinding belt'	Mirabel sets a flawless emerald with a few quick turns of her pliers. // Ironbinding, a belt has 1 socket: //   1) a flawless emerald	-	-
+1797854502	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	wear	'ironbinding belt'	You wear Ironbinding, a belt about your waist.	-	-
+1797854505	cmd	DaBotTwo	51	39800	dungeon.are	standing	64	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797854505	area	DaBotTwo	51	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1817	walkto
+1797854511	coin	DaBotTwo	51	4208	dresden_xmas.are	-750000	spent	heal	-	8856199704
+1797854511	cmd	DaBotTwo	51	4208	dresden_xmas.are	standing	64	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797854515	cmd	DaBotTwo	51	4207	dresden_xmas.are	standing	64	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797854516	cmd	DaBotTwo	51	4202	dresden_xmas.are	standing	64	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797854518	cmd	DaBotTwo	51	4201	dresden_xmas.are	standing	64	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797854519	cmd	DaBotTwo	51	2427	dresden_xmas.are	standing	65	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797854520	cmd	DaBotTwo	51	2404	dresden_xmas.are	standing	65	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797854522	cmd	DaBotTwo	51	2401	dresden_xmas.are	standing	65	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797854523	cmd	DaBotTwo	51	4649	dresden_xmas.are	standing	65	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
