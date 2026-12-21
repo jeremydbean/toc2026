@@ -42322,3 +42322,17 @@
 1797866390	cmd	DaBotTwo	52	40039	dungeon.are	fighting	97	0	fight	headsman		You raise your weapon high over Hadrik the Unbroken... // Your headsman's blow ^^^ DESTROYS ^^^ Hadrik the Unbroken!	-	-
 1797866399	cmd	DaBotTwo	52	40039	dungeon.are	fighting	96	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797866402	cmd	DaBotTwo	52	40039	dungeon.are	fighting	96	0	fight	headsman		You raise your weapon high over Hadrik the Unbroken... // Your headsman's blow <<< ERADICATES >>> Hadrik the Unbroken!	-	-
+1797866408	cmd	DaBotTwo	52	40039	dungeon.are	fighting	95	0	fight	warcry		You loose a terrible war cry! // Your blood rises with the war cry!	-	-
+1797866408	got	DaBotTwo	52	40039	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Hadrik the Unbroken
+1797866408	got	DaBotTwo	52	40039	dungeon.are	39832	a Sturdy cuff	armor	52	14060904	autoloot	corpse of Hadrik the Unbroken
+1797866408	coin	DaBotTwo	52	40039	dungeon.are	+2	loot	autoloot	corpse of Hadrik the Unbroken	9065938912
+1797866408	coin	DaBotTwo	52	40039	dungeon.are	+104	loot	(violence)	corpse of Hadrik the Unbroken	9065939016
+1797866411	cmd	DaBotTwo	52	40039	dungeon.are	standing	84	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 52 (7/17 cleared), 229 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2034 experience, 38 quest points.	-	+
+1797866411	cmd	DaBotTwo	52	40060	dungeon.are	standing	84	0	-	down		Found for you: a Fine girdle. // Not an upgrade: -3% damage per round over Ironbinding, a belt. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1797866412	cmd	DaBotTwo	52	40060	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797866414	cmd	DaBotTwo	52	40061	dungeon.are	standing	84	0	-	east		A forgotten shrine //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.  A shrine of	-	+
+1797866415	cmd	DaBotTwo	52	40061	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797866417	cmd	DaBotTwo	52	40061	dungeon.are	standing	84	0	-	kill	foe	The warrior-woman parries your attack. // The warrior-woman dodges your attack. // The warrior-woman parries your attack.	-	+
+1797866420	cmd	DaBotTwo	52	40061	dungeon.are	fighting	83	0	fight	headsman		The warrior-woman is not weak enough yet for the headsman's blow.	-	-
+1797866422	cmd	DaBotTwo	52	40061	dungeon.are	fighting	84	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797866425	cmd	DaBotTwo	52	40061	dungeon.are	fighting	84	0	fight	cast	'cause light'	You lost your concentration.	-	-
