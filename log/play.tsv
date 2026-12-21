@@ -53197,3 +53197,23 @@
 1797889792	cmd	Alaric	57	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1797889792	cmd	DaBotTwo	30	40010	dungeon.are	fighting	93	0	fight	kick		Your kick hits a giant spider.	-	-
 1797889792	cmd	Alaric	57	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797889793	cmd	Alaric	57	2428	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797889793	cmd	Alaric	57	2429	dresden_xmas.are	standing	100	0	-	south		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1797889793	cmd	Alaric	57	2430	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797889793	area	Alaric	57	2562	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	13	east
+1797889793	cmd	Alaric	57	2562	limbo_xmas.are	standing	100	0	-	east		The Pet Shop of Exotic Creatures. //   This is the pet shop of exotic creatures.  There are a wide variety of // animals and beasts from around the world here.	-	+
+1797889795	cmd	DaBotTwo	30	40010	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889797	area	Alaric	57	2430	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	4	west
+1797889797	cmd	Alaric	57	2430	dresden_xmas.are	standing	100	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797889798	area	Alaric	57	2550	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	1	west
+1797889798	cmd	Alaric	57	2550	limbo_xmas.are	standing	100	0	-	west		Entrance to the Mayor's Office. //   The entrance is guarded by two very large guards that stand sentinel, braving // the elements for eternity.  The ensignia of a bald eagle on a white background	-	+
+1797889799	cmd	DaBotTwo	30	40010	dungeon.are	fighting	93	0	fight	kick		Your kick grazes a giant spider.	-	-
+1797889800	cmd	Alaric	57	2550	limbo_xmas.are	standing	100	0	-	scan		the petshop girl                   -to the far East. // A Salvation Army bellringer          -to the South.	-	-
+1797889800	cmd	Alaric	57	2550	limbo_xmas.are	standing	100	0	-	exits		Obvious exits: // North - Closed door // East  - Main Processional.	-	+
+1797889802	cmd	Alaric	57	2550	limbo_xmas.are	standing	100	0	-	open		Ok.	-	-
+1797889802	cmd	Alaric	57	2552	limbo_xmas.are	standing	100	0	-	north		Guards Room. //   There are many barrels and chests of food in here.  All of it looks spoiled. // This is where the guards of Dresden hang out when not on duty.	-	+
+1797889802	cmd	DaBotTwo	30	40010	dungeon.are	fighting	94	0	fight	cast	'cause light'	Your spell injures a giant spider.	-	-
+1797889803	cmd	Alaric	57	2556	limbo_xmas.are	standing	100	0	-	up		Commander's Reception Area. //   This is the waiting room for meetings with the Commander.  There is no // furniture in the room.  The secretary's hair is scorched from her recent	-	+
+1797889805	cmd	Alaric	57	2556	limbo_xmas.are	standing	100	0	-	open		Ok.	-	-
+1797889805	cmd	Alaric	57	2557	limbo_xmas.are	standing	100	0	-	north		Commander's Office. //   This is the Office of the Commander.  He basically does nothing all day. // Except of course play with fire.  Hence the black walls around the room.	-	+
+1797889805	cmd	DaBotTwo	30	40010	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a giant spider.	-	-
