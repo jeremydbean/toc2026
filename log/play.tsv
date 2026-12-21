@@ -36053,3 +36053,25 @@
 1797842699	cmd	DaBotTwo	42	40095	dungeon.are	fighting	70	0	fight	kick		Your kick decimates the wight!	-	-
 1797842702	cmd	DaBotTwo	42	40095	dungeon.are	fighting	70	0	fight	kick		Your kick grazes the wight.	-	-
 1797842705	cmd	DaBotTwo	42	40095	dungeon.are	fighting	68	0	fight	kick		Your kick grazes the wight.	-	-
+1797842708	cmd	DaBotTwo	42	40095	dungeon.are	fighting	67	0	fight	sweep		You sweep your weapon round at every foe! // The wight parries your attack.	-	-
+1797842714	cmd	DaBotTwo	42	40095	dungeon.are	fighting	65	0	fight	kick		Your kick scratches the wight.	-	-
+1797842717	cmd	DaBotTwo	42	40095	dungeon.are	fighting	65	0	fight	kick		Your kick scratches the wight.	-	-
+1797842719	cmd	DaBotTwo	42	40095	dungeon.are	fighting	63	0	fight	kick		Your kick grazes the wight.	-	-
+1797842722	cmd	DaBotTwo	42	40095	dungeon.are	fighting	63	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842724	cmd	DaBotTwo	42	40095	dungeon.are	fighting	63	0	fight	kick		Your kick devastates the wight!	-	-
+1797842727	cmd	DaBotTwo	42	40095	dungeon.are	fighting	63	0	fight	kick		Your kick hits the wight.	-	-
+1797842727	skill	DaBotTwo	42	40095	dungeon.are	shield block	83	84	success	(violence)
+1797842730	cmd	DaBotTwo	42	40095	dungeon.are	fighting	63	0	fight	kick		Your kick scratches the wight.	-	-
+1797842733	cmd	DaBotTwo	42	40095	dungeon.are	fighting	64	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842737	cmd	DaBotTwo	42	40095	dungeon.are	fighting	62	0	fight	kick		Your kick injures the wight.	-	-
+1797842740	cmd	DaBotTwo	42	40095	dungeon.are	fighting	62	0	fight	kick		Your kick grazes the wight.	-	-
+1797842743	cmd	DaBotTwo	42	40095	dungeon.are	fighting	62	0	fight	kick		Your kick injures the wight.	-	-
+1797842746	cmd	DaBotTwo	42	40095	dungeon.are	fighting	62	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842749	cmd	DaBotTwo	42	40095	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the wight.	-	-
+1797842751	level	DaBotTwo	43	40095	dungeon.are	42	43	W	2	86005	718	(violence)
+1797842751	coin	DaBotTwo	43	40095	dungeon.are	+1	loot	autoloot	corpse of the wight	8800627847
+1797842751	coin	DaBotTwo	43	40095	dungeon.are	+80	loot	(violence)	corpse of the wight	8800627927
+1797842752	cmd	DaBotTwo	43	40095	dungeon.are	standing	60	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 42 (3/21 cleared), 218 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Corran Ashfell Lord of the Low Vaults: 	-	+
+1797842753	cmd	DaBotTwo	43	40095	dungeon.are	standing	60	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797842753	cmd	DaBotTwo	43	40095	dungeon.are	standing	60	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797842753	cmd	DaBotTwo	43	40096	dungeon.are	standing	60	0	-	north		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
