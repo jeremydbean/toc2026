@@ -50808,3 +50808,38 @@
 1797883497	cmd	DaBotTwo	22	40199	dungeon.are	standing	80	0	-	kill	foe	Your slash injures a rogue noble. // Your slash hits a rogue noble. // Your slash injures a rogue noble.	-	-
 1797883500	cmd	DaBotTwo	22	40199	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a rogue noble.	-	-
 1797883502	cmd	DaBotTwo	22	40199	dungeon.are	fighting	81	0	fight	kick		Your kick misses a rogue noble.	-	-
+1797883505	cmd	DaBotTwo	22	40199	dungeon.are	fighting	81	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797883508	cmd	DaBotTwo	22	40199	dungeon.are	fighting	82	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797883509	coin	DaBotTwo	22	40199	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	9408431938
+1797883509	coin	DaBotTwo	22	40199	dungeon.are	+38	loot	(violence)	corpse of a rogue noble	9408431976
+1797883511	cmd	DaBotTwo	22	40199	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 22 (4/20 cleared), 234 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797883511	cmd	DaBotTwo	22	40199	dungeon.are	standing	82	0	-	kill	foe	Your slash DISEMBOWELS the captain! // The captain parries your attack. // The captain parries your attack.	-	-
+1797883514	cmd	DaBotTwo	22	40199	dungeon.are	fighting	82	0	fight	kick		Your kick scratches the captain.	-	-
+1797883517	cmd	DaBotTwo	22	40199	dungeon.are	fighting	81	0	fight	kick		Your kick hits the captain.	-	-
+1797883519	cmd	DaBotTwo	22	40199	dungeon.are	fighting	81	0	fight	kick		Your kick hits the captain.	-	-
+1797883522	cmd	DaBotTwo	22	40199	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the captain.	-	-
+1797883525	cmd	DaBotTwo	22	40199	dungeon.are	fighting	77	0	fight	kick		Your kick grazes the captain.	-	-
+1797883528	got	DaBotTwo	22	40199	dungeon.are	39833	a Sound ring	armor	22	224576	autoloot	corpse of the captain
+1797883528	got	DaBotTwo	22	40199	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of the captain
+1797883528	coin	DaBotTwo	22	40199	dungeon.are	+1	loot	autoloot	corpse of the captain	9408431977
+1797883528	coin	DaBotTwo	22	40199	dungeon.are	+44	loot	kick	corpse of the captain	9408432021
+1797883528	cmd	DaBotTwo	22	40199	dungeon.are	fighting	78	2	fight	kick		Your kick hits the captain. // The captain is DEAD!! // You receive 108 experience points.	-	+
+1797883531	cmd	DaBotTwo	22	40199	dungeon.are	standing	78	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 22 (5/20 cleared), 233 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797883531	cmd	DaBotTwo	22	40204	dungeon.are	standing	78	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797883531	cmd	DaBotTwo	22	40209	dungeon.are	standing	78	0	-	north		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1797883532	cmd	DaBotTwo	22	40209	dungeon.are	standing	78	0	-	kill	foe	The captain parries your attack. // Your slash devastates the captain! // Your slash wounds the captain.	-	-
+1797883535	cmd	DaBotTwo	22	40209	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the captain.	-	-
+1797883538	cmd	DaBotTwo	22	40209	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the captain.	-	-
+1797883539	got	DaBotTwo	22	40209	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of the captain
+1797883539	coin	DaBotTwo	22	40209	dungeon.are	+1	loot	autoloot	corpse of the captain	9408432022
+1797883539	coin	DaBotTwo	22	40209	dungeon.are	+40	loot	(violence)	corpse of the captain	9408432062
+1797883541	cmd	DaBotTwo	22	40209	dungeon.are	standing	79	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 22 (6/20 cleared), 233 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797883541	cmd	DaBotTwo	22	40204	dungeon.are	standing	79	0	-	south		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797883541	cmd	DaBotTwo	22	40199	dungeon.are	standing	79	0	-	south		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797883542	cmd	DaBotTwo	22	40203	dungeon.are	standing	79	0	-	south		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797883544	cmd	DaBotTwo	22	40208	dungeon.are	standing	79	0	-	south		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1797883545	cmd	DaBotTwo	22	40208	dungeon.are	standing	79	0	-	kill	foe	Your slash hits a hunter. // Your slash maims a hunter! // A hunter dodges your attack.	-	+
+1797883545	item	DaBotTwo	22	40208	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797883545	item	DaBotTwo	22	40208	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797883548	cmd	DaBotTwo	22	40208	dungeon.are	fighting	81	0	fight	kick		Your kick scratches a hunter.	-	-
+1797883551	cmd	DaBotTwo	22	40208	dungeon.are	fighting	81	0	fight	kick		Your kick injures a hunter.	-	-
