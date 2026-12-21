@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797870855
+LogO 1797870911
 Vers 4
 Prom ~
 Race human~
@@ -28,7 +28,7 @@ Cool 1797871435 'war cry'
 Cast none
 Levl 53
 Tru  70
-Plyd 269633
+Plyd 269689
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -71,8 +71,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 234 909 53
-MeleeRatio 1558 909
+SkillDamage 204 911 53
+MeleeRatio 1580 911
 Scro 22
 Room 39800
 Dungeon 185 1797869744 20808 345 577
@@ -87,10 +87,10 @@ DMastery forge 7
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  1259 1364 14 3046 438 800
+HMV  1331 1402 9 3046 373 800
 NewGold 40
 NewPlat 9186
-NewCopp 278
+NewCopp 488
 NewSilv 38
 BankCP 0
 IntTime 1797820858
@@ -99,7 +99,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3825
+AchKills 3827
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -183,7 +183,7 @@ AchCount repairs 53
 AchCount dungeon-runs 51
 AchCount dungeon-floors 130
 AchCount dungeon-bosses 51
-AchCount dungeon-epics 8
+AchCount dungeon-epics 9
 AchCount dungeon-legendaries 3
 AchCount gems-combined 43
 AchCount dungeon-bounties 13
@@ -191,7 +191,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797870855
+LastOut  1797870911
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -203,7 +203,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5009
-Exp  129680
+Exp  129928
 Act  65788
 AfBy 2622080
 Comm 24576
@@ -237,13 +237,13 @@ Prac 5
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -5
+Save  -2
 Alig  -1000
-Hit   21
-Dam   55
-ACs 0 0 0 0
+Hit   24
+Dam   60
+ACs -1 -1 -1 -1
 Attr 21 13 13 16 18 8
-AMod 10 10 10 8 13 0
+AMod 11 10 10 7 15 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -302,7 +302,7 @@ Sk 30 'spear'
 Sk 100 'sword'
 Sk 30 'whip'
 Sk 75 'disarm'
-Sk 84 'dodge'
+Sk 85 'dodge'
 Sk 100 'kick'
 Sk 95 'parry'
 Sk 75 'rescue'
@@ -330,12 +330,12 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'war cry'  52   2 124  13          0          0
-AffD 'war cry'  53   2   6  19          0          0
-AffD 'war cry'  53   2   6  18          0          0
-AffD 'infravision'  47  66   0   0        512          0
-AffD 'haste'   0  47   3   2    2097152          0
-AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'war cry'  52   1 124  13          0          0
+AffD 'war cry'  53   1   6  19          0          0
+AffD 'war cry'  53   1   6  18          0          0
+AffD 'infravision'  47  65   0   0        512          0
+AffD 'haste'   0  46   3   2    2097152          0
+AffD 'sanctuary'   0  46   0   0        128          0
 End
 
 #O
@@ -1019,7 +1019,7 @@ Desc A Plain cuff lies here.~
 Wear 15
 Lev  7
 Cost 714
-Cond 100
+Cond 97
 Repd 3
 Val  3 3 3 3 0
 ExDe plain cuff common provenance~ a Plain cuff, item level 7.
@@ -3323,7 +3323,7 @@ Name lucky signet hawk magic~
 ShD  a Lucky signet of the Hawk~
 Desc A Lucky signet of the Hawk lies here.~
 ExtF 64
-Wear 1
+Wear -1
 Lev  52
 Cost 28121808
 Cond 100
@@ -3528,21 +3528,6 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 80 -1 -1 0
-Spell 1 'identify'
 End
 
 #O
@@ -3766,6 +3751,31 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name nightcoil abyss ring epic~
+ShD  Nightcoil of the Abyss~
+Desc Nightcoil of the Abyss lies here.~
+ExtF 192
+Wear 1
+Lev  53
+Cost 85987836
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+Affect -1 53 -1 38 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 5 19 0 0
+Affect -1 53 -1 5 18 0 0
+Affect -1 53 -1 2 5 0 0
+Affect -1 53 -1 2 1 0 0
+ExDe nightcoil abyss ring epic provenance~ Nightcoil of the Abyss, item level 53.
+Quality: epic; made for a warrior.
+Found by DaBotTwo on floor 2 of Vault of the Jade Serpent (run 185), 2026-12-21; serial 1797870865000.
+~
 End
 
 #STASH
