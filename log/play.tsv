@@ -35460,3 +35460,17 @@
 1797841500	cmd	DaBotTwo	41	40004	dungeon.are	standing	91	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797841502	cmd	DaBotTwo	41	40005	dungeon.are	standing	91	0	-	east		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.	-	+
 1797841503	cmd	DaBotTwo	41	40005	dungeon.are	standing	91	0	-	kill	foe	Your slash DISEMBOWELS The Demi-Lich! // Your slash injures The Demi-Lich. // The Demi-Lich parries your attack.	-	+
+1797841506	cmd	DaBotTwo	41	40005	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell grazes The Demi-Lich.	-	-
+1797841509	cmd	DaBotTwo	41	40005	dungeon.are	fighting	89	0	fight	cast	'cause serious'	Your spell injures The Demi-Lich.	-	-
+1797841512	cmd	DaBotTwo	41	40005	dungeon.are	fighting	88	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797841514	cmd	DaBotTwo	41	40005	dungeon.are	fighting	88	0	fight	cast	'cause serious'	Your spell mauls The Demi-Lich.	-	-
+1797841517	cmd	DaBotTwo	41	40005	dungeon.are	fighting	88	0	fight	cast	'cause serious'	Your spell wounds The Demi-Lich.	-	-
+1797841520	cmd	DaBotTwo	41	40005	dungeon.are	fighting	86	0	fight	cast	'cause serious'	Your spell hits The Demi-Lich.	-	-
+1797841523	cmd	DaBotTwo	41	40005	dungeon.are	fighting	86	0	fight	cast	'cause serious'	Your spell decimates The Demi-Lich!	-	-
+1797841526	cmd	DaBotTwo	41	40005	dungeon.are	fighting	86	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797841529	skill	DaBotTwo	41	40005	dungeon.are	cause serious	78	79	success	cast
+1797841529	cmd	DaBotTwo	41	40005	dungeon.are	fighting	83	0	fight	cast	'cause serious'	Your spell hits The Demi-Lich. // You have become better at cause serious!	-	-
+1797841532	cmd	DaBotTwo	41	40005	dungeon.are	fighting	84	0	fight	cast	'cause serious'	Your spell mauls The Demi-Lich.	-	-
+1797841535	coin	DaBotTwo	41	40005	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	8796825373
+1797841535	coin	DaBotTwo	41	40005	dungeon.are	+78	loot	(violence)	corpse of The Demi-Lich	8796825451
+1797841535	cmd	DaBotTwo	41	40005	dungeon.are	standing	82	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 41 (4/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 403 experience, 0 quest points.	-	+
