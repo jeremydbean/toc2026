@@ -41357,3 +41357,36 @@
 1797863092	cmd	DaBotTwo	52	40168	dungeon.are	fighting	83	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
 1797863095	cmd	DaBotTwo	52	40168	dungeon.are	fighting	84	0	fight	kick		Your kick DISMEMBERS An iron golem!	-	-
 1797863099	cmd	DaBotTwo	52	40168	dungeon.are	fighting	82	0	fight	sweep		You sweep your weapon round at every foe! // An iron golem parries your attack.	-	-
+1797863104	cmd	DaBotTwo	52	40168	dungeon.are	fighting	79	0	fight	kick		Your kick hits An iron golem.	-	-
+1797863107	cmd	DaBotTwo	52	40168	dungeon.are	fighting	79	0	fight	headsman		Your headsman's blow misses An iron golem.	-	-
+1797863108	coin	DaBotTwo	52	40168	dungeon.are	+1	loot	autoloot	corpse of An iron golem	9027582408
+1797863108	coin	DaBotTwo	52	40168	dungeon.are	+98	loot	(violence)	corpse of An iron golem	9027582506
+1797863113	cmd	DaBotTwo	52	40168	dungeon.are	standing	79	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 52 (5/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 895 experience, 0 quest points.	-	+
+1797863113	cmd	DaBotTwo	52	40169	dungeon.are	standing	79	0	-	south		A hall of broken moulds //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
+1797863114	cmd	DaBotTwo	52	40170	dungeon.are	standing	79	0	-	south		A gallery of iron statues //   The air is hot and dry and tastes of iron and old coal smoke.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1797863115	cmd	DaBotTwo	52	40171	dungeon.are	standing	79	0	-	west		A collapsed smelting room //   Heat breathes up through grates in the floor from fires far below. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797863116	cmd	DaBotTwo	52	40171	dungeon.are	standing	79	0	-	kill	foe	A Dwarven Guard parries your attack. // Your slash *** DEMOLISHES *** A Dwarven Guard! // Your slash hits A Dwarven Guard.	-	+
+1797863119	cmd	DaBotTwo	52	40171	dungeon.are	fighting	80	0	fight	headsman		A Dwarven Guard is not weak enough yet for the headsman's blow.	-	-
+1797863121	cmd	DaBotTwo	52	40171	dungeon.are	fighting	80	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797863124	cmd	DaBotTwo	52	40171	dungeon.are	fighting	80	0	fight	warcry		You can use war cry again in 3m 52s.	-	-
+1797863127	cmd	DaBotTwo	52	40171	dungeon.are	fighting	78	0	fight	kick		Your kick hits A Dwarven Guard.	-	-
+1797863130	cmd	DaBotTwo	52	40171	dungeon.are	fighting	79	0	fight	headsman		A Dwarven Guard is not weak enough yet for the headsman's blow.	-	-
+1797863133	cmd	DaBotTwo	52	40171	dungeon.are	fighting	79	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797863135	coin	DaBotTwo	52	40171	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	9027582507
+1797863135	coin	DaBotTwo	52	40171	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Guard	9027582603
+1797863135	cmd	DaBotTwo	52	40171	dungeon.are	standing	79	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 52 (6/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 995 experience, 0 quest points.	-	+
+1797863136	cmd	DaBotTwo	52	40173	dungeon.are	standing	79	0	-	west		A narrow ore chute //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1797863137	cmd	DaBotTwo	52	40173	dungeon.are	standing	79	0	-	kill	foe	Your slash grazes The Tidy Dwarf. // The Tidy Dwarf parries your attack. // The Tidy Dwarf parries your attack.	-	+
+1797863140	cmd	DaBotTwo	52	40173	dungeon.are	fighting	80	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
+1797863143	cmd	DaBotTwo	52	40173	dungeon.are	fighting	80	0	fight	headsman		The Tidy Dwarf is not weak enough yet for the headsman's blow.	-	-
+1797863145	cmd	DaBotTwo	52	40173	dungeon.are	fighting	81	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
+1797863148	cmd	DaBotTwo	52	40173	dungeon.are	fighting	81	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797863151	cmd	DaBotTwo	52	40173	dungeon.are	fighting	82	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1797863155	cmd	DaBotTwo	52	40173	dungeon.are	fighting	82	0	fight	headsman		The Tidy Dwarf is not weak enough yet for the headsman's blow.	-	-
+1797863158	cmd	DaBotTwo	52	40173	dungeon.are	fighting	79	0	fight	warcry		You can use war cry again in 3m 18s.	-	-
+1797863161	cmd	DaBotTwo	52	40173	dungeon.are	fighting	77	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797863161	item	DaBotTwo	52	40173	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797863162	coin	DaBotTwo	52	40173	dungeon.are	+1	loot	autoloot	corpse of The Tidy Dwarf	9027582604
+1797863162	coin	DaBotTwo	52	40173	dungeon.are	+96	loot	(violence)	corpse of The Tidy Dwarf	9027582700
+1797863162	cmd	DaBotTwo	52	40173	dungeon.are	standing	78	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 52 (7/19 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1095 experience, 0 quest points.	-	+
+1797863163	cmd	DaBotTwo	52	40174	dungeon.are	standing	78	0	-	west		A storeroom of rusted ingots //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Runes // of oath and warning are cut deep into the stone above the doors.	-	+
