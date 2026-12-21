@@ -55127,3 +55127,110 @@
 1797813534	area	Alaric	57	300	plains.are	dresden_xmas.are	plains.are	22	north
 1797813534	cmd	Alaric	57	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
 1797813534	cmd	Alaric	57	315	plains.are	standing	100	0	-	north		Gallow hill //   You walk in the grassy plains. On this little hill you can see // a gallows, with rotting human tissue hanging from the robe.	-	+
+1797813535	cmd	Alaric	57	320	plains.are	standing	100	0	-	north		Grassy plains //   You walk in some grassy plains. The wind is strong and rough. To the // north you can see the foothills and further on mountain peaks are visible.	-	+
+1797813535	spotted	Alaric	57	305	plains.are	1162	herb	34	an amaranth plant	27741	2	scatter	arrive
+1797813535	cmd	Alaric	57	305	plains.are	standing	100	0	-	east		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you watch the	-	+
+1797813535	passed	Alaric	57	306	plains.are	1162	herb	34	an amaranth plant	27741	0	2	scatter	305	left
+1797813535	cmd	Alaric	57	306	plains.are	standing	100	0	-	north		Path in the foothills //   You are on the path leading through the small foothills. // The wind blow through your hair as you study the beautiful	-	+
+1797813535	cmd	Alaric	57	326	plains.are	standing	100	0	-	north		The pool in the foothills //   You are standing by a pool in the small foothills. It is clear and cold. // Next to the pool grows an enormous oak tree.  It must stand over a hundred	-	+
+1797813536	spotted	Alaric	57	309	plains.are	968	component	66	a strand of hair	30138	2	scatter	arrive
+1797813536	cmd	Alaric	57	309	plains.are	standing	100	0	-	east		Path in the foothills //   You are walking on a path situated in the foothills. // From the west you sense a certain freshness and the path	-	+
+1797813536	cmd	DaBotTwo	4	40075	dungeon.are	standing	79	0	-	wear	'belt draga'	You stop using a Sound girdle. // You wear a belt of Draga about your waist.	-	-
+1797813536	passed	Alaric	57	310	plains.are	968	component	66	a strand of hair	30138	0	2	scatter	309	left
+1797813536	cmd	Alaric	57	310	plains.are	standing	100	0	-	east		Path in the foothills //   You are walking on a long path in the east-west direction. // The surroundings are green, vegetated foothills.	-	+
+1797813536	cmd	DaBotTwo	4	40072	dungeon.are	standing	79	0	-	south		A furnace-warm passage //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797813536	cmd	Alaric	57	311	plains.are	standing	100	0	-	east		Path in the foothills //   You are walking on the long, narrow path through the foothills. // To your east you see a T-intersection and to the west the path	-	+
+1797813536	cmd	Alaric	57	312	plains.are	standing	100	0	-	east		The path intersection //   You are standing on an intersection between 3 paths. // To the west you can follow a long, narrow path through the foothills.	-	+
+1797813537	cmd	Alaric	57	332	plains.are	standing	100	0	-	south		The ancient path //   You are moving on an ancient path. The path is slightly covered with // leaves and twitches.	-	+
+1797813537	cmd	Alaric	57	333	plains.are	standing	100	0	-	south		The ancient path //   You are standing on the ancient path which runs north and south. // The path is hardly visible here.	-	+
+1797813537	cmd	Alaric	57	334	plains.are	standing	100	0	-	south		The ancient path //   You are standing on the ancient path which runs north and south. // The path is hardly visible here.	-	+
+1797813537	cmd	DaBotTwo	4	40072	dungeon.are	standing	79	0	-	kill	foe	Your slash scratches the dwarven peon. // Your slash scratches the dwarven peon. // Your slash scratches the dwarven peon.	-	-
+1797813537	cmd	Alaric	57	335	plains.are	standing	100	0	-	south		The ancient path //   The path runs north and east from here.  You notice some markers placed // along the side of the path.	-	+
+1797813538	area	Alaric	57	59	connect.are	plains.are	connect.are	4	south
+1797813538	cmd	Alaric	57	59	connect.are	standing	100	0	-	south		Untamed Prairie //   Stepping off the path, you find yourself wading through chest high grasses // of an untamed prairie but sounds of a busy city lead you to invistigate	-	+
+1797813538	area	Alaric	57	19168	rome.are	connect.are	rome.are	0	south
+1797813538	spotted	Alaric	57	19168	rome.are	931	herb	43	a sprig of hyssop	30676	2	scatter	arrive
+1797813538	cmd	Alaric	57	19168	rome.are	standing	100	0	-	south		Though the Weeds //   Small unseen animals scurry out of your way and annoying insects buzz around // your head as you fight your way through the tall weeds. The noise of the city	-	+
+1797813538	coin	DaBotTwo	4	40072	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8724294141
+1797813538	coin	DaBotTwo	4	40072	dungeon.are	+6	loot	(violence)	corpse of the dwarven peon	8724294147
+1797813540	passed	Alaric	57	19169	rome.are	931	herb	43	a sprig of hyssop	30678	2	2	scatter	19168	left
+1797813540	cmd	Alaric	57	19169	rome.are	standing	100	0	-	south		Beside Clay Road //   Fighting your way out of the tall grass, you find yourself standing beside // a wide paved road. The noise of a busy city sounds very near. Was that the 	-	+
+1797813540	cmd	Alaric	57	19165	rome.are	standing	100	0	-	south		Clay Road //   You travel upon an East-West road wide enough for 30 men to march abreast. // It is packed hard through heavy use. To the west, you eyes catch the	-	+
+1797813540	cmd	DaBotTwo	4	40072	dungeon.are	standing	79	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (17/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3672 experience, 130 quest points.	-	+
+1797813540	cmd	DaBotTwo	4	40069	dungeon.are	standing	79	0	-	east		A furnace-warm passage //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797813541	cmd	Alaric	57	19164	rome.are	standing	100	0	-	west		Before Rome //   You travel upon an East-West road wide enough for 30 men to march // abreast.  It is packed hard through heavy use.  To the west stands the	-	+
+1797813541	cmd	DaBotTwo	4	40069	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
+1797813541	cmd	Alaric	57	19151	rome.are	standing	100	0	-	west		The East Gate of Rome //   You are standing inside of the eastern gate of Rome.  There are two tall // spires built into the city wall, from which the guards can see the whole	-	+
+1797813541	cmd	Alaric	57	19146	rome.are	standing	100	0	-	west		Clay Avenue //   You are standing on a wide, heavily traveled road that runs east and west // through the heart of the city.  There are marble steps leading up.  To the	-	+
+1797813542	coin	DaBotTwo	4	40069	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8724294148
+1797813542	coin	DaBotTwo	4	40069	dungeon.are	+2	loot	kill	corpse of the dwarven peon	8724294150
+1797813542	cmd	DaBotTwo	4	40069	dungeon.are	standing	79	1	-	kill	foe	Your slash grazes the dwarven peon. // Your slash grazes the dwarven peon. // The dwarven peon is DEAD!!	-	+
+1797813542	cmd	Alaric	57	19146	rome.are	standing	100	0	-	exits		Obvious exits: // North - The General Store // East  - The East Gate of Rome	-	+
+1797813545	cmd	Alaric	57	19139	rome.are	standing	100	0	-	west		Clay Avenue //   You are on a wide well traveled road running east and west through the heart // of Rome.  There are large crowds of people to the west and the road continues	-	+
+1797813546	cmd	DaBotTwo	4	40072	dungeon.are	standing	79	0	-	west		A furnace-warm passage //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1797813547	cmd	Alaric	57	19132	rome.are	standing	100	0	-	west		Town Square //   You are standing in the middle of a large open area which is the common area // of Rome.  During the day, this place is alive with the hustle and bustle of	-	+
+1797813547	cmd	DaBotTwo	4	40077	dungeon.are	standing	79	0	-	west		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797813549	cmd	DaBotTwo	4	40079	dungeon.are	standing	79	0	-	north		A furnace-warm passage //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
+1797813549	cmd	Alaric	57	19131	rome.are	standing	100	0	-	north		Nero Drive //   You are walking on a great paved road that runs north and south through the // city.  People are hurrying from one place to another, but always stop to say	-	+
+1797813549	cmd	Alaric	57	19130	rome.are	standing	100	0	-	north		Nero Drive //   You are walking on a paved road that runs south through the city of Rome.  A // great gate is directly north of here.  The Roman citizens are very friendly	-	+
+1797813550	coin	DaBotTwo	4	40079	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8724294151
+1797813550	coin	DaBotTwo	4	40079	dungeon.are	+2	loot	kill	corpse of a gnome guard	8724294153
+1797813550	cmd	DaBotTwo	4	40079	dungeon.are	standing	79	1	-	kill	foe	Your slash grazes a gnome guard. // Your slash scratches a gnome guard. // A gnome guard is DEAD!!	-	+
+1797813551	cmd	Alaric	57	19129	rome.are	standing	100	0	-	north		The Great North Gate //   This is the northern gateway to the city of Rome.  The huge gate appears to  // be closed and locked against intrusion.  A large road muddy road runs through 	-	+
+1797813552	cmd	Alaric	57	19130	rome.are	standing	100	0	-	south		Nero Drive //   You are walking on a paved road that runs south through the city of Rome.  A // great gate is directly north of here.  The Roman citizens are very friendly	-	+
+1797813552	cmd	Alaric	57	19162	rome.are	standing	100	0	-	west		The Roman Bakery //   You are standing in the bakery of Rome and your mouth waters at the delicious // aromas wafting from the kitchen.  The only exit is to the east.	-	+
+1797813553	cmd	Alaric	57	19130	rome.are	standing	100	0	-	east		Nero Drive //   You are walking on a paved road that runs south through the city of Rome.  A // great gate is directly north of here.  The Roman citizens are very friendly	-	+
+1797813554	cmd	Alaric	57	19131	rome.are	standing	100	0	-	south		Nero Drive //   You are walking on a great paved road that runs north and south through the // city.  People are hurrying from one place to another, but always stop to say	-	+
+1797813554	cmd	DaBotTwo	4	40083	dungeon.are	standing	79	0	-	north		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1797813555	cmd	Alaric	57	19132	rome.are	standing	100	0	-	south		Town Square //   You are standing in the middle of a large open area which is the common area // of Rome.  During the day, this place is alive with the hustle and bustle of	-	+
+1797813555	got	DaBotTwo	4	40083	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of a gnome scientist
+1797813555	coin	DaBotTwo	4	40083	dungeon.are	+1	loot	autoloot	corpse of a gnome scientist	8724294154
+1797813555	coin	DaBotTwo	4	40083	dungeon.are	+4	loot	kill	corpse of a gnome scientist	8724294158
+1797813555	cmd	DaBotTwo	4	40083	dungeon.are	standing	79	1	-	kill	foe	Your slash grazes a gnome scientist. // Your slash grazes a gnome scientist. // A gnome scientist is DEAD!!	-	+
+1797813556	cmd	Alaric	57	19132	rome.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797813557	cmd	Alaric	57	19133	rome.are	standing	100	0	-	south		Nero Drive //   You are walking on a paved road that runs north and south through the city of // Rome.  There are many people here, as polite as always.  Most of them are	-	+
+1797813557	cmd	Alaric	57	19126	rome.are	standing	100	0	-	west		Paved Road //   You are on a paved road that runs east to west.  You can see an elaborate // looking estate to the south and to the north-west, off in the distance, you	-	+
+1797813558	cmd	Alaric	57	19127	rome.are	standing	100	0	-	south		Noble Estate //   You are on the grounds of a nobleman's estate which is hundreds of times the // size and splendor of anything that a common citizen of Rome would ever hope	-	+
+1797813559	cmd	Alaric	57	19127	rome.are	standing	100	0	-	exits		Obvious exits: // North - Paved Road // East  - Nero Drive	-	+
+1797813560	cmd	DaBotTwo	4	40085	dungeon.are	standing	79	0	-	north		A cart ramp going down //   Heat breathes up through grates in the floor from fires far below.  Rails // for ore carts run along the floor and vanish into the dark.  A steep cart	-	+
+1797813561	cmd	DaBotTwo	4	40085	dungeon.are	standing	79	0	-	kill	foe	Revna the Last Guard parries your attack. // Your slash grazes Revna the Last Guard. // Your slash scratches Revna the Last Guard.	-	-
+1797813561	cmd	Alaric	57	19121	rome.are	standing	100	0	-	west		The Slave Quarters //   This is where the slaves sleep.  There are hard boards set out for use as beds // and not much else.  The only exit is to the north.	-	+
+1797813563	cmd	Alaric	57	19127	rome.are	standing	100	0	-	north		Noble Estate //   You are on the grounds of a nobleman's estate which is hundreds of times the // size and splendor of anything that a common citizen of Rome would ever hope	-	+
+1797813564	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	kick		Your kick misses Revna the Last Guard.	-	-
+1797813564	cmd	Alaric	57	19134	rome.are	standing	100	0	-	east		Nero Drive //   This is a busy paved road that runs north through the city.  The people of // Rome are very friendly and say hello as you pass.  A gate leading out of the	-	+
+1797813565	cmd	Alaric	57	19135	rome.are	standing	100	0	-	south		The South Gate //   This is the southern gateway to the city of Rome.  The bronze gate is closed // and locked.  Looking through the bars, you see a heavily traveled road leading	-	+
+1797813566	cmd	Alaric	57	19135	rome.are	standing	100	0	-	exits		Obvious exits: // North - Nero Drive // East  - The Mage's Shop	-	-
+1797813566	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	kick		Your kick misses Revna the Last Guard.	-	-
+1797813568	cmd	Alaric	57	19142	rome.are	standing	100	0	-	east		The Mage's Shop //   You are standing in the mage's shop.  Magical ointments, charms and potions // are sitting on shelves and behind a glass counter.  There is a dense neon	-	+
+1797813569	cmd	Alaric	57	19142	rome.are	standing	100	0	-	east		The door is closed.	-	-
+1797813569	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	kick		Your kick misses Revna the Last Guard.	-	-
+1797813570	cmd	Alaric	57	19142	rome.are	standing	100	0	-	open		It's locked.	-	-
+1797813572	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797813572	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	spells		Level  3: cause light          33 mana  cure light           33 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cure serious        n/a      	-	+
+1797813572	cmd	Alaric	57	19142	rome.are	standing	100	0	-	list		You can't do that here -- there is no shopkeeper.	-	-
+1797813572	state	DaBotTwo	4	40085	dungeon.are	lvl=4 hp=329/414 mana=410/454 mv=329/408 align=-796 exp=9972 coin=8724294158 bank=0 qp=3976 prac=10 train=1 stash=2/50 remorts=2
+1797813572	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	score		| Name:     DaBotTwo | Level:          4 | Class:     Warrior | // | Played:   58 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797813573	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // shield block        75%  spear               30%  sword               80%  	-	+
+1797813573	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (20/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3972 experience, 130 quest points.	-	+
+1797813573	cmd	Alaric	57	19135	rome.are	standing	100	0	-	west		The South Gate //   This is the southern gateway to the city of Rome.  The bronze gate is closed // and locked.  Looking through the bars, you see a heavily traveled road leading	-	+
+1797813573	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797813574	cmd	DaBotTwo	4	40085	dungeon.are	fighting	79	0	fight	kick		Your kick misses Revna the Last Guard.	-	-
+1797813574	cmd	Alaric	57	19134	rome.are	standing	100	0	-	north		Nero Drive //   This is a busy paved road that runs north through the city.  The people of // Rome are very friendly and say hello as you pass.  A gate leading out of the	-	+
+1797813575	cmd	Alaric	57	19133	rome.are	standing	100	0	-	north		Nero Drive //   You are walking on a paved road that runs north and south through the city of // Rome.  There are many people here, as polite as always.  Most of them are	-	+
+1797813575	cmd	Alaric	57	19126	rome.are	standing	100	0	-	west		Paved Road //   You are on a paved road that runs east to west.  You can see an elaborate // looking estate to the south and to the north-west, off in the distance, you	-	+
+1797813576	cmd	Alaric	57	19133	rome.are	standing	100	0	-	east		Nero Drive //   You are walking on a paved road that runs north and south through the city of // Rome.  There are many people here, as polite as always.  Most of them are	-	+
+1797813577	cmd	Alaric	57	19133	rome.are	standing	100	0	-	exits		Obvious exits: // North - Town Square // East  - Observation Lookout	-	+
+1797813577	cmd	DaBotTwo	4	40085	dungeon.are	fighting	80	0	fight	kick		Your kick misses Revna the Last Guard.	-	-
+1797813578	cmd	Alaric	57	19140	rome.are	standing	100	0	-	east		Observation Lookout //   You are on a platform overlooking a massive aqueduct.  There is a telescope // mounted to the railing that surrounds the area and you can hear the gurgle of	-	+
+1797813579	cmd	Alaric	57	19133	rome.are	standing	100	0	-	west		Nero Drive //   You are walking on a paved road that runs north and south through the city of // Rome.  There are many people here, as polite as always.  Most of them are	-	+
+1797813579	cmd	Alaric	57	19126	rome.are	standing	100	0	-	west		Paved Road //   You are on a paved road that runs east to west.  You can see an elaborate // looking estate to the south and to the north-west, off in the distance, you	-	+
+1797813580	cmd	Alaric	57	19119	rome.are	standing	100	0	-	west		The Main Highway //   This is a well built and heavily traveled road running from east to west, and // there is a large structure built entirely of stone to the north.	-	+
+1797813580	cmd	DaBotTwo	4	40085	dungeon.are	fighting	80	0	fight	kick		Your kick misses Revna the Last Guard.	-	-
+1797813580	cmd	Alaric	57	19112	rome.are	standing	100	0	-	west		A Dirt Road //   You are on a parched and dusty rural road which runs east and west.  There is // a structure lying to the south.	-	+
+1797813580	level	DaBotTwo	5	40085	dungeon.are	4	5	W	2	10182	208	(violence)
+1797813580	got	DaBotTwo	5	40085	dungeon.are	39900	a chipped ruby	treasure	1	1	(violence)	-
+1797813580	got	DaBotTwo	5	40085	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Revna the Last Guard
+1797813580	got	DaBotTwo	5	40085	dungeon.are	39828	vambraces	armor	5	1020	autoloot	corpse of Revna the Last Guard
+1797813580	coin	DaBotTwo	5	40085	dungeon.are	+2	loot	autoloot	corpse of Revna the Last Guard	8724294160
+1797813580	coin	DaBotTwo	5	40085	dungeon.are	+6	loot	(violence)	corpse of Revna the Last Guard	8724294166
+1797813581	cmd	Alaric	57	19112	rome.are	standing	100	0	-	exits		Obvious exits: // East  - The Main Highway // South - The Commoner's House	-	+
