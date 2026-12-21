@@ -32166,3 +32166,28 @@
 1797824662	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	compare	'grim amulet breas'	A) a Grim amulet of Breas -- Magic, item level 29 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
 1797824663	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 29 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
 1797824665	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	compare	'sturdy sandals'	A) Sturdy sandals -- Common, item level 29 // B) Ashstride boots -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1797824666	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797824666	item	DaBotTwo	29	39800	dungeon.are	39834	a Grim amulet of Breas	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797824666	item	DaBotTwo	29	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797824666	item	DaBotTwo	29	39800	dungeon.are	39826	Sturdy sandals	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797824666	coin	DaBotTwo	29	39800	dungeon.are	+1184128	other	salvage	-	8759445509
+1797824666	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 1p 18g 41s 28c.	-	-
+1797824667	coin	DaBotTwo	29	39800	dungeon.are	-643104	spent	combine	-	8758802405
+1797824667	item	DaBotTwo	29	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797824667	item	DaBotTwo	29	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797824667	item	DaBotTwo	29	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797824667	got	DaBotTwo	29	39800	dungeon.are	39903	a clear ruby	treasure	18	367488	combine	-
+1797824667	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	combine	all ruby	You pay Mirabel 64g 31s 4c, and she works down the tray: //   3 cut rubies into a clear ruby	-	-
+1797824669	cmd	DaBotTwo	29	39800	dungeon.are	standing	52	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797824669	area	DaBotTwo	29	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	403	walkto
+1797824669	rare-seen	DaBotTwo	29	2401	dresden_xmas.are	hermie	98	3483	arrive
+1797824672	cmd	DaBotTwo	29	2401	dresden_xmas.are	standing	52	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1797824674	rare-passed	DaBotTwo	29	4649	dresden_xmas.are	hermie	98	3483	5	left
+1797824674	cmd	DaBotTwo	29	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797824675	area	DaBotTwo	29	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	east
+1797824675	cmd	DaBotTwo	29	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797824676	state	DaBotTwo	29	39800	dungeon.are	lvl=29 hp=809/809 mana=1776/1776 mv=607/608 align=-796 exp=59688 coin=8758802405 bank=0 qp=7407 prac=15 train=3 stash=2/50 remorts=2
+1797824676	cmd	DaBotTwo	29	39800	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:           29 | Class:     Warrior | // | Played:   62 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797824676	cmd	DaBotTwo	29	39800	dungeon.are	standing	100	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797824679	cmd	DaBotTwo	29	39800	dungeon.are	standing	100	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797824679	area	DaBotTwo	29	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4	walkto
