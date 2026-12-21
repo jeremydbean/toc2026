@@ -36968,3 +36968,33 @@
 1797846536	cmd	DaBotTwo	45	40050	dungeon.are	fighting	88	0	fight	cast	'cause light'	Your spell grazes Ulfric the Unbending.	-	-
 1797846539	cmd	DaBotTwo	45	40050	dungeon.are	fighting	89	0	fight	cast	'cause light'	Your spell scratches Ulfric the Unbending.	-	-
 1797846542	cmd	DaBotTwo	45	40050	dungeon.are	fighting	86	0	fight	cast	'cause light'	Your spell hits Ulfric the Unbending.	-	-
+1797846545	cmd	DaBotTwo	45	40050	dungeon.are	fighting	83	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797846549	cmd	DaBotTwo	45	40050	dungeon.are	fighting	83	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797846552	cmd	DaBotTwo	45	40050	dungeon.are	fighting	80	0	fight	time		It is 1 o'clock pm, Day of Deception, 2nd the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 09:49:12 2026	-	+
+1797846552	cmd	DaBotTwo	45	40050	dungeon.are	fighting	80	0	fight	cast	'cause light'	Your spell scratches Ulfric the Unbending.	-	-
+1797846555	cmd	DaBotTwo	45	40050	dungeon.are	fighting	80	0	fight	cast	'cause light'	Your spell injures Ulfric the Unbending.	-	-
+1797846558	cmd	DaBotTwo	45	40050	dungeon.are	fighting	77	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797846561	cmd	DaBotTwo	45	40050	dungeon.are	fighting	77	0	fight	cast	'cause light'	Your spell grazes Ulfric the Unbending.	-	-
+1797846564	cmd	DaBotTwo	45	40050	dungeon.are	fighting	77	0	fight	cast	'cause light'	Your spell hits Ulfric the Unbending.	-	-
+1797846567	got	DaBotTwo	45	40050	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ulfric the Unbending
+1797846567	got	DaBotTwo	45	40050	dungeon.are	39827	Plain gauntlets	armor	45	688770	autoloot	corpse of Ulfric the Unbending
+1797846567	coin	DaBotTwo	45	40050	dungeon.are	+2	loot	autoloot	corpse of Ulfric the Unbending	8819928584
+1797846567	coin	DaBotTwo	45	40050	dungeon.are	+88	loot	cast	corpse of Ulfric the Unbending	8819928672
+1797846567	cmd	DaBotTwo	45	40050	dungeon.are	fighting	74	2	fight	cast	'flamestrike'	Your flamestrike MUTILATES Ulfric the Unbending! // Ulfric the Unbending is DEAD!! // You receive 210 experience points.	-	+
+1797846570	cmd	DaBotTwo	45	40050	dungeon.are	standing	74	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (19/19 cleared), 208 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1797846571	cmd	DaBotTwo	45	40060	dungeon.are	standing	74	0	-	down		Found for you: a Sound ring. // About the same as a Superior ring. // Found for you: sandals of the Boar.	-	+
+1797846572	cmd	DaBotTwo	45	40060	dungeon.are	standing	74	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797846573	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	east		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.  A faint draught stirs along one	-	+
+1797846575	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	cast	'flamestrike' foe	Your flamestrike DISMEMBERS The Astral Guardian!	-	-
+1797846577	cmd	DaBotTwo	45	40062	dungeon.are	fighting	74	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** The Astral Guardian!	-	-
+1797846580	cmd	DaBotTwo	45	40062	dungeon.are	fighting	75	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797846583	cmd	DaBotTwo	45	40062	dungeon.are	fighting	75	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** The Astral Guardian!	-	-
+1797846586	cmd	DaBotTwo	45	40062	dungeon.are	fighting	73	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS The Astral Guardian!	-	-
+1797846589	got	DaBotTwo	45	40062	dungeon.are	39827	Irongrip gloves	armor	45	2755080	autoloot	corpse of The Astral Guardian
+1797846589	got	DaBotTwo	45	40062	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of The Astral Guardian
+1797846589	coin	DaBotTwo	45	40062	dungeon.are	+1	loot	autoloot	corpse of The Astral Guardian	8819928673
+1797846589	coin	DaBotTwo	45	40062	dungeon.are	+82	loot	cast	corpse of The Astral Guardian	8819928755
+1797846589	cmd	DaBotTwo	45	40062	dungeon.are	fighting	74	1	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The Astral Guardian! // The Astral Guardian is DEAD!! // You receive 100 experience points.	-	+
+1797846592	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (1/16 cleared), 208 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3195 experience, 203 quest points.	-	+
+1797846592	skill	DaBotTwo	45	40062	dungeon.are	identify	76	77	success	cast
+1797846592	cmd	DaBotTwo	45	40062	dungeon.are	standing	74	0	-	cast	'identify' 'irongrip gloves'	Identifying it awakens a hidden power: +2 hit roll. // Irongrip gloves // Rare Armor                             Hands	-	+
