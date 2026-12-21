@@ -59833,3 +59833,37 @@
 1797821040	cmd	DaBotTwo	21	40227	dungeon.are	standing	84	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1797821043	cmd	DaBotTwo	21	40228	dungeon.are	standing	85	0	-	east		A corridor of loose flagstones //   Light falls in green shafts through holes in the broken roof.  The air is // hot, wet and loud with the drone of insects.  Some of the flagstones here	-	+
 1797821044	cmd	DaBotTwo	21	40228	dungeon.are	standing	85	0	-	kill	foe	The winged serpent dodges your attack. // Your slash mauls the winged serpent. // Your slash scratches the winged serpent.	-	-
+1797821047	cmd	DaBotTwo	21	40228	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797821049	cmd	DaBotTwo	21	40228	dungeon.are	fighting	85	0	fight	kick		Your kick hits the winged serpent.	-	-
+1797821052	cmd	DaBotTwo	21	40228	dungeon.are	fighting	83	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797821055	cmd	DaBotTwo	21	40228	dungeon.are	fighting	83	0	fight	kick		Your kick hits the winged serpent.	-	-
+1797821058	cmd	DaBotTwo	21	40228	dungeon.are	fighting	83	0	fight	cast	'cause critical'	Your not skilled enough yet, best go practice some more.	-	-
+1797821059	cmd	DaBotTwo	21	40228	dungeon.are	fighting	83	0	fight	kick		Your kick hits the winged serpent.	-	-
+1797821062	got	DaBotTwo	21	40228	dungeon.are	39825	legguards of Valhalla	armor	21	428736	autoloot	corpse of the winged serpent
+1797821062	coin	DaBotTwo	21	40228	dungeon.are	+1	loot	autoloot	corpse of the winged serpent	8731370946
+1797821062	coin	DaBotTwo	21	40228	dungeon.are	+42	loot	(violence)	corpse of the winged serpent	8731370988
+1797821062	cmd	DaBotTwo	21	40228	dungeon.are	standing	83	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (8/25 cleared), 223 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797821063	cmd	DaBotTwo	21	40228	dungeon.are	standing	83	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797821065	cmd	DaBotTwo	21	40242	dungeon.are	standing	83	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A gallery of jade masks	-	+
+1797821066	cmd	DaBotTwo	21	40242	dungeon.are	standing	82	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797821067	cmd	DaBotTwo	21	40242	dungeon.are	standing	82	0	-	kill	foe	Your slash misses The coral snake. // Your slash grazes The coral snake. // Your slash injures The coral snake.	-	+
+1797821069	cmd	DaBotTwo	21	40242	dungeon.are	fighting	83	0	fight	kick		Your kick hits The coral snake.	-	-
+1797821072	cmd	DaBotTwo	21	40242	dungeon.are	fighting	83	0	fight	kick		Your kick grazes The coral snake.	-	-
+1797821075	cmd	DaBotTwo	21	40242	dungeon.are	fighting	83	0	fight	kick		Your kick misses The coral snake.	-	-
+1797821078	got	DaBotTwo	21	40242	dungeon.are	39837	a healing draught	potion	21	107184	autoloot	corpse of The coral snake
+1797821078	coin	DaBotTwo	21	40242	dungeon.are	+1	loot	autoloot	corpse of The coral snake	8731370989
+1797821078	coin	DaBotTwo	21	40242	dungeon.are	+40	loot	kick	corpse of The coral snake	8731371029
+1797821078	cmd	DaBotTwo	21	40242	dungeon.are	fighting	83	1	fight	kick		Your kick hits The coral snake. // The coral snake is DEAD!! // You receive 100 experience points.	-	+
+1797821081	cmd	DaBotTwo	21	40242	dungeon.are	standing	83	0	-	dungeon		The Sunken Sanctum of Itzal, floor 3 of 4 at level 21 (9/25 cleared), 223 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797821081	got	DaBotTwo	21	40242	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797821081	cmd	DaBotTwo	21	40242	dungeon.are	standing	83	0	-	get	key	You get a tarnished vault key.	-	-
+1797821082	cmd	DaBotTwo	21	40243	dungeon.are	standing	83	0	-	south		A priests' stair going down //   Faded paintings show priests feeding something in a pit.  Water drips // everywhere and runs down the steps in little green streams.  Steep, worn	-	+
+1797821082	cmd	DaBotTwo	21	40243	dungeon.are	standing	83	0	-	south		Alas, you cannot go that way.	-	-
+1797821083	cmd	DaBotTwo	21	40243	dungeon.are	standing	83	0	-	kill	foe	Percival the Pitiless dodges your attack. // Percival the Pitiless dodges your attack. // Your slash hits Percival the Pitiless.	-	+
+1797821086	cmd	DaBotTwo	21	40243	dungeon.are	fighting	83	0	fight	kick		Your kick grazes Percival the Pitiless.	-	-
+1797821089	cmd	DaBotTwo	21	40243	dungeon.are	fighting	83	0	fight	kick		Your kick grazes Percival the Pitiless.	-	-
+1797821091	cmd	DaBotTwo	21	40243	dungeon.are	fighting	83	0	fight	kick		Your kick scratches Percival the Pitiless.	-	-
+1797821094	cmd	DaBotTwo	21	40243	dungeon.are	fighting	83	0	fight	kick		Your kick scratches Percival the Pitiless.	-	-
+1797821097	cmd	DaBotTwo	21	40243	dungeon.are	fighting	82	0	fight	kick		Your kick hits Percival the Pitiless.	-	-
+1797821101	cmd	DaBotTwo	21	40243	dungeon.are	fighting	82	0	fight	kick		Your kick scratches Percival the Pitiless.	-	-
+1797821104	cmd	DaBotTwo	21	40243	dungeon.are	fighting	82	0	fight	kick		Your kick misses Percival the Pitiless.	-	-
