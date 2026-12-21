@@ -42077,3 +42077,21 @@
 1797865765	cmd	DaBotTwo	52	40004	dungeon.are	standing	99	0	-	east		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1797865766	cmd	DaBotTwo	52	40004	dungeon.are	standing	99	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ a stealthy thief!	-	-
 1797865769	cmd	DaBotTwo	52	40004	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** a stealthy thief!	-	-
+1797865771	cmd	DaBotTwo	52	40004	dungeon.are	fighting	99	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797865774	cmd	DaBotTwo	52	40004	dungeon.are	fighting	99	0	fight	headsman		A stealthy thief is not weak enough yet for the headsman's blow.	-	-
+1797865775	skill	DaBotTwo	52	40004	dungeon.are	sweeping strike	83	84	success	sweep
+1797865775	cmd	DaBotTwo	52	40004	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // A stealthy thief dodges your attack.	-	-
+1797865781	cmd	DaBotTwo	52	40004	dungeon.are	fighting	98	0	fight	warcry		You loose a terrible war cry! // Your blood rises with the war cry!	-	-
+1797865783	cmd	DaBotTwo	52	40004	dungeon.are	fighting	89	0	fight	kick		Your kick devastates a stealthy thief!	-	-
+1797865786	cmd	DaBotTwo	52	40004	dungeon.are	fighting	87	0	fight	headsman		A stealthy thief is not weak enough yet for the headsman's blow.	-	-
+1797865787	cmd	DaBotTwo	52	40004	dungeon.are	fighting	88	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797865793	got	DaBotTwo	52	40004	dungeon.are	39828	Stout armguards of the Ox	armor	52	28121808	autoloot	corpse of a stealthy thief
+1797865793	coin	DaBotTwo	52	40004	dungeon.are	+1	loot	autoloot	corpse of a stealthy thief	9023757803
+1797865793	coin	DaBotTwo	52	40004	dungeon.are	+102	loot	kick	corpse of a stealthy thief	9023757905
+1797865793	cmd	DaBotTwo	52	40004	dungeon.are	fighting	89	2	fight	kick		Your kick wounds a stealthy thief. // A stealthy thief is DEAD!! // You receive 114 experience points.	-	+
+1797865796	cmd	DaBotTwo	52	40004	dungeon.are	standing	89	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 52 (3/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 378 experience, 0 quest points.	-	+
+1797865796	cmd	DaBotTwo	52	40005	dungeon.are	standing	89	0	-	east		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1797865797	cmd	DaBotTwo	52	40006	dungeon.are	standing	89	0	-	east		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797865798	cmd	DaBotTwo	52	40006	dungeon.are	standing	89	0	-	kill	foe	Your slash grazes a goblin captain. // Your slash DISEMBOWELS a goblin captain! // A goblin captain parries your attack.	-	+
+1797865801	cmd	DaBotTwo	52	40006	dungeon.are	fighting	90	0	fight	headsman		A goblin captain is not weak enough yet for the headsman's blow.	-	-
+1797865803	cmd	DaBotTwo	52	40006	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // A goblin captain parries your attack.	-	-
