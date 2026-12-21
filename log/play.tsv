@@ -53292,3 +53292,64 @@
 1797889874	cmd	DaBotTwo	31	40014	dungeon.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797889875	cmd	Alaric	57	2550	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Goraidin. // Your tentacle wounds Goraidin. [-17]	-	+
 1797889876	cmd	DaBotTwo	31	40014	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the troll.	-	-
+1797889879	cmd	DaBotTwo	31	40014	dungeon.are	fighting	87	0	fight	kick		Your kick scratches the troll.	-	-
+1797889879	coin	Alaric	57	2550	limbo_xmas.are	+200	loot	autogold	corpse of Goraidin	35244261960
+1797889879	coin	Alaric	57	2550	limbo_xmas.are	+2	loot	autogold	corpse of Goraidin	35244261962
+1797889879	coin	Alaric	57	2550	limbo_xmas.are	+10000	loot	autogold	corpse of Goraidin	35244271962
+1797889881	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	look	i cor	Corpse of Goraidin contains: //      Nothing.	-	-
+1797889882	cmd	DaBotTwo	31	40014	dungeon.are	fighting	88	0	fight	kick		Your kick mauls the troll.	-	-
+1797889882	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	get	key cor	I see nothing like that in the cor.	-	-
+1797889883	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	look		Entrance to the Mayor's Office. //   The entrance is guarded by two very large guards that stand sentinel, braving // the elements for eternity.  The ensignia of a bald eagle on a white background	-	+
+1797889883	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	west		The door is closed.	-	-
+1797889884	area	Alaric	57	2430	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	86	east
+1797889884	cmd	Alaric	57	2430	dresden_xmas.are	standing	96	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797889885	area	Alaric	57	2550	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	1	west
+1797889885	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	west		Entrance to the Mayor's Office. //   The entrance is guarded by two very large guards that stand sentinel, braving // the elements for eternity.  The ensignia of a bald eagle on a white background	-	+
+1797889885	cmd	Alaric	57	2558	limbo_xmas.are	standing	96	0	-	up		Captain's Waiting Room. //   This is the reception area for the Captain of the Guard.  A large portrait // of the Mayor is on the north wall.  With the amount of extravagance and	-	+
+1797889885	cmd	DaBotTwo	31	40014	dungeon.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889886	cmd	Alaric	57	2558	limbo_xmas.are	standing	96	0	-	open		Ok.	-	-
+1797889887	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	north		Captain's Office. //   This is the office of the Captain of the Guard.  Leather couches and a solid // marble desk sit against the far wall.  The Captain has a large portrait of	-	+
+1797889888	got	DaBotTwo	31	40014	dungeon.are	39827	Frayed gloves	armor	31	474486	autoloot	corpse of the troll
+1797889888	coin	DaBotTwo	31	40014	dungeon.are	+1	loot	autoloot	corpse of the troll	9424940415
+1797889888	coin	DaBotTwo	31	40014	dungeon.are	+56	loot	(violence)	corpse of the troll	9424940471
+1797889888	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	look	cap	The Captain of the Guard is an older but very powerful man.  His ebony armor // seems to glow faintly.  The crest of the town of Dresden is displayed with // pride on his breastplate.	-	+
+1797889888	cmd	DaBotTwo	31	40014	dungeon.are	standing	88	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (11/23 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1100 experience, 0 quest points.	-	+
+1797889889	cmd	DaBotTwo	31	40015	dungeon.are	standing	88	0	-	north		A cave of glowing caps //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797889891	cmd	DaBotTwo	31	40015	dungeon.are	standing	88	0	-	kill	foe	The troll parries your attack. // The troll parries your attack. // The troll parries your attack.	-	-
+1797889891	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle maims Captain of the Guard! [-36]	-	+
+1797889893	cmd	DaBotTwo	31	40015	dungeon.are	fighting	89	0	fight	kick		Your kick wounds the troll.	-	-
+1797889894	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle MUTILATES Captain of the Guard! [-37]	-	+
+1797889896	cmd	DaBotTwo	31	40015	dungeon.are	fighting	89	0	fight	kick		Your kick scratches the troll.	-	-
+1797889897	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle hits Captain of the Guard. [-12]	-	+
+1797889899	cmd	DaBotTwo	31	40015	dungeon.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889900	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle wounds Captain of the Guard. [-20]	-	+
+1797889900	coin	DaBotTwo	31	40015	dungeon.are	+1	loot	autoloot	corpse of the troll	9424940472
+1797889900	coin	DaBotTwo	31	40015	dungeon.are	+52	loot	(violence)	corpse of the troll	9424940524
+1797889900	cmd	DaBotTwo	31	40015	dungeon.are	standing	91	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (12/23 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1200 experience, 0 quest points.	-	+
+1797889901	cmd	DaBotTwo	31	40016	dungeon.are	standing	91	0	-	west		A cave of glowing caps //   Clusters of tiny luminous mushrooms make a field of faint green stars. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797889902	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle injures Captain of the Guard. [-16]	-	+
+1797889902	cmd	DaBotTwo	31	40016	dungeon.are	standing	91	0	-	kill	foe	The drow master parries your attack. // The drow master parries your attack. // Your slash DISEMBOWELS The drow master!	-	-
+1797889905	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle hits Captain of the Guard. [-11]	-	+
+1797889905	cmd	DaBotTwo	31	40016	dungeon.are	fighting	91	0	fight	kick		Your kick wounds The drow master.	-	-
+1797889908	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle maims Captain of the Guard! [-34]	-	+
+1797889908	cmd	DaBotTwo	31	40016	dungeon.are	fighting	92	0	fight	kick		Your kick scratches The drow master.	-	-
+1797889911	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle decimates Captain of the Guard! [-26]	-	+
+1797889911	cmd	DaBotTwo	31	40016	dungeon.are	fighting	92	0	fight	kick		Your kick misses The drow master.	-	-
+1797889913	cmd	DaBotTwo	31	40016	dungeon.are	fighting	92	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889914	cmd	Alaric	57	2559	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Captain of the Guard. // Your tentacle mauls Captain of the Guard. [-23]	-	+
+1797889915	coin	Alaric	57	2559	limbo_xmas.are	+4000000	loot	autogold	corpse of Captain of the Guard	35248271962
+1797889915	coin	Alaric	57	2559	limbo_xmas.are	+2600	loot	autogold	corpse of Captain of the Guard	35248274562
+1797889915	coin	Alaric	57	2559	limbo_xmas.are	+20	loot	autogold	corpse of Captain of the Guard	35248274582
+1797889915	coin	Alaric	57	2559	limbo_xmas.are	+130000	loot	autogold	corpse of Captain of the Guard	35248404582
+1797889915	coin	DaBotTwo	31	40016	dungeon.are	+1	loot	autoloot	corpse of The drow master	9424940525
+1797889915	coin	DaBotTwo	31	40016	dungeon.are	+52	loot	(violence)	corpse of The drow master	9424940577
+1797889915	cmd	DaBotTwo	31	40016	dungeon.are	standing	91	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (13/23 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1300 experience, 0 quest points.	-	+
+1797889916	cmd	DaBotTwo	31	40017	dungeon.are	standing	91	0	-	west		A cavern of ripe puffballs //   Old mining timbers have rotted to sponge, bearded with grey mould. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797889917	cmd	DaBotTwo	31	40017	dungeon.are	standing	90	0	-	kill	foe	The troll parries your attack. // The troll dodges your attack. // Your slash MASSACRES the troll!	-	-
+1797889919	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	look	i cor	Corpse of Captain of the Guard contains: //      a Dresden signet ring //      an ebony cloak	-	+
+1797889920	cmd	DaBotTwo	31	40017	dungeon.are	fighting	90	0	fight	kick		Your kick scratches the troll.	-	-
+1797889923	cmd	DaBotTwo	31	40017	dungeon.are	fighting	91	0	fight	kick		Your kick grazes the troll.	-	-
+1797889924	got	Alaric	57	2559	limbo_xmas.are	4460	an ebony key	key	40	0	get	corpse of Captain of the Guard
+1797889924	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	get	key cor	You get an ebony key from corpse of Captain of the Guard.	-	-
+1797889924	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	get	key cor	I see nothing like that in the cor.	-	-
+1797889925	cmd	Alaric	57	2558	limbo_xmas.are	standing	96	0	-	south		Captain's Waiting Room. //   This is the reception area for the Captain of the Guard.  A large portrait // of the Mayor is on the north wall.  With the amount of extravagance and	-	+
