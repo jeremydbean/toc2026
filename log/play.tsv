@@ -38462,3 +38462,13 @@
 1797851432	cmd	DaBotTwo	50	40104	dungeon.are	fighting	97	0	fight	headsman		Vidar the Unyielding is not weak enough yet for the headsman's blow.	-	-
 1797851437	cmd	DaBotTwo	50	40104	dungeon.are	fighting	96	0	fight	cast	'cause light'	Your spell hits Vidar the Unyielding.	-	-
 1797851441	cmd	DaBotTwo	50	40104	dungeon.are	fighting	96	0	fight	sweep		You sweep your weapon round at every foe! // Vidar the Unyielding parries your attack.	-	-
+1797851446	cmd	DaBotTwo	50	40104	dungeon.are	fighting	94	0	fight	headsman		You raise your weapon high over Vidar the Unyielding... // Your headsman's blow *** DEVASTATES *** Vidar the Unyielding!	-	-
+1797851454	cmd	DaBotTwo	50	40104	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797851457	cmd	DaBotTwo	50	40104	dungeon.are	fighting	91	0	fight	headsman		You raise your weapon high over Vidar the Unyielding... // Your headsman's blow <<< ERADICATES >>> Vidar the Unyielding!	-	-
+1797851458	got	DaBotTwo	50	40104	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Vidar the Unyielding
+1797851458	got	DaBotTwo	50	40104	dungeon.are	39823	a Sound breastplate	armor	50	13520100	autoloot	corpse of Vidar the Unyielding
+1797851458	coin	DaBotTwo	50	40104	dungeon.are	+2	loot	autoloot	corpse of Vidar the Unyielding	8838949997
+1797851458	coin	DaBotTwo	50	40104	dungeon.are	+100	loot	(violence)	corpse of Vidar the Unyielding	8838950097
+1797851463	cmd	DaBotTwo	50	40104	dungeon.are	standing	91	0	-	dungeon		The Cinder Halls, floor 4 of 4 at level 50 (5/16 cleared), 191 min left. // Below waits Vulcar the Ashen King: Summoner. // This run: +2.8 levels (cap 0), 5674 experience, 288 quest points.	-	+
+1797851463	cmd	DaBotTwo	50	40109	dungeon.are	standing	91	0	-	north		The heart of the forge //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.  A throne of slag stands before	-	+
+1797851464	cmd	DaBotTwo	50	40109	dungeon.are	standing	91	0	-	kill	vulcar	Vulcar the Ashen King parries your attack. // Your slash hits Vulcar the Ashen King. // Your slash *** DEMOLISHES *** Vulcar the Ashen King!	-	+
