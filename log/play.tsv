@@ -54803,3 +54803,25 @@
 1797813220	cmd	DaBotTwo	3	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1797813221	cmd	DaBotTwo	3	40001	dungeon.are	standing	100	0	-	west		A smiths' shrine //   Coal dust lies thick on every ledge, printed with heavy boots. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
 1797813222	cmd	DaBotTwo	3	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797813224	cmd	DaBotTwo	3	40001	dungeon.are	standing	100	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797813224	coin	DaBotTwo	3	40001	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8725042704
+1797813224	coin	DaBotTwo	3	40001	dungeon.are	+2	loot	kill	corpse of a gnome guard	8725042706
+1797813224	cmd	DaBotTwo	3	40001	dungeon.are	standing	100	1	-	kill	foe	Your slash grazes a gnome guard. // Your slash misses a gnome guard. // Your slash grazes a gnome guard.	-	+
+1797813228	cmd	DaBotTwo	3	40002	dungeon.are	standing	100	0	-	north		A Healing Room //   Rails for ore carts run along the floor and vanish into the dark.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.  This	-	+
+1797813229	cmd	DaBotTwo	3	40002	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on body>      a sub issue vest // <worn as shield>    a sub issue shield	-	+
+1797813230	cmd	DaBotTwo	3	40002	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797813231	cmd	DaBotTwo	3	40003	dungeon.are	standing	100	0	-	east		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797813232	cmd	DaBotTwo	3	40003	dungeon.are	standing	100	0	-	kill	foe	Your slash scratches a gnome scientist. // Your slash grazes a gnome scientist. // Your slash grazes a gnome scientist.	-	-
+1797813232	coin	DaBotTwo	3	40003	dungeon.are	+1	loot	autoloot	corpse of a gnome scientist	8725042707
+1797813232	coin	DaBotTwo	3	40003	dungeon.are	+6	loot	(violence)	corpse of a gnome scientist	8725042713
+1797813236	cmd	DaBotTwo	3	40004	dungeon.are	standing	99	0	-	east		A soot-blackened gallery //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797813237	coin	DaBotTwo	3	40004	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8725042714
+1797813237	coin	DaBotTwo	3	40004	dungeon.are	+2	loot	kill	corpse of a gnome guard	8725042716
+1797813237	cmd	DaBotTwo	3	40004	dungeon.are	standing	99	1	-	kill	foe	Your slash scratches a gnome guard. // Your slash scratches a gnome guard. // Your slash grazes a gnome guard.	-	+
+1797813241	cmd	DaBotTwo	3	40004	dungeon.are	standing	99	0	-	skills		Level  1: axe                 30%      dagger              30%       //           flail               25%      mace                25%       //           sword               80%      whip                30%      	-	+
+1797813241	cmd	DaBotTwo	3	40005	dungeon.are	standing	99	0	-	south		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797813242	cmd	DaBotTwo	3	40006	dungeon.are	standing	99	0	-	east		A slag-run corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797813243	got	DaBotTwo	3	40006	dungeon.are	39829	a Sturdy shield	armor	3	3	autoloot	corpse of a medium elemental
+1797813243	coin	DaBotTwo	3	40006	dungeon.are	+1	loot	autoloot	corpse of a medium elemental	8725042717
+1797813243	coin	DaBotTwo	3	40006	dungeon.are	+2	loot	kill	corpse of a medium elemental	8725042719
+1797813243	cmd	DaBotTwo	3	40006	dungeon.are	standing	99	2	-	kill	foe	Your slash grazes a medium elemental. // Your slash grazes a medium elemental. // A medium elemental is DEAD!!	-	+
