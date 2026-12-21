@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797871392
+LogO 1797871460
 Vers 4
 Prom ~
 Race human~
@@ -24,11 +24,11 @@ AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
-Cool 1797871435 'war cry'
+Cool 1797872055 'war cry'
 Cast none
 Levl 53
 Tru  70
-Plyd 270170
+Plyd 270238
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -71,8 +71,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 138 919 53
-MeleeRatio 1574 919
+SkillDamage 113 921 53
+MeleeRatio 1545 921
 Scro 22
 Room 39800
 Dungeon 185 1797869744 20808 367 577
@@ -87,10 +87,10 @@ DMastery forge 7
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  716 1278 7 3046 33 800
+HMV  736 1405 12 3046 28 800
 NewGold 2906
 NewPlat 9186
-NewCopp 1335
+NewCopp 1543
 NewSilv 38
 BankCP 0
 IntTime 1797820858
@@ -99,7 +99,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3835
+AchKills 3837
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -191,7 +191,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797871392
+LastOut  1797871460
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -203,7 +203,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5031
-Exp  131126
+Exp  131238
 Act  65788
 AfBy 2622080
 Comm 24576
@@ -239,8 +239,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  -1000
-Hit   25
-Dam   58
+Hit   31
+Dam   64
 ACs -1 -1 -1 -1
 Attr 21 13 13 16 18 8
 AMod 11 10 10 7 15 0
@@ -316,7 +316,7 @@ Sk 75 'provoke'
 Sk 75 'hamstring'
 Sk 84 'sweeping strike'
 Sk 75 'bulwark'
-Sk 77 'headsman's blow'
+Sk 79 'headsman's blow'
 Sk 75 'war cry'
 Sk 75 'throat jab'
 Gr 'rom basics'
@@ -330,11 +330,14 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  53   7   4  19          0          0
-AffD 'bless'  53   7   7  18          0          0
-AffD 'infravision'  45  58   0   0        512          0
-AffD 'haste'   0  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'war cry'  53   2 127  13          0          0
+AffD 'war cry'  52   2   6  19          0          0
+AffD 'war cry'  53   2   6  18          0          0
+AffD 'bless'  53   6   4  19          0          0
+AffD 'bless'  53   6   7  18          0          0
+AffD 'infravision'  45  57   0   0        512          0
+AffD 'haste'   0  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -3061,21 +3064,6 @@ Spell 1 'identify'
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39832
 Nest 0
 Name armband bear magic~
@@ -3903,7 +3891,7 @@ Lev  53
 Cost 57325224
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 1 0 0 0
+Affect -1 53 -1 1 1 0 0
 Affect -1 53 -1 2 1 0 0
 Affect -1 53 -1 -2 17 0 0
 Affect -1 53 -1 4 18 0 0
@@ -3911,6 +3899,39 @@ ExDe ironguard vambraces rare provenance~ Ironguard vambraces, item level 53.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 185), 2026-12-21; serial 1797871385000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name frayed bracer junk~
+ShD  a Frayed bracer~
+Desc A Frayed bracer lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe frayed bracer junk provenance~ a Frayed bracer, item level 53.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 3 of Vault of the Jade Serpent (run 185), 2026-12-21; serial 1797871433000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
