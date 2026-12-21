@@ -1110,3 +1110,11 @@
 1797895723	cleared	DaBotTwo	17	2	W	30440	L3	foes=0
 1797895839	flee	DaBotTwo	17	2	W	30438	L3	foe=31202 foe_name=a_red_darknut guardian=0 foe_hp=13 secs=68 hp=22 foe_hit=68 foe_max=497
 1797896042	leave	DaBotTwo	17	2	W	30440	L3	to=out how=goto secs=400 hp=65
+1797896067	got	DaBotTwo	17	2	W	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1797896067	got	DaBotTwo	17	2	W	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1797896067	got	DaBotTwo	17	2	W	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1797896067	got	DaBotTwo	17	2	W	2	out	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1797896068	got	DaBotTwo	17	2	W	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
+1797896068	got	DaBotTwo	17	2	W	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1797896068	got	DaBotTwo	17	2	W	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1797896071	enter	DaBotTwo	17	2	W	30200	over	from=out how=enter hp=100
