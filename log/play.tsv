@@ -59340,3 +59340,15 @@
 1797820258	cmd	DaBotTwo	19	40175	dungeon.are	fighting	64	0	fight	kick		Your kick hits the winged serpent.	-	-
 1797820260	cmd	DaBotTwo	19	40175	dungeon.are	fighting	64	0	fight	kick		Your kick scratches the winged serpent.	-	-
 1797820263	cmd	DaBotTwo	19	40175	dungeon.are	fighting	63	0	fight	kick		Your kick hits the winged serpent.	-	-
+1797820266	got	DaBotTwo	19	40175	dungeon.are	39827	Fine gauntlets	armor	19	96976	autoloot	corpse of the winged serpent
+1797820266	coin	DaBotTwo	19	40175	dungeon.are	+1	loot	autoloot	corpse of the winged serpent	8729219484
+1797820266	coin	DaBotTwo	19	40175	dungeon.are	+32	loot	(violence)	corpse of the winged serpent	8729219516
+1797820266	cmd	DaBotTwo	19	40175	dungeon.are	standing	63	0	-	kick		You aren't fighting anyone.	-	-
+1797820266	cmd	DaBotTwo	19	40175	dungeon.are	standing	63	0	-	dungeon		The Sunken Sanctum of Itzal, floor 1 of 4 at level 19 (11/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1142 experience, 0 quest points.	-	+
+1797820267	cmd	DaBotTwo	19	40175	dungeon.are	standing	63	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820269	item	Alaric	57	2497	dresden_xmas.are	2232	A ruby key	type=key level=26 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797820269	cmd	DaBotTwo	19	40176	dungeon.are	standing	64	0	-	east		A chamber of fallen idols //   Water drips everywhere and runs down the steps in little green streams. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797820270	cmd	DaBotTwo	19	40176	dungeon.are	standing	64	0	-	kill	foe	Your slash misses the monstrous snake. // Your slash decimates the monstrous snake! // The monstrous snake dodges your attack.	-	-
+1797820273	cmd	DaBotTwo	19	40176	dungeon.are	fighting	63	0	fight	kick		Your kick misses the monstrous snake.	-	-
+1797820276	cmd	DaBotTwo	19	40176	dungeon.are	fighting	63	0	fight	kick		Your kick wounds the monstrous snake.	-	-
+1797820278	cmd	DaBotTwo	19	40176	dungeon.are	fighting	63	0	fight	kick		Your kick misses the monstrous snake.	-	-
