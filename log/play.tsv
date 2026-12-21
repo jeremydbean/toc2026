@@ -43530,3 +43530,30 @@
 1797870638	moved	-	0	0	-	1039	herb	53	a huckleberry	86430	0	8837	kerofk.are	1833	haven.are
 1797870693	moved	-	0	0	-	1041	component	82	a vial of purple worm stinger poison	86442	0	1315	htower.are	3228	school.are
 1797870747	cmd	DaBotTwo	53	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797870748	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'cracked torc'	A) a Cracked torc -- Junk, item level 53 // B) a pendant of Valhalla -- Magic, item level 52 (worn) //                        A            B	-	+
+1797870750	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'robe hawk'	A) a robe of the Hawk -- Magic, item level 53 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797870752	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'grim cape breas'	A) a Grim cape of Breas -- Magic, item level 53 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797870753	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	4	-	wear	upgrade	You stop using an armband of the Bear. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797870753	item	DaBotTwo	53	39800	dungeon.are	39834	a Cracked torc	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797870753	item	DaBotTwo	53	39800	dungeon.are	39823	a robe of the Hawk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797870753	item	DaBotTwo	53	39800	dungeon.are	39830	a Grim cape of Breas	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797870753	coin	DaBotTwo	53	39800	dungeon.are	+3443850	other	salvage	-	9186403868
+1797870753	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 3p 44g 38s 50c.	-	-
+1797870754	cmd	DaBotTwo	53	40030	dungeon.are	standing	100	0	-	dungeon	return	You make your way back down to your party. // The foot of the vine stair //   The stones here are carved with a calendar that ends in a picture of	-	+
+1797870756	cmd	DaBotTwo	53	40030	dungeon.are	standing	100	0	-	dungeon	shrine	The shrine has warded you once on this floor already; the next floor's will ward you again.	-	-
+1797870758	cmd	DaBotTwo	53	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1797870759	cmd	DaBotTwo	53	40031	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797870761	cmd	DaBotTwo	53	40047	dungeon.are	standing	100	0	-	south		A hall of carved serpents //   Faded paintings show priests feeding something in a pit.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
+1797870762	cmd	DaBotTwo	53	40047	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike mauls The Master Cat.	-	-
+1797870765	cmd	DaBotTwo	53	40047	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike MANGLES The Master Cat!	-	-
+1797870767	skill	DaBotTwo	53	40047	dungeon.are	flamestrike	92	93	success	cast
+1797870767	cmd	DaBotTwo	53	40047	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** The Master Cat! // You have become better at flamestrike!	-	-
+1797870770	cmd	DaBotTwo	53	40047	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The Master Cat!	-	-
+1797870773	cmd	DaBotTwo	53	40047	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike decimates The Master Cat!	-	-
+1797870776	cmd	DaBotTwo	53	40047	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds The Master Cat.	-	-
+1797870779	cmd	DaBotTwo	53	40047	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The Master Cat!	-	-
+1797870781	coin	DaBotTwo	53	40047	dungeon.are	+1	loot	autoloot	corpse of The Master Cat	9186403869
+1797870781	coin	DaBotTwo	53	40047	dungeon.are	+102	loot	(violence)	corpse of The Master Cat	9186403971
+1797870782	cmd	DaBotTwo	53	40047	dungeon.are	standing	100	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 53 (1/20 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2523 experience, 16 quest points.	-	+
+1797870783	cmd	DaBotTwo	53	40048	dungeon.are	standing	100	0	-	south		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  Roots // as thick as a man have split the floor stones apart.	-	+
+1797870783	cmd	DaBotTwo	53	40048	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ the Treant!	-	-
