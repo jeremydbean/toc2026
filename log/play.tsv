@@ -39403,3 +39403,21 @@
 1797855541	cmd	DaBotTwo	51	40048	dungeon.are	fighting	66	0	fight	cast	'energy drain'		-	-
 1797855544	cmd	DaBotTwo	51	40048	dungeon.are	fighting	67	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain decimates a Black Troll!	-	-
 1797855545	cmd	Alaric	57	7501	astral.are	standing	100	0	-	up		On the Rainbow //   You are standing on the rainbow, surrounded by many beams of multicolored // light.  Through the bottom of the rainbow you can barely make out the Temple	-	+
+1797855546	cmd	Alaric	57	7502	astral.are	standing	100	0	-	up		On the Rainbow //   You are standing on the rainbow, surrounded by many beams of multicolored // light.  Through the bottom of the rainbow you see the City of Midgaard and the 	-	+
+1797855546	cmd	Alaric	57	7503	astral.are	standing	100	0	-	up		On the Rainbow //   You are standing on the rainbow, surrounded by many beams of multicolored // light.  The rainbow extends above and below you as far as you can see.	-	+
+1797855547	cmd	Alaric	57	7504	astral.are	standing	100	0	-	up		On the Rainbow //   You are nearing the end of the rainbow.  The beams of multicolored // light have begun to merge and solidify.  All around you, you see glowing	-	+
+1797855547	cmd	DaBotTwo	51	40048	dungeon.are	fighting	68	0	fight	cast	'energy drain'		-	-
+1797855548	cmd	Alaric	57	7505	astral.are	standing	100	0	-	up		The Glowing Bridge at the Rainbow's End //   After a long climb you have reached the end of the rainbow.  The brilliant // colors have twisted and merged into a beautiful glowing bridge that leads	-	+
+1797855550	cmd	Alaric	57	7505	astral.are	standing	100	0	-	exits		Obvious exits: // North - The Astral Gate // Down  - On the Rainbow	-	-
+1797855550	cmd	DaBotTwo	51	40048	dungeon.are	fighting	67	0	fight	time		It is 6 o'clock pm, Day of the Bull, 8th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 12:19:10 2026	-	+
+1797855550	cmd	DaBotTwo	51	40048	dungeon.are	fighting	67	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain hits a Black Troll.	-	-
+1797855551	got	DaBotTwo	51	40048	dungeon.are	39838	a scroll of plain sight	scroll	51	6895251	autoloot	corpse of a Black Troll
+1797855551	coin	DaBotTwo	51	40048	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8897570402
+1797855551	coin	DaBotTwo	51	40048	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	8897570500
+1797855552	cmd	Alaric	57	7506	astral.are	standing	100	0	-	north		The Astral Gate //   Here the bridge ends before a massive, pearly-colored gate beyond which // you can see a field of blackness filled with silvery snake-like tendrils,	-	+
+1797855553	cmd	DaBotTwo	51	40048	dungeon.are	standing	66	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (14/19 cleared), 193 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797855554	cmd	Alaric	57	7506	astral.are	standing	100	0	-	open		Ok.	-	-
+1797855554	cmd	DaBotTwo	51	40049	dungeon.are	standing	66	0	-	east		A cave of dripping stone //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1797855554	cmd	DaBotTwo	51	40049	dungeon.are	standing	66	0	-	kill	foe	Your slash *** DEVASTATES *** a Black Troll! // A Black Troll dodges your attack. // Your slash scratches a Black Troll.	-	-
+1797855554	cmd	Alaric	57	7507	astral.are	standing	100	0	-	north		Into the Astral Plane //   You step through the gate, and into another reality... //    You find yourself floating in a field of blackness, filled with tiny	-	+
+1797855557	cmd	DaBotTwo	51	40049	dungeon.are	fighting	67	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain grazes a Black Troll.	-	-
