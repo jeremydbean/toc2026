@@ -37918,3 +37918,17 @@
 1797850141	cmd	DaBotTwo	48	40037	dungeon.are	fighting	91	0	fight	time		It is 2 o'clock am, Day of the Great Gods, 5th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 10:49:01 2026	-	+
 1797850141	cmd	DaBotTwo	48	40037	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	Your flamestrike MANGLES A Scorched Giant!	-	-
 1797850145	cmd	DaBotTwo	48	40037	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike MANGLES A Scorched Giant!	-	-
+1797850148	cmd	DaBotTwo	48	40037	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike grazes A Scorched Giant.	-	-
+1797850151	got	DaBotTwo	48	40037	dungeon.are	39827	Stout gauntlets of Draga	armor	48	1469376	autoloot	corpse of A Scorched Giant
+1797850151	coin	DaBotTwo	48	40037	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	8836746625
+1797850151	coin	DaBotTwo	48	40037	dungeon.are	+92	loot	cast	corpse of A Scorched Giant	8836746717
+1797850151	cmd	DaBotTwo	48	40037	dungeon.are	fighting	89	2	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** A Scorched Giant! // A Scorched Giant is DEAD!! // You receive 100 experience points.	-	+
+1797850154	cmd	DaBotTwo	48	40037	dungeon.are	standing	89	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (14/26 cleared), 212 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797850154	cmd	DaBotTwo	48	40037	dungeon.are	standing	89	0	-	wear	'stout gauntlets draga'	You stop using gloves of Draga. // You wear Stout gauntlets of Draga on your hands.	-	-
+1797850154	cmd	DaBotTwo	48	40037	dungeon.are	standing	87	0	-	cast	'identify' 'ravenmarch legguards'	Identifying it awakens a hidden power: +2 damage roll. // Ravenmarch legguards // Rare Armor                              Legs	-	+
+1797850160	cmd	DaBotTwo	48	40037	dungeon.are	standing	87	0	-	compare	'ravenmarch legguards'	A) Ravenmarch legguards -- Rare, item level 48 // B) Bonemarch of Dresden -- Epic, item level 40 (worn) //                        A            B	-	+
+1797850161	cmd	DaBotTwo	48	40037	dungeon.are	standing	87	0	-	wear	'ravenmarch legguards'	You stop using Bonemarch of Dresden. // You wear Ravenmarch legguards on your legs.	-	-
+1797850161	cmd	DaBotTwo	48	40039	dungeon.are	standing	87	0	-	north		A smoking fissure //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.	-	+
+1797850162	cmd	DaBotTwo	48	40039	dungeon.are	standing	87	0	-	cast	'flamestrike' foe	Your flamestrike *** DEMOLISHES *** the hellhound!	-	-
+1797850165	cmd	DaBotTwo	48	40039	dungeon.are	fighting	87	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES the hellhound!	-	-
+1797850168	cmd	DaBotTwo	48	40039	dungeon.are	fighting	88	0	fight	headsman		The hellhound is not weak enough yet for the headsman's blow.	-	-
