@@ -42679,3 +42679,19 @@
 1797867213	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=19 secs=900
 1797867214	cmd	DaBotTwo	52	40099	dungeon.are	fighting	72	0	fight	kick		Your kick grazes A Journeyman Assassin.	-	-
 1797867217	cmd	DaBotTwo	52	40099	dungeon.are	fighting	73	0	fight	kick		Your kick scratches A Journeyman Assassin.	-	-
+1797867220	cmd	DaBotTwo	52	40099	dungeon.are	fighting	73	0	fight	sweep		You sweep your weapon round at every foe! // Your slash mauls A Journeyman Assassin.	-	-
+1797867226	cmd	DaBotTwo	52	40099	dungeon.are	fighting	72	0	fight	headsman		A Journeyman Assassin is not weak enough yet for the headsman's blow.	-	-
+1797867227	cmd	DaBotTwo	52	40099	dungeon.are	fighting	72	0	fight	kick		Your kick injures A Journeyman Assassin.	-	-
+1797867230	cmd	DaBotTwo	52	40099	dungeon.are	fighting	72	0	fight	kick		Your kick wounds A Journeyman Assassin.	-	-
+1797867233	cmd	DaBotTwo	52	40099	dungeon.are	fighting	73	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867236	coin	DaBotTwo	52	40099	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	9065940849
+1797867236	coin	DaBotTwo	52	40099	dungeon.are	+102	loot	headsman	corpse of A Journeyman Assassin	9065940951
+1797867236	cmd	DaBotTwo	52	40099	dungeon.are	fighting	73	1	fight	headsman		You raise your weapon high over A Journeyman Assassin... // Your headsman's blow <<< ERADICATES >>> A Journeyman Assassin! // A Journeyman Assassin is DEAD!!	-	+
+1797867239	cmd	DaBotTwo	52	40099	dungeon.are	standing	73	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 52 (4/16 cleared), 215 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Corvin Blackrook the Bandit Lord: Extra Strong.	-	+
+1797867239	cmd	DaBotTwo	52	40099	dungeon.are	standing	73	0	-	unlock	chest	*Click*	-	-
+1797867239	cmd	DaBotTwo	52	40099	dungeon.are	standing	73	0	-	open	chest	Ok.	-	-
+1797867239	coin	DaBotTwo	52	40099	dungeon.are	+28120000	loot	get	an iron-bound chest	9094060951
+1797867239	cmd	DaBotTwo	52	40099	dungeon.are	standing	73	0	-	get	all chest	You get 2812 gold coins from an iron-bound chest.	-	-
+1797867240	cmd	DaBotTwo	52	40096	dungeon.are	standing	73	0	-	west		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797867241	cmd	DaBotTwo	52	40096	dungeon.are	standing	73	0	-	kill	foe	Your slash DISEMBOWELS The angry pirate! // The angry pirate parries your attack. // Your slash ^^^ DESTROYS ^^^ The angry pirate!	-	+
+1797867244	cmd	DaBotTwo	52	40096	dungeon.are	fighting	74	0	fight	kick		Your kick injures The angry pirate.	-	-
