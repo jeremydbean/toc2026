@@ -38277,3 +38277,30 @@
 1797850994	cmd	DaBotTwo	49	40081	dungeon.are	fighting	68	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
 1797850997	cmd	DaBotTwo	49	40081	dungeon.are	fighting	68	0	fight	cast	'spiritual hammer'	You don't have enough mana.	-	-
 1797850997	cmd	DaBotTwo	49	40081	dungeon.are	fighting	68	0	fight	kick		Your kick hits An Ember Drake.	-	-
+1797851000	cmd	DaBotTwo	49	40081	dungeon.are	fighting	69	0	fight	kick		Your kick wounds An Ember Drake.	-	-
+1797851002	cmd	DaBotTwo	49	40081	dungeon.are	fighting	69	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797851004	cmd	DaBotTwo	49	40081	dungeon.are	fighting	69	0	fight	kick		Your kick scratches An Ember Drake.	-	-
+1797851004	coin	DaBotTwo	49	40081	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	8838948954
+1797851004	coin	DaBotTwo	49	40081	dungeon.are	+90	loot	(violence)	corpse of An Ember Drake	8838949044
+1797851007	cmd	DaBotTwo	49	40081	dungeon.are	standing	67	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (15/22 cleared), 198 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797851007	cmd	DaBotTwo	49	40082	dungeon.are	standing	67	0	-	north		A smoking corridor //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.  Vents in the floor hiss	-	+
+1797851007	cmd	DaBotTwo	49	40082	dungeon.are	standing	67	0	-	north		Alas, you cannot go that way.	-	-
+1797851008	cmd	DaBotTwo	49	40082	dungeon.are	standing	67	0	-	kill	foe	Your slash mauls The flaming beast from hell. // The flaming beast from hell parries your attack. // Your slash maims The flaming beast from hell!	-	+
+1797851011	cmd	DaBotTwo	49	40082	dungeon.are	fighting	67	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1797851013	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=27 secs=900
+1797851014	cmd	DaBotTwo	49	40082	dungeon.are	fighting	65	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797851017	cmd	DaBotTwo	49	40082	dungeon.are	fighting	65	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1797851020	cmd	DaBotTwo	49	40082	dungeon.are	fighting	65	0	fight	kick		Your kick wounds The flaming beast from hell.	-	-
+1797851023	cmd	DaBotTwo	49	40082	dungeon.are	fighting	63	0	fight	kick		Your kick maims The flaming beast from hell!	-	-
+1797851026	cmd	DaBotTwo	49	40082	dungeon.are	fighting	63	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797851030	cmd	DaBotTwo	49	40082	dungeon.are	fighting	61	0	fight	kick		Your kick maims The flaming beast from hell!	-	-
+1797851031	got	DaBotTwo	49	40082	dungeon.are	39823	a Plain robe	armor	49	749994	autoloot	corpse of The flaming beast from hell
+1797851031	coin	DaBotTwo	49	40082	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	8838949045
+1797851031	coin	DaBotTwo	49	40082	dungeon.are	+88	loot	(violence)	corpse of The flaming beast from hell	8838949133
+1797851033	cmd	DaBotTwo	49	40082	dungeon.are	standing	62	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (16/22 cleared), 198 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797851033	got	DaBotTwo	49	40082	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797851033	cmd	DaBotTwo	49	40082	dungeon.are	standing	62	0	-	get	key	You get a tarnished vault key.	-	-
+1797851034	cmd	DaBotTwo	49	40083	dungeon.are	standing	62	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A cooling lava tube	-	+
+1797851035	cmd	DaBotTwo	49	40083	dungeon.are	standing	61	0	-	kill	foe	Your slash MANGLES An Ember Drake! // Your slash decimates An Ember Drake! // An Ember Drake parries your attack.	-	+
+1797851038	cmd	DaBotTwo	49	40083	dungeon.are	fighting	62	0	fight	kick		Your kick scratches An Ember Drake.	-	-
+1797851041	cmd	DaBotTwo	49	40083	dungeon.are	fighting	64	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
