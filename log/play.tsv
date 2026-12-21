@@ -51119,3 +51119,15 @@
 1797883934	cmd	DaBotTwo	23	40274	dungeon.are	standing	98	0	-	cast	'cause serious' foe	Your spell injures the warrior.	-	-
 1797883936	cmd	DaBotTwo	23	40274	dungeon.are	fighting	96	0	fight	kick		Your kick scratches the warrior.	-	-
 1797883939	cmd	DaBotTwo	23	40274	dungeon.are	fighting	97	0	fight	kick		Your kick misses the warrior.	-	-
+1797883941	level	DaBotTwo	24	40274	dungeon.are	23	24	W	2	48027	291	(violence)
+1797883941	coin	DaBotTwo	24	40274	dungeon.are	+1	loot	autoloot	corpse of the warrior	9409780322
+1797883941	coin	DaBotTwo	24	40274	dungeon.are	+42	loot	(violence)	corpse of the warrior	9409780364
+1797883942	cmd	DaBotTwo	24	40274	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797883942	cmd	DaBotTwo	24	40274	dungeon.are	standing	94	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 23 (2/21 cleared), 226 min left. // Below waits Mag Redhand Queen of Thieves: Summoner. // This run: +2.6 levels (cap 0), 5189 experience, 328 quest points.	-	+
+1797883942	cmd	DaBotTwo	24	40274	dungeon.are	standing	94	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797883943	cmd	DaBotTwo	24	40274	dungeon.are	standing	94	0	-	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  water burst         78%  cancellation        78%   // cause critical      78%  cause light         78%  cause serious       78%  	-	+
+1797883943	cmd	DaBotTwo	24	40273	dungeon.are	standing	94	0	-	east		A cellar of stolen crates //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1797883944	cmd	DaBotTwo	24	40273	dungeon.are	standing	94	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797883946	cmd	DaBotTwo	24	40273	dungeon.are	standing	94	0	-	kill	foe	Your slash decimates a sailor! // A sailor parries your attack. // Your slash injures a sailor.	-	+
+1797883948	cmd	DaBotTwo	24	40273	dungeon.are	fighting	95	0	fight	kick		Your kick grazes a sailor.	-	-
+1797883951	cmd	DaBotTwo	24	40273	dungeon.are	fighting	93	0	fight	kick		Your kick hits a sailor.	-	-
