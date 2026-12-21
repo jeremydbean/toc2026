@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797842947
+LogO 1797843022
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 241725
+Plyd 241800
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 54 597 43
-MeleeRatio 1431 597
+SkillDamage 45 599 43
+MeleeRatio 1467 599
 Scro 22
 Room 39800
 Dungeon 178 1797842616 20807 760 577
@@ -86,10 +86,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  633 1022 10 2517 27 720
+HMV  879 1022 14 2517 46 720
 NewGold 462
 NewPlat 8796
-NewCopp 3242
+NewCopp 3408
 NewSilv 51
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3513
+AchKills 3515
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797842947
+LastOut  1797843022
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -201,7 +201,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8789
-Exp  86519
+Exp  86719
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -322,11 +322,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  39  22  -5  24          0          0
-AffD 'bless'  36  22   5  18          0          0
-AffD 'sanctuary'  32  55   0   0        128          0
-AffD 'haste'  35  55   4   2    2097152          0
-AffD 'infravision'  34  56   0   0        512          0
+AffD 'bless'  38  21  -5  24          0          0
+AffD 'bless'  36  21   5  18          0          0
+AffD 'sanctuary'  32  54   0   0        128          0
+AffD 'haste'  35  54   4   2    2097152          0
+AffD 'infravision'  34  55   0   0        512          0
 End
 
 #O
@@ -2945,18 +2945,23 @@ ExDe moth-eaten cuff junk provenance~ a Moth-eaten cuff, item level 43.
 End
 
 #O
-Vnum 39837
+Vnum 39828
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name warding armguards magic~
+ShD  Warding armguards~
+Desc Warding armguards lie here.~
+ExtF 64
 Wear -1
 Lev  43
-Cost 329079
+Cost 1316316
 Cond 100
 Repd 0
-Val  43 33 -1 -1 1
-Spell 1 'cure critical'
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 -7 17 0 0
+ExDe warding armguards magic provenance~ Warding armguards, item level 43.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842992000.
+~
 End
 
 #STASH
