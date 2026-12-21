@@ -57479,3 +57479,53 @@
 1797817562	cmd	DaBotTwo	13	40192	dungeon.are	standing	69	0	-	kill	foe	Your slash scratches a green troll. // Your slash grazes a green troll. // A green troll parries your attack.	-	+
 1797817562	cmd	Alaric	57	2228	draconia.are	standing	100	0	-	north		Underground Tunnel //   This tunnel has come to a dead end.  You feel nervous about being trapped here. // [Exits: south]	-	-
 1797817564	cmd	Alaric	57	2227	draconia.are	standing	100	0	-	south		Underground Tunnel //   You have entered an underground tunnel.  It is dark and dirty, and you find // yourself wishing you were back in Midgaard.	-	+
+1797817564	cmd	Alaric	57	2226	draconia.are	standing	100	0	-	up		Lair //   You have entered a large lair with bones strewn about the ground.  You // notice the source of these as you come face to face with a rather large red	-	+
+1797817565	cmd	DaBotTwo	13	40192	dungeon.are	fighting	68	0	fight	kick		Your kick grazes a green troll.	-	-
+1797817566	skill	DaBotTwo	13	40192	dungeon.are	sword	84	85	success	(violence)
+1797817567	cmd	Alaric	57	2226	draconia.are	standing	100	0	-	fists	dr	You attack in an all consuming fury! // The Great Red Dragon is unaffected by your blazing fists of fury! // Your knife-edged fists of fury *** DEVASTATES *** the Great Red Dragon! [-64]	-	+
+1797817568	cmd	DaBotTwo	13	40192	dungeon.are	fighting	68	0	fight	kick		Your kick scratches a green troll.	-	-
+1797817569	coin	DaBotTwo	13	40192	dungeon.are	+1	loot	autoloot	corpse of a green troll	8724822234
+1797817569	coin	DaBotTwo	13	40192	dungeon.are	+22	loot	(violence)	corpse of a green troll	8724822256
+1797817571	cmd	DaBotTwo	13	40192	dungeon.are	standing	68	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (2/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 987 experience, 52 quest points.	-	+
+1797817571	got	DaBotTwo	13	40192	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797817571	cmd	DaBotTwo	13	40192	dungeon.are	standing	68	0	-	get	key	You get a tarnished vault key.	-	-
+1797817571	cmd	DaBotTwo	13	40193	dungeon.are	standing	68	0	-	north		A narrow root-choked crawl //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797817572	cmd	Alaric	57	2226	draconia.are	fighting	97	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Great Red Dragon. // Your tentacle *** DEVASTATES *** the Great Red Dragon! [-80]	-	+
+1797817573	cmd	DaBotTwo	13	40193	dungeon.are	standing	68	0	-	kill	foe	Your slash scratches the vicious spider. // Your slash grazes the vicious spider. // The vicious spider parries your attack.	-	-
+1797817575	cmd	Alaric	57	2226	draconia.are	fighting	96	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Great Red Dragon. // Your tentacle injures the Great Red Dragon. [-15]	-	+
+1797817575	cmd	DaBotTwo	13	40193	dungeon.are	fighting	68	0	fight	kick		Your kick scratches the vicious spider.	-	-
+1797817578	cmd	Alaric	57	2226	draconia.are	fighting	96	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Great Red Dragon. // Your tentacle MUTILATES the Great Red Dragon! [-39]	-	+
+1797817578	cmd	DaBotTwo	13	40193	dungeon.are	fighting	68	0	fight	kick		Your kick scratches the vicious spider.	-	-
+1797817581	cmd	DaBotTwo	13	40193	dungeon.are	fighting	68	0	fight	kick		Your kick grazes the vicious spider.	-	-
+1797817581	coin	Alaric	57	2226	draconia.are	+4000000	loot	autogold	corpse of the Great Red Dragon	35053976807
+1797817581	coin	Alaric	57	2226	draconia.are	+2600	loot	autogold	corpse of the Great Red Dragon	35053979407
+1797817581	coin	Alaric	57	2226	draconia.are	+20	loot	autogold	corpse of the Great Red Dragon	35053979427
+1797817581	coin	Alaric	57	2226	draconia.are	+130000	loot	autogold	corpse of the Great Red Dragon	35054109427
+1797817581	cmd	Alaric	57	2226	draconia.are	fighting	94	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Great Red Dragon. // Your tentacle decimates the Great Red Dragon! [-27]	-	+
+1797817584	cmd	DaBotTwo	13	40193	dungeon.are	fighting	68	0	fight	kick		Your kick misses the vicious spider.	-	-
+1797817586	cmd	Alaric	57	2226	draconia.are	standing	94	0	-	look	i cor	Corpse of the Great Red Dragon contains: //      a helm of dragon kind //      (Glowing) the staff of the dragon	-	+
+1797817586	cmd	DaBotTwo	13	40193	dungeon.are	fighting	68	0	fight	kick		Your kick misses the vicious spider.	-	-
+1797817587	coin	DaBotTwo	13	40193	dungeon.are	+1	loot	autoloot	corpse of the vicious spider	8724822257
+1797817587	coin	DaBotTwo	13	40193	dungeon.are	+24	loot	(violence)	corpse of the vicious spider	8724822281
+1797817589	got	Alaric	57	2226	draconia.are	2299	a tarnished gold key	key	45	30000000	get	corpse of the Great Red Dragon
+1797817589	cmd	Alaric	57	2226	draconia.are	standing	94	0	-	get	key cor	You get a tarnished gold key from corpse of the Great Red Dragon.	-	-
+1797817589	cmd	DaBotTwo	13	40193	dungeon.are	standing	68	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (3/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1087 experience, 52 quest points.	-	+
+1797817590	cmd	DaBotTwo	13	40193	dungeon.are	standing	68	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817590	cmd	DaBotTwo	13	40194	dungeon.are	standing	68	0	-	west		A Healing Room //   Pale threads of fungus web the walls and creak softly when touched.  The // floor is soft and gives underfoot, like walking on a wet sponge.  This is	-	+
+1797817591	cmd	Alaric	57	2225	draconia.are	standing	94	0	-	south		A Narrow Passageway //   This Passageway branches off from the main hall and leads somewhere ... where? // [Exits: north south]	-	-
+1797817591	cmd	DaBotTwo	13	40194	dungeon.are	standing	68	0	-	fill	skin spring	Your container is full.	-	-
+1797817591	cmd	Alaric	57	2224	draconia.are	standing	94	0	-	south		The Great Hall //   You are working your way down the Hall.  To the north, you notice a smaller // passageway, while the main hall continues to the east.	-	+
+1797817592	cmd	Alaric	57	2229	draconia.are	standing	94	0	-	east		The Great Hall Ends. //   You have come to the end of the great hall.  You see before you a huge // golden door, it must be at least twenty feet tall!  It has beautiful etchings	-	+
+1797817592	cmd	DaBotTwo	13	40195	dungeon.are	standing	68	0	-	west		A cavern of ripe puffballs //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
+1797817593	cmd	Alaric	57	2229	draconia.are	standing	94	0	-	open		It's locked.	-	-
+1797817593	cmd	DaBotTwo	13	40195	dungeon.are	standing	68	0	-	kill	foe	A kobold slave dodges your attack. // Your slash hits a kobold slave. // A kobold slave dodges your attack.	-	-
+1797817594	cmd	Alaric	57	2229	draconia.are	standing	94	0	-	east		The door is closed.	-	-
+1797817596	cmd	Alaric	57	2229	draconia.are	standing	94	0	-	unlock	east	*Click*	-	-
+1797817596	cmd	DaBotTwo	13	40195	dungeon.are	fighting	68	0	fight	kick		Your kick scratches a kobold slave.	-	-
+1797817597	cmd	Alaric	57	2229	draconia.are	standing	94	0	-	east		The door is closed.	-	-
+1797817598	cmd	Alaric	57	2229	draconia.are	standing	94	0	-	east		The door is closed.	-	-
+1797817599	cmd	Alaric	57	2229	draconia.are	standing	96	0	-	open		Ok.	-	-
+1797817599	cmd	Alaric	57	2230	draconia.are	standing	96	0	-	east		THE Lair //   You have entered a huge lair.  You feel that something big lives here or at least did.  The golden door lies back to the west. // [Exits: west]	-	+
+1797817599	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick misses a kobold slave.	-	-
+1797817601	cmd	Alaric	57	2230	draconia.are	standing	96	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the Ancient Green Dragon. // Your tentacle MUTILATES the Ancient Green Dragon! [-37]	-	+
+1797817602	cmd	DaBotTwo	13	40195	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a kobold slave.	-	-
