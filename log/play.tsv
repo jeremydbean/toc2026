@@ -39341,3 +39341,29 @@
 1797855468	cmd	DaBotTwo	51	40045	dungeon.are	fighting	64	0	fight	cast	'cause serious'	Your spell grazes a goblin captain.	-	-
 1797855471	cmd	DaBotTwo	51	40045	dungeon.are	fighting	64	0	fight	cast	'cause serious'	Your spell scratches a goblin captain.	-	-
 1797855474	cmd	DaBotTwo	51	40045	dungeon.are	fighting	65	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797855478	cmd	DaBotTwo	51	40045	dungeon.are	fighting	65	0	fight	cast	'cause serious'	Your spell wounds a goblin captain.	-	-
+1797855481	cmd	DaBotTwo	51	40045	dungeon.are	fighting	65	0	fight	cast	'cause serious'	Your spell decimates a goblin captain!	-	-
+1797855484	cmd	DaBotTwo	51	40045	dungeon.are	fighting	65	0	fight	time		It is 6 o'clock pm, Day of the Bull, 8th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 12:18:04 2026	-	+
+1797855484	cmd	DaBotTwo	51	40045	dungeon.are	fighting	65	0	fight	cast	'cause serious'	Your spell scratches a goblin captain.	-	-
+1797855487	got	DaBotTwo	51	40045	dungeon.are	39838	a scroll of plain sight	scroll	51	6895251	autoloot	corpse of a goblin captain
+1797855487	coin	DaBotTwo	51	40045	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	8897570202
+1797855487	coin	DaBotTwo	51	40045	dungeon.are	+100	loot	cast	corpse of a goblin captain	8897570302
+1797855487	cmd	DaBotTwo	51	40045	dungeon.are	fighting	65	2	fight	cast	'cause serious'	Your spell injures a goblin captain. // A goblin captain is DEAD!! // You receive 126 experience points.	-	+
+1797855490	cmd	DaBotTwo	51	40045	dungeon.are	standing	65	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (12/19 cleared), 194 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797855490	cmd	DaBotTwo	51	40045	dungeon.are	standing	65	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797855490	cmd	DaBotTwo	51	40046	dungeon.are	standing	65	0	-	north		A den strewn with gnawed bones //   The ceiling drops so low here that you must stoop.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1797855492	cmd	DaBotTwo	51	40046	dungeon.are	standing	65	0	-	cast	'energy drain' foe	Wow....what a rush! // Your energy drain decimates a Black Troll!	-	-
+1797855494	cmd	DaBotTwo	51	40046	dungeon.are	fighting	67	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain maims a Black Troll!	-	-
+1797855497	cmd	DaBotTwo	51	40046	dungeon.are	fighting	68	0	fight	cast	'energy drain'		-	-
+1797855500	cmd	DaBotTwo	51	40046	dungeon.are	fighting	69	0	fight	cast	'energy drain'		-	-
+1797855503	cmd	DaBotTwo	51	40046	dungeon.are	fighting	67	0	fight	cast	'energy drain'		-	-
+1797855506	cmd	DaBotTwo	51	40046	dungeon.are	fighting	65	0	fight	cast	'energy drain'		-	-
+1797855509	cmd	DaBotTwo	51	40046	dungeon.are	fighting	66	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain injures a Black Troll.	-	-
+1797855512	coin	DaBotTwo	51	40046	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8897570303
+1797855512	coin	DaBotTwo	51	40046	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	8897570401
+1797855513	cmd	DaBotTwo	51	40046	dungeon.are	standing	64	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (13/19 cleared), 193 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797855513	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1797855514	cmd	DaBotTwo	51	40047	dungeon.are	standing	64	0	-	north		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1797855515	cmd	DaBotTwo	51	40048	dungeon.are	standing	64	0	-	east		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797855516	cmd	DaBotTwo	51	40048	dungeon.are	standing	64	0	-	kill	foe	A Black Troll dodges your attack. // Your slash hits a Black Troll. // A Black Troll dodges your attack.	-	-
+1797855517	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
