@@ -42662,3 +42662,20 @@
 1797867179	cmd	DaBotTwo	52	40106	dungeon.are	standing	71	0	-	north		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1797867181	cmd	DaBotTwo	52	40106	dungeon.are	standing	71	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The swashbuckler! // The swashbuckler parries your attack. // The swashbuckler parries your attack.	-	+
 1797867183	cmd	DaBotTwo	52	40106	dungeon.are	fighting	72	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867186	cmd	DaBotTwo	52	40106	dungeon.are	fighting	72	0	fight	headsman		The swashbuckler is not weak enough yet for the headsman's blow.	-	-
+1797867189	cmd	DaBotTwo	52	40106	dungeon.are	fighting	72	0	fight	kick		Your kick mauls The swashbuckler.	-	-
+1797867192	cmd	DaBotTwo	52	40106	dungeon.are	fighting	73	0	fight	kick		Your kick hits The swashbuckler.	-	-
+1797867195	cmd	DaBotTwo	52	40106	dungeon.are	fighting	73	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867199	cmd	DaBotTwo	52	40106	dungeon.are	fighting	73	0	fight	headsman		You raise your weapon high over The swashbuckler... // Your headsman's blow ^^^ DESTROYS ^^^ The swashbuckler!	-	-
+1797867201	got	DaBotTwo	52	40106	dungeon.are	39826	Rusted sandals	armor	52	14060904	autoloot	corpse of The swashbuckler
+1797867201	got	DaBotTwo	52	40106	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of The swashbuckler
+1797867201	coin	DaBotTwo	52	40106	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	9065940752
+1797867201	coin	DaBotTwo	52	40106	dungeon.are	+96	loot	(violence)	corpse of The swashbuckler	9065940848
+1797867205	cmd	DaBotTwo	52	40106	dungeon.are	standing	73	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 52 (3/16 cleared), 215 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Corvin Blackrook the Bandit Lord: Extra Strong.	-	+
+1797867205	cmd	DaBotTwo	52	40099	dungeon.are	standing	73	0	-	west		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1797867206	cmd	DaBotTwo	52	40099	dungeon.are	standing	73	0	-	kill	foe	A Journeyman Assassin parries your attack. // Your slash ^^^ DESTROYS ^^^ A Journeyman Assassin! // A Journeyman Assassin parries your attack.	-	-
+1797867209	cmd	DaBotTwo	52	40099	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867211	cmd	DaBotTwo	52	40099	dungeon.are	fighting	72	0	fight	headsman		A Journeyman Assassin is not weak enough yet for the headsman's blow.	-	-
+1797867213	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=19 secs=900
+1797867214	cmd	DaBotTwo	52	40099	dungeon.are	fighting	72	0	fight	kick		Your kick grazes A Journeyman Assassin.	-	-
+1797867217	cmd	DaBotTwo	52	40099	dungeon.are	fighting	73	0	fight	kick		Your kick scratches A Journeyman Assassin.	-	-
