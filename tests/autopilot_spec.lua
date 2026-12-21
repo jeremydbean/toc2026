@@ -2204,8 +2204,8 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   -- Stage 3: consumables & vitals restore
   b.tick(3)
   local s3 = b.take()
-  yes(has(s3, "oload 30695"), "stocks bombs")
-  yes(has(s3, "oload 30543"), "stocks quiver of arrows")
+  yes(has(s3, "load obj 30695"), "stocks bombs via load obj")
+  yes(has(s3, "load obj 30543"), "stocks quiver of arrows via load obj")
   yes(has(s3, "restore HyruleBot"), "restores vitals before entering Hyrule")
 
   -- At Games Room (15068), enters the arcade cabinet into Hyrule (30200).

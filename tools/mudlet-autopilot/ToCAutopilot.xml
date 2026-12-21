@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.2"
+AP.VERSION = "2026-12-21.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -2455,10 +2455,10 @@ function AP:line(text)
       self.next_at = 0
     elseif has(text, "You have no bombs") then
       self.hy_extra_bombs = (self.hy_extra_bombs or 0) + 1
-      self:send("oload 30695")
+      self:send("load obj 30695")
     elseif has(text, "You lack the key") and not self:in_hyrule_boss_room() then
       self.hy_extra_keys = (self.hy_extra_keys or 0) + 1
-      self:send("oload 30227")
+      self:send("load obj 30227")
     elseif has(text, "As the last enemy falls,") then
       self:send("get all")
     elseif has(text, "is DEAD!!") then
@@ -5196,11 +5196,13 @@ local HYRULE_STD_SLOTS = {
   "about", "waist", "wrist", "wrist", "finger", "finger", "neck", "neck",
 }
 
-local HYRULE_PURGE_WORDS = {
-  "triforce", "shard", "shard", "shard", "shard", "shard", "shard", "shard", "shard",
-  "piece", "boomerang", "boomerang", "bow", "raft", "stepladder", "recorder",
-  "candle", "candle", "key", "key", "key", "arrow", "quiver", "bait", "bombs",
-  "bombs", "wand", "book", "master", "ring",
+-- Exact multi-word Hyrule item names to purge ONLY when starting combo 2..6 (never blind-purged,
+-- since do_purge falls back to get_char_world if an item isn't carried!).
+local HYRULE_PURGE_ITEMS = {
+  "triforce", "'triforce shard'", "'triforce piece'", "'small boomerang'", "'magical boomerang'",
+  "'short bow'", "'dungeon raft'", "stepladder", "recorder", "'red candle'", "'blue candle'",
+  "'magical key'", "'small key'", "'golden key'", "'silver arrow'", "quiver", "'enemy bait'",
+  "'four bombs'", "'magical rod'", "'magic book'", "'master sword'", "'red ring'", "'blue ring'",
 }
 
 function AP:hyrule_combo()
@@ -5349,6 +5351,28 @@ function AP:start_hyrule(rest)
 
   local c = self:hyrule_combo()
   local d = HYRULE_DATA.dungeons[self.hy_level]
+  -- If reloading mid-dungeon via `ap update` while already kitted at target level/class inside this dungeon,
+  -- continue in place instead of resetting back to 4207!
+  if req_combo == nil and self:in_hyrule_dungeon_rooms(d)
+      and self.level == d.target_lv and self.class == c.cls then
+    self.hy_kit_stage = nil
+    self.hy_d_start = self:now()
+    self.hy_d_min_hp = self:hp_pct()
+    self:send("load obj 30695")
+    self:send("load obj 30695")
+    self:send("load obj 30543")
+    if self.hy_level == 7 then self:send("load obj 30548") end
+    self:read_spells()
+    self.reading_practice_until = self:now() + 20
+    self.practice_req_at = self:now()
+    self:send("practice")
+    self.last_said = nil
+    self:say(string.format(
+      "Hyrule campaign autopilot resumed in-place inside Level %d (%s) as lv%d %s/%s.",
+      self.hy_level, d.title, d.target_lv, c.cls, c.guild))
+    self:wait(1.5)
+    return
+  end
   self.last_said = nil
   self:say(string.format(
     "Hyrule campaign autopilot ON: starting at %s/%s -&gt; Level %d (%s, target lv %d, %s dungeon gear). AP HYRULE REPORT shows metrics; AP STOP stops.",
@@ -5455,8 +5479,13 @@ function AP:hyrule_kit_step(now)
       self.hy_purged_combo = true
       self:send("remove all")
       self:send("salvage legendary all")
-      for _, kw in ipairs(HYRULE_PURGE_WORDS) do
-        self:send("purge " .. kw)
+      if (self.hy_combo_idx or 1) &gt; 1 then
+        for _, kw in ipairs(HYRULE_PURGE_ITEMS) do
+          self:send("purge " .. kw)
+        end
+        for i = 1, 8 do
+          self:send(i % 2 == 1 and "purge 'triforce shard'" or "purge 1.'triforce shard'")
+        end
       end
     end
     -- Safely switch class &amp; guild (set class away from monk first so act_wiz allows guild change).
@@ -5503,9 +5532,9 @@ function AP:hyrule_kit_step(now)
     if self.hy_ensure_prereqs or lv &gt; 1 then
       for prev = 1, lv - 1 do
         if not (self.hy_shards_earned and self.hy_shards_earned[prev]) then
-          self:send("oload " .. tostring(30399 + prev))
+          self:send("load obj " .. tostring(30399 + prev))
           for _, tv in ipairs(HYRULE_PREREQ_TOOLS[prev] or {}) do
-            self:send("oload " .. tostring(tv))
+            self:send("load obj " .. tostring(tv))
           end
           self.hy_shards_earned = self.hy_shards_earned or {}
           self.hy_shards_earned[prev] = true
@@ -5513,10 +5542,10 @@ function AP:hyrule_kit_step(now)
       end
       self.hy_ensure_prereqs = false
     end
-    self:send("oload 30695")
-    self:send("oload 30695")
-    self:send("oload 30543")
-    if lv == 7 then self:send("oload 30548") end
+    self:send("load obj 30695")
+    self:send("load obj 30695")
+    self:send("load obj 30543")
+    if lv == 7 then self:send("load obj 30548") end
     self:send("wear all")
     self:send("restore " .. who)
     self:read_spells()
