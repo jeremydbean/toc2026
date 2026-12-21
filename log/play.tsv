@@ -35182,3 +35182,46 @@
 1797834956	cmd	DaBotTwo	40	40072	dungeon.are	fighting	60	0	fight	cast	'cause light'	Your spell wounds The nasty, old troll.	-	-
 1797834959	cmd	DaBotTwo	40	40072	dungeon.are	fighting	60	0	fight	cast	'cause light'	Your spell scratches The nasty, old troll.	-	-
 1797834962	cmd	DaBotTwo	40	40072	dungeon.are	fighting	60	0	fight	cast	'cause light'	Your spell grazes The nasty, old troll.	-	-
+1797834965	cmd	DaBotTwo	40	40072	dungeon.are	fighting	61	0	fight	cast	'cause light'	Your spell grazes The nasty, old troll.	-	-
+1797834967	got	DaBotTwo	40	40072	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The nasty, old troll
+1797834967	coin	DaBotTwo	40	40072	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	8783321340
+1797834967	coin	DaBotTwo	40	40072	dungeon.are	+80	loot	(violence)	corpse of The nasty, old troll	8783321420
+1797834968	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (15/25 cleared), 179 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797834968	item	DaBotTwo	40	40072	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797834968	got	DaBotTwo	40	40072	dungeon.are	39825	Bonemarch of Dresden	armor	40	3673440	open	-
+1797834968	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Bonemarch of Dresden! // Upgrade: +3% damage per round over Grim greaves of Draga (+1 hidden).	-	-
+1797834969	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	wear	'copper coin'	You do not have that item.	-	-
+1797834970	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	cast	'identify' 'bonemarch dresden'	Identifying it awakens a hidden power: +3 hit roll. // Bonemarch of Dresden // Epic Armor                              Legs	-	+
+1797834977	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	compare	'bonemarch dresden'	A) Bonemarch of Dresden -- Epic, item level 40 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797834977	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797834978	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	unlock	east	*Click*	-	-
+1797834978	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	open	east	Ok.	-	-
+1797834978	cmd	DaBotTwo	40	40077	dungeon.are	standing	58	0	-	east		A sealed spore cellar //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  An	-	+
+1797834979	cmd	DaBotTwo	40	40077	dungeon.are	standing	58	0	-	unlock	chest	*Click*	-	-
+1797834980	cmd	DaBotTwo	40	40077	dungeon.are	standing	58	0	-	open	chest	Ok.	-	-
+1797834980	got	DaBotTwo	40	40077	dungeon.are	39830	Thornmantle, a cape	armor	40	2448960	get	an iron-bound chest
+1797834980	coin	DaBotTwo	40	40077	dungeon.are	+1830000	loot	get	an iron-bound chest	8785151420
+1797834980	cmd	DaBotTwo	40	40077	dungeon.are	standing	58	0	-	get	all chest	You get Thornmantle, a cape from an iron-bound chest. // Not an upgrade: -5% damage per round over the Blackrook cloak (+1 hidden). // You get 183 gold coins from an iron-bound chest.	-	-
+1797834981	cmd	DaBotTwo	40	40072	dungeon.are	standing	58	0	-	west		A tunnel furred with mould //   Old mining timbers have rotted to sponge, bearded with grey mould.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797834982	cmd	DaBotTwo	40	40078	dungeon.are	standing	58	0	-	west		A hall of shelf fungus //   Old mining timbers have rotted to sponge, bearded with grey mould.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797834984	cmd	DaBotTwo	40	40078	dungeon.are	standing	58	0	-	cast	'cause light' foe	Your spell wounds a Black Troll.	-	-
+1797834986	cmd	DaBotTwo	40	40078	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell scratches a Black Troll.	-	-
+1797834989	cmd	DaBotTwo	40	40078	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell grazes a Black Troll.	-	-
+1797834992	cmd	DaBotTwo	40	40078	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell hits a Black Troll.	-	-
+1797834995	cmd	DaBotTwo	40	40078	dungeon.are	fighting	60	0	fight	cast	'cause light'	Your spell injures a Black Troll.	-	-
+1797834998	got	DaBotTwo	40	40078	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of a Black Troll
+1797834998	coin	DaBotTwo	40	40078	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8785151421
+1797834998	coin	DaBotTwo	40	40078	dungeon.are	+74	loot	cast	corpse of a Black Troll	8785151495
+1797834998	cmd	DaBotTwo	40	40078	dungeon.are	fighting	58	1	fight	cast	'cause light'	Your spell wounds a Black Troll. // A Black Troll is DEAD!! // You receive 100 experience points.	-	+
+1797835001	cmd	DaBotTwo	40	40078	dungeon.are	standing	58	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (16/25 cleared), 179 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797835001	cmd	DaBotTwo	40	40079	dungeon.are	standing	58	0	-	west		A hall of shelf fungus //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797835001	cmd	DaBotTwo	40	40079	dungeon.are	standing	58	0	-	west		Alas, you cannot go that way.	-	-
+1797835003	cmd	DaBotTwo	40	40082	dungeon.are	standing	58	0	-	north		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797835004	cmd	DaBotTwo	40	40082	dungeon.are	standing	58	0	-	kill	foe	A giant spider parries your attack. // A giant spider dodges your attack. // Your slash scratches a giant spider.	-	+
+1797835007	cmd	DaBotTwo	40	40082	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell grazes a giant spider.	-	-
+1797835009	cmd	DaBotTwo	40	40082	dungeon.are	fighting	54	0	fight	cast	'cause light'	Your spell hits a giant spider.	-	-
+1797835012	cmd	DaBotTwo	40	40082	dungeon.are	fighting	55	0	fight	cast	'cause light'	Your spell injures a giant spider.	-	-
+1797835015	cmd	DaBotTwo	40	40082	dungeon.are	fighting	55	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797835018	cmd	DaBotTwo	40	40082	dungeon.are	fighting	55	0	fight	cast	'cause light'	Your spell scratches a giant spider.	-	-
+1797835021	cmd	DaBotTwo	40	40082	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell grazes a giant spider.	-	-
+1797835025	cmd	DaBotTwo	40	40082	dungeon.are	fighting	54	0	fight	cast	'cause light'	Your spell injures a giant spider.	-	-
