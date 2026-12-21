@@ -35063,3 +35063,17 @@
 1797833729	cmd	DaBotTwo	40	40074	dungeon.are	standing	69	0	-	west		A sunken mushroom grove //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1797833730	cmd	DaBotTwo	40	40071	dungeon.are	standing	69	0	-	west		A grotto of giant toadstools //   The air is warm and wet, thick with a sweet, rotten smell.  Shelf fungus // juts from the rock in tiers like the steps of a stair.	-	+
 1797833732	cmd	DaBotTwo	40	40071	dungeon.are	standing	69	0	-	kill	foe	Your slash mauls The nasty, old troll. // The nasty, old troll dodges your attack. // The nasty, old troll dodges your attack.	-	+
+1797833735	cmd	DaBotTwo	40	40071	dungeon.are	fighting	69	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797833737	cmd	DaBotTwo	40	40071	dungeon.are	fighting	69	0	fight	kick		Your kick misses The nasty, old troll.	-	-
+1797833740	cmd	DaBotTwo	40	40071	dungeon.are	fighting	68	0	fight	kick		Your kick hits The nasty, old troll.	-	-
+1797833743	cmd	DaBotTwo	40	40071	dungeon.are	fighting	65	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1797833746	cmd	DaBotTwo	40	40071	dungeon.are	fighting	65	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797833749	cmd	DaBotTwo	40	40071	dungeon.are	fighting	63	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1797833750	coin	DaBotTwo	40	40071	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	8783320943
+1797833750	coin	DaBotTwo	40	40071	dungeon.are	+76	loot	(violence)	corpse of The nasty, old troll	8783321019
+1797833752	cmd	DaBotTwo	40	40071	dungeon.are	standing	63	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (10/25 cleared), 199 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797833752	cmd	DaBotTwo	40	40068	dungeon.are	standing	63	0	-	west		A chamber of puffball heaps //   Every step raises a puff of drifting spores that glitter in the dark. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1797833753	cmd	DaBotTwo	40	40068	dungeon.are	standing	63	0	-	west		Alas, you cannot go that way.	-	-
+1797833754	cmd	DaBotTwo	40	40065	dungeon.are	standing	63	0	-	south		A cavern of ripe puffballs //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.  The	-	+
+1797833755	cmd	DaBotTwo	40	40062	dungeon.are	standing	62	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A Healing Room	-	+
+1797833757	cmd	DaBotTwo	40	40062	dungeon.are	standing	61	0	-	sleep		You go to sleep.	-	-
