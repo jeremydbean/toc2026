@@ -59600,3 +59600,14 @@
 1797820660	cmd	DaBotTwo	20	40204	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the monstrous snake.	-	-
 1797820660	item	Alaric	57	2497	dresden_xmas.are	2231	a steel key	type=key level=7 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797820662	cmd	DaBotTwo	20	40204	dungeon.are	fighting	96	0	fight	kick		Your kick misses the monstrous snake.	-	-
+1797820665	cmd	DaBotTwo	20	40204	dungeon.are	fighting	96	0	fight	kick		Your kick grazes the monstrous snake.	-	-
+1797820668	skill	DaBotTwo	20	40204	dungeon.are	kick	88	89	success	kick
+1797820668	cmd	DaBotTwo	20	40204	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the monstrous snake. // You have become better at kick!	-	-
+1797820672	cmd	DaBotTwo	20	40204	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the monstrous snake.	-	-
+1797820674	got	DaBotTwo	20	40204	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the monstrous snake
+1797820674	coin	DaBotTwo	20	40204	dungeon.are	+1	loot	autoloot	corpse of the monstrous snake	8729771593
+1797820674	coin	DaBotTwo	20	40204	dungeon.are	+36	loot	(violence)	corpse of the monstrous snake	8729771629
+1797820675	cmd	DaBotTwo	20	40204	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a killer frog.	-	-
+1797820678	cmd	DaBotTwo	20	40204	dungeon.are	fighting	94	0	fight	kick		Your kick injures a killer frog.	-	-
+1797820681	cmd	DaBotTwo	20	40204	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a killer frog.	-	-
+1797820684	cmd	DaBotTwo	20	40204	dungeon.are	fighting	94	0	fight	kick		Your kick grazes a killer frog.	-	-
