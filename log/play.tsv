@@ -31924,3 +31924,27 @@
 1797824251	passed	DaBotTwo	28	4208	dresden_xmas.are	1350	herb	51	a piece of kelp	36206	1	7	scatter	4207	left
 1797824252	coin	DaBotTwo	28	4208	dresden_xmas.are	-750000	spent	heal	-	8754545180
 1797824252	cmd	DaBotTwo	28	4208	dresden_xmas.are	standing	83	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797824256	cmd	DaBotTwo	28	4207	dresden_xmas.are	standing	83	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797824257	cmd	DaBotTwo	28	4202	dresden_xmas.are	standing	83	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797824259	cmd	DaBotTwo	28	4201	dresden_xmas.are	standing	83	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797824260	cmd	DaBotTwo	28	2427	dresden_xmas.are	standing	83	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797824261	cmd	DaBotTwo	28	2404	dresden_xmas.are	standing	83	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797824263	cmd	DaBotTwo	28	2401	dresden_xmas.are	standing	83	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797824264	cmd	DaBotTwo	28	4649	dresden_xmas.are	standing	83	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797824266	area	DaBotTwo	28	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797824266	cmd	DaBotTwo	28	39800	dungeon.are	standing	83	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797824267	cmd	DaBotTwo	28	40253	dungeon.are	standing	83	0	-	dungeon	return	You step back through your portal. // A Healing Room //   Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1797824270	cmd	DaBotTwo	28	40253	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797824272	got	DaBotTwo	28	40253	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797824272	cmd	DaBotTwo	28	40253	dungeon.are	standing	83	0	-	get	key	You get a tarnished vault key.	-	-
+1797824273	cmd	DaBotTwo	28	40253	dungeon.are	standing	83	0	-	fill	skin spring	Your container is full.	-	-
+1797824275	cmd	DaBotTwo	28	40254	dungeon.are	standing	83	0	-	north		A forge-lit corridor //   Heat breathes up through grates in the floor from fires far below.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1797824276	cmd	DaBotTwo	28	40254	dungeon.are	standing	83	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** the chief gnome!	-	-
+1797824279	cmd	DaBotTwo	28	40254	dungeon.are	fighting	83	0	fight	kick		Your kick mauls the chief gnome.	-	-
+1797824281	coin	DaBotTwo	28	40254	dungeon.are	+285800	loot	autoloot	corpse of the chief gnome	8754830980
+1797824281	coin	DaBotTwo	28	40254	dungeon.are	+1	loot	autoloot	corpse of the chief gnome	8754830981
+1797824281	coin	DaBotTwo	28	40254	dungeon.are	+48	loot	(violence)	corpse of the chief gnome	8754831029
+1797824282	cmd	DaBotTwo	28	40254	dungeon.are	standing	81	0	-	kick		You aren't fighting anyone.	-	-
+1797824282	cmd	DaBotTwo	28	40254	dungeon.are	standing	81	0	-	dungeon		Halls of the Iron Oath, floor 4 of 4 at level 28 (3/27 cleared), 226 min left. // Below waits Brannoc Ironbeard the Last Deep Smith: Vampiric. // This run: +2.4 levels (cap 0), 4873 experience, 300 quest points.	-	+
+1797824283	cmd	DaBotTwo	28	40255	dungeon.are	standing	81	0	-	north		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rails for ore carts run along the floor and vanish into the dark.	-	+
+1797824284	cmd	DaBotTwo	28	40255	dungeon.are	standing	81	0	-	kill	foe	Your slash mauls the gnome guard. // Your slash MUTILATES the gnome guard! // Your slash mauls the gnome guard.	-	+
