@@ -32245,3 +32245,14 @@
 1797824787	cmd	DaBotTwo	29	40000	dungeon.are	standing	100	28	-	dungeon	start	Found for you: a Sturdy shortsword. // Not an upgrade: -6% damage per round over a Plain broadsword. // Found for you: a Keen cape of Draga.	-	+
 1797824790	cmd	DaBotTwo	29	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797824791	cmd	DaBotTwo	29	40001	dungeon.are	standing	100	0	-	west		A forgotten shrine //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
+1797824793	cmd	DaBotTwo	29	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797824794	cmd	DaBotTwo	29	40001	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike DISMEMBERS A Smokey Wraith!	-	-
+1797824797	coin	DaBotTwo	29	40001	dungeon.are	+1	loot	autoloot	corpse of A Smokey Wraith	8758802406
+1797824797	coin	DaBotTwo	29	40001	dungeon.are	+52	loot	cast	corpse of A Smokey Wraith	8758802458
+1797824797	cmd	DaBotTwo	29	40001	dungeon.are	fighting	100	1	fight	cast	'flamestrike'	Your flamestrike maims A Smokey Wraith! // A Smokey Wraith is DEAD!! // You receive 100 experience points.	-	+
+1797824800	cmd	DaBotTwo	29	40001	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (1/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 150 experience, 0 quest points.	-	+
+1797824800	cmd	DaBotTwo	29	40002	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797824801	cmd	DaBotTwo	29	40003	dungeon.are	standing	100	0	-	north		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  This is a healing room.	-	+
+1797824802	cmd	DaBotTwo	29	40003	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797824803	cmd	DaBotTwo	29	40004	dungeon.are	standing	100	0	-	north		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797824804	cmd	DaBotTwo	29	40004	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike hits the Skeleton Warrior.	-	-
