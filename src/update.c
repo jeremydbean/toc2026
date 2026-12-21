@@ -3972,11 +3972,9 @@ static const char *forage_plural( int n, const char *one, const char *many )
 }
 
 /*
- * A round that moved anything on says so (owner, 2026-11-15: "make a
- * wizinfo and info and log entry when this happens with how many got
- * scattered also"): to the log and to staff on WIZINFO, with what lies on
- * the ground now, and to players on INFO, with no room or area -- they
- * are told to look, not where. LAID_* are what the same round scattered.
+ * A round that moved anything on says so to the log and to staff on WIZINFO,
+ * with what lies on the ground now (owner, 2026-12-21: WIZINFO only, no
+ * mortal INFO broadcast). LAID_* are what the same round scattered.
  */
 void forage_announce( int moved_herbs, int moved_comps, int laid_herbs, int laid_comps )
 {
@@ -3996,22 +3994,6 @@ void forage_announce( int moved_herbs, int moved_comps, int laid_herbs, int laid
             herbs, HERB_CEILING, comps, COMPONENT_CEILING );
   log_string( buf );
   wizinfo( buf, LEVEL_IMMORTAL );
-  snprintf( buf, sizeof(buf),
-            "The wind shifts: %d %s and %d spell %s nobody found %s moved somewhere new",
-            moved_herbs, forage_plural( moved_herbs, "herb", "herbs" ),
-            moved_comps, forage_plural( moved_comps, "component", "components" ),
-            forage_plural( moved_herbs + moved_comps, "has", "have" ) );
-  if ( laid_herbs + laid_comps > 0 )
-  {
-    char more[128];
-
-    snprintf( more, sizeof(more), ", and %d more %s been scattered across the world",
-              laid_herbs + laid_comps,
-              forage_plural( laid_herbs + laid_comps, "has", "have" ) );
-    toc_strlcat( buf, more, sizeof(buf) );
-  }
-  toc_strlcat( buf, ".", sizeof(buf) );
-  send_info( buf );
 }
 
 void component_update( void )

@@ -225,15 +225,13 @@ class EncounterPrivacyTests(unittest.TestCase):
                 time.sleep(2.5)
                 moved_reply = staff.must("component", "lie waiting")
                 self.assertIn("Moved", moved_reply)
-                # Staff hear it on WIZINFO, players on INFO, with no room
-                # or area; the log keeps it (2026-11-15).
+                # Staff hear it on WIZINFO and the log keeps it; players do not
+                # get a mortal INFO broadcast (2026-12-21).
                 staff.drain(1.0)
                 hero.drain(1.0)
                 self.assertRegex(staff.transcript, r"Forage: moved \d+ herbs? and \d+ components?"
                                  r" unfound for a day; scattered \d+")
-                info = hero.transcript[hero.transcript.find("The wind shifts"):]
-                self.assertIn("[INFO] The wind shifts", hero.transcript)
-                self.assertNotRegex(info.split("\n")[0], r"\.are|\d{4}")
+                self.assertNotIn("[INFO] The wind shifts", hero.transcript)
                 hero.send("quit")
                 self.assertTrue(hero.wait_closed())
                 staff.send("quit")

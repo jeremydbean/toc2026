@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261221foragequiet 2026-12-21
+Forageable spell component and herb scatter notices are no longer broadcast
+over the [INFO] channel (they are now logged to staff WIZINFO only).
+
 @ 20261220levelingpace 2026-12-20
 Slowed mortal leveling (levels 1-50) by 20% across the board — both in the
 open world and in dungeons (Normal 4.6 -> 3.68 levels/run, Hard 5.75 -> 4.6).

@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.5"
+AP.VERSION = "2026-12-21.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -2476,6 +2476,14 @@ function AP:line(text)
       end
     end
   end
+  if has(text, "You are not yet ready") or has(text, "don't know how to")
+      or has(text, "aren't skilled enough") or has(text, "not skilled enough")
+      or has(text, "have not learned") or has(text, "can't do that") then
+    if self.last_skill_cmd and (self:now() - (self.last_skill_at or 0)) &lt;= 4 then
+      self.skill_blocked = self.skill_blocked or {}
+      self.skill_blocked[self.last_skill_cmd] = true
+    end
+  end
   if has(text, "You flee from combat!") then
     self.stats.flees = (self.stats.flees or 0) + 1
     if self.hyrule_mode then self.hy_d_flees = (self.hy_d_flees or 0) + 1 end
@@ -3520,48 +3528,49 @@ end
 
 local CLASS_COMBAT_SKILLS = {
   monk = {
-    { skill = "seven-sided strike", cmd = "sevenstrike", cd = 60 },
-    { skill = "fists of fury",      cmd = "fists",       cd = 12, min_mana = 30, min_mv_pct = 40, min_mv = 40 },
-    { skill = "blinding fists",     cmd = "blinding",    cd = 18, min_mana = 20, min_mv_pct = 40, min_mv = 40 },
-    { skill = "nerve damage",       cmd = "nerve",       cd = 6,  min_mana = 20, min_mv_pct = 60, min_mv = 50 },
-    { skill = "kick",               cmd = "kick",        cd = 3 },
-    { skill = "bash",               cmd = "bash",        cd = 6 },
-    { skill = "trip",               cmd = "trip",        cd = 6 },
-    { skill = "dirt kicking",       cmd = "dirt",        cd = 15 },
+    { skill = "seven-sided strike", cmd = "sevenstrike", cd = 60, min_level = 57 },
+    { skill = "fists of fury",      cmd = "fists",       cd = 12, min_level = 30, min_mana = 30, min_mv_pct = 40, min_mv = 40 },
+    { skill = "blinding fists",     cmd = "blinding",    cd = 18, min_level = 20, min_mana = 20, min_mv_pct = 40, min_mv = 40 },
+    { skill = "nerve damage",       cmd = "nerve",       cd = 6,  min_level = 15, min_mana = 20, min_mv_pct = 60, min_mv = 50 },
+    { skill = "kick",               cmd = "kick",        cd = 3,  min_level = 3  },
+    { skill = "bash",               cmd = "bash",        cd = 6,  min_level = 12 },
+    { skill = "trip",               cmd = "trip",        cd = 6,  min_level = 10 },
+    { skill = "dirt kicking",       cmd = "dirt",        cd = 15, min_level = 20 },
   },
   warrior = {
-    { skill = "bladestorm",         cmd = "bladestorm",  cd = 60 },
-    { skill = "headsman's blow",    cmd = "headsman",    cd = 12 },
-    { skill = "sweeping strike",    cmd = "sweep",       cd = 12 },
-    { skill = "war cry",            cmd = "warcry",      cd = 30, affect = "war cry" },
-    { skill = "berserk",            cmd = "berserk",     cd = 30, affect = "berserk", min_hp = 65 },
-    { skill = "bash",               cmd = "bash",        cd = 6 },
-    { skill = "kick",               cmd = "kick",        cd = 3 },
-    { skill = "dirt kicking",       cmd = "dirt",        cd = 15 },
+    { skill = "bladestorm",         cmd = "bladestorm",  cd = 60, min_level = 55 },
+    { skill = "war cry",            cmd = "warcry",      cd = 30, min_level = 52, affect = "war cry" },
+    { skill = "headsman's blow",    cmd = "headsman",    cd = 12, min_level = 42 },
+    { skill = "sweeping strike",    cmd = "sweep",       cd = 12, min_level = 28 },
+    { skill = "hamstring",          cmd = "hamstring",   cd = 15, min_level = 22 },
+    { skill = "berserk",            cmd = "berserk",     cd = 30, min_level = 18, affect = "berserk", min_hp = 65 },
+    { skill = "dirt kicking",       cmd = "dirt",        cd = 15, min_level = 8  },
+    { skill = "kick",               cmd = "kick",        cd = 3,  min_level = 4  },
+    { skill = "bash",               cmd = "bash",        cd = 6,  min_level = 3  },
   },
   thief = {
-    { skill = "shadow dance",       cmd = "shadowdance", cd = 60 },
-    { skill = "circle",             cmd = "circle",      cd = 10 },
-    { skill = "throat jab",         cmd = "jab",         cd = 15 },
-    { skill = "hamstring",          cmd = "hamstring",   cd = 15 },
-    { skill = "trip",               cmd = "trip",        cd = 6 },
-    { skill = "dirt kicking",       cmd = "dirt",        cd = 15 },
-    { skill = "kick",               cmd = "kick",        cd = 3 },
+    { skill = "shadow dance",       cmd = "shadowdance", cd = 60, min_level = 58 },
+    { skill = "throat jab",         cmd = "jab",         cd = 15, min_level = 33 },
+    { skill = "hamstring",          cmd = "hamstring",   cd = 15, min_level = 24 },
+    { skill = "circle",             cmd = "circle",      cd = 10, min_level = 21 },
+    { skill = "trip",               cmd = "trip",        cd = 6,  min_level = 1  },
+    { skill = "dirt kicking",       cmd = "dirt",        cd = 15, min_level = 6  },
+    { skill = "kick",               cmd = "kick",        cd = 3,  min_level = 14 },
   },
 }
 
 local FALLBACK_COMBAT_SKILLS = {
-  { skill = "kick",         cmd = "kick", cd = 3 },
-  { skill = "bash",         cmd = "bash", cd = 6 },
-  { skill = "trip",         cmd = "trip", cd = 6 },
-  { skill = "dirt kicking", cmd = "dirt", cd = 15 },
+  { skill = "kick",         cmd = "kick", cd = 3,  min_level = 12 },
+  { skill = "bash",         cmd = "bash", cd = 6,  min_level = 5  },
+  { skill = "trip",         cmd = "trip", cd = 6,  min_level = 19 },
+  { skill = "dirt kicking", cmd = "dirt", cd = 15, min_level = 15 },
 }
 
 local CLASS_BUFF_SKILLS = {
   monk = {
-    { skill = "iron skin",   cmd = "iron",  affect = "iron skin",   cd = 30 },
-    { skill = "crane dance", cmd = "crane", affect = "crane dance", cd = 30 },
-    { skill = "steel fist",  cmd = "steel", affect = "steel fist",  cd = 30 },
+    { skill = "iron skin",   cmd = "iron",  affect = "iron skin",   cd = 30, min_level = 22 },
+    { skill = "steel fist",  cmd = "steel", affect = "steel fist",  cd = 30, min_level = 25 },
+    { skill = "crane dance", cmd = "crane", affect = "crane dance", cd = 30, min_level = 35 },
   },
 }
 
@@ -3593,7 +3602,8 @@ function AP:combat_skill(now)
   local function pick_from(entries)
     for _, sk in ipairs(entries) do
       local pct = self.skill_pct[sk.skill] or 0
-      if pct &gt;= 25 and now &gt;= (self.skill_cd[sk.cmd] or 0) then
+      if pct &gt;= 25 and not (self.skill_blocked and self.skill_blocked[sk.cmd])
+          and now &gt;= (self.skill_cd[sk.cmd] or 0) then
         if (not sk.affect or not aff[sk.affect])
             and (not sk.min_level or not self.level or self.level &gt;= sk.min_level)
             and (not sk.min_hp or self:hp_pct() &gt;= sk.min_hp)
@@ -3617,6 +3627,7 @@ function AP:buff_skill(now)
     if not entries then return nil end
     for _, sk in ipairs(entries) do
       if (self.skill_pct[sk.skill] or 0) &gt;= 25
+          and not (self.skill_blocked and self.skill_blocked[sk.cmd])
           and not aff[sk.affect]
           and (not sk.min_level or not self.level or self.level &gt;= sk.min_level)
           and (not sk.min_mana or (self.mana or 0) &gt;= sk.min_mana)
@@ -5463,17 +5474,18 @@ function AP:hyrule_kit_step(now)
   local lv = self.hy_level or 1
   local d = HYRULE_DATA.dungeons[lv]
 
-  -- Leave any active random dungeon and move to empty room 4649 so `drop all` + `purge`
-  -- clears unwanted items cleanly without disturbing town NPCs or altars.
+  -- Leave any active random dungeon and move to Hollis Vane's Hall (39800) so
+  -- `salvage legendary all` removes ONLY previous level-band dungeon gear while
+  -- keeping all earned Triforce shards, Hyrule tools, and consumables untouched!
   if self:in_dungeon() then
     self:say("leaving active random dungeon before starting Hyrule sweep.")
     self:send("dungeon leave")
-    self:send("goto 4649")
+    self:send("goto 39800")
     self:wait(2)
     return
   end
-  if self.room ~= 4649 then
-    self:send("goto 4649")
+  if self.room ~= 39800 then
+    self:send("goto 39800")
     self:wait(1.5)
     return
   end
@@ -5481,12 +5493,12 @@ function AP:hyrule_kit_step(now)
   if self.hy_kit_stage == 1 then
     self:say(string.format("configuring %s as lv%d %s/%s (%s dungeon gear) for Hyrule L%d (%s).",
       who, d.target_lv, c.cls, c.guild, d.gear_quality, lv, d.title))
-    -- Step up to level 70 briefly so `dungeon_staff` (`is_staff(ch)` -&gt; level &gt;= 60) permits `dungeon loot`,
-    -- and drop + purge all droppable clutter (NODROP Hyrule shards/tools stay safely in inventory!).
-    self:send("advance " .. who .. " 70")
+    -- Remove and salvage ONLY previous dungeon gear (never `drop all` at lv70, which bypasses NODROP
+    -- and would delete earned Triforce shards &amp; Hyrule tools!).
     self:send("remove all")
-    self:send("drop all")
-    self:send("purge")
+    self:send("salvage legendary all")
+    -- Step up to level 70 briefly so `dungeon_staff` (`is_staff(ch)` -&gt; level &gt;= 60) permits `dungeon loot`.
+    self:send("advance " .. who .. " 70")
     if lv == 1 and not self.hy_purged_combo then
       self.hy_purged_combo = true
       if (self.hy_combo_idx or 1) &gt; 1 then
@@ -5510,7 +5522,7 @@ function AP:hyrule_kit_step(now)
     return
   elseif self.hy_kit_stage == 2 then
     -- Demote back to authentic mortal target level (`do_advance` revokes immortal kit and sets mortal HP/mana/mv),
-    -- set level-scaled stats &amp; class skills, and equip the freshly-rolled dungeon gear.
+    -- set level-scaled stats &amp; class+guild skills, and equip the freshly-rolled dungeon gear.
     self:send("advance " .. who .. " " .. tostring(d.target_lv))
     local pri = math.min(25, 18 + math.floor(d.target_lv / 8))
     local sec = math.min(23, 15 + math.floor(d.target_lv / 10))
@@ -5531,6 +5543,7 @@ function AP:hyrule_kit_step(now)
     self.spells = {}
     self.skill_pct = {}
     self.skill_cd = {}
+    self.skill_blocked = {}
     self.hy_kit_stage = 3
     self:wait(2.5)
     return
@@ -5600,20 +5613,23 @@ function AP:hyrule_edge_to(goal)
     if u == goal then return first_edge[goal] end
     for _, e in ipairs(g[u] or {}) do
       local v, cmd, act, need = e[1], e[2], e[3], e[4]
-      local ekey = u .. "&gt;" .. v
-      local cost = 1
-      if not opened[ekey] then
-        if need == "the room's enemies dead" then cost = 2
-        elseif need == "a small key or the Magical Key" then cost = has_mkey and 1 or 6
-        elseif need == "a bomb" then cost = 12
-        elseif need == "the guardian's key" and v ~= goal then cost = 999 end
-      end
-      local nd = dist[u] + cost
-      if nd &lt; (dist[v] or 1e9) then
-        dist[v] = nd
-        first_edge[v] = (u == src) and { to = v, cmd = cmd, act = act, need = need, key = ekey, rkey = v .. "&gt;" .. u }
-                        or first_edge[u]
-        q[#q + 1] = v
+      -- Never route through Power Bracelet warp stones (we walk open roads or ride the Recorder).
+      if need ~= "the Power Bracelet" then
+        local ekey = u .. "&gt;" .. v
+        local cost = 1
+        if not opened[ekey] then
+          if need == "the room's enemies dead" then cost = 2
+          elseif need == "a small key or the Magical Key" then cost = has_mkey and 1 or 6
+          elseif need == "a bomb" then cost = 12
+          elseif need == "the guardian's key" and v ~= goal then cost = 999 end
+        end
+        local nd = dist[u] + cost
+        if nd &lt; (dist[v] or 1e9) then
+          dist[v] = nd
+          first_edge[v] = (u == src) and { to = v, cmd = cmd, act = act, need = need, key = ekey, rkey = v .. "&gt;" .. u }
+                          or first_edge[u]
+          q[#q + 1] = v
+        end
       end
     end
   end

@@ -1926,7 +1926,7 @@ end)
 test("class combat skills: warrior and thief rotate learned skills", function()
   local w = bot()
   w.ap:start()
-  w.ap:gmcp("Char.Status", { level = 35, class = "warrior" })
+  w.ap:gmcp("Char.Status", { level = 45, class = "warrior" })
   w.ap:gmcp("Char.Vitals", { hp = 1000, maxhp = 1000 })
   w.ap:gmcp("Char.Target", { fighting = true })
   w.ap:line("headsman's blow      80%  bash                 85%  kick                 90%")
@@ -1934,7 +1934,8 @@ test("class combat skills: warrior and thief rotate learned skills", function()
   w.tick(3)
   yes(has(w.take(), "headsman"), "warrior uses headsman's blow first")
   w.tick(3)
-  yes(has(w.take(), "bash"), "warrior rotates to bash")
+  local w2 = w.take()
+  yes(has(w2, "kick") or has(w2, "bash"), "warrior rotates to kick/bash")
 
   local t = bot()
   t.ap:start()
@@ -2188,14 +2189,14 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   local b = bot()
   b.ap:gmcp("Char.Status", { name = "HyruleBot", level = 1, class = "warrior" })
   b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 100, maxmana = 100, move = 200, maxmove = 200 })
-  b.room(4649)
+  b.room(39800)
   b.ap:command("hyrule")
   b.take()
-  -- Stage 1: advance 70 -> drop all + purge -> class/guild -> roll dungeon loot gear
+  -- Stage 1: remove all + salvage legendary all (keeps Hyrule shards/tools!), advance 70 -> roll dungeon loot gear
   b.tick(3)
   local s1 = b.take()
+  yes(has(s1, "salvage legendary all") and not has(s1, "drop all"), "salvages previous dungeon gear without dropping Hyrule shards/tools")
   yes(has(s1, "advance HyruleBot 70"), "steps up to lv 70 so dungeon loot command is permitted")
-  yes(has(s1, "drop all") and has(s1, "purge"), "drops and purges unneeded inventory clutter")
   yes(has(s1, "set char HyruleBot guild cleric"), "sets warrior/cleric combo guild")
   yes(has(s1, "dungeon loot 6 magic weapon warrior"), "spawns lv6 magic dungeon weapon while lv 70")
   -- Stage 2: demote to mortal target_lv 6, set stats/skills, equip gear
@@ -2209,6 +2210,21 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   yes(has(s3, "load obj 30695"), "stocks bombs via load obj")
   yes(has(s3, "load obj 30543"), "stocks quiver of arrows via load obj")
   yes(has(s3, "restore HyruleBot"), "restores vitals before entering Hyrule")
+
+  -- Level-gating check: lv6 warrior does NOT spam lv55 bladestorm or lv42 headsman even if learned.
+  b.ap:line("bladestorm           73%  headsman's blow      73%  kick                 73%")
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.take()
+  b.tick(4)
+  local sk_out = b.take()
+  yes(not has(sk_out, "bladestorm") and not has(sk_out, "headsman"), "skips high-level warrior skills at level 6")
+  yes(has(sk_out, "kick"), "uses level-appropriate kick at level 6")
+  b.ap:gmcp("Char.Target", { fighting = false })
+
+  -- Overworld routing never picks Power Bracelet warp-stone shortcuts (e.g. 30209 -> push stone).
+  b.room(30209)
+  local edge_l2 = b.ap:hyrule_edge_to(30276)
+  yes(edge_l2 and edge_l2.need ~= "the Power Bracelet", "avoids Power Bracelet warp-stone shortcuts")
 
   -- At Games Room (15068), enters the arcade cabinet into Hyrule (30200).
   b.room(15068)

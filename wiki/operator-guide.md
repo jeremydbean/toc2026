@@ -459,7 +459,7 @@ herbs and 100 components on the ground, and never rot. One the world laid that
 nobody picks up within a day is moved to a room in another area (at most 20 a
 round, never from under a player standing with it, never one a player
 dropped); each round that moves any writes a `Forage:` line to `log/toc.log`
-and WIZINFO with the counts, and tells players on INFO with no room or area.
+and WIZINFO with the counts (staff-only; no mortal INFO broadcast).
 `component` (level 69) lays a round now and runs the same move. A restart lays
 the world afresh, so nothing moves until a day after it.
 
