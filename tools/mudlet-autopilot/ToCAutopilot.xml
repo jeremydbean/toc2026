@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.8"
+AP.VERSION = "2026-12-20.9"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -257,6 +257,18 @@ local CLASS_GUILDMASTERS = {
   necromancer = { { 4702, "necromantic warrior" }, { 4710, "soul trapper" },
                   { 4721, "necro guild master" }, { 4720, "undead spirit" },
                   { 4717, "marilith" } },
+}
+
+-- Psionic powers taught by Salir the Monk (7599, The Astral Plane; WALKTO SALIR).
+local PSI_TRAINER = { 7599, "salir" }
+local PSI_SKILLS = {
+  ["astral walk"] = true, ["clairvoyance"] = true, ["confuse"] = true,
+  ["ego whip"] = true, ["mindbar"] = true, ["mindblast"] = true,
+  ["nightmare"] = true, ["project"] = true, ["psionic armor"] = true,
+  ["psychic shield"] = true, ["shift"] = true, ["telekinesis"] = true,
+  ["torment"] = true, ["transfusion"] = true, ["mind leech"] = true,
+  ["enervate"] = true, ["pyrotechnics"] = true, ["psychic scream"] = true,
+  ["dominate mind"] = true, ["psionic storm"] = true, ["ascendance"] = true,
 }
 
 -- Shortest path from Hollis Vane's Hall (39800) to the Questmaster's Globe (2497).
@@ -1802,9 +1814,11 @@ function AP:line(text)
   elseif has(text, "You can't practice that.") or has(text, "wrong class to train")
       or has(text, "only train members of my guild") or has(text, "knowledge is beyond mine")
       or has(text, "no one here to teach you") or has(text, "no guildmaster or trainer")
+      or has(text, "cannot train it until level")
       or has(text, "You can't practice") then
     if self.errand and self.errand.kind == "practice" then
-      if self.last_prac_skill and self.gm_skills and has(text, "You can't practice") then
+      if self.last_prac_skill and self.gm_skills
+          and (has(text, "You can't practice") or has(text, "cannot train it until level")) then
         self.gm_skills[self.last_prac_skill] = 75
       else
         self.reading_gain_until = 0
@@ -1865,10 +1879,29 @@ function AP:line(text)
     return
   end
 
+  if self.tk_needed and has(text, "flies to your hand") then
+    self.tk_needed = false
+    self.tk_tries = 0
+    self.corpse_room = nil
+    self:say("telekinesis retrieved my corpse: looting and re-wearing gear.")
+    self:send("get all corpse")
+    self:send("wear all")
+    self:send("drop corpse")
+    self:wait(2)
+    return
+  end
+  if self.tk_needed and (has(text, "Your mind finds no") or has(text, "cannot fetch")
+      or has(text, "TK will not") or has(text, "Do what?")) then
+    self.tk_needed = false
+    return
+  end
+
   if has(text, "You have been KILLED!!") then
     self.dead = true
     self.fighting = false
     self.sleeping = false
+    self.tk_needed = true
+    self.tk_tries = 0
     self.run_deaths = (self.run_deaths or 0) + 1
     if self:in_dungeon() or (self.left_at and self:now() - self.left_at &lt; 15) then
       self.corpse_room = self.last_dungeon_room
@@ -2832,38 +2865,68 @@ local CLASS_BUFF_SKILLS = {
   },
 }
 
+-- Psionic powers usable by any class that has earned them through remorts.
+local PSI_COMBAT_SKILLS = {
+  { skill = "psionic storm",  cmd = "psionicstorm",  cd = 20, min_mana = 60, min_level = 30 },
+  { skill = "psychic scream", cmd = "psychicscream", cd = 15, min_mana = 45, min_level = 25 },
+  { skill = "confuse",        cmd = "confuse",       cd = 20, min_mana = 40, min_level = 21 },
+  { skill = "ego whip",       cmd = "ego whip",      cd = 18, min_mana = 25, min_level = 15 },
+  { skill = "nightmare",      cmd = "nightmare",     cd = 18, min_mana = 25, min_level = 15 },
+  { skill = "enervate",       cmd = "enervate",      cd = 18, min_mana = 40, min_level = 15 },
+  { skill = "mind leech",     cmd = "mindleech",     cd = 15, min_mana = 35, min_level = 15 },
+  { skill = "mindblast",      cmd = "mindblast",     cd = 12, min_mana = 55, min_level = 15 },
+  { skill = "torment",        cmd = "torment",       cd = 10, min_mana = 25, min_level = 15 },
+  { skill = "pyrotechnics",   cmd = "pyrotechnics",  cd = 12, min_mana = 25, min_level = 15 },
+}
+
+local PSI_BUFF_SKILLS = {
+  { skill = "psionic armor",  cmd = "psionic",    affect = "psionic armor",  cd = 30, min_mana = 25, min_level = 17 },
+  { skill = "psychic shield", cmd = "psychic",    affect = "psychic shield", cd = 30, min_mana = 55, min_level = 20 },
+  { skill = "mindbar",        cmd = "mindbar",    affect = "mindbar",        cd = 30, min_mana = 55, min_level = 22 },
+  { skill = "ascendance",     cmd = "ascendance", affect = "ascendance",     cd = 60, min_mana = 80, min_level = 45 },
+}
+
 function AP:combat_skill(now)
   if next(self.skill_pct or {}) == nil then return nil end
   local list = CLASS_COMBAT_SKILLS[(self.class or ""):lower()] or FALLBACK_COMBAT_SKILLS
   local aff = self.affects or {}
-  for _, sk in ipairs(list) do
-    local pct = self.skill_pct[sk.skill] or 0
-    if pct &gt; 0 and now &gt;= (self.skill_cd[sk.cmd] or 0) then
-      if (not sk.affect or not aff[sk.affect])
-          and (not sk.min_hp or self:hp_pct() &gt;= sk.min_hp)
-          and (not sk.min_mana or (self.mana or 0) &gt;= sk.min_mana)
-          and (not sk.min_mv or not self.mv or self.mv &gt;= sk.min_mv)
-          and (not sk.min_mv_pct or self:mv_pct() &gt;= sk.min_mv_pct) then
-        return sk
+  local function pick_from(entries)
+    for _, sk in ipairs(entries) do
+      local pct = self.skill_pct[sk.skill] or 0
+      if pct &gt; 0 and now &gt;= (self.skill_cd[sk.cmd] or 0) then
+        if (not sk.affect or not aff[sk.affect])
+            and (not sk.min_level or not self.level or self.level &gt;= sk.min_level)
+            and (not sk.min_hp or self:hp_pct() &gt;= sk.min_hp)
+            and (not sk.min_mana or (self.mana or 0) &gt;= sk.min_mana)
+            and (not sk.min_mv or not self.mv or self.mv &gt;= sk.min_mv)
+            and (not sk.min_mv_pct or self:mv_pct() &gt;= sk.min_mv_pct) then
+          return sk
+        end
       end
     end
+    return nil
   end
-  return nil
+  -- Weave psionic combat powers (on 10-20s cooldowns) when mana allows, then class skills.
+  return pick_from(PSI_COMBAT_SKILLS) or pick_from(list)
 end
 
 function AP:buff_skill(now)
   if next(self.skill_pct or {}) == nil then return nil end
-  local list = CLASS_BUFF_SKILLS[(self.class or ""):lower()]
-  if not list then return nil end
   local aff = self.affects or {}
-  for _, sk in ipairs(list) do
-    if (self.skill_pct[sk.skill] or 0) &gt; 0
-        and not aff[sk.affect]
-        and now &gt;= (self.skill_cd[sk.cmd] or 0) then
-      return sk
+  local function pick_from(entries)
+    if not entries then return nil end
+    for _, sk in ipairs(entries) do
+      if (self.skill_pct[sk.skill] or 0) &gt; 0
+          and not aff[sk.affect]
+          and (not sk.min_level or not self.level or self.level &gt;= sk.min_level)
+          and (not sk.min_mana or (self.mana or 0) &gt;= sk.min_mana)
+          and now &gt;= (self.skill_cd[sk.cmd] or 0) then
+        return sk
+      end
     end
+    return nil
   end
-  return nil
+  return pick_from(CLASS_BUFF_SKILLS[(self.class or ""):lower()]) or pick_from(PSI_BUFF_SKILLS)
 end
 
 function AP:decide(now)
@@ -2928,6 +2991,13 @@ function AP:decide(now)
     self.return_pending = self.corpse_room ~= nil
     self.return_tries = 0
     self:send("stand")
+    local can_tk = self.tk_needed and (self.skill_pct["telekinesis"] or 0) &gt; 0
+        and (self.level or 0) &gt;= 21
+    if can_tk then
+      -- Defer DUNGEON RETURN until decide_outside pulls the corpse via TK and re-wears gear.
+      self:wait(1)
+      return
+    end
     if self.return_pending then
       self:send("dungeon return")
       self.return_tries = 1
@@ -2978,7 +3048,11 @@ function AP:decide(now)
         and mv_ok
     local waiting_out_cooldown = not self:in_dungeon() and self.cooldown_until
         and now &lt; self.cooldown_until - 5
-    if mended and not waiting_out_cooldown then
+    local ready_for_tk = not self:in_dungeon() and self.tk_needed
+        and (self.skill_pct["telekinesis"] or 0) &gt; 0
+        and (self.level or 0) &gt;= 21 and (self.tk_tries or 0) &lt; 4
+        and (self.mana or 0) &gt;= 50
+    if (mended and not waiting_out_cooldown) or ready_for_tk then
       self:send("wake")
       self.sleeping = false
       self.tired = false
@@ -3467,15 +3541,24 @@ function AP:tend_errands(now)
   local cls = (self.class or ""):lower()
   local gld = (self.guild or ""):lower()
   local gms = nil
-  if gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld] then
+  local has_psi = false
+  if (self.level or 0) &gt;= 15 then
+    for sk, pct in pairs(self.skill_pct or {}) do
+      if PSI_SKILLS[sk] and pct &gt; 0 then has_psi = true; break end
+    end
+  end
+  if (gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld]) or has_psi then
     gms = {}
     local seen = {}
     local function add_gm(entry)
       if not seen[entry[1]] then seen[entry[1]] = true; gms[#gms + 1] = entry end
     end
-    add_gm({ 2405, "rakar" })
-    for _, entry in ipairs(CLASS_GUILDMASTERS[gld]) do add_gm(entry) end
+    if gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld] then
+      add_gm({ 2405, "rakar" })
+      for _, entry in ipairs(CLASS_GUILDMASTERS[gld]) do add_gm(entry) end
+    end
     for _, entry in ipairs(CLASS_GUILDMASTERS[cls] or {}) do add_gm(entry) end
+    if has_psi then add_gm(PSI_TRAINER) end
   else
     gms = CLASS_GUILDMASTERS[cls]
   end
@@ -3632,6 +3715,28 @@ function AP:decide_outside(now)
       self:climb_on_fail(self.abandon_run and "too many deaths" or self.left_reason or "unbeaten")
     end
     self:reset_run()
+  end
+  -- Telekinesis corpse retrieval after a death: summon the corpse straight to our
+  -- hands, loot everything, and re-wear all gear before returning to the dungeon.
+  if self.tk_needed and (self.skill_pct["telekinesis"] or 0) &gt; 0
+      and (self.level or 0) &gt;= 21 and (self.tk_tries or 0) &lt; 4 then
+    if self.maxmana and self.maxmana &gt;= 50 and (self.mana or 0) &lt; 50 then
+      if not self.sleeping and now &gt;= (self.sleep_blocked_until or 0) then
+        self:say("resting to reach 50 mana for telekinesis corpse retrieval.")
+        self.slept_at = now
+        self:send("sleep")
+        self.sleeping = true
+      end
+      self:wait(2)
+      return
+    end
+    self.tk_tries = (self.tk_tries or 0) + 1
+    local target = (self.char_name and self.char_name ~= "") and self.char_name:lower() or "corpse"
+    self:say("using telekinesis to pull back my corpse (attempt " .. self.tk_tries .. ").")
+    self:send("stand")
+    self:send("tk " .. target)
+    self:wait(3)
+    return
   end
   if self.return_pending and (self.room == cfg.hall or not self.return_from_hall) then
     if self.return_tries &gt;= 4 then

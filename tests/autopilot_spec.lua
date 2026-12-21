@@ -2117,5 +2117,58 @@ test("cross-guild walkto refusal: skips unreachable guildmaster immediately and 
   yes(has(b.take(), "walkto grill"), "immediately skips refused guildmaster to next guild trainer")
 end)
 
+test("psionics: trains at Salir (7599), uses confuse/torment/mindbar, and TKs corpse on death", function()
+  local b = bot()
+  b.ap:start()
+  b.ap:gmcp("Char.Status", { name = "TestHero", level = 22, class = "warrior" })
+  b.ap:gmcp("Char.Vitals", { hp = 500, maxhp = 500, mana = 200, maxmana = 200, move = 300, maxmove = 300 })
+  b.ap:line("confuse              40%  torment              50%")
+  b.ap:line("mindbar              50%  telekinesis          75%")
+  b.ap:line("kick                 75%")
+  -- 1. Buffs with mindbar between fights in dungeon.
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 1, floors = 3, rooms = {} })
+  b.room(40010, { e = 40011 })
+  b.ap.shrine_done = true
+  b.ap.has_snack = true
+  b.ap.has_jug = true
+  b.take()
+  b.tick(3)
+  yes(has(b.take(), "mindbar"), "uses mindbar psionic buff between fights")
+  -- 2. Uses confuse in combat when mana >= 40 and level >= 21.
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "confuse"), "uses confuse in combat")
+  -- 3. On death, uses telekinesis to pull back corpse and re-wears gear before returning.
+  b.ap:gmcp("Char.Target", { fighting = false })
+  b.ap:line("You have been KILLED!!")
+  b.ap:gmcp("Dungeon.End", { run = 12, floor = 1, reason = "left" })
+  b.room(4216)
+  b.take()
+  b.tick(4)
+  b.tick(2)
+  yes(has(b.take(), "tk testhero"), "uses telekinesis on own corpse after death")
+  b.ap:line("You concentrate and the corpse of TestHero flies to your hand.")
+  local s = b.take()
+  yes(has(s, "get all corpse"), "loots TK'd corpse")
+  yes(has(s, "wear all"), "re-wears all gear from TK'd corpse")
+  yes(has(s, "drop corpse"), "drops empty corpse after looting")
+  yes(b.ap.corpse_room == nil, "clears corpse_room after TK retrieval")
+  -- 4. Includes Salir (7599) when practicing psionics at level >= 15.
+  b.ap.return_pending = false
+  b.ap.hall_upgraded = true
+  b.ap.hall_salvaged = true
+  b.ap.town_checked_lv = 22
+  b.ap.practices = 6
+  b.room(39800)
+  b.take()
+  b.tick(3)
+  local found_salir = false
+  for _, gm in ipairs(b.ap.errand and b.ap.errand.gms or {}) do
+    if gm[1] == 7599 and gm[2] == "salir" then found_salir = true end
+  end
+  yes(found_salir, "includes Salir (7599) in trainer route when holding psionic powers")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
