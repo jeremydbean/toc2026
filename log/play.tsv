@@ -33301,3 +33301,21 @@
 1797828062	cmd	DaBotTwo	35	40015	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MASSACRES the captain!	-	-
 1797828065	coin	DaBotTwo	35	40015	dungeon.are	+1	loot	autoloot	corpse of the captain	8771637492
 1797828065	coin	DaBotTwo	35	40015	dungeon.are	+68	loot	(violence)	corpse of the captain	8771637560
+1797828068	cmd	DaBotTwo	35	40015	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1797828068	cmd	DaBotTwo	35	40015	dungeon.are	standing	96	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 35 (8/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 800 experience, 0 quest points.	-	+
+1797828069	cmd	DaBotTwo	35	40016	dungeon.are	standing	96	0	-	east		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1797828069	cmd	DaBotTwo	35	40016	dungeon.are	standing	96	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797828071	cmd	DaBotTwo	35	40016	dungeon.are	standing	96	0	-	kill	foe	Your slash grazes The sailor. // Your slash DISEMBOWELS The sailor! // The sailor parries your attack.	-	-
+1797828073	cmd	DaBotTwo	35	40016	dungeon.are	fighting	95	0	fight	kick		Your kick scratches The sailor.	-	-
+1797828076	cmd	DaBotTwo	35	40016	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // The sailor parries your attack.	-	-
+1797828082	cmd	DaBotTwo	35	40016	dungeon.are	fighting	96	0	fight	kick		Your kick scratches The sailor.	-	-
+1797828085	cmd	DaBotTwo	35	40016	dungeon.are	fighting	96	0	fight	kick		Your kick grazes The sailor.	-	-
+1797828087	cmd	DaBotTwo	35	40016	dungeon.are	fighting	96	0	fight	kick		Your kick hits The sailor.	-	-
+1797828090	cmd	DaBotTwo	35	40016	dungeon.are	fighting	96	0	fight	sweep		You sweep your weapon round at every foe! // The sailor parries your attack.	-	-
+1797828096	cmd	DaBotTwo	35	40016	dungeon.are	fighting	95	0	fight	kick		Your kick devastates The sailor!	-	-
+1797828098	got	DaBotTwo	35	40016	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of The sailor
+1797828098	coin	DaBotTwo	35	40016	dungeon.are	+1	loot	autoloot	corpse of The sailor	8771637561
+1797828098	coin	DaBotTwo	35	40016	dungeon.are	+70	loot	(violence)	corpse of The sailor	8771637631
+1797828099	cmd	DaBotTwo	35	40016	dungeon.are	fighting	90	0	fight	kick		Your kick injures the captain.	-	-
+1797828101	cmd	DaBotTwo	35	40016	dungeon.are	fighting	91	0	fight	kick		Your kick grazes the captain.	-	-
+1797828104	cmd	DaBotTwo	35	40016	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // The captain parries your attack.	-	-
