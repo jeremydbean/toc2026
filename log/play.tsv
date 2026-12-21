@@ -34290,3 +34290,10 @@
 1797831286	cmd	DaBotTwo	38	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Moth-eaten morning star. // Not an upgrade: -67% damage per round over a Plain broadsword. // Found for you: a Sound robe.	-	+
 1797831289	cmd	DaBotTwo	38	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797831291	cmd	DaBotTwo	38	40001	dungeon.are	standing	100	0	-	east		A forgotten shrine //   The air is warm and wet, thick with a sweet, rotten smell.  Pale threads // of fungus web the walls and creak softly when touched.  A shrine of pale	-	+
+1797831292	cmd	DaBotTwo	38	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1797831294	cmd	DaBotTwo	38	40002	dungeon.are	standing	100	0	-	north		A dripping fungal gallery //   Pale threads of fungus web the walls and creak softly when touched.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797831296	cmd	DaBotTwo	38	40002	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike decimates a Black Troll!	-	-
+1797831297	skill	DaBotTwo	38	40002	dungeon.are	parry	83	84	success	(violence)
+1797831298	cmd	DaBotTwo	38	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims a Black Troll!	-	-
+1797831301	cmd	DaBotTwo	38	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike injures a Black Troll.	-	-
+1797831304	cmd	DaBotTwo	38	40002	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
