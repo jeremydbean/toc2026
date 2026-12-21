@@ -40791,3 +40791,6 @@
 1797861025	cmd	DaBotTwo	52	40092	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
 1797861040	cmd	DaBotTwo	52	40092	dungeon.are	sleeping	96	0	-	who		[52 Human   Hero  ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 1	-	-
 1797861813	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
+1797861849	cmd	DaBotTwo	52	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797861850	cmd	DaBotTwo	52	40092	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797861852	cmd	DaBotTwo	52	40092	dungeon.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
