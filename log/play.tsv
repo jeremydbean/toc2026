@@ -32657,3 +32657,16 @@
 1797825287	cmd	DaBotTwo	33	40067	dungeon.are	standing	93	0	-	east		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1797825288	cmd	DaBotTwo	33	40068	dungeon.are	standing	93	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
 1797825289	cmd	DaBotTwo	33	40068	dungeon.are	standing	93	0	-	kill	foe	The banshee parries your attack. // Your slash DISMEMBERS the banshee! // Your slash ^^^ DESTROYS ^^^ the banshee!	-	-
+1797825292	cmd	DaBotTwo	33	40068	dungeon.are	fighting	94	0	fight	kick		Your kick scratches the banshee.	-	-
+1797825294	cmd	DaBotTwo	33	40068	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // The banshee dodges your attack.	-	-
+1797825296	coin	DaBotTwo	33	40068	dungeon.are	+1	loot	autoloot	corpse of the banshee	8760852221
+1797825296	coin	DaBotTwo	33	40068	dungeon.are	+64	loot	(violence)	corpse of the banshee	8760852285
+1797825300	cmd	DaBotTwo	33	40068	dungeon.are	standing	95	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (6/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 6456 experience, 238 quest points.	-	+
+1797825301	cmd	DaBotTwo	33	40069	dungeon.are	standing	95	0	-	east		A trapped corridor //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.  Old pressure	-	+
+1797825301	cmd	DaBotTwo	33	40069	dungeon.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1797825302	cmd	DaBotTwo	33	40069	dungeon.are	standing	94	0	-	kill	foe	The skeleton dodges your attack. // The skeleton parries your attack. // The skeleton parries your attack.	-	+
+1797825304	item	DaBotTwo	33	40069	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797825304	item	DaBotTwo	33	40069	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	obj_update
+1797825304	item	DaBotTwo	33	40069	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	obj_update
+1797825304	item	DaBotTwo	33	40069	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797825305	cmd	DaBotTwo	33	40069	dungeon.are	fighting	95	0	fight	kick		Your kick grazes the skeleton.	-	-
