@@ -37531,3 +37531,9 @@
 1797848477	cmd	DaBotTwo	47	40000	dungeon.are	standing	97	0	-	look		The foot of the cinder stair //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.  The stair you came down has fallen into	-	+
 1797848477	cmd	DaBotTwo	47	40000	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797848477	cmd	DaBotTwo	47	40001	dungeon.are	standing	97	0	-	east		A Healing Room //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.  This is a healing room.  Nothing	-	+
+1797848478	cmd	DaBotTwo	47	40001	dungeon.are	standing	97	0	-	fill	skin spring	Your container is full.	-	-
+1797848480	cmd	DaBotTwo	47	40002	dungeon.are	standing	97	0	-	east		A cavern of ash //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
+1797848481	cmd	DaBotTwo	47	40002	dungeon.are	standing	97	0	-	cast	'flamestrike' foe	You lost your concentration. // A champion Ember Drake's flaming bite decimates you!	-	-
+1797848484	cmd	DaBotTwo	47	40002	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797848486	cmd	DaBotTwo	47	40002	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a champion Ember Drake!	-	-
+1797848489	cmd	DaBotTwo	47	40002	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike decimates a champion Ember Drake!	-	-
