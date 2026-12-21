@@ -52251,3 +52251,34 @@
 1797886856	cmd	DaBotTwo	27	40160	dungeon.are	standing	94	28	-	dungeon	start	Found for you: a Plain circlet. // Not an upgrade: -11% damage per round over Runebrow of Elestair. // Hollis Vane unlocks the grille.  "The Hollow Deeps," he says.	-	+
 1797886859	cmd	DaBotTwo	27	40160	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797886861	cmd	DaBotTwo	27	40161	dungeon.are	standing	94	0	-	east		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1797886862	cmd	DaBotTwo	27	40161	dungeon.are	standing	94	0	-	cast	'lightning bolt' foe	Your lightning bolt hits the cyclops.	-	-
+1797886865	cmd	DaBotTwo	27	40161	dungeon.are	fighting	93	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** the cyclops!	-	-
+1797886867	got	DaBotTwo	27	40161	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the cyclops
+1797886867	got	DaBotTwo	27	40161	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of the cyclops
+1797886867	coin	DaBotTwo	27	40161	dungeon.are	+1	loot	autoloot	corpse of the cyclops	9419726186
+1797886867	coin	DaBotTwo	27	40161	dungeon.are	+54	loot	(violence)	corpse of the cyclops	9419726240
+1797886868	cmd	DaBotTwo	27	40161	dungeon.are	standing	92	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 27 (1/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 137 experience, 0 quest points.	-	+
+1797886868	cmd	DaBotTwo	27	40162	dungeon.are	standing	92	0	-	east		A chamber of fallen rock //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797886868	cmd	DaBotTwo	27	40163	dungeon.are	standing	92	0	-	east		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
+1797886870	cmd	DaBotTwo	27	40163	dungeon.are	standing	92	0	-	fill	skin spring	Your container is full.	-	-
+1797886871	cmd	DaBotTwo	27	40164	dungeon.are	standing	92	0	-	east		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797886872	cmd	DaBotTwo	27	40164	dungeon.are	standing	92	0	-	kill	foe	The orc parries your attack. // Your slash scratches the orc. // The orc dodges your attack.	-	-
+1797886875	cmd	DaBotTwo	27	40164	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the orc.	-	-
+1797886878	cmd	DaBotTwo	27	40164	dungeon.are	fighting	93	0	fight	kick		Your kick hits the orc.	-	-
+1797886880	cmd	DaBotTwo	27	40164	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the orc.	-	-
+1797886883	cmd	DaBotTwo	27	40164	dungeon.are	fighting	94	0	fight	kick		Your kick grazes the orc.	-	-
+1797886885	coin	DaBotTwo	27	40164	dungeon.are	+1	loot	autoloot	corpse of the orc	9419726241
+1797886885	coin	DaBotTwo	27	40164	dungeon.are	+46	loot	(violence)	corpse of the orc	9419726287
+1797886886	cmd	DaBotTwo	27	40164	dungeon.are	standing	93	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 27 (2/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 237 experience, 0 quest points.	-	+
+1797886886	cmd	DaBotTwo	27	40165	dungeon.are	standing	93	0	-	east		A cavern of broken columns //   The walls are scored with claw marks, some of them fresh.  Veins of pale // quartz catch what little light there is.	-	+
+1797886887	cmd	DaBotTwo	27	40166	dungeon.are	standing	93	0	-	east		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1797886888	cmd	DaBotTwo	27	40166	dungeon.are	standing	93	0	-	kill	foe	Your slash devastates A swamp troll! // Your slash devastates A swamp troll! // A swamp troll parries your attack.	-	-
+1797886890	cmd	DaBotTwo	27	40166	dungeon.are	fighting	95	0	fight	kick		Your kick grazes A swamp troll.	-	-
+1797886893	cmd	DaBotTwo	27	40166	dungeon.are	fighting	95	0	fight	kick		Your kick grazes A swamp troll.	-	-
+1797886894	got	DaBotTwo	27	40166	dungeon.are	39837	a mana draught	potion	27	137808	autoloot	corpse of A swamp troll
+1797886894	coin	DaBotTwo	27	40166	dungeon.are	+1	loot	autoloot	corpse of A swamp troll	9419726288
+1797886894	coin	DaBotTwo	27	40166	dungeon.are	+46	loot	(violence)	corpse of A swamp troll	9419726334
+1797886896	cmd	DaBotTwo	27	40166	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 27 (3/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 337 experience, 0 quest points.	-	+
+1797886896	cmd	DaBotTwo	27	40167	dungeon.are	standing	97	0	-	east		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
+1797886897	cmd	DaBotTwo	27	40167	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
+1797886898	cmd	DaBotTwo	27	40167	dungeon.are	standing	97	0	-	kill	foe	The carrion crawler parries your attack. // The carrion crawler parries your attack. // Your slash DISMEMBERS the carrion crawler!	-	-
