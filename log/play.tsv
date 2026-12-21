@@ -55575,3 +55575,10 @@
 1797813950	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	79	0	-	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   59 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
 1797814113	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=1 components_held=4 players=2	laid=0 spotted=5 picked=0 passed=5 cleared=0 rare=0 mobs_seen=105 mobs_fought=56 secs=900
 1797814235	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	97	0	-	time		It is 8 o'clock am, Day of the Bull, 15th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 00:50:35 2026	-	+
+1797814425	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797814425	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	spells		Level  3: cause light          20 mana  cure light           20 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cause serious       n/a      cure serious        n/a      	-	+
+1797814425	state	DaBotTwo	6	39800	dungeon.are	lvl=6 hp=442/442 mana=538/559 mv=424/424 align=-796 exp=12287 coin=8724050499 bank=0 qp=4319 prac=5 train=0 stash=2/50 remorts=2
+1797814425	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   59 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797814426	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
+1797814426	refused	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797814438	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	restore	self		-	-
