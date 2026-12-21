@@ -45691,3 +45691,20 @@
 1797876778	cmd	DaBotTwo	53	40238	dungeon.are	standing	92	0	-	south		A cramped side passage //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.	-	+
 1797876778	cmd	DaBotTwo	53	40238	dungeon.are	standing	92	0	-	kill	foe	The nasty, old troll parries your attack. // Your slash grazes The nasty, old troll. // Your slash *** DEVASTATES *** The nasty, old troll!	-	-
 1797876781	cmd	DaBotTwo	53	40238	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // The nasty, old troll dodges your attack.	-	-
+1797876787	cmd	DaBotTwo	53	40238	dungeon.are	fighting	91	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1797876790	cmd	DaBotTwo	53	40238	dungeon.are	fighting	91	0	fight	kick		Your kick MUTILATES The nasty, old troll!	-	-
+1797876792	cmd	DaBotTwo	53	40238	dungeon.are	fighting	92	0	fight	headsman		The nasty, old troll is not weak enough yet for the headsman's blow.	-	-
+1797876793	cmd	DaBotTwo	53	40238	dungeon.are	fighting	92	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797876799	cmd	DaBotTwo	53	40238	dungeon.are	fighting	92	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1797876802	got	DaBotTwo	53	40238	dungeon.are	39823	a Battleworn robe	armor	53	14331306	autoloot	corpse of The nasty, old troll
+1797876802	got	DaBotTwo	53	40238	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of The nasty, old troll
+1797876802	coin	DaBotTwo	53	40238	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	9426969200
+1797876802	coin	DaBotTwo	53	40238	dungeon.are	+98	loot	kick	corpse of The nasty, old troll	9426969298
+1797876802	cmd	DaBotTwo	53	40238	dungeon.are	fighting	93	2	fight	kick		Your kick decimates The nasty, old troll! // The nasty, old troll is DEAD!! // You receive 100 experience points.	-	+
+1797876805	cmd	DaBotTwo	53	40238	dungeon.are	standing	93	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 53 (18/24 cleared), 178 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797876805	cmd	DaBotTwo	53	40239	dungeon.are	standing	93	0	-	south		A cave of dripping stone //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797876805	cmd	DaBotTwo	53	40239	dungeon.are	standing	83	0	-	south		An animated vampire lunges into your path before you can get away! // You parry an animated vampire's attack.	-	-
+1797876806	cmd	DaBotTwo	53	40239	dungeon.are	fighting	81	0	fight	headsman		An animated vampire is not weak enough yet for the headsman's blow.	-	-
+1797876809	cmd	DaBotTwo	53	40239	dungeon.are	fighting	82	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ an animated vampire!	-	-
+1797876811	moved	-	0	0	-	1477	component	78	a vial of demons blood	86420	0	17006	ag.are	13511	hell.are
+1797876815	cmd	DaBotTwo	53	40239	dungeon.are	fighting	84	0	fight	kick		Your kick scratches an animated vampire.	-	-
