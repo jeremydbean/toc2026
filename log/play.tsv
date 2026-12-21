@@ -52481,3 +52481,31 @@
 1797887222	cmd	DaBotTwo	28	40199	dungeon.are	standing	91	0	-	east		You are too exhausted.	-	-
 1797887224	cmd	DaBotTwo	28	40199	dungeon.are	standing	91	0	-	east		You are too exhausted.	-	-
 1797887225	cmd	DaBotTwo	28	40199	dungeon.are	standing	91	0	-	east		You are too exhausted.	-	-
+1797887227	cmd	DaBotTwo	28	40198	dungeon.are	standing	93	0	-	east		A chamber of fallen rock //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797887228	cmd	DaBotTwo	28	40197	dungeon.are	standing	93	0	-	east		A low winding tunnel //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797887229	cmd	DaBotTwo	28	40197	dungeon.are	standing	93	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797887231	cmd	DaBotTwo	28	40197	dungeon.are	standing	93	0	-	kill	foe	A goblin dodges your attack. // Your slash MASSACRES a goblin! // A goblin dodges your attack.	-	+
+1797887234	cmd	DaBotTwo	28	40197	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797887236	cmd	DaBotTwo	28	40197	dungeon.are	fighting	94	0	fight	kick		Your kick misses a goblin.	-	-
+1797887239	cmd	DaBotTwo	28	40197	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a goblin.	-	-
+1797887242	cmd	DaBotTwo	28	40197	dungeon.are	fighting	96	0	fight	kick		Your kick misses a goblin.	-	-
+1797887245	got	DaBotTwo	28	40197	dungeon.are	39824	a Rusted hood	armor	28	285824	autoloot	corpse of a goblin
+1797887245	coin	DaBotTwo	28	40197	dungeon.are	+1	loot	autoloot	corpse of a goblin	9419834285
+1797887245	coin	DaBotTwo	28	40197	dungeon.are	+54	loot	(violence)	corpse of a goblin	9419834339
+1797887246	cmd	DaBotTwo	28	40197	dungeon.are	fighting	96	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797887249	cmd	DaBotTwo	28	40197	dungeon.are	fighting	96	0	fight	kick		Your kick mauls the troll.	-	-
+1797887252	cmd	DaBotTwo	28	40197	dungeon.are	fighting	96	0	fight	kick		Your kick scratches the troll.	-	-
+1797887255	cmd	DaBotTwo	28	40197	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the troll.	-	-
+1797887257	got	DaBotTwo	28	40197	dungeon.are	39837	a draught of second wind	potion	28	142912	autoloot	corpse of the troll
+1797887257	coin	DaBotTwo	28	40197	dungeon.are	+1	loot	autoloot	corpse of the troll	9419834340
+1797887257	coin	DaBotTwo	28	40197	dungeon.are	+48	loot	(violence)	corpse of the troll	9419834388
+1797887258	cmd	DaBotTwo	28	40197	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (8/23 cleared), 234 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887259	cmd	DaBotTwo	28	40196	dungeon.are	standing	97	0	-	east		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797887260	cmd	DaBotTwo	28	40195	dungeon.are	standing	97	0	-	east		A sloping shaft of loose scree //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797887261	cmd	DaBotTwo	28	40194	dungeon.are	standing	97	0	-	east		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1797887263	cmd	DaBotTwo	28	40193	dungeon.are	standing	97	0	-	east		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1797887264	cmd	DaBotTwo	28	40192	dungeon.are	standing	97	0	-	south		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.  The ledge here is undercut and the	-	+
+1797887265	cmd	DaBotTwo	28	40191	dungeon.are	standing	97	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A Healing Room	-	+
+1797887267	cmd	DaBotTwo	28	40191	dungeon.are	standing	97	0	-	cast	'cure poison'	You feel less sick. // A warm feeling runs through your body.	-	-
+1797887272	cmd	DaBotTwo	28	40191	dungeon.are	standing	97	0	-	fill	skin spring	Your container is full.	-	-
+1797887272	cmd	DaBotTwo	28	40191	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
