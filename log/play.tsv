@@ -52510,3 +52510,5 @@
 1797887272	cmd	DaBotTwo	28	40191	dungeon.are	standing	97	0	-	fill	skin spring	Your container is full.	-	-
 1797887272	cmd	DaBotTwo	28	40191	dungeon.are	standing	97	0	-	sleep		You go to sleep.	-	-
 1797887354	item	DaBotTwo	28	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797887743	cmd	DaBotTwo	28	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797887744	cmd	DaBotTwo	28	40191	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
