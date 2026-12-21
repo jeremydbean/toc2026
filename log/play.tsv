@@ -51873,3 +51873,34 @@
 1797885182	cmd	DaBotTwo	26	40078	dungeon.are	standing	73	0	-	north		A rough-cut stair landing //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
 1797885182	cmd	DaBotTwo	26	40078	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds the thief. // Your slash devastates the thief! // Your slash hits the thief.	-	+
 1797885185	cmd	DaBotTwo	26	40078	dungeon.are	fighting	74	0	fight	kick		Your kick wounds the thief.	-	-
+1797885188	cmd	DaBotTwo	26	40078	dungeon.are	fighting	74	0	fight	kick		Your kick grazes the thief.	-	-
+1797885188	got	DaBotTwo	26	40078	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the thief
+1797885188	coin	DaBotTwo	26	40078	dungeon.are	+1	loot	autoloot	corpse of the thief	9414692924
+1797885188	coin	DaBotTwo	26	40078	dungeon.are	+44	loot	(violence)	corpse of the thief	9414692968
+1797885191	cmd	DaBotTwo	26	40078	dungeon.are	standing	74	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (8/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3681 experience, 187 quest points.	-	+
+1797885191	item	DaBotTwo	26	40078	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797885191	cmd	DaBotTwo	26	40078	dungeon.are	standing	74	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1797885191	cmd	DaBotTwo	26	40078	dungeon.are	standing	77	0	-	open	gift	I see no gift here.	-	-
+1797885192	cmd	DaBotTwo	26	40079	dungeon.are	standing	77	0	-	east		A hall of dice tables //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797885193	cmd	DaBotTwo	26	40079	dungeon.are	standing	77	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797885194	cmd	DaBotTwo	26	40079	dungeon.are	standing	77	0	-	kill	foe	Your slash hits a scout. // Your slash misses a scout. // A scout parries your attack.	-	+
+1797885197	cmd	DaBotTwo	26	40079	dungeon.are	fighting	77	0	fight	kick		Your kick grazes a scout.	-	-
+1797885200	cmd	DaBotTwo	26	40079	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a scout.	-	-
+1797885203	cmd	DaBotTwo	26	40079	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a scout.	-	-
+1797885205	cmd	DaBotTwo	26	40079	dungeon.are	fighting	77	0	fight	kick		Your kick misses a scout.	-	-
+1797885209	cmd	DaBotTwo	26	40079	dungeon.are	fighting	75	0	fight	kick		Your kick mauls a scout.	-	-
+1797885212	coin	DaBotTwo	26	40079	dungeon.are	+1	loot	autoloot	corpse of a scout	9414692969
+1797885212	coin	DaBotTwo	26	40079	dungeon.are	+48	loot	kick	corpse of a scout	9414693017
+1797885212	cmd	DaBotTwo	26	40079	dungeon.are	fighting	75	1	fight	kick		Your kick injures a scout. // A scout is DEAD!! // You receive 100 experience points.	-	+
+1797885213	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=82 mobs_fought=36 secs=900
+1797885215	cmd	DaBotTwo	26	40079	dungeon.are	fighting	75	0	fight	kick		Your kick scratches a hunter.	-	-
+1797885218	cmd	DaBotTwo	26	40079	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a hunter.	-	-
+1797885221	cmd	DaBotTwo	26	40079	dungeon.are	fighting	75	0	fight	kick		Your kick mauls a hunter.	-	-
+1797885224	coin	DaBotTwo	26	40079	dungeon.are	+1	loot	autoloot	corpse of a hunter	9414693018
+1797885224	coin	DaBotTwo	26	40079	dungeon.are	+46	loot	(violence)	corpse of a hunter	9414693064
+1797885224	cmd	DaBotTwo	26	40079	dungeon.are	standing	74	0	-	kick		You aren't fighting anyone.	-	-
+1797885224	cmd	DaBotTwo	26	40079	dungeon.are	standing	74	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (10/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3881 experience, 187 quest points.	-	+
+1797885225	cmd	DaBotTwo	26	40080	dungeon.are	standing	74	0	-	east		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797885226	cmd	DaBotTwo	26	40080	dungeon.are	standing	73	0	-	kill	foe	Your slash mauls a scout. // Your slash maims a scout! // Your slash MUTILATES a scout!	-	-
+1797885229	cmd	DaBotTwo	26	40080	dungeon.are	fighting	74	0	fight	kick		Your kick grazes a scout.	-	-
+1797885232	cmd	DaBotTwo	26	40080	dungeon.are	fighting	75	0	fight	kick		Your kick wounds a scout.	-	-
