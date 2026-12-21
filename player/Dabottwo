@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797868623
+LogO 1797868672
 Vers 4
 Prom ~
 Race human~
@@ -24,10 +24,11 @@ AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
+Cool 1797869227 'war cry'
 Cast none
 Levl 53
 Tru  70
-Plyd 267401
+Plyd 267450
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +71,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 171 889 53
-MeleeRatio 1536 889
+SkillDamage 171 890 53
+MeleeRatio 1544 890
 Scro 22
 Room 39800
 Dungeon 185 1797869744 20808 329 577
@@ -86,10 +87,10 @@ DMastery forge 7
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  1199 1264 5 3046 473 800
+HMV  1218 1390 10 3046 408 800
 NewGold 20
 NewPlat 9180
-NewCopp 259
+NewCopp 362
 NewSilv 28
 BankCP 0
 IntTime 1797820858
@@ -98,7 +99,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3805
+AchKills 3806
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -190,7 +191,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797868623
+LastOut  1797868672
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -202,7 +203,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4993
-Exp  127240
+Exp  127340
 Act  65788
 AfBy 2622080
 Comm 24576
@@ -238,8 +239,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -5
 Alig  -1000
-Hit   21
-Dam   49
+Hit   27
+Dam   55
 ACs -7 -7 -7 -7
 Attr 21 13 13 16 18 8
 AMod 12 10 10 9 13 0
@@ -329,11 +330,14 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  53   8   4  19          0          0
-AffD 'bless'  53   8   7  18          0          0
-AffD 'infravision'  52 104   0   0        512          0
-AffD 'haste'   0  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'war cry'  52   2 126  13          0          0
+AffD 'war cry'  52   2   6  19          0          0
+AffD 'war cry'  53   2   6  18          0          0
+AffD 'bless'  53   7   4  19          0          0
+AffD 'bless'  53   7   7  18          0          0
+AffD 'infravision'  52 103   0   0        512          0
+AffD 'haste'   0  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -3651,6 +3655,21 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
