@@ -55522,3 +55522,22 @@
 1797813841	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	73	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 18 practices (GAIN CONVERT: 10 practices for one s	-	+
 1797813843	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	73	0	-	practice		cure light          75%   // You have 18 practice sessions left.	-	-
 1797813845	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	73	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813847	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	73	0	-	gain	list	group              cost  group              cost  group              cost  // guild transportation 6     guild attack       5      // skill              cost  skill              cost  skill              cost 	-	+
+1797813848	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	73	0	-	gain	second attack	Fredar the hero of breas trains you in the art of second attack.	-	-
+1797813849	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	73	0	-	gain	convert	Fredar the hero of breas helps you apply your practice to training	-	-
+1797813851	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	73	0	-	practice		second attack        1%  shield block        75%   // You have 8 practice sessions left.	-	-
+1797813852	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	73	0	-	practice	second attack max	You are now learned at second attack.	-	-
+1797813854	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	73	0	-	walkto	eriak	You set off for Eriak the crypt thing (Temple of Breas), about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813859	cmd	DaBotTwo	6	4648	dresden_xmas.are	standing	73	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797813861	cmd	DaBotTwo	6	4648	dresden_xmas.are	standing	73	0	-	walkto	qualo	You set off for Qualo the healer (Temple of Breas), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813868	cmd	DaBotTwo	6	4635	dresden_xmas.are	standing	73	0	-	gain	list	group              cost  group              cost  group              cost  // curative           6      // skill              cost  skill              cost  skill              cost 	-	+
+1797813869	cmd	DaBotTwo	6	4635	dresden_xmas.are	standing	73	0	-	practice		You have 5 practice sessions left.	-	-
+1797813871	cmd	DaBotTwo	6	4635	dresden_xmas.are	standing	73	0	-	walkto	tempora	You set off for Tempora the high priestess (Temple of Breas), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813873	cmd	DaBotTwo	6	4639	dresden_xmas.are	standing	73	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797813875	cmd	DaBotTwo	6	4639	dresden_xmas.are	standing	73	0	-	walkto	dominic	You set off for Dominic the master of ceremonies (Temple of Breas), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813877	cmd	DaBotTwo	6	4640	dresden_xmas.are	standing	73	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
+1797813879	cmd	DaBotTwo	6	4640	dresden_xmas.are	standing	73	0	-	walkto	lunk	You set off for Lunk the gardener (Temple of Breas), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813887	cmd	DaBotTwo	6	4629	dresden_xmas.are	standing	75	0	-	gain	list	group              cost  group              cost  group              cost  // guild elemental    5     guild harmful      2     guild protective   5      // skill              cost  skill              cost  skill              cost 	-	+
+1797813889	cmd	DaBotTwo	6	4629	dresden_xmas.are	standing	75	0	-	gain	guild harmful	Someone trains you in the art of guild harmful	-	-
+1797813890	cmd	DaBotTwo	6	4629	dresden_xmas.are	standing	75	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
+1797813891	cmd	DaBotTwo	6	4629	dresden_xmas.are	standing	75	0	-	practice	cause light max	But there is no one here to teach you!	-	-
