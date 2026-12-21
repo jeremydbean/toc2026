@@ -32830,3 +32830,23 @@
 1797825557	cmd	DaBotTwo	34	40093	dungeon.are	standing	96	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Faded paintings of mourners walk in procession along the plaster.  This	-	+
 1797825558	cmd	DaBotTwo	34	40093	dungeon.are	standing	96	0	-	sleep		You go to sleep.	-	-
 1797825813	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=49 mobs_fought=42 secs=900
+1797826353	cmd	DaBotTwo	34	40093	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797826354	cmd	DaBotTwo	34	40094	dungeon.are	standing	100	0	-	north		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.	-	+
+1797826355	cmd	DaBotTwo	34	40095	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1797826357	cmd	DaBotTwo	34	40098	dungeon.are	standing	100	0	-	west		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797826358	cmd	DaBotTwo	34	40099	dungeon.are	standing	100	0	-	west		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797826360	cmd	DaBotTwo	34	40100	dungeon.are	standing	100	0	-	west		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.  A faint	-	+
+1797826361	cmd	DaBotTwo	34	40101	dungeon.are	standing	100	0	-	west		A dripping catacomb //   The air is cold and smells of wet stone and old incense.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1797826363	cmd	DaBotTwo	34	40102	dungeon.are	standing	100	0	-	south		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1797826365	cmd	DaBotTwo	34	40103	dungeon.are	standing	100	0	-	south		A cold embalming room //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1797826366	cmd	DaBotTwo	34	40104	dungeon.are	standing	100	0	-	south		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797826368	cmd	DaBotTwo	34	40105	dungeon.are	standing	100	0	-	south		A cold embalming room //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797826369	cmd	DaBotTwo	34	40105	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a tortured soul! // Your slash mauls a tortured soul. // Your slash *** DEVASTATES *** a tortured soul!	-	-
+1797826372	cmd	DaBotTwo	34	40105	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A tortured soul dodges your attack.	-	-
+1797826378	cmd	DaBotTwo	34	40105	dungeon.are	fighting	99	0	fight	kick		Your kick misses a tortured soul.	-	-
+1797826380	cmd	DaBotTwo	34	40105	dungeon.are	fighting	99	0	fight	kick		Your kick wounds a tortured soul.	-	-
+1797826383	cmd	DaBotTwo	34	40105	dungeon.are	fighting	99	0	fight	kick		Your kick hits a tortured soul.	-	-
+1797826383	got	DaBotTwo	34	40105	dungeon.are	39832	a Frayed armband	armor	34	520404	autoloot	corpse of a tortured soul
+1797826383	got	DaBotTwo	34	40105	dungeon.are	39837	a strong healing draught	potion	34	260202	autoloot	corpse of a tortured soul
+1797826383	coin	DaBotTwo	34	40105	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	8760853238
+1797826383	coin	DaBotTwo	34	40105	dungeon.are	+66	loot	(violence)	corpse of a tortured soul	8760853304
