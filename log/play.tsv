@@ -42133,3 +42133,8 @@
 1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a jaunty felt elf hat!	-	-
 1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	open	1.gift	I see no 1.gift here.	-	-
 1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	recite	sight 'boneshroud breastplate'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Boneshroud, a breastplate	-	+
+1797865871	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	compare	'boneshroud breastplate'	A) Boneshroud, a breastplate -- Rare, item level 52 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797865872	cmd	DaBotTwo	52	40023	dungeon.are	standing	98	0	-	north		A smugglers' stair going down //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.  A	-	+
+1797865873	cmd	DaBotTwo	52	40023	dungeon.are	standing	98	0	-	cast	'cause light' foe	Your spell grazes Bastok the Stair-Bound.	-	-
+1797865876	cmd	DaBotTwo	52	40023	dungeon.are	fighting	99	0	fight	headsman		Bastok the Stair-Bound is not weak enough yet for the headsman's blow.	-	-
+1797865878	cmd	DaBotTwo	52	40023	dungeon.are	fighting	99	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
