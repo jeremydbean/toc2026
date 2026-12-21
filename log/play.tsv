@@ -33841,3 +33841,30 @@
 1797829334	cmd	DaBotTwo	37	40086	dungeon.are	standing	53	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797829336	cmd	DaBotTwo	37	40084	dungeon.are	standing	85	0	-	east		A storeroom of plunder //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Torches gutter in iron brackets, filling the passage with greasy	-	+
 1797829337	cmd	DaBotTwo	37	40075	dungeon.are	standing	85	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797829339	cmd	DaBotTwo	37	40079	dungeon.are	standing	85	0	-	west		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797829340	cmd	DaBotTwo	37	40062	dungeon.are	standing	85	0	-	north		A cramped holding cell //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1797829342	cmd	DaBotTwo	37	40068	dungeon.are	standing	85	0	-	west		A guardroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1797829343	cmd	DaBotTwo	37	40068	dungeon.are	standing	85	0	-	kill	foe	Your slash mauls The sleepy pirate. // Your slash devastates The sleepy pirate! // Your slash DISMEMBERS The sleepy pirate!	-	-
+1797829346	cmd	DaBotTwo	37	40068	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // The sleepy pirate dodges your attack.	-	-
+1797829351	cmd	DaBotTwo	37	40068	dungeon.are	fighting	84	0	fight	kick		Your kick wounds The sleepy pirate.	-	-
+1797829354	cmd	DaBotTwo	37	40068	dungeon.are	fighting	84	0	fight	kick		Your kick wounds The sleepy pirate.	-	-
+1797829357	cmd	DaBotTwo	37	40068	dungeon.are	fighting	81	0	fight	kick		Your kick scratches The sleepy pirate.	-	-
+1797829360	cmd	DaBotTwo	37	40068	dungeon.are	fighting	81	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797829361	cmd	DaBotTwo	37	40068	dungeon.are	fighting	81	0	fight	kick		Your kick injures The sleepy pirate.	-	-
+1797829363	got	DaBotTwo	37	40068	dungeon.are	39830	the Blackrook cloak	armor	37	3397932	autoloot	corpse of The sleepy pirate
+1797829363	got	DaBotTwo	37	40068	dungeon.are	39837	a strong healing draught	potion	37	283161	autoloot	corpse of The sleepy pirate
+1797829363	coin	DaBotTwo	37	40068	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	8771639879
+1797829363	coin	DaBotTwo	37	40068	dungeon.are	+64	loot	(violence)	corpse of The sleepy pirate	8771639943
+1797829364	cmd	DaBotTwo	37	40068	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 36 (11/21 cleared), 215 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds th	-	+
+1797829364	cmd	DaBotTwo	37	40068	dungeon.are	standing	81	0	-	wear	'blackrook cloak'	You stop using Bonemantle, a cloak. // You wear the Blackrook cloak about your body.	-	-
+1797829364	cmd	DaBotTwo	37	40068	dungeon.are	standing	81	0	-	wear	'blackrook cloak'	You stop using the Blackrook cloak. // You wear the Blackrook cloak about your body.	-	-
+1797829364	cmd	DaBotTwo	37	40068	dungeon.are	standing	81	0	-	recite	sight 'blackrook cloak'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 strength. // the Blackrook cloak	-	+
+1797829370	cmd	DaBotTwo	37	40068	dungeon.are	standing	81	0	-	wear	'copper coin'	You do not have that item.	-	-
+1797829371	cmd	DaBotTwo	37	40068	dungeon.are	standing	81	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 37 // B) the Blackrook cloak -- Epic, item level 8 (worn) //                        A            B	-	+
+1797829371	cmd	DaBotTwo	37	40067	dungeon.are	standing	81	0	-	north		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797829372	cmd	DaBotTwo	37	40065	dungeon.are	standing	81	0	-	north		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797829374	cmd	DaBotTwo	37	40065	dungeon.are	standing	81	0	-	kill	foe	The captain parries your attack. // Your slash MANGLES the captain! // Your slash decimates the captain!	-	-
+1797829376	cmd	DaBotTwo	37	40065	dungeon.are	fighting	79	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797829379	cmd	DaBotTwo	37	40065	dungeon.are	fighting	79	0	fight	kick		Your kick hits the captain.	-	-
+1797829382	cmd	DaBotTwo	37	40065	dungeon.are	fighting	79	0	fight	kick		Your kick hits the captain.	-	-
+1797829385	cmd	DaBotTwo	37	40065	dungeon.are	fighting	77	0	fight	kick		Your kick hits the captain.	-	-
