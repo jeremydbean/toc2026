@@ -57831,3 +57831,45 @@
 1797817860	cmd	DaBotTwo	14	40229	dungeon.are	standing	100	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
 1797817861	cmd	DaBotTwo	14	40229	dungeon.are	standing	100	0	-	kill	foe	Your slash injures the troll. // Your slash injures the troll. // Your slash grazes the troll.	-	-
 1797817863	cmd	DaBotTwo	14	40229	dungeon.are	fighting	100	0	fight	kick		Your kick grazes the troll.	-	-
+1797817866	cmd	DaBotTwo	14	40229	dungeon.are	fighting	100	0	fight	kick		Your kick scratches the troll.	-	-
+1797817866	got	DaBotTwo	14	40229	dungeon.are	39829	a Plain kite shield	armor	14	71456	autoloot	corpse of the troll
+1797817866	got	DaBotTwo	14	40229	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the troll
+1797817866	coin	DaBotTwo	14	40229	dungeon.are	+1	loot	autoloot	corpse of the troll	8725021670
+1797817866	coin	DaBotTwo	14	40229	dungeon.are	+20	loot	(violence)	corpse of the troll	8725021690
+1797817869	cmd	DaBotTwo	14	40229	dungeon.are	standing	100	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (7/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3048 experience, 155 quest points.	-	+
+1797817869	cmd	DaBotTwo	14	40236	dungeon.are	standing	100	0	-	east		A slime-slick passage //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797817870	cmd	DaBotTwo	14	40236	dungeon.are	standing	100	0	-	kill	foe	A fen worm parries your attack. // Your slash scratches A fen worm. // Your slash scratches A fen worm.	-	-
+1797817872	cmd	DaBotTwo	14	40236	dungeon.are	fighting	98	0	fight	kick		Your kick misses A fen worm.	-	-
+1797817875	cmd	DaBotTwo	14	40236	dungeon.are	fighting	98	0	fight	kick		Your kick scratches A fen worm.	-	-
+1797817878	cmd	DaBotTwo	14	40236	dungeon.are	fighting	98	0	fight	kick		Your kick misses A fen worm.	-	-
+1797817881	cmd	DaBotTwo	14	40236	dungeon.are	fighting	98	0	fight	kick		Your kick misses A fen worm.	-	-
+1797817883	cmd	DaBotTwo	14	40236	dungeon.are	fighting	98	0	fight	kick		Your kick scratches A fen worm.	-	-
+1797817886	cmd	DaBotTwo	14	40236	dungeon.are	fighting	98	0	fight	kick		Your kick misses A fen worm.	-	-
+1797817887	got	DaBotTwo	14	40236	dungeon.are	39829	a Rusted shield	armor	14	71456	autoloot	corpse of A fen worm
+1797817887	coin	DaBotTwo	14	40236	dungeon.are	+1	loot	autoloot	corpse of A fen worm	8725021691
+1797817887	coin	DaBotTwo	14	40236	dungeon.are	+26	loot	(violence)	corpse of A fen worm	8725021717
+1797817889	cmd	DaBotTwo	14	40236	dungeon.are	standing	98	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (8/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3148 experience, 155 quest points.	-	+
+1797817889	cmd	DaBotTwo	14	40237	dungeon.are	standing	98	0	-	east		A damp, spore-filled cavern //   Shelf fungus juts from the rock in tiers like the steps of a stair.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1797817890	cmd	DaBotTwo	14	40237	dungeon.are	standing	98	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817891	cmd	DaBotTwo	14	40237	dungeon.are	standing	98	0	-	kill	foe	Your slash hits the troll. // Your slash hits the troll. // Your slash scratches the troll.	-	-
+1797817893	skill	DaBotTwo	14	40237	dungeon.are	shield block	76	77	success	(violence)
+1797817894	cmd	DaBotTwo	14	40237	dungeon.are	fighting	98	0	fight	kick		Your kick scratches the troll.	-	-
+1797817897	coin	DaBotTwo	14	40237	dungeon.are	+1	loot	autoloot	corpse of the troll	8725021718
+1797817897	coin	DaBotTwo	14	40237	dungeon.are	+18	loot	kick	corpse of the troll	8725021736
+1797817897	cmd	DaBotTwo	14	40237	dungeon.are	fighting	98	1	fight	kick		Your kick scratches the troll. // The troll is DEAD!! // You receive 100 experience points.	-	+
+1797817900	cmd	DaBotTwo	14	40237	dungeon.are	standing	98	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (9/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3248 experience, 155 quest points.	-	+
+1797817900	cmd	DaBotTwo	14	40238	dungeon.are	standing	98	0	-	north		A tunnel furred with mould //   Every step raises a puff of drifting spores that glitter in the dark. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797817900	cmd	DaBotTwo	14	40238	dungeon.are	standing	98	0	-	north		The carrion crawler lunges into your path before you can get away! // You parry the carrion crawler's attack.	-	-
+1797817901	cmd	DaBotTwo	14	40238	dungeon.are	fighting	98	0	fight	kick		Your kick misses the carrion crawler.	-	-
+1797817904	cmd	DaBotTwo	14	40238	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the carrion crawler.	-	-
+1797817907	cmd	DaBotTwo	14	40238	dungeon.are	fighting	97	0	fight	kick		Your kick grazes the carrion crawler.	-	-
+1797817910	cmd	DaBotTwo	14	40238	dungeon.are	fighting	96	0	fight	kick		Your kick hits the carrion crawler.	-	-
+1797817911	coin	DaBotTwo	14	40238	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	8725021737
+1797817911	coin	DaBotTwo	14	40238	dungeon.are	+24	loot	(violence)	corpse of the carrion crawler	8725021761
+1797817913	cmd	DaBotTwo	14	40238	dungeon.are	standing	96	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (10/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3348 experience, 155 quest points.	-	+
+1797817914	cmd	DaBotTwo	14	40239	dungeon.are	standing	96	0	-	north		A damp, spore-filled cavern //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.	-	+
+1797817914	cmd	DaBotTwo	14	40239	dungeon.are	standing	96	0	-	north		The door is closed.	-	-
+1797817915	cmd	DaBotTwo	14	40239	dungeon.are	standing	96	0	-	kill	foe	The zombie gnome dodges your attack. // Your slash grazes the zombie gnome. // The zombie gnome parries your attack.	-	+
+1797817918	cmd	DaBotTwo	14	40239	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the zombie gnome.	-	-
+1797817921	cmd	DaBotTwo	14	40239	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the zombie gnome.	-	-
+1797817923	cmd	DaBotTwo	14	40239	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the zombie gnome.	-	-
