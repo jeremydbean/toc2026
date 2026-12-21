@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797897009
+LogO 1797897055
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 295786
+Plyd 295832
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 42 18 17
 MeleeRatio 1234 18
 Scro 22
-Room 2
+Room 30440
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 238 100 597 100 228
+HMV  231 277 597 597 203 228
 NewGold 5000
 NewPlat 9425
 NewCopp 3931
@@ -208,7 +208,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 31000-31002 31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32350 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797897009
+LastOut  1797897055
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -220,7 +220,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  34000
+Exp  34008
 Act  65788
 Comm 24576
 Mounted 0
@@ -254,12 +254,13 @@ Trai 21
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -4
 Alig  -978
-Hit   2
-ACs 100 100 100 100
+Hit   10
+Dam   9
+ACs 66 66 66 66
 Attr 21 17 17 17 18 8
-AMod 0 0 0 0 0 0
+AMod 3 0 0 2 4 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -267,7 +268,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 238 597 228
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 78 'aid'
 Sk 78 'armor'
@@ -334,7 +335,7 @@ Sk 78 'sunray'
 Sk 78 'teleport'
 Sk 78 'ventriloquate'
 Sk 78 'weaken'
-Sk 78 'axe'
+Sk 79 'axe'
 Sk 78 'dagger'
 Sk 78 'flail'
 Sk 78 'mace'
@@ -375,8 +376,8 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  16  19  -2  24          0          0
-AffD 'bless'  17  19   2  18          0          0
+AffD 'bless'  16  18  -2  24          0          0
+AffD 'bless'  17  18   2  18          0          0
 End
 
 #O
@@ -611,7 +612,7 @@ Name duskbite axe rare~
 ShD  Duskbite, an axe~
 Desc Duskbite, an axe lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  17
 Cost 347072
 Cond 100
@@ -635,7 +636,7 @@ Name emberward tower shield rare~
 ShD  Emberward, a tower shield~
 Desc Emberward, a tower shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  17
 Cost 347072
 Cond 100
@@ -655,7 +656,7 @@ Name stormbrow helm rare~
 ShD  Stormbrow, a helm~
 Desc Stormbrow, a helm lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  17
 Cost 347072
 Cond 100
@@ -679,7 +680,7 @@ Name duskmail hauberk rare~
 ShD  Duskmail, a hauberk~
 Desc Duskmail, a hauberk lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  17
 Cost 347072
 Cond 100
@@ -705,7 +706,7 @@ Name ashguard legguards rare~
 ShD  Ashguard legguards~
 Desc Ashguard legguards lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  17
 Cost 347072
 Cond 100
@@ -726,7 +727,7 @@ Name duskstride sandals rare~
 ShD  Duskstride sandals~
 Desc Duskstride sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  17
 Cost 347072
 Cond 100
@@ -748,7 +749,7 @@ Name ashgrip gloves rare~
 ShD  Ashgrip gloves~
 Desc Ashgrip gloves lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  17
 Cost 347072
 Cond 100
@@ -774,7 +775,7 @@ Name rimebrace vambraces rare~
 ShD  Rimebrace vambraces~
 Desc Rimebrace vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  17
 Cost 347072
 Cond 100
@@ -795,7 +796,7 @@ Name thornmantle cloak rare~
 ShD  Thornmantle, a cloak~
 Desc Thornmantle, a cloak lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  17
 Cost 347072
 Cond 100
@@ -816,7 +817,7 @@ Name embercinch sash rare~
 ShD  Embercinch, a sash~
 Desc Embercinch, a sash lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  17
 Cost 347072
 Cond 100
@@ -837,7 +838,7 @@ Name nightband bracer rare~
 ShD  Nightband, a bracer~
 Desc Nightband, a bracer lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  17
 Cost 347072
 Cond 100
@@ -856,7 +857,7 @@ Name gravecuff armband rare~
 ShD  Gravecuff, an armband~
 Desc Gravecuff, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  17
 Cost 347072
 Cond 100
@@ -875,7 +876,7 @@ Name oakcoil signet rare~
 ShD  Oakcoil, a signet~
 Desc Oakcoil, a signet lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  17
 Cost 347072
 Cond 100
@@ -895,7 +896,7 @@ Name nightloop ring rare~
 ShD  Nightloop, a ring~
 Desc Nightloop, a ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  17
 Cost 347072
 Cond 100
@@ -915,7 +916,7 @@ Name doomcharm pendant rare~
 ShD  Doomcharm, a pendant~
 Desc Doomcharm, a pendant lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  17
 Cost 347072
 Cond 100
@@ -936,7 +937,7 @@ Name thorncharm pendant rare~
 ShD  Thorncharm, a pendant~
 Desc Thorncharm, a pendant lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  17
 Cost 347072
 Cond 100
@@ -948,6 +949,78 @@ ExDe thorncharm pendant rare provenance~ Thorncharm, a pendant, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797897006001.
 ~
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30401
+Nest 0
+Wear -1
+Lev  8
+Cost 2000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30410
+Nest 0
+Wear -1
+Lev  12
+Cost 36450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
 End
 
 #STASH
