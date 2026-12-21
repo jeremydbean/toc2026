@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797831937
+LogO 1797832003
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 230717
+Plyd 230783
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 76 525 39
-MeleeRatio 1556 525
+SkillDamage 75 527 39
+MeleeRatio 1608 527
 Scro 22
 Room 39800
 Dungeon 177 1797832486 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  733 964 15 2306 19 688
+HMV  894 964 139 2306 40 688
 NewGold 48
 NewPlat 8781
-NewCopp 1292
+NewCopp 1442
 NewSilv 79
 BankCP 0
 IntTime 1797820858
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3441
+AchKills 3443
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797831937
+LastOut  1797832003
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8424
-Exp  78609
+Exp  78815
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -229,7 +229,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 15
 Trai 1
 Tutorial 1 2092991
@@ -239,7 +239,7 @@ Save  -2
 Alig  -796
 Hit   5
 Dam   19
-ACs 54 54 54 54
+ACs 55 55 55 55
 Attr 21 13 13 13 13 8
 AMod 6 10 10 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -295,7 +295,7 @@ Sk 30 'spear'
 Sk 100 'sword'
 Sk 30 'whip'
 Sk 75 'disarm'
-Sk 97 'kick'
+Sk 98 'kick'
 Sk 85 'parry'
 Sk 75 'rescue'
 Sk 88 'second attack'
@@ -321,10 +321,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  37  59   2   2    2097152          0
-AffD 'infravision'  27   4   0   0        512          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  37  58   2   2    2097152          0
+AffD 'infravision'  26   3   0   0        512          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2539,10 +2539,10 @@ ExtF 64
 Wear 11
 Lev  36
 Cost 1102032
-Cond 90
+Cond 80
 Repd 0
-ArmorLost 1 1 1 1
-Val  7 7 7 7 0
+ArmorLost 2 2 2 2
+Val  6 6 6 6 0
 Affect -1 36 -1 2 19 0 0
 Affect -1 36 -1 2 19 0 0
 ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 36.
@@ -2731,6 +2731,57 @@ Val  6 6 6 6 0
 ExDe plain cape common provenance~ a Plain cape, item level 39.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831906000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn hatchet junk~
+ShD  a Battleworn hatchet~
+Desc A Battleworn hatchet lies here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  5 4 4 3 0
+ExDe battleworn hatchet junk provenance~ a Battleworn hatchet, item level 39.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831966000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name moth-eaten sandals junk~
+ShD  Moth-eaten sandals~
+Desc Moth-eaten sandals lie here.~
+Wear -1
+Lev  39
+Cost 596934
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 39.
+Quality: junk; made for a warrior.
+Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831997000.
 ~
 End
 
