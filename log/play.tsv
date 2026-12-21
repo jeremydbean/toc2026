@@ -36075,3 +36075,30 @@
 1797842753	cmd	DaBotTwo	43	40095	dungeon.are	standing	60	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
 1797842753	cmd	DaBotTwo	43	40095	dungeon.are	standing	60	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
 1797842753	cmd	DaBotTwo	43	40096	dungeon.are	standing	60	0	-	north		A collapsed ossuary //   The air is cold and smells of wet stone and old incense.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797842760	cmd	DaBotTwo	43	40096	dungeon.are	standing	51	0	-	kill	foe	The Death knight parries your attack. // The Death knight dodges your attack. // Your slash wounds the Death knight.	-	-
+1797842763	cmd	DaBotTwo	43	40096	dungeon.are	fighting	48	0	fight	kill	foe	You do the best you can!	-	-
+1797842763	cmd	DaBotTwo	43	40096	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797842765	cmd	DaBotTwo	43	40096	dungeon.are	fighting	79	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842768	cmd	DaBotTwo	43	40096	dungeon.are	fighting	79	0	fight	kick		Your kick hits the Death knight.	-	-
+1797842771	cmd	DaBotTwo	43	40096	dungeon.are	fighting	80	0	fight	kick		Your kick grazes the Death knight.	-	-
+1797842774	cmd	DaBotTwo	43	40096	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the Death knight.	-	-
+1797842777	cmd	DaBotTwo	43	40096	dungeon.are	fighting	75	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842781	cmd	DaBotTwo	43	40096	dungeon.are	fighting	76	0	fight	kick		Your kick grazes the Death knight.	-	-
+1797842784	cmd	DaBotTwo	43	40096	dungeon.are	fighting	76	0	fight	kick		Your kick scratches the Death knight.	-	-
+1797842787	cmd	DaBotTwo	43	40096	dungeon.are	fighting	74	0	fight	kick		Your kick scratches the Death knight.	-	-
+1797842787	skill	DaBotTwo	43	40096	dungeon.are	shield block	84	85	success	(violence)
+1797842790	cmd	DaBotTwo	43	40096	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842793	cmd	DaBotTwo	43	40096	dungeon.are	fighting	74	0	fight	kick		Your kick wounds the Death knight.	-	-
+1797842796	cmd	DaBotTwo	43	40096	dungeon.are	fighting	74	0	fight	kick		Your kick hits the Death knight.	-	-
+1797842796	coin	DaBotTwo	43	40096	dungeon.are	+1	loot	autoloot	corpse of the Death knight	8800627928
+1797842796	coin	DaBotTwo	43	40096	dungeon.are	+78	loot	(violence)	corpse of the Death knight	8800628006
+1797842799	cmd	DaBotTwo	43	40096	dungeon.are	standing	74	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 42 (4/21 cleared), 217 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Corran Ashfell Lord of the Low Vaults: 	-	+
+1797842800	cmd	DaBotTwo	43	40097	dungeon.are	standing	74	0	-	east		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797842801	cmd	DaBotTwo	43	40097	dungeon.are	standing	74	0	-	kill	foe	Your slash DISEMBOWELS a champion wraith! // A champion wraith dodges your attack. // A champion wraith dodges your attack.	-	+
+1797842804	cmd	DaBotTwo	43	40097	dungeon.are	fighting	72	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842806	cmd	DaBotTwo	43	40097	dungeon.are	fighting	69	0	fight	kick		Your kick hits a champion wraith.	-	-
+1797842809	cmd	DaBotTwo	43	40097	dungeon.are	fighting	69	0	fight	kick		Your kick hits a champion wraith.	-	-
+1797842812	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	kick		Your kick injures a champion wraith.	-	-
+1797842815	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842818	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	kick		Your kick devastates a champion wraith!	-	-
+1797842821	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
