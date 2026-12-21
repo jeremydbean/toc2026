@@ -37083,3 +37083,34 @@
 1797846732	cmd	DaBotTwo	46	40073	dungeon.are	standing	61	0	-	west		A corridor that goes on too long //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
 1797846733	cmd	DaBotTwo	46	40073	dungeon.are	standing	62	0	-	kill	foe	Your slash mauls the lost soul. // The lost soul parries your attack. // The lost soul parries your attack.	-	+
 1797846736	cmd	DaBotTwo	46	40073	dungeon.are	fighting	60	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797846739	cmd	DaBotTwo	46	40073	dungeon.are	fighting	60	0	fight	sweep		You sweep your weapon round at every foe! // The lost soul dodges your attack.	-	-
+1797846744	cmd	DaBotTwo	46	40073	dungeon.are	fighting	61	0	fight	headsman		The lost soul is not weak enough yet for the headsman's blow.	-	-
+1797846745	cmd	DaBotTwo	46	40073	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797846747	cmd	DaBotTwo	46	40073	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797846750	cmd	DaBotTwo	46	40073	dungeon.are	fighting	61	0	fight	sweep		You sweep your weapon round at every foe! // The lost soul dodges your attack.	-	-
+1797846756	got	DaBotTwo	46	40073	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of the lost soul
+1797846756	coin	DaBotTwo	46	40073	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8819929276
+1797846756	coin	DaBotTwo	46	40073	dungeon.are	+90	loot	headsman	corpse of the lost soul	8819929366
+1797846756	cmd	DaBotTwo	46	40073	dungeon.are	fighting	57	1	fight	headsman		You raise your weapon high over the lost soul... // Your headsman's blow ^^^ DESTROYS ^^^ the lost soul! // The lost soul is DEAD!!	-	+
+1797846759	cmd	DaBotTwo	46	40073	dungeon.are	standing	57	0	-	kick		You aren't fighting anyone.	-	-
+1797846759	cmd	DaBotTwo	46	40073	dungeon.are	standing	57	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (8/16 cleared), 205 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3929 experience, 203 quest points.	-	+
+1797846759	cmd	DaBotTwo	46	40073	dungeon.are	standing	57	0	-	unlock	north	*Click*	-	-
+1797846760	cmd	DaBotTwo	46	40073	dungeon.are	standing	57	0	-	open	north	Ok.	-	-
+1797846760	cmd	DaBotTwo	46	40080	dungeon.are	standing	57	0	-	north		A sealed starvault //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.  An	-	+
+1797846760	cmd	DaBotTwo	46	40080	dungeon.are	standing	57	0	-	open	north	I see no door north here.	-	-
+1797846760	cmd	DaBotTwo	46	40080	dungeon.are	standing	57	0	-	north		Alas, you cannot go that way.	-	-
+1797846761	cmd	DaBotTwo	46	40080	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1797846761	cmd	DaBotTwo	46	40080	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1797846762	got	DaBotTwo	46	40080	dungeon.are	39826	sandals of the Boar	armor	45	1377540	get	an iron-bound chest
+1797846762	coin	DaBotTwo	46	40080	dungeon.are	+2060000	loot	get	an iron-bound chest	8821989366
+1797846762	cmd	DaBotTwo	46	40080	dungeon.are	standing	57	0	-	get	all chest	You get sandals of the Boar from an iron-bound chest. // Not an upgrade: -2% damage per round over Ashstride boots. // You get 206 gold coins from an iron-bound chest.	-	-
+1797846763	cmd	DaBotTwo	46	40073	dungeon.are	standing	57	0	-	south		A corridor that goes on too long //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1797846765	cmd	DaBotTwo	46	40067	dungeon.are	standing	57	0	-	east		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797846766	cmd	DaBotTwo	46	40063	dungeon.are	standing	57	0	-	south		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1797846767	cmd	DaBotTwo	46	40060	dungeon.are	standing	57	0	-	south		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.  The way you	-	+
+1797846769	cmd	DaBotTwo	46	40064	dungeon.are	standing	57	0	-	south		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.	-	+
+1797846770	cmd	DaBotTwo	46	40064	dungeon.are	standing	57	0	-	kill	foe	A Night Gaunt dodges your attack. // Your slash DISEMBOWELS A Night Gaunt! // Your slash decimates A Night Gaunt!	-	+
+1797846773	cmd	DaBotTwo	46	40064	dungeon.are	fighting	58	0	fight	headsman		A Night Gaunt is not weak enough yet for the headsman's blow.	-	-
+1797846775	cmd	DaBotTwo	46	40064	dungeon.are	fighting	58	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797846781	cmd	DaBotTwo	46	40064	dungeon.are	fighting	58	0	fight	kick		Your kick devastates A Night Gaunt!	-	-
+1797846784	cmd	DaBotTwo	46	40064	dungeon.are	fighting	58	0	fight	kick		Your kick hits A Night Gaunt.	-	-
