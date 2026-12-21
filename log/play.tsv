@@ -59207,3 +59207,27 @@
 1797820039	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
 1797820039	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797820039	area	DaBotTwo	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	29	walkto
+1797820044	spotted	DaBotTwo	19	4207	dresden_xmas.are	1350	herb	51	a piece of kelp	31999	6	scatter	arrive
+1797820045	passed	DaBotTwo	19	4208	dresden_xmas.are	1350	herb	51	a piece of kelp	32000	1	6	scatter	4207	left
+1797820046	coin	DaBotTwo	19	4208	dresden_xmas.are	-750000	spent	heal	-	8729025229
+1797820046	cmd	DaBotTwo	19	4208	dresden_xmas.are	standing	63	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797820050	cmd	DaBotTwo	19	4207	dresden_xmas.are	standing	63	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797820051	cmd	DaBotTwo	19	4202	dresden_xmas.are	standing	63	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797820052	cmd	DaBotTwo	19	4201	dresden_xmas.are	standing	63	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797820053	cmd	DaBotTwo	19	2427	dresden_xmas.are	standing	63	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797820055	cmd	DaBotTwo	19	2404	dresden_xmas.are	standing	63	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797820056	cmd	DaBotTwo	19	2401	dresden_xmas.are	standing	63	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797820057	cmd	DaBotTwo	19	4649	dresden_xmas.are	standing	63	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797820059	area	DaBotTwo	19	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797820059	cmd	DaBotTwo	19	39800	dungeon.are	standing	63	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797820060	cmd	DaBotTwo	19	40164	dungeon.are	standing	63	0	-	dungeon	return	You step back through your portal. // A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  The air	-	+
+1797820063	cmd	DaBotTwo	19	40164	dungeon.are	standing	63	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797820065	cmd	DaBotTwo	19	40164	dungeon.are	fighting	63	0	fight	kill	foe	You do the best you can!	-	-
+1797820066	cmd	DaBotTwo	19	40164	dungeon.are	fighting	63	0	fight	kick		Your kick scratches the african pit adder.	-	-
+1797820069	cmd	DaBotTwo	19	40164	dungeon.are	fighting	63	0	fight	kick		Your kick grazes the african pit adder.	-	-
+1797820072	cmd	DaBotTwo	19	40164	dungeon.are	fighting	62	0	fight	kick		Your kick scratches the african pit adder.	-	-
+1797820075	cmd	DaBotTwo	19	40164	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the african pit adder.	-	-
+1797820078	cmd	DaBotTwo	19	40164	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the african pit adder.	-	-
+1797820081	cmd	DaBotTwo	19	40164	dungeon.are	fighting	60	0	fight	kick		Your kick misses the african pit adder.	-	-
+1797820082	coin	DaBotTwo	19	40164	dungeon.are	+1	loot	autoloot	corpse of the african pit adder	8729025230
+1797820082	coin	DaBotTwo	19	40164	dungeon.are	+34	loot	(violence)	corpse of the african pit adder	8729025264
