@@ -58480,3 +58480,24 @@
 1797819020	item	DaBotTwo	16	40024	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797819021	cmd	DaBotTwo	16	40024	dungeon.are	standing	83	0	-	kill	foe	Your slash hits Skarn the Silent. // Your slash injures Skarn the Silent. // Your slash grazes Skarn the Silent.	-	+
 1797819023	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick hits Skarn the Silent.	-	-
+1797819026	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick scratches Skarn the Silent.	-	-
+1797819029	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick misses Skarn the Silent.	-	-
+1797819032	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick misses Skarn the Silent.	-	-
+1797819034	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick scratches Skarn the Silent.	-	-
+1797819037	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick grazes Skarn the Silent.	-	-
+1797819040	skill	DaBotTwo	16	40024	dungeon.are	kick	86	87	success	kick
+1797819040	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick scratches Skarn the Silent. // You have become better at kick!	-	-
+1797819043	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick misses Skarn the Silent.	-	-
+1797819046	cmd	DaBotTwo	16	40024	dungeon.are	fighting	82	0	fight	kick		Your kick grazes Skarn the Silent.	-	-
+1797819049	cmd	DaBotTwo	16	40024	dungeon.are	fighting	81	0	fight	kick		Your kick hits Skarn the Silent.	-	-
+1797819052	cmd	DaBotTwo	16	40024	dungeon.are	fighting	80	0	fight	time		It is 4 o'clock pm, Day of Freedom, 18th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 02:10:52 2026	-	+
+1797819052	cmd	DaBotTwo	16	40024	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Skarn the Silent.	-	-
+1797819055	cmd	DaBotTwo	16	40024	dungeon.are	fighting	80	0	fight	kick		Your kick grazes Skarn the Silent.	-	-
+1797819058	cmd	DaBotTwo	16	40024	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Skarn the Silent.	-	-
+1797819061	cmd	DaBotTwo	16	40024	dungeon.are	fighting	79	0	fight	kick		Your kick grazes Skarn the Silent.	-	-
+1797819064	got	DaBotTwo	16	40024	dungeon.are	39900	a chipped ruby	treasure	1	1	kick	-
+1797819064	got	DaBotTwo	16	40024	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Skarn the Silent
+1797819064	got	DaBotTwo	16	40024	dungeon.are	39827	Champion's gloves	armor	16	163328	autoloot	corpse of Skarn the Silent
+1797819064	coin	DaBotTwo	16	40024	dungeon.are	+2	loot	autoloot	corpse of Skarn the Silent	8726213182
+1797819064	coin	DaBotTwo	16	40024	dungeon.are	+30	loot	kick	corpse of Skarn the Silent	8726213212
+1797819064	cmd	DaBotTwo	16	40024	dungeon.are	fighting	79	2	fight	kick		Your kick scratches Skarn the Silent. // Skarn the Silent is DEAD!! // You receive 210 experience points.	-	+
