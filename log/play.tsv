@@ -46596,3 +46596,24 @@
 1797878461	cmd	DaBotTwo	6	30402	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a stalfos.	-	-
 1797878463	coin	DaBotTwo	6	30402	hyrule.are	+6	loot	autoloot	corpse of a stalfos	9405010900
 1797878463	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	(violence)	corpse of a stalfos	9405010908
+1797878465	cmd	DaBotTwo	6	30402	hyrule.are	standing	97	0	-	get	key	Small: you can't carry that many items.	-	-
+1797878466	cmd	DaBotTwo	6	30402	hyrule.are	standing	97	0	-	get	key	Small: you can't carry that many items.	-	-
+1797878466	cmd	DaBotTwo	6	30402	hyrule.are	standing	97	0	-	wear	all	You must be level 8 to use a quiver of arrows. // You must be level 53 to use a draught of deep healing. // You must be level 53 to use Plain sleeves.	-	+
+1797878466	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797878467	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1797878467	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	open	north	It's locked.	-	-
+1797878467	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	north		The door is closed.	-	-
+1797878468	got	DaBotTwo	6	30401	hyrule.are	30227	a small key	key	1	0	load	-
+1797878468	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	load	obj 30227	You create a small key.	-	-
+1797878468	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797878468	cmd	DaBotTwo	6	30401	hyrule.are	standing	97	0	-	open	north	Ok.	-	-
+1797878468	cmd	DaBotTwo	6	30403	hyrule.are	standing	97	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1797878469	cmd	DaBotTwo	6	30405	hyrule.are	standing	97	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1797878470	cmd	DaBotTwo	6	30405	hyrule.are	standing	97	0	-	kill	stalfos	Your slash scratches a stalfos. // Your slash scratches a stalfos. // Your slash misses a stalfos.	-	+
+1797878473	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878475	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878478	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878479	moved	-	0	0	-	1613	herb	42	a marjoram plant	86413	0	8317	marsh.are	20112	prison.are
+1797878479	moved	-	0	0	-	1612	herb	51	a piece of kelp	86413	0	8312	marsh.are	7782	ultima.are
+1797878481	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878484	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a stalfos.	-	-
