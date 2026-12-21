@@ -33257,3 +33257,21 @@
 1797827971	cmd	DaBotTwo	35	40013	dungeon.are	standing	98	0	-	kill	foe	Your slash hits the captain. // The captain parries your attack. // Your slash wounds the captain.	-	-
 1797827974	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell grazes the captain.	-	-
 1797827977	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell scratches the captain.	-	-
+1797827979	skill	DaBotTwo	35	40013	dungeon.are	cause light	76	78	mistake	cast
+1797827979	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	You lost your concentration. // You learn from your mistakes, and your cause light skill improves.	-	-
+1797827983	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell grazes the captain.	-	-
+1797827986	skill	DaBotTwo	35	40013	dungeon.are	cause light	78	79	success	cast
+1797827986	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell grazes the captain. // You have become better at cause light!	-	-
+1797827989	cmd	DaBotTwo	35	40013	dungeon.are	fighting	99	0	fight	cast	'cause light'	Your spell injures the captain.	-	-
+1797827992	cmd	DaBotTwo	35	40013	dungeon.are	fighting	99	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1797827995	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell hits the captain.	-	-
+1797827999	cmd	DaBotTwo	35	40013	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell grazes the captain.	-	-
+1797827999	got	DaBotTwo	35	40013	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the captain
+1797827999	got	DaBotTwo	35	40013	dungeon.are	39826	Sturdy sabatons	armor	35	535710	autoloot	corpse of the captain
+1797827999	coin	DaBotTwo	35	40013	dungeon.are	+1	loot	autoloot	corpse of the captain	8771637360
+1797827999	coin	DaBotTwo	35	40013	dungeon.are	+64	loot	(violence)	corpse of the captain	8771637424
+1797828002	cmd	DaBotTwo	35	40013	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 35 (6/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 600 experience, 0 quest points.	-	+
+1797828002	item	DaBotTwo	35	40013	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797828002	cmd	DaBotTwo	35	40013	dungeon.are	standing	98	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1797828002	cmd	DaBotTwo	35	40013	dungeon.are	standing	100	0	-	open	gift	I see no gift here.	-	-
+1797828003	cmd	DaBotTwo	35	40013	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
