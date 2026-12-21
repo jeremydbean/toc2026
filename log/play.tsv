@@ -42972,3 +42972,23 @@
 1797868543	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1656 (283 of the 300 a day allows earned today).  Bou	-	+
 1797868544	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	30	-	dungeon	start	Found for you: Plain armguards. // Not an upgrade: -1% damage per round over Keen vambraces of Draga. // Hollis Vane unlocks the grille.  "Vault of the Jade Serpent," he says.	-	+
 1797868547	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797868552	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	look		The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  The	-	+
+1797868552	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797868553	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The stones here are carved with a calendar that ends in a picture	-	+
+1797868554	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797868555	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike === OBLITERATES === A Prism Cat!	-	-
+1797868558	cmd	DaBotTwo	53	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike scratches A Prism Cat.	-	-
+1797868561	cmd	DaBotTwo	53	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims A Prism Cat!	-	-
+1797868564	cmd	DaBotTwo	53	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike devastates A Prism Cat!	-	-
+1797868567	cmd	DaBotTwo	53	40001	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === A Prism Cat!	-	-
+1797868570	cmd	DaBotTwo	53	40001	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797868573	cmd	DaBotTwo	53	40001	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike grazes A Prism Cat.	-	-
+1797868576	cmd	DaBotTwo	53	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS A Prism Cat!	-	-
+1797868579	coin	DaBotTwo	53	40001	dungeon.are	+1	loot	autoloot	corpse of A Prism Cat	9180202850
+1797868579	coin	DaBotTwo	53	40001	dungeon.are	+102	loot	cast	corpse of A Prism Cat	9180202952
+1797868579	cmd	DaBotTwo	53	40001	dungeon.are	fighting	100	1	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ A Prism Cat! // A Prism Cat is DEAD!! // You receive 100 experience points.	-	+
+1797868580	moved	-	0	0	-	896	component	84	a vial of froghemoth saliva	86481	0	2463	dresden_xmas.are	24002	faerie.are
+1797868582	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (1/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797868582	cmd	DaBotTwo	53	40024	dungeon.are	standing	100	0	-	north		A Healing Room //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1797868582	cmd	DaBotTwo	53	40023	dungeon.are	standing	100	0	-	north		A vine-choked corridor //   The air is hot, wet and loud with the drone of insects.  Thick vines hang // from the ceiling, and some of them are moving.	-	+
+1797868583	cmd	DaBotTwo	53	40023	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** A towering, black scaled demon!	-	-
