@@ -45500,3 +45500,34 @@
 1797876429	cmd	DaBotTwo	53	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797876430	cmd	DaBotTwo	53	40222	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797876433	cmd	DaBotTwo	53	40222	dungeon.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
+1797876438	cmd	DaBotTwo	53	40222	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1797876438	cmd	DaBotTwo	53	40222	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1797876438	cmd	DaBotTwo	53	40243	dungeon.are	standing	100	0	-	east		A sealed hoard-hole //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.  A chest sits on a ledge,	-	+
+1797876439	cmd	DaBotTwo	53	40243	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1797876440	cmd	DaBotTwo	53	40243	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1797876440	got	DaBotTwo	53	40243	dungeon.are	39820	a Cracked war axe	weapon	53	14331306	get	an iron-bound chest
+1797876440	coin	DaBotTwo	53	40243	dungeon.are	+42990000	loot	get	an iron-bound chest	9426967892
+1797876440	cmd	DaBotTwo	53	40243	dungeon.are	standing	100	0	-	get	all chest	You get a Cracked war axe from an iron-bound chest. // Not an upgrade: -60% damage per round over a Cracked longsword. // You get 4299 gold coins from an iron-bound chest.	-	-
+1797876441	cmd	DaBotTwo	53	40222	dungeon.are	standing	100	0	-	west		A Healing Room //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.  This is a healing room.  Nothing	-	+
+1797876442	cmd	DaBotTwo	53	40223	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.  A faint draught stirs along one	-	+
+1797876444	cmd	DaBotTwo	53	40224	dungeon.are	standing	100	0	-	east		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  The rock // sweats, and the air tastes of iron and earth.  The ledge here is undercut	-	+
+1797876445	cmd	DaBotTwo	53	40225	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A den strewn with gnawed bones	-	+
+1797876447	cmd	DaBotTwo	53	40226	dungeon.are	standing	99	0	-	east		A den strewn with gnawed bones //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1797876448	cmd	DaBotTwo	53	40226	dungeon.are	standing	89	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797876451	cmd	DaBotTwo	53	40226	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** An iron golem!	-	-
+1797876453	cmd	DaBotTwo	53	40226	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** An iron golem!	-	-
+1797876456	cmd	DaBotTwo	53	40226	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS An iron golem!	-	-
+1797876460	cmd	DaBotTwo	53	40226	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike wounds An iron golem.	-	-
+1797876463	got	DaBotTwo	53	40226	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of An iron golem
+1797876463	coin	DaBotTwo	53	40226	dungeon.are	+1	loot	autoloot	corpse of An iron golem	9426967893
+1797876463	coin	DaBotTwo	53	40226	dungeon.are	+102	loot	cast	corpse of An iron golem	9426967995
+1797876463	cmd	DaBotTwo	53	40226	dungeon.are	fighting	92	1	fight	cast	'flamestrike'	Your flamestrike injures An iron golem. // An iron golem is DEAD!! // You receive 100 experience points.	-	+
+1797876466	cmd	DaBotTwo	53	40226	dungeon.are	standing	92	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 53 (5/24 cleared), 184 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797876466	cmd	DaBotTwo	53	40226	dungeon.are	standing	92	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797876466	cmd	DaBotTwo	53	40226	dungeon.are	standing	92	0	-	cast	'bless'	You lost your concentration.	-	-
+1797876471	cmd	DaBotTwo	53	40227	dungeon.are	standing	92	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797876472	cmd	DaBotTwo	53	40227	dungeon.are	standing	92	0	-	cast	'cause critical' foe	Your spell DISMEMBERS The nasty, old troll!	-	-
+1797876475	cmd	DaBotTwo	53	40227	dungeon.are	fighting	92	0	fight	cast	'cause critical'	Your spell MANGLES The nasty, old troll!	-	-
+1797876478	cmd	DaBotTwo	53	40227	dungeon.are	fighting	93	0	fight	cast	'cause critical'	Your spell devastates The nasty, old troll!	-	-
+1797876480	cmd	DaBotTwo	53	40227	dungeon.are	fighting	93	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797876484	cmd	DaBotTwo	53	40227	dungeon.are	fighting	94	0	fight	cast	'cause critical'	You lost your concentration.	-	-
