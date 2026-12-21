@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797888010
+LogO 1797888085
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 286788
+Plyd 286863
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 250 201 29
-MeleeRatio 1458 201
+SkillDamage 194 204 29
+MeleeRatio 1432 204
 Scro 22
 Room 39800
 Dungeon 190 1797888056 20808 491 577
@@ -86,10 +86,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  462 527 14 1120 41 324
+HMV  463 527 7 1120 19 324
 NewGold 83
 NewPlat 9419
-NewCopp 1175
+NewCopp 1347
 NewSilv 39
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4160
+AchKills 4163
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -195,7 +195,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 53
 AchCount dungeon-runs 55
-AchCount dungeon-floors 139
+AchCount dungeon-floors 140
 AchCount dungeon-bosses 55
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 3
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797888010
+LastOut  1797888085
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -217,8 +217,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6516
-Exp  58412
+QuestPnts 6668
+Exp  58850
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -255,8 +255,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  -989
-Hit   10
-Dam   23
+Hit   14
+Dam   25
 ACs 2 2 2 2
 Attr 21 16 16 18 18 8
 AMod 5 10 11 6 11 0
@@ -382,10 +382,12 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'shield'  26  31 -20  17          0          0
-AffD 'armor'  26  19 -20  17          0          0
-AffD 'haste'   0  43   1   2    2097152          0
-AffD 'sanctuary'  13  43   0   0        128          0
+AffD 'bless'  29   9   2  19          0          0
+AffD 'bless'  29   9   4  18          0          0
+AffD 'shield'  26  30 -20  17          0          0
+AffD 'armor'  26  18 -20  17          0          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'  12  59   0   0        128          0
 End
 
 #O
@@ -2524,6 +2526,24 @@ Val  4 4 4 4 0
 ExDe fine gauntlets common provenance~ Fine gauntlets, item level 29.
 Quality: common; made for a necromancer.
 Found by DaBotTwo on floor 2 of The Hollow Deeps (run 190), 2026-12-21; serial 1797887951000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name frayed amulet junk~
+ShD  a Frayed amulet~
+Desc A Frayed amulet lies here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe frayed amulet junk provenance~ a Frayed amulet, item level 29.
+Quality: junk; made for a necromancer.
+Found by DaBotTwo on floor 2 of The Hollow Deeps (run 190), 2026-12-21; serial 1797888017000.
 ~
 End
 
