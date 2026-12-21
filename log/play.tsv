@@ -56449,3 +56449,14 @@
 1797895593	laid	-	0	0	-	1146	component	77	a vial of medusa eye fluid	1543	gnome.are	scatter
 1797895594	cmd	DaBotTwo	18	30449	hyrule.are	fighting	31	0	fight	cast	'cure critical'	You lost your concentration.	-	-
 1797895597	cmd	DaBotTwo	18	30449	hyrule.are	fighting	20	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895600	cmd	DaBotTwo	18	30449	hyrule.are	fighting	19	0	fight	time		It is 7 o'clock pm, Day of the Bull, 1st the Month of Nature. // TOC started up at Mon Dec 21 22:17:47 2026 // The system time is Mon Dec 21 23:26:40 2026	-	+
+1797895600	cmd	DaBotTwo	18	30449	hyrule.are	fighting	19	0	fight	cast	'cure critical'	You lost your concentration.	-	-
+1797895603	cmd	DaBotTwo	18	30449	hyrule.are	fighting	19	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797895605	cmd	DaBotTwo	18	30449	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797895607	cmd	DaBotTwo	18	30449	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797895609	cmd	DaBotTwo	18	30449	hyrule.are	fighting	6	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797895611	cmd	DaBotTwo	18	30449	hyrule.are	fighting	6	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797895612	death	DaBotTwo	18	30449	hyrule.are	mob 30305 Manhandla	killer_lvl=23 last=20 pound hp_before=-2 from=30305 age=0s big=20 pound from=30305 age=0s max_hp=296 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=41 burst_secs=0 cause=(violence)
+1797895612	area	DaBotTwo	18	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	2323	death
+1797895615	cmd	DaBotTwo	18	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797895616	cmd	DaBotTwo	18	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-

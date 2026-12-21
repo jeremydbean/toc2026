@@ -1095,3 +1095,5 @@
 1797895435	got	DaBotTwo	18	2	W	30449	L3	obj=30584 obj_name=the_Manhandla_bloom-whip type=weapon obj_level=20 how=autoloot from=corpse_of_Manhandla
 1797895435	got	DaBotTwo	18	2	W	30449	L3	obj=30593 obj_name=the_Manji's_Heart_Container type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
 1797895526	engage	DaBotTwo	18	2	W	30449	L3	foe=30305 foe_name=Manhandla foe_hp=100 foe_max=627 party=1 levels=18 classes=W hps=100 buffs=-
+1797895612	death	DaBotTwo	18	2	W	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=3 secs=86 how=mob foe_hit=19 foe_max=627
+1797895612	leave	DaBotTwo	18	2	W	30449	L3	to=out how=death secs=2315 hp=-9
