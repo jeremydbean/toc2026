@@ -58561,3 +58561,25 @@
 1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
 1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
 1797819136	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	kick		Your kick scratches the cryohydra.	-	-
+1797819140	cmd	DaBotTwo	17	40036	dungeon.are	fighting	62	0	fight	kick		Your kick misses the cryohydra.	-	-
+1797819142	coin	DaBotTwo	17	40036	dungeon.are	+1	loot	autoloot	corpse of the cryohydra	8726213354
+1797819142	coin	DaBotTwo	17	40036	dungeon.are	+30	loot	(violence)	corpse of the cryohydra	8726213384
+1797819143	cmd	DaBotTwo	17	40036	dungeon.are	standing	62	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (6/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2813 experience, 145 quest points.	-	+
+1797819144	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	west		A drift-choked corridor //   The floor is a sheet of black ice, treacherous underfoot.  Icicles as // long as spears hang from the ceiling.	-	+
+1797819145	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	kill	foe	An undead giant dodges your attack. // Your slash scratches an undead giant. // Your slash hits an undead giant.	-	+
+1797819148	cmd	DaBotTwo	17	40037	dungeon.are	fighting	62	0	fight	kick		Your kick misses an undead giant.	-	-
+1797819150	cmd	DaBotTwo	17	40037	dungeon.are	fighting	60	0	fight	kick		Your kick scratches an undead giant.	-	-
+1797819151	got	DaBotTwo	17	40037	dungeon.are	39834	a Battleworn pendant	armor	17	86768	autoloot	corpse of an undead giant
+1797819151	coin	DaBotTwo	17	40037	dungeon.are	+1	loot	autoloot	corpse of an undead giant	8726213385
+1797819151	coin	DaBotTwo	17	40037	dungeon.are	+30	loot	(violence)	corpse of an undead giant	8726213415
+1797819153	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 16 (7/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2913 experience, 145 quest points.	-	+
+1797819154	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819155	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	unlock	north	*Click*	-	-
+1797819155	cmd	DaBotTwo	17	40037	dungeon.are	standing	62	0	-	open	north	Ok.	-	-
+1797819155	cmd	DaBotTwo	17	40054	dungeon.are	standing	62	0	-	north		A sealed ice vault //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.  An iron-bound chest	-	+
+1797819156	cmd	DaBotTwo	17	40054	dungeon.are	standing	62	0	-	unlock	chest	*Click*	-	-
+1797819157	cmd	DaBotTwo	17	40054	dungeon.are	standing	62	0	-	open	chest	Ok.	-	-
+1797819157	got	DaBotTwo	17	40054	dungeon.are	39911	a flawed emerald	treasure	6	1224	get	an iron-bound chest
+1797819157	got	DaBotTwo	17	40054	dungeon.are	39829	a shield of Branani	armor	16	163328	get	an iron-bound chest
+1797819157	coin	DaBotTwo	17	40054	dungeon.are	+244900	loot	get	an iron-bound chest	8726458315
+1797819157	cmd	DaBotTwo	17	40054	dungeon.are	standing	62	0	-	get	all chest	You get a flawed emerald from an iron-bound chest. // You get a shield of Branani from an iron-bound chest. // Not an upgrade: -7% damage per round over Mirewall, a kite shield.	-	+
