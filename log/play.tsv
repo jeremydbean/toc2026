@@ -39736,3 +39736,33 @@
 1797856919	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	dungeon	return	You are not in a dungeon.	-	-
 1797856921	cmd	DaBotTwo	51	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1610 (237 of the 300 a day allows earned today).  Bou	-	+
 1797856923	cmd	DaBotTwo	51	40000	dungeon.are	standing	100	13	-	dungeon	start	Found for you: a Rusted war axe. // Not an upgrade: -62% damage per round over a Plain broadsword. // Found for you: Fine sandals.	-	+
+1797856926	cmd	DaBotTwo	51	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797856927	cmd	DaBotTwo	51	40001	dungeon.are	standing	100	0	-	south		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  This is	-	+
+1797856929	cmd	DaBotTwo	51	40001	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797856930	cmd	DaBotTwo	51	40002	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797856932	cmd	DaBotTwo	51	40002	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	You lost your concentration. // You dodge The pirate's attack.	-	-
+1797856934	cmd	DaBotTwo	51	40002	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The pirate!	-	-
+1797856937	cmd	DaBotTwo	51	40002	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The pirate!	-	-
+1797856940	cmd	DaBotTwo	51	40002	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike grazes The pirate.	-	-
+1797856944	cmd	DaBotTwo	51	40002	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike maims The pirate!	-	-
+1797856945	coin	DaBotTwo	51	40002	dungeon.are	+1	loot	autoloot	corpse of The pirate	8931732880
+1797856945	coin	DaBotTwo	51	40002	dungeon.are	+98	loot	(violence)	corpse of The pirate	8931732978
+1797856948	cmd	DaBotTwo	51	40002	dungeon.are	standing	98	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 51 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 118 experience, 0 quest points.	-	+
+1797856949	cmd	DaBotTwo	51	40003	dungeon.are	standing	98	0	-	east		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797856949	cmd	DaBotTwo	51	40003	dungeon.are	standing	98	0	-	east		Alas, you cannot go that way.	-	-
+1797856950	cmd	DaBotTwo	51	40003	dungeon.are	standing	98	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ the warrior-woman!	-	-
+1797856953	cmd	DaBotTwo	51	40003	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the warrior-woman!	-	-
+1797856956	cmd	DaBotTwo	51	40003	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike scratches the warrior-woman.	-	-
+1797856958	cmd	DaBotTwo	51	40003	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS the warrior-woman!	-	-
+1797856961	cmd	DaBotTwo	51	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the warrior-woman!	-	-
+1797856963	got	DaBotTwo	51	40003	dungeon.are	39833	an Arcane band	armor	51	27581004	autoloot	corpse of the warrior-woman
+1797856963	coin	DaBotTwo	51	40003	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	8931732979
+1797856963	coin	DaBotTwo	51	40003	dungeon.are	+94	loot	(violence)	corpse of the warrior-woman	8931733073
+1797856964	cmd	DaBotTwo	51	40003	dungeon.are	standing	99	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 51 (2/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 218 experience, 0 quest points.	-	+
+1797856964	got	DaBotTwo	51	40003	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797856964	cmd	DaBotTwo	51	40003	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1797856965	cmd	DaBotTwo	51	40004	dungeon.are	standing	99	0	-	north		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797856967	cmd	DaBotTwo	51	40005	dungeon.are	standing	89	0	-	east		A kennel of iron cages //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1797856968	cmd	DaBotTwo	51	40005	dungeon.are	standing	79	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry a goblin captain's attack.	-	-
+1797856971	cmd	DaBotTwo	51	40005	dungeon.are	fighting	80	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a goblin captain!	-	-
+1797856973	cmd	DaBotTwo	51	40005	dungeon.are	fighting	81	0	fight	cast	'flamestrike'	Your flamestrike grazes a goblin captain.	-	-
