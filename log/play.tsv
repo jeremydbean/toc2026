@@ -52319,3 +52319,48 @@
 1797886962	cmd	DaBotTwo	28	40169	dungeon.are	fighting	91	0	fight	kick		Your kick scratches Ilsabet the Barred Way.	-	-
 1797886965	cmd	DaBotTwo	28	40169	dungeon.are	fighting	92	0	fight	kick		Your kick injures Ilsabet the Barred Way.	-	-
 1797886968	cmd	DaBotTwo	28	40169	dungeon.are	fighting	93	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797886973	cmd	DaBotTwo	28	40169	dungeon.are	fighting	93	0	fight	kick		Your kick injures Ilsabet the Barred Way.	-	-
+1797886976	cmd	DaBotTwo	28	40169	dungeon.are	fighting	94	0	fight	cast	'lightning bolt'	Your lightning bolt MUTILATES Ilsabet the Barred Way!	-	-
+1797886979	cmd	DaBotTwo	28	40169	dungeon.are	fighting	94	0	fight	cast	'lightning bolt'	You don't have enough mana.	-	-
+1797886979	cmd	DaBotTwo	28	40169	dungeon.are	fighting	94	0	fight	cast	'lightning bolt'	You don't have enough mana.	-	-
+1797886979	cmd	DaBotTwo	28	40169	dungeon.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // Ilsabet the Barred Way parries your attack.	-	-
+1797886985	cmd	DaBotTwo	28	40169	dungeon.are	fighting	93	0	fight	kick		Your kick grazes Ilsabet the Barred Way.	-	-
+1797886988	cmd	DaBotTwo	28	40169	dungeon.are	fighting	91	0	fight	kick		Your kick wounds Ilsabet the Barred Way.	-	-
+1797886991	cmd	DaBotTwo	28	40169	dungeon.are	fighting	91	0	fight	kick		Your kick grazes Ilsabet the Barred Way.	-	-
+1797886993	got	DaBotTwo	28	40169	dungeon.are	39832	a Stout cuff	armor	28	571648	autoloot	corpse of Ilsabet the Barred Way
+1797886993	coin	DaBotTwo	28	40169	dungeon.are	+2	loot	autoloot	corpse of Ilsabet the Barred Way	9419726438
+1797886993	coin	DaBotTwo	28	40169	dungeon.are	+54	loot	(violence)	corpse of Ilsabet the Barred Way	9419726492
+1797886994	cmd	DaBotTwo	28	40169	dungeon.are	standing	90	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797886994	cmd	DaBotTwo	28	40169	dungeon.are	standing	90	0	-	dungeon		The Hollow Deeps, floor 1 of 4 at level 27 (6/16 cleared), 238 min left. // The stair down is right here: go DOWN. // This run: +0.4 levels (cap 0), 764 experience, 50 quest points.	-	+
+1797886994	cmd	DaBotTwo	28	40169	dungeon.are	standing	90	0	-	wear	'stout cuff'	You stop using a Stout cuff. // You wear a Stout cuff around your left wrist.	-	-
+1797886994	cmd	DaBotTwo	28	40169	dungeon.are	standing	90	0	-	wear	'stout cuff'	You stop using a Stout cuff. // You wear a Stout cuff around your left wrist.	-	-
+1797886995	cmd	DaBotTwo	28	40190	dungeon.are	standing	90	0	-	down		Found for you: Fine gauntlets. // Not an upgrade: -4% damage per round over Thorngrip gauntlets. // Found for you: a Battleworn cape.	-	+
+1797886996	cmd	DaBotTwo	28	40190	dungeon.are	standing	90	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797886998	cmd	DaBotTwo	28	40191	dungeon.are	standing	90	0	-	north		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.  This is a healing	-	+
+1797886999	cmd	DaBotTwo	28	40191	dungeon.are	standing	90	0	-	fill	skin spring	Your container is full.	-	-
+1797887000	cmd	DaBotTwo	28	40192	dungeon.are	standing	90	0	-	north		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.  The ledge here is undercut and the	-	+
+1797887001	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1797887005	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	compare	'stout cuff'	A) a Stout cuff -- Magic, item level 28 // B) Ashcuff, a cuff -- Rare, item level 17 (worn) //                        A            B	-	+
+1797887006	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 28 // B) Thorngrip gauntlets -- Rare, item level 17 (worn) //                        A            B	-	+
+1797887008	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	wear	upgrade	You stop using a Stout cuff. // You wear a Stout cuff around your left wrist. // You stop using a Stout cuff.	-	+
+1797887008	item	DaBotTwo	28	39800	dungeon.are	39832	a Stout cuff	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797887008	item	DaBotTwo	28	39800	dungeon.are	39827	Plain gauntlets	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797887008	coin	DaBotTwo	28	39800	dungeon.are	+857472	other	salvage	-	9420583964
+1797887008	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 85g 74s 72c.	-	-
+1797887009	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797887009	area	DaBotTwo	28	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	156	walkto
+1797887013	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=60 mobs_fought=11 secs=900
+1797887015	coin	DaBotTwo	28	4208	dresden_xmas.are	-750000	spent	heal	-	9419833964
+1797887015	cmd	DaBotTwo	28	4208	dresden_xmas.are	standing	89	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797887019	cmd	DaBotTwo	28	4207	dresden_xmas.are	standing	89	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797887021	cmd	DaBotTwo	28	4202	dresden_xmas.are	standing	89	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797887022	cmd	DaBotTwo	28	4201	dresden_xmas.are	standing	89	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797887023	cmd	DaBotTwo	28	2427	dresden_xmas.are	standing	89	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797887025	cmd	DaBotTwo	28	2404	dresden_xmas.are	standing	89	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797887026	cmd	DaBotTwo	28	2401	dresden_xmas.are	standing	89	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797887027	cmd	DaBotTwo	28	4649	dresden_xmas.are	standing	89	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797887029	area	DaBotTwo	28	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1797887029	cmd	DaBotTwo	28	39800	dungeon.are	standing	89	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797887030	cmd	DaBotTwo	28	40192	dungeon.are	standing	91	0	-	dungeon	return	You step back through your portal. // A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in	-	+
+1797887034	cmd	DaBotTwo	28	40192	dungeon.are	standing	91	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797887035	cmd	DaBotTwo	28	40192	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // A swamp troll parries your attack.	-	-
