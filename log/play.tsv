@@ -57560,3 +57560,76 @@
 1797817624	cmd	Alaric	57	2203	draconia.are	standing	92	0	-	south		Hallway //   This hallway seems to stretch on forever.  You notice a stairway in   // the distance. 	-	+
 1797817625	cmd	Alaric	57	2202	draconia.are	standing	92	0	-	south		The Foyer //   This is the entrance to the Tower.  The hallway continues to the north, // leading towards a staircase.  You notice a grim painting on the wall,  and 	-	+
 1797817625	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	south		The Tower Gates //   You are at the entrance to a tall tower.  Lightning flashes periodically and // it is raining.  You think it might be a good idea to turn back into the grove.	-	+
+1797817626	got	DaBotTwo	13	40196	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of the troll
+1797817626	coin	DaBotTwo	13	40196	dungeon.are	+1	loot	autoloot	corpse of the troll	8724822307
+1797817626	coin	DaBotTwo	13	40196	dungeon.are	+24	loot	kick	corpse of the troll	8724822331
+1797817626	cmd	DaBotTwo	13	40196	dungeon.are	fighting	67	1	fight	kick		Your kick grazes the troll. // The troll is DEAD!! // You receive 100 experience points.	-	+
+1797817626	area	Alaric	57	1304	htower.are	draconia.are	htower.are	117	east
+1797817626	spotted	Alaric	57	1304	htower.are	1335	herb	47	a sprig of saffron	30097	1	scatter	arrive
+1797817626	cmd	Alaric	57	1304	htower.are	standing	92	0	-	east		The Shadow Grove //   You are inside the shadow grove. Giant trees seem to glare at you // from all sides. The shadowy mist obscures most of your vision. Strange	-	+
+1797817629	passed	Alaric	57	1307	htower.are	1335	herb	47	a sprig of saffron	30100	3	1	scatter	1304	left
+1797817629	cmd	Alaric	57	1307	htower.are	standing	92	0	-	west		The Shadow Grove //   You are inside the shadow grove. Giant trees seem to glare at you // from all sides. The shadowy mist obscures most of your vision. Strange	-	+
+1797817629	cmd	DaBotTwo	13	40196	dungeon.are	standing	67	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (5/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1287 experience, 52 quest points.	-	+
+1797817629	cmd	DaBotTwo	13	40196	dungeon.are	standing	67	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817629	cmd	DaBotTwo	13	40197	dungeon.are	standing	67	0	-	north		A slime-slick passage //   The floor is soft and gives underfoot, like walking on a wet sponge.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797817630	cmd	Alaric	57	1307	htower.are	standing	92	0	-	exits		Obvious exits: // North - The Shadow Grove // East  - The Shadow Grove	-	+
+1797817631	cmd	Alaric	57	1309	htower.are	standing	92	0	-	north		The Shadow Grove //   You are inside the shadow grove. Giant trees seem to glare at you // from all sides. The shadowy mist obscures most of your vision. Strange	-	+
+1797817631	cmd	DaBotTwo	13	40197	dungeon.are	standing	67	0	-	kill	foe	Your slash scratches A drow guard. // A drow guard dodges your attack. // Your slash grazes A drow guard.	-	+
+1797817631	cmd	Alaric	57	1309	htower.are	standing	92	0	-	exits		Obvious exits: // North - The Shadow Grove // East  - The Shadow Grove	-	+
+1797817632	cmd	Alaric	57	1308	htower.are	standing	92	0	-	east		The Shadow Grove //   You are inside the shadow grove. Giant trees seem to glare at you // from all sides. The shadowy mist obscures most of your vision. Strange	-	+
+1797817633	cmd	Alaric	57	1308	htower.are	standing	92	0	-	exits		Obvious exits: // North - The Shadow Grove // East  - The Shadow Grove	-	+
+1797817633	cmd	DaBotTwo	13	40197	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A drow guard.	-	-
+1797817635	cmd	Alaric	57	1307	htower.are	standing	92	0	-	north		The Shadow Grove //   You are inside the shadow grove. Giant trees seem to glare at you // from all sides. The shadowy mist obscures most of your vision. Strange	-	+
+1797817635	cmd	Alaric	57	1307	htower.are	standing	92	0	-	exits		Obvious exits: // North - The Shadow Grove // East  - The Shadow Grove	-	+
+1797817636	cmd	DaBotTwo	13	40197	dungeon.are	fighting	67	0	fight	kick		Your kick grazes A drow guard.	-	-
+1797817637	cmd	Alaric	57	1304	htower.are	standing	92	0	-	south		The Shadow Grove //   You are inside the shadow grove. Giant trees seem to glare at you // from all sides. The shadowy mist obscures most of your vision. Strange	-	+
+1797817637	area	Alaric	57	2201	draconia.are	htower.are	draconia.are	11	east
+1797817637	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	east		The Tower Gates //   You are at the entrance to a tall tower.  Lightning flashes periodically and // it is raining.  You think it might be a good idea to turn back into the grove.	-	+
+1797817637	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	open	north	It's locked.	-	-
+1797817638	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	north		The gate is closed.	-	-
+1797817638	got	DaBotTwo	13	40197	dungeon.are	39825	Sturdy legguards	armor	13	66352	autoloot	corpse of A drow guard
+1797817638	coin	DaBotTwo	13	40197	dungeon.are	+1	loot	autoloot	corpse of A drow guard	8724822332
+1797817638	coin	DaBotTwo	13	40197	dungeon.are	+20	loot	(violence)	corpse of A drow guard	8724822352
+1797817639	cmd	DaBotTwo	13	40197	dungeon.are	standing	67	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (6/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1387 experience, 52 quest points.	-	+
+1797817639	cmd	DaBotTwo	13	40198	dungeon.are	standing	67	0	-	north		A sunken mushroom grove //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // air is warm and wet, thick with a sweet, rotten smell.  A faint draught	-	+
+1797817640	cmd	DaBotTwo	13	40198	dungeon.are	standing	67	0	-	north		Alas, you cannot go that way.	-	-
+1797817641	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	open		It's locked.	-	-
+1797817641	cmd	DaBotTwo	13	40198	dungeon.are	standing	67	0	-	kill	foe	Your slash grazes A drow guard. // Your slash grazes A drow guard. // A drow guard parries your attack.	-	+
+1797817641	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	north		The gate is closed.	-	-
+1797817643	cmd	DaBotTwo	13	40198	dungeon.are	fighting	67	0	fight	kick		Your kick hits A drow guard.	-	-
+1797817644	coin	Alaric	57	2201	draconia.are	+4200	loot	autogold	corpse of the dragon hatchling	35057878903
+1797817644	coin	Alaric	57	2201	draconia.are	+84	loot	autogold	corpse of the dragon hatchling	35057878987
+1797817644	cmd	Alaric	57	2201	draconia.are	standing	92	1	-	kill	ha	Your punch <<< ERADICATES >>> the dragon hatchling! [-187] // The dragon hatchling is DEAD!! // You receive 0 experience points.	-	+
+1797817646	got	DaBotTwo	13	40198	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of A drow guard
+1797817646	coin	DaBotTwo	13	40198	dungeon.are	+1	loot	autoloot	corpse of A drow guard	8724822353
+1797817646	coin	DaBotTwo	13	40198	dungeon.are	+20	loot	kick	corpse of A drow guard	8724822373
+1797817646	cmd	DaBotTwo	13	40198	dungeon.are	fighting	67	1	fight	kick		Your kick grazes A drow guard. // A drow guard is DEAD!! // You receive 100 experience points.	-	+
+1797817647	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	look	i cor	Corpse of the dragon hatchling contains: //      a steel key	-	-
+1797817649	cmd	DaBotTwo	13	40198	dungeon.are	standing	67	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (7/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1487 experience, 52 quest points.	-	+
+1797817649	got	Alaric	57	2201	draconia.are	2231	a steel key	key	7	8200	get	corpse of the dragon hatchling
+1797817649	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	get	all cor	You get a steel key from corpse of the dragon hatchling.	-	-
+1797817649	cmd	DaBotTwo	13	40199	dungeon.are	standing	67	0	-	east		A dripping fungal gallery //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797817650	cmd	DaBotTwo	13	40199	dungeon.are	standing	67	0	-	east		A centipede lunges into your path before you can get away! // You block a centipede's attack with your shield.	-	-
+1797817651	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	unlock	north	*Click*	-	-
+1797817651	cmd	Alaric	57	2201	draconia.are	standing	92	0	-	open		Ok.	-	-
+1797817651	cmd	DaBotTwo	13	40199	dungeon.are	fighting	67	0	fight	kick		Your kick injures a centipede.	-	-
+1797817651	cmd	Alaric	57	2202	draconia.are	standing	92	0	-	north		The Foyer //   This is the entrance to the Tower.  The hallway continues to the north, // leading towards a staircase.  You notice a grim painting on the wall,  and 	-	+
+1797817654	coin	Alaric	57	2202	draconia.are	+4200	loot	autogold	corpse of the dragon hatchling	35057883187
+1797817654	coin	Alaric	57	2202	draconia.are	+84	loot	autogold	corpse of the dragon hatchling	35057883271
+1797817654	cmd	Alaric	57	2202	draconia.are	standing	92	1	-	kill	ha	Your punch <<< ERADICATES >>> the dragon hatchling! [-154] // The dragon hatchling is DEAD!! // You receive 0 experience points.	-	+
+1797817654	cmd	DaBotTwo	13	40199	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a centipede.	-	-
+1797817657	cmd	DaBotTwo	13	40199	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a centipede.	-	-
+1797817658	cmd	Alaric	57	2202	draconia.are	standing	92	0	-	look	i cor	Corpse of the dragon hatchling contains: //      Nothing.	-	-
+1797817659	cmd	Alaric	57	2203	draconia.are	standing	92	0	-	north		Hallway //   This hallway seems to stretch on forever.  You notice a stairway in   // the distance. 	-	+
+1797817660	cmd	Alaric	57	2204	draconia.are	standing	92	0	-	north		Hallway //   You trudge down the hallway.  You notice doors to the east and west.  // [Exits: north east south west]	-	+
+1797817660	cmd	DaBotTwo	13	40199	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a centipede.	-	-
+1797817661	cmd	Alaric	57	2203	draconia.are	standing	92	0	-	south		Hallway //   This hallway seems to stretch on forever.  You notice a stairway in   // the distance. 	-	+
+1797817663	cmd	DaBotTwo	13	40199	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a centipede.	-	-
+1797817663	coin	Alaric	57	2203	draconia.are	+8100	loot	autogold	corpse of the Draconian	35057891371
+1797817663	coin	Alaric	57	2203	draconia.are	+12	loot	autogold	corpse of the Draconian	35057891383
+1797817663	coin	Alaric	57	2203	draconia.are	+390000	loot	autogold	corpse of the Draconian	35058281383
+1797817663	cmd	Alaric	57	2203	draconia.are	standing	94	1	-	fists	dr	You attack in an all consuming fury! // Your blazing fists of fury MANGLES the Draconian! [-53] // Your knife-edged fists of fury decimates the Draconian! [-25]	-	+
+1797817665	coin	DaBotTwo	13	40199	dungeon.are	+1	loot	autoloot	corpse of a centipede	8724822374
+1797817665	coin	DaBotTwo	13	40199	dungeon.are	+26	loot	(violence)	corpse of a centipede	8724822400
+1797817666	cmd	DaBotTwo	13	40199	dungeon.are	standing	66	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (8/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1595 experience, 52 quest points.	-	+
+1797817666	cmd	DaBotTwo	13	40199	dungeon.are	standing	66	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
