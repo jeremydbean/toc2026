@@ -56026,3 +56026,17 @@
 1797815043	cmd	DaBotTwo	7	40063	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
 1797815043	cmd	DaBotTwo	7	40063	dungeon.are	standing	86	0	-	dungeon		Gardens of Rot, floor 3 of 4 at level 7 (2/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3658 experience, 227 quest points.	-	+
 1797815044	cmd	DaBotTwo	7	40064	dungeon.are	standing	86	0	-	west		A Healing Room //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.  This is a	-	+
+1797815045	cmd	DaBotTwo	7	40064	dungeon.are	standing	86	0	-	fill	skin spring	Your container is full.	-	-
+1797815046	cmd	DaBotTwo	7	40069	dungeon.are	standing	86	0	-	south		A cave of glowing caps //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797815048	cmd	DaBotTwo	7	40069	dungeon.are	standing	86	0	-	kill	foe	Your slash grazes A drow guard. // Your slash grazes A drow guard. // Your slash grazes A drow guard.	-	-
+1797815050	cmd	DaBotTwo	7	40069	dungeon.are	fighting	86	0	fight	kick		Your kick misses A drow guard.	-	-
+1797815052	level	DaBotTwo	8	40069	dungeon.are	7	8	W	2	16070	207	(violence)
+1797815052	coin	DaBotTwo	8	40069	dungeon.are	+1	loot	autoloot	corpse of A drow guard	8723304346
+1797815052	coin	DaBotTwo	8	40069	dungeon.are	+12	loot	(violence)	corpse of A drow guard	8723304358
+1797815053	cmd	DaBotTwo	8	40069	dungeon.are	standing	83	0	-	dungeon		Gardens of Rot, floor 3 of 4 at level 7 (3/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3775 experience, 227 quest points.	-	+
+1797815054	cmd	DaBotTwo	8	40069	dungeon.are	standing	83	0	-	spells		Level  3: cause light          14 mana  cure light           14 mana   // Level  7: armor                33 mana  refresh              33 mana   // Level 10: cause serious       n/a      cure serious        n/a      	-	+
+1797815054	cmd	DaBotTwo	8	40069	dungeon.are	standing	83	0	-	practice		armor                1%  cause light          1%  cure light          75%   // refresh              1%  axe                 30%  dagger              30%   // flail               25%  mace                25%  polearm             35%  	-	+
+1797815054	cmd	DaBotTwo	8	40070	dungeon.are	standing	83	0	-	east		A cavern of ripe puffballs //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797815054	cmd	DaBotTwo	8	40070	dungeon.are	standing	83	0	-	east		Alas, you cannot go that way.	-	-
+1797815056	cmd	DaBotTwo	8	40070	dungeon.are	standing	83	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797815056	cmd	DaBotTwo	8	40070	dungeon.are	standing	83	0	-	kill	foe	Your slash scratches a centipede. // Your slash grazes a centipede. // Your slash grazes a centipede.	-	-
