@@ -53353,3 +53353,21 @@
 1797889924	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	get	key cor	You get an ebony key from corpse of Captain of the Guard.	-	-
 1797889924	cmd	Alaric	57	2559	limbo_xmas.are	standing	96	0	-	get	key cor	I see nothing like that in the cor.	-	-
 1797889925	cmd	Alaric	57	2558	limbo_xmas.are	standing	96	0	-	south		Captain's Waiting Room. //   This is the reception area for the Captain of the Guard.  A large portrait // of the Mayor is on the north wall.  With the amount of extravagance and	-	+
+1797889925	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	down		Entrance to the Mayor's Office. //   The entrance is guarded by two very large guards that stand sentinel, braving // the elements for eternity.  The ensignia of a bald eagle on a white background	-	+
+1797889926	cmd	DaBotTwo	31	40017	dungeon.are	fighting	91	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889926	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	west		The door is closed.	-	-
+1797889928	cmd	Alaric	57	2550	limbo_xmas.are	standing	96	0	-	unlock	west	You lack the key: it takes the key to the office to unlock it.	-	-
+1797889928	cmd	DaBotTwo	31	40017	dungeon.are	fighting	91	0	fight	kick		Your kick wounds the troll.	-	-
+1797889929	area	Alaric	57	2430	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	44	east
+1797889929	cmd	Alaric	57	2430	dresden_xmas.are	standing	96	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797889930	area	Alaric	57	2562	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	1	east
+1797889930	cmd	Alaric	57	2562	limbo_xmas.are	standing	96	0	-	east		The Pet Shop of Exotic Creatures. //   This is the pet shop of exotic creatures.  There are a wide variety of // animals and beasts from around the world here.	-	+
+1797889932	cmd	DaBotTwo	31	40017	dungeon.are	fighting	92	0	fight	kick		Your kick scratches the troll.	-	-
+1797889933	area	Alaric	57	2497	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	3	recall
+1797889933	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797889934	outcome	Alaric	57	2497	dresden_xmas.are	quest-failed	failure	abandoned	-	ordinary target=obj:25042 level=59 alive=1 area=limbo_xmas.are there=0 streak=12
+1797889934	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	9	-	aquest	ab	You tell Questor Thews that you are abandoning your quest. // Questor Thews says 'Very well, Alaric. Your quest obligation is lifted.' // Questor Thews says 'You had a streak of 12 in a row - all gone now!'	failure:abandoned	+
+1797889935	cmd	DaBotTwo	31	40017	dungeon.are	fighting	89	0	fight	kick		Your kick scratches the troll.	-	-
+1797889935	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1474/1494 mana=1739/2825 mv=356/1083 align=977 exp=252749 coin=362794214 bank=34885610368 qp=4364 prac=29 train=76 stash=93/350 remorts=3
+1797889935	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797889938	cmd	DaBotTwo	31	40017	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
