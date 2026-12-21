@@ -55121,3 +55121,21 @@
 1797892670	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light           10 mana   // Level  5: detect magic         12 mana   // Level  6: continual light      14 mana  	-	+
 1797892670	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	practice		armor               75%  bless               75%  cause light         75%   // cause serious       75%  continual light     75%  create food         75%   // cure blindness      75%  cure light          75%  cure serious        75%  	-	+
 1797892671	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) four bombs	-	-
+1797892671	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	equipment		You are using: // <worn on finger>    a ring of Branani // <worn on finger>    a band	-	+
+1797892671	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797892671	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797892672	cmd	DaBotTwo	11	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797892672	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797892676	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797892676	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797892677	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797892678	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797892682	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'haste'	You don't know any spells of that name.	-	-
+1797892682	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	cast	'sanctuary'	You don't know any spells of that name.	-	-
+1797892683	area	DaBotTwo	11	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	25	west
+1797892683	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797892683	rare-seen	DaBotTwo	11	2401	dresden_xmas.are	hermie	98	945	arrive
+1797892683	cmd	DaBotTwo	11	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797892684	rare-passed	DaBotTwo	11	2404	dresden_xmas.are	hermie	98	945	1	left
+1797892684	cmd	DaBotTwo	11	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797892685	cmd	DaBotTwo	11	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
