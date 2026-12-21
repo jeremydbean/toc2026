@@ -40058,3 +40058,19 @@
 1797857608	cmd	DaBotTwo	51	40033	dungeon.are	standing	90	0	-	east		A kennel of iron cages //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1797857609	cmd	DaBotTwo	51	40033	dungeon.are	standing	90	0	-	east		Alas, you cannot go that way.	-	-
 1797857610	cmd	DaBotTwo	51	40033	dungeon.are	standing	90	0	-	cast	'flamestrike' foe	Your flamestrike === OBLITERATES === The First Mate!	-	-
+1797857613	cmd	DaBotTwo	51	40033	dungeon.are	fighting	90	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797857615	cmd	DaBotTwo	51	40033	dungeon.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857618	cmd	DaBotTwo	51	40033	dungeon.are	fighting	90	0	fight	kick		Your kick MUTILATES The First Mate!	-	-
+1797857621	cmd	DaBotTwo	51	40033	dungeon.are	fighting	88	0	fight	kick		Your kick grazes The First Mate.	-	-
+1797857625	cmd	DaBotTwo	51	40033	dungeon.are	fighting	88	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797857628	cmd	DaBotTwo	51	40033	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857631	cmd	DaBotTwo	51	40033	dungeon.are	fighting	89	0	fight	kick		Your kick scratches The First Mate.	-	-
+1797857633	coin	DaBotTwo	51	40033	dungeon.are	+1	loot	autoloot	corpse of The First Mate	8973104566
+1797857633	coin	DaBotTwo	51	40033	dungeon.are	+94	loot	(violence)	corpse of The First Mate	8973104660
+1797857634	cmd	DaBotTwo	51	40033	dungeon.are	standing	89	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (2/19 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2413 experience, 16 quest points.	-	+
+1797857634	cmd	DaBotTwo	51	40034	dungeon.are	standing	89	0	-	south		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1797857635	cmd	DaBotTwo	51	40034	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1797857636	cmd	DaBotTwo	51	40034	dungeon.are	standing	89	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The sleepy pirate! // The sleepy pirate dodges your attack. // Your slash *** DEVASTATES *** The sleepy pirate!	-	-
+1797857638	cmd	DaBotTwo	51	40034	dungeon.are	fighting	90	0	fight	headsman		The sleepy pirate is not weak enough yet for the headsman's blow.	-	-
+1797857640	cmd	DaBotTwo	51	40034	dungeon.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857644	cmd	DaBotTwo	51	40034	dungeon.are	fighting	89	0	fight	kick		Your kick devastates The sleepy pirate!	-	-
