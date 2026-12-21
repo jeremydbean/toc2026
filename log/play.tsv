@@ -54247,3 +54247,34 @@
 1797891777	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
 1797891780	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
 1797891783	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797891787	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797891787	laid	-	0	0	-	896	herb	49	a pomegranate	2204	draconia.are	scatter
+1797891787	laid	-	0	0	-	897	component	62	a nightmare's hoof clipping	13024	lakes.are	scatter
+1797891790	coin	DaBotTwo	6	30416	hyrule.are	+1	loot	autoloot	corpse of a red goriya	9480292559
+1797891790	coin	DaBotTwo	6	30416	hyrule.are	+8	loot	kick	corpse of a red goriya	9480292567
+1797891790	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	1	fight	kick		Your kick scratches a red goriya. // A red goriya is DEAD!! // You receive 126 experience points.	-	+
+1797891793	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	all	Small: you can't carry that many items. // Arm: you can't carry that many items.	-	-
+1797891793	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797891793	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	Small: you can't carry that many items.	-	-
+1797891793	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
+1797891794	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	You lack the key: it takes a small key to unlock it.	-	-
+1797891794	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	It's locked.	-	-
+1797891794	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	west		The door is closed.	-	-
+1797891794	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	You lack the key: it takes a small key to unlock it.	-	-
+1797891795	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	It's locked.	-	-
+1797891795	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	west		The door is closed.	-	-
+1797891795	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	load	-
+1797891795	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1797891795	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797891796	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1797891796	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1797891796	got	DaBotTwo	6	30415	hyrule.are	30227	a small key	key	1	0	load	-
+1797891796	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1797891796	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1797891797	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1797891797	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797891797	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797891797	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
+1797891798	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	short	Short: you can't carry that many items.	-	-
+1797891798	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797891798	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // Not gonna happen. Find a smaller weapon. // You must be level 18 to use a clear topaz.	-	+
