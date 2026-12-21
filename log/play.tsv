@@ -30162,3 +30162,16 @@
 1797821560	cmd	DaBotTwo	22	40260	dungeon.are	standing	59	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797821560	cmd	DaBotTwo	22	40261	dungeon.are	standing	59	0	-	south		A sunken offering pool //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
 1797821562	cmd	DaBotTwo	22	40261	dungeon.are	standing	59	0	-	kill	foe	Your slash grazes the Weeping Willow. // Your slash hits the Weeping Willow. // Your slash mauls the Weeping Willow.	-	+
+1797821564	cmd	DaBotTwo	22	40261	dungeon.are	fighting	58	0	fight	kick		Your kick hits the Weeping Willow.	-	-
+1797821567	cmd	DaBotTwo	22	40261	dungeon.are	fighting	57	0	fight	kick		Your kick misses the Weeping Willow.	-	-
+1797821570	skill	DaBotTwo	22	40261	dungeon.are	kick	89	90	success	kick
+1797821570	cmd	DaBotTwo	22	40261	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the Weeping Willow. // You have become better at kick!	-	-
+1797821572	coin	DaBotTwo	22	40261	dungeon.are	+1	loot	autoloot	corpse of the Weeping Willow	8733201614
+1797821572	coin	DaBotTwo	22	40261	dungeon.are	+38	loot	(violence)	corpse of the Weeping Willow	8733201652
+1797821573	cmd	DaBotTwo	22	40261	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1797821573	cmd	DaBotTwo	22	40261	dungeon.are	standing	56	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (17/27 cleared), 214 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821573	cmd	DaBotTwo	22	40261	dungeon.are	standing	56	0	-	kill	foe	Your slash hits the Weeping Willow. // Your slash grazes the Weeping Willow. // Your slash wounds the Weeping Willow.	-	-
+1797821576	cmd	DaBotTwo	22	40261	dungeon.are	fighting	56	0	fight	kick		Your kick misses the Weeping Willow.	-	-
+1797821579	cmd	DaBotTwo	22	40261	dungeon.are	fighting	54	0	fight	kick		Your kick scratches the Weeping Willow.	-	-
+1797821582	cmd	DaBotTwo	22	40261	dungeon.are	fighting	53	0	fight	kick		Your kick misses the Weeping Willow.	-	-
+1797821585	cmd	DaBotTwo	22	40261	dungeon.are	fighting	52	0	fight	kick		Your kick grazes the Weeping Willow.	-	-
