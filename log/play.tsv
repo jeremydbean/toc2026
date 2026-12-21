@@ -36495,3 +36495,18 @@
 1797844712	cmd	DaBotTwo	44	40014	dungeon.are	fighting	98	0	fight	headsman		The daemon is not weak enough yet for the headsman's blow.	-	-
 1797844713	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=4 secs=900
 1797844714	cmd	DaBotTwo	44	40014	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash hits the daemon.	-	-
+1797844720	cmd	DaBotTwo	44	40014	dungeon.are	fighting	99	0	fight	kick		Your kick misses the daemon.	-	-
+1797844723	cmd	DaBotTwo	44	40014	dungeon.are	fighting	99	0	fight	kick		Your kick decimates the daemon!	-	-
+1797844725	cmd	DaBotTwo	44	40014	dungeon.are	fighting	96	0	fight	headsman		Your headsman's blow misses the daemon.	-	-
+1797844730	coin	DaBotTwo	44	40014	dungeon.are	+1	loot	autoloot	corpse of the daemon	8813956336
+1797844730	coin	DaBotTwo	44	40014	dungeon.are	+84	loot	(violence)	corpse of the daemon	8813956420
+1797844731	cmd	DaBotTwo	44	40014	dungeon.are	standing	97	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797844731	cmd	DaBotTwo	44	40014	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1797844732	cmd	DaBotTwo	44	40014	dungeon.are	standing	97	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 44 (4/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 408 experience, 0 quest points.	-	+
+1797844732	cmd	DaBotTwo	44	40016	dungeon.are	standing	97	0	-	north		A floating causeway of black stone //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1797844733	cmd	DaBotTwo	44	40016	dungeon.are	standing	97	0	-	kill	foe	Your slash mauls the guardian. // Your slash MANGLES the guardian! // The guardian dodges your attack.	-	+
+1797844736	cmd	DaBotTwo	44	40016	dungeon.are	fighting	98	0	fight	kick		Your kick grazes the guardian.	-	-
+1797844739	cmd	DaBotTwo	44	40016	dungeon.are	fighting	99	0	fight	headsman		The guardian is not weak enough yet for the headsman's blow.	-	-
+1797844742	cmd	DaBotTwo	44	40016	dungeon.are	fighting	99	0	fight	sweep		You sweep your weapon round at every foe! // The guardian dodges your attack.	-	-
+1797844742	coin	DaBotTwo	44	40016	dungeon.are	+1	loot	autoloot	corpse of the guardian	8813956421
+1797844742	coin	DaBotTwo	44	40016	dungeon.are	+82	loot	(violence)	corpse of the guardian	8813956503
