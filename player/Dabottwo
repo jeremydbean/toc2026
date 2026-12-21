@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797849955
+LogO 1797850013
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 248733
+Plyd 248791
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 200 674 48
-MeleeRatio 1399 674
+SkillDamage 241 675 48
+MeleeRatio 1359 675
 Scro 22
 Room 39800
 Dungeon 180 1797849669 20807 760 577
@@ -86,10 +86,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  949 1128 1179 2781 558 760
+HMV  755 1128 824 2781 581 760
 NewGold 31
 NewPlat 8835
-NewCopp 1574
+NewCopp 1667
 NewSilv 45
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3590
+AchKills 3591
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797849955
+LastOut  1797850013
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -201,7 +201,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 9388
-Exp  96161
+Exp  96261
 Act  65788
 AfBy 2622080
 Comm 24576
@@ -323,11 +323,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  47  50  -5  24          0          0
-AffD 'bless'  45  50   5  18          0          0
-AffD 'infravision'  42  67   0   0        512          0
-AffD 'haste'  42  41   3   2    2097152          0
-AffD 'sanctuary'  11  41   0   0        128          0
+AffD 'bless'  46  49  -5  24          0          0
+AffD 'bless'  45  49   5  18          0          0
+AffD 'infravision'  41  66   0   0        512          0
+AffD 'haste'  42  40   3   2    2097152          0
+AffD 'sanctuary'  11  40   0   0        128          0
 End
 
 #O
@@ -832,7 +832,7 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 95
+Cond 94
 Repd 1
 Val  2 2 2 2 0
 AffD 'socket' 131 -1 -1 24 0 0
