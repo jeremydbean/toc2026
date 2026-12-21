@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797886409
+LogO 1797886487
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 285187
+Plyd 285265
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  497 497 137 1012 308 308
+HMV  497 497 62 1012 308 308
 NewGold 92
 NewPlat 9413
 NewCopp 1908
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797886409
+LastOut  1797886487
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -255,11 +255,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -5
 Alig  -989
-Hit   11
-Dam   21
-ACs 45 45 45 45
+Hit   12
+Dam   23
+ACs 42 42 42 42
 Attr 21 16 16 18 18 8
-AMod 4 10 11 5 10 0
+AMod 5 10 11 5 11 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -381,10 +381,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  21  12  -3  24          0          0
-AffD 'bless'  23  12   3  18          0          0
-AffD 'haste'   5  42   1   2    2097152          0
-AffD 'sanctuary'  17  42   0   0        128          0
+AffD 'bless'  21  11  -3  24          0          0
+AffD 'bless'  23  11   3  18          0          0
+AffD 'haste'   5  41   1   2    2097152          0
+AffD 'sanctuary'  17  41   0   0        128          0
 End
 
 #O
@@ -820,7 +820,7 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 1 0 0 0
+Affect -1 17 -1 1 19 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 17 -1 1 18 0 0
 Affect -1 17 -1 2 18 0 0
@@ -865,7 +865,7 @@ Cost 347072
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 319 -1 1 0 0 0
+Affect -1 17 -1 1 19 0 0
 Affect -1 17 -1 2 19 0 0
 ExDe thornmantle cape rare provenance~ Thornmantle, a cape, item level 17.
 Quality: rare; made for a warrior.
@@ -907,7 +907,7 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -3 0 0 0
+Affect -1 17 -1 -3 17 0 0
 ExDe ashcuff cuff rare provenance~ Ashcuff, a cuff, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797880266000.
@@ -945,7 +945,7 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 1 0 0 0
+Affect -1 17 -1 1 18 0 0
 Affect -1 17 -1 -2 17 0 0
 ExDe mirecoil band rare provenance~ Mirecoil, a band, item level 17.
 Quality: rare; made for a warrior.
@@ -966,7 +966,7 @@ Cost 347072
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 305 -1 1 0 0 0
+Affect -1 17 -1 1 5 0 0
 ExDe gloomloop ring rare provenance~ Gloomloop, a ring, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797880266003.
@@ -2228,7 +2228,7 @@ Lev  26
 Cost 1061632
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 1 0 0 0
+Affect -1 26 -1 1 1 0 0
 Affect -1 26 -1 3 19 0 0
 ExDe bonecharm torc rare provenance~ Bonecharm, a torc, item level 26.
 Quality: rare; made for a warrior.
