@@ -54919,3 +54919,21 @@
 1797813346	cmd	DaBotTwo	3	40051	dungeon.are	standing	89	0	-	kill	foe	Your slash scratches Kolbra the Stubborn. // Your slash grazes Kolbra the Stubborn. // Your slash scratches Kolbra the Stubborn.	-	-
 1797813357	state	DaBotTwo	3	40051	dungeon.are	lvl=3 hp=358/400 mana=400/400 mv=351/400 align=-796 exp=7727 coin=8725042767 bank=0 qp=3899 prac=6 train=0 stash=2/50 remorts=2
 1797813357	cmd	DaBotTwo	3	40051	dungeon.are	fighting	89	0	fight	score		| Name:     DaBotTwo | Level:          3 | Class:     Warrior | // | Played:   58 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797813367	got	DaBotTwo	3	40051	dungeon.are	39831	a Battleworn belt	armor	3	3	autoloot	corpse of Kolbra the Stubborn
+1797813367	got	DaBotTwo	3	40051	dungeon.are	39920	a chipped amethyst	treasure	1	1	autoloot	corpse of Kolbra the Stubborn
+1797813367	coin	DaBotTwo	3	40051	dungeon.are	+2	loot	autoloot	corpse of Kolbra the Stubborn	8725042769
+1797813367	coin	DaBotTwo	3	40051	dungeon.are	+6	loot	(violence)	corpse of Kolbra the Stubborn	8725042775
+1797813367	cmd	DaBotTwo	3	40051	dungeon.are	standing	89	0	-	dungeon		The Deepforge of Khazrun, floor 2 of 4 at level 3 (10/19 cleared), 238 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 1972 experience, 130 quest points.	-	+
+1797813368	cmd	DaBotTwo	3	40060	dungeon.are	standing	89	0	-	down		Found for you: greaves. // Upgrade: +2% toughness over an empty slot. // Found for you: a Plain tower shield.	-	+
+1797813369	cmd	DaBotTwo	3	40060	dungeon.are	standing	89	0	-	wear	greaves	You must be level 35 to use Greaves of the Sunken Stair.	-	-
+1797813370	cmd	DaBotTwo	3	40060	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797813371	cmd	DaBotTwo	3	40061	dungeon.are	standing	89	0	-	east		A hall of cold anvils //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Bellows the size of a house sag against the wall, their leather	-	+
+1797813372	level	DaBotTwo	4	40061	dungeon.are	3	4	W	2	8072	-1	kill
+1797813372	coin	DaBotTwo	4	40061	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8725042776
+1797813372	coin	DaBotTwo	4	40061	dungeon.are	+2	loot	kill	corpse of the dwarven peon	8725042778
+1797813372	cmd	DaBotTwo	4	40061	dungeon.are	standing	89	58	-	kill	foe	Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon. // The dwarven peon is DEAD!!	-	+
+1797813375	cmd	DaBotTwo	4	40061	dungeon.are	standing	86	0	-	spells		Level  3: cause light          33 mana  cure light           33 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cure serious        n/a      	-	+
+1797813376	cmd	DaBotTwo	4	40061	dungeon.are	standing	86	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // shield block        75%  spear               30%  sword               80%  	-	+
+1797813376	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	east		A cart-track tunnel //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.  A faint draught	-	+
+1797813377	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797813377	cmd	DaBotTwo	4	40071	dungeon.are	standing	86	0	-	kill	foe	Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon. // Your slash misses the dwarven peon.	-	-
