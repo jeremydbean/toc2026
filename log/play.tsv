@@ -40185,3 +40185,19 @@
 1797857874	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	sweep		You sweep your weapon round at every foe! // The warrior-woman dodges your attack.	-	-
 1797857880	cmd	DaBotTwo	51	40044	dungeon.are	fighting	81	0	fight	kick		Your kick wounds the warrior-woman.	-	-
 1797857883	cmd	DaBotTwo	51	40044	dungeon.are	fighting	82	0	fight	kick		Your kick hits the warrior-woman.	-	-
+1797857886	cmd	DaBotTwo	51	40044	dungeon.are	fighting	82	0	fight	headsman		You raise your weapon high over the warrior-woman... // Your headsman's blow === OBLITERATES === the warrior-woman!	-	-
+1797857888	got	DaBotTwo	51	40044	dungeon.are	39833	a Rusted signet	armor	51	13790502	autoloot	corpse of the warrior-woman
+1797857888	coin	DaBotTwo	51	40044	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	8973105350
+1797857888	coin	DaBotTwo	51	40044	dungeon.are	+94	loot	(violence)	corpse of the warrior-woman	8973105444
+1797857891	cmd	DaBotTwo	51	40044	dungeon.are	standing	82	0	-	sweep		You are too tired to sweep your weapon round.	-	-
+1797857892	cmd	DaBotTwo	51	40044	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (10/19 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3296 experience, 16 quest points.	-	+
+1797857892	cmd	DaBotTwo	51	40045	dungeon.are	standing	82	0	-	east		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1797857892	cmd	DaBotTwo	51	40046	dungeon.are	standing	82	0	-	east		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  Tripwires	-	+
+1797857893	cmd	DaBotTwo	51	40046	dungeon.are	standing	82	0	-	kill	foe	Your slash *** DEVASTATES *** a goblin captain! // A goblin captain dodges your attack. // A goblin captain dodges your attack.	-	-
+1797857896	cmd	DaBotTwo	51	40046	dungeon.are	fighting	83	0	fight	kick		Your kick wounds a goblin captain.	-	-
+1797857899	cmd	DaBotTwo	51	40046	dungeon.are	fighting	83	0	fight	headsman		A goblin captain is not weak enough yet for the headsman's blow.	-	-
+1797857901	cmd	DaBotTwo	51	40046	dungeon.are	fighting	84	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857904	cmd	DaBotTwo	51	40046	dungeon.are	fighting	82	0	fight	kick		Your kick grazes a goblin captain.	-	-
+1797857908	cmd	DaBotTwo	51	40046	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a goblin captain.	-	-
+1797857911	cmd	DaBotTwo	51	40046	dungeon.are	fighting	80	0	fight	headsman		A goblin captain is not weak enough yet for the headsman's blow.	-	-
+1797857914	cmd	DaBotTwo	51	40046	dungeon.are	fighting	78	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
