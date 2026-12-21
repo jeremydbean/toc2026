@@ -57259,3 +57259,28 @@
 1797817438	cmd	DaBotTwo	12	40165	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1797817439	cmd	DaBotTwo	12	40165	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the troll.	-	-
 1797817442	cmd	DaBotTwo	12	40165	dungeon.are	fighting	77	0	fight	kick		Your kick scratches the troll.	-	-
+1797817445	coin	DaBotTwo	12	40165	dungeon.are	+1	loot	autoloot	corpse of the troll	8724822126
+1797817445	coin	DaBotTwo	12	40165	dungeon.are	+18	loot	kick	corpse of the troll	8724822144
+1797817445	cmd	DaBotTwo	12	40165	dungeon.are	fighting	77	1	fight	kick		Your kick scratches the troll. // The troll is DEAD!! // You receive 100 experience points.	-	+
+1797817448	cmd	DaBotTwo	12	40165	dungeon.are	standing	77	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 12 (3/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 321 experience, 0 quest points.	-	+
+1797817449	cmd	DaBotTwo	12	40166	dungeon.are	standing	77	0	-	east		A hall of shelf fungus //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797817449	cmd	DaBotTwo	12	40167	dungeon.are	standing	77	0	-	east		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1797817450	cmd	DaBotTwo	12	40167	dungeon.are	standing	77	0	-	kill	foe	They aren't here.	-	-
+1797817451	cmd	DaBotTwo	12	40168	dungeon.are	standing	77	0	-	east		A forgotten shrine //   Shelf fungus juts from the rock in tiers like the steps of a stair.  The // air is warm and wet, thick with a sweet, rotten smell.  A shrine of pale	-	+
+1797817453	cmd	DaBotTwo	12	40168	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797817454	cmd	DaBotTwo	12	40168	dungeon.are	standing	77	0	-	kill	foe	Your slash grazes a green troll. // Your slash grazes a green troll. // Your slash grazes a green troll.	-	+
+1797817457	cmd	DaBotTwo	12	40168	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a green troll.	-	-
+1797817458	got	DaBotTwo	12	40168	dungeon.are	39838	a scroll of plain sight	scroll	12	30624	autoloot	corpse of a green troll
+1797817458	coin	DaBotTwo	12	40168	dungeon.are	+1	loot	autoloot	corpse of a green troll	8724822145
+1797817458	coin	DaBotTwo	12	40168	dungeon.are	+16	loot	(violence)	corpse of a green troll	8724822161
+1797817460	cmd	DaBotTwo	12	40168	dungeon.are	standing	77	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 12 (4/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 421 experience, 0 quest points.	-	+
+1797817460	cmd	DaBotTwo	12	40168	dungeon.are	standing	77	0	-	recite	sight 'mirewall kite shield'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Mirewall, a kite shield	-	+
+1797817462	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797817462	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797817464	quest	Alaric	57	2497	dresden_xmas.are	rush	recover	25040	The Crown of Eclipse	59	draconia.are	7
+1797817464	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	17	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'A prized artifact - The Crown of Eclipse - has gone missing!'	-	+
+1797817466	cmd	DaBotTwo	12	40167	dungeon.are	standing	77	0	-	west		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Something has been dragged through here, leaving a trail of	-	+
+1797817467	cmd	DaBotTwo	12	40167	dungeon.are	standing	77	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817469	cmd	DaBotTwo	12	40176	dungeon.are	standing	77	0	-	south		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797817469	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797817469	cmd	Alaric	57	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
