@@ -609,3 +609,9 @@
 1797880321	gate	DaBotTwo	17	2	W	30205	over	dungeon=3 gate=entry need=30401 need_name=the_second_Triforce_shard how=down
 1797880323	gate	DaBotTwo	17	2	W	30205	over	dungeon=3 gate=entry need=30401 need_name=the_second_Triforce_shard how=down
 1797880325	gate	DaBotTwo	17	2	W	30205	over	dungeon=3 gate=entry need=30401 need_name=the_second_Triforce_shard how=down
+1797880327	gate	DaBotTwo	17	2	W	30205	over	dungeon=3 gate=entry need=30401 need_name=the_second_Triforce_shard how=down
+1797880328	got	DaBotTwo	17	2	W	30205	over	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1797880329	gate	DaBotTwo	17	2	W	30205	over	dungeon=3 gate=entry need=30401 need_name=the_second_Triforce_shard how=down
+1797880330	got	DaBotTwo	17	2	W	30205	over	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1797880331	leave	DaBotTwo	17	2	W	30205	over	to=L3 how=down secs=32 hp=100
+1797880331	enter	DaBotTwo	17	2	W	30437	L3	from=over how=down hp=100

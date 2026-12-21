@@ -48837,3 +48837,15 @@
 1797880323	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	2	-	vnum	triforce	No mobiles by that name. // [30286] The Triforce // [30400] the first Triforce shard	-	+
 1797880323	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Manji. It opens // only for one who carries the second Triforce piece, from Level 2: The // Moon.  Hyrule's dungeons are done in order.	-	-
 1797880325	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Manji. It opens // only for one who carries the second Triforce piece, from Level 2: The // Moon.  Hyrule's dungeons are done in order.	-	-
+1797880327	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Manji. It opens // only for one who carries the second Triforce piece, from Level 2: The // Moon.  Hyrule's dungeons are done in order.	-	-
+1797880328	got	DaBotTwo	17	30205	hyrule.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1797880328	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1797880329	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Manji. It opens // only for one who carries the second Triforce piece, from Level 2: The // Moon.  Hyrule's dungeons are done in order.	-	-
+1797880330	got	DaBotTwo	17	30205	hyrule.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1797880330	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1797880331	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	down		Level 3: Manji Gate //   Green-tinged stone closes around this entrance hall, its walls carved with // angular hooked patterns that turn in on themselves like the dungeon's own	-	+
+1797880333	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797880334	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797880336	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	cast	'giant strength'	Your not skilled enough yet, best go practice some more.	-	-
+1797880337	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	west		Level 3: Ooze Chamber //   Thick, glistening puddles of slime spread across this square chamber, and // the stone is stained a sickly green where they have dried. Some of the	-	+
+1797880338	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	psionic		Do what?	-	-
