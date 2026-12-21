@@ -31680,3 +31680,25 @@
 1797823918	coin	DaBotTwo	27	40222	dungeon.are	+50	loot	(violence)	corpse of The dark dwarf	8746280963
 1797823920	cmd	DaBotTwo	27	40222	dungeon.are	standing	78	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (1/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2978 experience, 189 quest points.	-	+
 1797823920	cmd	DaBotTwo	27	40223	dungeon.are	standing	78	0	-	west		A narrow ore chute //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
+1797823926	refused	DaBotTwo	27	40223	dungeon.are	fighting	67	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797823927	cmd	DaBotTwo	27	40223	dungeon.are	fighting	67	0	fight	kill	foe	You do the best you can!	-	-
+1797823927	cmd	DaBotTwo	27	40223	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797823927	cmd	DaBotTwo	27	40223	dungeon.are	fighting	67	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797823928	cmd	DaBotTwo	27	40223	dungeon.are	fighting	67	0	fight	kick		Your kick hits the elemental guardian.	-	-
+1797823931	cmd	DaBotTwo	27	40223	dungeon.are	fighting	65	0	fight	kick		Your kick wounds the elemental guardian.	-	-
+1797823934	cmd	DaBotTwo	27	40223	dungeon.are	fighting	65	0	fight	kick		Your kick scratches the elemental guardian.	-	-
+1797823937	cmd	DaBotTwo	27	40223	dungeon.are	fighting	65	0	fight	kick		Your kick misses the elemental guardian.	-	-
+1797823940	cmd	DaBotTwo	27	40223	dungeon.are	fighting	65	0	fight	kick		Your kick scratches the elemental guardian.	-	-
+1797823943	cmd	DaBotTwo	27	40223	dungeon.are	fighting	65	0	fight	kick		Your kick scratches the elemental guardian.	-	-
+1797823944	area	Alaric	57	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6220	(char)
+1797823944	area	Alaric	57	2497	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	0	(game loop)
+1797823944	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [27 Human   W/C   ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797823944	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	worth		You have 266 platinum, 17 gold, 39 silver, 8 copper // and 252749 experience (39551 exp to level).	-	-
+1797823945	coin	DaBotTwo	27	40223	dungeon.are	+275600	loot	autoloot	corpse of the elemental guardian	8746556563
+1797823945	coin	DaBotTwo	27	40223	dungeon.are	+1	loot	autoloot	corpse of the elemental guardian	8746556564
+1797823945	coin	DaBotTwo	27	40223	dungeon.are	+52	loot	(violence)	corpse of the elemental guardian	8746556616
+1797823946	cmd	DaBotTwo	27	40223	dungeon.are	standing	65	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (2/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3095 experience, 189 quest points.	-	+
+1797823947	cmd	DaBotTwo	27	40224	dungeon.are	standing	65	0	-	west		A Healing Room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
+1797823947	cmd	DaBotTwo	27	40224	dungeon.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
+1797823948	cmd	DaBotTwo	27	40224	dungeon.are	standing	65	0	-	fill	skin spring	Your container is full.	-	-
+1797823949	cmd	DaBotTwo	27	40225	dungeon.are	standing	65	0	-	south		A slag-run corridor //   Slag has run and set in black glassy puddles across the floor.  Bellows // the size of a house sag against the wall, their leather cracked.  Molten	-	+
