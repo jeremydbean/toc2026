@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797813217
+LogO 1797813275
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 3
 Tru  70
-Plyd 211997
+Plyd 212055
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,10 +85,10 @@ DMastery forge 4
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  400 400 400 400 356 400
+HMV  397 400 400 400 360 400
 NewGold 4
 NewPlat 8725
-NewCopp 3
+NewCopp 24
 NewSilv 27
 BankCP 0
 IntTime 1797734458
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2856
+AchKills 2861
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479 2482 2485-2486 2488 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444 4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444 204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797813217
+LastOut  1797813275
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,8 +200,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3846
-Exp  6000
+Exp  6554
 Act  65788
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -235,10 +236,10 @@ TutSchool 1
 HeraldPamphlet 1
 Alig  -796
 Hit   2
-Dam   2
-ACs 96 96 96 100
+Dam   3
+ACs 96 96 96 99
 Attr 13 13 13 13 13 8
-AMod 0 10 10 0 10 0
+AMod 1 10 10 3 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -300,6 +301,10 @@ Gr 'cleric guild'
 Gr 'guild benedictions'
 Gr 'guild healing'
 Gr 'guild maladictions'
+AffD 'giant strength'   3   9   1  19          0          0
+AffD 'giant strength'   3   9   1   1          0          0
+AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'haste'  30  59   3   2    2097152          0
 End
 
 #O
@@ -334,7 +339,7 @@ End
 #O
 Vnum 3704
 Nest 0
-Wear 11
+Wear -1
 Cost 0
 Cond 100
 Repd 0
@@ -779,6 +784,39 @@ Wear 16
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy shield common~
+ShD  a Sturdy shield~
+Desc A Sturdy shield lies here.~
+Wear 11
+Lev  3
+Cost 3
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sturdy shield common provenance~ a Sturdy shield, item level 3.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 1 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813243000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  3
+Cost 1
+Cond 100
+Repd 0
+Val  3 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
