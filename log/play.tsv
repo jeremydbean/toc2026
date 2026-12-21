@@ -32414,3 +32414,17 @@
 1797824984	cmd	DaBotTwo	31	40023	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
 1797824987	cmd	DaBotTwo	31	40023	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike injures the ghost.	-	-
 1797824990	cmd	DaBotTwo	31	40023	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the ghost!	-	-
+1797824992	cmd	DaBotTwo	31	40023	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824993	coin	DaBotTwo	31	40023	dungeon.are	+1	loot	autoloot	corpse of the ghost	8759430897
+1797824993	coin	DaBotTwo	31	40023	dungeon.are	+58	loot	(violence)	corpse of the ghost	8759430955
+1797824995	cmd	DaBotTwo	31	40023	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (18/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2700 experience, 0 quest points.	-	+
+1797824996	cmd	DaBotTwo	31	40024	dungeon.are	standing	90	0	-	west		A row of empty niches //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1797824996	cmd	DaBotTwo	31	40025	dungeon.are	standing	90	0	-	west		A row of empty niches //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797824997	cmd	DaBotTwo	31	40025	dungeon.are	standing	90	0	-	kill	foe	A damned soul parries your attack. // Your slash *** DEVASTATES *** a damned soul! // Your slash *** DEVASTATES *** a damned soul!	-	+
+1797825000	got	DaBotTwo	31	40025	dungeon.are	39833	a Rusted signet	armor	31	474486	autoloot	corpse of a damned soul
+1797825000	coin	DaBotTwo	31	40025	dungeon.are	+1	loot	autoloot	corpse of a damned soul	8759430956
+1797825000	coin	DaBotTwo	31	40025	dungeon.are	+58	loot	cast	corpse of a damned soul	8759431014
+1797825000	cmd	DaBotTwo	31	40025	dungeon.are	fighting	92	2	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a damned soul! // A damned soul is DEAD!! // You receive 100 experience points.	-	+
+1797825003	cmd	DaBotTwo	31	40025	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (19/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2850 experience, 0 quest points.	-	+
+1797825003	cmd	DaBotTwo	31	40026	dungeon.are	standing	92	0	-	west		A stair going down //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.  A narrow stair winds	-	+
+1797825003	cmd	DaBotTwo	31	40026	dungeon.are	standing	92	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ Arnulf the Old Sentinel!	-	-
