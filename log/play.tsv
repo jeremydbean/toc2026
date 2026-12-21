@@ -39800,3 +39800,34 @@
 1797857035	cmd	DaBotTwo	51	40007	dungeon.are	fighting	73	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
 1797857040	cmd	DaBotTwo	51	40007	dungeon.are	fighting	74	0	fight	kick		Your kick scratches a goblin captain.	-	-
 1797857043	cmd	DaBotTwo	51	40007	dungeon.are	fighting	74	0	fight	kick		Your kick mauls a goblin captain.	-	-
+1797857046	cmd	DaBotTwo	51	40007	dungeon.are	fighting	75	0	fight	headsman		A goblin captain is not weak enough yet for the headsman's blow.	-	-
+1797857048	skill	DaBotTwo	51	40007	dungeon.are	sweeping strike	80	81	success	sweep
+1797857048	cmd	DaBotTwo	51	40007	dungeon.are	fighting	75	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // A goblin captain parries your attack.	-	-
+1797857054	cmd	DaBotTwo	51	40007	dungeon.are	fighting	77	0	fight	kick		Your kick devastates a goblin captain!	-	-
+1797857056	coin	DaBotTwo	51	40007	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	8931733274
+1797857056	coin	DaBotTwo	51	40007	dungeon.are	+102	loot	(violence)	corpse of a goblin captain	8931733376
+1797857057	cmd	DaBotTwo	51	40007	dungeon.are	standing	75	0	-	kick		You aren't fighting anyone.	-	-
+1797857057	cmd	DaBotTwo	51	40007	dungeon.are	standing	75	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 51 (5/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 644 experience, 0 quest points.	-	+
+1797857057	cmd	DaBotTwo	51	40008	dungeon.are	standing	75	0	-	south		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797857059	cmd	DaBotTwo	51	40008	dungeon.are	standing	75	0	-	kill	foe	A Journeyman Assassin parries your attack. // Your slash *** DEVASTATES *** A Journeyman Assassin! // Your slash ^^^ DESTROYS ^^^ A Journeyman Assassin!	-	+
+1797857061	cmd	DaBotTwo	51	40008	dungeon.are	fighting	75	0	fight	headsman		A Journeyman Assassin is not weak enough yet for the headsman's blow.	-	-
+1797857064	cmd	DaBotTwo	51	40008	dungeon.are	fighting	76	0	fight	sweep		You sweep your weapon round at every foe! // Your slash hits A Journeyman Assassin.	-	-
+1797857069	cmd	DaBotTwo	51	40008	dungeon.are	fighting	77	0	fight	kick		Your kick scratches A Journeyman Assassin.	-	-
+1797857072	cmd	DaBotTwo	51	40008	dungeon.are	fighting	77	0	fight	kick		Your kick mauls A Journeyman Assassin.	-	-
+1797857075	got	DaBotTwo	51	40008	dungeon.are	39832	a Frayed cuff	armor	51	13790502	autoloot	corpse of A Journeyman Assassin
+1797857075	coin	DaBotTwo	51	40008	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	8931733377
+1797857075	coin	DaBotTwo	51	40008	dungeon.are	+94	loot	headsman	corpse of A Journeyman Assassin	8931733471
+1797857075	cmd	DaBotTwo	51	40008	dungeon.are	fighting	77	2	fight	headsman		You raise your weapon high over A Journeyman Assassin... // Your headsman's blow === OBLITERATES === A Journeyman Assassin! // A Journeyman Assassin is DEAD!!	-	+
+1797857078	cmd	DaBotTwo	51	40008	dungeon.are	standing	77	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 51 (6/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 744 experience, 0 quest points.	-	+
+1797857078	cmd	DaBotTwo	51	40008	dungeon.are	standing	77	0	-	unlock	south	*Click*	-	-
+1797857078	cmd	DaBotTwo	51	40008	dungeon.are	standing	77	0	-	open	south	Ok.	-	-
+1797857079	cmd	DaBotTwo	51	40021	dungeon.are	standing	77	0	-	south		A locked strongroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.  An	-	+
+1797857079	cmd	DaBotTwo	51	40021	dungeon.are	standing	78	0	-	open	south	I see no door south here.	-	-
+1797857079	cmd	DaBotTwo	51	40021	dungeon.are	standing	78	0	-	south		Alas, you cannot go that way.	-	-
+1797857080	cmd	DaBotTwo	51	40021	dungeon.are	standing	78	0	-	unlock	chest	*Click*	-	-
+1797857080	cmd	DaBotTwo	51	40021	dungeon.are	standing	78	0	-	open	chest	Ok.	-	-
+1797857081	got	DaBotTwo	51	40021	dungeon.are	39820	a Rusted war axe	weapon	51	13790502	get	an iron-bound chest
+1797857081	coin	DaBotTwo	51	40021	dungeon.are	+41370000	loot	get	an iron-bound chest	8973103471
+1797857081	cmd	DaBotTwo	51	40021	dungeon.are	standing	78	0	-	get	all chest	You get a Rusted war axe from an iron-bound chest. // Not an upgrade: -62% damage per round over a Plain broadsword. // You get 4137 gold coins from an iron-bound chest.	-	-
+1797857082	cmd	DaBotTwo	51	40008	dungeon.are	standing	78	0	-	north		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797857083	cmd	DaBotTwo	51	40009	dungeon.are	standing	78	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
