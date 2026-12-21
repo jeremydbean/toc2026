@@ -39367,3 +39367,12 @@
 1797855515	cmd	DaBotTwo	51	40048	dungeon.are	standing	64	0	-	east		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.	-	+
 1797855516	cmd	DaBotTwo	51	40048	dungeon.are	standing	64	0	-	kill	foe	A Black Troll dodges your attack. // Your slash hits a Black Troll. // A Black Troll dodges your attack.	-	-
 1797855517	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797855519	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [51 Human   Hero  ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797855519	cmd	DaBotTwo	51	40048	dungeon.are	fighting	63	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain injures a Black Troll.	-	-
+1797855522	cmd	DaBotTwo	51	40048	dungeon.are	fighting	63	0	fight	cast	'energy drain'	Wow....what a rush! // Your energy drain injures a Black Troll.	-	-
+1797855524	skill	DaBotTwo	51	40048	dungeon.are	energy drain	77	80	mistake	cast
+1797855524	cmd	DaBotTwo	51	40048	dungeon.are	fighting	64	0	fight	cast	'energy drain'	You lost your concentration. // You learn from your mistakes, and your energy drain skill improves.	-	-
+1797855527	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25042	The Heart of Tifarah	59	astral.are	12
+1797855527	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	25	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'A prized artifact - The Heart of Tifarah - has gone missing!'	-	+
+1797855528	cmd	DaBotTwo	51	40048	dungeon.are	fighting	64	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1797855531	cmd	DaBotTwo	51	40048	dungeon.are	fighting	64	0	fight	cast	'energy drain'	You lost your concentration.	-	-
