@@ -39230,3 +39230,39 @@
 1797854575	cmd	DaBotTwo	51	40039	dungeon.are	standing	55	0	-	kill	foe	Your slash misses a giant spider. // Your slash misses a giant spider. // Your slash ^^^ DESTROYS ^^^ a giant spider!	-	+
 1797854578	cmd	DaBotTwo	51	40039	dungeon.are	fighting	53	0	fight	sweep		You sweep your weapon round at every foe! // A giant spider parries your attack.	-	-
 1797854584	cmd	DaBotTwo	51	40039	dungeon.are	fighting	55	0	fight	kick		Your kick scratches a giant spider.	-	-
+1797854586	cmd	DaBotTwo	51	40039	dungeon.are	fighting	55	0	fight	headsman		A giant spider is not weak enough yet for the headsman's blow.	-	-
+1797854587	cmd	DaBotTwo	51	40039	dungeon.are	fighting	55	0	fight	kick		Your kick grazes a giant spider.	-	-
+1797854590	cmd	DaBotTwo	51	40039	dungeon.are	fighting	55	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797854596	cmd	DaBotTwo	51	40039	dungeon.are	fighting	51	0	fight	kick		Your kick scratches a giant spider.	-	-
+1797854598	cmd	DaBotTwo	51	40039	dungeon.are	fighting	46	0	fight	headsman		You raise your weapon high over a giant spider... // Your headsman's blow misses a giant spider.	-	-
+1797854602	coin	DaBotTwo	51	40039	dungeon.are	+1	loot	autoloot	corpse of a giant spider	8856199804
+1797854602	coin	DaBotTwo	51	40039	dungeon.are	+98	loot	(violence)	corpse of a giant spider	8856199902
+1797854604	cmd	DaBotTwo	51	40039	dungeon.are	standing	45	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797854604	cmd	DaBotTwo	51	40039	dungeon.are	standing	83	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1797854605	cmd	DaBotTwo	51	40039	dungeon.are	standing	100	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (8/19 cleared), 209 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797854605	cmd	DaBotTwo	51	40039	dungeon.are	standing	100	0	-	quaff	healing	You quaff a draught of deep healing. // A warm feeling fills your body.	-	-
+1797854605	cmd	DaBotTwo	51	40040	dungeon.are	standing	100	0	-	west		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  Loose // stones shift underfoot, and the sound echoes away.	-	+
+1797854607	cmd	DaBotTwo	51	40040	dungeon.are	standing	100	0	-	kill	foe	A Black Troll dodges your attack. // A Black Troll dodges your attack. // Your slash wounds a Black Troll.	-	+
+1797854609	cmd	DaBotTwo	51	40040	dungeon.are	fighting	97	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797854613	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=20 mobs_fought=19 secs=900
+1797854615	cmd	DaBotTwo	51	40040	dungeon.are	fighting	96	0	fight	headsman		A Black Troll is not weak enough yet for the headsman's blow.	-	-
+1797854615	cmd	DaBotTwo	51	40040	dungeon.are	fighting	96	0	fight	kick		Your kick grazes a Black Troll.	-	-
+1797854617	skill	DaBotTwo	51	40040	dungeon.are	dodge	78	79	success	(violence)
+1797854618	cmd	DaBotTwo	51	40040	dungeon.are	fighting	93	0	fight	kick		Your kick MUTILATES a Black Troll!	-	-
+1797854621	cmd	DaBotTwo	51	40040	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797854624	cmd	DaBotTwo	51	40040	dungeon.are	fighting	93	0	fight	headsman		A Black Troll is not weak enough yet for the headsman's blow.	-	-
+1797854627	cmd	DaBotTwo	51	40040	dungeon.are	fighting	94	0	fight	kick		Your kick devastates a Black Troll!	-	-
+1797854631	cmd	DaBotTwo	51	40040	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a Black Troll.	-	-
+1797854634	cmd	DaBotTwo	51	40040	dungeon.are	fighting	95	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797854637	coin	DaBotTwo	51	40040	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8856199903
+1797854637	coin	DaBotTwo	51	40040	dungeon.are	+96	loot	headsman	corpse of a Black Troll	8856199999
+1797854637	cmd	DaBotTwo	51	40040	dungeon.are	fighting	95	1	fight	headsman		You raise your weapon high over a Black Troll... // Your headsman's blow === OBLITERATES === a Black Troll! // A Black Troll is DEAD!!	-	+
+1797854640	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (9/19 cleared), 208 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797854640	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	unlock	north	*Click*	-	-
+1797854640	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	open	north	Ok.	-	-
+1797854641	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	north		You are too exhausted.	-	-
+1797854641	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	open	north	It's already open.	-	-
+1797854641	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	north		You are too exhausted.	-	-
+1797854642	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	east		You are too exhausted.	-	-
+1797854644	cmd	DaBotTwo	51	40040	dungeon.are	standing	95	0	-	east		You are too exhausted.	-	-
+1797854645	cmd	DaBotTwo	51	40039	dungeon.are	standing	96	0	-	east		A low winding tunnel //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
