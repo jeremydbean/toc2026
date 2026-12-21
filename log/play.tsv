@@ -30342,3 +30342,15 @@
 1797821836	cmd	DaBotTwo	23	40273	dungeon.are	standing	65	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (27/27 cleared), 210 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +4.0 levels (cap 0), 7998 experience, 455 quest poi	-	+
 1797821837	cmd	DaBotTwo	23	40273	dungeon.are	fighting	65	0	fight	dungeon	leave	Not while you are fighting.	-	-
 1797821837	cmd	DaBotTwo	23	40273	dungeon.are	fighting	65	0	fight	kick		Your kick mauls the Old Treant.	-	-
+1797821839	got	DaBotTwo	23	40273	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of the Old Treant
+1797821839	coin	DaBotTwo	23	40273	dungeon.are	+1	loot	autoloot	corpse of the Old Treant	8733845185
+1797821839	coin	DaBotTwo	23	40273	dungeon.are	+38	loot	(violence)	corpse of the Old Treant	8733845223
+1797821840	cmd	DaBotTwo	23	40273	dungeon.are	standing	64	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (27/27 cleared), 210 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +4.0 levels (cap 0), 7998 experience, 455 quest poi	-	+
+1797821840	item	DaBotTwo	23	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797821840	item	DaBotTwo	23	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797821840	item	DaBotTwo	23	40273	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=34 cond=100 inside=0	dungeon
+1797821840	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797821845	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'amulet boar'	A) an amulet of the Boar -- Magic, item level 23 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797821847	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'frayed legguards'	A) Frayed legguards -- Junk, item level 21 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797821848	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 22 // B) Champion's gloves -- Magic, item level 16 (worn) //                        A            B	-	+
+1797821850	cmd	DaBotTwo	23	39800	dungeon.are	standing	64	0	-	compare	'cracked band'	A) a Cracked band -- Junk, item level 22 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
