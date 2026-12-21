@@ -55571,3 +55571,5 @@
 1797813933	cmd	DaBotTwo	6	39800	dungeon.are	standing	75	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1797813934	cmd	DaBotTwo	6	39800	dungeon.are	standing	75	0	-	dungeon		You are not in a dungeon.  You may start another in 9 minutes. // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1372 (29 of the 300 a day allows earned today).  Bounties: 2 of 3 done today, th	-	+
 1797813935	cmd	DaBotTwo	6	39800	dungeon.are	standing	75	0	-	sleep		You go to sleep.	-	-
+1797813950	state	DaBotTwo	6	39800	dungeon.are	lvl=6 hp=352/442 mana=440/559 mv=329/424 align=-796 exp=12287 coin=8724050499 bank=0 qp=4319 prac=5 train=0 stash=2/50 remorts=2
+1797813950	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	79	0	-	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   59 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
