@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797818784
+LogO 1797818839
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 217564
+Plyd 217619
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 27 157 15
-MeleeRatio 922 157
+SkillDamage 26 160 15
+MeleeRatio 989 160
 Scro 22
 Room 39800
 Dungeon 171 1797819984 20807 760 577
@@ -85,10 +85,10 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  559 578 898 1038 423 496
+HMV  515 578 901 1038 431 496
 NewGold 21
 NewPlat 8726
-NewCopp 48
+NewCopp 127
 NewSilv 26
 BankCP 0
 IntTime 1797734458
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3060
+AchKills 3063
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797818784
+LastOut  1797818839
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5526
-Exp  31320
+Exp  31620
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -233,10 +233,10 @@ Pos  8
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -2
 Alig  -796
-Hit   4
-Dam   9
+Hit   5
+Dam   10
 ACs 63 63 63 63
 Attr 15 13 13 13 13 8
 AMod 4 10 10 1 10 0
@@ -310,10 +310,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  13  11  -1  24          0          0
-AffD 'bless'  14  11   1  18          0          0
-AffD 'haste'  12  48   1   2    2097152          0
-AffD 'sanctuary'  11  48   0   0        128          0
+AffD 'bless'  15   9   2  19          0          0
+AffD 'bless'  15   9   3  18          0          0
+AffD 'haste'  12  59   1   2    2097152          0
+AffD 'sanctuary'  11  59   0   0        128          0
 End
 
 #O
@@ -712,7 +712,7 @@ End
 #O
 Vnum 3702
 Nest 0
-Wear 16
+Wear -1
 Cost 0
 Cond 100
 Repd 1
@@ -1762,6 +1762,58 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name shortsword valhalla magic~
+ShD  a shortsword of Valhalla~
+Desc A shortsword of Valhalla lies here.~
+ExtF 64
+Wear 16
+Lev  15
+Cost 153120
+Cond 100
+Repd 0
+Val  1 2 8 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 15 -1 1 19 0 0
+Affect -1 15 -1 1 18 0 0
+ExDe shortsword valhalla magic provenance~ a shortsword of Valhalla, item level 15.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 1 of Halls of the Long Winter (run 171), 2026-12-21; serial 1797818815000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
