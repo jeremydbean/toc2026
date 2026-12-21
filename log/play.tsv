@@ -53099,3 +53099,28 @@
 1797889635	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1673 (300 of the 300 a day allows earned today).  Bou	-	+
 1797889636	cmd	DaBotTwo	30	40000	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Plain mantle. // Not an upgrade: -6% damage per round over Thornmantle, a cape. // Hollis Vane unlocks the grille.  "Gardens of Rot," he says.	-	+
 1797889639	cmd	DaBotTwo	30	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797889642	cmd	DaBotTwo	30	40001	dungeon.are	standing	100	0	-	west		A forgotten shrine //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Old // mining timbers have rotted to sponge, bearded with grey mould.  A shrine	-	+
+1797889644	cmd	DaBotTwo	30	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797889646	cmd	DaBotTwo	30	40002	dungeon.are	standing	100	0	-	west		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797889647	cmd	DaBotTwo	30	40002	dungeon.are	standing	100	0	-	east		A drow guard lunges into your path before you can get away! // A drow guard grazes you.	-	-
+1797889648	cmd	DaBotTwo	30	40002	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ A drow guard!	-	-
+1797889651	cmd	DaBotTwo	30	40002	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your icicle DISMEMBERS A drow guard!	-	-
+1797889654	coin	DaBotTwo	30	40002	dungeon.are	+1	loot	autoloot	corpse of A drow guard	9424939845
+1797889654	coin	DaBotTwo	30	40002	dungeon.are	+54	loot	(violence)	corpse of A drow guard	9424939899
+1797889654	cmd	DaBotTwo	30	40002	dungeon.are	fighting	99	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797889657	cmd	DaBotTwo	30	40002	dungeon.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797889660	cmd	DaBotTwo	30	40002	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle DISMEMBERS the troll!	-	-
+1797889663	got	DaBotTwo	30	40002	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of the troll
+1797889663	coin	DaBotTwo	30	40002	dungeon.are	+1	loot	autoloot	corpse of the troll	9424939900
+1797889663	coin	DaBotTwo	30	40002	dungeon.are	+54	loot	(violence)	corpse of the troll	9424939954
+1797889663	cmd	DaBotTwo	30	40002	dungeon.are	standing	100	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (2/23 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797889664	cmd	DaBotTwo	30	40003	dungeon.are	standing	100	0	-	west		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797889666	cmd	DaBotTwo	30	40003	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797889667	cmd	DaBotTwo	30	40002	dungeon.are	standing	100	0	-	east		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797889668	cmd	DaBotTwo	30	40003	dungeon.are	standing	100	0	-	west		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797889670	cmd	DaBotTwo	30	40004	dungeon.are	standing	100	0	-	west		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797889671	cmd	DaBotTwo	30	40004	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your icicle ^^^ DESTROYS ^^^ a giant snail!	-	-
+1797889674	cmd	DaBotTwo	30	40004	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a giant snail!	-	-
+1797889676	coin	DaBotTwo	30	40004	dungeon.are	+1	loot	autoloot	corpse of a giant snail	9424939955
+1797889676	coin	DaBotTwo	30	40004	dungeon.are	+52	loot	cast	corpse of a giant snail	9424940007
+1797889676	cmd	DaBotTwo	30	40004	dungeon.are	fighting	100	1	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a giant snail! // A giant snail is DEAD!! // You receive 100 experience points.	-	+
