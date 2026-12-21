@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.4"
+AP.VERSION = "2026-12-21.5"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4605,10 +4605,10 @@ function AP:start_hyrule(rest)
 
   local c = self:hyrule_combo()
   local d = HYRULE_DATA.dungeons[self.hy_level]
-  -- If reloading mid-dungeon via `ap update` while already kitted at target level/class inside this dungeon,
-  -- continue in place instead of resetting back to 4207!
-  if req_combo == nil and self:in_hyrule_dungeon_rooms(d)
-      and self.level == d.target_lv and self.class == c.cls then
+  -- If reloading mid-dungeon via `ap update` on L2+ (or after already kitting with v2026-12-21.5+),
+  -- continue in place; on L1 with 0 runs logged, re-kit cleanly so bags are purged and dungeon gear rolls.
+  if req_combo == nil and req_lv == nil and self:in_hyrule_dungeon_rooms(d)
+      and self.level == d.target_lv and self.class == c.cls and #(keep_results) > 0 then
     self.hy_kit_stage = nil
     self.hy_d_start = self:now()
     self.hy_d_min_hp = self:hp_pct()
@@ -4712,16 +4712,17 @@ function AP:hyrule_kit_step(now)
   local lv = self.hy_level or 1
   local d = HYRULE_DATA.dungeons[lv]
 
-  -- Leave any active random dungeon or Hyrule dungeon and kit up cleanly at Temple Altar (4207).
+  -- Leave any active random dungeon and move to empty room 4649 so `drop all` + `purge`
+  -- clears unwanted items cleanly without disturbing town NPCs or altars.
   if self:in_dungeon() then
     self:say("leaving active random dungeon before starting Hyrule sweep.")
     self:send("dungeon leave")
-    self:send("goto 4207")
+    self:send("goto 4649")
     self:wait(2)
     return
   end
-  if self:in_hyrule_dungeon_rooms(d) or (self.room and self.room >= 30400 and self.room <= 30645) then
-    self:send("goto 4207")
+  if self.room ~= 4649 then
+    self:send("goto 4649")
     self:wait(1.5)
     return
   end
@@ -4729,10 +4730,14 @@ function AP:hyrule_kit_step(now)
   if self.hy_kit_stage == 1 then
     self:say(string.format("configuring %s as lv%d %s/%s (%s dungeon gear) for Hyrule L%d (%s).",
       who, d.target_lv, c.cls, c.guild, d.gear_quality, lv, d.title))
+    -- Step up to level 70 briefly so `dungeon_staff` (`is_staff(ch)` -> level >= 60) permits `dungeon loot`,
+    -- and drop + purge all droppable clutter (NODROP Hyrule shards/tools stay safely in inventory!).
+    self:send("advance " .. who .. " 70")
+    self:send("remove all")
+    self:send("drop all")
+    self:send("purge")
     if lv == 1 and not self.hy_purged_combo then
       self.hy_purged_combo = true
-      self:send("remove all")
-      self:send("salvage legendary all")
       if (self.hy_combo_idx or 1) > 1 then
         for _, kw in ipairs(HYRULE_PURGE_ITEMS) do
           self:send("purge " .. kw)
@@ -4742,10 +4747,19 @@ function AP:hyrule_kit_step(now)
         end
       end
     end
-    -- Safely switch class & guild (set class away from monk first so act_wiz allows guild change).
     self:send("set char " .. who .. " class warrior")
     self:send("set char " .. who .. " guild " .. c.guild)
     self:send("set char " .. who .. " class " .. c.cls)
+    local slots = (c.cls == "monk") and HYRULE_MONK_SLOTS or HYRULE_STD_SLOTS
+    for _, slot in ipairs(slots) do
+      self:send(string.format("dungeon loot %d %s %s %s", d.target_lv, d.gear_quality, slot, c.cls))
+    end
+    self.hy_kit_stage = 2
+    self:wait(2.5)
+    return
+  elseif self.hy_kit_stage == 2 then
+    -- Demote back to authentic mortal target level (`do_advance` revokes immortal kit and sets mortal HP/mana/mv),
+    -- set level-scaled stats & class skills, and equip the freshly-rolled dungeon gear.
     self:send("advance " .. who .. " " .. tostring(d.target_lv))
     local pri = math.min(25, 18 + math.floor(d.target_lv / 8))
     local sec = math.min(23, 15 + math.floor(d.target_lv / 10))
@@ -4759,24 +4773,13 @@ function AP:hyrule_kit_step(now)
     self:send("set char " .. who .. " gold 5000")
     self:send("set char " .. who .. " hunger 48")
     self:send("set char " .. who .. " thirst 48")
+    self:send("wear all")
     self.class = c.cls
     self.guild = c.guild ~= "none" and c.guild or nil
     self.level = d.target_lv
     self.spells = {}
     self.skill_pct = {}
     self.skill_cd = {}
-    self.hy_kit_stage = 2
-    self:wait(2.5)
-    return
-  elseif self.hy_kit_stage == 2 then
-    -- Replace previous level band's dungeon gear with level-matched DUNGEON LOOT pieces.
-    self:send("remove all")
-    self:send("salvage legendary all")
-    local slots = (c.cls == "monk") and HYRULE_MONK_SLOTS or HYRULE_STD_SLOTS
-    for _, slot in ipairs(slots) do
-      self:send(string.format("dungeon loot %d %s %s %s", d.target_lv, d.gear_quality, slot, c.cls))
-    end
-    self:send("wear all")
     self.hy_kit_stage = 3
     self:wait(2.5)
     return
@@ -4960,9 +4963,9 @@ function AP:decide_hyrule(now)
       self:hyrule_advance_next(now)
       return
     end
-    -- Re-equip our dungeon gear (from corpse if TK known, or re-kit worn gear cleanly) & restore vitals.
+    -- Re-equip our dungeon gear (re-kit cleanly from stage 1 so level 70 rolls gear & demotes back) & restore vitals.
     self:send("restore " .. who)
-    self.hy_kit_stage = 2
+    self.hy_kit_stage = 1
     self:wait(2)
     return
   end

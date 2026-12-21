@@ -2188,18 +2188,20 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   local b = bot()
   b.ap:gmcp("Char.Status", { name = "HyruleBot", level = 1, class = "warrior" })
   b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 100, maxmana = 100, move = 200, maxmove = 200 })
-  b.room(4207)
+  b.room(4649)
   b.ap:command("hyrule")
   b.take()
-  -- Stage 1: class/guild/advance/stats/skills
+  -- Stage 1: advance 70 -> drop all + purge -> class/guild -> roll dungeon loot gear
   b.tick(3)
   local s1 = b.take()
-  yes(has(s1, "advance HyruleBot 6"), "advances HyruleBot to L1 band target lv 6")
+  yes(has(s1, "advance HyruleBot 70"), "steps up to lv 70 so dungeon loot command is permitted")
+  yes(has(s1, "drop all") and has(s1, "purge"), "drops and purges unneeded inventory clutter")
   yes(has(s1, "set char HyruleBot guild cleric"), "sets warrior/cleric combo guild")
-  -- Stage 2: level-matched dungeon loot gear
+  yes(has(s1, "dungeon loot 6 magic weapon warrior"), "spawns lv6 magic dungeon weapon while lv 70")
+  -- Stage 2: demote to mortal target_lv 6, set stats/skills, equip gear
   b.tick(3)
   local s2 = b.take()
-  yes(has(s2, "dungeon loot 6 magic weapon warrior"), "spawns lv6 magic dungeon weapon for warrior")
+  yes(has(s2, "advance HyruleBot 6"), "demotes HyruleBot back to mortal L1 band target lv 6")
   yes(has(s2, "wear all"), "equips spawned dungeon gear")
   -- Stage 3: consumables & vitals restore
   b.tick(3)
