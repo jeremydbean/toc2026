@@ -59574,3 +59574,29 @@
 1797820620	cmd	DaBotTwo	20	40202	dungeon.are	fighting	59	0	fight	kick		Your kick scratches a grey cat.	-	-
 1797820622	cmd	DaBotTwo	20	40202	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a grey cat.	-	-
 1797820625	cmd	DaBotTwo	20	40202	dungeon.are	fighting	56	0	fight	kick		Your kick scratches a grey cat.	-	-
+1797820628	cmd	DaBotTwo	20	40202	dungeon.are	fighting	56	0	fight	kick		Your kick scratches a grey cat.	-	-
+1797820632	cmd	DaBotTwo	20	40202	dungeon.are	fighting	55	0	fight	kick		Your kick grazes a grey cat.	-	-
+1797820635	cmd	DaBotTwo	20	40202	dungeon.are	fighting	55	0	fight	kick		Your kick hits a grey cat.	-	-
+1797820635	got	DaBotTwo	20	40202	dungeon.are	39824	a Rusted helm	armor	20	204160	autoloot	corpse of a grey cat
+1797820635	coin	DaBotTwo	20	40202	dungeon.are	+1	loot	autoloot	corpse of a grey cat	8729771517
+1797820635	coin	DaBotTwo	20	40202	dungeon.are	+40	loot	(violence)	corpse of a grey cat	8729771557
+1797820638	cmd	DaBotTwo	20	40202	dungeon.are	standing	53	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (8/22 cleared), 230 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
+1797820638	cmd	DaBotTwo	20	40202	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797820638	cmd	DaBotTwo	20	40202	dungeon.are	standing	85	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797820640	cmd	DaBotTwo	20	40202	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820642	cmd	DaBotTwo	20	40203	dungeon.are	standing	100	0	-	west		A collapsed step-court //   The air is hot, wet and loud with the drone of insects.  Faded paintings // show priests feeding something in a pit.	-	+
+1797820644	cmd	DaBotTwo	20	40203	dungeon.are	standing	100	0	-	kill	foe	The winged serpent dodges your attack. // Your slash wounds the winged serpent. // Your slash wounds the winged serpent.	-	+
+1797820647	cmd	DaBotTwo	20	40203	dungeon.are	fighting	100	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797820649	cmd	DaBotTwo	20	40203	dungeon.are	fighting	98	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797820652	cmd	DaBotTwo	20	40203	dungeon.are	fighting	98	0	fight	kick		Your kick scratches the winged serpent.	-	-
+1797820653	got	DaBotTwo	20	40203	dungeon.are	39829	a Sound kite shield	armor	20	204160	autoloot	corpse of the winged serpent
+1797820653	got	DaBotTwo	20	40203	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of the winged serpent
+1797820653	coin	DaBotTwo	20	40203	dungeon.are	+1	loot	autoloot	corpse of the winged serpent	8729771558
+1797820653	coin	DaBotTwo	20	40203	dungeon.are	+34	loot	(violence)	corpse of the winged serpent	8729771592
+1797820655	cmd	DaBotTwo	20	40203	dungeon.are	standing	98	0	-	dungeon		The Sunken Sanctum of Itzal, floor 2 of 4 at level 20 (9/22 cleared), 230 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) st	-	+
+1797820655	cmd	DaBotTwo	20	40204	dungeon.are	standing	98	0	-	south		A hall of carved serpents //   Light falls in green shafts through holes in the broken roof.  Faded // paintings show priests feeding something in a pit.	-	+
+1797820656	cmd	DaBotTwo	20	40204	dungeon.are	standing	98	0	-	south		Alas, you cannot go that way.	-	-
+1797820657	cmd	DaBotTwo	20	40204	dungeon.are	standing	98	0	-	kill	foe	The monstrous snake dodges your attack. // Your slash hits the monstrous snake. // Your slash scratches the monstrous snake.	-	-
+1797820660	cmd	DaBotTwo	20	40204	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the monstrous snake.	-	-
+1797820660	item	Alaric	57	2497	dresden_xmas.are	2231	a steel key	type=key level=7 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797820662	cmd	DaBotTwo	20	40204	dungeon.are	fighting	96	0	fight	kick		Your kick misses the monstrous snake.	-	-
