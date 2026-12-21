@@ -49617,3 +49617,36 @@
 1797881476	cmd	DaBotTwo	17	40024	dungeon.are	standing	100	0	-	east		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.	-	+
 1797881476	cmd	DaBotTwo	17	40024	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
 1797881477	cmd	DaBotTwo	17	40024	dungeon.are	standing	100	0	-	cast	'cause serious' foe	Your spell scratches the giant troll.	-	-
+1797881480	cmd	DaBotTwo	17	40024	dungeon.are	fighting	96	0	fight	cast	'cause serious'	Your spell hits the giant troll.	-	-
+1797881483	cmd	DaBotTwo	17	40024	dungeon.are	fighting	96	0	fight	cast	'cause light'	Your spell hits the giant troll.	-	-
+1797881485	cmd	DaBotTwo	17	40024	dungeon.are	fighting	97	0	fight	kick		Your kick hits the giant troll.	-	-
+1797881488	cmd	DaBotTwo	17	40024	dungeon.are	fighting	97	0	fight	kick		Your kick misses the giant troll.	-	-
+1797881491	cmd	DaBotTwo	17	40024	dungeon.are	fighting	97	0	fight	kick		Your kick misses the giant troll.	-	-
+1797881494	got	DaBotTwo	17	40024	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the giant troll
+1797881494	coin	DaBotTwo	17	40024	dungeon.are	+1	loot	autoloot	corpse of the giant troll	9406437785
+1797881494	coin	DaBotTwo	17	40024	dungeon.are	+32	loot	(violence)	corpse of the giant troll	9406437817
+1797881494	cmd	DaBotTwo	17	40024	dungeon.are	standing	97	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 17 (3/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1797881495	cmd	DaBotTwo	17	40011	dungeon.are	standing	97	0	-	west		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1797881496	cmd	DaBotTwo	17	40013	dungeon.are	standing	97	0	-	south		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Somewhere ice cracks with a sound like a breaking bone.  The ice	-	+
+1797881498	cmd	DaBotTwo	17	40013	dungeon.are	standing	97	0	-	kill	foe	Your slash wounds the giant. // Your slash misses the giant. // The giant dodges your attack.	-	+
+1797881500	coin	DaBotTwo	17	40013	dungeon.are	+1	loot	autoloot	corpse of the giant	9406437818
+1797881500	coin	DaBotTwo	17	40013	dungeon.are	+28	loot	(violence)	corpse of the giant	9406437846
+1797881500	cmd	DaBotTwo	17	40013	dungeon.are	standing	98	0	-	kick		You aren't fighting anyone.	-	-
+1797881501	cmd	DaBotTwo	17	40013	dungeon.are	standing	98	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 17 (4/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1797881501	cmd	DaBotTwo	17	40008	dungeon.are	standing	98	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A tunnel of blue ice	-	+
+1797881503	cmd	DaBotTwo	17	39800	dungeon.are	standing	97	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797881506	cmd	DaBotTwo	17	39800	dungeon.are	standing	97	0	-	compare	'cracked leggings'	A) Cracked leggings -- Junk, item level 17 // B) Bloodmarch leggings -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797881508	cmd	DaBotTwo	17	39800	dungeon.are	standing	97	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797881508	item	DaBotTwo	17	39800	dungeon.are	39825	Cracked leggings	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797881508	coin	DaBotTwo	17	39800	dungeon.are	+86768	other	salvage	-	9406524614
+1797881508	cmd	DaBotTwo	17	39800	dungeon.are	standing	97	0	-	salvage	magic all	Mirabel breaks Cracked leggings down at her bench. // 1 piece: 8g 67s 68c.	-	-
+1797881509	cmd	DaBotTwo	17	39800	dungeon.are	standing	97	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797881509	area	DaBotTwo	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	59	walkto
+1797881515	coin	DaBotTwo	17	4208	dresden_xmas.are	-750000	spent	heal	-	9405774614
+1797881515	cmd	DaBotTwo	17	4208	dresden_xmas.are	standing	97	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1797881519	cmd	DaBotTwo	17	4207	dresden_xmas.are	standing	97	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797881520	cmd	DaBotTwo	17	4202	dresden_xmas.are	standing	97	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797881521	cmd	DaBotTwo	17	4201	dresden_xmas.are	standing	97	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797881522	cmd	DaBotTwo	17	2427	dresden_xmas.are	standing	97	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797881524	cmd	DaBotTwo	17	2404	dresden_xmas.are	standing	97	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797881525	cmd	DaBotTwo	17	2404	dresden_xmas.are	standing	97	0	-	sleep		You go to sleep.	-	-
