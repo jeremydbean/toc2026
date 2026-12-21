@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797891677
+LogO 1797891731
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 290454
+Plyd 290508
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 20 2 6
-MeleeRatio 1185 2
+SkillDamage 20 3 6
+MeleeRatio 1053 3
 Scro 22
-Room 30411
+Room 30412
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  111 111 5 220 103 140
+HMV  111 111 7 220 103 140
 NewGold 5001
 NewPlat 9424
-NewCopp 2717
-NewSilv 62688
+NewCopp 2744
+NewSilv 62698
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4225
+AchKills 4226
 AchQuests 0
 AchDeaths 1
 AchExplore 7
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797891677
+LastOut  1797891731
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -218,7 +218,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  12409
+Exp  12605
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -338,7 +338,7 @@ Sk 73 'axe'
 Sk 73 'dagger'
 Sk 73 'flail'
 Sk 73 'mace'
-Sk 73 'polearm'
+Sk 74 'polearm'
 Sk 73 'shield block'
 Sk 73 'spear'
 Sk 73 'sword'
@@ -375,13 +375,13 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'sanctuary'   2  52   0   0        128          0
-AffD 'haste'   0  52   1   2    2097152          0
-AffD 'armor'  30  11 -20  17          0          0
-AffD 'shield'  28  26 -20  17          0          0
-AffD 'stone skin'  30  18 -40  17          0          0
-AffD 'bless'  27  24   3  18          0          0
-AffD 'bless'  28  24  -3  24          0          0
+AffD 'sanctuary'   2  51   0   0        128          0
+AffD 'haste'   0  51   1   2    2097152          0
+AffD 'armor'  30  10 -20  17          0          0
+AffD 'shield'  27  25 -20  17          0          0
+AffD 'stone skin'  30  17 -40  17          0          0
+AffD 'bless'  27  23   3  18          0          0
+AffD 'bless'  28  23  -3  24          0          0
 End
 
 #O
