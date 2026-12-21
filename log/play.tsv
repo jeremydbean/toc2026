@@ -57230,3 +57230,19 @@
 1797817393	cmd	DaBotTwo	12	40160	dungeon.are	standing	56	11	-	dungeon	start	Found for you: Plain leggings. // About the same as greaves. // Found for you: Sturdy gloves.	-	+
 1797817396	cmd	DaBotTwo	12	40160	dungeon.are	standing	56	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797817397	cmd	DaBotTwo	12	40160	dungeon.are	standing	56	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817399	cmd	DaBotTwo	12	40161	dungeon.are	standing	56	0	-	east		A chamber of puffball heaps //   Puffballs the size of barrels lean against each other, ready to burst. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797817401	cmd	DaBotTwo	12	40161	dungeon.are	standing	56	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797817401	cmd	DaBotTwo	12	40161	dungeon.are	standing	56	0	-	kill	foe	A drow guard parries your attack. // Your slash grazes A drow guard. // Your slash hits A drow guard.	-	+
+1797817404	cmd	DaBotTwo	12	40161	dungeon.are	fighting	56	0	fight	kick		Your kick scratches A drow guard.	-	-
+1797817406	cmd	DaBotTwo	12	40161	dungeon.are	fighting	56	0	fight	kick		Your kick scratches A drow guard.	-	-
+1797817409	cmd	DaBotTwo	12	40161	dungeon.are	fighting	56	0	fight	kick		Your kick scratches A drow guard.	-	-
+1797817412	cmd	DaBotTwo	12	40161	dungeon.are	fighting	56	0	fight	kick		Your kick misses A drow guard.	-	-
+1797817413	got	DaBotTwo	12	40161	dungeon.are	39837	a pale healing draught	potion	12	30624	autoloot	corpse of A drow guard
+1797817413	coin	DaBotTwo	12	40161	dungeon.are	+1	loot	autoloot	corpse of A drow guard	8724822080
+1797817413	coin	DaBotTwo	12	40161	dungeon.are	+20	loot	(violence)	corpse of A drow guard	8724822100
+1797817415	cmd	DaBotTwo	12	40161	dungeon.are	standing	56	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 12 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797817415	cmd	DaBotTwo	12	40162	dungeon.are	standing	56	0	-	east		A Healing Room //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.  This	-	+
+1797817415	cmd	DaBotTwo	12	40163	dungeon.are	standing	56	0	-	east		A bend of rotting timbers //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797817416	cmd	DaBotTwo	12	40163	dungeon.are	standing	56	0	-	kill	foe	The zombie dodges your attack. // Your slash grazes the zombie. // Your slash hits the zombie.	-	+
+1797817419	cmd	DaBotTwo	12	40163	dungeon.are	fighting	56	0	fight	kick		Your kick hits the zombie.	-	-
+1797817422	cmd	DaBotTwo	12	40163	dungeon.are	fighting	57	0	fight	kick		Your kick scratches the zombie.	-	-
