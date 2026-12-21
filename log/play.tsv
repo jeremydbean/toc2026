@@ -37406,3 +37406,19 @@
 1797847455	cmd	DaBotTwo	47	39800	dungeon.are	standing	60	0	-	sleep		You go to sleep.	-	-
 1797848279	cmd	DaBotTwo	47	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797848280	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	cast	'identify' 'ring second dawn'	You lost your concentration.	-	-
+1797848290	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	cast	'identify' 'ring second dawn'	You lost your concentration.	-	-
+1797848296	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	compare	'rusted sleeves'	A) Rusted sleeves -- Junk, item level 46 // B) Lucky armguards of the Bear -- Magic, item level 44 (worn) //                        A            B	-	+
+1797848296	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	compare	'grim whip bear'	A) a Grim whip of the Bear -- Magic, item level 46 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797848296	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	cast	'identify' 'ring second dawn'	You lost your concentration.	-	-
+1797848302	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	compare	'sturdy pendant'	A) a Sturdy pendant -- Common, item level 46 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797848302	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	cast	'identify' 'ring second dawn'	You lost your concentration.	-	-
+1797848308	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	compare	'sound ring'	A) a Sound ring -- Common, item level 45 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1797848309	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	compare	'sturdy sandals'	A) Sturdy sandals -- Common, item level 46 // B) Ashstride boots -- Rare, item level 21 (worn) //                        A            B	-	+
+1797848309	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	cast	'identify' 'ring second dawn'	Identifying it awakens a hidden power: +49 hp. // Ring of the Second Dawn // Legendary Armor                       Finger	-	+
+1797848313	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=0 secs=900
+1797848315	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'cracked coif'	A) a Cracked coif -- Junk, item level 46 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797848315	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'sandals boar'	A) sandals of the Boar -- Magic, item level 45 // B) Ashstride boots -- Rare, item level 21 (worn) //                        A            B	-	+
+1797848315	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 46 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797848316	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 45 // B) gloves of Draga -- Magic, item level 26 (worn) //                        A            B	-	+
+1797848316	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'lucky spear'	A) a Lucky spear -- Magic, item level 45 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797848316	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'sound hood'	A) a Sound hood -- Common, item level 44 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
