@@ -50025,3 +50025,34 @@
 1797882303	cmd	DaBotTwo	19	40063	dungeon.are	standing	90	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A chamber of frozen pillars	-	+
 1797882303	cmd	DaBotTwo	19	40064	dungeon.are	standing	90	0	-	east		A Healing Room //   The floor is a sheet of black ice, treacherous underfoot.  Every sound is // muffled, as if the cold swallows it.  This is a healing room.  Nothing is	-	+
 1797882304	cmd	DaBotTwo	19	40064	dungeon.are	standing	90	0	-	fill	skin spring	Your container is full.	-	-
+1797882306	cmd	DaBotTwo	19	40065	dungeon.are	standing	90	0	-	east		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797882307	cmd	DaBotTwo	19	40065	dungeon.are	standing	90	0	-	kill	foe	Your slash scratches the brown bear. // Your slash hits the brown bear. // The brown bear parries your attack.	-	-
+1797882310	cmd	DaBotTwo	19	40065	dungeon.are	fighting	90	0	fight	kick		Your kick scratches the brown bear.	-	-
+1797882312	cmd	DaBotTwo	19	40065	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the brown bear.	-	-
+1797882315	cmd	DaBotTwo	19	40065	dungeon.are	fighting	91	0	fight	kick		Your kick misses the brown bear.	-	-
+1797882317	coin	DaBotTwo	19	40065	dungeon.are	+1	loot	autoloot	corpse of the brown bear	9406326886
+1797882317	coin	DaBotTwo	19	40065	dungeon.are	+34	loot	(violence)	corpse of the brown bear	9406326920
+1797882318	cmd	DaBotTwo	19	40065	dungeon.are	standing	90	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (3/18 cleared), 226 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882318	got	DaBotTwo	19	40065	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797882318	cmd	DaBotTwo	19	40065	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
+1797882319	cmd	DaBotTwo	19	40066	dungeon.are	standing	90	0	-	north		A tunnel of blue ice //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797882320	cmd	DaBotTwo	19	40066	dungeon.are	standing	90	0	-	kill	foe	Your slash mauls the giant polar bear. // Your slash hits the giant polar bear. // Your slash hits the giant polar bear.	-	+
+1797882323	cmd	DaBotTwo	19	40066	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the giant polar bear.	-	-
+1797882326	cmd	DaBotTwo	19	40066	dungeon.are	fighting	92	0	fight	kick		Your kick misses the giant polar bear.	-	-
+1797882329	coin	DaBotTwo	19	40066	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	9406326921
+1797882329	coin	DaBotTwo	19	40066	dungeon.are	+36	loot	kick	corpse of the giant polar bear	9406326957
+1797882329	cmd	DaBotTwo	19	40066	dungeon.are	fighting	92	1	fight	kick		Your kick scratches the giant polar bear. // The giant polar bear is DEAD!! // You receive 104 experience points.	-	+
+1797882332	cmd	DaBotTwo	19	40066	dungeon.are	standing	92	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (4/18 cleared), 226 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882332	cmd	DaBotTwo	19	40079	dungeon.are	standing	92	0	-	east		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  The floor is a sheet // of black ice, treacherous underfoot.	-	+
+1797882332	cmd	DaBotTwo	19	40079	dungeon.are	standing	92	0	-	east		Alas, you cannot go that way.	-	-
+1797882333	cmd	DaBotTwo	19	40079	dungeon.are	standing	92	0	-	kill	foe	Your slash injures the vicious warg. // Your slash scratches the vicious warg. // Your slash scratches the vicious warg.	-	-
+1797882336	cmd	DaBotTwo	19	40079	dungeon.are	fighting	92	0	fight	kick		Your kick scratches the vicious warg.	-	-
+1797882339	cmd	DaBotTwo	19	40079	dungeon.are	fighting	92	0	fight	kick		Your kick misses the vicious warg.	-	-
+1797882341	cmd	DaBotTwo	19	40079	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the vicious warg.	-	-
+1797882344	coin	DaBotTwo	19	40079	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	9406326958
+1797882344	coin	DaBotTwo	19	40079	dungeon.are	+30	loot	(violence)	corpse of the vicious warg	9406326988
+1797882344	cmd	DaBotTwo	19	40079	dungeon.are	standing	93	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (5/18 cleared), 226 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882345	cmd	DaBotTwo	19	40078	dungeon.are	standing	93	0	-	north		A narrow ice crevasse //   Icicles as long as spears hang from the ceiling.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1797882346	cmd	DaBotTwo	19	40078	dungeon.are	standing	93	0	-	kill	foe	Your slash scratches a glaze wolf. // Your slash scratches a glaze wolf. // A glaze wolf parries your attack.	-	+
+1797882349	cmd	DaBotTwo	19	40078	dungeon.are	fighting	95	0	fight	kick		Your kick grazes a glaze wolf.	-	-
+1797882352	cmd	DaBotTwo	19	40078	dungeon.are	fighting	92	0	fight	kick		Your kick misses a glaze wolf.	-	-
