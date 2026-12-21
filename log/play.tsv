@@ -59128,3 +59128,9 @@
 1797819902	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	practice		armor                1%  bless               75%  blindness           75%   // cause critical       1%  cause light          1%  cause serious        1%   // cure critical       75%  cure light          75%  cure serious        75%  	-	+
 1797819904	cmd	DaBotTwo	19	39800	dungeon.are	standing	61	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1797819904	area	DaBotTwo	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1332	walkto
+1797819912	cmd	DaBotTwo	19	2490	dresden_xmas.are	standing	61	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // bulwark            2     headsman's blow    2     war cry            3     	-	+
+1797819914	cmd	DaBotTwo	19	2490	dresden_xmas.are	standing	61	0	-	gain	bulwark	The dwarven blacksmith trains you in the art of bulwark.	-	-
+1797819915	cmd	DaBotTwo	19	2490	dresden_xmas.are	standing	61	0	-	gain	headsman's blow	The dwarven blacksmith trains you in the art of headsman's blow.	-	-
+1797819916	cmd	DaBotTwo	19	2490	dresden_xmas.are	standing	61	0	-	practice		shield block        78%  parry               75%  kick                87%   // rescue              75%  disarm              75%  infravision          1%   // stealth             75%  	-	+
+1797819918	cmd	DaBotTwo	19	2490	dresden_xmas.are	standing	61	0	-	practice	infravision max	You are now learned at infravision.	-	-
+1797819919	cmd	DaBotTwo	19	2490	dresden_xmas.are	standing	61	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
