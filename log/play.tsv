@@ -58774,3 +58774,45 @@
 1797819410	cmd	DaBotTwo	18	40078	dungeon.are	standing	58	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (4/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4839 experience, 290 quest points.	-	+
 1797819410	cmd	DaBotTwo	18	40078	dungeon.are	standing	58	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797819410	cmd	DaBotTwo	18	40078	dungeon.are	standing	58	0	-	cast	'bless'	You feel righteous.	-	-
+1797819415	cmd	DaBotTwo	18	40083	dungeon.are	standing	58	0	-	west		A narrow ice crevasse //   Frozen footprints, far too large, lead off into the dark.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797819416	cmd	DaBotTwo	18	40083	dungeon.are	standing	58	0	-	kill	foe	Your slash injures the wolf. // Your slash wounds the wolf. // Your slash mauls the wolf.	-	-
+1797819419	cmd	DaBotTwo	18	40083	dungeon.are	fighting	58	0	fight	kick		Your kick grazes the wolf.	-	-
+1797819419	skill	DaBotTwo	18	40083	dungeon.are	sword	87	88	success	(violence)
+1797819419	got	DaBotTwo	18	40083	dungeon.are	39834	an amulet	armor	18	183744	autoloot	corpse of the wolf
+1797819419	coin	DaBotTwo	18	40083	dungeon.are	+1	loot	autoloot	corpse of the wolf	8726726843
+1797819419	coin	DaBotTwo	18	40083	dungeon.are	+26	loot	(violence)	corpse of the wolf	8726726869
+1797819422	cmd	DaBotTwo	18	40083	dungeon.are	standing	58	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (5/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 4939 experience, 290 quest points.	-	+
+1797819422	cmd	DaBotTwo	18	40078	dungeon.are	standing	58	0	-	east		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Every sound is muffled, as if the cold swallows it.	-	+
+1797819422	cmd	DaBotTwo	18	40078	dungeon.are	standing	58	0	-	east		Alas, you cannot go that way.	-	-
+1797819423	cmd	DaBotTwo	18	40073	dungeon.are	standing	58	0	-	north		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797819425	cmd	DaBotTwo	18	40068	dungeon.are	standing	58	0	-	north		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1797819426	cmd	DaBotTwo	18	40064	dungeon.are	standing	58	0	-	west		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.  This is a healing room.	-	+
+1797819428	cmd	DaBotTwo	18	40060	dungeon.are	standing	58	0	-	west		The foot of the ice stair //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.  The ice stair you	-	+
+1797819429	cmd	DaBotTwo	18	40063	dungeon.are	standing	58	0	-	north		A tunnel of blue ice //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797819430	cmd	DaBotTwo	18	40067	dungeon.are	standing	58	0	-	north		A chamber of frozen pillars //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Snow has drifted in through cracks above and lies knee deep.	-	+
+1797819432	cmd	DaBotTwo	18	40067	dungeon.are	standing	58	0	-	kill	foe	Your slash scratches a bear. // Your slash injures a bear. // Your slash grazes a bear.	-	+
+1797819434	cmd	DaBotTwo	18	40067	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a bear.	-	-
+1797819437	cmd	DaBotTwo	18	40067	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a bear.	-	-
+1797819440	cmd	DaBotTwo	18	40067	dungeon.are	fighting	58	0	fight	kick		Your kick grazes a bear.	-	-
+1797819443	cmd	DaBotTwo	18	40067	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a bear.	-	-
+1797819446	cmd	DaBotTwo	18	40067	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a bear.	-	-
+1797819446	skill	DaBotTwo	18	40067	dungeon.are	shield block	77	78	success	(violence)
+1797819448	cmd	DaBotTwo	18	40067	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a bear.	-	-
+1797819449	got	DaBotTwo	18	40067	dungeon.are	39834	a Sound pendant	armor	18	91872	autoloot	corpse of a bear
+1797819449	coin	DaBotTwo	18	40067	dungeon.are	+1	loot	autoloot	corpse of a bear	8726726870
+1797819449	coin	DaBotTwo	18	40067	dungeon.are	+34	loot	(violence)	corpse of a bear	8726726904
+1797819451	cmd	DaBotTwo	18	40067	dungeon.are	standing	58	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (6/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5039 experience, 290 quest points.	-	+
+1797819452	cmd	DaBotTwo	18	40067	dungeon.are	standing	58	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819452	cmd	DaBotTwo	18	40070	dungeon.are	standing	58	0	-	north		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  A low wind moans // through the passages, bitterly cold.	-	+
+1797819453	cmd	DaBotTwo	18	40070	dungeon.are	standing	58	0	-	kill	foe	Your slash scratches a glaze wolf. // Your slash wounds a glaze wolf. // Your slash scratches a glaze wolf.	-	-
+1797819456	cmd	DaBotTwo	18	40070	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a glaze wolf.	-	-
+1797819459	cmd	DaBotTwo	18	40070	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a glaze wolf.	-	-
+1797819461	coin	DaBotTwo	18	40070	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	8726726905
+1797819461	coin	DaBotTwo	18	40070	dungeon.are	+32	loot	(violence)	corpse of a glaze wolf	8726726937
+1797819462	cmd	DaBotTwo	18	40070	dungeon.are	standing	58	0	-	kick		You aren't fighting anyone.	-	-
+1797819462	cmd	DaBotTwo	18	40070	dungeon.are	standing	58	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (7/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 5139 experience, 290 quest points.	-	+
+1797819462	cmd	DaBotTwo	18	40077	dungeon.are	standing	58	0	-	east		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Frost // feathers every surface in delicate white ferns.	-	+
+1797819463	cmd	DaBotTwo	18	40081	dungeon.are	standing	58	0	-	east		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1797819464	cmd	DaBotTwo	18	40081	dungeon.are	standing	58	0	-	kill	foe	The ferocious warg dodges your attack. // Your slash misses the ferocious warg. // Your slash wounds the ferocious warg.	-	-
+1797819467	cmd	DaBotTwo	18	40081	dungeon.are	fighting	58	0	fight	kick		Your kick grazes the ferocious warg.	-	-
+1797819469	cmd	DaBotTwo	18	40081	dungeon.are	fighting	57	0	fight	kick		Your kick misses the ferocious warg.	-	-
