@@ -55091,3 +55091,39 @@
 1797813517	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   329 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
 1797813517	cmd	DaBotTwo	4	2404	dresden_xmas.are	standing	79	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1797813519	cmd	DaBotTwo	4	2401	dresden_xmas.are	standing	79	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797813520	cmd	DaBotTwo	4	4649	dresden_xmas.are	standing	79	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797813521	area	DaBotTwo	4	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1797813521	cmd	DaBotTwo	4	39800	dungeon.are	standing	79	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797813522	cmd	DaBotTwo	4	40082	dungeon.are	standing	79	0	-	dungeon	return	You step back through your portal. // A gallery of iron statues //   A great chain hangs from the ceiling, its hook big enough to lift a	-	+
+1797813525	cmd	DaBotTwo	4	40082	dungeon.are	standing	79	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797813526	quest	Alaric	57	2497	dresden_xmas.are	ordinary	kill	19106	the Gladiator	19	rome.are	14
+1797813526	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	24	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'the Gladiator threatens the peace of the realm!'	-	+
+1797813527	got	DaBotTwo	4	40082	dungeon.are	39826	Battleworn boots	armor	4	4	autoloot	corpse of a gnome guard
+1797813527	coin	DaBotTwo	4	40082	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8724294135
+1797813527	coin	DaBotTwo	4	40082	dungeon.are	+2	loot	kill	corpse of a gnome guard	8724294137
+1797813527	cmd	DaBotTwo	4	40082	dungeon.are	standing	79	2	-	kill	foe	Your slash grazes a gnome guard. // Your slash grazes a gnome guard. // A gnome guard is DEAD!!	-	+
+1797813530	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797813531	cmd	Alaric	57	2405	dresden_xmas.are	standing	100	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1797813531	cmd	Alaric	57	2433	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1797813531	cmd	Alaric	57	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797813531	got	DaBotTwo	4	40082	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797813531	cmd	DaBotTwo	4	40082	dungeon.are	standing	79	0	-	get	key	You get a tarnished vault key.	-	-
+1797813531	cmd	Alaric	57	2435	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797813531	cmd	DaBotTwo	4	40075	dungeon.are	standing	79	0	-	south		A hall of broken moulds //   The air is hot and dry and tastes of iron and old coal smoke.  Statues of // bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797813532	cmd	Alaric	57	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797813532	cmd	Alaric	57	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797813532	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797813532	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1797813533	cmd	Alaric	57	2439	dresden_xmas.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797813533	got	DaBotTwo	4	40075	dungeon.are	39831	a belt of Draga	armor	4	8	autoloot	corpse of a gnome guard
+1797813533	coin	DaBotTwo	4	40075	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8724294138
+1797813533	coin	DaBotTwo	4	40075	dungeon.are	+2	loot	kill	corpse of a gnome guard	8724294140
+1797813533	cmd	DaBotTwo	4	40075	dungeon.are	standing	79	2	-	kill	foe	Your slash grazes a gnome guard. // Your slash misses a gnome guard. // Your slash grazes a gnome guard.	-	+
+1797813533	cmd	Alaric	57	3900	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1797813533	cmd	Alaric	57	3901	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1797813533	cmd	Alaric	57	3902	dresden_xmas.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
+1797813534	cmd	Alaric	57	3903	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1797813534	cmd	Alaric	57	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1797813534	area	Alaric	57	300	plains.are	dresden_xmas.are	plains.are	22	north
+1797813534	cmd	Alaric	57	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797813534	cmd	Alaric	57	315	plains.are	standing	100	0	-	north		Gallow hill //   You walk in the grassy plains. On this little hill you can see // a gallows, with rotting human tissue hanging from the robe.	-	+
