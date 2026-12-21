@@ -32304,3 +32304,20 @@
 1797824862	skill	DaBotTwo	30	40009	dungeon.are	flamestrike	75	76	success	cast
 1797824862	cmd	DaBotTwo	30	40009	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** a Shadow Daemon! // You have become better at flamestrike!	-	-
 1797824865	cmd	DaBotTwo	30	40009	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a Shadow Daemon!	-	-
+1797824867	coin	DaBotTwo	30	40009	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	8758802803
+1797824867	coin	DaBotTwo	30	40009	dungeon.are	+56	loot	(violence)	corpse of a Shadow Daemon	8758802859
+1797824868	cmd	DaBotTwo	30	40009	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (8/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1200 experience, 0 quest points.	-	+
+1797824868	cmd	DaBotTwo	30	40010	dungeon.are	standing	88	0	-	east		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1797824868	cmd	DaBotTwo	30	40011	dungeon.are	standing	88	0	-	south		A row of empty niches //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797824870	cmd	DaBotTwo	30	40011	dungeon.are	standing	88	0	-	cast	'flamestrike' foe	Your flamestrike MUTILATES a Lost Soul!	-	-
+1797824872	cmd	DaBotTwo	30	40011	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824875	cmd	DaBotTwo	30	40011	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824878	coin	DaBotTwo	30	40011	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	8758802860
+1797824878	coin	DaBotTwo	30	40011	dungeon.are	+58	loot	cast	corpse of a Lost Soul	8758802918
+1797824878	skill	DaBotTwo	30	40011	dungeon.are	flamestrike	76	77	success	cast
+1797824878	cmd	DaBotTwo	30	40011	dungeon.are	fighting	89	1	fight	cast	'flamestrike'	Your flamestrike injures a Lost Soul. // A Lost Soul is DEAD!! // You receive 100 experience points.	-	+
+1797824881	cmd	DaBotTwo	30	40011	dungeon.are	standing	89	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (9/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1350 experience, 0 quest points.	-	+
+1797824881	cmd	DaBotTwo	30	40012	dungeon.are	standing	89	0	-	south		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797824881	cmd	DaBotTwo	30	40013	dungeon.are	standing	89	0	-	south		A row of empty niches //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797824882	cmd	DaBotTwo	30	40013	dungeon.are	standing	89	0	-	cast	'flamestrike' foe	Your flamestrike injures a wraith.	-	-
+1797824885	cmd	DaBotTwo	30	40013	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a wraith!	-	-
