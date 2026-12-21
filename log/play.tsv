@@ -31647,3 +31647,36 @@
 1797823864	cmd	DaBotTwo	27	40215	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
 1797823864	item	DaBotTwo	27	40215	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797823864	item	DaBotTwo	27	40215	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	obj_update
+1797823867	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823870	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	time		It is 2 o'clock am, Day of the Bull, 22nd the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 03:31:10 2026	-	+
+1797823871	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick grazes Lorcan the Cruel.	-	-
+1797823874	cmd	DaBotTwo	27	40215	dungeon.are	fighting	82	0	fight	kick		Your kick mauls Lorcan the Cruel.	-	-
+1797823877	cmd	DaBotTwo	27	40215	dungeon.are	fighting	80	0	fight	kick		Your kick misses Lorcan the Cruel.	-	-
+1797823880	cmd	DaBotTwo	27	40215	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823883	cmd	DaBotTwo	27	40215	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823886	cmd	DaBotTwo	27	40215	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Lorcan the Cruel.	-	-
+1797823889	cmd	DaBotTwo	27	40215	dungeon.are	fighting	79	0	fight	kick		Your kick hits Lorcan the Cruel.	-	-
+1797823892	got	DaBotTwo	27	40215	dungeon.are	39826	Cracked sabatons	armor	27	275616	autoloot	corpse of Lorcan the Cruel
+1797823892	coin	DaBotTwo	27	40215	dungeon.are	+2	loot	autoloot	corpse of Lorcan the Cruel	8746005260
+1797823892	coin	DaBotTwo	27	40215	dungeon.are	+52	loot	kick	corpse of Lorcan the Cruel	8746005312
+1797823892	cmd	DaBotTwo	27	40215	dungeon.are	fighting	80	2	fight	kick		Your kick hits Lorcan the Cruel. // Lorcan the Cruel is DEAD!! // You receive 210 experience points.	-	+
+1797823895	cmd	DaBotTwo	27	40215	dungeon.are	standing	80	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (21/21 cleared), 232 min left. // The stair down is right here: go DOWN. // This run: +1.4 levels (cap 0), 2878 experience, 189 quest points.	-	+
+1797823896	cmd	DaBotTwo	27	40220	dungeon.are	standing	80	0	-	down		Found for you: a Champion's hauberk. // Not an upgrade: -6% damage per round over Oakhide, a jerkin. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hal	-	+
+1797823897	cmd	DaBotTwo	27	40220	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797823899	cmd	DaBotTwo	27	40221	dungeon.are	standing	80	0	-	east		A smiths' shrine //   Runes of oath and warning are cut deep into the stone above the doors. // Bellows the size of a house sag against the wall, their leather cracked.	-	+
+1797823900	cmd	DaBotTwo	27	40221	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1797823902	cmd	DaBotTwo	27	40222	dungeon.are	standing	80	0	-	south		A gallery of iron statues //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797823903	cmd	DaBotTwo	27	40222	dungeon.are	standing	80	0	-	kill	foe	Your slash injures The dark dwarf. // The dark dwarf dodges your attack. // Your slash decimates The dark dwarf!	-	-
+1797823906	cmd	DaBotTwo	27	40222	dungeon.are	fighting	79	0	fight	kick		Your kick hits The dark dwarf.	-	-
+1797823909	cmd	DaBotTwo	27	40222	dungeon.are	fighting	79	0	fight	kick		Your kick wounds The dark dwarf.	-	-
+1797823911	cmd	DaBotTwo	27	40222	dungeon.are	fighting	79	0	fight	kick		Your kick wounds The dark dwarf.	-	-
+1797823914	cmd	DaBotTwo	27	40222	dungeon.are	fighting	78	0	fight	kick		Your kick hits The dark dwarf.	-	-
+1797823917	cmd	DaBotTwo	27	40222	dungeon.are	fighting	78	0	fight	kick		Your kick scratches The dark dwarf.	-	-
+1797823918	skill	DaBotTwo	27	40222	dungeon.are	parry	78	79	success	(violence)
+1797823918	got	DaBotTwo	27	40222	dungeon.are	39827	Fine gauntlets	armor	27	275616	autoloot	corpse of The dark dwarf
+1797823918	got	DaBotTwo	27	40222	dungeon.are	39838	a scroll of plain sight	scroll	27	137808	autoloot	corpse of The dark dwarf
+1797823918	coin	DaBotTwo	27	40222	dungeon.are	+275600	loot	autoloot	corpse of The dark dwarf	8746280912
+1797823918	coin	DaBotTwo	27	40222	dungeon.are	+1	loot	autoloot	corpse of The dark dwarf	8746280913
+1797823918	coin	DaBotTwo	27	40222	dungeon.are	+50	loot	(violence)	corpse of The dark dwarf	8746280963
+1797823920	cmd	DaBotTwo	27	40222	dungeon.are	standing	78	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (1/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2978 experience, 189 quest points.	-	+
+1797823920	cmd	DaBotTwo	27	40223	dungeon.are	standing	78	0	-	west		A narrow ore chute //   Rails for ore carts run along the floor and vanish into the dark.  Bellows // the size of a house sag against the wall, their leather cracked.	-	+
