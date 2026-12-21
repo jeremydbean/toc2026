@@ -50843,3 +50843,12 @@
 1797883545	item	DaBotTwo	22	40208	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797883548	cmd	DaBotTwo	22	40208	dungeon.are	fighting	81	0	fight	kick		Your kick scratches a hunter.	-	-
 1797883551	cmd	DaBotTwo	22	40208	dungeon.are	fighting	81	0	fight	kick		Your kick injures a hunter.	-	-
+1797883553	cmd	DaBotTwo	22	40208	dungeon.are	fighting	82	0	fight	kick		Your kick scratches a hunter.	-	-
+1797883556	cmd	DaBotTwo	22	40208	dungeon.are	fighting	82	0	fight	kick		Your kick hits a hunter.	-	-
+1797883559	cmd	DaBotTwo	22	40208	dungeon.are	fighting	82	0	fight	kick		Your kick scratches a hunter.	-	-
+1797883560	coin	DaBotTwo	22	40208	dungeon.are	+1	loot	autoloot	corpse of a hunter	9408432063
+1797883560	coin	DaBotTwo	22	40208	dungeon.are	+44	loot	(violence)	corpse of a hunter	9408432107
+1797883562	cmd	DaBotTwo	22	40208	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 22 (7/20 cleared), 233 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797883563	cmd	DaBotTwo	22	40216	dungeon.are	standing	82	0	-	west		A smugglers' stair going down //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.  A	-	+
+1797883563	cmd	DaBotTwo	22	40216	dungeon.are	standing	82	0	-	west		Alas, you cannot go that way.	-	-
+1797883564	cmd	DaBotTwo	22	40216	dungeon.are	standing	82	0	-	kill	foe	Your slash scratches Yrsa the Twice-Slain. // Yrsa the Twice-Slain dodges your attack. // Yrsa the Twice-Slain parries your attack.	-	-
