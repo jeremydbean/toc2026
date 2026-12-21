@@ -36023,3 +36023,23 @@
 1797842643	coin	DaBotTwo	42	40113	dungeon.are	+1920000	loot	get	an iron-bound chest	8800627682
 1797842643	cmd	DaBotTwo	42	40113	dungeon.are	standing	74	0	-	get	all chest	You get a clear emerald from an iron-bound chest. // You get Sound gauntlets from an iron-bound chest. // Not an upgrade: -3% damage per round over gloves of Draga.	-	+
 1797842645	cmd	DaBotTwo	42	40091	dungeon.are	standing	74	0	-	north		A Healing Room //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797842646	cmd	DaBotTwo	42	40092	dungeon.are	standing	74	0	-	west		A narrow burial passage //   Faded paintings of mourners walk in procession along the plaster.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797842647	cmd	DaBotTwo	42	40092	dungeon.are	standing	74	0	-	kill	foe	Your slash DISEMBOWELS the wight! // Your slash misses the wight. // The wight dodges your attack.	-	-
+1797842650	cmd	DaBotTwo	42	40092	dungeon.are	fighting	75	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842652	cmd	DaBotTwo	42	40092	dungeon.are	fighting	75	0	fight	kick		Your kick wounds the wight.	-	-
+1797842655	cmd	DaBotTwo	42	40092	dungeon.are	fighting	76	0	fight	kick		Your kick grazes the wight.	-	-
+1797842658	cmd	DaBotTwo	42	40092	dungeon.are	fighting	76	0	fight	kick		Your kick scratches the wight.	-	-
+1797842661	coin	DaBotTwo	42	40092	dungeon.are	+1	loot	autoloot	corpse of the wight	8800627683
+1797842661	coin	DaBotTwo	42	40092	dungeon.are	+78	loot	(violence)	corpse of the wight	8800627761
+1797842661	cmd	DaBotTwo	42	40092	dungeon.are	standing	77	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 42 (1/21 cleared), 220 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Corran Ashfell Lord of the Low Vaults: 	-	+
+1797842662	cmd	DaBotTwo	42	40093	dungeon.are	standing	77	0	-	south		A row of empty niches //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797842664	cmd	DaBotTwo	42	40093	dungeon.are	standing	77	0	-	kill	foe	They aren't here.	-	-
+1797842666	cmd	DaBotTwo	42	40094	dungeon.are	standing	77	0	-	west		A narrow burial passage //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1797842667	cmd	DaBotTwo	42	40094	dungeon.are	standing	77	0	-	kill	foe	Your slash devastates a tortured soul! // A tortured soul parries your attack. // Your slash DISMEMBERS a tortured soul!	-	-
+1797842670	cmd	DaBotTwo	42	40094	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842672	cmd	DaBotTwo	42	40094	dungeon.are	fighting	72	0	fight	kick		Your kick scratches a tortured soul.	-	-
+1797842675	cmd	DaBotTwo	42	40094	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a tortured soul.	-	-
+1797842678	cmd	DaBotTwo	42	40094	dungeon.are	fighting	70	0	fight	kick		Your kick hits a tortured soul.	-	-
+1797842681	cmd	DaBotTwo	42	40094	dungeon.are	fighting	70	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842684	cmd	DaBotTwo	42	40094	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a tortured soul.	-	-
+1797842688	cmd	DaBotTwo	42	40094	dungeon.are	fighting	68	0	fight	kick		Your kick grazes a tortured soul.	-	-

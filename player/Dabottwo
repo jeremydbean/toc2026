@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797842615
+LogO 1797842686
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 241393
+Plyd 241464
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 87 588 42
-MeleeRatio 1419 588
+SkillDamage 83 590 42
+MeleeRatio 1513 590
 Scro 22
 Room 39800
 Dungeon 178 1797842616 20807 760 577
@@ -86,10 +86,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  794 1007 13 2464 24 712
-NewGold 270
+HMV  693 1007 4 2464 38 712
+NewGold 462
 NewPlat 8796
-NewCopp 2496
+NewCopp 2661
 NewSilv 51
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3504
+AchKills 3506
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797842615
+LastOut  1797842686
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -200,8 +200,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 8752
-Exp  85453
+QuestPnts 8789
+Exp  85798
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -322,11 +322,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  39  27  -5  24          0          0
-AffD 'bless'  37  27   5  18          0          0
-AffD 'sanctuary'  33  56   0   0        128          0
-AffD 'haste'  36  56   4   2    2097152          0
-AffD 'infravision'  35  61   0   0        512          0
+AffD 'bless'  39  26  -5  24          0          0
+AffD 'bless'  37  26   5  18          0          0
+AffD 'sanctuary'  32  59   0   0        128          0
+AffD 'haste'  36  59   4   2    2097152          0
+AffD 'infravision'  35  60   0   0        512          0
 End
 
 #O
@@ -831,7 +831,7 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 99
+Cond 95
 Repd 1
 Val  2 2 2 2 0
 AffD 'socket' 131 -1 -1 24 0 0
@@ -2907,6 +2907,53 @@ Cond 100
 Repd 0
 Val  42 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sound tower shield common~
+ShD  a Sound tower shield~
+Desc A Sound tower shield lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sound tower shield common provenance~ a Sound tower shield, item level 42.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842634000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sound gauntlets common~
+ShD  Sound gauntlets~
+Desc Sound gauntlets lie here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound gauntlets common provenance~ Sound gauntlets, item level 42.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797842636000.
+~
 End
 
 #STASH
