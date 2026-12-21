@@ -36828,3 +36828,18 @@
 1797846267	cmd	DaBotTwo	45	40036	dungeon.are	standing	99	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797846269	cmd	DaBotTwo	45	40039	dungeon.are	standing	99	0	-	south		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1797846270	cmd	DaBotTwo	45	40039	dungeon.are	standing	99	0	-	cast	'spiritual hammer' foe	You need a hammer to fuel this spell. // You parry the wraith's attack.	-	-
+1797846273	cmd	DaBotTwo	45	40039	dungeon.are	fighting	99	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797846275	cmd	DaBotTwo	45	40039	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell decimates the wraith!	-	-
+1797846278	cmd	DaBotTwo	45	40039	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell wounds the wraith.	-	-
+1797846281	cmd	DaBotTwo	45	40039	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell MUTILATES the wraith!	-	-
+1797846284	cmd	DaBotTwo	45	40039	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell maims the wraith!	-	-
+1797846286	cmd	DaBotTwo	45	40039	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell wounds the wraith.	-	-
+1797846290	cmd	DaBotTwo	45	40039	dungeon.are	fighting	100	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797846292	coin	DaBotTwo	45	40039	dungeon.are	+1	loot	autoloot	corpse of the wraith	8816567982
+1797846292	coin	DaBotTwo	45	40039	dungeon.are	+84	loot	(violence)	corpse of the wraith	8816568066
+1797846293	cmd	DaBotTwo	45	40039	dungeon.are	standing	97	0	-	dungeon		The Unlit Expanse, floor 2 of 4 at level 44 (12/19 cleared), 213 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797846294	cmd	DaBotTwo	45	40044	dungeon.are	standing	97	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1797846295	cmd	DaBotTwo	45	40044	dungeon.are	standing	97	0	-	cast	'cause critical' foe	Your spell devastates The Guardian!	-	-
+1797846298	cmd	DaBotTwo	45	40044	dungeon.are	fighting	97	0	fight	cast	'cause critical'	Your spell scratches The Guardian.	-	-
+1797846301	cmd	DaBotTwo	45	40044	dungeon.are	fighting	97	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797846303	cmd	DaBotTwo	45	40044	dungeon.are	fighting	97	0	fight	cast	'cause critical'	Your spell hits The Guardian.	-	-
