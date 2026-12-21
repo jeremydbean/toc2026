@@ -31225,3 +31225,20 @@
 1797823248	cmd	DaBotTwo	26	40112	dungeon.are	fighting	86	30	fight	kick		Your kick grazes Vael the Eye Between Worlds. // Vael the Eye Between Worlds is DEAD!! // You receive 561 experience points.	-	+
 1797823251	cmd	DaBotTwo	26	40112	dungeon.are	fighting	86	0	fight	dungeon		Where the Stars Went Out, floor 4 of 4 at level 25 (8/24 cleared), 220 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +3.0 levels (cap 0), 5983 experience, 393 quest points.	-	+
 1797823251	cmd	DaBotTwo	26	40112	dungeon.are	fighting	86	0	fight	kick		Your kick hits A vrock.	-	-
+1797823254	coin	DaBotTwo	26	40112	dungeon.are	+255200	loot	autoloot	corpse of A vrock	8740298766
+1797823254	coin	DaBotTwo	26	40112	dungeon.are	+1	loot	autoloot	corpse of A vrock	8740298767
+1797823254	coin	DaBotTwo	26	40112	dungeon.are	+46	loot	kick	corpse of A vrock	8740298813
+1797823254	cmd	DaBotTwo	26	40112	dungeon.are	fighting	84	1	fight	kick		Your kick mauls A vrock. // A vrock is DEAD!! // A vrock spills its guts all over the floor.	-	+
+1797823257	cmd	DaBotTwo	26	40112	dungeon.are	fighting	83	0	fight	dungeon		Where the Stars Went Out, floor 4 of 4 at level 25 (8/24 cleared), 220 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +3.0 levels (cap 0), 5983 experience, 393 quest points.	-	+
+1797823257	cmd	DaBotTwo	26	40112	dungeon.are	fighting	83	0	fight	dungeon	leave	Not while you are fighting.	-	-
+1797823258	cmd	DaBotTwo	26	40112	dungeon.are	fighting	83	0	fight	kick		Your kick scratches the spectre.	-	-
+1797823260	cmd	DaBotTwo	26	40112	dungeon.are	fighting	84	0	fight	kick		Your kick scratches the spectre.	-	-
+1797823263	coin	DaBotTwo	26	40112	dungeon.are	+255200	loot	autoloot	corpse of the spectre	8740554013
+1797823263	coin	DaBotTwo	26	40112	dungeon.are	+1	loot	autoloot	corpse of the spectre	8740554014
+1797823263	coin	DaBotTwo	26	40112	dungeon.are	+46	loot	(violence)	corpse of the spectre	8740554060
+1797823263	cmd	DaBotTwo	26	40112	dungeon.are	standing	84	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 25 (8/24 cleared), 220 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // This run: +3.0 levels (cap 0), 5983 experience, 393 quest points.	-	+
+1797823264	item	DaBotTwo	26	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=71 cond=100 inside=0	dungeon
+1797823264	item	DaBotTwo	26	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1797823264	item	DaBotTwo	26	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=65 cond=100 inside=0	dungeon
+1797823264	cmd	DaBotTwo	26	39800	dungeon.are	standing	84	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797823269	cmd	DaBotTwo	26	39800	dungeon.are	standing	84	0	-	compare	'pendant draga'	A) a pendant of Draga -- Magic, item level 26 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
