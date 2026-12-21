@@ -42176,3 +42176,26 @@
 1797865991	cmd	DaBotTwo	52	40023	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ Bastok the Stair-Bound!	-	-
 1797865997	cmd	DaBotTwo	52	40023	dungeon.are	fighting	97	0	fight	warcry		You can use war cry again in 6m 24s.	-	-
 1797865997	cmd	DaBotTwo	52	40023	dungeon.are	fighting	98	0	fight	kick		Your kick decimates Bastok the Stair-Bound!	-	-
+1797866001	cmd	DaBotTwo	52	40023	dungeon.are	fighting	98	0	fight	headsman		You raise your weapon high over Bastok the Stair-Bound... // Your headsman's blow ^^^ DESTROYS ^^^ Bastok the Stair-Bound!	-	-
+1797866006	cmd	DaBotTwo	52	40023	dungeon.are	fighting	99	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses Bastok the Stair-Bound.	-	-
+1797866012	cmd	DaBotTwo	52	40023	dungeon.are	fighting	100	0	fight	kick		Your kick decimates Bastok the Stair-Bound!	-	-
+1797866015	cmd	DaBotTwo	52	40023	dungeon.are	fighting	100	0	fight	kick		Your kick wounds Bastok the Stair-Bound.	-	-
+1797866018	skill	DaBotTwo	52	40023	dungeon.are	headsman's blow	76	77	success	headsman
+1797866018	cmd	DaBotTwo	52	40023	dungeon.are	fighting	100	0	fight	headsman		You have become better at headsman's blow! // You raise your weapon high over Bastok the Stair-Bound... // Your headsman's blow <<< ERADICATES >>> Bastok the Stair-Bound!	-	-
+1797866021	got	DaBotTwo	52	40023	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Bastok the Stair-Bound
+1797866021	got	DaBotTwo	52	40023	dungeon.are	39830	a Keen cape	armor	52	28121808	autoloot	corpse of Bastok the Stair-Bound
+1797866021	coin	DaBotTwo	52	40023	dungeon.are	+2	loot	autoloot	corpse of Bastok the Stair-Bound	9023758208
+1797866021	coin	DaBotTwo	52	40023	dungeon.are	+104	loot	(violence)	corpse of Bastok the Stair-Bound	9023758312
+1797866023	cmd	DaBotTwo	52	40023	dungeon.are	standing	100	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797866024	cmd	DaBotTwo	52	40023	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1797866024	cmd	DaBotTwo	52	40023	dungeon.are	standing	100	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 52 (7/21 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1009 experience, 16 quest points.	-	+
+1797866024	cmd	DaBotTwo	52	40030	dungeon.are	standing	100	0	-	down		Found for you: Bonecrown, a helm. // Not an upgrade: -2% damage per round over Emberbrow, a hood (+1 hidden). // Found for you: a Keen jerkin of Breas.	-	+
+1797866026	cmd	DaBotTwo	52	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797866027	cmd	DaBotTwo	52	40031	dungeon.are	standing	100	0	-	east		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  A crude map // of the trade roads is pinned up, the ambush spots circled.  This is a	-	+
+1797866029	cmd	DaBotTwo	52	40031	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797866030	cmd	DaBotTwo	52	40032	dungeon.are	standing	100	0	-	east		A guardroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797866032	cmd	DaBotTwo	52	40032	dungeon.are	standing	100	0	-	kill	foe	The Master Assassin parries your attack. // Your slash ^^^ DESTROYS ^^^ The Master Assassin! // The Master Assassin parries your attack.	-	-
+1797866034	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	headsman		The Master Assassin is not weak enough yet for the headsman's blow.	-	-
+1797866036	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS The Master Assassin!	-	-
+1797866042	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	warcry		You can use war cry again in 5m 39s.	-	-
+1797866043	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	kick		Your kick scratches The Master Assassin.	-	-
