@@ -31439,3 +31439,23 @@
 1797823561	cmd	DaBotTwo	26	40196	dungeon.are	standing	70	0	-	east		A narrow ore chute //   Rails for ore carts run along the floor and vanish into the dark.  Heat // breathes up through grates in the floor from fires far below.	-	+
 1797823562	cmd	DaBotTwo	26	40196	dungeon.are	standing	70	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry the dwarven mine leader's attack.	-	-
 1797823564	cmd	DaBotTwo	26	40196	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797823567	cmd	DaBotTwo	26	40196	dungeon.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike scratches the dwarven mine leader.	-	-
+1797823570	coin	DaBotTwo	26	40196	dungeon.are	+1	loot	autoloot	corpse of the dwarven mine leader	8745995285
+1797823570	coin	DaBotTwo	26	40196	dungeon.are	+44	loot	cast	corpse of the dwarven mine leader	8745995329
+1797823570	cmd	DaBotTwo	26	40196	dungeon.are	fighting	70	1	fight	cast	'flamestrike'	Your flamestrike MASSACRES the dwarven mine leader! // The dwarven mine leader is DEAD!! // You receive 100 experience points.	-	+
+1797823573	cmd	DaBotTwo	26	40196	dungeon.are	standing	70	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (3/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 968 experience, 44 quest points.	-	+
+1797823573	cmd	DaBotTwo	26	40197	dungeon.are	standing	70	0	-	south		A narrow ore chute //   Slag has run and set in black glassy puddles across the floor.  Coal dust // lies thick on every ledge, printed with heavy boots.	-	+
+1797823573	cmd	DaBotTwo	26	40197	dungeon.are	standing	70	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry A Fire Elemental's attack.	-	-
+1797823576	cmd	DaBotTwo	26	40197	dungeon.are	fighting	70	0	fight	cast	'flamestrike'	Your flamestrike MANGLES A Fire Elemental!	-	-
+1797823579	cmd	DaBotTwo	26	40197	dungeon.are	fighting	70	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797823582	cmd	DaBotTwo	26	40197	dungeon.are	fighting	70	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797823584	cmd	DaBotTwo	26	40197	dungeon.are	fighting	70	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS A Fire Elemental!	-	-
+1797823587	got	DaBotTwo	26	40197	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of A Fire Elemental
+1797823587	coin	DaBotTwo	26	40197	dungeon.are	+1	loot	autoloot	corpse of A Fire Elemental	8745995330
+1797823587	coin	DaBotTwo	26	40197	dungeon.are	+50	loot	cast	corpse of A Fire Elemental	8745995380
+1797823587	cmd	DaBotTwo	26	40197	dungeon.are	fighting	70	1	fight	cast	'flamestrike'	Your flamestrike mauls A Fire Elemental. // A Fire Elemental is DEAD!! // You receive 100 experience points.	-	+
+1797823590	cmd	DaBotTwo	26	40197	dungeon.are	standing	70	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (4/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1068 experience, 44 quest points.	-	+
+1797823591	cmd	DaBotTwo	26	40198	dungeon.are	standing	70	0	-	west		A collapsed smelting room //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Heat breathes up through grates in the floor from fires far below.	-	+
+1797823591	cmd	DaBotTwo	26	40198	dungeon.are	standing	70	0	-	cast	'flamestrike' foe	Your flamestrike devastates the gnome guard!	-	-
+1797823594	cmd	DaBotTwo	26	40198	dungeon.are	fighting	71	0	fight	cast	'flamestrike'	Your flamestrike injures the gnome guard.	-	-
+1797823596	cmd	DaBotTwo	26	40198	dungeon.are	fighting	71	0	fight	cast	'flamestrike'	Your flamestrike decimates the gnome guard!	-	-
