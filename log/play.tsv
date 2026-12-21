@@ -58036,3 +58036,31 @@
 1797818174	cmd	DaBotTwo	15	40254	dungeon.are	standing	71	0	-	practice		armor                1%  bless               71%  blindness            1%   // cause light          1%  cause serious        1%  cure critical        1%   // cure light          75%  cure serious         1%  detect evil          1%  	-	+
 1797818174	cmd	DaBotTwo	15	40254	dungeon.are	standing	71	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797818176	cmd	DaBotTwo	15	40254	dungeon.are	standing	71	0	-	cast	'bless'	You feel righteous.	-	-
+1797818181	cmd	DaBotTwo	15	40255	dungeon.are	standing	71	0	-	east		A narrow root-choked crawl //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1797818182	cmd	DaBotTwo	15	40255	dungeon.are	standing	71	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797818182	cmd	DaBotTwo	15	40255	dungeon.are	standing	71	0	-	kill	foe	Your slash scratches the centipede. // Your slash grazes the centipede. // Your slash scratches the centipede.	-	-
+1797818185	cmd	DaBotTwo	15	40255	dungeon.are	fighting	70	0	fight	kick		Your kick misses the centipede.	-	-
+1797818188	cmd	DaBotTwo	15	40255	dungeon.are	fighting	69	0	fight	kick		Your kick scratches the centipede.	-	-
+1797818190	cmd	DaBotTwo	15	40255	dungeon.are	fighting	69	0	fight	kick		Your kick scratches the centipede.	-	-
+1797818193	cmd	DaBotTwo	15	40255	dungeon.are	fighting	69	0	fight	kick		Your kick scratches the centipede.	-	-
+1797818196	cmd	DaBotTwo	15	40255	dungeon.are	fighting	68	0	fight	kick		Your kick scratches the centipede.	-	-
+1797818196	got	DaBotTwo	15	40255	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the centipede
+1797818196	coin	DaBotTwo	15	40255	dungeon.are	+1	loot	autoloot	corpse of the centipede	8725022048
+1797818196	coin	DaBotTwo	15	40255	dungeon.are	+26	loot	(violence)	corpse of the centipede	8725022074
+1797818199	cmd	DaBotTwo	15	40255	dungeon.are	standing	68	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 14 (3/20 cleared), 227 min left. // Below waits Szelgaroth the Mind in the Mould. // This run: +2.5 levels (cap 0), 4903 experience, 287 quest points.	-	+
+1797818199	cmd	DaBotTwo	15	40256	dungeon.are	standing	68	0	-	east		A grotto of giant toadstools //   Pale threads of fungus web the walls and creak softly when touched. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1797818200	cmd	DaBotTwo	15	40256	dungeon.are	standing	68	0	-	kill	foe	Your slash scratches a drow taskmaster. // Your slash hits a drow taskmaster. // Your slash hits a drow taskmaster.	-	+
+1797818203	cmd	DaBotTwo	15	40256	dungeon.are	fighting	68	0	fight	kick		Your kick misses a drow taskmaster.	-	-
+1797818206	skill	DaBotTwo	15	40256	dungeon.are	kick	85	86	mistake	kick
+1797818206	cmd	DaBotTwo	15	40256	dungeon.are	fighting	68	0	fight	kick		Your kick misses a drow taskmaster. // You learn from your mistakes, and your kick skill improves.	-	-
+1797818208	coin	DaBotTwo	15	40256	dungeon.are	+1	loot	autoloot	corpse of a drow taskmaster	8725022075
+1797818208	coin	DaBotTwo	15	40256	dungeon.are	+22	loot	(violence)	corpse of a drow taskmaster	8725022097
+1797818209	cmd	DaBotTwo	15	40256	dungeon.are	standing	68	0	-	kick		You aren't fighting anyone.	-	-
+1797818209	cmd	DaBotTwo	15	40256	dungeon.are	standing	68	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 14 (4/20 cleared), 227 min left. // Below waits Szelgaroth the Mind in the Mould. // This run: +2.5 levels (cap 0), 5003 experience, 287 quest points.	-	+
+1797818210	cmd	DaBotTwo	15	40256	dungeon.are	standing	68	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797818212	cmd	DaBotTwo	15	40257	dungeon.are	standing	68	0	-	east		A chamber of puffball heaps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797818213	cmd	DaBotTwo	15	40257	dungeon.are	standing	68	0	-	kill	foe	A champion giant snail parries your attack. // Your slash scratches a champion giant snail. // Your slash grazes a champion giant snail.	-	-
+1797818216	cmd	DaBotTwo	15	40257	dungeon.are	fighting	68	0	fight	kick		Your kick grazes a champion giant snail.	-	-
+1797818219	cmd	DaBotTwo	15	40257	dungeon.are	fighting	67	0	fight	kick		Your kick grazes a champion giant snail.	-	-
+1797818221	cmd	DaBotTwo	15	40257	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a champion giant snail.	-	-
+1797818224	cmd	DaBotTwo	15	40257	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a champion giant snail.	-	-
