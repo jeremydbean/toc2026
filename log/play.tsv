@@ -56472,3 +56472,13 @@
 1797816302	cmd	DaBotTwo	9	40030	dungeon.are	standing	88	0	-	down		Found for you: a Sound cudgel. // Not an upgrade: -69% damage per round over a sub issue sword. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1797816303	cmd	DaBotTwo	9	40030	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797816305	cmd	DaBotTwo	9	40031	dungeon.are	standing	88	0	-	north		A forgotten fire shrine //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.  A shrine of pale stone	-	+
+1797816306	cmd	DaBotTwo	9	40031	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797816308	cmd	DaBotTwo	9	40031	dungeon.are	standing	89	0	-	kill	foe	Your slash grazes a fire newt mother. // Your slash scratches a fire newt mother. // Your slash scratches a fire newt mother.	-	-
+1797816311	cmd	DaBotTwo	9	40031	dungeon.are	fighting	89	0	fight	kick		Your kick misses a fire newt mother.	-	-
+1797816314	got	DaBotTwo	9	40031	dungeon.are	39826	Sturdy sabatons	armor	9	918	autoloot	corpse of a fire newt mother
+1797816314	coin	DaBotTwo	9	40031	dungeon.are	+1	loot	autoloot	corpse of a fire newt mother	8723316106
+1797816314	coin	DaBotTwo	9	40031	dungeon.are	+12	loot	kick	corpse of a fire newt mother	8723316118
+1797816314	cmd	DaBotTwo	9	40031	dungeon.are	fighting	89	1	fight	kick		Your kick grazes a fire newt mother. // A fire newt mother is DEAD!! // You receive 100 experience points.	-	+
+1797816317	cmd	DaBotTwo	9	40031	dungeon.are	standing	89	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 9 (1/16 cleared), 236 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797816317	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	north		A sulphur-choked passage //   Embers drift past on a hot wind from somewhere deeper.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1797816317	cmd	DaBotTwo	9	40032	dungeon.are	standing	89	0	-	north		Alas, you cannot go that way.	-	-
