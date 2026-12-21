@@ -44954,3 +44954,16 @@
 1797874499	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike maims a goblin captain! // You have become better at flamestrike!	-	-
 1797874502	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
 1797874505	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797874508	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	0	fight	time		It is 10 o'clock pm, Day of the Moon, 21st the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 17:35:08 2026	-	+
+1797874508	coin	DaBotTwo	53	40193	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	9355315610
+1797874508	coin	DaBotTwo	53	40193	dungeon.are	+104	loot	cast	corpse of a goblin captain	9355315714
+1797874508	cmd	DaBotTwo	53	40193	dungeon.are	fighting	100	1	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a goblin captain! // A goblin captain is DEAD!! // You receive 114 experience points.	-	+
+1797874510	moved	-	0	0	-	1353	component	72	a minotaur's ear	86421	0	9141	dylan.are	17168	highland.are
+1797874510	moved	-	0	0	-	1351	component	54	eye of newt	86465	0	20135	prison.are	5819	mid_ruin.are
+1797874511	cmd	DaBotTwo	53	40193	dungeon.are	standing	100	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 53 (2/21 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2464 experience, 16 quest points.	-	+
+1797874511	cmd	DaBotTwo	53	40193	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797874512	cmd	DaBotTwo	53	40194	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797874512	cmd	DaBotTwo	53	40194	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797874513	cmd	DaBotTwo	53	40194	dungeon.are	standing	100	0	-	kill	foe	Your slash misses a goblin captain. // A goblin captain parries your attack.	-	-
+1797874516	cmd	DaBotTwo	53	40194	dungeon.are	fighting	100	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797874518	cmd	DaBotTwo	53	40194	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell *** DEMOLISHES *** a goblin captain!	-	-
