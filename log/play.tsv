@@ -43779,3 +43779,28 @@
 1797871259	cmd	DaBotTwo	53	40065	dungeon.are	fighting	82	0	fight	headsman		The Treant is not weak enough yet for the headsman's blow.	-	-
 1797871260	cmd	DaBotTwo	53	40065	dungeon.are	fighting	82	0	fight	kick		Your kick scratches the Treant.	-	-
 1797871263	cmd	DaBotTwo	53	40065	dungeon.are	fighting	83	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871266	cmd	DaBotTwo	53	40065	dungeon.are	fighting	83	0	fight	warcry		You can use war cry again in 2m 49s.	-	-
+1797871269	coin	DaBotTwo	53	40065	dungeon.are	+1	loot	autoloot	corpse of the Treant	9186404924
+1797871269	coin	DaBotTwo	53	40065	dungeon.are	+104	loot	headsman	corpse of the Treant	9186405028
+1797871269	cmd	DaBotTwo	53	40065	dungeon.are	fighting	83	1	fight	headsman		You raise your weapon high over the Treant... // Your headsman's blow >>> ANNIHILATES <<< the Treant! // The Treant is DEAD!!	-	+
+1797871272	cmd	DaBotTwo	53	40065	dungeon.are	standing	83	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 53 (3/22 cleared), 195 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3970 experience, 38 quest points.	-	+
+1797871273	cmd	DaBotTwo	53	40066	dungeon.are	standing	83	0	-	north		A sunken offering pool //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797871273	cmd	DaBotTwo	53	40066	dungeon.are	standing	83	0	-	north		Alas, you cannot go that way.	-	-
+1797871274	cmd	DaBotTwo	53	40067	dungeon.are	standing	83	0	-	west		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  The // air is hot, wet and loud with the drone of insects.	-	+
+1797871275	cmd	DaBotTwo	53	40067	dungeon.are	standing	83	0	-	kill	foe	Ruukh the Whisperer parries your attack. // Ruukh the Whisperer parries your attack. // Ruukh the Whisperer dodges your attack.	-	-
+1797871276	skill	DaBotTwo	53	40067	dungeon.are	shield block	91	92	success	(violence)
+1797871278	cmd	DaBotTwo	53	40067	dungeon.are	fighting	84	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871280	cmd	DaBotTwo	53	40067	dungeon.are	fighting	84	0	fight	kick		Your kick wounds Ruukh the Whisperer.	-	-
+1797871283	cmd	DaBotTwo	53	40067	dungeon.are	fighting	81	0	fight	headsman		Ruukh the Whisperer is not weak enough yet for the headsman's blow.	-	-
+1797871286	cmd	DaBotTwo	53	40067	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Ruukh the Whisperer.	-	-
+1797871290	cmd	DaBotTwo	53	40067	dungeon.are	fighting	76	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871293	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	kick		Your kick devastates Ruukh the Whisperer!	-	-
+1797871296	cmd	DaBotTwo	53	40067	dungeon.are	fighting	73	0	fight	headsman		Ruukh the Whisperer is not weak enough yet for the headsman's blow.	-	-
+1797871299	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	warcry		You can use war cry again in 2m 16s.	-	-
+1797871302	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871305	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	kick		Your kick injures Ruukh the Whisperer.	-	-
+1797871309	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	headsman		Ruukh the Whisperer is not weak enough yet for the headsman's blow.	-	-
+1797871312	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	kick		Your kick injures Ruukh the Whisperer.	-	-
+1797871315	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871318	cmd	DaBotTwo	53	40067	dungeon.are	fighting	74	0	fight	kick		Your kick scratches Ruukh the Whisperer.	-	-
+1797871321	cmd	DaBotTwo	53	40067	dungeon.are	fighting	75	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
