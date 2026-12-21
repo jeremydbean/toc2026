@@ -54987,3 +54987,137 @@
 1797892652	laid	-	0	0	-	944	herb	48	an alfalfa sprout	20109	prison.are	scatter
 1797892655	cmd	DaBotTwo	11	4216	dresden_xmas.are	resting	18	0	-	stand		You stand up.	-	-
 1797892656	cmd	DaBotTwo	11	4216	dresden_xmas.are	standing	18	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1797892658	area	DaBotTwo	11	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	goto
+1797892658	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	goto	39800	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797892660	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	remove	all		-	-
+1797892660	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	salvage	legendary all	Mirabel Ashgrove, jewel-wright tells you 'Epic and legendary pieces I break one at a time, and only when you say so: SALVAGE <item> CONFIRM.'	-	-
+1797892660	level	DaBotTwo	12	39800	dungeon.are	11	12	W	2	21960	731	advance
+1797892660	level	DaBotTwo	13	39800	dungeon.are	12	13	W	2	21960	0	advance
+1797892660	level	DaBotTwo	14	39800	dungeon.are	13	14	W	2	21960	0	advance
+1797892660	level	DaBotTwo	15	39800	dungeon.are	14	15	W	2	21960	0	advance
+1797892660	level	DaBotTwo	16	39800	dungeon.are	15	16	W	2	21960	0	advance
+1797892660	level	DaBotTwo	17	39800	dungeon.are	16	17	W	2	21960	0	advance
+1797892660	level	DaBotTwo	18	39800	dungeon.are	17	18	W	2	21960	0	advance
+1797892660	level	DaBotTwo	19	39800	dungeon.are	18	19	W	2	21960	0	advance
+1797892660	level	DaBotTwo	20	39800	dungeon.are	19	20	W	2	21960	0	advance
+1797892660	level	DaBotTwo	21	39800	dungeon.are	20	21	W	2	21960	0	advance
+1797892660	level	DaBotTwo	22	39800	dungeon.are	21	22	W	2	21960	0	advance
+1797892660	level	DaBotTwo	23	39800	dungeon.are	22	23	W	2	21960	0	advance
+1797892660	level	DaBotTwo	24	39800	dungeon.are	23	24	W	2	21960	0	advance
+1797892660	level	DaBotTwo	25	39800	dungeon.are	24	25	W	2	21960	0	advance
+1797892660	level	DaBotTwo	26	39800	dungeon.are	25	26	W	2	21960	0	advance
+1797892660	level	DaBotTwo	27	39800	dungeon.are	26	27	W	2	21960	0	advance
+1797892660	level	DaBotTwo	28	39800	dungeon.are	27	28	W	2	21960	0	advance
+1797892660	level	DaBotTwo	29	39800	dungeon.are	28	29	W	2	21960	0	advance
+1797892660	level	DaBotTwo	30	39800	dungeon.are	29	30	W	2	21960	0	advance
+1797892660	level	DaBotTwo	31	39800	dungeon.are	30	31	W	2	21960	0	advance
+1797892660	level	DaBotTwo	32	39800	dungeon.are	31	32	W	2	21960	0	advance
+1797892660	level	DaBotTwo	33	39800	dungeon.are	32	33	W	2	21960	0	advance
+1797892660	level	DaBotTwo	34	39800	dungeon.are	33	34	W	2	21960	0	advance
+1797892660	level	DaBotTwo	35	39800	dungeon.are	34	35	W	2	21960	0	advance
+1797892660	level	DaBotTwo	36	39800	dungeon.are	35	36	W	2	21960	0	advance
+1797892660	level	DaBotTwo	37	39800	dungeon.are	36	37	W	2	21960	0	advance
+1797892660	level	DaBotTwo	38	39800	dungeon.are	37	38	W	2	21960	0	advance
+1797892660	level	DaBotTwo	39	39800	dungeon.are	38	39	W	2	21960	0	advance
+1797892660	level	DaBotTwo	40	39800	dungeon.are	39	40	W	2	21960	0	advance
+1797892660	level	DaBotTwo	41	39800	dungeon.are	40	41	W	2	21960	0	advance
+1797892660	level	DaBotTwo	42	39800	dungeon.are	41	42	W	2	21960	0	advance
+1797892660	level	DaBotTwo	43	39800	dungeon.are	42	43	W	2	21960	0	advance
+1797892660	level	DaBotTwo	44	39800	dungeon.are	43	44	W	2	21960	0	advance
+1797892660	level	DaBotTwo	45	39800	dungeon.are	44	45	W	2	21960	0	advance
+1797892660	level	DaBotTwo	46	39800	dungeon.are	45	46	W	2	21960	0	advance
+1797892660	level	DaBotTwo	47	39800	dungeon.are	46	47	W	2	21960	0	advance
+1797892660	level	DaBotTwo	48	39800	dungeon.are	47	48	W	2	21960	0	advance
+1797892660	level	DaBotTwo	49	39800	dungeon.are	48	49	W	2	21960	0	advance
+1797892660	level	DaBotTwo	50	39800	dungeon.are	49	50	W	2	21960	0	advance
+1797892660	level	DaBotTwo	51	39800	dungeon.are	50	51	W	2	21960	0	advance
+1797892660	level	DaBotTwo	52	39800	dungeon.are	51	52	W	2	21960	0	advance
+1797892660	level	DaBotTwo	53	39800	dungeon.are	52	53	W	2	21960	0	advance
+1797892660	level	DaBotTwo	54	39800	dungeon.are	53	54	W	2	21960	0	advance
+1797892660	level	DaBotTwo	55	39800	dungeon.are	54	55	W	2	21960	0	advance
+1797892660	level	DaBotTwo	56	39800	dungeon.are	55	56	W	2	21960	0	advance
+1797892660	level	DaBotTwo	57	39800	dungeon.are	56	57	W	2	21960	0	advance
+1797892660	level	DaBotTwo	58	39800	dungeon.are	57	58	W	2	21960	0	advance
+1797892660	level	DaBotTwo	59	39800	dungeon.are	58	59	W	2	21960	0	advance
+1797892660	level	DaBotTwo	60	39800	dungeon.are	59	60	W	2	21960	0	advance
+1797892660	level	DaBotTwo	61	39800	dungeon.are	60	61	W	2	21960	0	advance
+1797892660	level	DaBotTwo	62	39800	dungeon.are	61	62	W	2	21960	0	advance
+1797892660	level	DaBotTwo	63	39800	dungeon.are	62	63	W	2	21960	0	advance
+1797892660	level	DaBotTwo	64	39800	dungeon.are	63	64	W	2	21960	0	advance
+1797892660	level	DaBotTwo	65	39800	dungeon.are	64	65	W	2	21960	0	advance
+1797892660	level	DaBotTwo	66	39800	dungeon.are	65	66	W	2	21960	0	advance
+1797892660	level	DaBotTwo	67	39800	dungeon.are	66	67	W	2	21960	0	advance
+1797892660	level	DaBotTwo	68	39800	dungeon.are	67	68	W	2	21960	0	advance
+1797892660	level	DaBotTwo	69	39800	dungeon.are	68	69	W	2	21960	0	advance
+1797892660	level	DaBotTwo	70	39800	dungeon.are	69	70	W	2	21960	0	advance
+1797892660	cmd	DaBotTwo	70	39800	dungeon.are	standing	100	54	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/169 hp, 24/344 m, 8/188 end 2/22 prac.	-	+
+1797892661	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	26	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797892661	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	27	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797892661	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	26	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797892661	got	DaBotTwo	70	39800	dungeon.are	39820	a Superior cudgel of the Oak	weapon	11	112288	dungeon	-
+1797892661	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic weapon warrior	You make a Superior cudgel of the Oak (magic, level 11, for a warrior, 1 socket).	-	-
+1797892662	got	DaBotTwo	70	39800	dungeon.are	39829	a Keen kite shield	armor	11	112288	dungeon	-
+1797892662	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic shield warrior	You make a Keen kite shield (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892662	got	DaBotTwo	70	39800	dungeon.are	39824	a helm of Valhalla	armor	11	112288	dungeon	-
+1797892662	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic head warrior	You make a helm of Valhalla (magic, level 11, for a warrior, 1 socket).	-	-
+1797892662	got	DaBotTwo	70	39800	dungeon.are	39823	a Lucky jerkin of the Boar	armor	11	112288	dungeon	-
+1797892662	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic body warrior	You make a Lucky jerkin of the Boar (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892662	got	DaBotTwo	70	39800	dungeon.are	39825	leggings	armor	11	112288	dungeon	-
+1797892662	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic legs warrior	You make leggings (magic, level 11, for a warrior, 1 socket).	-	-
+1797892663	got	DaBotTwo	70	39800	dungeon.are	39826	Superior boots	armor	11	112288	dungeon	-
+1797892663	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic feet warrior	You make Superior boots (magic, level 11, for a warrior, 1 socket).	-	-
+1797892663	got	DaBotTwo	70	39800	dungeon.are	39827	Champion's gauntlets of Valhalla	armor	11	112288	dungeon	-
+1797892663	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic hands warrior	You make Champion's gauntlets of Valhalla (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892663	got	DaBotTwo	70	39800	dungeon.are	39828	sleeves	armor	11	112288	dungeon	-
+1797892663	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic arms warrior	You make sleeves (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892663	got	DaBotTwo	70	39800	dungeon.are	39830	a Grim cape	armor	11	112288	dungeon	-
+1797892663	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic about warrior	You make a Grim cape (magic, level 11, for a warrior, 1 socket).	-	-
+1797892664	got	DaBotTwo	70	39800	dungeon.are	39831	a sash	armor	11	112288	dungeon	-
+1797892664	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic waist warrior	You make a sash (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892664	got	DaBotTwo	70	39800	dungeon.are	39832	an armband	armor	11	112288	dungeon	-
+1797892664	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic wrist warrior	You make an armband (magic, level 11, for a warrior, 1 socket).	-	-
+1797892664	got	DaBotTwo	70	39800	dungeon.are	39832	a Warding armband	armor	11	112288	dungeon	-
+1797892664	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic wrist warrior	You make a Warding armband (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892664	got	DaBotTwo	70	39800	dungeon.are	39833	a band	armor	11	112288	dungeon	-
+1797892664	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic finger warrior	You make a band (magic, level 11, for a warrior, 1 socket).	-	-
+1797892665	got	DaBotTwo	70	39800	dungeon.are	39833	a ring of Branani	armor	11	112288	dungeon	-
+1797892665	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic finger warrior	You make a ring of Branani (magic, level 11, for a warrior, 1 socket).	-	-
+1797892665	got	DaBotTwo	70	39800	dungeon.are	39834	a pendant	armor	11	112288	dungeon	-
+1797892665	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic neck warrior	You make a pendant (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892665	got	DaBotTwo	70	39800	dungeon.are	39834	a torc	armor	11	112288	dungeon	-
+1797892665	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	dungeon	loot 11 magic neck warrior	You make a torc (magic, level 11, for a warrior, 0 sockets).	-	-
+1797892665	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: animate parts        15 mana  detect magic          5 mana   //           magic missile        13 mana  	-	+
+1797892666	cmd	DaBotTwo	70	39800	dungeon.are	standing	16	0	-	practice		aid                100%  acid blast         100%  animate parts      100%   // armor              100%  bless              100%  blindness          100%   // blizzard           100%  burning hands      100%  water burst        100%  	-	+
+1797892666	level	DaBotTwo	2	39800	dungeon.are	1	2	W	2	2000	6	advance
+1797892666	level	DaBotTwo	3	39800	dungeon.are	2	3	W	2	2000	0	advance
+1797892666	level	DaBotTwo	4	39800	dungeon.are	3	4	W	2	2000	0	advance
+1797892666	level	DaBotTwo	5	39800	dungeon.are	4	5	W	2	2000	0	advance
+1797892666	level	DaBotTwo	6	39800	dungeon.are	5	6	W	2	2000	0	advance
+1797892666	level	DaBotTwo	7	39800	dungeon.are	6	7	W	2	2000	0	advance
+1797892666	level	DaBotTwo	8	39800	dungeon.are	7	8	W	2	2000	0	advance
+1797892666	level	DaBotTwo	9	39800	dungeon.are	8	9	W	2	2000	0	advance
+1797892666	level	DaBotTwo	10	39800	dungeon.are	9	10	W	2	2000	0	advance
+1797892666	level	DaBotTwo	11	39800	dungeon.are	10	11	W	2	2000	0	advance
+1797892666	cmd	DaBotTwo	11	39800	dungeon.are	standing	16	38	-	advance	DaBotTwo 11	DaBotTwo is now level 11. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 24/124 m, 8/108 end 2/2 prac.	-	+
+1797892666	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	26	-	set	char DaBotTwo str 19	Your Strength is now 19.	-	-
+1797892666	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	25	-	set	char DaBotTwo int 16	Your Inteligence is now 16.	-	-
+1797892667	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	25	-	set	char DaBotTwo wis 16	Your Wisdom is now 16.	-	-
+1797892667	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	25	-	set	char DaBotTwo dex 16	Your Dexterity is now 16.	-	-
+1797892667	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	25	-	set	char DaBotTwo con 19	Constitution range is 3 to 18.	-	-
+1797892667	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (103 cleared).	-	-
+1797892668	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	0	-	set	skill DaBotTwo class 75	DaBotTwo class skills set to 75 (103 skills).	-	-
+1797892668	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	26	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797892668	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	25	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797892668	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	29	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797892669	cmd	DaBotTwo	11	39800	dungeon.are	standing	12	0	-	wear	all	You wear a torc around your neck. // You wear a pendant around your neck. // You wear a ring of Branani on your left finger.	-	+
+1797892669	got	DaBotTwo	11	39800	dungeon.are	30695	four bombs	treasure	1	200000	load	-
+1797892669	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	load	obj 30695	You create four bombs.	-	-
+1797892669	got	DaBotTwo	11	39800	dungeon.are	30695	four bombs	treasure	1	200000	load	-
+1797892669	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	load	obj 30695	You create four bombs.	-	-
+1797892669	got	DaBotTwo	11	39800	dungeon.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1797892669	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1797892670	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797892670	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797892670	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light           10 mana   // Level  5: detect magic         12 mana   // Level  6: continual light      14 mana  	-	+
+1797892670	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	practice		armor               75%  bless               75%  cause light         75%   // cause serious       75%  continual light     75%  create food         75%   // cure blindness      75%  cure light          75%  cure serious        75%  	-	+
+1797892671	cmd	DaBotTwo	11	39800	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) four bombs	-	-
