@@ -39831,3 +39831,10 @@
 1797857081	cmd	DaBotTwo	51	40021	dungeon.are	standing	78	0	-	get	all chest	You get a Rusted war axe from an iron-bound chest. // Not an upgrade: -62% damage per round over a Plain broadsword. // You get 4137 gold coins from an iron-bound chest.	-	-
 1797857082	cmd	DaBotTwo	51	40008	dungeon.are	standing	78	0	-	north		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797857083	cmd	DaBotTwo	51	40009	dungeon.are	standing	78	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797857084	cmd	DaBotTwo	51	40009	dungeon.are	standing	78	0	-	cast	'flamestrike' foe	Your flamestrike DISEMBOWELS The First Mate!	-	-
+1797857087	cmd	DaBotTwo	51	40009	dungeon.are	fighting	78	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797857090	cmd	DaBotTwo	51	40009	dungeon.are	fighting	76	0	fight	sweep		You sweep your weapon round at every foe! // The First Mate parries your attack.	-	-
+1797857095	cmd	DaBotTwo	51	40009	dungeon.are	fighting	76	0	fight	kick		Your kick grazes The First Mate.	-	-
+1797857098	cmd	DaBotTwo	51	40009	dungeon.are	fighting	77	0	fight	kick		Your kick hits The First Mate.	-	-
+1797857101	cmd	DaBotTwo	51	40009	dungeon.are	fighting	77	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797857103	cmd	DaBotTwo	51	40009	dungeon.are	fighting	77	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates The First Mate!	-	-
