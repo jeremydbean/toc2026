@@ -50001,3 +50001,27 @@
 1797882272	cmd	DaBotTwo	19	40060	dungeon.are	standing	92	0	-	north		It is pitch black ... 	-	-
 1797882273	cmd	DaBotTwo	19	40061	dungeon.are	standing	92	0	-	south		It is pitch black ... 	-	-
 1797882274	cmd	DaBotTwo	19	40061	dungeon.are	standing	92	0	-	cast	'continual light'	You twiddle your thumbs and a bright ball of light appears.	-	-
+1797882279	got	DaBotTwo	19	40061	dungeon.are	21	a bright ball of light	light	0	0	get	the floor
+1797882279	cmd	DaBotTwo	19	40061	dungeon.are	standing	92	0	-	get	ball	You get a bright ball of light.	-	-
+1797882279	cmd	DaBotTwo	19	40061	dungeon.are	standing	92	0	-	wear	ball	You light a bright ball of light and hold it.	-	-
+1797882280	cmd	DaBotTwo	19	40061	dungeon.are	standing	92	0	-	look		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797882280	refused	DaBotTwo	19	40061	dungeon.are	fighting	92	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797882284	cmd	DaBotTwo	19	40061	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the giant.	-	-
+1797882287	got	DaBotTwo	19	40061	dungeon.are	39837	a healing draught	potion	19	48488	autoloot	corpse of the giant
+1797882287	coin	DaBotTwo	19	40061	dungeon.are	+1	loot	autoloot	corpse of the giant	9406326820
+1797882287	coin	DaBotTwo	19	40061	dungeon.are	+30	loot	(violence)	corpse of the giant	9406326850
+1797882287	cmd	DaBotTwo	19	40061	dungeon.are	standing	91	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (1/18 cleared), 227 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882288	cmd	DaBotTwo	19	40060	dungeon.are	standing	91	0	-	north		The foot of the ice stair //   The floor is a sheet of black ice, treacherous underfoot.  Somewhere ice // cracks with a sound like a breaking bone.  The ice stair you came down	-	+
+1797882289	cmd	DaBotTwo	19	40061	dungeon.are	standing	91	0	-	south		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1797882290	cmd	DaBotTwo	19	40062	dungeon.are	standing	91	0	-	south		A cracked ice corridor //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.  The ice underfoot is cracked	-	+
+1797882292	cmd	DaBotTwo	19	40062	dungeon.are	standing	90	0	-	kill	foe	Your slash injures the giant polar bear. // Your slash misses the giant polar bear. // Your slash mauls the giant polar bear.	-	-
+1797882293	skill	DaBotTwo	19	40062	dungeon.are	axe	81	82	success	(violence)
+1797882294	cmd	DaBotTwo	19	40062	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the giant polar bear.	-	-
+1797882297	cmd	DaBotTwo	19	40062	dungeon.are	fighting	90	0	fight	kick		Your kick wounds the giant polar bear.	-	-
+1797882300	cmd	DaBotTwo	19	40062	dungeon.are	fighting	90	0	fight	kick		Your kick misses the giant polar bear.	-	-
+1797882302	coin	DaBotTwo	19	40062	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	9406326851
+1797882302	coin	DaBotTwo	19	40062	dungeon.are	+34	loot	(violence)	corpse of the giant polar bear	9406326885
+1797882303	cmd	DaBotTwo	19	40062	dungeon.are	standing	90	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 19 (2/18 cleared), 226 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797882303	cmd	DaBotTwo	19	40063	dungeon.are	standing	90	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A chamber of frozen pillars	-	+
+1797882303	cmd	DaBotTwo	19	40064	dungeon.are	standing	90	0	-	east		A Healing Room //   The floor is a sheet of black ice, treacherous underfoot.  Every sound is // muffled, as if the cold swallows it.  This is a healing room.  Nothing is	-	+
+1797882304	cmd	DaBotTwo	19	40064	dungeon.are	standing	90	0	-	fill	skin spring	Your container is full.	-	-
