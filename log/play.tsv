@@ -39598,3 +39598,18 @@
 1797855904	cmd	DaBotTwo	51	40052	dungeon.are	standing	86	0	-	wear	'armband bear'	You stop using a cuff of the Hawk. // You wear an armband of the Bear around your left wrist.	-	-
 1797855905	cmd	DaBotTwo	51	40052	dungeon.are	standing	86	0	-	wear	'armband bear'	You do not have that item.	-	-
 1797855905	cmd	DaBotTwo	51	40060	dungeon.are	standing	86	0	-	down		Found for you: Sound sleeves. // About the same as Lucky armguards of the Bear. // Found for you: a Frayed cloak.	-	+
+1797855906	cmd	DaBotTwo	51	40060	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797855908	cmd	DaBotTwo	51	40061	dungeon.are	standing	86	0	-	south		A miners' shrine //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.  A cairn of pale stone left by	-	+
+1797855909	cmd	DaBotTwo	51	40061	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797855911	cmd	DaBotTwo	51	40061	dungeon.are	standing	86	0	-	kill	foe	Your slash *** DEVASTATES *** a giant spider! // A giant spider parries your attack. // Your slash mauls a giant spider.	-	-
+1797855914	cmd	DaBotTwo	51	40061	dungeon.are	fighting	87	0	fight	headsman		A giant spider is not weak enough yet for the headsman's blow.	-	-
+1797855916	cmd	DaBotTwo	51	40061	dungeon.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a giant spider!	-	-
+1797855921	cmd	DaBotTwo	51	40061	dungeon.are	fighting	88	0	fight	kick		Your kick MUTILATES a giant spider!	-	-
+1797855924	cmd	DaBotTwo	51	40061	dungeon.are	fighting	86	0	fight	kick		Your kick wounds a giant spider.	-	-
+1797855927	cmd	DaBotTwo	51	40061	dungeon.are	fighting	87	0	fight	headsman		You raise your weapon high over a giant spider... // Your headsman's blow misses a giant spider.	-	-
+1797855933	skill	DaBotTwo	51	40061	dungeon.are	sweeping strike	79	80	success	sweep
+1797855933	cmd	DaBotTwo	51	40061	dungeon.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // A giant spider dodges your attack.	-	-
+1797855933	skill	DaBotTwo	51	40061	dungeon.are	dodge	79	80	success	(violence)
+1797855933	got	DaBotTwo	51	40061	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of a giant spider
+1797855933	coin	DaBotTwo	51	40061	dungeon.are	+1	loot	autoloot	corpse of a giant spider	8925150997
+1797855933	coin	DaBotTwo	51	40061	dungeon.are	+98	loot	(violence)	corpse of a giant spider	8925151095
