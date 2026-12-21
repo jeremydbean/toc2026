@@ -35784,3 +35784,35 @@
 1797842164	cmd	DaBotTwo	42	40038	dungeon.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
 1797842164	cmd	DaBotTwo	42	40038	dungeon.are	standing	89	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (11/18 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2262 experience, 76 quest points.	-	+
 1797842164	cmd	DaBotTwo	42	40038	dungeon.are	standing	89	0	-	cast	'identify' 'ironshroud robe'	Identifying it awakens a hidden power: +1 strength. // Ironshroud, a robe // Rare Armor                              Body	-	+
+1797842170	cmd	DaBotTwo	42	40038	dungeon.are	standing	89	0	-	compare	'ironshroud robe'	A) Ironshroud, a robe -- Rare, item level 41 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797842170	cmd	DaBotTwo	42	40039	dungeon.are	standing	89	0	-	south		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797842172	cmd	DaBotTwo	42	40039	dungeon.are	standing	89	0	-	kill	foe	Your slash mauls a tortured soul. // A tortured soul parries your attack. // Your slash hits a tortured soul.	-	+
+1797842175	cmd	DaBotTwo	42	40039	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a tortured soul!	-	-
+1797842180	cmd	DaBotTwo	42	40039	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a tortured soul.	-	-
+1797842183	cmd	DaBotTwo	42	40039	dungeon.are	fighting	86	0	fight	kick		Your kick scratches a tortured soul.	-	-
+1797842186	cmd	DaBotTwo	42	40039	dungeon.are	fighting	84	0	fight	kick		Your kick grazes a tortured soul.	-	-
+1797842189	cmd	DaBotTwo	42	40039	dungeon.are	fighting	82	0	fight	sweep		You sweep your weapon round at every foe! // A tortured soul dodges your attack.	-	-
+1797842194	cmd	DaBotTwo	42	40039	dungeon.are	fighting	83	0	fight	kick		Your kick hits a tortured soul.	-	-
+1797842196	skill	DaBotTwo	42	40039	dungeon.are	shield block	82	83	success	(violence)
+1797842196	coin	DaBotTwo	42	40039	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	8796826804
+1797842196	coin	DaBotTwo	42	40039	dungeon.are	+76	loot	(violence)	corpse of a tortured soul	8796826880
+1797842197	cmd	DaBotTwo	42	40039	dungeon.are	standing	83	0	-	kick		You aren't fighting anyone.	-	-
+1797842197	cmd	DaBotTwo	42	40039	dungeon.are	standing	83	0	-	kick		You aren't fighting anyone.	-	-
+1797842198	cmd	DaBotTwo	42	40039	dungeon.are	standing	83	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (12/18 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2362 experience, 76 quest points.	-	+
+1797842198	cmd	DaBotTwo	42	40040	dungeon.are	standing	83	0	-	east		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1797842198	cmd	DaBotTwo	42	40040	dungeon.are	standing	82	0	-	east		Alas, you cannot go that way.	-	-
+1797842199	cmd	DaBotTwo	42	40040	dungeon.are	standing	82	0	-	kill	foe	Your slash hits the skeleton. // Your slash grazes the skeleton. // The skeleton parries your attack.	-	+
+1797842202	cmd	DaBotTwo	42	40040	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** the skeleton!	-	-
+1797842208	cmd	DaBotTwo	42	40040	dungeon.are	fighting	84	0	fight	kick		Your kick wounds the skeleton.	-	-
+1797842211	cmd	DaBotTwo	42	40040	dungeon.are	fighting	84	0	fight	kick		Your kick misses the skeleton.	-	-
+1797842213	cmd	DaBotTwo	42	40040	dungeon.are	fighting	84	0	fight	kick		Your kick hits the skeleton.	-	-
+1797842214	coin	DaBotTwo	42	40040	dungeon.are	+1	loot	autoloot	corpse of the skeleton	8796826881
+1797842214	coin	DaBotTwo	42	40040	dungeon.are	+76	loot	(violence)	corpse of the skeleton	8796826957
+1797842216	cmd	DaBotTwo	42	40040	dungeon.are	standing	83	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797842216	cmd	DaBotTwo	42	40040	dungeon.are	standing	83	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (13/18 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2462 experience, 76 quest points.	-	+
+1797842217	got	DaBotTwo	42	40040	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797842217	cmd	DaBotTwo	42	40040	dungeon.are	standing	83	0	-	get	key	You get a tarnished vault key.	-	-
+1797842217	cmd	DaBotTwo	42	40042	dungeon.are	standing	83	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A cold embalming room	-	+
+1797842217	cmd	DaBotTwo	42	40042	dungeon.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
+1797842218	cmd	DaBotTwo	42	40040	dungeon.are	standing	82	0	-	south		A trapped corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Roots // have pushed through the ceiling and hang down like grey hair.  Old	-	+
+1797842220	cmd	DaBotTwo	42	40039	dungeon.are	standing	81	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of stone coffins	-	+
