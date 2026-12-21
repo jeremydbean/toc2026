@@ -31545,3 +31545,28 @@
 1797823717	cmd	DaBotTwo	27	40205	dungeon.are	standing	56	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (12/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1868 experience, 44 quest points.	-	+
 1797823718	cmd	DaBotTwo	27	40206	dungeon.are	standing	56	0	-	south		A quenching hall //   Rails for ore carts run along the floor and vanish into the dark.  Coal // dust lies thick on every ledge, printed with heavy boots.	-	+
 1797823719	cmd	DaBotTwo	27	40206	dungeon.are	standing	56	0	-	kill	foe	Your slash wounds a duergar mercenary. // A duergar mercenary parries your attack. // A duergar mercenary parries your attack.	-	-
+1797823722	cmd	DaBotTwo	27	40206	dungeon.are	fighting	56	0	fight	kick		Your kick wounds a duergar mercenary.	-	-
+1797823725	cmd	DaBotTwo	27	40206	dungeon.are	fighting	54	0	fight	kick		Your kick hits a duergar mercenary.	-	-
+1797823728	cmd	DaBotTwo	27	40206	dungeon.are	fighting	55	0	fight	kick		Your kick grazes a duergar mercenary.	-	-
+1797823728	got	DaBotTwo	27	40206	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a duergar mercenary
+1797823728	got	DaBotTwo	27	40206	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of a duergar mercenary
+1797823728	coin	DaBotTwo	27	40206	dungeon.are	+1	loot	autoloot	corpse of a duergar mercenary	8745995775
+1797823728	coin	DaBotTwo	27	40206	dungeon.are	+50	loot	(violence)	corpse of a duergar mercenary	8745995825
+1797823731	cmd	DaBotTwo	27	40206	dungeon.are	standing	53	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (13/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1968 experience, 44 quest points.	-	+
+1797823731	item	DaBotTwo	27	40206	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797823731	cmd	DaBotTwo	27	40206	dungeon.are	standing	53	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 44 quest points!	-	-
+1797823731	cmd	DaBotTwo	27	40206	dungeon.are	standing	53	0	-	open	gift	I see no gift here.	-	-
+1797823732	cmd	DaBotTwo	27	40206	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797823734	cmd	DaBotTwo	27	40207	dungeon.are	standing	86	0	-	south		A quenching hall //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797823736	cmd	DaBotTwo	27	40207	dungeon.are	standing	86	0	-	kill	foe	Your slash grazes a HUGE elemental. // Your slash *** DEMOLISHES *** a HUGE elemental! // Your slash misses a HUGE elemental.	-	+
+1797823738	cmd	DaBotTwo	27	40207	dungeon.are	fighting	87	0	fight	kick		Your kick hits a HUGE elemental.	-	-
+1797823740	coin	DaBotTwo	27	40207	dungeon.are	+1	loot	autoloot	corpse of a HUGE elemental	8745995826
+1797823740	coin	DaBotTwo	27	40207	dungeon.are	+44	loot	(violence)	corpse of a HUGE elemental	8745995870
+1797823741	cmd	DaBotTwo	27	40207	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797823741	cmd	DaBotTwo	27	40207	dungeon.are	standing	86	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (14/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2068 experience, 44 quest points.	-	+
+1797823742	cmd	DaBotTwo	27	40207	dungeon.are	standing	86	0	-	kill	foe	They aren't here.	-	-
+1797823744	cmd	DaBotTwo	27	40208	dungeon.are	standing	86	0	-	south		A storeroom of rusted ingots //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1797823745	cmd	DaBotTwo	27	40208	dungeon.are	standing	86	0	-	kill	foe	They aren't here.	-	-
+1797823747	got	DaBotTwo	27	40208	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797823747	cmd	DaBotTwo	27	40208	dungeon.are	standing	86	0	-	get	key	You get a tarnished vault key.	-	-
+1797823748	cmd	DaBotTwo	27	40209	dungeon.are	standing	86	0	-	west		A hall of cold anvils //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rows // of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
