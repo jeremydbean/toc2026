@@ -34470,3 +34470,19 @@
 1797831663	cmd	DaBotTwo	38	40021	dungeon.are	standing	71	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 38 (12/23 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1200 experience, 0 quest points.	-	+
 1797831663	cmd	DaBotTwo	38	40018	dungeon.are	standing	71	0	-	south		A hall of shelf fungus //   Every step raises a puff of drifting spores that glitter in the dark. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1797831663	cmd	DaBotTwo	38	40018	dungeon.are	standing	71	0	-	kill	foe	Your slash DISEMBOWELS the zombie! // Your slash ^^^ DESTROYS ^^^ the zombie! // Your slash misses the zombie.	-	+
+1797831666	cmd	DaBotTwo	38	40018	dungeon.are	fighting	72	0	fight	kick		Your kick decimates the zombie!	-	-
+1797831669	cmd	DaBotTwo	38	40018	dungeon.are	fighting	70	0	fight	kick		Your kick scratches the zombie.	-	-
+1797831671	cmd	DaBotTwo	38	40018	dungeon.are	fighting	71	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797831675	cmd	DaBotTwo	38	40018	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the zombie.	-	-
+1797831675	level	DaBotTwo	39	40018	dungeon.are	38	39	W	2	78095	1661	(violence)
+1797831675	got	DaBotTwo	39	40018	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the zombie
+1797831675	coin	DaBotTwo	39	40018	dungeon.are	+1	loot	autoloot	corpse of the zombie	8781488825
+1797831675	coin	DaBotTwo	39	40018	dungeon.are	+68	loot	(violence)	corpse of the zombie	8781488893
+1797831678	cmd	DaBotTwo	39	40018	dungeon.are	standing	70	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 38 (13/23 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1300 experience, 0 quest points.	-	+
+1797831678	cmd	DaBotTwo	39	40018	dungeon.are	standing	70	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797831678	cmd	DaBotTwo	39	40018	dungeon.are	standing	70	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      78%   // cause light         79%  cause serious       75%  cure critical       75%  	-	+
+1797831678	item	DaBotTwo	39	40018	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797831678	cmd	DaBotTwo	39	40018	dungeon.are	standing	70	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 31 quest points!	-	-
+1797831679	cmd	DaBotTwo	39	40018	dungeon.are	standing	70	0	-	open	gift	I see no gift here.	-	-
+1797831679	cmd	DaBotTwo	39	40017	dungeon.are	standing	70	0	-	south		A grotto of giant toadstools //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797831680	cmd	DaBotTwo	39	40017	dungeon.are	standing	70	0	-	kill	foe	Your slash *** DEMOLISHES *** the giant zombie! // The giant zombie dodges your attack. // Your slash wounds the giant zombie.	-	-
