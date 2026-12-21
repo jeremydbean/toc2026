@@ -53939,3 +53939,96 @@
 1797891471	cmd	DaBotTwo	32	39800	dungeon.are	standing	81	0	-	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  water burst         78%  call lightning      78%   // calm                78%  cancellation        78%  cause critical      78%  	-	+
 1797891472	cmd	DaBotTwo	32	39800	dungeon.are	standing	81	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1673 (300 of the 300 a day allows earned today).  Bou	-	+
 1797891476	cmd	DaBotTwo	32	39800	dungeon.are	standing	81	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
+1797891504	area	DaBotTwo	32	1	limbo_xmas.are	dungeon.are	limbo_xmas.are	36	goto
+1797891504	cmd	DaBotTwo	32	1	limbo_xmas.are	standing	81	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
+1797891505	refused	DaBotTwo	32	1	limbo_xmas.are	standing	81	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797891506	area	DaBotTwo	32	4207	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	recall
+1797891506	cmd	DaBotTwo	32	4207	dresden_xmas.are	standing	81	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797891508	cmd	DaBotTwo	32	4207	dresden_xmas.are	standing	81	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797891509	state	DaBotTwo	32	4207	dresden_xmas.are	lvl=32 hp=503/614 mana=12/1280 mv=200/400 align=-989 exp=65799 coin=9432621483 bank=0 qp=7097 prac=15 train=2 stash=2/50 remorts=2
+1797891509	cmd	DaBotTwo	32	4207	dresden_xmas.are	standing	81	0	-	score		| Name:     DaBotTwo | Level:         32 | Class:     Warrior | // | Played:   80 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797891510	area	DaBotTwo	32	39800	dungeon.are	dresden_xmas.are	dungeon.are	4	goto
+1797891510	cmd	DaBotTwo	32	39800	dungeon.are	standing	81	0	-	goto	39800	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797891512	cmd	DaBotTwo	32	39800	dungeon.are	standing	81	0	-	remove	all	You stop using a Stout cuff. // You stop using Bonecharm, a torc. // You stop using a girdle of Branani.	-	+
+1797891512	cmd	DaBotTwo	32	39800	dungeon.are	standing	92	0	-	salvage	legendary all	Mirabel Ashgrove, jewel-wright tells you 'Epic and legendary pieces I break one at a time, and only when you say so: SALVAGE <item> CONFIRM.'	-	-
+1797891512	level	DaBotTwo	33	39800	dungeon.are	32	33	W	2	65799	-1	advance
+1797891512	level	DaBotTwo	34	39800	dungeon.are	33	34	W	2	65799	0	advance
+1797891512	level	DaBotTwo	35	39800	dungeon.are	34	35	W	2	65799	0	advance
+1797891512	level	DaBotTwo	36	39800	dungeon.are	35	36	W	2	65799	0	advance
+1797891512	level	DaBotTwo	37	39800	dungeon.are	36	37	W	2	65799	0	advance
+1797891512	level	DaBotTwo	38	39800	dungeon.are	37	38	W	2	65799	0	advance
+1797891512	level	DaBotTwo	39	39800	dungeon.are	38	39	W	2	65799	0	advance
+1797891512	level	DaBotTwo	40	39800	dungeon.are	39	40	W	2	65799	0	advance
+1797891512	level	DaBotTwo	41	39800	dungeon.are	40	41	W	2	65799	0	advance
+1797891512	level	DaBotTwo	42	39800	dungeon.are	41	42	W	2	65799	0	advance
+1797891512	level	DaBotTwo	43	39800	dungeon.are	42	43	W	2	65799	0	advance
+1797891512	level	DaBotTwo	44	39800	dungeon.are	43	44	W	2	65799	0	advance
+1797891512	level	DaBotTwo	45	39800	dungeon.are	44	45	W	2	65799	0	advance
+1797891512	level	DaBotTwo	46	39800	dungeon.are	45	46	W	2	65799	0	advance
+1797891512	level	DaBotTwo	47	39800	dungeon.are	46	47	W	2	65799	0	advance
+1797891512	level	DaBotTwo	48	39800	dungeon.are	47	48	W	2	65799	0	advance
+1797891512	level	DaBotTwo	49	39800	dungeon.are	48	49	W	2	65799	0	advance
+1797891512	level	DaBotTwo	50	39800	dungeon.are	49	50	W	2	65799	0	advance
+1797891512	level	DaBotTwo	51	39800	dungeon.are	50	51	W	2	65799	0	advance
+1797891512	level	DaBotTwo	52	39800	dungeon.are	51	52	W	2	65799	0	advance
+1797891512	level	DaBotTwo	53	39800	dungeon.are	52	53	W	2	65799	0	advance
+1797891512	level	DaBotTwo	54	39800	dungeon.are	53	54	W	2	65799	0	advance
+1797891512	level	DaBotTwo	55	39800	dungeon.are	54	55	W	2	65799	0	advance
+1797891512	level	DaBotTwo	56	39800	dungeon.are	55	56	W	2	65799	0	advance
+1797891512	level	DaBotTwo	57	39800	dungeon.are	56	57	W	2	65799	0	advance
+1797891512	level	DaBotTwo	58	39800	dungeon.are	57	58	W	2	65799	0	advance
+1797891512	level	DaBotTwo	59	39800	dungeon.are	58	59	W	2	65799	0	advance
+1797891512	level	DaBotTwo	60	39800	dungeon.are	59	60	W	2	65799	0	advance
+1797891512	level	DaBotTwo	61	39800	dungeon.are	60	61	W	2	65799	0	advance
+1797891512	level	DaBotTwo	62	39800	dungeon.are	61	62	W	2	65799	0	advance
+1797891512	level	DaBotTwo	63	39800	dungeon.are	62	63	W	2	65799	0	advance
+1797891512	level	DaBotTwo	64	39800	dungeon.are	63	64	W	2	65799	0	advance
+1797891512	level	DaBotTwo	65	39800	dungeon.are	64	65	W	2	65799	0	advance
+1797891512	level	DaBotTwo	66	39800	dungeon.are	65	66	W	2	65799	0	advance
+1797891512	level	DaBotTwo	67	39800	dungeon.are	66	67	W	2	65799	0	advance
+1797891512	level	DaBotTwo	68	39800	dungeon.are	67	68	W	2	65799	0	advance
+1797891512	level	DaBotTwo	69	39800	dungeon.are	68	69	W	2	65799	0	advance
+1797891512	level	DaBotTwo	70	39800	dungeon.are	69	70	W	2	65799	0	advance
+1797891512	cmd	DaBotTwo	70	39800	dungeon.are	standing	92	56	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/555 hp, 24/1300 m, 8/408 end 2/17 prac.	-	+
+1797891512	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797891513	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	28	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797891513	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797891513	got	DaBotTwo	70	39800	dungeon.are	39821	a Stout poleaxe of Valhalla	weapon	6	1224	dungeon	-
+1797891513	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	5	-	dungeon	loot 6 magic weapon warrior	You make a Stout poleaxe of Valhalla (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891513	got	DaBotTwo	70	39800	dungeon.are	39829	a tower shield	armor	6	1224	dungeon	-
+1797891513	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic shield warrior	You make a tower shield (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891514	got	DaBotTwo	70	39800	dungeon.are	39824	a hood	armor	6	1224	dungeon	-
+1797891514	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic head warrior	You make a hood (magic, level 6, for a warrior, 1 socket).	-	-
+1797891514	got	DaBotTwo	70	39800	dungeon.are	39823	a Grim robe of the Oak	armor	6	1224	dungeon	-
+1797891514	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic body warrior	You make a Grim robe of the Oak (magic, level 6, for a warrior, 1 socket).	-	-
+1797891514	got	DaBotTwo	70	39800	dungeon.are	39825	Grim legguards	armor	6	1224	dungeon	-
+1797891514	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic legs warrior	You make Grim legguards (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891514	got	DaBotTwo	70	39800	dungeon.are	39826	sabatons	armor	6	1224	dungeon	-
+1797891514	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic feet warrior	You make sabatons (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891515	got	DaBotTwo	70	39800	dungeon.are	39827	gloves of the Oak	armor	6	1224	dungeon	-
+1797891515	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic hands warrior	You make gloves of the Oak (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891515	got	DaBotTwo	70	39800	dungeon.are	39828	sleeves	armor	6	1224	dungeon	-
+1797891515	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic arms warrior	You make sleeves (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891515	got	DaBotTwo	70	39800	dungeon.are	39830	a cloak of Branani	armor	6	1224	dungeon	-
+1797891515	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic about warrior	You make a cloak of Branani (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891515	got	DaBotTwo	70	39800	dungeon.are	39831	a belt	armor	6	1224	dungeon	-
+1797891515	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic waist warrior	You make a belt (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891516	got	DaBotTwo	70	39800	dungeon.are	39832	an armband	armor	6	1224	dungeon	-
+1797891516	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic wrist warrior	You make an armband (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891516	got	DaBotTwo	70	39800	dungeon.are	39832	a bracer	armor	6	1224	dungeon	-
+1797891516	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic wrist warrior	You make a bracer (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891516	got	DaBotTwo	70	39800	dungeon.are	39833	a signet of Valhalla	armor	6	1224	dungeon	-
+1797891516	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic finger warrior	You make a signet of Valhalla (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891516	got	DaBotTwo	70	39800	dungeon.are	39833	a band of the Hawk	armor	6	1224	dungeon	-
+1797891516	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic finger warrior	You make a band of the Hawk (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891517	got	DaBotTwo	70	39800	dungeon.are	39834	a Warding torc of Breas	armor	6	1224	dungeon	-
+1797891517	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic neck warrior	You make a Warding torc of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891517	got	DaBotTwo	70	39800	dungeon.are	39834	a Warding amulet of the Boar	armor	6	1224	dungeon	-
+1797891517	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	dungeon	loot 6 magic neck warrior	You make a Warding amulet of the Boar (magic, level 6, for a warrior, 0 sockets).	-	-
+1797891517	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: animate parts        15 mana  detect magic          5 mana   //           magic missile        13 mana  	-	+
+1797891517	cmd	DaBotTwo	70	39800	dungeon.are	standing	48	0	-	practice		aid                100%  acid blast         100%  animate parts      100%   // armor              100%  bless              100%  blindness          100%   // blizzard           100%  burning hands      100%  water burst        100%  	-	+
+1797891518	level	DaBotTwo	2	39800	dungeon.are	1	2	W	2	2000	6	advance
+1797891518	level	DaBotTwo	3	39800	dungeon.are	2	3	W	2	2000	0	advance
+1797891518	level	DaBotTwo	4	39800	dungeon.are	3	4	W	2	2000	0	advance
+1797891518	level	DaBotTwo	5	39800	dungeon.are	4	5	W	2	2000	0	advance
+1797891518	level	DaBotTwo	6	39800	dungeon.are	5	6	W	2	2000	0	advance
