@@ -35442,3 +35442,21 @@
 1797841467	cmd	DaBotTwo	41	40002	dungeon.are	standing	100	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 41 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 203 experience, 0 quest points.	-	+
 1797841467	cmd	DaBotTwo	41	40002	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797841469	cmd	DaBotTwo	41	40002	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797841474	cmd	DaBotTwo	41	40003	dungeon.are	standing	100	0	-	east		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.  This is a healing	-	+
+1797841475	cmd	DaBotTwo	41	40003	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797841476	cmd	DaBotTwo	41	40004	dungeon.are	standing	100	0	-	east		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1797841478	cmd	DaBotTwo	41	40004	dungeon.are	standing	100	0	-	cast	'spiritual hammer' foe	You need a hammer to fuel this spell. // The Death knight's punch mauls you.	-	-
+1797841480	cmd	DaBotTwo	41	40004	dungeon.are	fighting	97	0	fight	cast	'cause critical'	Your spell DISMEMBERS the Death knight!	-	-
+1797841483	cmd	DaBotTwo	41	40004	dungeon.are	fighting	98	0	fight	cast	'cause critical'	Your spell mauls the Death knight.	-	-
+1797841486	cmd	DaBotTwo	41	40004	dungeon.are	fighting	98	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797841489	cmd	DaBotTwo	41	40004	dungeon.are	fighting	98	0	fight	cast	'cause critical'	Your spell wounds the Death knight.	-	-
+1797841491	cmd	DaBotTwo	41	40004	dungeon.are	fighting	96	0	fight	cast	'cause critical'	Your spell wounds the Death knight.	-	-
+1797841494	cmd	DaBotTwo	41	40004	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell DISMEMBERS the Death knight!	-	-
+1797841497	cmd	DaBotTwo	41	40004	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell wounds the Death knight.	-	-
+1797841499	coin	DaBotTwo	41	40004	dungeon.are	+1	loot	autoloot	corpse of the Death knight	8796825294
+1797841499	coin	DaBotTwo	41	40004	dungeon.are	+78	loot	(violence)	corpse of the Death knight	8796825372
+1797841500	cmd	DaBotTwo	41	40004	dungeon.are	standing	91	0	-	cast	'cause critical'	Cast the spell on whom?	-	-
+1797841500	cmd	DaBotTwo	41	40004	dungeon.are	standing	91	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 41 (3/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 303 experience, 0 quest points.	-	+
+1797841500	cmd	DaBotTwo	41	40004	dungeon.are	standing	91	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797841502	cmd	DaBotTwo	41	40005	dungeon.are	standing	91	0	-	east		A dripping catacomb //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.	-	+
+1797841503	cmd	DaBotTwo	41	40005	dungeon.are	standing	91	0	-	kill	foe	Your slash DISEMBOWELS The Demi-Lich! // Your slash injures The Demi-Lich. // The Demi-Lich parries your attack.	-	+
