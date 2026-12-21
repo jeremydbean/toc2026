@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797874295
+LogO 1797874350
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 273073
+Plyd 273128
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1279 1279 1477 3046 368 800
+HMV  1279 1279 1639 3046 406 800
 NewGold 31
 NewPlat 9355
 NewCopp 1809
@@ -190,7 +190,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797874295
+LastOut  1797874350
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -204,7 +204,7 @@ SesQuest 0
 QuestPnts 5106
 Exp  138136
 Act  65788
-AfBy 2622080
+AfBy 524928
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -242,7 +242,7 @@ Hit   24
 Dam   54
 ACs -1 -1 -1 -1
 Attr 21 13 13 16 18 8
-AMod 13 10 10 7 15 0
+AMod 13 10 10 4 15 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -329,11 +329,10 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'haste'  52   0   3   2    2097152          0
-AffD 'bless'  47  31  -6  24          0          0
-AffD 'bless'  45  31   6  18          0          0
-AffD 'infravision'  33   8   0   0        512          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'bless'  47  30  -6  24          0          0
+AffD 'bless'  45  30   6  18          0          0
+AffD 'infravision'  33   7   0   0        512          0
+AffD 'sanctuary'   0  49   0   0        128          0
 End
 
 #O
