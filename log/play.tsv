@@ -43592,3 +43592,27 @@
 1797870850	cmd	DaBotTwo	53	40034	dungeon.are	fighting	91	0	fight	kick		Your kick injures a champion guardian demon.	-	-
 1797870853	cmd	DaBotTwo	53	40034	dungeon.are	fighting	91	0	fight	headsman		A champion guardian demon is not weak enough yet for the headsman's blow.	-	-
 1797870855	cmd	DaBotTwo	53	40034	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // A champion guardian demon dodges your attack.	-	-
+1797870860	cmd	DaBotTwo	53	40034	dungeon.are	fighting	93	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797870863	cmd	DaBotTwo	53	40034	dungeon.are	fighting	93	0	fight	kick		Your kick wounds a champion guardian demon.	-	-
+1797870865	got	DaBotTwo	53	40034	dungeon.are	39833	Nightcoil of the Abyss	armor	53	85987836	autoloot	corpse of a champion guardian demon
+1797870865	coin	DaBotTwo	53	40034	dungeon.are	+1	loot	autoloot	corpse of a champion guardian demon	9186404079
+1797870865	coin	DaBotTwo	53	40034	dungeon.are	+104	loot	(violence)	corpse of a champion guardian demon	9186404183
+1797870866	cmd	DaBotTwo	53	40034	dungeon.are	fighting	94	0	fight	headsman		A towering, black scaled demon is not weak enough yet for the headsman's blow.	-	-
+1797870866	cmd	DaBotTwo	53	40034	dungeon.are	fighting	94	0	fight	wear	'nightcoil abyss'	You stop using a Lucky signet of the Hawk. // You wear Nightcoil of the Abyss on your left finger.	-	-
+1797870866	cmd	DaBotTwo	53	40034	dungeon.are	fighting	94	0	fight	wear	'nightcoil abyss'	You do not have that item.	-	-
+1797870867	cmd	DaBotTwo	53	40034	dungeon.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // A towering, black scaled demon parries your attack.	-	-
+1797870871	skill	DaBotTwo	53	40034	dungeon.are	dodge	84	85	success	(violence)
+1797870873	cmd	DaBotTwo	53	40034	dungeon.are	fighting	94	0	fight	kick		Your kick decimates A towering, black scaled demon!	-	-
+1797870876	cmd	DaBotTwo	53	40034	dungeon.are	fighting	95	0	fight	kick		Your kick hits A towering, black scaled demon.	-	-
+1797870878	cmd	DaBotTwo	53	40034	dungeon.are	fighting	95	0	fight	headsman		A towering, black scaled demon is not weak enough yet for the headsman's blow.	-	-
+1797870880	cmd	DaBotTwo	53	40034	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds A towering, black scaled demon.	-	-
+1797870885	cmd	DaBotTwo	53	40034	dungeon.are	fighting	97	0	fight	kick		Your kick scratches A towering, black scaled demon.	-	-
+1797870888	cmd	DaBotTwo	53	40034	dungeon.are	fighting	97	0	fight	kick		Your kick scratches A towering, black scaled demon.	-	-
+1797870891	cmd	DaBotTwo	53	40034	dungeon.are	fighting	98	0	fight	headsman		You raise your weapon high over A towering, black scaled demon... // Your headsman's blow *** DEVASTATES *** A towering, black scaled demon!	-	-
+1797870897	cmd	DaBotTwo	53	40034	dungeon.are	fighting	96	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797870901	coin	DaBotTwo	53	40034	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	9186404184
+1797870901	coin	DaBotTwo	53	40034	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	9186404288
+1797870902	cmd	DaBotTwo	53	40034	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1797870903	cmd	DaBotTwo	53	40034	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1797870903	cmd	DaBotTwo	53	40034	dungeon.are	standing	96	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 53 (4/20 cleared), 201 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2902 experience, 16 quest points.	-	+
+1797870903	cmd	DaBotTwo	53	40034	dungeon.are	standing	96	0	-	recite	sight 'nightcoil abyss'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +38 hp. // Nightcoil of the Abyss	-	+
