@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797841766
+LogO 1797841833
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 240544
+Plyd 240611
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 123 566 41
-MeleeRatio 1335 566
+SkillDamage 160 568 41
+MeleeRatio 1430 568
 Scro 22
 Room 39800
 Dungeon 178 1797842616 20807 760 577
@@ -86,10 +86,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  588 993 660 2410 704 704
+HMV  752 993 334 2410 704 704
 NewGold 82
 NewPlat 8796
-NewCopp 748
+NewCopp 911
 NewSilv 51
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3482
+AchKills 3484
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797841766
+LastOut  1797841833
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -200,8 +200,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 8550
-Exp  82947
+QuestPnts 8626
+Exp  83296
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -269,7 +269,7 @@ Sk 75 'detect good'
 Sk 75 'dispel evil'
 Sk 75 'dispel good'
 Sk 76 'energy drain'
-Sk 85 'flamestrike'
+Sk 86 'flamestrike'
 Sk 75 'heal'
 Sk 75 'holy word'
 Sk 76 'identify'
@@ -321,11 +321,11 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  41  42  -5  24          0          0
-AffD 'bless'  41  42   5  18          0          0
-AffD 'sanctuary'  36  54   0   0        128          0
-AffD 'haste'  40  54   4   2    2097152          0
-AffD 'infravision'  38  76   0   0        512          0
+AffD 'bless'  41  41  -5  24          0          0
+AffD 'bless'  40  41   5  18          0          0
+AffD 'sanctuary'  36  59   0   0        128          0
+AffD 'haste'  39  59   4   2    2097152          0
+AffD 'infravision'  37  75   0   0        512          0
 End
 
 #O
@@ -2660,21 +2660,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  41
-Cost 313773
-Cond 100
-Repd 0
-Val  41 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39901
 Nest 0
 Wear -1
@@ -2730,6 +2715,24 @@ Cond 100
 Repd 0
 Val  41 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name plain ring common~
+ShD  a Plain ring~
+Desc A Plain ring lies here.~
+Wear -1
+Lev  41
+Cost 627546
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain ring common provenance~ a Plain ring, item level 41.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 1 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797841781000.
+~
 End
 
 #STASH
