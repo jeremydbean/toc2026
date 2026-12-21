@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797821869
+LogO 1797821944
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 220649
+Plyd 220724
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 35 288 23
 MeleeRatio 1059 288
 Scro 22
-Room 2485
+Room 4639
 Dungeon 0 1797821212 20807 760 577
 DRenown 1484 1484 0 20808 111 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 4
 DMastery crypt 5
 DMastery void 3
-HMV  469 720 1075 1465 560 560
-NewGold 20
-NewPlat 8737
-NewCopp 55
-NewSilv 36
+HMV  485 719 1087 1465 513 560
+NewGold 97
+NewPlat 8736
+NewCopp 58
+NewSilv 89
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -176,7 +176,7 @@ Achv bounty-first 1797563050
 Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
-AchCount repairs 38
+AchCount repairs 43
 AchCount dungeon-runs 41
 AchCount dungeon-floors 111
 AchCount dungeon-bosses 41
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797821869
+LastOut  1797821944
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -230,16 +230,15 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 16
-Trai 4
+Trai 2
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  -796
 Hit   6
-Dam   11
-ACs 43 43 43 43
+Dam   12
+ACs 47 47 47 47
 Attr 15 13 13 13 13 8
 AMod 4 10 10 2 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -251,7 +250,7 @@ LLev 0
 HMVP 704 1460 560
 Cond 0 -1 -1
 Alias / who~
-Sk 1 'aid'
+Sk 36 'aid'
 Sk 1 'armor'
 Sk 75 'bless'
 Sk 75 'blindness'
@@ -262,7 +261,7 @@ Sk 1 'cause serious'
 Sk 75 'cure critical'
 Sk 75 'cure light'
 Sk 75 'cure serious'
-Sk 1 'curse'
+Sk 75 'curse'
 Sk 71 'detect evil'
 Sk 75 'detect good'
 Sk 1 'energy drain'
@@ -272,10 +271,10 @@ Sk 1 'holy word'
 Sk 1 'identify'
 Sk 75 'infravision'
 Sk 75 'mana convert'
-Sk 1 'poison'
+Sk 75 'poison'
 Sk 1 'resurrection'
 Sk 1 'refresh'
-Sk 1 'remove curse'
+Sk 75 'remove curse'
 Sk 1 'spiritual hammer'
 Sk 75 'weaken'
 Sk 1 'confuse'
@@ -300,11 +299,12 @@ Sk 75 'stealth'
 Sk 2 'scrolls'
 Sk 75 'staves'
 Sk 100 'recall'
-Sk 1 'provoke'
-Sk 1 'hamstring'
+Sk 75 'provoke'
+Sk 75 'hamstring'
 Sk 1 'sweeping strike'
 Sk 1 'bulwark'
 Sk 1 'headsman's blow'
+Sk 1 'throat jab'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
@@ -314,10 +314,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  18  11  -2  24          0          0
-AffD 'bless'  17  11   2  18          0          0
-AffD 'infravision'  14   7   0   0        512          0
-AffD 'sanctuary'   0  49   0   0        128          0
+AffD 'bless'  18  10  -2  24          0          0
+AffD 'bless'  17  10   2  18          0          0
+AffD 'infravision'  14   6   0   0        512          0
+AffD 'sanctuary'   0  48   0   0        128          0
 End
 
 #O
@@ -345,8 +345,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 99
-Repd 2
+Cond 100
+Repd 3
 End
 
 #O
@@ -822,8 +822,8 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Val  2 2 2 2 0
 AffD 'socket' 131 -1 -1 24 0 0
 AffD 'socket' 31 -1 -2 17 0 0
@@ -843,8 +843,8 @@ ExtF 64
 Wear 13
 Lev  4
 Cost 8
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Val  3 3 3 3 0
 Affect -1 4 -1 1 19 0 0
 ExDe belt draga magic provenance~ a belt of Draga, item level 4.
@@ -1042,8 +1042,8 @@ Desc A Plain cuff lies here.~
 Wear 15
 Lev  7
 Cost 714
-Cond 98
-Repd 0
+Cond 100
+Repd 1
 Val  3 3 3 3 0
 ExDe plain cuff common provenance~ a Plain cuff, item level 7.
 Quality: common; made for a warrior.
@@ -1326,13 +1326,13 @@ Nest 0
 Name mirewall kite shield rare~
 ShD  Mirewall, a kite shield~
 Desc Mirewall, a kite shield lies here.~
-ExtF 67108928
-Wear -1
+ExtF 64
+Wear 11
 Lev  10
 Cost 204160
-Cond 0
-Repd 1
-ArmorLost 1 1 1 1
+Cond 100
+Repd 2
+Val  1 1 1 1 0
 Affect -1 10 -1 1 1 0 0
 Affect -1 10 -1 1 19 0 0
 ExDe mirewall kite shield rare provenance~ Mirewall, a kite shield, item level 10.
@@ -2071,7 +2071,7 @@ Nest 0
 Name sound shield common~
 ShD  a Sound shield~
 Desc A Sound shield lies here.~
-Wear 11
+Wear -1
 Lev  22
 Cost 224576
 Cond 100
