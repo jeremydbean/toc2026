@@ -45681,3 +45681,13 @@
 1797876761	moved	-	0	0	-	1467	herb	50	a head of cabbage	86424	1	19115	rome.are	6121	haon.are
 1797876761	cmd	DaBotTwo	53	40237	dungeon.are	fighting	98	0	fight	warcry		You loose a terrible war cry! // Your blood rises with the war cry!	-	-
 1797876764	cmd	DaBotTwo	53	40237	dungeon.are	fighting	89	0	fight	headsman		An iron golem is not weak enough yet for the headsman's blow.	-	-
+1797876766	cmd	DaBotTwo	53	40237	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your slash decimates An iron golem!	-	-
+1797876772	cmd	DaBotTwo	53	40237	dungeon.are	fighting	91	0	fight	kick		Your kick devastates An iron golem!	-	-
+1797876775	cmd	DaBotTwo	53	40237	dungeon.are	fighting	92	0	fight	kick		Your kick DISMEMBERS An iron golem!	-	-
+1797876776	coin	DaBotTwo	53	40237	dungeon.are	+1	loot	autoloot	corpse of An iron golem	9426969101
+1797876776	coin	DaBotTwo	53	40237	dungeon.are	+98	loot	(violence)	corpse of An iron golem	9426969199
+1797876778	cmd	DaBotTwo	53	40237	dungeon.are	standing	92	0	-	headsman		Headsman's blow on whom?	-	-
+1797876778	cmd	DaBotTwo	53	40237	dungeon.are	standing	92	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 53 (17/24 cleared), 179 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797876778	cmd	DaBotTwo	53	40238	dungeon.are	standing	92	0	-	south		A cramped side passage //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797876778	cmd	DaBotTwo	53	40238	dungeon.are	standing	92	0	-	kill	foe	The nasty, old troll parries your attack. // Your slash grazes The nasty, old troll. // Your slash *** DEVASTATES *** The nasty, old troll!	-	-
+1797876781	cmd	DaBotTwo	53	40238	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // The nasty, old troll dodges your attack.	-	-
