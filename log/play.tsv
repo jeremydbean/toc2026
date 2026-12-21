@@ -38636,3 +38636,14 @@
 1797852599	cmd	DaBotTwo	51	4605	dresden_xmas.are	standing	99	0	-	practice		cure light          75%  cure serious        75%  cure critical       75%   // heal                75%  bless               75%  calm                75%   // mana convert        75%  remove curse        75%  aid                 75%  	-	+
 1797852602	cmd	DaBotTwo	51	4605	dresden_xmas.are	standing	99	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
 1797852604	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	gain	list	group              cost  group              cost  group              cost  // guild transportation 6      // skill              cost  skill              cost  skill              cost 	-	+
+1797852606	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	gain	convert	Fredar the hero of breas helps you apply your practice to training	-	-
+1797852607	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	gain	convert	Fredar the hero of breas helps you apply your practice to training	-	-
+1797852608	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	gain	guild transportation	Fredar the hero of breas trains you in the art of guild transportation	-	-
+1797852610	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	practice		fly                  1%  gate                 1%  pass door            1%   // summon               1%  teleport             1%  demonfire           75%   // dispel evil         75%  dispel good         75%  flamestrike         89%  	-	+
+1797852612	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	practice	teleport max	You are now learned at teleport.	-	-
+1797852613	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	practice	pass door max	You are now learned at pass door.	-	-
+1797852614	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	practice	summon max	You are now learned at summon.	-	-
+1797852616	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	practice	gate max	You are now learned at gate.	-	-
+1797852617	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	99	0	-	practice	fly max	You are now learned at fly.	-	-
+1797852619	cmd	DaBotTwo	51	4642	dresden_xmas.are	standing	100	0	-	walkto	eriak	You set off for Eriak the crypt thing (Temple of Breas), about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797852624	cmd	DaBotTwo	51	4648	dresden_xmas.are	standing	100	0	-	gain	list	You are the wrong class to train with this guildmaster.	-	-
