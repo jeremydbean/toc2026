@@ -47918,3 +47918,88 @@
 1797879728	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: //      a quiver of arrows // ( 2) four bombs	-	+
 1797879729	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <worn on finger>    a Stout band of the Bear // <worn on finger>    a ring	-	+
 1797879729	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797879729	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	cast	'heal'	You don't know any spells of that name.	-	-
+1797879729	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797879730	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797879731	cmd	DaBotTwo	11	4649	dresden_xmas.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797879732	cmd	DaBotTwo	11	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797879733	cmd	DaBotTwo	11	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797879734	cmd	DaBotTwo	11	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797879735	cmd	DaBotTwo	11	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797879736	cmd	DaBotTwo	11	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797879738	cmd	DaBotTwo	11	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797879739	area	DaBotTwo	11	3700	school.are	dresden_xmas.are	school.are	28	up
+1797879739	cmd	DaBotTwo	11	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797879739	cmd	DaBotTwo	11	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797879740	cmd	DaBotTwo	11	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797879742	area	DaBotTwo	11	15000	campus.are	school.are	campus.are	3	enter
+1797879742	cmd	DaBotTwo	11	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1797879743	cmd	DaBotTwo	11	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797879744	cmd	DaBotTwo	11	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797879745	cmd	DaBotTwo	11	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797879746	cmd	DaBotTwo	11	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1797879747	cmd	DaBotTwo	11	15010	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
+1797879748	cmd	DaBotTwo	11	15011	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
+1797879749	cmd	DaBotTwo	11	15012	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  A road branches off to the east.	-	+
+1797879750	cmd	DaBotTwo	11	15013	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  To the north you can see several menacing figures.  There	-	+
+1797879751	cmd	DaBotTwo	11	15038	campus.are	standing	100	0	-	east		The Back Hall //   This is the back hall of the Student Centre.  You can see a Post Office // to the north, and a games room to the east.  The Central Annex is located	-	+
+1797879752	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	east		The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797879753	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	11	enter
+1797879753	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797879754	cmd	DaBotTwo	11	30208	hyrule.are	standing	100	0	-	east		Meadow East of the Cave //   Open grassland stretches east from the starting hills, dotted with small // boulders and clumps of green bushes. Round pebbles lie strewn across the	-	+
+1797879755	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	east		Stone Field //   A field of jumbled grey and brown boulders sprawls along the southern edge // of the land, grass growing in tufts between them. One great stone sits	-	+
+1797879756	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879756	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879757	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879757	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879758	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879758	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879759	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797879761	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797879762	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797879764	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879764	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879765	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879765	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879766	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879766	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879767	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879767	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879768	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879768	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879769	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879769	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879770	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879770	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879771	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879771	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879772	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879772	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879773	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879773	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879774	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	time		It is 1 o'clock pm, Day of Freedom, 25th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 19:02:54 2026	-	+
+1797879774	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879774	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879775	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879775	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879776	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879776	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879777	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879777	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879778	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879778	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879779	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879779	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879780	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879780	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879781	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879781	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879782	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879782	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879783	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879783	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879784	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	time		It is 1 o'clock pm, Day of Freedom, 25th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 19:03:04 2026	-	+
+1797879784	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879784	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797879785	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797879785	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
