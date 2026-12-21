@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797863885
+LogO 1797863948
 Vers 4
 Prom ~
 Race human~
@@ -28,7 +28,7 @@ Cool 1797863956 'war cry'
 Cast none
 Levl 52
 Tru  70
-Plyd 262663
+Plyd 262726
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -71,11 +71,11 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 93 837 52
-MeleeRatio 1267 837
+SkillDamage 89 839 52
+MeleeRatio 1367 839
 Scro 22
 Room 39800
-Dungeon 183 1797863933 20808 151 577
+Dungeon 183 1797863933 20808 173 577
 DRenown 1632 1632 0 20808 259 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 6
@@ -87,10 +87,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  637 1247 15 2993 28 792
+HMV  1096 1247 13 2993 51 792
 NewGold 58
 NewPlat 9027
-NewCopp 2016
+NewCopp 2219
 NewSilv 18
 BankCP 0
 IntTime 1797820858
@@ -99,7 +99,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3753
+AchKills 3755
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -190,7 +190,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797863885
+LastOut  1797863948
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -201,8 +201,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4815
-Exp  118219
+QuestPnts 4837
+Exp  118636
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -329,10 +329,10 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  43  24  -6  24          0          0
-AffD 'bless'  47  24   6  18          0          0
-AffD 'haste'   7  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'bless'  43  23  -6  24          0          0
+AffD 'bless'  47  23   6  18          0          0
+AffD 'haste'   7  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3534,18 +3534,21 @@ ExDe grim sash bear magic provenance~ a Grim sash of the Bear, item level 52.
 End
 
 #O
-Vnum 39837
+Vnum 39833
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name sound band common~
+ShD  a Sound band~
+Desc A Sound band lies here.~
 Wear -1
 Lev  52
-Cost 7030452
+Cost 14060904
 Cond 100
 Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
+Val  10 10 10 10 0
+ExDe sound band common provenance~ a Sound band, item level 52.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 2 of The Anvil Deeps (run 183), 2026-12-21; serial 1797863918000.
+~
 End
 
 #STASH

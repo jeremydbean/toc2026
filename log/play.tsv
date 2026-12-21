@@ -41709,3 +41709,8 @@
 1797863940	cmd	DaBotTwo	52	40225	dungeon.are	standing	86	0	-	kill	foe	A Dwarven Guard parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Guard! // Your slash grazes A Dwarven Guard.	-	-
 1797863942	cmd	DaBotTwo	52	40225	dungeon.are	fighting	86	0	fight	headsman		A Dwarven Guard is not weak enough yet for the headsman's blow.	-	-
 1797863945	cmd	DaBotTwo	52	40225	dungeon.are	fighting	86	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797863948	cmd	DaBotTwo	52	40225	dungeon.are	fighting	87	0	fight	warcry		You can use war cry again in 8s.	-	-
+1797863951	skill	DaBotTwo	52	40225	dungeon.are	cause light	82	83	success	cast
+1797863951	cmd	DaBotTwo	52	40225	dungeon.are	fighting	87	0	fight	cast	'cause light'	Your spell wounds A Dwarven Guard. // You have become better at cause light!	-	-
+1797863954	cmd	DaBotTwo	52	40225	dungeon.are	fighting	88	0	fight	headsman		A Dwarven Guard is not weak enough yet for the headsman's blow.	-	-
+1797863957	cmd	DaBotTwo	52	40225	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash scratches A Dwarven Guard.	-	-
