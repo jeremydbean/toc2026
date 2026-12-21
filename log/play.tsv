@@ -37227,3 +37227,28 @@
 1797847031	cmd	DaBotTwo	46	40077	dungeon.are	fighting	85	0	fight	kick		Your kick hits Bastok the Long-Toothed.	-	-
 1797847034	cmd	DaBotTwo	46	40077	dungeon.are	fighting	85	0	fight	kick		Your kick scratches Bastok the Long-Toothed.	-	-
 1797847037	cmd	DaBotTwo	46	40077	dungeon.are	fighting	85	0	fight	headsman		Your headsman's blow misses Bastok the Long-Toothed.	-	-
+1797847040	got	DaBotTwo	46	40077	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Bastok the Long-Toothed
+1797847040	got	DaBotTwo	46	40077	dungeon.are	39820	a Grim whip of the Bear	weapon	46	1408152	autoloot	corpse of Bastok the Long-Toothed
+1797847040	coin	DaBotTwo	46	40077	dungeon.are	+2	loot	autoloot	corpse of Bastok the Long-Toothed	8824049803
+1797847040	coin	DaBotTwo	46	40077	dungeon.are	+90	loot	(violence)	corpse of Bastok the Long-Toothed	8824049893
+1797847042	cmd	DaBotTwo	46	40077	dungeon.are	standing	83	0	-	cast	'cause serious'	Cast the spell on whom?	-	-
+1797847043	cmd	DaBotTwo	46	40077	dungeon.are	standing	83	0	-	cast	'spiritual hammer'	Cast the spell on whom?	-	-
+1797847043	cmd	DaBotTwo	46	40077	dungeon.are	standing	83	0	-	cast	'spiritual hammer'	Cast the spell on whom?	-	-
+1797847043	cmd	DaBotTwo	46	40077	dungeon.are	standing	83	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (14/16 cleared), 200 min left. // The stair down is right here: go DOWN. // This run: +2.3 levels (cap 0), 4639 experience, 304 quest points.	-	+
+1797847043	cmd	DaBotTwo	46	40090	dungeon.are	standing	83	0	-	down		Found for you: a Plain cloak. // Not an upgrade: -8% damage per round over the Blackrook cloak. // Found for you: a Sturdy amulet.	-	+
+1797847045	cmd	DaBotTwo	46	40090	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797847046	cmd	DaBotTwo	46	40091	dungeon.are	standing	83	0	-	east		A forgotten shrine //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.  A shrine of	-	+
+1797847048	cmd	DaBotTwo	46	40091	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1797847050	skill	DaBotTwo	46	40091	dungeon.are	spiritual hammer	75	76	success	cast
+1797847050	cmd	DaBotTwo	46	40091	dungeon.are	standing	83	0	-	cast	'spiritual hammer' foe	You need a hammer to fuel this spell. // You have become better at spiritual hammer! // You parry The Guardian's attack.	-	-
+1797847052	cmd	DaBotTwo	46	40091	dungeon.are	fighting	84	0	fight	headsman		The Guardian is not weak enough yet for the headsman's blow.	-	-
+1797847053	cmd	DaBotTwo	46	40091	dungeon.are	fighting	84	0	fight	sweep		You sweep your weapon round at every foe! // The Guardian parries your attack.	-	-
+1797847059	cmd	DaBotTwo	46	40091	dungeon.are	fighting	84	0	fight	kick		Your kick scratches The Guardian.	-	-
+1797847062	cmd	DaBotTwo	46	40091	dungeon.are	fighting	84	0	fight	kick		Your kick wounds The Guardian.	-	-
+1797847065	cmd	DaBotTwo	46	40091	dungeon.are	fighting	82	0	fight	headsman		The Guardian is not weak enough yet for the headsman's blow.	-	-
+1797847066	cmd	DaBotTwo	46	40091	dungeon.are	fighting	82	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** The Guardian!	-	-
+1797847072	cmd	DaBotTwo	46	40091	dungeon.are	fighting	79	0	fight	kick		Your kick scratches The Guardian.	-	-
+1797847075	cmd	DaBotTwo	46	40091	dungeon.are	fighting	79	0	fight	kick		Your kick scratches The Guardian.	-	-
+1797847077	cmd	DaBotTwo	46	40091	dungeon.are	fighting	80	0	fight	headsman		The Guardian is not weak enough yet for the headsman's blow.	-	-
+1797847079	cmd	DaBotTwo	46	40091	dungeon.are	fighting	80	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** The Guardian!	-	-
+1797847085	cmd	DaBotTwo	46	40091	dungeon.are	fighting	80	0	fight	kick		Your kick injures The Guardian.	-	-
