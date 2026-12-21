@@ -30085,3 +30085,27 @@
 1797821424	cmd	DaBotTwo	22	40257	dungeon.are	standing	77	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (11/27 cleared), 217 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
 1797821425	cmd	DaBotTwo	22	40257	dungeon.are	standing	77	0	-	kill	foe	The giant snake parries your attack. // Your slash scratches the giant snake. // The giant snake dodges your attack.	-	-
 1797821427	cmd	DaBotTwo	22	40257	dungeon.are	fighting	76	0	fight	kick		Your kick wounds the giant snake.	-	-
+1797821430	cmd	DaBotTwo	22	40257	dungeon.are	fighting	76	0	fight	kick		Your kick hits the giant snake.	-	-
+1797821433	cmd	DaBotTwo	22	40257	dungeon.are	fighting	76	0	fight	kick		Your kick misses the giant snake.	-	-
+1797821436	cmd	DaBotTwo	22	40257	dungeon.are	fighting	76	0	fight	kick		Your kick hits the giant snake.	-	-
+1797821437	skill	DaBotTwo	22	40257	dungeon.are	parry	76	77	success	(violence)
+1797821437	got	DaBotTwo	22	40257	dungeon.are	39823	a Battleworn robe	armor	22	224576	autoloot	corpse of the giant snake
+1797821437	got	DaBotTwo	22	40257	dungeon.are	39941	a flawed sapphire	treasure	6	1224	autoloot	corpse of the giant snake
+1797821437	coin	DaBotTwo	22	40257	dungeon.are	+1	loot	autoloot	corpse of the giant snake	8733201422
+1797821437	coin	DaBotTwo	22	40257	dungeon.are	+34	loot	(violence)	corpse of the giant snake	8733201456
+1797821439	cmd	DaBotTwo	22	40257	dungeon.are	standing	76	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (12/27 cleared), 217 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821439	cmd	DaBotTwo	22	40257	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797821440	cmd	DaBotTwo	22	40258	dungeon.are	standing	76	0	-	south		A corridor of loose flagstones //   Roots as thick as a man have split the floor stones apart.  Thick vines // hang from the ceiling, and some of them are moving.  Some of the	-	+
+1797821441	cmd	DaBotTwo	22	40258	dungeon.are	standing	76	0	-	kill	foe	Your slash mauls the chimera. // Your slash hits the chimera. // The chimera parries your attack.	-	+
+1797821444	cmd	DaBotTwo	22	40258	dungeon.are	fighting	75	0	fight	kick		Your kick mauls the chimera.	-	-
+1797821447	cmd	DaBotTwo	22	40258	dungeon.are	fighting	74	0	fight	kick		Your kick scratches the chimera.	-	-
+1797821450	cmd	DaBotTwo	22	40258	dungeon.are	fighting	74	0	fight	kick		Your kick scratches the chimera.	-	-
+1797821452	coin	DaBotTwo	22	40258	dungeon.are	+1	loot	autoloot	corpse of the chimera	8733201457
+1797821452	coin	DaBotTwo	22	40258	dungeon.are	+34	loot	(violence)	corpse of the chimera	8733201491
+1797821452	cmd	DaBotTwo	22	40258	dungeon.are	standing	74	0	-	kick		You aren't fighting anyone.	-	-
+1797821453	cmd	DaBotTwo	22	40258	dungeon.are	standing	74	0	-	dungeon		The Sunken Sanctum of Itzal, floor 4 of 4 at level 21 (13/27 cleared), 216 min left. // Floor 4 is Bountiful: This floor teems with creatures, and they carry more than usual. // Below waits Kaaxtun the Jaguar King: Summoner.	-	+
+1797821453	cmd	DaBotTwo	22	40259	dungeon.are	standing	74	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A chamber of fallen idols	-	+
+1797821454	cmd	DaBotTwo	22	40259	dungeon.are	standing	74	0	-	kill	foe	The Weeping Willow parries your attack. // Your slash scratches the Weeping Willow. // Your slash hits the Weeping Willow.	-	+
+1797821457	cmd	DaBotTwo	22	40259	dungeon.are	fighting	74	0	fight	kick		Your kick hits the Weeping Willow.	-	-
+1797821460	cmd	DaBotTwo	22	40259	dungeon.are	fighting	74	0	fight	kick		Your kick misses the Weeping Willow.	-	-
+1797821463	cmd	DaBotTwo	22	40259	dungeon.are	fighting	72	0	fight	kick		Your kick scratches the Weeping Willow.	-	-
