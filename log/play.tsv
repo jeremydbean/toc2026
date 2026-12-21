@@ -50969,3 +50969,51 @@
 1797883732	cmd	DaBotTwo	23	40232	dungeon.are	standing	64	0	-	west		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.  Tripwires	-	+
 1797883734	cmd	DaBotTwo	23	40232	dungeon.are	standing	64	0	-	cast	'cause light' foe	Your spell scratches a rogue noble.	-	-
 1797883736	cmd	DaBotTwo	23	40232	dungeon.are	fighting	64	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797883739	cmd	DaBotTwo	23	40232	dungeon.are	fighting	63	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797883742	cmd	DaBotTwo	23	40232	dungeon.are	fighting	63	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797883745	cmd	DaBotTwo	23	40232	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797883746	got	DaBotTwo	23	40232	dungeon.are	39834	a Fine amulet	armor	23	234784	autoloot	corpse of a rogue noble
+1797883746	coin	DaBotTwo	23	40232	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	9409106121
+1797883746	coin	DaBotTwo	23	40232	dungeon.are	+42	loot	(violence)	corpse of a rogue noble	9409106163
+1797883748	cmd	DaBotTwo	23	40232	dungeon.are	standing	61	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 22 (8/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3879 experience, 203 quest points.	-	+
+1797883748	cmd	DaBotTwo	23	40233	dungeon.are	standing	61	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A cramped holding cell	-	+
+1797883748	cmd	DaBotTwo	23	40233	dungeon.are	standing	59	0	-	kill	foe	A rogue noble parries your attack. // A rogue noble parries your attack. // A rogue noble dodges your attack.	-	-
+1797883751	cmd	DaBotTwo	23	40233	dungeon.are	fighting	60	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797883752	skill	DaBotTwo	23	40233	dungeon.are	axe	87	88	success	(violence)
+1797883754	cmd	DaBotTwo	23	40233	dungeon.are	fighting	60	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797883756	cmd	DaBotTwo	23	40233	dungeon.are	fighting	60	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1797883759	cmd	DaBotTwo	23	40233	dungeon.are	fighting	60	0	fight	kick		Your kick hits a rogue noble.	-	-
+1797883763	cmd	DaBotTwo	23	40233	dungeon.are	fighting	60	0	fight	kick		Your kick injures a rogue noble.	-	-
+1797883764	got	DaBotTwo	23	40233	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a rogue noble
+1797883764	got	DaBotTwo	23	40233	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of a rogue noble
+1797883764	coin	DaBotTwo	23	40233	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	9409106164
+1797883764	coin	DaBotTwo	23	40233	dungeon.are	+44	loot	(violence)	corpse of a rogue noble	9409106208
+1797883766	cmd	DaBotTwo	23	40233	dungeon.are	standing	60	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 22 (9/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3979 experience, 203 quest points.	-	+
+1797883766	item	DaBotTwo	23	40233	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797883766	got	DaBotTwo	23	40233	dungeon.are	39826	Rimestride sabatons	armor	23	939136	open	-
+1797883766	cmd	DaBotTwo	23	40233	dungeon.are	standing	60	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Rimestride sabatons! // Not an upgrade: -5% toughness over Ashtread sandals (+1 hidden).	-	-
+1797883767	cmd	DaBotTwo	23	40234	dungeon.are	standing	60	0	-	west		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797883768	cmd	DaBotTwo	23	40234	dungeon.are	standing	60	0	-	kill	foe	Your slash scratches a punk. // Your slash grazes a punk. // Your slash hits a punk.	-	-
+1797883771	cmd	DaBotTwo	23	40234	dungeon.are	fighting	61	0	fight	kick		Your kick grazes a punk.	-	-
+1797883773	got	DaBotTwo	23	40234	dungeon.are	39828	Runebrace of Mahn-Tor	armor	23	1408704	autoloot	corpse of a punk
+1797883773	coin	DaBotTwo	23	40234	dungeon.are	+1	loot	autoloot	corpse of a punk	9409106209
+1797883773	coin	DaBotTwo	23	40234	dungeon.are	+40	loot	(violence)	corpse of a punk	9409106249
+1797883774	cmd	DaBotTwo	23	40234	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
+1797883774	cmd	DaBotTwo	23	40234	dungeon.are	standing	62	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 22 (10/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4079 experience, 203 quest points.	-	+
+1797883774	cmd	DaBotTwo	23	40234	dungeon.are	standing	62	0	-	wear	'runebrace mahn-tor'	You stop using Hollowguard vambraces. // You wear Runebrace of Mahn-Tor on your arms.	-	-
+1797883774	cmd	DaBotTwo	23	40234	dungeon.are	standing	55	0	-	wear	'runebrace mahn-tor'	You do not have that item.	-	-
+1797883775	cmd	DaBotTwo	23	40235	dungeon.are	standing	55	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A storeroom of plunder	-	+
+1797883776	cmd	DaBotTwo	23	40235	dungeon.are	standing	54	0	-	kill	foe	Your slash hits the gangster. // Your slash DISEMBOWELS the gangster! // Your slash injures the gangster.	-	-
+1797883779	cmd	DaBotTwo	23	40235	dungeon.are	fighting	54	0	fight	kick		Your kick misses the gangster.	-	-
+1797883782	coin	DaBotTwo	23	40235	dungeon.are	+1	loot	autoloot	corpse of the gangster	9409106250
+1797883782	coin	DaBotTwo	23	40235	dungeon.are	+38	loot	kick	corpse of the gangster	9409106288
+1797883782	cmd	DaBotTwo	23	40235	dungeon.are	fighting	54	1	fight	kick		Your kick grazes the gangster. // The gangster is DEAD!! // You receive 100 experience points.	-	+
+1797883785	cmd	DaBotTwo	23	40235	dungeon.are	standing	54	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 22 (11/20 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4179 experience, 203 quest points.	-	+
+1797883785	cmd	DaBotTwo	23	40235	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797883785	cmd	DaBotTwo	23	40235	dungeon.are	standing	88	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797883786	cmd	DaBotTwo	23	40236	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1797883788	cmd	DaBotTwo	23	40236	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797883790	cmd	DaBotTwo	23	40236	dungeon.are	standing	100	0	-	kill	foe	Your slash decimates a champion sailor! // Your slash MUTILATES a champion sailor! // A champion sailor parries your attack.	-	+
+1797883792	cmd	DaBotTwo	23	40236	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a champion sailor.	-	-
+1797883795	cmd	DaBotTwo	23	40236	dungeon.are	fighting	100	0	fight	kick		Your kick hits a champion sailor.	-	-
+1797883798	cmd	DaBotTwo	23	40236	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a champion sailor.	-	-
