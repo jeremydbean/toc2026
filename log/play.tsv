@@ -32402,3 +32402,15 @@
 1797824969	cmd	DaBotTwo	31	40020	dungeon.are	standing	92	0	-	north		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
 1797824969	cmd	DaBotTwo	31	40020	dungeon.are	standing	92	0	-	north		Alas, you cannot go that way.	-	-
 1797824970	cmd	DaBotTwo	31	40020	dungeon.are	standing	92	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** a damned soul!	-	-
+1797824973	cmd	DaBotTwo	31	40020	dungeon.are	fighting	93	0	fight	cast	'flamestrike'	Your flamestrike devastates a damned soul!	-	-
+1797824976	coin	DaBotTwo	31	40020	dungeon.are	+1	loot	autoloot	corpse of a damned soul	8759430842
+1797824976	coin	DaBotTwo	31	40020	dungeon.are	+54	loot	cast	corpse of a damned soul	8759430896
+1797824976	cmd	DaBotTwo	31	40020	dungeon.are	fighting	93	1	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a damned soul! // A damned soul is DEAD!! // You receive 100 experience points.	-	+
+1797824979	cmd	DaBotTwo	31	40020	dungeon.are	standing	93	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (17/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2550 experience, 0 quest points.	-	+
+1797824979	cmd	DaBotTwo	31	40021	dungeon.are	standing	93	0	-	west		You choke and gag on noxious fumes that fill the air. // A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them.	-	+
+1797824979	cmd	DaBotTwo	31	40022	dungeon.are	standing	93	0	-	west		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797824980	cmd	DaBotTwo	31	40023	dungeon.are	standing	93	0	-	west		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1797824981	cmd	DaBotTwo	31	40023	dungeon.are	standing	93	0	-	cast	'flamestrike' foe	Your flamestrike hits the ghost.	-	-
+1797824984	cmd	DaBotTwo	31	40023	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824987	cmd	DaBotTwo	31	40023	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike injures the ghost.	-	-
+1797824990	cmd	DaBotTwo	31	40023	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the ghost!	-	-
