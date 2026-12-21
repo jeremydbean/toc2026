@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797889574
+LogO 1797889617
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 288352
+Plyd 288395
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 115 218 30
 MeleeRatio 1320 218
 Scro 22
-Room 4626
+Room 4319
 Dungeon 0 1797888056 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  543 543 213 1174 158 332
+HMV  543 543 220 1174 121 332
 NewGold 93
 NewPlat 9424
 NewCopp 44
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797889574
+LastOut  1797889617
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -382,9 +382,9 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'shield'  24   5 -20  17          0          0
-AffD 'haste'   0  37   1   2    2097152          0
-AffD 'sanctuary'   7  37   0   0        128          0
+AffD 'shield'  24   4 -20  17          0          0
+AffD 'haste'   0  36   1   2    2097152          0
+AffD 'sanctuary'   7  36   0   0        128          0
 End
 
 #O
