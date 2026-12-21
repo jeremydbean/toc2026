@@ -1072,3 +1072,6 @@
 1797893284	got	DaBotTwo	17	2	W	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
 1797893284	got	DaBotTwo	17	2	W	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1797893285	got	DaBotTwo	17	2	W	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1797893289	enter	DaBotTwo	17	2	W	30200	over	from=out how=enter hp=100
+1797893297	leave	DaBotTwo	17	2	W	30205	over	to=L3 how=down secs=8 hp=100
+1797893297	enter	DaBotTwo	17	2	W	30437	L3	from=over how=down hp=100
