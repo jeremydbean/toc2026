@@ -52916,3 +52916,45 @@
 1797888490	cmd	DaBotTwo	30	39800	dungeon.are	sleeping	76	0	-	wake		You wake and stand up.	-	-
 1797888491	cmd	DaBotTwo	30	39800	dungeon.are	standing	76	0	-	sleep		You go to sleep.	-	-
 1797888813	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=18 secs=900
+1797888899	cmd	DaBotTwo	30	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797888900	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'plain buckler'	A) a Plain buckler -- Common, item level 29 // B) Ironward, a buckler -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888902	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'sturdy signet'	A) a Sturdy signet -- Common, item level 29 // B) Gloomloop, a ring -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888903	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'shield owl'	A) a shield of the Owl -- Magic, item level 29 // B) Ironward, a buckler -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888905	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'rusted buckler'	A) a Rusted buckler -- Junk, item level 29 // B) Ironward, a buckler -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888906	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'frayed amulet'	A) a Frayed amulet -- Junk, item level 29 // B) Ironcharm, an amulet -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888908	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 29 // B) Thorngrip gauntlets -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888910	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'stout torc oak'	A) a Stout torc of the Oak -- Magic, item level 28 // B) Ironcharm, an amulet -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888912	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 28 // B) Ashtread sandals -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888913	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'frayed legguards'	A) Frayed legguards -- Junk, item level 28 // B) Gloomguard legguards -- Rare, item level 22 (worn) //                        A            B	-	+
+1797888915	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'frayed robe'	A) a Frayed robe -- Junk, item level 28 // B) Ashmail, a breastplate -- Rare, item level 17 (worn) (+1 hidden) //                        A            B	-	+
+1797888917	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'rusted hood'	A) a Rusted hood -- Junk, item level 28 // B) Runebrow of Elestair -- Epic, item level 21 (worn) //                        A            B	-	+
+1797888918	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'sturdy shield'	A) a Sturdy shield -- Common, item level 28 // B) Ironward, a buckler -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888920	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'plain sabatons'	A) Plain sabatons -- Common, item level 28 // B) Ashtread sandals -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888922	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	compare	'sturdy mantle'	A) a Sturdy mantle -- Common, item level 28 // B) Thornmantle, a cape -- Rare, item level 17 (worn) //                        A            B	-	+
+1797888923	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39829	a Plain buckler	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39833	a Sturdy signet	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39829	a shield of the Owl	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39829	a Rusted buckler	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39834	a Frayed amulet	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39827	Fine gauntlets	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39834	a Stout torc of the Oak	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39826	Sturdy boots	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39825	Frayed legguards	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39823	a Frayed robe	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39824	a Rusted hood	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39829	a Sturdy shield	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39826	Plain sabatons	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	item	DaBotTwo	30	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797888923	coin	DaBotTwo	30	39800	dungeon.are	+4644640	other	salvage	-	9424480544
+1797888923	cmd	DaBotTwo	30	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 4p 64g 46s 40c.	-	-
+1797888924	cmd	DaBotTwo	30	40257	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A treacherous passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The	-	+
+1797888926	cmd	DaBotTwo	30	40257	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797888928	got	DaBotTwo	30	40257	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797888928	cmd	DaBotTwo	30	40257	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797888929	cmd	DaBotTwo	30	40269	dungeon.are	standing	100	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A wide cavern	-	+
+1797888931	cmd	DaBotTwo	30	40269	dungeon.are	standing	99	0	-	cast	'cure poison'	You feel less sick. // A warm feeling runs through your body.	-	-
+1797888936	cmd	DaBotTwo	30	40269	dungeon.are	standing	99	0	-	cast	'icicle' foe	Your icicle === OBLITERATES === Bregor the Grey Ward!	-	-
+1797888938	cmd	DaBotTwo	30	40269	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle MUTILATES Bregor the Grey Ward!	-	-
+1797888941	cmd	DaBotTwo	30	40269	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Bregor the Grey Ward!	-	-
+1797888944	cmd	DaBotTwo	30	40269	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> Bregor the Grey Ward!	-	-
