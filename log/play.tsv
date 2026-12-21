@@ -51352,3 +51352,14 @@
 1797884345	item	DaBotTwo	24	40264	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
 1797884345	cmd	DaBotTwo	24	39800	dungeon.are	standing	67	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797884345	cmd	DaBotTwo	24	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797884350	cmd	DaBotTwo	24	39800	dungeon.are	standing	67	0	-	compare	'boneguard armguards'	A) Boneguard armguards -- Rare, item level 24 (+1 hidden) // B) Runebrace of Mahn-Tor -- Epic, item level 23 (worn) //                        A            B	-	+
+1797884352	cmd	DaBotTwo	24	39800	dungeon.are	standing	67	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 24 // B) Gloomguard legguards -- Rare, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1797884354	cmd	DaBotTwo	24	39800	dungeon.are	standing	67	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797884354	item	DaBotTwo	24	39800	dungeon.are	39825	Sound greaves	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797884354	coin	DaBotTwo	24	39800	dungeon.are	+244992	other	salvage	-	9414175586
+1797884354	cmd	DaBotTwo	24	39800	dungeon.are	standing	67	0	-	salvage	magic all	Mirabel breaks Sound greaves down at her bench. // 1 piece: 24g 49s 92c.	-	-
+1797884354	cmd	DaBotTwo	24	39800	dungeon.are	standing	69	0	-	remove	'runebrow elestair'	You stop using Runebrow of Elestair.	-	-
+1797884354	item	DaBotTwo	24	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797884354	cmd	DaBotTwo	24	39800	dungeon.are	standing	70	0	-	socket	'flawed ruby' 'runebrow elestair'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Runebrow of Elestair has 2 sockets: //   1) a cut ruby	-	+
+1797884355	cmd	DaBotTwo	24	39800	dungeon.are	standing	70	0	-	wear	'runebrow elestair'	You wear Runebrow of Elestair on your head.	-	-
+1797884356	cmd	DaBotTwo	24	39800	dungeon.are	standing	69	0	-	cast	'identify' 'gloomguard legguards'	Identifying it awakens a hidden power: +1 strength. // Gloomguard legguards // Rare Armor                              Legs	-	+
