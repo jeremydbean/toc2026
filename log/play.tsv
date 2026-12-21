@@ -38339,3 +38339,13 @@
 1797851095	cmd	DaBotTwo	50	40085	dungeon.are	standing	63	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       80%  cure critical       75%  	-	+
 1797851096	cmd	DaBotTwo	50	40086	dungeon.are	standing	63	0	-	south		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  A // channel of molten rock glows sullen red along one wall.	-	+
 1797851097	cmd	DaBotTwo	50	40086	dungeon.are	standing	63	0	-	kill	foe	Your slash *** DEVASTATES *** an Efreet! // Your slash ^^^ DESTROYS ^^^ an Efreet! // Your slash ^^^ DESTROYS ^^^ an Efreet!	-	+
+1797851100	cmd	DaBotTwo	50	40086	dungeon.are	fighting	64	0	fight	headsman		An Efreet is not weak enough yet for the headsman's blow.	-	-
+1797851102	cmd	DaBotTwo	50	40086	dungeon.are	fighting	64	0	fight	kick		Your kick scratches an Efreet.	-	-
+1797851105	cmd	DaBotTwo	50	40086	dungeon.are	fighting	64	0	fight	kick		Your kick hits an Efreet.	-	-
+1797851108	cmd	DaBotTwo	50	40086	dungeon.are	fighting	62	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797851112	coin	DaBotTwo	50	40086	dungeon.are	+1	loot	autoloot	corpse of an Efreet	8838949417
+1797851112	coin	DaBotTwo	50	40086	dungeon.are	+90	loot	headsman	corpse of an Efreet	8838949507
+1797851112	cmd	DaBotTwo	50	40086	dungeon.are	fighting	60	1	fight	headsman		You raise your weapon high over an Efreet... // Your headsman's blow ^^^ DESTROYS ^^^ an Efreet! // An Efreet is DEAD!!	-	+
+1797851115	cmd	DaBotTwo	50	40086	dungeon.are	standing	61	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (20/22 cleared), 196 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797851115	cmd	DaBotTwo	50	40087	dungeon.are	standing	61	0	-	south		A stair going down //   Old chains hang from the walls, their links fused together by heat.  A // broken anvil lies half sunk in hardened slag.  Steps of black glass lead	-	+
+1797851115	cmd	DaBotTwo	50	40087	dungeon.are	standing	61	0	-	cast	'identify' 'mirereaver devota'	You lost your concentration.	-	-
