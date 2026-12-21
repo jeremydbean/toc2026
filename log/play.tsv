@@ -44806,3 +44806,19 @@
 1797873496	moved	-	0	0	-	1298	herb	43	a sprig of hyssop	86428	0	20159	prison.are	5362	mirror.are
 1797873496	moved	-	0	0	-	1297	herb	47	a sprig of saffron	86428	0	20122	prison.are	4205	dresden_xmas.are
 1797873502	cmd	DaBotTwo	53	40170	dungeon.are	fighting	90	0	fight	kick		Your kick devastates a goblin captain!	-	-
+1797873505	cmd	DaBotTwo	53	40170	dungeon.are	fighting	89	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797873507	cmd	DaBotTwo	53	40170	dungeon.are	fighting	89	0	fight	cast	'spiritual hammer'	You don't have enough mana.	-	-
+1797873508	cmd	DaBotTwo	53	40170	dungeon.are	fighting	89	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797873508	got	DaBotTwo	53	40170	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a goblin captain
+1797873508	got	DaBotTwo	53	40170	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a goblin captain
+1797873508	coin	DaBotTwo	53	40170	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	9355315183
+1797873508	coin	DaBotTwo	53	40170	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	9355315287
+1797873513	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=18 secs=900
+1797873514	cmd	DaBotTwo	53	40170	dungeon.are	standing	89	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 53 (14/19 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1754 experience, 0 quest points.	-	+
+1797873514	item	DaBotTwo	53	40170	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797873514	got	DaBotTwo	53	40170	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	open	-
+1797873514	cmd	DaBotTwo	53	40170	dungeon.are	standing	89	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a cup of hot spiced cider!	-	-
+1797873514	cmd	DaBotTwo	53	40170	dungeon.are	standing	89	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797873514	cmd	DaBotTwo	53	40174	dungeon.are	standing	89	0	-	east		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Veins of pale // quartz catch what little light there is.	-	+
+1797873515	cmd	DaBotTwo	53	40177	dungeon.are	standing	89	0	-	east		A cave of dripping stone //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1797873516	cmd	DaBotTwo	53	40177	dungeon.are	standing	89	0	-	kill	foe	Your slash devastates a goblin captain! // Your slash ^^^ DESTROYS ^^^ a goblin captain! // Your slash MASSACRES a goblin captain!	-	+
