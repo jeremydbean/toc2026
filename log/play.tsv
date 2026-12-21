@@ -53276,3 +53276,19 @@
 1797889860	cmd	Alaric	57	2550	limbo_xmas.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Goraidin. // Your tentacle devastates Goraidin! [-30]	-	+
 1797889860	cmd	DaBotTwo	30	40012	dungeon.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims The drow master!	-	-
 1797889863	cmd	Alaric	57	2550	limbo_xmas.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Goraidin. // Your tentacle devastates Goraidin! [-29]	-	+
+1797889866	cmd	Alaric	57	2550	limbo_xmas.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Goraidin. // Your tentacle grazes Goraidin. [-7]	-	+
+1797889866	level	DaBotTwo	31	40012	dungeon.are	30	31	W	2	62006	1540	kick
+1797889866	coin	DaBotTwo	31	40012	dungeon.are	+1	loot	autoloot	corpse of The drow master	9424940360
+1797889866	coin	DaBotTwo	31	40012	dungeon.are	+54	loot	kick	corpse of The drow master	9424940414
+1797889866	cmd	DaBotTwo	31	40012	dungeon.are	fighting	93	71	fight	kick		Your kick hits The drow master. // The drow master is DEAD!! // You receive 100 experience points.	-	+
+1797889868	cmd	Alaric	57	2550	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Goraidin. // Your tentacle wounds Goraidin. [-20]	-	+
+1797889869	cmd	DaBotTwo	31	40012	dungeon.are	standing	90	0	-	kick		You aren't fighting anyone.	-	-
+1797889869	cmd	DaBotTwo	31	40012	dungeon.are	standing	90	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 30 (10/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1000 experience, 0 quest points.	-	+
+1797889870	cmd	DaBotTwo	31	40012	dungeon.are	standing	90	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797889870	cmd	DaBotTwo	31	40012	dungeon.are	standing	90	0	-	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  water burst         78%  call lightning      78%   // calm                78%  cancellation        78%  cause critical      78%  	-	+
+1797889870	cmd	DaBotTwo	31	40013	dungeon.are	standing	90	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A bend of rotting timbers	-	+
+1797889870	cmd	DaBotTwo	31	40014	dungeon.are	standing	89	0	-	east		A hall of shelf fungus //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1797889871	cmd	DaBotTwo	31	40014	dungeon.are	standing	89	0	-	kill	foe	Your slash wounds the troll. // Your slash MASSACRES the troll! // Your slash devastates the troll!	-	+
+1797889874	cmd	DaBotTwo	31	40014	dungeon.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797889875	cmd	Alaric	57	2550	limbo_xmas.are	fighting	96	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Goraidin. // Your tentacle wounds Goraidin. [-17]	-	+
+1797889876	cmd	DaBotTwo	31	40014	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the troll.	-	-
