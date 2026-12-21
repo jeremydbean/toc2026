@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797818409
+LogO 1797818441
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 217189
+Plyd 217221
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 27 157 15
 MeleeRatio 922 157
 Scro 22
-Room 39800
+Room 4649
 Dungeon 0 1797818593 20807 760 577
 DRenown 1418 1418 0 20808 75 20808 12 0 0 20808 2973 11 6 1 1 3 3 3 1 6 5 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  457 578 824 1038 467 496
-NewGold 82
-NewPlat 8724
-NewCopp 1238
-NewSilv 2085
+HMV  464 578 829 1038 478 496
+NewGold 21
+NewPlat 8726
+NewCopp 48
+NewSilv 26
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -182,13 +182,13 @@ AchCount dungeon-floors 107
 AchCount dungeon-bosses 39
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
-AchCount gems-combined 30
+AchCount gems-combined 31
 AchCount dungeon-bounties 12
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797818409
+LastOut  1797818441
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -311,10 +311,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  14  17  -1  24          0          0
-AffD 'bless'  14  17   1  18          0          0
-AffD 'haste'  12  54   1   2    2097152          0
-AffD 'sanctuary'  11  54   0   0        128          0
+AffD 'bless'  14  16  -1  24          0          0
+AffD 'bless'  14  16   1  18          0          0
+AffD 'haste'  12  53   1   2    2097152          0
+AffD 'sanctuary'  11  53   0   0        128          0
 End
 
 #O
@@ -655,16 +655,6 @@ ExDe runecinch breas sash epic provenance~ Runecinch of Breas, item level 25.
 End
 
 #O
-Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 29929
 Nest 0
 Wear -1
@@ -791,26 +781,6 @@ Cond 100
 Repd 0
 Val  3 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name greaves magic~
-ShD  greaves~
-Desc Greaves lie here.~
-ExtF 64
-Wear -1
-Lev  3
-Cost 6
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 11 -1 1 1 0 0
-ExDe greaves magic provenance~ greaves, item level 3.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Deepforge of Khazrun (run 167), 2026-12-21; serial 1797813368000.
-~
 End
 
 #O
@@ -1334,16 +1304,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1610,47 +1570,6 @@ ExDe grim hood branani magic provenance~ a Grim hood of Branani, item level 12.
 End
 
 #O
-Vnum 39829
-Nest 0
-Name buckler magic~
-ShD  a buckler~
-Desc A buckler lies here.~
-ExtF 64
-Wear -1
-Lev  12
-Cost 122496
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 11 -1 1 1 0 0
-ExDe buckler magic provenance~ a buckler, item level 12.
-Quality: magic; made for a thief.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817193000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name warding greaves fox magic~
-ShD  Warding greaves of the Fox~
-Desc Warding greaves of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  13
-Cost 132704
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 13 -1 -3 17 0 0
-Affect -1 13 -1 1 2 0 0
-ExDe warding greaves fox magic provenance~ Warding greaves of the Fox, item level 13.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817545000.
-~
-End
-
-#O
 Vnum 39900
 Nest 0
 Wear -1
@@ -1676,25 +1595,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy legguards common~
-ShD  Sturdy legguards~
-Desc Sturdy legguards lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy legguards common provenance~ Sturdy legguards, item level 13.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817638000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1707,24 +1607,6 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name moth-eaten leggings junk~
-ShD  Moth-eaten leggings~
-Desc Moth-eaten leggings lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe moth-eaten leggings junk provenance~ Moth-eaten leggings, item level 13.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817782000.
-~
 End
 
 #O
@@ -1749,60 +1631,6 @@ ExDe grim greaves draga magic provenance~ Grim greaves of Draga, item level 13.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name battleworn flail junk~
-ShD  a Battleworn flail~
-Desc A Battleworn flail lies here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  6 2 6 8 0
-ExDe battleworn flail junk provenance~ a Battleworn flail, item level 13.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817839000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 14.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817854000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name plain kite shield common~
-ShD  a Plain kite shield~
-Desc A Plain kite shield lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe plain kite shield common provenance~ a Plain kite shield, item level 14.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817866000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1815,42 +1643,6 @@ Cond 100
 Repd 0
 Val  14 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name rusted shield junk~
-ShD  a Rusted shield~
-Desc A Rusted shield lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted shield junk provenance~ a Rusted shield, item level 14.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817887000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked girdle junk~
-ShD  a Cracked girdle~
-Desc A Cracked girdle lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe cracked girdle junk provenance~ a Cracked girdle, item level 14.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817929000.
-~
 End
 
 #O
@@ -1896,24 +1688,6 @@ Cond 100
 Repd 0
 Val  14 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 14.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817983000.
-~
 End
 
 #O
@@ -1952,93 +1726,41 @@ ExDe grim cloak magic provenance~ a Grim cloak, item level 14.
 End
 
 #O
-Vnum 39824
-Nest 0
-Name frayed coif junk~
-ShD  a Frayed coif~
-Desc A Frayed coif lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed coif junk provenance~ a Frayed coif, item level 14.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797818061000.
-~
-End
-
-#O
-Vnum 39910
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound robe common~
-ShD  a Sound robe~
-Desc A Sound robe lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound robe common provenance~ a Sound robe, item level 14.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797818163000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn legguards junk~
-ShD  Battleworn legguards~
-Desc Battleworn legguards lie here.~
-Wear -1
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 15.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797818323000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name bracer magic~
-ShD  a bracer~
-Desc A bracer lies here.~
-ExtF 64
-Wear -1
-Lev  15
-Cost 153120
-Cond 100
-Repd 0
-ExDe bracer magic provenance~ a bracer, item level 15.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797818407000.
-~
-End
-
-#O
 Vnum 39900
 Nest 0
 Wear -1
 Lev  1
 Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39911
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 End

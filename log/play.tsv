@@ -58159,3 +58159,48 @@
 1797818409	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1797818409	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1797818414	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	bracer	A) a bracer -- Magic, item level 15 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
+1797818416	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'battleworn legguards'	A) Battleworn legguards -- Junk, item level 15 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797818417	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'sound robe'	A) a Sound robe -- Common, item level 14 // B) a Keen hauberk -- Magic, item level 6 (worn) //                        A            B	-	+
+1797818419	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'frayed coif'	A) a Frayed coif -- Junk, item level 14 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797818420	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 14 // B) Fine gloves -- Common, item level 7 (worn) //                        A            B	-	+
+1797818422	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'cracked girdle'	A) a Cracked girdle -- Junk, item level 14 // B) a belt of Draga -- Magic, item level 4 (worn) //                        A            B	-	+
+1797818423	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'rusted shield'	A) a Rusted shield -- Junk, item level 14 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797818425	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'plain kite shield'	A) a Plain kite shield -- Common, item level 14 // B) Mirewall, a kite shield -- Rare, item level 10 (worn) //                        A            B	-	+
+1797818426	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'rusted cloak'	A) a Rusted cloak -- Junk, item level 14 // B) a Grim cloak -- Magic, item level 14 (worn) //                        A            B	-	+
+1797818428	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'battleworn flail'	A) a Battleworn flail -- Junk, item level 13 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1797818429	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'moth-eaten leggings'	A) Moth-eaten leggings -- Junk, item level 13 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797818431	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'sturdy legguards'	A) Sturdy legguards -- Common, item level 13 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797818432	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'warding greaves fox'	A) Warding greaves of the Fox -- Magic, item level 13 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797818434	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	greaves	A) Warding greaves of the Fox -- Magic, item level 13 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797818435	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) a Grim cloak -- Magic, item level 14 (worn) //                        A            B	-	+
+1797818437	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39832	a bracer	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39825	Battleworn legguards	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39823	a Sound robe	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39824	a Frayed coif	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39827	Plain gauntlets	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39831	a Cracked girdle	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39829	a Rusted shield	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39829	a Plain kite shield	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39830	a Rusted cloak	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39820	a Battleworn flail	type=weapon level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39825	Moth-eaten leggings	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39825	Sturdy legguards	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39825	Warding greaves of the Fox	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	got	DaBotTwo	15	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39829	a buckler	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	got	DaBotTwo	15	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39825	greaves	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797818437	coin	DaBotTwo	15	39800	dungeon.are	+1184134	other	salvage	-	8726213872
+1797818437	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: 2 flawed rubies. // 15 pieces: 1p 18g 41s 34c.	-	-
+1797818437	coin	DaBotTwo	15	39800	dungeon.are	-1224	spent	combine	-	8726212648
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797818437	item	DaBotTwo	15	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797818437	got	DaBotTwo	15	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	combine	-
+1797818437	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	combine	all emerald	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped emeralds into a flawed emerald	-	-
+1797818438	state	DaBotTwo	15	39800	dungeon.are	lvl=15 hp=457/578 mana=824/1038 mv=467/496 align=-796 exp=31320 coin=8726212648 bank=0 qp=5526 prac=12 train=3 stash=2/50 remorts=2
+1797818438	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	score		| Name:     DaBotTwo | Level:          15 | Class:     Warrior | // | Played:   60 hours | Sex:          Male | Guild:      Cleric | // | Age:      20 years | Race:        Human | Castle:       None |	-	+
+1797818439	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	practice		armor                1%  bless               71%  blindness            1%   // cause light          1%  cause serious        1%  cure critical        1%   // cure light          75%  cure serious         1%  detect evil          1%  	-	+
+1797818441	cmd	DaBotTwo	15	39800	dungeon.are	standing	79	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797818441	area	DaBotTwo	15	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1050	walkto
