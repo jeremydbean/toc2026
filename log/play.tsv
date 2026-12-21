@@ -31506,3 +31506,19 @@
 1797823656	cmd	DaBotTwo	27	40203	dungeon.are	standing	65	0	-	east		A metalurgist lunges into your path before you can get away! // You parry a metalurgist's attack.	-	-
 1797823658	cmd	DaBotTwo	27	40203	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a metalurgist.	-	-
 1797823661	cmd	DaBotTwo	27	40203	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike maims a metalurgist!	-	-
+1797823664	cmd	DaBotTwo	27	40203	dungeon.are	fighting	63	0	fight	kick		Your kick mauls a metalurgist.	-	-
+1797823667	cmd	DaBotTwo	27	40203	dungeon.are	fighting	61	0	fight	kick		Your kick grazes a metalurgist.	-	-
+1797823670	cmd	DaBotTwo	27	40203	dungeon.are	fighting	62	0	fight	kick		Your kick injures a metalurgist.	-	-
+1797823671	got	DaBotTwo	27	40203	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a metalurgist
+1797823671	got	DaBotTwo	27	40203	dungeon.are	39830	a Sound cape	armor	27	275616	autoloot	corpse of a metalurgist
+1797823671	coin	DaBotTwo	27	40203	dungeon.are	+1	loot	autoloot	corpse of a metalurgist	8745995571
+1797823671	coin	DaBotTwo	27	40203	dungeon.are	+52	loot	(violence)	corpse of a metalurgist	8745995623
+1797823673	cmd	DaBotTwo	27	40203	dungeon.are	standing	60	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (9/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1568 experience, 44 quest points.	-	+
+1797823674	item	DaBotTwo	27	40203	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797823674	cmd	DaBotTwo	27	40203	dungeon.are	standing	60	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 29 quest points!	-	-
+1797823674	cmd	DaBotTwo	27	40203	dungeon.are	standing	60	0	-	open	gift	I see no gift here.	-	-
+1797823675	cmd	DaBotTwo	27	40204	dungeon.are	standing	60	0	-	east		A hall of cold anvils //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Somewhere far off a hammer rings, slow and steady, though no one	-	+
+1797823676	cmd	DaBotTwo	27	40204	dungeon.are	standing	60	0	-	kill	foe	A champion dark dwarf parries your attack. // Your slash DISMEMBERS a champion dark dwarf! // Your slash MANGLES a champion dark dwarf!	-	-
+1797823679	cmd	DaBotTwo	27	40204	dungeon.are	fighting	59	0	fight	kick		Your kick scratches a champion dark dwarf.	-	-
+1797823682	cmd	DaBotTwo	27	40204	dungeon.are	fighting	59	0	fight	kick		Your kick scratches a champion dark dwarf.	-	-
+1797823684	cmd	DaBotTwo	27	40204	dungeon.are	fighting	58	0	fight	kick		Your kick grazes a champion dark dwarf.	-	-
