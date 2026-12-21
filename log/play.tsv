@@ -44967,3 +44967,28 @@
 1797874513	cmd	DaBotTwo	53	40194	dungeon.are	standing	100	0	-	kill	foe	Your slash misses a goblin captain. // A goblin captain parries your attack.	-	-
 1797874516	cmd	DaBotTwo	53	40194	dungeon.are	fighting	100	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
 1797874518	cmd	DaBotTwo	53	40194	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell *** DEMOLISHES *** a goblin captain!	-	-
+1797874521	cmd	DaBotTwo	53	40194	dungeon.are	fighting	98	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797874524	cmd	DaBotTwo	53	40194	dungeon.are	fighting	99	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797874527	cmd	DaBotTwo	53	40194	dungeon.are	fighting	99	0	fight	cast	'cause critical'	Your spell injures a goblin captain.	-	-
+1797874529	cmd	DaBotTwo	53	40194	dungeon.are	fighting	99	0	fight	cast	'cause critical'	Your spell scratches a goblin captain.	-	-
+1797874532	coin	DaBotTwo	53	40194	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	9355315715
+1797874532	coin	DaBotTwo	53	40194	dungeon.are	+98	loot	cast	corpse of a goblin captain	9355315813
+1797874532	cmd	DaBotTwo	53	40194	dungeon.are	fighting	99	2	fight	cast	'cause critical'	Your spell maims a goblin captain! // A goblin captain is DEAD!! // You receive 100 experience points.	-	+
+1797874535	cmd	DaBotTwo	53	40194	dungeon.are	standing	99	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 53 (3/21 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2564 experience, 16 quest points.	-	+
+1797874535	cmd	DaBotTwo	53	40195	dungeon.are	standing	99	0	-	north		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797874536	cmd	DaBotTwo	53	40195	dungeon.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1797874537	cmd	DaBotTwo	53	40195	dungeon.are	standing	99	0	-	cast	'cause critical' foe	Your spell mauls a giant spider.	-	-
+1797874540	cmd	DaBotTwo	53	40195	dungeon.are	fighting	97	0	fight	cast	'cause critical'	Your spell devastates a giant spider!	-	-
+1797874542	cmd	DaBotTwo	53	40195	dungeon.are	fighting	98	0	fight	cast	'cause critical'	Your spell maims a giant spider!	-	-
+1797874545	cmd	DaBotTwo	53	40195	dungeon.are	fighting	96	0	fight	cast	'cause critical'	You lost your concentration.	-	-
+1797874548	cmd	DaBotTwo	53	40195	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell *** DEMOLISHES *** a giant spider!	-	-
+1797874551	cmd	DaBotTwo	53	40195	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell hits a giant spider.	-	-
+1797874554	cmd	DaBotTwo	53	40195	dungeon.are	fighting	94	0	fight	cast	'cause critical'	Your spell MASSACRES a giant spider!	-	-
+1797874557	cmd	DaBotTwo	53	40195	dungeon.are	fighting	95	0	fight	cast	'cause critical'	Your spell *** DEMOLISHES *** a giant spider!	-	-
+1797874559	got	DaBotTwo	53	40195	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a giant spider
+1797874559	coin	DaBotTwo	53	40195	dungeon.are	+1	loot	autoloot	corpse of a giant spider	9355315814
+1797874559	coin	DaBotTwo	53	40195	dungeon.are	+98	loot	(violence)	corpse of a giant spider	9355315912
+1797874560	cmd	DaBotTwo	53	40195	dungeon.are	standing	95	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 53 (4/21 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2664 experience, 16 quest points.	-	+
+1797874561	cmd	DaBotTwo	53	40195	dungeon.are	standing	95	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797874563	cmd	DaBotTwo	53	40196	dungeon.are	standing	95	0	-	east		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
+1797874564	cmd	DaBotTwo	53	40196	dungeon.are	standing	95	0	-	cast	'energy drain' foe	You dodge a Giant's attack.	-	-
