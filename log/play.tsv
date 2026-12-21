@@ -58999,3 +58999,37 @@
 1797819774	cmd	DaBotTwo	19	40097	dungeon.are	standing	66	0	-	unlock	north	*Click*	-	-
 1797819774	cmd	DaBotTwo	19	40097	dungeon.are	standing	66	0	-	open	north	Ok.	-	-
 1797819775	cmd	DaBotTwo	19	40107	dungeon.are	standing	66	0	-	north		A sealed ice vault //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.  An iron-bound chest sits	-	+
+1797819776	cmd	DaBotTwo	19	40107	dungeon.are	standing	66	0	-	unlock	chest	*Click*	-	-
+1797819776	cmd	DaBotTwo	19	40107	dungeon.are	standing	66	0	-	open	chest	Ok.	-	-
+1797819776	got	DaBotTwo	19	40107	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	get	an iron-bound chest
+1797819776	got	DaBotTwo	19	40107	dungeon.are	39820	Hollowbite, a hatchet	weapon	18	367488	get	an iron-bound chest
+1797819776	coin	DaBotTwo	19	40107	dungeon.are	+275600	loot	get	an iron-bound chest	8727002988
+1797819776	cmd	DaBotTwo	19	40107	dungeon.are	standing	66	0	-	get	all chest	You get a flawed gloomstone from an iron-bound chest. // You get Hollowbite, a hatchet from an iron-bound chest. // Not an upgrade: -56% damage per round over a shortsword of Valhalla (+1 hidden).	-	+
+1797819777	cmd	DaBotTwo	19	40107	dungeon.are	standing	66	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819779	cmd	DaBotTwo	19	40097	dungeon.are	standing	66	0	-	south		An antechamber of black ice //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.  A great arch of ice	-	+
+1797819781	cmd	DaBotTwo	19	40097	dungeon.are	standing	66	0	-	unlock	south	*Click*	-	-
+1797819781	cmd	DaBotTwo	19	40097	dungeon.are	standing	66	0	-	open	south	Ok.	-	-
+1797819781	cmd	DaBotTwo	19	40110	dungeon.are	standing	66	0	-	south		A sealed ice vault //   Frost feathers every surface in delicate white ferns.  Icicles as long as // spears hang from the ceiling.  An iron-bound chest sits frozen into the	-	+
+1797819783	cmd	DaBotTwo	19	40110	dungeon.are	standing	66	0	-	unlock	chest	*Click*	-	-
+1797819783	cmd	DaBotTwo	19	40110	dungeon.are	standing	66	0	-	open	chest	Ok.	-	-
+1797819783	got	DaBotTwo	19	40110	dungeon.are	39823	Oakhide, a jerkin	armor	18	367488	get	an iron-bound chest
+1797819783	coin	DaBotTwo	19	40110	dungeon.are	+275600	loot	get	an iron-bound chest	8727278588
+1797819783	cmd	DaBotTwo	19	40110	dungeon.are	standing	66	0	-	get	all chest	You get Oakhide, a jerkin from an iron-bound chest. // Upgrade: +8% damage per round over a Keen hauberk (+1 hidden). // You get 2756 silver coins from an iron-bound chest.	-	-
+1797819784	cmd	DaBotTwo	19	40110	dungeon.are	standing	66	0	-	wear	'oakhide jerkin'	You stop using a Keen hauberk. // You wear Oakhide, a jerkin on your body.	-	-
+1797819784	cmd	DaBotTwo	19	40097	dungeon.are	standing	66	0	-	north		An antechamber of black ice //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.  A great arch of ice	-	+
+1797819786	cmd	DaBotTwo	19	40098	dungeon.are	standing	66	0	-	west		The hall of the frozen throne //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.  A throne carved from a single	-	+
+1797819787	cmd	DaBotTwo	19	40098	dungeon.are	standing	66	0	-	cast	'cause critical' yrsa	Your not skilled enough yet, best go practice some more.	-	-
+1797819788	cmd	DaBotTwo	19	40098	dungeon.are	standing	66	0	-	kill	yrsa	Your slash scratches Yrsa Heart of the Glacier. // Your slash wounds Yrsa Heart of the Glacier. // Yrsa Heart of the Glacier parries your attack.	-	+
+1797819790	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797819791	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Yrsa Heart of the Glacier.	-	-
+1797819794	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick misses Yrsa Heart of the Glacier.	-	-
+1797819797	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Yrsa Heart of the Glacier.	-	-
+1797819800	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Yrsa Heart of the Glacier.	-	-
+1797819803	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Yrsa Heart of the Glacier.	-	-
+1797819806	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick scratches Yrsa Heart of the Glacier.	-	-
+1797819809	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick misses Yrsa Heart of the Glacier.	-	-
+1797819812	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Yrsa Heart of the Glacier.	-	-
+1797819815	cmd	DaBotTwo	19	40098	dungeon.are	fighting	65	0	fight	kick		Your kick grazes Yrsa Heart of the Glacier.	-	-
+1797819818	cmd	DaBotTwo	19	40098	dungeon.are	fighting	64	0	fight	kick		Your kick scratches Yrsa Heart of the Glacier.	-	-
+1797819821	cmd	DaBotTwo	19	40098	dungeon.are	fighting	63	0	fight	time		It is 6 o'clock am, Day of the Great Gods, 19th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 02:23:41 2026	-	+
+1797819821	cmd	DaBotTwo	19	40098	dungeon.are	fighting	63	0	fight	kick		Your kick hits Yrsa Heart of the Glacier.	-	-
