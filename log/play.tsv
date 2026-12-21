@@ -51690,3 +51690,20 @@
 1797884884	cmd	DaBotTwo	25	40048	dungeon.are	standing	70	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (12/20 cleared), 234 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still hold	-	+
 1797884884	cmd	DaBotTwo	25	40049	dungeon.are	standing	70	0	-	north		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1797884884	cmd	DaBotTwo	25	40049	dungeon.are	standing	70	0	-	kill	foe	Your slash MUTILATES a scout! // Your slash mauls a scout. // A scout parries your attack.	-	+
+1797884887	cmd	DaBotTwo	25	40049	dungeon.are	fighting	72	0	fight	kick		Your kick misses a scout.	-	-
+1797884890	cmd	DaBotTwo	25	40049	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a scout.	-	-
+1797884893	cmd	DaBotTwo	25	40049	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a scout.	-	-
+1797884895	cmd	DaBotTwo	25	40049	dungeon.are	fighting	69	0	fight	kick		Your kick grazes a scout.	-	-
+1797884899	got	DaBotTwo	25	40049	dungeon.are	39828	Rusted armguards	armor	25	255200	autoloot	corpse of a scout
+1797884899	got	DaBotTwo	25	40049	dungeon.are	39837	a healing draught	potion	25	127600	autoloot	corpse of a scout
+1797884899	coin	DaBotTwo	25	40049	dungeon.are	+1	loot	autoloot	corpse of a scout	9413926698
+1797884899	coin	DaBotTwo	25	40049	dungeon.are	+50	loot	kick	corpse of a scout	9413926748
+1797884899	cmd	DaBotTwo	25	40049	dungeon.are	fighting	70	2	fight	kick		Your kick injures a scout. // A scout is DEAD!! // You receive 108 experience points.	-	+
+1797884902	cmd	DaBotTwo	25	40049	dungeon.are	standing	70	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (13/20 cleared), 234 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still hold	-	+
+1797884902	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	west		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797884902	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	kill	foe	A rogue noble parries your attack. // A rogue noble dodges your attack. // A rogue noble dodges your attack.	-	-
+1797884905	cmd	DaBotTwo	25	40050	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797884908	cmd	DaBotTwo	25	40050	dungeon.are	fighting	68	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797884910	cmd	DaBotTwo	25	40050	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797884913	cmd	DaBotTwo	25	40050	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797884917	cmd	DaBotTwo	25	40050	dungeon.are	fighting	70	0	fight	kick		Your kick misses a rogue noble.	-	-
