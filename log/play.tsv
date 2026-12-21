@@ -39766,3 +39766,33 @@
 1797856968	cmd	DaBotTwo	51	40005	dungeon.are	standing	79	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry a goblin captain's attack.	-	-
 1797856971	cmd	DaBotTwo	51	40005	dungeon.are	fighting	80	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a goblin captain!	-	-
 1797856973	cmd	DaBotTwo	51	40005	dungeon.are	fighting	81	0	fight	cast	'flamestrike'	Your flamestrike grazes a goblin captain.	-	-
+1797856976	cmd	DaBotTwo	51	40005	dungeon.are	fighting	82	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797856979	cmd	DaBotTwo	51	40005	dungeon.are	fighting	82	0	fight	cast	'flamestrike'	Your flamestrike scratches a goblin captain.	-	-
+1797856982	cmd	DaBotTwo	51	40005	dungeon.are	fighting	80	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a goblin captain!	-	-
+1797856985	cmd	DaBotTwo	51	40005	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike maims a goblin captain!	-	-
+1797856989	cmd	DaBotTwo	51	40005	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS a goblin captain!	-	-
+1797856992	cmd	DaBotTwo	51	40005	dungeon.are	fighting	76	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797856995	got	DaBotTwo	51	40005	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a goblin captain
+1797856995	got	DaBotTwo	51	40005	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a goblin captain
+1797856995	coin	DaBotTwo	51	40005	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	8931733074
+1797856995	coin	DaBotTwo	51	40005	dungeon.are	+100	loot	cast	corpse of a goblin captain	8931733174
+1797856995	cmd	DaBotTwo	51	40005	dungeon.are	fighting	76	1	fight	cast	'flamestrike'	Your flamestrike devastates a goblin captain! // A goblin captain is DEAD!! // You receive 142 experience points.	-	+
+1797856998	cmd	DaBotTwo	51	40005	dungeon.are	standing	76	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 51 (3/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 360 experience, 0 quest points.	-	+
+1797856998	item	DaBotTwo	51	40005	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797856998	cmd	DaBotTwo	51	40005	dungeon.are	standing	76	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1797856998	cmd	DaBotTwo	51	40005	dungeon.are	standing	76	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797856999	cmd	DaBotTwo	51	40006	dungeon.are	standing	76	0	-	south		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797857000	cmd	DaBotTwo	51	40006	dungeon.are	standing	75	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ The bucaneer!	-	-
+1797857003	cmd	DaBotTwo	51	40006	dungeon.are	fighting	76	0	fight	headsman		The bucaneer is not weak enough yet for the headsman's blow.	-	-
+1797857005	cmd	DaBotTwo	51	40006	dungeon.are	fighting	76	0	fight	sweep		You sweep your weapon round at every foe! // The bucaneer parries your attack.	-	-
+1797857011	cmd	DaBotTwo	51	40006	dungeon.are	fighting	76	0	fight	kick		Your kick injures The bucaneer.	-	-
+1797857013	cmd	DaBotTwo	51	40006	dungeon.are	fighting	75	0	fight	kick		Your kick grazes The bucaneer.	-	-
+1797857016	cmd	DaBotTwo	51	40006	dungeon.are	fighting	75	0	fight	headsman		You raise your weapon high over The bucaneer... // Your headsman's blow DISEMBOWELS The bucaneer!	-	-
+1797857022	cmd	DaBotTwo	51	40006	dungeon.are	fighting	73	0	fight	sweep		You sweep your weapon round at every foe! // The bucaneer parries your attack.	-	-
+1797857023	coin	DaBotTwo	51	40006	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	8931733175
+1797857023	coin	DaBotTwo	51	40006	dungeon.are	+98	loot	(violence)	corpse of The bucaneer	8931733273
+1797857028	cmd	DaBotTwo	51	40006	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797857028	cmd	DaBotTwo	51	40006	dungeon.are	standing	73	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 51 (4/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 478 experience, 0 quest points.	-	+
+1797857028	cmd	DaBotTwo	51	40007	dungeon.are	standing	73	0	-	east		You sweat profusely, and your skin burns. // You hit yourself. // A kennel of iron cages	-	+
+1797857028	cmd	DaBotTwo	51	40007	dungeon.are	standing	73	0	-	east		Alas, you cannot go that way.	-	-
+1797857030	cmd	DaBotTwo	51	40007	dungeon.are	standing	73	0	-	kill	foe	A goblin captain dodges your attack. // Your slash misses a goblin captain. // Your slash ^^^ DESTROYS ^^^ a goblin captain!	-	-
