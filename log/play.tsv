@@ -45729,3 +45729,24 @@
 1797876860	moved	-	0	0	-	1481	component	85	a vial of crushed tarrasque scale	86409	0	15120	campus.are	3532	midennir_xmas.are
 1797876860	moved	-	0	0	-	1480	herb	39	a chervil leaf	86409	0	17165	highland.are	19169	rome.are
 1797876865	cmd	DaBotTwo	53	40239	dungeon.are	fighting	87	0	fight	cast	'cause light'	Your spell injures An iron golem.	-	-
+1797876868	cmd	DaBotTwo	53	40239	dungeon.are	fighting	87	0	fight	kick		Your kick hits An iron golem.	-	-
+1797876871	cmd	DaBotTwo	53	40239	dungeon.are	fighting	88	0	fight	headsman		You raise your weapon high over An iron golem... // Your headsman's blow misses An iron golem.	-	-
+1797876875	coin	DaBotTwo	53	40239	dungeon.are	+1	loot	autoloot	corpse of An iron golem	9426969402
+1797876875	coin	DaBotTwo	53	40239	dungeon.are	+106	loot	(violence)	corpse of An iron golem	9426969508
+1797876876	cmd	DaBotTwo	53	40239	dungeon.are	standing	86	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797876877	cmd	DaBotTwo	53	40239	dungeon.are	standing	86	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 53 (20/24 cleared), 177 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797876877	cmd	DaBotTwo	53	40240	dungeon.are	standing	86	0	-	south		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797876877	cmd	DaBotTwo	53	40240	dungeon.are	standing	86	0	-	south		Alas, you cannot go that way.	-	-
+1797876878	cmd	DaBotTwo	53	40240	dungeon.are	standing	86	0	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // A Giant dodges your attack.	-	-
+1797876881	cmd	DaBotTwo	53	40240	dungeon.are	fighting	84	0	fight	kick		Your kick MUTILATES a Giant!	-	-
+1797876884	cmd	DaBotTwo	53	40240	dungeon.are	fighting	84	0	fight	headsman		A Giant is not weak enough yet for the headsman's blow.	-	-
+1797876886	cmd	DaBotTwo	53	40240	dungeon.are	fighting	85	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a Giant!	-	-
+1797876892	cmd	DaBotTwo	53	40240	dungeon.are	fighting	85	0	fight	kick		Your kick scratches a Giant.	-	-
+1797876893	skill	DaBotTwo	53	40240	dungeon.are	dodge	87	88	success	(violence)
+1797876895	cmd	DaBotTwo	53	40240	dungeon.are	fighting	87	0	fight	kick		Your kick MUTILATES a Giant!	-	-
+1797876897	cmd	DaBotTwo	53	40240	dungeon.are	fighting	87	0	fight	headsman		A Giant is not weak enough yet for the headsman's blow.	-	-
+1797876899	cmd	DaBotTwo	53	40240	dungeon.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // A Giant parries your attack.	-	-
+1797876905	cmd	DaBotTwo	53	40240	dungeon.are	fighting	85	0	fight	kick		Your kick DISMEMBERS a Giant!	-	-
+1797876905	got	DaBotTwo	53	40240	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of a Giant
+1797876905	coin	DaBotTwo	53	40240	dungeon.are	+1	loot	autoloot	corpse of a Giant	9426969509
+1797876905	coin	DaBotTwo	53	40240	dungeon.are	+102	loot	(violence)	corpse of a Giant	9426969611
