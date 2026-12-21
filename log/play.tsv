@@ -32477,3 +32477,27 @@
 1797825063	cmd	DaBotTwo	31	40035	dungeon.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike maims the giant zombie!	-	-
 1797825065	coin	DaBotTwo	31	40035	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	8759431195
 1797825065	coin	DaBotTwo	31	40035	dungeon.are	+60	loot	(violence)	corpse of the giant zombie	8759431255
+1797825066	cmd	DaBotTwo	31	40035	dungeon.are	standing	95	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (3/18 cleared), 236 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825066	cmd	DaBotTwo	31	40036	dungeon.are	standing	95	0	-	north		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1797825067	cmd	DaBotTwo	31	40036	dungeon.are	standing	95	0	-	cast	'flamestrike' foe	Your flamestrike mauls the skeleton.	-	-
+1797825070	cmd	DaBotTwo	31	40036	dungeon.are	fighting	93	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS the skeleton!	-	-
+1797825073	cmd	DaBotTwo	31	40036	dungeon.are	fighting	93	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797825076	cmd	DaBotTwo	31	40036	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike scratches the skeleton.	-	-
+1797825078	cmd	DaBotTwo	31	40036	dungeon.are	fighting	93	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797825081	cmd	DaBotTwo	31	40036	dungeon.are	fighting	93	0	fight	cast	'flamestrike'	Your flamestrike mauls the skeleton.	-	-
+1797825083	coin	DaBotTwo	31	40036	dungeon.are	+1	loot	autoloot	corpse of the skeleton	8759431256
+1797825083	coin	DaBotTwo	31	40036	dungeon.are	+62	loot	(violence)	corpse of the skeleton	8759431318
+1797825084	cmd	DaBotTwo	31	40036	dungeon.are	standing	91	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (4/18 cleared), 236 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825084	cmd	DaBotTwo	31	40037	dungeon.are	standing	91	0	-	north		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Water drips // from the ceiling and pools between the flagstones.  Old pressure plates	-	+
+1797825085	cmd	DaBotTwo	31	40038	dungeon.are	standing	91	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A choked tomb corridor	-	+
+1797825086	cmd	DaBotTwo	31	40038	dungeon.are	standing	90	0	-	cast	'flamestrike' foe	You lost your concentration. // The Skeleton Warrior's wrath injures you. // Your Flaming Aura grazes the Skeleton Warrior.	-	-
+1797825088	cmd	DaBotTwo	31	40038	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797825091	cmd	DaBotTwo	31	40038	dungeon.are	fighting	87	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES the Skeleton Warrior!	-	-
+1797825092	coin	DaBotTwo	31	40038	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	8759431319
+1797825092	coin	DaBotTwo	31	40038	dungeon.are	+54	loot	(violence)	corpse of the Skeleton Warrior	8759431373
+1797825094	cmd	DaBotTwo	31	40038	dungeon.are	standing	86	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (5/18 cleared), 235 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825094	cmd	DaBotTwo	31	40039	dungeon.are	standing	86	0	-	east		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1797825095	cmd	DaBotTwo	31	40040	dungeon.are	standing	86	0	-	east		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1797825096	skill	DaBotTwo	31	40040	dungeon.are	flamestrike	77	78	success	cast
+1797825096	cmd	DaBotTwo	31	40040	dungeon.are	standing	87	0	-	cast	'flamestrike' foe	Your flamestrike wounds a Lost Soul. // You have become better at flamestrike!	-	-
+1797825098	cmd	DaBotTwo	31	40040	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a Lost Soul!	-	-
