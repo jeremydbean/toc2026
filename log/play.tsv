@@ -34605,3 +34605,12 @@
 1797831940	cmd	DaBotTwo	39	40045	dungeon.are	standing	76	0	-	get	key	You get a tarnished vault key.	-	-
 1797831941	cmd	DaBotTwo	39	40030	dungeon.are	standing	76	0	-	west		The foot of the root stair //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.  The	-	+
 1797831942	cmd	DaBotTwo	39	40031	dungeon.are	standing	76	0	-	north		A tunnel furred with mould //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797831943	cmd	DaBotTwo	39	40031	dungeon.are	standing	76	0	-	cast	'spiritual hammer' foe	You need a hammer to fuel this spell. // You parry a giant spider's attack.	-	-
+1797831946	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797831947	skill	DaBotTwo	39	40031	dungeon.are	kick	97	98	success	kick
+1797831947	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	kick		Your kick mauls a giant spider. // You have become better at kick!	-	-
+1797831950	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a giant spider.	-	-
+1797831953	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	kick		Your kick misses a giant spider.	-	-
+1797831956	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797831960	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a giant spider.	-	-
+1797831963	cmd	DaBotTwo	39	40031	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a giant spider.	-	-
