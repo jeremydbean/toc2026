@@ -30513,3 +30513,31 @@
 1797822075	cmd	DaBotTwo	23	40011	dungeon.are	standing	67	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 23 (3/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
 1797822075	cmd	DaBotTwo	23	40016	dungeon.are	standing	67	0	-	north		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Gravity // leans a little to one side, then rights itself.	-	+
 1797822075	cmd	DaBotTwo	23	40016	dungeon.are	standing	67	0	-	kill	foe	Your slash devastates a mysterious wraith! // Your slash mauls a mysterious wraith. // Your slash mauls a mysterious wraith.	-	-
+1797822078	cmd	DaBotTwo	23	40016	dungeon.are	fighting	66	0	fight	kick		Your kick grazes a mysterious wraith.	-	-
+1797822081	coin	DaBotTwo	23	40016	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	8736979084
+1797822081	coin	DaBotTwo	23	40016	dungeon.are	+40	loot	kick	corpse of a mysterious wraith	8736979124
+1797822081	cmd	DaBotTwo	23	40016	dungeon.are	fighting	64	1	fight	kick		Your kick grazes a mysterious wraith. // A mysterious wraith is DEAD!! // You receive 100 experience points.	-	+
+1797822084	cmd	DaBotTwo	23	40016	dungeon.are	standing	64	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 23 (4/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1797822084	cmd	DaBotTwo	23	40020	dungeon.are	standing	64	0	-	north		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1797822084	cmd	DaBotTwo	23	40020	dungeon.are	standing	64	0	-	north		Alas, you cannot go that way.	-	-
+1797822085	cmd	DaBotTwo	23	40020	dungeon.are	standing	64	0	-	kill	foe	A glabrezu dodges your attack. // A glabrezu dodges your attack. // A glabrezu parries your attack.	-	+
+1797822088	cmd	DaBotTwo	23	40020	dungeon.are	fighting	64	0	fight	kick		Your kick scratches A glabrezu.	-	-
+1797822091	cmd	DaBotTwo	23	40020	dungeon.are	fighting	63	0	fight	kick		Your kick scratches A glabrezu.	-	-
+1797822094	cmd	DaBotTwo	23	40020	dungeon.are	fighting	63	0	fight	kick		Your kick grazes A glabrezu.	-	-
+1797822097	cmd	DaBotTwo	23	40020	dungeon.are	fighting	62	0	fight	kick		Your kick scratches A glabrezu.	-	-
+1797822100	cmd	DaBotTwo	23	40020	dungeon.are	fighting	62	0	fight	kick		Your kick scratches A glabrezu.	-	-
+1797822104	cmd	DaBotTwo	23	40020	dungeon.are	fighting	62	0	fight	kick		Your kick hits A glabrezu.	-	-
+1797822104	skill	DaBotTwo	23	40020	dungeon.are	second attack	80	81	success	(violence)
+1797822107	cmd	DaBotTwo	23	40020	dungeon.are	fighting	62	0	fight	kick		Your kick hits A glabrezu.	-	-
+1797822110	coin	DaBotTwo	23	40020	dungeon.are	+1	loot	autoloot	corpse of A glabrezu	8736979125
+1797822110	coin	DaBotTwo	23	40020	dungeon.are	+46	loot	(violence)	corpse of A glabrezu	8736979171
+1797822110	cmd	DaBotTwo	23	40020	dungeon.are	standing	59	0	-	kick		You aren't fighting anyone.	-	-
+1797822110	cmd	DaBotTwo	23	40020	dungeon.are	standing	59	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 23 (5/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 521 experience, 0 quest points.	-	+
+1797822111	cmd	DaBotTwo	23	40020	dungeon.are	standing	59	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797822113	cmd	DaBotTwo	23	40016	dungeon.are	standing	59	0	-	south		A narrow bridge over nothing //   Faint, dying stars drift past far below, too slow to watch.  Gravity // leans a little to one side, then rights itself.	-	+
+1797822115	cmd	DaBotTwo	23	40011	dungeon.are	standing	59	0	-	south		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797822116	cmd	DaBotTwo	23	40015	dungeon.are	standing	59	0	-	south		A gallery of frozen light //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1797822117	cmd	DaBotTwo	23	40019	dungeon.are	standing	59	0	-	south		A crumbling causeway //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  The stones	-	+
+1797822119	cmd	DaBotTwo	23	40019	dungeon.are	standing	59	0	-	kill	foe	A mysterious wraith parries your attack. // Your slash grazes a mysterious wraith. // Your slash decimates a mysterious wraith!	-	+
+1797822121	cmd	DaBotTwo	23	40019	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a mysterious wraith.	-	-
+1797822124	cmd	DaBotTwo	23	40019	dungeon.are	fighting	57	0	fight	kick		Your kick misses a mysterious wraith.	-	-
