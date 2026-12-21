@@ -56334,3 +56334,36 @@
 1797895361	cmd	Alaric	57	2401	dresden_xmas.are	standing	98	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
 1797895362	rare-passed	Alaric	57	2405	dresden_xmas.are	hermie	98	1126	1	left
 1797895362	cmd	Alaric	57	2405	dresden_xmas.are	standing	98	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1797895362	cmd	Alaric	57	2433	dresden_xmas.are	standing	98	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1797895362	cmd	Alaric	57	4201	dresden_xmas.are	standing	98	0	-	south		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797895362	cmd	DaBotTwo	18	30449	hyrule.are	fighting	43	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895362	cmd	Alaric	57	4202	dresden_xmas.are	standing	98	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797895363	cmd	Alaric	57	4207	dresden_xmas.are	standing	98	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797895363	area	Alaric	57	3700	school.are	dresden_xmas.are	school.are	17	up
+1797895363	cmd	Alaric	57	3700	school.are	standing	98	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797895363	cmd	Alaric	57	3783	school.are	standing	98	0	-	east		A Gigantic Clown Head //   Before you is the largest clowns head you have ever seen, with all the // makeup intact, to include the big red painted on mouth.  This appears	-	+
+1797895363	area	Alaric	57	12000	froboz.are	school.are	froboz.are	0	enter
+1797895363	cmd	Alaric	57	12000	froboz.are	standing	98	0	-	enter	mouth	You enter a clown's mouth // Your stomach flip flops. Everything goes black for a moment. // A Littered Road	-	+
+1797895365	cmd	DaBotTwo	18	30449	hyrule.are	fighting	43	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895368	cmd	Alaric	57	12001	froboz.are	standing	98	0	-	north		A Littered Road //   The wheel tracks in the road lead east to a large parking-lot area, where // many wagons and carts sit parked.  To the north, you see a building,	-	+
+1797895368	cmd	DaBotTwo	18	30449	hyrule.are	fighting	41	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895369	cmd	Alaric	57	12002	froboz.are	standing	98	0	-	west		Parking Lot //   This is the North-East corner of the parking lot.  There are wagons and // carts parked everywhere, all as close as possible to the main building	-	+
+1797895371	cmd	DaBotTwo	18	30449	hyrule.are	fighting	46	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895372	cmd	Alaric	57	12003	froboz.are	standing	98	0	-	south		Parking Lot //   The wagons and carts are lined up in nice, neat little rows in the // south-east corner of this large parking lot.  Here, near the back, are the	-	+
+1797895373	cmd	Alaric	57	12005	froboz.are	standing	98	0	-	west		Parking Lot //   There's almost nothing to be seen in this corner of the Parking Lot: no-one // is willing to park this far away and walk a little to the entrance of the	-	+
+1797895374	cmd	DaBotTwo	18	30449	hyrule.are	fighting	48	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895375	cmd	Alaric	57	12004	froboz.are	standing	98	0	-	north		Parking Lot //   There are more various types of vehicles here, all lined up in perfect rows. // This is the north-west corner of the lot, and a small access road winds	-	+
+1797895376	cmd	Alaric	57	12035	froboz.are	standing	98	0	-	north		Access Road //   This winding accessway heads north around the side of the factory to the // dock areas in the back.  The factory doesn't look near as imposing or as	-	+
+1797895377	cmd	DaBotTwo	18	30449	hyrule.are	fighting	51	0	fight	cast	'cause serious'	Your spell injures Manhandla.	-	-
+1797895378	cmd	Alaric	57	12036	froboz.are	standing	98	0	-	north		Access Road //   The access road turns east here, to the dock area.  Several carts are lined // up by the wayside here, awaiting their turn to be loaded or unloaded by the	-	+
+1797895379	cmd	Alaric	57	12037	froboz.are	standing	98	0	-	east		Dock Area //   Carts and flatbed wagons move up here and turn to be loaded and unloaded. // The workers quickly swarm up to each vehicle and use the ropes and winches	-	+
+1797895380	cmd	DaBotTwo	18	30449	hyrule.are	fighting	45	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895381	got	Alaric	57	12037	froboz.are	25039	The Amulet of Soulcrusher	trash	59	0	get	the floor
+1797895381	cmd	Alaric	57	12037	froboz.are	standing	98	0	-	get	all	You get The Amulet of Soulcrusher.	-	-
+1797895382	area	Alaric	57	2497	dresden_xmas.are	froboz.are	dresden_xmas.are	19	recall
+1797895382	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797895383	coin	Alaric	57	2497	dresden_xmas.are	+61651656	quests	aquest	-	35310056238
+1797895383	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4364->4364 offered=30 daily=4->4 coin=+61651656 kill=15412914 streak=0 level=57 target=0
+1797895383	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	26	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Amulet of Soulcrusher to Questor Thews. // Questor Thews says 'Well done! I knew you were right for the job.'	success:-	+
+1797895383	cmd	DaBotTwo	18	30449	hyrule.are	fighting	43	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895385	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	7	-	aquest	ga no	You safely collect 30 quest points.	-	-
