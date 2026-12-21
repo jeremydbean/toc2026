@@ -41613,3 +41613,12 @@
 1797863698	cmd	DaBotTwo	52	40199	dungeon.are	fighting	61	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
 1797863701	cmd	DaBotTwo	52	40199	dungeon.are	fighting	61	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797863705	cmd	DaBotTwo	52	40199	dungeon.are	fighting	62	0	fight	headsman		A Dwarven Miner is not weak enough yet for the headsman's blow.	-	-
+1797863708	cmd	DaBotTwo	52	40199	dungeon.are	fighting	62	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1797863711	cmd	DaBotTwo	52	40199	dungeon.are	fighting	63	0	fight	cast	'cause serious'	Your spell injures A Dwarven Miner.	-	-
+1797863714	coin	DaBotTwo	52	40199	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	9027583714
+1797863714	coin	DaBotTwo	52	40199	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	9027583816
+1797863714	cmd	DaBotTwo	52	40199	dungeon.are	standing	64	0	-	dungeon		The Anvil Deeps, floor 2 of 4 at level 52 (5/22 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2522 experience, 16 quest points.	-	+
+1797863715	cmd	DaBotTwo	52	40204	dungeon.are	standing	64	0	-	south		A narrow ore chute //   Bellows the size of a house sag against the wall, their leather cracked. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1797863717	got	DaBotTwo	52	40204	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797863717	cmd	DaBotTwo	52	40204	dungeon.are	standing	64	0	-	get	key	You get a tarnished vault key.	-	-
+1797863718	cmd	DaBotTwo	52	40208	dungeon.are	standing	64	0	-	south		A cart ramp going down //   Bellows the size of a house sag against the wall, their leather cracked. // Coal dust lies thick on every ledge, printed with heavy boots.  A steep	-	+
