@@ -46899,3 +46899,36 @@
 1797878657	cmd	DaBotTwo	6	15012	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  A road branches off to the east.	-	+
 1797878658	cmd	DaBotTwo	6	15013	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  To the north you can see several menacing figures.  There	-	+
 1797878659	cmd	DaBotTwo	6	15038	campus.are	standing	100	0	-	east		The Back Hall //   This is the back hall of the Student Centre.  You can see a Post Office // to the north, and a games room to the east.  The Central Annex is located	-	+
+1797878660	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	east		The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797878661	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	11	enter
+1797878661	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797878662	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797878663	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1797878664	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1797878665	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1797878666	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1797878667	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1797878668	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797878670	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1797878671	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your slash scratches a keese. // Your slash misses a keese. // Your slash misses a keese.	-	-
+1797878674	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	bladestorm		You don't know how to use bladestorm.	-	-
+1797878676	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	headsman		You don't know how to use headsman's blow.	-	-
+1797878679	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	sweep		You don't know how to use sweeping strike.	-	-
+1797878682	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	warcry		You don't know how to use war cry.	-	-
+1797878685	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	berserk		You turn red in the face, but nothing happens.	-	-
+1797878688	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	bash		Bashing? What's that?	-	-
+1797878689	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	9405011956
+1797878689	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	9405011960
+1797878690	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797878690	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1797878690	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797878690	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all	You must be level 8 to use a quiver of arrows. // You must be level 55 to use Gloommail of Devota. // You must be level 25 to use Runecinch of Breas.	-	+
+1797878691	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797878692	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1797878693	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your slash scratches a stalfos. // Your slash scratches a stalfos. // Your slash scratches a stalfos.	-	-
+1797878696	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	bash		Bashing? What's that?	-	-
+1797878697	moved	-	0	0	-	1627	component	80	a glass encased wing of a fairy	86416	0	7598	astral.are	13211	solace.are
+1797878697	moved	-	0	0	-	1626	herb	53	a huckleberry	86416	0	1541	gnome.are	19120	rome.are
+1797878697	moved	-	0	0	-	1625	herb	40	a clove	86416	0	1578	gnome.are	2479	dresden_xmas.are
+1797878698	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797878701	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	bash		Bashing? What's that?	-	-
