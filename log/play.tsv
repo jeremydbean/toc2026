@@ -56644,3 +56644,34 @@
 1797816555	cmd	DaBotTwo	10	40049	dungeon.are	standing	78	0	-	wear	'mirewall kite shield'	You do not have that item.	-	-
 1797816555	cmd	DaBotTwo	10	40049	dungeon.are	standing	78	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797816557	cmd	DaBotTwo	10	40060	dungeon.are	standing	78	0	-	down		Found for you: a Rusted amulet. // Not an upgrade: -15% damage per round over a torc of Valhalla. // Found for you: Frayed gauntlets.	-	+
+1797816558	cmd	DaBotTwo	10	40060	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797816560	cmd	DaBotTwo	10	40061	dungeon.are	standing	78	0	-	east		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  A // broken anvil lies half sunk in hardened slag.	-	+
+1797816561	cmd	DaBotTwo	10	40061	dungeon.are	standing	78	0	-	kill	foe	Your slash misses a fire newt guard. // Your slash scratches a fire newt guard. // Your slash scratches a fire newt guard.	-	-
+1797816563	skill	DaBotTwo	10	40061	dungeon.are	second attack	77	78	success	(violence)
+1797816564	cmd	DaBotTwo	10	40061	dungeon.are	fighting	78	0	fight	kick		Your kick grazes a fire newt guard.	-	-
+1797816567	cmd	DaBotTwo	10	40061	dungeon.are	fighting	78	0	fight	kick		Your kick grazes a fire newt guard.	-	-
+1797816569	cmd	DaBotTwo	10	40061	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a fire newt guard.	-	-
+1797816572	coin	DaBotTwo	10	40061	dungeon.are	+1	loot	autoloot	corpse of a fire newt guard	8723316347
+1797816572	coin	DaBotTwo	10	40061	dungeon.are	+18	loot	(violence)	corpse of a fire newt guard	8723316365
+1797816572	cmd	DaBotTwo	10	40061	dungeon.are	standing	77	0	-	kick		You aren't fighting anyone.	-	-
+1797816572	cmd	DaBotTwo	10	40061	dungeon.are	standing	77	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 10 (1/17 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3229 experience, 204 quest points.	-	+
+1797816573	cmd	DaBotTwo	10	40062	dungeon.are	standing	77	0	-	east		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1797816574	cmd	DaBotTwo	10	40063	dungeon.are	standing	77	0	-	east		A ruined forge //   Black glass crunches underfoot where the rock once ran like water.  A // channel of molten rock glows sullen red along one wall.	-	+
+1797816575	cmd	DaBotTwo	10	40063	dungeon.are	standing	77	0	-	kill	foe	Your slash scratches a fire newt sergeant. // Your slash grazes a fire newt sergeant. // Your slash grazes a fire newt sergeant.	-	-
+1797816578	cmd	DaBotTwo	10	40063	dungeon.are	fighting	77	0	fight	kick		Your kick grazes a fire newt sergeant.	-	-
+1797816581	cmd	DaBotTwo	10	40063	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a fire newt sergeant.	-	-
+1797816584	cmd	DaBotTwo	10	40063	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a fire newt sergeant.	-	-
+1797816586	cmd	DaBotTwo	10	40063	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a fire newt sergeant.	-	-
+1797816587	got	DaBotTwo	10	40063	dungeon.are	39828	Cracked sleeves	armor	10	51040	autoloot	corpse of a fire newt sergeant
+1797816587	coin	DaBotTwo	10	40063	dungeon.are	+1	loot	autoloot	corpse of a fire newt sergeant	8723316366
+1797816587	coin	DaBotTwo	10	40063	dungeon.are	+18	loot	(violence)	corpse of a fire newt sergeant	8723316384
+1797816589	cmd	DaBotTwo	10	40063	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a fire newt worker.	-	-
+1797816592	cmd	DaBotTwo	10	40063	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a fire newt worker.	-	-
+1797816595	coin	DaBotTwo	10	40063	dungeon.are	+1	loot	autoloot	corpse of a fire newt worker	8723316385
+1797816595	coin	DaBotTwo	10	40063	dungeon.are	+14	loot	kick	corpse of a fire newt worker	8723316399
+1797816595	cmd	DaBotTwo	10	40063	dungeon.are	fighting	76	1	fight	kick		Your kick scratches a fire newt worker. // A fire newt worker is DEAD!! // You receive 100 experience points.	-	+
+1797816598	cmd	DaBotTwo	10	40063	dungeon.are	standing	76	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 10 (3/17 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3439 experience, 204 quest points.	-	+
+1797816598	cmd	DaBotTwo	10	40063	dungeon.are	standing	76	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797816599	cmd	DaBotTwo	10	40064	dungeon.are	standing	76	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1797816600	cmd	DaBotTwo	10	40064	dungeon.are	standing	76	0	-	kill	foe	Your slash hits a fire newt mother. // Your slash hits a fire newt mother. // A fire newt mother parries your attack.	-	+
+1797816603	cmd	DaBotTwo	10	40064	dungeon.are	fighting	75	0	fight	kick		Your kick scratches a fire newt mother.	-	-
