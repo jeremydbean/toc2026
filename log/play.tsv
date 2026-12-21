@@ -45405,3 +45405,19 @@
 1797875525	coin	DaBotTwo	53	40215	dungeon.are	+2	loot	autoloot	corpse of Uther the Oathbound	9383977372
 1797875525	coin	DaBotTwo	53	40215	dungeon.are	+106	loot	headsman	corpse of Uther the Oathbound	9383977478
 1797875525	cmd	DaBotTwo	53	40215	dungeon.are	fighting	82	2	fight	headsman		You raise your weapon high over Uther the Oathbound... // Your headsman's blow does UNSPEAKABLE things to Uther the Oathbound! // Uther the Oathbound is DEAD!!	-	+
+1797875528	cmd	DaBotTwo	53	40215	dungeon.are	standing	82	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 53 (19/21 cleared), 200 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 4587 experience, 38 quest points.	-	+
+1797875528	cmd	DaBotTwo	53	40215	dungeon.are	standing	82	0	-	recite	sight 'rimeward tower shield'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Rimeward, a tower shield	-	+
+1797875534	cmd	DaBotTwo	53	40215	dungeon.are	standing	82	0	-	compare	'rimeward tower shield'	A) Rimeward, a tower shield -- Rare, item level 53 // B) a Grim kite shield of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797875534	cmd	DaBotTwo	53	40220	dungeon.are	standing	82	0	-	down		Found for you: a Cracked war axe. // Not an upgrade: -60% damage per round over a Cracked longsword. // Found for you: a Rusted bracer.	-	+
+1797875535	cmd	DaBotTwo	53	40220	dungeon.are	standing	82	0	-	wear	'grim sabatons draga'	You do not have that item.	-	-
+1797875536	cmd	DaBotTwo	53	40220	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797875538	cmd	DaBotTwo	53	40221	dungeon.are	standing	82	0	-	south		A miners' shrine //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.  A cairn of pale stone left	-	+
+1797875539	cmd	DaBotTwo	53	40221	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797875541	cmd	DaBotTwo	53	40221	dungeon.are	standing	82	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a goblin captain! // Your slash scratches a goblin captain. // A goblin captain parries your attack.	-	+
+1797875544	cmd	DaBotTwo	53	40221	dungeon.are	fighting	83	0	fight	headsman		A goblin captain is not weak enough yet for the headsman's blow.	-	-
+1797875545	cmd	DaBotTwo	53	40221	dungeon.are	fighting	84	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797875551	cmd	DaBotTwo	53	40221	dungeon.are	fighting	85	0	fight	kick		Your kick maims a goblin captain!	-	-
+1797875554	cmd	DaBotTwo	53	40221	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a goblin captain.	-	-
+1797875557	coin	DaBotTwo	53	40221	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	9383977479
+1797875557	coin	DaBotTwo	53	40221	dungeon.are	+104	loot	headsman	corpse of a goblin captain	9383977583
+1797875557	cmd	DaBotTwo	53	40221	dungeon.are	fighting	85	2	fight	headsman		You raise your weapon high over a goblin captain... // Your headsman's blow <<< ERADICATES >>> a goblin captain! // A goblin captain is DEAD!!	-	+
