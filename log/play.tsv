@@ -53594,3 +53594,19 @@
 1797890613	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=34 mobs_fought=21 secs=900
 1797890849	cmd	DaBotTwo	31	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797890851	cmd	DaBotTwo	31	40032	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797890855	cmd	DaBotTwo	31	40032	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797890860	cmd	DaBotTwo	31	40032	dungeon.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797890864	cmd	DaBotTwo	31	40032	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797890867	cmd	DaBotTwo	31	40033	dungeon.are	standing	100	0	-	west		A slime-slick passage //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1797890868	cmd	DaBotTwo	31	40033	dungeon.are	standing	100	0	-	west		A drow taskmaster lunges into your path before you can get away! // You parry a drow taskmaster's attack.	-	-
+1797890869	cmd	DaBotTwo	31	40033	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle MUTILATES a drow taskmaster!	-	-
+1797890870	skill	DaBotTwo	31	40033	dungeon.are	second attack	82	83	success	(violence)
+1797890872	cmd	DaBotTwo	31	40033	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle decimates a drow taskmaster!	-	-
+1797890875	cmd	DaBotTwo	31	40033	dungeon.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797890878	cmd	DaBotTwo	31	40033	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle DISMEMBERS a drow taskmaster!	-	-
+1797890881	cmd	DaBotTwo	31	40033	dungeon.are	fighting	99	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797890885	got	DaBotTwo	31	40033	dungeon.are	39832	a cuff of the Boar	armor	31	948972	autoloot	corpse of a drow taskmaster
+1797890885	got	DaBotTwo	31	40033	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of a drow taskmaster
+1797890885	coin	DaBotTwo	31	40033	dungeon.are	+1	loot	autoloot	corpse of a drow taskmaster	9426361285
+1797890885	coin	DaBotTwo	31	40033	dungeon.are	+54	loot	cast	corpse of a drow taskmaster	9426361339
+1797890885	cmd	DaBotTwo	31	40033	dungeon.are	fighting	99	2	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a drow taskmaster! // A drow taskmaster is DEAD!! // You receive 100 experience points.	-	+
