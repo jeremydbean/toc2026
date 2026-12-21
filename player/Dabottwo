@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797886740
+LogO 1797886784
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 285518
+Plyd 285562
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 56 174 27
 MeleeRatio 1253 174
 Scro 22
-Room 39800
+Room 4642
 Dungeon 0 1797885716 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  454 497 19 1012 308 308
-NewGold 92
-NewPlat 9413
-NewCopp 2165
-NewSilv 15677
+HMV  462 497 26 1014 276 308
+NewGold 72
+NewPlat 9419
+NewCopp 85
+NewSilv 61
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797886740
+LastOut  1797886784
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -248,18 +248,18 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 25
-Trai 3
+Prac 5
+Trai 5
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -6
+Save  -7
 Alig  -989
 Hit   13
 Dam   23
 ACs 42 42 42 42
 Attr 21 16 16 18 18 8
-AMod 5 10 11 5 11 0
+AMod 5 10 11 6 11 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -381,10 +381,10 @@ Gr 'guild harmful'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'bless'  19   7  -3  24          0          0
-AffD 'bless'  22   7   3  18          0          0
-AffD 'haste'   4  37   1   2    2097152          0
-AffD 'sanctuary'  17  37   0   0        128          0
+AffD 'bless'  19   6  -3  24          0          0
+AffD 'bless'  22   6   3  18          0          0
+AffD 'haste'   4  36   1   2    2097152          0
+AffD 'sanctuary'  17  36   0   0        128          0
 End
 
 #O
@@ -708,8 +708,9 @@ Cost 347072
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 172 -1 -1 24 0 0
+AffD 'socket' 72 -1 2 12 0 0
 Affect -1 17 -1 1 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe ironward buckler rare provenance~ Ironward, a buckler, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797880263001.
@@ -820,8 +821,8 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
+AffD 'socket' 23 -1 1 2 0 0
 Affect -1 17 -1 1 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 17 -1 1 18 0 0
 Affect -1 17 -1 2 18 0 0
 Affect -1 17 -1 1 19 0 0
@@ -1918,60 +1919,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name fine cuff common~
-ShD  a Fine cuff~
-Desc A Fine cuff lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe fine cuff common provenance~ a Fine cuff, item level 25.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797884789000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain armguards common provenance~ Plain armguards, item level 25.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797884803000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound jerkin common~
-ShD  a Sound jerkin~
-Desc A Sound jerkin lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound jerkin common provenance~ a Sound jerkin, item level 25.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797884803001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2032,24 +1979,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name rusted armguards junk~
-ShD  Rusted armguards~
-Desc Rusted armguards lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted armguards junk provenance~ Rusted armguards, item level 25.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797884899000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2062,76 +1991,6 @@ Cond 100
 Repd 0
 Val  25 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39962
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain bracer common~
-ShD  a Plain bracer~
-Desc A Plain bracer lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain bracer common provenance~ a Plain bracer, item level 25.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797884700000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name belt breas magic~
-ShD  a belt of Breas~
-Desc A belt of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 26 -1 -4 17 0 0
-Affect -1 26 -1 13 13 0 0
-ExDe belt breas magic provenance~ a belt of Breas, item level 26.
-Quality: magic; made for a mage.
-Found by DaBotTwo on floor 2 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885038000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine vambraces common~
-ShD  Fine vambraces~
-Desc Fine vambraces lie here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine vambraces common provenance~ Fine vambraces, item level 26.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885083000.
-~
 End
 
 #O
@@ -2180,43 +2039,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name frayed signet junk~
-ShD  a Frayed signet~
-Desc A Frayed signet lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe frayed signet junk provenance~ a Frayed signet, item level 26.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 3 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885167000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine jerkin common~
-ShD  a Fine jerkin~
-Desc A Fine jerkin lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine jerkin common provenance~ a Fine jerkin, item level 26.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885233000.
-~
-End
-
-#O
 Vnum 39834
 Nest 0
 Name bonecharm torc rare~
@@ -2237,16 +2059,6 @@ ExDe bonecharm torc rare provenance~ Bonecharm, a torc, item level 26.
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2259,24 +2071,6 @@ Cond 100
 Repd 0
 Val  27 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 27.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885343000.
-~
 End
 
 #O
@@ -2330,62 +2124,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 27.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 189), 2026-12-21; serial 1797886566000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name keen buckler magic~
-ShD  a Keen buckler~
-Desc A Keen buckler lies here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 26 -1 2 18 0 0
-ExDe keen buckler magic provenance~ a Keen buckler, item level 26.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 189), 2026-12-21; serial 1797885303000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted helm junk~
-ShD  a Rusted helm~
-Desc A Rusted helm lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted helm junk provenance~ a Rusted helm, item level 27.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 189), 2026-12-21; serial 1797886590000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2398,25 +2136,6 @@ Cond 100
 Repd 0
 Val  27 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain breastplate common~
-ShD  a Plain breastplate~
-Desc A Plain breastplate lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain breastplate common provenance~ a Plain breastplate, item level 27.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of The Robbers' Roost (run 189), 2026-12-21; serial 1797886698000.
-~
 End
 
 #O
