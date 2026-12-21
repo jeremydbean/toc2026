@@ -43725,3 +43725,21 @@
 1797871162	moved	-	0	0	-	1075	herb	42	a marjoram plant	86443	0	17169	highland.are	20117	prison.are
 1797871162	moved	-	0	0	-	1074	herb	48	an alfalfa sprout	86443	0	17231	highland.are	921	olympus.are
 1797871166	cmd	DaBotTwo	53	40050	dungeon.are	fighting	84	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** Stavros the Ashen!	-	-
+1797871171	cmd	DaBotTwo	53	40050	dungeon.are	fighting	82	0	fight	kick		Your kick mauls Stavros the Ashen.	-	-
+1797871174	cmd	DaBotTwo	53	40050	dungeon.are	fighting	83	0	fight	kick		Your kick scratches Stavros the Ashen.	-	-
+1797871177	cmd	DaBotTwo	53	40050	dungeon.are	fighting	83	0	fight	headsman		You raise your weapon high over Stavros the Ashen... // Your headsman's blow === OBLITERATES === Stavros the Ashen!	-	-
+1797871177	got	DaBotTwo	53	40050	dungeon.are	39828	Frayed vambraces	armor	53	14331306	autoloot	corpse of Stavros the Ashen
+1797871177	coin	DaBotTwo	53	40050	dungeon.are	+2	loot	autoloot	corpse of Stavros the Ashen	9186404611
+1797871177	coin	DaBotTwo	53	40050	dungeon.are	+106	loot	(violence)	corpse of Stavros the Ashen	9186404717
+1797871183	cmd	DaBotTwo	53	40050	dungeon.are	standing	80	0	-	sweep		You are too tired to sweep your weapon round.	-	-
+1797871183	cmd	DaBotTwo	53	40050	dungeon.are	standing	80	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 53 (8/20 cleared), 197 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 3636 experience, 38 quest points.	-	+
+1797871183	cmd	DaBotTwo	53	40060	dungeon.are	standing	80	1	-	down		Found for you: a Fine armband. // About the same as a Plain cuff. // Found for you: an axe of Mahn-Tor.	-	+
+1797871184	cmd	DaBotTwo	53	40060	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797871186	cmd	DaBotTwo	53	40061	dungeon.are	standing	80	0	-	south		A forgotten shrine //   Light falls in green shafts through holes in the broken roof.  Faded // paintings show priests feeding something in a pit.  A shrine of pale	-	+
+1797871188	cmd	DaBotTwo	53	40061	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797871189	cmd	DaBotTwo	53	40061	dungeon.are	standing	80	0	-	kill	foe	A towering, black scaled demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A towering, black scaled demon! // A towering, black scaled demon dodges your attack.	-	-
+1797871192	cmd	DaBotTwo	53	40061	dungeon.are	fighting	81	0	fight	headsman		A towering, black scaled demon is not weak enough yet for the headsman's blow.	-	-
+1797871194	cmd	DaBotTwo	53	40061	dungeon.are	fighting	82	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871197	cmd	DaBotTwo	53	40061	dungeon.are	fighting	82	0	fight	warcry		You can use war cry again in 3m 58s.	-	-
+1797871200	cmd	DaBotTwo	53	40061	dungeon.are	fighting	83	0	fight	kick		Your kick grazes A towering, black scaled demon.	-	-
+1797871203	cmd	DaBotTwo	53	40061	dungeon.are	fighting	83	0	fight	headsman		A towering, black scaled demon is not weak enough yet for the headsman's blow.	-	-
