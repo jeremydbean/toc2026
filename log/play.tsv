@@ -34771,3 +34771,12 @@
 1797833165	got	DaBotTwo	39	40038	dungeon.are	39837	a strong healing draught	potion	39	298467	autoloot	corpse of a Black Troll
 1797833165	coin	DaBotTwo	39	40038	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	8781489933
 1797833165	coin	DaBotTwo	39	40038	dungeon.are	+74	loot	(violence)	corpse of a Black Troll	8781490007
+1797833166	cmd	DaBotTwo	39	40038	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1797833166	cmd	DaBotTwo	39	40038	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1797833166	cmd	DaBotTwo	39	40038	dungeon.are	standing	98	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 39 (11/19 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2910 experience, 119 quest points.	-	+
+1797833167	item	DaBotTwo	39	40038	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797833167	cmd	DaBotTwo	39	40038	dungeon.are	standing	98	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797833168	cmd	DaBotTwo	39	40038	dungeon.are	standing	98	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797833170	cmd	DaBotTwo	39	40042	dungeon.are	standing	98	0	-	east		A cavern of ripe puffballs //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
+1797833171	cmd	DaBotTwo	39	40042	dungeon.are	standing	97	0	-	kill	foe	Your slash scratches a giant spider. // Your slash *** DEMOLISHES *** a giant spider! // A giant spider dodges your attack.	-	+
+1797833174	cmd	DaBotTwo	39	40042	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // A giant spider dodges your attack.	-	-
