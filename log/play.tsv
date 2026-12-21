@@ -43895,3 +43895,18 @@
 1797871566	moved	-	0	0	-	1098	component	72	a minotaur's ear	86416	0	6401	sea.are	6518	dwarves.are
 1797871566	moved	-	0	0	-	1097	herb	50	a head of cabbage	86416	0	2911	firenewt.are	7832	valley.are
 1797871574	cmd	DaBotTwo	53	40081	dungeon.are	fighting	59	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ the High Priest!	-	-
+1797871586	cmd	DaBotTwo	53	40081	dungeon.are	fighting	60	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871586	skill	DaBotTwo	53	40081	dungeon.are	shield block	92	93	success	(violence)
+1797871598	cmd	DaBotTwo	53	40081	dungeon.are	fighting	58	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871601	got	DaBotTwo	53	40081	dungeon.are	39830	a Cracked cape	armor	53	14331306	autoloot	corpse of the High Priest
+1797871601	coin	DaBotTwo	53	40081	dungeon.are	+1	loot	autoloot	corpse of the High Priest	9215065760
+1797871601	coin	DaBotTwo	53	40081	dungeon.are	+106	loot	(violence)	corpse of the High Priest	9215065866
+1797871601	cmd	DaBotTwo	53	40081	dungeon.are	standing	58	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 53 (10/22 cleared), 190 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4746 experience, 38 quest points.	-	+
+1797871602	cmd	DaBotTwo	53	40080	dungeon.are	standing	58	0	-	east		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1797871604	cmd	DaBotTwo	53	40080	dungeon.are	standing	58	0	-	kill	foe	Your slash MANGLES the High Priest! // Your slash ^^^ DESTROYS ^^^ the High Priest! // Your slash *** DEVASTATES *** the High Priest!	-	-
+1797871610	cmd	DaBotTwo	53	40080	dungeon.are	fighting	60	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797871617	moved	-	0	0	-	1111	component	61	a mummy's wrapping	86405	0	13211	solace.are	24132	coven.are
+1797871617	moved	-	0	0	-	1110	herb	45	a sarsaparilla vine	86405	0	1624	wyvern.are	20136	prison.are
+1797871617	moved	-	0	0	-	1109	herb	51	a piece of kelp	86405	0	1711	wyvern.are	4652	dresden_xmas.are
+1797871617	cmd	DaBotTwo	53	40080	dungeon.are	fighting	67	0	fight	cast	'cause light'	Your spell injures the High Priest.	-	-
+1797871620	cmd	DaBotTwo	53	40080	dungeon.are	fighting	68	0	fight	warcry		You can use war cry again in 7m 15s.	-	-
