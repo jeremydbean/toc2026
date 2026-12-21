@@ -42108,3 +42108,28 @@
 1797865824	cmd	DaBotTwo	52	40008	dungeon.are	fighting	95	0	fight	kick		Your kick decimates The swashbuckler!	-	-
 1797865826	cmd	DaBotTwo	52	40008	dungeon.are	fighting	95	0	fight	headsman		The swashbuckler is not weak enough yet for the headsman's blow.	-	-
 1797865828	cmd	DaBotTwo	52	40008	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // The swashbuckler parries your attack.	-	-
+1797865834	cmd	DaBotTwo	52	40008	dungeon.are	fighting	96	0	fight	kick		Your kick scratches The swashbuckler.	-	-
+1797865837	cmd	DaBotTwo	52	40008	dungeon.are	fighting	94	0	fight	kick		Your kick scratches The swashbuckler.	-	-
+1797865839	got	DaBotTwo	52	40008	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of The swashbuckler
+1797865839	coin	DaBotTwo	52	40008	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	9023758003
+1797865839	coin	DaBotTwo	52	40008	dungeon.are	+102	loot	headsman	corpse of The swashbuckler	9023758105
+1797865839	cmd	DaBotTwo	52	40008	dungeon.are	fighting	94	1	fight	headsman		You raise your weapon high over The swashbuckler... // Your headsman's blow >>> ANNIHILATES <<< The swashbuckler! // The swashbuckler is DEAD!!	-	+
+1797865842	cmd	DaBotTwo	52	40008	dungeon.are	standing	94	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 52 (5/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 592 experience, 0 quest points.	-	+
+1797865843	cmd	DaBotTwo	52	40009	dungeon.are	standing	94	0	-	east		A narrow smugglers' passage //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1797865843	cmd	DaBotTwo	52	40009	dungeon.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1797865844	cmd	DaBotTwo	52	40009	dungeon.are	standing	94	0	-	kill	foe	Your slash decimates an insane lieutenant! // An insane lieutenant parries your attack. // Your slash misses an insane lieutenant.	-	-
+1797865847	cmd	DaBotTwo	52	40009	dungeon.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses an insane lieutenant.	-	-
+1797865852	cmd	DaBotTwo	52	40009	dungeon.are	fighting	96	0	fight	kick		Your kick decimates an insane lieutenant!	-	-
+1797865855	cmd	DaBotTwo	52	40009	dungeon.are	fighting	97	0	fight	headsman		An insane lieutenant is not weak enough yet for the headsman's blow.	-	-
+1797865856	cmd	DaBotTwo	52	40009	dungeon.are	fighting	97	0	fight	kick		Your kick decimates an insane lieutenant!	-	-
+1797865859	got	DaBotTwo	52	40009	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of an insane lieutenant
+1797865859	got	DaBotTwo	52	40009	dungeon.are	39823	Boneshroud, a breastplate	armor	52	56243616	autoloot	corpse of an insane lieutenant
+1797865859	coin	DaBotTwo	52	40009	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	9023758106
+1797865859	coin	DaBotTwo	52	40009	dungeon.are	+100	loot	sweep	corpse of an insane lieutenant	9023758206
+1797865859	cmd	DaBotTwo	52	40009	dungeon.are	fighting	97	2	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ an insane lieutenant! // An insane lieutenant is DEAD!!	-	+
+1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 52 (6/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 692 experience, 0 quest points.	-	+
+1797865865	item	DaBotTwo	52	40009	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797865865	got	DaBotTwo	52	40009	dungeon.are	29929	a jaunty felt elf hat	armor	0	1000000	open	-
+1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a jaunty felt elf hat!	-	-
+1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797865865	cmd	DaBotTwo	52	40009	dungeon.are	standing	98	0	-	recite	sight 'boneshroud breastplate'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Boneshroud, a breastplate	-	+
