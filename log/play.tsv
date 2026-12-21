@@ -59041,3 +59041,17 @@
 1797819839	cmd	DaBotTwo	19	40098	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Yrsa Heart of the Glacier.	-	-
 1797819842	cmd	DaBotTwo	19	40098	dungeon.are	fighting	60	0	fight	kick		Your kick misses Yrsa Heart of the Glacier.	-	-
 1797819845	cmd	DaBotTwo	19	40098	dungeon.are	fighting	60	0	fight	kick		Your kick scratches Yrsa Heart of the Glacier.	-	-
+1797819848	cmd	DaBotTwo	19	40098	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Yrsa Heart of the Glacier.	-	-
+1797819851	cmd	DaBotTwo	19	40098	dungeon.are	fighting	60	0	fight	time		It is 6 o'clock am, Day of the Great Gods, 19th the Month of the Grand Struggle. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 02:24:11 2026	-	+
+1797819851	got	DaBotTwo	19	40098	dungeon.are	39834	a Sound pendant	armor	19	96976	autoloot	corpse of Yrsa Heart of the Glacier
+1797819851	got	DaBotTwo	19	40098	dungeon.are	39901	a flawed ruby	treasure	6	1224	autoloot	corpse of Yrsa Heart of the Glacier
+1797819851	coin	DaBotTwo	19	40098	dungeon.are	+2	loot	autoloot	corpse of Yrsa Heart of the Glacier	8727278590
+1797819851	coin	DaBotTwo	19	40098	dungeon.are	+36	loot	kick	corpse of Yrsa Heart of the Glacier	8727278626
+1797819851	cmd	DaBotTwo	19	40098	dungeon.are	fighting	60	29	fight	kick		Your kick scratches Yrsa Heart of the Glacier. // Yrsa Heart of the Glacier is DEAD!! // You receive 561 experience points.	-	+
+1797819854	cmd	DaBotTwo	19	40098	dungeon.are	standing	60	0	-	dungeon		Halls of the Long Winter, floor 4 of 4 at level 18 (8/17 cleared), 223 min left. // This run: +3.7 levels (cap 0), 7387 experience, 485 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1797819855	item	DaBotTwo	19	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	dungeon
+1797819855	item	DaBotTwo	19	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=69 cond=100 inside=0	dungeon
+1797819855	item	DaBotTwo	19	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=33 cond=100 inside=0	dungeon
+1797819855	item	DaBotTwo	19	40098	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	dungeon
+1797819855	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797819855	cmd	DaBotTwo	19	39800	dungeon.are	standing	60	0	-	dungeon	leave	You are not in a dungeon.	-	-

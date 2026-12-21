@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797819816
+LogO 1797819855
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 218596
+Plyd 218635
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,15 +69,15 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 38 214 18
-MeleeRatio 1291 214
+SkillDamage 38 215 19
+MeleeRatio 1290 215
 Scro 22
 Room 39800
-Dungeon 171 1797819984 20807 760 577
-DRenown 1456 1456 0 20808 83 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
+Dungeon 0 1797819984 20807 760 577
+DRenown 1466 1466 0 20808 93 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 4
-DMastery frost 3
+DMastery frost 4
 DMastery fungal 7
 DMastery cave 3
 DMastery ember 3
@@ -85,10 +85,10 @@ DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  417 646 959 1250 527 528
+HMV  390 646 959 1250 527 528
 NewGold 21
 NewPlat 8726
-NewCopp 1888
+NewCopp 1926
 NewSilv 10667
 BankCP 0
 IntTime 1797734458
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3122
+AchKills 3123
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -177,9 +177,9 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 38
-AchCount dungeon-runs 39
+AchCount dungeon-runs 40
 AchCount dungeon-floors 109
-AchCount dungeon-bosses 39
+AchCount dungeon-bosses 40
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
 AchCount gems-combined 31
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797819816
+LastOut  1797819855
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -199,8 +199,8 @@ SesKill  250
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5913
-Exp  38172
+QuestPnts 6021
+Exp  38733
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -2437,6 +2437,34 @@ ExDe oakhide jerkin rare provenance~ Oakhide, a jerkin, item level 18.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 171), 2026-12-21; serial 1797819596001.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sound pendant common~
+ShD  a Sound pendant~
+Desc A Sound pendant lies here.~
+Wear -1
+Lev  19
+Cost 96976
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe sound pendant common provenance~ a Sound pendant, item level 19.
+Quality: common; made for a warrior.
+Found by DaBotTwo on floor 4 of Halls of the Long Winter (run 171), 2026-12-21; serial 1797819851000.
+~
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #STASH
