@@ -38107,3 +38107,15 @@
 1797850538	cmd	DaBotTwo	49	40064	dungeon.are	standing	90	0	-	east		A sulphur-choked passage //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.	-	+
 1797850539	cmd	DaBotTwo	49	40065	dungeon.are	standing	80	0	-	east		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.	-	+
 1797850540	cmd	DaBotTwo	49	40065	dungeon.are	standing	80	0	-	kill	foe	A hellhound dodges your attack. // A hellhound dodges your attack. // A hellhound parries your attack.	-	+
+1797850543	cmd	DaBotTwo	49	40065	dungeon.are	fighting	78	0	fight	headsman		A hellhound is not weak enough yet for the headsman's blow.	-	-
+1797850545	cmd	DaBotTwo	49	40065	dungeon.are	fighting	78	0	fight	sweep		You sweep your weapon round at every foe! // A hellhound parries your attack.	-	-
+1797850551	cmd	DaBotTwo	49	40065	dungeon.are	fighting	79	0	fight	kick		Your kick scratches a hellhound.	-	-
+1797850554	cmd	DaBotTwo	49	40065	dungeon.are	fighting	79	0	fight	kick		Your kick mauls a hellhound.	-	-
+1797850557	cmd	DaBotTwo	49	40065	dungeon.are	fighting	80	0	fight	headsman		A hellhound is not weak enough yet for the headsman's blow.	-	-
+1797850558	cmd	DaBotTwo	49	40065	dungeon.are	fighting	80	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797850562	cmd	DaBotTwo	49	40065	dungeon.are	fighting	78	0	fight	kick		Your kick grazes a hellhound.	-	-
+1797850563	got	DaBotTwo	49	40065	dungeon.are	39831	a sash of Breas	armor	49	1499988	autoloot	corpse of a hellhound
+1797850563	coin	DaBotTwo	49	40065	dungeon.are	+1	loot	autoloot	corpse of a hellhound	8836747746
+1797850563	coin	DaBotTwo	49	40065	dungeon.are	+94	loot	(violence)	corpse of a hellhound	8836747840
+1797850565	cmd	DaBotTwo	49	40065	dungeon.are	standing	75	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (3/22 cleared), 206 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797850565	cmd	DaBotTwo	49	40065	dungeon.are	standing	75	0	-	kill	foe	The hellhound dodges your attack. // The hellhound dodges your attack. // The hellhound dodges your attack.	-	+
