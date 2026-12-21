@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.10"
+AP.VERSION = "2026-12-20.11"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1694,7 +1694,7 @@ function AP:line(text)
       and self.last_prac_skill then
     self.skill_pct[self.last_prac_skill] = 75
     if self.gm_skills then self.gm_skills[self.last_prac_skill] = 75 end
-  elseif has(text, "not enough practice sessions") then
+  elseif has(text, "not enough practice sessions") or has(text, "no practice sessions left") then
     self.practices = 0
   elseif has(text, "You can't practice that.") or has(text, "wrong class to train")
       or has(text, "only train members of my guild") or has(text, "knowledge is beyond mine")
@@ -2778,7 +2778,7 @@ function AP:combat_skill(now)
   local function pick_from(entries)
     for _, sk in ipairs(entries) do
       local pct = self.skill_pct[sk.skill] or 0
-      if pct > 0 and now >= (self.skill_cd[sk.cmd] or 0) then
+      if pct >= 25 and now >= (self.skill_cd[sk.cmd] or 0) then
         if (not sk.affect or not aff[sk.affect])
             and (not sk.min_level or not self.level or self.level >= sk.min_level)
             and (not sk.min_hp or self:hp_pct() >= sk.min_hp)
@@ -2801,7 +2801,7 @@ function AP:buff_skill(now)
   local function pick_from(entries)
     if not entries then return nil end
     for _, sk in ipairs(entries) do
-      if (self.skill_pct[sk.skill] or 0) > 0
+      if (self.skill_pct[sk.skill] or 0) >= 25
           and not aff[sk.affect]
           and (not sk.min_level or not self.level or self.level >= sk.min_level)
           and (not sk.min_mana or (self.mana or 0) >= sk.min_mana)
@@ -3175,7 +3175,7 @@ function AP:run_errand(now)
         self:send("gain " .. entry.name)
         self:wait(1.2)
         return true
-      elseif (self.practices or 0) >= 15 then
+      elseif (self.practices or 0) >= (self:has_unlearned_skill() and 25 or 15) then
         self.practices = (self.practices or 0) - 10
         self.trains = (self.trains or 0) + 1
         self:say("converting 10 practices into 1 train to gain " .. entry.name .. ".")
