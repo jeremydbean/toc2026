@@ -54983,3 +54983,41 @@
 1797813419	cmd	DaBotTwo	4	40066	dungeon.are	fighting	86	0	fight	kick		Your kick misses the dwarven worker.	-	-
 1797813422	cmd	DaBotTwo	4	40066	dungeon.are	fighting	86	0	fight	kick		Your kick misses the dwarven worker.	-	-
 1797813425	cmd	DaBotTwo	4	40066	dungeon.are	fighting	86	0	fight	kick		Your kick misses the dwarven worker.	-	-
+1797813427	got	DaBotTwo	4	40066	dungeon.are	39838	a scroll of plain sight	scroll	4	2	autoloot	corpse of the dwarven worker
+1797813427	coin	DaBotTwo	4	40066	dungeon.are	+1	loot	autoloot	corpse of the dwarven worker	8725042802
+1797813427	coin	DaBotTwo	4	40066	dungeon.are	+6	loot	(violence)	corpse of the dwarven worker	8725042808
+1797813428	cmd	DaBotTwo	4	40066	dungeon.are	standing	86	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (7/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2672 experience, 130 quest points.	-	+
+1797813428	cmd	DaBotTwo	4	40066	dungeon.are	standing	86	0	-	recite	sight 'gloommail devota'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +4 hit roll. // Gloommail of Devota	-	+
+1797813436	cmd	DaBotTwo	4	40066	dungeon.are	standing	86	0	-	compare	'gloommail devota'	A) Gloommail of Devota -- Epic, item level 55 // B) a sub issue vest, item level 0 (worn) //                        A            B	-	+
+1797813436	cmd	DaBotTwo	4	40073	dungeon.are	standing	86	0	-	east		A collapsed smelting room //   Slag has run and set in black glassy puddles across the floor.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797813437	cmd	DaBotTwo	4	40073	dungeon.are	standing	86	0	-	kill	foe	Your slash scratches a medium elemental. // Your slash grazes a medium elemental. // Your slash misses a medium elemental.	-	-
+1797813439	got	DaBotTwo	4	40073	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of a medium elemental
+1797813439	coin	DaBotTwo	4	40073	dungeon.are	+1	loot	autoloot	corpse of a medium elemental	8725042809
+1797813439	coin	DaBotTwo	4	40073	dungeon.are	+2	loot	(violence)	corpse of a medium elemental	8725042811
+1797813440	cmd	DaBotTwo	4	40073	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797813440	cmd	DaBotTwo	4	40073	dungeon.are	standing	86	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (8/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2772 experience, 130 quest points.	-	+
+1797813440	cmd	DaBotTwo	4	40076	dungeon.are	standing	86	0	-	east		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1797813442	got	DaBotTwo	4	40076	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a gnome man
+1797813442	got	DaBotTwo	4	40076	dungeon.are	39837	a pale healing draught	potion	4	2	autoloot	corpse of a gnome man
+1797813442	coin	DaBotTwo	4	40076	dungeon.are	+1	loot	autoloot	corpse of a gnome man	8725042812
+1797813442	coin	DaBotTwo	4	40076	dungeon.are	+4	loot	kill	corpse of a gnome man	8725042816
+1797813442	cmd	DaBotTwo	4	40076	dungeon.are	standing	86	1	-	kill	foe	Your slash scratches a gnome man. // Your slash grazes a gnome man. // Your slash grazes a gnome man.	-	+
+1797813446	item	DaBotTwo	4	40076	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797813446	cmd	DaBotTwo	4	40076	dungeon.are	standing	86	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 25 silver coins!	-	-
+1797813446	cmd	DaBotTwo	4	40076	dungeon.are	standing	86	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797813447	cmd	DaBotTwo	4	40073	dungeon.are	standing	86	0	-	west		A collapsed smelting room //   Slag has run and set in black glassy puddles across the floor.  The air // is hot and dry and tastes of iron and old coal smoke.	-	+
+1797813448	cmd	DaBotTwo	4	40070	dungeon.are	standing	86	0	-	north		A slag-run corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1797813449	cmd	DaBotTwo	4	40070	dungeon.are	standing	86	0	-	kill	foe	Your slash scratches the dwarven peon. // Your slash grazes the dwarven peon. // Your slash scratches the dwarven peon.	-	-
+1797813451	coin	DaBotTwo	4	40070	dungeon.are	+1	loot	autoloot	corpse of the dwarven peon	8725045317
+1797813451	coin	DaBotTwo	4	40070	dungeon.are	+6	loot	(violence)	corpse of the dwarven peon	8725045323
+1797813452	cmd	DaBotTwo	4	40070	dungeon.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797813452	cmd	DaBotTwo	4	40070	dungeon.are	standing	86	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (10/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2972 experience, 130 quest points.	-	+
+1797813453	cmd	DaBotTwo	4	40068	dungeon.are	standing	86	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A collapsed smelting room	-	+
+1797813454	got	DaBotTwo	4	40068	dungeon.are	39824	a Sturdy circlet	armor	4	4	autoloot	corpse of a small elemental
+1797813454	coin	DaBotTwo	4	40068	dungeon.are	+1	loot	autoloot	corpse of a small elemental	8725045324
+1797813454	coin	DaBotTwo	4	40068	dungeon.are	+2	loot	kill	corpse of a small elemental	8725045326
+1797813454	cmd	DaBotTwo	4	40068	dungeon.are	standing	86	1	-	kill	foe	Your slash grazes a small elemental. // Your slash grazes a small elemental. // A small elemental is DEAD!!	-	+
+1797813457	cmd	DaBotTwo	4	40068	dungeon.are	standing	87	0	-	wear	'sturdy circlet'	You stop using a Fine helm. // You wear a Sturdy circlet on your head.	-	-
+1797813457	cmd	DaBotTwo	4	40086	dungeon.are	standing	87	0	-	west		A smiths' shrine //   Bellows the size of a house sag against the wall, their leather cracked. // Slag has run and set in black glassy puddles across the floor.  A shrine	-	+
+1797813458	cmd	DaBotTwo	4	40086	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797813460	cmd	DaBotTwo	4	40068	dungeon.are	standing	87	0	-	east		A collapsed smelting room //   Statues of bearded smiths stand guard in alcoves, hammers raised.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
