@@ -52628,3 +52628,16 @@
 1797887917	cmd	DaBotTwo	29	40207	dungeon.are	standing	88	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1797887917	cmd	DaBotTwo	29	40208	dungeon.are	standing	88	0	-	east		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
 1797887918	cmd	DaBotTwo	29	40208	dungeon.are	standing	88	0	-	cast	'icicle' foe	Your icicle maims the troll!	-	-
+1797887921	cmd	DaBotTwo	29	40208	dungeon.are	fighting	88	0	fight	cast	'icicle'	Your icicle grazes the troll.	-	-
+1797887923	cmd	DaBotTwo	29	40208	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your slash scratches the troll.	-	-
+1797887927	coin	DaBotTwo	29	40208	dungeon.are	+1	loot	autoloot	corpse of the troll	9419834915
+1797887927	coin	DaBotTwo	29	40208	dungeon.are	+50	loot	(violence)	corpse of the troll	9419834965
+1797887929	cmd	DaBotTwo	29	40208	dungeon.are	standing	90	0	-	kick		You aren't fighting anyone.	-	-
+1797887929	cmd	DaBotTwo	29	40208	dungeon.are	standing	90	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (19/23 cleared), 223 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887930	cmd	DaBotTwo	29	40209	dungeon.are	standing	90	0	-	east		A bat-haunted gallery //   Loose stones shift underfoot, and the sound echoes away.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1797887930	cmd	DaBotTwo	29	40209	dungeon.are	standing	90	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1797887931	cmd	DaBotTwo	29	40209	dungeon.are	standing	90	0	-	kill	foe	Your slash scratches The giant rock snake. // Your slash hits The giant rock snake. // Your slash hits The giant rock snake.	-	+
+1797887934	cmd	DaBotTwo	29	40209	dungeon.are	fighting	90	0	fight	kick		Your kick scratches The giant rock snake.	-	-
+1797887937	cmd	DaBotTwo	29	40209	dungeon.are	fighting	88	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797887943	cmd	DaBotTwo	29	40209	dungeon.are	fighting	86	0	fight	kick		Your kick grazes The giant rock snake.	-	-
+1797887945	skill	DaBotTwo	29	40209	dungeon.are	second attack	80	81	success	(violence)
