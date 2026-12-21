@@ -57914,3 +57914,14 @@
 1797817974	cmd	DaBotTwo	14	40232	dungeon.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
 1797817975	cmd	DaBotTwo	14	40232	dungeon.are	standing	95	0	-	kill	foe	Your slash scratches A drow guard. // Your slash scratches A drow guard. // Your slash grazes A drow guard.	-	-
 1797817978	cmd	DaBotTwo	14	40232	dungeon.are	fighting	95	0	fight	kick		Your kick misses A drow guard.	-	-
+1797817981	cmd	DaBotTwo	14	40232	dungeon.are	fighting	95	0	fight	kick		Your kick grazes A drow guard.	-	-
+1797817983	got	DaBotTwo	14	40232	dungeon.are	39827	Plain gauntlets	armor	14	71456	autoloot	corpse of A drow guard
+1797817983	coin	DaBotTwo	14	40232	dungeon.are	+1	loot	autoloot	corpse of A drow guard	8725021858
+1797817983	coin	DaBotTwo	14	40232	dungeon.are	+20	loot	kick	corpse of A drow guard	8725021878
+1797817983	cmd	DaBotTwo	14	40232	dungeon.are	fighting	95	1	fight	kick		Your kick scratches A drow guard. // A drow guard is DEAD!! // You receive 100 experience points.	-	+
+1797817986	cmd	DaBotTwo	14	40232	dungeon.are	standing	95	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 13 (15/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3848 experience, 155 quest points.	-	+
+1797817987	cmd	DaBotTwo	14	40231	dungeon.are	standing	95	0	-	south		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Old mining timbers have rotted to sponge, bearded with grey mould.  The	-	+
+1797817987	cmd	DaBotTwo	14	40230	dungeon.are	standing	94	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You miss yourself. // A chamber of puffball heaps	-	+
+1797817988	cmd	DaBotTwo	14	40230	dungeon.are	standing	94	0	-	kill	foe	Your slash grazes the green kobold. // The green kobold parries your attack. // Your slash hits the green kobold.	-	-
+1797817991	cmd	DaBotTwo	14	40230	dungeon.are	fighting	94	0	fight	kick		Your kick scratches the green kobold.	-	-
+1797817993	cmd	DaBotTwo	14	40230	dungeon.are	fighting	94	0	fight	kick		Your kick hits the green kobold.	-	-
