@@ -38078,3 +38078,32 @@
 1797850485	cmd	DaBotTwo	48	40061	dungeon.are	fighting	86	0	fight	kick		Your kick decimates a hellhound!	-	-
 1797850488	cmd	DaBotTwo	48	40061	dungeon.are	fighting	86	0	fight	kick		Your kick mauls a hellhound.	-	-
 1797850490	cmd	DaBotTwo	48	40061	dungeon.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MANGLES a hellhound!	-	-
+1797850496	cmd	DaBotTwo	48	40061	dungeon.are	fighting	87	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797850499	cmd	DaBotTwo	48	40061	dungeon.are	fighting	87	0	fight	headsman		A hellhound is not weak enough yet for the headsman's blow.	-	-
+1797850500	cmd	DaBotTwo	48	40061	dungeon.are	fighting	87	0	fight	kick		Your kick injures a hellhound.	-	-
+1797850503	cmd	DaBotTwo	48	40061	dungeon.are	fighting	87	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797850509	cmd	DaBotTwo	48	40061	dungeon.are	fighting	88	0	fight	kick		Your kick decimates a hellhound!	-	-
+1797850509	got	DaBotTwo	48	40061	dungeon.are	39834	a Plain pendant	armor	48	734688	autoloot	corpse of a hellhound
+1797850509	coin	DaBotTwo	48	40061	dungeon.are	+1	loot	autoloot	corpse of a hellhound	8836747562
+1797850509	coin	DaBotTwo	48	40061	dungeon.are	+94	loot	(violence)	corpse of a hellhound	8836747656
+1797850512	cmd	DaBotTwo	48	40061	dungeon.are	standing	88	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (1/21 cleared), 206 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797850512	cmd	DaBotTwo	48	40062	dungeon.are	standing	88	0	-	east		A cavern of ash //   Embers drift past on a hot wind from somewhere deeper.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1797850512	cmd	DaBotTwo	48	40063	dungeon.are	standing	88	0	-	east		A ledge above glowing rock //   A broken anvil lies half sunk in hardened slag.  The air shimmers with // heat, and every breath burns.	-	+
+1797850513	cmd	DaBotTwo	48	40063	dungeon.are	standing	88	0	-	kill	foe	Your slash MANGLES the Great Red Dragon! // Your slash decimates the Great Red Dragon! // Your slash *** DEVASTATES *** the Great Red Dragon!	-	+
+1797850516	cmd	DaBotTwo	48	40063	dungeon.are	fighting	89	0	fight	headsman		The Great Red Dragon is not weak enough yet for the headsman's blow.	-	-
+1797850518	cmd	DaBotTwo	48	40063	dungeon.are	fighting	89	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797850521	cmd	DaBotTwo	48	40063	dungeon.are	fighting	90	0	fight	kick		Your kick maims the Great Red Dragon!	-	-
+1797850525	cmd	DaBotTwo	48	40063	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1797850528	cmd	DaBotTwo	48	40063	dungeon.are	fighting	90	0	fight	headsman		The Great Red Dragon is not weak enough yet for the headsman's blow.	-	-
+1797850531	cmd	DaBotTwo	48	40063	dungeon.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797850534	cmd	DaBotTwo	48	40063	dungeon.are	fighting	90	0	fight	kick		Your kick wounds the Great Red Dragon.	-	-
+1797850536	level	DaBotTwo	49	40063	dungeon.are	48	49	W	2	98083	613	(violence)
+1797850536	got	DaBotTwo	49	40063	dungeon.are	39837	a draught of deep mana	potion	49	374997	autoloot	corpse of the Great Red Dragon
+1797850536	coin	DaBotTwo	49	40063	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	8836747657
+1797850536	coin	DaBotTwo	49	40063	dungeon.are	+88	loot	(violence)	corpse of the Great Red Dragon	8836747745
+1797850537	cmd	DaBotTwo	49	40063	dungeon.are	standing	90	0	-	dungeon		The Cinder Halls, floor 3 of 4 at level 48 (2/21 cleared), 206 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1797850537	cmd	DaBotTwo	49	40063	dungeon.are	standing	90	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797850538	cmd	DaBotTwo	49	40063	dungeon.are	standing	90	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       80%  cure critical       75%  	-	+
+1797850538	cmd	DaBotTwo	49	40064	dungeon.are	standing	90	0	-	east		A sulphur-choked passage //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.	-	+
+1797850539	cmd	DaBotTwo	49	40065	dungeon.are	standing	80	0	-	east		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.	-	+
+1797850540	cmd	DaBotTwo	49	40065	dungeon.are	standing	80	0	-	kill	foe	A hellhound dodges your attack. // A hellhound dodges your attack. // A hellhound parries your attack.	-	+
