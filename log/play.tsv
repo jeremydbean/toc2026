@@ -51707,3 +51707,31 @@
 1797884910	cmd	DaBotTwo	25	40050	dungeon.are	fighting	69	0	fight	kick		Your kick scratches a rogue noble.	-	-
 1797884913	cmd	DaBotTwo	25	40050	dungeon.are	fighting	70	0	fight	kick		Your kick scratches a rogue noble.	-	-
 1797884917	cmd	DaBotTwo	25	40050	dungeon.are	fighting	70	0	fight	kick		Your kick misses a rogue noble.	-	-
+1797884917	coin	DaBotTwo	25	40050	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	9413926749
+1797884917	coin	DaBotTwo	25	40050	dungeon.are	+46	loot	(violence)	corpse of a rogue noble	9413926795
+1797884920	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (14/20 cleared), 234 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still hold	-	+
+1797884920	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	unlock	south	*Click*	-	-
+1797884920	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	open	south	Ok.	-	-
+1797884920	cmd	DaBotTwo	25	40054	dungeon.are	standing	70	0	-	south		A locked strongroom //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.  An	-	+
+1797884921	cmd	DaBotTwo	25	40054	dungeon.are	standing	70	0	-	south		Alas, you cannot go that way.	-	-
+1797884922	cmd	DaBotTwo	25	40054	dungeon.are	standing	70	0	-	unlock	chest	*Click*	-	-
+1797884922	cmd	DaBotTwo	25	40054	dungeon.are	standing	70	0	-	open	chest	Ok.	-	-
+1797884922	got	DaBotTwo	25	40054	dungeon.are	39962	a cut diamond	treasure	12	183744	get	an iron-bound chest
+1797884922	got	DaBotTwo	25	40054	dungeon.are	39832	a Plain bracer	armor	25	255200	get	an iron-bound chest
+1797884922	coin	DaBotTwo	25	40054	dungeon.are	+765600	loot	get	an iron-bound chest	9414692395
+1797884922	cmd	DaBotTwo	25	40054	dungeon.are	standing	70	0	-	get	all chest	You get a cut diamond from an iron-bound chest. // You get a Plain bracer from an iron-bound chest. // About the same as Grimcuff, an armband.	-	+
+1797884924	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	north		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797884925	cmd	DaBotTwo	25	40051	dungeon.are	standing	70	0	-	west		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797884926	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	east		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1797884928	cmd	DaBotTwo	25	40050	dungeon.are	standing	70	0	-	cast	'lure' west	Nothing to the west would come at a noise.	-	-
+1797884930	cmd	DaBotTwo	25	40051	dungeon.are	standing	70	0	-	west		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797884931	cmd	DaBotTwo	25	40051	dungeon.are	standing	70	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797884933	skill	DaBotTwo	25	40051	dungeon.are	axe	91	92	success	kill
+1797884933	cmd	DaBotTwo	25	40051	dungeon.are	standing	70	0	-	kill	foe	You have become better at axe! // Your slash DISMEMBERS A dog faced warrior! // A dog faced warrior dodges your attack.	-	+
+1797884936	cmd	DaBotTwo	25	40051	dungeon.are	fighting	70	0	fight	kick		Your kick scratches A dog faced warrior.	-	-
+1797884938	cmd	DaBotTwo	25	40051	dungeon.are	fighting	70	0	fight	kick		Your kick injures A dog faced warrior.	-	-
+1797884941	cmd	DaBotTwo	25	40051	dungeon.are	fighting	70	0	fight	kick		Your kick scratches A dog faced warrior.	-	-
+1797884944	cmd	DaBotTwo	25	40051	dungeon.are	fighting	70	0	fight	kick		Your kick scratches A dog faced warrior.	-	-
+1797884945	level	DaBotTwo	26	40051	dungeon.are	25	26	W	2	52088	382	(violence)
+1797884945	coin	DaBotTwo	26	40051	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	9414692396
+1797884945	coin	DaBotTwo	26	40051	dungeon.are	+44	loot	(violence)	corpse of A dog faced warrior	9414692440
