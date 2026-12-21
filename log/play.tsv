@@ -43301,3 +43301,38 @@
 1797869632	moved	-	0	0	-	939	herb	45	a sarsaparilla vine	86454	0	730	camelot.are	18047	icekeep.are
 1797869823	moved	-	0	0	-	968	component	66	a strand of hair	86425	2	309	plains.are	9403	mobfact.are
 1797869825	cmd	DaBotTwo	53	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797869826	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'battleworn gloves'	A) Battleworn gloves -- Junk, item level 53 // B) Stout gauntlets of Draga -- Magic, item level 48 (worn) //                        A            B	-	+
+1797869828	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'sturdy helm'	A) a Sturdy helm -- Common, item level 53 // B) Bloodbrow of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1797869829	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'plain buckler'	A) a Plain buckler -- Common, item level 53 // B) a Grim kite shield of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797869831	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 53 // B) a Lucky signet of the Hawk -- Magic, item level 52 (worn) //                        A            B	-	+
+1797869832	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	4	-	wear	upgrade	You stop using an armband of the Bear. // You wear Gloomcuff, an armband around your left wrist. // You stop using Gloomcuff, an armband.	-	+
+1797869833	item	DaBotTwo	53	39800	dungeon.are	39827	Battleworn gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797869833	item	DaBotTwo	53	39800	dungeon.are	39824	a Sturdy helm	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797869833	item	DaBotTwo	53	39800	dungeon.are	39829	a Plain buckler	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797869833	item	DaBotTwo	53	39800	dungeon.are	39833	a Plain ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797869833	coin	DaBotTwo	53	39800	dungeon.are	+2755080	other	salvage	-	9182959490
+1797869833	cmd	DaBotTwo	53	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 2p 75g 50s 80c.	-	-
+1797869833	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	dungeon	return	You make your way back down to your party. // The foot of the vine stair //   Bright birds scatter from the shadows, shrieking, and settle again.  A	-	+
+1797869835	cmd	DaBotTwo	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	The shrine has warded you once on this floor already; the next floor's will ward you again.	-	-
+1797869837	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The stones here are carved with a calendar that ends in a picture	-	+
+1797869838	cmd	DaBotTwo	53	40001	dungeon.are	standing	100	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
+1797869840	cmd	DaBotTwo	53	40002	dungeon.are	standing	100	0	-	south		A chamber of fallen idols //   Roots as thick as a man have split the floor stones apart.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797869841	cmd	DaBotTwo	53	40002	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike scratches the guardian demon.	-	-
+1797869844	cmd	DaBotTwo	53	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the guardian demon!	-	-
+1797869846	cmd	DaBotTwo	53	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS the guardian demon!	-	-
+1797869849	cmd	DaBotTwo	53	40002	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike maims the guardian demon!	-	-
+1797869852	cmd	DaBotTwo	53	40002	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the guardian demon!	-	-
+1797869855	cmd	DaBotTwo	53	40002	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === the guardian demon!	-	-
+1797869858	cmd	DaBotTwo	53	40002	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike injures the guardian demon.	-	-
+1797869861	cmd	DaBotTwo	53	40002	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike hits the guardian demon.	-	-
+1797869865	cmd	DaBotTwo	53	40002	dungeon.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the guardian demon!	-	-
+1797869868	coin	DaBotTwo	53	40002	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	9182959491
+1797869868	coin	DaBotTwo	53	40002	dungeon.are	+106	loot	cast	corpse of the guardian demon	9182959597
+1797869868	cmd	DaBotTwo	53	40002	dungeon.are	fighting	97	1	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === the guardian demon! // The guardian demon is DEAD!! // You receive 126 experience points.	-	+
+1797869871	cmd	DaBotTwo	53	40002	dungeon.are	standing	97	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (16/22 cleared), 218 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1754 experience, 0 quest points.	-	+
+1797869871	cmd	DaBotTwo	53	40003	dungeon.are	standing	97	0	-	south		A root-split chamber //   Water drips everywhere and runs down the steps in little green streams. // Thick vines hang from the ceiling, and some of them are moving.	-	+
+1797869871	cmd	DaBotTwo	53	40003	dungeon.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1797869872	cmd	DaBotTwo	53	40003	dungeon.are	standing	97	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ the High Priest!	-	-
+1797869875	cmd	DaBotTwo	53	40003	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike mauls the High Priest.	-	-
+1797869878	cmd	DaBotTwo	53	40003	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike wounds the High Priest.	-	-
+1797869881	cmd	DaBotTwo	53	40003	dungeon.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the High Priest!	-	-
