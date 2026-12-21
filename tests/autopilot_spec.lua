@@ -2259,6 +2259,18 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   eq(cnt_none, 0, "ignores old men, bubbles, and blade traps")
   yes(kw_none == nil, "no target keyword for non-combatants")
 
+  -- Never sleep in a cleared boss room at low HP: immediately advance into the Triforce goal room!
+  b.ap.hy_stop_idx = 10
+  b.room(30413)
+  b.ap:gmcp("Room.Chars", { chars = {} })
+  b.ap:gmcp("Char.Vitals", { hp = 30, maxhp = 200, mana = 100, maxmana = 100, move = 200, maxmove = 200 })
+  b.take()
+  b.tick(3)
+  local sboss = b.take()
+  yes(not has(sboss, "sleep"), "does not sleep in cleared boss room at low HP")
+  yes(has(sboss, "unlock east") and has(sboss, "east"), "moves straight from cleared boss room into Triforce room")
+  b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 100, maxmana = 100, move = 200, maxmove = 200 })
+
   -- Jump to L1 goal room (30414) at final stop to verify Triforce chest -> L2 progression.
   b.ap.hy_stop_idx = 10
   b.room(30414)
