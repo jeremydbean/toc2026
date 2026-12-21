@@ -32377,3 +32377,28 @@
 1797824944	cmd	DaBotTwo	30	40017	dungeon.are	standing	92	0	-	dungeon	shrine	There is no shrine here.	-	-
 1797824945	cmd	DaBotTwo	30	40017	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	Your flamestrike injures a Shadow Daemon.	-	-
 1797824948	cmd	DaBotTwo	30	40017	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike mauls a Shadow Daemon.	-	-
+1797824951	cmd	DaBotTwo	30	40017	dungeon.are	fighting	92	0	fight	cast	'flamestrike'	Your flamestrike grazes a Shadow Daemon.	-	-
+1797824954	coin	DaBotTwo	30	40017	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	8759430685
+1797824954	coin	DaBotTwo	30	40017	dungeon.are	+52	loot	(violence)	corpse of a Shadow Daemon	8759430737
+1797824954	cmd	DaBotTwo	30	40017	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (14/23 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 2100 experience, 0 quest points.	-	+
+1797824955	got	DaBotTwo	30	40017	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1797824955	cmd	DaBotTwo	30	40017	dungeon.are	standing	92	0	-	get	all	You get a tattered dungeon map.	-	-
+1797824956	cmd	DaBotTwo	30	40018	dungeon.are	standing	92	0	-	north		You choke and gag on noxious fumes that fill the air. // A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows.  The	-	+
+1797824957	cmd	DaBotTwo	30	40018	dungeon.are	standing	92	0	-	cast	'flamestrike' foe	Your flamestrike MANGLES An insubstantial ghost!	-	-
+1797824960	got	DaBotTwo	30	40018	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of An insubstantial ghost
+1797824960	coin	DaBotTwo	30	40018	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	8759430738
+1797824960	coin	DaBotTwo	30	40018	dungeon.are	+52	loot	(violence)	corpse of An insubstantial ghost	8759430790
+1797824960	cmd	DaBotTwo	30	40018	dungeon.are	standing	93	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1797824960	cmd	DaBotTwo	30	40018	dungeon.are	standing	93	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (15/23 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 2250 experience, 0 quest points.	-	+
+1797824961	cmd	DaBotTwo	30	40019	dungeon.are	standing	93	0	-	west		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A draught moves along the floor, though there is no door to let it in.	-	+
+1797824962	cmd	DaBotTwo	30	40019	dungeon.are	standing	93	0	-	cast	'flamestrike' foe	Your flamestrike *** DEMOLISHES *** a Shadow Daemon!	-	-
+1797824965	cmd	DaBotTwo	30	40019	dungeon.are	fighting	94	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797824966	level	DaBotTwo	31	40019	dungeon.are	30	31	W	2	62100	147	(violence)
+1797824966	coin	DaBotTwo	31	40019	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	8759430791
+1797824966	coin	DaBotTwo	31	40019	dungeon.are	+50	loot	(violence)	corpse of a Shadow Daemon	8759430841
+1797824968	cmd	DaBotTwo	31	40019	dungeon.are	standing	92	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 29 (16/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 2400 experience, 0 quest points.	-	+
+1797824968	cmd	DaBotTwo	31	40019	dungeon.are	standing	92	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797824969	cmd	DaBotTwo	31	40019	dungeon.are	standing	92	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                 1%  cause critical      75%   // cause light         75%  cause serious       75%  cure critical       75%  	-	+
+1797824969	cmd	DaBotTwo	31	40020	dungeon.are	standing	92	0	-	north		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.  Old pressure	-	+
+1797824969	cmd	DaBotTwo	31	40020	dungeon.are	standing	92	0	-	north		Alas, you cannot go that way.	-	-
+1797824970	cmd	DaBotTwo	31	40020	dungeon.are	standing	92	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** a damned soul!	-	-
