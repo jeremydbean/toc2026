@@ -32566,3 +32566,23 @@
 1797825157	cmd	DaBotTwo	32	40047	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (11/19 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797825158	cmd	DaBotTwo	32	40048	dungeon.are	standing	88	0	-	west		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.  Old pressure plates	-	+
 1797825158	cmd	DaBotTwo	32	40049	dungeon.are	standing	88	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A crooked stair landing	-	+
+1797825159	cmd	DaBotTwo	32	40049	dungeon.are	standing	88	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry the wraith's attack.	-	-
+1797825162	cmd	DaBotTwo	32	40049	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS the wraith!	-	-
+1797825164	coin	DaBotTwo	32	40049	dungeon.are	+1	loot	autoloot	corpse of the wraith	8760851730
+1797825164	coin	DaBotTwo	32	40049	dungeon.are	+62	loot	(violence)	corpse of the wraith	8760851792
+1797825165	cmd	DaBotTwo	32	40049	dungeon.are	standing	89	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1797825165	cmd	DaBotTwo	32	40049	dungeon.are	standing	89	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (12/19 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825165	cmd	DaBotTwo	32	40050	dungeon.are	standing	89	0	-	north		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1797825167	cmd	DaBotTwo	32	40051	dungeon.are	standing	89	0	-	north		A bone-lined gallery //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797825168	cmd	DaBotTwo	32	40051	dungeon.are	standing	89	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the banshee! // Your slash ^^^ DESTROYS ^^^ the banshee! // The banshee parries your attack.	-	-
+1797825171	cmd	DaBotTwo	32	40051	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS the banshee!	-	-
+1797825173	got	DaBotTwo	32	40051	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of the banshee
+1797825173	coin	DaBotTwo	32	40051	dungeon.are	+1	loot	autoloot	corpse of the banshee	8760851793
+1797825173	coin	DaBotTwo	32	40051	dungeon.are	+58	loot	(violence)	corpse of the banshee	8760851851
+1797825174	cmd	DaBotTwo	32	40051	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (13/19 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825174	cmd	DaBotTwo	32	40052	dungeon.are	standing	90	0	-	north		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.  A	-	+
+1797825176	cmd	DaBotTwo	32	40052	dungeon.are	standing	90	0	-	cast	'flamestrike' foe	Your flamestrike grazes Gorrim the Ever-Watching.	-	-
+1797825179	cmd	DaBotTwo	32	40052	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES Gorrim the Ever-Watching!	-	-
+1797825181	skill	DaBotTwo	32	40052	dungeon.are	flamestrike	79	80	mistake	cast
+1797825181	cmd	DaBotTwo	32	40052	dungeon.are	fighting	91	0	fight	cast	'flamestrike'	You lost your concentration. // You learn from your mistakes, and your flamestrike skill improves.	-	-
+1797825184	cmd	DaBotTwo	32	40052	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike decimates Gorrim the Ever-Watching!	-	-
