@@ -31717,3 +31717,17 @@
 1797823960	cmd	DaBotTwo	28	40226	dungeon.are	standing	65	0	-	west		You choke and gag on noxious fumes that fill the air. // A narrow ore chute //   Somewhere far off a hammer rings, slow and steady, though no one is	-	+
 1797823960	cmd	DaBotTwo	28	40226	dungeon.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
 1797823961	cmd	DaBotTwo	28	40226	dungeon.are	standing	65	0	-	cast	'flamestrike' foe	You lost your concentration. // You parry a duergar mercenary's attack.	-	-
+1797823964	cmd	DaBotTwo	28	40226	dungeon.are	fighting	63	0	fight	kick		Your kick grazes a duergar mercenary.	-	-
+1797823966	cmd	DaBotTwo	28	40226	dungeon.are	fighting	63	0	fight	kick		Your kick misses a duergar mercenary.	-	-
+1797823969	cmd	DaBotTwo	28	40226	dungeon.are	fighting	63	0	fight	kick		Your kick injures a duergar mercenary.	-	-
+1797823972	cmd	DaBotTwo	28	40226	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a duergar mercenary.	-	-
+1797823976	cmd	DaBotTwo	28	40226	dungeon.are	fighting	63	0	fight	kick		Your kick injures a duergar mercenary.	-	-
+1797823978	coin	DaBotTwo	28	40226	dungeon.are	+275600	loot	autoloot	corpse of a duergar mercenary	8747107865
+1797823978	coin	DaBotTwo	28	40226	dungeon.are	+1	loot	autoloot	corpse of a duergar mercenary	8747107866
+1797823978	coin	DaBotTwo	28	40226	dungeon.are	+46	loot	(violence)	corpse of a duergar mercenary	8747107912
+1797823979	cmd	DaBotTwo	28	40226	dungeon.are	standing	63	0	-	dungeon		Halls of the Iron Oath, floor 3 of 4 at level 27 (4/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3295 experience, 189 quest points.	-	+
+1797823979	got	DaBotTwo	28	40226	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797823979	cmd	DaBotTwo	28	40226	dungeon.are	standing	63	0	-	get	key	You get a tarnished vault key.	-	-
+1797823981	cmd	DaBotTwo	28	40227	dungeon.are	standing	63	0	-	south		A gallery of iron statues //   Runes of oath and warning are cut deep into the stone above the doors. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797823982	cmd	DaBotTwo	28	40227	dungeon.are	standing	63	0	-	kill	foe	The stone golem dodges your attack. // Your slash *** DEMOLISHES *** the stone golem! // The stone golem dodges your attack.	-	-
+1797823985	cmd	DaBotTwo	28	40227	dungeon.are	fighting	63	0	fight	kick		Your kick scratches the stone golem.	-	-
