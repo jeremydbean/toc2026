@@ -35655,3 +35655,14 @@
 1797841899	cmd	DaBotTwo	41	40032	dungeon.are	standing	70	0	-	west		A row of empty niches //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
 1797841900	cmd	DaBotTwo	41	40032	dungeon.are	standing	71	0	-	kill	foe	Your slash devastates the lost soul! // The lost soul parries your attack. // Your slash devastates the lost soul!	-	-
 1797841903	cmd	DaBotTwo	41	40032	dungeon.are	fighting	72	0	fight	cast	'spiritual hammer'	You lost your concentration.	-	-
+1797841906	cmd	DaBotTwo	41	40032	dungeon.are	fighting	72	0	fight	sweep		You sweep your weapon round at every foe! // The lost soul parries your attack.	-	-
+1797841912	cmd	DaBotTwo	41	40032	dungeon.are	fighting	73	0	fight	kick		Your kick hits the lost soul.	-	-
+1797841914	cmd	DaBotTwo	41	40032	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the lost soul.	-	-
+1797841917	cmd	DaBotTwo	41	40032	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the lost soul.	-	-
+1797841919	coin	DaBotTwo	41	40032	dungeon.are	+1	loot	autoloot	corpse of the lost soul	8796826172
+1797841919	coin	DaBotTwo	41	40032	dungeon.are	+78	loot	(violence)	corpse of the lost soul	8796826250
+1797841920	cmd	DaBotTwo	41	40032	dungeon.are	standing	72	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797841920	cmd	DaBotTwo	41	40032	dungeon.are	standing	72	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 41 (4/18 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1558 experience, 76 quest points.	-	+
+1797841921	cmd	DaBotTwo	41	40033	dungeon.are	standing	72	0	-	north		A collapsed ossuary //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1797841922	cmd	DaBotTwo	41	40033	dungeon.are	standing	72	0	-	kill	foe	A lacedon dodges your attack. // A lacedon dodges your attack. // A lacedon parries your attack.	-	+
+1797841925	cmd	DaBotTwo	41	40033	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a lacedon.	-	-
