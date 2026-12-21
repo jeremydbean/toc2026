@@ -37422,3 +37422,44 @@
 1797848316	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 45 // B) gloves of Draga -- Magic, item level 26 (worn) //                        A            B	-	+
 1797848316	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'lucky spear'	A) a Lucky spear -- Magic, item level 45 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
 1797848316	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'sound hood'	A) a Sound hood -- Common, item level 44 // B) Emberbrow, a hood -- Rare, item level 44 (worn) //                        A            B	-	+
+1797848317	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'plain sleeves'	A) Plain sleeves -- Common, item level 45 // B) Lucky armguards of the Bear -- Magic, item level 44 (worn) //                        A            B	-	+
+1797848319	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'sturdy hauberk'	A) a Sturdy hauberk -- Common, item level 44 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797848321	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 45 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797848323	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'plain cloak'	A) a Plain cloak -- Common, item level 44 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797848325	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	compare	'plain buckler'	A) a Plain buckler -- Common, item level 44 // B) a Grim kite shield of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797848326	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	3	-	wear	upgrade	You stop using a cuff of the Hawk. // You wear Oakcuff, a bracer around your left wrist. // You stop using Oakcuff, a bracer.	-	+
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39832	a Plain cuff	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39828	Rusted sleeves	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39820	a Grim whip of the Bear	type=weapon level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39833	a Sound ring	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39826	Sturdy sandals	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39824	a Cracked coif	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39826	sandals of the Boar	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39823	a Sound hauberk	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39827	Plain gauntlets	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39820	a Lucky spear	type=weapon level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39824	a Sound hood	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39828	Plain sleeves	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39830	a Plain cloak	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	item	DaBotTwo	47	39800	dungeon.are	39829	a Plain buckler	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797848326	coin	DaBotTwo	47	39800	dungeon.are	+13714176	other	salvage	-	8837764441
+1797848326	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 17 pieces: 13p 71g 41s 76c.	-	-
+1797848327	coin	DaBotTwo	47	39800	dungeon.are	-2449920	spent	combine	-	8835314521
+1797848327	item	DaBotTwo	47	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797848327	item	DaBotTwo	47	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797848327	item	DaBotTwo	47	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1797848327	got	DaBotTwo	47	39800	dungeon.are	39904	a flawless ruby	treasure	24	1224960	combine	-
+1797848327	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	combine	all ruby	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby	-	-
+1797848328	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	remove	'ring second dawn'	You stop using Ring of the Second Dawn.	-	-
+1797848328	item	DaBotTwo	47	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797848328	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	socket	'flawless ruby' 'ring second dawn'	Mirabel sets a flawless ruby with a few quick turns of her pliers. // Ring of the Second Dawn has 1 socket: //   1) a flawless ruby	-	-
+1797848328	cmd	DaBotTwo	47	39800	dungeon.are	standing	100	0	-	wear	'ring second dawn'	You wear Ring of the Second Dawn on your right finger.	-	-
+1797848330	state	DaBotTwo	47	39800	dungeon.are	lvl=47 hp=1065/1114 mana=318/2729 mv=479/752 align=-1000 exp=94303 coin=8835314521 bank=0 qp=9312 prac=23 train=3 stash=2/50 remorts=2
+1797848330	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	score		| Name:     DaBotTwo | Level:           47 | Class:     Warrior | // | Played:   68 hours | Sex:           Male | Guild:      Cleric | // | Age:      20 years | Race:         Human | Castle:       None |	-	+
+1797848330	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       79%  cure critical       75%  	-	+
+1797848333	cmd	DaBotTwo	47	39800	dungeon.are	standing	95	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797848333	area	DaBotTwo	47	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3478	walkto
+1797848342	cmd	DaBotTwo	47	2490	dresden_xmas.are	standing	96	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 23 practices (GAIN CONVERT: 10 practices for one s	-	+
