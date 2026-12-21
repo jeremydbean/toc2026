@@ -46708,3 +46708,116 @@
 1797878606	state	DaBotTwo	6	30416	hyrule.are	lvl=6 hp=82/85 mana=210/210 mv=86/140 align=-1000 exp=12689 coin=9405011952 bank=0 qp=5155 prac=11 train=7 stash=2/50 remorts=2
 1797878606	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   77 hours | Sex:         Male | Guild:      Cleric | // | Age:      20 years | Race:       Human | Castle:       None |	-	+
 1797878609	moved	-	0	0	-	1620	component	76	a vial of dragons blood	86441	0	18205	gelidia.are	8313	marsh.are
+1797878617	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	inventory		You are carrying: //      a quiver of arrows //      three bombs	-	+
+1797878618	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	drop	all	You drop a quiver of arrows. // You drop three bombs. // You drop four bombs.	-	+
+1797878620	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	1	fight	purge		Room purged.	-	-
+1797878620	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	practice		cause light         73%  continual light     73%  cure light          73%   // detect magic        73%  axe                 73%  dagger              73%   // flail               73%  mace                73%  polearm             73%  	-	+
+1797878621	area	DaBotTwo	6	4649	dresden_xmas.are	hyrule.are	dresden_xmas.are	220	goto
+1797878621	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	goto	4649	Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797878622	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	drop	all	You drop a draught of deep mana. // You drop a Battleworn torc. // You drop a draught of deep healing.	-	+
+1797878622	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	purge		Room purged.	-	-
+1797878623	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	drop	all	You drop a draught of deep mana. // You drop a Sound kite shield. // You drop a buffalo water skin.	-	+
+1797878623	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	purge		Room purged.	-	-
+1797878623	level	DaBotTwo	7	4649	dresden_xmas.are	6	7	W	2	12689	247	advance
+1797878623	level	DaBotTwo	8	4649	dresden_xmas.are	7	8	W	2	12689	0	advance
+1797878623	level	DaBotTwo	9	4649	dresden_xmas.are	8	9	W	2	12689	0	advance
+1797878623	level	DaBotTwo	10	4649	dresden_xmas.are	9	10	W	2	12689	0	advance
+1797878623	level	DaBotTwo	11	4649	dresden_xmas.are	10	11	W	2	12689	0	advance
+1797878623	level	DaBotTwo	12	4649	dresden_xmas.are	11	12	W	2	12689	0	advance
+1797878623	level	DaBotTwo	13	4649	dresden_xmas.are	12	13	W	2	12689	0	advance
+1797878623	level	DaBotTwo	14	4649	dresden_xmas.are	13	14	W	2	12689	0	advance
+1797878623	level	DaBotTwo	15	4649	dresden_xmas.are	14	15	W	2	12689	0	advance
+1797878623	level	DaBotTwo	16	4649	dresden_xmas.are	15	16	W	2	12689	0	advance
+1797878623	level	DaBotTwo	17	4649	dresden_xmas.are	16	17	W	2	12689	0	advance
+1797878623	level	DaBotTwo	18	4649	dresden_xmas.are	17	18	W	2	12689	0	advance
+1797878623	level	DaBotTwo	19	4649	dresden_xmas.are	18	19	W	2	12689	0	advance
+1797878623	level	DaBotTwo	20	4649	dresden_xmas.are	19	20	W	2	12689	0	advance
+1797878623	level	DaBotTwo	21	4649	dresden_xmas.are	20	21	W	2	12689	0	advance
+1797878623	level	DaBotTwo	22	4649	dresden_xmas.are	21	22	W	2	12689	0	advance
+1797878623	level	DaBotTwo	23	4649	dresden_xmas.are	22	23	W	2	12689	0	advance
+1797878623	level	DaBotTwo	24	4649	dresden_xmas.are	23	24	W	2	12689	0	advance
+1797878623	level	DaBotTwo	25	4649	dresden_xmas.are	24	25	W	2	12689	0	advance
+1797878623	level	DaBotTwo	26	4649	dresden_xmas.are	25	26	W	2	12689	0	advance
+1797878623	level	DaBotTwo	27	4649	dresden_xmas.are	26	27	W	2	12689	0	advance
+1797878623	level	DaBotTwo	28	4649	dresden_xmas.are	27	28	W	2	12689	0	advance
+1797878623	level	DaBotTwo	29	4649	dresden_xmas.are	28	29	W	2	12689	0	advance
+1797878623	level	DaBotTwo	30	4649	dresden_xmas.are	29	30	W	2	12689	0	advance
+1797878623	level	DaBotTwo	31	4649	dresden_xmas.are	30	31	W	2	12689	0	advance
+1797878623	level	DaBotTwo	32	4649	dresden_xmas.are	31	32	W	2	12689	0	advance
+1797878623	level	DaBotTwo	33	4649	dresden_xmas.are	32	33	W	2	12689	0	advance
+1797878623	level	DaBotTwo	34	4649	dresden_xmas.are	33	34	W	2	12689	0	advance
+1797878623	level	DaBotTwo	35	4649	dresden_xmas.are	34	35	W	2	12689	0	advance
+1797878623	level	DaBotTwo	36	4649	dresden_xmas.are	35	36	W	2	12689	0	advance
+1797878623	level	DaBotTwo	37	4649	dresden_xmas.are	36	37	W	2	12689	0	advance
+1797878623	level	DaBotTwo	38	4649	dresden_xmas.are	37	38	W	2	12689	0	advance
+1797878623	level	DaBotTwo	39	4649	dresden_xmas.are	38	39	W	2	12689	0	advance
+1797878623	level	DaBotTwo	40	4649	dresden_xmas.are	39	40	W	2	12689	0	advance
+1797878623	level	DaBotTwo	41	4649	dresden_xmas.are	40	41	W	2	12689	0	advance
+1797878623	level	DaBotTwo	42	4649	dresden_xmas.are	41	42	W	2	12689	0	advance
+1797878623	level	DaBotTwo	43	4649	dresden_xmas.are	42	43	W	2	12689	0	advance
+1797878623	level	DaBotTwo	44	4649	dresden_xmas.are	43	44	W	2	12689	0	advance
+1797878623	level	DaBotTwo	45	4649	dresden_xmas.are	44	45	W	2	12689	0	advance
+1797878623	level	DaBotTwo	46	4649	dresden_xmas.are	45	46	W	2	12689	0	advance
+1797878623	level	DaBotTwo	47	4649	dresden_xmas.are	46	47	W	2	12689	0	advance
+1797878623	level	DaBotTwo	48	4649	dresden_xmas.are	47	48	W	2	12689	0	advance
+1797878623	level	DaBotTwo	49	4649	dresden_xmas.are	48	49	W	2	12689	0	advance
+1797878623	level	DaBotTwo	50	4649	dresden_xmas.are	49	50	W	2	12689	0	advance
+1797878623	level	DaBotTwo	51	4649	dresden_xmas.are	50	51	W	2	12689	0	advance
+1797878623	level	DaBotTwo	52	4649	dresden_xmas.are	51	52	W	2	12689	0	advance
+1797878623	level	DaBotTwo	53	4649	dresden_xmas.are	52	53	W	2	12689	0	advance
+1797878623	level	DaBotTwo	54	4649	dresden_xmas.are	53	54	W	2	12689	0	advance
+1797878623	level	DaBotTwo	55	4649	dresden_xmas.are	54	55	W	2	12689	0	advance
+1797878623	level	DaBotTwo	56	4649	dresden_xmas.are	55	56	W	2	12689	0	advance
+1797878623	level	DaBotTwo	57	4649	dresden_xmas.are	56	57	W	2	12689	0	advance
+1797878623	achieved	DaBotTwo	58	4649	dresden_xmas.are	level-58	35	1055	advance
+1797878623	level	DaBotTwo	58	4649	dresden_xmas.are	57	58	W	2	12689	0	advance
+1797878623	achieved	DaBotTwo	59	4649	dresden_xmas.are	level-59	40	1095	advance
+1797878623	level	DaBotTwo	59	4649	dresden_xmas.are	58	59	W	2	12689	0	advance
+1797878623	level	DaBotTwo	60	4649	dresden_xmas.are	59	60	W	2	12689	0	advance
+1797878623	level	DaBotTwo	61	4649	dresden_xmas.are	60	61	W	2	12689	0	advance
+1797878623	level	DaBotTwo	62	4649	dresden_xmas.are	61	62	W	2	12689	0	advance
+1797878623	level	DaBotTwo	63	4649	dresden_xmas.are	62	63	W	2	12689	0	advance
+1797878623	level	DaBotTwo	64	4649	dresden_xmas.are	63	64	W	2	12689	0	advance
+1797878623	level	DaBotTwo	65	4649	dresden_xmas.are	64	65	W	2	12689	0	advance
+1797878623	level	DaBotTwo	66	4649	dresden_xmas.are	65	66	W	2	12689	0	advance
+1797878623	level	DaBotTwo	67	4649	dresden_xmas.are	66	67	W	2	12689	0	advance
+1797878623	level	DaBotTwo	68	4649	dresden_xmas.are	67	68	W	2	12689	0	advance
+1797878623	level	DaBotTwo	69	4649	dresden_xmas.are	68	69	W	2	12689	0	advance
+1797878623	level	DaBotTwo	70	4649	dresden_xmas.are	69	70	W	2	12689	0	advance
+1797878623	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	100	88	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/99 hp, 22/232 m, 8/148 end 2/13 prac.	-	+
+1797878623	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	remove	all	You stop using a jaunty felt elf hat. // You stop using a sub issue sword. // You stop using a scroll of recall.	-	-
+1797878624	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	drop	all	You drop a jaunty felt elf hat. // You drop Nightcoil of the Abyss. // You drop a draught of deep healing.	-	+
+1797878624	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1797878624	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797878624	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	32	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797878625	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	32	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797878625	got	DaBotTwo	70	4649	dresden_xmas.are	39820	a Keen axe of Valhalla	weapon	6	1224	dungeon	-
+1797878625	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic weapon warrior	You make a Keen axe of Valhalla (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878625	got	DaBotTwo	70	4649	dresden_xmas.are	39829	a buckler	armor	6	1224	dungeon	-
+1797878625	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic shield warrior	You make a buckler (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878625	got	DaBotTwo	70	4649	dresden_xmas.are	39824	a coif of the Oak	armor	6	1224	dungeon	-
+1797878625	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic head warrior	You make a coif of the Oak (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878626	got	DaBotTwo	70	4649	dresden_xmas.are	39823	a breastplate of the Fox	armor	6	1224	dungeon	-
+1797878626	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic body warrior	You make a breastplate of the Fox (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878626	got	DaBotTwo	70	4649	dresden_xmas.are	39825	greaves of the Bear	armor	6	1224	dungeon	-
+1797878626	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic legs warrior	You make greaves of the Bear (magic, level 6, for a warrior, 1 socket).	-	-
+1797878626	got	DaBotTwo	70	4649	dresden_xmas.are	39826	Champion's boots	armor	6	1224	dungeon	-
+1797878626	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic feet warrior	You make Champion's boots (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878626	got	DaBotTwo	70	4649	dresden_xmas.are	39827	Warding gauntlets	armor	6	1224	dungeon	-
+1797878626	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic hands warrior	You make Warding gauntlets (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878627	got	DaBotTwo	70	4649	dresden_xmas.are	39828	sleeves of Breas	armor	6	1224	dungeon	-
+1797878627	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic arms warrior	You make sleeves of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878627	got	DaBotTwo	70	4649	dresden_xmas.are	39830	a cloak	armor	6	1224	dungeon	-
+1797878627	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic about warrior	You make a cloak (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878627	got	DaBotTwo	70	4649	dresden_xmas.are	39831	a sash	armor	6	1224	dungeon	-
+1797878627	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic waist warrior	You make a sash (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878627	got	DaBotTwo	70	4649	dresden_xmas.are	39832	a Champion's cuff	armor	6	1224	dungeon	-
+1797878627	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic wrist warrior	You make a Champion's cuff (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878628	got	DaBotTwo	70	4649	dresden_xmas.are	39832	an armband	armor	6	1224	dungeon	-
+1797878628	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic wrist warrior	You make an armband (magic, level 6, for a warrior, 0 sockets).	-	-
+1797878628	got	DaBotTwo	70	4649	dresden_xmas.are	39833	a signet	armor	6	1224	dungeon	-
+1797878628	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic finger warrior	You make a signet (magic, level 6, for a warrior, 1 socket).	-	-
+1797878628	got	DaBotTwo	70	4649	dresden_xmas.are	39833	a ring	armor	6	1224	dungeon	-
+1797878628	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic finger warrior	You make a ring (magic, level 6, for a warrior, 1 socket).	-	-
+1797878628	got	DaBotTwo	70	4649	dresden_xmas.are	39834	a Superior torc of the Hawk	armor	6	1224	dungeon	-
+1797878628	cmd	DaBotTwo	70	4649	dresden_xmas.are	standing	9	0	-	dungeon	loot 6 magic neck warrior	You make a Superior torc of the Hawk (magic, level 6, for a warrior, 0 sockets).	-	-
