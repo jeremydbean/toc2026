@@ -36102,3 +36102,14 @@
 1797842815	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797842818	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	kick		Your kick devastates a champion wraith!	-	-
 1797842821	cmd	DaBotTwo	43	40097	dungeon.are	fighting	70	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797842828	cmd	DaBotTwo	43	40097	dungeon.are	fighting	69	0	fight	sweep		You sweep your weapon round at every foe! // A champion wraith parries your attack.	-	-
+1797842829	skill	DaBotTwo	43	40097	dungeon.are	parry	88	89	success	(violence)
+1797842841	cmd	DaBotTwo	43	40097	dungeon.are	fighting	69	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842853	cmd	DaBotTwo	43	40097	dungeon.are	fighting	67	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842853	coin	DaBotTwo	43	40097	dungeon.are	+1	loot	autoloot	corpse of a champion wraith	8800628007
+1797842853	coin	DaBotTwo	43	40097	dungeon.are	+84	loot	(violence)	corpse of a champion wraith	8800628091
+1797842854	cmd	DaBotTwo	43	40097	dungeon.are	standing	64	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 42 (5/21 cleared), 217 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Corran Ashfell Lord of the Low Vaults: 	-	+
+1797842855	cmd	DaBotTwo	43	40097	dungeon.are	standing	64	0	-	kill	foe	Your slash mauls a champion wraith. // A champion wraith dodges your attack. // Your slash hits a champion wraith.	-	-
+1797842867	cmd	DaBotTwo	43	40097	dungeon.are	fighting	58	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842879	cmd	DaBotTwo	43	40097	dungeon.are	fighting	52	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797842884	cmd	DaBotTwo	43	40097	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
