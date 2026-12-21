@@ -57062,3 +57062,10 @@
 1797896553	laid	-	0	0	-	1193	herb	42	a marjoram plant	9508	newthalo.are	scatter
 1797896553	laid	-	0	0	-	1194	herb	49	a pomegranate	9689	newthalo.are	scatter
 1797896621	laid	-	0	0	-	1195	herb	40	a clove	4315	dresden_xmas.are	scatter
+1797896679	cmd	DaBotTwo	17	30438	hyrule.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797896680	cmd	DaBotTwo	17	30438	hyrule.are	standing	96	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797896680	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	down		Level 3: Pitch-Scented Cellar //   Cramped and cool, this brick basement is laid out in narrow ledges over // dark gaps, and it smells of wet timber and pitch. Water drips somewhere	-	+
+1797896681	got	DaBotTwo	17	30454	hyrule.are	30411	the dungeon raft	boat	16	61250000	get	the floor
+1797896681	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	get	raft	You get the dungeon raft.	-	-
+1797896681	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797896682	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
