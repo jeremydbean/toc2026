@@ -37039,3 +37039,23 @@
 1797846658	cmd	DaBotTwo	46	40076	dungeon.are	standing	65	0	-	south		A spiral of hanging stones //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1797846658	cmd	DaBotTwo	46	40070	dungeon.are	standing	65	0	-	south		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
 1797846659	cmd	DaBotTwo	46	40066	dungeon.are	standing	65	0	-	west		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1797846661	cmd	DaBotTwo	46	40062	dungeon.are	standing	65	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.  A faint draught stirs along one	-	+
+1797846662	cmd	DaBotTwo	46	40060	dungeon.are	standing	65	0	-	west		The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.  The way you	-	+
+1797846664	cmd	DaBotTwo	46	40063	dungeon.are	standing	65	0	-	north		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1797846665	cmd	DaBotTwo	46	40063	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
+1797846666	cmd	DaBotTwo	46	40067	dungeon.are	standing	67	0	-	north		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1797846668	cmd	DaBotTwo	46	40067	dungeon.are	standing	67	0	-	cast	'flamestrike' foe	Your flamestrike *** DEMOLISHES *** A Night Gaunt!	-	-
+1797846670	cmd	DaBotTwo	46	40067	dungeon.are	fighting	67	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** A Night Gaunt!	-	-
+1797846673	cmd	DaBotTwo	46	40067	dungeon.are	fighting	67	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES A Night Gaunt!	-	-
+1797846676	cmd	DaBotTwo	46	40067	dungeon.are	fighting	67	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797846679	cmd	DaBotTwo	46	40067	dungeon.are	fighting	64	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES A Night Gaunt!	-	-
+1797846682	got	DaBotTwo	46	40067	dungeon.are	39823	a Sound hauberk	armor	46	704076	autoloot	corpse of A Night Gaunt
+1797846682	got	DaBotTwo	46	40067	dungeon.are	39837	a draught of deep healing	potion	46	352038	autoloot	corpse of A Night Gaunt
+1797846682	coin	DaBotTwo	46	40067	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	8819929017
+1797846682	coin	DaBotTwo	46	40067	dungeon.are	+86	loot	cast	corpse of A Night Gaunt	8819929103
+1797846682	cmd	DaBotTwo	46	40067	dungeon.are	fighting	65	2	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** A Night Gaunt! // A Night Gaunt is DEAD!! // You receive 100 experience points.	-	+
+1797846685	cmd	DaBotTwo	46	40067	dungeon.are	standing	65	0	-	dungeon		The Unlit Expanse, floor 3 of 4 at level 45 (5/16 cleared), 206 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3612 experience, 203 quest points.	-	+
+1797846686	cmd	DaBotTwo	46	40072	dungeon.are	standing	65	0	-	east		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1797846686	cmd	DaBotTwo	46	40072	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1797846687	cmd	DaBotTwo	46	40072	dungeon.are	standing	65	0	-	cast	'flamestrike' foe	Your flamestrike MASSACRES A Black Guardian!	-	-
+1797846690	cmd	DaBotTwo	46	40072	dungeon.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike wounds A Black Guardian.	-	-
