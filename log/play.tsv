@@ -35128,3 +35128,28 @@
 1797834835	coin	DaBotTwo	40	40064	dungeon.are	+80	loot	(violence)	corpse of a giant spider	8783321181
 1797834835	cmd	DaBotTwo	40	40064	dungeon.are	standing	69	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (12/25 cleared), 181 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1797834836	cmd	DaBotTwo	40	40064	dungeon.are	standing	69	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797834838	cmd	DaBotTwo	40	40067	dungeon.are	standing	69	0	-	west		A sunken mushroom grove //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797834840	cmd	DaBotTwo	40	40067	dungeon.are	standing	69	0	-	kill	foe	Your slash hits The nasty, old troll. // The nasty, old troll parries your attack. // Your slash *** DEVASTATES *** The nasty, old troll!	-	-
+1797834842	skill	DaBotTwo	40	40067	dungeon.are	cause serious	75	77	mistake	cast
+1797834842	cmd	DaBotTwo	40	40067	dungeon.are	fighting	67	0	fight	cast	'cause serious'	You lost your concentration. // You learn from your mistakes, and your cause serious skill improves.	-	-
+1797834845	cmd	DaBotTwo	40	40067	dungeon.are	fighting	64	0	fight	cast	'cause serious'	Your spell decimates The nasty, old troll!	-	-
+1797834848	cmd	DaBotTwo	40	40067	dungeon.are	fighting	62	0	fight	cast	'cause serious'	Your spell scratches The nasty, old troll.	-	-
+1797834851	cmd	DaBotTwo	40	40067	dungeon.are	fighting	60	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797834854	cmd	DaBotTwo	40	40067	dungeon.are	fighting	57	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797834858	skill	DaBotTwo	40	40067	dungeon.are	cause serious	77	78	success	cast
+1797834858	cmd	DaBotTwo	40	40067	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell grazes The nasty, old troll. // You have become better at cause serious!	-	-
+1797834861	cmd	DaBotTwo	40	40067	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell devastates The nasty, old troll!	-	-
+1797834864	cmd	DaBotTwo	40	40067	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell scratches The nasty, old troll.	-	-
+1797834867	cmd	DaBotTwo	40	40067	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell injures The nasty, old troll.	-	-
+1797834871	coin	DaBotTwo	40	40067	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	8783321182
+1797834871	coin	DaBotTwo	40	40067	dungeon.are	+78	loot	cast	corpse of The nasty, old troll	8783321260
+1797834871	cmd	DaBotTwo	40	40067	dungeon.are	fighting	55	1	fight	cast	'cause serious'	Your spell decimates The nasty, old troll! // The nasty, old troll is DEAD!! // You receive 100 experience points.	-	+
+1797834874	cmd	DaBotTwo	40	40067	dungeon.are	standing	55	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 40 (13/25 cleared), 181 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797834874	cmd	DaBotTwo	40	40067	dungeon.are	standing	55	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797834874	cmd	DaBotTwo	40	40069	dungeon.are	standing	55	0	-	north		A hall of shelf fungus //   The air is warm and wet, thick with a sweet, rotten smell.  Mushrooms as // tall as a man crowd the cavern, their caps glowing a faint blue.	-	+
+1797834876	cmd	DaBotTwo	40	40072	dungeon.are	standing	55	0	-	north		A tunnel furred with mould //   Old mining timbers have rotted to sponge, bearded with grey mould.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1797834877	cmd	DaBotTwo	40	40072	dungeon.are	standing	55	0	-	cast	'energy drain' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797834877	cmd	DaBotTwo	40	40072	dungeon.are	standing	55	0	-	kill	foe	Your slash DISEMBOWELS a giant spider! // A giant spider dodges your attack. // Your slash maims a giant spider!	-	-
+1797834880	cmd	DaBotTwo	40	40072	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell injures a giant spider.	-	-
+1797834883	cmd	DaBotTwo	40	40072	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell injures a giant spider.	-	-
+1797834885	cmd	DaBotTwo	40	40072	dungeon.are	fighting	50	0	fight	cast	'cause light'	Your spell scratches a giant spider.	-	-
