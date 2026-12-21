@@ -58442,3 +58442,28 @@
 1797818978	cmd	DaBotTwo	16	40018	dungeon.are	standing	81	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 15 (17/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1700 experience, 0 quest points.	-	+
 1797818979	cmd	DaBotTwo	16	40019	dungeon.are	standing	81	0	-	west		You choke and gag on noxious fumes that fill the air. // A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  The walls are	-	+
 1797818979	cmd	DaBotTwo	16	40019	dungeon.are	standing	81	0	-	west		The brown bear lunges into your path before you can get away! // The brown bear's claw grazes you.	-	-
+1797818981	cmd	DaBotTwo	16	40019	dungeon.are	fighting	80	0	fight	kick		Your kick misses the brown bear.	-	-
+1797818984	cmd	DaBotTwo	16	40019	dungeon.are	fighting	80	0	fight	kick		Your kick scratches the brown bear.	-	-
+1797818986	skill	DaBotTwo	16	40019	dungeon.are	sword	85	86	success	(violence)
+1797818987	cmd	DaBotTwo	16	40019	dungeon.are	fighting	80	0	fight	kick		Your kick hits the brown bear.	-	-
+1797818990	got	DaBotTwo	16	40019	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the brown bear
+1797818990	got	DaBotTwo	16	40019	dungeon.are	39827	Fine gloves	armor	16	81664	autoloot	corpse of the brown bear
+1797818990	got	DaBotTwo	16	40019	dungeon.are	39920	a chipped amethyst	treasure	1	1	autoloot	corpse of the brown bear
+1797818990	coin	DaBotTwo	16	40019	dungeon.are	+1	loot	autoloot	corpse of the brown bear	8726213094
+1797818990	coin	DaBotTwo	16	40019	dungeon.are	+28	loot	kick	corpse of the brown bear	8726213122
+1797818990	cmd	DaBotTwo	16	40019	dungeon.are	fighting	80	2	fight	kick		Your kick scratches the brown bear. // The brown bear is DEAD!! // You receive 100 experience points.	-	+
+1797818993	cmd	DaBotTwo	16	40019	dungeon.are	standing	80	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 15 (18/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1800 experience, 0 quest points.	-	+
+1797818994	item	DaBotTwo	16	40019	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797818994	cmd	DaBotTwo	16	40019	dungeon.are	standing	80	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1797818994	cmd	DaBotTwo	16	40019	dungeon.are	standing	83	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797818994	cmd	DaBotTwo	16	40020	dungeon.are	standing	83	0	-	west		A cave of packed snow //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1797818996	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	south		A drift-choked corridor //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797818997	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	kill	foe	Your slash wounds the bear. // Your slash scratches the bear. // Your slash hits the bear.	-	-
+1797819000	cmd	DaBotTwo	16	40021	dungeon.are	fighting	83	0	fight	kick		Your kick injures the bear.	-	-
+1797819001	got	DaBotTwo	16	40021	dungeon.are	39820	a Moth-eaten lance	weapon	16	81664	autoloot	corpse of the bear
+1797819001	coin	DaBotTwo	16	40021	dungeon.are	+1	loot	autoloot	corpse of the bear	8726213123
+1797819001	coin	DaBotTwo	16	40021	dungeon.are	+28	loot	(violence)	corpse of the bear	8726213151
+1797819002	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	kick		You aren't fighting anyone.	-	-
+1797819003	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 15 (19/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1900 experience, 0 quest points.	-	+
+1797819003	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819005	cmd	DaBotTwo	16	40022	dungeon.are	standing	83	0	-	east		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
