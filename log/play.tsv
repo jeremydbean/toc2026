@@ -43557,3 +43557,34 @@
 1797870782	cmd	DaBotTwo	53	40047	dungeon.are	standing	100	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 53 (1/20 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2523 experience, 16 quest points.	-	+
 1797870783	cmd	DaBotTwo	53	40048	dungeon.are	standing	100	0	-	south		A sunken offering pool //   Bright birds scatter from the shadows, shrieking, and settle again.  Roots // as thick as a man have split the floor stones apart.	-	+
 1797870783	cmd	DaBotTwo	53	40048	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ the Treant!	-	-
+1797870786	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ the Treant!	-	-
+1797870788	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES the Treant!	-	-
+1797870791	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS the Treant!	-	-
+1797870794	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** the Treant!	-	-
+1797870797	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds the Treant.	-	-
+1797870800	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike MANGLES the Treant!	-	-
+1797870804	cmd	DaBotTwo	53	40048	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797870807	got	DaBotTwo	53	40048	dungeon.are	39831	Nightcinch, a sash	armor	53	57325224	autoloot	corpse of the Treant
+1797870807	got	DaBotTwo	53	40048	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of the Treant
+1797870807	coin	DaBotTwo	53	40048	dungeon.are	+1	loot	autoloot	corpse of the Treant	9186403972
+1797870807	coin	DaBotTwo	53	40048	dungeon.are	+106	loot	cast	corpse of the Treant	9186404078
+1797870807	cmd	DaBotTwo	53	40048	dungeon.are	fighting	98	2	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS the Treant! // The Treant is DEAD!! // You receive 139 experience points.	-	+
+1797870810	cmd	DaBotTwo	53	40048	dungeon.are	standing	98	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 53 (2/20 cleared), 203 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2662 experience, 16 quest points.	-	+
+1797870810	cmd	DaBotTwo	53	40048	dungeon.are	standing	98	0	-	wear	'nightcinch sash'	You stop using Ironbinding, a belt. // You wear Nightcinch, a sash about your waist.	-	-
+1797870810	cmd	DaBotTwo	53	40048	dungeon.are	standing	100	0	-	recite	sight 'nightcinch sash'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 hit roll. // Nightcinch, a sash	-	+
+1797870813	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=5 secs=900
+1797870816	cmd	DaBotTwo	53	40048	dungeon.are	standing	100	0	-	compare	'nightcinch sash'	Nightcinch, a sash is not something you can wear.	-	-
+1797870816	cmd	DaBotTwo	53	40047	dungeon.are	standing	100	0	-	north		A hall of carved serpents //   Faded paintings show priests feeding something in a pit.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
+1797870818	cmd	DaBotTwo	53	40031	dungeon.are	standing	100	0	-	north		A Healing Room //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1797870819	cmd	DaBotTwo	53	40032	dungeon.are	standing	100	0	-	east		A corridor of loose flagstones //   Water drips everywhere and runs down the steps in little green streams.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  Some	-	+
+1797870821	cmd	DaBotTwo	53	40033	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A moss-slick tunnel //   Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1797870822	got	DaBotTwo	53	40033	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797870822	cmd	DaBotTwo	53	40033	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1797870823	cmd	DaBotTwo	53	40034	dungeon.are	standing	100	0	-	east		A moss-slick tunnel //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1797870824	cmd	DaBotTwo	53	40034	dungeon.are	standing	100	0	-	kill	foe	A champion guardian demon parries your attack. // Your slash MASSACRES a champion guardian demon! // Your slash grazes a champion guardian demon.	-	-
+1797870827	cmd	DaBotTwo	53	40034	dungeon.are	fighting	100	0	fight	headsman		A champion guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797870829	cmd	DaBotTwo	53	40034	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a champion guardian demon!	-	-
+1797870835	cmd	DaBotTwo	53	40034	dungeon.are	fighting	100	0	fight	warcry		You loose a terrible war cry! // Your blood rises with the war cry!	-	-
+1797870837	cmd	DaBotTwo	53	40034	dungeon.are	fighting	91	1	fight	kick		Your kick devastates a champion guardian demon!	-	-
+1797870840	cmd	DaBotTwo	53	40034	dungeon.are	fighting	92	0	fight	headsman		A champion guardian demon is not weak enough yet for the headsman's blow.	-	-
+1797870842	cmd	DaBotTwo	53	40034	dungeon.are	fighting	92	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
