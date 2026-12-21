@@ -52611,3 +52611,20 @@
 1797887898	cmd	DaBotTwo	28	40206	dungeon.are	standing	89	0	-	cast	'icicle' foe	Your icicle DISMEMBERS the goblin chief!	-	-
 1797887901	cmd	DaBotTwo	28	40206	dungeon.are	fighting	88	0	fight	cast	'icicle'	Your icicle DISMEMBERS the goblin chief!	-	-
 1797887904	cmd	DaBotTwo	28	40206	dungeon.are	fighting	89	0	fight	cast	'icicle'	Your icicle wounds the goblin chief.	-	-
+1797887906	level	DaBotTwo	29	40206	dungeon.are	28	29	W	2	58008	973	(violence)
+1797887906	coin	DaBotTwo	29	40206	dungeon.are	+1	loot	autoloot	corpse of the goblin chief	9419834811
+1797887906	coin	DaBotTwo	29	40206	dungeon.are	+50	loot	(violence)	corpse of the goblin chief	9419834861
+1797887907	cmd	DaBotTwo	29	40206	dungeon.are	standing	87	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (17/23 cleared), 223 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887907	cmd	DaBotTwo	29	40206	dungeon.are	fighting	87	0	fight	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797887907	cmd	DaBotTwo	29	40206	dungeon.are	fighting	87	0	fight	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  water burst         78%  cancellation        78%   // cause critical      78%  cause light         78%  cause serious       78%  	-	+
+1797887908	cmd	DaBotTwo	29	40206	dungeon.are	fighting	87	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ the giant!	-	-
+1797887910	cmd	DaBotTwo	29	40206	dungeon.are	fighting	87	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797887913	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=18 secs=900
+1797887913	got	DaBotTwo	29	40206	dungeon.are	39837	a healing draught	potion	29	148016	autoloot	corpse of the giant
+1797887913	coin	DaBotTwo	29	40206	dungeon.are	+1	loot	autoloot	corpse of the giant	9419834862
+1797887913	coin	DaBotTwo	29	40206	dungeon.are	+52	loot	cast	corpse of the giant	9419834914
+1797887913	cmd	DaBotTwo	29	40206	dungeon.are	fighting	88	1	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> the giant! // The giant is DEAD!! // You receive 100 experience points.	-	+
+1797887916	cmd	DaBotTwo	29	40206	dungeon.are	standing	88	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (18/23 cleared), 223 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887917	cmd	DaBotTwo	29	40207	dungeon.are	standing	88	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1797887917	cmd	DaBotTwo	29	40208	dungeon.are	standing	88	0	-	east		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
+1797887918	cmd	DaBotTwo	29	40208	dungeon.are	standing	88	0	-	cast	'icicle' foe	Your icicle maims the troll!	-	-
