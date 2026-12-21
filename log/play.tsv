@@ -46453,3 +46453,65 @@
 1797878357	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
 1797878357	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
 1797878358	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878358	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878359	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878359	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878360	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878360	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878361	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878361	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878362	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878362	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878363	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878363	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878364	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878364	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878365	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878366	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878366	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	time		It is 3 o'clock pm, Day of Thunder, 24th the Month of the Spring. // TOC started up at Sun Dec 20 15:48:32 2026 // The system time is Mon Dec 21 18:39:26 2026	-	+
+1797878367	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878367	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878367	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878368	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878368	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878369	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878369	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878370	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878370	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878371	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878371	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797878372	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797878372	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797878372	state	DaBotTwo	6	30401	hyrule.are	lvl=6 hp=85/85 mana=190/190 mv=126/140 align=-1000 exp=12249 coin=9405010890 bank=0 qp=5155 prac=5 train=5 stash=2/50 remorts=2
+1797878372	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   76 hours | Sex:         Male | Guild:      Cleric | // | Age:      20 years | Race:       Human | Castle:       None |	-	+
+1797878373	area	DaBotTwo	6	4207	dresden_xmas.are	hyrule.are	dresden_xmas.are	190	goto
+1797878373	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	goto	4207	Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797878375	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	remove	all	You stop using a jaunty felt elf hat. // You stop using a sub issue sword. // You stop using a scroll of recall.	-	-
+1797878375	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	0	-	salvage	legendary all	Only a jeweler breaks pieces down: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1797878375	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	35	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797878375	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	31	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797878376	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797878376	level	DaBotTwo	2	4207	dresden_xmas.are	1	2	W	2	2000	216	advance
+1797878376	level	DaBotTwo	3	4207	dresden_xmas.are	2	3	W	2	2000	0	advance
+1797878376	level	DaBotTwo	4	4207	dresden_xmas.are	3	4	W	2	2000	0	advance
+1797878376	level	DaBotTwo	5	4207	dresden_xmas.are	4	5	W	2	2000	0	advance
+1797878376	level	DaBotTwo	6	4207	dresden_xmas.are	5	6	W	2	2000	0	advance
+1797878376	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	100	40	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 13/33 hp, 22/122 m, 8/108 end 2/2 prac.	-	+
+1797878376	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	31	-	set	char DaBotTwo str 18	Your Strength is now 18.	-	-
+1797878376	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	31	-	set	char DaBotTwo int 15	Your Inteligence is now 15.	-	-
+1797878377	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	32	-	set	char DaBotTwo wis 15	Your Wisdom is now 15.	-	-
+1797878377	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	30	-	set	char DaBotTwo dex 15	Your Dexterity is now 15.	-	-
+1797878377	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	33	-	set	char DaBotTwo con 18	Your Constitution is now 18.	-	-
+1797878377	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (103 cleared).	-	-
+1797878378	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (103 skills).	-	-
+1797878378	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	30	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797878378	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	30	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797878378	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	32	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797878379	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	spells		Level  3: cause light          20 mana  cure light           20 mana   // Level  5: detect magic         33 mana   // Level  6: continual light      50 mana  	-	+
+1797878379	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	practice		cause light         73%  continual light     73%  cure light          73%   // detect magic        73%  axe                 73%  dagger              73%   // flail               73%  mace                73%  polearm             73%  	-	+
+1797878379	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	remove	all		-	-
+1797878379	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	salvage	legendary all	Only a jeweler breaks pieces down: Mirabel Ashgrove, in the Dungeon Warden's hall.	-	-
+1797878380	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic weapon warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878380	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic shield warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878380	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic head warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
+1797878380	cmd	DaBotTwo	6	4207	dresden_xmas.are	standing	23	0	-	dungeon	loot 6 magic body warrior	DUNGEON [STATUS], START [HARD|NIGHTMARE <tier>], JOIN <leader>, LEAVE, RETURN, SHRINE, PORTAL, TOP or CHALLENGE.  HELP DUNGEON.	-	-
