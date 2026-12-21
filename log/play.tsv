@@ -56309,3 +56309,28 @@
 1797895330	coin	DaBotTwo	18	30444	hyrule.are	+20000	loot	autoloot	corpse of a keese	9481961365
 1797895330	coin	DaBotTwo	18	30444	hyrule.are	+28	loot	(violence)	corpse of a keese	9481961393
 1797895332	cmd	DaBotTwo	18	30444	hyrule.are	standing	68	0	-	cast	'cause serious'	Cast the spell on whom?	-	-
+1797895332	cmd	DaBotTwo	18	30444	hyrule.are	standing	68	0	-	cast	'cause serious'	Cast the spell on whom?	-	-
+1797895332	cmd	DaBotTwo	18	30449	hyrule.are	standing	68	0	-	north		The shutter opens now that the chamber is clear. // Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the	-	+
+1797895332	cmd	DaBotTwo	18	30449	hyrule.are	standing	68	0	-	north		The door is closed.	-	-
+1797895333	cmd	DaBotTwo	18	30449	hyrule.are	standing	68	0	-	cast	'cause serious' manhandla	You lost your concentration. // You parry Manhandla's attack.	-	-
+1797895336	cmd	DaBotTwo	18	30449	hyrule.are	fighting	68	0	fight	cast	'cause serious'	Your spell injures Manhandla.	-	-
+1797895338	cmd	DaBotTwo	18	30449	hyrule.are	fighting	57	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797895341	cmd	DaBotTwo	18	30449	hyrule.are	fighting	47	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895344	cmd	DaBotTwo	18	30449	hyrule.are	fighting	49	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895346	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797895347	cmd	DaBotTwo	18	30449	hyrule.are	fighting	56	0	fight	cast	'cause serious'	Your spell grazes Manhandla.	-	-
+1797895348	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [18 Human   W/C   ] DaBotTwo is da' dungeon testing bot. [*AFK*] // Players found: 2	-	-
+1797895349	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	0	-	wake		You are already standing.	-	-
+1797895350	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1474/1494 mana=1739/2825 mv=356/1083 align=977 exp=252749 coin=362794214 bank=34885610368 qp=4364 prac=29 train=76 stash=93/350 remorts=3
+1797895350	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797895350	cmd	DaBotTwo	18	30449	hyrule.are	fighting	54	0	fight	cast	'cause serious'	Your spell scratches Manhandla.	-	-
+1797895353	cmd	DaBotTwo	18	30449	hyrule.are	fighting	51	0	fight	cast	'cause serious'	Your spell hits Manhandla.	-	-
+1797895356	cmd	DaBotTwo	18	30449	hyrule.are	fighting	47	0	fight	cast	'cure critical'	You feel better!	-	-
+1797895356	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25039	The Amulet of Soulcrusher	59	froboz.are	17
+1797895356	cmd	Alaric	57	2497	dresden_xmas.are	standing	98	26	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Ah, a brave soul! Well met, Alaric.' // Questor Thews tells you 'A prized artifact - The Amulet of Soulcrusher - has gone missing!'	-	+
+1797895357	skill	DaBotTwo	18	30449	hyrule.are	spear	79	80	success	(violence)
+1797895359	cmd	DaBotTwo	18	30449	hyrule.are	fighting	54	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797895361	rare-seen	Alaric	57	2401	dresden_xmas.are	hermie	98	1126	arrive
+1797895361	cmd	Alaric	57	2401	dresden_xmas.are	standing	98	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797895362	rare-passed	Alaric	57	2405	dresden_xmas.are	hermie	98	1126	1	left
+1797895362	cmd	Alaric	57	2405	dresden_xmas.are	standing	98	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
