@@ -48483,3 +48483,35 @@
 1797880042	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
 1797880043	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
 1797880043	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797880044	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797880046	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797880047	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797880047	got	DaBotTwo	11	30209	hyrule.are	30276	a Power Bracelet	armor	30	50000000	load	-
+1797880047	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	load	obj 30276	You create a Power Bracelet.	-	-
+1797880049	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	You push a movable warp stone. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797880049	cmd	DaBotTwo	11	30722	hyrule.are	standing	100	0	-	down		The Southern Warp Gallery //   Fresh-turned earth from beneath the great stone has spilled down onto the // first steps of this gallery. It is long and plain, built of dressed grey	-	+
+1797880050	cmd	DaBotTwo	11	30309	hyrule.are	standing	100	0	-	enter	western	You enter the western warp road // Your stomach flip flops. Everything goes black for a moment. // The Heavy Boulder	-	+
+1797880051	cmd	DaBotTwo	11	30293	hyrule.are	standing	100	0	-	south		Lake Hylia, North Shore //   Green grass runs down to the lake's northern shore, where small waves lap // at a strip of pebbles. Spat stones lie scattered on the turf. A low rock	-	+
+1797880052	cmd	DaBotTwo	11	30277	hyrule.are	standing	100	0	-	south		The Armos Shore //   A row of stone soldiers stands on a grassy rise above the lake, shields set // and faces blank. One statue stands slightly apart from the others, its base	-	+
+1797880053	cmd	DaBotTwo	11	30261	hyrule.are	standing	100	0	-	south		Wooded Crossroads //   Four forest paths meet in a small trampled clearing ringed by stout trees. // Broken spearheads and torn bits of blue hide lie in the leaf litter. A	-	+
+1797880054	cmd	DaBotTwo	11	30260	hyrule.are	standing	100	0	-	west		The Eastern Dock //   A weathered wooden dock juts out from the grassy bank over open water, its // planks bleached grey and its posts green with weed. Water stretches away	-	+
+1797880055	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	north		The Moon Gate //   A stone entrance stands near the water's edge, its doorway crowned with a // carved crescent moon and its steps worn smooth by the lake's damp. Air	-	+
+1797880056	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797880058	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797880060	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	down		A seal shaped like the Triforce bars the way into the Moon. It opens // only for one who carries the first Triforce piece, from Level 1: The // Eagle.  Hyrule's dungeons are done in order.	-	-
+1797880060	got	DaBotTwo	11	30276	hyrule.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1797880060	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1797880062	cmd	DaBotTwo	11	30418	hyrule.are	standing	100	0	-	down		Level 2: Crescent Gate //   Pale blue stone surrounds this entrance hall, its walls carved with // crescent moons worn soft by time and a pair of stone dragons crouched	-	+
+1797880064	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Level 2: Blue Antechamber //   Stone blocks stand in two short rows across this chamber, and the blue // walls sweat a faint chill. Shed scales gleam between the floor tiles like	-	+
+1797880065	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1797880066	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1797880067	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'acid blast' goriya	You don't know any spells of that name.	-	-
+1797880069	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'vortex' goriya	You don't know any spells of that name.	-	-
+1797880071	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'geyser' goriya	You don't know any spells of that name.	-	-
+1797880073	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'shocking grasp' goriya	You don't know any spells of that name.	-	-
+1797880075	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'shield'	You don't know any spells of that name.	-	-
+1797880076	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'stone skin'	You don't know any spells of that name.	-	-
+1797880078	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'giant strength'	You don't know any spells of that name.	-	-
+1797880079	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'burning hands' goriya	Your not skilled enough yet, best go practice some more.	-	-
+1797880081	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'harm' goriya	You don't know any spells of that name.	-	-
+1797880083	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'dust devil' goriya	You don't know any spells of that name.	-	-
