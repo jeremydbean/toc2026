@@ -37789,3 +37789,23 @@
 1797849895	cmd	DaBotTwo	47	40035	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell hits A Death Knight.	-	-
 1797849898	cmd	DaBotTwo	47	40035	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell wounds A Death Knight.	-	-
 1797849901	cmd	DaBotTwo	47	40035	dungeon.are	fighting	92	0	fight	cast	'cause serious'	Your spell wounds A Death Knight.	-	-
+1797849904	cmd	DaBotTwo	47	40035	dungeon.are	fighting	93	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797849907	skill	DaBotTwo	47	40035	dungeon.are	cause serious	79	80	success	cast
+1797849907	cmd	DaBotTwo	47	40035	dungeon.are	fighting	93	0	fight	cast	'cause serious'	Your spell hits A Death Knight. // You have become better at cause serious!	-	-
+1797849908	coin	DaBotTwo	47	40035	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	8835315802
+1797849908	coin	DaBotTwo	47	40035	dungeon.are	+90	loot	(violence)	corpse of A Death Knight	8835315892
+1797849910	cmd	DaBotTwo	47	40035	dungeon.are	standing	93	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (5/26 cleared), 216 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797849911	cmd	DaBotTwo	47	40035	dungeon.are	standing	93	0	-	kill	foe	The Great Red Dragon parries your attack. // Your slash injures the Great Red Dragon. // Your slash injures the Great Red Dragon.	-	-
+1797849913	cmd	DaBotTwo	47	40035	dungeon.are	fighting	91	0	fight	cast	'cause serious'	Your spell decimates the Great Red Dragon!	-	-
+1797849916	cmd	DaBotTwo	47	40035	dungeon.are	fighting	90	0	fight	cast	'cause serious'	Your spell maims the Great Red Dragon!	-	-
+1797849919	cmd	DaBotTwo	47	40035	dungeon.are	fighting	90	0	fight	cast	'cause serious'	Your spell grazes the Great Red Dragon.	-	-
+1797849922	cmd	DaBotTwo	47	40035	dungeon.are	fighting	88	0	fight	cast	'cause serious'	Your spell mauls the Great Red Dragon.	-	-
+1797849923	level	DaBotTwo	48	40035	dungeon.are	47	48	W	2	96061	2475	(violence)
+1797849923	coin	DaBotTwo	48	40035	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	8835315893
+1797849923	coin	DaBotTwo	48	40035	dungeon.are	+88	loot	(violence)	corpse of the Great Red Dragon	8835315981
+1797849925	cmd	DaBotTwo	48	40035	dungeon.are	standing	87	0	-	dungeon		The Cinder Halls, floor 2 of 4 at level 47 (6/26 cleared), 216 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1797849925	cmd	DaBotTwo	48	40035	dungeon.are	standing	87	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797849925	cmd	DaBotTwo	48	40035	dungeon.are	standing	87	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      79%   // cause light         79%  cause serious       80%  cure critical       75%  	-	+
+1797849926	cmd	DaBotTwo	48	40043	dungeon.are	standing	87	0	-	north		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.  Vents in the	-	+
+1797849926	cmd	DaBotTwo	48	40043	dungeon.are	standing	87	0	-	north		Alas, you cannot go that way.	-	-
+1797849927	cmd	DaBotTwo	48	40043	dungeon.are	standing	87	0	-	cast	'flamestrike' foe	Your flamestrike MANGLES An ominous mummy!	-	-
