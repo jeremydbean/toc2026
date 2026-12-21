@@ -58283,3 +58283,30 @@
 1797818784	cmd	DaBotTwo	15	40000	dungeon.are	standing	96	12	-	dungeon	start	Found for you: Moth-eaten leggings. // Not an upgrade: -10% damage per round over Grim greaves of Draga. // Found for you: a Fine belt.	-	+
 1797818787	cmd	DaBotTwo	15	40000	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797818789	cmd	DaBotTwo	15	40000	dungeon.are	standing	96	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797818791	cmd	DaBotTwo	15	40001	dungeon.are	standing	96	0	-	north		A frost-touched shrine //   Your breath smokes in the air and freezes on your collar.  Every sound is // muffled, as if the cold swallows it.  A shrine of pale stone glows	-	+
+1797818792	cmd	DaBotTwo	15	40001	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1797818793	cmd	DaBotTwo	15	40001	dungeon.are	standing	96	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797818794	cmd	DaBotTwo	15	40001	dungeon.are	standing	96	0	-	kill	foe	Your slash hits the ferocious warg. // Your slash hits the ferocious warg. // Your slash scratches the ferocious warg.	-	-
+1797818796	cmd	DaBotTwo	15	40001	dungeon.are	fighting	96	0	fight	kick		Your kick scratches the ferocious warg.	-	-
+1797818799	cmd	DaBotTwo	15	40001	dungeon.are	fighting	96	0	fight	kick		Your kick scratches the ferocious warg.	-	-
+1797818800	got	DaBotTwo	15	40001	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of the ferocious warg
+1797818800	coin	DaBotTwo	15	40001	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	8726212649
+1797818800	coin	DaBotTwo	15	40001	dungeon.are	+22	loot	(violence)	corpse of the ferocious warg	8726212671
+1797818802	cmd	DaBotTwo	15	40001	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a glaze wolf.	-	-
+1797818805	cmd	DaBotTwo	15	40001	dungeon.are	fighting	93	0	fight	kick		Your kick grazes a glaze wolf.	-	-
+1797818808	cmd	DaBotTwo	15	40001	dungeon.are	fighting	93	0	fight	kick		Your kick scratches a glaze wolf.	-	-
+1797818810	cmd	DaBotTwo	15	40001	dungeon.are	fighting	91	0	fight	kick		Your kick grazes a glaze wolf.	-	-
+1797818813	cmd	DaBotTwo	15	40001	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a glaze wolf.	-	-
+1797818815	got	DaBotTwo	15	40001	dungeon.are	39820	a shortsword of Valhalla	weapon	15	153120	autoloot	corpse of a glaze wolf
+1797818815	got	DaBotTwo	15	40001	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of a glaze wolf
+1797818815	coin	DaBotTwo	15	40001	dungeon.are	+1	loot	autoloot	corpse of a glaze wolf	8726212672
+1797818815	coin	DaBotTwo	15	40001	dungeon.are	+30	loot	(violence)	corpse of a glaze wolf	8726212702
+1797818816	cmd	DaBotTwo	15	40001	dungeon.are	standing	89	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 15 (2/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1797818817	cmd	DaBotTwo	15	40001	dungeon.are	standing	89	0	-	wear	'shortsword valhalla'	You stop using a sub issue sword. // You wield a shortsword of Valhalla. // You are skilled with a shortsword of Valhalla.	-	-
+1797818817	cmd	DaBotTwo	15	40002	dungeon.are	standing	89	0	-	east		A cave of black ice //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1797818817	cmd	DaBotTwo	15	40002	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797818818	cmd	DaBotTwo	15	40002	dungeon.are	standing	89	0	-	kill	foe	Your slash scratches an undead giant. // Your slash grazes an undead giant. // Your slash grazes an undead giant.	-	+
+1797818821	cmd	DaBotTwo	15	40002	dungeon.are	fighting	90	0	fight	kick		Your kick scratches an undead giant.	-	-
+1797818824	coin	DaBotTwo	15	40002	dungeon.are	+1	loot	autoloot	corpse of an undead giant	8726212703
+1797818824	coin	DaBotTwo	15	40002	dungeon.are	+24	loot	kick	corpse of an undead giant	8726212727
+1797818824	cmd	DaBotTwo	15	40002	dungeon.are	fighting	89	1	fight	kick		Your kick grazes an undead giant. // An undead giant is DEAD!! // You receive 100 experience points.	-	+
