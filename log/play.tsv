@@ -55859,3 +55859,18 @@
 1797814847	cmd	DaBotTwo	7	40033	dungeon.are	standing	97	0	-	shove	foe east	You must learn this skill to use it.	-	-
 1797814848	cmd	DaBotTwo	7	40033	dungeon.are	standing	97	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
 1797814848	cmd	DaBotTwo	7	40033	dungeon.are	fighting	97	0	fight	kick		Your kick misses the troll.	-	-
+1797814851	coin	DaBotTwo	7	40033	dungeon.are	+1	loot	autoloot	corpse of the troll	8723302377
+1797814851	coin	DaBotTwo	7	40033	dungeon.are	+6	loot	(violence)	corpse of the troll	8723302383
+1797814851	cmd	DaBotTwo	7	40033	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1797814851	cmd	DaBotTwo	7	40033	dungeon.are	standing	97	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (3/18 cleared), 236 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814852	coin	DaBotTwo	7	40033	dungeon.are	+1	loot	autoloot	corpse of A drow cleric	8723302384
+1797814852	coin	DaBotTwo	7	40033	dungeon.are	+6	loot	kill	corpse of A drow cleric	8723302390
+1797814852	cmd	DaBotTwo	7	40033	dungeon.are	standing	97	2	-	kill	foe	Your slash grazes A drow cleric. // Your slash scratches A drow cleric. // Your slash grazes A drow cleric.	-	+
+1797814856	cmd	DaBotTwo	7	40041	dungeon.are	standing	97	0	-	north		A damp, spore-filled cavern //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1797814858	cmd	DaBotTwo	7	40052	dungeon.are	standing	97	0	-	north		A forgotten shrine //   The floor is soft and gives underfoot, like walking on a wet sponge.  Pale // threads of fungus web the walls and creak softly when touched.  A shrine	-	+
+1797814859	cmd	DaBotTwo	7	40052	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797814860	got	DaBotTwo	7	40052	dungeon.are	39832	a Plain cuff	armor	7	714	autoloot	corpse of the dwarven miner
+1797814860	coin	DaBotTwo	7	40052	dungeon.are	+1	loot	autoloot	corpse of the dwarven miner	8723302391
+1797814860	coin	DaBotTwo	7	40052	dungeon.are	+4	loot	kill	corpse of the dwarven miner	8723302395
+1797814860	cmd	DaBotTwo	7	40052	dungeon.are	standing	97	2	-	kill	foe	Your slash grazes the dwarven miner. // Your slash scratches the dwarven miner. // Your slash grazes the dwarven miner.	-	+
+1797814865	cmd	DaBotTwo	7	40041	dungeon.are	standing	97	0	-	south		A damp, spore-filled cavern //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
