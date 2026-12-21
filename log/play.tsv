@@ -57121,3 +57121,85 @@
 1797896916	laid	-	0	0	-	1203	herb	50	a head of cabbage	29476	world.are	scatter
 1797896916	laid	-	0	0	-	1204	herb	47	a sprig of saffron	29469	world.are	scatter
 1797896916	laid	-	0	0	-	1205	component	68	a gorgon's horn	5671	tarin.are	scatter
+1797896985	cmd	DaBotTwo	17	30443	hyrule.are	sleeping	87	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797896986	state	DaBotTwo	17	30443	hyrule.are	lvl=17 hp=209/239 mana=596/596 mv=228/228 align=-978 exp=35056 coin=9482120031 bank=0 qp=7097 prac=36 train=20 stash=2/50 remorts=2
+1797896986	cmd	DaBotTwo	17	30443	hyrule.are	sleeping	87	0	-	score		| Name:     DaBotTwo | Level:         17 | Class:     Warrior | // | Played:   82 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797896987	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	916	goto
+1797896987	cmd	DaBotTwo	17	2	limbo_xmas.are	sleeping	87	1	-	goto	2	You can't see anything, you're sleeping!	-	-
+1797896988	level	DaBotTwo	18	2	limbo_xmas.are	17	18	W	2	35056	924	advance
+1797896988	level	DaBotTwo	19	2	limbo_xmas.are	18	19	W	2	35056	0	advance
+1797896988	level	DaBotTwo	20	2	limbo_xmas.are	19	20	W	2	35056	0	advance
+1797896988	level	DaBotTwo	21	2	limbo_xmas.are	20	21	W	2	35056	0	advance
+1797896988	level	DaBotTwo	22	2	limbo_xmas.are	21	22	W	2	35056	0	advance
+1797896988	level	DaBotTwo	23	2	limbo_xmas.are	22	23	W	2	35056	0	advance
+1797896988	level	DaBotTwo	24	2	limbo_xmas.are	23	24	W	2	35056	0	advance
+1797896988	level	DaBotTwo	25	2	limbo_xmas.are	24	25	W	2	35056	0	advance
+1797896988	level	DaBotTwo	26	2	limbo_xmas.are	25	26	W	2	35056	0	advance
+1797896988	level	DaBotTwo	27	2	limbo_xmas.are	26	27	W	2	35056	0	advance
+1797896988	level	DaBotTwo	28	2	limbo_xmas.are	27	28	W	2	35056	0	advance
+1797896988	level	DaBotTwo	29	2	limbo_xmas.are	28	29	W	2	35056	0	advance
+1797896988	level	DaBotTwo	30	2	limbo_xmas.are	29	30	W	2	35056	0	advance
+1797896988	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	35056	0	advance
+1797896988	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	35056	0	advance
+1797896988	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	35056	0	advance
+1797896988	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	35056	0	advance
+1797896988	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	35056	0	advance
+1797896988	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	35056	0	advance
+1797896988	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	35056	0	advance
+1797896988	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	35056	0	advance
+1797896988	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	35056	0	advance
+1797896988	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	35056	0	advance
+1797896988	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	35056	0	advance
+1797896988	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	35056	0	advance
+1797896988	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	35056	0	advance
+1797896988	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	35056	0	advance
+1797896988	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	35056	0	advance
+1797896988	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	35056	0	advance
+1797896988	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	35056	0	advance
+1797896988	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	35056	0	advance
+1797896988	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	35056	0	advance
+1797896988	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	35056	0	advance
+1797896988	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	35056	0	advance
+1797896988	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	35056	0	advance
+1797896988	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	35056	0	advance
+1797896988	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	35056	0	advance
+1797896988	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	35056	0	advance
+1797896988	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	35056	0	advance
+1797896988	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	35056	0	advance
+1797896988	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	35056	0	advance
+1797896988	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	35056	0	advance
+1797896988	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	35056	0	advance
+1797896988	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	35056	0	advance
+1797896988	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	35056	0	advance
+1797896988	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	35056	0	advance
+1797896988	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	35056	0	advance
+1797896988	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	35056	0	advance
+1797896988	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	35056	0	advance
+1797896988	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	35056	0	advance
+1797896988	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	35056	0	advance
+1797896988	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	35056	0	advance
+1797896988	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	35056	0	advance
+1797896988	cmd	DaBotTwo	70	2	limbo_xmas.are	sleeping	87	71	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/251 hp, 32/628 m, 8/236 end 3/39 prac.	-	+
+1797896989	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	remove	all	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896989	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	drop	all	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896989	cmd	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	purge		Room purged.	-	-
+1797896989	cmd	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	26	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797896990	cmd	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	26	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797896990	cmd	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	25	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797896990	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare weapon warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896990	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare shield warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896991	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare head warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896991	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare body warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896991	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare legs warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896991	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare feet warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896992	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare hands warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896992	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare arms warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896992	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare about warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896992	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare waist warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896993	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare wrist warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896993	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	22	0	-	dungeon	loot 17 rare wrist warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896993	laid	-	0	0	-	1206	herb	43	a sprig of hyssop	8306	marsh.are	scatter
+1797896993	laid	-	0	0	-	1207	herb	37	a sprig of catnip	8313	marsh.are	scatter
+1797896993	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	34	0	-	dungeon	loot 17 rare finger warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896993	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	34	0	-	dungeon	loot 17 rare finger warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1797896994	refused	DaBotTwo	70	2	limbo_xmas.are	sleeping	34	0	-	dungeon	loot 17 rare neck warrior	In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
