@@ -49949,3 +49949,23 @@
 1797882182	cmd	DaBotTwo	19	40052	dungeon.are	fighting	92	1	fight	kick		Your kick scratches the giant. // The giant is DEAD!! // You receive 100 experience points.	-	+
 1797882185	cmd	DaBotTwo	19	40052	dungeon.are	standing	92	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (18/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3322 experience, 99 quest points.	-	+
 1797882185	cmd	DaBotTwo	19	40053	dungeon.are	standing	92	0	-	east		A cave of black ice //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1797882185	cmd	DaBotTwo	19	40053	dungeon.are	standing	92	0	-	east		Alas, you cannot go that way.	-	-
+1797882186	cmd	DaBotTwo	19	40053	dungeon.are	standing	92	0	-	kill	foe	Your slash mauls the giant. // The giant parries your attack. // Your slash misses the giant.	-	-
+1797882189	cmd	DaBotTwo	19	40053	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the giant.	-	-
+1797882192	cmd	DaBotTwo	19	40053	dungeon.are	fighting	91	0	fight	kick		Your kick grazes the giant.	-	-
+1797882195	cmd	DaBotTwo	19	40053	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the giant.	-	-
+1797882196	coin	DaBotTwo	19	40053	dungeon.are	+1	loot	autoloot	corpse of the giant	9406326716
+1797882196	coin	DaBotTwo	19	40053	dungeon.are	+36	loot	(violence)	corpse of the giant	9406326752
+1797882198	cmd	DaBotTwo	19	40053	dungeon.are	standing	91	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (19/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3422 experience, 99 quest points.	-	+
+1797882198	cmd	DaBotTwo	19	40054	dungeon.are	standing	91	0	-	south		A drift-choked corridor //   Snow has drifted in through cracks above and lies knee deep.  Blue light // seeps through the ice from somewhere far above.	-	+
+1797882198	cmd	DaBotTwo	19	40054	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1797882199	cmd	DaBotTwo	19	40054	dungeon.are	standing	91	0	-	kill	foe	Your slash scratches an undead giant. // Your slash wounds an undead giant. // Your slash scratches an undead giant.	-	-
+1797882202	cmd	DaBotTwo	19	40054	dungeon.are	fighting	92	0	fight	kick		Your kick scratches an undead giant.	-	-
+1797882202	coin	DaBotTwo	19	40054	dungeon.are	+1	loot	autoloot	corpse of an undead giant	9406326753
+1797882202	coin	DaBotTwo	19	40054	dungeon.are	+28	loot	(violence)	corpse of an undead giant	9406326781
+1797882205	cmd	DaBotTwo	19	40054	dungeon.are	standing	93	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (20/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3522 experience, 99 quest points.	-	+
+1797882205	cmd	DaBotTwo	19	40055	dungeon.are	standing	93	0	-	west		A frozen stair going down //   Somewhere ice cracks with a sound like a breaking bone.  Icicles as long // as spears hang from the ceiling.  Steps cut into the ice spiral down into	-	+
+1797882205	cmd	DaBotTwo	19	40055	dungeon.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
+1797882206	cmd	DaBotTwo	19	40055	dungeon.are	standing	93	0	-	kill	foe	Your slash misses Gunnhild Shield of the Deep. // Gunnhild Shield of the Deep dodges your attack. // Gunnhild Shield of the Deep dodges your attack.	-	-
+1797882209	cmd	DaBotTwo	19	40055	dungeon.are	fighting	91	0	fight	kick		Your kick grazes Gunnhild Shield of the Deep.	-	-
+1797882212	cmd	DaBotTwo	19	40055	dungeon.are	fighting	91	0	fight	cast	'cause light'	Your spell scratches Gunnhild Shield of the Deep.	-	-
