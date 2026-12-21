@@ -42199,3 +42199,19 @@
 1797866036	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS The Master Assassin!	-	-
 1797866042	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	warcry		You can use war cry again in 5m 39s.	-	-
 1797866043	cmd	DaBotTwo	52	40032	dungeon.are	fighting	100	0	fight	kick		Your kick scratches The Master Assassin.	-	-
+1797866046	cmd	DaBotTwo	52	40032	dungeon.are	fighting	98	0	fight	headsman		The Master Assassin is not weak enough yet for the headsman's blow.	-	-
+1797866049	cmd	DaBotTwo	52	40032	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash hits The Master Assassin.	-	-
+1797866055	cmd	DaBotTwo	52	40032	dungeon.are	fighting	99	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797866057	cmd	DaBotTwo	52	40032	dungeon.are	fighting	98	0	fight	kick		Your kick maims The Master Assassin!	-	-
+1797866060	coin	DaBotTwo	52	40032	dungeon.are	+1	loot	autoloot	corpse of The Master Assassin	9023758313
+1797866060	coin	DaBotTwo	52	40032	dungeon.are	+102	loot	(violence)	corpse of The Master Assassin	9023758415
+1797866060	cmd	DaBotTwo	52	40032	dungeon.are	standing	98	0	-	headsman		Headsman's blow on whom?	-	-
+1797866060	cmd	DaBotTwo	52	40032	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 52 (1/17 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1151 experience, 16 quest points.	-	+
+1797866061	cmd	DaBotTwo	52	40033	dungeon.are	standing	98	0	-	south		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1797866062	cmd	DaBotTwo	52	40033	dungeon.are	standing	98	0	-	kill	foe	An Assassin dodges your attack. // Your slash *** DEVASTATES *** An Assassin! // Your slash injures An Assassin.	-	-
+1797866063	skill	DaBotTwo	52	40033	dungeon.are	dodge	82	83	success	(violence)
+1797866065	cmd	DaBotTwo	52	40033	dungeon.are	fighting	99	0	fight	sweep		You sweep your weapon round at every foe! // An Assassin dodges your attack.	-	-
+1797866071	cmd	DaBotTwo	52	40033	dungeon.are	fighting	97	0	fight	kick		Your kick scratches An Assassin.	-	-
+1797866074	cmd	DaBotTwo	52	40033	dungeon.are	fighting	97	0	fight	warcry		You can use war cry again in 5m 07s.	-	-
+1797866074	cmd	DaBotTwo	52	40033	dungeon.are	fighting	97	0	fight	headsman		An Assassin is not weak enough yet for the headsman's blow.	-	-
+1797866076	cmd	DaBotTwo	52	40033	dungeon.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses An Assassin.	-	-
