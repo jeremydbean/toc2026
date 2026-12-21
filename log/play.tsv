@@ -55628,3 +55628,40 @@
 1797814563	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	100	0	-	east		Courtyard. //   You are in an open courtyard made of packed dirt.  There are a number of doors // leading from the courtyard and there is a well to the east.  To the north is	-	+
 1797814564	cmd	DaBotTwo	6	4602	dresden_xmas.are	standing	100	0	-	south		Courtyard. //   You are in an open courtyard made of packed dirt.  There are a number of doors // leading from the courtyard and there is a well in the northeast corner.	-	+
 1797814565	cmd	DaBotTwo	6	4601	dresden_xmas.are	standing	100	0	-	south		Entrance to the Temple of Breas. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797814566	cmd	DaBotTwo	6	2437	dresden_xmas.are	standing	100	0	-	south		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797814568	cmd	DaBotTwo	6	2436	dresden_xmas.are	standing	100	0	-	east		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797814569	cmd	DaBotTwo	6	2435	dresden_xmas.are	standing	100	0	-	east		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797814570	cmd	DaBotTwo	6	2434	dresden_xmas.are	standing	100	0	-	east		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1797814571	cmd	DaBotTwo	6	2433	dresden_xmas.are	standing	100	0	-	east		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1797814573	cmd	DaBotTwo	6	2405	dresden_xmas.are	standing	100	0	-	east		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1797814574	cmd	DaBotTwo	6	2401	dresden_xmas.are	standing	100	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1797814575	cmd	DaBotTwo	6	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797814576	area	DaBotTwo	6	39800	dungeon.are	dresden_xmas.are	dungeon.are	91	east
+1797814576	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797814578	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1372 (29 of the 300 a day allows earned today).  Boun	-	+
+1797814579	cmd	DaBotTwo	6	40000	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Keen pendant of the Ox. // Upgrade: +7% damage per round over an empty slot. // Hollis Vane unlocks the grille.  "Gardens of Rot," he says.	-	+
+1797814579	cmd	DaBotTwo	6	40000	dungeon.are	standing	100	0	-	wear	'keen pendant ox'	You do not have that item.	-	-
+1797814582	cmd	DaBotTwo	6	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797814583	cmd	DaBotTwo	6	40004	dungeon.are	standing	100	0	-	east		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // The floor is soft and gives underfoot, like walking on a wet sponge.  This	-	+
+1797814584	cmd	DaBotTwo	6	40004	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797814585	cmd	DaBotTwo	6	40008	dungeon.are	standing	100	0	-	east		A sunken mushroom grove //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797814587	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	east		A tunnel furred with mould //   The floor is soft and gives underfoot, like walking on a wet sponge. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1797814588	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797814588	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	kill	foe	Your slash scratches the mushroom man. // Your slash misses the mushroom man. // Your slash scratches the mushroom man.	-	-
+1797814591	cmd	DaBotTwo	6	40009	dungeon.are	fighting	100	0	fight	kick		Your kick misses the mushroom man.	-	-
+1797814592	got	DaBotTwo	6	40009	dungeon.are	39830	a Plain cloak	armor	6	612	autoloot	corpse of the mushroom man
+1797814592	coin	DaBotTwo	6	40009	dungeon.are	+1	loot	autoloot	corpse of the mushroom man	8724050500
+1797814592	coin	DaBotTwo	6	40009	dungeon.are	+6	loot	(violence)	corpse of the mushroom man	8724050506
+1797814594	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797814594	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	spells		Level  3: cause light          20 mana  cure light           20 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cause serious       n/a      cure serious        n/a      	-	+
+1797814594	state	DaBotTwo	6	40009	dungeon.are	lvl=6 hp=442/442 mana=559/559 mv=351/424 align=-796 exp=12387 coin=8724050506 bank=0 qp=4319 prac=5 train=0 stash=2/50 remorts=2
+1797814594	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          6 | Class:     Warrior | // | Played:   59 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797814594	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
+1797814595	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 6 (1/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797814595	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 6 (1/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797814595	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	wear	'plain cloak'	You wear a Plain cloak about your body.	-	-
+1797814595	cmd	DaBotTwo	6	40009	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797814596	cmd	DaBotTwo	6	40008	dungeon.are	standing	100	0	-	west		A sunken mushroom grove //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1797814597	cmd	DaBotTwo	6	40004	dungeon.are	standing	100	0	-	west		A Healing Room //   Puffballs the size of barrels lean against each other, ready to burst. // The floor is soft and gives underfoot, like walking on a wet sponge.  This	-	+
+1797814598	cmd	DaBotTwo	6	40004	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797814599	cmd	DaBotTwo	6	40000	dungeon.are	standing	100	0	-	west		The foot of the root stair //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
