@@ -35409,3 +35409,12 @@
 1797841410	cmd	DaBotTwo	41	2402	dresden_xmas.are	standing	100	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1797841411	cmd	DaBotTwo	41	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1797841413	cmd	DaBotTwo	41	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1797841414	area	DaBotTwo	41	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1797841414	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1797841415	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 8550/5000 quest points (100%). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1797841416	cmd	DaBotTwo	41	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: Ravenbrace sleeves. // About the same as sleeves of the Oak (+1 hidden). // Found for you: a Keen cape.	-	+
+1797841419	cmd	DaBotTwo	41	40000	dungeon.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797841424	cmd	DaBotTwo	41	40000	dungeon.are	standing	100	0	-	look		The foot of the stair //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.  The	-	+
+1797841424	cmd	DaBotTwo	41	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1797841424	cmd	DaBotTwo	41	40000	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797841425	cmd	DaBotTwo	41	40000	dungeon.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
