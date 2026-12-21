@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797860323
+LogO 1797860374
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 259101
+Plyd 259152
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,12 +70,12 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 158 793 51
-MeleeRatio 1414 793
+SkillDamage 149 794 51
+MeleeRatio 1412 794
 Scro 22
 Room 39800
-Dungeon 182 1797858123 20808 54 577
-DRenown 1614 1614 0 20808 241 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
+Dungeon 182 1797858123 20808 76 577
+DRenown 1618 1618 0 20808 245 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 5
 DMastery frost 4
@@ -86,10 +86,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  1232 1232 1157 2940 784 784
+HMV  1231 1231 746 2940 784 784
 NewGold 8347
 NewPlat 8931
-NewCopp 3438
+NewCopp 3542
 NewSilv 28
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3709
+AchKills 3710
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -179,7 +179,7 @@ Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 51
 AchCount dungeon-runs 48
-AchCount dungeon-floors 126
+AchCount dungeon-floors 127
 AchCount dungeon-bosses 48
 AchCount dungeon-epics 8
 AchCount dungeon-legendaries 3
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797860323
+LastOut  1797860374
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -200,8 +200,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4718
-Exp  111357
+QuestPnts 4740
+Exp  111674
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -235,13 +235,13 @@ Prac 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -11
+Save  -8
 Alig  -1000
-Hit   12
-Dam   39
+Hit   15
+Dam   40
 ACs 40 40 40 40
 Attr 21 13 13 14 18 8
-AMod 11 10 10 4 10 0
+AMod 9 10 10 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -328,10 +328,10 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  36   1  -6  24          0          0
-AffD 'bless'  33   1   6  18          0          0
-AffD 'haste'  14  14   3   2    2097152          0
-AffD 'sanctuary'   0  14   0   0        128          0
+AffD 'bless'  36   0  -6  24          0          0
+AffD 'bless'  32   0   6  18          0          0
+AffD 'haste'  13  13   3   2    2097152          0
+AffD 'sanctuary'   0  13   0   0        128          0
 End
 
 #O
@@ -2588,7 +2588,7 @@ Name lucky armguards bear magic~
 ShD  Lucky armguards of the Bear~
 Desc Lucky armguards of the Bear lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  44
 Cost 1346928
 Cond 100
@@ -3492,6 +3492,27 @@ Val  12 12 12 12 0
 ExDe fine amulet common provenance~ a Fine amulet, item level 51.
 Quality: common; made for a warrior.
 Found by DaBotTwo on floor 2 of Redhand Stockade (run 182), 2026-12-21; serial 1797857577000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name keen vambraces draga magic~
+ShD  Keen vambraces of Draga~
+Desc Keen vambraces of Draga lie here.~
+ExtF 64
+Wear 10
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 51 -1 3 18 0 0
+Affect -1 51 -1 1 19 0 0
+ExDe keen vambraces draga magic provenance~ Keen vambraces of Draga, item level 51.
+Quality: magic; made for a warrior.
+Found by DaBotTwo on floor 2 of Redhand Stockade (run 182), 2026-12-21; serial 1797860372000.
 ~
 End
 
