@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.6"
+AP.VERSION = "2026-12-21.7"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1379,6 +1379,7 @@ function AP:can_cast(name)
   local s = self.spells[name]
   local blocked_until = self.spell_blocked and self.spell_blocked[name]
   return s ~= nil and self.cfg.cast and (self.mana or 0) >= s.mana
+      and (not s.level or not self.level or s.level <= self.level)
       and self:now() >= self.no_mana_until
       and (not blocked_until or self:now() >= blocked_until)
 end
@@ -1619,7 +1620,8 @@ function AP:line(text)
   -- A new level may bring a spell: read SPELLS again, but only while
   -- running and once a read (owner, Dec 11, 2026: a staff ADVANCE to 69,
   -- one "You raise a level!" a level, sent SPELLS nineteen times).
-  if has(text, "You raise a level!") and self.running and self:now() > self.spells_until then
+  if has(text, "You raise a level!") and self.running and self:now() > self.spells_until
+      and not self.hy_kit_stage then
     self:read_spells()
     self.reading_practice_until = self:now() + 20
     self.practice_req_at = self:now()
@@ -1691,7 +1693,8 @@ function AP:line(text)
       self.errand = nil
     end
   end
-  if has(text, "You can't carry that many items.") or has(text, "You can't carry that much weight.")
+  if has(text, "You can't carry that many items.") or has(text, "you can't carry that many items.")
+      or has(text, "You can't carry that much weight.")
       or has(text, "cannot carry that much weight") or has(text, "too heavy for you to carry") then
     self.bag_full = true
   end
@@ -4723,18 +4726,18 @@ function AP:hyrule_kit_step(now)
   local lv = self.hy_level or 1
   local d = HYRULE_DATA.dungeons[lv]
 
-  -- Leave any active random dungeon and move to Hollis Vane's Hall (39800) so
-  -- `salvage legendary all` removes ONLY previous level-band dungeon gear while
-  -- keeping all earned Triforce shards, Hyrule tools, and consumables untouched!
+  -- Leave any active random dungeon and move to Limbo (room 2, completely empty)
+  -- so we can cleanly wipe all old gear/gems/potions (`remove all` + `drop all` + `purge`)
+  -- without affecting any NPCs, then restore ONLY already-earned Hyrule shards & tools (1..lv-1).
   if self:in_dungeon() then
     self:say("leaving active random dungeon before starting Hyrule sweep.")
     self:send("dungeon leave")
-    self:send("goto 39800")
+    self:send("goto 2")
     self:wait(2)
     return
   end
-  if self.room ~= 39800 then
-    self:send("goto 39800")
+  if self.room ~= 2 then
+    self:send("goto 2")
     self:wait(1.5)
     return
   end
@@ -4742,23 +4745,13 @@ function AP:hyrule_kit_step(now)
   if self.hy_kit_stage == 1 then
     self:say(string.format("configuring %s as lv%d %s/%s (%s dungeon gear) for Hyrule L%d (%s).",
       who, d.target_lv, c.cls, c.guild, d.gear_quality, lv, d.title))
-    -- Remove and salvage ONLY previous dungeon gear (never `drop all` at lv70, which bypasses NODROP
-    -- and would delete earned Triforce shards & Hyrule tools!).
-    self:send("remove all")
-    self:send("salvage legendary all")
-    -- Step up to level 70 briefly so `dungeon_staff` (`is_staff(ch)` -> level >= 60) permits `dungeon loot`.
+    -- Step up to level 70 briefly so `drop all`, `purge`, and `dungeon loot` are permitted;
+    -- clear the entire inventory on Limbo's empty floor so leftover dungeon junk never blocks key pickup.
     self:send("advance " .. who .. " 70")
-    if lv == 1 and not self.hy_purged_combo then
-      self.hy_purged_combo = true
-      if (self.hy_combo_idx or 1) > 1 then
-        for _, kw in ipairs(HYRULE_PURGE_ITEMS) do
-          self:send("purge " .. kw)
-        end
-        for i = 1, 8 do
-          self:send(i % 2 == 1 and "purge 'triforce shard'" or "purge 1.'triforce shard'")
-        end
-      end
-    end
+    self:send("remove all")
+    self:send("drop all")
+    self:send("purge")
+    self.hy_purged_combo = true
     self:send("set char " .. who .. " class warrior")
     self:send("set char " .. who .. " guild " .. c.guild)
     self:send("set char " .. who .. " class " .. c.cls)
@@ -4773,8 +4766,8 @@ function AP:hyrule_kit_step(now)
     -- Demote back to authentic mortal target level (`do_advance` revokes immortal kit and sets mortal HP/mana/mv),
     -- set level-scaled stats & class+guild skills, and equip the freshly-rolled dungeon gear.
     self:send("advance " .. who .. " " .. tostring(d.target_lv))
-    local pri = math.min(25, 18 + math.floor(d.target_lv / 8))
-    local sec = math.min(23, 15 + math.floor(d.target_lv / 10))
+    local pri = math.min(25, 20 + math.floor(d.target_lv / 8))
+    local sec = math.min(23, 16 + math.floor(d.target_lv / 10))
     for _, st in ipairs({ "str", "int", "wis", "dex", "con" }) do
       local v = (st == "con" or st == (CLASS_TRAIN_STATS[c.cls] and CLASS_TRAIN_STATS[c.cls][1])) and pri or sec
       self:send("set char " .. who .. " " .. st .. " " .. tostring(v))
@@ -4790,6 +4783,7 @@ function AP:hyrule_kit_step(now)
     self.guild = c.guild ~= "none" and c.guild or nil
     self.level = d.target_lv
     self.spells = {}
+    self.spell_blocked = {}
     self.skill_pct = {}
     self.skill_cd = {}
     self.skill_blocked = {}
@@ -4797,24 +4791,20 @@ function AP:hyrule_kit_step(now)
     self:wait(2.5)
     return
   elseif self.hy_kit_stage == 3 then
-    -- Ensure prerequisite shards & tools from earlier dungeons (if jumping in mid-chain or after a 3-death skip)
-    -- and stock consumables (bombs, quiver, bait, Blue Candle if L8 without Red Candle).
-    if self.hy_ensure_prereqs or lv > 1 then
-      for prev = 1, lv - 1 do
-        if not (self.hy_shards_earned and self.hy_shards_earned[prev]) then
-          self:send("load obj " .. tostring(30399 + prev))
-          for _, tv in ipairs(HYRULE_PREREQ_TOOLS[prev] or {}) do
-            self:send("load obj " .. tostring(tv))
-          end
-          self.hy_shards_earned = self.hy_shards_earned or {}
-          self.hy_shards_earned[prev] = true
-        end
+    -- Re-create ONLY already-earned Triforce shards & Hyrule progression tools from completed
+    -- earlier dungeons (1..lv-1) that Stage 1's clean inventory wipe removed; NEVER pre-load
+    -- the current dungeon's (lv) shard or item — those are always earned by clearing lv.
+    self.hy_shards_earned = self.hy_shards_earned or {}
+    for prev = 1, lv - 1 do
+      self:send("load obj " .. tostring(30399 + prev))
+      for _, tv in ipairs(HYRULE_PREREQ_TOOLS[prev] or {}) do
+        self:send("load obj " .. tostring(tv))
       end
-      self.hy_ensure_prereqs = false
+      self.hy_shards_earned[prev] = true
     end
+    self.hy_ensure_prereqs = false
     self:send("load obj 30695")
-    self:send("load obj 30695")
-    self:send("load obj 30543")
+    if lv >= 2 then self:send("load obj 30543") end
     if lv == 7 then self:send("load obj 30548") end
     self:send("wear all")
     self:send("restore " .. who)

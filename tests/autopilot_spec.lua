@@ -2189,14 +2189,13 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   local b = bot()
   b.ap:gmcp("Char.Status", { name = "HyruleBot", level = 1, class = "warrior" })
   b.ap:gmcp("Char.Vitals", { hp = 200, maxhp = 200, mana = 100, maxmana = 100, move = 200, maxmove = 200 })
-  b.room(39800)
+  b.room(2)
   b.ap:command("hyrule")
   b.take()
-  -- Stage 1: remove all + salvage legendary all (keeps Hyrule shards/tools!), advance 70 -> roll dungeon loot gear
+  -- Stage 1: in Limbo (room 2), advance 70 + clean inventory wipe (remove all, drop all, purge) -> roll dungeon loot gear
   b.tick(3)
   local s1 = b.take()
-  yes(has(s1, "salvage legendary all") and not has(s1, "drop all"), "salvages previous dungeon gear without dropping Hyrule shards/tools")
-  yes(has(s1, "advance HyruleBot 70"), "steps up to lv 70 so dungeon loot command is permitted")
+  yes(has(s1, "advance HyruleBot 70") and has(s1, "drop all") and has(s1, "purge"), "cleans inventory in Limbo before rolling L1 gear")
   yes(has(s1, "set char HyruleBot guild cleric"), "sets warrior/cleric combo guild")
   yes(has(s1, "dungeon loot 6 magic weapon warrior"), "spawns lv6 magic dungeon weapon while lv 70")
   -- Stage 2: demote to mortal target_lv 6, set stats/skills, equip gear
@@ -2204,12 +2203,21 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   local s2 = b.take()
   yes(has(s2, "advance HyruleBot 6"), "demotes HyruleBot back to mortal L1 band target lv 6")
   yes(has(s2, "wear all"), "equips spawned dungeon gear")
-  -- Stage 3: consumables & vitals restore
+  -- Stage 3: consumables & vitals restore (no L1 shard/bow pre-loaded; quiver skipped until L2+)
   b.tick(3)
   local s3 = b.take()
   yes(has(s3, "load obj 30695"), "stocks bombs via load obj")
-  yes(has(s3, "load obj 30543"), "stocks quiver of arrows via load obj")
+  yes(not has(s3, "load obj 30543") and not has(s3, "load obj 30400"), "does not load lv8 quiver or L1 shard on L1")
   yes(has(s3, "restore HyruleBot"), "restores vitals before entering Hyrule")
+
+  -- Spell level-gating check: lv6 character never casts lv48 vortex even if SPELLS listed it.
+  b.ap.spells = {
+    ["cause light"] = { level = 3, mana = 20 },
+    ["vortex"]      = { level = 48, mana = 35 },
+  }
+  yes(b.ap:can_cast("cause light"), "can cast level 3 spell at level 6")
+  yes(not b.ap:can_cast("vortex"), "blocks level 48 spell at level 6")
+  b.ap.spells = {}
 
   -- Level-gating check: lv6 warrior does NOT spam lv55 bladestorm or lv42 headsman even if learned.
   b.ap:line("bladestorm           73%  headsman's blow      73%  kick                 73%")
