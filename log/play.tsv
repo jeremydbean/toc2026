@@ -49892,3 +49892,15 @@
 1797882120	cmd	DaBotTwo	18	40047	dungeon.are	standing	92	0	-	north		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
 1797882121	cmd	DaBotTwo	18	40047	dungeon.are	standing	92	0	-	kill	foe	Your slash hits a bear. // Your slash scratches a bear. // Your slash injures a bear.	-	+
 1797882123	cmd	DaBotTwo	18	40047	dungeon.are	fighting	92	0	fight	kick		Your kick misses a bear.	-	-
+1797882126	cmd	DaBotTwo	18	40047	dungeon.are	fighting	92	0	fight	kick		Your kick misses a bear.	-	-
+1797882127	level	DaBotTwo	19	40047	dungeon.are	18	19	W	2	38042	243	(violence)
+1797882127	coin	DaBotTwo	19	40047	dungeon.are	+1	loot	autoloot	corpse of a bear	9406050945
+1797882127	coin	DaBotTwo	19	40047	dungeon.are	+34	loot	(violence)	corpse of a bear	9406050979
+1797882129	cmd	DaBotTwo	19	40047	dungeon.are	standing	87	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 18 (14/21 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2922 experience, 99 quest points.	-	+
+1797882129	cmd	DaBotTwo	19	40047	dungeon.are	standing	87	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          6 mana   // Level  6: continual light       7 mana  	-	+
+1797882130	cmd	DaBotTwo	19	40047	dungeon.are	standing	87	0	-	practice		armor               78%  bless               78%  blindness           78%   // cause critical      78%  cause light         78%  cause serious       78%   // continual light     78%  create food         78%  create spring       78%  	-	+
+1797882130	cmd	DaBotTwo	19	40048	dungeon.are	standing	87	0	-	east		A wind-scoured passage //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797882130	cmd	DaBotTwo	19	40048	dungeon.are	standing	87	0	-	east		The door is closed.	-	-
+1797882131	cmd	DaBotTwo	19	40048	dungeon.are	standing	87	0	-	kill	foe	Your slash mauls a bear. // Your slash devastates a bear! // Your slash wounds a bear.	-	+
+1797882134	cmd	DaBotTwo	19	40048	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a bear.	-	-
+1797882137	cmd	DaBotTwo	19	40048	dungeon.are	fighting	90	0	fight	kick		Your kick misses a bear.	-	-
