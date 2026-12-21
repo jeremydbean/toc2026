@@ -56298,3 +56298,14 @@
 1797895316	cmd	DaBotTwo	18	30444	hyrule.are	standing	65	0	-	east		The shutter opens now that the chamber is clear. // Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance	-	+
 1797895316	cmd	DaBotTwo	18	30444	hyrule.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
 1797895317	cmd	DaBotTwo	18	30444	hyrule.are	standing	65	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797895320	cmd	DaBotTwo	18	30444	hyrule.are	standing	65	0	-	cast	'bless'	You feel righteous.	-	-
+1797895323	cmd	DaBotTwo	18	30444	hyrule.are	standing	65	0	-	cast	'cause serious' keese	Your spell scratches a keese.	-	-
+1797895326	cmd	DaBotTwo	18	30444	hyrule.are	fighting	65	0	fight	cast	'cause serious' keese	Your spell wounds a keese.	-	-
+1797895326	laid	-	0	0	-	1121	component	73	a roper's tentacle	29510	lud.are	scatter
+1797895329	cmd	DaBotTwo	18	30444	hyrule.are	fighting	67	0	fight	cast	'cause serious' keese	You lost your concentration.	-	-
+1797895330	got	DaBotTwo	18	30444	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797895330	coin	DaBotTwo	18	30444	hyrule.are	+2500	loot	autoloot	corpse of a keese	9481941331
+1797895330	coin	DaBotTwo	18	30444	hyrule.are	+34	loot	autoloot	corpse of a keese	9481941365
+1797895330	coin	DaBotTwo	18	30444	hyrule.are	+20000	loot	autoloot	corpse of a keese	9481961365
+1797895330	coin	DaBotTwo	18	30444	hyrule.are	+28	loot	(violence)	corpse of a keese	9481961393
+1797895332	cmd	DaBotTwo	18	30444	hyrule.are	standing	68	0	-	cast	'cause serious'	Cast the spell on whom?	-	-
