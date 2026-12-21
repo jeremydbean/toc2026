@@ -51931,3 +51931,17 @@
 1797885283	skill	DaBotTwo	26	40081	dungeon.are	meditation	78	79	success	(char)
 1797885283	cmd	DaBotTwo	26	40081	dungeon.are	fighting	79	0	fight	cast	'lightning bolt'	Your lightning bolt mauls Saskia the Oathbound.	-	-
 1797885286	cmd	DaBotTwo	26	40081	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Saskia the Oathbound.	-	-
+1797885290	cmd	DaBotTwo	26	40081	dungeon.are	fighting	80	0	fight	kick		Your kick hits Saskia the Oathbound.	-	-
+1797885293	cmd	DaBotTwo	26	40081	dungeon.are	fighting	77	0	fight	kick		Your kick scratches Saskia the Oathbound.	-	-
+1797885296	cmd	DaBotTwo	26	40081	dungeon.are	fighting	77	0	fight	kick		Your kick misses Saskia the Oathbound.	-	-
+1797885300	cmd	DaBotTwo	26	40081	dungeon.are	fighting	77	0	fight	kick		Your kick misses Saskia the Oathbound.	-	-
+1797885302	got	DaBotTwo	26	40081	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Saskia the Oathbound
+1797885302	got	DaBotTwo	26	40081	dungeon.are	39834	Bonecharm, a torc	armor	26	1061632	autoloot	corpse of Saskia the Oathbound
+1797885302	got	DaBotTwo	26	40081	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of Saskia the Oathbound
+1797885302	coin	DaBotTwo	26	40081	dungeon.are	+2	loot	autoloot	corpse of Saskia the Oathbound	9414693115
+1797885302	coin	DaBotTwo	26	40081	dungeon.are	+52	loot	(violence)	corpse of Saskia the Oathbound	9414693167
+1797885303	cmd	DaBotTwo	26	40081	dungeon.are	standing	78	0	-	dungeon		The Robbers' Roost, floor 3 of 4 at level 26 (12/18 cleared), 227 min left. // The stair down is right here: go DOWN. // This run: +2.1 levels (cap 0), 4226 experience, 277 quest points.	-	+
+1797885303	cmd	DaBotTwo	26	40081	dungeon.are	standing	78	0	-	wear	'bonecharm torc'	You stop using Mirecharm, a pendant. // You wear Bonecharm, a torc around your neck.	-	-
+1797885303	cmd	DaBotTwo	26	40081	dungeon.are	standing	78	0	-	wear	'bonecharm torc'	You do not have that item.	-	-
+1797885303	cmd	DaBotTwo	26	40090	dungeon.are	standing	78	0	-	down		Found for you: a Keen buckler. // About the same as Ironward, a buckler. // Sly Tobiah King of the Low Road waits on this floor: Fire Enchanted.	-	+
+1797885305	cmd	DaBotTwo	26	40090	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
