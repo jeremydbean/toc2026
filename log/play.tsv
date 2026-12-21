@@ -56268,3 +56268,13 @@
 1797815425	item	DaBotTwo	9	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1797815425	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1797815425	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797815430	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 9 // B) a Plain cloak -- Common, item level 6 (worn) //                        A            B	-	+
+1797815431	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	compare	'moth-eaten cape'	A) a Moth-eaten cape -- Junk, item level 8 // B) a Plain cloak -- Common, item level 6 (worn) //                        A            B	-	+
+1797815433	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	compare	'sturdy leggings'	A) Sturdy leggings -- Common, item level 8 // B) greaves -- Magic, item level 3 (worn) //                        A            B	-	+
+1797815434	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	compare	'ravenreaver lance'	A) Ravenreaver, a lance -- Rare, item level 8 (+1 hidden) // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1797815436	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	compare	'battleworn amulet'	A) a Battleworn amulet -- Junk, item level 8 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797815437	cmd	DaBotTwo	9	39800	dungeon.are	standing	56	0	-	compare	'amulet draga'	A) an amulet of Draga -- Magic, item level 8 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797815439	cmd	DaBotTwo	9	39800	dungeon.are	standing	57	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 7 // B) Fine gloves -- Common, item level 7 (worn) //                        A            B	-	+
+1797815440	cmd	DaBotTwo	9	39800	dungeon.are	standing	57	0	-	compare	'plain robe'	A) a Plain robe -- Common, item level 7 // B) a Keen hauberk -- Magic, item level 6 (worn) //                        A            B	-	+
+1797815442	cmd	DaBotTwo	9	39800	dungeon.are	standing	57	0	-	compare	'plain cuff'	A) a Plain cuff -- Common, item level 7 // B) a Champion's cuff -- Magic, item level 3 (worn) //                        A            B	-	+
+1797815443	cmd	DaBotTwo	9	39800	dungeon.are	standing	57	0	-	compare	'battleworn gauntlets'	A) Battleworn gauntlets -- Junk, item level 6 // B) Fine gloves -- Common, item level 7 (worn) //                        A            B	-	+
