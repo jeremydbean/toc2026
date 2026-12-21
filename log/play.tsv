@@ -48455,3 +48455,31 @@
 1797880019	cmd	DaBotTwo	11	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1797880020	cmd	DaBotTwo	11	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1797880021	cmd	DaBotTwo	11	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797880022	cmd	DaBotTwo	11	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797880023	cmd	DaBotTwo	11	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797880024	area	DaBotTwo	11	3700	school.are	dresden_xmas.are	school.are	23	up
+1797880024	cmd	DaBotTwo	11	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797880025	cmd	DaBotTwo	11	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797880026	cmd	DaBotTwo	11	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797880027	area	DaBotTwo	11	15000	campus.are	school.are	campus.are	3	enter
+1797880027	cmd	DaBotTwo	11	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1797880028	cmd	DaBotTwo	11	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797880029	cmd	DaBotTwo	11	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797880030	cmd	DaBotTwo	11	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797880031	cmd	DaBotTwo	11	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1797880032	cmd	DaBotTwo	11	15010	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
+1797880033	cmd	DaBotTwo	11	15011	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
+1797880034	cmd	DaBotTwo	11	15012	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  A road branches off to the east.	-	+
+1797880035	cmd	DaBotTwo	11	15013	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  To the north you can see several menacing figures.  There	-	+
+1797880036	cmd	DaBotTwo	11	15038	campus.are	standing	100	0	-	east		The Back Hall //   This is the back hall of the Student Centre.  You can see a Post Office // to the north, and a games room to the east.  The Central Annex is located	-	+
+1797880037	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	east		The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797880038	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	11	enter
+1797880038	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797880039	cmd	DaBotTwo	11	30208	hyrule.are	standing	100	0	-	east		Meadow East of the Cave //   Open grassland stretches east from the starting hills, dotted with small // boulders and clumps of green bushes. Round pebbles lie strewn across the	-	+
+1797880040	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	east		Stone Field //   A field of jumbled grey and brown boulders sprawls along the southern edge // of the land, grass growing in tufts between them. One great stone sits	-	+
+1797880041	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797880041	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797880042	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797880042	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797880043	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	push	stone	The stone will not move without the Power Bracelet.	-	-
+1797880043	cmd	DaBotTwo	11	30209	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
