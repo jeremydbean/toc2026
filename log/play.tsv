@@ -32528,3 +32528,41 @@
 1797825122	coin	DaBotTwo	32	40042	dungeon.are	+58	loot	(violence)	corpse of The lich-queen	8759431552
 1797825125	cmd	DaBotTwo	32	40042	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (8/18 cleared), 235 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1797825125	cmd	DaBotTwo	32	40042	dungeon.are	standing	88	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797825125	cmd	DaBotTwo	32	40042	dungeon.are	standing	88	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                 1%  cause critical      75%   // cause light         75%  cause serious       75%  cure critical       75%  	-	+
+1797825125	cmd	DaBotTwo	32	40043	dungeon.are	standing	88	0	-	south		A choked tomb corridor //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1797825126	cmd	DaBotTwo	32	40044	dungeon.are	standing	88	0	-	south		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1797825127	cmd	DaBotTwo	32	40044	dungeon.are	standing	88	0	-	cast	'flamestrike' foe	They aren't here.	-	-
+1797825128	cmd	DaBotTwo	32	40045	dungeon.are	standing	88	0	-	south		A collapsed ossuary //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1797825129	cmd	DaBotTwo	32	40045	dungeon.are	standing	88	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the Skeleton Warrior! // Your slash MANGLES the Skeleton Warrior! // Your slash MANGLES the Skeleton Warrior!	-	-
+1797825131	coin	DaBotTwo	32	40045	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	8759431553
+1797825131	coin	DaBotTwo	32	40045	dungeon.are	+56	loot	(violence)	corpse of the Skeleton Warrior	8759431609
+1797825132	cmd	DaBotTwo	32	40045	dungeon.are	standing	89	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1797825133	cmd	DaBotTwo	32	40045	dungeon.are	standing	89	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (9/19 cleared), 235 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825133	cmd	DaBotTwo	32	40046	dungeon.are	standing	89	0	-	south		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797825133	cmd	DaBotTwo	32	40046	dungeon.are	standing	89	0	-	south		The vault's iron door is bound shut: only its key opens it.	-	-
+1797825134	cmd	DaBotTwo	32	40046	dungeon.are	standing	89	0	-	kill	foe	The skeleton dodges your attack. // Your slash MANGLES the skeleton! // Your slash *** DEVASTATES *** the skeleton!	-	-
+1797825137	cmd	DaBotTwo	32	40046	dungeon.are	fighting	90	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797825140	cmd	DaBotTwo	32	40046	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** the skeleton!	-	-
+1797825140	got	DaBotTwo	32	40046	dungeon.are	39823	a Rusted hauberk	armor	32	489792	autoloot	corpse of the skeleton
+1797825140	coin	DaBotTwo	32	40046	dungeon.are	+1	loot	autoloot	corpse of the skeleton	8759431610
+1797825140	coin	DaBotTwo	32	40046	dungeon.are	+56	loot	(violence)	corpse of the skeleton	8759431666
+1797825143	cmd	DaBotTwo	32	40046	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (10/19 cleared), 235 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825143	cmd	DaBotTwo	32	40046	dungeon.are	standing	88	0	-	unlock	south	*Click*	-	-
+1797825143	cmd	DaBotTwo	32	40046	dungeon.are	standing	88	0	-	open	south	Ok.	-	-
+1797825143	cmd	DaBotTwo	32	40053	dungeon.are	standing	88	0	-	south		A sealed burial vault //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.  An	-	+
+1797825144	cmd	DaBotTwo	32	40053	dungeon.are	standing	88	0	-	south		Alas, you cannot go that way.	-	-
+1797825145	cmd	DaBotTwo	32	40053	dungeon.are	standing	88	0	-	unlock	chest	*Click*	-	-
+1797825145	cmd	DaBotTwo	32	40053	dungeon.are	standing	88	0	-	open	chest	Ok.	-	-
+1797825145	got	DaBotTwo	32	40053	dungeon.are	39832	a Fine bracer	armor	31	474486	get	an iron-bound chest
+1797825145	coin	DaBotTwo	32	40053	dungeon.are	+1420000	loot	get	an iron-bound chest	8760851666
+1797825145	cmd	DaBotTwo	32	40053	dungeon.are	standing	88	0	-	get	all chest	You get a Fine bracer from an iron-bound chest. // About the same as a Plain cuff. // You get 142 gold coins from an iron-bound chest.	-	-
+1797825146	cmd	DaBotTwo	32	40046	dungeon.are	standing	88	0	-	north		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1797825148	cmd	DaBotTwo	32	40047	dungeon.are	standing	88	0	-	west		A narrow burial passage //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1797825149	cmd	DaBotTwo	32	40047	dungeon.are	standing	88	0	-	cast	'flamestrike' foe	Your flamestrike hits a Shadow Daemon.	-	-
+1797825152	cmd	DaBotTwo	32	40047	dungeon.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** a Shadow Daemon!	-	-
+1797825154	cmd	DaBotTwo	32	40047	dungeon.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike hits a Shadow Daemon.	-	-
+1797825155	coin	DaBotTwo	32	40047	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	8760851667
+1797825155	coin	DaBotTwo	32	40047	dungeon.are	+62	loot	(violence)	corpse of a Shadow Daemon	8760851729
+1797825157	cmd	DaBotTwo	32	40047	dungeon.are	standing	88	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 31 (11/19 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1797825158	cmd	DaBotTwo	32	40048	dungeon.are	standing	88	0	-	west		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.  Old pressure plates	-	+
+1797825158	cmd	DaBotTwo	32	40049	dungeon.are	standing	88	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A crooked stair landing	-	+
