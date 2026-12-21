@@ -38877,3 +38877,27 @@
 1797853881	cmd	DaBotTwo	51	40014	dungeon.are	fighting	98	0	fight	cast	'cause critical'	Your spell DISMEMBERS a goblin captain!	-	-
 1797853884	cmd	DaBotTwo	51	40014	dungeon.are	fighting	99	0	fight	cast	'cause critical'	Your spell scratches a goblin captain.	-	-
 1797853887	cmd	DaBotTwo	51	40014	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell DISMEMBERS a goblin captain!	-	-
+1797853890	cmd	DaBotTwo	51	40014	dungeon.are	fighting	100	0	fight	cast	'cause critical'	Your spell decimates a goblin captain!	-	-
+1797853890	got	DaBotTwo	51	40014	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a goblin captain
+1797853890	coin	DaBotTwo	51	40014	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	8848539279
+1797853890	coin	DaBotTwo	51	40014	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	8848539377
+1797853893	cmd	DaBotTwo	51	40014	dungeon.are	standing	100	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 51 (11/20 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1238 experience, 0 quest points.	-	+
+1797853894	item	DaBotTwo	51	40014	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797853894	cmd	DaBotTwo	51	40014	dungeon.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 169 silver coins!	-	-
+1797853894	cmd	DaBotTwo	51	40014	dungeon.are	standing	100	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797853894	cmd	DaBotTwo	51	40014	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797853896	cmd	DaBotTwo	51	40015	dungeon.are	standing	100	0	-	west		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797853897	cmd	DaBotTwo	51	40015	dungeon.are	standing	100	0	-	kill	foe	A goblin captain dodges your attack. // A goblin captain dodges your attack. // Your slash *** DEMOLISHES *** a goblin captain!	-	-
+1797853900	cmd	DaBotTwo	51	40015	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell hits a goblin captain.	-	-
+1797853903	cmd	DaBotTwo	51	40015	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell wounds a goblin captain.	-	-
+1797853906	cmd	DaBotTwo	51	40015	dungeon.are	fighting	100	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1797853908	cmd	DaBotTwo	51	40015	dungeon.are	fighting	100	0	fight	cast	'cause serious'	Your spell devastates a goblin captain!	-	-
+1797853912	cmd	DaBotTwo	51	40015	dungeon.are	fighting	98	0	fight	cast	'cause serious'	Your spell decimates a goblin captain!	-	-
+1797853915	coin	DaBotTwo	51	40015	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	8848556278
+1797853915	coin	DaBotTwo	51	40015	dungeon.are	+94	loot	(violence)	corpse of a goblin captain	8848556372
+1797853915	cmd	DaBotTwo	51	40015	dungeon.are	standing	98	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 51 (12/20 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1338 experience, 0 quest points.	-	+
+1797853916	cmd	DaBotTwo	51	40016	dungeon.are	standing	98	0	-	west		A narrow crawlway //   The rock sweats, and the air tastes of iron and earth.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1797853918	cmd	DaBotTwo	51	40017	dungeon.are	standing	98	0	-	south		A treacherous passage //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.  The ledge here is undercut	-	+
+1797853919	cmd	DaBotTwo	51	40018	dungeon.are	standing	98	0	-	south		You choke and gag on noxious fumes that fill the air. // A cave of dripping stone //   The walls are scored with claw marks, some of them fresh.  Loose stones	-	+
+1797853920	cmd	DaBotTwo	51	40018	dungeon.are	standing	98	0	-	kill	foe	Your slash *** DEVASTATES *** An iron golem! // An iron golem dodges your attack. // Your slash ^^^ DESTROYS ^^^ An iron golem!	-	+
+1797853923	cmd	DaBotTwo	51	40018	dungeon.are	fighting	99	0	fight	cast	'cause serious'	Your spell mauls An iron golem.	-	-
