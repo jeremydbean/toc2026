@@ -58467,3 +58467,16 @@
 1797819003	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 15 (19/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1900 experience, 0 quest points.	-	+
 1797819003	cmd	DaBotTwo	16	40021	dungeon.are	standing	83	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
 1797819005	cmd	DaBotTwo	16	40022	dungeon.are	standing	83	0	-	east		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
+1797819006	cmd	DaBotTwo	16	40022	dungeon.are	standing	83	0	-	kill	foe	Your slash injures the bear. // The bear parries your attack. // Your slash hits the bear.	-	-
+1797819009	cmd	DaBotTwo	16	40022	dungeon.are	fighting	83	0	fight	kick		Your kick grazes the bear.	-	-
+1797819011	cmd	DaBotTwo	16	40022	dungeon.are	fighting	82	0	fight	kick		Your kick misses the bear.	-	-
+1797819014	cmd	DaBotTwo	16	40022	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the bear.	-	-
+1797819016	coin	DaBotTwo	16	40022	dungeon.are	+1	loot	autoloot	corpse of the bear	8726213152
+1797819016	coin	DaBotTwo	16	40022	dungeon.are	+28	loot	(violence)	corpse of the bear	8726213180
+1797819017	cmd	DaBotTwo	16	40022	dungeon.are	standing	82	0	-	kick		You aren't fighting anyone.	-	-
+1797819017	cmd	DaBotTwo	16	40022	dungeon.are	standing	82	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 15 (20/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2000 experience, 0 quest points.	-	+
+1797819018	cmd	DaBotTwo	16	40023	dungeon.are	standing	82	0	-	south		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
+1797819019	cmd	DaBotTwo	16	40024	dungeon.are	standing	82	0	-	east		A frozen stair going down //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Every sound is muffled, as if the cold swallows it.  Steps cut into the	-	+
+1797819020	item	DaBotTwo	16	40024	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797819021	cmd	DaBotTwo	16	40024	dungeon.are	standing	83	0	-	kill	foe	Your slash hits Skarn the Silent. // Your slash injures Skarn the Silent. // Your slash grazes Skarn the Silent.	-	+
+1797819023	cmd	DaBotTwo	16	40024	dungeon.are	fighting	83	0	fight	kick		Your kick hits Skarn the Silent.	-	-
