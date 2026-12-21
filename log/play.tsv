@@ -51735,3 +51735,14 @@
 1797884945	level	DaBotTwo	26	40051	dungeon.are	25	26	W	2	52088	382	(violence)
 1797884945	coin	DaBotTwo	26	40051	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	9414692396
 1797884945	coin	DaBotTwo	26	40051	dungeon.are	+44	loot	(violence)	corpse of A dog faced warrior	9414692440
+1797884947	cmd	DaBotTwo	26	40051	dungeon.are	fighting	68	0	fight	dungeon		The Robbers' Roost, floor 2 of 4 at level 25 (15/21 cleared), 233 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still hold	-	+
+1797884947	cmd	DaBotTwo	26	40051	dungeon.are	fighting	68	0	fight	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797884948	cmd	DaBotTwo	26	40051	dungeon.are	fighting	68	0	fight	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  water burst         78%  cancellation        78%   // cause critical      78%  cause light         78%  cause serious       78%  	-	+
+1797884948	cmd	DaBotTwo	26	40051	dungeon.are	fighting	68	0	fight	kick		Your kick misses the captain.	-	-
+1797884951	cmd	DaBotTwo	26	40051	dungeon.are	fighting	69	0	fight	kick		Your kick scratches the captain.	-	-
+1797884954	cmd	DaBotTwo	26	40051	dungeon.are	fighting	70	0	fight	kick		Your kick hits the captain.	-	-
+1797884957	item	DaBotTwo	26	40051	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797884957	item	DaBotTwo	26	40051	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	obj_update
+1797884957	item	DaBotTwo	26	40051	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1797884957	cmd	DaBotTwo	26	40051	dungeon.are	fighting	69	0	fight	cast	'lightning bolt'	Your lightning bolt grazes the captain.	-	-
+1797884960	cmd	DaBotTwo	26	40051	dungeon.are	fighting	69	0	fight	kick		Your kick grazes the captain.	-	-
