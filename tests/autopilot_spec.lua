@@ -2109,7 +2109,7 @@ test("cross-guild walkto refusal: skips unreachable guildmaster immediately and 
   b.take()
   b.tick(3)
   b.tick(2)
-  yes(has(b.take(), "walkto rakar"), "cross-guild warrior/cleric walks to Rakar first")
+  yes(has(b.take(), "walkto kalak"), "cross-guild warrior/cleric walks to stationary non-guild trainer Kalak first")
   -- Even if a guildmaster is refused by WALKTO, skip immediately without waiting 25s.
   b.ap:line("You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.")
   b.tick(2)

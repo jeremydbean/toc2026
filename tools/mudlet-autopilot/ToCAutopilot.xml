@@ -138,7 +138,7 @@ AP_HALL_PATHS = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-20.9"
+AP.VERSION = "2026-12-20.10"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -259,7 +259,15 @@ local CLASS_GUILDMASTERS = {
                   { 4717, "marilith" } },
 }
 
--- Psionic powers taught by Salir the Monk (7599, The Astral Plane; WALKTO SALIR).
+-- Stationary non-guild class trainers in Dresden (for cross-guild remorts who
+-- cannot enter their class's guild hall), plus Hero (4652) &amp; Psionic (7599) trainers.
+local NONGUILD_TRAINER = {
+  warrior = { 2490, "kalak" },
+  thief   = { 2442, "tia" },
+  cleric  = { 2435, "david" },
+  mage    = { 2472, "gioli" },
+}
+local HERO_TRAINER = { 4652, "freddy" }
 local PSI_TRAINER = { 7599, "salir" }
 local PSI_SKILLS = {
   ["astral walk"] = true, ["clairvoyance"] = true, ["confuse"] = true,
@@ -3547,17 +3555,22 @@ function AP:tend_errands(now)
       if PSI_SKILLS[sk] and pct &gt; 0 then has_psi = true; break end
     end
   end
-  if (gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld]) or has_psi then
+  local cross_guild = gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld] ~= nil
+  local is_hero = (self.level or 0) &gt;= 51
+  if cross_guild or has_psi or is_hero then
     gms = {}
     local seen = {}
     local function add_gm(entry)
-      if not seen[entry[1]] then seen[entry[1]] = true; gms[#gms + 1] = entry end
+      if entry and not seen[entry[1]] then seen[entry[1]] = true; gms[#gms + 1] = entry end
     end
-    if gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld] then
-      add_gm({ 2405, "rakar" })
+    if cross_guild then
+      -- Visit stationary non-guild class trainer (Kalak/Tia/David/Gioli) + actual guild trainers.
+      add_gm(NONGUILD_TRAINER[cls])
       for _, entry in ipairs(CLASS_GUILDMASTERS[gld]) do add_gm(entry) end
+    else
+      for _, entry in ipairs(CLASS_GUILDMASTERS[cls] or {}) do add_gm(entry) end
     end
-    for _, entry in ipairs(CLASS_GUILDMASTERS[cls] or {}) do add_gm(entry) end
+    if is_hero then add_gm(HERO_TRAINER) end
     if has_psi then add_gm(PSI_TRAINER) end
   else
     gms = CLASS_GUILDMASTERS[cls]
