@@ -42048,3 +42048,18 @@
 1797865713	cmd	DaBotTwo	52	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds a goblin captain.	-	-
 1797865716	cmd	DaBotTwo	52	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS a goblin captain!	-	-
 1797865719	cmd	DaBotTwo	52	40001	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1797865722	skill	DaBotTwo	52	40001	dungeon.are	flamestrike	90	91	success	cast
+1797865722	cmd	DaBotTwo	52	40001	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a goblin captain! // You have become better at flamestrike!	-	-
+1797865725	cmd	DaBotTwo	52	40001	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike grazes a goblin captain.	-	-
+1797865728	cmd	DaBotTwo	52	40001	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a goblin captain!	-	-
+1797865731	cmd	DaBotTwo	52	40001	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike injures a goblin captain.	-	-
+1797865734	got	DaBotTwo	52	40001	dungeon.are	39825	Moth-eaten greaves	armor	52	14060904	autoloot	corpse of a goblin captain
+1797865734	coin	DaBotTwo	52	40001	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	9023757593
+1797865734	coin	DaBotTwo	52	40001	dungeon.are	+104	loot	cast	corpse of a goblin captain	9023757697
+1797865734	skill	DaBotTwo	52	40001	dungeon.are	flamestrike	91	92	success	cast
+1797865734	cmd	DaBotTwo	52	40001	dungeon.are	fighting	97	2	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain! // A goblin captain is DEAD!! // You receive 132 experience points.	-	+
+1797865737	cmd	DaBotTwo	52	40001	dungeon.are	standing	97	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 52 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 132 experience, 0 quest points.	-	+
+1797865738	cmd	DaBotTwo	52	40002	dungeon.are	standing	97	0	-	east		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1797865738	cmd	DaBotTwo	52	40002	dungeon.are	standing	97	0	-	east		The Lookout lunges into your path before you can get away! // You parry The Lookout's attack.	-	-
+1797865739	cmd	DaBotTwo	52	40002	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797865742	cmd	DaBotTwo	52	40002	dungeon.are	fighting	96	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS The Lookout!	-	-
