@@ -42722,3 +42722,45 @@
 1797867286	cmd	DaBotTwo	52	40109	dungeon.are	fighting	78	0	fight	kick		Your kick MUTILATES The bucaneer!	-	-
 1797867289	cmd	DaBotTwo	52	40109	dungeon.are	fighting	78	0	fight	kick		Your kick scratches The bucaneer.	-	-
 1797867292	cmd	DaBotTwo	52	40109	dungeon.are	fighting	78	0	fight	headsman		Your headsman's blow misses The bucaneer.	-	-
+1797867298	cmd	DaBotTwo	52	40109	dungeon.are	fighting	78	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797867300	got	DaBotTwo	52	40109	dungeon.are	39834	a Sound pendant	armor	52	14060904	autoloot	corpse of The bucaneer
+1797867300	coin	DaBotTwo	52	40109	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	9094061150
+1797867300	coin	DaBotTwo	52	40109	dungeon.are	+98	loot	(violence)	corpse of The bucaneer	9094061248
+1797867303	cmd	DaBotTwo	52	40109	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797867304	cmd	DaBotTwo	52	40109	dungeon.are	standing	76	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 52 (7/16 cleared), 214 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Corvin Blackrook the Bandit Lord: Extra Strong.	-	+
+1797867304	cmd	DaBotTwo	52	40109	dungeon.are	standing	76	0	-	unlock	west	*Click*	-	-
+1797867304	cmd	DaBotTwo	52	40109	dungeon.are	standing	76	0	-	open	west	Ok.	-	-
+1797867304	cmd	DaBotTwo	52	40110	dungeon.are	standing	76	0	-	west		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1797867306	cmd	DaBotTwo	52	40110	dungeon.are	standing	76	0	-	unlock	chest	*Click*	-	-
+1797867306	cmd	DaBotTwo	52	40110	dungeon.are	standing	76	0	-	open	chest	Ok.	-	-
+1797867306	got	DaBotTwo	52	40110	dungeon.are	39829	a Keen kite shield of the Oak	armor	52	28121808	get	an iron-bound chest
+1797867306	coin	DaBotTwo	52	40110	dungeon.are	+42180000	loot	get	an iron-bound chest	9136241248
+1797867306	cmd	DaBotTwo	52	40110	dungeon.are	standing	76	0	-	get	all chest	You get a Keen kite shield of the Oak from an iron-bound chest. // Not an upgrade: -4% damage per round over a Grim kite shield of Draga. // You get 4218 gold coins from an iron-bound chest.	-	-
+1797867307	cmd	DaBotTwo	52	40109	dungeon.are	standing	76	0	-	east		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1797867308	cmd	DaBotTwo	52	40092	dungeon.are	standing	76	0	-	east		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.  This is	-	+
+1797867310	cmd	DaBotTwo	52	40093	dungeon.are	standing	76	0	-	east		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1797867311	cmd	DaBotTwo	52	40100	dungeon.are	standing	76	0	-	south		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1797867312	cmd	DaBotTwo	52	40100	dungeon.are	standing	76	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The First Mate! // The First Mate parries your attack. // The First Mate parries your attack.	-	+
+1797867315	cmd	DaBotTwo	52	40100	dungeon.are	fighting	77	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797867317	cmd	DaBotTwo	52	40100	dungeon.are	fighting	78	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867320	cmd	DaBotTwo	52	40100	dungeon.are	fighting	78	0	fight	kick		Your kick wounds The First Mate.	-	-
+1797867323	cmd	DaBotTwo	52	40100	dungeon.are	fighting	79	0	fight	kick		Your kick wounds The First Mate.	-	-
+1797867327	cmd	DaBotTwo	52	40100	dungeon.are	fighting	79	0	fight	headsman		The First Mate is not weak enough yet for the headsman's blow.	-	-
+1797867330	cmd	DaBotTwo	52	40100	dungeon.are	fighting	80	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867333	got	DaBotTwo	52	40100	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of The First Mate
+1797867333	coin	DaBotTwo	52	40100	dungeon.are	+1	loot	autoloot	corpse of The First Mate	9136241249
+1797867333	coin	DaBotTwo	52	40100	dungeon.are	+102	loot	kick	corpse of The First Mate	9136241351
+1797867333	cmd	DaBotTwo	52	40100	dungeon.are	fighting	80	1	fight	kick		Your kick mauls The First Mate. // The First Mate is DEAD!! // You receive 151 experience points.	-	+
+1797867336	cmd	DaBotTwo	52	40100	dungeon.are	standing	80	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 52 (8/16 cleared), 213 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // Below waits Corvin Blackrook the Bandit Lord: Extra Strong.	-	+
+1797867336	cmd	DaBotTwo	52	40100	dungeon.are	standing	80	0	-	unlock	chest	*Click*	-	-
+1797867336	cmd	DaBotTwo	52	40100	dungeon.are	standing	80	0	-	open	chest	Ok.	-	-
+1797867337	coin	DaBotTwo	52	40100	dungeon.are	+28120000	loot	get	an iron-bound chest	9164361351
+1797867337	cmd	DaBotTwo	52	40100	dungeon.are	standing	80	0	-	get	all chest	You get 2812 gold coins from an iron-bound chest.	-	-
+1797867337	cmd	DaBotTwo	52	40101	dungeon.are	standing	80	0	-	east		The bandit lord's hall //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.  A throne made	-	+
+1797867338	cmd	DaBotTwo	52	40101	dungeon.are	standing	80	0	-	kill	corvin	Corvin Blackrook the Bandit Lord parries your attack. // Your slash misses Corvin Blackrook the Bandit Lord. // Corvin Blackrook the Bandit Lord parries your attack.	-	+
+1797867341	cmd	DaBotTwo	52	40101	dungeon.are	fighting	81	0	fight	headsman		Corvin Blackrook the Bandit Lord is not weak enough yet for the headsman's blow.	-	-
+1797867343	cmd	DaBotTwo	52	40101	dungeon.are	fighting	81	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797867346	cmd	DaBotTwo	52	40101	dungeon.are	fighting	81	0	fight	kick		Your kick scratches Corvin Blackrook the Bandit Lord.	-	-
+1797867349	cmd	DaBotTwo	52	40101	dungeon.are	fighting	81	0	fight	kick		Your kick injures Corvin Blackrook the Bandit Lord.	-	-
+1797867352	cmd	DaBotTwo	52	40101	dungeon.are	fighting	81	0	fight	headsman		Corvin Blackrook the Bandit Lord is not weak enough yet for the headsman's blow.	-	-
+1797867356	cmd	DaBotTwo	52	40101	dungeon.are	fighting	90	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
