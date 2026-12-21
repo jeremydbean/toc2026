@@ -38802,3 +38802,19 @@
 1797852928	cmd	DaBotTwo	51	40013	dungeon.are	fighting	93	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797852932	cmd	DaBotTwo	51	40013	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a Giant.	-	-
 1797852935	cmd	DaBotTwo	51	40013	dungeon.are	fighting	93	0	fight	cast	'spiritual hammer'	You need a hammer to fuel this spell.	-	-
+1797852938	cmd	DaBotTwo	51	40013	dungeon.are	fighting	93	0	fight	headsman		A Giant is not weak enough yet for the headsman's blow.	-	-
+1797852941	cmd	DaBotTwo	51	40013	dungeon.are	fighting	93	0	fight	sweep		You sweep your weapon round at every foe! // A Giant parries your attack.	-	-
+1797852951	got	DaBotTwo	51	40013	dungeon.are	39830	a Rusted mantle	armor	51	13790502	autoloot	corpse of a Giant
+1797852951	coin	DaBotTwo	51	40013	dungeon.are	+1	loot	autoloot	corpse of a Giant	8848539079
+1797852951	coin	DaBotTwo	51	40013	dungeon.are	+100	loot	headsman	corpse of a Giant	8848539179
+1797852951	cmd	DaBotTwo	51	40013	dungeon.are	fighting	92	2	fight	headsman		You raise your weapon high over a Giant... // Your headsman's blow *** DEVASTATES *** a Giant! // A Giant is DEAD!!	-	+
+1797852954	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 51 (9/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1038 experience, 0 quest points.	-	+
+1797852954	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	south		You are too exhausted.	-	-
+1797852954	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852956	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852957	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852959	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852960	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852962	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852963	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
+1797852964	cmd	DaBotTwo	51	40013	dungeon.are	standing	92	0	-	east		You are too exhausted.	-	-
