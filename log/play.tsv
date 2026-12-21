@@ -38682,3 +38682,19 @@
 1797852690	cmd	DaBotTwo	51	40000	dungeon.are	standing	100	30	-	dungeon	start	Found for you: a Sound hood. // Not an upgrade: -8% damage per round over Emberbrow, a hood. // Found for you: a Plain coif.	-	+
 1797852693	cmd	DaBotTwo	51	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797852695	cmd	DaBotTwo	51	40001	dungeon.are	standing	100	0	-	west		A Healing Room //   Somewhere water runs, loud in the dark and never seen.  The walls are // scored with claw marks, some of them fresh.  This is a healing room.	-	+
+1797852696	cmd	DaBotTwo	51	40001	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1797852697	cmd	DaBotTwo	51	40002	dungeon.are	standing	100	0	-	north		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1797852699	cmd	DaBotTwo	51	40002	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike maims The nasty, old troll!	-	-
+1797852701	cmd	DaBotTwo	51	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS The nasty, old troll!	-	-
+1797852704	cmd	DaBotTwo	51	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS The nasty, old troll!	-	-
+1797852707	cmd	DaBotTwo	51	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** The nasty, old troll!	-	-
+1797852710	cmd	DaBotTwo	51	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The nasty, old troll!	-	-
+1797852713	cmd	DaBotTwo	51	40002	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The nasty, old troll!	-	-
+1797852713	coin	DaBotTwo	51	40002	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	8848538283
+1797852713	coin	DaBotTwo	51	40002	dungeon.are	+94	loot	(violence)	corpse of The nasty, old troll	8848538377
+1797852716	cmd	DaBotTwo	51	40002	dungeon.are	standing	100	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 51 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1797852716	cmd	DaBotTwo	51	40003	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797852716	cmd	DaBotTwo	51	40003	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike *** DEVASTATES *** An iron golem!	-	-
+1797852719	cmd	DaBotTwo	51	40003	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797852722	cmd	DaBotTwo	51	40003	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** An iron golem!	-	-
+1797852725	cmd	DaBotTwo	51	40003	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES An iron golem!	-	-
