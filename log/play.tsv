@@ -53690,3 +53690,15 @@
 1797890998	cmd	DaBotTwo	32	40046	dungeon.are	standing	97	0	-	cast	'icicle' foe	Your icicle injures the giant zombie.	-	-
 1797891000	cmd	DaBotTwo	32	40046	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ the giant zombie!	-	-
 1797891003	cmd	DaBotTwo	32	40046	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** the giant zombie!	-	-
+1797891006	coin	DaBotTwo	32	40046	dungeon.are	+474400	loot	autoloot	corpse of the giant zombie	9426836093
+1797891006	coin	DaBotTwo	32	40046	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	9426836094
+1797891006	coin	DaBotTwo	32	40046	dungeon.are	+58	loot	cast	corpse of the giant zombie	9426836152
+1797891006	cmd	DaBotTwo	32	40046	dungeon.are	fighting	97	2	fight	cast	'icicle'	Your icicle devastates the giant zombie! // The giant zombie is DEAD!! // You receive 100 experience points.	-	+
+1797891009	cmd	DaBotTwo	32	40046	dungeon.are	standing	99	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 31 (11/18 cleared), 218 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3435 experience, 152 quest points.	-	+
+1797891009	cmd	DaBotTwo	32	40040	dungeon.are	standing	99	0	-	south		A grotto of giant toadstools //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797891009	cmd	DaBotTwo	32	40041	dungeon.are	standing	99	0	-	east		A cave of glowing caps //   Puffballs the size of barrels lean against each other, ready to burst. // Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1797891011	cmd	DaBotTwo	32	40041	dungeon.are	standing	99	0	-	cast	'icicle' foe	Your icicle *** DEVASTATES *** the zombie!	-	-
+1797891013	cmd	DaBotTwo	32	40041	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** the zombie!	-	-
+1797891014	skill	DaBotTwo	32	40041	dungeon.are	axe	94	95	success	(violence)
+1797891016	cmd	DaBotTwo	32	40041	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your icicle === OBLITERATES === the zombie!	-	-
+1797891019	cmd	DaBotTwo	32	40041	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle decimates the zombie!	-	-
