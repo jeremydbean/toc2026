@@ -42827,3 +42827,18 @@
 1797867572	cmd	DaBotTwo	52	40101	dungeon.are	fighting	75	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797867581	cmd	DaBotTwo	52	40101	dungeon.are	fighting	73	0	fight	warcry		You can use war cry again in 2m 09s.	-	-
 1797867584	cmd	DaBotTwo	52	40101	dungeon.are	fighting	73	0	fight	sweep		You sweep your weapon round at every foe! // Corvin Blackrook the Bandit Lord dodges your attack.	-	-
+1797867588	level	DaBotTwo	53	40101	dungeon.are	52	53	W	2	127014	7147	(violence)
+1797867588	got	DaBotTwo	53	40101	dungeon.are	39820	a Keen morning star of the Owl	weapon	53	28662612	autoloot	corpse of Corvin Blackrook the Bandit Lord
+1797867588	got	DaBotTwo	53	40101	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Corvin Blackrook the Bandit Lord
+1797867588	coin	DaBotTwo	53	40101	dungeon.are	+2	loot	autoloot	corpse of Corvin Blackrook the Bandit Lord	9164361353
+1797867588	coin	DaBotTwo	53	40101	dungeon.are	+104	loot	(violence)	corpse of Corvin Blackrook the Bandit Lord	9164361457
+1797867590	cmd	DaBotTwo	53	40101	dungeon.are	standing	72	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 52 (8/16 cleared), 209 min left. // Floor 4 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This run: +0.4 levels (cap 0), 6283 experience, 97 quest points.	-	+
+1797867591	cmd	DaBotTwo	53	40101	dungeon.are	standing	72	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797867591	cmd	DaBotTwo	53	40101	dungeon.are	standing	72	0	-	practice		aid                 75%  armor                1%  bless               75%   // blindness           75%  calm                75%  cause critical      84%   // cause light         83%  cause serious       81%  cure critical       75%  	-	+
+1797867591	item	DaBotTwo	53	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=63 cond=100 inside=0	dungeon
+1797867591	item	DaBotTwo	53	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=34 cond=100 inside=0	dungeon
+1797867591	item	DaBotTwo	53	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
+1797867591	item	DaBotTwo	53	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=22 cond=100 inside=0	dungeon
+1797867591	cmd	DaBotTwo	53	39800	dungeon.are	standing	72	15	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797867591	cmd	DaBotTwo	53	39800	dungeon.are	standing	72	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1797867596	cmd	DaBotTwo	53	39800	dungeon.are	standing	72	0	-	sleep		You go to sleep.	-	-
