@@ -40201,3 +40201,12 @@
 1797857908	cmd	DaBotTwo	51	40046	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a goblin captain.	-	-
 1797857911	cmd	DaBotTwo	51	40046	dungeon.are	fighting	80	0	fight	headsman		A goblin captain is not weak enough yet for the headsman's blow.	-	-
 1797857914	cmd	DaBotTwo	51	40046	dungeon.are	fighting	78	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797857917	cmd	DaBotTwo	51	40046	dungeon.are	fighting	78	0	fight	kick		Your kick devastates a goblin captain!	-	-
+1797857920	cmd	DaBotTwo	51	40046	dungeon.are	fighting	77	0	fight	kick		Your kick DISMEMBERS a goblin captain!	-	-
+1797857923	coin	DaBotTwo	51	40046	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	8973105445
+1797857923	coin	DaBotTwo	51	40046	dungeon.are	+100	loot	headsman	corpse of a goblin captain	8973105545
+1797857923	cmd	DaBotTwo	51	40046	dungeon.are	fighting	75	2	fight	headsman		You raise your weapon high over a goblin captain... // Your headsman's blow ^^^ DESTROYS ^^^ a goblin captain! // A goblin captain is DEAD!!	-	+
+1797857926	cmd	DaBotTwo	51	40046	dungeon.are	standing	75	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 51 (11/19 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3422 experience, 16 quest points.	-	+
+1797857927	cmd	DaBotTwo	51	40047	dungeon.are	standing	75	0	-	east		You choke and gag on noxious fumes that fill the air. // A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A	-	+
+1797857927	cmd	DaBotTwo	51	40047	dungeon.are	standing	75	0	-	east		Alas, you cannot go that way.	-	-
+1797857928	cmd	DaBotTwo	51	40047	dungeon.are	standing	75	0	-	kill	foe	Your slash *** DEVASTATES *** The bucaneer! // Your slash devastates The bucaneer! // The bucaneer parries your attack.	-	+
