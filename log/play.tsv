@@ -44621,3 +44621,21 @@
 1797873141	cmd	DaBotTwo	53	40167	dungeon.are	standing	76	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 53 (2/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 252 experience, 0 quest points.	-	+
 1797873141	cmd	DaBotTwo	53	40172	dungeon.are	standing	76	0	-	north		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.	-	+
 1797873141	cmd	DaBotTwo	53	40172	dungeon.are	standing	76	0	-	kill	foe	An iron golem dodges your attack. // Your slash *** DEVASTATES *** An iron golem! // Your slash ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797873144	cmd	DaBotTwo	53	40172	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES An iron golem!	-	-
+1797873147	cmd	DaBotTwo	53	40172	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES An iron golem!	-	-
+1797873150	cmd	DaBotTwo	53	40172	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ An iron golem!	-	-
+1797873153	cmd	DaBotTwo	53	40172	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike decimates An iron golem!	-	-
+1797873156	cmd	DaBotTwo	53	40172	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS An iron golem!	-	-
+1797873159	coin	DaBotTwo	53	40172	dungeon.are	+1	loot	autoloot	corpse of An iron golem	9355314034
+1797873159	coin	DaBotTwo	53	40172	dungeon.are	+102	loot	cast	corpse of An iron golem	9355314136
+1797873159	cmd	DaBotTwo	53	40172	dungeon.are	fighting	78	1	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ An iron golem! // An iron golem is DEAD!! // You receive 105 experience points.	-	+
+1797873162	cmd	DaBotTwo	53	40172	dungeon.are	standing	78	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 53 (3/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 357 experience, 0 quest points.	-	+
+1797873162	cmd	DaBotTwo	53	40176	dungeon.are	standing	78	0	-	east		A low winding tunnel //   The ceiling drops so low here that you must stoop.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1797873162	cmd	DaBotTwo	53	40176	dungeon.are	standing	78	0	-	cast	'flamestrike' foe	Your flamestrike wounds a goblin captain.	-	-
+1797873165	cmd	DaBotTwo	53	40176	dungeon.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike decimates a goblin captain!	-	-
+1797873168	cmd	DaBotTwo	53	40176	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a goblin captain!	-	-
+1797873171	cmd	DaBotTwo	53	40176	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike injures a goblin captain.	-	-
+1797873174	cmd	DaBotTwo	53	40176	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES a goblin captain!	-	-
+1797873177	cmd	DaBotTwo	53	40176	dungeon.are	fighting	80	0	fight	cast	'flamestrike'	Your flamestrike MANGLES a goblin captain!	-	-
+1797873180	cmd	DaBotTwo	53	40176	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike MUTILATES a goblin captain!	-	-
+1797873183	cmd	DaBotTwo	53	40176	dungeon.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a goblin captain!	-	-
