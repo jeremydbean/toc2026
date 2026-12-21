@@ -58732,3 +58732,36 @@
 1797819357	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	kill	foe	Your slash wounds an undead giant. // Your slash injures an undead giant. // An undead giant dodges your attack.	-	-
 1797819360	cmd	DaBotTwo	17	40074	dungeon.are	fighting	73	0	fight	kick		Your kick scratches an undead giant.	-	-
 1797819363	cmd	DaBotTwo	17	40074	dungeon.are	fighting	73	0	fight	kick		Your kick misses an undead giant.	-	-
+1797819365	cmd	DaBotTwo	17	40074	dungeon.are	fighting	73	0	fight	kick		Your kick scratches an undead giant.	-	-
+1797819368	coin	DaBotTwo	17	40074	dungeon.are	+1	loot	autoloot	corpse of an undead giant	8726466442
+1797819368	coin	DaBotTwo	17	40074	dungeon.are	+34	loot	(violence)	corpse of an undead giant	8726466476
+1797819368	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797819368	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (2/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4631 experience, 290 quest points.	-	+
+1797819369	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797819371	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	unlock	north	*Click*	-	-
+1797819371	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	open	north	Ok.	-	-
+1797819371	cmd	DaBotTwo	17	40079	dungeon.are	standing	73	0	-	north		A sealed ice vault //   Frost feathers every surface in delicate white ferns.  Old furs lie // frozen stiff in a corner, their owner long gone.  An iron-bound chest	-	+
+1797819373	cmd	DaBotTwo	17	40079	dungeon.are	standing	73	0	-	unlock	chest	*Click*	-	-
+1797819373	cmd	DaBotTwo	17	40079	dungeon.are	standing	73	0	-	open	chest	Ok.	-	-
+1797819373	got	DaBotTwo	17	40079	dungeon.are	39828	Sound sleeves	armor	17	86768	get	an iron-bound chest
+1797819373	coin	DaBotTwo	17	40079	dungeon.are	+260300	loot	get	an iron-bound chest	8726726776
+1797819373	cmd	DaBotTwo	17	40079	dungeon.are	standing	73	0	-	get	all chest	You get Sound sleeves from an iron-bound chest. // About the same as vambraces. // You get 2603 silver coins from an iron-bound chest.	-	-
+1797819374	cmd	DaBotTwo	17	40074	dungeon.are	standing	73	0	-	south		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1797819376	cmd	DaBotTwo	17	40068	dungeon.are	standing	73	0	-	south		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1797819377	cmd	DaBotTwo	17	40073	dungeon.are	standing	73	0	-	south		A tunnel of blue ice //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797819379	cmd	DaBotTwo	17	40073	dungeon.are	standing	73	0	-	kill	foe	Your slash injures the giant. // Your slash scratches the giant. // Your slash grazes the giant.	-	-
+1797819381	cmd	DaBotTwo	17	40073	dungeon.are	fighting	72	0	fight	kick		Your kick grazes the giant.	-	-
+1797819384	cmd	DaBotTwo	17	40073	dungeon.are	fighting	72	0	fight	kick		Your kick scratches the giant.	-	-
+1797819387	cmd	DaBotTwo	17	40073	dungeon.are	fighting	71	0	fight	kick		Your kick misses the giant.	-	-
+1797819390	cmd	DaBotTwo	17	40073	dungeon.are	fighting	71	0	fight	kick		Your kick hits the giant.	-	-
+1797819392	cmd	DaBotTwo	17	40073	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the giant.	-	-
+1797819395	level	DaBotTwo	18	40073	dungeon.are	17	18	W	2	36073	268	(violence)
+1797819395	got	DaBotTwo	18	40073	dungeon.are	39824	a Battleworn hood	armor	18	91872	autoloot	corpse of the giant
+1797819395	coin	DaBotTwo	18	40073	dungeon.are	+1	loot	autoloot	corpse of the giant	8726726777
+1797819395	coin	DaBotTwo	18	40073	dungeon.are	+34	loot	(violence)	corpse of the giant	8726726811
+1797819395	cmd	DaBotTwo	18	40073	dungeon.are	standing	69	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 17 (3/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4739 experience, 290 quest points.	-	+
+1797819396	cmd	DaBotTwo	18	40073	dungeon.are	standing	69	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797819396	cmd	DaBotTwo	18	40073	dungeon.are	standing	69	0	-	practice		armor                1%  bless               75%  blindness           75%   // cause light          1%  cause serious        1%  cure critical       75%   // cure light          75%  cure serious        75%  detect evil         71%  	-	+
+1797819396	cmd	DaBotTwo	18	40078	dungeon.are	standing	69	0	-	south		A frost-rimed landing //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Every sound is muffled, as if the cold swallows it.	-	+
+1797819397	cmd	DaBotTwo	18	40078	dungeon.are	standing	59	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797819398	cmd	DaBotTwo	18	40078	dungeon.are	standing	59	0	-	kill	foe	The giant polar bear parries your attack. // Your slash scratches the giant polar bear. // Your slash scratches the giant polar bear.	-	-
