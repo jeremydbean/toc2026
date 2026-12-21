@@ -55234,3 +55234,51 @@
 1797813580	coin	DaBotTwo	5	40085	dungeon.are	+2	loot	autoloot	corpse of Revna the Last Guard	8724294160
 1797813580	coin	DaBotTwo	5	40085	dungeon.are	+6	loot	(violence)	corpse of Revna the Last Guard	8724294166
 1797813581	cmd	Alaric	57	19112	rome.are	standing	100	0	-	exits		Obvious exits: // East  - The Main Highway // South - The Commoner's House	-	+
+1797813582	cmd	Alaric	57	19113	rome.are	standing	100	0	-	south		The Commoner's House //   You are standing in the main living quarters of a common Roman citizen.  The // furnishings are sparse and it is warm here.  A putrid odor is coming from the	-	+
+1797813583	cmd	DaBotTwo	5	40085	dungeon.are	standing	77	0	-	dungeon		The Deepforge of Khazrun, floor 3 of 4 at level 3 (21/21 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +2.1 levels (cap 0), 4182 experience, 275 quest points.	-	+
+1797813583	cmd	DaBotTwo	5	40085	dungeon.are	standing	77	0	-	spells		Level  3: cause light          25 mana  cure light           25 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cure serious        n/a      	-	+
+1797813583	cmd	DaBotTwo	5	40085	dungeon.are	standing	77	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
+1797813584	cmd	DaBotTwo	5	40085	dungeon.are	standing	77	0	-	wear	vambraces	You wear vambraces on your arms.	-	-
+1797813584	cmd	DaBotTwo	5	40085	dungeon.are	standing	77	0	-	wear	vambraces	You do not have that item.	-	-
+1797813584	cmd	DaBotTwo	5	40085	dungeon.are	standing	77	0	-	dungeon	shrine	There is no shrine here.	-	-
+1797813584	cmd	DaBotTwo	5	40090	dungeon.are	standing	77	1	-	down		Found for you: Doombite, a broadsword. // Upgrade: +22% toughness over a sub issue sword (+1 hidden). // Found for you: a Sound belt.	-	+
+1797813585	cmd	DaBotTwo	5	40090	dungeon.are	standing	77	0	-	wear	'doombite broadsword'	You do not have that item.	-	-
+1797813585	cmd	Alaric	57	19120	rome.are	standing	100	0	-	east		The Outhouse //   PEEEEEEEEEEEEEEEE-YEEEEEWWWWWWWW!!!!!  Boy does it stink in here!!!  You taste // bile in your mouth and your eyes begin to water.  As you wipe away your tears,	-	+
+1797813586	cmd	Alaric	57	19120	rome.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797813586	cmd	DaBotTwo	5	40090	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797813586	cmd	Alaric	57	19113	rome.are	standing	100	0	-	west		The Commoner's House //   You are standing in the main living quarters of a common Roman citizen.  The // furnishings are sparse and it is warm here.  A putrid odor is coming from the	-	+
+1797813587	cmd	Alaric	57	19114	rome.are	standing	100	0	-	south		The Bedchamber //   This is the bedroom.  There is a hard and lumpy bed in the far corner.  It // looks like the commoner's wife has been shirking her duties lately, as there	-	+
+1797813587	cmd	DaBotTwo	5	40091	dungeon.are	standing	77	0	-	east		A Healing Room //   Slag has run and set in black glassy puddles across the floor. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1797813588	cmd	Alaric	57	19113	rome.are	standing	100	0	-	north		The Commoner's House //   You are standing in the main living quarters of a common Roman citizen.  The // furnishings are sparse and it is warm here.  A putrid odor is coming from the	-	+
+1797813588	cmd	DaBotTwo	5	40091	dungeon.are	standing	77	0	-	fill	skin spring	Your container is full.	-	-
+1797813589	cmd	Alaric	57	19112	rome.are	standing	100	0	-	north		A Dirt Road //   You are on a parched and dusty rural road which runs east and west.  There is // a structure lying to the south.	-	+
+1797813589	cmd	Alaric	57	19105	rome.are	standing	100	0	-	west		The Abandoned Gate //   This used to be a gateway to and from western Rome.  There is an iron gate // blocking your way.  Judging by the amount of rust and foliage growing on the	-	+
+1797813589	spotted	Alaric	57	19106	rome.are	1441	herb	40	a clove	23485	1	scatter	arrive
+1797813589	cmd	Alaric	57	19106	rome.are	standing	100	0	-	south		Swords 'R  Us //   Welcome to the weaponshop of Titus Andronicus!!  Rare halberds, whips, swords // and other instruments of death are proudly displayed on the walls and in	-	+
+1797813589	cmd	DaBotTwo	5	40092	dungeon.are	standing	77	0	-	east		A slag-run corridor //   Rails for ore carts run along the floor and vanish into the dark.  Runes // of oath and warning are cut deep into the stone above the doors.  Molten	-	+
+1797813591	cmd	DaBotTwo	5	40092	dungeon.are	standing	77	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797813591	cmd	Alaric	57	19106	rome.are	standing	100	0	-	open		It's locked.	-	-
+1797813591	coin	DaBotTwo	5	40092	dungeon.are	+1	loot	autoloot	corpse of a gnome scientist	8724294167
+1797813591	coin	DaBotTwo	5	40092	dungeon.are	+2	loot	kill	corpse of a gnome scientist	8724294169
+1797813591	cmd	DaBotTwo	5	40092	dungeon.are	standing	77	1	-	kill	foe	Your slash grazes a gnome scientist. // Your slash scratches a gnome scientist. // Your slash scratches a gnome scientist.	-	+
+1797813592	cmd	Alaric	57	19106	rome.are	standing	100	0	-	exits		Obvious exits: // North - The Abandoned Gate // South - Closed door	-	-
+1797813594	cmd	Alaric	57	19106	rome.are	standing	100	0	-	kill	so	Your punch === OBLITERATES === A soldier! [-150] // Your punch === OBLITERATES === A soldier! [-148]	-	-
+1797813595	cmd	DaBotTwo	5	40093	dungeon.are	standing	77	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A gallery of iron statues	-	+
+1797813595	coin	Alaric	57	19106	rome.are	+1800	loot	autogold	corpse of A soldier	34926949838
+1797813595	coin	Alaric	57	19106	rome.are	+56	loot	autogold	corpse of A soldier	34926949894
+1797813595	coin	Alaric	57	19106	rome.are	+580000	loot	autogold	corpse of A soldier	34927529894
+1797813596	cmd	DaBotTwo	5	40093	dungeon.are	standing	77	0	-	equipment		You are using: // <worn on finger>    a Superior ring // <worn on body>      a sub issue vest	-	+
+1797813596	got	DaBotTwo	5	40093	dungeon.are	39826	Rusted sabatons	armor	5	510	autoloot	corpse of a medium elemental
+1797813596	got	DaBotTwo	5	40093	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of a medium elemental
+1797813596	coin	DaBotTwo	5	40093	dungeon.are	+1	loot	autoloot	corpse of a medium elemental	8724294170
+1797813596	coin	DaBotTwo	5	40093	dungeon.are	+2	loot	kill	corpse of a medium elemental	8724294172
+1797813596	cmd	DaBotTwo	5	40093	dungeon.are	standing	77	2	-	kill	foe	Your slash misses a medium elemental. // Your slash grazes a medium elemental. // Your slash grazes a medium elemental.	-	+
+1797813597	cmd	Alaric	57	19106	rome.are	standing	100	0	-	look	i cor	Corpse of A soldier contains: //      Nothing.	-	-
+1797813599	cmd	Alaric	57	19106	rome.are	standing	100	0	-	look		Swords 'R  Us //   Welcome to the weaponshop of Titus Andronicus!!  Rare halberds, whips, swords // and other instruments of death are proudly displayed on the walls and in	-	+
+1797813601	cmd	DaBotTwo	5	40094	dungeon.are	standing	77	0	-	east		A collapsed smelting room //   Rails for ore carts run along the floor and vanish into the dark.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1797813602	coin	Alaric	57	19106	rome.are	+300	loot	autogold	corpse of A slave	34927530194
+1797813602	coin	Alaric	57	19106	rome.are	+27	loot	autogold	corpse of A slave	34927530221
+1797813602	cmd	Alaric	57	19106	rome.are	standing	100	1	-	kill	sl	Your punch <<< ERADICATES >>> A slave! [-159] // A slave is DEAD!! // You receive 0 experience points.	-	+
+1797813602	coin	DaBotTwo	5	40094	dungeon.are	+1	loot	autoloot	corpse of a gnome guard	8724294173
+1797813602	coin	DaBotTwo	5	40094	dungeon.are	+4	loot	kill	corpse of a gnome guard	8724294177
+1797813602	cmd	DaBotTwo	5	40094	dungeon.are	standing	77	1	-	kill	foe	Your slash scratches a gnome guard. // Your slash grazes a gnome guard. // Your slash grazes a gnome guard.	-	+
