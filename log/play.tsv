@@ -32670,3 +32670,25 @@
 1797825304	item	DaBotTwo	33	40069	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	obj_update
 1797825304	item	DaBotTwo	33	40069	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797825305	cmd	DaBotTwo	33	40069	dungeon.are	fighting	95	0	fight	kick		Your kick grazes the skeleton.	-	-
+1797825307	cmd	DaBotTwo	33	40069	dungeon.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses the skeleton.	-	-
+1797825313	cmd	DaBotTwo	33	40069	dungeon.are	fighting	93	0	fight	kick		Your kick grazes the skeleton.	-	-
+1797825316	cmd	DaBotTwo	33	40069	dungeon.are	fighting	93	0	fight	kick		Your kick hits the skeleton.	-	-
+1797825317	coin	DaBotTwo	33	40069	dungeon.are	+1	loot	autoloot	corpse of the skeleton	8760852286
+1797825317	coin	DaBotTwo	33	40069	dungeon.are	+64	loot	(violence)	corpse of the skeleton	8760852350
+1797825319	cmd	DaBotTwo	33	40069	dungeon.are	standing	93	0	-	kick		You aren't fighting anyone.	-	-
+1797825319	cmd	DaBotTwo	33	40069	dungeon.are	standing	93	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 32 (7/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 6631 experience, 238 quest points.	-	+
+1797825319	cmd	DaBotTwo	33	40078	dungeon.are	standing	93	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A crooked stair landing	-	+
+1797825319	cmd	DaBotTwo	33	40079	dungeon.are	standing	93	0	-	north		A stair going down //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.  A narrow stair	-	+
+1797825320	cmd	DaBotTwo	33	40079	dungeon.are	standing	93	0	-	kill	foe	Mirka the Stair-Sworn parries your attack. // Mirka the Stair-Sworn dodges your attack. // Your slash *** DEVASTATES *** Mirka the Stair-Sworn!	-	+
+1797825323	cmd	DaBotTwo	33	40079	dungeon.are	fighting	93	0	fight	sweep		You sweep your weapon round at every foe! // Mirka the Stair-Sworn dodges your attack.	-	-
+1797825329	cmd	DaBotTwo	33	40079	dungeon.are	fighting	93	0	fight	kick		Your kick hits Mirka the Stair-Sworn.	-	-
+1797825332	cmd	DaBotTwo	33	40079	dungeon.are	fighting	94	0	fight	kick		Your kick scratches Mirka the Stair-Sworn.	-	-
+1797825334	cmd	DaBotTwo	33	40079	dungeon.are	fighting	92	0	fight	kick		Your kick scratches Mirka the Stair-Sworn.	-	-
+1797825337	cmd	DaBotTwo	33	40079	dungeon.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** Mirka the Stair-Sworn!	-	-
+1797825343	cmd	DaBotTwo	33	40079	dungeon.are	fighting	93	0	fight	kick		Your kick scratches Mirka the Stair-Sworn.	-	-
+1797825346	cmd	DaBotTwo	33	40079	dungeon.are	fighting	94	0	fight	kick		Your kick injures Mirka the Stair-Sworn.	-	-
+1797825348	cmd	DaBotTwo	33	40079	dungeon.are	fighting	94	0	fight	kick		Your kick grazes Mirka the Stair-Sworn.	-	-
+1797825351	cmd	DaBotTwo	33	40079	dungeon.are	fighting	94	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797825357	cmd	DaBotTwo	33	40079	dungeon.are	fighting	95	0	fight	kick		Your kick injures Mirka the Stair-Sworn.	-	-
+1797825360	cmd	DaBotTwo	33	40079	dungeon.are	fighting	95	0	fight	kick		Your kick injures Mirka the Stair-Sworn.	-	-
+1797825363	cmd	DaBotTwo	33	40079	dungeon.are	fighting	96	0	fight	kick		Your kick wounds Mirka the Stair-Sworn.	-	-
