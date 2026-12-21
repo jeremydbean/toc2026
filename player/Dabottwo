@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797852855
+LogO 1797852932
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 251633
+Plyd 251710
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 185 723 51
-MeleeRatio 1729 723
+SkillDamage 151 726 51
+MeleeRatio 1652 726
 Scro 22
 Room 39800
 Dungeon 181 1797853890 20807 760 577
@@ -86,10 +86,10 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  1129 1208 10 2940 68 784
+HMV  1147 1208 15 2940 30 784
 NewGold 53
 NewPlat 8848
-NewCopp 577
+NewCopp 878
 NewSilv 82
 BankCP 0
 IntTime 1797820858
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3639
+AchKills 3642
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797852855
+LastOut  1797852932
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -201,7 +201,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4664
-Exp  102559
+Exp  102918
 Act  65788
 AfBy 2622080
 Comm 24576
@@ -328,11 +328,11 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  38   4  -5  24          0          0
-AffD 'bless'  37   4   5  18          0          0
-AffD 'infravision'  34  21   0   0        512          0
-AffD 'haste'  35  57   3   2    2097152          0
-AffD 'sanctuary'   5  57   0   0        128          0
+AffD 'bless'  38   3  -5  24          0          0
+AffD 'bless'  36   3   5  18          0          0
+AffD 'infravision'  34  20   0   0        512          0
+AffD 'haste'  35  56   3   2    2097152          0
+AffD 'sanctuary'   5  56   0   0        128          0
 End
 
 #O
@@ -3200,6 +3200,36 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
