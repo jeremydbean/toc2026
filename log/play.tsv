@@ -57069,3 +57069,24 @@
 1797896681	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	get	raft	You get the dungeon raft.	-	-
 1797896681	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
 1797896682	cmd	DaBotTwo	17	30454	hyrule.are	standing	96	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
+1797896682	cmd	DaBotTwo	17	30438	hyrule.are	standing	96	0	-	up		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1797896683	cmd	DaBotTwo	17	30440	hyrule.are	standing	96	0	-	north		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1797896684	cmd	DaBotTwo	17	30445	hyrule.are	standing	96	0	-	north		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1797896685	cmd	DaBotTwo	17	30446	hyrule.are	standing	96	0	-	east		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
+1797896686	cmd	DaBotTwo	17	30441	hyrule.are	standing	96	0	-	south		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
+1797896687	cmd	DaBotTwo	17	30442	hyrule.are	standing	96	0	-	east		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1797896688	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	north		Level 3: Hall of Three Locks //   Locked doors stand on three sides of this chamber, north, east and west, // each with a heavy keyhole set in iron, and only the southern arch stands	-	+
+1797896689	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1797896690	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	open	east	It's locked.	-	-
+1797896690	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	east		The door is closed.	-	-
+1797896690	got	DaBotTwo	17	30447	hyrule.are	30227	a small key	key	1	0	load	-
+1797896690	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	load	obj 30227	You create a small key.	-	-
+1797896690	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797896691	cmd	DaBotTwo	17	30447	hyrule.are	standing	96	0	-	open	east	Ok.	-	-
+1797896691	cmd	DaBotTwo	17	30448	hyrule.are	standing	96	0	-	east		Level 3: Room of Sliding Blades //   Four spiked traps rest in the corners of this chamber, and the floor // between them is cut with straight, polished grooves where they slam	-	+
+1797896691	cmd	DaBotTwo	17	30443	hyrule.are	standing	96	0	-	south		Level 3: Eastern Slime Hall //   Glistening sludge coats the floor of this chamber in thick, drying layers, // and the smell of damp moss hangs heavy. A row of blocks lines the far wall.	-	+
+1797896692	cmd	DaBotTwo	17	30443	hyrule.are	standing	96	0	-	kill	darknut	Your slash devastates a red darknut! // Your slash wounds a red darknut.	-	-
+1797896695	cmd	DaBotTwo	17	30443	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a red darknut.	-	-
+1797896698	cmd	DaBotTwo	17	30443	hyrule.are	fighting	87	0	fight	kick		Your kick misses a red darknut.	-	-
+1797896701	cmd	DaBotTwo	17	30443	hyrule.are	fighting	74	0	fight	kick		Your kick misses a red darknut.	-	-
+1797896704	cmd	DaBotTwo	17	30443	hyrule.are	fighting	68	0	fight	kick		Your kick scratches a red darknut.	-	-
