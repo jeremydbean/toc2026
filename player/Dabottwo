@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797817180
+LogO 1797817196
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 215960
+Plyd 215976
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,27 +69,27 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 29 108 12
-MeleeRatio 1145 108
+SkillDamage 30 109 12
+MeleeRatio 1127 109
 Scro 22
 Room 39800
-Dungeon 169 1797817260 20807 760 577
-DRenown 1394 1394 0 20808 51 20808 12 0 0 20808 2973 11 6 1 1 3 3 3 1 6 4 10 1 1 forge
+Dungeon 0 1797817260 20807 760 577
+DRenown 1404 1404 0 20808 61 20808 12 0 0 20808 2973 11 6 1 1 3 3 3 1 6 4 10 1 1 forge
 DMastery drowned 3
 DMastery bandit 4
 DMastery frost 3
 DMastery fungal 6
 DMastery cave 3
-DMastery ember 2
+DMastery ember 3
 DMastery forge 5
 DMastery jungle 3
 DMastery crypt 5
 DMastery void 3
-HMV  322 532 764 879 472 472
+HMV  279 532 764 879 472 472
 NewGold 31
 NewPlat 8723
-NewCopp 964
-NewSilv 10718
+NewCopp 988
+NewSilv 11279
 BankCP 0
 IntTime 1797734458
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3010
+AchKills 3011
 AchQuests 0
 AchDeaths 1
 AchExplore 0
@@ -177,9 +177,9 @@ Achv top-of-the-board 1797563143
 Achv champion-pack 1797562293
 Achv rare-elite 1797563527
 AchCount repairs 34
-AchCount dungeon-runs 37
+AchCount dungeon-runs 38
 AchCount dungeon-floors 106
-AchCount dungeon-bosses 37
+AchCount dungeon-bosses 38
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
 AchCount gems-combined 30
@@ -188,7 +188,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2437 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204458-204459 204468 ~
-LastOut  1797817180
+LastOut  1797817196
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797781714
@@ -200,7 +200,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5126
-Exp  24655
+Exp  25216
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -239,7 +239,7 @@ Save  -3
 Alig  -796
 Hit   5
 Dam   5
-ACs 70 70 70 70
+ACs 69 69 69 69
 Attr 13 13 13 13 13 8
 AMod 2 10 10 3 10 2
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -1885,6 +1885,36 @@ ExDe grim hood branani magic provenance~ a Grim hood of Branani, item level 12.
 Quality: magic; made for a warrior.
 Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817109000.
 ~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name buckler magic~
+ShD  a buckler~
+Desc A buckler lies here.~
+ExtF 64
+Wear 11
+Lev  12
+Cost 122496
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe buckler magic provenance~ a buckler, item level 12.
+Quality: magic; made for a thief.
+Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817193000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
