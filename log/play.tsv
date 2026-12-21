@@ -50921,3 +50921,24 @@
 1797883679	cmd	DaBotTwo	23	40225	dungeon.are	standing	67	0	-	east		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1797883680	cmd	DaBotTwo	23	40225	dungeon.are	standing	67	0	-	kill	foe	Your slash injures a hunter. // Your slash misses a hunter. // Your slash injures a hunter.	-	-
 1797883683	cmd	DaBotTwo	23	40225	dungeon.are	fighting	67	0	fight	kick		Your kick misses a hunter.	-	-
+1797883686	cmd	DaBotTwo	23	40225	dungeon.are	fighting	67	0	fight	kick		Your kick scratches a hunter.	-	-
+1797883686	coin	DaBotTwo	23	40225	dungeon.are	+1	loot	autoloot	corpse of a hunter	9408432267
+1797883686	coin	DaBotTwo	23	40225	dungeon.are	+36	loot	(violence)	corpse of a hunter	9408432303
+1797883689	cmd	DaBotTwo	23	40225	dungeon.are	standing	68	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 22 (4/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3479 experience, 203 quest points.	-	+
+1797883689	cmd	DaBotTwo	23	40228	dungeon.are	standing	68	0	-	east		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1797883689	cmd	DaBotTwo	23	40228	dungeon.are	standing	68	0	-	east		Alas, you cannot go that way.	-	-
+1797883690	cmd	DaBotTwo	23	40229	dungeon.are	standing	68	0	-	north		A torchlit tunnel //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1797883698	cmd	DaBotTwo	23	40229	dungeon.are	fighting	58	0	fight	kill	foe	You do the best you can!	-	-
+1797883698	cmd	DaBotTwo	23	40229	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a scout.	-	-
+1797883701	cmd	DaBotTwo	23	40229	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a scout.	-	-
+1797883703	cmd	DaBotTwo	23	40229	dungeon.are	fighting	60	0	fight	kick		Your kick hits a scout.	-	-
+1797883704	got	DaBotTwo	23	40229	dungeon.are	39825	Fine legguards	armor	23	234784	autoloot	corpse of a scout
+1797883704	coin	DaBotTwo	23	40229	dungeon.are	+1	loot	autoloot	corpse of a scout	9408432304
+1797883704	coin	DaBotTwo	23	40229	dungeon.are	+42	loot	(violence)	corpse of a scout	9408432346
+1797883706	cmd	DaBotTwo	23	40229	dungeon.are	standing	60	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 22 (5/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3579 experience, 203 quest points.	-	+
+1797883707	cmd	DaBotTwo	23	40230	dungeon.are	standing	60	0	-	west		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1797883707	cmd	DaBotTwo	23	40230	dungeon.are	standing	60	0	-	west		Alas, you cannot go that way.	-	-
+1797883708	cmd	DaBotTwo	23	40230	dungeon.are	standing	60	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1797883710	cmd	DaBotTwo	23	40230	dungeon.are	standing	60	0	-	kill	foe	Your slash mauls a sailor. // Your slash decimates a sailor! // Your slash wounds a sailor.	-	-
+1797883712	cmd	DaBotTwo	23	40230	dungeon.are	fighting	60	0	fight	kick		Your kick scratches a sailor.	-	-
+1797883715	cmd	DaBotTwo	23	40230	dungeon.are	fighting	60	0	fight	kick		Your kick scratches a sailor.	-	-
