@@ -50341,3 +50341,24 @@
 1797882751	cmd	DaBotTwo	20	40101	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the giant.	-	-
 1797882754	cmd	DaBotTwo	20	40101	dungeon.are	fighting	74	0	fight	kick		Your kick misses the giant.	-	-
 1797882757	cmd	DaBotTwo	20	40101	dungeon.are	fighting	75	0	fight	kick		Your kick hits the giant.	-	-
+1797882761	cmd	DaBotTwo	20	40101	dungeon.are	fighting	75	0	fight	kick		Your kick misses the giant.	-	-
+1797882761	coin	DaBotTwo	20	40101	dungeon.are	+1	loot	autoloot	corpse of the giant	9408012233
+1797882761	coin	DaBotTwo	20	40101	dungeon.are	+40	loot	(violence)	corpse of the giant	9408012273
+1797882764	cmd	DaBotTwo	20	40101	dungeon.are	standing	75	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 20 (14/21 cleared), 219 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Hrimvald the Frozen Jarl: Extra Strong.	-	+
+1797882764	got	DaBotTwo	20	40101	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1797882764	cmd	DaBotTwo	20	40101	dungeon.are	standing	75	0	-	get	key	You get a tarnished vault key.	-	-
+1797882764	cmd	DaBotTwo	20	40100	dungeon.are	standing	75	0	-	east		A narrow ice crevasse //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1797882765	cmd	DaBotTwo	20	40100	dungeon.are	standing	75	0	-	kill	foe	Your slash injures an ice viper. // Your slash wounds an ice viper. // Your slash devastates an ice viper!	-	-
+1797882768	got	DaBotTwo	20	40100	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of an ice viper
+1797882768	coin	DaBotTwo	20	40100	dungeon.are	+1	loot	autoloot	corpse of an ice viper	9408012274
+1797882768	coin	DaBotTwo	20	40100	dungeon.are	+32	loot	kick	corpse of an ice viper	9408012306
+1797882768	cmd	DaBotTwo	20	40100	dungeon.are	fighting	76	1	fight	kick		Your kick hits an ice viper. // An ice viper is DEAD!! // You receive 100 experience points.	-	+
+1797882771	cmd	DaBotTwo	20	40100	dungeon.are	standing	76	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 20 (15/21 cleared), 219 min left. // Floor 4 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // Below waits Hrimvald the Frozen Jarl: Extra Strong.	-	+
+1797882771	cmd	DaBotTwo	20	40099	dungeon.are	standing	76	0	-	north		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1797882773	cmd	DaBotTwo	20	40104	dungeon.are	standing	76	0	-	north		The shore of a frozen lake //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1797882774	cmd	DaBotTwo	20	40103	dungeon.are	standing	76	0	-	west		A tunnel of blue ice //   Frost feathers every surface in delicate white ferns.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1797882775	cmd	DaBotTwo	20	40109	dungeon.are	standing	76	0	-	west		A frost-rimed landing //   Frozen footprints, far too large, lead off into the dark.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1797882777	cmd	DaBotTwo	20	40109	dungeon.are	standing	76	0	-	kill	foe	A bear parries your attack. // A bear parries your attack. // A bear parries your attack.	-	-
+1797882779	cmd	DaBotTwo	20	40109	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a bear.	-	-
+1797882782	cmd	DaBotTwo	20	40109	dungeon.are	fighting	76	0	fight	kick		Your kick hits a bear.	-	-
+1797882785	cmd	DaBotTwo	20	40109	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a bear.	-	-
