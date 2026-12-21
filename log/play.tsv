@@ -52512,3 +52512,12 @@
 1797887354	item	DaBotTwo	28	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797887743	cmd	DaBotTwo	28	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797887744	cmd	DaBotTwo	28	40191	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797887750	cmd	DaBotTwo	28	40191	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797887754	cmd	DaBotTwo	28	40191	dungeon.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
+1797887757	cmd	DaBotTwo	28	40192	dungeon.are	standing	100	0	-	north		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.  The ledge here is undercut and the	-	+
+1797887757	cmd	DaBotTwo	28	40193	dungeon.are	standing	100	0	-	north		You choke and gag on noxious fumes that fill the air. // A cramped side passage //   The walls are scored with claw marks, some of them fresh.  The floor is	-	+
+1797887759	cmd	DaBotTwo	28	40194	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1797887760	cmd	DaBotTwo	28	40195	dungeon.are	standing	100	0	-	west		A sloping shaft of loose scree //   Pale fungus glows faintly in the seams of the rock.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797887761	cmd	DaBotTwo	28	40196	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1797887763	cmd	DaBotTwo	28	40197	dungeon.are	standing	100	0	-	west		A low winding tunnel //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1797887764	cmd	DaBotTwo	28	40198	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.	-	+
