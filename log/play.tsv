@@ -55906,3 +55906,33 @@
 1797814897	cmd	DaBotTwo	7	40032	dungeon.are	standing	98	0	-	wear	'fine gloves'	You stop using Battleworn gauntlets. // You wear Fine gloves on your hands.	-	-
 1797814898	cmd	DaBotTwo	7	40032	dungeon.are	standing	98	0	-	kill	foe	Your slash scratches a roth. // Your slash scratches a roth. // Your slash scratches a roth.	-	-
 1797814900	cmd	DaBotTwo	7	40032	dungeon.are	fighting	98	0	fight	kick		Your kick misses a roth.	-	-
+1797814903	cmd	DaBotTwo	7	40032	dungeon.are	fighting	98	0	fight	kick		Your kick misses a roth.	-	-
+1797814905	got	DaBotTwo	7	40032	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of a roth
+1797814905	coin	DaBotTwo	7	40032	dungeon.are	+1	loot	autoloot	corpse of a roth	8723302430
+1797814905	coin	DaBotTwo	7	40032	dungeon.are	+10	loot	(violence)	corpse of a roth	8723302440
+1797814906	cmd	DaBotTwo	7	40032	dungeon.are	standing	97	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (10/18 cleared), 235 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814906	cmd	DaBotTwo	7	40039	dungeon.are	standing	97	0	-	south		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1797814907	cmd	DaBotTwo	7	40039	dungeon.are	standing	97	0	-	south		Alas, you cannot go that way.	-	-
+1797814908	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	east		A bend of rotting timbers //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1797814909	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	kill	foe	Your slash scratches the troll. // Your slash scratches the troll. // Your slash scratches the troll.	-	-
+1797814911	coin	DaBotTwo	7	40045	dungeon.are	+1	loot	autoloot	corpse of the troll	8723302441
+1797814911	coin	DaBotTwo	7	40045	dungeon.are	+8	loot	(violence)	corpse of the troll	8723302449
+1797814912	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1797814912	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (11/19 cleared), 235 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814912	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	kill	foe	Your slash scratches the putrid zombie. // Your slash scratches the putrid zombie. // Your slash scratches the putrid zombie.	-	+
+1797814915	cmd	DaBotTwo	7	40045	dungeon.are	fighting	97	0	fight	kick		Your kick misses the putrid zombie.	-	-
+1797814918	cmd	DaBotTwo	7	40045	dungeon.are	fighting	97	0	fight	kick		Your kick misses the putrid zombie.	-	-
+1797814920	got	DaBotTwo	7	40045	dungeon.are	39837	a pale mana draught	potion	7	357	autoloot	corpse of the putrid zombie
+1797814920	coin	DaBotTwo	7	40045	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	8723302450
+1797814920	coin	DaBotTwo	7	40045	dungeon.are	+10	loot	(violence)	corpse of the putrid zombie	8723302460
+1797814920	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1797814921	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	dungeon		Gardens of Rot, floor 2 of 4 at level 6 (12/19 cleared), 235 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1797814921	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	unlock	east	*Click*	-	-
+1797814921	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	open	east	Ok.	-	-
+1797814922	cmd	DaBotTwo	7	40046	dungeon.are	standing	97	0	-	east		A sealed spore cellar //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.  An iron-bound	-	+
+1797814923	cmd	DaBotTwo	7	40046	dungeon.are	standing	97	0	-	unlock	chest	*Click*	-	-
+1797814923	cmd	DaBotTwo	7	40046	dungeon.are	standing	97	0	-	open	chest	Ok.	-	-
+1797814923	got	DaBotTwo	7	40046	dungeon.are	39830	a Fine cape	armor	6	612	get	an iron-bound chest
+1797814923	coin	DaBotTwo	7	40046	dungeon.are	+1800	loot	get	an iron-bound chest	8723304260
+1797814923	cmd	DaBotTwo	7	40046	dungeon.are	standing	97	0	-	get	all chest	You get a Fine cape from an iron-bound chest. // About the same as a Plain cloak. // You get 18 silver coins from an iron-bound chest.	-	-
+1797814924	cmd	DaBotTwo	7	40045	dungeon.are	standing	97	0	-	west		A bend of rotting timbers //   Puffballs the size of barrels lean against each other, ready to burst. // Pale threads of fungus web the walls and creak softly when touched.	-	+
