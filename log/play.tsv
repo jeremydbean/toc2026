@@ -44335,3 +44335,12 @@
 1797872640	cmd	DaBotTwo	53	40096	dungeon.are	sleeping	91	0	-	restore	self		-	-
 1797872642	cmd	DaBotTwo	53	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797872643	cmd	DaBotTwo	53	40096	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797872645	cmd	DaBotTwo	53	40096	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797872650	cmd	DaBotTwo	53	40097	dungeon.are	standing	100	0	-	south		A courtyard swallowed by trees //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1797872651	cmd	DaBotTwo	53	40098	dungeon.are	standing	100	0	-	south		A moss-slick tunnel //   Water drips everywhere and runs down the steps in little green streams. // Roots as thick as a man have split the floor stones apart.	-	+
+1797872653	cmd	DaBotTwo	53	40099	dungeon.are	standing	100	0	-	south		A sunken offering pool //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Faded paintings show priests feeding something in a pit.	-	+
+1797872654	cmd	DaBotTwo	53	40100	dungeon.are	standing	100	0	-	east		A corridor of loose flagstones //   Bright birds scatter from the shadows, shrieking, and settle again.  Faded // paintings show priests feeding something in a pit.  Some of the	-	+
+1797872655	cmd	DaBotTwo	53	40101	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A sunken offering pool	-	+
+1797872656	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	east		A gallery of jade masks //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.	-	+
+1797872658	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	unlock	south	*Click*	-	-
+1797872658	cmd	DaBotTwo	53	40102	dungeon.are	standing	98	0	-	open	south	Ok.	-	-
