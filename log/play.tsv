@@ -36456,3 +36456,25 @@
 1797844633	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	29	-	dungeon	start	Found for you: a Stout torc. // Not an upgrade: +3% toughness over a torc of Valhalla. // Found for you: a Sound buckler.	-	+
 1797844636	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1797844637	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1797844639	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike hits A Night Gaunt.	-	-
+1797844641	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** A Night Gaunt!	-	-
+1797844644	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike grazes A Night Gaunt.	-	-
+1797844647	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** A Night Gaunt!	-	-
+1797844649	skill	DaBotTwo	44	40001	dungeon.are	second attack	95	96	success	(violence)
+1797844650	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797844653	coin	DaBotTwo	44	40001	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	8813956075
+1797844653	coin	DaBotTwo	44	40001	dungeon.are	+88	loot	cast	corpse of A Night Gaunt	8813956163
+1797844653	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	1	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ A Night Gaunt! // A Night Gaunt is DEAD!! // You receive 108 experience points.	-	+
+1797844656	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	dungeon		The Unlit Expanse, floor 1 of 4 at level 44 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 108 experience, 0 quest points.	-	+
+1797844656	cmd	DaBotTwo	44	40008	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1797844656	cmd	DaBotTwo	44	40008	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike wounds A Black Guardian.	-	-
+1797844659	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS A Black Guardian!	-	-
+1797844662	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** A Black Guardian!	-	-
+1797844664	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds A Black Guardian.	-	-
+1797844667	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike wounds A Black Guardian.	-	-
+1797844670	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike grazes A Black Guardian.	-	-
+1797844674	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797844677	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797844680	coin	DaBotTwo	44	40008	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	8813956164
+1797844680	coin	DaBotTwo	44	40008	dungeon.are	+86	loot	cast	corpse of A Black Guardian	8813956250
+1797844680	cmd	DaBotTwo	44	40008	dungeon.are	fighting	100	1	fight	cast	'flamestrike'	Your flamestrike maims A Black Guardian! // A Black Guardian is DEAD!! // You receive 100 experience points.	-	+
