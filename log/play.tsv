@@ -55582,3 +55582,23 @@
 1797814426	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
 1797814426	refused	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
 1797814438	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	restore	self		-	-
+1797814471	cmd	DaBotTwo	6	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797814472	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'gloommail devota'	A) Gloommail of Devota -- Epic, item level 55 // B) a Moth-eaten breastplate -- Junk, item level 5 (worn) //                        A            B	-	+
+1797814474	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'runecinch breas'	A) Runecinch of Breas -- Epic, item level 25 // B) a belt of Draga -- Magic, item level 4 (worn) //                        A            B	-	+
+1797814475	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) nothing -- the slot is empty //                        A            B	-	+
+1797814477	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) a Sturdy circlet -- Common, item level 4 (worn) //                        A            B	-	+
+1797814478	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797814480	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) greaves -- Magic, item level 3 (worn) //                        A            B	-	+
+1797814481	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a belt of Draga -- Magic, item level 4 (worn) //                        A            B	-	+
+1797814483	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) nothing -- the slot is empty //                        A            B	-	+
+1797814484	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797814485	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797814485	cmd	DaBotTwo	6	39800	dungeon.are	standing	100	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797814485	area	DaBotTwo	6	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	552	walkto
+1797814488	cmd	DaBotTwo	6	2405	dresden_xmas.are	standing	100	0	-	practice		cause light          1%  cure light          75%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // polearm             35%  shield block        75%  spear               30%  	-	+
+1797814489	cmd	DaBotTwo	6	2405	dresden_xmas.are	standing	100	0	-	practice	cause light max	But there is no one here to teach you!	-	-
+1797814491	cmd	DaBotTwo	6	2405	dresden_xmas.are	standing	100	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797814498	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	100	0	-	practice		cure light          75%   // You have 5 practice sessions left.	-	-
+1797814499	cmd	DaBotTwo	6	4605	dresden_xmas.are	standing	100	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
+1797814502	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	100	0	-	practice		second attack       75%  shield block        75%   // You have 5 practice sessions left.	-	-
+1797814503	cmd	DaBotTwo	6	4642	dresden_xmas.are	standing	100	0	-	walkto	eriak	You set off for Eriak the crypt thing (Temple of Breas), about 6 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
