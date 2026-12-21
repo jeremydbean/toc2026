@@ -43449,3 +43449,21 @@
 1797870152	cmd	DaBotTwo	53	40013	dungeon.are	fighting	90	0	fight	kick		Your kick hits Malgorn the Bloodsworn.	-	-
 1797870154	cmd	DaBotTwo	53	40013	dungeon.are	fighting	90	0	fight	headsman		You raise your weapon high over Malgorn the Bloodsworn... // Your headsman's blow === OBLITERATES === Malgorn the Bloodsworn!	-	-
 1797870155	moved	-	0	0	-	997	component	73	a roper's tentacle	86442	0	29532	lud.are	7213	sewer.are
+1797870160	cmd	DaBotTwo	53	40013	dungeon.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses Malgorn the Bloodsworn.	-	-
+1797870166	cmd	DaBotTwo	53	40013	dungeon.are	fighting	98	0	fight	kick		Your kick maims Malgorn the Bloodsworn!	-	-
+1797870168	got	DaBotTwo	53	40013	dungeon.are	39834	a Cracked torc	armor	53	14331306	autoloot	corpse of Malgorn the Bloodsworn
+1797870168	coin	DaBotTwo	53	40013	dungeon.are	+2	loot	autoloot	corpse of Malgorn the Bloodsworn	9182959912
+1797870168	coin	DaBotTwo	53	40013	dungeon.are	+106	loot	(violence)	corpse of Malgorn the Bloodsworn	9182960018
+1797870169	cmd	DaBotTwo	53	40013	dungeon.are	standing	98	0	-	cast	'spiritual hammer'	Cast the spell on whom?	-	-
+1797870169	cmd	DaBotTwo	53	40013	dungeon.are	standing	98	0	-	cast	'spiritual hammer'	Cast the spell on whom?	-	-
+1797870169	cmd	DaBotTwo	53	40013	dungeon.are	standing	98	0	-	cast	'spiritual hammer'	Cast the spell on whom?	-	-
+1797870170	cmd	DaBotTwo	53	40013	dungeon.are	standing	98	0	-	cast	'spiritual hammer'	Cast the spell on whom?	-	-
+1797870170	cmd	DaBotTwo	53	40013	dungeon.are	standing	98	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 53 (20/22 cleared), 213 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2423 experience, 16 quest points.	-	+
+1797870170	cmd	DaBotTwo	53	40030	dungeon.are	standing	98	0	-	down		Found for you: Warding leggings. // Not an upgrade: -7% damage per round over Ravenmarch legguards. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall	-	+
+1797870171	cmd	DaBotTwo	53	40030	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797870173	cmd	DaBotTwo	53	40031	dungeon.are	standing	98	0	-	east		A Healing Room //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1797870174	cmd	DaBotTwo	53	40031	dungeon.are	standing	98	0	-	fill	skin spring	Your container is full.	-	-
+1797870175	cmd	DaBotTwo	53	40032	dungeon.are	standing	98	0	-	east		A corridor of loose flagstones //   Water drips everywhere and runs down the steps in little green streams.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  Some	-	+
+1797870177	cmd	DaBotTwo	53	40033	dungeon.are	standing	98	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A moss-slick tunnel	-	+
+1797870178	cmd	DaBotTwo	53	39800	dungeon.are	standing	98	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1797870181	cmd	DaBotTwo	53	39800	dungeon.are	standing	98	0	-	sleep		You go to sleep.	-	-
