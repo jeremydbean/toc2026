@@ -52521,3 +52521,38 @@
 1797887761	cmd	DaBotTwo	28	40196	dungeon.are	standing	100	0	-	west		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.	-	+
 1797887763	cmd	DaBotTwo	28	40197	dungeon.are	standing	100	0	-	west		A low winding tunnel //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
 1797887764	cmd	DaBotTwo	28	40198	dungeon.are	standing	100	0	-	west		A chamber of fallen rock //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1797887765	cmd	DaBotTwo	28	40199	dungeon.are	standing	100	0	-	west		A cramped side passage //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797887767	cmd	DaBotTwo	28	40200	dungeon.are	standing	100	0	-	south		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797887768	cmd	DaBotTwo	28	40199	dungeon.are	standing	100	0	-	north		A cramped side passage //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1797887769	cmd	DaBotTwo	28	40199	dungeon.are	standing	100	0	-	cast	'lure' south	Nothing to the south would come at a noise.	-	-
+1797887771	cmd	DaBotTwo	28	40200	dungeon.are	standing	100	0	-	south		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1797887773	cmd	DaBotTwo	28	40200	dungeon.are	standing	100	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1797887775	cmd	DaBotTwo	28	40200	dungeon.are	standing	100	0	-	cast	'icicle' foe	You lost your concentration. // You parry a bear's attack.	-	-
+1797887777	cmd	DaBotTwo	28	40200	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a bear!	-	-
+1797887780	got	DaBotTwo	28	40200	dungeon.are	39823	a Frayed robe	armor	28	285824	autoloot	corpse of a bear
+1797887780	got	DaBotTwo	28	40200	dungeon.are	39837	a healing draught	potion	28	142912	autoloot	corpse of a bear
+1797887780	coin	DaBotTwo	28	40200	dungeon.are	+1	loot	autoloot	corpse of a bear	9419834389
+1797887780	coin	DaBotTwo	28	40200	dungeon.are	+48	loot	cast	corpse of a bear	9419834437
+1797887780	cmd	DaBotTwo	28	40200	dungeon.are	fighting	100	2	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a bear! // A bear is DEAD!! // You receive 100 experience points.	-	+
+1797887783	cmd	DaBotTwo	28	40200	dungeon.are	fighting	95	0	fight	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (9/23 cleared), 225 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887783	cmd	DaBotTwo	28	40200	dungeon.are	fighting	95	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797887786	cmd	DaBotTwo	28	40200	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your icicle decimates the monstrous snake!	-	-
+1797887789	skill	DaBotTwo	28	40200	dungeon.are	icicle	78	79	success	cast
+1797887789	cmd	DaBotTwo	28	40200	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** the monstrous snake! // You have become better at icicle!	-	-
+1797887792	cmd	DaBotTwo	28	40200	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your icicle wounds the monstrous snake.	-	-
+1797887794	got	DaBotTwo	28	40200	dungeon.are	39825	Frayed legguards	armor	28	285824	autoloot	corpse of the monstrous snake
+1797887794	got	DaBotTwo	28	40200	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of the monstrous snake
+1797887794	coin	DaBotTwo	28	40200	dungeon.are	+1	loot	autoloot	corpse of the monstrous snake	9419834438
+1797887794	coin	DaBotTwo	28	40200	dungeon.are	+52	loot	cast	corpse of the monstrous snake	9419834490
+1797887794	cmd	DaBotTwo	28	40200	dungeon.are	fighting	94	2	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ the monstrous snake! // The monstrous snake is DEAD!! // You receive 100 experience points.	-	+
+1797887797	cmd	DaBotTwo	28	40200	dungeon.are	standing	94	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (10/23 cleared), 225 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1797887798	cmd	DaBotTwo	28	40200	dungeon.are	standing	94	0	-	cast	'bless'	You lost your concentration.	-	-
+1797887801	cmd	DaBotTwo	28	40201	dungeon.are	standing	94	0	-	south		A cave of dripping stone //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1797887802	cmd	DaBotTwo	28	40201	dungeon.are	standing	94	0	-	cast	'icicle' foe	Your icicle *** DEVASTATES *** The giant rock snake!	-	-
+1797887805	cmd	DaBotTwo	28	40201	dungeon.are	fighting	94	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797887807	cmd	DaBotTwo	28	40201	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your icicle wounds The giant rock snake.	-	-
+1797887810	cmd	DaBotTwo	28	40201	dungeon.are	fighting	97	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797887813	got	DaBotTwo	28	40201	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of The giant rock snake
+1797887813	coin	DaBotTwo	28	40201	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	9419834491
+1797887813	coin	DaBotTwo	28	40201	dungeon.are	+54	loot	(violence)	corpse of The giant rock snake	9419834545
+1797887813	cmd	DaBotTwo	28	40201	dungeon.are	standing	97	0	-	dungeon		The Hollow Deeps, floor 2 of 4 at level 28 (11/23 cleared), 225 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
