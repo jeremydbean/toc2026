@@ -1016,3 +1016,10 @@
 1797891796	got	DaBotTwo	6	2	W	30415	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=load from=-
 1797891825	cleared	DaBotTwo	6	2	W	30410	L1	foes=0
 1797891830	engage	DaBotTwo	6	2	W	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=189 party=1 levels=6 classes=W hps=100 buffs=SH
+1797891912	guardian-down	DaBotTwo	6	2	W	30413	L1	foe=30222 foe_name=Aquamentus secs=81 foe_max=189 party=1 levels=6 classes=W hps=57 buffs=SH
+1797891912	got	DaBotTwo	6	2	W	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1797891912	cleared	DaBotTwo	6	2	W	30413	L1	foes=0
+1797891919	leave	DaBotTwo	6	2	W	30414	L1	to=over how=enter secs=367 hp=57
+1797891919	enter	DaBotTwo	6	2	W	30271	over	from=L1 how=enter hp=57
+1797891919	crumbled	DaBotTwo	6	2	W	30271	over	dungeon=1 maps=0 compasses=0 keys=0 guardian_keys=1 why=left how=(hyrule_crumble) of=1
+1797891921	leave	DaBotTwo	6	2	W	30271	over	to=out how=goto secs=2 hp=57
