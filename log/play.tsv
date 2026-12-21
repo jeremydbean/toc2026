@@ -33176,3 +33176,19 @@
 1797827820	cmd	DaBotTwo	35	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1534 (161 of the 300 a day allows earned today).  Bou	-	+
 1797827821	cmd	DaBotTwo	35	40000	dungeon.are	standing	100	12	-	dungeon	start	Found for you: Embercharm, a torc. // About the same as a torc of Valhalla (+1 hidden). // Found for you: a Grim hatchet of the Hawk.	-	+
 1797827824	cmd	DaBotTwo	35	40000	dungeon.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797827829	cmd	DaBotTwo	35	40000	dungeon.are	standing	100	0	-	look		The foot of the hidden stair //   Rusty manacles hang from a ring in the wall above a pile of straw. // Somewhere a dog barks, and somebody curses it into silence.  The trapdoor	-	+
+1797827829	cmd	DaBotTwo	35	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797827829	cmd	DaBotTwo	35	40000	dungeon.are	standing	100	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797827831	cmd	DaBotTwo	35	40000	dungeon.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1797827836	cmd	DaBotTwo	35	40001	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1797827837	cmd	DaBotTwo	35	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1797827839	cmd	DaBotTwo	35	40001	dungeon.are	standing	100	0	-	cast	'flamestrike' foe	Your flamestrike ^^^ DESTROYS ^^^ The sailor!	-	-
+1797827841	cmd	DaBotTwo	35	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797827844	cmd	DaBotTwo	35	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** The sailor!	-	-
+1797827847	cmd	DaBotTwo	35	40001	dungeon.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1797827850	cmd	DaBotTwo	35	40001	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike wounds The sailor.	-	-
+1797827853	cmd	DaBotTwo	35	40001	dungeon.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike mauls The sailor.	-	-
+1797827856	got	DaBotTwo	35	40001	dungeon.are	39837	a strong mana draught	potion	35	267855	autoloot	corpse of The sailor
+1797827856	coin	DaBotTwo	35	40001	dungeon.are	+1	loot	autoloot	corpse of The sailor	8771637037
+1797827856	coin	DaBotTwo	35	40001	dungeon.are	+66	loot	cast	corpse of The sailor	8771637103
+1797827856	cmd	DaBotTwo	35	40001	dungeon.are	fighting	98	4	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ The sailor! // The sailor is DEAD!! // You receive 100 experience points.	-	+
