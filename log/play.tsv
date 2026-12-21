@@ -56675,3 +56675,22 @@
 1797816599	cmd	DaBotTwo	10	40064	dungeon.are	standing	76	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
 1797816600	cmd	DaBotTwo	10	40064	dungeon.are	standing	76	0	-	kill	foe	Your slash hits a fire newt mother. // Your slash hits a fire newt mother. // A fire newt mother parries your attack.	-	+
 1797816603	cmd	DaBotTwo	10	40064	dungeon.are	fighting	75	0	fight	kick		Your kick scratches a fire newt mother.	-	-
+1797816605	cmd	DaBotTwo	10	40064	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a fire newt mother.	-	-
+1797816608	coin	DaBotTwo	10	40064	dungeon.are	+1	loot	autoloot	corpse of a fire newt mother	8723316400
+1797816608	coin	DaBotTwo	10	40064	dungeon.are	+16	loot	(violence)	corpse of a fire newt mother	8723316416
+1797816608	cmd	DaBotTwo	10	40064	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797816608	cmd	DaBotTwo	10	40064	dungeon.are	standing	76	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 10 (4/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3539 experience, 204 quest points.	-	+
+1797816609	cmd	DaBotTwo	10	40065	dungeon.are	standing	76	0	-	east		A chamber of cracked basalt //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1797816610	cmd	DaBotTwo	10	40065	dungeon.are	standing	76	0	-	kill	foe	A fire newt leader dodges your attack. // Your slash grazes a fire newt leader. // Your slash misses a fire newt leader.	-	-
+1797816613	cmd	DaBotTwo	10	40065	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a fire newt leader.	-	-
+1797816616	cmd	DaBotTwo	10	40065	dungeon.are	fighting	76	0	fight	kick		Your kick scratches a fire newt leader.	-	-
+1797816617	level	DaBotTwo	11	40065	dungeon.are	10	11	W	2	22067	261	(violence)
+1797816617	coin	DaBotTwo	11	40065	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	8723316417
+1797816617	coin	DaBotTwo	11	40065	dungeon.are	+14	loot	(violence)	corpse of a fire newt leader	8723316431
+1797816619	cmd	DaBotTwo	11	40065	dungeon.are	standing	73	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 10 (5/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3639 experience, 204 quest points.	-	+
+1797816619	cmd	DaBotTwo	11	40065	dungeon.are	standing	73	0	-	spells		Level  3: cause light          13 mana  cure light           10 mana   // Level  7: armor                16 mana  refresh              16 mana   // Level 10: cause serious        33 mana  cure serious         33 mana  	-	+
+1797816619	cmd	DaBotTwo	11	40065	dungeon.are	standing	73	0	-	practice		armor                1%  bless                1%  cause light          1%   // cause serious        1%  cure light          75%  cure serious         1%   // refresh              1%  axe                 30%  dagger              30%  	-	+
+1797816619	cmd	DaBotTwo	11	40066	dungeon.are	standing	73	0	-	east		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.	-	+
+1797816620	cmd	DaBotTwo	11	40067	dungeon.are	standing	73	0	-	east		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  The stone // underfoot is warm, and in places hot to the touch.	-	+
+1797816621	cmd	DaBotTwo	11	40067	dungeon.are	standing	73	0	-	cast	'cause serious' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797816621	cmd	DaBotTwo	11	40067	dungeon.are	standing	73	0	-	kill	foe	Your slash grazes the fire bat. // Your slash grazes the fire bat. // Your slash scratches the fire bat.	-	+
