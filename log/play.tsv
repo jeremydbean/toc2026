@@ -54708,3 +54708,36 @@
 1797813042	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	geko	You can find no way to Geko the gladiator (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
 1797813069	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	dolonar	You can find no way to Dolonar the blacksmith (Citadel of War) from here.  Only members of the warrior guild are let in.	-	-
 1797813081	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797813081	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	spells		Level  3: cause light          50 mana  cure light           50 mana   // Level  7: armor               n/a      refresh             n/a       // Level 10: cure serious        n/a      	-	+
+1797813081	state	DaBotTwo	3	39800	dungeon.are	lvl=3 hp=400/400 mana=400/400 mv=400/400 align=-796 exp=6000 coin=8725042703 bank=0 qp=3846 prac=22 train=13 stash=2/50 remorts=2
+1797813081	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	score		| Name:     DaBotTwo | Level:          3 | Class:     Warrior | // | Played:   58 hours | Sex:         Male | Guild:      Cleric | // | Age:      19 years | Race:       Human | Castle:       None |	-	+
+1797813082	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	practice		cause light          1%  cure light           1%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // shield block         1%  spear               30%  sword               80%  	-	+
+1797813082	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 1163 (0 of the 300 a day allows earned today).  Bount	-	+
+1797813083	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'gloommail devota'	A) Gloommail of Devota -- Epic, item level 55 (+1 hidden) // B) a sub issue vest, item level 0 (worn) //                        A            B	-	+
+1797813084	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'runecinch breas'	A) Runecinch of Breas -- Epic, item level 25 // B) nothing -- the slot is empty //                        A            B	-	+
+1797813086	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) nothing -- the slot is empty //                        A            B	-	+
+1797813087	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) nothing -- the slot is empty //                        A            B	-	+
+1797813089	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797813090	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1797813092	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) nothing -- the slot is empty //                        A            B	-	+
+1797813093	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) nothing -- the slot is empty //                        A            B	-	+
+1797813095	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1797813095	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1797813096	cmd	DaBotTwo	3	39800	dungeon.are	standing	100	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813096	area	DaBotTwo	3	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1233	walkto
+1797813098	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797813099	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	practice		cause light          1%  cure light           1%  axe                 30%   // dagger              30%  flail               25%  mace                25%   // shield block         1%  spear               30%  sword               80%  	-	+
+1797813101	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	gain	cause light	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797813102	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	gain	cure light	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797813103	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	gain	shield block	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797813105	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	gain	convert	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1797813106	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	practice	cause light max	But there is no one here to teach you!	-	-
+1797813108	cmd	DaBotTwo	3	2405	dresden_xmas.are	standing	100	0	-	walkto	grill	You set off for Grill the missionary of breas (Temple of Breas), about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797813115	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // guild healing      4     guild benedictions 4     guild maladictions 6      // skill              cost  skill              cost  skill              cost 	-	+
+1797813116	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	gain	guild healing	Grill the missionary of breas trains you in the art of guild healing	-	-
+1797813117	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	gain	guild benedictions	Grill the missionary of breas trains you in the art of guild benedictions	-	-
+1797813118	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	gain	convert	Grill the missionary of breas helps you apply your practice to training	-	-
+1797813120	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	gain	guild maladictions	Grill the missionary of breas trains you in the art of guild maladictions	-	-
+1797813121	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	practice		cure light           1%   // You have 12 practice sessions left.	-	-
+1797813122	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	practice	cure light max	You are now learned at cure light.	-	-
+1797813124	cmd	DaBotTwo	3	4605	dresden_xmas.are	standing	100	0	-	walkto	fredar	You set off for Fredar the hero of breas (Temple of Breas), about 1 room away. // WALKTO STOP, or any other command, stops you.	-	-
