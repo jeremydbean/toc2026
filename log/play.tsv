@@ -35307,3 +35307,47 @@
 1797841261	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'ravenbrow circlet'	A) Ravenbrow, a circlet -- Rare, item level 35 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
 1797841263	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'cuff hawk'	A) a cuff of the Hawk -- Magic, item level 35 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
 1797841264	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'grimmantle mantle'	A) Grimmantle, a mantle -- Rare, item level 32 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797841266	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'bonemantle cloak'	A) Bonemantle, a cloak -- Rare, item level 24 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797841267	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'mirewall kite shield'	A) Mirewall, a kite shield -- Rare, item level 10 // B) a Grim kite shield of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1797841269	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'ravenreaver lance'	A) Ravenreaver, a lance -- Rare, item level 8 // B) a Plain broadsword -- Common, item level 25 (worn) //                        A            B	-	+
+1797841270	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'gloommail devota'	A) Gloommail of Devota -- Epic, item level 55 // B) a Grim robe of Valhalla -- Magic, item level 40 (worn) //                        A            B	-	+
+1797841272	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'runecinch breas'	A) Runecinch of Breas -- Epic, item level 25 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
+1797841273	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'charm grey hours'	A) The Charm of Grey Hours -- Legendary, item level 54 // B) a torc of Valhalla -- Magic, item level 7 (worn) //                        A            B	-	+
+1797841275	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'bloodbrow wastes'	A) Bloodbrow of the Wastes -- Epic, item level 53 // B) a Grim hood of Branani -- Magic, item level 12 (worn) //                        A            B	-	+
+1797841276	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'gravemantle wastes'	A) Gravemantle of the Wastes -- Epic, item level 42 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797841278	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'greaves sunken stair'	A) Greaves of the Sunken Stair -- Legendary, item level 35 // B) Grim greaves of Draga -- Magic, item level 13 (worn) //                        A            B	-	+
+1797841279	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'ironbinding draga'	A) Ironbinding of Draga -- Epic, item level 21 // B) a Grim belt -- Magic, item level 25 (worn) //                        A            B	-	+
+1797841281	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'blackrook cloak'	A) the Blackrook cloak -- Epic, item level 8 // B) the Blackrook cloak -- Epic, item level 37 (worn) //                        A            B	-	+
+1797841282	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	skills		Level  1: axe                 30%      dagger              30%       //           flail               25%      mace                25%       //           sword              100%      whip                30%      	-	+
+1797841282	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	3	-	wear	upgrade	You stop using Grim greaves of Draga. // You wear Bonemarch of Dresden on your legs. // You stop using Oakcuff, a bracer.	-	+
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39832	a Sound bracer	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39830	a Fine cape	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39830	a Stout cloak of the Oak	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39820	a Superior spear of Draga	type=weapon level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39824	a Moth-eaten coif	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39829	a Champion's buckler of Breas	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39832	a Plain cuff	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39826	Moth-eaten sandals	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39820	a Battleworn hatchet	type=weapon level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39830	a Plain cape	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39824	a helm of the Bear	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39829	a Cracked buckler	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39833	a Battleworn signet	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39830	a Cracked mantle	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39825	Grim greaves of Draga	type=armor level=13 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1797841283	got	DaBotTwo	41	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39824	a Grim hood of Branani	type=armor level=12 worn=0 nested=0 timer=0 cond=98 inside=0	salvage
+1797841283	coin	DaBotTwo	41	39800	dungeon.are	+11673476	other	salvage	-	8796825133
+1797841283	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed ruby. // 17 pieces: 11p 67g 34s 76c.	-	-
+1797841283	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	remove	'grim robe valhalla'	You stop using a Grim robe of Valhalla.	-	-
+1797841283	item	DaBotTwo	41	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797841283	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	socket	'clear amethyst' 'grim robe valhalla'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // A Grim robe of Valhalla has 1 socket: //   1) a clear amethyst	-	-
+1797841283	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	wear	'grim robe valhalla'	You wear a Grim robe of Valhalla on your body.	-	-
+1797841284	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	compare	'oakcuff bracer'	A) Oakcuff, a bracer -- Rare, item level 20 // B) a Plain cuff -- Common, item level 7 (worn) //                        A            B	-	+
+1797841286	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	remove	'bonemarch dresden'	You stop using Bonemarch of Dresden.	-	-
+1797841286	item	DaBotTwo	41	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1797841286	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	socket	'clear amethyst' 'bonemarch dresden'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // Bonemarch of Dresden has 1 socket: //   1) a clear amethyst	-	-
+1797841286	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	wear	'bonemarch dresden'	You wear Bonemarch of Dresden on your legs.	-	-
+1797841289	cmd	DaBotTwo	41	39800	dungeon.are	standing	100	0	-	walkto	kalak	You set off for Dwarven blacksmith (City of Dresden), about 10 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797841289	area	DaBotTwo	41	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	712	walkto

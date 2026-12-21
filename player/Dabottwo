@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797841237
+LogO 1797841288
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 240015
+Plyd 240066
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,11 +86,11 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 6
 DMastery void 4
-HMV  993 993 2318 2410 704 704
-NewGold 414
-NewPlat 8781
-NewCopp 3757
-NewSilv 79
+HMV  993 993 2334 2410 704 704
+NewGold 82
+NewPlat 8796
+NewCopp 33
+NewSilv 51
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -189,7 +189,7 @@ AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797841237
+LastOut  1797841288
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -235,13 +235,13 @@ Trai 3
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -3
 Alig  -796
-Hit   3
-Dam   23
-ACs 60 60 60 60
+Hit   13
+Dam   24
+ACs 57 57 57 57
 Attr 21 13 13 13 13 8
-AMod 5 10 10 1 11 0
+AMod 4 10 10 1 11 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -1440,27 +1440,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name grim hood branani magic~
-ShD  a Grim hood of Branani~
-Desc A Grim hood of Branani lies here.~
-ExtF 64
-Wear 6
-Lev  12
-Cost 122496
-Cond 98
-Repd 0
-AffD 'socket' 11 -1 1 1 0 0
-Affect -1 12 -1 1 19 0 0
-Affect -1 12 -1 -1 24 0 0
-ExDe grim hood branani magic provenance~ a Grim hood of Branani, item level 12.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of Slag-Pits of the Wastes (run 169), 2026-12-21; serial 1797817109000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1488,27 +1467,6 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name grim greaves draga magic~
-ShD  Grim greaves of Draga~
-Desc Grim greaves of Draga lie here.~
-ExtF 64
-Wear 7
-Lev  13
-Cost 132704
-Cond 99
-Repd 0
-Val  1 1 1 1 0
-Affect -1 13 -1 1 19 0 0
-Affect -1 13 -1 1 19 0 0
-ExDe grim greaves draga magic provenance~ Grim greaves of Draga, item level 13.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 170), 2026-12-21; serial 1797817785001.
-~
 End
 
 #O
@@ -1772,7 +1730,7 @@ Name oakcuff bracer rare~
 ShD  Oakcuff, a bracer~
 Desc Oakcuff, a bracer lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  20
 Cost 816640
 Cond 100
@@ -2303,16 +2261,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39830
 Nest 0
 Name grimmantle mantle rare~
@@ -2334,16 +2282,6 @@ ExDe grimmantle mantle rare provenance~ Grimmantle, a mantle, item level 32.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 3 of Barrow of the Nameless (run 175), 2026-12-21; serial 1797825224000.
 ~
-End
-
-#O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #O
@@ -2433,7 +2371,7 @@ Name cuff hawk magic~
 ShD  a cuff of the Hawk~
 Desc A cuff of the Hawk lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  35
 Cost 1071420
 Cond 100
@@ -2454,7 +2392,7 @@ Name ravenbrow circlet rare~
 ShD  Ravenbrow, a circlet~
 Desc Ravenbrow, a circlet lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  35
 Cost 2142840
 Cond 100
@@ -2579,80 +2517,6 @@ ExDe ashband armband rare provenance~ Ashband, an armband, item level 38.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name cracked mantle junk~
-ShD  a Cracked mantle~
-Desc A Cracked mantle lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked mantle junk provenance~ a Cracked mantle, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831316000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn signet junk~
-ShD  a Battleworn signet~
-Desc A Battleworn signet lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn signet junk provenance~ a Battleworn signet, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831414000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked buckler junk~
-ShD  a Cracked buckler~
-Desc A Cracked buckler lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe cracked buckler junk provenance~ a Cracked buckler, item level 38.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831573000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name helm bear magic~
-ShD  a helm of the Bear~
-Desc A helm of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 39 -1 1 1 0 0
-ExDe helm bear magic provenance~ a helm of the Bear, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831768000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2668,118 +2532,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name plain cape common~
-ShD  a Plain cape~
-Desc A Plain cape lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain cape common provenance~ a Plain cape, item level 39.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831906000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name battleworn hatchet junk~
-ShD  a Battleworn hatchet~
-Desc A Battleworn hatchet lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  5 4 4 3 0
-ExDe battleworn hatchet junk provenance~ a Battleworn hatchet, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831966000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten sandals junk~
-ShD  Moth-eaten sandals~
-Desc Moth-eaten sandals lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797831997000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name plain cuff common~
-ShD  a Plain cuff~
-Desc A Plain cuff lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain cuff common provenance~ a Plain cuff, item level 39.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797832973000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name champions buckler breas magic~
-ShD  a Champion's buckler of Breas~
-Desc A Champion's buckler of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 -6 17 0 0
-Affect -1 39 -1 18 13 0 0
-ExDe champions buckler breas magic provenance~ a Champion's buckler of Breas, item level 39.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797833036000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten coif junk~
-ShD  a Moth-eaten coif~
-Desc A Moth-eaten coif lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten coif junk provenance~ a Moth-eaten coif, item level 39.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797833204000.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name grim robe valhalla magic~
@@ -2792,7 +2544,8 @@ Cost 1224480
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 133 -1 -1 24 0 0
+AffD 'socket' 33 -1 -2 17 0 0
 Affect -1 40 -1 3 19 0 0
 Affect -1 40 -1 2 19 0 0
 Affect -1 40 -1 2 18 0 0
@@ -2813,45 +2566,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name superior spear draga magic~
-ShD  a Superior spear of Draga~
-Desc A Superior spear of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  3 4 9 11 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 40 -1 3 19 0 0
-ExDe superior spear draga magic provenance~ a Superior spear of Draga, item level 40.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797833334000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gauntlets common~
-ShD  Sturdy gauntlets~
-Desc Sturdy gauntlets lie here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 40.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797833519000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2864,45 +2578,6 @@ Cond 100
 Repd 0
 Val  40 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name stout cloak oak magic~
-ShD  a Stout cloak of the Oak~
-Desc A Stout cloak of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  40
-Cost 1224480
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 40 -1 25 13 0 0
-Affect -1 40 -1 25 13 0 0
-ExDe stout cloak oak magic provenance~ a Stout cloak of the Oak, item level 40.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797833582000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cape common~
-ShD  a Fine cape~
-Desc A Fine cape lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine cape common provenance~ a Fine cape, item level 40.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797834784000.
-~
 End
 
 #O
@@ -2927,13 +2602,14 @@ Name bonemarch dresden leggings epic~
 ShD  Bonemarch of Dresden~
 Desc Bonemarch of Dresden lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  40
 Cost 3673440
 Cond 100
 Repd 0
+AffD 'socket' 133 -1 -1 24 0 0
+AffD 'socket' 33 -1 -2 17 0 0
 Affect -1 40 -1 3 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 40 -1 4 19 0 0
 ExDe bonemarch dresden leggings epic provenance~ Bonemarch of Dresden, item level 40.
 Quality: epic; made for a warrior.
@@ -2979,24 +2655,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound bracer common~
-ShD  a Sound bracer~
-Desc A Sound bracer lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound bracer common provenance~ a Sound bracer, item level 41.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797835123000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3009,6 +2667,16 @@ Cond 100
 Repd 0
 Val  41 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #STASH
