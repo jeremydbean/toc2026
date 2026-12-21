@@ -33324,3 +33324,24 @@
 1797828116	cmd	DaBotTwo	35	40016	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the captain.	-	-
 1797828118	cmd	DaBotTwo	35	40016	dungeon.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // The captain parries your attack.	-	-
 1797828124	cmd	DaBotTwo	35	40016	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the captain.	-	-
+1797828127	cmd	DaBotTwo	35	40016	dungeon.are	fighting	90	0	fight	kick		Your kick grazes the captain.	-	-
+1797828130	cmd	DaBotTwo	35	40016	dungeon.are	fighting	90	0	fight	kick		Your kick scratches the captain.	-	-
+1797828131	got	DaBotTwo	35	40016	dungeon.are	39826	Sound sabatons	armor	35	535710	autoloot	corpse of the captain
+1797828131	coin	DaBotTwo	35	40016	dungeon.are	+1	loot	autoloot	corpse of the captain	8771637632
+1797828131	coin	DaBotTwo	35	40016	dungeon.are	+66	loot	(violence)	corpse of the captain	8771637698
+1797828132	cmd	DaBotTwo	35	40016	dungeon.are	standing	89	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797828133	cmd	DaBotTwo	35	40016	dungeon.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
+1797828133	cmd	DaBotTwo	35	40016	dungeon.are	standing	89	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 35 (10/22 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1000 experience, 0 quest points.	-	+
+1797828133	cmd	DaBotTwo	35	40016	dungeon.are	standing	89	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797828135	cmd	DaBotTwo	35	40023	dungeon.are	standing	89	0	-	north		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1797828136	cmd	DaBotTwo	35	40023	dungeon.are	standing	89	0	-	kill	foe	Your slash hits a rogue noble. // A rogue noble parries your attack. // A rogue noble parries your attack.	-	-
+1797828139	cmd	DaBotTwo	35	40023	dungeon.are	fighting	89	0	fight	kick		Your kick hits a rogue noble.	-	-
+1797828142	cmd	DaBotTwo	35	40023	dungeon.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // A rogue noble dodges your attack.	-	-
+1797828148	cmd	DaBotTwo	35	40023	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797828150	cmd	DaBotTwo	35	40023	dungeon.are	fighting	90	0	fight	kick		Your kick injures a rogue noble.	-	-
+1797828153	cmd	DaBotTwo	35	40023	dungeon.are	fighting	88	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797828156	cmd	DaBotTwo	35	40023	dungeon.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // A rogue noble parries your attack.	-	-
+1797828162	cmd	DaBotTwo	35	40023	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1797828164	coin	DaBotTwo	35	40023	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	8771637699
+1797828164	coin	DaBotTwo	35	40023	dungeon.are	+66	loot	kick	corpse of a rogue noble	8771637765
+1797828164	cmd	DaBotTwo	35	40023	dungeon.are	fighting	89	1	fight	kick		Your kick devastates a rogue noble! // A rogue noble is DEAD!! // You receive 100 experience points.	-	+
