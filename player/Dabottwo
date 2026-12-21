@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797882944
+LogO 1797882990
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 281722
+Plyd 281768
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 39 69 21
 MeleeRatio 1305 69
 Scro 22
-Room 39800
+Room 4605
 Dungeon 0 1797882652 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  194 305 4 698 227 260
-NewGold 39
-NewPlat 9407
-NewCopp 501
-NewSilv 6220
+HMV  201 306 12 698 195 260
+NewGold 43
+NewPlat 9408
+NewCopp 29
+NewSilv 10
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -206,7 +206,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15011-15013 15015 15018 15021 15029 30218 30222 31000-31002 31010-31012 31031-31032 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797882944
+LastOut  1797882990
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -248,18 +248,17 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 21
-Trai 4
+Prac 11
+Trai 5
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -1
 Alig  -989
 Hit   7
 Dam   13
-ACs 54 54 54 54
+ACs 55 55 55 55
 Attr 20 16 16 16 18 8
-AMod 1 10 12 4 10 0
+AMod 2 10 12 6 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -380,8 +379,8 @@ Gr 'guild benedictions'
 Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'night vision'
-AffD 'haste'  16  52   1   2    2097152          0
-AffD 'sanctuary'  27  52   0   0        128          0
+AffD 'haste'  16  51   1   2    2097152          0
+AffD 'sanctuary'  27  51   0   0        128          0
 End
 
 #O
@@ -480,7 +479,7 @@ Name ironbinding draga sash epic~
 ShD  Ironbinding of Draga~
 Desc Ironbinding of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  21
 Cost 1286208
 Cond 100
@@ -898,7 +897,7 @@ Name thornbinding belt rare~
 ShD  Thornbinding, a belt~
 Desc Thornbinding, a belt lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  17
 Cost 347072
 Cond 100
@@ -1392,24 +1391,6 @@ ExDe shield fox magic provenance~ a shield of the Fox, item level 20.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sturdy cape common~
-ShD  a Sturdy cape~
-Desc A Sturdy cape lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy cape common provenance~ a Sturdy cape, item level 20.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of The Icebound Warrens (run 187), 2026-12-21; serial 1797882728000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1455,25 +1436,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 21.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of The Icebound Warrens (run 187), 2026-12-21; serial 1797882864000.
-~
-End
-
-#O
 Vnum 39824
 Nest 0
 Name runebrow elestair coif epic~
@@ -1486,8 +1448,9 @@ Cost 1286208
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 112 -1 1 13 0 0
+AffD 'socket' 12 -1 1 1 0 0
 AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 21 -1 1 19 0 0
 Affect -1 21 -1 2 19 0 0
@@ -1495,16 +1458,6 @@ ExDe runebrow elestair coif epic provenance~ Runebrow of Elestair, item level 21
 Quality: epic; made for a warrior.
 Found by DaBotTwo on floor 4 of The Icebound Warrens (run 187), 2026-12-21; serial 1797882941000.
 ~
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
 End
 
 #STASH
