@@ -39103,3 +39103,16 @@
 1797854375	cmd	DaBotTwo	51	40034	dungeon.are	fighting	83	0	fight	headsman		A Giant is not weak enough yet for the headsman's blow.	-	-
 1797854377	cmd	DaBotTwo	51	40034	dungeon.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // A Giant dodges your attack.	-	-
 1797854382	cmd	DaBotTwo	51	40034	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a Giant.	-	-
+1797854385	cmd	DaBotTwo	51	40034	dungeon.are	fighting	80	0	fight	kick		Your kick devastates a Giant!	-	-
+1797854386	coin	DaBotTwo	51	40034	dungeon.are	+1	loot	autoloot	corpse of a Giant	8848557275
+1797854386	coin	DaBotTwo	51	40034	dungeon.are	+102	loot	(violence)	corpse of a Giant	8848557377
+1797854388	cmd	DaBotTwo	51	40034	dungeon.are	standing	81	0	-	headsman		Headsman's blow on whom?	-	-
+1797854388	cmd	DaBotTwo	51	40034	dungeon.are	standing	81	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 51 (3/19 cleared), 212 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1797854388	cmd	DaBotTwo	51	40035	dungeon.are	standing	81	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You injure yourself. // A low winding tunnel	-	+
+1797854389	cmd	DaBotTwo	51	40035	dungeon.are	standing	79	0	-	south		Alas, you cannot go that way.	-	-
+1797854390	cmd	DaBotTwo	51	40035	dungeon.are	standing	79	0	-	kill	foe	Your slash MUTILATES a giant spider! // A giant spider dodges your attack. // A giant spider parries your attack.	-	-
+1797854393	cmd	DaBotTwo	51	40035	dungeon.are	fighting	80	0	fight	sweep		You sweep your weapon round at every foe! // Your slash grazes a giant spider.	-	-
+1797854398	cmd	DaBotTwo	51	40035	dungeon.are	fighting	77	0	fight	kick		Your kick injures a giant spider.	-	-
+1797854401	cmd	DaBotTwo	51	40035	dungeon.are	fighting	77	0	fight	headsman		A giant spider is not weak enough yet for the headsman's blow.	-	-
+1797854401	cmd	DaBotTwo	51	40035	dungeon.are	fighting	77	0	fight	kick		Your kick MUTILATES a giant spider!	-	-
+1797854404	cmd	DaBotTwo	51	40035	dungeon.are	fighting	75	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a giant spider!	-	-
