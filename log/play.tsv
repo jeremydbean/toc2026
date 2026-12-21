@@ -31481,3 +31481,28 @@
 1797823616	cmd	DaBotTwo	27	40200	dungeon.are	standing	67	0	-	west		A slag-run corridor //   Runes of oath and warning are cut deep into the stone above the doors.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1797823618	cmd	DaBotTwo	27	40201	dungeon.are	standing	67	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A gallery of iron statues	-	+
 1797823619	cmd	DaBotTwo	27	40201	dungeon.are	standing	66	0	-	kill	foe	A schlepper parries your attack. // A schlepper parries your attack. // Your slash maims a schlepper!	-	-
+1797823622	cmd	DaBotTwo	27	40201	dungeon.are	fighting	66	0	fight	cast	'cause critical'	Your not skilled enough yet, best go practice some more.	-	-
+1797823622	cmd	DaBotTwo	27	40201	dungeon.are	fighting	66	0	fight	cast	'cause serious'	Your not skilled enough yet, best go practice some more.	-	-
+1797823623	cmd	DaBotTwo	27	40201	dungeon.are	fighting	66	0	fight	cast	'cause light'	Your not skilled enough yet, best go practice some more.	-	-
+1797823623	cmd	DaBotTwo	27	40201	dungeon.are	fighting	66	0	fight	kick		Your kick injures a schlepper.	-	-
+1797823626	cmd	DaBotTwo	27	40201	dungeon.are	fighting	66	0	fight	kick		Your kick wounds a schlepper.	-	-
+1797823630	coin	DaBotTwo	27	40201	dungeon.are	+1	loot	autoloot	corpse of a schlepper	8745995471
+1797823630	coin	DaBotTwo	27	40201	dungeon.are	+52	loot	kick	corpse of a schlepper	8745995523
+1797823630	cmd	DaBotTwo	27	40201	dungeon.are	fighting	67	1	fight	kick		Your kick wounds a schlepper. // A schlepper is DEAD!! // You receive 100 experience points.	-	+
+1797823633	cmd	DaBotTwo	27	40201	dungeon.are	standing	67	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (7/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1368 experience, 44 quest points.	-	+
+1797823633	cmd	DaBotTwo	27	40202	dungeon.are	standing	67	0	-	east		A soot-blackened gallery //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Statues of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1797823633	cmd	DaBotTwo	27	40202	dungeon.are	standing	67	0	-	east		The elemental guardian lunges into your path before you can get away! // You parry the elemental guardian's attack.	-	-
+1797823634	cmd	DaBotTwo	27	40202	dungeon.are	fighting	67	0	fight	kick		Your kick scratches the elemental guardian.	-	-
+1797823637	cmd	DaBotTwo	27	40202	dungeon.are	fighting	67	0	fight	kick		Your kick grazes the elemental guardian.	-	-
+1797823640	cmd	DaBotTwo	27	40202	dungeon.are	fighting	66	0	fight	kick		Your kick grazes the elemental guardian.	-	-
+1797823643	cmd	DaBotTwo	27	40202	dungeon.are	fighting	66	0	fight	kick		Your kick misses the elemental guardian.	-	-
+1797823647	cmd	DaBotTwo	27	40202	dungeon.are	fighting	66	0	fight	kick		Your kick scratches the elemental guardian.	-	-
+1797823650	cmd	DaBotTwo	27	40202	dungeon.are	fighting	66	0	fight	kick		Your kick injures the elemental guardian.	-	-
+1797823653	coin	DaBotTwo	27	40202	dungeon.are	+1	loot	autoloot	corpse of the elemental guardian	8745995524
+1797823653	coin	DaBotTwo	27	40202	dungeon.are	+46	loot	kick	corpse of the elemental guardian	8745995570
+1797823653	cmd	DaBotTwo	27	40202	dungeon.are	fighting	65	1	fight	kick		Your kick grazes the elemental guardian. // The elemental guardian is DEAD!! // You receive 100 experience points.	-	+
+1797823656	cmd	DaBotTwo	27	40202	dungeon.are	standing	65	0	-	dungeon		Halls of the Iron Oath, floor 2 of 4 at level 26 (8/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1468 experience, 44 quest points.	-	+
+1797823656	cmd	DaBotTwo	27	40203	dungeon.are	standing	65	0	-	east		A cart-track tunnel //   Half-finished armour hangs on racks, waiting for hands that never came // back.  Coal dust lies thick on every ledge, printed with heavy boots.	-	+
+1797823656	cmd	DaBotTwo	27	40203	dungeon.are	standing	65	0	-	east		A metalurgist lunges into your path before you can get away! // You parry a metalurgist's attack.	-	-
+1797823658	cmd	DaBotTwo	27	40203	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a metalurgist.	-	-
+1797823661	cmd	DaBotTwo	27	40203	dungeon.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike maims a metalurgist!	-	-
