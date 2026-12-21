@@ -30914,3 +30914,17 @@
 1797822779	cmd	DaBotTwo	24	40070	dungeon.are	standing	63	0	-	kill	foe	A wraith parries your attack. // Your slash devastates a wraith! // A wraith parries your attack.	-	+
 1797822781	cmd	DaBotTwo	24	40070	dungeon.are	fighting	63	0	fight	kick		Your kick hits a wraith.	-	-
 1797822784	cmd	DaBotTwo	24	40070	dungeon.are	fighting	63	0	fight	kick		Your kick scratches a wraith.	-	-
+1797822787	cmd	DaBotTwo	24	40070	dungeon.are	fighting	63	0	fight	kick		Your kick scratches a wraith.	-	-
+1797822790	cmd	DaBotTwo	24	40070	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a wraith.	-	-
+1797822792	cmd	DaBotTwo	24	40070	dungeon.are	fighting	61	0	fight	kick		Your kick grazes a wraith.	-	-
+1797822795	cmd	DaBotTwo	24	40070	dungeon.are	fighting	61	0	fight	kick		Your kick grazes a wraith.	-	-
+1797822798	cmd	DaBotTwo	24	40070	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a wraith.	-	-
+1797822800	level	DaBotTwo	25	40070	dungeon.are	24	25	W	2	50080	534	(violence)
+1797822800	coin	DaBotTwo	25	40070	dungeon.are	+1	loot	autoloot	corpse of a wraith	8736980199
+1797822800	coin	DaBotTwo	25	40070	dungeon.are	+46	loot	(violence)	corpse of a wraith	8736980245
+1797822801	cmd	DaBotTwo	25	40070	dungeon.are	standing	60	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 24 (4/22 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3267 experience, 188 quest points.	-	+
+1797822802	cmd	DaBotTwo	25	40070	dungeon.are	standing	60	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  7: armor                10 mana  refresh               9 mana   // Level 10: cause serious        16 mana  cure serious         15 mana  	-	+
+1797822802	cmd	DaBotTwo	25	40070	dungeon.are	standing	60	0	-	practice		aid                 36%  armor                1%  bless               75%   // blindness           75%  cause critical       1%  cause light          1%   // cause serious        1%  cure critical       75%  cure light          75%  	-	+
+1797822802	cmd	DaBotTwo	25	40071	dungeon.are	standing	60	0	-	north		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1797822803	cmd	DaBotTwo	25	40071	dungeon.are	standing	60	0	-	cast	'flamestrike' foe	Your not skilled enough yet, best go practice some more.	-	-
+1797822804	cmd	DaBotTwo	25	40071	dungeon.are	standing	60	0	-	kill	foe	Your slash scratches The lich-queen. // Your slash scratches The lich-queen. // The lich-queen parries your attack.	-	+
