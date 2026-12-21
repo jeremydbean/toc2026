@@ -57021,3 +57021,14 @@
 1797817109	coin	DaBotTwo	12	40111	dungeon.are	+2	loot	autoloot	corpse of Arnulf the Chained	8724382742
 1797817109	coin	DaBotTwo	12	40111	dungeon.are	+22	loot	kick	corpse of Arnulf the Chained	8724382764
 1797817109	cmd	DaBotTwo	12	40111	dungeon.are	fighting	53	2	fight	kick		Your kick hits Arnulf the Chained. // Arnulf the Chained is DEAD!! // You receive 210 experience points.	-	+
+1797817112	cmd	DaBotTwo	12	40111	dungeon.are	standing	53	0	-	dungeon		Slag-Pits of the Wastes, floor 4 of 4 at level 11 (19/19 cleared), 223 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Ashka the Cinder Queen.	-	+
+1797817113	cmd	DaBotTwo	12	40111	dungeon.are	standing	53	0	-	wear	'grim hood branani'	You stop using a Sturdy circlet. // You wear a Grim hood of Branani on your head.	-	-
+1797817113	cmd	DaBotTwo	12	40111	dungeon.are	standing	53	0	-	wear	'grim hood branani'	You do not have that item.	-	-
+1797817113	item	DaBotTwo	12	40111	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797817113	cmd	DaBotTwo	12	40111	dungeon.are	standing	53	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1797817113	cmd	DaBotTwo	12	40111	dungeon.are	standing	53	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797817114	cmd	DaBotTwo	12	40111	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1797817114	cmd	DaBotTwo	12	40111	dungeon.are	standing	84	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797817116	cmd	DaBotTwo	12	40112	dungeon.are	standing	84	0	-	north		The heart of the forge //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.  A throne of slag stands before a pit of churning fire.	-	+
+1797817118	cmd	DaBotTwo	12	40112	dungeon.are	standing	84	0	-	kill	ashka	Your slash grazes Ashka the Cinder Queen. // Your slash scratches Ashka the Cinder Queen. // Your slash grazes Ashka the Cinder Queen.	-	-
+1797817121	cmd	DaBotTwo	12	40112	dungeon.are	fighting	84	0	fight	kick		Your kick hits Ashka the Cinder Queen.	-	-
