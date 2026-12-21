@@ -57703,3 +57703,28 @@
 1797817716	coin	DaBotTwo	13	40209	dungeon.are	+1	loot	autoloot	corpse of the giant troll	8724822464
 1797817716	coin	DaBotTwo	13	40209	dungeon.are	+26	loot	kick	corpse of the giant troll	8724822490
 1797817716	cmd	DaBotTwo	13	40209	dungeon.are	fighting	62	1	fight	kick		Your kick scratches the giant troll. // The giant troll is DEAD!! // You receive 108 experience points.	-	+
+1797817717	cmd	Alaric	57	2209	draconia.are	standing	93	0	-	south		The Treasure Room //   You have made it past the hydra into the vault.  You are astounded by  // the treasure here.  Not only are you now rich, you can probably rest here	-	+
+1797817719	cmd	Alaric	57	2209	draconia.are	standing	93	0	-	unlock	west	*Click*	-	-
+1797817719	cmd	DaBotTwo	13	40209	dungeon.are	standing	62	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (12/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2003 experience, 52 quest points.	-	+
+1797817719	cmd	DaBotTwo	13	40208	dungeon.are	standing	62	0	-	east		A grotto of giant toadstools //   Every step raises a puff of drifting spores that glitter in the dark.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797817720	cmd	DaBotTwo	13	40207	dungeon.are	standing	62	0	-	east		A narrow root-choked crawl //   Pale threads of fungus web the walls and creak softly when touched.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1797817720	cmd	Alaric	57	2209	draconia.are	standing	93	0	-	open		Ok.	-	-
+1797817720	cmd	Alaric	57	2218	draconia.are	standing	93	0	-	west		Entrance to the Crypt //   You have entered a large room which smells heavily of reptile.  You wonder // what awaits you here.	-	+
+1797817721	cmd	DaBotTwo	13	40207	dungeon.are	standing	62	0	-	kill	foe	Your slash scratches the zombie. // Your slash scratches the zombie. // Your slash hits the zombie.	-	+
+1797817721	cmd	Alaric	57	2219	draconia.are	standing	93	0	-	west		Crypt //   You are in a large room which continues to the west.  You notice many // coffins here.  Open coffins reveal remains of something other than man.  	-	+
+1797817723	got	Alaric	57	2219	draconia.are	25040	The Crown of Eclipse	trash	59	0	get	the floor
+1797817723	cmd	Alaric	57	2219	draconia.are	standing	93	0	-	get	all	You get The Crown of Eclipse.	-	-
+1797817724	area	Alaric	57	2497	dresden_xmas.are	draconia.are	dresden_xmas.are	87	recall
+1797817724	cmd	Alaric	57	2497	dresden_xmas.are	standing	93	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797817724	cmd	DaBotTwo	13	40207	dungeon.are	fighting	62	0	fight	kick		Your kick hits the zombie.	-	-
+1797817724	coin	Alaric	57	2497	dresden_xmas.are	+92477484	quests	aquest	-	35151784276
+1797817724	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	rush qp=4238->4238 offered=90 daily=4->4 coin=+92477484 kill=15412914 streak=10 level=57 target=0
+1797817724	cmd	Alaric	57	2497	dresden_xmas.are	standing	93	40	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Crown of Eclipse to Questor Thews. // Questor Thews says 'Splendid - you've returned victorious!'	success:-	+
+1797817725	coin	DaBotTwo	13	40207	dungeon.are	+1	loot	autoloot	corpse of the zombie	8724822491
+1797817725	coin	DaBotTwo	13	40207	dungeon.are	+20	loot	(violence)	corpse of the zombie	8724822511
+1797817726	cmd	Alaric	57	2497	dresden_xmas.are	standing	93	7	-	aquest	ga no	You safely collect 90 quest points.	-	-
+1797817727	cmd	DaBotTwo	13	40207	dungeon.are	standing	63	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 13 (13/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2103 experience, 52 quest points.	-	+
+1797817727	cmd	DaBotTwo	13	40206	dungeon.are	standing	63	0	-	north		A spore-choked shaft going down //   The air is warm and wet, thick with a sweet, rotten smell.  Old mining // timbers have rotted to sponge, bearded with grey mould.  A shaft furred	-	+
+1797817727	cmd	DaBotTwo	13	40206	dungeon.are	standing	63	0	-	kill	foe	Vashti the Cold dodges your attack. // Your slash scratches Vashti the Cold. // Vashti the Cold dodges your attack.	-	-
+1797817729	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1430/1494 mana=2233/2825 mv=350/1083 align=980 exp=252749 coin=266173908 bank=34885610368 qp=4328 prac=29 train=76 stash=93/350 remorts=3
+1797817729	cmd	Alaric	57	2497	dresden_xmas.are	standing	95	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   331 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
