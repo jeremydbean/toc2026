@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797862532
+LogO 1797862611
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 261310
+Plyd 261389
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 202 818 52
 MeleeRatio 1388 818
 Scro 22
-Room 39800
+Room 2481
 Dungeon 0 1797858123 20808 135 577
 DRenown 1632 1632 0 20808 259 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 6
 DMastery jungle 4
 DMastery crypt 7
 DMastery void 5
-HMV  852 1247 21 2993 324 792
-NewGold 8347
-NewPlat 8931
-NewCopp 5983
-NewSilv 28
+HMV  862 1247 30 2993 341 792
+NewGold 58
+NewPlat 9027
+NewCopp 95
+NewSilv 18
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -183,13 +183,13 @@ AchCount dungeon-floors 128
 AchCount dungeon-bosses 49
 AchCount dungeon-epics 8
 AchCount dungeon-legendaries 3
-AchCount gems-combined 40
+AchCount gems-combined 41
 AchCount dungeon-bounties 13
 AchSet areas 1098047782 1103516333 1674073230 ~
 AchSet rooms 2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-2445 2470-2474 2479-2483 2485-2486 2488 2490 2493-2494 2496-2497 3700 3900-3903 4201-4202 4207-4208 4216 4319 4501-4510 4512 4517-4519 4521 4528 4531-4532 4601-4606 4608-4609 4614-4617 4619 4622-4631 4634-4636 4639-4640 4642 4648-4649 4652 4800-4807 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797862532
+LastOut  1797862611
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -236,13 +236,13 @@ Trai 1
 Tutorial 1 2092991
 TutSchool 1
 HeraldPamphlet 1
-Save  -8
+Save  -9
 Alig  -1000
 Hit   17
 Dam   44
-ACs 16 16 16 16
+ACs 14 14 14 14
 Attr 21 13 13 14 18 8
-AMod 8 10 10 4 10 0
+AMod 9 10 10 4 10 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is da' dungeon testing bot. [*AFK*]~
 TitleSet 1
@@ -329,10 +329,10 @@ Gr 'guild healing'
 Gr 'guild maladictions'
 Gr 'guild transportation'
 Gr 'night vision'
-AffD 'bless'  48  46  -6  24          0          0
-AffD 'bless'  50  46   6  18          0          0
-AffD 'haste'  10  30   3   2    2097152          0
-AffD 'sanctuary'   0  30   0   0        128          0
+AffD 'bless'  47  45  -6  24          0          0
+AffD 'bless'  50  45   6  18          0          0
+AffD 'haste'  10  29   3   2    2097152          0
+AffD 'sanctuary'   0  29   0   0        128          0
 End
 
 #O
@@ -1089,27 +1089,6 @@ Cond 100
 Repd 0
 Val  7 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name torc valhalla magic~
-ShD  a torc of Valhalla~
-Desc A torc of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 2
-Val  2 2 2 2 0
-AffD 'socket' 12 -1 1 1 0 0
-Affect -1 7 -1 1 19 0 0
-ExDe torc valhalla magic provenance~ a torc of Valhalla, item level 7.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of Gardens of Rot (run 168), 2026-12-21; serial 1797814953000.
-~
 End
 
 #O
@@ -2173,16 +2152,6 @@ Repd 0
 End
 
 #O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2364,16 +2333,6 @@ ExDe grim robe valhalla magic provenance~ a Grim robe of Valhalla, item level 40
 Quality: magic; made for a warrior.
 Found by DaBotTwo on floor 2 of The Gloamcap Hollows (run 177), 2026-12-21; serial 1797833330000.
 ~
-End
-
-#O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
 End
 
 #O
@@ -2583,29 +2542,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name lucky armguards bear magic~
-ShD  Lucky armguards of the Bear~
-Desc Lucky armguards of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 114 -1 1 13 0 0
-AffD 'socket' 14 -1 1 1 0 0
-Affect -1 44 -1 -3 24 0 0
-Affect -1 44 -1 1 1 0 0
-ExDe lucky armguards bear magic provenance~ Lucky armguards of the Bear, item level 44.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 4 of Barrow of the Nameless (run 178), 2026-12-21; serial 1797843712000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2639,16 +2575,6 @@ ExDe emberbrow hood rare provenance~ Emberbrow, a hood, item level 44.
 Quality: rare; made for a warrior.
 Found by DaBotTwo on floor 1 of The Unlit Expanse (run 179), 2026-12-21; serial 1797844998000.
 ~
-End
-
-#O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #O
@@ -3234,59 +3160,18 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39833
+Vnum 39837
 Nest 0
-Name arcane band magic~
-ShD  an Arcane band~
-Desc An Arcane band lies here.~
-ExtF 64
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  51
-Cost 27581004
+Cost 6895251
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 18 12 0 0
-ExDe arcane band magic provenance~ an Arcane band, item level 51.
-Quality: magic; made for a necromancer.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 182), 2026-12-21; serial 1797856963000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed cuff junk~
-ShD  a Frayed cuff~
-Desc A Frayed cuff lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed cuff junk provenance~ a Frayed cuff, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 182), 2026-12-21; serial 1797857075000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name rusted war axe junk~
-ShD  a Rusted war axe~
-Desc A Rusted war axe lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  5 5 4 3 0
-ExDe rusted war axe junk provenance~ a Rusted war axe, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 182), 2026-12-21; serial 1797856923000.
-~
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
@@ -3305,27 +3190,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name stout cloak valhalla magic~
-ShD  a Stout cloak of Valhalla~
-Desc A Stout cloak of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Affect -1 51 -1 31 13 0 0
-Affect -1 51 -1 2 19 0 0
-Affect -1 51 -1 2 18 0 0
-ExDe stout cloak valhalla magic provenance~ a Stout cloak of Valhalla, item level 51.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 182), 2026-12-21; serial 1797857149000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3338,114 +3202,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name plain gauntlets common~
-ShD  Plain gauntlets~
-Desc Plain gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gauntlets common provenance~ Plain gauntlets, item level 51.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 182), 2026-12-21; serial 1797857330000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 51.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 1 of Redhand Stockade (run 182), 2026-12-21; serial 1797857576000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cloak junk~
-ShD  a Rusted cloak~
-Desc A Rusted cloak lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted cloak junk provenance~ a Rusted cloak, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 182), 2026-12-21; serial 1797857771000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted signet junk~
-ShD  a Rusted signet~
-Desc A Rusted signet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-ExDe rusted signet junk provenance~ a Rusted signet, item level 51.
-Quality: junk; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 182), 2026-12-21; serial 1797857888000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gloves draga magic~
-ShD  gloves of Draga~
-Desc Gloves of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 51 -1 3 19 0 0
-ExDe gloves draga magic provenance~ gloves of Draga, item level 51.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 182), 2026-12-21; serial 1797857945000.
-~
 End
 
 #O
@@ -3476,24 +3232,6 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 51.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 2 of Redhand Stockade (run 182), 2026-12-21; serial 1797857577000.
-~
 End
 
 #O
@@ -3548,25 +3286,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name plain legguards common~
-ShD  Plain legguards~
-Desc Plain legguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain legguards common provenance~ Plain legguards, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 3 of Redhand Stockade (run 182), 2026-12-21; serial 1797860678000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3594,7 +3313,8 @@ Cost 28121808
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 134 -1 -1 24 0 0
+AffD 'socket' 34 -1 -2 17 0 0
 Affect -1 52 -1 3 19 0 0
 ExDe grim pendant magic provenance~ a Grim pendant, item level 52.
 Quality: magic; made for a warrior.
@@ -3618,24 +3338,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound mantle common~
-ShD  a Sound mantle~
-Desc A Sound mantle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound mantle common provenance~ a Sound mantle, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Redhand Stockade (run 182), 2026-12-21; serial 1797861881000.
-~
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -3648,42 +3350,6 @@ Cond 100
 Repd 0
 Val  52 80 -1 -1 0
 Spell 1 'identify'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cloak common~
-ShD  a Sturdy cloak~
-Desc A Sturdy cloak lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sturdy cloak common provenance~ a Sturdy cloak, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Redhand Stockade (run 182), 2026-12-21; serial 1797861975000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound helm common~
-ShD  a Sound helm~
-Desc A Sound helm lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sound helm common provenance~ a Sound helm, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Redhand Stockade (run 182), 2026-12-21; serial 1797862249000.
-~
 End
 
 #O
@@ -3709,7 +3375,7 @@ Cost 28121808
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 14 -1 1 1 0 0
 Affect -1 52 -1 2 19 0 0
 Affect -1 52 -1 2 18 0 0
 ExDe pendant valhalla magic provenance~ a pendant of Valhalla, item level 52.
@@ -3719,29 +3385,21 @@ ExDe pendant valhalla magic provenance~ a pendant of Valhalla, item level 52.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name plain robe common~
-ShD  a Plain robe~
-Desc A Plain robe lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe plain robe common provenance~ a Plain robe, item level 52.
-Quality: common; made for a warrior.
-Found by DaBotTwo on floor 4 of Redhand Stockade (run 182), 2026-12-21; serial 1797862519000.
-~
-End
-
-#O
 Vnum 39904
 Nest 0
 Wear -1
 Lev  24
 Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
 Cond 100
 Repd 0
 End
