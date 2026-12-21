@@ -59433,3 +59433,21 @@
 1797820414	item	Alaric	57	2497	dresden_xmas.are	2234	a grey key	type=key level=18 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1797820416	cmd	DaBotTwo	20	40182	dungeon.are	fighting	77	0	fight	kick		Your kick grazes Desmond the Stairwarden.	-	-
 1797820419	cmd	DaBotTwo	20	40182	dungeon.are	fighting	77	0	fight	kick		Your kick misses Desmond the Stairwarden.	-	-
+1797820423	got	DaBotTwo	20	40182	dungeon.are	39834	a Fine pendant	armor	20	204160	autoloot	corpse of Desmond the Stairwarden
+1797820423	coin	DaBotTwo	20	40182	dungeon.are	+2	loot	autoloot	corpse of Desmond the Stairwarden	8729219687
+1797820423	coin	DaBotTwo	20	40182	dungeon.are	+38	loot	kick	corpse of Desmond the Stairwarden	8729219725
+1797820423	cmd	DaBotTwo	20	40182	dungeon.are	fighting	77	2	fight	kick		Your kick scratches Desmond the Stairwarden. // Desmond the Stairwarden is DEAD!! // You receive 210 experience points.	-	+
+1797820426	cmd	DaBotTwo	20	40182	dungeon.are	standing	77	0	-	dungeon		The Sunken Sanctum of Itzal, floor 1 of 4 at level 19 (17/19 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 1866 experience, 123 quest points.	-	+
+1797820426	cmd	DaBotTwo	20	40182	dungeon.are	standing	77	0	-	cast	'armor'	Your not skilled enough yet, best go practice some more.	-	-
+1797820426	cmd	DaBotTwo	20	40190	dungeon.are	standing	77	0	-	down		Found for you: Fine legguards. // Not an upgrade: -7% damage per round over Grim greaves of Draga. // Found for you: a Superior hood of the Oak.	-	+
+1797820428	cmd	DaBotTwo	20	40190	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1797820430	cmd	DaBotTwo	20	40191	dungeon.are	standing	77	0	-	east		A courtyard swallowed by trees //   Faded paintings show priests feeding something in a pit.  Thick vines // hang from the ceiling, and some of them are moving.	-	+
+1797820431	cmd	DaBotTwo	20	40191	dungeon.are	standing	77	0	-	kill	foe	Your slash scratches a large snake. // Your slash grazes a large snake. // Your slash scratches a large snake.	-	-
+1797820434	cmd	DaBotTwo	20	40191	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a large snake.	-	-
+1797820437	cmd	DaBotTwo	20	40191	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a large snake.	-	-
+1797820439	cmd	DaBotTwo	20	40191	dungeon.are	fighting	77	0	fight	kick		Your kick grazes a large snake.	-	-
+1797820443	cmd	DaBotTwo	20	40191	dungeon.are	fighting	77	0	fight	kick		Your kick injures a large snake.	-	-
+1797820443	skill	DaBotTwo	20	40191	dungeon.are	parry	75	76	success	(violence)
+1797820443	got	DaBotTwo	20	40191	dungeon.are	39828	Frayed armguards	armor	20	204160	autoloot	corpse of a large snake
+1797820443	coin	DaBotTwo	20	40191	dungeon.are	+1	loot	autoloot	corpse of a large snake	8729219726
+1797820443	coin	DaBotTwo	20	40191	dungeon.are	+34	loot	(violence)	corpse of a large snake	8729219760
