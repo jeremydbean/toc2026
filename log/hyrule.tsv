@@ -1319,3 +1319,5 @@
 1797901592	cleared	DaBotTwo	24	2	W	30463	L4	foes=0
 1797901634	cleared	DaBotTwo	24	2	W	30464	L4	foes=0
 1797901634	got	DaBotTwo	24	2	W	30464	L4	obj=30613 obj_name=a_bottled_fairy type=potion obj_level=20 how=autoloot from=corpse_of_a_like_like
+1797901815	leave	DaBotTwo	24	2	W	30464	L4	to=out how=goto secs=336 hp=88
+1797901815	crumbled	DaBotTwo	24	2	W	2	out	dungeon=4 maps=0 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=-
