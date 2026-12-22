@@ -30636,3 +30636,102 @@
 1797901909	cmd	DaBotTwo	24	30465	hyrule.are	fighting	73	0	fight	kick		Your kick scratches a vire.	-	-
 1797901909	laid	-	0	0	-	1026	component	64	a manticore's spine	5371	mirror.are	scatter
 1797901912	cmd	DaBotTwo	24	30465	hyrule.are	fighting	71	0	fight	kick		Your kick misses a vire.	-	-
+1797901915	cmd	DaBotTwo	24	30465	hyrule.are	fighting	72	0	fight	kick		Your kick scratches a vire.	-	-
+1797901918	cmd	DaBotTwo	24	30465	hyrule.are	fighting	73	0	fight	kick		Your kick scratches a vire.	-	-
+1797901921	cmd	DaBotTwo	24	30465	hyrule.are	fighting	73	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901922	cmd	DaBotTwo	24	30465	hyrule.are	fighting	73	0	fight	wake		You are already fighting!	-	-
+1797901922	cmd	DaBotTwo	24	30465	hyrule.are	fighting	73	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797901922	state	DaBotTwo	24	30465	hyrule.are	lvl=24 hp=297/403 mana=878/878 mv=243/284 align=-978 exp=48000 coin=9482464075 bank=0 qp=7097 prac=71 train=23 stash=2/50 remorts=2
+1797901922	cmd	DaBotTwo	24	30465	hyrule.are	fighting	73	0	fight	score		| Name:     DaBotTwo | Level:         24 | Class:     Warrior | // | Played:   83 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797901926	coin	DaBotTwo	24	30465	hyrule.are	+30000	loot	autoloot	corpse of a vire	9482494075
+1797901926	coin	DaBotTwo	24	30465	hyrule.are	+8500	loot	autoloot	corpse of a vire	9482502575
+1797901926	coin	DaBotTwo	24	30465	hyrule.are	+332	loot	autoloot	corpse of a vire	9482502907
+1797901926	coin	DaBotTwo	24	30465	hyrule.are	+260000	loot	autoloot	corpse of a vire	9482762907
+1797901926	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	9482762955
+1797901926	cmd	DaBotTwo	24	30465	hyrule.are	standing	62	0	-	practice		aid                 82%  armor               82%  bless               82%   // blindness           82%  water burst         82%  cancellation        82%   // cause critical      82%  cause light         82%  cause serious       82%  	-	+
+1797901927	area	DaBotTwo	24	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	66	goto
+1797901927	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	62	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797901928	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	62	0	-	wake		You are already standing.	-	-
+1797901929	level	DaBotTwo	25	2	limbo_xmas.are	24	25	W	2	48147	76	advance
+1797901929	level	DaBotTwo	26	2	limbo_xmas.are	25	26	W	2	48147	0	advance
+1797901929	level	DaBotTwo	27	2	limbo_xmas.are	26	27	W	2	48147	0	advance
+1797901929	level	DaBotTwo	28	2	limbo_xmas.are	27	28	W	2	48147	0	advance
+1797901929	level	DaBotTwo	29	2	limbo_xmas.are	28	29	W	2	48147	0	advance
+1797901929	level	DaBotTwo	30	2	limbo_xmas.are	29	30	W	2	48147	0	advance
+1797901929	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	48147	0	advance
+1797901929	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	48147	0	advance
+1797901929	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	48147	0	advance
+1797901929	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	48147	0	advance
+1797901929	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	48147	0	advance
+1797901929	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	48147	0	advance
+1797901929	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	48147	0	advance
+1797901929	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	48147	0	advance
+1797901929	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	48147	0	advance
+1797901929	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	48147	0	advance
+1797901929	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	48147	0	advance
+1797901929	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	48147	0	advance
+1797901929	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	48147	0	advance
+1797901929	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	48147	0	advance
+1797901929	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	48147	0	advance
+1797901929	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	48147	0	advance
+1797901929	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	48147	0	advance
+1797901929	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	48147	0	advance
+1797901929	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	48147	0	advance
+1797901929	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	48147	0	advance
+1797901929	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	48147	0	advance
+1797901929	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	48147	0	advance
+1797901929	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	48147	0	advance
+1797901929	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	48147	0	advance
+1797901929	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	48147	0	advance
+1797901929	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	48147	0	advance
+1797901929	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	48147	0	advance
+1797901929	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	48147	0	advance
+1797901929	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	48147	0	advance
+1797901929	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	48147	0	advance
+1797901929	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	48147	0	advance
+1797901929	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	48147	0	advance
+1797901929	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	48147	0	advance
+1797901929	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	48147	0	advance
+1797901929	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	48147	0	advance
+1797901929	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	48147	0	advance
+1797901929	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	48147	0	advance
+1797901929	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	48147	0	advance
+1797901929	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	48147	0	advance
+1797901929	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	48147	0	advance
+1797901929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	70	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/416 hp, 34/912 m, 8/292 end 3/74 prac.	-	+
+1797901929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Hollowcharm, an amulet.	-	+
+1797901929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	drop	all	You drop the stepladder. // You drop a quiver of arrows. // You drop a Blue Candle.	-	+
+1797901929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	purge		Room purged.	-	-
+1797901930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797901930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	30	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797901930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797901930	got	DaBotTwo	70	2	limbo_xmas.are	39820	Ironreaver, a cudgel	weapon	24	979968	dungeon	-
+1797901930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare weapon warrior	You make Ironreaver, a cudgel (rare, level 24, for a warrior, 1 socket).	-	-
+1797901931	got	DaBotTwo	70	2	limbo_xmas.are	39829	Doomward, a shield	armor	24	979968	dungeon	-
+1797901931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare shield warrior	You make Doomward, a shield (rare, level 24, for a warrior, 0 sockets).	-	-
+1797901931	got	DaBotTwo	70	2	limbo_xmas.are	39824	Stormcrown, a circlet	armor	24	979968	dungeon	-
+1797901931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare head warrior	You make Stormcrown, a circlet (rare, level 24, for a warrior, 1 socket).	-	-
+1797901931	got	DaBotTwo	70	2	limbo_xmas.are	39823	Thornshroud, a robe	armor	24	979968	dungeon	-
+1797901931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare body warrior	You make Thornshroud, a robe (rare, level 24, for a warrior, 2 sockets).	-	-
+1797901931	got	DaBotTwo	70	2	limbo_xmas.are	39825	Duskguard greaves	armor	24	979968	dungeon	-
+1797901931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare legs warrior	You make Duskguard greaves (rare, level 24, for a warrior, 1 socket).	-	-
+1797901932	got	DaBotTwo	70	2	limbo_xmas.are	39826	Gloomstride sabatons	armor	24	979968	dungeon	-
+1797901932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare feet warrior	You make Gloomstride sabatons (rare, level 24, for a warrior, 1 socket).	-	-
+1797901932	got	DaBotTwo	70	2	limbo_xmas.are	39827	Thorngrip gloves	armor	24	979968	dungeon	-
+1797901932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare hands warrior	You make Thorngrip gloves (rare, level 24, for a warrior, 0 sockets).	-	-
+1797901932	got	DaBotTwo	70	2	limbo_xmas.are	39828	Runeguard sleeves	armor	24	979968	dungeon	-
+1797901932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare arms warrior	You make Runeguard sleeves (rare, level 24, for a warrior, 1 socket).	-	-
+1797901932	got	DaBotTwo	70	2	limbo_xmas.are	39830	Rimemantle, a cape	armor	24	979968	dungeon	-
+1797901932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare about warrior	You make Rimemantle, a cape (rare, level 24, for a warrior, 0 sockets).	-	-
+1797901933	got	DaBotTwo	70	2	limbo_xmas.are	39831	Embercinch, a girdle	armor	24	979968	dungeon	-
+1797901933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare waist warrior	You make Embercinch, a girdle (rare, level 24, for a warrior, 1 socket).	-	-
+1797901933	got	DaBotTwo	70	2	limbo_xmas.are	39832	Mirecuff, a bracer	armor	24	979968	dungeon	-
+1797901933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare wrist warrior	You make Mirecuff, a bracer (rare, level 24, for a warrior, 1 socket).	-	-
+1797901933	got	DaBotTwo	70	2	limbo_xmas.are	39832	Ashband, an armband	armor	24	979968	dungeon	-
+1797901933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare wrist warrior	You make Ashband, an armband (rare, level 24, for a warrior, 0 sockets).	-	-
+1797901933	got	DaBotTwo	70	2	limbo_xmas.are	39833	Duskloop, a band	armor	24	979968	dungeon	-
+1797901933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare finger warrior	You make Duskloop, a band (rare, level 24, for a warrior, 1 socket).	-	-
+1797901934	got	DaBotTwo	70	2	limbo_xmas.are	39833	Nightloop, a signet	armor	24	979968	dungeon	-
+1797901934	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare finger warrior	You make Nightloop, a signet (rare, level 24, for a warrior, 1 socket).	-	-
+1797901934	got	DaBotTwo	70	2	limbo_xmas.are	39834	Oakcharm, a pendant	armor	24	979968	dungeon	-
+1797901934	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	27	0	-	dungeon	loot 24 rare neck warrior	You make Oakcharm, a pendant (rare, level 24, for a warrior, 1 socket).	-	-
