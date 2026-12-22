@@ -2296,7 +2296,7 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   b.tick(4)
   yes(has(b.take(), "bomb manhandla"), "throws bombs at Manhandla's heads")
 
-  b.ap:command("hyrule monk 5")
+  b.ap:command("hyrule thief/warrior 5")
   b.ap.hy_kit_stage = nil
   b.room(30489)
   b.ap:gmcp("Room.Chars", { chars = { { name = "Digdogger", npc = true } } })
@@ -2306,7 +2306,7 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   b.tick(4)
   yes(has(b.take(), "play recorder"), "plays Recorder to shrink Digdogger")
 
-  b.ap:command("hyrule monk 6")
+  b.ap:command("hyrule mage/mage 6")
   b.ap.hy_kit_stage = nil
   b.room(30519)
   b.ap:gmcp("Room.Chars", { chars = { { name = "Gohma", npc = true } } })
@@ -2336,7 +2336,7 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   b.tick(4)
   b.tick(2)
   eq(b.ap.hy_results[#b.ap.hy_results].outcome, "FAIL (3 deaths)", "logs FAIL after 3 deaths")
-  eq(b.ap.hy_combo_idx, 2, "rotates from warrior/cleric L9 to cleric/warrior L1")
+  eq(b.ap.hy_combo_idx, 2, "rotates from warrior/cleric to warrior/mage L1")
   eq(b.ap.hy_level, 1, "resets to L1 for next class/guild combo")
 end)
 

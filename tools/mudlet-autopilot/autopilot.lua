@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.18"
+AP.VERSION = "2026-12-22.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4447,10 +4447,12 @@ end
 
 local HYRULE_COMBOS = {
   { cls = "warrior",     guild = "cleric"  },
-  { cls = "cleric",      guild = "warrior" },
+  { cls = "warrior",     guild = "mage"    },
+  { cls = "warrior",     guild = "warrior" },
+  { cls = "thief",       guild = "thief"   },
   { cls = "thief",       guild = "warrior" },
-  { cls = "mage",        guild = "cleric"  },
-  { cls = "monk",        guild = "none"    },
+  { cls = "cleric",      guild = "cleric"  },
+  { cls = "mage",        guild = "mage"    },
   { cls = "necromancer", guild = "none"    },
 }
 
@@ -4722,7 +4724,8 @@ function AP:hyrule_record_result(now, outcome)
 end
 
 function AP:hyrule_advance_next(now)
-  if (self.hy_level or 1) < 9 then
+  -- Solo sweep covers Levels 1-7 (L8-L9 are duo/group endgame; still playable explicitly via `ap hyrule <combo> 8`).
+  if (self.hy_level or 1) < 7 then
     self.hy_level = (self.hy_level or 1) + 1
     self.hy_kit_stage = 1
   else
@@ -4733,9 +4736,9 @@ function AP:hyrule_advance_next(now)
       self.hy_purged_combo = false
       self.hy_kit_stage = 1
       local nxt = self:hyrule_combo()
-      self:say("completed Level 9! Advancing to next class/guild combo: " .. nxt.cls .. "/" .. nxt.guild .. ".")
+      self:say("completed solo sweep (L1-L7)! Advancing to next class/guild combo: " .. nxt.cls .. "/" .. nxt.guild .. ".")
     else
-      self:stop("completed full Hyrule L1-L9 sweep across all " .. #HYRULE_COMBOS .. " class/guild combinations!")
+      self:stop("completed full Hyrule L1-L7 solo sweep across all " .. #HYRULE_COMBOS .. " class/guild combinations!")
       return
     end
   end
