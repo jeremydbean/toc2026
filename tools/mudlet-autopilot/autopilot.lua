@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.10"
+AP.VERSION = "2026-12-21.11"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -5016,6 +5016,15 @@ function AP:decide_hyrule(now)
     return
   end
 
+  -- 3b. If bag_full fired mid-dungeon in Hyrule, free a slot by equipping/quaffing a heart potion.
+  if self.bag_full and not self.fighting then
+    self.bag_full = false
+    self:send("wear all")
+    self:send("quaff 'recovery heart'")
+    self:wait(1.5)
+    return
+  end
+
   -- 4. Rest between fights if hurt or low on mana/movement.
   -- Never sleep or rebuff inside a cleared boss room or the Triforce goal room:
   -- grab the chest and exit immediately so an area repop can't respawn the boss on top of us!
@@ -5141,7 +5150,9 @@ function AP:decide_hyrule(now)
     return
   elseif st.kind == "boss" then
     self:send("get all corpse")
+    self:send("get all")
     self:send("get key")
+    self:send("wear all")
     self.hy_stop_idx = (self.hy_stop_idx or 1) + 1
     self:wait(1.5)
     return
