@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.9"
+AP.VERSION = "2026-12-21.10"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4529,6 +4529,7 @@ function AP:hyrule_foe_info()
         elseif low:find("gohma") then kw = "gohma"; kind = "gohma"
         elseif low:find("digdogger") then kw = "digdogger"; kind = "digdogger"
         elseif low:find("dodongo") then kw = "dodongo"; kind = "dodongo"
+        elseif low:find("manhandla") then kw = "manhandla"; kind = "manhandla"
         elseif low:find("pols voice") then kw = "voice"; kind = "pols" end
         -- Prioritize the dungeon guardian or special mechanic enemy first.
         if not best_kw or (d and kw == d.boss_kw) or kind ~= "normal" then
@@ -4564,6 +4565,20 @@ function AP:hyrule_combat_action(now)
     self:say("feeding Dodongo a bomb!")
     self:send("bomb dodongo")
     self:wait(3)
+    return true
+  end
+  if kind == "manhandla" and now >= (self.hy_manhandla_bomb_at or 0) then
+    self.hy_manhandla_bomb_at = now + 6
+    self:say("bombing Manhandla's heads!")
+    self:send("bomb manhandla")
+    self:wait(2.5)
+    return true
+  end
+  if self:hp_pct() < 45 and now >= (self.hy_pot_cd_at or 0) then
+    self.hy_pot_cd_at = now + 8
+    self:send("quaff 'bottled fairy'")
+    self:send("quaff 'recovery heart'")
+    self:wait(1.5)
     return true
   end
   return false

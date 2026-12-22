@@ -5,6 +5,11 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261221hyruletrashbalance 2026-12-21
+Tuned Hyrule dungeon enemy HP and damage across Levels 2-9 (~20-32% lower HP
+and ~20-28% lower melee damage on regular dungeon foes such as Darknuts,
+Goriyas, and Wizzrobes) so hallway packs no longer out-damage dungeon bosses.
+
 @ 20261221foragequiet 2026-12-21
 Forageable spell component and herb scatter notices are no longer broadcast
 over the [INFO] channel (they are now logged to staff WIZINFO only).

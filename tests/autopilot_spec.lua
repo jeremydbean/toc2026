@@ -2286,7 +2286,16 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   eq(#b.ap.hy_results, 1, "records L1 balance result")
   eq(b.ap.hy_results[1].outcome, "CLEAR", "marks L1 as CLEAR")
 
-  -- Boss mechanics: Dodongo (bombs), Digdogger (Recorder), Gohma (short bow), Ganon (Silver Arrow + next combo).
+  -- Boss mechanics: Manhandla (bombs), Digdogger (Recorder), Gohma (short bow), Ganon (Silver Arrow + next combo).
+  b.ap:command("hyrule warrior/cleric 3")
+  b.ap.hy_kit_stage = nil
+  b.room(30449)
+  b.ap:gmcp("Room.Chars", { chars = { { name = "Manhandla", npc = true } } })
+  b.ap:gmcp("Char.Target", { fighting = true })
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "bomb manhandla"), "throws bombs at Manhandla's heads")
+
   b.ap:command("hyrule monk 5")
   b.ap.hy_kit_stage = nil
   b.room(30489)

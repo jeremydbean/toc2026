@@ -389,9 +389,10 @@ OFF_FAST_LETTER = "H"
 # seven and no world one, so its enemies came down from 1.1; band 7 won six
 # of ten in Hyrule against one of six in the world, so they went up from
 # 0.74. Bands 8 and 9 matched the world as they were.
-BAND_HP_CALIBRATION = {1: 1.5, 2: 1.4, 3: 1.18, 4: 1.16, 5: 0.82, 6: 0.95,
-                       7: 0.85, 8: 0.9, 9: 0.75}
-BAND_DAMAGE_CALIBRATION = {1: 1.2, 4: 1.08, 8: 1.08, 9: 0.94}
+BAND_HP_CALIBRATION = {1: 1.5, 2: 1.05, 3: 0.80, 4: 0.85, 5: 0.65, 6: 0.72,
+                       7: 0.65, 8: 0.68, 9: 0.60}
+BAND_DAMAGE_CALIBRATION = {1: 1.2, 2: 0.80, 3: 0.75, 4: 0.80, 5: 0.75, 6: 0.75,
+                           7: 0.72, 8: 0.72, 9: 0.75}
 
 
 def attacks_per_round(enemy: "EnemyType") -> int:
