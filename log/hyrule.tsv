@@ -1467,3 +1467,5 @@
 1797904412	got	DaBotTwo	30	2	W	30477	L5	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=shoot from=-
 1797904412	cleared	DaBotTwo	30	2	W	30477	L5	foes=0
 1797904416	got	DaBotTwo	30	2	W	30477	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1797904486	leave	DaBotTwo	30	2	W	30480	L5	to=out how=goto secs=77 hp=63
+1797904486	crumbled	DaBotTwo	30	2	W	1	out	dungeon=5 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-

@@ -32512,3 +32512,9 @@
 1797904484	cmd	DaBotTwo	30	30480	hyrule.are	standing	63	0	-	look		You can't see a thing!	-	-
 1797904484	cmd	DaBotTwo	30	30480	hyrule.are	standing	63	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
 1797904485	cmd	DaBotTwo	30	30480	hyrule.are	standing	63	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1797904486	area	DaBotTwo	30	1	limbo_xmas.are	hyrule.are	limbo_xmas.are	95	goto
+1797904486	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	goto	1	You can't see a thing!	-	-
+1797904486	item	DaBotTwo	30	1	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797904487	refused	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797904489	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	affect		You are affected by: // Spell: 'infravision' for 59 hours. // Spell: 'blindness' modifies hit roll by -4 for 31 hours.	-	+
+1797904497	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	cast	'cure blindness'	Spell failed.	-	-
