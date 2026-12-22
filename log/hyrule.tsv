@@ -2800,3 +2800,5 @@
 1797982805	cleared	DaBotTwo	37	2	W	30507	L6	foes=0
 1797983259	cleared	DaBotTwo	37	2	W	30511	L6	foes=0
 1797983292	got	DaBotTwo	37	2	W	30521	L6	obj=30625 obj_name=a_clock-flask type=potion obj_level=33 how=autoloot from=corpse_of_a_red_wizzrobe
+1797983328	death	DaBotTwo	37	2	W	30521	L6	foe=31215 foe_name=a_blue_wizzrobe guardian=0 foe_hp=27 secs=33 how=mob foe_hit=162 foe_max=585
+1797983328	leave	DaBotTwo	37	2	W	30521	L6	to=out how=death secs=1114 hp=-47

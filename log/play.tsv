@@ -52172,3 +52172,18 @@
 1797983298	cmd	DaBotTwo	37	30521	hyrule.are	fighting	65	0	fight	sweep		You sweep your weapon round at every foe! // A blue wizzrobe parries your attack.	-	-
 1797983303	cmd	DaBotTwo	37	30521	hyrule.are	fighting	58	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797983304	cmd	DaBotTwo	37	30521	hyrule.are	fighting	58	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
+1797983306	cmd	DaBotTwo	37	30521	hyrule.are	fighting	58	0	fight	kick		Your kick injures a blue wizzrobe.	-	-
+1797983309	cmd	DaBotTwo	37	30521	hyrule.are	fighting	49	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797983315	cmd	DaBotTwo	37	30521	hyrule.are	fighting	29	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797983315	cmd	DaBotTwo	37	30521	hyrule.are	fighting	29	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797983315	cmd	DaBotTwo	37	30521	hyrule.are	fighting	29	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1797983318	cmd	DaBotTwo	37	30521	hyrule.are	fighting	29	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983319	cmd	DaBotTwo	37	30521	hyrule.are	fighting	29	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
+1797983322	cmd	DaBotTwo	37	30521	hyrule.are	fighting	22	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797983322	cmd	DaBotTwo	37	30521	hyrule.are	fighting	22	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797983324	cmd	DaBotTwo	37	30521	hyrule.are	fighting	22	0	fight	sweep		You sweep your weapon round at every foe! // Your crush scratches a blue wizzrobe.	-	-
+1797983328	death	DaBotTwo	37	30521	hyrule.are	mob 31215 a blue wizzrobe	killer_lvl=39 last=251 acid blast hp_before=27 from=31215 age=0s big=251 acid blast from=31215 age=0s max_hp=514 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=382 burst_secs=6 cause=(mobile)
+1797983328	area	DaBotTwo	37	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1121	death
+1797983329	cmd	DaBotTwo	37	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1797983331	cmd	DaBotTwo	37	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1797983333	cmd	DaBotTwo	37	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
