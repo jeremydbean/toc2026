@@ -2817,3 +2817,5 @@
 1797983350	got	DaBotTwo	37	2	W	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1797983350	got	DaBotTwo	37	2	W	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1797983360	enter	DaBotTwo	37	2	W	30200	over	from=out how=enter hp=100
+1797983367	leave	DaBotTwo	37	2	W	30282	over	to=L6 how=down secs=7 hp=100
+1797983367	enter	DaBotTwo	37	2	W	30501	L6	from=over how=down hp=100
