@@ -41251,3 +41251,27 @@
 1797938042	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
 1797938045	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	remove	bow	You stop using a short bow.	-	-
 1797938045	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797938045	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	wear	upgrade	You wield Runebite of the Wastes. // You feel quite confident with Runebite of the Wastes.	-	-
+1797938046	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797938046	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	kill	keese	Your slash ^^^ DESTROYS ^^^ a keese! // Your slash scratches a keese. // A keese dodges your attack.	-	+
+1797938049	cmd	DaBotTwo	49	30566	hyrule.are	fighting	66	0	fight	kill	keese	You do the best you can!	-	-
+1797938049	cmd	DaBotTwo	49	30566	hyrule.are	fighting	66	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797938051	cmd	DaBotTwo	49	30566	hyrule.are	fighting	68	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797938054	cmd	DaBotTwo	49	30566	hyrule.are	fighting	69	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797938056	got	DaBotTwo	49	30566	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a keese
+1797938056	coin	DaBotTwo	49	30566	hyrule.are	+1400	loot	autoloot	corpse of a keese	11119769953
+1797938056	coin	DaBotTwo	49	30566	hyrule.are	+486	loot	autoloot	corpse of a keese	11119770439
+1797938056	coin	DaBotTwo	49	30566	hyrule.are	+260000	loot	autoloot	corpse of a keese	11120030439
+1797938056	coin	DaBotTwo	49	30566	hyrule.are	+92	loot	(violence)	corpse of a keese	11120030531
+1797938057	cmd	DaBotTwo	49	30566	hyrule.are	standing	71	0	-	get	key	I see no key here.	-	-
+1797938057	cmd	DaBotTwo	49	30566	hyrule.are	standing	71	0	-	get	key	I see no key here.	-	-
+1797938058	cmd	DaBotTwo	49	30566	hyrule.are	standing	71	0	-	wear	all		-	-
+1797938059	cmd	DaBotTwo	49	30567	hyrule.are	standing	71	0	-	east		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797938060	cmd	DaBotTwo	49	30567	hyrule.are	standing	71	0	-	get	key	I see no key here.	-	-
+1797938060	cmd	DaBotTwo	49	30567	hyrule.are	standing	71	0	-	get	key	I see no key here.	-	-
+1797938060	cmd	DaBotTwo	49	30567	hyrule.are	standing	71	0	-	wear	all		-	-
+1797938061	cmd	DaBotTwo	49	30572	hyrule.are	standing	71	0	-	north		The shutter opens now that the chamber is clear. // Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north	-	+
+1797938062	cmd	DaBotTwo	49	30572	hyrule.are	standing	71	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797938063	cmd	DaBotTwo	49	30572	hyrule.are	standing	71	0	-	open	north	Ok.	-	-
+1797938063	cmd	DaBotTwo	49	30572	hyrule.are	standing	71	0	-	north		You are too exhausted.	-	-
+1797938063	cmd	DaBotTwo	49	30572	hyrule.are	standing	71	0	-	sleep		You go to sleep.	-	-
