@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.1"
+AP.VERSION = "2026-12-22.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4871,11 +4871,14 @@ function AP:hyrule_kit_step(now)
     self.hy_gohma_shoot = false
     self.hy_need_recorder = false
     self.hy_shrunk_room = nil
-    self.hy_d_start = now
-    self.hy_d_deaths = 0
-    self.hy_d_flees = 0
-    self.hy_d_kills = 0
-    self.hy_d_min_hp = 100
+    self.hy_d_start = self.hy_death_rekit and self.hy_d_start or now
+    if not self.hy_death_rekit then
+      self.hy_d_deaths = 0
+      self.hy_d_flees = 0
+      self.hy_d_kills = 0
+      self.hy_d_min_hp = 100
+    end
+    self.hy_death_rekit = false
     self:wait(2.5)
     return
   end
@@ -5020,6 +5023,7 @@ function AP:decide_hyrule(now)
     end
     -- Re-equip our dungeon gear (re-kit cleanly from stage 1 so level 70 rolls gear & demotes back) & restore vitals.
     self:send("restore " .. who)
+    self.hy_death_rekit = true
     self.hy_kit_stage = 1
     self:wait(2)
     return
