@@ -2483,3 +2483,10 @@
 1797973422	got	DaBotTwo	49	2	W	2	out	obj=30414 obj_name=the_Red_Candle type=light obj_level=42 how=load from=-
 1797973422	got	DaBotTwo	49	2	W	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1797973423	got	DaBotTwo	49	2	W	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1797973442	got	DaBotTwo	6	2	W	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1797973442	got	DaBotTwo	6	2	W	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1797973446	enter	DaBotTwo	6	2	W	30200	over	from=out how=enter hp=100
+1797973454	leave	DaBotTwo	6	2	W	30271	over	to=L1 how=down secs=8 hp=100
+1797973454	enter	DaBotTwo	6	2	W	30401	L1	from=over how=down hp=100
+1797973473	cleared	DaBotTwo	6	2	W	30400	L1	foes=0
+1797973474	got	DaBotTwo	6	2	W	30400	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
