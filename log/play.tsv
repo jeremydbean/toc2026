@@ -38640,3 +38640,18 @@
 1797921539	cmd	DaBotTwo	49	30563	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a keese.	-	-
 1797921542	cmd	DaBotTwo	49	30563	hyrule.are	fighting	97	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
 1797921545	cmd	DaBotTwo	49	30563	hyrule.are	fighting	97	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates a keese!	-	-
+1797921551	skill	DaBotTwo	49	30563	hyrule.are	kick	94	95	mistake	kick
+1797921551	cmd	DaBotTwo	49	30563	hyrule.are	fighting	96	0	fight	kick		Your kick misses a keese. // You learn from your mistakes, and your kick skill improves.	-	-
+1797921553	cmd	DaBotTwo	49	30563	hyrule.are	fighting	96	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797921555	coin	DaBotTwo	49	30563	hyrule.are	+1400	loot	autoloot	corpse of a keese	10270052921
+1797921555	coin	DaBotTwo	49	30563	hyrule.are	+486	loot	autoloot	corpse of a keese	10270053407
+1797921555	coin	DaBotTwo	49	30563	hyrule.are	+260000	loot	autoloot	corpse of a keese	10270313407
+1797921555	coin	DaBotTwo	49	30563	hyrule.are	+92	loot	headsman	corpse of a keese	10270313499
+1797921555	cmd	DaBotTwo	49	30563	hyrule.are	fighting	96	1	fight	headsman		You raise your weapon high over a keese... // Your headsman's blow ^^^ DESTROYS ^^^ a keese! // A keese is DEAD!!	-	+
+1797921559	got	DaBotTwo	49	30563	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797921559	cmd	DaBotTwo	49	30563	hyrule.are	standing	96	0	-	get	key	You get a small key.	-	-
+1797921559	cmd	DaBotTwo	49	30563	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797921559	cmd	DaBotTwo	49	30563	hyrule.are	standing	96	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797921559	cmd	DaBotTwo	49	30562	hyrule.are	standing	96	0	-	west		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797921560	cmd	DaBotTwo	49	30561	hyrule.are	standing	96	0	-	west		Level 8: Western Antechamber //   A plain chamber of pale grey brick, its floor swept bare save for a few // drifts of ash carried in from the entry stair. A stone lion lies across the	-	+
+1797921560	cmd	DaBotTwo	49	30561	hyrule.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
