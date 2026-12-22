@@ -2,13 +2,13 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797973420
+LogO 1797973440
 Vers 4
 Prom ~
 Race human~
 Sex  1
 Cla  3
-Gui  1
+Gui  0
 Psionic  1
 PsiGrant 0
 PsiSpec ~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 49
+Levl 6
 Tru  70
-Plyd 372162
+Plyd 372182
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  29 731 112 1739 124 484
+HMV  20 82 100 265 100 140
 NewGold 5000
 NewPlat 13081
 NewCopp 3912
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797973420
+LastOut  1797973440
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,7 +241,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  98000
+Exp  12000
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -271,25 +271,23 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 146
-Trai 48
+Prac 15
+Trai 5
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -971
-Hit   37
-Dam   41
-ACs 59 59 59 59
-Attr 21 18 18 18 18 8
-AMod 2 0 0 4 0 0
+ACs 100 100 100 100
+Attr 20 16 16 16 18 8
+AMod 0 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 641 1739 484
-Cond 0 -1 -1
+HMVP 82 265 140
+Cond 0 100 100
 Alias / who~
 Sk 94 'aid'
 Sk 94 'armor'
@@ -408,416 +406,322 @@ End
 #O
 Vnum 39820
 Nest 0
-Name mirereaver branani longsword epic~
-ShD  Mirereaver of Branani~
-Desc Mirereaver of Branani lies here.~
+Name grim longsword wastes magic~
+ShD  a Grim longsword of the Wastes~
+Desc A Grim longsword of the Wastes lies here.~
 ExtF 64
-Wear 16
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 5 11 3 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 19 0 0
-ExDe mirereaver branani longsword epic provenance~ Mirereaver of Branani, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973411000.
+Val  1 1 9 3 1
+Affect -1 6 -1 1 19 0 0
+ExDe grim longsword wastes magic provenance~ a Grim longsword of the Wastes, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973435000.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name mireward dresden buckler epic~
-ShD  Mireward of Dresden~
-Desc Mireward of Dresden lies here.~
+Name champions buckler breas magic~
+ShD  a Champion's buckler of Breas~
+Desc A Champion's buckler of Breas lies here.~
 ExtF 64
-Wear 11
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 18 0 0
-Affect -1 49 -1 1 19 0 0
-ExDe mireward dresden buckler epic provenance~ Mireward of Dresden, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973411001.
+Affect -1 6 -1 -2 17 0 0
+Affect -1 6 -1 2 13 0 0
+ExDe champions buckler breas magic provenance~ a Champion's buckler of Breas, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973435001.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name duskcrown mahn-tor hood epic~
-ShD  Duskcrown of Mahn-Tor~
-Desc Duskcrown of Mahn-Tor lies here.~
+Name helm breas magic~
+ShD  a helm of Breas~
+Desc A helm of Breas lies here.~
 ExtF 64
-Wear 6
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 319 -1 4 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 2 19 0 0
-Affect -1 49 -1 5 18 0 0
-ExDe duskcrown mahn-tor hood epic provenance~ Duskcrown of Mahn-Tor, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973412000.
+Affect -1 6 -1 -1 17 0 0
+ExDe helm breas magic provenance~ a helm of Breas, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973435002.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name hollowmail devota robe epic~
-ShD  Hollowmail of Devota~
-Desc Hollowmail of Devota lies here.~
+Name robe hawk magic~
+ShD  a robe of the Hawk~
+Desc A robe of the Hawk lies here.~
 ExtF 64
-Wear 5
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 -11 17 0 0
-Affect -1 49 -1 17 13 0 0
-Affect -1 49 -1 5 19 0 0
-Affect -1 49 -1 5 18 0 0
-ExDe hollowmail devota robe epic provenance~ Hollowmail of Devota, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973412001.
+Val  1 1 1 1 0
+Affect -1 6 -1 1 18 0 0
+ExDe robe hawk magic provenance~ a robe of the Hawk, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973436000.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name oakguard abyss leggings epic~
-ShD  Oakguard of the Abyss~
-Desc Oakguard of the Abyss lie here.~
+Name superior leggings bear magic~
+ShD  Superior leggings of the Bear~
+Desc Superior leggings of the Bear lie here.~
 ExtF 64
-Wear 7
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 324 -1 -4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 19 0 0
-ExDe oakguard abyss leggings epic provenance~ Oakguard of the Abyss, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973412002.
+Affect -1 6 -1 1 1 0 0
+ExDe superior leggings bear magic provenance~ Superior leggings of the Bear, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973436001.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name dusktread branani sandals epic~
-ShD  Dusktread of Branani~
-Desc Dusktread of Branani lie here.~
+Name champions sandals magic~
+ShD  Champion's sandals~
+Desc Champion's sandals lie here.~
 ExtF 64
-Wear 8
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 18 0 0
-Affect -1 49 -1 3 19 0 0
-ExDe dusktread branani sandals epic provenance~ Dusktread of Branani, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973412003.
+Val  2 2 2 2 0
+ExDe champions sandals magic provenance~ Champion's sandals, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973436002.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name stormgrip draga gloves epic~
-ShD  Stormgrip of Draga~
-Desc Stormgrip of Draga lie here.~
+Name gloves magic~
+ShD  gloves~
+Desc Gloves lie here.~
 ExtF 64
-Wear 9
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 18 0 0
-Affect -1 49 -1 45 13 0 0
-Affect -1 49 -1 2 1 0 0
-ExDe stormgrip draga gloves epic provenance~ Stormgrip of Draga, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973413000.
+Val  2 2 2 2 0
+ExDe gloves magic provenance~ gloves, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973436003.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name bloodguard elestair sleeves epic~
-ShD  Bloodguard of Elestair~
-Desc Bloodguard of Elestair lie here.~
+Name superior sleeves oak magic~
+ShD  Superior sleeves of the Oak~
+Desc Superior sleeves of the Oak lie here.~
 ExtF 64
-Wear 10
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 1 19 0 0
-ExDe bloodguard elestair sleeves epic provenance~ Bloodguard of Elestair, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973413001.
+Val  2 2 2 2 0
+Affect -1 6 -1 6 13 0 0
+ExDe superior sleeves oak magic provenance~ Superior sleeves of the Oak, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973437000.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name duskmantle draga cape epic~
-ShD  Duskmantle of Draga~
-Desc Duskmantle of Draga lies here.~
+Name cape magic~
+ShD  a cape~
+Desc A cape lies here.~
 ExtF 64
-Wear 12
-Lev  49
-Cost 4499964
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 4 19 0 0
-ExDe duskmantle draga cape epic provenance~ Duskmantle of Draga, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973413002.
+ExDe cape magic provenance~ a cape, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973437001.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name hollowbinding abyss belt epic~
-ShD  Hollowbinding of the Abyss~
-Desc Hollowbinding of the Abyss lies here.~
+Name girdle breas magic~
+ShD  a girdle of Breas~
+Desc A girdle of Breas lies here.~
 ExtF 64
-Wear 13
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 1 19 0 0
-Affect -1 49 -1 5 19 0 0
-ExDe hollowbinding abyss belt epic provenance~ Hollowbinding of the Abyss, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973413003.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name ironcuff devota armband epic~
-ShD  Ironcuff of Devota~
-Desc Ironcuff of Devota lies here.~
-ExtF 64
-Wear 15
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-AffD 'socket' 305 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 18 0 0
-ExDe ironcuff devota armband epic provenance~ Ironcuff of Devota, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973414000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name doomband branani cuff epic~
-ShD  Doomband of Branani~
-Desc Doomband of Branani lies here.~
-ExtF 64
-Wear 14
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 18 0 0
-ExDe doomband branani cuff epic provenance~ Doomband of Branani, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973414001.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ironcoil valhalla signet epic~
-ShD  Ironcoil of Valhalla~
-Desc Ironcoil of Valhalla lies here.~
-ExtF 64
-Wear 2
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 4 19 0 0
-ExDe ironcoil valhalla signet epic provenance~ Ironcoil of Valhalla, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973414002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ravenloop mahn-tor signet epic~
-ShD  Ravenloop of Mahn-Tor~
-Desc Ravenloop of Mahn-Tor lies here.~
-ExtF 64
-Wear 1
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 4 18 0 0
-ExDe ravenloop mahn-tor signet epic provenance~ Ravenloop of Mahn-Tor, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973414003.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name bonecharm breas pendant epic~
-ShD  Bonecharm of Breas~
-Desc Bonecharm of Breas lies here.~
-ExtF 64
-Wear 4
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-AffD 'socket' 313 -1 35 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 -15 17 0 0
-Affect -1 49 -1 28 13 0 0
-ExDe bonecharm breas pendant epic provenance~ Bonecharm of Breas, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973415000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name ironcharm breas amulet epic~
-ShD  Ironcharm of Breas~
-Desc Ironcharm of Breas lies here.~
-ExtF 64
-Wear 3
-Lev  49
-Cost 4499964
-Cond 100
-Repd 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 19 0 0
-ExDe ironcharm breas amulet epic provenance~ Ironcharm of Breas, item level 49.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797973415001.
-~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
 Wear -1
 Lev  6
-Cost 25000000
+Cost 1224
 Cond 100
 Repd 0
+Affect -1 6 -1 2 13 0 0
+Affect -1 6 -1 -2 17 0 0
+ExDe girdle breas magic provenance~ a girdle of Breas, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973437002.
+~
 End
 
 #O
-Vnum 30401
+Vnum 39832
 Nest 0
+Name champions bracer oak magic~
+ShD  a Champion's bracer of the Oak~
+Desc A Champion's bracer of the Oak lies here.~
+ExtF 64
 Wear -1
-Lev  8
-Cost 2000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 6 13 0 0
+ExDe champions bracer oak magic provenance~ a Champion's bracer of the Oak, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973437003.
+~
 End
 
 #O
-Vnum 30410
+Vnum 39832
 Nest 0
+Name cuff fox magic~
+ShD  a cuff of the Fox~
+Desc A cuff of the Fox lies here.~
+ExtF 64
 Wear -1
-Lev  12
-Cost 36450000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 1 2 0 0
+ExDe cuff fox magic provenance~ a cuff of the Fox, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973438000.
+~
 End
 
 #O
-Vnum 30402
+Vnum 39833
 Nest 0
+Name champions signet breas magic~
+ShD  a Champion's signet of Breas~
+Desc A Champion's signet of Breas lies here.~
+ExtF 64
 Wear -1
-Lev  14
-Cost 3000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 -2 17 0 0
+Affect -1 6 -1 4 13 0 0
+ExDe champions signet breas magic provenance~ a Champion's signet of Breas, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973438001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name stout ring magic~
+ShD  a Stout ring~
+Desc A Stout ring lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 6 -1 6 13 0 0
+ExDe stout ring magic provenance~ a Stout ring, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973438002.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name stout amulet breas magic~
+ShD  a Stout amulet of Breas~
+Desc A Stout amulet of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 6 -1 -2 17 0 0
+Affect -1 6 -1 4 13 0 0
+Affect -1 6 -1 6 13 0 0
+ExDe stout amulet breas magic provenance~ a Stout amulet of Breas, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973438003.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name champions torc bear magic~
+ShD  a Champion's torc of the Bear~
+Desc A Champion's torc of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 1 0 0
+ExDe champions torc bear magic provenance~ a Champion's torc of the Bear, item level 6.
+Quality: magic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797973439000.
+~
 End
 
 #STASH

@@ -47892,3 +47892,93 @@
 1797973423	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1797973423	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
 1797973426	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1797973429	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797973430	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797973430	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	practice		aid                 94%  armor               94%  bless               94%   // blindness           94%  water burst         94%  call lightning      94%   // calm                94%  cancellation        94%  cause critical      94%  	-	+
+1797973430	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Glowing) the seventh Triforce shard	-	+
+1797973430	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     the Red Candle // <worn on finger>    Ravenloop of Mahn-Tor	-	+
+1797973431	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797973431	cmd	DaBotTwo	49	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797973431	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797973431	state	DaBotTwo	49	2	limbo_xmas.are	lvl=49 hp=731/731 mana=1739/1739 mv=484/484 align=-971 exp=98000 coin=13131181512 bank=0 qp=7097 prac=146 train=48 stash=2/50 remorts=2
+1797973431	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           49 | Class:     Warrior | // | Played:   103 hours | Sex:           Male | Guild:      Cleric | // | Age:       22 years | Race:         Human | Castle:       None |	-	+
+1797973432	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797973432	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797973432	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	98000	17	advance
+1797973432	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	98000	0	advance
+1797973432	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	98000	0	advance
+1797973432	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	98000	0	advance
+1797973432	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	98000	0	advance
+1797973432	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	98000	0	advance
+1797973432	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	98000	0	advance
+1797973432	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	98000	0	advance
+1797973432	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	98000	0	advance
+1797973432	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	98000	0	advance
+1797973432	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	98000	0	advance
+1797973432	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	98000	0	advance
+1797973432	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	98000	0	advance
+1797973432	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	98000	0	advance
+1797973432	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	98000	0	advance
+1797973432	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	98000	0	advance
+1797973432	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	98000	0	advance
+1797973432	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	98000	0	advance
+1797973432	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	98000	0	advance
+1797973432	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	98000	0	advance
+1797973432	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	98000	0	advance
+1797973432	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	50	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/743 hp, 35/1774 m, 8/492 end 3/149 prac.	-	+
+1797973432	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	72	0	-	remove	all	You stop using a quiver of arrows. // You stop using the Red Candle. // You stop using Ironcharm of Breas.	-	+
+1797973433	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	drop	all	You drop a quiver of arrows. // You drop four bombs. // You drop the Red Candle.	-	+
+1797973433	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	purge		Room purged.	-	-
+1797973433	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	drop	all	You drop Ironcoil of Valhalla. // You drop Doomband of Branani. // You drop Ironcuff of Devota.	-	+
+1797973433	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	purge		Room purged.	-	-
+1797973434	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	drop	all	You are not carrying anything.	-	-
+1797973434	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	purge		Room purged.	-	-
+1797973434	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797973434	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	29	-	set	char DaBotTwo guild mage	Your Guild is now mage.	-	-
+1797973435	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797973435	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Grim longsword of the Wastes	weapon	6	1224	dungeon	-
+1797973435	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic weapon warrior	You make a Grim longsword of the Wastes (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973435	got	DaBotTwo	70	2	limbo_xmas.are	39829	a Champion's buckler of Breas	armor	6	1224	dungeon	-
+1797973435	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic shield warrior	You make a Champion's buckler of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973435	got	DaBotTwo	70	2	limbo_xmas.are	39824	a helm of Breas	armor	6	1224	dungeon	-
+1797973435	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic head warrior	You make a helm of Breas (magic, level 6, for a warrior, 1 socket).	-	-
+1797973436	got	DaBotTwo	70	2	limbo_xmas.are	39823	a robe of the Hawk	armor	6	1224	dungeon	-
+1797973436	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic body warrior	You make a robe of the Hawk (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973436	got	DaBotTwo	70	2	limbo_xmas.are	39825	Superior leggings of the Bear	armor	6	1224	dungeon	-
+1797973436	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic legs warrior	You make Superior leggings of the Bear (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973436	got	DaBotTwo	70	2	limbo_xmas.are	39826	Champion's sandals	armor	6	1224	dungeon	-
+1797973436	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic feet warrior	You make Champion's sandals (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973436	got	DaBotTwo	70	2	limbo_xmas.are	39827	gloves	armor	6	1224	dungeon	-
+1797973436	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic hands warrior	You make gloves (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973437	got	DaBotTwo	70	2	limbo_xmas.are	39828	Superior sleeves of the Oak	armor	6	1224	dungeon	-
+1797973437	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic arms warrior	You make Superior sleeves of the Oak (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973437	got	DaBotTwo	70	2	limbo_xmas.are	39830	a cape	armor	6	1224	dungeon	-
+1797973437	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic about warrior	You make a cape (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973437	got	DaBotTwo	70	2	limbo_xmas.are	39831	a girdle of Breas	armor	6	1224	dungeon	-
+1797973437	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic waist warrior	You make a girdle of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973437	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Champion's bracer of the Oak	armor	6	1224	dungeon	-
+1797973437	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic wrist warrior	You make a Champion's bracer of the Oak (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973438	got	DaBotTwo	70	2	limbo_xmas.are	39832	a cuff of the Fox	armor	6	1224	dungeon	-
+1797973438	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic wrist warrior	You make a cuff of the Fox (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973438	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Champion's signet of Breas	armor	6	1224	dungeon	-
+1797973438	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic finger warrior	You make a Champion's signet of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973438	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Stout ring	armor	6	1224	dungeon	-
+1797973438	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic finger warrior	You make a Stout ring (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973438	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Stout amulet of Breas	armor	6	1224	dungeon	-
+1797973438	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic neck warrior	You make a Stout amulet of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797973439	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Champion's torc of the Bear	armor	6	1224	dungeon	-
+1797973439	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	0	-	dungeon	loot 6 magic neck warrior	You make a Champion's torc of the Bear (magic, level 6, for a warrior, 1 socket).	-	-
+1797973439	level	DaBotTwo	2	2	limbo_xmas.are	1	2	W	2	2000	7	advance
+1797973439	level	DaBotTwo	3	2	limbo_xmas.are	2	3	W	2	2000	0	advance
+1797973439	level	DaBotTwo	4	2	limbo_xmas.are	3	4	W	2	2000	0	advance
+1797973439	level	DaBotTwo	5	2	limbo_xmas.are	4	5	W	2	2000	0	advance
+1797973439	level	DaBotTwo	6	2	limbo_xmas.are	5	6	W	2	2000	0	advance
+1797973439	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	79	48	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 13/33 hp, 33/133 m, 8/108 end 3/3 prac.	-	+
+1797973439	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	31	-	set	char DaBotTwo str 20	Your Strength is now 20.	-	-
+1797973439	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	31	-	set	char DaBotTwo int 16	Your Inteligence is now 16.	-	-
+1797973440	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	31	-	set	char DaBotTwo wis 16	Your Wisdom is now 16.	-	-
+1797973440	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	32	-	set	char DaBotTwo dex 16	Your Dexterity is now 16.	-	-
+1797973440	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	33	-	set	char DaBotTwo con 20	Constitution range is 3 to 18.	-	-
+1797973440	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (104 cleared).	-	-
+1797973441	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (89 skills).	-	-
+1797973441	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	24	28	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
