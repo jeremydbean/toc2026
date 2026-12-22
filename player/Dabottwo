@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797906654
+LogO 1797906703
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 305408
+Plyd 305457
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 965 18 30
-MeleeRatio 1664 18
+SkillDamage 1291 19 30
+MeleeRatio 1591 19
 Scro 22
-Room 30483
+Room 30482
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  328 427 1089 1089 215 332
-NewGold 20
+HMV  353 427 1089 1089 151 332
+NewGold 60
 NewPlat 9778
-NewCopp 645
-NewSilv 251
+NewCopp 854
+NewSilv 424
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4325
+AchKills 4326
 AchQuests 0
 AchDeaths 8
 AchExplore 31
@@ -214,7 +214,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 30307 31110 31112-31114 31120 31133-31134 31140-31141 31153 31184 31194 31202 32010 32021 32063 32084 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 30307 31000-31004 31010-31012 31024 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31114 31120 31132-31134 31140-31141 31153 31184 31194 31202 31204 32000 32010 32021 32063 32084 32121 32154 32210 32212-32213 32222 32224 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797906654
+LastOut  1797906703
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -226,7 +226,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  60346
+Exp  60613
 Act  65788
 Comm 24576
 Mounted 0
@@ -343,7 +343,7 @@ Sk 85 'weaken'
 Sk 85 'axe'
 Sk 85 'dagger'
 Sk 85 'flail'
-Sk 85 'mace'
+Sk 86 'mace'
 Sk 85 'polearm'
 Sk 85 'shield block'
 Sk 85 'spear'
@@ -828,14 +828,14 @@ End
 #O
 Vnum 30695
 Nest 0
-ShD  5 bombs~
+ShD  three bombs~
 ExtF 0
 Wear -1
 Lev  1
 Cost 200000
 Cond 100
 Repd 0
-Val  5 0 0 0 0
+Val  3 0 0 0 0
 End
 
 #O
