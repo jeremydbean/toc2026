@@ -37593,3 +37593,20 @@
 1797919019	cmd	DaBotTwo	43	30550	hyrule.are	fighting	81	0	fight	hamstring		A red goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797919019	cmd	DaBotTwo	43	30550	hyrule.are	fighting	81	0	fight	headsman		A red goriya is not weak enough yet for the headsman's blow.	-	-
 1797919022	cmd	DaBotTwo	43	30550	hyrule.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // A red goriya parries your attack.	-	-
+1797919027	got	DaBotTwo	43	30550	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a red goriya
+1797919027	coin	DaBotTwo	43	30550	hyrule.are	+3600	loot	autoloot	corpse of a red goriya	10103973206
+1797919027	coin	DaBotTwo	43	30550	hyrule.are	+41	loot	autoloot	corpse of a red goriya	10103973247
+1797919027	coin	DaBotTwo	43	30550	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	10103983247
+1797919027	coin	DaBotTwo	43	30550	hyrule.are	+84	loot	(violence)	corpse of a red goriya	10103983331
+1797919028	cmd	DaBotTwo	43	30550	hyrule.are	standing	85	0	-	kick		You aren't fighting anyone.	-	-
+1797919028	cmd	DaBotTwo	43	30550	hyrule.are	standing	85	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797919028	cmd	DaBotTwo	43	30559	hyrule.are	standing	85	0	-	down		Level 7: Waxen Ledge Cellar //   Below the loose block a ladder descends into a narrow basement of rough red // brick. A single ledge runs the length of the cellar above a black,	-	+
+1797919030	got	DaBotTwo	43	30559	hyrule.are	30414	the Red Candle	light	42	120000000	get	the floor
+1797919030	cmd	DaBotTwo	43	30559	hyrule.are	standing	85	0	-	get	red	You get the Red Candle.	-	-
+1797919030	cmd	DaBotTwo	43	30559	hyrule.are	standing	85	0	-	get	key	I see no key here.	-	-
+1797919030	cmd	DaBotTwo	43	30559	hyrule.are	standing	85	0	-	wear	all		-	-
+1797919031	cmd	DaBotTwo	43	30550	hyrule.are	standing	85	0	-	up		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1797919031	laid	-	0	0	-	1378	herb	49	a pomegranate	13267	solace.are	scatter
+1797919032	cmd	DaBotTwo	43	30549	hyrule.are	standing	86	0	-	west		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1797919033	cmd	DaBotTwo	43	30549	hyrule.are	standing	86	0	-	kill	goriya	A blue goriya parries your attack. // Your slash === OBLITERATES === a blue goriya!	-	-
+1797919036	cmd	DaBotTwo	43	30549	hyrule.are	fighting	89	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
