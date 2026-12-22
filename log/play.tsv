@@ -32992,3 +32992,142 @@
 1797904925	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	66	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
 1797904925	item	DaBotTwo	30	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=1 timer=0 cond=100 inside=0	crumbled leaving Level 5
 1797904925	item	DaBotTwo	30	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797904927	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	66	0	-	wake		You are already standing.	-	-
+1797904927	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	60403	314	advance
+1797904927	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	60403	0	advance
+1797904927	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	60403	0	advance
+1797904927	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	60403	0	advance
+1797904927	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	60403	0	advance
+1797904927	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	60403	0	advance
+1797904927	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	60403	0	advance
+1797904927	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	60403	0	advance
+1797904927	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	60403	0	advance
+1797904927	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	60403	0	advance
+1797904927	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	60403	0	advance
+1797904927	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	60403	0	advance
+1797904927	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	60403	0	advance
+1797904927	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	60403	0	advance
+1797904927	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	60403	0	advance
+1797904927	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	60403	0	advance
+1797904927	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	60403	0	advance
+1797904927	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	60403	0	advance
+1797904927	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	60403	0	advance
+1797904927	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	60403	0	advance
+1797904927	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	60403	0	advance
+1797904927	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	60403	0	advance
+1797904927	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	60403	0	advance
+1797904927	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	60403	0	advance
+1797904927	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	60403	0	advance
+1797904927	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	60403	0	advance
+1797904927	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	60403	0	advance
+1797904927	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	60403	0	advance
+1797904927	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	60403	0	advance
+1797904927	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	60403	0	advance
+1797904927	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	60403	0	advance
+1797904927	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	60403	0	advance
+1797904927	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	60403	0	advance
+1797904927	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	60403	0	advance
+1797904927	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	60403	0	advance
+1797904927	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	60403	0	advance
+1797904927	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	60403	0	advance
+1797904927	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	60403	0	advance
+1797904927	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	60403	0	advance
+1797904927	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	60403	0	advance
+1797904927	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	51	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/505 hp, 34/1122 m, 8/340 end 3/93 prac.	-	+
+1797904927	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Runecharm, a pendant.	-	+
+1797904928	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	3	-	drop	all	You drop corpse of DaBotTwo. // You drop the arm of a gibdo. // You drop a quiver of arrows.	-	+
+1797904928	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1797904928	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You drop Doommantle, a mantle. // You drop Bonebrace vambraces. // You drop Miregrip gloves.	-	+
+1797904928	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1797904929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You are not carrying anything.	-	-
+1797904929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1797904929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797904929	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	28	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797904930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797904930	got	DaBotTwo	70	2	limbo_xmas.are	39820	Bloodfang, a broadsword	weapon	30	1836720	dungeon	-
+1797904930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare weapon warrior	You make Bloodfang, a broadsword (rare, level 30, for a warrior, 2 sockets).	-	-
+1797904930	got	DaBotTwo	70	2	limbo_xmas.are	39829	Ashward, a kite shield	armor	30	1836720	dungeon	-
+1797904930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare shield warrior	You make Ashward, a kite shield (rare, level 30, for a warrior, 1 socket).	-	-
+1797904930	got	DaBotTwo	70	2	limbo_xmas.are	39824	Grimbrow, a helm	armor	30	1836720	dungeon	-
+1797904930	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare head warrior	You make Grimbrow, a helm (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904931	got	DaBotTwo	70	2	limbo_xmas.are	39823	Gloomhide, a breastplate	armor	30	1836720	dungeon	-
+1797904931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare body warrior	You make Gloomhide, a breastplate (rare, level 30, for a warrior, 2 sockets).	-	-
+1797904931	got	DaBotTwo	70	2	limbo_xmas.are	39825	Doomguard greaves	armor	30	1836720	dungeon	-
+1797904931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare legs warrior	You make Doomguard greaves (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904931	got	DaBotTwo	70	2	limbo_xmas.are	39826	Thornstride sandals	armor	30	1836720	dungeon	-
+1797904931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare feet warrior	You make Thornstride sandals (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904931	got	DaBotTwo	70	2	limbo_xmas.are	39827	Gravegrip gauntlets	armor	30	1836720	dungeon	-
+1797904931	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare hands warrior	You make Gravegrip gauntlets (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904932	got	DaBotTwo	70	2	limbo_xmas.are	39828	Wrathbrace armguards	armor	30	1836720	dungeon	-
+1797904932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare arms warrior	You make Wrathbrace armguards (rare, level 30, for a warrior, 1 socket).	-	-
+1797904932	got	DaBotTwo	70	2	limbo_xmas.are	39830	Doommantle, a cloak	armor	30	1836720	dungeon	-
+1797904932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare about warrior	You make Doommantle, a cloak (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904932	got	DaBotTwo	70	2	limbo_xmas.are	39831	Thorncinch, a girdle	armor	30	1836720	dungeon	-
+1797904932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare waist warrior	You make Thorncinch, a girdle (rare, level 30, for a warrior, 1 socket).	-	-
+1797904932	got	DaBotTwo	70	2	limbo_xmas.are	39832	Ashband, a bracer	armor	30	1836720	dungeon	-
+1797904932	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare wrist warrior	You make Ashband, a bracer (rare, level 30, for a warrior, 1 socket).	-	-
+1797904933	got	DaBotTwo	70	2	limbo_xmas.are	39832	Grimcuff, a cuff	armor	30	1836720	dungeon	-
+1797904933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare wrist warrior	You make Grimcuff, a cuff (rare, level 30, for a warrior, 1 socket).	-	-
+1797904933	got	DaBotTwo	70	2	limbo_xmas.are	39833	Gloomloop, a band	armor	30	1836720	dungeon	-
+1797904933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare finger warrior	You make Gloomloop, a band (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904933	got	DaBotTwo	70	2	limbo_xmas.are	39833	Oakcoil, a band	armor	30	1836720	dungeon	-
+1797904933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare finger warrior	You make Oakcoil, a band (rare, level 30, for a warrior, 1 socket).	-	-
+1797904933	got	DaBotTwo	70	2	limbo_xmas.are	39834	Thorncharm, an amulet	armor	30	1836720	dungeon	-
+1797904933	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare neck warrior	You make Thorncharm, an amulet (rare, level 30, for a warrior, 1 socket).	-	-
+1797904934	got	DaBotTwo	70	2	limbo_xmas.are	39834	Gravecharm, a torc	armor	30	1836720	dungeon	-
+1797904934	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 30 rare neck warrior	You make Gravecharm, a torc (rare, level 30, for a warrior, 1 socket).	-	-
+1797904934	level	DaBotTwo	2	2	limbo_xmas.are	1	2	W	2	2000	7	advance
+1797904934	level	DaBotTwo	3	2	limbo_xmas.are	2	3	W	2	2000	0	advance
+1797904934	level	DaBotTwo	4	2	limbo_xmas.are	3	4	W	2	2000	0	advance
+1797904934	level	DaBotTwo	5	2	limbo_xmas.are	4	5	W	2	2000	0	advance
+1797904934	level	DaBotTwo	6	2	limbo_xmas.are	5	6	W	2	2000	0	advance
+1797904934	level	DaBotTwo	7	2	limbo_xmas.are	6	7	W	2	2000	0	advance
+1797904934	level	DaBotTwo	8	2	limbo_xmas.are	7	8	W	2	2000	0	advance
+1797904934	level	DaBotTwo	9	2	limbo_xmas.are	8	9	W	2	2000	0	advance
+1797904934	level	DaBotTwo	10	2	limbo_xmas.are	9	10	W	2	2000	0	advance
+1797904934	level	DaBotTwo	11	2	limbo_xmas.are	10	11	W	2	2000	0	advance
+1797904934	level	DaBotTwo	12	2	limbo_xmas.are	11	12	W	2	2000	0	advance
+1797904934	level	DaBotTwo	13	2	limbo_xmas.are	12	13	W	2	2000	0	advance
+1797904934	level	DaBotTwo	14	2	limbo_xmas.are	13	14	W	2	2000	0	advance
+1797904934	level	DaBotTwo	15	2	limbo_xmas.are	14	15	W	2	2000	0	advance
+1797904934	level	DaBotTwo	16	2	limbo_xmas.are	15	16	W	2	2000	0	advance
+1797904934	level	DaBotTwo	17	2	limbo_xmas.are	16	17	W	2	2000	0	advance
+1797904934	level	DaBotTwo	18	2	limbo_xmas.are	17	18	W	2	2000	0	advance
+1797904934	level	DaBotTwo	19	2	limbo_xmas.are	18	19	W	2	2000	0	advance
+1797904934	level	DaBotTwo	20	2	limbo_xmas.are	19	20	W	2	2000	0	advance
+1797904934	level	DaBotTwo	21	2	limbo_xmas.are	20	21	W	2	2000	0	advance
+1797904934	level	DaBotTwo	22	2	limbo_xmas.are	21	22	W	2	2000	0	advance
+1797904934	level	DaBotTwo	23	2	limbo_xmas.are	22	23	W	2	2000	0	advance
+1797904934	level	DaBotTwo	24	2	limbo_xmas.are	23	24	W	2	2000	0	advance
+1797904934	level	DaBotTwo	25	2	limbo_xmas.are	24	25	W	2	2000	0	advance
+1797904934	level	DaBotTwo	26	2	limbo_xmas.are	25	26	W	2	2000	0	advance
+1797904934	level	DaBotTwo	27	2	limbo_xmas.are	26	27	W	2	2000	0	advance
+1797904934	level	DaBotTwo	28	2	limbo_xmas.are	27	28	W	2	2000	0	advance
+1797904934	level	DaBotTwo	29	2	limbo_xmas.are	28	29	W	2	2000	0	advance
+1797904934	level	DaBotTwo	30	2	limbo_xmas.are	29	30	W	2	2000	0	advance
+1797904934	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	33	42	-	advance	DaBotTwo 30	DaBotTwo is now level 30. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 33/133 m, 8/108 end 3/3 prac.	-	+
+1797904934	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	27	-	set	char DaBotTwo str 23	Strength range is 3 to 21	-	-
+1797904934	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	28	-	set	char DaBotTwo int 19	Intelligence range is 3 to 18.	-	-
+1797904935	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	29	-	set	char DaBotTwo wis 19	Wisdom range is 3 to 18.	-	-
+1797904935	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	28	-	set	char DaBotTwo dex 19	Dexterity ranges is 3 to 18.	-	-
+1797904935	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	27	-	set	char DaBotTwo con 23	Constitution range is 3 to 18.	-	-
+1797904935	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (103 cleared).	-	-
+1797904936	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	0	-	set	skill DaBotTwo class 85	DaBotTwo class skills set to 85 (103 skills).	-	-
+1797904936	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	29	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797904936	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	59	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797904936	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	48	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797904937	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	5	0	-	wear	all	You wear Gravecharm, a torc around your neck. // You wear Thorncharm, an amulet around your neck. // You wear Oakcoil, a band on your left finger.	-	+
+1797904937	got	DaBotTwo	30	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1797904937	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1797904937	got	DaBotTwo	30	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1797904937	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30232	You create a small boomerang.	-	-
+1797904937	got	DaBotTwo	30	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1797904937	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30222	You create a short bow.	-	-
+1797904938	got	DaBotTwo	30	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1797904938	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1797904938	got	DaBotTwo	30	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1797904938	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1797904938	got	DaBotTwo	30	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1797904938	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1797904938	got	DaBotTwo	30	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1797904938	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30411	You create the dungeon raft.	-	-
