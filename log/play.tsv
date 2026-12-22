@@ -42204,3 +42204,37 @@
 1797941814	cmd	DaBotTwo	49	30583	hyrule.are	fighting	64	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
 1797941817	cmd	DaBotTwo	49	30583	hyrule.are	fighting	66	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
 1797941823	cmd	DaBotTwo	49	30583	hyrule.are	fighting	71	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797941825	cmd	DaBotTwo	49	30583	hyrule.are	fighting	71	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797941827	cmd	DaBotTwo	49	30583	hyrule.are	fighting	71	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797941830	cmd	DaBotTwo	49	30583	hyrule.are	fighting	73	0	fight	sweep		You sweep your weapon round at every foe! // Your crush *** DEVASTATES *** a blue darknut!	-	-
+1797941835	cmd	DaBotTwo	49	30583	hyrule.are	fighting	77	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797941838	cmd	DaBotTwo	49	30583	hyrule.are	fighting	80	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797941840	skill	DaBotTwo	49	30583	hyrule.are	parry	95	96	success	(violence)
+1797941841	cmd	DaBotTwo	49	30583	hyrule.are	fighting	80	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797941842	cmd	DaBotTwo	49	30583	hyrule.are	fighting	80	0	fight	sweep		You sweep your weapon round at every foe! // Your crush MUTILATES a blue darknut!	-	-
+1797941848	cmd	DaBotTwo	49	30583	hyrule.are	fighting	80	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797941849	cmd	DaBotTwo	49	30583	hyrule.are	fighting	80	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797941852	cmd	DaBotTwo	49	30583	hyrule.are	fighting	64	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797941855	cmd	DaBotTwo	49	30583	hyrule.are	fighting	47	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797941861	cmd	DaBotTwo	49	30583	hyrule.are	fighting	47	0	fight	kick		Your kick mauls a blue darknut.	-	-
+1797941863	cmd	DaBotTwo	49	30583	hyrule.are	fighting	48	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797941864	cmd	DaBotTwo	49	30583	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You quaff a bottled fairy. // A warm feeling fills your body. // A warm feeling fills your body.	-	-
+1797941865	cmd	DaBotTwo	49	30583	hyrule.are	fighting	63	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // A warm feeling fills your body.	-	-
+1797941866	cmd	DaBotTwo	49	30583	hyrule.are	fighting	78	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow <<< ERADICATES >>> a blue darknut!	-	-
+1797941872	cmd	DaBotTwo	49	30583	hyrule.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // Your crush *** DEVASTATES *** a blue darknut!	-	-
+1797941874	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797941877	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [49 Human   W/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1797941878	cmd	DaBotTwo	49	30583	hyrule.are	fighting	69	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797941879	coin	DaBotTwo	49	30583	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	11520511481
+1797941879	coin	DaBotTwo	49	30583	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	11520516481
+1797941879	coin	DaBotTwo	49	30583	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	11520516582
+1797941879	coin	DaBotTwo	49	30583	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	11521736582
+1797941879	coin	DaBotTwo	49	30583	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	11521736686
+1797941879	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797941879	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797941880	cmd	DaBotTwo	49	30583	hyrule.are	standing	55	0	-	kick		You aren't fighting anyone.	-	-
+1797941881	cmd	DaBotTwo	49	30583	hyrule.are	standing	55	0	-	headsman		Headsman's blow on whom?	-	-
+1797941881	cmd	DaBotTwo	49	30583	hyrule.are	standing	55	0	-	kill	darknut	Your crush === OBLITERATES === a red darknut! // A red darknut parries your attack. // A red darknut dodges your attack.	-	-
+1797941882	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25041	The Sceptre of Gravestone	59	drow1.are	21
+1797941882	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'A prized artifact - The Sceptre of Gravestone - has gone missing!'	-	+
+1797941884	cmd	DaBotTwo	49	30583	hyrule.are	fighting	57	0	fight	sweep		You sweep your weapon round at every foe! // A red darknut dodges your attack.	-	-
