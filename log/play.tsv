@@ -40584,3 +40584,35 @@
 1797934443	cmd	DaBotTwo	50	30560	hyrule.are	fighting	37	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1797934443	cmd	DaBotTwo	50	30560	hyrule.are	fighting	37	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1797934444	cmd	DaBotTwo	50	30560	hyrule.are	fighting	37	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
+1797934450	cmd	DaBotTwo	50	30560	hyrule.are	fighting	39	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797934451	cmd	DaBotTwo	50	30560	hyrule.are	fighting	39	0	fight	kick		Your kick decimates a gibdo!	-	-
+1797934454	cmd	DaBotTwo	50	30560	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797934454	cmd	DaBotTwo	50	30560	hyrule.are	fighting	36	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797934456	cmd	DaBotTwo	50	30560	hyrule.are	fighting	37	0	fight	headsman		You raise your weapon high over a gibdo... // Your headsman's blow ^^^ DESTROYS ^^^ a gibdo!	-	-
+1797934461	coin	DaBotTwo	50	30560	hyrule.are	+5000000	loot	autoloot	corpse of a gibdo	10919119557
+1797934461	coin	DaBotTwo	50	30560	hyrule.are	+35200	loot	autoloot	corpse of a gibdo	10919154757
+1797934461	coin	DaBotTwo	50	30560	hyrule.are	+1	loot	autoloot	corpse of a gibdo	10919154758
+1797934461	coin	DaBotTwo	50	30560	hyrule.are	+980000	loot	autoloot	corpse of a gibdo	10920134758
+1797934461	coin	DaBotTwo	50	30560	hyrule.are	+100	loot	(violence)	corpse of a gibdo	10920134858
+1797934461	cmd	DaBotTwo	50	30560	hyrule.are	standing	38	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797934462	area	DaBotTwo	50	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	3399	at
+1797934462	coin	DaBotTwo	50	4208	dresden_xmas.are	-1000000	spent	at	-	10919134858
+1797934462	area	DaBotTwo	50	30560	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1797934462	cmd	DaBotTwo	50	30560	hyrule.are	standing	38	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'. // Your sores vanish. // Your sores vanish.	-	-
+1797934466	cmd	DaBotTwo	50	30560	hyrule.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797934467	cmd	DaBotTwo	50	30560	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797934467	cmd	DaBotTwo	50	30560	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797934467	cmd	DaBotTwo	50	30585	hyrule.are	standing	100	0	-	down		Level 8: Magic Book Cellar //   Beneath the crooked block, a ladder leads down into a narrow basement of // rough brick that smells of dust and old parchment. A single stone ledge	-	+
+1797934468	got	DaBotTwo	50	30585	hyrule.are	30415	the Magic Book	armor	48	0	get	the floor
+1797934468	cmd	DaBotTwo	50	30585	hyrule.are	standing	100	0	-	get	magic	You get the Magic Book.	-	-
+1797934468	cmd	DaBotTwo	50	30585	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797934469	cmd	DaBotTwo	50	30585	hyrule.are	standing	100	0	-	wear	all		-	-
+1797934470	cmd	DaBotTwo	50	30560	hyrule.are	standing	100	0	-	up		Level 8: Spiced Linen Crypt //   Shreds of yellowed linen cling to the corners of this cold crypt, and the // air carries a dry, spiced smell of old embalming. Stone blocks stand in a	-	+
+1797934471	cmd	DaBotTwo	50	30561	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Western Antechamber //   A plain chamber of pale grey brick, its floor swept bare save for a few	-	+
+1797934472	cmd	DaBotTwo	50	30562	hyrule.are	standing	100	0	-	east		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797934473	cmd	DaBotTwo	50	30564	hyrule.are	standing	100	0	-	north		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
+1797934474	cmd	DaBotTwo	50	30567	hyrule.are	standing	100	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797934475	cmd	DaBotTwo	50	30567	hyrule.are	standing	100	0	-	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun === OBLITERATES === a blue darknut!	-	-
+1797934478	cmd	DaBotTwo	50	30567	hyrule.are	fighting	100	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEMOLISHES *** a blue darknut!	-	-
+1797934481	cmd	DaBotTwo	50	30567	hyrule.are	fighting	100	0	fight	cast	'sunray'	There isn't enough light to use this spell.	-	-
+1797934484	cmd	DaBotTwo	50	30567	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle wounds a blue darknut.	-	-
