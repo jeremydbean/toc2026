@@ -48760,3 +48760,6 @@
 1797975125	cmd	DaBotTwo	6	30413	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797975126	cmd	DaBotTwo	6	30411	hyrule.are	fighting	11	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1797975128	cmd	DaBotTwo	6	30411	hyrule.are	standing	11	0	-	sleep		You go to sleep.	-	-
+1797975296	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797975298	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1797975298	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
