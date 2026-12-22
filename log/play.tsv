@@ -31282,3 +31282,22 @@
 1797902600	cmd	Alaric	57	7051	sewer.are	standing	100	0	-	south		The Sewer pipe //   You are in what reminds you of a foul sewer, as if you liked being here!  // You can see two exits leading either north or south.	-	+
 1797902601	cmd	Alaric	57	7052	sewer.are	standing	100	0	-	south		The Grand Sewer //   You are in a Grand Sewer Pipe. This stretches toward the south. It's large  // indeed! A doorway leads to the east from here.	-	+
 1797902602	cmd	Alaric	57	7052	sewer.are	standing	100	0	-	exits		Obvious exits: // North - The Sewer pipe // East  - The Dark hallway	-	+
+1797902605	cmd	Alaric	57	7053	sewer.are	standing	100	0	-	south		The South end of the Grand Pipe //   You stand in water to your knees. A doorway leads west from here. The Pipe // stretches north.	-	+
+1797902608	cmd	Alaric	57	7047	sewer.are	standing	100	0	-	west		The Pool in the Sewer //   You stand in water to your waist.  To the north is the entrance to this room. // A single door leads east.	-	+
+1797902609	cmd	Alaric	57	7046	sewer.are	standing	100	0	-	north		The Sewer room //   This is a Room with walls that glitters like gold though not quite like it. // This is strange as it looks as if the glitter lights the whole room. It	-	+
+1797902611	cmd	Alaric	57	7045	sewer.are	standing	100	0	-	north		The Sewer Room //   You are standing in a large room with chairs set in the walls. You have the // feeling of being watched. To the south there's an entry to a larger room.	-	+
+1797902612	cmd	Alaric	57	7038	sewer.are	standing	100	0	-	west		The three way junction //   You are standing in a junction of pipes that lead west, east and south. // [Exits: east south west]	-	-
+1797902613	cmd	Alaric	57	7038	sewer.are	standing	100	0	-	exits		Obvious exits: // East  - The Sewer Room // South - The Sewer Store Room	-	+
+1797902615	cmd	Alaric	57	7025	sewer.are	standing	100	0	-	west		Another intersection //   You have never seen anything so BORING...This is an intersection with pipes // leading north, south and east.	-	+
+1797902618	cmd	Alaric	57	7025	sewer.are	standing	100	0	-	exits		Obvious exits: // North - The sewer // East  - The three way junction	-	+
+1797902619	cmd	Alaric	57	7038	sewer.are	standing	100	0	-	east		The three way junction //   You are standing in a junction of pipes that lead west, east and south. // [Exits: east south west]	-	-
+1797902620	cmd	Alaric	57	7038	sewer.are	standing	100	0	-	exits		Obvious exits: // East  - The Sewer Room // South - The Sewer Store Room	-	+
+1797902621	cmd	Alaric	57	7039	sewer.are	standing	100	0	-	south		The Sewer Store Room //   You stand in a small room lit by a single torch set in the wall. The only  // way out of here is to the north.	-	+
+1797902622	cmd	Alaric	57	7039	sewer.are	standing	100	0	-	exits		Obvious exits: // North - The three way junction	-	-
+1797902623	cmd	Alaric	57	7038	sewer.are	standing	100	0	-	north		The three way junction //   You are standing in a junction of pipes that lead west, east and south. // [Exits: east south west]	-	-
+1797902623	cmd	Alaric	57	7045	sewer.are	standing	100	0	-	east		The Sewer Room //   You are standing in a large room with chairs set in the walls. You have the // feeling of being watched. To the south there's an entry to a larger room.	-	+
+1797902624	cmd	Alaric	57	7045	sewer.are	standing	100	0	-	scan		the small bat                      -to the far West.	-	-
+1797902626	area	Alaric	57	2497	dresden_xmas.are	sewer.are	dresden_xmas.are	79	recall
+1797902626	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797902627	outcome	Alaric	57	2497	dresden_xmas.are	quest-failed	failure	abandoned	-	ordinary target=mob:7203 level=6 alive=10 area=sewer.are there=0 streak=3
+1797902627	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ab	You tell Questor Thews that you are abandoning your quest. // Questor Thews says 'Very well, Alaric. Your quest obligation is lifted.' // Questor Thews says 'You had a streak of 3 in a row - all gone now!'	failure:abandoned	+
