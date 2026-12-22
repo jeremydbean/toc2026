@@ -39593,3 +39593,35 @@
 1797929819	cmd	DaBotTwo	50	30567	hyrule.are	fighting	59	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a blue darknut!	-	-
 1797929822	cmd	DaBotTwo	50	30567	hyrule.are	fighting	61	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISEMBOWELS a blue darknut!	-	-
 1797929825	cmd	DaBotTwo	50	30567	hyrule.are	fighting	62	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797929827	coin	DaBotTwo	50	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	10535389027
+1797929827	coin	DaBotTwo	50	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	10535394027
+1797929827	coin	DaBotTwo	50	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	10535394128
+1797929827	coin	DaBotTwo	50	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	10536614128
+1797929827	coin	DaBotTwo	50	30567	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	10536614232
+1797929827	cmd	DaBotTwo	50	30567	hyrule.are	standing	63	0	-	cast	'sunray'	Cast the spell on whom?	-	-
+1797929828	got	DaBotTwo	50	30567	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797929828	got	DaBotTwo	50	30567	hyrule.are	13	the heart of a blue darknut	food	0	0	get	the floor
+1797929828	cmd	DaBotTwo	50	30567	hyrule.are	standing	63	0	-	get	all	You get a small key. // You get the heart of a blue darknut.	-	-
+1797929828	cmd	DaBotTwo	50	30567	hyrule.are	standing	63	0	-	get	key	I see no key here.	-	-
+1797929828	cmd	DaBotTwo	50	30567	hyrule.are	standing	63	0	-	get	key	I see no key here.	-	-
+1797929829	cmd	DaBotTwo	50	30567	hyrule.are	standing	63	0	-	wear	all		-	-
+1797929829	cmd	DaBotTwo	50	30572	hyrule.are	standing	63	0	-	north		The shutter opens now that the chamber is clear. // Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north	-	+
+1797929831	cmd	DaBotTwo	50	30572	hyrule.are	standing	63	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797929831	cmd	DaBotTwo	50	30572	hyrule.are	standing	63	0	-	open	north	Ok.	-	-
+1797929831	cmd	DaBotTwo	50	30576	hyrule.are	standing	63	0	-	north		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
+1797929832	cmd	DaBotTwo	50	30576	hyrule.are	standing	63	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1797929832	cmd	DaBotTwo	50	30580	hyrule.are	standing	63	0	-	north		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
+1797929833	cmd	DaBotTwo	50	30580	hyrule.are	standing	63	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797929833	cmd	DaBotTwo	50	30580	hyrule.are	standing	63	0	-	open	north	Ok.	-	-
+1797929833	cmd	DaBotTwo	50	30582	hyrule.are	standing	64	0	-	north		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
+1797929834	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
+1797929835	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	remove	weapon	You do not have that item.	-	-
+1797929835	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	wield	'short bow'	You stop using Gloombite of the Wastes. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797929836	coin	DaBotTwo	50	30583	hyrule.are	-10000	spent	shoot	-	10536604232
+1797929836	coin	DaBotTwo	50	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10552604232
+1797929836	coin	DaBotTwo	50	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10552635932
+1797929836	coin	DaBotTwo	50	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10552636125
+1797929836	coin	DaBotTwo	50	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10554086125
+1797929836	coin	DaBotTwo	50	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	10554086225
+1797929836	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797929839	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	remove	bow	You stop using a short bow.	-	-
