@@ -49903,3 +49903,40 @@
 1797977759	cmd	DaBotTwo	24	30463	hyrule.are	fighting	97	0	fight	kick		Your kick hits a vire.	-	-
 1797977762	cmd	DaBotTwo	24	30463	hyrule.are	fighting	95	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797977765	cmd	DaBotTwo	24	30463	hyrule.are	fighting	93	0	fight	kick		Your kick grazes a vire.	-	-
+1797977768	cmd	DaBotTwo	24	30463	hyrule.are	fighting	93	0	fight	kick		Your kick misses a vire.	-	-
+1797977771	cmd	DaBotTwo	24	30463	hyrule.are	fighting	91	0	fight	kick		Your kick scratches a vire.	-	-
+1797977774	cmd	DaBotTwo	24	30463	hyrule.are	fighting	88	0	fight	kick		Your kick scratches a vire.	-	-
+1797977774	coin	DaBotTwo	24	30463	hyrule.are	+3700	loot	autoloot	corpse of a vire	13133351481
+1797977774	coin	DaBotTwo	24	30463	hyrule.are	+139	loot	autoloot	corpse of a vire	13133351620
+1797977774	coin	DaBotTwo	24	30463	hyrule.are	+140000	loot	autoloot	corpse of a vire	13133491620
+1797977774	coin	DaBotTwo	24	30463	hyrule.are	+48	loot	(violence)	corpse of a vire	13133491668
+1797977778	cmd	DaBotTwo	24	30464	hyrule.are	standing	89	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
+1797977778	cmd	DaBotTwo	24	30464	hyrule.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797977778	cmd	DaBotTwo	24	30464	hyrule.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1797977778	cmd	DaBotTwo	24	30464	hyrule.are	standing	89	0	-	kill	like	Your pierce MASSACRES a like like! // A like like dodges your attack. // Your pierce DISEMBOWELS a like like!	-	+
+1797977781	cmd	DaBotTwo	24	30464	hyrule.are	fighting	92	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797977783	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	kick		Your kick misses a like like.	-	-
+1797977786	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	kick		Your kick wounds a like like.	-	-
+1797977789	cmd	DaBotTwo	24	30464	hyrule.are	fighting	94	0	fight	kick		Your kick grazes a like like.	-	-
+1797977792	cmd	DaBotTwo	24	30464	hyrule.are	fighting	94	0	fight	kick		Your kick scratches a like like.	-	-
+1797977795	coin	DaBotTwo	24	30464	hyrule.are	+5500	loot	autoloot	corpse of a like like	13133497168
+1797977795	coin	DaBotTwo	24	30464	hyrule.are	+256	loot	autoloot	corpse of a like like	13133497424
+1797977795	coin	DaBotTwo	24	30464	hyrule.are	+250000	loot	autoloot	corpse of a like like	13133747424
+1797977795	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	(violence)	corpse of a like like	13133747472
+1797977796	cmd	DaBotTwo	24	30464	hyrule.are	standing	96	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797977797	cmd	DaBotTwo	24	30475	hyrule.are	standing	96	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1797977797	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1797977797	cmd	DaBotTwo	24	30475	hyrule.are	standing	96	0	-	get	stepladder	You get the stepladder.	-	-
+1797977797	cmd	DaBotTwo	24	30475	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797977798	cmd	DaBotTwo	24	30475	hyrule.are	standing	96	0	-	wear	all		-	-
+1797977798	cmd	DaBotTwo	24	30464	hyrule.are	standing	96	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1797977799	cmd	DaBotTwo	24	30463	hyrule.are	standing	96	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797977801	cmd	DaBotTwo	24	30463	hyrule.are	standing	96	0	-	unlock	west	It's not closed.	-	-
+1797977801	cmd	DaBotTwo	24	30463	hyrule.are	standing	96	0	-	open	west	It's already open.	-	-
+1797977801	cmd	DaBotTwo	24	30462	hyrule.are	standing	96	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797977802	cmd	DaBotTwo	24	30462	hyrule.are	standing	96	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797977802	cmd	DaBotTwo	24	30462	hyrule.are	standing	96	0	-	open	north	Ok.	-	-
+1797977802	cmd	DaBotTwo	24	30465	hyrule.are	standing	96	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1797977803	cmd	DaBotTwo	24	30465	hyrule.are	standing	96	0	-	kill	vire	A vire dodges your attack. // A vire parries your attack. // A vire dodges your attack.	-	+
+1797977805	cmd	DaBotTwo	24	30465	hyrule.are	fighting	98	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797977808	cmd	DaBotTwo	24	30465	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a vire.	-	-
