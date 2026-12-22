@@ -34489,3 +34489,30 @@
 1797908882	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
 1797908885	quest	Alaric	57	2497	dresden_xmas.are	rush	kill	10037	the palace guard	13	glitter.are	7
 1797908885	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	28	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'the palace guard threatens the peace of the realm!'	-	+
+1797908891	rare-seen	Alaric	57	2401	dresden_xmas.are	hermie	98	998	arrive
+1797908891	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797908892	rare-passed	Alaric	57	2403	dresden_xmas.are	hermie	98	998	1	left
+1797908892	cmd	Alaric	57	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1797908892	cmd	Alaric	57	2420	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1797908892	cmd	Alaric	57	2421	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1797908892	cmd	Alaric	57	2422	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1797908893	cmd	Alaric	57	2423	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1797908893	cmd	Alaric	57	2424	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1797908893	cmd	Alaric	57	2425	dresden_xmas.are	standing	100	0	-	east		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1797908893	cmd	Alaric	57	2426	dresden_xmas.are	standing	100	0	-	east		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797908894	cmd	Alaric	57	2426	dresden_xmas.are	standing	100	0	-	open	east	Ok.	-	-
+1797908894	cmd	Alaric	57	2440	dresden_xmas.are	standing	100	0	-	east		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797908894	area	Alaric	57	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	32	east
+1797908894	cmd	Alaric	57	3503	midennir_xmas.are	standing	100	0	-	east		City Entrance //   You stand on the outskirts of Dresden, the capital. The road leads east // into the frosted forest, and to the west it becomes the main street of the	-	+
+1797908894	cmd	Alaric	57	3502	midennir_xmas.are	standing	100	0	-	east		The Cross Roads //   Here, the great eastern road intersects with an older road. A light snowfall // has blanketed the intersection; you can still make out the wheel ruts of	-	+
+1797908895	cmd	Alaric	57	3501	midennir_xmas.are	standing	100	0	-	north		The Lane //   You are strolling along a pleasant, snowy lane. The tall, stately trees // lining the road are dusted with frost, their bare branches glittering in	-	+
+1797908895	cmd	Alaric	57	3500	midennir_xmas.are	standing	100	0	-	north		The Plains //   You are standing on the plains. A thin layer of snow has settled across // the flatlands, turning the vast desolate expanse a clean, quiet white.	-	+
+1797908895	area	Alaric	57	21	connect.are	midennir_xmas.are	connect.are	1	northwest
+1797908895	cmd	Alaric	57	21	connect.are	standing	100	0	-	northwest		A twisting path //   A small twisting path leads off of the northeastern plains. Way to the // southwest you can make out the high walls of the city of dresden, and from	-	+
+1797908895	cmd	Alaric	57	22	connect.are	standing	100	0	-	west		Before the great circle //   You stand here before a monument, that stands out of time and space.  // Impossibly large stones make up what looks like a ritual or meeting 	-	+
+1797908896	cmd	Alaric	57	23	connect.are	standing	100	0	-	south		The Great Portal //   Here stands one of the last of the great portals. These magical gateways were // placed here in this land, by the elder race. Each was supposed to lead to	-	+
+1797908896	area	Alaric	57	10000	glitter.are	connect.are	glitter.are	1	enter
+1797908896	cmd	Alaric	57	10000	glitter.are	standing	100	0	-	enter	portal	You enter A Great Portal // Your stomach flip flops. Everything goes black for a moment. // Before the crystal bridge.	-	+
+1797908897	cmd	Alaric	57	10001	glitter.are	standing	100	0	-	north		A crystal bridge. //   You are walking on a crystal bridge. In the far the Glittering Palace // towers above you ... you also seem to hear some noises now.	-	+
+1797908898	cmd	Alaric	57	10002	glitter.are	standing	100	0	-	north		Royal Island. //   You step off the bridge and clearly hear sounds of a raging battle ... // OHHH MY GOD .... THE PALACE IS UNDER ATTACK !!! ....	-	+
+1797908898	cmd	Alaric	57	10002	glitter.are	standing	100	0	-	north		The door is closed.	-	-
