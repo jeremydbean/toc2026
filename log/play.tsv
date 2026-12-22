@@ -34516,3 +34516,35 @@
 1797908897	cmd	Alaric	57	10001	glitter.are	standing	100	0	-	north		A crystal bridge. //   You are walking on a crystal bridge. In the far the Glittering Palace // towers above you ... you also seem to hear some noises now.	-	+
 1797908898	cmd	Alaric	57	10002	glitter.are	standing	100	0	-	north		Royal Island. //   You step off the bridge and clearly hear sounds of a raging battle ... // OHHH MY GOD .... THE PALACE IS UNDER ATTACK !!! ....	-	+
 1797908898	cmd	Alaric	57	10002	glitter.are	standing	100	0	-	north		The door is closed.	-	-
+1797908899	cmd	Alaric	57	10002	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908899	cmd	Alaric	57	10003	glitter.are	standing	100	0	-	north		The Glitter Palace's Grand Gate. //   Once proud palace guards lie on the ground ... nothing much remains of // them but a bloody pulp, Jeeezzz you sure you wanna get caught up in the middle	-	+
+1797908900	cmd	Alaric	57	10003	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908901	cmd	Alaric	57	10004	glitter.are	standing	100	0	-	north		A large hall. //   The hall is really big. You notice its splendidly decorated too ... hmm, // those gold embroidered rugs would really liven up your place.	-	+
+1797908901	cmd	Alaric	57	10006	glitter.are	standing	100	0	-	north		A large hall. //   Wow, this reception hall is really big and luxuriously decorated too !! // You can't help but wonder how much those antique chinese vases must have	-	+
+1797908901	cmd	Alaric	57	10007	glitter.are	standing	100	0	-	north		A large hall. //   The hall is as nicely decorated as before ... still your attention is // now drawn towards the maimed bodies, strewn on the floor. Some of them were	-	+
+1797908902	cmd	Alaric	57	10008	glitter.are	standing	100	0	-	north		A high domed intersection. //   You are in awe of the craftsmanship of the masons that build this dome ... // hallways extend to all directions.	-	+
+1797908903	cmd	Alaric	57	10008	glitter.are	standing	100	0	-	scan		the rebel mob                      -to the far South.	-	-
+1797908904	cmd	Alaric	57	10009	glitter.are	standing	100	0	-	west		The western wing. //   The sight of more bodies makes you, hmm how shall i say it ..., rather // uncomfortable.	-	+
+1797908905	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	west		The western wing. //   You see a door to the north, there is a sign on the wall. // [Exits: (north) east west]	-	-
+1797908906	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	scan		Peter Robes                        -to the far East.	-	-
+1797908906	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908907	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	scan		Peter Robes                        -to the far East.	-	-
+1797908909	cmd	Alaric	57	10012	glitter.are	standing	100	0	-	west		The end of the western wing. //   You can see a door to the south, a sign protrudes above it. // [Exits: east (south)]	-	-
+1797908910	cmd	Alaric	57	10012	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908911	cmd	Alaric	57	10013	glitter.are	standing	100	0	-	south		Secretaries office. //   You are standing in the secretaries office ... it's empty ... to the // south you see another door, there's a sign near it.	-	+
+1797908912	refused	Alaric	57	10013	glitter.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1797908913	cmd	Alaric	57	10013	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908913	cmd	Alaric	57	10014	glitter.are	standing	100	0	-	south		C.O.'s office. //   The Commander is tied to his chair, his secretary lies dead on the // ground. He's being interrogated by the rebels ... why don't you get out,	-	+
+1797908913	laid	-	0	0	-	1009	herb	49	a pomegranate	8706	kerofk.are	scatter
+1797908913	laid	-	0	0	-	1010	herb	39	a chervil leaf	8822	kerofk.are	scatter
+1797908915	cmd	Alaric	57	10013	glitter.are	standing	100	0	-	north		Secretaries office. //   You are standing in the secretaries office ... it's empty ... to the // south you see another door, there's a sign near it.	-	+
+1797908916	cmd	Alaric	57	10012	glitter.are	standing	100	0	-	north		The end of the western wing. //   You can see a door to the south, a sign protrudes above it. // [Exits: east south]	-	-
+1797908916	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	east		The western wing. //   You see a door to the north, there is a sign on the wall. // [Exits: north east west]	-	-
+1797908917	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	open		It's already open.	-	-
+1797908917	cmd	Alaric	57	10011	glitter.are	standing	100	0	-	north		The officer's mess. //   You see some half eaten meals on some of the tables ... they must have // left in a hurry ...	-	+
+1797908917	cmd	DaBotTwo	30	30480	hyrule.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1797908918	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1797908918	cmd	Alaric	57	10010	glitter.are	standing	100	0	-	south		The western wing. //   You see a door to the north, there is a sign on the wall. // [Exits: north east west]	-	-
+1797908918	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1797908919	cmd	Alaric	57	10009	glitter.are	standing	100	0	-	east		The western wing. //   The sight of more bodies makes you, hmm how shall i say it ..., rather // uncomfortable.	-	+
+1797908919	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	wear	all		-	-
