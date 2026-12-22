@@ -59039,3 +59039,27 @@
 1797900420	cmd	DaBotTwo	24	30463	hyrule.are	standing	80	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
 1797900421	cmd	DaBotTwo	24	30463	hyrule.are	standing	80	0	-	kill	vire	Your slash decimates a vire! // Your slash decimates a vire! // Your slash hits a vire.	-	-
 1797900423	cmd	DaBotTwo	24	30463	hyrule.are	fighting	76	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797900426	cmd	DaBotTwo	24	30463	hyrule.are	fighting	76	0	fight	kick		Your kick scratches a vire.	-	-
+1797900429	cmd	DaBotTwo	24	30463	hyrule.are	fighting	77	0	fight	kick		Your kick misses a vire.	-	-
+1797900432	cmd	DaBotTwo	24	30463	hyrule.are	fighting	72	0	fight	kick		Your kick hits a vire.	-	-
+1797900435	cmd	DaBotTwo	24	30463	hyrule.are	fighting	64	0	fight	kick		Your kick misses a vire.	-	-
+1797900438	cmd	DaBotTwo	24	30463	hyrule.are	fighting	64	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797900441	cmd	DaBotTwo	24	30463	hyrule.are	fighting	59	0	fight	kick		Your kick scratches a vire.	-	-
+1797900444	cmd	DaBotTwo	24	30463	hyrule.are	fighting	59	0	fight	kick		Your kick hits a vire.	-	-
+1797900447	cmd	DaBotTwo	24	30463	hyrule.are	fighting	60	0	fight	kick		Your kick misses a vire.	-	-
+1797900450	cmd	DaBotTwo	24	30463	hyrule.are	fighting	60	0	fight	kick		Your kick grazes a vire.	-	-
+1797900453	cmd	DaBotTwo	24	30463	hyrule.are	fighting	61	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797900456	cmd	DaBotTwo	24	30463	hyrule.are	fighting	62	0	fight	kick		Your kick injures a vire.	-	-
+1797900456	coin	DaBotTwo	24	30463	hyrule.are	+500	loot	autoloot	corpse of a vire	9482778975
+1797900456	coin	DaBotTwo	24	30463	hyrule.are	+196	loot	autoloot	corpse of a vire	9482779171
+1797900456	coin	DaBotTwo	24	30463	hyrule.are	+260000	loot	autoloot	corpse of a vire	9483039171
+1797900456	coin	DaBotTwo	24	30463	hyrule.are	+48	loot	(violence)	corpse of a vire	9483039219
+1797900460	cmd	DaBotTwo	24	30464	hyrule.are	standing	62	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
+1797900460	cmd	DaBotTwo	24	30464	hyrule.are	standing	62	0	-	east		Alas, you cannot go that way.	-	-
+1797900460	cmd	DaBotTwo	24	30464	hyrule.are	standing	62	0	-	east		Alas, you cannot go that way.	-	-
+1797900461	cmd	DaBotTwo	24	30464	hyrule.are	standing	62	0	-	kill	like	Your slash decimates a like like! // Your slash injures a like like. // Your slash decimates a like like!	-	-
+1797900463	laid	-	0	0	-	1509	herb	49	a pomegranate	3205	school.are	scatter
+1797900463	laid	-	0	0	-	1510	component	88	a vial of green slime	15219	campus.are	scatter
+1797900463	cmd	DaBotTwo	24	30464	hyrule.are	fighting	58	0	fight	kick		Your kick misses a like like.	-	-
+1797900466	cmd	DaBotTwo	24	30464	hyrule.are	fighting	58	0	fight	kick		Your kick hits a like like.	-	-
+1797900467	census	-	0	0	-	herbs=107/150 components=62/100 eggs=0 coin_piles=10	herbs_held=1 components_held=4 players=2	laid=18 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=127 mobs_fought=9 secs=900
