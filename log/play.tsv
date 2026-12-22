@@ -36661,3 +36661,48 @@
 1797915774	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1797915775	laid	-	0	0	-	1175	herb	34	an amaranth plant	10202	tritia.are	scatter
 1797915775	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1797915782	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1797915782	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797915783	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1797915784	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	Your slash scratches a red wizzrobe. // Your slash *** DEVASTATES *** a red wizzrobe! // Your slash scratches a red wizzrobe.	-	-
+1797915787	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe parries your attack.	-	-
+1797915793	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797915793	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick mauls a red wizzrobe.	-	-
+1797915796	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1797915799	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797915804	cmd	DaBotTwo	37	30502	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a red wizzrobe.	-	-
+1797915807	cmd	DaBotTwo	37	30502	hyrule.are	fighting	97	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797915808	cmd	DaBotTwo	37	30502	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1797915811	cmd	DaBotTwo	37	30502	hyrule.are	fighting	99	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe parries your attack.	-	-
+1797915817	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1797915817	coin	DaBotTwo	37	30502	hyrule.are	+10100	loot	autoloot	corpse of a red wizzrobe	10031066450
+1797915817	coin	DaBotTwo	37	30502	hyrule.are	+276	loot	autoloot	corpse of a red wizzrobe	10031066726
+1797915817	coin	DaBotTwo	37	30502	hyrule.are	+830000	loot	autoloot	corpse of a red wizzrobe	10031896726
+1797915817	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	10031896802
+1797915820	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797915820	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	get	all	You get a small key.	-	-
+1797915820	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1797915820	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1797915821	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	wear	all		-	-
+1797915821	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1797915821	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	west		The door is closed.	-	-
+1797915822	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797915822	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	open	west	Ok.	-	-
+1797915822	cmd	DaBotTwo	37	30500	hyrule.are	standing	95	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1797915823	cmd	DaBotTwo	37	30503	hyrule.are	standing	95	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1797915824	cmd	DaBotTwo	37	30505	hyrule.are	standing	95	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1797915825	cmd	DaBotTwo	37	30505	hyrule.are	standing	95	0	-	kill	keese	A keese parries your attack. // Your slash MANGLES a keese! // Your slash devastates a keese!	-	-
+1797915828	cmd	DaBotTwo	37	30505	hyrule.are	fighting	96	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses a keese.	-	-
+1797915834	cmd	DaBotTwo	37	30505	hyrule.are	fighting	97	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797915834	cmd	DaBotTwo	37	30505	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a keese.	-	-
+1797915837	cmd	DaBotTwo	37	30505	hyrule.are	fighting	95	0	fight	kick		Your kick grazes a keese.	-	-
+1797915838	coin	DaBotTwo	37	30505	hyrule.are	+8300	loot	autoloot	corpse of a keese	10031905102
+1797915838	coin	DaBotTwo	37	30505	hyrule.are	+321	loot	autoloot	corpse of a keese	10031905423
+1797915838	coin	DaBotTwo	37	30505	hyrule.are	+490000	loot	autoloot	corpse of a keese	10032395423
+1797915838	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	10032395489
+1797915840	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797915840	cmd	DaBotTwo	37	30505	hyrule.are	standing	95	0	-	get	all	You get a small key.	-	-
+1797915840	cmd	DaBotTwo	37	30506	hyrule.are	standing	95	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1797915841	cmd	DaBotTwo	37	30507	hyrule.are	standing	95	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1797915842	cmd	DaBotTwo	37	30507	hyrule.are	standing	95	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your slash hits a blue wizzrobe. // A blue wizzrobe parries your attack.	-	+
+1797915845	cmd	DaBotTwo	37	30507	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISEMBOWELS a blue wizzrobe!	-	-
