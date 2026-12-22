@@ -58145,3 +58145,17 @@
 1797899647	laid	-	0	0	-	1333	herb	53	a huckleberry	29229	korzath2.are	scatter
 1797899647	laid	-	0	0	-	1334	herb	45	a sarsaparilla vine	29232	korzath2.are	scatter
 1797899647	laid	-	0	0	-	1335	component	77	a vial of medusa eye fluid	7683	ultima.are	scatter
+1797899713	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797899714	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	kill	keese	A keese dodges your attack. // Your slash misses a keese. // Your slash grazes a keese.	-	-
+1797899717	cmd	DaBotTwo	17	30444	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a keese.	-	-
+1797899720	cmd	DaBotTwo	17	30444	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a keese.	-	-
+1797899722	cmd	DaBotTwo	17	30444	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a keese.	-	-
+1797899723	coin	DaBotTwo	17	30444	hyrule.are	+2500	loot	autoloot	corpse of a keese	9482425783
+1797899723	coin	DaBotTwo	17	30444	hyrule.are	+34	loot	autoloot	corpse of a keese	9482425817
+1797899723	coin	DaBotTwo	17	30444	hyrule.are	+20000	loot	autoloot	corpse of a keese	9482445817
+1797899723	coin	DaBotTwo	17	30444	hyrule.are	+28	loot	(violence)	corpse of a keese	9482445845
+1797899726	laid	-	0	0	-	1338	herb	48	an alfalfa sprout	4494	dresden_xmas.are	scatter
+1797899726	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the	-	+
+1797899727	refused	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1797899727	cmd	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	kick		Your kick misses Manhandla.	-	-
+1797899730	cmd	DaBotTwo	17	30449	hyrule.are	fighting	98	0	fight	kick		Your kick scratches Manhandla.	-	-
