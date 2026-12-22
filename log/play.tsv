@@ -59089,3 +59089,32 @@
 1797900505	laid	-	0	0	-	1514	component	63	a phoenix feather	29059	korzath1.are	scatter
 1797900511	cmd	DaBotTwo	24	30464	hyrule.are	sleeping	35	0	-	inventory		You are carrying: //      a small key // ( 2) a quiver of arrows	-	+
 1797900546	laid	-	0	0	-	1515	component	84	a vial of froghemoth saliva	13449	hell.are	scatter
+1797900559	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797900560	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797900560	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1797900561	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1797900561	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	get	stepladder	You get the stepladder.	-	-
+1797900561	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797900561	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	+
+1797900562	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1797900563	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797900564	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1797900564	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1797900565	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797900565	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797900565	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1797900566	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1797900566	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	kill	vire	A vire parries your attack. // A vire dodges your attack.	-	-
+1797900569	cmd	DaBotTwo	24	30465	hyrule.are	fighting	100	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797900571	cmd	DaBotTwo	24	30465	hyrule.are	fighting	95	0	fight	kick		Your kick misses a vire.	-	-
+1797900574	cmd	DaBotTwo	24	30465	hyrule.are	fighting	91	0	fight	kick		Your kick grazes a vire.	-	-
+1797900577	cmd	DaBotTwo	24	30465	hyrule.are	fighting	91	0	fight	kick		Your kick grazes a vire.	-	-
+1797900580	cmd	DaBotTwo	24	30465	hyrule.are	fighting	87	0	fight	kick		Your kick grazes a vire.	-	-
+1797900583	cmd	DaBotTwo	24	30465	hyrule.are	fighting	79	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797900586	cmd	DaBotTwo	24	30465	hyrule.are	fighting	80	0	fight	kick		Your kick scratches a vire.	-	-
+1797900589	cmd	DaBotTwo	24	30465	hyrule.are	fighting	70	0	fight	kick		Your kick scratches a vire.	-	-
+1797900592	cmd	DaBotTwo	24	30465	hyrule.are	fighting	65	0	fight	kick		Your kick grazes a vire.	-	-
+1797900595	cmd	DaBotTwo	24	30465	hyrule.are	fighting	61	0	fight	kick		Your kick grazes a vire.	-	-
+1797900598	cmd	DaBotTwo	24	30465	hyrule.are	fighting	62	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797900602	cmd	DaBotTwo	24	30465	hyrule.are	fighting	52	0	fight	kick		Your kick grazes a vire.	-	-
+1797900605	cmd	DaBotTwo	24	30465	hyrule.are	fighting	52	0	fight	kick		Your kick grazes a vire.	-	-
