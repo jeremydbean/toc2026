@@ -47165,3 +47165,58 @@
 1797970891	cmd	DaBotTwo	50	30570	hyrule.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
 1797970891	cmd	DaBotTwo	50	30570	hyrule.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
 1797970892	cmd	DaBotTwo	50	30570	hyrule.are	standing	0	0	-	sleep		You go to sleep.	-	-
+1797971190	cmd	DaBotTwo	50	30570	hyrule.are	sleeping	39	0	-	wake		You wake and stand up.	-	-
+1797971190	cmd	DaBotTwo	50	30570	hyrule.are	standing	39	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797971190	state	DaBotTwo	50	30570	hyrule.are	lvl=50 hp=308/778 mana=363/1771 mv=492/492 align=-971 exp=100137 coin=13078452351 bank=0 qp=7097 prac=151 train=53 stash=2/50 remorts=2
+1797971190	cmd	DaBotTwo	50	30570	hyrule.are	standing	39	0	-	score		| Name:      DaBotTwo | Level:          50 | Class:     Warrior | // | Played:   102 hours | Sex:          Male | Guild:      Cleric | // | Age:       22 years | Race:        Human | Castle:       None |	-	+
+1797971190	cmd	DaBotTwo	50	30570	hyrule.are	standing	39	0	-	wake		You are already standing.	-	-
+1797971191	cmd	DaBotTwo	50	30570	hyrule.are	standing	39	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797971191	state	DaBotTwo	50	30570	hyrule.are	lvl=50 hp=308/778 mana=363/1771 mv=492/492 align=-971 exp=100137 coin=13078452351 bank=0 qp=7097 prac=151 train=53 stash=2/50 remorts=2
+1797971191	cmd	DaBotTwo	50	30570	hyrule.are	standing	39	0	-	score		| Name:      DaBotTwo | Level:          50 | Class:     Warrior | // | Played:   102 hours | Sex:          Male | Guild:      Cleric | // | Age:       22 years | Race:        Human | Castle:       None |	-	+
+1797971192	area	DaBotTwo	50	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	10826	goto
+1797971192	cmd	DaBotTwo	50	2	limbo_xmas.are	standing	39	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797971192	item	DaBotTwo	50	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 8
+1797971192	item	DaBotTwo	50	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 8
+1797971192	item	DaBotTwo	50	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 8
+1797971193	cmd	DaBotTwo	50	2	limbo_xmas.are	standing	39	0	-	wake		You are already standing.	-	-
+1797971193	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	100137	3666	advance
+1797971193	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	100137	0	advance
+1797971193	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	100137	0	advance
+1797971193	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	100137	0	advance
+1797971193	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	100137	0	advance
+1797971193	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	100137	0	advance
+1797971193	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	100137	0	advance
+1797971193	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	100137	0	advance
+1797971193	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	100137	0	advance
+1797971193	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	100137	0	advance
+1797971193	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	100137	0	advance
+1797971193	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	100137	0	advance
+1797971193	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	100137	0	advance
+1797971193	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	100137	0	advance
+1797971193	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	100137	0	advance
+1797971193	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	100137	0	advance
+1797971193	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	100137	0	advance
+1797971193	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	100137	0	advance
+1797971193	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	100137	0	advance
+1797971193	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	100137	0	advance
+1797971193	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	39	42	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 18/796 hp, 33/1804 m, 8/500 end 3/154 prac.	-	+
+1797971194	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	28	0	-	remove	all	You stop using a quiver of arrows. // You stop using the Red Candle. // You stop using Stormcharm of Branani.	-	+
+1797971194	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	drop	all	You drop the Magical Key. // You drop a quiver of arrows. // You drop 7 bombs.	-	+
+1797971194	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	purge		Room purged.	-	-
+1797971194	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	drop	all	You drop Thorncoil of Mahn-Tor. // You drop Emberloop of Branani. // You drop Thornband of Breas.	-	+
+1797971195	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	purge		Room purged.	-	-
+1797971195	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	drop	all	You are not carrying anything.	-	-
+1797971195	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	purge		Room purged.	-	-
+1797971195	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797971196	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	31	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797971196	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797971196	got	DaBotTwo	70	2	limbo_xmas.are	39821	Hollowreaver of Valhalla	weapon	49	4499964	dungeon	-
+1797971196	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 49 epic weapon warrior	You make Hollowreaver of Valhalla (epic, level 49, for a warrior, 3 sockets).	-	-
+1797971196	got	DaBotTwo	70	2	limbo_xmas.are	39829	Wrathwall of Mahn-Tor	armor	49	4499964	dungeon	-
+1797971196	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 49 epic shield warrior	You make Wrathwall of Mahn-Tor (epic, level 49, for a warrior, 1 socket).	-	-
+1797971197	got	DaBotTwo	70	2	limbo_xmas.are	39824	Wrathcrown of Elestair	armor	49	4499964	dungeon	-
+1797971197	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 49 epic head warrior	You make Wrathcrown of Elestair (epic, level 49, for a warrior, 2 sockets).	-	-
+1797971197	got	DaBotTwo	70	2	limbo_xmas.are	39823	Runemail of Breas	armor	49	4499964	dungeon	-
+1797971197	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 49 epic body warrior	You make Runemail of Breas (epic, level 49, for a warrior, 2 sockets).	-	-
+1797971197	got	DaBotTwo	70	2	limbo_xmas.are	39825	Embermarch of Elestair	armor	49	4499964	dungeon	-
+1797971197	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 49 epic legs warrior	You make Embermarch of Elestair (epic, level 49, for a warrior, 1 socket).	-	-
