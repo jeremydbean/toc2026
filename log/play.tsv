@@ -36041,3 +36041,28 @@
 1797914114	laid	-	0	0	-	1106	component	61	a mummy's wrapping	17745	landoz.are	scatter
 1797914115	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your crush hits a blue wizzrobe. // Your crush MUTILATES a blue wizzrobe!	-	-
 1797914117	cmd	DaBotTwo	37	30507	hyrule.are	fighting	100	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1797914120	cmd	DaBotTwo	37	30507	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A blue wizzrobe dodges your attack.	-	-
+1797914126	cmd	DaBotTwo	37	30507	hyrule.are	fighting	100	0	fight	kick		Your kick injures a blue wizzrobe.	-	-
+1797914129	cmd	DaBotTwo	37	30507	hyrule.are	fighting	100	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797914129	cmd	DaBotTwo	37	30507	hyrule.are	fighting	93	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1797914133	cmd	DaBotTwo	37	30507	hyrule.are	fighting	93	0	fight	sweep		You sweep your weapon round at every foe! // A blue wizzrobe parries your attack.	-	-
+1797914138	cmd	DaBotTwo	37	30507	hyrule.are	fighting	69	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1797914141	cmd	DaBotTwo	37	30507	hyrule.are	fighting	69	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1797914144	cmd	DaBotTwo	37	30507	hyrule.are	fighting	71	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797914146	skill	DaBotTwo	37	30507	hyrule.are	sweeping strike	88	89	success	sweep
+1797914146	cmd	DaBotTwo	37	30507	hyrule.are	fighting	59	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // A blue wizzrobe parries your attack.	-	-
+1797914151	cmd	DaBotTwo	37	30507	hyrule.are	fighting	56	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
+1797914154	coin	DaBotTwo	37	30507	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	9982534415
+1797914154	coin	DaBotTwo	37	30507	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	9982534422
+1797914154	coin	DaBotTwo	37	30507	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	9983674422
+1797914154	coin	DaBotTwo	37	30507	hyrule.are	+78	loot	kick	corpse of a blue wizzrobe	9983674500
+1797914154	cmd	DaBotTwo	37	30507	hyrule.are	fighting	38	1	fight	kick		Your kick maims a blue wizzrobe! // A blue wizzrobe is DEAD!! // You receive 376 experience points.	-	+
+1797914158	area	DaBotTwo	37	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	97	at
+1797914158	coin	DaBotTwo	37	4208	dresden_xmas.are	-1000000	spent	at	-	9982674500
+1797914158	area	DaBotTwo	37	30507	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1797914158	cmd	DaBotTwo	37	30507	hyrule.are	standing	38	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'. // Your sores vanish. // Your sores vanish.	-	-
+1797914161	area	DaBotTwo	37	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	3	at
+1797914161	coin	DaBotTwo	37	4208	dresden_xmas.are	-1000000	spent	at	-	9981674500
+1797914161	area	DaBotTwo	37	30507	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1797914161	cmd	DaBotTwo	37	30507	hyrule.are	standing	38	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'.	-	-
+1797914164	cmd	DaBotTwo	37	30507	hyrule.are	standing	38	0	-	sleep		You go to sleep.	-	-
