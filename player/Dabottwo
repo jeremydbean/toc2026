@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797957674
+LogO 1797957690
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 49
+Levl 50
 Tru  70
-Plyd 356416
+Plyd 356432
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 110 166 49
 MeleeRatio 1785 166
 Scro 22
-Room 30567
+Room 30583
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  643 643 1740 1740 484 484
-NewGold 450
-NewPlat 12437
-NewCopp 1352
-NewSilv 482
+HMV  643 655 1740 1775 464 492
+NewGold 53
+NewPlat 12441
+NewCopp 52
+NewSilv 95
 BankCP 0
 IntTime 1797907258
 IntTotal 0
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797957674
+LastOut  1797957690
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,7 +241,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  99928
+Exp  100108
 Act  65788
 AfBy 1024
 Comm 24576
@@ -270,9 +270,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 146
-Trai 52
+Pos  8
+Prac 149
+Trai 53
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -282,14 +282,14 @@ Hit   31
 Dam   40
 ACs 73 73 73 73
 Attr 21 18 18 18 18 8
-AMod 4 0 0 4 4 0
+AMod 2 0 0 2 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 643 1740 484
+HMVP 655 1775 492
 Cond 0 -1 -1
 Alias / who~
 Sk 94 'aid'
@@ -412,7 +412,7 @@ Name duskreaver devota war axe epic~
 ShD  Duskreaver of Devota~
 Desc Duskreaver of Devota lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  49
 Cost 4499964
 Cond 100
@@ -794,7 +794,7 @@ End
 #O
 Vnum 30222
 Nest 0
-Wear -1
+Wear 16
 Lev  6
 Cost 25000000
 Cond 100
@@ -965,7 +965,7 @@ ShD  corpse of DaBotTwo~
 Desc The corpse of DaBotTwo is lying here.~
 Wear -1
 Lev  50
-Time 10033
+Time 10032
 Cost 0
 Cond 25
 Repd 0
@@ -1559,26 +1559,6 @@ ExDe gloomreaver devota war axe epic provenance~ Gloomreaver of Devota, item lev
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951846000.
 ~
-End
-
-#O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
 End
 
 #STASH
