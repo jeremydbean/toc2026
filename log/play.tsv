@@ -51191,3 +51191,40 @@
 1797980892	cmd	DaBotTwo	24	30470	hyrule.are	fighting	91	0	fight	kick		Your kick scratches Gleeok.	-	-
 1797980898	cmd	DaBotTwo	24	30470	hyrule.are	fighting	88	0	fight	kick		Your kick scratches Gleeok.	-	-
 1797980901	cmd	DaBotTwo	24	30470	hyrule.are	fighting	87	0	fight	kick		Your kick scratches Gleeok.	-	-
+1797980904	cmd	DaBotTwo	24	30470	hyrule.are	fighting	86	0	fight	kick		Your kick scratches Gleeok.	-	-
+1797980906	cmd	DaBotTwo	24	30470	hyrule.are	fighting	87	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797980907	cmd	DaBotTwo	24	30470	hyrule.are	fighting	87	0	fight	kick		Your kick hits Gleeok.	-	-
+1797980910	cmd	DaBotTwo	24	30470	hyrule.are	fighting	88	0	fight	kick		Your kick hits Gleeok.	-	-
+1797980913	cmd	DaBotTwo	24	30470	hyrule.are	fighting	86	0	fight	kick		Your kick scratches Gleeok.	-	-
+1797980916	cmd	DaBotTwo	24	30470	hyrule.are	fighting	81	0	fight	kick		Your kick hits Gleeok.	-	-
+1797980919	cmd	DaBotTwo	24	30470	hyrule.are	fighting	78	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30633	the Snake's key	key	20	0	guardian-key	-
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30668	a twin-horned helm	armor	27	36450000	autoloot	corpse of Gleeok
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30725	a scaled serpent girdle	armor	27	36450000	autoloot	corpse of Gleeok
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30666	a coiled-snake shield	armor	27	36450000	autoloot	corpse of Gleeok
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30369	the Heart Guard of the Snake	armor	27	36450000	autoloot	corpse of Gleeok
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30585	the Gleeok twin-fang glaive	weapon	27	43740000	autoloot	corpse of Gleeok
+1797980919	got	DaBotTwo	24	30470	hyrule.are	30594	the Snake's Heart Container	armor	27	36450000	autoloot	corpse of Gleeok
+1797980919	coin	DaBotTwo	24	30470	hyrule.are	+2000000	loot	autoloot	corpse of Gleeok	13136257557
+1797980919	coin	DaBotTwo	24	30470	hyrule.are	+5000	loot	autoloot	corpse of Gleeok	13136262557
+1797980919	coin	DaBotTwo	24	30470	hyrule.are	+80	loot	autoloot	corpse of Gleeok	13136262637
+1797980919	coin	DaBotTwo	24	30470	hyrule.are	+750000	loot	autoloot	corpse of Gleeok	13137012637
+1797980919	coin	DaBotTwo	24	30470	hyrule.are	+60	loot	(violence)	corpse of Gleeok	13137012697
+1797980921	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	get	all corpse	I see no corpse here.	-	-
+1797980921	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	get	all	I see nothing here.	-	-
+1797980921	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	get	key	I see no key here.	-	-
+1797980921	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	wear	all	You must be level 27 to use the Snake's Heart Container. // You must be level 27 to use the Gleeok twin-fang glaive. // You must be level 27 to use the Heart Guard of the Snake.	-	+
+1797980922	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	get	all corpse	I see no corpse here.	-	-
+1797980923	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	get	key	I see no key here.	-	-
+1797980923	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1797980923	cmd	DaBotTwo	24	30470	hyrule.are	standing	78	0	-	open	north	Ok.	-	-
+1797980923	cmd	DaBotTwo	24	30474	hyrule.are	standing	78	0	-	north		Level 4: Sanctum of Bowed Serpents //   Pale stone glows here with a warm golden light that seems to rise from the // floor itself. The endless drip of the lake falls silent, and carved	-	+
+1797980925	cmd	DaBotTwo	24	30474	hyrule.are	standing	78	0	-	unlock	chest	*Click*	-	-
+1797980925	cmd	DaBotTwo	24	30474	hyrule.are	standing	78	0	-	open	chest	Ok.	-	-
+1797980925	got	DaBotTwo	24	30474	hyrule.are	30403	the fourth Triforce shard	treasure	20	4000000	get	the Snake's treasure chest
+1797980925	item	DaBotTwo	24	30474	hyrule.are	30633	the Snake's key	type=key level=20 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1797980925	cmd	DaBotTwo	24	30474	hyrule.are	standing	78	8	-	get	all chest	You get the fourth Triforce shard from the Snake's treasure chest. // The Snake's key crumbles away in your hand, its work done.	-	-
+1797980928	cmd	DaBotTwo	24	30253	hyrule.are	standing	78	0	-	enter	light	You enter the Snake's returning light // Your stomach flip flops. Everything goes black for a moment. // Isle of the Snake	-	+
+1797980928	cmd	DaBotTwo	24	30253	hyrule.are	standing	78	0	-	enter	portal	You do not see that here.	-	-
+1797980930	area	DaBotTwo	24	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	239	goto
+1797980930	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	78	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
