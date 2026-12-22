@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.17"
+AP.VERSION = "2026-12-21.18"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1379,8 +1379,10 @@ end
 function AP:can_cast(name)
   local s = self.spells[name]
   local blocked_until = self.spell_blocked and self.spell_blocked[name]
+  local granted_hy = self.hyrule_mode and (self.hy_level or 1) >= 4
+      and (name == "sanctuary" or name == "haste")
   return s ~= nil and self.cfg.cast and (self.mana or 0) >= s.mana
-      and (not s.level or not self.level or s.level <= self.level)
+      and (granted_hy or not s.level or not self.level or s.level <= self.level)
       and self:now() >= self.no_mana_until
       and (not blocked_until or self:now() >= blocked_until)
 end
@@ -4808,6 +4810,10 @@ function AP:hyrule_kit_step(now)
     local sk_pct = math.min(95, 70 + math.floor(d.target_lv / 2))
     self:send("set skill " .. who .. " reset")
     self:send("set skill " .. who .. " class " .. tostring(sk_pct))
+    if lv >= 4 then
+      self:send("set skill " .. who .. " sanctuary 95")
+      self:send("set skill " .. who .. " haste 95")
+    end
     self:send("set char " .. who .. " gold 5000")
     self:send("set char " .. who .. " hunger 48")
     self:send("set char " .. who .. " thirst 48")
@@ -4842,6 +4848,11 @@ function AP:hyrule_kit_step(now)
     if lv == 7 then self:send("load obj 30548") end
     self:send("wear all")
     self:send("restore " .. who)
+    if lv >= 4 then
+      self:send("cast 'sanctuary'")
+      self:send("cast 'haste'")
+      self:send("restore " .. who)
+    end
     self:read_spells()
     self.reading_practice_until = now + 20
     self.practice_req_at = now
