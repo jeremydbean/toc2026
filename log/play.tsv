@@ -36962,3 +36962,32 @@
 1797918378	cmd	DaBotTwo	38	30521	hyrule.are	standing	93	0	-	open	south	It's already open.	-	-
 1797918378	cmd	DaBotTwo	38	30516	hyrule.are	standing	93	0	-	south		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
 1797918379	cmd	DaBotTwo	38	30516	hyrule.are	standing	93	0	-	cast	'icicle' like	Your icicle *** DEVASTATES *** a like like!	-	-
+1797918382	cmd	DaBotTwo	38	30516	hyrule.are	fighting	93	0	fight	cast	'icicle'	Your icicle DISMEMBERS a like like!	-	-
+1797918384	cmd	DaBotTwo	38	30516	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a like like!	-	-
+1797918387	cmd	DaBotTwo	38	30516	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle hits a like like.	-	-
+1797918390	cmd	DaBotTwo	38	30516	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a like like!	-	-
+1797918394	cmd	DaBotTwo	38	30516	hyrule.are	fighting	93	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797918397	cmd	DaBotTwo	38	30516	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a like like!	-	-
+1797918400	cmd	DaBotTwo	38	30516	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle injures a like like.	-	-
+1797918403	skill	DaBotTwo	38	30516	hyrule.are	parry	88	89	success	(violence)
+1797918403	cmd	DaBotTwo	38	30516	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a like like!	-	-
+1797918406	coin	DaBotTwo	38	30516	hyrule.are	+80000	loot	autoloot	corpse of a like like	10042700007
+1797918406	coin	DaBotTwo	38	30516	hyrule.are	+21400	loot	autoloot	corpse of a like like	10042721407
+1797918406	coin	DaBotTwo	38	30516	hyrule.are	+269	loot	autoloot	corpse of a like like	10042721676
+1797918406	coin	DaBotTwo	38	30516	hyrule.are	+370000	loot	autoloot	corpse of a like like	10043091676
+1797918406	coin	DaBotTwo	38	30516	hyrule.are	+74	loot	(violence)	corpse of a like like	10043091750
+1797918407	cmd	DaBotTwo	38	30516	hyrule.are	standing	95	0	-	cast	'icicle' zol	Your icicle === OBLITERATES === a zol!	-	-
+1797918410	cmd	DaBotTwo	38	30516	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a zol!	-	-
+1797918413	cmd	DaBotTwo	38	30516	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle maims a zol!	-	-
+1797918416	cmd	DaBotTwo	38	30516	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a zol!	-	-
+1797918419	cmd	DaBotTwo	38	30516	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a zol!	-	-
+1797918422	coin	DaBotTwo	38	30516	hyrule.are	+9400	loot	autoloot	corpse of a zol	10043101150
+1797918422	coin	DaBotTwo	38	30516	hyrule.are	+227	loot	autoloot	corpse of a zol	10043101377
+1797918422	coin	DaBotTwo	38	30516	hyrule.are	+910000	loot	autoloot	corpse of a zol	10044011377
+1797918422	coin	DaBotTwo	38	30516	hyrule.are	+70	loot	cast	corpse of a zol	10044011447
+1797918422	cmd	DaBotTwo	38	30516	hyrule.are	fighting	96	2	fight	cast	'icicle'	Your icicle === OBLITERATES === a zol! // A zol is DEAD!! // You receive 86 experience points.	-	+
+1797918425	achieved	DaBotTwo	38	30516	hyrule.are	maps-1	10	1535	get
+1797918425	got	DaBotTwo	38	30516	hyrule.are	30485	the Dragon dungeon map	map	33	16000000	get	the floor
+1797918425	got	DaBotTwo	38	30516	hyrule.are	17	the brains of a zol	food	0	0	get	the floor
+1797918425	cmd	DaBotTwo	38	30516	hyrule.are	standing	96	1	-	get	all	You get the Dragon dungeon map. //                     ACHIEVEMENT EARNED // A Map of One's Own  +10 points	-	+
+1797918425	cmd	DaBotTwo	38	30515	hyrule.are	standing	96	0	-	west		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
