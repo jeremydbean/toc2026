@@ -39448,3 +39448,36 @@
 1797928241	cmd	DaBotTwo	49	30566	hyrule.are	standing	22	0	-	sleep		You go to sleep.	-	-
 1797928706	cmd	DaBotTwo	49	30566	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797928707	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797928707	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Gloombite of the Wastes. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797928707	coin	DaBotTwo	49	30566	hyrule.are	-10000	spent	shoot	-	10456685880
+1797928707	got	DaBotTwo	49	30566	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a pols voice
+1797928707	coin	DaBotTwo	49	30566	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10472685880
+1797928707	coin	DaBotTwo	49	30566	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10472717580
+1797928707	coin	DaBotTwo	49	30566	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10472717773
+1797928707	coin	DaBotTwo	49	30566	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10474167773
+1797928707	coin	DaBotTwo	49	30566	hyrule.are	+100	loot	shoot	corpse of a pols voice	10474167873
+1797928707	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797928710	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797928711	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	arrow	You do not have that item.	-	-
+1797928711	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wear	upgrade	You wield Gloombite of the Wastes. // You feel quite confident with Gloombite of the Wastes.	-	-
+1797928711	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wear	all		-	-
+1797928711	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	kill	keese	A keese dodges your attack. // Your pound DISEMBOWELS a keese! // Your pound decimates a keese!	-	-
+1797928714	cmd	DaBotTwo	49	30566	hyrule.are	fighting	95	0	fight	kill	keese	You do the best you can!	-	-
+1797928714	cmd	DaBotTwo	49	30566	hyrule.are	fighting	95	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797928716	cmd	DaBotTwo	49	30566	hyrule.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // A keese parries your attack.	-	-
+1797928722	cmd	DaBotTwo	49	30566	hyrule.are	fighting	91	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797928723	cmd	DaBotTwo	49	30566	hyrule.are	fighting	91	0	fight	kick		Your kick injures a keese.	-	-
+1797928726	cmd	DaBotTwo	49	30566	hyrule.are	fighting	91	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797928729	cmd	DaBotTwo	49	30566	hyrule.are	fighting	85	0	fight	sweep		You sweep your weapon round at every foe! // A keese parries your attack.	-	-
+1797928735	cmd	DaBotTwo	49	30566	hyrule.are	fighting	80	0	fight	kick		Your kick wounds a keese.	-	-
+1797928738	cmd	DaBotTwo	49	30566	hyrule.are	fighting	81	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797928739	coin	DaBotTwo	49	30566	hyrule.are	+1000000	loot	autoloot	corpse of a keese	10475167873
+1797928739	coin	DaBotTwo	49	30566	hyrule.are	+1400	loot	autoloot	corpse of a keese	10475169273
+1797928739	coin	DaBotTwo	49	30566	hyrule.are	+486	loot	autoloot	corpse of a keese	10475169759
+1797928739	coin	DaBotTwo	49	30566	hyrule.are	+260000	loot	autoloot	corpse of a keese	10475429759
+1797928739	coin	DaBotTwo	49	30566	hyrule.are	+92	loot	headsman	corpse of a keese	10475429851
+1797928739	cmd	DaBotTwo	49	30566	hyrule.are	fighting	81	1	fight	headsman		You raise your weapon high over a keese... // Your headsman's blow === OBLITERATES === a keese! // A keese is DEAD!!	-	+
+1797928743	cmd	DaBotTwo	49	30567	hyrule.are	standing	84	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way	-	+
+1797928743	cmd	DaBotTwo	49	30567	hyrule.are	standing	84	0	-	east		The door is closed.	-	-
+1797928743	cmd	DaBotTwo	49	30567	hyrule.are	standing	84	0	-	east		The door is closed.	-	-
+1797928744	cmd	DaBotTwo	49	30567	hyrule.are	fighting	67	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
