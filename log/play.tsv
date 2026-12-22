@@ -45413,3 +45413,21 @@
 1797957690	cmd	DaBotTwo	50	30583	hyrule.are	standing	100	58	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
 1797957693	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	bow	You stop using a short bow.	-	-
 1797957694	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797957694	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wear	upgrade	You wield Duskreaver of Devota. // You feel quite confident with Duskreaver of Devota.	-	-
+1797957694	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797957694	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797957695	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	practice		aid                 94%  armor               94%  bless               94%   // blindness           94%  water burst         94%  call lightning      94%   // calm                94%  cancellation        94%  cause critical      94%  	-	+
+1797957695	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	kill	darknut	Your slash MASSACRES a blue darknut! // Your slash ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797957697	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	6	-	aquest	ga no	You safely collect 156 quest points.	-	-
+1797957698	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	kill	darknut	You do the best you can!	-	-
+1797957698	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797957699	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797957699	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [50 Human   W/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1797957702	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2404/2825 mv=117/1083 align=977 exp=252749 coin=1181097274 bank=34972824393 qp=4760 prac=29 train=76 stash=93/350 remorts=3
+1797957702	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   335 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797957705	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797957706	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	kick		Your kick misses a blue darknut.	-	-
+1797957709	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2404/2825 mv=117/1083 align=977 exp=252749 coin=1181097274 bank=34972824393 qp=4760 prac=29 train=76 stash=93/350 remorts=3
+1797957709	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	5	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   335 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797957709	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797957711	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	group		Alaric's group: // [57 Monk ] Alaric           1494/1494 hp 2404/2825 mana  117/1083 mv 252749 xp	-	-
