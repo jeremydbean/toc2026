@@ -52430,3 +52430,48 @@
 1797983454	coin	DaBotTwo	37	30507	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	13189723139
 1797983454	coin	DaBotTwo	37	30507	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	13189723217
 1797983455	cmd	DaBotTwo	37	30507	hyrule.are	standing	42	0	-	sleep		You go to sleep.	-	-
+1797983466	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797983467	cmd	DaBotTwo	37	30511	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces	-	+
+1797983469	cmd	DaBotTwo	37	30515	hyrule.are	standing	100	0	-	north		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
+1797983470	cmd	DaBotTwo	37	30516	hyrule.are	standing	100	0	-	east		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1797983471	cmd	DaBotTwo	37	30516	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1797983471	cmd	DaBotTwo	37	30516	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1797983471	cmd	DaBotTwo	37	30521	hyrule.are	standing	100	0	-	north		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1797983472	cmd	DaBotTwo	37	30521	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe parries your attack. // Your slash MASSACRES a blue wizzrobe! // Your slash *** DEMOLISHES *** a blue wizzrobe!	-	-
+1797983475	cmd	DaBotTwo	37	30521	hyrule.are	fighting	98	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797983475	got	DaBotTwo	37	30521	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797983475	coin	DaBotTwo	37	30521	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	13189726917
+1797983475	coin	DaBotTwo	37	30521	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	13189726924
+1797983475	coin	DaBotTwo	37	30521	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	13190866924
+1797983475	coin	DaBotTwo	37	30521	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	13190867002
+1797983482	cmd	DaBotTwo	37	30521	hyrule.are	standing	98	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797983482	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	down		Level 6: Magical Rod Cellar //   A ladder drops from beneath the loose block into a cramped basement of dark // brick. Brick ledges step across a floor that hums with a faint, prickling	-	+
+1797983482	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	push	block	I see no block here.	-	-
+1797983483	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	down		Alas, you cannot go that way.	-	-
+1797983483	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	push	block	I see no block here.	-	-
+1797983483	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	down		Alas, you cannot go that way.	-	-
+1797983483	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	push	block	I see no block here.	-	-
+1797983484	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	down		Alas, you cannot go that way.	-	-
+1797983484	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	push	block	I see no block here.	-	-
+1797983484	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	down		Alas, you cannot go that way.	-	-
+1797983484	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	push	block	I see no block here.	-	-
+1797983485	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	down		Alas, you cannot go that way.	-	-
+1797983485	got	DaBotTwo	37	30525	hyrule.are	30245	a small wand	wand	38	0	get	the floor
+1797983485	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	get	wand	You get a small wand.	-	-
+1797983485	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1797983485	cmd	DaBotTwo	37	30525	hyrule.are	standing	98	0	-	wear	all	You must be level 38 to use a small wand.	-	-
+1797983486	cmd	DaBotTwo	37	30521	hyrule.are	standing	98	0	-	up		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1797983486	cmd	DaBotTwo	37	30521	hyrule.are	standing	98	0	-	unlock	south	It's not closed.	-	-
+1797983486	cmd	DaBotTwo	37	30521	hyrule.are	standing	98	0	-	open	south	It's already open.	-	-
+1797983486	cmd	DaBotTwo	37	30516	hyrule.are	standing	98	0	-	south		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1797983487	cmd	DaBotTwo	37	30516	hyrule.are	standing	98	0	-	kill	like	Your slash MANGLES a like like! // A like like parries your attack. // A like like dodges your attack.	-	+
+1797983490	cmd	DaBotTwo	37	30516	hyrule.are	fighting	99	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates a like like!	-	-
+1797983495	cmd	DaBotTwo	37	30516	hyrule.are	fighting	100	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983496	cmd	DaBotTwo	37	30516	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a like like.	-	-
+1797983498	cmd	DaBotTwo	37	30516	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a like like.	-	-
+1797983501	cmd	DaBotTwo	37	30516	hyrule.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a like like!	-	-
+1797983507	cmd	DaBotTwo	37	30516	hyrule.are	fighting	96	0	fight	kick		Your kick hits a like like.	-	-
+1797983510	cmd	DaBotTwo	37	30516	hyrule.are	fighting	96	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983511	cmd	DaBotTwo	37	30516	hyrule.are	fighting	96	0	fight	kick		Your kick wounds a like like.	-	-
+1797983514	cmd	DaBotTwo	37	30516	hyrule.are	fighting	97	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates a like like!	-	-
+1797983520	cmd	DaBotTwo	37	30516	hyrule.are	fighting	92	0	fight	kick		Your kick wounds a like like.	-	-
