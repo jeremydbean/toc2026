@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.13"
+AP.VERSION = "2026-12-21.14"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4773,6 +4773,11 @@ function AP:hyrule_kit_step(now)
     self:send("wake")
     self:send("advance " .. who .. " 70")
     self:send("remove all")
+    -- `drop all` caps at 20 items per command (src/act_obj.c), so alternate drop/purge 3x to clear up to 60 items.
+    self:send("drop all")
+    self:send("purge")
+    self:send("drop all")
+    self:send("purge")
     self:send("drop all")
     self:send("purge")
     self.hy_purged_combo = true
