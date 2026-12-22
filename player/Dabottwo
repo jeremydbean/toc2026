@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797975365
+LogO 1797975380
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 6
+Levl 11
 Tru  70
-Plyd 374107
+Plyd 374122
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 12 15 6
 MeleeRatio 1515 15
 Scro 22
-Room 30414
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  21 90 220 220 136 140
-NewGold 5014
+HMV  20 146 100 340 100 180
+NewGold 5000
 NewPlat 13081
 NewCopp 4151
 NewSilv 1802
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797975365
+LastOut  1797975380
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,7 +241,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  13632
+Exp  22000
 Act  65788
 Comm 24576
 Mounted 0
@@ -270,16 +270,14 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 12
-Trai 5
+Prac 21
+Trai 11
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -967
-Hit   1
-Dam   4
-ACs 76 76 76 76
-Attr 20 16 16 16 18 8
+ACs 100 100 100 100
+Attr 21 17 17 17 18 8
 AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
@@ -287,98 +285,98 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 84 220 140
-Cond 0 -1 -1
+HMVP 146 340 180
+Cond 0 48 -1
 Alias / who~
-Sk 73 'armor'
-Sk 73 'blindness'
-Sk 73 'burning hands'
-Sk 73 'water burst'
-Sk 73 'call lightning'
-Sk 73 'cancellation'
-Sk 73 'charm person'
-Sk 73 'chill touch'
-Sk 73 'colour spray'
-Sk 73 'control weather'
-Sk 73 'curse'
-Sk 73 'detect evil'
-Sk 73 'detect good'
-Sk 73 'detect hidden'
-Sk 73 'detect invis'
-Sk 73 'detect magic'
-Sk 73 'detect poison'
-Sk 73 'dispel magic'
-Sk 73 'dust devil'
-Sk 73 'energy drain'
-Sk 73 'faerie fire'
-Sk 73 'faerie fog'
-Sk 73 'fireball'
-Sk 73 'fly'
-Sk 73 'gate'
-Sk 73 'giant strength'
-Sk 73 'haste'
-Sk 73 'icicle'
-Sk 73 'identify'
-Sk 73 'infravision'
-Sk 73 'invis'
-Sk 73 'know alignment'
-Sk 73 'lightning bolt'
-Sk 73 'locate object'
-Sk 73 'magic missile'
-Sk 73 'mana convert'
-Sk 73 'pass door'
-Sk 73 'poison'
-Sk 73 'protection evil'
-Sk 73 'refresh'
-Sk 73 'sanctuary'
-Sk 73 'shield'
-Sk 73 'shocking grasp'
-Sk 73 'sleep'
-Sk 73 'slow'
-Sk 73 'stone skin'
-Sk 73 'summon'
-Sk 73 'sunray'
-Sk 73 'teleport'
-Sk 73 'ventriloquate'
-Sk 73 'weaken'
-Sk 73 'axe'
-Sk 73 'dagger'
-Sk 73 'flail'
-Sk 73 'mace'
-Sk 73 'polearm'
-Sk 73 'shield block'
-Sk 73 'spear'
-Sk 73 'sword'
-Sk 73 'whip'
-Sk 73 'archery'
-Sk 73 'disarm'
-Sk 73 'dodge'
-Sk 76 'kick'
-Sk 73 'parry'
-Sk 73 'rescue'
-Sk 73 'second attack'
-Sk 73 'despair'
-Sk 73 'meditation'
-Sk 73 'ride'
-Sk 73 'shove'
-Sk 73 'scrolls'
-Sk 73 'staves'
-Sk 73 'wands'
-Sk 73 'recall'
-Sk 73 'provoke'
-Sk 73 'hamstring'
-Sk 73 'sweeping strike'
-Sk 73 'bulwark'
-Sk 73 'headsman's blow'
-Sk 73 'war cry'
-Sk 73 'throat jab'
-Sk 73 'intimidating roar'
-Sk 73 'last stand'
-Sk 73 'bladestorm'
-Sk 73 'heroism'
-Sk 73 'lure'
-Sk 73 'disguise'
-Sk 73 'smoke cloud'
+Sk 75 'armor'
+Sk 75 'blindness'
+Sk 75 'burning hands'
+Sk 75 'water burst'
+Sk 75 'call lightning'
+Sk 75 'cancellation'
+Sk 75 'charm person'
+Sk 75 'chill touch'
+Sk 75 'colour spray'
+Sk 75 'control weather'
+Sk 75 'curse'
+Sk 75 'detect evil'
+Sk 75 'detect good'
+Sk 75 'detect hidden'
+Sk 75 'detect invis'
+Sk 75 'detect magic'
+Sk 75 'detect poison'
+Sk 75 'dispel magic'
+Sk 75 'dust devil'
+Sk 75 'energy drain'
+Sk 75 'faerie fire'
+Sk 75 'faerie fog'
+Sk 75 'fireball'
+Sk 75 'fly'
+Sk 75 'gate'
+Sk 75 'giant strength'
+Sk 75 'haste'
+Sk 75 'icicle'
+Sk 75 'identify'
+Sk 75 'infravision'
+Sk 75 'invis'
+Sk 75 'know alignment'
+Sk 75 'lightning bolt'
+Sk 75 'locate object'
+Sk 75 'magic missile'
+Sk 75 'mana convert'
+Sk 75 'pass door'
+Sk 75 'poison'
+Sk 75 'protection evil'
+Sk 75 'refresh'
+Sk 75 'sanctuary'
+Sk 75 'shield'
+Sk 75 'shocking grasp'
+Sk 75 'sleep'
+Sk 75 'slow'
+Sk 75 'stone skin'
+Sk 75 'summon'
+Sk 75 'sunray'
+Sk 75 'teleport'
+Sk 75 'ventriloquate'
+Sk 75 'weaken'
+Sk 75 'axe'
+Sk 75 'dagger'
+Sk 75 'flail'
+Sk 75 'mace'
+Sk 75 'polearm'
+Sk 75 'shield block'
+Sk 75 'spear'
+Sk 75 'sword'
+Sk 75 'whip'
+Sk 75 'archery'
+Sk 75 'disarm'
+Sk 75 'dodge'
+Sk 75 'kick'
+Sk 75 'parry'
+Sk 75 'rescue'
+Sk 75 'second attack'
+Sk 75 'despair'
+Sk 75 'meditation'
+Sk 75 'ride'
+Sk 75 'shove'
+Sk 75 'scrolls'
+Sk 75 'staves'
+Sk 75 'wands'
+Sk 75 'recall'
+Sk 75 'provoke'
+Sk 75 'hamstring'
+Sk 75 'sweeping strike'
+Sk 75 'bulwark'
+Sk 75 'headsman's blow'
+Sk 75 'war cry'
+Sk 75 'throat jab'
+Sk 75 'intimidating roar'
+Sk 75 'last stand'
+Sk 75 'bladestorm'
+Sk 75 'heroism'
+Sk 75 'lure'
+Sk 75 'disguise'
+Sk 75 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
@@ -387,121 +385,124 @@ End
 #O
 Vnum 39820
 Nest 0
-Name stout hatchet abyss magic~
-ShD  a Stout hatchet of the Abyss~
-Desc A Stout hatchet of the Abyss lies here.~
+Name superior scourge draga magic~
+ShD  a Superior scourge of Draga~
+Desc A Superior scourge of Draga lies here.~
 ExtF 64
 Wear -1
-Lev  6
-Cost 1224
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  5 1 10 3 4
-Affect -1 6 -1 6 13 0 0
-ExDe stout hatchet abyss magic provenance~ a Stout hatchet of the Abyss, item level 6.
+Val  7 1 22 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 11 -1 1 19 0 0
+ExDe superior scourge draga magic provenance~ a Superior scourge of Draga, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974658000.
+Made in the warden's hall, 2026-12-22; serial 1797975374000.
 ~
 End
 
 #O
 Vnum 39820
 Nest 0
-Name hatchet valhalla magic~
-ShD  a hatchet of Valhalla~
-Desc A hatchet of Valhalla lies here.~
+Name war axe hawk magic~
+ShD  a war axe of the Hawk~
+Desc A war axe of the Hawk lies here.~
 ExtF 64
-Wear 16
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  5 1 8 3 0
+Val  5 1 22 3 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 1 19 0 0
-Affect -1 6 -1 1 18 0 0
-ExDe hatchet valhalla magic provenance~ a hatchet of Valhalla, item level 6.
+Affect -1 11 -1 1 18 0 0
+Affect -1 11 -1 1 2 0 0
+ExDe war axe hawk magic provenance~ a war axe of the Hawk, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974658001.
+Made in the warden's hall, 2026-12-22; serial 1797975374001.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name kite shield magic~
-ShD  a kite shield~
-Desc A kite shield lies here.~
+Name grim kite shield oak magic~
+ShD  a Grim kite shield of the Oak~
+Desc A Grim kite shield of the Oak lies here.~
 ExtF 64
-Wear 11
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-ExDe kite shield magic provenance~ a kite shield, item level 6.
+Affect -1 11 -1 1 19 0 0
+Affect -1 11 -1 5 13 0 0
+ExDe grim kite shield oak magic provenance~ a Grim kite shield of the Oak, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974658002.
+Made in the warden's hall, 2026-12-22; serial 1797975374002.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name helm magic~
-ShD  a helm~
-Desc A helm lies here.~
+Name grim hood magic~
+ShD  a Grim hood~
+Desc A Grim hood lies here.~
 ExtF 64
-Wear 6
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-ExDe helm magic provenance~ a helm, item level 6.
+Affect -1 11 -1 1 19 0 0
+ExDe grim hood magic provenance~ a Grim hood, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974658003.
+Made in the warden's hall, 2026-12-22; serial 1797975374003.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name breastplate valhalla magic~
-ShD  a breastplate of Valhalla~
-Desc A breastplate of Valhalla lies here.~
+Name grim hauberk breas magic~
+ShD  a Grim hauberk of Breas~
+Desc A Grim hauberk of Breas lies here.~
 ExtF 64
-Wear 5
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 1 19 0 0
-ExDe breastplate valhalla magic provenance~ a breastplate of Valhalla, item level 6.
+Affect -1 11 -1 1 19 0 0
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 7 13 0 0
+ExDe grim hauberk breas magic provenance~ a Grim hauberk of Breas, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974659000.
+Made in the warden's hall, 2026-12-22; serial 1797975375000.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name legguards magic~
-ShD  legguards~
-Desc Legguards lie here.~
+Name greaves magic~
+ShD  greaves~
+Desc Greaves lie here.~
 ExtF 64
-Wear 7
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-ExDe legguards magic provenance~ legguards, item level 6.
+ExDe greaves magic provenance~ greaves, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974659001.
+Made in the warden's hall, 2026-12-22; serial 1797975375001.
 ~
 End
 
@@ -512,129 +513,138 @@ Name sandals magic~
 ShD  sandals~
 Desc Sandals lie here.~
 ExtF 64
-Wear 8
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-ExDe sandals magic provenance~ sandals, item level 6.
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sandals magic provenance~ sandals, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974659002.
+Made in the warden's hall, 2026-12-22; serial 1797975375002.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name gauntlets magic~
-ShD  gauntlets~
-Desc Gauntlets lie here.~
+Name stout gauntlets breas magic~
+ShD  Stout gauntlets of Breas~
+Desc Stout gauntlets of Breas lie here.~
 ExtF 64
-Wear 9
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-ExDe gauntlets magic provenance~ gauntlets, item level 6.
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 11 -1 9 13 0 0
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 7 13 0 0
+ExDe stout gauntlets breas magic provenance~ Stout gauntlets of Breas, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974659003.
+Made in the warden's hall, 2026-12-22; serial 1797975375003.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name sleeves magic~
-ShD  sleeves~
-Desc Sleeves lie here.~
+Name stout vambraces oak magic~
+ShD  Stout vambraces of the Oak~
+Desc Stout vambraces of the Oak lie here.~
 ExtF 64
-Wear 10
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sleeves magic provenance~ sleeves, item level 6.
+Affect -1 11 -1 9 13 0 0
+Affect -1 11 -1 4 13 0 0
+ExDe stout vambraces oak magic provenance~ Stout vambraces of the Oak, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974660000.
+Made in the warden's hall, 2026-12-22; serial 1797975376000.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name cape magic~
-ShD  a cape~
-Desc A cape lies here.~
+Name keen mantle bear magic~
+ShD  a Keen mantle of the Bear~
+Desc A Keen mantle of the Bear lies here.~
 ExtF 64
-Wear 12
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-ExDe cape magic provenance~ a cape, item level 6.
+Affect -1 11 -1 1 1 0 0
+Affect -1 11 -1 1 18 0 0
+ExDe keen mantle bear magic provenance~ a Keen mantle of the Bear, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974660001.
+Made in the warden's hall, 2026-12-22; serial 1797975376001.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name sash magic~
-ShD  a sash~
-Desc A sash lies here.~
+Name girdle magic~
+ShD  a girdle~
+Desc A girdle lies here.~
 ExtF 64
-Wear 13
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-ExDe sash magic provenance~ a sash, item level 6.
+Val  1 1 1 1 0
+ExDe girdle magic provenance~ a girdle, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974660002.
+Made in the warden's hall, 2026-12-22; serial 1797975376002.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name cuff magic~
-ShD  a cuff~
-Desc A cuff lies here.~
+Name bracer magic~
+ShD  a bracer~
+Desc A bracer lies here.~
 ExtF 64
-Wear 15
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-ExDe cuff magic provenance~ a cuff, item level 6.
+AffD 'socket' 0 -1 0 0 0 0
+ExDe bracer magic provenance~ a bracer, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974660003.
+Made in the warden's hall, 2026-12-22; serial 1797975376003.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name armband breas magic~
-ShD  an armband of Breas~
-Desc An armband of Breas lies here.~
+Name bracer hawk magic~
+ShD  a bracer of the Hawk~
+Desc A bracer of the Hawk lies here.~
 ExtF 64
-Wear 14
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Affect -1 6 -1 -2 17 0 0
-ExDe armband breas magic provenance~ an armband of Breas, item level 6.
+Affect -1 11 -1 1 18 0 0
+Affect -1 11 -1 1 2 0 0
+ExDe bracer hawk magic provenance~ a bracer of the Hawk, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974661000.
+Made in the warden's hall, 2026-12-22; serial 1797975377000.
 ~
 End
 
@@ -645,223 +655,71 @@ Name signet magic~
 ShD  a signet~
 Desc A signet lies here.~
 ExtF 64
-Wear 2
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe signet magic provenance~ a signet, item level 6.
+Val  3 3 3 3 0
+ExDe signet magic provenance~ a signet, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974661001.
+Made in the warden's hall, 2026-12-22; serial 1797975377001.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name superior band oak magic~
-ShD  a Superior band of the Oak~
-Desc A Superior band of the Oak lies here.~
+Name signet valhalla magic~
+ShD  a signet of Valhalla~
+Desc A signet of Valhalla lies here.~
 ExtF 64
-Wear 1
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 6 13 0 0
-ExDe superior band oak magic provenance~ a Superior band of the Oak, item level 6.
+Affect -1 11 -1 1 19 0 0
+ExDe signet valhalla magic provenance~ a signet of Valhalla, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974661002.
+Made in the warden's hall, 2026-12-22; serial 1797975377002.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name pendant valhalla magic~
-ShD  a pendant of Valhalla~
-Desc A pendant of Valhalla lies here.~
+Name amulet magic~
+ShD  an amulet~
+Desc An amulet lies here.~
 ExtF 64
-Wear 4
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 1 19 0 0
-ExDe pendant valhalla magic provenance~ a pendant of Valhalla, item level 6.
+ExDe amulet magic provenance~ an amulet, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974661003.
+Made in the warden's hall, 2026-12-22; serial 1797975377003.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name warding torc draga magic~
-ShD  a Warding torc of Draga~
-Desc A Warding torc of Draga lies here.~
+Name amulet magic~
+ShD  an amulet~
+Desc An amulet lies here.~
 ExtF 64
-Wear 3
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-Affect -1 6 -1 -2 17 0 0
-Affect -1 6 -1 1 19 0 0
-ExDe warding torc draga magic provenance~ a Warding torc of Draga, item level 6.
+ExDe amulet magic provenance~ an amulet, item level 11.
 Quality: magic; made for a warrior.
-Made in the warden's hall, 2026-12-22; serial 1797974662000.
+Made in the warden's hall, 2026-12-22; serial 1797975378000.
 ~
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  6 bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  6 0 0 0 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30610
-Nest 0
-Wear 17
-Lev  2
-Cost 100000
-Cond 100
-Repd 0
-Spell 1 'cure serious'
-Spell 2 'cure serious'
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-Affect -1 4 -1 -3 13 0 0
-End
-
-#O
-Vnum 30704
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30705
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-Affect -1 8 -1 -1 4 0 0
-End
-
-#O
-Vnum 30653
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30339
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30582
-Nest 0
-Wear -1
-Lev  8
-Cost 3840000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30591
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-Affect -1 8 -1 -1 3 0 0
-End
-
-#O
-Vnum 15
-Nest 0
-ShD  the leg of Aquamentus~
-Desc The sliced-off leg of Aquamentus is lying here.~
-Wear -1
-Time 6
-Cost 0
-Cond 25
-Repd 0
-Val  20 0 0 1 0
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
 End
 
 #STASH
