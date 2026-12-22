@@ -30848,3 +30848,31 @@
 1797901984	cmd	DaBotTwo	24	30459	hyrule.are	standing	96	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
 1797901984	cmd	DaBotTwo	24	30459	hyrule.are	standing	96	0	-	west		Alas, you cannot go that way.	-	-
 1797901984	cmd	DaBotTwo	24	30461	hyrule.are	standing	96	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1797901985	cmd	DaBotTwo	24	30461	hyrule.are	standing	96	0	-	kill	zol	A zol parries your attack. // Your pound misses a zol.	-	-
+1797901988	cmd	DaBotTwo	24	30461	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a zol.	-	-
+1797901991	cmd	DaBotTwo	24	30461	hyrule.are	fighting	90	0	fight	kick		Your kick grazes a zol.	-	-
+1797901993	cmd	DaBotTwo	24	30461	hyrule.are	fighting	91	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901996	cmd	DaBotTwo	24	30461	hyrule.are	fighting	91	0	fight	kick		Your kick hits a zol.	-	-
+1797901999	cmd	DaBotTwo	24	30461	hyrule.are	fighting	91	0	fight	kick		Your kick scratches a zol.	-	-
+1797902001	skill	DaBotTwo	24	30461	hyrule.are	mace	82	83	success	(violence)
+1797902003	cmd	DaBotTwo	24	30461	hyrule.are	fighting	91	0	fight	kick		Your kick grazes a zol.	-	-
+1797902006	cmd	DaBotTwo	24	30461	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a zol.	-	-
+1797902009	cmd	DaBotTwo	24	30461	hyrule.are	fighting	86	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902012	cmd	DaBotTwo	24	30461	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a zol.	-	-
+1797902015	cmd	DaBotTwo	24	30461	hyrule.are	fighting	86	0	fight	kick		Your kick grazes a zol.	-	-
+1797902018	cmd	DaBotTwo	24	30461	hyrule.are	fighting	81	0	fight	kick		Your kick scratches a zol.	-	-
+1797902021	cmd	DaBotTwo	24	30461	hyrule.are	fighting	81	0	fight	kick		Your kick scratches a zol.	-	-
+1797902024	cmd	DaBotTwo	24	30461	hyrule.are	fighting	81	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902027	cmd	DaBotTwo	24	30461	hyrule.are	fighting	75	0	fight	kick		Your kick hits a zol.	-	-
+1797902028	got	DaBotTwo	24	30461	hyrule.are	30603	a recovery heart	potion	20	80000	autoloot	corpse of a zol
+1797902028	coin	DaBotTwo	24	30461	hyrule.are	+2600	loot	autoloot	corpse of a zol	9483119395
+1797902028	coin	DaBotTwo	24	30461	hyrule.are	+115	loot	autoloot	corpse of a zol	9483119510
+1797902028	coin	DaBotTwo	24	30461	hyrule.are	+150000	loot	autoloot	corpse of a zol	9483269510
+1797902028	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	9483269554
+1797902031	cmd	DaBotTwo	24	30461	hyrule.are	standing	75	0	-	kill	zol	Your pound devastates a zol! // A zol dodges your attack. // A zol dodges your attack.	-	-
+1797902033	cmd	DaBotTwo	24	30461	hyrule.are	fighting	75	0	fight	kick		Your kick injures a zol.	-	-
+1797902036	cmd	DaBotTwo	24	30461	hyrule.are	fighting	75	0	fight	kick		Your kick scratches a zol.	-	-
+1797902036	laid	-	0	0	-	1063	herb	40	a clove	13415	hell.are	scatter
+1797902036	laid	-	0	0	-	1064	herb	43	a sprig of hyssop	13461	hell.are	scatter
+1797902039	cmd	DaBotTwo	24	30461	hyrule.are	fighting	73	0	fight	kick		Your kick misses a zol.	-	-
+1797902042	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
