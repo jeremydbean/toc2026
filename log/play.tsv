@@ -37671,3 +37671,29 @@
 1797919490	cmd	DaBotTwo	43	30549	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797919491	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a	-	+
 1797919492	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	kill	goriya	Your slash scratches a blue goriya. // A blue goriya parries your attack.	-	-
+1797919494	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797919497	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash decimates a blue goriya!	-	-
+1797919501	skill	DaBotTwo	43	30554	hyrule.are	dodge	91	92	success	(violence)
+1797919503	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797919503	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick mauls a blue goriya.	-	-
+1797919506	cmd	DaBotTwo	43	30554	hyrule.are	fighting	91	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797919510	cmd	DaBotTwo	43	30554	hyrule.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses a blue goriya.	-	-
+1797919515	skill	DaBotTwo	43	30554	hyrule.are	kick	91	94	mistake	kick
+1797919515	cmd	DaBotTwo	43	30554	hyrule.are	fighting	93	0	fight	kick		Your kick misses a blue goriya. // You learn from your mistakes, and your kick skill improves.	-	-
+1797919518	cmd	DaBotTwo	43	30554	hyrule.are	fighting	95	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797919519	cmd	DaBotTwo	43	30554	hyrule.are	fighting	95	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797919522	cmd	DaBotTwo	43	30554	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates a blue goriya!	-	-
+1797919528	cmd	DaBotTwo	43	30554	hyrule.are	fighting	96	0	fight	kick		Your kick injures a blue goriya.	-	-
+1797919531	cmd	DaBotTwo	43	30554	hyrule.are	fighting	84	0	fight	kick		Your kick wounds a blue goriya.	-	-
+1797919534	coin	DaBotTwo	43	30554	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	10104413425
+1797919534	coin	DaBotTwo	43	30554	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	10104413634
+1797919534	coin	DaBotTwo	43	30554	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	10104543634
+1797919534	coin	DaBotTwo	43	30554	hyrule.are	+88	loot	headsman	corpse of a blue goriya	10104543722
+1797919534	cmd	DaBotTwo	43	30554	hyrule.are	fighting	84	1	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow <<< ERADICATES >>> a blue goriya! // A blue goriya is DEAD!!	-	+
+1797919538	cmd	DaBotTwo	43	30554	hyrule.are	standing	84	0	-	kill	goriya	Your slash ^^^ DESTROYS ^^^ a red goriya! // A red goriya dodges your attack.	-	-
+1797919541	cmd	DaBotTwo	43	30554	hyrule.are	fighting	86	0	fight	kill	goriya	You do the best you can!	-	-
+1797919541	cmd	DaBotTwo	43	30554	hyrule.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // A red goriya dodges your attack.	-	-
+1797919544	laid	-	0	0	-	1397	herb	37	a sprig of catnip	18209	gelidia.are	scatter
+1797919544	laid	-	0	0	-	1398	herb	46	a juniper berry	18208	gelidia.are	scatter
+1797919547	cmd	DaBotTwo	43	30554	hyrule.are	fighting	84	0	fight	hamstring		A red goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797919547	cmd	DaBotTwo	43	30554	hyrule.are	fighting	84	0	fight	headsman		A red goriya is not weak enough yet for the headsman's blow.	-	-
