@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797981586
+LogO 1797981640
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 380328
+Plyd 380382
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 377 9 30
 MeleeRatio 2258 9
 Scro 22
-Room 30497
+Room 30479
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  344 503 1095 1128 25 340
-NewGold 653
+HMV  349 503 855 1128 20 340
+NewGold 740
 NewPlat 13134
-NewCopp 1973
-NewSilv 733
+NewCopp 2235
+NewSilv 822
 BankCP 0
 IntTime 1797907258
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4649
+AchKills 4650
 AchQuests 0
 AchDeaths 20
 AchExplore 255
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797981586
+LastOut  1797981640
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,8 +241,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  62095
+Exp  62099
 Act  65788
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -279,9 +280,9 @@ Save  -6
 Alig  -960
 Hit   15
 Dam   23
-ACs 47 47 47 47
+ACs -33 -33 -33 -33
 Attr 21 18 18 18 18 8
-AMod 2 0 0 2 4 0
+AMod 5 0 0 5 4 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -320,7 +321,7 @@ Sk 85 'giant strength'
 Sk 95 'haste'
 Sk 85 'icicle'
 Sk 85 'identify'
-Sk 85 'infravision'
+Sk 86 'infravision'
 Sk 85 'invis'
 Sk 85 'know alignment'
 Sk 85 'lightning bolt'
@@ -385,6 +386,13 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+AffD 'armor'  31  23 -20  17          0          0
+AffD 'infravision'  31  61   0   0        512          0
+AffD 'sanctuary'  31   5   0   0        128          0
+AffD 'haste'  30   9   3   2    2097152          0
+AffD 'giant strength'  31  30   3   1          0          0
+AffD 'stone skin'  31  30 -40  17          0          0
+AffD 'shield'  30  38 -20  17          0          0
 End
 
 #O
@@ -924,16 +932,6 @@ Repd 0
 End
 
 #O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 30695
 Nest 0
 ShD  three bombs~
@@ -944,6 +942,17 @@ Cost 200000
 Cond 100
 Repd 0
 Val  3 0 0 0 0
+End
+
+#O
+Vnum 30413
+Nest 0
+Wear -1
+Lev  30
+Cost 145800000
+Cond 100
+Repd 0
+Affect -1 30 -1 -1 20 0 0
 End
 
 #STASH
