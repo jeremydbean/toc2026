@@ -58203,3 +58203,41 @@
 1797899763	cmd	Alaric	57	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
 1797899763	cmd	DaBotTwo	17	30449	hyrule.are	fighting	42	0	fight	kick		Your kick scratches Manhandla.	-	-
 1797899765	cmd	Alaric	57	15004	campus.are	standing	100	0	-	exits		Obvious exits: // North - University Avenue // East  - Campus Crescent	-	+
+1797899766	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	kick		Your kick misses Manhandla.	-	-
+1797899766	cmd	Alaric	57	15004	campus.are	standing	100	0	-	look	i cor	Corpse of DaBotTwo contains: //      a Keen kite shield //      a helm of Valhalla	-	+
+1797899768	skill	DaBotTwo	17	30449	hyrule.are	sword	80	81	success	(violence)
+1797899769	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899771	cmd	Alaric	57	15004	campus.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [17 Human   W/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1797899772	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	kick		Your kick misses Manhandla.	-	-
+1797899775	cmd	DaBotTwo	17	30449	hyrule.are	fighting	24	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899775	cmd	Alaric	57	15004	campus.are	standing	100	0	-	look		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1797899778	cmd	Alaric	57	15005	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899778	cmd	DaBotTwo	17	30449	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797899779	cmd	Alaric	57	15005	campus.are	standing	100	0	-	scan		the froshie                        -to the North. // the froshie                        -to the North. // Security                           -to the North.	-	+
+1797899780	cmd	Alaric	57	15005	campus.are	standing	100	0	-	exits		Obvious exits: // North - Corry-Mack Hall // East  - Campus Crescent	-	+
+1797899780	cmd	DaBotTwo	17	30449	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797899782	cmd	Alaric	57	15006	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899782	cmd	Alaric	57	15006	campus.are	standing	100	0	-	exits		Obvious exits: // North - Campus Pub Stairwell // East  - Division Road	-	+
+1797899782	cmd	DaBotTwo	17	30449	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797899784	achieved	DaBotTwo	17	30444	hyrule.are	close-call-flee	10	1325	flee
+1797899784	cmd	DaBotTwo	17	30444	hyrule.are	fighting	0	1	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1797899785	cmd	Alaric	57	15065	campus.are	standing	100	0	-	north		Campus Pub Stairwell //   This stairwell leads up to the ever popular (and ever-loud) Campus // Pub.  There are also exits to the north and south leading to the	-	+
+1797899785	cmd	Alaric	57	15065	campus.are	standing	100	0	-	exits		Obvious exits: // North - Closed door // South - Campus Crescent	-	+
+1797899785	cmd	DaBotTwo	17	30444	hyrule.are	standing	0	0	-	sleep		You go to sleep.	-	-
+1797899787	cmd	Alaric	57	15006	campus.are	standing	100	0	-	south		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899788	cmd	Alaric	57	15007	campus.are	standing	100	0	-	east		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.  A nice cobblestone road leads off to the west.	-	+
+1797899789	cmd	Alaric	57	15007	campus.are	standing	100	0	-	exits		Obvious exits: // North - Division Road // South - Division Road	-	+
+1797899789	cmd	Alaric	57	15019	campus.are	standing	100	0	-	south		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.	-	+
+1797899790	cmd	Alaric	57	15019	campus.are	standing	100	0	-	exits		Obvious exits: // North - Division Road // South - Division Road	-	-
+1797899791	cmd	Alaric	57	15020	campus.are	standing	100	0	-	south		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.	-	+
+1797899791	cmd	Alaric	57	15020	campus.are	standing	100	0	-	exits		Obvious exits: // North - Division Road // South - Division Road	-	-
+1797899792	cmd	Alaric	57	15021	campus.are	standing	100	0	-	south		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north. A dormitory sits to the east.  Strange that it's so far from	-	+
+1797899792	cmd	Alaric	57	15021	campus.are	standing	100	0	-	exits		Obvious exits: // North - Division Road // East  - Wally World Reception Area	-	-
+1797899792	laid	-	0	0	-	1354	component	58	some pixie dust	16064	pirate.are	scatter
+1797899793	cmd	Alaric	57	15042	campus.are	standing	100	0	-	east		Wally World Reception Area //   This is the entrance to the fabulous Wally World, located soulfully on // East Campus, miles away from everything else.  There are three exits from	-	+
+1797899793	cmd	Alaric	57	15042	campus.are	standing	100	0	-	exits		Obvious exits: // North - Reception Desk // East  - Lobby	-	+
+1797899795	cmd	Alaric	57	15021	campus.are	standing	100	0	-	west		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north. A dormitory sits to the east.  Strange that it's so far from	-	+
+1797899795	cmd	Alaric	57	15020	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.	-	+
+1797899796	cmd	Alaric	57	15019	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.	-	+
+1797899796	cmd	Alaric	57	15007	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.  A nice cobblestone road leads off to the west.	-	+
+1797899797	cmd	Alaric	57	15018	campus.are	standing	100	0	-	north		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // north and south.  A building is off to the west.	-	+
