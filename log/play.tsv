@@ -35688,3 +35688,32 @@
 1797913919	cmd	DaBotTwo	31	30497	hyrule.are	fighting	99	0	fight	cast	'icicle' darknut	Your icicle === OBLITERATES === a blue darknut!	-	-
 1797913922	cmd	DaBotTwo	31	30497	hyrule.are	fighting	96	0	fight	cast	'icicle' darknut	Your icicle *** DEVASTATES *** a blue darknut!	-	-
 1797913924	cmd	DaBotTwo	31	30497	hyrule.are	fighting	97	0	fight	cast	'icicle' darknut	You lost your concentration.	-	-
+1797913927	cmd	DaBotTwo	31	30497	hyrule.are	fighting	98	0	fight	cast	'icicle'	Your icicle scratches a blue darknut.	-	-
+1797913928	got	DaBotTwo	31	30497	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a blue darknut
+1797913928	coin	DaBotTwo	31	30497	hyrule.are	+50000	loot	autoloot	corpse of a blue darknut	9935204621
+1797913928	coin	DaBotTwo	31	30497	hyrule.are	+8900	loot	autoloot	corpse of a blue darknut	9935213521
+1797913928	coin	DaBotTwo	31	30497	hyrule.are	+196	loot	autoloot	corpse of a blue darknut	9935213717
+1797913928	coin	DaBotTwo	31	30497	hyrule.are	+870000	loot	autoloot	corpse of a blue darknut	9936083717
+1797913928	coin	DaBotTwo	31	30497	hyrule.are	+66	loot	(violence)	corpse of a blue darknut	9936083783
+1797913930	cmd	DaBotTwo	31	30497	hyrule.are	standing	99	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797913930	cmd	DaBotTwo	31	30497	hyrule.are	standing	99	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797913930	cmd	DaBotTwo	31	30497	hyrule.are	standing	99	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797913931	cmd	DaBotTwo	31	30497	hyrule.are	standing	99	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797913931	cmd	DaBotTwo	31	30497	hyrule.are	standing	99	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797913931	cmd	DaBotTwo	31	30497	hyrule.are	standing	99	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797913931	laid	-	0	0	-	1030	herb	42	a marjoram plant	25157	underdrk.are	scatter
+1797913931	item	DaBotTwo	31	30497	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797913931	cmd	DaBotTwo	31	30497	hyrule.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797913932	cmd	DaBotTwo	31	30497	hyrule.are	standing	100	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797913932	cmd	DaBotTwo	31	30497	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797913932	cmd	DaBotTwo	31	30499	hyrule.are	standing	100	0	-	down		Level 5: Whistling Brick Cellar //   Dry air whistles faintly through this narrow brick basement, a thin note // like wind across a reed, from somewhere beneath the scraped block above.	-	+
+1797913933	got	DaBotTwo	31	30499	hyrule.are	30413	the Recorder	armor	30	145800000	get	the floor
+1797913933	cmd	DaBotTwo	31	30499	hyrule.are	standing	100	0	-	get	recorder	You get the Recorder.	-	-
+1797913933	cmd	DaBotTwo	31	30499	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797913933	cmd	DaBotTwo	31	30499	hyrule.are	standing	100	0	-	wear	all		-	-
+1797913934	cmd	DaBotTwo	31	30497	hyrule.are	standing	100	0	-	up		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1797913935	cmd	DaBotTwo	31	30497	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797913936	cmd	DaBotTwo	31	30497	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797913936	cmd	DaBotTwo	31	30498	hyrule.are	standing	100	0	-	east		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1797913936	cmd	DaBotTwo	31	30478	hyrule.are	standing	100	0	-	up		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1797913938	cmd	DaBotTwo	31	30479	hyrule.are	standing	100	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
