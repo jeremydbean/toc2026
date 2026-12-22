@@ -40852,3 +40852,13 @@
 1797936328	cmd	DaBotTwo	50	30574	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797936329	cmd	DaBotTwo	50	30570	hyrule.are	fighting	12	0	fight	flee		Level 8: Stair Beneath the Lion //   A steep stone stair opens in one corner of this chamber, leading down into // a passage that runs far to the east beneath the dungeon. A great stone	-	+
 1797936330	cmd	DaBotTwo	50	30570	hyrule.are	standing	12	0	-	sleep		You go to sleep.	-	-
+1797936936	cmd	DaBotTwo	50	30570	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797936937	cmd	DaBotTwo	50	30574	hyrule.are	standing	100	0	-	north		Level 8: Hall of Four Gouges //   Four deep troughs are gouged into the north wall where four long dragon // necks thrashed against the stone, and the floor below is blackened and	-	+
+1797936938	cmd	DaBotTwo	50	30574	hyrule.are	standing	100	0	-	cast	'sunray' gleeok	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** ashen Gleeok!	-	-
+1797936941	cmd	DaBotTwo	50	30574	hyrule.are	fighting	94	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ ashen Gleeok!	-	-
+1797936944	cmd	DaBotTwo	50	30574	hyrule.are	fighting	94	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun maims ashen Gleeok!	-	-
+1797936947	cmd	DaBotTwo	50	30574	hyrule.are	fighting	89	0	fight	cast	'sunray'	You lost your concentration.	-	-
+1797936953	cmd	DaBotTwo	50	30574	hyrule.are	fighting	71	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun === OBLITERATES === ashen Gleeok!	-	-
+1797936956	cmd	DaBotTwo	50	30574	hyrule.are	fighting	65	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISEMBOWELS ashen Gleeok!	-	-
+1797936959	cmd	DaBotTwo	50	30574	hyrule.are	fighting	61	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISEMBOWELS ashen Gleeok!	-	-
+1797936961	cmd	DaBotTwo	50	30574	hyrule.are	fighting	55	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ ashen Gleeok!	-	-
