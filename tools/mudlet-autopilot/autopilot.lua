@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.12"
+AP.VERSION = "2026-12-21.13"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -816,6 +816,7 @@ function AP:start(mode)
   self:say("on: " .. self.cfg.start_cmd
            .. (self.cfg.climb and " (climb mode: normal -> hard -> nightmare 1..10)" or "")
            .. ", then every floor. AP STOP stops.")
+  self:send("wake")
   if self.cfg.loot then
     -- AUTOLOOT and AUTOGOLD toggle: ask first, and turn on only what is off.
     self:send("autolist")
@@ -2291,8 +2292,9 @@ function AP:line(text)
       self.kill_at = 0
     end
   elseif has(text, "In your dreams, or what?") or has(text, "You can't do that while sleeping")
-      or has(text, "You are asleep") then
+      or has(text, "You are asleep") or has(text, "you're sleeping!") then
     self.sleeping = true
+    self.slept_at = self.slept_at or self:now()
   elseif has(text, "You wake and stand up") or has(text, "You stand up") then
     self.sleeping = false
   elseif has(text, "You go to sleep") then
@@ -4645,6 +4647,7 @@ function AP:start_hyrule(rest)
     self.hy_kit_stage = nil
     self.hy_d_start = self:now()
     self.hy_d_min_hp = self:hp_pct()
+    self:send("wake")
     self:send("load obj 30695")
     self:send("load obj 30695")
     self:send("load obj 30543")
@@ -4664,6 +4667,7 @@ function AP:start_hyrule(rest)
   self:say(string.format(
     "Hyrule campaign autopilot ON: starting at %s/%s -> Level %d (%s, target lv %d, %s dungeon gear). AP HYRULE REPORT shows metrics; AP STOP stops.",
     c.cls, c.guild, self.hy_level, d.title, d.target_lv, d.gear_quality))
+  self:send("wake")
   self:send("autolist")
   self:send("score")
   self:wait(1.5)
@@ -4766,6 +4770,7 @@ function AP:hyrule_kit_step(now)
       who, d.target_lv, c.cls, c.guild, d.gear_quality, lv, d.title))
     -- Step up to level 70 briefly so `drop all`, `purge`, and `dungeon loot` are permitted;
     -- clear the entire inventory on Limbo's empty floor so leftover dungeon junk never blocks key pickup.
+    self:send("wake")
     self:send("advance " .. who .. " 70")
     self:send("remove all")
     self:send("drop all")
