@@ -46441,3 +46441,25 @@
 1797967378	cmd	DaBotTwo	49	30564	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797967379	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
 1797967380	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797967383	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your pierce === OBLITERATES === a blue darknut!	-	-
+1797967386	skill	DaBotTwo	49	30567	hyrule.are	parry	96	97	success	(violence)
+1797967389	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797967390	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797967393	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797967396	cmd	DaBotTwo	49	30567	hyrule.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
+1797967402	cmd	DaBotTwo	49	30567	hyrule.are	fighting	88	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797967405	cmd	DaBotTwo	49	30567	hyrule.are	fighting	89	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797967406	cmd	DaBotTwo	49	30567	hyrule.are	fighting	89	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797967412	cmd	DaBotTwo	49	30567	hyrule.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
+1797967418	cmd	DaBotTwo	49	30567	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797967420	got	DaBotTwo	49	30567	hyrule.are	30695	four bombs	treasure	1	0	kick	-
+1797967420	coin	DaBotTwo	49	30567	hyrule.are	+1000000	loot	autoloot	corpse of a blue darknut	12754104554
+1797967420	coin	DaBotTwo	49	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	12774104554
+1797967420	coin	DaBotTwo	49	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	12774109554
+1797967420	coin	DaBotTwo	49	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	12774109655
+1797967420	coin	DaBotTwo	49	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	12775329655
+1797967420	coin	DaBotTwo	49	30567	hyrule.are	+104	loot	kick	corpse of a blue darknut	12775329759
+1797967420	cmd	DaBotTwo	49	30567	hyrule.are	fighting	92	1	fight	kick		Your kick DISMEMBERS a blue darknut! // A blue darknut is DEAD!! // You receive 269 experience points.	-	+
+1797967423	cmd	DaBotTwo	49	30567	hyrule.are	standing	92	0	-	headsman		Headsman's blow on whom?	-	-
+1797967424	cmd	DaBotTwo	49	30567	hyrule.are	standing	92	0	-	kill	darknut	Your pierce hits a blue darknut. // Your pierce DISEMBOWELS a blue darknut!	-	-
+1797967426	cmd	DaBotTwo	49	30567	hyrule.are	fighting	81	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
