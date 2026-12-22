@@ -48667,3 +48667,33 @@
 1797974980	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1797974980	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
 1797974980	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
+1797974981	got	DaBotTwo	6	30417	hyrule.are	30222	a short bow	weapon	6	25000000	get	the floor
+1797974981	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	short	You get a short bow.	-	-
+1797974981	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797974981	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	wear	all		-	-
+1797974982	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	up		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1797974984	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797974984	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797974984	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	east		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1797974985	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	south	You lack the key: it takes a small key to unlock it.	-	-
+1797974985	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	south	It's locked.	-	-
+1797974985	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	south		The door is closed.	-	-
+1797974985	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	load	-
+1797974985	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1797974986	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	south	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797974986	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	south	Ok.	-	-
+1797974986	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	south		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
+1797974987	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	south		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
+1797974988	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1797974988	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	It's locked.	-	-
+1797974989	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	east		The door is closed.	-	-
+1797974989	got	DaBotTwo	6	30409	hyrule.are	30227	a small key	key	1	0	load	-
+1797974989	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1797974989	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797974990	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797974990	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1797974991	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	kill	goriya	Your slash misses a red goriya. // Your slash grazes a red goriya.	-	-
+1797974993	cmd	DaBotTwo	6	30410	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797974996	cmd	DaBotTwo	6	30410	hyrule.are	fighting	98	0	fight	kick		Your kick misses a red goriya.	-	-
+1797974999	cmd	DaBotTwo	6	30410	hyrule.are	fighting	98	0	fight	kick		Your kick misses a red goriya.	-	-
+1797975002	cmd	DaBotTwo	6	30410	hyrule.are	fighting	98	0	fight	kick		Your kick misses a red goriya.	-	-
