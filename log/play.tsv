@@ -31660,3 +31660,30 @@
 1797902815	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1797902816	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
 1797902817	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1797902819	cmd	DaBotTwo	30	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1797902820	cmd	DaBotTwo	30	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1797902821	cmd	DaBotTwo	30	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1797902822	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		The Withered Thicket //   Open grassland is broken here by clusters of dry, scrubby bushes. One bush // stands alone, its branches brittle and dead, and it looks as if a single	-	+
+1797902823	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
+1797902824	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
+1797902825	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
+1797902827	cmd	DaBotTwo	30	30292	hyrule.are	standing	100	0	-	east		Lake Hylia, North Cliffs //   Brown cliffs rise from the northern edge of Lake Hylia, and the blue water // glints below. The rock is dented by paired springing marks, and one part of	-	+
+1797902829	cmd	DaBotTwo	30	30308	hyrule.are	standing	100	0	-	north		Lone Armos Ridge //   A single weathered stone soldier stands guard on this narrow ridge, its // carved face worn smooth by the wind and its spear chipped at the point.	-	+
+1797902830	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797902831	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797902833	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797902834	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797902835	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1797902836	anomaly	DaBotTwo	30	30323	hyrule.are	experience jump	11264 experience in one tick, 2000 a level
+1797902837	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1797902839	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1797902840	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797902840	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Ravenedge, a whip. // You wield a short bow. // You are skilled with a short bow.	-	-
+1797902840	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	9484529033
+1797902840	coin	DaBotTwo	30	30477	hyrule.are	+250000	loot	autoloot	corpse of a pols voice	9484779033
+1797902840	coin	DaBotTwo	30	30477	hyrule.are	+1000	loot	autoloot	corpse of a pols voice	9484780033
+1797902840	coin	DaBotTwo	30	30477	hyrule.are	+40	loot	autoloot	corpse of a pols voice	9484780073
+1797902840	coin	DaBotTwo	30	30477	hyrule.are	+250000	loot	autoloot	corpse of a pols voice	9485030073
+1797902840	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	9485030135
+1797902840	achieved	DaBotTwo	30	30477	hyrule.are	hyrule-pols-arrow	15	1427	shoot
+1797902840	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
