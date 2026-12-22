@@ -35717,3 +35717,40 @@
 1797913936	cmd	DaBotTwo	31	30498	hyrule.are	standing	100	0	-	east		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
 1797913936	cmd	DaBotTwo	31	30478	hyrule.are	standing	100	0	-	up		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
 1797913938	cmd	DaBotTwo	31	30479	hyrule.are	standing	100	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
+1797913939	cmd	DaBotTwo	31	30479	hyrule.are	standing	100	0	-	cast	'icicle' gibdo	Your icicle hits a gibdo.	-	-
+1797913941	cmd	DaBotTwo	31	30479	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a gibdo!	-	-
+1797913944	cmd	DaBotTwo	31	30479	hyrule.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797913947	cmd	DaBotTwo	31	30479	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle MASSACRES a gibdo!	-	-
+1797913950	cmd	DaBotTwo	31	30479	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a gibdo!	-	-
+1797913952	coin	DaBotTwo	31	30479	hyrule.are	+1200	loot	autoloot	corpse of a gibdo	9936084983
+1797913952	coin	DaBotTwo	31	30479	hyrule.are	+81	loot	autoloot	corpse of a gibdo	9936085064
+1797913952	coin	DaBotTwo	31	30479	hyrule.are	+560000	loot	autoloot	corpse of a gibdo	9936645064
+1797913952	coin	DaBotTwo	31	30479	hyrule.are	+62	loot	(violence)	corpse of a gibdo	9936645126
+1797913954	cmd	DaBotTwo	31	30482	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1797913954	cmd	DaBotTwo	31	30482	hyrule.are	standing	100	0	-	cast	'icicle' zol	Your icicle DISEMBOWELS a zol!	-	-
+1797913957	cmd	DaBotTwo	31	30482	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a zol!	-	-
+1797913960	cmd	DaBotTwo	31	30482	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a zol!	-	-
+1797913963	got	DaBotTwo	31	30482	hyrule.are	30695	four bombs	treasure	1	0	cast	-
+1797913963	coin	DaBotTwo	31	30482	hyrule.are	+50000	loot	autoloot	corpse of a zol	9936695126
+1797913963	coin	DaBotTwo	31	30482	hyrule.are	+8800	loot	autoloot	corpse of a zol	9936703926
+1797913963	coin	DaBotTwo	31	30482	hyrule.are	+81	loot	autoloot	corpse of a zol	9936704007
+1797913963	coin	DaBotTwo	31	30482	hyrule.are	+390000	loot	autoloot	corpse of a zol	9937094007
+1797913963	coin	DaBotTwo	31	30482	hyrule.are	+58	loot	cast	corpse of a zol	9937094065
+1797913963	cmd	DaBotTwo	31	30482	hyrule.are	fighting	100	1	fight	cast	'icicle'	Your icicle === OBLITERATES === a zol! // A zol is DEAD!! // You receive 113 experience points.	-	+
+1797913966	got	DaBotTwo	31	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797913966	got	DaBotTwo	31	30482	hyrule.are	14	the arm of a zol	food	0	0	get	the floor
+1797913966	cmd	DaBotTwo	31	30482	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the arm of a zol.	-	-
+1797913966	cmd	DaBotTwo	31	30483	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1797913966	cmd	DaBotTwo	31	30484	hyrule.are	standing	100	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1797913967	cmd	DaBotTwo	31	30484	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797913968	cmd	DaBotTwo	31	30486	hyrule.are	standing	100	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1797913969	cmd	DaBotTwo	31	30488	hyrule.are	standing	100	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797913970	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1797913971	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797913972	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1797913972	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1797913973	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	cast	'icicle' gibdo	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1797913975	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle wounds a gibdo.	-	-
+1797913978	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797913981	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle injures a gibdo.	-	-
+1797913985	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle MANGLES a gibdo!	-	-
