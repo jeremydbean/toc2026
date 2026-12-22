@@ -35973,3 +35973,29 @@
 1797914050	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30413	You create the Recorder.	-	-
 1797914050	got	DaBotTwo	37	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
 1797914050	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30695	You create four bombs.	-	-
+1797914051	got	DaBotTwo	37	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1797914051	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1797914051	got	DaBotTwo	37	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1797914051	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1797914051	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1797914051	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797914052	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1797914055	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1797914055	anomaly	DaBotTwo	37	2	limbo_xmas.are	experience jump	11280 experience in one tick, 2000 a level
+1797914055	laid	-	0	0	-	1089	herb	51	a piece of kelp	1409	htower.are	scatter
+1797914055	laid	-	0	0	-	1090	herb	41	a sprig of mistletoe	1402	htower.are	scatter
+1797914058	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797914058	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797914058	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		aid                 88%  armor               88%  bless               88%   // blindness           88%  water burst         88%  call lightning      88%   // calm                88%  cancellation        88%  cause critical      88%  	-	+
+1797914059	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1797914059	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Stormcoil, a signet	-	+
+1797914059	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797914059	cmd	DaBotTwo	37	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797914060	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1797914060	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797914060	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797914060	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797914060	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797914061	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797914061	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797914063	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
