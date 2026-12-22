@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797914297
+LogO 1797914364
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 313039
+Plyd 313106
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,8 +70,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 26 4 37
-MeleeRatio 1993 4
+SkillDamage 28 5 37
+MeleeRatio 1849 5
 Scro 22
 Room 30511
 Dungeon 0 0 20808 491 577
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  243 538 1124 1329 159 388
-NewGold 150
+HMV  224 538 1157 1329 158 388
+NewGold 65
 NewPlat 9981
-NewCopp 352
-NewSilv 146
+NewCopp 37
+NewSilv 87
 BankCP 0
 IntTime 1797907258
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4362
+AchKills 4363
 AchQuests 0
 AchDeaths 9
 AchExplore 63
@@ -217,7 +217,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 30307 30309 31110 31112-31115 31120 31133-31134 31140-31141 31153 31184 31194 31202 31215 32010 32021 32063 32084 32105 32121 32154 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 30307 30309 31000-31004 31010-31012 31024 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31115 31120 31132-31135 31140-31141 31153 31184 31194 31202 31204 31215 32000 32010 32021 32063 32084 32105 32121 32154 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797914297
+LastOut  1797914364
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -229,9 +229,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  74864
+Exp  75160
 Act  65788
-AfBy 10486400
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -258,7 +258,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 111
 Trai 37
 Tutorial 1 1075834879
@@ -270,7 +270,7 @@ Hit   14
 Dam   33
 ACs -36 -36 -36 -36
 Attr 21 18 18 18 18 8
-AMod 7 0 0 3 4 2
+AMod 12 0 0 3 4 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -389,16 +389,14 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'plague'  28  38  -5   1    8388608          0
-AffD 'luck'  30   0   2  26          0          0
-AffD 'infravision'  30  55   0   0        512          0
-AffD 'sanctuary'  28   1   0   0        128          0
-AffD 'haste'  30   3   3   2    2097152          0
-AffD 'bless'  30  30  -3  24          0          0
-AffD 'bless'  30  30   3  18          0          0
-AffD 'stone skin'  28  24 -40  17          0          0
-AffD 'shield'  30  32 -20  17          0          0
-AffD 'armor'  30  17 -20  17          0          0
+AffD 'infravision'  30  54   0   0        512          0
+AffD 'sanctuary'  27   0   0   0        128          0
+AffD 'haste'  29   2   3   2    2097152          0
+AffD 'bless'  29  29  -3  24          0          0
+AffD 'bless'  30  29   3  18          0          0
+AffD 'stone skin'  27  23 -40  17          0          0
+AffD 'shield'  30  31 -20  17          0          0
+AffD 'armor'  30  16 -20  17          0          0
 End
 
 #O
@@ -918,7 +916,7 @@ Nest 0
 ShD  the arm of a keese~
 Desc The sliced-off arm of a keese is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
