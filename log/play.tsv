@@ -42411,3 +42411,52 @@
 1797942637	cmd	DaBotTwo	50	30583	hyrule.are	standing	45	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
 1797942638	cmd	DaBotTwo	50	30583	hyrule.are	standing	45	0	-	practice		aid                 94%  armor               94%  bless               94%   // blindness           94%  water burst         94%  call lightning      94%   // calm                94%  cancellation        94%  cause critical      94%  	-	+
 1797942638	cmd	DaBotTwo	50	30583	hyrule.are	standing	45	0	-	sleep		You go to sleep.	-	-
+1797942963	cmd	DaBotTwo	50	30583	hyrule.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797942964	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797942968	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1797942973	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1797942977	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'bless'	You feel righteous.	-	-
+1797942980	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797942983	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797942986	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797942991	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942991	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wield	'short bow'	You stop using Oakbite of Draga. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797942991	coin	DaBotTwo	50	30583	hyrule.are	-10000	spent	shoot	-	11532085180
+1797942991	coin	DaBotTwo	50	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	11548085180
+1797942991	coin	DaBotTwo	50	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	11548116880
+1797942991	coin	DaBotTwo	50	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	11548117073
+1797942991	coin	DaBotTwo	50	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	11549567073
+1797942991	coin	DaBotTwo	50	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	11549567173
+1797942991	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797942994	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942994	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wield	'short bow'	You do not have that item.	-	-
+1797942995	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	shoot	voice	Shoot at whom? They must be here with you.	-	-
+1797942995	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942995	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wield	'short bow'	You do not have that item.	-	-
+1797942995	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	shoot	voice	Shoot at whom? They must be here with you.	-	-
+1797942996	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942996	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wield	'short bow'	You do not have that item.	-	-
+1797942996	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	shoot	voice	Shoot at whom? They must be here with you.	-	-
+1797942996	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942997	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wield	'short bow'	You do not have that item.	-	-
+1797942997	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	shoot	voice	Shoot at whom? They must be here with you.	-	-
+1797942997	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942997	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wield	'short bow'	You do not have that item.	-	-
+1797942998	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	shoot	voice	Shoot at whom? They must be here with you.	-	-
+1797942998	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	weapon	You do not have that item.	-	-
+1797942998	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	1	-	wield	'short bow'	You do not have that item.	-	-
+1797942998	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	shoot	voice	Shoot at whom? They must be here with you.	-	-
+1797942999	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	bow	You stop using a short bow.	-	-
+1797942999	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	remove	arrow	You do not have that item.	-	-
+1797942999	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wear	upgrade	You wield Oakbite of Draga. // You feel quite confident with Oakbite of Draga.	-	-
+1797942999	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	wear	all		-	-
+1797943000	cmd	DaBotTwo	50	30583	hyrule.are	standing	98	0	-	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a red darknut!	-	-
+1797943002	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a red darknut!	-	-
+1797943005	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a red darknut!	-	-
+1797943008	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun MANGLES a red darknut!	-	-
+1797943011	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISMEMBERS a red darknut!	-	-
+1797943013	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a red darknut!	-	-
+1797943016	cmd	DaBotTwo	50	30583	hyrule.are	fighting	97	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a red darknut!	-	-
+1797943019	cmd	DaBotTwo	50	30583	hyrule.are	fighting	97	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun === OBLITERATES === a red darknut!	-	-
+1797943022	cmd	DaBotTwo	50	30583	hyrule.are	fighting	98	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a red darknut!	-	-
+1797943024	cmd	DaBotTwo	50	30583	hyrule.are	fighting	100	0	fight	cast	'sunray'	You lost your concentration.	-	-
