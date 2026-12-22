@@ -39236,3 +39236,14 @@
 1797926181	cmd	DaBotTwo	49	30566	hyrule.are	standing	81	0	-	east		You are too exhausted.	-	-
 1797926182	cmd	DaBotTwo	49	30566	hyrule.are	standing	81	0	-	sleep		You go to sleep.	-	-
 1797926341	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1797926723	cmd	DaBotTwo	49	30566	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797926724	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797926724	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Gloombite of the Wastes. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797926724	coin	DaBotTwo	49	30566	hyrule.are	-10000	spent	shoot	-	10381858762
+1797926724	got	DaBotTwo	49	30566	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a pols voice
+1797926724	coin	DaBotTwo	49	30566	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10397858762
+1797926724	coin	DaBotTwo	49	30566	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10397890462
+1797926724	coin	DaBotTwo	49	30566	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10397890655
+1797926724	coin	DaBotTwo	49	30566	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10399340655
+1797926724	coin	DaBotTwo	49	30566	hyrule.are	+100	loot	shoot	corpse of a pols voice	10399340755
+1797926724	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
