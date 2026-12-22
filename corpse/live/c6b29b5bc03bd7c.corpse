@@ -5,9 +5,9 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 30449
 Level 18
-Timer 9986
+Timer 9975
 Died 1797895612
-Saved 1797901192
+Saved 1797901796
 Snapshot -
 State live
 Why -
@@ -215,8 +215,8 @@ Cost 347072
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 319 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 1 0 0 0
 ExDe embercharm pendant rare provenance~ Embercharm, a pendant, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893280000.
@@ -313,8 +313,8 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 1 0 0 0
 Affect -1 17 -1 1 19 0 0
+AffD 'socket' 301 -1 1 0 0 0
 ExDe bloodbinding girdle rare provenance~ Bloodbinding, a girdle, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893278003.
@@ -333,10 +333,10 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 1 0 0 0
-Affect -1 17 -1 1 2 0 0
-Affect -1 17 -1 14 13 0 0
 Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 14 13 0 0
+Affect -1 17 -1 1 2 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe ironmantle cape rare provenance~ Ironmantle, a cape, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893278002.
@@ -355,9 +355,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
+Affect -1 17 -1 1 1 0 0
+Affect -1 17 -1 1 1 0 0
 AffD 'socket' 318 -1 1 0 0 0
-Affect -1 17 -1 1 1 0 0
-Affect -1 17 -1 1 1 0 0
 ExDe oakbrace sleeves rare provenance~ Oakbrace sleeves, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893278001.
@@ -377,12 +377,12 @@ Cost 347072
 Cond 99
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 319 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 2 18 0 0
-Affect -1 17 -1 16 13 0 0
-Affect -1 17 -1 1 5 0 0
 Affect -1 17 -1 1 1 0 0
+Affect -1 17 -1 1 5 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 1 0 0 0
 ExDe nightgrip gauntlets rare provenance~ Nightgrip gauntlets, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893278000.
@@ -401,11 +401,11 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 2 19 0 0
-Affect -1 17 -1 -3 17 0 0
 Affect -1 17 -1 2 18 0 0
+Affect -1 17 -1 -3 17 0 0
+Affect -1 17 -1 2 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe doomstride sandals rare provenance~ Doomstride sandals, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893277003.
@@ -424,9 +424,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 17 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe doomguard greaves rare provenance~ Doomguard greaves, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893277002.
@@ -446,15 +446,15 @@ Cost 347072
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 313 -1 9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 1 19 0 0
-Affect -1 17 -1 1 18 0 0
-Affect -1 17 -1 -4 17 0 0
-Affect -1 17 -1 12 13 0 0
-Affect -1 17 -1 16 13 0 0
 Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 12 13 0 0
+Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 9 0 0 0
 ExDe runeshroud hauberk rare provenance~ Runeshroud, a hauberk, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893277001.
@@ -473,11 +473,11 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 1 1 0 0
-Affect -1 17 -1 2 19 0 0
 Affect -1 17 -1 -2 17 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 1 1 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 1 0 0 0
 ExDe ashcrown hood rare provenance~ Ashcrown, a hood, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893277000.
@@ -496,8 +496,8 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 1 0 0 0
 Affect -1 17 -1 1 19 0 0
+AffD 'socket' 319 -1 1 0 0 0
 ExDe oakwall tower shield rare provenance~ Oakwall, a tower shield, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893276001.
@@ -517,8 +517,8 @@ Cost 347072
 Cond 100
 Repd 0
 Val  3 2 12 11 0
-AffD 'socket' 319 -1 1 0 0 0
 Affect -1 17 -1 1 19 0 0
+AffD 'socket' 319 -1 1 0 0 0
 ExDe stormedge spear rare provenance~ Stormedge, a spear, item level 17.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893276000.
@@ -556,10 +556,10 @@ Lev  11
 Cost 112288
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 1 19 0 0
-Affect -1 11 -1 -2 17 0 0
 Affect -1 11 -1 1 13 0 0
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe grim cape breas magic provenance~ a Grim cape of Breas, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893078002.
@@ -597,10 +597,10 @@ Lev  11
 Cost 112288
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 1 19 0 0
-Affect -1 11 -1 -2 17 0 0
 Affect -1 11 -1 7 13 0 0
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe grim gloves breas magic provenance~ Grim gloves of Breas, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893078000.
@@ -639,8 +639,8 @@ Lev  11
 Cost 112288
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 11 -1 1 1 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe legguards boar magic provenance~ legguards of the Boar, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893077002.
@@ -660,10 +660,10 @@ Cost 112288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 -1 24 0 0
-Affect -1 11 -1 1 5 0 0
 Affect -1 11 -1 1 1 0 0
+Affect -1 11 -1 1 5 0 0
+Affect -1 11 -1 -1 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe lucky breastplate boar magic provenance~ a Lucky breastplate of the Boar, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893077001.
@@ -683,8 +683,8 @@ Cost 112288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 11 -1 9 13 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe circlet oak magic provenance~ a circlet of the Oak, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893077000.
@@ -724,8 +724,8 @@ Cost 112288
 Cond 100
 Repd 0
 Val  5 1 19 3 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 11 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
 ExDe war axe valhalla magic provenance~ a war axe of Valhalla, item level 11.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-21; serial 1797893076000.
