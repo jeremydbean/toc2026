@@ -30876,3 +30876,88 @@
 1797902036	laid	-	0	0	-	1064	herb	43	a sprig of hyssop	13461	hell.are	scatter
 1797902039	cmd	DaBotTwo	24	30461	hyrule.are	fighting	73	0	fight	kick		Your kick misses a zol.	-	-
 1797902042	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902043	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	kick		Your kick grazes a zol.	-	-
+1797902046	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	kick		Your kick scratches a zol.	-	-
+1797902049	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	kick		Your kick injures a zol.	-	-
+1797902052	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	wake		You are already fighting!	-	-
+1797902052	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797902053	state	DaBotTwo	24	30461	hyrule.are	lvl=24 hp=322/431 mana=875/875 mv=284/284 align=-978 exp=48193 coin=9483269554 bank=0 qp=7097 prac=73 train=25 stash=2/50 remorts=2
+1797902053	cmd	DaBotTwo	24	30461	hyrule.are	fighting	74	0	fight	score		| Name:     DaBotTwo | Level:         24 | Class:     Warrior | // | Played:   83 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797902070	coin	DaBotTwo	24	30461	hyrule.are	+150000	loot	autoloot	corpse of a zol	9483419554
+1797902070	coin	DaBotTwo	24	30461	hyrule.are	+2600	loot	autoloot	corpse of a zol	9483422154
+1797902070	coin	DaBotTwo	24	30461	hyrule.are	+115	loot	autoloot	corpse of a zol	9483422269
+1797902070	coin	DaBotTwo	24	30461	hyrule.are	+150000	loot	autoloot	corpse of a zol	9483572269
+1797902070	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	9483572313
+1797902070	cmd	DaBotTwo	24	30461	hyrule.are	standing	75	0	-	practice		aid                 82%  armor               82%  bless               82%   // blindness           82%  water burst         82%  cancellation        82%   // cause critical      82%  cause light         82%  cause serious       82%  	-	+
+1797902071	area	DaBotTwo	24	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	127	goto
+1797902071	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	75	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797902071	item	DaBotTwo	24	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 4
+1797902071	item	DaBotTwo	24	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 4
+1797902073	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	75	0	-	wake		You are already standing.	-	-
+1797902073	level	DaBotTwo	25	2	limbo_xmas.are	24	25	W	2	48284	139	advance
+1797902073	level	DaBotTwo	26	2	limbo_xmas.are	25	26	W	2	48284	0	advance
+1797902073	level	DaBotTwo	27	2	limbo_xmas.are	26	27	W	2	48284	0	advance
+1797902073	level	DaBotTwo	28	2	limbo_xmas.are	27	28	W	2	48284	0	advance
+1797902073	level	DaBotTwo	29	2	limbo_xmas.are	28	29	W	2	48284	0	advance
+1797902073	level	DaBotTwo	30	2	limbo_xmas.are	29	30	W	2	48284	0	advance
+1797902073	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	48284	0	advance
+1797902073	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	48284	0	advance
+1797902073	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	48284	0	advance
+1797902073	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	48284	0	advance
+1797902073	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	48284	0	advance
+1797902073	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	48284	0	advance
+1797902073	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	48284	0	advance
+1797902073	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	48284	0	advance
+1797902073	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	48284	0	advance
+1797902073	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	48284	0	advance
+1797902073	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	48284	0	advance
+1797902073	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	48284	0	advance
+1797902073	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	48284	0	advance
+1797902073	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	48284	0	advance
+1797902073	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	48284	0	advance
+1797902073	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	48284	0	advance
+1797902073	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	48284	0	advance
+1797902073	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	48284	0	advance
+1797902073	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	48284	0	advance
+1797902073	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	48284	0	advance
+1797902073	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	48284	0	advance
+1797902073	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	48284	0	advance
+1797902073	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	48284	0	advance
+1797902073	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	48284	0	advance
+1797902073	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	48284	0	advance
+1797902073	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	48284	0	advance
+1797902073	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	48284	0	advance
+1797902073	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	48284	0	advance
+1797902073	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	48284	0	advance
+1797902073	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	48284	0	advance
+1797902073	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	48284	0	advance
+1797902073	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	48284	0	advance
+1797902073	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	48284	0	advance
+1797902073	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	48284	0	advance
+1797902073	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	48284	0	advance
+1797902073	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	48284	0	advance
+1797902073	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	48284	0	advance
+1797902073	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	48284	0	advance
+1797902073	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	48284	0	advance
+1797902073	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	48284	0	advance
+1797902073	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	75	52	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/444 hp, 34/909 m, 8/292 end 3/76 prac.	-	+
+1797902073	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	28	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Gravecharm, an amulet.	-	+
+1797902073	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	drop	all	You drop a recovery heart. // You drop the arm of a keese. // You drop a quiver of arrows.	-	+
+1797902074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	purge		Room purged.	-	-
+1797902074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	drop	all	You drop Runeguard sleeves. // You drop Thorngrip gloves. // You drop Gloomstride sabatons.	-	+
+1797902074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	purge		Room purged.	-	-
+1797902074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	drop	all	You drop Gloomwall, a tower shield. // You drop Duskedge, a mace. // You drop Runegrasp gauntlets.	-	+
+1797902075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	purge		Room purged.	-	-
+1797902075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797902075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	29	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797902075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797902076	got	DaBotTwo	70	2	limbo_xmas.are	39821	Emberfang, a halberd	weapon	24	979968	dungeon	-
+1797902076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 24 rare weapon warrior	You make Emberfang, a halberd (rare, level 24, for a warrior, 0 sockets).	-	-
+1797902076	got	DaBotTwo	70	2	limbo_xmas.are	39829	Ravenward, a tower shield	armor	24	979968	dungeon	-
+1797902076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 24 rare shield warrior	You make Ravenward, a tower shield (rare, level 24, for a warrior, 0 sockets).	-	-
+1797902076	got	DaBotTwo	70	2	limbo_xmas.are	39824	Runebrow, a coif	armor	24	979968	dungeon	-
+1797902076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 24 rare head warrior	You make Runebrow, a coif (rare, level 24, for a warrior, 0 sockets).	-	-
+1797902076	got	DaBotTwo	70	2	limbo_xmas.are	39823	Hollowmail, a jerkin	armor	24	979968	dungeon	-
+1797902076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 24 rare body warrior	You make Hollowmail, a jerkin (rare, level 24, for a warrior, 2 sockets).	-	-
+1797902077	got	DaBotTwo	70	2	limbo_xmas.are	39825	Gloomguard greaves	armor	24	979968	dungeon	-
+1797902077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	32	0	-	dungeon	loot 24 rare legs warrior	You make Gloomguard greaves (rare, level 24, for a warrior, 0 sockets).	-	-
