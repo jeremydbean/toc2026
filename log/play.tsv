@@ -43236,3 +43236,28 @@
 1797948789	cmd	DaBotTwo	49	30564	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797948790	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
 1797948791	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow >>> ANNIHILATES <<< a blue darknut!	-	-
+1797948797	cmd	DaBotTwo	49	30567	hyrule.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates a blue darknut!	-	-
+1797948803	cmd	DaBotTwo	49	30567	hyrule.are	fighting	86	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797948803	cmd	DaBotTwo	49	30567	hyrule.are	fighting	86	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797948806	cmd	DaBotTwo	49	30567	hyrule.are	fighting	71	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow <<< ERADICATES >>> a blue darknut!	-	-
+1797948810	coin	DaBotTwo	49	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	11807648381
+1797948810	coin	DaBotTwo	49	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	11807653381
+1797948810	coin	DaBotTwo	49	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	11807653482
+1797948810	coin	DaBotTwo	49	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	11808873482
+1797948810	coin	DaBotTwo	49	30567	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	11808873586
+1797948812	cmd	DaBotTwo	49	30567	hyrule.are	standing	56	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797948812	cmd	DaBotTwo	49	30567	hyrule.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1797948812	cmd	DaBotTwo	49	30567	hyrule.are	standing	56	0	-	kill	darknut	A blue darknut parries your attack. // Your slash DISEMBOWELS a blue darknut! // Your slash misses a blue darknut.	-	-
+1797948815	cmd	DaBotTwo	49	30567	hyrule.are	fighting	57	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797948817	cmd	DaBotTwo	49	30567	hyrule.are	fighting	58	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797948820	cmd	DaBotTwo	49	30567	hyrule.are	fighting	58	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797948826	cmd	DaBotTwo	49	30567	hyrule.are	fighting	59	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797948829	cmd	DaBotTwo	49	30567	hyrule.are	fighting	44	0	fight	kick		Your kick hits a blue darknut.	-	-
+1797948831	cmd	DaBotTwo	49	30567	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797948832	cmd	DaBotTwo	49	30567	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797948832	cmd	DaBotTwo	49	30567	hyrule.are	fighting	44	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797948834	cmd	DaBotTwo	49	30567	hyrule.are	fighting	44	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
+1797948840	cmd	DaBotTwo	49	30567	hyrule.are	fighting	31	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797948841	cmd	DaBotTwo	49	30564	hyrule.are	fighting	16	0	fight	flee		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
+1797948841	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
+1797948842	cmd	DaBotTwo	49	30564	hyrule.are	standing	16	0	-	sleep		You go to sleep.	-	-
