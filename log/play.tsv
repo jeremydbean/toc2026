@@ -57718,3 +57718,14 @@
 1797898364	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=1836/2825 mv=165/1083 align=977 exp=252749 coin=501510440 bank=34885610368 qp=4425 prac=29 train=76 stash=93/350 remorts=3
 1797898364	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
 1797898364	cmd	DaBotTwo	17	30449	hyrule.are	fighting	33	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797898368	cmd	DaBotTwo	17	30449	hyrule.are	fighting	26	0	fight	kick		Your kick hits Manhandla.	-	-
+1797898371	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797898373	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [17 Human   W/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1797898374	cmd	DaBotTwo	17	30449	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797898375	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=1836/2825 mv=165/1083 align=977 exp=252749 coin=501510440 bank=34885610368 qp=4425 prac=29 train=76 stash=93/350 remorts=3
+1797898375	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797898375	death	DaBotTwo	17	30449	hyrule.are	mob 30305 Manhandla	killer_lvl=23 last=25 pound hp_before=0 from=30305 age=0s big=25 pound from=30305 age=0s max_hp=277 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=39 burst_secs=0 cause=(violence)
+1797898375	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1361	death
+1797898376	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	afk		You are now in AFK mode.	-	-
+1797898378	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797898379	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-

@@ -1150,3 +1150,5 @@
 1797898047	engage	DaBotTwo	17	2	W	30449	L3	foe=30305 foe_name=Manhandla foe_hp=100 foe_max=627 party=1 levels=17 classes=W hps=80 buffs=-
 1797898090	flee	DaBotTwo	17	2	W	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=40 secs=43 hp=16 foe_hit=256 foe_max=627
 1797898326	engage	DaBotTwo	17	2	W	30449	L3	foe=30305 foe_name=Manhandla foe_hp=57 foe_max=627 party=1 levels=17 classes=W hps=95 buffs=-
+1797898375	death	DaBotTwo	17	2	W	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=9 secs=49 how=mob foe_hit=60 foe_max=627
+1797898375	leave	DaBotTwo	17	2	W	30449	L3	to=out how=death secs=1353 hp=-10
