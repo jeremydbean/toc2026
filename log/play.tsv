@@ -43760,3 +43760,29 @@
 1797951057	cmd	DaBotTwo	49	30567	hyrule.are	fighting	84	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
 1797951060	cmd	DaBotTwo	49	30567	hyrule.are	fighting	84	0	fight	kick		Your kick scratches a blue darknut.	-	-
 1797951063	cmd	DaBotTwo	49	30567	hyrule.are	fighting	85	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797951067	cmd	DaBotTwo	49	30567	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797951070	cmd	DaBotTwo	49	30567	hyrule.are	fighting	86	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797951073	cmd	DaBotTwo	49	30567	hyrule.are	fighting	88	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797951076	cmd	DaBotTwo	49	30567	hyrule.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797951079	cmd	DaBotTwo	49	30567	hyrule.are	fighting	89	0	fight	kick		Your kick DISMEMBERS a blue darknut!	-	-
+1797951082	cmd	DaBotTwo	49	30567	hyrule.are	fighting	90	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow >>> ANNIHILATES <<< a blue darknut!	-	-
+1797951084	coin	DaBotTwo	49	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	11934855637
+1797951084	coin	DaBotTwo	49	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	11934860637
+1797951084	coin	DaBotTwo	49	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	11934860738
+1797951084	coin	DaBotTwo	49	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	11936080738
+1797951084	coin	DaBotTwo	49	30567	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	11936080842
+1797951088	got	DaBotTwo	49	30567	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797951088	got	DaBotTwo	49	30567	hyrule.are	16	the guts of a blue darknut	food	0	0	get	the floor
+1797951088	cmd	DaBotTwo	49	30567	hyrule.are	standing	92	0	-	get	all	You get a small key. // You get the guts of a blue darknut.	-	-
+1797951089	cmd	DaBotTwo	49	30567	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1797951089	cmd	DaBotTwo	49	30567	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1797951089	cmd	DaBotTwo	49	30567	hyrule.are	standing	92	0	-	wear	all		-	-
+1797951089	cmd	DaBotTwo	49	30572	hyrule.are	standing	92	0	-	north		The shutter opens now that the chamber is clear. // Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north	-	+
+1797951090	cmd	DaBotTwo	49	30572	hyrule.are	standing	92	0	-	north		The door is closed.	-	-
+1797951090	cmd	DaBotTwo	49	30572	hyrule.are	standing	92	0	-	north		The door is closed.	-	-
+1797951090	cmd	DaBotTwo	49	30572	hyrule.are	standing	92	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797951090	cmd	DaBotTwo	49	30572	hyrule.are	standing	92	0	-	open	north	Ok.	-	-
+1797951091	cmd	DaBotTwo	49	30576	hyrule.are	standing	92	0	-	north		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
+1797951091	cmd	DaBotTwo	49	30576	hyrule.are	standing	92	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1797951091	cmd	DaBotTwo	49	30580	hyrule.are	standing	92	0	-	north		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
+1797951092	cmd	DaBotTwo	49	30580	hyrule.are	standing	92	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
