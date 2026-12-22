@@ -38626,3 +38626,13 @@
 1797921516	area	DaBotTwo	49	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1797921516	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1797921518	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	play	recorder 8	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Lion's Thicket	-	+
+1797921521	laid	-	0	0	-	1548	component	63	a phoenix feather	7231	sewer.are	scatter
+1797921524	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'red candle'	You do not have that item.	-	-
+1797921524	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'blue candle'	You do not have that item.	-	-
+1797921524	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	burn	bush	You touch a dry green bush with the candle flame, revealing a hidden passage!	-	-
+1797921525	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797921525	cmd	DaBotTwo	49	30562	hyrule.are	standing	100	0	-	down		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797921526	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	east		Level 8: Eastern Roost //   Droppings streak the walls of this small dead-end chamber, and a faint // chill lingers near the floor no matter how still the air, where a flaming	-	+
+1797921527	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	kill	keese	Your slash *** DEVASTATES *** a keese! // A keese parries your attack. // Your slash hits a keese.	-	-
+1797921530	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797921532	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MUTILATES a keese!	-	-
