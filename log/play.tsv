@@ -39519,3 +39519,15 @@
 1797929313	cmd	DaBotTwo	49	30566	hyrule.are	fighting	32	0	fight	flee		Level 8: Hall of Echoes //   Every sound in this high chamber comes back doubled and trebled from the // bare walls, so that a single footstep becomes a march, and the long-eared	-	+
 1797929313	cmd	DaBotTwo	49	30566	hyrule.are	standing	32	0	-	flee		You aren't fighting anyone.	-	-
 1797929314	cmd	DaBotTwo	49	30566	hyrule.are	standing	32	0	-	sleep		You go to sleep.	-	-
+1797929715	cmd	DaBotTwo	49	30566	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797929717	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797929717	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Gloombite of the Wastes. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797929717	coin	DaBotTwo	49	30566	hyrule.are	-10000	spent	shoot	-	10475419851
+1797929717	level	DaBotTwo	50	30566	hyrule.are	49	50	W	2	100077	3876	shoot
+1797929717	coin	DaBotTwo	50	30566	hyrule.are	+1000000	loot	autoloot	corpse of a pols voice	10476419851
+1797929717	coin	DaBotTwo	50	30566	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10492419851
+1797929717	coin	DaBotTwo	50	30566	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10492451551
+1797929717	coin	DaBotTwo	50	30566	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10492451744
+1797929717	coin	DaBotTwo	50	30566	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10493901744
+1797929717	coin	DaBotTwo	50	30566	hyrule.are	+100	loot	shoot	corpse of a pols voice	10493901844
+1797929717	cmd	DaBotTwo	50	30566	hyrule.are	standing	100	45	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
