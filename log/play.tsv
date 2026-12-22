@@ -48156,3 +48156,34 @@
 1797973605	cmd	DaBotTwo	6	30410	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a red goriya.	-	-
 1797973608	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
 1797973611	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red goriya.	-	-
+1797973614	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797973617	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797973621	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red goriya.	-	-
+1797973624	cmd	DaBotTwo	6	30410	hyrule.are	fighting	97	0	fight	kick		Your kick misses a red goriya.	-	-
+1797973627	skill	DaBotTwo	6	30410	hyrule.are	kick	73	74	mistake	kick
+1797973627	cmd	DaBotTwo	6	30410	hyrule.are	fighting	97	0	fight	kick		Your kick misses a red goriya. // You learn from your mistakes, and your kick skill improves.	-	-
+1797973629	got	DaBotTwo	6	30410	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red goriya
+1797973629	coin	DaBotTwo	6	30410	hyrule.are	+5	loot	autoloot	corpse of a red goriya	13131242194
+1797973629	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13131242202
+1797973630	got	DaBotTwo	6	30410	hyrule.are	30232	a small boomerang	weapon	4	0	get	the floor
+1797973630	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	get	all	You get a small boomerang.	-	-
+1797973631	item	DaBotTwo	6	30410	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797973631	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797973632	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	get	small	You already carry a small boomerang; this one is for somebody else.	-	-
+1797973632	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1797973632	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	wear	all	This item is damaged and cannot be used again until repaired.	-	-
+1797973633	cmd	DaBotTwo	6	30411	hyrule.are	standing	97	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1797973635	cmd	DaBotTwo	6	30411	hyrule.are	standing	97	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797973635	cmd	DaBotTwo	6	30411	hyrule.are	standing	97	0	-	open	north	Ok.	-	-
+1797973635	cmd	DaBotTwo	6	30413	hyrule.are	standing	97	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1797973636	cmd	DaBotTwo	6	30413	hyrule.are	standing	97	0	-	kill	aquamentus	Your slash misses Aquamentus. // Your slash misses Aquamentus. // Aquamentus is unaffected by your slash!	-	-
+1797973638	cmd	DaBotTwo	6	30413	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973641	cmd	DaBotTwo	6	30413	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973644	cmd	DaBotTwo	6	30413	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973647	cmd	DaBotTwo	6	30413	hyrule.are	fighting	93	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973651	cmd	DaBotTwo	6	30413	hyrule.are	fighting	89	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973654	cmd	DaBotTwo	6	30413	hyrule.are	fighting	88	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973662	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973665	cmd	DaBotTwo	6	30413	hyrule.are	fighting	82	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797973668	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	kick		Your kick misses Aquamentus.	-	-
+1797973670	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	kick		Your kick misses Aquamentus.	-	-
