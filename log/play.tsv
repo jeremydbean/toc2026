@@ -45964,3 +45964,36 @@
 1797960366	area	DaBotTwo	49	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1797960366	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1797960368	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	play	recorder 8	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Lion's Thicket	-	+
+1797960374	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'red candle'	You do not have that item.	-	-
+1797960374	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'blue candle'	You do not have that item.	-	-
+1797960374	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	burn	bush	You find nothing there that a candle can burn.	-	-
+1797960375	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	wear	all		-	-
+1797960375	cmd	DaBotTwo	49	30562	hyrule.are	standing	100	0	-	down		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797960375	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	east		Level 8: Eastern Roost //   Droppings streak the walls of this small dead-end chamber, and a faint // chill lingers near the floor no matter how still the air, where a flaming	-	+
+1797960377	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	kill	keese	A keese parries your attack. // Your pierce ^^^ DESTROYS ^^^ a keese! // A keese parries your attack.	-	+
+1797960379	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797960382	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your pierce *** DEVASTATES *** a keese!	-	-
+1797960388	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797960388	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	kick		Your kick injures a keese.	-	-
+1797960391	coin	DaBotTwo	49	30563	hyrule.are	+1400	loot	autoloot	corpse of a keese	12604067541
+1797960391	coin	DaBotTwo	49	30563	hyrule.are	+486	loot	autoloot	corpse of a keese	12604068027
+1797960391	coin	DaBotTwo	49	30563	hyrule.are	+260000	loot	autoloot	corpse of a keese	12604328027
+1797960391	coin	DaBotTwo	49	30563	hyrule.are	+92	loot	(violence)	corpse of a keese	12604328119
+1797960392	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797960393	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797960393	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	wear	all		-	-
+1797960394	cmd	DaBotTwo	49	30562	hyrule.are	standing	100	0	-	west		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797960395	cmd	DaBotTwo	49	30564	hyrule.are	standing	100	0	-	north		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
+1797960396	cmd	DaBotTwo	49	30564	hyrule.are	standing	100	0	-	bomb	cracked	You find no cracked surface to bomb there.	-	-
+1797960396	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797960397	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	kill	darknut	Your pierce *** DEVASTATES *** a blue darknut! // Your pierce *** DEVASTATES *** a blue darknut! // A blue darknut parries your attack.	-	-
+1797960400	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797960402	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut dodges your attack.	-	-
+1797960408	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797960409	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a blue darknut.	-	-
+1797960412	cmd	DaBotTwo	49	30567	hyrule.are	fighting	89	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797960415	cmd	DaBotTwo	49	30567	hyrule.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
+1797960418	skill	DaBotTwo	49	30567	hyrule.are	spear	94	95	success	(violence)
+1797960421	cmd	DaBotTwo	49	30567	hyrule.are	fighting	91	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797960423	cmd	DaBotTwo	49	30567	hyrule.are	fighting	80	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797960424	cmd	DaBotTwo	49	30567	hyrule.are	fighting	81	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
