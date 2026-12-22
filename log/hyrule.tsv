@@ -1447,3 +1447,5 @@
 1797903676	got	DaBotTwo	30	2	W	30482	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1797903788	cleared	DaBotTwo	30	2	W	30486	L5	foes=0
 1797903788	got	DaBotTwo	30	2	W	30486	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1797904374	leave	DaBotTwo	30	2	W	30486	L5	to=out how=goto secs=1537 hp=46
+1797904374	crumbled	DaBotTwo	30	2	W	2	out	dungeon=5 maps=0 compasses=0 keys=5 guardian_keys=0 why=left how=(hyrule_crumble) of=-
