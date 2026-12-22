@@ -48434,3 +48434,51 @@
 1797974660	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic waist warrior	You make a sash (magic, level 6, for a warrior, 0 sockets).	-	-
 1797974660	got	DaBotTwo	70	2	limbo_xmas.are	39832	a cuff	armor	6	1224	dungeon	-
 1797974660	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic wrist warrior	You make a cuff (magic, level 6, for a warrior, 0 sockets).	-	-
+1797974661	got	DaBotTwo	70	2	limbo_xmas.are	39832	an armband of Breas	armor	6	1224	dungeon	-
+1797974661	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic wrist warrior	You make an armband of Breas (magic, level 6, for a warrior, 0 sockets).	-	-
+1797974661	got	DaBotTwo	70	2	limbo_xmas.are	39833	a signet	armor	6	1224	dungeon	-
+1797974661	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic finger warrior	You make a signet (magic, level 6, for a warrior, 1 socket).	-	-
+1797974661	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Superior band of the Oak	armor	6	1224	dungeon	-
+1797974661	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic finger warrior	You make a Superior band of the Oak (magic, level 6, for a warrior, 1 socket).	-	-
+1797974661	got	DaBotTwo	70	2	limbo_xmas.are	39834	a pendant of Valhalla	armor	6	1224	dungeon	-
+1797974661	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic neck warrior	You make a pendant of Valhalla (magic, level 6, for a warrior, 1 socket).	-	-
+1797974662	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Warding torc of Draga	armor	6	1224	dungeon	-
+1797974662	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic neck warrior	You make a Warding torc of Draga (magic, level 6, for a warrior, 0 sockets).	-	-
+1797974662	level	DaBotTwo	2	2	limbo_xmas.are	1	2	W	2	2000	7	advance
+1797974662	level	DaBotTwo	3	2	limbo_xmas.are	2	3	W	2	2000	0	advance
+1797974662	level	DaBotTwo	4	2	limbo_xmas.are	3	4	W	2	2000	0	advance
+1797974662	level	DaBotTwo	5	2	limbo_xmas.are	4	5	W	2	2000	0	advance
+1797974662	level	DaBotTwo	6	2	limbo_xmas.are	5	6	W	2	2000	0	advance
+1797974662	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	9	40	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 24/124 m, 8/108 end 2/2 prac.	-	+
+1797974662	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	28	-	set	char DaBotTwo str 20	Your Strength is now 20.	-	-
+1797974662	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	28	-	set	char DaBotTwo int 16	Your Inteligence is now 16.	-	-
+1797974663	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	28	-	set	char DaBotTwo wis 16	Your Wisdom is now 16.	-	-
+1797974663	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	27	-	set	char DaBotTwo dex 16	Your Dexterity is now 16.	-	-
+1797974663	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	27	-	set	char DaBotTwo con 20	Constitution range is 3 to 18.	-	-
+1797974663	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (89 cleared).	-	-
+1797974664	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (89 skills).	-	-
+1797974664	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	29	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797974664	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	27	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797974664	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	27	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797974665	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	wear	all	You wear a Warding torc of Draga around your neck. // You wear a pendant of Valhalla around your neck. // You wear a Superior band of the Oak on your left finger.	-	+
+1797974665	got	DaBotTwo	6	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1797974665	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	22	0	-	load	obj 30695	You create four bombs.	-	-
+1797974665	got	DaBotTwo	6	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1797974665	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	22	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1797974665	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	22	0	-	wear	all	You light a Blue Candle and hold it.	-	-
+1797974666	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	22	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797974666	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  5: detect magic         33 mana  magic missile        33 mana   // Level  7: armor               n/a      chill touch         n/a       //           refresh             n/a      	-	+
+1797974666	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		detect magic        73%  magic missile       73%  axe                 73%   // dagger              73%  flail               73%  mace                73%   // polearm             73%  shield block        73%  spear               73%  	-	+
+1797974666	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a Stout hatchet of the Abyss	-	-
+1797974667	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Superior band of the Oak	-	+
+1797974667	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797974667	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797974667	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797974668	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	15	goto
+1797974668	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797974670	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1797974670	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797974671	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797974672	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1797974673	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1797974674	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
