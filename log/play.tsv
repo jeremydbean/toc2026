@@ -45772,3 +45772,14 @@
 1797960312	cmd	DaBotTwo	50	30572	hyrule.are	fighting	43	0	fight	headsman		A gibdo is not weak enough yet for the headsman's blow.	-	-
 1797960314	cmd	DaBotTwo	50	30572	hyrule.are	fighting	43	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
 1797960320	cmd	DaBotTwo	50	30572	hyrule.are	fighting	18	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797960320	cmd	DaBotTwo	50	30572	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960322	cmd	DaBotTwo	50	30572	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960324	cmd	DaBotTwo	50	30572	hyrule.are	fighting	19	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960326	cmd	DaBotTwo	50	30572	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960328	cmd	DaBotTwo	50	30572	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960330	cmd	DaBotTwo	50	30572	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960332	cmd	DaBotTwo	50	30572	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797960334	death	DaBotTwo	50	30572	hyrule.are	mob 31197 a gibdo	killer_lvl=50 last=93 crush hp_before=57 from=31197 age=0s big=104 icicle from=31197 age=20s max_hp=655 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=163 burst_secs=9 cause=(violence)
+1797960334	area	DaBotTwo	50	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	5431	death
+1797960337	cmd	DaBotTwo	50	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797960338	cmd	DaBotTwo	50	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-

@@ -1778,3 +1778,8 @@
 1778	1797957108	snapshot	committed	P6adc9d850001b1ba	Alaric	-	quest	-	Alaric.20261222_163148.quest fnv 13d17403 43766 bytes	d0383549
 1779	1797957688	snapshot	committed	P6adc9d850001b1ba	Alaric	-	quest	-	Alaric.20261222_164128.quest fnv b9a51f2c 43766 bytes	8e7459b0
 1780	1797957690	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	level	-	Dabottwo.20261222_164130.level fnv 205b4591 143142 bytes	ff27826e
+1781	1797960334	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	prepenalty	-	Dabottwo.20261222_172534.prepenalty fnv 6fb5d680 143215 bytes	07e029f3
+1782	1797960334	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	death	-	Dabottwo.20261222_172534.death fnv 6fb5d680 143215 bytes	7c7e4998
+1783	1797960334	request	pending	P6b249d2c030bb547	DaBotTwo	death:c6b2ab28e0bdb31	death	(violence_update)	corpse c6b2ab28e0bdb31 in room 30572	ba3bd6b2
+1784	1797960334	corpse	created	P6b249d2c030bb547	DaBotTwo	c6b2ab28e0bdb31	death	-	made in room 30572 holding 36 objects; no death snapshot	d0ca640c
+1785	1797960334	request	committed	P6b249d2c030bb547	DaBotTwo	death:c6b2ab28e0bdb31	death	-	their save reached the disk	25139c49
