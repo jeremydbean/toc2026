@@ -1668,3 +1668,7 @@
 1797909718	got	DaBotTwo	30	2	W	30482	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1797909719	seal	DaBotTwo	30	2	W	30479	L5	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1797909747	flee	DaBotTwo	30	2	W	30497	L5	foe=32154 foe_name=a_blue_darknut guardian=0 foe_hp=67 secs=26 hp=16 foe_hit=779 foe_max=1149
+1797910140	leave	DaBotTwo	30	2	W	30498	L5	to=out how=shutdown secs=1138 hp=71
+1797910152	enter	DaBotTwo	30	2	W	30498	L5	from=out how=login hp=71
+1797910157	leave	DaBotTwo	30	2	W	30498	L5	to=out how=goto secs=5 hp=71
+1797910157	crumbled	DaBotTwo	30	2	W	2	out	dungeon=5 maps=0 compasses=0 keys=3 guardian_keys=0 why=left how=(hyrule_crumble) of=-
