@@ -43580,3 +43580,20 @@
 1797950723	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
 1797950724	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a blue darknut.	-	-
 1797950727	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797950730	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
+1797950736	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow <<< ERADICATES >>> a blue darknut!	-	-
+1797950741	got	DaBotTwo	49	30567	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797950741	got	DaBotTwo	49	30567	hyrule.are	30617	a bottled fairy	potion	46	800000	autoloot	corpse of a blue darknut
+1797950741	coin	DaBotTwo	49	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	11846440769
+1797950741	coin	DaBotTwo	49	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	11846445769
+1797950741	coin	DaBotTwo	49	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	11846445870
+1797950741	coin	DaBotTwo	49	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	11847665870
+1797950741	coin	DaBotTwo	49	30567	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	11847665974
+1797950742	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1797950742	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1797950742	got	DaBotTwo	49	30567	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797950742	got	DaBotTwo	49	30567	hyrule.are	11	corpse of DaBotTwo	pc corpse	49	0	get	the floor
+1797950742	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	11	-	get	all	You get a small key. // You get corpse of DaBotTwo.	-	-
+1797950743	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	west		The shutter opens now that the chamber is clear. // Level 8: Hall of Echoes //   Every sound in this high chamber comes back doubled and trebled from the	-	+
+1797950744	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	west		Level 8: Quiet Western Cell //   A small, forgotten cell at the western edge of the dungeon, its floor clean // and its walls unmarked but for a tiny lion scratched by the door. A thin	-	+
+1797950745	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	kill	darknut	Your slash maims a red darknut! // Your slash maims a red darknut! // A red darknut dodges your attack.	-	+
