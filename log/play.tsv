@@ -48644,3 +48644,26 @@
 1797974952	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick misses a red goriya.	-	-
 1797974956	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick misses a red goriya.	-	-
 1797974959	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797974962	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797974965	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	time		It is 2 o'clock pm, Day of the Moon, 21st the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 21:29:25 2026	-	+
+1797974965	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797974968	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797974972	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a red goriya.	-	-
+1797974975	coin	DaBotTwo	6	30416	hyrule.are	+5	loot	autoloot	corpse of a red goriya	13131242871
+1797974975	coin	DaBotTwo	6	30416	hyrule.are	+8	loot	kick	corpse of a red goriya	13131242879
+1797974975	cmd	DaBotTwo	6	30416	hyrule.are	fighting	95	1	fight	kick		Your kick scratches a red goriya. // A red goriya is DEAD!! // You receive 183 experience points.	-	+
+1797974975	item	DaBotTwo	6	30416	hyrule.are	12	the head of a keese	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1797974978	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797974978	got	DaBotTwo	6	30416	hyrule.are	16	the guts of a red goriya	food	0	0	get	the floor
+1797974978	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a red goriya.	-	-
+1797974978	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797974978	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797974978	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	wear	all		-	-
+1797974979	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797974979	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1797974979	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1797974979	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1797974980	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1797974980	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797974980	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1797974980	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
