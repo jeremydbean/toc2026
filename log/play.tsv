@@ -33992,3 +33992,36 @@
 1797906719	cmd	DaBotTwo	30	30486	hyrule.are	standing	76	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
 1797906721	cmd	DaBotTwo	30	30486	hyrule.are	standing	76	0	-	kill	gibdo	Your pound DISEMBOWELS a gibdo! // A gibdo dodges your attack. // A gibdo parries your attack.	-	-
 1797906723	cmd	DaBotTwo	30	30486	hyrule.are	fighting	77	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo parries your attack.	-	-
+1797906729	cmd	DaBotTwo	30	30486	hyrule.are	fighting	79	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906729	cmd	DaBotTwo	30	30486	hyrule.are	fighting	79	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797906732	cmd	DaBotTwo	30	30486	hyrule.are	fighting	80	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797906735	cmd	DaBotTwo	30	30486	hyrule.are	fighting	80	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
+1797906741	cmd	DaBotTwo	30	30486	hyrule.are	fighting	70	0	fight	kick		Your kick misses a gibdo.	-	-
+1797906743	cmd	DaBotTwo	30	30486	hyrule.are	fighting	71	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906744	cmd	DaBotTwo	30	30486	hyrule.are	fighting	73	0	fight	kick		Your kick misses a gibdo.	-	-
+1797906747	got	DaBotTwo	30	30486	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a gibdo
+1797906747	coin	DaBotTwo	30	30486	hyrule.are	+6500	loot	autoloot	corpse of a gibdo	9778975670
+1797906747	coin	DaBotTwo	30	30486	hyrule.are	+206	loot	autoloot	corpse of a gibdo	9778975876
+1797906747	coin	DaBotTwo	30	30486	hyrule.are	+130000	loot	autoloot	corpse of a gibdo	9779105876
+1797906747	coin	DaBotTwo	30	30486	hyrule.are	+62	loot	sweep	corpse of a gibdo	9779105938
+1797906747	cmd	DaBotTwo	30	30486	hyrule.are	fighting	75	1	fight	sweep		You sweep your weapon round at every foe! // Your pound MASSACRES a gibdo! // A gibdo is DEAD!!	-	+
+1797906753	got	DaBotTwo	30	30486	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797906753	cmd	DaBotTwo	30	30486	hyrule.are	standing	75	0	-	get	all	You get a small key.	-	-
+1797906753	cmd	DaBotTwo	30	30486	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1797906754	cmd	DaBotTwo	30	30486	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1797906754	cmd	DaBotTwo	30	30486	hyrule.are	standing	75	0	-	wear	all		-	-
+1797906754	cmd	DaBotTwo	30	30488	hyrule.are	standing	75	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797906754	cmd	DaBotTwo	30	30492	hyrule.are	standing	75	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1797906755	cmd	DaBotTwo	30	30492	hyrule.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
+1797906755	cmd	DaBotTwo	30	30492	hyrule.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
+1797906755	cmd	DaBotTwo	30	30492	hyrule.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
+1797906755	cmd	DaBotTwo	30	30492	hyrule.are	standing	75	0	-	kill	gibdo	A gibdo parries your attack. // Your pound mauls a gibdo.	-	-
+1797906758	cmd	DaBotTwo	30	30492	hyrule.are	fighting	76	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906760	cmd	DaBotTwo	30	30492	hyrule.are	fighting	77	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797906763	cmd	DaBotTwo	30	30492	hyrule.are	fighting	77	0	fight	kick		Your kick hits a gibdo.	-	-
+1797906766	cmd	DaBotTwo	30	30492	hyrule.are	fighting	66	0	fight	kick		Your kick hits a gibdo.	-	-
+1797906769	cmd	DaBotTwo	30	30492	hyrule.are	fighting	26	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797906769	cmd	DaBotTwo	30	30492	hyrule.are	fighting	26	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1797906770	cmd	DaBotTwo	30	30492	hyrule.are	fighting	31	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797906771	laid	-	0	0	-	927	component	64	a manticore's spine	5967	mid_ruin.are	scatter
+1797906773	cmd	DaBotTwo	30	30492	hyrule.are	fighting	34	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
