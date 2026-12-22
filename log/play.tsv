@@ -45341,3 +45341,11 @@
 1797957588	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [49 Human   W/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
 1797957591	quest	Alaric	57	2497	dresden_xmas.are	emergency	recover	25040	The Crown of Eclipse	59	wyvern.are	5
 1797957591	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	24	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Ah, a brave soul! Well met, Alaric.' // Questor Thews tells you 'Bandits have made off with The Crown of Eclipse!'	-	+
+1797957599	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	walkto	quest	You will be walked to the area's entrance; the quarry is yours to find. // You set off for Wyvern's Tower (Tyrst), about 24 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797957607	area	Alaric	57	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	20	walkto
+1797957608	area	Alaric	57	5261	oldthalo.are	midennir_xmas.are	oldthalo.are	1	walkto
+1797957616	area	Alaric	57	62	connect.are	oldthalo.are	connect.are	8	walkto
+1797957616	area	Alaric	57	1701	wyvern.are	connect.are	wyvern.are	0	walkto
+1797957620	cmd	Alaric	57	1701	wyvern.are	standing	100	0	-	exits		Obvious exits: // East  - Crossroads to the Wilderness // West  - A valley in the dark dwarf forest	-	-
+1797957631	cmd	Alaric	57	1702	wyvern.are	standing	100	0	-	east		Crossroads to the Wilderness //   You are at a crossroads to the wilderness areas east and north of here, // and the more civilized areas to the west. The main road is west, an	-	+
+1797957632	cmd	Alaric	57	1702	wyvern.are	standing	100	0	-	exits		Obvious exits: // North - Trail north of crossroads // East  - Rough East-West Path	-	+
