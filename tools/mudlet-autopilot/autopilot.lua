@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.3"
+AP.VERSION = "2026-12-22.4"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -3039,7 +3039,7 @@ function AP:decide(now)
       self:wait(1.5)
       return
     end
-    if self.hermie_available and (not self.hermie_buffed_at or now - self.hermie_buffed_at >= 1800)
+    if not self.hyrule_mode and self.hermie_available and (not self.hermie_buffed_at or now - self.hermie_buffed_at >= 1800)
         and (not self.hermie_trip_at or now - self.hermie_trip_at >= 60) then
       self:say("waking for Hermie's full spellup.")
       self:send("wake")
