@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797974664
+LogO 1797974678
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 373406
+Plyd 373420
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 12 7 6
 MeleeRatio 2024 7
 Scro 22
-Room 2
+Room 30401
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 84 100 220 100 140
+HMV  90 90 220 220 140 140
 NewGold 5000
 NewPlat 13081
 NewCopp 4002
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797974664
+LastOut  1797974678
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -277,8 +277,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  -971
-Hit   1
-ACs 100 100 100 100
+Hit   2
+Dam   4
+ACs 76 76 76 76
 Attr 20 16 16 16 18 8
 AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -288,7 +289,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 84 220 140
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 73 'armor'
 Sk 73 'blindness'
@@ -382,8 +383,8 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  12   1  -1  24          0          0
-AffD 'bless'   8   1   1  18          0          0
+AffD 'bless'  11   0  -1  24          0          0
+AffD 'bless'   8   0   1  18          0          0
 End
 
 #O
@@ -413,7 +414,7 @@ Name hatchet valhalla magic~
 ShD  a hatchet of Valhalla~
 Desc A hatchet of Valhalla lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  6
 Cost 1224
 Cond 100
@@ -435,7 +436,7 @@ Name kite shield magic~
 ShD  a kite shield~
 Desc A kite shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  6
 Cost 1224
 Cond 100
@@ -454,7 +455,7 @@ Name helm magic~
 ShD  a helm~
 Desc A helm lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  6
 Cost 1224
 Cond 100
@@ -474,7 +475,7 @@ Name breastplate valhalla magic~
 ShD  a breastplate of Valhalla~
 Desc A breastplate of Valhalla lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  6
 Cost 1224
 Cond 100
@@ -494,7 +495,7 @@ Name legguards magic~
 ShD  legguards~
 Desc Legguards lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  6
 Cost 1224
 Cond 100
@@ -514,7 +515,7 @@ Name sandals magic~
 ShD  sandals~
 Desc Sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  6
 Cost 1224
 Cond 100
@@ -533,7 +534,7 @@ Name gauntlets magic~
 ShD  gauntlets~
 Desc Gauntlets lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  6
 Cost 1224
 Cond 100
@@ -552,7 +553,7 @@ Name sleeves magic~
 ShD  sleeves~
 Desc Sleeves lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  6
 Cost 1224
 Cond 100
@@ -572,7 +573,7 @@ Name cape magic~
 ShD  a cape~
 Desc A cape lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  6
 Cost 1224
 Cond 100
@@ -590,7 +591,7 @@ Name sash magic~
 ShD  a sash~
 Desc A sash lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  6
 Cost 1224
 Cond 100
@@ -609,7 +610,7 @@ Name cuff magic~
 ShD  a cuff~
 Desc A cuff lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  6
 Cost 1224
 Cond 100
@@ -628,7 +629,7 @@ Name armband breas magic~
 ShD  an armband of Breas~
 Desc An armband of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  6
 Cost 1224
 Cond 100
@@ -647,7 +648,7 @@ Name signet magic~
 ShD  a signet~
 Desc A signet lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  6
 Cost 1224
 Cond 100
@@ -667,7 +668,7 @@ Name superior band oak magic~
 ShD  a Superior band of the Oak~
 Desc A Superior band of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -688,7 +689,7 @@ Name pendant valhalla magic~
 ShD  a pendant of Valhalla~
 Desc A pendant of Valhalla lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  6
 Cost 1224
 Cond 100
@@ -709,7 +710,7 @@ Name warding torc draga magic~
 ShD  a Warding torc of Draga~
 Desc A Warding torc of Draga lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  6
 Cost 1224
 Cond 100
@@ -721,6 +722,29 @@ ExDe warding torc draga magic provenance~ a Warding torc of Draga, item level 6.
 Quality: magic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797974662000.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
 End
 
 #STASH
