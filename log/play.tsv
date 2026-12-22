@@ -32734,3 +32734,22 @@
 1797904565	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
 1797904565	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
 1797904565	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1797904565	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797904566	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797904566	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1797904567	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	Your slash hits a gibdo. // A gibdo parries your attack.	-	-
+1797904570	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash injures a gibdo.	-	-
+1797904576	cmd	DaBotTwo	30	30480	hyrule.are	fighting	86	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797904576	cmd	DaBotTwo	30	30480	hyrule.are	fighting	86	0	fight	kick		Your kick injures a gibdo.	-	-
+1797904579	cmd	DaBotTwo	30	30480	hyrule.are	fighting	75	0	fight	kick		Your kick wounds a gibdo.	-	-
+1797904581	cmd	DaBotTwo	30	30480	hyrule.are	fighting	75	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo parries your attack.	-	-
+1797904587	cmd	DaBotTwo	30	30480	hyrule.are	fighting	46	0	fight	kick		Your kick grazes a gibdo.	-	-
+1797904590	cmd	DaBotTwo	30	30480	hyrule.are	fighting	46	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797904590	cmd	DaBotTwo	30	30480	hyrule.are	fighting	46	0	fight	kick		Your kick injures a gibdo.	-	-
+1797904593	cmd	DaBotTwo	30	30480	hyrule.are	fighting	9	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797904594	laid	-	0	0	-	1450	herb	46	a juniper berry	24382	chess.are	scatter
+1797904594	laid	-	0	0	-	1451	herb	40	a clove	24336	chess.are	scatter
+1797904595	cmd	DaBotTwo	30	30480	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797904597	refused	DaBotTwo	30	30480	hyrule.are	incap	-1	0	-	sleep		You are hurt far too bad for that.	refusal:position	-
+1797904599	death	DaBotTwo	30	30480	hyrule.are	mob 31194 a gibdo	killer_lvl=31 last=67 crush hp_before=-4 from=31194 age=0s big=96 harm from=31194 age=6s max_hp=390 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=117 burst_secs=3 cause=(violence)
+1797904599	area	DaBotTwo	30	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	59	death
