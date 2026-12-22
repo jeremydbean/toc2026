@@ -39625,3 +39625,24 @@
 1797929836	coin	DaBotTwo	50	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	10554086225
 1797929836	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
 1797929839	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	remove	bow	You stop using a short bow.	-	-
+1797929839	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	remove	arrow	You do not have that item.	-	-
+1797929839	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	wear	upgrade	You wield Gloombite of the Wastes. // You feel quite confident with Gloombite of the Wastes.	-	-
+1797929839	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	wear	all		-	-
+1797929840	cmd	DaBotTwo	50	30583	hyrule.are	standing	64	0	-	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun MUTILATES a blue darknut!	-	-
+1797929842	cmd	DaBotTwo	50	30583	hyrule.are	fighting	65	0	fight	cast	'sunray' darknut	You lost your concentration.	-	-
+1797929845	cmd	DaBotTwo	50	30583	hyrule.are	fighting	58	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797929848	cmd	DaBotTwo	50	30583	hyrule.are	fighting	58	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797929851	cmd	DaBotTwo	50	30583	hyrule.are	fighting	58	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797929853	cmd	DaBotTwo	50	30583	hyrule.are	fighting	58	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a blue darknut!	-	-
+1797929856	skill	DaBotTwo	50	30583	hyrule.are	sunray	94	95	success	cast
+1797929856	cmd	DaBotTwo	50	30583	hyrule.are	fighting	58	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut! // You have become better at sunray!	-	-
+1797929859	cmd	DaBotTwo	50	30583	hyrule.are	fighting	51	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISMEMBERS a blue darknut!	-	-
+1797929862	cmd	DaBotTwo	50	30583	hyrule.are	fighting	51	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797929864	cmd	DaBotTwo	50	30583	hyrule.are	fighting	52	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun maims a blue darknut!	-	-
+1797929868	cmd	DaBotTwo	50	30583	hyrule.are	fighting	53	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797929871	cmd	DaBotTwo	50	30583	hyrule.are	fighting	53	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797929874	cmd	DaBotTwo	50	30583	hyrule.are	fighting	53	0	fight	time		It is 4 o'clock pm, Day of Freedom, 25th the Month of Nature. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 08:57:54 2026	-	+
+1797929874	cmd	DaBotTwo	50	30583	hyrule.are	fighting	53	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797929877	cmd	DaBotTwo	50	30583	hyrule.are	fighting	54	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun === OBLITERATES === a blue darknut!	-	-
+1797929880	cmd	DaBotTwo	50	30583	hyrule.are	fighting	55	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a blue darknut!	-	-
+1797929884	cmd	DaBotTwo	50	30583	hyrule.are	fighting	57	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun MASSACRES a blue darknut!	-	-
