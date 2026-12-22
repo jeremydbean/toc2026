@@ -42168,3 +42168,21 @@
 1797941475	cmd	DaBotTwo	49	30583	hyrule.are	standing	67	0	-	down		You are too exhausted.	-	-
 1797941476	cmd	DaBotTwo	49	30583	hyrule.are	standing	67	0	-	sleep		You go to sleep.	-	-
 1797941641	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=6 secs=900
+1797941755	cmd	DaBotTwo	49	30583	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797941756	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797941756	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Oakbite of Draga. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797941757	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	11483029488
+1797941757	got	DaBotTwo	49	30583	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a pols voice
+1797941757	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	11499029488
+1797941757	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	11499061188
+1797941757	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	11499061381
+1797941757	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	11500511381
+1797941757	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	11500511481
+1797941757	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797941760	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797941760	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797941760	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	upgrade	You wield Oakbite of Draga. // You feel quite confident with Oakbite of Draga.	-	-
+1797941760	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	all	You hold a recovery heart in your hands.	-	-
+1797941761	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	kill	darknut	A blue darknut dodges your attack. // A blue darknut dodges your attack. // A blue darknut parries your attack.	-	-
+1797941763	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	kill	darknut	You do the best you can!	-	-
+1797941764	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
