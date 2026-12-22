@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797898001
+LogO 1797898059
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 296778
+Plyd 296836
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 42 22 17
-MeleeRatio 1178 22
+SkillDamage 41 24 17
+MeleeRatio 1125 24
 Scro 22
-Room 30448
+Room 30449
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  271 277 597 597 228 228
-NewGold 5064
+HMV  185 277 597 597 228 228
+NewGold 5084
 NewPlat 9425
-NewCopp 4123
-NewSilv 63225
+NewCopp 4233
+NewSilv 63266
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4257
+AchKills 4259
 AchQuests 0
 AchDeaths 4
 AchExplore 7
@@ -208,7 +208,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 31000-31002 31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32350 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797898001
+LastOut  1797898059
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -220,7 +220,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  34742
+Exp  34976
 Act  65788
 Comm 24576
 Mounted 0
@@ -248,7 +248,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 32
 Trai 21
 Tutorial 1 1075834879
@@ -335,7 +335,7 @@ Sk 78 'sunray'
 Sk 78 'teleport'
 Sk 78 'ventriloquate'
 Sk 78 'weaken'
-Sk 79 'axe'
+Sk 80 'axe'
 Sk 78 'dagger'
 Sk 78 'flail'
 Sk 78 'mace'
@@ -376,8 +376,8 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'   9   1  -2  24          0          0
-AffD 'bless'  14   1   2  18          0          0
+AffD 'bless'   9   0  -2  24          0          0
+AffD 'bless'  14   0   2  18          0          0
 End
 
 #O
