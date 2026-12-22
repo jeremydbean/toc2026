@@ -1718,3 +1718,16 @@
 1797913991	cleared	DaBotTwo	31	2	W	30491	L5	foes=0
 1797913991	got	DaBotTwo	31	2	W	30491	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1797913997	engage	DaBotTwo	31	2	W	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=1996 party=1 levels=31 classes=W hps=100 buffs=SH
+1797914027	guardian-down	DaBotTwo	31	2	W	30489	L5	foe=30309 foe_name=Digdogger secs=30 foe_max=1996 party=1 levels=31 classes=W hps=77 buffs=SH
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30634 obj_name=the_Lizard's_key type=key obj_level=27 how=guardian-key from=-
+1797914027	cleared	DaBotTwo	31	2	W	30489	L5	foes=0
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30729 obj_name=a_lizard-crest_helm type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30674 obj_name=a_frilled_lizard_cloak type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30672 obj_name=a_pair_of_lizard-hide_armguards type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30374 obj_name=the_Heart_Guard_of_the_Lizard type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30586 obj_name=the_Digdogger_urchin_flail type=weapon obj_level=33 how=autoloot from=corpse_of_Digdogger
+1797914027	got	DaBotTwo	31	2	W	30489	L5	obj=30595 obj_name=the_Lizard's_Heart_Container type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1797914032	got	DaBotTwo	31	2	W	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1797914034	leave	DaBotTwo	31	2	W	30493	L5	to=over how=enter secs=3832 hp=77
+1797914034	enter	DaBotTwo	31	2	W	30323	over	from=L5 how=enter hp=77
+1797914036	leave	DaBotTwo	31	2	W	30323	over	to=out how=goto secs=2 hp=77

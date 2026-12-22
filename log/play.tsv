@@ -35774,3 +35774,87 @@
 1797913996	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
 1797913997	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	kill	digdogger	Digdogger dodges your attack. // Digdogger parries your attack. // Digdogger parries your attack.	-	+
 1797913999	cmd	DaBotTwo	31	30489	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle injures Digdogger.	-	-
+1797914003	cmd	DaBotTwo	31	30489	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Digdogger!	-	-
+1797914006	cmd	DaBotTwo	31	30489	hyrule.are	fighting	93	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797914009	skill	DaBotTwo	31	30489	hyrule.are	icicle	85	88	mistake	cast
+1797914009	cmd	DaBotTwo	31	30489	hyrule.are	fighting	93	0	fight	cast	'icicle'	You lost your concentration. // You learn from your mistakes, and your icicle skill improves.	-	-
+1797914012	cmd	DaBotTwo	31	30489	hyrule.are	fighting	87	0	fight	cast	'icicle'	Your icicle hits Digdogger.	-	-
+1797914015	cmd	DaBotTwo	31	30489	hyrule.are	fighting	85	0	fight	cast	'icicle'	Your icicle hits Digdogger.	-	-
+1797914019	cmd	DaBotTwo	31	30489	hyrule.are	fighting	81	0	fight	cast	'icicle'	Your icicle MUTILATES Digdogger!	-	-
+1797914022	cmd	DaBotTwo	31	30489	hyrule.are	fighting	78	0	fight	cast	'icicle'	Your icicle wounds Digdogger.	-	-
+1797914025	cmd	DaBotTwo	31	30489	hyrule.are	fighting	78	0	fight	cast	'icicle'	Your icicle mauls Digdogger.	-	-
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1797914027	achieved	DaBotTwo	31	30489	hyrule.are	hyrule-lizard	25	1452	(violence)
+1797914027	achieved	DaBotTwo	31	30489	hyrule.are	hyrule-band-5	36	1488	(violence)
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30729	a lizard-crest helm	armor	33	54450000	autoloot	corpse of Digdogger
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30674	a frilled lizard cloak	armor	33	54450000	autoloot	corpse of Digdogger
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30672	a pair of lizard-hide armguards	armor	33	54450000	autoloot	corpse of Digdogger
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1797914027	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1797914027	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	9940655408
+1797914027	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	9940661408
+1797914027	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	9940661504
+1797914027	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	9940961504
+1797914027	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	9940961576
+1797914029	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	get	all corpse	I see no corpse here.	-	-
+1797914029	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	get	all	I see nothing here.	-	-
+1797914029	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	get	key	I see no key here.	-	-
+1797914029	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1797914030	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	get	all corpse	I see no corpse here.	-	-
+1797914030	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	get	key	I see no key here.	-	-
+1797914030	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1797914030	cmd	DaBotTwo	31	30489	hyrule.are	standing	77	0	-	open	north	Ok.	-	-
+1797914031	cmd	DaBotTwo	31	30493	hyrule.are	standing	77	0	-	north		Level 5: Sanctum of Turning Lizards //   Lizards carved in pale grey stone line this quiet sanctum above the // battered den, every one turning its head toward an iron-banded chest locked	-	+
+1797914032	cmd	DaBotTwo	31	30493	hyrule.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1797914032	achieved	DaBotTwo	31	30493	hyrule.are	hyrule-chest-5	22	1510	open
+1797914032	cmd	DaBotTwo	31	30493	hyrule.are	standing	77	0	-	open	chest	Ok. //                     ACHIEVEMENT EARNED // The Lizard's Cache  +22 points	-	+
+1797914032	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
+1797914032	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1797914032	cmd	DaBotTwo	31	30493	hyrule.are	standing	77	9	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
+1797914034	cmd	DaBotTwo	31	30323	hyrule.are	standing	77	0	-	enter	light	You enter the Lizard's returning light // Your stomach flip flops. Everything goes black for a moment. // The Lizard's Gate	-	+
+1797914034	cmd	DaBotTwo	31	30323	hyrule.are	standing	77	0	-	enter	portal	You do not see that here.	-	-
+1797914036	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	3855	goto
+1797914036	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	77	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797914037	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	77	0	-	wake		You are already standing.	-	-
+1797914037	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	63175	415	advance
+1797914037	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	63175	0	advance
+1797914037	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	63175	0	advance
+1797914037	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	63175	0	advance
+1797914037	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	63175	0	advance
+1797914037	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	63175	0	advance
+1797914037	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	63175	0	advance
+1797914037	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	63175	0	advance
+1797914037	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	63175	0	advance
+1797914037	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	63175	0	advance
+1797914037	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	63175	0	advance
+1797914037	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	63175	0	advance
+1797914037	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	63175	0	advance
+1797914037	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	63175	0	advance
+1797914037	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	63175	0	advance
+1797914037	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	63175	0	advance
+1797914037	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	63175	0	advance
+1797914037	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	63175	0	advance
+1797914037	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	63175	0	advance
+1797914037	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	63175	0	advance
+1797914037	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	63175	0	advance
+1797914037	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	63175	0	advance
+1797914037	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	63175	0	advance
+1797914037	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	63175	0	advance
+1797914037	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	63175	0	advance
+1797914037	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	63175	0	advance
+1797914037	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	63175	0	advance
+1797914037	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	63175	0	advance
+1797914037	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	63175	0	advance
+1797914037	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	63175	0	advance
+1797914037	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	63175	0	advance
+1797914037	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	63175	0	advance
+1797914037	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	63175	0	advance
+1797914037	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	63175	0	advance
+1797914037	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	63175	0	advance
+1797914037	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	63175	0	advance
+1797914037	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	63175	0	advance
+1797914037	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	63175	0	advance
+1797914037	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	63175	0	advance
+1797914037	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	60	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/502 hp, 35/1151 m, 8/348 end 3/97 prac.	-	+
+1797914038	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Ironcharm, a torc.	-	+
