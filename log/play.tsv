@@ -41281,3 +41281,44 @@
 1797938584	cmd	DaBotTwo	49	30576	hyrule.are	standing	100	0	-	north		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
 1797938585	cmd	DaBotTwo	49	30576	hyrule.are	standing	100	0	-	bomb	cracked	You find no cracked surface to bomb there.	-	-
 1797938585	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	north		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
+1797938586	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1797938586	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1797938587	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797938587	got	DaBotTwo	49	30580	hyrule.are	30227	a small key	key	1	0	load	-
+1797938587	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1797938587	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797938587	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1797938588	cmd	DaBotTwo	49	30582	hyrule.are	standing	100	0	-	north		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
+1797938588	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
+1797938589	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797938590	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Runebite of the Wastes. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	11120020531
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	+200000	loot	autoloot	corpse of a pols voice	11120220531
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	11136220531
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	11136252231
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	11136252424
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	11137702424
+1797938590	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	11137702524
+1797938590	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797938593	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797938593	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797938593	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	upgrade	You wield Runebite of the Wastes. // You feel quite confident with Runebite of the Wastes.	-	-
+1797938594	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	all	You hold a recovery heart in your hands.	-	-
+1797938594	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	kill	darknut	A blue darknut parries your attack. // A blue darknut parries your attack. // A blue darknut dodges your attack.	-	-
+1797938597	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	kill	darknut	You do the best you can!	-	-
+1797938597	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797938599	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797938605	cmd	DaBotTwo	49	30583	hyrule.are	fighting	84	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797938606	cmd	DaBotTwo	49	30583	hyrule.are	fighting	85	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797938609	cmd	DaBotTwo	49	30583	hyrule.are	fighting	87	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797938612	cmd	DaBotTwo	49	30583	hyrule.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MANGLES a blue darknut!	-	-
+1797938618	cmd	DaBotTwo	49	30583	hyrule.are	fighting	88	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797938621	cmd	DaBotTwo	49	30583	hyrule.are	fighting	91	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797938622	cmd	DaBotTwo	49	30583	hyrule.are	fighting	91	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797938625	cmd	DaBotTwo	49	30583	hyrule.are	fighting	77	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
+1797938631	cmd	DaBotTwo	49	30583	hyrule.are	fighting	79	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797938633	cmd	DaBotTwo	49	30583	hyrule.are	fighting	81	0	fight	kick		Your kick mauls a blue darknut.	-	-
+1797938636	cmd	DaBotTwo	49	30583	hyrule.are	fighting	83	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797938638	cmd	DaBotTwo	49	30583	hyrule.are	fighting	83	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797938643	cmd	DaBotTwo	49	30583	hyrule.are	fighting	67	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797938644	cmd	DaBotTwo	49	30583	hyrule.are	fighting	67	0	fight	kick		Your kick hits a blue darknut.	-	-
