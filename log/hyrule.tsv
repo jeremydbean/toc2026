@@ -2571,3 +2571,17 @@
 1797975526	cleared	DaBotTwo	11	2	W	30430	L2	foes=0
 1797975560	got	DaBotTwo	11	2	W	30432	L2	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=(violence) from=-
 1797975560	cleared	DaBotTwo	11	2	W	30432	L2	foes=0
+1797975563	engage	DaBotTwo	11	2	W	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=286 party=1 levels=11 classes=W hps=82 buffs=-
+1797975572	guardian-down	DaBotTwo	11	2	W	30435	L2	foe=30218 foe_name=The_Dodongo secs=9 foe_max=286 party=1 levels=11 classes=W hps=60 buffs=-
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30631 obj_name=the_Moon's_key type=key obj_level=8 how=guardian-key from=-
+1797975572	cleared	DaBotTwo	11	2	W	30435	L2	foes=0
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30708 obj_name=a_pair_of_pebble-hide_mitts type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30658 obj_name=a_crescent-buckled_belt type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30707 obj_name=a_Dodongo_skull_cap type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1797975572	got	DaBotTwo	11	2	W	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1797975580	got	DaBotTwo	11	2	W	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1797975581	leave	DaBotTwo	11	2	W	30434	L2	to=over how=enter secs=179 hp=60
+1797975581	enter	DaBotTwo	11	2	W	30276	over	from=L2 how=enter hp=60
+1797975583	leave	DaBotTwo	11	2	W	30276	over	to=out how=goto secs=2 hp=60
