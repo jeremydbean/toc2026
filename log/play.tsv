@@ -52077,3 +52077,12 @@
 1797982336	cmd	DaBotTwo	37	30506	hyrule.are	fighting	15	0	fight	flee		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
 1797982337	cmd	DaBotTwo	37	30506	hyrule.are	standing	15	0	-	sleep		You go to sleep.	-	-
 1797982781	cmd	DaBotTwo	37	30506	hyrule.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1797982783	cmd	DaBotTwo	37	30507	hyrule.are	standing	99	0	-	north		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1797982784	cmd	DaBotTwo	37	30507	hyrule.are	standing	99	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your crush misses a blue wizzrobe.	-	-
+1797982786	cmd	DaBotTwo	37	30507	hyrule.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // Your crush injures a blue wizzrobe. // A blue wizzrobe's Flaming Aura hits you.	-	-
+1797982792	cmd	DaBotTwo	37	30507	hyrule.are	fighting	81	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797982792	cmd	DaBotTwo	37	30507	hyrule.are	fighting	81	0	fight	kick		Your kick hits a blue wizzrobe. // A blue wizzrobe's Flaming Aura grazes you.	-	-
+1797982796	cmd	DaBotTwo	37	30507	hyrule.are	fighting	79	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1797982799	skill	DaBotTwo	37	30507	hyrule.are	flail	88	89	success	sweep
+1797982799	cmd	DaBotTwo	37	30507	hyrule.are	fighting	79	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at flail! // A blue wizzrobe dodges your attack.	-	-
+1797982804	cmd	DaBotTwo	37	30507	hyrule.are	fighting	71	0	fight	kick		Your kick scratches a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	-
