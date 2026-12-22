@@ -47102,3 +47102,9 @@
 1797970743	cmd	DaBotTwo	50	30576	hyrule.are	standing	100	0	-	south		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
 1797970744	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'sunray'	There isn't enough light to use this spell.	-	-
 1797970746	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a blue darknut!	-	-
+1797970749	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a blue darknut!	-	-
+1797970752	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797970755	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue darknut!	-	-
+1797970757	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle MUTILATES a blue darknut!	-	-
+1797970760	skill	DaBotTwo	50	30576	hyrule.are	icicle	94	95	success	cast
+1797970760	cmd	DaBotTwo	50	30576	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue darknut! // You have become better at icicle!	-	-
