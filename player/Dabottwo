@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797981007
+LogO 1797981080
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 379749
+Plyd 379822
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 10 1 30
-MeleeRatio 4000 1
+SkillDamage 810 4 30
+MeleeRatio 2640 4
 Scro 22
-Room 30480
+Room 30492
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  483 487 1095 1095 204 332
-NewGold 173
+HMV  463 487 1095 1095 41 332
+NewGold 289
 NewPlat 13134
-NewCopp 305
-NewSilv 197
+NewCopp 881
+NewSilv 450
 BankCP 0
 IntTime 1797907258
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4641
+AchKills 4644
 AchQuests 0
 AchDeaths 20
 AchExplore 255
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797981007
+LastOut  1797981080
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,9 +241,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  60324
+Exp  60914
 Act  65788
-AfBy 2097280
+AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -349,12 +349,12 @@ Sk 85 'flail'
 Sk 85 'mace'
 Sk 85 'polearm'
 Sk 85 'shield block'
-Sk 85 'spear'
+Sk 86 'spear'
 Sk 85 'sword'
 Sk 85 'whip'
 Sk 85 'archery'
 Sk 85 'disarm'
-Sk 85 'dodge'
+Sk 86 'dodge'
 Sk 85 'kick'
 Sk 85 'parry'
 Sk 85 'rescue'
@@ -386,8 +386,7 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  21   2   2   2    2097152          0
-AffD 'sanctuary'  23   0   0   0        128          0
+AffD 'haste'  21   1   2   2    2097152          0
 End
 
 #O
@@ -862,17 +861,6 @@ Repd 0
 End
 
 #O
-Vnum 30695
-Nest 0
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 30546
 Nest 0
 ExtF 0
@@ -915,6 +903,50 @@ Cond 100
 Repd 0
 Spell 1 'heal'
 Spell 2 'cure critical'
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30614
+Nest 0
+Wear -1
+Lev  27
+Cost 500000
+Cond 100
+Repd 0
+Spell 1 'heal'
+Spell 2 'cure critical'
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 15
+Nest 0
+ShD  the leg of a zol~
+Desc The sliced-off leg of a zol is lying here.~
+Wear -1
+Time 5
+Cost 0
+Cond 25
+Repd 0
 End
 
 #O
