@@ -44514,3 +44514,21 @@
 1797952993	cmd	DaBotTwo	50	30572	hyrule.are	fighting	66	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797952996	cmd	DaBotTwo	50	30572	hyrule.are	fighting	67	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797952999	cmd	DaBotTwo	50	30572	hyrule.are	fighting	68	0	fight	kick		Your kick wounds a gibdo.	-	-
+1797953002	cmd	DaBotTwo	50	30572	hyrule.are	fighting	69	0	fight	headsman		You raise your weapon high over a gibdo... // Your headsman's blow <<< ERADICATES >>> a gibdo!	-	-
+1797953008	cmd	DaBotTwo	50	30572	hyrule.are	fighting	71	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797953011	cmd	DaBotTwo	50	30572	hyrule.are	fighting	68	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797953012	cmd	DaBotTwo	50	30572	hyrule.are	fighting	69	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797953015	got	DaBotTwo	50	30572	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a gibdo
+1797953015	coin	DaBotTwo	50	30572	hyrule.are	+5000000	loot	autoloot	corpse of a gibdo	12205362771
+1797953015	coin	DaBotTwo	50	30572	hyrule.are	+35200	loot	autoloot	corpse of a gibdo	12205397971
+1797953015	coin	DaBotTwo	50	30572	hyrule.are	+1	loot	autoloot	corpse of a gibdo	12205397972
+1797953015	coin	DaBotTwo	50	30572	hyrule.are	+980000	loot	autoloot	corpse of a gibdo	12206377972
+1797953015	coin	DaBotTwo	50	30572	hyrule.are	+100	loot	(violence)	corpse of a gibdo	12206378072
+1797953016	area	DaBotTwo	50	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	1149	at
+1797953016	coin	DaBotTwo	50	4208	dresden_xmas.are	-1000000	spent	at	corpse of a gibdo	12205378072
+1797953016	area	DaBotTwo	50	30572	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1797953016	cmd	DaBotTwo	50	30572	hyrule.are	standing	69	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'. // Your sores vanish. // Your sores vanish.	-	-
+1797953021	cmd	DaBotTwo	50	30567	hyrule.are	standing	69	0	-	south		The shutter opens now that the chamber is clear. // Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way	-	+
+1797953021	cmd	DaBotTwo	50	30564	hyrule.are	standing	69	0	-	south		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
+1797953021	cmd	DaBotTwo	50	30564	hyrule.are	standing	69	0	-	south		You are too exhausted.	-	-
+1797953022	cmd	DaBotTwo	50	30564	hyrule.are	standing	69	0	-	sleep		You go to sleep.	-	-
