@@ -59833,3 +59833,86 @@
 1797901339	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30543	You create a quiver of arrows.	-	-
 1797901339	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
 1797901339	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797901339	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797901340	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797901340	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		aid                 82%  armor               82%  bless               82%   // blindness           82%  water burst         82%  cancellation        82%   // cause critical      82%  cause light         82%  cause serious       82%  	-	+
+1797901340	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1797901340	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <worn on finger>    Runeloop, a ring // <worn on finger>    Bonecoil, a band	-	+
+1797901340	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797901341	cmd	DaBotTwo	24	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797901341	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	15	goto
+1797901341	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797901341	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [24 Human   W/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1797901342	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797901342	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797901342	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797901343	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797901343	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797901344	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1797901345	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1797901345	quest	Alaric	57	2497	dresden_xmas.are	rush	recover	25043	The Signet of Killuminati	59	smurf.are	6
+1797901345	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	39	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'A prized artifact - The Signet of Killuminati - has gone missing!'	-	+
+1797901346	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1797901347	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1797901348	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1797901350	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1797901351	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901351	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901351	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	wear	all		-	-
+1797901352	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1797901353	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1797901354	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1797901355	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901356	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901356	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all		-	-
+1797901357	rare-seen	Alaric	57	2401	dresden_xmas.are	hermie	98	926	arrive
+1797901357	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797901357	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1797901357	cmd	Alaric	57	2427	dresden_xmas.are	standing	100	0	-	run	s 2	Southern Christmas Tree Square. // [Exits: north east south west] // Main Processional.	-	+
+1797901357	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	cast	infra	You lost your concentration.	-	-
+1797901358	cmd	Alaric	57	4207	dresden_xmas.are	standing	100	0	-	run	w 3	Entrance to the Temple of Devota. // [Exits: north east west] // Halls of Healing.	-	+
+1797901358	area	Alaric	57	3700	school.are	dresden_xmas.are	school.are	18	up
+1797901358	rare-passed	Alaric	57	3700	school.are	hermie	98	926	1	left
+1797901358	cmd	Alaric	57	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797901358	area	Alaric	57	17	connect.are	school.are	connect.are	0	west
+1797901358	cmd	Alaric	57	17	connect.are	standing	100	0	-	west		An odd sight //   Standing before you is one of the most incredible things you have EVER seen. // A giant berry the likes you have never seen before sits in the middle of this	-	+
+1797901358	area	Alaric	57	101	smurf.are	connect.are	smurf.are	0	enter
+1797901358	achieved	Alaric	57	101	smurf.are	visit-smurf	5	2480	enter
+1797901358	cmd	Alaric	57	101	smurf.are	standing	100	0	-	enter	berry	You enter A Giant Berry // Your stomach flip flops. Everything goes black for a moment. //                     ACHIEVEMENT EARNED	-	+
+1797901360	cmd	Alaric	57	102	smurf.are	standing	100	0	-	north		Dimly Lit Path //   This section of the road is badly worn and frequently traversed.  There is // faint singing to the north.  The path back to the road lies to the south.	-	+
+1797901361	cmd	Alaric	57	103	smurf.are	standing	100	0	-	north		Dimly Lit Path //   This section of the road is badly worn and frequently traversed.  Singing is // getting stronger to the north.  The path back to the road lies to the south.	-	+
+1797901362	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1797901362	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797901362	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	cast	infra	Your eyes glow red.	-	-
+1797901363	cmd	Alaric	57	104	smurf.are	standing	100	0	-	north		Entrance to Smurf Village //   You stand at the entrance to a tiny village.  You can see across the whole // village easily.  Little blue creatures with white hats and boots and little 	-	+
+1797901363	cmd	Alaric	57	105	smurf.are	standing	100	0	-	north		Smurfy Road //   You are way too big to be using this road.  But who cares.  Who's gonna stop // you?  These little blue smurfs?  The singing is growing intense.  Your ears	-	+
+1797901365	cmd	Alaric	57	111	smurf.are	standing	100	0	-	west		Smurfy Road //   Western corner of Smurfy Road.  You can continue to smurf down the road // to the east and north.  You can also smurf into a smurfy home to the south.	-	+
+1797901365	cmd	Alaric	57	111	smurf.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797901367	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797901367	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797901367	cmd	Alaric	57	121	smurf.are	standing	100	0	-	south		Hefty Smurf's Home //   Hefty is anything but wimpy.  So is his house.  It actually took you a  // couple of minutes to destroy his house.  Better watch out -- he might be	-	+
+1797901367	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797901368	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	south		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1797901368	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	south		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1797901368	cmd	Alaric	57	111	smurf.are	standing	100	0	-	north		Smurfy Road //   Western corner of Smurfy Road.  You can continue to smurf down the road // to the east and north.  You can also smurf into a smurfy home to the south.	-	+
+1797901368	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797901368	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797901369	cmd	Alaric	57	105	smurf.are	standing	100	0	-	east		Smurfy Road //   You are way too big to be using this road.  But who cares.  Who's gonna stop // you?  These little blue smurfs?  The singing is growing intense.  Your ears	-	+
+1797901369	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797901369	cmd	Alaric	57	110	smurf.are	standing	100	0	-	east		Smurfy Road //   A corner of smurfy road is where you stand.  A smurfy fence blocks passage // to the east or south.  A smurfy home is to the north.  Smurfy Road goes back	-	+
+1797901369	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797901369	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1797901369	cmd	Alaric	57	110	smurf.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797901370	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901370	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901370	cmd	Alaric	57	119	smurf.are	standing	100	0	-	north		Brainy Smurf's Home //   You rip the roof of the home to get a good look inside.  You see // many smurfy books.  The print is so small you couldn't even read it	-	+
+1797901370	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	wear	all		-	-
+1797901371	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797901371	cmd	Alaric	57	110	smurf.are	standing	100	0	-	south		Smurfy Road //   A corner of smurfy road is where you stand.  A smurfy fence blocks passage // to the east or south.  A smurfy home is to the north.  Smurfy Road goes back	-	+
+1797901371	cmd	Alaric	57	105	smurf.are	standing	100	0	-	west		Smurfy Road //   You are way too big to be using this road.  But who cares.  Who's gonna stop // you?  These little blue smurfs?  The singing is growing intense.  Your ears	-	+
+1797901372	cmd	Alaric	57	106	smurf.are	standing	100	0	-	north		Smurfy Road //   You continue to travel down Smurfy Road.  Isn't it just smurfy?  Smurfy road // continues its smurfy path to the smurfy north, smurfy west, and smurfy south.	-	+
+1797901372	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1797901372	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1797901372	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797901373	cmd	Alaric	57	112	smurf.are	standing	100	0	-	west		Smurfy Road //   There's no place like smurf.  There's no place like smurf.  Sorry wrong // movie.  A smurfy home is to the west.  Papa Smurf's backyard is to the	-	+
+1797901373	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
