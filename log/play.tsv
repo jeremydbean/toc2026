@@ -58159,3 +58159,26 @@
 1797899727	refused	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1797899727	cmd	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	kick		Your kick misses Manhandla.	-	-
 1797899730	cmd	DaBotTwo	17	30449	hyrule.are	fighting	98	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899733	cmd	DaBotTwo	17	30449	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899736	cmd	DaBotTwo	17	30449	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899739	cmd	DaBotTwo	17	30449	hyrule.are	fighting	85	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899740	cmd	Alaric	57	2497	dresden_xmas.are	sitting	100	0	-	wake		You stand up.	-	-
+1797899740	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797899741	quest	Alaric	57	2497	dresden_xmas.are	emergency	recover	25039	The Amulet of Soulcrusher	59	campus.are	5
+1797899741	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Ah, a brave soul! Well met, Alaric.' // Questor Thews tells you 'A prized artifact - The Amulet of Soulcrusher - has gone missing!'	-	+
+1797899742	cmd	DaBotTwo	17	30449	hyrule.are	fighting	76	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899743	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797899744	spotted	Alaric	57	2404	dresden_xmas.are	1239	herb	50	a head of cabbage	2525	1	scatter	arrive
+1797899744	cmd	Alaric	57	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1797899744	passed	Alaric	57	2427	dresden_xmas.are	1239	herb	50	a head of cabbage	2525	0	1	scatter	2404	left
+1797899744	cmd	Alaric	57	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1797899744	cmd	Alaric	57	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1797899744	cmd	Alaric	57	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1797899745	cmd	Alaric	57	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1797899745	area	Alaric	57	3700	school.are	dresden_xmas.are	school.are	1386	up
+1797899745	cmd	Alaric	57	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1797899745	cmd	DaBotTwo	17	30449	hyrule.are	fighting	74	0	fight	kick		Your kick hits Manhandla.	-	-
+1797899745	cmd	Alaric	57	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1797899745	cmd	Alaric	57	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1797899746	area	Alaric	57	15000	campus.are	school.are	campus.are	1	enter
+1797899746	cmd	Alaric	57	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
