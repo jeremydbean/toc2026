@@ -1143,6 +1143,16 @@ bool spec_cast_adept( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
  
  
+/* No-recall rooms and Hyrule dungeons: avoid blinding players who cannot
+   recall out to a healer. */
+static bool spec_no_blind_room( const CHAR_DATA *mob )
+{
+    if ( mob == NULL || mob->in_room == NULL )
+        return false;
+    return IS_SET( mob->in_room->room_flags, ROOM_NO_RECALL )
+        || IS_HYRULE_ROOM_VNUM( mob->in_room->vnum );
+}
+
 bool spec_cast_cleric( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 {
     /* Silenced (Throat Jab): no spell, no breath (abilities_round.c). */
@@ -1178,7 +1188,7 @@ bool spec_cast_cleric( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 	switch ( number_bits( 4 ) )
 	{
-	case  0: min_level =  0; spell = "blindness";      break;
+	case  0: min_level =  0; spell = spec_no_blind_room( mob ) ? "cause light" : "blindness"; break;
 	case  1: min_level =  3; spell = "cause serious";  break;
 	case  2: min_level =  7; spell = "earthquake";     break;
 	case  3: min_level =  9; spell = "cause critical"; break;
@@ -1287,7 +1297,7 @@ bool spec_cast_mage( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 	switch ( number_bits( 4 ) )
 	{
-	case  0: min_level =  0; spell = "blindness";      break;
+	case  0: min_level =  0; spell = spec_no_blind_room( mob ) ? "magic missile" : "blindness"; break;
 	case  1: min_level =  3; spell = "chill touch";    break;
 	case  2: min_level =  7; spell = "weaken";         break;
 	case  3: min_level =  8; spell = "teleport";       break;
@@ -1372,7 +1382,7 @@ bool spec_cast_undead( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
 	case  0: min_level =  0; spell = "curse";          break;
 	case  1: min_level =  3; spell = "weaken";         break;
 	case  2: min_level =  6; spell = "chill touch";    break;
-	case  3: min_level =  9; spell = "blindness";      break;
+	case  3: min_level =  9; spell = spec_no_blind_room( mob ) ? "chill touch" : "blindness"; break;
 	case  4: min_level = 12; spell = "poison";         break;
 	case  5: min_level = 15; spell = "energy drain";   break;
 	case  6: min_level = 18; spell = "harm";           break;
@@ -3787,7 +3797,7 @@ bool spec_cast_necro( CHAR_DATA *mob, CHAR_DATA *ch, DO_FUN *cmd, char *arg )
  
 	switch ( number_bits( 4 ) )
 	{
-	case  0: min_level =  0; spell = "blindness";          break;
+	case  0: min_level =  0; spell = spec_no_blind_room( mob ) ? "magic missile" : "blindness"; break;
 	case  1: min_level =  3; spell = "magic missile";      break;
 	case  2: min_level =  7; spell = "weaken";             break;
 	case  3: min_level =  9; spell = "chill touch";        break;

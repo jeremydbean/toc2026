@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261221noblindnorecall 2026-12-21
+NPC spellcasters no longer cast Blindness in NO_RECALL rooms or Hyrule
+dungeons where players cannot recall out to a healer.
+
 @ 20261221hyruletrashbalance 2026-12-21
 Tuned Hyrule dungeon enemy HP and damage across Levels 2-9 (~20-32% lower HP
 and ~20-28% lower melee damage on regular dungeon foes such as Darknuts,
