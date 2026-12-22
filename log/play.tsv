@@ -31147,3 +31147,39 @@
 1797902173	cmd	DaBotTwo	24	30465	hyrule.are	standing	69	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
 1797902174	cmd	DaBotTwo	24	30465	hyrule.are	standing	69	0	-	kill	vire	Your slash maims a vire! // Your slash grazes a vire. // A vire parries your attack.	-	+
 1797902176	cmd	DaBotTwo	24	30465	hyrule.are	fighting	65	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902179	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick misses a vire.	-	-
+1797902182	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick hits a vire.	-	-
+1797902185	cmd	DaBotTwo	24	30465	hyrule.are	fighting	64	0	fight	kick		Your kick misses a vire.	-	-
+1797902188	cmd	DaBotTwo	24	30465	hyrule.are	fighting	62	0	fight	kick		Your kick grazes a vire.	-	-
+1797902191	cmd	DaBotTwo	24	30465	hyrule.are	fighting	60	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902194	cmd	DaBotTwo	24	30465	hyrule.are	fighting	60	0	fight	kick		Your kick grazes a vire.	-	-
+1797902196	coin	DaBotTwo	24	30465	hyrule.are	+8500	loot	autoloot	corpse of a vire	9483195753
+1797902196	coin	DaBotTwo	24	30465	hyrule.are	+332	loot	autoloot	corpse of a vire	9483196085
+1797902196	coin	DaBotTwo	24	30465	hyrule.are	+260000	loot	autoloot	corpse of a vire	9483456085
+1797902196	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	9483456133
+1797902198	cmd	DaBotTwo	24	30467	hyrule.are	standing	58	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1797902198	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1797902199	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1797902199	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	open	east	It's locked.	-	-
+1797902200	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	east		The door is closed.	-	-
+1797902200	got	DaBotTwo	24	30471	hyrule.are	30227	a small key	key	1	0	load	-
+1797902200	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	load	obj 30227	You create a small key.	-	-
+1797902200	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797902200	cmd	DaBotTwo	24	30471	hyrule.are	standing	58	0	-	open	east	Ok.	-	-
+1797902201	cmd	DaBotTwo	24	30472	hyrule.are	standing	58	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1797902201	cmd	DaBotTwo	24	30473	hyrule.are	standing	58	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1797902202	cmd	DaBotTwo	24	30469	hyrule.are	standing	58	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1797902203	cmd	DaBotTwo	24	30469	hyrule.are	standing	58	0	-	kill	vire	Your slash DISEMBOWELS a vire! // Your slash mauls a vire. // Your slash wounds a vire.	-	-
+1797902206	cmd	DaBotTwo	24	30469	hyrule.are	fighting	59	0	fight	kick		Your kick misses a vire.	-	-
+1797902209	cmd	DaBotTwo	24	30469	hyrule.are	fighting	57	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902211	cmd	DaBotTwo	24	30469	hyrule.are	fighting	55	0	fight	kick		Your kick grazes a vire.	-	-
+1797902214	cmd	DaBotTwo	24	30469	hyrule.are	fighting	57	0	fight	kick		Your kick scratches a vire.	-	-
+1797902217	cmd	DaBotTwo	24	30469	hyrule.are	fighting	58	0	fight	kick		Your kick wounds a vire.	-	-
+1797902220	got	DaBotTwo	24	30469	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797902220	coin	DaBotTwo	24	30469	hyrule.are	+30000	loot	autoloot	corpse of a vire	9483486133
+1797902220	coin	DaBotTwo	24	30469	hyrule.are	+8500	loot	autoloot	corpse of a vire	9483494633
+1797902220	coin	DaBotTwo	24	30469	hyrule.are	+332	loot	autoloot	corpse of a vire	9483494965
+1797902220	coin	DaBotTwo	24	30469	hyrule.are	+260000	loot	autoloot	corpse of a vire	9483754965
+1797902220	coin	DaBotTwo	24	30469	hyrule.are	+48	loot	(violence)	corpse of a vire	9483755013
+1797902221	cmd	DaBotTwo	24	30469	hyrule.are	standing	58	0	-	kill	vire	A vire dodges your attack. // A vire dodges your attack. // A vire parries your attack.	-	-
+1797902224	cmd	DaBotTwo	24	30469	hyrule.are	fighting	59	0	fight	kick		Your kick scratches a vire.	-	-
