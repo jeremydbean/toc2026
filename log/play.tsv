@@ -38879,3 +38879,48 @@
 1797925821	cmd	DaBotTwo	49	30567	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797925822	cmd	DaBotTwo	49	30567	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797925825	refused	DaBotTwo	49	30567	hyrule.are	stunned	0	0	-	sleep		You are too stunned to do that.	refusal:position	-
+1797925826	death	DaBotTwo	49	30567	hyrule.are	mob 32157 a blue darknut	killer_lvl=52 last=123 slash hp_before=-2 from=32157 age=0s big=123 slash from=32157 age=0s max_hp=765 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=352 burst_secs=9 cause=(violence)
+1797925826	area	DaBotTwo	49	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	4310	death
+1797925830	cmd	DaBotTwo	49	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797925831	cmd	DaBotTwo	49	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1797925833	area	DaBotTwo	49	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1797925833	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797925834	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797925834	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	98480	4335	advance
+1797925834	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	98480	0	advance
+1797925834	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	98480	0	advance
+1797925834	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	98480	0	advance
+1797925834	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	98480	0	advance
+1797925834	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	98480	0	advance
+1797925834	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	98480	0	advance
+1797925834	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	98480	0	advance
+1797925834	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	98480	0	advance
+1797925834	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	98480	0	advance
+1797925834	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	98480	0	advance
+1797925834	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	98480	0	advance
+1797925834	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	98480	0	advance
+1797925834	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	98480	0	advance
+1797925834	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	98480	0	advance
+1797925834	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	98480	0	advance
+1797925834	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	98480	0	advance
+1797925834	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	98480	0	advance
+1797925834	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	98480	0	advance
+1797925834	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	98480	0	advance
+1797925834	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	98480	0	advance
+1797925834	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	46	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/653 hp, 34/1775 m, 8/492 end 3/149 prac.	-	+
+1797925835	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	remove	all		-	-
+1797925835	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	drop	all	You are not carrying anything.	-	-
+1797925835	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	purge		Room purged.	-	-
+1797925835	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	drop	all	You are not carrying anything.	-	-
+1797925836	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	purge		Room purged.	-	-
+1797925836	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	drop	all	You are not carrying anything.	-	-
+1797925836	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	purge		Room purged.	-	-
+1797925836	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797925837	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	33	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797925837	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797925837	got	DaBotTwo	70	2	limbo_xmas.are	39820	Gloombite of the Wastes	weapon	49	4499964	dungeon	-
+1797925837	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	dungeon	loot 49 epic weapon warrior	You make Gloombite of the Wastes (epic, level 49, for a warrior, 2 sockets).	-	-
+1797925837	got	DaBotTwo	70	2	limbo_xmas.are	39829	Nightward of the Abyss	armor	49	4499964	dungeon	-
+1797925837	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	dungeon	loot 49 epic shield warrior	You make Nightward of the Abyss (epic, level 49, for a warrior, 1 socket).	-	-
+1797925838	got	DaBotTwo	70	2	limbo_xmas.are	39824	Bloodcrown of Draga	armor	49	4499964	dungeon	-
+1797925838	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	69	0	-	dungeon	loot 49 epic head warrior	You make Bloodcrown of Draga (epic, level 49, for a warrior, 2 sockets).	-	-

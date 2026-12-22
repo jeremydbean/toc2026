@@ -1986,3 +1986,5 @@
 1797923650	flee	DaBotTwo	49	2	W	30567	L8	foe=32157 foe_name=a_blue_darknut guardian=0 foe_hp=24 secs=83 hp=6 foe_hit=804 foe_max=3328
 1797924411	got	DaBotTwo	49	2	W	30567	L8	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=headsman from=-
 1797925107	flee	DaBotTwo	49	2	W	30567	L8	foe=32157 foe_name=a_blue_darknut guardian=0 foe_hp=58 secs=84 hp=15 foe_hit=1939 foe_max=3331
+1797925826	death	DaBotTwo	49	2	W	30567	L8	foe=32157 foe_name=a_blue_darknut guardian=0 foe_hp=38 secs=47 how=mob foe_hit=1289 foe_max=3331
+1797925826	leave	DaBotTwo	49	2	W	30567	L8	to=out how=death secs=4301 hp=-19
