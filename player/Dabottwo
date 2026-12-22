@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797901218
+LogO 1797901249
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 299983
+Plyd 300014
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 42 11 24
 MeleeRatio 1662 11
 Scro 22
-Room 2
+Room 30461
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 323 100 884 100 284
-NewGold 5000
+HMV  372 372 884 884 275 284
+NewGold 5030
 NewPlat 9426
-NewCopp 6519
-NewSilv 63870
+NewCopp 6839
+NewSilv 63936
 BankCP 0
 IntTime 1797820858
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4279
+AchKills 4280
 AchQuests 0
 AchDeaths 6
 AchExplore 15
@@ -210,7 +210,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 31110 31112-31113 31120 31133 31140-31141 31153 31202 32010 32021 32063 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 30307 31000-31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112-31113 31120 31132-31133 31140-31141 31153 31202 32000 32010 32021 32063 32121 32210 32212-32213 32222 32350 32353-32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797901218
+LastOut  1797901249
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -222,7 +222,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  48000
+Exp  48058
 Act  65788
 Comm 24576
 Mounted 0
@@ -257,9 +257,11 @@ Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -978
-ACs 100 100 100 100
+Hit   19
+Dam   12
+ACs 59 59 59 59
 Attr 21 18 18 18 18 8
-AMod 0 0 0 0 0 0
+AMod 7 0 0 3 4 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -267,7 +269,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 323 884 284
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 82 'aid'
 Sk 82 'armor'
@@ -520,7 +522,7 @@ Name oakbite axe rare~
 ShD  Oakbite, an axe~
 Desc Oakbite, an axe lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  24
 Cost 979968
 Cond 100
@@ -542,7 +544,7 @@ Name bonewall shield rare~
 ShD  Bonewall, a shield~
 Desc Bonewall, a shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  24
 Cost 979968
 Cond 100
@@ -564,7 +566,7 @@ Name gravecrown helm rare~
 ShD  Gravecrown, a helm~
 Desc Gravecrown, a helm lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  24
 Cost 979968
 Cond 100
@@ -586,7 +588,7 @@ Name oakhide robe rare~
 ShD  Oakhide, a robe~
 Desc Oakhide, a robe lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  24
 Cost 979968
 Cond 100
@@ -612,7 +614,7 @@ Name oakmarch leggings rare~
 ShD  Oakmarch leggings~
 Desc Oakmarch leggings lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  24
 Cost 979968
 Cond 100
@@ -636,7 +638,7 @@ Name oaktread boots rare~
 ShD  Oaktread boots~
 Desc Oaktread boots lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  24
 Cost 979968
 Cond 100
@@ -657,7 +659,7 @@ Name bloodgrasp gloves rare~
 ShD  Bloodgrasp gloves~
 Desc Bloodgrasp gloves lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  24
 Cost 979968
 Cond 100
@@ -680,7 +682,7 @@ Name graveguard sleeves rare~
 ShD  Graveguard sleeves~
 Desc Graveguard sleeves lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  24
 Cost 979968
 Cond 100
@@ -705,7 +707,7 @@ Name nightmantle mantle rare~
 ShD  Nightmantle, a mantle~
 Desc Nightmantle, a mantle lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  24
 Cost 979968
 Cond 100
@@ -728,7 +730,7 @@ Name oakcinch girdle rare~
 ShD  Oakcinch, a girdle~
 Desc Oakcinch, a girdle lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  24
 Cost 979968
 Cond 100
@@ -748,7 +750,7 @@ Name stormcuff armband rare~
 ShD  Stormcuff, an armband~
 Desc Stormcuff, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  24
 Cost 979968
 Cond 100
@@ -769,7 +771,7 @@ Name runecuff armband rare~
 ShD  Runecuff, an armband~
 Desc Runecuff, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  24
 Cost 979968
 Cond 100
@@ -791,7 +793,7 @@ Name graveloop signet rare~
 ShD  Graveloop, a signet~
 Desc Graveloop, a signet lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  24
 Cost 979968
 Cond 100
@@ -812,7 +814,7 @@ Name bloodcoil ring rare~
 ShD  Bloodcoil, a ring~
 Desc Bloodcoil, a ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  24
 Cost 979968
 Cond 100
@@ -833,7 +835,7 @@ Name oakcharm torc rare~
 ShD  Oakcharm, a torc~
 Desc Oakcharm, a torc lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  24
 Cost 979968
 Cond 100
@@ -857,7 +859,7 @@ Name duskcharm pendant rare~
 ShD  Duskcharm, a pendant~
 Desc Duskcharm, a pendant lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  24
 Cost 979968
 Cond 100
@@ -870,6 +872,119 @@ ExDe duskcharm pendant rare provenance~ Duskcharm, a pendant, item level 24.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797901215001.
 ~
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30401
+Nest 0
+Wear -1
+Lev  8
+Cost 2000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30410
+Nest 0
+Wear -1
+Lev  12
+Cost 36450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30402
+Nest 0
+Wear -1
+Lev  14
+Cost 3000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30411
+Nest 0
+Wear -1
+Lev  16
+Cost 61250000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30603
+Nest 0
+Wear -1
+Lev  20
+Cost 80000
+Cond 100
+Repd 0
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #STASH
