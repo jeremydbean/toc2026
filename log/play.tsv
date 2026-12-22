@@ -34061,3 +34061,25 @@
 1797907263	cmd	DaBotTwo	30	30483	hyrule.are	standing	95	0	-	west		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
 1797907264	cmd	DaBotTwo	30	30482	hyrule.are	standing	95	0	-	west		Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that // pools around the blocks set in its corners, and some of the pools are thick	-	+
 1797907265	cmd	DaBotTwo	30	30479	hyrule.are	standing	95	0	-	south		The shutter opens now that the chamber is clear. // Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of	-	+
+1797907266	cmd	DaBotTwo	30	30479	hyrule.are	standing	95	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1797907266	cmd	DaBotTwo	30	30478	hyrule.are	standing	95	0	-	west		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1797907267	cmd	DaBotTwo	30	30498	hyrule.are	standing	95	0	-	down		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1797907268	cmd	DaBotTwo	30	30498	hyrule.are	standing	95	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797907268	cmd	DaBotTwo	30	30498	hyrule.are	standing	95	0	-	open	west	Ok.	-	-
+1797907268	cmd	DaBotTwo	30	30497	hyrule.are	standing	95	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1797907269	cmd	DaBotTwo	30	30497	hyrule.are	standing	95	0	-	kill	darknut	A blue darknut parries your attack. // A blue darknut parries your attack.	-	-
+1797907272	cmd	DaBotTwo	30	30497	hyrule.are	fighting	96	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797907277	cmd	DaBotTwo	30	30497	hyrule.are	fighting	81	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797907278	cmd	DaBotTwo	30	30497	hyrule.are	fighting	81	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797907280	cmd	DaBotTwo	30	30497	hyrule.are	fighting	81	0	fight	kick		Your kick misses a blue darknut.	-	-
+1797907283	skill	DaBotTwo	30	30497	hyrule.are	sweeping strike	85	86	success	sweep
+1797907283	cmd	DaBotTwo	30	30497	hyrule.are	fighting	81	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // A blue darknut parries your attack.	-	-
+1797907289	cmd	DaBotTwo	30	30497	hyrule.are	fighting	69	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797907292	cmd	DaBotTwo	30	30497	hyrule.are	fighting	69	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797907292	cmd	DaBotTwo	30	30497	hyrule.are	fighting	69	0	fight	kick		Your kick misses a blue darknut.	-	-
+1797907295	cmd	DaBotTwo	30	30497	hyrule.are	fighting	70	0	fight	sweep		You sweep your weapon round at every foe! // Your pound DISEMBOWELS a blue darknut!	-	-
+1797907301	cmd	DaBotTwo	30	30497	hyrule.are	fighting	56	0	fight	kick		Your kick hits a blue darknut.	-	-
+1797907303	laid	-	0	0	-	945	component	85	a vial of crushed tarrasque scale	29026	korzath1.are	scatter
+1797907303	cmd	DaBotTwo	30	30497	hyrule.are	fighting	59	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797907306	cmd	DaBotTwo	30	30497	hyrule.are	fighting	59	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797907307	cmd	DaBotTwo	30	30497	hyrule.are	fighting	59	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
