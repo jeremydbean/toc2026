@@ -31301,3 +31301,7 @@
 1797902626	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
 1797902627	outcome	Alaric	57	2497	dresden_xmas.are	quest-failed	failure	abandoned	-	ordinary target=mob:7203 level=6 alive=10 area=sewer.are there=0 streak=3
 1797902627	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ab	You tell Questor Thews that you are abandoning your quest. // Questor Thews says 'Very well, Alaric. Your quest obligation is lifted.' // Questor Thews says 'You had a streak of 3 in a row - all gone now!'	failure:abandoned	+
+1797902646	laid	-	0	0	-	1188	herb	47	a sprig of saffron	9625	newthalo.are	scatter
+1797902648	cmd	DaBotTwo	24	30469	hyrule.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1797902649	cmd	DaBotTwo	24	30470	hyrule.are	standing	95	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire.	-	+
+1797902650	cmd	DaBotTwo	24	30470	hyrule.are	standing	95	0	-	kill	gleeok	Your slash maims Gleeok! // Your slash misses Gleeok. // Your slash maims Gleeok!	-	+
