@@ -58321,3 +58321,14 @@
 1797899870	cmd	Alaric	57	15052	campus.are	standing	100	0	-	exits		Obvious exits: // South - Jock Hardy Lobby // Up    - Equipment Room	-	-
 1797899870	cmd	Alaric	57	15039	campus.are	standing	100	0	-	south		Jock Hardy Lobby //   Several plaques line the walls, commemorating the great athletic // achievements of the students and alumni.  Exits branch off in many	-	+
 1797899871	cmd	Alaric	57	15039	campus.are	standing	100	0	-	exits		Obvious exits: // North - Stairway // East  - The Hall To The Arena	-	+
+1797899874	cmd	Alaric	57	15053	campus.are	standing	100	0	-	west		Hallway //   The hallway leads off west into the locker room, and east into the lobby. // [Exits: east west]	-	+
+1797899875	cmd	Alaric	57	15039	campus.are	standing	100	0	-	east		Jock Hardy Lobby //   Several plaques line the walls, commemorating the great athletic // achievements of the students and alumni.  Exits branch off in many	-	+
+1797899876	cmd	Alaric	57	15060	campus.are	standing	100	0	-	east		The Hall To The Arena //   This hall leads to the arena (that is if you are coming from the lobby). // Otherwise, this hall leads to the lobby (from the arena, that is).	-	+
+1797899877	cmd	Alaric	57	15061	campus.are	standing	100	0	-	east		Jock Hardy Arena //   The arena is about as big as the gym, but it is covered in ICE!  Wheeeee! // There is an entrance to the south and a hallway to the west.	-	+
+1797899878	cmd	Alaric	57	15061	campus.are	standing	100	0	-	exits		Obvious exits: // North - Jock Hardy Arena // East  - Jock Hardy Arena	-	+
+1797899880	cmd	Alaric	57	15062	campus.are	standing	100	0	-	north		Jock Hardy Arena //   The arena is about as big as the gym, but it is covered in ICE!  Wheeeee! // [Exits: east south]	-	-
+1797899880	cmd	Alaric	57	15062	campus.are	standing	100	0	-	exits		Obvious exits: // East  - Jock Hardy Arena // South - Jock Hardy Arena	-	-
+1797899881	cmd	Alaric	57	15063	campus.are	standing	100	0	-	east		Jock Hardy Arena //   The arena is about as big as the gym, but it is covered in ICE!  Wheeeee! // [Exits: south west]	-	-
+1797899882	cmd	Alaric	57	15064	campus.are	standing	100	0	-	south		Jock Hardy Arena //   The arena is about as big as the gym, but it is covered in ICE!  Wheeeee! // [Exits: north west]	-	-
+1797899883	cmd	Alaric	57	15061	campus.are	standing	100	0	-	west		Jock Hardy Arena //   The arena is about as big as the gym, but it is covered in ICE!  Wheeeee! // There is an entrance to the south and a hallway to the west.	-	+
+1797899883	cmd	Alaric	57	15016	campus.are	standing	100	0	-	south		Division Road //   Asphalt pavement lies heinously beneath your feet.  The road continues // south. A non-descript road leads off to the west.  A building lies to	-	+
