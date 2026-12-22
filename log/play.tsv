@@ -36991,3 +36991,25 @@
 1797918425	got	DaBotTwo	38	30516	hyrule.are	17	the brains of a zol	food	0	0	get	the floor
 1797918425	cmd	DaBotTwo	38	30516	hyrule.are	standing	96	1	-	get	all	You get the Dragon dungeon map. //                     ACHIEVEMENT EARNED // A Map of One's Own  +10 points	-	+
 1797918425	cmd	DaBotTwo	38	30515	hyrule.are	standing	96	0	-	west		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
+1797918425	cmd	DaBotTwo	38	30515	hyrule.are	standing	96	0	-	west		Alas, you cannot go that way.	-	-
+1797918426	cmd	DaBotTwo	38	30511	hyrule.are	standing	96	0	-	south		Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces // blistered and cracked by stray spells, and the floor before them is pocked	-	+
+1797918426	cmd	DaBotTwo	38	30507	hyrule.are	standing	96	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1797918427	cmd	DaBotTwo	38	30507	hyrule.are	standing	96	0	-	cast	'icicle' wizzrobe	Your icicle === OBLITERATES === a blue wizzrobe!	-	-
+1797918430	cmd	DaBotTwo	38	30507	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle injures a blue wizzrobe.	-	-
+1797918433	cmd	DaBotTwo	38	30507	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle injures a blue wizzrobe.	-	-
+1797918436	cmd	DaBotTwo	38	30507	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle grazes a blue wizzrobe.	-	-
+1797918438	cmd	DaBotTwo	38	30507	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle MASSACRES a blue wizzrobe!	-	-
+1797918442	got	DaBotTwo	38	30507	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a blue wizzrobe
+1797918442	coin	DaBotTwo	38	30507	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	10044015147
+1797918442	coin	DaBotTwo	38	30507	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	10044015154
+1797918442	coin	DaBotTwo	38	30507	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	10045155154
+1797918442	coin	DaBotTwo	38	30507	hyrule.are	+78	loot	cast	corpse of a blue wizzrobe	10045155232
+1797918442	cmd	DaBotTwo	38	30507	hyrule.are	fighting	98	1	fight	cast	'icicle'	Your icicle devastates a blue wizzrobe! // A blue wizzrobe is DEAD!! // You receive 216 experience points.	-	+
+1797918446	cmd	DaBotTwo	38	30506	hyrule.are	standing	98	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1797918446	cmd	DaBotTwo	38	30505	hyrule.are	standing	98	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive	-	+
+1797918446	laid	-	0	0	-	1261	herb	46	a juniper berry	1565	gnome.are	scatter
+1797918446	laid	-	0	0	-	1262	component	77	a vial of medusa eye fluid	5968	mid_ruin.are	scatter
+1797918446	cmd	DaBotTwo	38	30503	hyrule.are	standing	99	0	-	south		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1797918447	cmd	DaBotTwo	38	30505	hyrule.are	standing	99	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1797918448	cmd	DaBotTwo	38	30505	hyrule.are	standing	99	0	-	cast	'icicle' keese	You lost your concentration. // You parry a keese's attack. // You dodge a keese's attack.	-	-
+1797918451	cmd	DaBotTwo	38	30505	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a keese!	-	-
