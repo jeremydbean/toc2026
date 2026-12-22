@@ -34476,3 +34476,16 @@
 1797908743	laid	-	0	0	-	994	herb	48	an alfalfa sprout	5658	tarin.are	scatter
 1797908743	laid	-	0	0	-	995	component	57	a trolls fingernail	1635	wyvern.are	scatter
 1797908854	laid	-	0	0	-	996	component	76	a vial of dragons blood	28014	pyramid.are	scatter
+1797908862	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797908864	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wield		Wear, wield, or hold what?	-	-
+1797908865	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wizlist		No immortals listed at this time.	-	-
+1797908867	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wizlist		No immortals listed at this time.	-	-
+1797908871	refused	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	(unknown)		Huh? Try HELP IMMORTAL.	refusal:unknown-command	-
+1797908872	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797908875	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	help	immortal	GOD GODS IMMORTAL IMMORTALS STAFF WIZLIST // The immortals are the people who run Times of Chaos.  WIZLIST names them. // They may be in the game unseen, so WHO does not always show them.	-	+
+1797908878	refused	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	(unknown)		Huh? Try HELP STAFF.	refusal:unknown-command	-
+1797908880	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	help	staff	GOD GODS IMMORTAL IMMORTALS STAFF WIZLIST // The immortals are the people who run Times of Chaos.  WIZLIST names them. // They may be in the game unseen, so WHO does not always show them.	-	+
+1797908882	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797908882	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797908885	quest	Alaric	57	2497	dresden_xmas.are	rush	kill	10037	the palace guard	13	glitter.are	7
+1797908885	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	28	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'the palace guard threatens the peace of the realm!'	-	+
