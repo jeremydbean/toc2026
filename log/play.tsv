@@ -52136,3 +52136,27 @@
 1797983236	cmd	DaBotTwo	37	30511	hyrule.are	fighting	72	0	fight	kick		Your kick decimates a blue wizzrobe!	-	-
 1797983239	cmd	DaBotTwo	37	30511	hyrule.are	fighting	73	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
 1797983242	cmd	DaBotTwo	37	30511	hyrule.are	fighting	75	0	fight	sweep		You sweep your weapon round at every foe! // Your crush devastates a blue wizzrobe!	-	-
+1797983247	cmd	DaBotTwo	37	30511	hyrule.are	fighting	75	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983248	cmd	DaBotTwo	37	30511	hyrule.are	fighting	75	0	fight	kick		Your kick wounds a blue wizzrobe.	-	-
+1797983250	cmd	DaBotTwo	37	30511	hyrule.are	fighting	75	0	fight	kick		Your kick injures a blue wizzrobe.	-	-
+1797983253	cmd	DaBotTwo	37	30511	hyrule.are	fighting	75	0	fight	sweep		You sweep your weapon round at every foe! // Your crush maims a blue wizzrobe!	-	-
+1797983259	cmd	DaBotTwo	37	30511	hyrule.are	fighting	75	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1797983259	skill	DaBotTwo	37	30511	hyrule.are	parry	88	89	success	(violence)
+1797983259	coin	DaBotTwo	37	30511	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	13191749756
+1797983259	coin	DaBotTwo	37	30511	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	13191749763
+1797983259	coin	DaBotTwo	37	30511	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	13192889763
+1797983259	coin	DaBotTwo	37	30511	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	13192889841
+1797983262	cmd	DaBotTwo	37	30511	hyrule.are	standing	75	0	-	hamstring		Hamstring whom?	-	-
+1797983262	cmd	DaBotTwo	37	30515	hyrule.are	standing	75	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and	-	+
+1797983262	cmd	DaBotTwo	37	30515	hyrule.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
+1797983263	cmd	DaBotTwo	37	30516	hyrule.are	standing	75	0	-	east		The shutter opens now that the chamber is clear. // Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and	-	+
+1797983264	cmd	DaBotTwo	37	30516	hyrule.are	standing	75	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797983264	cmd	DaBotTwo	37	30516	hyrule.are	standing	75	0	-	open	north	Ok.	-	-
+1797983264	cmd	DaBotTwo	37	30521	hyrule.are	standing	75	0	-	north		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1797983265	cmd	DaBotTwo	37	30521	hyrule.are	standing	75	0	-	kill	wizzrobe	Your crush MANGLES a red wizzrobe! // Your crush MASSACRES a red wizzrobe!	-	-
+1797983268	cmd	DaBotTwo	37	30521	hyrule.are	fighting	77	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe parries your attack.	-	-
+1797983268	skill	DaBotTwo	37	30521	hyrule.are	flail	89	90	success	(violence)
+1797983273	cmd	DaBotTwo	37	30521	hyrule.are	fighting	78	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1797983276	cmd	DaBotTwo	37	30521	hyrule.are	fighting	78	0	fight	kick		Your kick decimates a red wizzrobe!	-	-
+1797983279	cmd	DaBotTwo	37	30521	hyrule.are	fighting	78	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983280	cmd	DaBotTwo	37	30521	hyrule.are	fighting	78	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe dodges your attack.	-	-
