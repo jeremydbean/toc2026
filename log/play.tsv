@@ -43786,3 +43786,29 @@
 1797951091	cmd	DaBotTwo	49	30576	hyrule.are	standing	92	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
 1797951091	cmd	DaBotTwo	49	30580	hyrule.are	standing	92	0	-	north		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
 1797951092	cmd	DaBotTwo	49	30580	hyrule.are	standing	92	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797951092	cmd	DaBotTwo	49	30580	hyrule.are	standing	92	0	-	open	north	Ok.	-	-
+1797951093	cmd	DaBotTwo	49	30582	hyrule.are	standing	92	2	-	north		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
+1797951093	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
+1797951095	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	remove	weapon	You do not have that item.	-	-
+1797951095	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	wield	'short bow'	You stop using Hollowedge of Mahn-Tor. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797951095	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	11936070842
+1797951095	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	11952070842
+1797951095	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	11952102542
+1797951095	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	11952102735
+1797951095	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	11953552735
+1797951095	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	11953552835
+1797951095	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797951098	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	remove	bow	You stop using a short bow.	-	-
+1797951098	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	remove	arrow	You do not have that item.	-	-
+1797951099	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	wear	upgrade	You wield Hollowedge of Mahn-Tor. // You feel quite confident with Hollowedge of Mahn-Tor.	-	-
+1797951099	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	wear	all		-	-
+1797951099	cmd	DaBotTwo	49	30583	hyrule.are	standing	92	0	-	kill	darknut	A blue darknut parries your attack. // A blue darknut dodges your attack. // A blue darknut parries your attack.	-	+
+1797951102	cmd	DaBotTwo	49	30583	hyrule.are	fighting	92	0	fight	kill	darknut	You do the best you can!	-	-
+1797951102	cmd	DaBotTwo	49	30583	hyrule.are	fighting	88	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797951104	cmd	DaBotTwo	49	30583	hyrule.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797951108	cmd	DaBotTwo	49	30583	hyrule.are	fighting	88	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797951111	cmd	DaBotTwo	49	30583	hyrule.are	fighting	89	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797951114	cmd	DaBotTwo	49	30583	hyrule.are	fighting	84	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797951117	cmd	DaBotTwo	49	30583	hyrule.are	fighting	85	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797951120	cmd	DaBotTwo	49	30583	hyrule.are	fighting	85	0	fight	kick		Your kick maims a blue darknut!	-	-
+1797951124	cmd	DaBotTwo	49	30583	hyrule.are	fighting	86	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
