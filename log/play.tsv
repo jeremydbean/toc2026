@@ -31823,3 +31823,24 @@
 1797903677	cmd	DaBotTwo	30	30482	hyrule.are	standing	94	0	-	wear	all		-	-
 1797903677	cmd	DaBotTwo	30	30483	hyrule.are	standing	94	0	-	east		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
 1797903678	cmd	DaBotTwo	30	30484	hyrule.are	standing	94	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1797903679	cmd	DaBotTwo	30	30486	hyrule.are	standing	94	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1797903680	skill	DaBotTwo	30	30486	hyrule.are	sword	86	87	success	kill
+1797903680	cmd	DaBotTwo	30	30486	hyrule.are	standing	94	0	-	kill	gibdo	You have become better at sword! // A gibdo parries your attack. // A gibdo parries your attack.	-	+
+1797903683	skill	DaBotTwo	30	30486	hyrule.are	sweeping strike	85	86	success	sweep
+1797903683	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // A gibdo parries your attack.	-	-
+1797903689	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797903689	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797903692	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	kick		Your kick wounds a gibdo.	-	-
+1797903695	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // Your slash scratches a gibdo.	-	-
+1797903700	cmd	DaBotTwo	30	30486	hyrule.are	fighting	89	0	fight	kick		Your kick hits a gibdo.	-	-
+1797903701	skill	DaBotTwo	30	30486	hyrule.are	sword	87	88	success	(violence)
+1797903703	cmd	DaBotTwo	30	30486	hyrule.are	fighting	90	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797903704	cmd	DaBotTwo	30	30486	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797903707	cmd	DaBotTwo	30	30486	hyrule.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // Your slash grazes a gibdo.	-	-
+1797903713	cmd	DaBotTwo	30	30486	hyrule.are	fighting	90	0	fight	kick		Your kick misses a gibdo.	-	-
+1797903716	cmd	DaBotTwo	30	30486	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797903719	cmd	DaBotTwo	30	30486	hyrule.are	fighting	86	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797903720	cmd	DaBotTwo	30	30486	hyrule.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // Your slash mauls a gibdo.	-	-
+1797903725	laid	-	0	0	-	1310	herb	37	a sprig of catnip	3555	midennir_xmas.are	scatter
+1797903725	laid	-	0	0	-	1311	herb	51	a piece of kelp	3579	midennir_xmas.are	scatter
+1797903725	laid	-	0	0	-	1312	component	87	a vial of grey ooze	9642	newthalo.are	scatter
