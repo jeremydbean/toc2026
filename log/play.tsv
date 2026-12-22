@@ -37727,3 +37727,19 @@
 1797919618	cmd	DaBotTwo	43	30555	hyrule.are	fighting	72	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
 1797919621	cmd	DaBotTwo	43	30555	hyrule.are	fighting	72	0	fight	sweep		You sweep your weapon round at every foe! // A blue goriya parries your attack.	-	-
 1797919622	laid	-	0	0	-	1402	herb	53	a huckleberry	9622	newthalo.are	scatter
+1797919626	cmd	DaBotTwo	43	30555	hyrule.are	fighting	64	0	fight	kick		Your kick mauls a blue goriya.	-	-
+1797919629	cmd	DaBotTwo	43	30555	hyrule.are	fighting	54	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797919630	cmd	DaBotTwo	43	30555	hyrule.are	fighting	54	0	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow === OBLITERATES === a blue goriya!	-	-
+1797919636	cmd	DaBotTwo	43	30555	hyrule.are	fighting	55	0	fight	sweep		You sweep your weapon round at every foe! // A blue goriya dodges your attack.	-	-
+1797919642	level	DaBotTwo	44	30555	hyrule.are	43	44	W	2	88074	845	kick
+1797919642	coin	DaBotTwo	44	30555	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	10104573947
+1797919642	coin	DaBotTwo	44	30555	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	10104574156
+1797919642	coin	DaBotTwo	44	30555	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	10104704156
+1797919642	coin	DaBotTwo	44	30555	hyrule.are	+88	loot	kick	corpse of a blue goriya	10104704244
+1797919642	cmd	DaBotTwo	44	30555	hyrule.are	fighting	41	40	fight	kick		Your kick hits a blue goriya. // A blue goriya is DEAD!! // You receive 220 experience points.	-	+
+1797919645	cmd	DaBotTwo	44	30555	hyrule.are	standing	40	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797919645	cmd	DaBotTwo	44	30555	hyrule.are	standing	40	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1797919645	cmd	DaBotTwo	44	30555	hyrule.are	standing	40	0	-	kick		You aren't fighting anyone.	-	-
+1797919646	cmd	DaBotTwo	44	30555	hyrule.are	standing	40	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797919646	cmd	DaBotTwo	44	30555	hyrule.are	standing	40	0	-	practice		aid                 91%  armor               91%  bless               91%   // blindness           91%  water burst         91%  call lightning      91%   // calm                91%  cancellation        91%  cause critical      91%  	-	+
+1797919646	cmd	DaBotTwo	44	30555	hyrule.are	standing	40	0	-	sleep		You go to sleep.	-	-
