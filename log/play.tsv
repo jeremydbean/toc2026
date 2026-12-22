@@ -41581,3 +41581,25 @@
 1797939662	cmd	DaBotTwo	50	30564	hyrule.are	standing	66	0	-	north		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
 1797939663	cmd	DaBotTwo	50	30567	hyrule.are	standing	66	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
 1797939664	cmd	DaBotTwo	50	30567	hyrule.are	standing	66	0	-	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797939667	cmd	DaBotTwo	50	30567	hyrule.are	fighting	67	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISMEMBERS a blue darknut!	-	-
+1797939670	cmd	DaBotTwo	50	30567	hyrule.are	fighting	68	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797939673	cmd	DaBotTwo	50	30567	hyrule.are	fighting	71	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun === OBLITERATES === a blue darknut!	-	-
+1797939676	cmd	DaBotTwo	50	30567	hyrule.are	fighting	72	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797939679	cmd	DaBotTwo	50	30567	hyrule.are	fighting	72	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a blue darknut!	-	-
+1797939683	cmd	DaBotTwo	50	30567	hyrule.are	fighting	72	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun MANGLES a blue darknut!	-	-
+1797939686	cmd	DaBotTwo	50	30567	hyrule.are	fighting	68	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** a blue darknut!	-	-
+1797939689	cmd	DaBotTwo	50	30567	hyrule.are	fighting	62	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797939692	cmd	DaBotTwo	50	30567	hyrule.are	fighting	63	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797939695	cmd	DaBotTwo	50	30567	hyrule.are	fighting	67	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
+1797939698	cmd	DaBotTwo	50	30567	hyrule.are	fighting	68	0	fight	time		It is 8 o'clock am, Day of Freedom, 32nd the Month of Nature. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 11:41:38 2026	-	+
+1797939699	cmd	DaBotTwo	50	30567	hyrule.are	fighting	68	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISEMBOWELS a blue darknut!	-	-
+1797939701	got	DaBotTwo	50	30567	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a blue darknut
+1797939701	coin	DaBotTwo	50	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	11264884223
+1797939701	coin	DaBotTwo	50	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	11264889223
+1797939701	coin	DaBotTwo	50	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	11264889324
+1797939701	coin	DaBotTwo	50	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	11266109324
+1797939701	coin	DaBotTwo	50	30567	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	11266109428
+1797939703	item	DaBotTwo	50	30567	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797939703	cmd	DaBotTwo	50	30567	hyrule.are	standing	61	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 139 silver coins!	-	-
+1797939704	cmd	DaBotTwo	50	30567	hyrule.are	standing	63	0	-	cast	'sunray' darknut	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797939707	cmd	DaBotTwo	50	30567	hyrule.are	fighting	64	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> a blue darknut!	-	-
