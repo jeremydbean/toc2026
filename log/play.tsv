@@ -51798,3 +51798,103 @@
 1797982172	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	13146362156
 1797982172	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	cast	corpse of Digdogger	13146362228
 1797982172	cmd	DaBotTwo	31	30489	hyrule.are	fighting	82	2	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** Digdogger! // Digdogger is DEAD!! // You receive 340 experience points.	-	+
+1797982176	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	get	all corpse	I see no corpse here.	-	-
+1797982176	got	DaBotTwo	31	30489	hyrule.are	16	the guts of Digdogger	food	0	0	get	the floor
+1797982176	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	get	all	You get the guts of Digdogger.	-	-
+1797982176	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	get	key	I see no key here.	-	-
+1797982176	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1797982177	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	get	all corpse	I see no corpse here.	-	-
+1797982177	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	get	key	I see no key here.	-	-
+1797982177	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1797982177	cmd	DaBotTwo	31	30489	hyrule.are	standing	82	0	-	open	north	Ok.	-	-
+1797982178	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	north		Level 5: Sanctum of Turning Lizards //   Lizards carved in pale grey stone line this quiet sanctum above the // battered den, every one turning its head toward an iron-banded chest locked	-	+
+1797982178	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	get	all corpse	I see no corpse here.	-	-
+1797982178	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	get	key	I see no key here.	-	-
+1797982178	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	unlock	north	I see no door north here.	-	-
+1797982179	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	open	north	I see no door north here.	-	-
+1797982179	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
+1797982179	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1797982179	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	0	-	open	chest	Ok.	-	-
+1797982180	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
+1797982180	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1797982180	cmd	DaBotTwo	31	30493	hyrule.are	standing	82	9	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
+1797982181	cmd	DaBotTwo	31	30323	hyrule.are	standing	82	0	-	enter	light	You enter the Lizard's returning light // Your stomach flip flops. Everything goes black for a moment. // The Lizard's Gate	-	+
+1797982181	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797982181	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797982181	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797982181	cmd	DaBotTwo	31	30323	hyrule.are	standing	82	0	-	enter	portal	You do not see that here.	-	-
+1797982183	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1228	goto
+1797982183	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	82	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797982184	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	82	0	-	wake		You are already standing.	-	-
+1797982184	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	62886	598	advance
+1797982184	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	62886	0	advance
+1797982184	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	62886	0	advance
+1797982184	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	62886	0	advance
+1797982184	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	62886	0	advance
+1797982184	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	62886	0	advance
+1797982184	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	62886	0	advance
+1797982184	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	62886	0	advance
+1797982184	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	62886	0	advance
+1797982184	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	62886	0	advance
+1797982184	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	62886	0	advance
+1797982184	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	62886	0	advance
+1797982184	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	62886	0	advance
+1797982184	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	62886	0	advance
+1797982184	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	62886	0	advance
+1797982184	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	62886	0	advance
+1797982184	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	62886	0	advance
+1797982184	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	62886	0	advance
+1797982184	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	62886	0	advance
+1797982184	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	62886	0	advance
+1797982184	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	62886	0	advance
+1797982184	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	62886	0	advance
+1797982184	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	62886	0	advance
+1797982184	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	62886	0	advance
+1797982184	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	62886	0	advance
+1797982184	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	62886	0	advance
+1797982184	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	62886	0	advance
+1797982184	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	62886	0	advance
+1797982184	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	62886	0	advance
+1797982184	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	62886	0	advance
+1797982184	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	62886	0	advance
+1797982184	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	62886	0	advance
+1797982184	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	62886	0	advance
+1797982184	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	62886	0	advance
+1797982184	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	62886	0	advance
+1797982184	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	62886	0	advance
+1797982184	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	62886	0	advance
+1797982184	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	62886	0	advance
+1797982184	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	62886	0	advance
+1797982184	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	82	53	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/518 hp, 33/1161 m, 8/348 end 3/96 prac.	-	+
+1797982185	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Gravecharm, an amulet.	-	+
+1797982185	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	drop	all	You drop the fifth Triforce shard. // You drop the guts of Digdogger. // You drop the Lizard's Heart Container.	-	+
+1797982185	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	purge		Room purged.	-	-
+1797982185	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	drop	all	You drop a short bow. // You drop a small boomerang. // You drop the first Triforce shard.	-	+
+1797982186	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	purge		Room purged.	-	-
+1797982186	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	drop	all	You are not carrying anything.	-	-
+1797982186	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	purge		Room purged.	-	-
+1797982186	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797982187	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	26	-	set	char DaBotTwo guild mage	Your Guild is now mage.	-	-
+1797982187	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797982187	got	DaBotTwo	70	2	limbo_xmas.are	39820	Duskreaver, an axe	weapon	37	2265288	dungeon	-
+1797982187	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare weapon warrior	You make Duskreaver, an axe (rare, level 37, for a warrior, 1 socket).	-	-
+1797982187	got	DaBotTwo	70	2	limbo_xmas.are	39820	Ravenreaver, a chain flail	weapon	37	2265288	dungeon	-
+1797982187	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare weapon warrior	You make Ravenreaver, a chain flail (rare, level 37, for a warrior, 1 socket).	-	-
+1797982188	got	DaBotTwo	70	2	limbo_xmas.are	39829	Wrathwall, a buckler	armor	37	2265288	dungeon	-
+1797982188	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare shield warrior	You make Wrathwall, a buckler (rare, level 37, for a warrior, 0 sockets).	-	-
+1797982188	got	DaBotTwo	70	2	limbo_xmas.are	39824	Oakbrow, a coif	armor	37	2265288	dungeon	-
+1797982188	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare head warrior	You make Oakbrow, a coif (rare, level 37, for a warrior, 2 sockets).	-	-
+1797982188	got	DaBotTwo	70	2	limbo_xmas.are	39823	Bonemail, a robe	armor	37	2265288	dungeon	-
+1797982188	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare body warrior	You make Bonemail, a robe (rare, level 37, for a warrior, 1 socket).	-	-
+1797982188	got	DaBotTwo	70	2	limbo_xmas.are	39825	Bloodguard greaves	armor	37	2265288	dungeon	-
+1797982188	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare legs warrior	You make Bloodguard greaves (rare, level 37, for a warrior, 0 sockets).	-	-
+1797982189	got	DaBotTwo	70	2	limbo_xmas.are	39826	Rimetread sabatons	armor	37	2265288	dungeon	-
+1797982189	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare feet warrior	You make Rimetread sabatons (rare, level 37, for a warrior, 1 socket).	-	-
+1797982189	got	DaBotTwo	70	2	limbo_xmas.are	39827	Ashgrasp gauntlets	armor	37	2265288	dungeon	-
+1797982189	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare hands warrior	You make Ashgrasp gauntlets (rare, level 37, for a warrior, 1 socket).	-	-
+1797982189	got	DaBotTwo	70	2	limbo_xmas.are	39828	Hollowbrace armguards	armor	37	2265288	dungeon	-
+1797982189	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare arms warrior	You make Hollowbrace armguards (rare, level 37, for a warrior, 1 socket).	-	-
+1797982189	got	DaBotTwo	70	2	limbo_xmas.are	39830	Ravenmantle, a mantle	armor	37	2265288	dungeon	-
+1797982189	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare about warrior	You make Ravenmantle, a mantle (rare, level 37, for a warrior, 1 socket).	-	-
+1797982190	got	DaBotTwo	70	2	limbo_xmas.are	39831	Ravenbinding, a sash	armor	37	2265288	dungeon	-
+1797982190	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	43	0	-	dungeon	loot 37 rare waist warrior	You make Ravenbinding, a sash (rare, level 37, for a warrior, 1 socket).	-	-
