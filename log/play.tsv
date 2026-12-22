@@ -31120,3 +31120,30 @@
 1797902163	coin	DaBotTwo	24	30464	hyrule.are	+212	loot	autoloot	corpse of a like like	9482767205
 1797902163	coin	DaBotTwo	24	30464	hyrule.are	+420000	loot	autoloot	corpse of a like like	9483187205
 1797902163	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	(violence)	corpse of a like like	9483187253
+1797902166	cmd	DaBotTwo	24	30464	hyrule.are	standing	67	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797902166	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1797902167	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	push	block	I see no block here.	-	-
+1797902167	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	down		Alas, you cannot go that way.	-	-
+1797902167	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	push	block	I see no block here.	-	-
+1797902167	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	down		Alas, you cannot go that way.	-	-
+1797902168	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1797902168	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	get	stepladder	You get the stepladder.	-	-
+1797902168	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	get	key	I see no key here.	-	-
+1797902168	cmd	DaBotTwo	24	30475	hyrule.are	standing	67	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
+1797902169	cmd	DaBotTwo	24	30464	hyrule.are	standing	67	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1797902170	cmd	DaBotTwo	24	30463	hyrule.are	standing	67	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797902170	laid	-	0	0	-	1134	herb	41	a sprig of mistletoe	7733	ultima.are	scatter
+1797902170	laid	-	0	0	-	1135	component	71	a goblin's finger	9415	mobfact.are	scatter
+1797902171	cmd	DaBotTwo	24	30463	hyrule.are	standing	69	0	-	unlock	west	It's not closed.	-	-
+1797902171	cmd	DaBotTwo	24	30463	hyrule.are	standing	69	0	-	open	west	It's already open.	-	-
+1797902171	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797902172	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1797902172	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	open	north	It's locked.	-	-
+1797902172	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	north		The door is closed.	-	-
+1797902172	got	DaBotTwo	24	30462	hyrule.are	30227	a small key	key	1	0	load	-
+1797902172	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	load	obj 30227	You create a small key.	-	-
+1797902173	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797902173	cmd	DaBotTwo	24	30462	hyrule.are	standing	69	0	-	open	north	Ok.	-	-
+1797902173	cmd	DaBotTwo	24	30465	hyrule.are	standing	69	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1797902174	cmd	DaBotTwo	24	30465	hyrule.are	standing	69	0	-	kill	vire	Your slash maims a vire! // Your slash grazes a vire. // A vire parries your attack.	-	+
+1797902176	cmd	DaBotTwo	24	30465	hyrule.are	fighting	65	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
