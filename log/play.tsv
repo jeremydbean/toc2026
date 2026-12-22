@@ -43340,3 +43340,12 @@
 1797950579	cmd	DaBotTwo	49	30567	hyrule.are	fighting	36	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797950581	cmd	DaBotTwo	49	30567	hyrule.are	fighting	20	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
 1797950584	cmd	DaBotTwo	49	30567	hyrule.are	fighting	21	0	fight	sweep		You sweep your weapon round at every foe! // Your slash hits a blue darknut.	-	-
+1797950590	cmd	DaBotTwo	49	30567	hyrule.are	fighting	21	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797950590	cmd	DaBotTwo	49	30567	hyrule.are	fighting	21	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797950591	cmd	DaBotTwo	49	30567	hyrule.are	fighting	21	0	fight	kick		Your kick decimates a blue darknut!	-	-
+1797950593	cmd	DaBotTwo	49	30567	hyrule.are	fighting	23	0	fight	kick		Your kick wounds a blue darknut.	-	-
+1797950596	cmd	DaBotTwo	49	30567	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797950597	death	DaBotTwo	49	30567	hyrule.are	mob 32157 a blue darknut	killer_lvl=52 last=98 slash hp_before=54 from=32157 age=0s big=114 slash from=32157 age=18s max_hp=690 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=209 burst_secs=3 cause=(violence)
+1797950597	area	DaBotTwo	49	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	4061	death
+1797950601	cmd	DaBotTwo	49	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797950602	cmd	DaBotTwo	49	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
