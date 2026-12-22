@@ -33644,3 +33644,22 @@
 1797906183	cmd	DaBotTwo	30	30480	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1797906183	cmd	DaBotTwo	30	30480	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1797906185	cmd	DaBotTwo	30	30480	hyrule.are	fighting	44	0	fight	sweep		You sweep your weapon round at every foe! // Your slash devastates a gibdo!	-	-
+1797906190	cmd	DaBotTwo	30	30480	hyrule.are	fighting	35	0	fight	kick		Your kick misses a gibdo.	-	-
+1797906190	coin	DaBotTwo	30	30480	hyrule.are	+13400	loot	autoloot	corpse of a gibdo	9730302417
+1797906190	coin	DaBotTwo	30	30480	hyrule.are	+237	loot	autoloot	corpse of a gibdo	9730302654
+1797906190	coin	DaBotTwo	30	30480	hyrule.are	+70000	loot	autoloot	corpse of a gibdo	9730372654
+1797906190	coin	DaBotTwo	30	30480	hyrule.are	+62	loot	(violence)	corpse of a gibdo	9730372716
+1797906194	got	DaBotTwo	30	30480	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797906194	got	DaBotTwo	30	30480	hyrule.are	15	the leg of a gibdo	food	0	0	get	the floor
+1797906194	cmd	DaBotTwo	30	30480	hyrule.are	standing	36	0	-	get	all	You get a small key. // You get the leg of a gibdo.	-	-
+1797906194	area	DaBotTwo	30	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	273	at
+1797906194	coin	DaBotTwo	30	4208	dresden_xmas.are	-1000000	spent	at	-	9729372716
+1797906194	area	DaBotTwo	30	30480	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1797906194	cmd	DaBotTwo	30	30480	hyrule.are	standing	36	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'. // Your sores vanish. // Your sores vanish.	-	-
+1797906197	area	DaBotTwo	30	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	3	at
+1797906197	coin	DaBotTwo	30	4208	dresden_xmas.are	-1000000	spent	at	-	9728372716
+1797906197	area	DaBotTwo	30	30480	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1797906197	cmd	DaBotTwo	30	30480	hyrule.are	standing	36	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'.	-	-
+1797906200	cmd	DaBotTwo	30	30480	hyrule.are	standing	36	0	-	sleep		You go to sleep.	-	-
+1797906212	laid	-	0	0	-	1561	herb	52	an asparagus shoot	24219	crypt.are	scatter
+1797906212	laid	-	0	0	-	1562	component	71	a goblin's finger	15149	campus.are	scatter
