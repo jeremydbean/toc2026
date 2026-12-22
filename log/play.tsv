@@ -34964,3 +34964,21 @@
 1797909579	laid	-	0	0	-	1075	component	68	a gorgon's horn	7863	valley.are	scatter
 1797909636	laid	-	0	0	-	1076	component	56	a dragons claw	18071	icekeep.are	scatter
 1797909641	cmd	DaBotTwo	30	30492	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797909642	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	kill	keese	A keese parries your attack. // A keese dodges your attack. // Your slash mauls a keese.	-	-
+1797909644	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A keese parries your attack.	-	-
+1797909650	cmd	DaBotTwo	30	30492	hyrule.are	fighting	96	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797909650	cmd	DaBotTwo	30	30492	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a keese.	-	-
+1797909653	cmd	DaBotTwo	30	30492	hyrule.are	fighting	96	0	fight	kick		Your kick misses a keese.	-	-
+1797909654	coin	DaBotTwo	30	30492	hyrule.are	+1300	loot	autoloot	corpse of a keese	9878659322
+1797909654	coin	DaBotTwo	30	30492	hyrule.are	+82	loot	autoloot	corpse of a keese	9878659404
+1797909654	coin	DaBotTwo	30	30492	hyrule.are	+320000	loot	autoloot	corpse of a keese	9878979404
+1797909654	coin	DaBotTwo	30	30492	hyrule.are	+54	loot	(violence)	corpse of a keese	9878979458
+1797909657	cmd	DaBotTwo	30	30492	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797909657	cmd	DaBotTwo	30	30492	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797909658	cmd	DaBotTwo	30	30492	hyrule.are	standing	96	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797909658	cmd	DaBotTwo	30	30488	hyrule.are	standing	96	0	-	south		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797909658	cmd	DaBotTwo	30	30486	hyrule.are	standing	96	0	-	south		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1797909659	cmd	DaBotTwo	30	30484	hyrule.are	standing	96	0	-	south		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1797909660	cmd	DaBotTwo	30	30483	hyrule.are	standing	96	0	-	west		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1797909661	cmd	DaBotTwo	30	30483	hyrule.are	standing	96	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797909663	cmd	DaBotTwo	30	30483	hyrule.are	fighting	82	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
