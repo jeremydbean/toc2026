@@ -39049,3 +39049,19 @@
 1797925849	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	2	0	-	wear	all	You hold a quiver of arrows in your hands. // You light the Red Candle and hold it.	-	-
 1797925849	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	2	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1797925849	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797925852	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797925855	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797925856	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797925856	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	practice		aid                 94%  armor               94%  bless               94%   // blindness           94%  water burst         94%  call lightning      94%   // calm                94%  cancellation        94%  cause critical      94%  	-	+
+1797925856	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Glowing) the seventh Triforce shard	-	+
+1797925856	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     the Red Candle // <worn on finger>    Embercoil of Valhalla	-	+
+1797925857	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797925857	cmd	DaBotTwo	49	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797925857	area	DaBotTwo	49	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1797925857	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797925857	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797925858	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797925858	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	wake		You are already standing.	-	-
+1797925858	area	DaBotTwo	49	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797925858	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797925859	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	play	recorder 8	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Lion's Thicket	-	+
