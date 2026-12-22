@@ -34888,3 +34888,25 @@
 1797909057	cmd	DaBotTwo	30	30486	hyrule.are	fighting	68	0	fight	kick		Your kick scratches a gibdo.	-	-
 1797909060	cmd	DaBotTwo	30	30486	hyrule.are	fighting	63	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797909061	cmd	DaBotTwo	30	30486	hyrule.are	fighting	63	0	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds a gibdo.	-	-
+1797909067	cmd	DaBotTwo	30	30486	hyrule.are	fighting	63	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797909069	cmd	DaBotTwo	30	30486	hyrule.are	fighting	63	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797909072	cmd	DaBotTwo	30	30486	hyrule.are	fighting	63	0	fight	kick		Your kick misses a gibdo.	-	-
+1797909075	got	DaBotTwo	30	30486	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a gibdo
+1797909075	coin	DaBotTwo	30	30486	hyrule.are	+6500	loot	autoloot	corpse of a gibdo	9878390986
+1797909075	coin	DaBotTwo	30	30486	hyrule.are	+206	loot	autoloot	corpse of a gibdo	9878391192
+1797909075	coin	DaBotTwo	30	30486	hyrule.are	+130000	loot	autoloot	corpse of a gibdo	9878521192
+1797909075	coin	DaBotTwo	30	30486	hyrule.are	+62	loot	sweep	corpse of a gibdo	9878521254
+1797909075	cmd	DaBotTwo	30	30486	hyrule.are	fighting	59	1	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds a gibdo. // A gibdo is DEAD!!	-	+
+1797909081	got	DaBotTwo	30	30486	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797909081	cmd	DaBotTwo	30	30486	hyrule.are	standing	59	0	-	get	all	You get a small key.	-	-
+1797909081	cmd	DaBotTwo	30	30486	hyrule.are	standing	59	0	-	get	key	I see no key here.	-	-
+1797909081	cmd	DaBotTwo	30	30486	hyrule.are	standing	59	0	-	get	key	I see no key here.	-	-
+1797909082	cmd	DaBotTwo	30	30486	hyrule.are	standing	59	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797909082	cmd	DaBotTwo	30	30488	hyrule.are	standing	59	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797909082	laid	-	0	0	-	1058	herb	36	a belladonna plant	9601	newthalo.are	scatter
+1797909082	cmd	DaBotTwo	30	30492	hyrule.are	standing	60	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1797909082	cmd	DaBotTwo	30	30492	hyrule.are	standing	60	0	-	north		Alas, you cannot go that way.	-	-
+1797909083	cmd	DaBotTwo	30	30492	hyrule.are	standing	60	0	-	north		Alas, you cannot go that way.	-	-
+1797909083	cmd	DaBotTwo	30	30492	hyrule.are	standing	60	0	-	north		Alas, you cannot go that way.	-	-
+1797909083	cmd	DaBotTwo	30	30492	hyrule.are	standing	60	0	-	kill	gibdo	A gibdo parries your attack. // A gibdo dodges your attack. // A gibdo dodges your attack.	-	+
+1797909086	cmd	DaBotTwo	30	30492	hyrule.are	fighting	62	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
