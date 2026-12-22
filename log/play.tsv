@@ -34586,3 +34586,46 @@
 1797908935	coin	Alaric	57	10023	glitter.are	+390000	loot	autogold	corpse of the palace guard	35598036257
 1797908935	cmd	Alaric	57	10023	glitter.are	standing	100	9	-	kill	gu	Your punch ^^^ DESTROYS ^^^ the palace guard! [-90] // Your punch >>> ANNIHILATES <<< the palace guard! [-203] // The palace guard is DEAD!!	-	+
 1797908937	cmd	DaBotTwo	30	30482	hyrule.are	fighting	78	0	fight	sweep		You sweep your weapon round at every foe! // A zol parries your attack.	-	-
+1797908941	cmd	Alaric	57	10020	glitter.are	standing	100	0	-	west		The barracks. //   You enter a hallway, it continues to the east and there are doors to the // north and south.	-	+
+1797908942	cmd	Alaric	57	10019	glitter.are	standing	100	0	-	west		The eastern wing. //   To the east a charred door hangs out off its hinges. // [Exits: east west]	-	-
+1797908942	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	west		The eastern wing. //   You can see doors to the north and south. There's a sign hanging from // the wall.	-	+
+1797908942	cmd	Alaric	57	10015	glitter.are	standing	100	0	-	west		The eastern wing. //   Scorched and ripped tapestries tell you, that a battle has been fought // here ...	-	+
+1797908942	cmd	Alaric	57	10008	glitter.are	standing	100	0	-	west		A high domed intersection. //   You are in awe of the craftsmanship of the masons that build this dome ... // hallways extend to all directions.	-	+
+1797908942	cmd	DaBotTwo	30	30482	hyrule.are	fighting	78	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797908943	cmd	Alaric	57	10007	glitter.are	standing	100	0	-	south		A large hall. //   The hall is as nicely decorated as before ... still your attention is // now drawn towards the maimed bodies, strewn on the floor. Some of them were	-	+
+1797908943	cmd	DaBotTwo	30	30482	hyrule.are	fighting	78	0	fight	kick		Your kick grazes a zol.	-	-
+1797908943	cmd	Alaric	57	10006	glitter.are	standing	100	0	-	south		A large hall. //   Wow, this reception hall is really big and luxuriously decorated too !! // You can't help but wonder how much those antique chinese vases must have	-	+
+1797908943	cmd	Alaric	57	10004	glitter.are	standing	100	0	-	south		A large hall. //   The hall is really big. You notice its splendidly decorated too ... hmm, // those gold embroidered rugs would really liven up your place.	-	+
+1797908943	cmd	Alaric	57	10003	glitter.are	standing	100	0	-	south		The Glitter Palace's Grand Gate. //   Once proud palace guards lie on the ground ... nothing much remains of // them but a bloody pulp, Jeeezzz you sure you wanna get caught up in the middle	-	+
+1797908944	cmd	Alaric	57	10002	glitter.are	standing	100	0	-	south		Royal Island. //   You step off the bridge and clearly hear sounds of a raging battle ... // OHHH MY GOD .... THE PALACE IS UNDER ATTACK !!! ....	-	+
+1797908944	cmd	Alaric	57	10001	glitter.are	standing	100	0	-	south		A crystal bridge. //   You are walking on a crystal bridge. In the far the Glittering Palace // towers above you ... you also seem to hear some noises now.	-	+
+1797908944	cmd	Alaric	57	10000	glitter.are	standing	100	0	-	south		Before the crystal bridge. //   Just when you want to cross the bridge, a large way-sign catches your // attention. You admit that you are curious about what it says ... so why not	-	+
+1797908944	area	Alaric	57	23	connect.are	glitter.are	connect.are	48	enter
+1797908944	cmd	Alaric	57	23	connect.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Great Portal	-	+
+1797908945	cmd	Alaric	57	22	connect.are	standing	100	0	-	north		Before the great circle //   You stand here before a monument, that stands out of time and space.  // Impossibly large stones make up what looks like a ritual or meeting 	-	+
+1797908945	cmd	Alaric	57	21	connect.are	standing	100	0	-	east		A twisting path //   A small twisting path leads off of the northeastern plains. Way to the // southwest you can make out the high walls of the city of dresden, and from	-	+
+1797908945	area	Alaric	57	3500	midennir_xmas.are	connect.are	midennir_xmas.are	1	southeast
+1797908945	cmd	Alaric	57	3500	midennir_xmas.are	standing	100	0	-	southeast		The Plains //   You are standing on the plains. A thin layer of snow has settled across // the flatlands, turning the vast desolate expanse a clean, quiet white.	-	+
+1797908945	cmd	Alaric	57	3501	midennir_xmas.are	standing	100	0	-	south		The Lane //   You are strolling along a pleasant, snowy lane. The tall, stately trees // lining the road are dusted with frost, their bare branches glittering in	-	+
+1797908945	cmd	DaBotTwo	30	30482	hyrule.are	fighting	80	0	fight	kick		Your kick injures a zol.	-	-
+1797908946	cmd	Alaric	57	3502	midennir_xmas.are	standing	100	0	-	south		The Cross Roads //   Here, the great eastern road intersects with an older road. A light snowfall // has blanketed the intersection; you can still make out the wheel ruts of	-	+
+1797908946	cmd	Alaric	57	3503	midennir_xmas.are	standing	100	0	-	west		City Entrance //   You stand on the outskirts of Dresden, the capital. The road leads east // into the frosted forest, and to the west it becomes the main street of the	-	+
+1797908946	area	Alaric	57	2440	dresden_xmas.are	midennir_xmas.are	dresden_xmas.are	1	west
+1797908946	cmd	Alaric	57	2440	dresden_xmas.are	standing	100	0	-	west		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797908946	cmd	Alaric	57	2426	dresden_xmas.are	standing	100	0	-	west		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797908947	cmd	Alaric	57	2425	dresden_xmas.are	standing	100	0	-	west		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1797908947	cmd	Alaric	57	2424	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1797908947	cmd	Alaric	57	2423	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1797908947	cmd	Alaric	57	2422	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1797908948	cmd	Alaric	57	2421	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1797908948	cmd	Alaric	57	2420	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1797908948	cmd	Alaric	57	2403	dresden_xmas.are	standing	100	0	-	west		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1797908948	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797908949	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797908950	coin	Alaric	57	2497	dresden_xmas.are	+61651656	quests	aquest	-	35659687913
+1797908950	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	rush qp=4497->4497 offered=56 daily=4->4 coin=+61651656 kill=15412914 streak=0 level=57 target=-1
+1797908950	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	34	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Splendid - you've returned victorious!' // Questor Thews says 'Rush contract fulfilled - your double reward is well earned!'	success:-	+
+1797908951	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ga no	You safely collect 56 quest points.	-	-
+1797908951	cmd	DaBotTwo	30	30482	hyrule.are	fighting	81	0	fight	sweep		You sweep your weapon round at every foe! // A zol parries your attack.	-	-
+1797908952	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=509/1083 align=952 exp=252749 coin=686863520 bank=34972824393 qp=4553 prac=29 train=76 stash=93/350 remorts=3
+1797908952	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   335 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
