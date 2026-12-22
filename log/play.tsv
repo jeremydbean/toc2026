@@ -42084,3 +42084,23 @@
 1797941320	cmd	DaBotTwo	49	30582	hyrule.are	standing	100	0	-	north		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
 1797941320	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
 1797941321	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797941322	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Oakbite of Draga. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797941322	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	11433973796
+1797941322	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	11449973796
+1797941322	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	11450005496
+1797941322	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	11450005689
+1797941322	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	11451455689
+1797941322	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	11451455789
+1797941322	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797941325	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797941325	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797941325	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	upgrade	You wield Oakbite of Draga. // You feel quite confident with Oakbite of Draga.	-	-
+1797941326	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797941326	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	kill	darknut	A blue darknut parries your attack. // Your crush *** DEVASTATES *** a blue darknut! // A blue darknut dodges your attack.	-	+
+1797941329	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	kill	darknut	You do the best you can!	-	-
+1797941329	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797941331	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your crush MANGLES a blue darknut!	-	-
+1797941337	cmd	DaBotTwo	49	30583	hyrule.are	fighting	87	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797941337	cmd	DaBotTwo	49	30583	hyrule.are	fighting	87	0	fight	kick		Your kick wounds a blue darknut.	-	-
+1797941341	cmd	DaBotTwo	49	30583	hyrule.are	fighting	90	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797941344	cmd	DaBotTwo	49	30583	hyrule.are	fighting	92	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
