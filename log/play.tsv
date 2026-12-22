@@ -45137,3 +45137,36 @@
 1797956205	got	DaBotTwo	49	30565	hyrule.are	30227	a small key	key	1	0	get	the floor
 1797956205	cmd	DaBotTwo	49	30565	hyrule.are	standing	27	0	-	get	all	You get a small key.	-	-
 1797956206	cmd	DaBotTwo	49	30565	hyrule.are	standing	27	0	-	sleep		You go to sleep.	-	-
+1797956664	cmd	DaBotTwo	49	30565	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797956666	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797956666	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797956666	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	wear	all	You must be level 50 to use corpse of DaBotTwo.	-	-
+1797956667	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	east		Level 8: Hall of Echoes //   Every sound in this high chamber comes back doubled and trebled from the // bare walls, so that a single footstep becomes a march, and the long-eared	-	+
+1797956668	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797956668	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Duskreaver of Devota. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797956669	coin	DaBotTwo	49	30566	hyrule.are	-10000	spent	shoot	-	12381355171
+1797956669	coin	DaBotTwo	49	30566	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	12397355171
+1797956669	coin	DaBotTwo	49	30566	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	12397386871
+1797956669	coin	DaBotTwo	49	30566	hyrule.are	+193	loot	autoloot	corpse of a pols voice	12397387064
+1797956669	coin	DaBotTwo	49	30566	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	12398837064
+1797956669	coin	DaBotTwo	49	30566	hyrule.are	+100	loot	shoot	corpse of a pols voice	12398837164
+1797956669	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797956672	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797956672	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797956672	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wear	upgrade	You wield Duskreaver of Devota. // You feel quite confident with Duskreaver of Devota.	-	-
+1797956672	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wear	all	You must be level 50 to use corpse of DaBotTwo. // You hold a quiver of arrows in your hands.	-	-
+1797956673	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	kill	keese	Your slash mauls a keese. // A keese parries your attack. // A keese dodges your attack.	-	-
+1797956675	cmd	DaBotTwo	49	30566	hyrule.are	fighting	100	0	fight	kill	keese	You do the best you can!	-	-
+1797956676	cmd	DaBotTwo	49	30566	hyrule.are	fighting	100	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797956678	cmd	DaBotTwo	49	30566	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A keese parries your attack.	-	-
+1797956683	cmd	DaBotTwo	49	30566	hyrule.are	fighting	94	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797956684	cmd	DaBotTwo	49	30566	hyrule.are	fighting	94	0	fight	kick		Your kick scratches a keese.	-	-
+1797956687	cmd	DaBotTwo	49	30566	hyrule.are	fighting	94	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797956690	cmd	DaBotTwo	49	30566	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds a keese.	-	-
+1797956696	cmd	DaBotTwo	49	30566	hyrule.are	fighting	96	0	fight	kick		Your kick hits a keese.	-	-
+1797956699	cmd	DaBotTwo	49	30566	hyrule.are	fighting	92	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797956699	cmd	DaBotTwo	49	30566	hyrule.are	fighting	92	0	fight	headsman		You raise your weapon high over a keese... // Your headsman's blow ^^^ DESTROYS ^^^ a keese!	-	-
+1797956700	coin	DaBotTwo	49	30566	hyrule.are	+1400	loot	autoloot	corpse of a keese	12398838564
+1797956700	coin	DaBotTwo	49	30566	hyrule.are	+486	loot	autoloot	corpse of a keese	12398839050
+1797956700	coin	DaBotTwo	49	30566	hyrule.are	+260000	loot	autoloot	corpse of a keese	12399099050
+1797956700	coin	DaBotTwo	49	30566	hyrule.are	+92	loot	(violence)	corpse of a keese	12399099142
