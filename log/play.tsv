@@ -52401,3 +52401,32 @@
 1797983414	cmd	DaBotTwo	37	30503	hyrule.are	standing	58	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
 1797983415	cmd	DaBotTwo	37	30505	hyrule.are	standing	58	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
 1797983417	cmd	DaBotTwo	37	30505	hyrule.are	standing	58	0	-	kill	keese	Your slash *** DEVASTATES *** a keese! // Your slash ^^^ DESTROYS ^^^ a keese! // A keese parries your attack.	-	+
+1797983419	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	sweep		You sweep your weapon round at every foe! // A keese parries your attack.	-	-
+1797983424	coin	DaBotTwo	37	30505	hyrule.are	+8300	loot	autoloot	corpse of a keese	13188089045
+1797983424	coin	DaBotTwo	37	30505	hyrule.are	+321	loot	autoloot	corpse of a keese	13188089366
+1797983424	coin	DaBotTwo	37	30505	hyrule.are	+490000	loot	autoloot	corpse of a keese	13188579366
+1797983424	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	13188579432
+1797983425	cmd	DaBotTwo	37	30505	hyrule.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1797983425	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797983425	got	DaBotTwo	37	30505	hyrule.are	13	the heart of a keese	food	0	0	get	the floor
+1797983425	cmd	DaBotTwo	37	30505	hyrule.are	standing	60	0	-	get	all	You get a small key. // You get the heart of a keese.	-	-
+1797983426	cmd	DaBotTwo	37	30506	hyrule.are	standing	60	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1797983427	cmd	DaBotTwo	37	30507	hyrule.are	standing	60	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1797983428	cmd	DaBotTwo	37	30507	hyrule.are	standing	60	0	-	kill	wizzrobe	Your slash hits a blue wizzrobe. // A blue wizzrobe dodges your attack. // A blue wizzrobe dodges your attack.	-	-
+1797983431	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797983431	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797983432	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims a blue wizzrobe!	-	-
+1797983437	cmd	DaBotTwo	37	30507	hyrule.are	fighting	42	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983438	cmd	DaBotTwo	37	30507	hyrule.are	fighting	42	0	fight	kick		Your kick maims a blue wizzrobe!	-	-
+1797983441	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797983441	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797983443	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1797983446	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses a blue wizzrobe.	-	-
+1797983451	cmd	DaBotTwo	37	30507	hyrule.are	fighting	45	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1797983454	cmd	DaBotTwo	37	30507	hyrule.are	fighting	45	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797983454	got	DaBotTwo	37	30507	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a blue wizzrobe
+1797983454	coin	DaBotTwo	37	30507	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	13188583132
+1797983454	coin	DaBotTwo	37	30507	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	13188583139
+1797983454	coin	DaBotTwo	37	30507	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	13189723139
+1797983454	coin	DaBotTwo	37	30507	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	13189723217
+1797983455	cmd	DaBotTwo	37	30507	hyrule.are	standing	42	0	-	sleep		You go to sleep.	-	-
