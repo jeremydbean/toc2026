@@ -37463,3 +37463,32 @@
 1797918839	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797918840	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a rope.	-	-
 1797918843	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	headsman		A rope is not weak enough yet for the headsman's blow.	-	-
+1797918846	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A rope parries your attack.	-	-
+1797918851	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick hits a rope.	-	-
+1797918854	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797918855	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	headsman		A rope is not weak enough yet for the headsman's blow.	-	-
+1797918858	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims a rope!	-	-
+1797918859	got	DaBotTwo	43	30526	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a rope
+1797918859	coin	DaBotTwo	43	30526	hyrule.are	+16200	loot	autoloot	corpse of a rope	10101032199
+1797918859	coin	DaBotTwo	43	30526	hyrule.are	+410	loot	autoloot	corpse of a rope	10101032609
+1797918859	coin	DaBotTwo	43	30526	hyrule.are	+280000	loot	autoloot	corpse of a rope	10101312609
+1797918859	coin	DaBotTwo	43	30526	hyrule.are	+84	loot	(violence)	corpse of a rope	10101312693
+1797918865	item	DaBotTwo	43	30526	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797918865	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You can't move any faster!	-	+
+1797918866	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	open	1.gift	I see no 1.gift here.	-	-
+1797918866	got	DaBotTwo	43	30526	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797918866	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1797918866	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797918866	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	wear	all		-	-
+1797918867	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	north		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1797918867	cmd	DaBotTwo	43	30535	hyrule.are	standing	100	0	-	north		Level 7: Dodongo Den //   Huge three-toed prints are pressed into the soot that coats this chamber, // and the walls are scorched black in broad arcs where swallowed bombs went	-	+
+1797918867	cmd	DaBotTwo	43	30535	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797918867	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	south		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1797918868	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	east		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1797918870	cmd	DaBotTwo	43	30531	hyrule.are	standing	100	0	-	east		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1797918871	cmd	DaBotTwo	43	30532	hyrule.are	standing	100	0	-	east		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
+1797918872	cmd	DaBotTwo	43	30533	hyrule.are	standing	100	0	-	east		Level 7: Urchin's Hollow //   Coarse sand has drifted across the floor of this chamber, and great round // depressions are pressed into it as though a vast spiked ball had rolled	-	+
+1797918873	laid	-	0	0	-	1350	herb	46	a juniper berry	14004	whouse.are	scatter
+1797918873	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	east		Level 7: Bone-Strewn Alcove //   The far eastern end of the dungeon gathers into a cramped alcove littered // with skulls, ribs and rusted sword hilts. Some of the bones look disturbed,	-	+
+1797918875	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	kill	stalfos	A stalfos dodges your attack. // Your slash misses a stalfos. // Your slash misses a stalfos.	-	-
+1797918878	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	headsman		A stalfos is not weak enough yet for the headsman's blow.	-	-
