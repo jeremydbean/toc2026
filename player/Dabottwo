@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797898375
+LogO 1797898391
 Vers 4
 Prom ~
 Race human~
@@ -19,7 +19,7 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b29c08704416f~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 297152
+Plyd 297168
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 41 24 17
 MeleeRatio 1125 24
 Scro 22
-Room 4216
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1 238 597 597 228 228
-NewGold 5084
+HMV  20 228 100 593 100 228
+NewGold 5000
 NewPlat 9425
 NewCopp 4233
 NewSilv 63266
@@ -208,7 +208,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 31110 31112 31120 31140-31141 31202 32010 32021 32121 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 31000-31002 31004 31010-31012 31024 31031-31032 31034 31051 31060 31110 31112 31120 31132 31140-31141 31202 32000 32010 32021 32121 32210 32212 32222 32350 32354 32361 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797898375
+LastOut  1797898391
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -220,7 +220,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  34912
+Exp  34000
 Act  65788
 Comm 24576
 Mounted 0
@@ -248,9 +248,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
-Prac 32
-Trai 21
+Pos  8
+Prac 35
+Trai 18
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -264,8 +264,8 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 238 597 228
-Cond 0 -1 -1
+HMVP 228 593 228
+Cond 0 48 100
 Alias / who~
 Sk 78 'aid'
 Sk 78 'armor'
@@ -332,7 +332,7 @@ Sk 78 'sunray'
 Sk 78 'teleport'
 Sk 78 'ventriloquate'
 Sk 78 'weaken'
-Sk 80 'axe'
+Sk 78 'axe'
 Sk 78 'dagger'
 Sk 78 'flail'
 Sk 78 'mace'
@@ -344,10 +344,10 @@ Sk 78 'whip'
 Sk 78 'archery'
 Sk 78 'disarm'
 Sk 78 'dodge'
-Sk 79 'kick'
-Sk 79 'parry'
+Sk 78 'kick'
+Sk 78 'parry'
 Sk 78 'rescue'
-Sk 79 'second attack'
+Sk 78 'second attack'
 Sk 78 'despair'
 Sk 78 'meditation'
 Sk 78 'ride'
@@ -373,6 +373,349 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name bloodedge longsword rare~
+ShD  Bloodedge, a longsword~
+Desc Bloodedge, a longsword lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  1 2 11 3 1
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 1 19 0 0
+ExDe bloodedge longsword rare provenance~ Bloodedge, a longsword, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898385000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name stormwall shield rare~
+ShD  Stormwall, a shield~
+Desc Stormwall, a shield lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 17 -1 1 5 0 0
+Affect -1 17 -1 5 13 0 0
+Affect -1 17 -1 1 1 0 0
+ExDe stormwall shield rare provenance~ Stormwall, a shield, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898385001.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grimbrow coif rare~
+ShD  Grimbrow, a coif~
+Desc Grimbrow, a coif lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 2 0 0
+Affect -1 17 -1 16 13 0 0
+ExDe grimbrow coif rare provenance~ Grimbrow, a coif, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898385002.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name doommail jerkin rare~
+ShD  Doommail, a jerkin~
+Desc Doommail, a jerkin lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 313 -1 9 0 0 0
+Affect -1 17 -1 2 18 0 0
+Affect -1 17 -1 1 2 0 0
+Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 12 13 0 0
+Affect -1 17 -1 1 19 0 0
+Affect -1 17 -1 1 18 0 0
+ExDe doommail jerkin rare provenance~ Doommail, a jerkin, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898385003.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name embermarch legguards rare~
+ShD  Embermarch legguards~
+Desc Embermarch legguards lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 17 -1 2 19 0 0
+ExDe embermarch legguards rare provenance~ Embermarch legguards, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898386000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name mirestride boots rare~
+ShD  Mirestride boots~
+Desc Mirestride boots lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 319 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 1 1 0 0
+Affect -1 17 -1 16 13 0 0
+ExDe mirestride boots rare provenance~ Mirestride boots, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898386001.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name bloodgrip gauntlets rare~
+ShD  Bloodgrip gauntlets~
+Desc Bloodgrip gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 17 -1 1 5 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 2 0 0
+ExDe bloodgrip gauntlets rare provenance~ Bloodgrip gauntlets, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898386002.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name thornbrace vambraces rare~
+ShD  Thornbrace vambraces~
+Desc Thornbrace vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 305 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe thornbrace vambraces rare provenance~ Thornbrace vambraces, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898386003.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name rimemantle cloak rare~
+ShD  Rimemantle, a cloak~
+Desc Rimemantle, a cloak lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 2 0 0
+ExDe rimemantle cloak rare provenance~ Rimemantle, a cloak, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898387000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name bloodcinch belt rare~
+ShD  Bloodcinch, a belt~
+Desc Bloodcinch, a belt lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 301 -1 1 0 0 0
+ExDe bloodcinch belt rare provenance~ Bloodcinch, a belt, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898387001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name embercuff bracer rare~
+ShD  Embercuff, a bracer~
+Desc Embercuff, a bracer lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+ExDe embercuff bracer rare provenance~ Embercuff, a bracer, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898387002.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name embercuff armband rare~
+ShD  Embercuff, an armband~
+Desc Embercuff, an armband lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 305 -1 1 0 0 0
+ExDe embercuff armband rare provenance~ Embercuff, an armband, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898387003.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name emberloop signet rare~
+ShD  Emberloop, a signet~
+Desc Emberloop, a signet lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 319 -1 1 0 0 0
+ExDe emberloop signet rare provenance~ Emberloop, a signet, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898388000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name duskloop band rare~
+ShD  Duskloop, a band~
+Desc Duskloop, a band lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 318 -1 1 0 0 0
+ExDe duskloop band rare provenance~ Duskloop, a band, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898388001.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name bloodcharm amulet rare~
+ShD  Bloodcharm, an amulet~
+Desc Bloodcharm, an amulet lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 318 -1 1 0 0 0
+ExDe bloodcharm amulet rare provenance~ Bloodcharm, an amulet, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898388002.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name embercharm amulet rare~
+ShD  Embercharm, an amulet~
+Desc Embercharm, an amulet lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe embercharm amulet rare provenance~ Embercharm, an amulet, item level 17.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797898388003.
+~
 End
 
 #STASH
