@@ -40304,3 +40304,13 @@
 1797932830	coin	DaBotTwo	49	30583	hyrule.are	+1350000	loot	autoloot	corpse of a red darknut	10808792770
 1797932830	coin	DaBotTwo	49	30583	hyrule.are	+102	loot	(violence)	corpse of a red darknut	10808792872
 1797932836	cmd	DaBotTwo	49	30583	hyrule.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1797933470	cmd	DaBotTwo	49	30583	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797933471	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797933471	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Doombite of Mahn-Tor. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797933471	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	10808782872
+1797933471	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10824782872
+1797933471	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10824814572
+1797933471	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10824814765
+1797933471	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10826264765
+1797933471	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	10826264865
+1797933471	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
