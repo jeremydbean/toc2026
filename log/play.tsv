@@ -39676,3 +39676,31 @@
 1797929951	cmd	DaBotTwo	50	30583	hyrule.are	fighting	67	0	fight	kick		Your kick maims a red darknut!	-	-
 1797929954	cmd	DaBotTwo	50	30583	hyrule.are	fighting	68	0	fight	kick		Your kick devastates a red darknut!	-	-
 1797929957	cmd	DaBotTwo	50	30583	hyrule.are	fighting	63	0	fight	headsman		A red darknut is not weak enough yet for the headsman's blow.	-	-
+1797929959	cmd	DaBotTwo	50	30583	hyrule.are	fighting	63	0	fight	sweep		You sweep your weapon round at every foe! // A red darknut parries your attack.	-	-
+1797929964	cmd	DaBotTwo	50	30583	hyrule.are	fighting	61	0	fight	hamstring		A red darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797929965	cmd	DaBotTwo	50	30583	hyrule.are	fighting	62	0	fight	kick		Your kick hits a red darknut.	-	-
+1797929969	cmd	DaBotTwo	50	30583	hyrule.are	fighting	62	0	fight	headsman		You raise your weapon high over a red darknut... // Your headsman's blow <<< ERADICATES >>> a red darknut!	-	-
+1797929974	coin	DaBotTwo	50	30583	hyrule.are	+9000000	loot	autoloot	corpse of a red darknut	10584311430
+1797929974	coin	DaBotTwo	50	30583	hyrule.are	+8300	loot	autoloot	corpse of a red darknut	10584319730
+1797929974	coin	DaBotTwo	50	30583	hyrule.are	+92	loot	autoloot	corpse of a red darknut	10584319822
+1797929974	coin	DaBotTwo	50	30583	hyrule.are	+1350000	loot	autoloot	corpse of a red darknut	10585669822
+1797929974	coin	DaBotTwo	50	30583	hyrule.are	+102	loot	(violence)	corpse of a red darknut	10585669924
+1797929974	cmd	DaBotTwo	50	30583	hyrule.are	standing	63	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797929975	cmd	DaBotTwo	50	30583	hyrule.are	standing	63	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797929976	cmd	DaBotTwo	50	30586	hyrule.are	standing	63	0	-	down		Level 8: Cellar of the Doorless Keyhole //   From the shifted block a ladder descends into a cramped brick basement, its // far end crossed by a single stone ledge above a black gap. A keyhole is	-	+
+1797929976	got	DaBotTwo	50	30586	hyrule.are	30416	the Magical Key	treasure	48	66000000	get	the floor
+1797929976	cmd	DaBotTwo	50	30586	hyrule.are	standing	63	0	-	get	magical	You get the Magical Key.	-	-
+1797929977	cmd	DaBotTwo	50	30586	hyrule.are	standing	63	0	-	get	key	You already carry the Magical Key; this one is for somebody else.	-	-
+1797929977	cmd	DaBotTwo	50	30586	hyrule.are	standing	63	0	-	wear	all		-	-
+1797929978	cmd	DaBotTwo	50	30583	hyrule.are	standing	63	0	-	up		Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps // between them. One block stands slightly out of line, a curved scrape in the	-	+
+1797929979	cmd	DaBotTwo	50	30582	hyrule.are	standing	63	0	-	west		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
+1797929980	cmd	DaBotTwo	50	30582	hyrule.are	standing	63	0	-	unlock	south	It's not closed.	-	-
+1797929980	cmd	DaBotTwo	50	30582	hyrule.are	standing	63	0	-	open	south	It's already open.	-	-
+1797929981	cmd	DaBotTwo	50	30580	hyrule.are	standing	63	0	-	south		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
+1797929981	cmd	DaBotTwo	50	30576	hyrule.are	standing	63	0	-	south		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
+1797929982	cmd	DaBotTwo	50	30576	hyrule.are	standing	63	0	-	unlock	south	It's not closed.	-	-
+1797929983	cmd	DaBotTwo	50	30576	hyrule.are	standing	63	0	-	open	south	It's already open.	-	-
+1797929983	cmd	DaBotTwo	50	30572	hyrule.are	standing	63	0	-	south		Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north // and west, and the floor between them is slick with old slime. A faint chill	-	+
+1797929983	cmd	DaBotTwo	50	30572	hyrule.are	standing	63	0	-	kill	darknut	Your pound *** DEVASTATES *** a blue darknut! // A blue darknut parries your attack. // Your pound MANGLES a blue darknut!	-	-
+1797929986	cmd	DaBotTwo	50	30572	hyrule.are	fighting	66	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797929989	cmd	DaBotTwo	50	30572	hyrule.are	fighting	66	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a blue darknut!	-	-
