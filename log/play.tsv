@@ -34548,3 +34548,41 @@
 1797908918	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
 1797908919	cmd	Alaric	57	10009	glitter.are	standing	100	0	-	east		The western wing. //   The sight of more bodies makes you, hmm how shall i say it ..., rather // uncomfortable.	-	+
 1797908919	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	wear	all		-	-
+1797908919	cmd	Alaric	57	10008	glitter.are	standing	100	0	-	east		A high domed intersection. //   You are in awe of the craftsmanship of the masons that build this dome ... // hallways extend to all directions.	-	+
+1797908919	cmd	Alaric	57	10015	glitter.are	standing	100	0	-	east		The eastern wing. //   Scorched and ripped tapestries tell you, that a battle has been fought // here ...	-	+
+1797908919	cmd	DaBotTwo	30	30483	hyrule.are	standing	97	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1797908920	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	east		The eastern wing. //   You can see doors to the north and south. There's a sign hanging from // the wall.	-	+
+1797908920	cmd	DaBotTwo	30	30483	hyrule.are	standing	97	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797908922	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908923	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908923	cmd	DaBotTwo	30	30483	hyrule.are	fighting	97	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797908924	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	exits		Obvious exits: // North - A dining room. // East  - The eastern wing.	-	+
+1797908924	cmd	Alaric	57	10017	glitter.are	standing	100	0	-	north		A dining room. //   Large dinner tables fill the room. // [Exits: south]	-	-
+1797908925	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	south		The eastern wing. //   You can see doors to the north and south. There's a sign hanging from // the wall.	-	+
+1797908925	cmd	Alaric	57	10018	glitter.are	standing	100	0	-	south		The briefing room. //   The walls are covered with all kinds maps and charts, on a table in the // middle of the room stands a model of the palace and its perimeter.	-	+
+1797908926	cmd	DaBotTwo	30	30483	hyrule.are	fighting	89	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797908927	cmd	Alaric	57	10016	glitter.are	standing	100	0	-	north		The eastern wing. //   You can see doors to the north and south. There's a sign hanging from // the wall.	-	+
+1797908927	cmd	Alaric	57	10019	glitter.are	standing	100	0	-	east		The eastern wing. //   To the east a charred door hangs out off its hinges. // [Exits: east west]	-	-
+1797908928	cmd	Alaric	57	10020	glitter.are	standing	100	0	-	east		The barracks. //   You enter a hallway, it continues to the east and there are doors to the // north and south.	-	+
+1797908929	got	DaBotTwo	30	30483	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a dodongo
+1797908929	coin	DaBotTwo	30	30483	hyrule.are	+17300	loot	autoloot	corpse of a dodongo	9828368920
+1797908929	coin	DaBotTwo	30	30483	hyrule.are	+143	loot	autoloot	corpse of a dodongo	9828369063
+1797908929	coin	DaBotTwo	30	30483	hyrule.are	+400000	loot	autoloot	corpse of a dodongo	9828769063
+1797908929	coin	DaBotTwo	30	30483	hyrule.are	+66	loot	bomb	corpse of a dodongo	9828769129
+1797908929	cmd	DaBotTwo	30	30483	hyrule.are	fighting	78	1	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo! // A dodongo is DEAD!!	-	+
+1797908930	cmd	Alaric	57	10020	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908930	cmd	Alaric	57	10020	glitter.are	standing	100	0	-	open		Ok.	-	-
+1797908931	cmd	Alaric	57	10021	glitter.are	standing	100	0	-	north		A sleeping room. //   There a neat rows of bunks to each side of the room. // [Exits: south]	-	-
+1797908931	cmd	Alaric	57	10020	glitter.are	standing	100	0	-	south		The barracks. //   You enter a hallway, it continues to the east and there are doors to the // north and south.	-	+
+1797908932	cmd	Alaric	57	10022	glitter.are	standing	100	0	-	south		A sleeping room. //   The place is a mess, beds are overthrown, garments are lying all over // the place.	-	+
+1797908932	cmd	Alaric	57	10020	glitter.are	standing	100	0	-	north		The barracks. //   You enter a hallway, it continues to the east and there are doors to the // north and south.	-	+
+1797908933	cmd	Alaric	57	10023	glitter.are	standing	100	0	-	east		The barracks. //   The entrance to rooms further east is barricaded, some remaining loyal // Palace Guards decided to make their last stand here.	-	+
+1797908933	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	west		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1797908933	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
+1797908934	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
+1797908934	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	kill	zol	A zol dodges your attack. // A zol parries your attack.	-	-
+1797908935	coin	Alaric	57	10023	glitter.are	+8100	loot	autogold	corpse of the palace guard	35597646245
+1797908935	coin	Alaric	57	10023	glitter.are	+12	loot	autogold	corpse of the palace guard	35597646257
+1797908935	coin	Alaric	57	10023	glitter.are	+390000	loot	autogold	corpse of the palace guard	35598036257
+1797908935	cmd	Alaric	57	10023	glitter.are	standing	100	9	-	kill	gu	Your punch ^^^ DESTROYS ^^^ the palace guard! [-90] // Your punch >>> ANNIHILATES <<< the palace guard! [-203] // The palace guard is DEAD!!	-	+
+1797908937	cmd	DaBotTwo	30	30482	hyrule.are	fighting	78	0	fight	sweep		You sweep your weapon round at every foe! // A zol parries your attack.	-	-
