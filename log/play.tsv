@@ -31069,3 +31069,18 @@
 1797902103	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
 1797902103	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
 1797902104	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1797902105	got	DaBotTwo	24	30461	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797902105	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1797902106	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797902106	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
+1797902106	laid	-	0	0	-	1126	herb	34	an amaranth plant	15227	campus.are	scatter
+1797902106	laid	-	0	0	-	1127	herb	40	a clove	15128	campus.are	scatter
+1797902106	laid	-	0	0	-	1128	component	82	a vial of purple worm stinger poison	2535	dresden_xmas.are	scatter
+1797902107	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797902108	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797902108	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797902108	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797902109	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	kill	vire	Your slash mauls a vire. // Your slash grazes a vire. // Your slash mauls a vire.	-	-
+1797902111	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797902114	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a vire.	-	-
+1797902117	cmd	DaBotTwo	24	30463	hyrule.are	fighting	95	0	fight	kick		Your kick misses a vire.	-	-
