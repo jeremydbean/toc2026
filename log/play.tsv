@@ -33670,3 +33670,112 @@
 1797906389	laid	-	0	0	-	1567	herb	43	a sprig of hyssop	2453	dresden_xmas.are	scatter
 1797906451	laid	-	0	0	-	1568	herb	51	a piece of kelp	9120	dylan.are	scatter
 1797906451	laid	-	0	0	-	1569	component	67	a beholder's eye	24311	chess.are	scatter
+1797906483	cleared	-	0	0	-	1566	herb	47	a sprig of saffron	94	0	scatter	mob 2435	(mobile_update)	0	-
+1797906499	laid	-	0	0	-	1570	herb	43	a sprig of hyssop	9915	valhalla.are	scatter
+1797906499	laid	-	0	0	-	1571	herb	38	a foxglove flower	9938	valhalla.are	scatter
+1797906499	laid	-	0	0	-	1572	component	76	a vial of dragons blood	3525	midennir_xmas.are	scatter
+1797906503	cmd	DaBotTwo	30	30480	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797906504	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797906504	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797906505	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	wear	all		-	-
+1797906505	cmd	DaBotTwo	30	30483	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1797906507	cmd	DaBotTwo	30	30483	hyrule.are	standing	100	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797906509	cmd	DaBotTwo	30	30483	hyrule.are	fighting	89	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797906512	cmd	DaBotTwo	30	30483	hyrule.are	fighting	89	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797906515	coin	DaBotTwo	30	30483	hyrule.are	+16500	loot	autoloot	corpse of a dodongo	9728389216
+1797906515	coin	DaBotTwo	30	30483	hyrule.are	+159	loot	autoloot	corpse of a dodongo	9728389375
+1797906515	coin	DaBotTwo	30	30483	hyrule.are	+200000	loot	autoloot	corpse of a dodongo	9728589375
+1797906515	coin	DaBotTwo	30	30483	hyrule.are	+66	loot	bomb	corpse of a dodongo	9728589441
+1797906515	cmd	DaBotTwo	30	30483	hyrule.are	fighting	78	1	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo! // A dodongo is DEAD!!	-	+
+1797906519	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	west		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1797906520	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
+1797906520	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	west		Alas, you cannot go that way.	-	-
+1797906520	cmd	DaBotTwo	30	30482	hyrule.are	standing	78	0	-	kill	zol	Your slash mauls a zol. // A zol dodges your attack.	-	-
+1797906523	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims a zol!	-	-
+1797906529	cmd	DaBotTwo	30	30482	hyrule.are	fighting	80	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906529	cmd	DaBotTwo	30	30482	hyrule.are	fighting	80	0	fight	kick		Your kick scratches a zol.	-	-
+1797906532	cmd	DaBotTwo	30	30482	hyrule.are	fighting	80	0	fight	kick		Your kick scratches a zol.	-	-
+1797906535	cmd	DaBotTwo	30	30482	hyrule.are	fighting	81	0	fight	sweep		You sweep your weapon round at every foe! // A zol dodges your attack.	-	-
+1797906541	cmd	DaBotTwo	30	30482	hyrule.are	fighting	68	0	fight	kick		Your kick decimates a zol!	-	-
+1797906544	cmd	DaBotTwo	30	30482	hyrule.are	fighting	64	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906544	cmd	DaBotTwo	30	30482	hyrule.are	fighting	64	0	fight	kick		Your kick scratches a zol.	-	-
+1797906548	coin	DaBotTwo	30	30482	hyrule.are	+9800	loot	autoloot	corpse of a zol	9728599241
+1797906548	coin	DaBotTwo	30	30482	hyrule.are	+237	loot	autoloot	corpse of a zol	9728599478
+1797906548	coin	DaBotTwo	30	30482	hyrule.are	+540000	loot	autoloot	corpse of a zol	9729139478
+1797906548	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	sweep	corpse of a zol	9729139536
+1797906548	cmd	DaBotTwo	30	30482	hyrule.are	fighting	65	1	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a zol! // A zol is DEAD!!	-	+
+1797906551	sightings	Alaric	57	2497	dresden_xmas.are	mob	201:1/0/0 98:1/0/0 29931:1/0/0 2411:1/0/0 101:3/0/0 106:1/0/0 103:1/0/0 105:1/0/0 104:1/0/0 113:1/0/0 109:1/0/0 102:3/0/0 107:1/0/0 110:1/0/0 108:1/0/0 112:1/0/0 111:1/0/0 4468:1/0/0 2435:2/0/0 4449:1/0/0 4459:1/0/0 4446:1/0/0 4450:1/0/0 2410:1/0/0 4452:1/0/0 7005:3/0/0 7006:3/0/0 7002:2/0/0 7004:1/0/0 7000:2/0/0 7001:2/0/0 7003:4/0/0
+1797906551	sightings	Alaric	57	2497	dresden_xmas.are	item	25043:1/1 4446:2/0
+1797906551	session	Alaric	57	2497	dresden_xmas.are	shutdown	5211s	+0 levels	+0 exp	+123303312 copper	0 kills	0 deaths	1 quests	164 commands	0 refused	coin: quests 123p 30g 33s 12c	spent on: none	exp: none
+1797906551	sightings	DaBotTwo	30	30482	hyrule.are	mob	30307:1/1/0 31002:5/0/0 32212:1/0/0 32213:1/0/0 31003:1/0/0 32353:1/0/0 31113:6/5/0 32063:11/8/0 31133:6/6/0 32043:2/0/0 31153:3/3/0 15016:1/0/0 15015:2/0/0 30349:1/0/0 32373:1/0/0 31000:5/0/0 32210:1/0/0 31060:1/0/0 31010:1/0/0 32358:2/0/0 31068:2/0/0 31074:3/0/0 32354:1/0/0 32224:2/0/0 32364:1/0/0 31064:1/0/0 32084:4/4/0 31194:9/7/0 31184:4/4/0 31134:6/5/0 15012:1/0/0 31204:1/0/0 31114:1/1/0 32154:4/1/0
+1797906551	sightings	DaBotTwo	30	30482	hyrule.are	item	30227:23/22 16:2/1 30412:1/0 14:4/3 12:2/1 13:2/1 15:2/1 17:1/1
+1797906551	session	DaBotTwo	30	30482	hyrule.are	shutdown	5347s	+6 levels	+12745 exp	+246439097 copper	44 kills	2 deaths	0 quests	2269 commands	50 refused	coin: loot 15p 18g 60s 17c, spent 4p 54g	spent on: shoot 4g, heal 1p, at 3p 50g	exp: kills +6449, skilluse +64, death -79, flee -20
+1797906563	area	DaBotTwo	30	30482	hyrule.are	-	hyrule.are	-1	login
+1797906565	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	wake		You are already standing.	-	-
+1797906565	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797906566	state	DaBotTwo	30	30482	hyrule.are	lvl=30 hp=308/467 mana=1088/1088 mv=400/400 align=-978 exp=60749 coin=9729139536 bank=0 qp=7097 prac=91 train=32 stash=2/50 remorts=2
+1797906566	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	score		| Name:     DaBotTwo | Level:           30 | Class:     Warrior | // | Played:   84 hours | Sex:           Male | Guild:      Cleric | // | Age:      21 years | Race:         Human | Castle:       None |	-	+
+1797906567	area	DaBotTwo	30	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	4	goto
+1797906567	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	65	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797906567	item	DaBotTwo	30	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797906567	item	DaBotTwo	30	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797906569	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	65	0	-	wake		You are already standing.	-	-
+1797906569	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	60749	-1	advance
+1797906569	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	60749	0	advance
+1797906569	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	60749	0	advance
+1797906569	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	60749	0	advance
+1797906569	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	60749	0	advance
+1797906569	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	60749	0	advance
+1797906569	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	60749	0	advance
+1797906569	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	60749	0	advance
+1797906569	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	60749	0	advance
+1797906569	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	60749	0	advance
+1797906569	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	60749	0	advance
+1797906569	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	60749	0	advance
+1797906569	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	60749	0	advance
+1797906569	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	60749	0	advance
+1797906569	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	60749	0	advance
+1797906569	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	60749	0	advance
+1797906569	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	60749	0	advance
+1797906569	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	60749	0	advance
+1797906569	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	60749	0	advance
+1797906569	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	60749	0	advance
+1797906569	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	60749	0	advance
+1797906569	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	60749	0	advance
+1797906569	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	60749	0	advance
+1797906569	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	60749	0	advance
+1797906569	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	60749	0	advance
+1797906569	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	60749	0	advance
+1797906569	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	60749	0	advance
+1797906569	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	60749	0	advance
+1797906569	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	60749	0	advance
+1797906569	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	60749	0	advance
+1797906569	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	60749	0	advance
+1797906569	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	60749	0	advance
+1797906569	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	60749	0	advance
+1797906569	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	60749	0	advance
+1797906569	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	60749	0	advance
+1797906569	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	60749	0	advance
+1797906569	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	60749	0	advance
+1797906569	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	60749	0	advance
+1797906569	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	60749	0	advance
+1797906569	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	60749	0	advance
+1797906569	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	65	57	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/482 hp, 34/1122 m, 8/408 end 3/94 prac.	-	+
+1797906569	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	28	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Gloomcharm, an amulet.	-	+
+1797906569	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	drop	all	You drop a quiver of arrows. // You drop a Blue Candle. // You drop the stepladder.	-	+
+1797906570	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	purge		Room purged.	-	-
+1797906570	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	drop	all	You drop Miregrasp gauntlets. // You drop Embertread sandals. // You drop Ironmarch greaves.	-	+
+1797906570	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	purge		Room purged.	-	-
+1797906570	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	drop	all	You are not carrying anything.	-	-
+1797906571	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	purge		Room purged.	-	-
+1797906571	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	50	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797906571	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	30	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797906571	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797906572	got	DaBotTwo	70	2	limbo_xmas.are	39820	Ashbite, a cudgel	weapon	30	1836720	dungeon	-
+1797906572	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	6	-	dungeon	loot 30 rare weapon warrior	You make Ashbite, a cudgel (rare, level 30, for a warrior, 2 sockets).	-	-
+1797906572	got	DaBotTwo	70	2	limbo_xmas.are	39829	Nightward, a tower shield	armor	30	1836720	dungeon	-
+1797906572	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	dungeon	loot 30 rare shield warrior	You make Nightward, a tower shield (rare, level 30, for a warrior, 0 sockets).	-	-
+1797906572	got	DaBotTwo	70	2	limbo_xmas.are	39824	Oakcrown, a coif	armor	30	1836720	dungeon	-
+1797906572	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	dungeon	loot 30 rare head warrior	You make Oakcrown, a coif (rare, level 30, for a warrior, 0 sockets).	-	-
+1797906572	got	DaBotTwo	70	2	limbo_xmas.are	39823	Stormshroud, a hauberk	armor	30	1836720	dungeon	-
+1797906572	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	30	0	-	dungeon	loot 30 rare body warrior	You make Stormshroud, a hauberk (rare, level 30, for a warrior, 2 sockets).	-	-

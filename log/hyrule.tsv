@@ -1568,3 +1568,9 @@
 1797906194	enter	DaBotTwo	30	2	W	30480	L5	from=out how=at hp=36
 1797906197	leave	DaBotTwo	30	2	W	30480	L5	to=out how=at secs=3 hp=36
 1797906197	enter	DaBotTwo	30	2	W	30480	L5	from=out how=at hp=36
+1797906515	cleared	DaBotTwo	30	2	W	30483	L5	foes=0
+1797906548	cleared	DaBotTwo	30	2	W	30482	L5	foes=0
+1797906551	leave	DaBotTwo	30	2	W	30482	L5	to=out how=shutdown secs=354 hp=65
+1797906563	enter	DaBotTwo	30	2	W	30482	L5	from=out how=login hp=65
+1797906567	leave	DaBotTwo	30	2	W	30482	L5	to=out how=goto secs=4 hp=65
+1797906567	crumbled	DaBotTwo	30	2	W	2	out	dungeon=5 maps=0 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=-
