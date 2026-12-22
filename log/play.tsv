@@ -58276,3 +58276,32 @@
 1797899823	cmd	Alaric	57	15035	campus.are	standing	100	0	-	east		Dunning Hall Lobby //   This is the nerve center of the Commerce Department at UNN (University // of North Nedserd).  There are two exits.  One to the north which seems	-	+
 1797899824	cmd	Alaric	57	15011	campus.are	standing	100	0	-	east		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  Buildings lie on either side of the street.	-	+
 1797899825	cmd	Alaric	57	15012	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  It is normally filled // with students.  A road branches off to the east.	-	+
+1797899826	cmd	Alaric	57	15012	campus.are	standing	100	0	-	exits		Obvious exits: // North - University Avenue // East  - Union Street	-	+
+1797899827	cmd	Alaric	57	15014	campus.are	standing	100	0	-	east		Union Street //   This non-descript road segment runs east-west between University Avenue // and Division Road.  To the north is the student centre.	-	+
+1797899828	cmd	Alaric	57	15014	campus.are	standing	100	0	-	exits		Obvious exits: // North - The Central Annex // East  - Union Street	-	+
+1797899829	cmd	Alaric	57	15015	campus.are	standing	100	0	-	east		Union Street //   This non-descript road segment runs east-west between University Avenue // and Division Road.  There are buildings on either side of the street.	-	+
+1797899830	cmd	Alaric	57	15015	campus.are	standing	100	0	-	exits		Obvious exits: // North - Jock Hardy Lobby // East  - Division Road	-	+
+1797899831	cmd	Alaric	57	15040	campus.are	standing	100	0	-	south		The Grant Hall Building //   This is the entry hall of the Grant Hall Building.  This building // is lavishly furnished (with only chairs) and is used for important	-	+
+1797899832	cmd	Alaric	57	15040	campus.are	standing	100	0	-	exits		Obvious exits: // North - Union Street // South - The East Aisle Of The Auditorium	-	-
+1797899833	cmd	Alaric	57	15160	campus.are	standing	100	0	-	south		The East Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are the // important get-togethers are held.  It is quite impressive.  But there seems	-	+
+1797899833	cmd	Alaric	57	15160	campus.are	standing	100	0	-	exits		Obvious exits: // North - The Grant Hall Building // West  - The Centre Aisle Of The Auditorium	-	-
+1797899834	cmd	Alaric	57	15159	campus.are	standing	100	0	-	west		The Centre Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are the // important get-togethers are held.  It is quite impressive.  But there seems	-	+
+1797899835	cmd	Alaric	57	15159	campus.are	standing	100	0	-	exits		Obvious exits: // East  - The East Aisle Of The Auditorium // South - The Stage	-	+
+1797899838	cmd	Alaric	57	15161	campus.are	standing	100	0	-	south		The Stage //   This is the stage which overlooks the entire auditorium.  The stage is // about three to four feet off the main floor.  Drab brown curtains frame	-	+
+1797899839	cmd	Alaric	57	15159	campus.are	standing	100	0	-	north		The Centre Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are the // important get-togethers are held.  It is quite impressive.  But there seems	-	+
+1797899839	cmd	Alaric	57	15158	campus.are	standing	100	0	-	west		The West Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are // the important get-togethers are held.  It is quite impressive.  But there	-	+
+1797899841	cmd	Alaric	57	15157	campus.are	standing	100	0	-	west		Stairwell //   A spiralling stairwell leads both up and down.  To the east, there is // an exit to the auditorium.	-	+
+1797899842	cmd	Alaric	57	15157	campus.are	standing	100	0	-	exits		Obvious exits: // East  - The West Aisle Of The Auditorium // Up    - Upper Stairwell	-	+
+1797899844	cmd	Alaric	57	15162	campus.are	standing	100	0	-	up		Upper Stairwell //   The stairwell spirals upwards and downwards.  The balcony lies to the east. // [Exits: east up down]	-	-
+1797899844	cmd	Alaric	57	15162	campus.are	standing	100	0	-	exits		Obvious exits: // East  - The Balcony // Up    - The Grant Hall Clock	-	+
+1797899846	cmd	Alaric	57	15162	campus.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797899847	cmd	Alaric	57	15163	campus.are	standing	100	0	-	east		The Balcony //   Wow!  Finally in the balcony!  Now what? // [Exits: west]	-	-
+1797899848	cmd	Alaric	57	15162	campus.are	standing	100	0	-	west		Upper Stairwell //   The stairwell spirals upwards and downwards.  The balcony lies to the east. // [Exits: east up down]	-	-
+1797899848	cmd	Alaric	57	15162	campus.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797899849	cmd	Alaric	57	15165	campus.are	standing	100	0	-	up		The Grant Hall Clock //   This room seems to be the inside of the large clock which covers all sides // of the Grant Hall clock tower.  You can see lots of little gears connected	-	+
+1797899850	cmd	Alaric	57	15162	campus.are	standing	100	0	-	down		Upper Stairwell //   The stairwell spirals upwards and downwards.  The balcony lies to the east. // [Exits: east up down]	-	-
+1797899851	cmd	Alaric	57	15157	campus.are	standing	100	0	-	down		Stairwell //   A spiralling stairwell leads both up and down.  To the east, there is // an exit to the auditorium.	-	+
+1797899852	cmd	Alaric	57	15158	campus.are	standing	100	0	-	east		The West Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are // the important get-togethers are held.  It is quite impressive.  But there	-	+
+1797899853	cmd	Alaric	57	15159	campus.are	standing	100	0	-	east		The Centre Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are the // important get-togethers are held.  It is quite impressive.  But there seems	-	+
+1797899854	cmd	Alaric	57	15159	campus.are	standing	100	0	-	exits		Obvious exits: // East  - The East Aisle Of The Auditorium // South - The Stage	-	+
+1797899855	cmd	Alaric	57	15160	campus.are	standing	100	0	-	east		The East Aisle Of The Auditorium //   Many rows of seats line the floor of the auditorium.  This is where are the // important get-togethers are held.  It is quite impressive.  But there seems	-	+
