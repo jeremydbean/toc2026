@@ -41222,3 +41222,32 @@
 1797938016	cmd	DaBotTwo	49	30565	hyrule.are	fighting	71	0	fight	headsman		A red darknut is not weak enough yet for the headsman's blow.	-	-
 1797938019	cmd	DaBotTwo	49	30565	hyrule.are	fighting	64	0	fight	hamstring		A red darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797938022	cmd	DaBotTwo	49	30565	hyrule.are	fighting	66	0	fight	kick		Your kick misses a red darknut.	-	-
+1797938025	cmd	DaBotTwo	49	30565	hyrule.are	fighting	67	0	fight	sweep		You sweep your weapon round at every foe! // A red darknut parries your attack.	-	-
+1797938031	cmd	DaBotTwo	49	30565	hyrule.are	fighting	69	0	fight	headsman		You raise your weapon high over a red darknut... // Your headsman's blow ^^^ DESTROYS ^^^ a red darknut!	-	-
+1797938036	cmd	DaBotTwo	49	30565	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a red darknut.	-	-
+1797938038	coin	DaBotTwo	49	30565	hyrule.are	+9000000	loot	autoloot	corpse of a red darknut	11100938066
+1797938038	coin	DaBotTwo	49	30565	hyrule.are	+8300	loot	autoloot	corpse of a red darknut	11100946366
+1797938038	coin	DaBotTwo	49	30565	hyrule.are	+92	loot	autoloot	corpse of a red darknut	11100946458
+1797938038	coin	DaBotTwo	49	30565	hyrule.are	+1350000	loot	autoloot	corpse of a red darknut	11102296458
+1797938038	coin	DaBotTwo	49	30565	hyrule.are	+102	loot	(violence)	corpse of a red darknut	11102296560
+1797938039	cmd	DaBotTwo	49	30565	hyrule.are	standing	65	0	-	hamstring		Hamstring whom?	-	-
+1797938039	cmd	DaBotTwo	49	30565	hyrule.are	standing	65	0	-	sweep		You are too tired to sweep your weapon round.	-	-
+1797938040	got	DaBotTwo	49	30565	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797938040	got	DaBotTwo	49	30565	hyrule.are	13	the heart of a red darknut	food	0	0	get	the floor
+1797938040	cmd	DaBotTwo	49	30565	hyrule.are	standing	65	0	-	get	all	You get a small key. // You get the heart of a red darknut.	-	-
+1797938040	cmd	DaBotTwo	49	30565	hyrule.are	standing	65	0	-	get	key	I see no key here.	-	-
+1797938040	cmd	DaBotTwo	49	30565	hyrule.are	standing	65	0	-	get	key	I see no key here.	-	-
+1797938040	cmd	DaBotTwo	49	30565	hyrule.are	standing	65	0	-	wear	all		-	-
+1797938041	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	east		Level 8: Hall of Echoes //   Every sound in this high chamber comes back doubled and trebled from the // bare walls, so that a single footstep becomes a march, and the long-eared	-	+
+1797938041	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=4 secs=900
+1797938041	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	remove	weapon	You do not have that item.	-	-
+1797938042	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	wield	'short bow'	You stop using Runebite of the Wastes. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797938042	coin	DaBotTwo	49	30566	hyrule.are	-10000	spent	shoot	-	11102286560
+1797938042	coin	DaBotTwo	49	30566	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	11118286560
+1797938042	coin	DaBotTwo	49	30566	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	11118318260
+1797938042	coin	DaBotTwo	49	30566	hyrule.are	+193	loot	autoloot	corpse of a pols voice	11118318453
+1797938042	coin	DaBotTwo	49	30566	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	11119768453
+1797938042	coin	DaBotTwo	49	30566	hyrule.are	+100	loot	shoot	corpse of a pols voice	11119768553
+1797938042	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797938045	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	remove	bow	You stop using a short bow.	-	-
+1797938045	cmd	DaBotTwo	49	30566	hyrule.are	standing	65	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
