@@ -46664,3 +46664,40 @@
 1797968225	cmd	DaBotTwo	50	30572	hyrule.are	standing	94	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
 1797968225	cmd	DaBotTwo	50	30572	hyrule.are	standing	94	0	-	open	north	Ok.	-	-
 1797968225	cmd	DaBotTwo	50	30576	hyrule.are	standing	94	0	-	north		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
+1797968226	cmd	DaBotTwo	50	30576	hyrule.are	standing	94	0	-	bomb	cracked	You find no cracked surface to bomb there.	-	-
+1797968226	cmd	DaBotTwo	50	30580	hyrule.are	standing	94	0	-	north		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
+1797968227	cmd	DaBotTwo	50	30580	hyrule.are	standing	94	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797968227	cmd	DaBotTwo	50	30580	hyrule.are	standing	94	0	-	open	north	Ok.	-	-
+1797968228	cmd	DaBotTwo	50	30582	hyrule.are	standing	94	0	-	north		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
+1797968228	cmd	DaBotTwo	50	30583	hyrule.are	standing	94	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
+1797968229	cmd	DaBotTwo	50	30583	hyrule.are	standing	94	0	-	remove	weapon	You do not have that item.	-	-
+1797968230	cmd	DaBotTwo	50	30583	hyrule.are	standing	94	0	-	wield	'short bow'	You stop using Stormreaver of Mahn-Tor. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797968230	coin	DaBotTwo	50	30583	hyrule.are	-10000	spent	shoot	-	12868287839
+1797968230	coin	DaBotTwo	50	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	12884287839
+1797968230	coin	DaBotTwo	50	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	12884319539
+1797968230	coin	DaBotTwo	50	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	12884319732
+1797968230	coin	DaBotTwo	50	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	12885769732
+1797968230	coin	DaBotTwo	50	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	12885769832
+1797968230	cmd	DaBotTwo	50	30583	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797968233	cmd	DaBotTwo	50	30583	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797968233	cmd	DaBotTwo	50	30583	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797968233	cmd	DaBotTwo	50	30583	hyrule.are	standing	100	0	-	wear	upgrade	You wield Stormreaver of Mahn-Tor. // You feel quite confident with Stormreaver of Mahn-Tor.	-	-
+1797968234	cmd	DaBotTwo	50	30583	hyrule.are	standing	94	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797968234	cmd	DaBotTwo	50	30583	hyrule.are	standing	94	0	-	cast	'icicle' darknut	Your icicle <<< ERADICATES >>> a blue darknut!	-	-
+1797968237	cmd	DaBotTwo	50	30583	hyrule.are	fighting	89	0	fight	cast	'icicle' darknut	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968239	cmd	DaBotTwo	50	30583	hyrule.are	fighting	90	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue darknut!	-	-
+1797968242	cmd	DaBotTwo	50	30583	hyrule.are	fighting	90	0	fight	cast	'icicle'	Your icicle mauls a blue darknut.	-	-
+1797968245	cmd	DaBotTwo	50	30583	hyrule.are	fighting	91	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968248	cmd	DaBotTwo	50	30583	hyrule.are	fighting	92	0	fight	cast	'icicle'	Your icicle MASSACRES a blue darknut!	-	-
+1797968250	cmd	DaBotTwo	50	30583	hyrule.are	fighting	92	0	fight	cast	'icicle'	Your icicle grazes a blue darknut.	-	-
+1797968253	cmd	DaBotTwo	50	30583	hyrule.are	fighting	93	0	fight	cast	'icicle'	Your icicle devastates a blue darknut!	-	-
+1797968256	cmd	DaBotTwo	50	30583	hyrule.are	fighting	93	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968259	cmd	DaBotTwo	50	30583	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968261	cmd	DaBotTwo	50	30583	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle grazes a blue darknut.	-	-
+1797968264	cmd	DaBotTwo	50	30583	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle hits a blue darknut.	-	-
+1797968267	cmd	DaBotTwo	50	30583	hyrule.are	fighting	89	0	fight	time		It is 12 o'clock am, Day of Thunder, 17th the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 19:37:47 2026	-	+
+1797968268	cmd	DaBotTwo	50	30583	hyrule.are	fighting	89	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968270	cmd	DaBotTwo	50	30583	hyrule.are	fighting	90	0	fight	cast	'icicle'	Your icicle mauls a blue darknut.	-	-
+1797968274	cmd	DaBotTwo	50	30583	hyrule.are	fighting	83	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797968277	cmd	DaBotTwo	50	30583	hyrule.are	fighting	83	0	fight	cast	'icicle'	Your icicle scratches a blue darknut.	-	-
+1797968280	cmd	DaBotTwo	50	30583	hyrule.are	fighting	80	0	fight	cast	'icicle'	Your icicle decimates a blue darknut!	-	-
