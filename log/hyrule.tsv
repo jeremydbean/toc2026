@@ -2541,3 +2541,16 @@
 1797975072	engage	DaBotTwo	6	2	W	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=174 party=1 levels=6 classes=W hps=91 buffs=-
 1797975126	flee	DaBotTwo	6	2	W	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=62 secs=54 hp=11 foe_hit=109 foe_max=174
 1797975299	engage	DaBotTwo	6	2	W	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=81 foe_max=174 party=1 levels=6 classes=W hps=100 buffs=-
+1797975357	guardian-down	DaBotTwo	6	2	W	30413	L1	foe=30222 foe_name=Aquamentus secs=58 foe_max=174 party=1 levels=6 classes=W hps=23 buffs=-
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1797975357	cleared	DaBotTwo	6	2	W	30413	L1	foes=0
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30704 obj_name=an_eagle-buckled_belt type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30705 obj_name=an_Aquamentus_scale_band type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30653 obj_name=an_Eagle-feather_cloak type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797975357	got	DaBotTwo	6	2	W	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797975365	got	DaBotTwo	6	2	W	30414	L1	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=get from=the_Eagle's_treasure_chest
+1797975367	leave	DaBotTwo	6	2	W	30414	L1	to=over how=enter secs=690 hp=23
+1797975367	enter	DaBotTwo	6	2	W	30271	over	from=L1 how=enter hp=23
+1797975369	leave	DaBotTwo	6	2	W	30271	over	to=out how=goto secs=2 hp=23

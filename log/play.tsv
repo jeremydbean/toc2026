@@ -48785,3 +48785,42 @@
 1797975345	cmd	DaBotTwo	6	30413	hyrule.are	fighting	34	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1797975346	cmd	DaBotTwo	6	30413	hyrule.are	fighting	34	0	fight	kick		Your kick scratches Aquamentus.	-	-
 1797975349	cmd	DaBotTwo	6	30413	hyrule.are	fighting	35	0	fight	kick		Your kick misses Aquamentus.	-	-
+1797975352	cmd	DaBotTwo	6	30413	hyrule.are	fighting	30	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797975353	cmd	DaBotTwo	6	30413	hyrule.are	fighting	30	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797975354	cmd	DaBotTwo	6	30413	hyrule.are	fighting	26	0	fight	kick		Your kick scratches Aquamentus.	-	-
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30630	the Eagle's key	key	2	0	guardian-key	-
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30704	an eagle-buckled belt	armor	8	3200000	autoloot	corpse of Aquamentus
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30705	an Aquamentus scale band	armor	8	3200000	autoloot	corpse of Aquamentus
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30653	an Eagle-feather cloak	armor	8	3200000	autoloot	corpse of Aquamentus
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30339	the Heart Guard of the Eagle	armor	8	3200000	autoloot	corpse of Aquamentus
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30582	an Aquamentus horn-spear	weapon	8	3840000	autoloot	corpse of Aquamentus
+1797975357	got	DaBotTwo	6	30413	hyrule.are	30591	the Eagle's Heart Container	armor	8	3200000	autoloot	corpse of Aquamentus
+1797975357	coin	DaBotTwo	6	30413	hyrule.are	+1400	loot	autoloot	corpse of Aquamentus	13131244292
+1797975357	coin	DaBotTwo	6	30413	hyrule.are	+39	loot	autoloot	corpse of Aquamentus	13131244331
+1797975357	coin	DaBotTwo	6	30413	hyrule.are	+80000	loot	autoloot	corpse of Aquamentus	13131324331
+1797975357	coin	DaBotTwo	6	30413	hyrule.are	+20	loot	kick	corpse of Aquamentus	13131324351
+1797975357	cmd	DaBotTwo	6	30413	hyrule.are	fighting	23	2	fight	kick		Your kick scratches Aquamentus. // Aquamentus is DEAD!! // You receive 553 experience points.	-	+
+1797975361	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	get	all corpse	I see no corpse here.	-	-
+1797975361	got	DaBotTwo	6	30413	hyrule.are	15	the leg of Aquamentus	food	0	0	get	the floor
+1797975361	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	get	all	You get the leg of Aquamentus.	-	-
+1797975362	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	get	key	I see no key here.	-	-
+1797975362	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	wear	all	You must be level 8 to use the Eagle's Heart Container. // You must be level 8 to use an Aquamentus horn-spear. // You must be level 8 to use the Heart Guard of the Eagle.	-	+
+1797975362	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	get	all corpse	I see no corpse here.	-	-
+1797975362	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	get	key	I see no key here.	-	-
+1797975363	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1797975363	cmd	DaBotTwo	6	30413	hyrule.are	standing	23	0	-	open	east	Ok.	-	-
+1797975363	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	east		Level 1: Eagle's Golden Sanctum //   Smooth teal stone encloses this small, hushed sanctum, its walls inlaid // with a triangle within a triangle. A soft golden glow hangs in the air	-	+
+1797975363	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	get	all corpse	I see no corpse here.	-	-
+1797975364	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	get	key	I see no key here.	-	-
+1797975364	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	unlock	east	I see no door east here.	-	-
+1797975364	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	open	east	I see no door east here.	-	-
+1797975364	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	east		Alas, you cannot go that way.	-	-
+1797975365	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	unlock	chest	*Click*	-	-
+1797975365	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	0	-	open	chest	Ok.	-	-
+1797975365	got	DaBotTwo	6	30414	hyrule.are	30400	the first Triforce shard	treasure	2	1000000	get	the Eagle's treasure chest
+1797975365	item	DaBotTwo	6	30414	hyrule.are	30630	the Eagle's key	type=key level=2 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1797975365	cmd	DaBotTwo	6	30414	hyrule.are	standing	23	9	-	get	all chest	You get the first Triforce shard from the Eagle's treasure chest. // The Eagle's key crumbles away in your hand, its work done.	-	-
+1797975367	cmd	DaBotTwo	6	30271	hyrule.are	standing	23	0	-	enter	light	You enter the Eagle's returning light // Your stomach flip flops. Everything goes black for a moment. // The Eagle's Gate	-	+
+1797975367	cmd	DaBotTwo	6	30271	hyrule.are	standing	23	0	-	enter	portal	You do not see that here.	-	-
+1797975369	area	DaBotTwo	6	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	699	goto
+1797975369	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
