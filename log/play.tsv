@@ -37814,3 +37814,24 @@
 1797920131	cmd	DaBotTwo	44	30551	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
 1797920131	cmd	DaBotTwo	44	30552	hyrule.are	standing	100	0	-	east		Level 7: Spined Sand Pit //   Fine sand has been heaped into ridges across this chamber, ploughed into // furrows by something round, spiked and heavy. Snapped spines jut from the	-	+
 1797920132	cmd	DaBotTwo	44	30552	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1797920135	cmd	DaBotTwo	44	30552	hyrule.are	standing	100	0	-	kill	digdogger	A digdogger dodges your attack. // Your slash ^^^ DESTROYS ^^^ a digdogger! // A digdogger parries your attack.	-	-
+1797920138	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	cast	'icicle' digdogger	Your icicle maims a digdogger!	-	-
+1797920140	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle maims a digdogger!	-	-
+1797920143	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a digdogger!	-	-
+1797920146	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a digdogger!	-	-
+1797920149	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle mauls a digdogger.	-	-
+1797920151	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle hits a digdogger.	-	-
+1797920154	coin	DaBotTwo	44	30552	hyrule.are	+18700	loot	autoloot	corpse of a digdogger	10105030263
+1797920154	coin	DaBotTwo	44	30552	hyrule.are	+540	loot	autoloot	corpse of a digdogger	10105030803
+1797920154	coin	DaBotTwo	44	30552	hyrule.are	+1070000	loot	autoloot	corpse of a digdogger	10106100803
+1797920154	coin	DaBotTwo	44	30552	hyrule.are	+92	loot	cast	corpse of a digdogger	10106100895
+1797920154	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	1	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a digdogger! // A digdogger is DEAD!! // You receive 240 experience points.	-	+
+1797920158	cmd	DaBotTwo	44	30557	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Smoke-Stained Den //   The ceiling of this low den is blackened with old smoke, and great scaly	-	+
+1797920158	cmd	DaBotTwo	44	30557	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797920159	cmd	DaBotTwo	44	30557	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797920159	cmd	DaBotTwo	44	30557	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797920159	cmd	DaBotTwo	44	30558	hyrule.are	standing	100	0	-	east		Level 7: Grasping Wall Chamber //   Long gouges run down the walls of this chamber as if great hands had // dragged themselves out of the stone and back again, hauling whatever they	-	+
+1797920160	cmd	DaBotTwo	44	30545	hyrule.are	standing	100	0	-	up		Level 7: Stairwell of the Demon //   A narrow stone stair drops away through the floor in one corner of this // chamber, descending into a long, dripping passage that runs far beneath the	-	+
+1797920162	cmd	DaBotTwo	44	30545	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797920162	cmd	DaBotTwo	44	30546	hyrule.are	standing	100	0	-	east		Level 7: Hall of the Horned Ledge //   A long hall of scorched brick ends at a raised ledge where something huge // and horned has worn the stone smooth. The walls are pocked with blackened	-	+
+1797920163	cmd	DaBotTwo	44	30546	hyrule.are	standing	100	0	-	cast	'icicle' aquamentus	Your icicle injures ancient Aquamentus.	-	-
