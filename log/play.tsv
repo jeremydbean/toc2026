@@ -44274,3 +44274,37 @@
 1797952106	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a red darknut!	-	-
 1797952112	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	hamstring		A red darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797952113	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	headsman		A red darknut is not weak enough yet for the headsman's blow.	-	-
+1797952116	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red darknut.	-	-
+1797952119	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a red darknut!	-	-
+1797952125	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	kick		Your kick decimates a red darknut!	-	-
+1797952128	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	headsman		You raise your weapon high over a red darknut... // Your headsman's blow <<< ERADICATES >>> a red darknut!	-	-
+1797952133	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	hamstring		A red darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797952134	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797952135	coin	DaBotTwo	49	30565	hyrule.are	+9000000	loot	autoloot	corpse of a red darknut	12082958922
+1797952135	coin	DaBotTwo	49	30565	hyrule.are	+8300	loot	autoloot	corpse of a red darknut	12082967222
+1797952135	coin	DaBotTwo	49	30565	hyrule.are	+92	loot	autoloot	corpse of a red darknut	12082967314
+1797952135	coin	DaBotTwo	49	30565	hyrule.are	+1350000	loot	autoloot	corpse of a red darknut	12084317314
+1797952135	coin	DaBotTwo	49	30565	hyrule.are	+102	loot	kick	corpse of a red darknut	12084317416
+1797952135	cmd	DaBotTwo	49	30565	hyrule.are	fighting	100	2	fight	kick		Your kick injures a red darknut. // A red darknut is DEAD!! // You receive 176 experience points.	-	+
+1797952138	got	DaBotTwo	49	30565	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797952138	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1797952138	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797952138	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797952138	cmd	DaBotTwo	49	30565	hyrule.are	standing	100	0	-	wear	all		-	-
+1797952139	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	east		Level 8: Hall of Echoes //   Every sound in this high chamber comes back doubled and trebled from the // bare walls, so that a single footstep becomes a march, and the long-eared	-	+
+1797952139	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	east		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797952140	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	west		Level 8: Hall of Echoes //   Every sound in this high chamber comes back doubled and trebled from the // bare walls, so that a single footstep becomes a march, and the long-eared	-	+
+1797952141	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797952141	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Gloomreaver of Devota. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797952141	coin	DaBotTwo	49	30566	hyrule.are	-10000	spent	shoot	-	12084307416
+1797952141	got	DaBotTwo	49	30566	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a pols voice
+1797952141	coin	DaBotTwo	49	30566	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	12100307416
+1797952141	coin	DaBotTwo	49	30566	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	12100339116
+1797952141	coin	DaBotTwo	49	30566	hyrule.are	+193	loot	autoloot	corpse of a pols voice	12100339309
+1797952141	coin	DaBotTwo	49	30566	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	12101789309
+1797952141	coin	DaBotTwo	49	30566	hyrule.are	+100	loot	shoot	corpse of a pols voice	12101789409
+1797952141	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797952144	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797952145	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797952145	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wear	upgrade	You wield Gloomreaver of Devota. // You feel quite confident with Gloomreaver of Devota.	-	-
+1797952145	cmd	DaBotTwo	49	30566	hyrule.are	standing	100	0	-	wear	all	You hold a recovery heart in your hands.	-	-
