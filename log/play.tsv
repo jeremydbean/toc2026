@@ -34315,3 +34315,52 @@
 1797907951	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	7	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1797907951	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
 1797907951	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	practice		aid                 85%  armor               85%  bless               85%   // blindness           85%  water burst         85%  call lightning      85%   // calm                85%  cancellation        85%  cause critical      85%  	-	+
+1797907952	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the stepladder	-	+
+1797907952	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Ironcoil, a signet	-	+
+1797907952	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797907952	cmd	DaBotTwo	30	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797907953	area	DaBotTwo	30	15068	campus.are	limbo_xmas.are	campus.are	17	goto
+1797907953	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797907954	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797907954	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797907955	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797907956	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1797907957	cmd	DaBotTwo	30	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1797907958	cmd	DaBotTwo	30	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1797907959	cmd	DaBotTwo	30	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1797907960	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		The Withered Thicket //   Open grassland is broken here by clusters of dry, scrubby bushes. One bush // stands alone, its branches brittle and dead, and it looks as if a single	-	+
+1797907961	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
+1797907962	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
+1797907963	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
+1797907964	cmd	DaBotTwo	30	30292	hyrule.are	standing	100	0	-	east		Lake Hylia, North Cliffs //   Brown cliffs rise from the northern edge of Lake Hylia, and the blue water // glints below. The rock is dented by paired springing marks, and one part of	-	+
+1797907965	cmd	DaBotTwo	30	30308	hyrule.are	standing	100	0	-	north		Lone Armos Ridge //   A single weathered stone soldier stands guard on this narrow ridge, its // carved face worn smooth by the wind and its spear chipped at the point.	-	+
+1797907966	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797907967	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797907968	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797907969	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1797907970	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1797907971	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1797907973	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1797907974	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797907974	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Hollowedge, a hatchet. // You wield a short bow. // You are skilled with a short bow.	-	-
+1797907974	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	9828058643
+1797907974	coin	DaBotTwo	30	30477	hyrule.are	+9100	loot	autoloot	corpse of a pols voice	9828067743
+1797907974	coin	DaBotTwo	30	30477	hyrule.are	+279	loot	autoloot	corpse of a pols voice	9828068022
+1797907974	coin	DaBotTwo	30	30477	hyrule.are	+10000	loot	autoloot	corpse of a pols voice	9828078022
+1797907974	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	9828078084
+1797907974	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797907977	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797907978	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797907978	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You wield Hollowedge, a hatchet. // You are skilled with Hollowedge, a hatchet.	-	-
+1797907978	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797907978	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797907978	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1797907979	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797907979	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797907979	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1797907979	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1797907980	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797907980	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797907980	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1797907981	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	Your slash MUTILATES a gibdo! // Your slash grazes a gibdo. // Your slash decimates a gibdo!	-	-
+1797907984	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MUTILATES a gibdo!	-	-
