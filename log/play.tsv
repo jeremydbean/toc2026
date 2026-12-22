@@ -31050,3 +31050,22 @@
 1797902087	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1797902089	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	2	enter
 1797902089	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797902090	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797902091	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1797902092	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1797902093	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1797902093	census	-	0	0	-	herbs=17/150 components=8/100 eggs=0 coin_piles=10	herbs_held=1 components_held=4 players=2	laid=25 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=55 mobs_fought=17 secs=900
+1797902094	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1797902095	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1797902097	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1797902098	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797902098	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797902098	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
+1797902099	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1797902100	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1797902101	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1797902102	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797902102	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797902103	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon. // Not gonna happen. Find a smaller weapon.	-	-
+1797902103	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1797902104	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
