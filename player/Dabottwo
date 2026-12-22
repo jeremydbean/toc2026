@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797918692
+LogO 1797918744
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 317434
+Plyd 317486
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  381 561 17 1395 26 404
+HMV  306 561 8 1395 45 404
 NewGold 7069
 NewPlat 9981
 NewCopp 6943
@@ -219,7 +219,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 30307 30309 31110 31112-31115 31120 31133-31135 31140-31141 31153 31155 31184 31194 31202 31215 32010 32021 32063 32065 32084 32105 32121 32154 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 31000-31004 31010-31012 31024 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31115 31120 31132-31135 31140-31141 31153 31155 31184 31194 31202 31204 31215 32000 32010 32021 32063 32065 32084 32105 32121 32154 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797918692
+LastOut  1797918744
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  78758
+Exp  78762
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -363,7 +363,7 @@ Sk 89 'dodge'
 Sk 90 'kick'
 Sk 89 'parry'
 Sk 88 'rescue'
-Sk 88 'second attack'
+Sk 89 'second attack'
 Sk 88 'despair'
 Sk 88 'meditation'
 Sk 88 'ride'
@@ -391,14 +391,14 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'  37  38  -4  24          0          0
-AffD 'bless'  34  38   4  18          0          0
-AffD 'infravision'  37  69   0   0        512          0
-AffD 'sanctuary'  35   3   0   0        128          0
-AffD 'haste'  36   5   4   2    2097152          0
-AffD 'stone skin'  37  31 -40  17          0          0
-AffD 'shield'  36  39 -20  17          0          0
-AffD 'armor'  38  17 -20  17          0          0
+AffD 'bless'  37  37  -4  24          0          0
+AffD 'bless'  34  37   4  18          0          0
+AffD 'infravision'  37  68   0   0        512          0
+AffD 'sanctuary'  35   2   0   0        128          0
+AffD 'haste'  35   4   4   2    2097152          0
+AffD 'stone skin'  37  30 -40  17          0          0
+AffD 'shield'  35  38 -20  17          0          0
+AffD 'armor'  38  16 -20  17          0          0
 End
 
 #O
@@ -962,7 +962,7 @@ Nest 0
 ShD  the brains of a keese~
 Desc The splattered brains of a keese are lying here.~
 Wear -1
-Time 2
+Time 1
 Cost 0
 Cond 25
 Repd 0
@@ -994,7 +994,7 @@ Nest 0
 ShD  the guts of a vire~
 Desc A steaming pile of a vire's entrails is lying here.~
 Wear -1
-Time 6
+Time 5
 Cost 0
 Cond 25
 Repd 0
