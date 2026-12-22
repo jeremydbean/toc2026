@@ -30808,3 +30808,43 @@
 1797901946	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
 1797901946	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
 1797901947	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1797901948	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1797901949	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1797901950	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1797901953	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1797901954	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your pound decimates a keese! // Your pound grazes a keese.	-	-
+1797901956	cmd	DaBotTwo	24	30455	hyrule.are	fighting	96	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901959	cmd	DaBotTwo	24	30455	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a keese.	-	-
+1797901962	cmd	DaBotTwo	24	30455	hyrule.are	fighting	96	0	fight	kick		Your kick misses a keese.	-	-
+1797901965	cmd	DaBotTwo	24	30455	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a keese.	-	-
+1797901968	cmd	DaBotTwo	24	30455	hyrule.are	fighting	93	0	fight	kick		Your kick misses a keese.	-	-
+1797901968	coin	DaBotTwo	24	30455	hyrule.are	+6600	loot	autoloot	corpse of a keese	9482479555
+1797901968	coin	DaBotTwo	24	30455	hyrule.are	+280	loot	autoloot	corpse of a keese	9482479835
+1797901968	coin	DaBotTwo	24	30455	hyrule.are	+300000	loot	autoloot	corpse of a keese	9482779835
+1797901968	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	9482779875
+1797901971	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797901971	got	DaBotTwo	24	30455	hyrule.are	14	the arm of a keese	food	0	0	get	the floor
+1797901971	cmd	DaBotTwo	24	30455	hyrule.are	standing	94	0	-	get	all	You get a small key. // You get the arm of a keese.	-	-
+1797901971	cmd	DaBotTwo	24	30455	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1797901971	cmd	DaBotTwo	24	30455	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1797901971	cmd	DaBotTwo	24	30455	hyrule.are	standing	94	0	-	wear	all		-	-
+1797901972	cmd	DaBotTwo	24	30456	hyrule.are	standing	94	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1797901972	cmd	DaBotTwo	24	30456	hyrule.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1797901972	cmd	DaBotTwo	24	30457	hyrule.are	standing	94	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1797901973	cmd	DaBotTwo	24	30460	hyrule.are	standing	94	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1797901974	cmd	DaBotTwo	24	30460	hyrule.are	standing	94	0	-	kill	keese	Your pound misses a keese. // Your pound grazes a keese. // A keese parries your attack.	-	-
+1797901977	cmd	DaBotTwo	24	30460	hyrule.are	fighting	95	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901979	cmd	DaBotTwo	24	30460	hyrule.are	fighting	95	0	fight	kick		Your kick misses a keese.	-	-
+1797901980	coin	DaBotTwo	24	30460	hyrule.are	+30000	loot	autoloot	corpse of a keese	9482809875
+1797901980	coin	DaBotTwo	24	30460	hyrule.are	+6600	loot	autoloot	corpse of a keese	9482816475
+1797901980	coin	DaBotTwo	24	30460	hyrule.are	+280	loot	autoloot	corpse of a keese	9482816755
+1797901980	coin	DaBotTwo	24	30460	hyrule.are	+300000	loot	autoloot	corpse of a keese	9483116755
+1797901980	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	9483116795
+1797901980	laid	-	0	0	-	1058	herb	41	a sprig of mistletoe	7759	ultima.are	scatter
+1797901983	got	DaBotTwo	24	30460	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797901983	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	get	key	You get a small key.	-	-
+1797901983	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797901984	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	wear	all		-	-
+1797901984	cmd	DaBotTwo	24	30459	hyrule.are	standing	96	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1797901984	cmd	DaBotTwo	24	30459	hyrule.are	standing	96	0	-	west		Alas, you cannot go that way.	-	-
+1797901984	cmd	DaBotTwo	24	30461	hyrule.are	standing	96	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
