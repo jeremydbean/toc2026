@@ -37492,3 +37492,25 @@
 1797918873	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	east		Level 7: Bone-Strewn Alcove //   The far eastern end of the dungeon gathers into a cramped alcove littered // with skulls, ribs and rusted sword hilts. Some of the bones look disturbed,	-	+
 1797918875	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	kill	stalfos	A stalfos dodges your attack. // Your slash misses a stalfos. // Your slash misses a stalfos.	-	-
 1797918878	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	headsman		A stalfos is not weak enough yet for the headsman's blow.	-	-
+1797918880	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEMOLISHES *** a stalfos!	-	-
+1797918886	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	hamstring		A stalfos stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797918886	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797918890	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	headsman		A stalfos is not weak enough yet for the headsman's blow.	-	-
+1797918893	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash === OBLITERATES === a stalfos!	-	-
+1797918898	coin	DaBotTwo	43	30534	hyrule.are	+120000	loot	autoloot	corpse of a stalfos	10101432693
+1797918898	coin	DaBotTwo	43	30534	hyrule.are	+3400	loot	autoloot	corpse of a stalfos	10101436093
+1797918898	coin	DaBotTwo	43	30534	hyrule.are	+503	loot	autoloot	corpse of a stalfos	10101436596
+1797918898	coin	DaBotTwo	43	30534	hyrule.are	+1030000	loot	autoloot	corpse of a stalfos	10102466596
+1797918898	coin	DaBotTwo	43	30534	hyrule.are	+84	loot	(violence)	corpse of a stalfos	10102466680
+1797918899	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1797918899	got	DaBotTwo	43	30534	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797918899	got	DaBotTwo	43	30534	hyrule.are	16	the guts of a stalfos	food	0	0	get	the floor
+1797918899	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a stalfos.	-	-
+1797918899	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797918899	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797918900	cmd	DaBotTwo	43	30534	hyrule.are	standing	100	0	-	wear	all		-	-
+1797918900	cmd	DaBotTwo	43	30533	hyrule.are	standing	100	0	-	west		Level 7: Urchin's Hollow //   Coarse sand has drifted across the floor of this chamber, and great round // depressions are pressed into it as though a vast spiked ball had rolled	-	+
+1797918902	cmd	DaBotTwo	43	30532	hyrule.are	standing	100	0	-	west		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
+1797918903	cmd	DaBotTwo	43	30531	hyrule.are	standing	100	0	-	west		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1797918904	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	west		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1797918905	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
