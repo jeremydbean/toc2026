@@ -42874,3 +42874,18 @@
 1797944832	cmd	DaBotTwo	50	30570	hyrule.are	fighting	19	0	fight	flee		Level 8: Stair Beneath the Lion //   A steep stone stair opens in one corner of this chamber, leading down into // a passage that runs far to the east beneath the dungeon. A great stone	-	+
 1797944833	cmd	DaBotTwo	50	30570	hyrule.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1797945241	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1797945362	cmd	DaBotTwo	50	30570	hyrule.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1797945363	cmd	DaBotTwo	50	30574	hyrule.are	standing	99	0	-	north		Level 8: Hall of Four Gouges //   Four deep troughs are gouged into the north wall where four long dragon // necks thrashed against the stone, and the floor below is blackened and	-	+
+1797945364	cmd	DaBotTwo	50	30574	hyrule.are	fighting	99	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** ashen Gleeok!	-	-
+1797945367	cmd	DaBotTwo	50	30574	hyrule.are	fighting	94	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ ashen Gleeok!	-	-
+1797945374	cmd	DaBotTwo	50	30574	hyrule.are	fighting	86	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISMEMBERS ashen Gleeok!	-	-
+1797945377	cmd	DaBotTwo	50	30574	hyrule.are	fighting	86	0	fight	cast	'sunray'	You lost your concentration.	-	-
+1797945380	cmd	DaBotTwo	50	30574	hyrule.are	fighting	75	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun === OBLITERATES === ashen Gleeok!	-	-
+1797945387	cmd	DaBotTwo	50	30574	hyrule.are	fighting	68	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun MASSACRES ashen Gleeok!	-	-
+1797945392	cmd	DaBotTwo	50	30574	hyrule.are	fighting	59	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun *** DEVASTATES *** ashen Gleeok!	-	-
+1797945399	cmd	DaBotTwo	50	30574	hyrule.are	fighting	49	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun ^^^ DESTROYS ^^^ ashen Gleeok!	-	-
+1797945401	cmd	DaBotTwo	50	30574	hyrule.are	fighting	49	0	fight	cast	'sunray'	You lost your concentration.	-	-
+1797945404	cmd	DaBotTwo	50	30574	hyrule.are	fighting	44	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun <<< ERADICATES >>> ashen Gleeok!	-	-
+1797945407	cmd	DaBotTwo	50	30574	hyrule.are	fighting	32	0	fight	time		It is 6 o'clock am, Day of the Bull, 1st the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 13:16:47 2026	-	+
+1797945407	cmd	DaBotTwo	50	30574	hyrule.are	fighting	32	0	fight	cast	'sunray'	You gather the light of the sun and project it! // Your ray of sun DISEMBOWELS ashen Gleeok!	-	-
+1797945410	cmd	DaBotTwo	50	30574	hyrule.are	fighting	20	0	fight	cast	'heal'	A warm feeling fills your body.	-	-
