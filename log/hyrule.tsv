@@ -2289,3 +2289,6 @@
 1797951875	seal	DaBotTwo	49	2	W	30229	over	obj=30506 obj_name=a_dry_green_bush dir=5 how=burn
 1797951875	leave	DaBotTwo	49	2	W	30229	over	to=L8 how=down secs=8 hp=100
 1797951875	enter	DaBotTwo	49	2	W	30562	L8	from=over how=down hp=100
+1797951904	cleared	DaBotTwo	49	2	W	30563	L8	foes=0
+1797951905	got	DaBotTwo	49	2	W	30563	L8	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1797951908	seal	DaBotTwo	49	2	W	30564	L8	obj=30502 obj_name=a_cracked_north_wall dir=0 how=bomb
