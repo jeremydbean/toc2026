@@ -45226,3 +45226,21 @@
 1797957013	cmd	DaBotTwo	49	30567	hyrule.are	fighting	59	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack.	-	-
 1797957017	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	steel		You lost your concentration.	-	-
 1797957019	cmd	DaBotTwo	49	30567	hyrule.are	fighting	45	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797957020	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1797957022	cmd	DaBotTwo	49	30567	hyrule.are	fighting	45	0	fight	kick		Your kick hits a blue darknut.	-	-
+1797957024	cmd	DaBotTwo	49	30567	hyrule.are	fighting	45	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797957025	skill	Alaric	57	2497	dresden_xmas.are	iron skin	75	76	mistake	iron
+1797957025	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	iron		You lost your concentration. // You learn from your mistakes, and your iron skin skill improves.	-	-
+1797957025	cmd	DaBotTwo	49	30567	hyrule.are	fighting	46	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797957027	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1797957031	cmd	DaBotTwo	49	30567	hyrule.are	fighting	12	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797957031	cmd	DaBotTwo	49	30567	hyrule.are	fighting	12	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797957032	cmd	DaBotTwo	49	30567	hyrule.are	fighting	12	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797957033	cmd	DaBotTwo	49	30564	hyrule.are	fighting	12	0	fight	flee		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
+1797957035	cmd	DaBotTwo	49	30564	hyrule.are	standing	12	0	-	sleep		You go to sleep.	-	-
+1797957036	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	4	-	walkto	quest	You will be walked to the area's entrance; the quarry is yours to find. // You set off for Pirate Ship (Lance), about 42 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1797957044	area	Alaric	57	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	93	walkto
+1797957051	area	Alaric	57	42	connect.are	midennir_xmas.are	connect.are	7	walkto
+1797957052	area	Alaric	57	9669	newthalo.are	connect.are	newthalo.are	1	walkto
+1797957064	cmd	DaBotTwo	49	30564	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797957065	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
