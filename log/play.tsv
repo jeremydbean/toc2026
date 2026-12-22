@@ -50068,3 +50068,5 @@
 1797978528	cmd	DaBotTwo	24	30469	hyrule.are	fighting	18	0	fight	flee		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
 1797978529	cmd	DaBotTwo	24	30469	hyrule.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1797978541	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=21 mobs_fought=10 secs=900
+1797978901	cmd	DaBotTwo	24	30469	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797978902	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	kill	vire	Your pierce MUTILATES a vire! // A vire parries your attack. // A vire parries your attack.	-	-
