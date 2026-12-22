@@ -35461,3 +35461,21 @@
 1797911230	laid	-	0	0	-	961	herb	43	a sprig of hyssop	2913	firenewt.are	scatter
 1797911348	laid	-	0	0	-	962	herb	47	a sprig of saffron	25255	mushroom.are	scatter
 1797911348	laid	-	0	0	-	963	herb	39	a chervil leaf	25210	mushroom.are	scatter
+1797911356	cmd	DaBotTwo	30	30498	hyrule.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797911357	cmd	DaBotTwo	30	30498	hyrule.are	standing	96	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797911357	cmd	DaBotTwo	30	30498	hyrule.are	standing	96	0	-	open	west	Ok.	-	-
+1797911357	cmd	DaBotTwo	30	30497	hyrule.are	standing	96	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1797911358	cmd	DaBotTwo	30	30497	hyrule.are	standing	96	0	-	kill	darknut	A blue darknut parries your attack. // A blue darknut dodges your attack.	-	-
+1797911361	cmd	DaBotTwo	30	30497	hyrule.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // Your crush decimates a blue darknut! // A blue darknut parries your attack.	-	-
+1797911367	cmd	DaBotTwo	30	30497	hyrule.are	fighting	76	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797911367	cmd	DaBotTwo	30	30497	hyrule.are	fighting	76	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797911370	cmd	DaBotTwo	30	30497	hyrule.are	fighting	76	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797911373	cmd	DaBotTwo	30	30497	hyrule.are	fighting	65	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797911379	cmd	DaBotTwo	30	30497	hyrule.are	fighting	38	0	fight	kick		Your kick misses a blue darknut.	-	-
+1797911382	cmd	DaBotTwo	30	30497	hyrule.are	fighting	28	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797911382	cmd	DaBotTwo	30	30497	hyrule.are	fighting	28	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797911382	cmd	DaBotTwo	30	30497	hyrule.are	fighting	28	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797911383	cmd	DaBotTwo	30	30497	hyrule.are	fighting	28	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797911386	cmd	DaBotTwo	30	30497	hyrule.are	fighting	29	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797911388	cmd	DaBotTwo	30	30498	hyrule.are	fighting	29	0	fight	flee		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1797911389	cmd	DaBotTwo	30	30498	hyrule.are	standing	29	0	-	sleep		You go to sleep.	-	-
