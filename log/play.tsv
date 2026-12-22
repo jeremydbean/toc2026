@@ -47698,3 +47698,87 @@
 1797973384	cmd	DaBotTwo	49	30562	hyrule.are	standing	100	0	-	down		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
 1797973384	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	east		Level 8: Eastern Roost //   Droppings streak the walls of this small dead-end chamber, and a faint // chill lingers near the floor no matter how still the air, where a flaming	-	+
 1797973385	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	kill	keese	A keese dodges your attack. // Your slash maims a keese! // A keese dodges your attack.	-	-
+1797973388	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797973390	cmd	DaBotTwo	49	30563	hyrule.are	fighting	97	0	fight	sweep		You sweep your weapon round at every foe! // A keese dodges your attack.	-	-
+1797973396	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797973396	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797973399	coin	DaBotTwo	49	30563	hyrule.are	+1400	loot	autoloot	corpse of a keese	13131180934
+1797973399	coin	DaBotTwo	49	30563	hyrule.are	+486	loot	autoloot	corpse of a keese	13131181420
+1797973399	coin	DaBotTwo	49	30563	hyrule.are	+260000	loot	autoloot	corpse of a keese	13131441420
+1797973399	coin	DaBotTwo	49	30563	hyrule.are	+92	loot	headsman	corpse of a keese	13131441512
+1797973399	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	1	fight	headsman		You raise your weapon high over a keese... // Your headsman's blow <<< ERADICATES >>> a keese! // A keese is DEAD!!	-	+
+1797973402	area	DaBotTwo	49	1	limbo_xmas.are	hyrule.are	limbo_xmas.are	27	goto
+1797973402	cmd	DaBotTwo	49	1	limbo_xmas.are	standing	100	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
+1797973402	cmd	DaBotTwo	49	1	limbo_xmas.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797973402	cmd	DaBotTwo	49	1	limbo_xmas.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797973403	cmd	DaBotTwo	49	1	limbo_xmas.are	standing	100	0	-	wear	all		-	-
+1797973403	cmd	DaBotTwo	49	1	limbo_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797973403	area	DaBotTwo	49	15068	campus.are	limbo_xmas.are	campus.are	1	goto
+1797973403	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797973404	area	DaBotTwo	49	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797973404	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797973405	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797973405	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797973405	state	DaBotTwo	49	30200	hyrule.are	lvl=49 hp=691/691 mana=1740/1740 mv=447/484 align=-971 exp=98064 coin=13131441512 bank=0 qp=7097 prac=147 train=49 stash=2/50 remorts=2
+1797973405	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           49 | Class:     Warrior | // | Played:   103 hours | Sex:           Male | Guild:      Cleric | // | Age:       22 years | Race:         Human | Castle:       None |	-	+
+1797973405	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1797973406	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797973406	state	DaBotTwo	49	30200	hyrule.are	lvl=49 hp=691/691 mana=1740/1740 mv=447/484 align=-971 exp=98064 coin=13131441512 bank=0 qp=7097 prac=147 train=49 stash=2/50 remorts=2
+1797973406	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           49 | Class:     Warrior | // | Played:   103 hours | Sex:           Male | Guild:      Cleric | // | Age:       22 years | Race:         Human | Castle:       None |	-	+
+1797973406	area	DaBotTwo	49	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	2	goto
+1797973406	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797973408	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797973408	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	98064	50	advance
+1797973408	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	98064	0	advance
+1797973408	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	98064	0	advance
+1797973408	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	98064	0	advance
+1797973408	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	98064	0	advance
+1797973408	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	98064	0	advance
+1797973408	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	98064	0	advance
+1797973408	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	98064	0	advance
+1797973408	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	98064	0	advance
+1797973408	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	98064	0	advance
+1797973408	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	98064	0	advance
+1797973408	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	98064	0	advance
+1797973408	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	98064	0	advance
+1797973408	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	98064	0	advance
+1797973408	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	98064	0	advance
+1797973408	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	98064	0	advance
+1797973408	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	98064	0	advance
+1797973408	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	98064	0	advance
+1797973408	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	98064	0	advance
+1797973408	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	98064	0	advance
+1797973408	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	98064	0	advance
+1797973408	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	49	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/707 hp, 33/1773 m, 8/492 end 3/150 prac.	-	+
+1797973409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	68	0	-	remove	all	You stop using a quiver of arrows. // You stop using the Red Candle. // You stop using Ironcharm of Devota.	-	+
+1797973409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	drop	all	You drop a quiver of arrows. // You drop four bombs. // You drop the Red Candle.	-	+
+1797973409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	purge		Room purged.	-	-
+1797973409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	drop	all	You drop Ironcoil of Elestair. // You drop Grimcuff of Branani. // You drop Ashband of Devota.	-	+
+1797973410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	purge		Room purged.	-	-
+1797973410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	drop	all	You are not carrying anything.	-	-
+1797973410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	purge		Room purged.	-	-
+1797973410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797973411	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	27	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797973411	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797973411	got	DaBotTwo	70	2	limbo_xmas.are	39820	Mirereaver of Branani	weapon	49	4499964	dungeon	-
+1797973411	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic weapon warrior	You make Mirereaver of Branani (epic, level 49, for a warrior, 1 socket).	-	-
+1797973411	got	DaBotTwo	70	2	limbo_xmas.are	39829	Mireward of Dresden	armor	49	4499964	dungeon	-
+1797973411	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic shield warrior	You make Mireward of Dresden (epic, level 49, for a warrior, 1 socket).	-	-
+1797973412	got	DaBotTwo	70	2	limbo_xmas.are	39824	Duskcrown of Mahn-Tor	armor	49	4499964	dungeon	-
+1797973412	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic head warrior	You make Duskcrown of Mahn-Tor (epic, level 49, for a warrior, 1 socket).	-	-
+1797973412	got	DaBotTwo	70	2	limbo_xmas.are	39823	Hollowmail of Devota	armor	49	4499964	dungeon	-
+1797973412	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic body warrior	You make Hollowmail of Devota (epic, level 49, for a warrior, 2 sockets).	-	-
+1797973412	got	DaBotTwo	70	2	limbo_xmas.are	39825	Oakguard of the Abyss	armor	49	4499964	dungeon	-
+1797973412	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic legs warrior	You make Oakguard of the Abyss (epic, level 49, for a warrior, 1 socket).	-	-
+1797973412	got	DaBotTwo	70	2	limbo_xmas.are	39826	Dusktread of Branani	armor	49	4499964	dungeon	-
+1797973412	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic feet warrior	You make Dusktread of Branani (epic, level 49, for a warrior, 1 socket).	-	-
+1797973413	got	DaBotTwo	70	2	limbo_xmas.are	39827	Stormgrip of Draga	armor	49	4499964	dungeon	-
+1797973413	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic hands warrior	You make Stormgrip of Draga (epic, level 49, for a warrior, 1 socket).	-	-
+1797973413	got	DaBotTwo	70	2	limbo_xmas.are	39828	Bloodguard of Elestair	armor	49	4499964	dungeon	-
+1797973413	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic arms warrior	You make Bloodguard of Elestair (epic, level 49, for a warrior, 1 socket).	-	-
+1797973413	got	DaBotTwo	70	2	limbo_xmas.are	39830	Duskmantle of Draga	armor	49	4499964	dungeon	-
+1797973413	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic about warrior	You make Duskmantle of Draga (epic, level 49, for a warrior, 1 socket).	-	-
+1797973413	got	DaBotTwo	70	2	limbo_xmas.are	39831	Hollowbinding of the Abyss	armor	49	4499964	dungeon	-
+1797973413	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic waist warrior	You make Hollowbinding of the Abyss (epic, level 49, for a warrior, 1 socket).	-	-
+1797973414	got	DaBotTwo	70	2	limbo_xmas.are	39832	Ironcuff of Devota	armor	49	4499964	dungeon	-
+1797973414	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	0	-	dungeon	loot 49 epic wrist warrior	You make Ironcuff of Devota (epic, level 49, for a warrior, 1 socket).	-	-
