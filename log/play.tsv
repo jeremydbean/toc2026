@@ -49551,3 +49551,91 @@
 1797977611	cmd	DaBotTwo	17	30449	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797977613	cmd	DaBotTwo	17	30449	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797977615	cmd	DaBotTwo	17	30449	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797977615	cmd	DaBotTwo	17	30444	hyrule.are	fighting	14	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1797977615	cmd	DaBotTwo	17	30444	hyrule.are	standing	14	0	-	flee		You aren't fighting anyone.	-	-
+1797977616	cmd	DaBotTwo	17	30444	hyrule.are	standing	14	0	-	sleep		You go to sleep.	-	-
+1797977621	cmd	DaBotTwo	17	30444	hyrule.are	sleeping	14	0	-	restore	self		-	-
+1797977622	cmd	DaBotTwo	17	30444	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797977623	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1797977624	cmd	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You scratch Manhandla.	-	-
+1797977627	cmd	DaBotTwo	17	30449	hyrule.are	fighting	89	0	fight	kick		Your kick hits Manhandla.	-	-
+1797977630	cmd	DaBotTwo	17	30449	hyrule.are	fighting	82	0	fight	kick		Your kick injures Manhandla.	-	-
+1797977633	cmd	DaBotTwo	17	30449	hyrule.are	fighting	82	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You wound Manhandla.	-	-
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30716	a pair of rootstep boots	armor	20	20000000	autoloot	corpse of Manhandla
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30717	a pair of vine-wrapped sleeves	armor	20	20000000	autoloot	corpse of Manhandla
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30715	a bloom-plated breastplate	armor	20	20000000	autoloot	corpse of Manhandla
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1797977633	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1797977633	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	13132757507
+1797977633	coin	DaBotTwo	17	30449	hyrule.are	+8700	loot	autoloot	corpse of Manhandla	13132766207
+1797977633	coin	DaBotTwo	17	30449	hyrule.are	+4	loot	autoloot	corpse of Manhandla	13132766211
+1797977633	coin	DaBotTwo	17	30449	hyrule.are	+400000	loot	autoloot	corpse of Manhandla	13133166211
+1797977633	coin	DaBotTwo	17	30449	hyrule.are	+46	loot	(violence)	corpse of Manhandla	13133166257
+1797977637	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs. // You already hold the second Triforce shard; one is all the Triforce needs.	-	-
+1797977637	got	DaBotTwo	17	30449	hyrule.are	11	corpse of DaBotTwo	pc corpse	17	0	get	the floor
+1797977637	got	DaBotTwo	17	30449	hyrule.are	11	corpse of DaBotTwo	pc corpse	18	0	get	the floor
+1797977637	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	20	-	get	all	You get corpse of DaBotTwo. // You get corpse of DaBotTwo.	-	-
+1797977637	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797977637	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	wear	all	You must be level 18 to use corpse of DaBotTwo. // You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip.	-	+
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39820	a war axe of Valhalla	weapon	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39829	a Keen tower shield	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39824	a circlet of the Oak	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39823	a Lucky breastplate of the Boar	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39825	legguards of the Boar	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39826	sabatons of the Bear	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39827	Grim gloves of Breas	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39828	sleeves	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39830	a Grim cape of Breas	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39831	a sash	armor	11	112288	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39820	Stormedge, a spear	weapon	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39829	Oakwall, a tower shield	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39824	Ashcrown, a hood	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39823	Runeshroud, a hauberk	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39825	Doomguard greaves	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39826	Doomstride sandals	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39827	Nightgrip gauntlets	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39828	Oakbrace sleeves	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39830	Ironmantle, a cape	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39831	Bloodbinding, a girdle	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39832	Rimeband, a bracer	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39832	Ashcuff, a bracer	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39833	Grimcoil, a signet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39833	Wrathloop, a ring	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39834	Embercharm, a pendant	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	39834	Bonecharm, an amulet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30695	5 bombs	treasure	1	200000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30543	a quiver of arrows	treasure	8	800000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30622	a clock-flask	potion	14	240000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30411	the dungeon raft	boat	16	61250000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30661	a mantle of Manhandla's petals	armor	20	20000000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30716	a pair of rootstep boots	armor	20	20000000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	own-corpse	corpse of DaBotTwo
+1797977638	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	own-corpse	corpse of DaBotTwo
+1797977638	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	get	all corpse	You get a war axe of Valhalla from corpse of DaBotTwo. // Not an upgrade: -4% damage per round over Gloombite, a glaive. // You get a Keen tower shield from corpse of DaBotTwo.	-	+
+1797977638	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797977638	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1797977638	cmd	DaBotTwo	17	30449	hyrule.are	standing	76	0	-	open	north	Ok.	-	-
+1797977639	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1797977639	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs. // You already hold the second Triforce shard; one is all the Triforce needs.	-	-
+1797977639	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797977639	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	unlock	north	I see no door north here.	-	-
+1797977640	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	open	north	I see no door north here.	-	-
+1797977640	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	north		Alas, you cannot go that way.	-	-
+1797977640	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	wear	'lucky breastplate boar'	You stop using Gravemail, a robe. // You wear a Lucky breastplate of the Boar on your body.	-	-
+1797977640	cmd	DaBotTwo	17	30451	hyrule.are	standing	76	0	-	wear	'grim cape breas'	You stop using Doommantle, a cloak. // You wear a Grim cape of Breas about your body.	-	-
+1797977641	cmd	DaBotTwo	17	30451	hyrule.are	standing	77	0	-	wear	'stormedge spear'	You stop using Gloombite, a glaive. // You wield Stormedge, a spear. // You are skilled with Stormedge, a spear.	-	-
+1797977641	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
+1797977641	cmd	DaBotTwo	17	30451	hyrule.are	standing	77	0	-	wear	'ashcrown hood'	You stop using Thorncrown, a circlet. // You wear Ashcrown, a hood on your head.	-	-
+1797977641	cmd	DaBotTwo	17	30451	hyrule.are	standing	77	0	-	wear	'runeshroud hauberk'	You stop using a Lucky breastplate of the Boar. // You wear Runeshroud, a hauberk on your body.	-	-
+1797977641	cmd	DaBotTwo	17	30451	hyrule.are	standing	69	0	-	wear	'oakbrace sleeves'	You stop using Emberbrace sleeves. // You wear Oakbrace sleeves on your arms.	-	-
+1797977642	cmd	DaBotTwo	17	30451	hyrule.are	standing	69	0	-	wear	'ironmantle cape'	You stop using a Grim cape of Breas. // You wear Ironmantle, a cape about your body.	-	-
+1797977642	cmd	DaBotTwo	17	30451	hyrule.are	standing	66	0	-	wear	'bloodbinding girdle'	You stop using Hollowcinch, a sash. // You wear Bloodbinding, a girdle about your waist.	-	-
+1797977642	cmd	DaBotTwo	17	30451	hyrule.are	standing	66	0	-	unlock	chest	*Click*	-	-
