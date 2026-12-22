@@ -29998,3 +29998,33 @@
 1797901409	cmd	DaBotTwo	24	30475	hyrule.are	standing	94	0	-	down		Alas, you cannot go that way.	-	-
 1797901409	cmd	DaBotTwo	24	30475	hyrule.are	standing	94	0	-	push	block	I see no block here.	-	-
 1797901409	cmd	DaBotTwo	24	30475	hyrule.are	standing	94	0	-	down		Alas, you cannot go that way.	-	-
+1797901409	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1797901409	cmd	DaBotTwo	24	30475	hyrule.are	standing	94	16	-	get	stepladder	You get the stepladder.	-	-
+1797901410	cmd	DaBotTwo	24	30475	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1797901410	cmd	DaBotTwo	24	30475	hyrule.are	standing	94	0	-	wear	all		-	-
+1797901410	cmd	DaBotTwo	24	30464	hyrule.are	standing	94	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1797901411	cmd	DaBotTwo	24	30463	hyrule.are	standing	94	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797901412	cmd	DaBotTwo	24	30463	hyrule.are	standing	94	0	-	unlock	west	It's not closed.	-	-
+1797901412	cmd	DaBotTwo	24	30463	hyrule.are	standing	94	0	-	open	west	It's already open.	-	-
+1797901412	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797901413	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1797901413	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	open	north	It's locked.	-	-
+1797901413	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	north		The door is closed.	-	-
+1797901414	got	DaBotTwo	24	30462	hyrule.are	30227	a small key	key	1	0	load	-
+1797901414	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	load	obj 30227	You create a small key.	-	-
+1797901414	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797901414	cmd	DaBotTwo	24	30462	hyrule.are	standing	94	0	-	open	north	Ok.	-	-
+1797901414	cmd	DaBotTwo	24	30465	hyrule.are	standing	94	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1797901415	cmd	DaBotTwo	24	30465	hyrule.are	standing	94	0	-	kill	vire	Your crush mauls a vire. // Your crush MASSACRES a vire!	-	-
+1797901418	cmd	DaBotTwo	24	30465	hyrule.are	fighting	96	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901420	cmd	DaBotTwo	24	30465	hyrule.are	fighting	86	0	fight	kick		Your kick wounds a vire.	-	-
+1797901423	cmd	DaBotTwo	24	30465	hyrule.are	fighting	86	0	fight	kick		Your kick misses a vire.	-	-
+1797901426	cmd	DaBotTwo	24	30465	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a vire.	-	-
+1797901429	cmd	DaBotTwo	24	30465	hyrule.are	fighting	82	0	fight	kick		Your kick scratches a vire.	-	-
+1797901432	cmd	DaBotTwo	24	30465	hyrule.are	fighting	83	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901434	laid	-	0	0	-	950	herb	52	an asparagus shoot	25282	mushroom.are	scatter
+1797901434	laid	-	0	0	-	951	herb	39	a chervil leaf	25256	mushroom.are	scatter
+1797901435	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	0	fight	kick		Your kick scratches a vire.	-	-
+1797901438	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797901438	state	DaBotTwo	24	30465	hyrule.are	lvl=24 hp=273/361 mana=876/880 mv=252/284 align=-978 exp=48136 coin=9482840897 bank=0 qp=7097 prac=71 train=28 stash=2/50 remorts=2
+1797901438	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	0	fight	score		| Name:     DaBotTwo | Level:         24 | Class:     Warrior | // | Played:   83 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
