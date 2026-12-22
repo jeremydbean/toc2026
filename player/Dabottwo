@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797940506
+LogO 1797940524
 Vers 4
 Prom ~
 Race human~
@@ -19,15 +19,15 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2a651a079a77~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 50
+Levl 49
 Tru  70
-Plyd 339248
+Plyd 339266
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 448 112 50
 MeleeRatio 1985 112
 Scro 22
-Room 4216
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1 665 7 1774 320 492
-NewGold 1682
+HMV  20 643 100 1722 100 484
+NewGold 5000
 NewPlat 11313
 NewCopp 2543
 NewSilv 1764
@@ -229,7 +229,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797940506
+LastOut  1797940524
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,7 +241,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  100101
+Exp  98000
 Act  65788
 Comm 24576
 Mounted 0
@@ -269,9 +269,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
-Prac 149
-Trai 50
+Pos  8
+Prac 147
+Trai 48
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -285,8 +285,8 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 665 1774 492
-Cond 0 -1 -1
+HMVP 643 1722 484
+Cond 0 48 100
 Alias / who~
 Sk 94 'aid'
 Sk 94 'armor'
@@ -354,7 +354,7 @@ Sk 94 'sunray'
 Sk 94 'teleport'
 Sk 94 'ventriloquate'
 Sk 94 'weaken'
-Sk 96 'axe'
+Sk 94 'axe'
 Sk 94 'dagger'
 Sk 94 'flail'
 Sk 94 'mace'
@@ -369,7 +369,7 @@ Sk 94 'dodge'
 Sk 94 'kick'
 Sk 94 'parry'
 Sk 94 'rescue'
-Sk 96 'second attack'
+Sk 94 'second attack'
 Sk 94 'despair'
 Sk 94 'meditation'
 Sk 94 'ride'
@@ -397,6 +397,367 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name oakbite draga chain flail epic~
+ShD  Oakbite of Draga~
+Desc Oakbite of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  6 5 11 8 6
+AffD 'socket' 301 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 5 19 0 0
+Affect -1 49 -1 2 1 0 0
+ExDe oakbite draga chain flail epic provenance~ Oakbite of Draga, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940517000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name emberwall valhalla tower shield epic~
+ShD  Emberwall of Valhalla~
+Desc Emberwall of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 301 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 5 19 0 0
+ExDe emberwall valhalla tower shield epic provenance~ Emberwall of Valhalla, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940518000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grimcrown breas circlet epic~
+ShD  Grimcrown of Breas~
+Desc Grimcrown of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 -5 24 0 0
+Affect -1 49 -1 -11 17 0 0
+Affect -1 49 -1 34 13 0 0
+Affect -1 49 -1 2 5 0 0
+Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 2 1 0 0
+ExDe grimcrown breas circlet epic provenance~ Grimcrown of Breas, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940518001.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name thornmail dresden breastplate epic~
+ShD  Thornmail of Dresden~
+Desc Thornmail of Dresden lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 318 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 2 5 0 0
+Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 2 2 0 0
+Affect -1 49 -1 5 19 0 0
+ExDe thornmail dresden breastplate epic provenance~ Thornmail of Dresden, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940518002.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name wrathguard branani greaves epic~
+ShD  Wrathguard of Branani~
+Desc Wrathguard of Branani lie here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 2 18 0 0
+Affect -1 49 -1 3 19 0 0
+ExDe wrathguard branani greaves epic provenance~ Wrathguard of Branani, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940518003.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name nighttread branani sandals epic~
+ShD  Nighttread of Branani~
+Desc Nighttread of Branani lie here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 1 18 0 0
+Affect -1 49 -1 5 19 0 0
+ExDe nighttread branani sandals epic provenance~ Nighttread of Branani, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940519000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name irongrasp elestair gauntlets epic~
+ShD  Irongrasp of Elestair~
+Desc Irongrasp of Elestair lie here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 5 18 0 0
+Affect -1 49 -1 4 19 0 0
+ExDe irongrasp elestair gauntlets epic provenance~ Irongrasp of Elestair, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940519001.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name ravenbrace abyss vambraces epic~
+ShD  Ravenbrace of the Abyss~
+Desc Ravenbrace of the Abyss lie here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 1 19 0 0
+ExDe ravenbrace abyss vambraces epic provenance~ Ravenbrace of the Abyss, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940519002.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name embermantle elestair cloak epic~
+ShD  Embermantle of Elestair~
+Desc Embermantle of Elestair lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 318 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 3 18 0 0
+Affect -1 49 -1 1 18 0 0
+ExDe embermantle elestair cloak epic provenance~ Embermantle of Elestair, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940519003.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name grimbinding valhalla girdle epic~
+ShD  Grimbinding of Valhalla~
+Desc Grimbinding of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 305 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 1 19 0 0
+Affect -1 49 -1 5 19 0 0
+ExDe grimbinding valhalla girdle epic provenance~ Grimbinding of Valhalla, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940520000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name ashcuff abyss bracer epic~
+ShD  Ashcuff of the Abyss~
+Desc Ashcuff of the Abyss lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 5 18 0 0
+ExDe ashcuff abyss bracer epic provenance~ Ashcuff of the Abyss, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940520001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name ashband mahn-tor bracer epic~
+ShD  Ashband of Mahn-Tor~
+Desc Ashband of Mahn-Tor lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 3 18 0 0
+Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 1 1 0 0
+ExDe ashband mahn-tor bracer epic provenance~ Ashband of Mahn-Tor, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940520002.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name oakcoil branani band epic~
+ShD  Oakcoil of Branani~
+Desc Oakcoil of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 317 -1 -12 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 4 18 0 0
+ExDe oakcoil branani band epic provenance~ Oakcoil of Branani, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940520003.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name embercoil breas signet epic~
+ShD  Embercoil of Breas~
+Desc Embercoil of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 4 19 0 0
+ExDe embercoil breas signet epic provenance~ Embercoil of Breas, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940521000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name mirecharm breas torc epic~
+ShD  Mirecharm of Breas~
+Desc Mirecharm of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 5 19 0 0
+ExDe mirecharm breas torc epic provenance~ Mirecharm of Breas, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940521001.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name stormcharm abyss amulet epic~
+ShD  Stormcharm of the Abyss~
+Desc Stormcharm of the Abyss lies here.~
+ExtF 64
+Wear -1
+Lev  49
+Cost 4499964
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -12 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 5 19 0 0
+ExDe stormcharm abyss amulet epic provenance~ Stormcharm of the Abyss, item level 49.
+Quality: epic; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797940521002.
+~
 End
 
 #STASH
