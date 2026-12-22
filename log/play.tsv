@@ -37053,3 +37053,20 @@
 1797918494	laid	-	0	0	-	1270	herb	37	a sprig of catnip	1575	gnome.are	scatter
 1797918496	cmd	DaBotTwo	38	30512	hyrule.are	fighting	98	0	fight	cast	'icicle'	You lost your concentration.	-	-
 1797918499	cmd	DaBotTwo	38	30512	hyrule.are	fighting	99	0	fight	cast	'icicle'	Your icicle hits a blue wizzrobe.	-	-
+1797918502	cmd	DaBotTwo	38	30512	hyrule.are	fighting	99	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a blue wizzrobe!	-	-
+1797918502	level	DaBotTwo	39	30512	hyrule.are	38	39	W	2	78055	670	(violence)
+1797918502	coin	DaBotTwo	39	30512	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	10046498071
+1797918502	coin	DaBotTwo	39	30512	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	10046498078
+1797918502	coin	DaBotTwo	39	30512	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	10047638078
+1797918502	coin	DaBotTwo	39	30512	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	10047638156
+1797918505	cmd	DaBotTwo	39	30512	hyrule.are	standing	91	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797918505	cmd	DaBotTwo	39	30512	hyrule.are	standing	91	0	-	practice		aid                 88%  armor               88%  bless               88%   // blindness           88%  water burst         88%  call lightning      88%   // calm                88%  cancellation        88%  cause critical      88%  	-	+
+1797918505	got	DaBotTwo	39	30512	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797918505	cmd	DaBotTwo	39	30512	hyrule.are	standing	91	0	-	get	key	You get a small key.	-	-
+1797918506	cmd	DaBotTwo	39	30512	hyrule.are	standing	91	0	-	get	key	I see no key here.	-	-
+1797918506	cmd	DaBotTwo	39	30512	hyrule.are	standing	91	0	-	wear	all		-	-
+1797918506	cmd	DaBotTwo	39	30508	hyrule.are	standing	91	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner	-	+
+1797918506	cmd	DaBotTwo	39	30508	hyrule.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1797918507	cmd	DaBotTwo	39	30508	hyrule.are	standing	91	0	-	cast	'icicle' vire	Your icicle scratches a vire.	-	-
+1797918509	cmd	DaBotTwo	39	30508	hyrule.are	fighting	90	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797918512	cmd	DaBotTwo	39	30508	hyrule.are	fighting	91	0	fight	cast	'icicle'	Your icicle decimates a vire!	-	-
