@@ -44939,3 +44939,31 @@
 1797954903	area	DaBotTwo	49	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1797954903	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1797954904	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	play	recorder 8	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Lion's Thicket	-	+
+1797954911	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'red candle'	You do not have that item.	-	-
+1797954911	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'blue candle'	You do not have that item.	-	-
+1797954911	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	burn	bush	You find nothing there that a candle can burn.	-	-
+1797954912	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	wear	all		-	-
+1797954912	cmd	DaBotTwo	49	30562	hyrule.are	standing	100	0	-	down		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797954912	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	east		Level 8: Eastern Roost //   Droppings streak the walls of this small dead-end chamber, and a faint // chill lingers near the floor no matter how still the air, where a flaming	-	+
+1797954914	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	kill	keese	A keese dodges your attack. // Your slash mauls a keese. // Your slash ^^^ DESTROYS ^^^ a keese!	-	-
+1797954916	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797954919	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a keese!	-	-
+1797954925	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797954925	cmd	DaBotTwo	49	30563	hyrule.are	fighting	97	0	fight	kick		Your kick mauls a keese.	-	-
+1797954928	cmd	DaBotTwo	49	30563	hyrule.are	fighting	98	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797954931	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A keese parries your attack.	-	-
+1797954934	coin	DaBotTwo	49	30563	hyrule.are	+1400	loot	autoloot	corpse of a keese	12300055183
+1797954934	coin	DaBotTwo	49	30563	hyrule.are	+486	loot	autoloot	corpse of a keese	12300055669
+1797954934	coin	DaBotTwo	49	30563	hyrule.are	+260000	loot	autoloot	corpse of a keese	12300315669
+1797954934	coin	DaBotTwo	49	30563	hyrule.are	+92	loot	(violence)	corpse of a keese	12300315761
+1797954939	cmd	DaBotTwo	49	30563	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797954939	cmd	DaBotTwo	49	30563	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1797954939	cmd	DaBotTwo	49	30563	hyrule.are	standing	96	0	-	wear	all		-	-
+1797954939	cmd	DaBotTwo	49	30562	hyrule.are	standing	96	0	-	west		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797954940	cmd	DaBotTwo	49	30561	hyrule.are	standing	96	0	-	west		Level 8: Western Antechamber //   A plain chamber of pale grey brick, its floor swept bare save for a few // drifts of ash carried in from the entry stair. A stone lion lies across the	-	+
+1797954940	cmd	DaBotTwo	49	30560	hyrule.are	standing	96	0	-	west		The shutter opens now that the chamber is clear. // Level 8: Spiced Linen Crypt //   Shreds of yellowed linen cling to the corners of this cold crypt, and the	-	+
+1797954940	cmd	DaBotTwo	49	30560	hyrule.are	standing	96	0	-	kill	gibdo	A gibdo parries your attack. // Your slash DISMEMBERS a gibdo! // Your slash mauls a gibdo.	-	+
+1797954943	cmd	DaBotTwo	49	30560	hyrule.are	fighting	97	0	fight	headsman		A gibdo is not weak enough yet for the headsman's blow.	-	-
+1797954945	cmd	DaBotTwo	49	30560	hyrule.are	fighting	97	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISMEMBERS a gibdo!	-	-
+1797954951	cmd	DaBotTwo	49	30560	hyrule.are	fighting	100	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797954952	cmd	DaBotTwo	49	30560	hyrule.are	fighting	100	0	fight	kick		Your kick devastates a gibdo!	-	-
