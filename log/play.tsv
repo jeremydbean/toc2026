@@ -32984,3 +32984,11 @@
 1797904834	laid	-	0	0	-	1462	herb	52	an asparagus shoot	10055	glitter.are	scatter
 1797904834	laid	-	0	0	-	1463	herb	41	a sprig of mistletoe	10098	glitter.are	scatter
 1797904883	cmd	DaBotTwo	30	30483	hyrule.are	standing	56	0	-	sleep		You go to sleep.	-	-
+1797904924	cmd	DaBotTwo	30	30483	hyrule.are	sleeping	66	0	-	wake		You wake and stand up.	-	-
+1797904924	cmd	DaBotTwo	30	30483	hyrule.are	standing	66	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797904924	state	DaBotTwo	30	30483	hyrule.are	lvl=30 hp=328/492 mana=1088/1088 mv=313/332 align=-978 exp=60403 coin=9631557076 bank=0 qp=7097 prac=90 train=31 stash=2/50 remorts=2
+1797904924	cmd	DaBotTwo	30	30483	hyrule.are	standing	66	0	-	score		| Name:     DaBotTwo | Level:           30 | Class:     Warrior | // | Played:   84 hours | Sex:           Male | Guild:      Cleric | // | Age:      21 years | Race:         Human | Castle:       None |	-	+
+1797904925	area	DaBotTwo	30	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	101	goto
+1797904925	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	66	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797904925	item	DaBotTwo	30	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=1 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1797904925	item	DaBotTwo	30	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
