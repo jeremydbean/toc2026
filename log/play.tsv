@@ -57663,3 +57663,58 @@
 1797898339	cmd	Alaric	57	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
 1797898340	cmd	Alaric	57	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
 1797898340	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1797898340	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1797898340	cmd	Alaric	57	2439	dresden_xmas.are	standing	100	1	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1797898341	cmd	Alaric	57	3900	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1797898341	cmd	Alaric	57	3901	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1797898341	cmd	Alaric	57	3902	dresden_xmas.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
+1797898341	cmd	Alaric	57	3903	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1797898342	cmd	Alaric	57	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1797898342	area	Alaric	57	300	plains.are	dresden_xmas.are	plains.are	13	north
+1797898342	cmd	Alaric	57	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1797898342	cmd	Alaric	57	316	plains.are	standing	100	0	-	west		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. Far to the north you can see the foothills and further on	-	+
+1797898342	cmd	DaBotTwo	17	30449	hyrule.are	fighting	67	0	fight	kick		Your kick misses Manhandla.	-	-
+1797898342	cmd	Alaric	57	318	plains.are	standing	100	0	-	north		Grassy plains //   You walk in the beautiful grassy plains. The wind is strong and rough. // Far to the north you can see the foothills and further on mountain peaks	-	+
+1797898343	cmd	Alaric	57	319	plains.are	standing	100	0	-	north		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. To the north you can see the foothills and just behind	-	+
+1797898343	cmd	Alaric	57	330	plains.are	standing	100	0	-	north		In front of hut in foothills //   You are standing in the foothills. To the west, well hidden among the small // foothills and pines, you see a small hut. To the north you can see	-	+
+1797898343	cmd	Alaric	57	323	plains.are	standing	100	0	-	north		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
+1797898343	area	Alaric	57	24	connect.are	plains.are	connect.are	1	west
+1797898343	cmd	Alaric	57	24	connect.are	standing	100	0	-	west		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
+1797898344	cmd	Alaric	57	25	connect.are	standing	100	0	-	northwest		The Switchbacks //   You continue climbing a rocky path.  You need to scramble over boulders and // jump crevices to make any progress.  The path twists so often you can never	-	+
+1797898344	area	Alaric	57	9201	canyon.are	connect.are	canyon.are	1	north
+1797898344	cmd	Alaric	57	9201	canyon.are	standing	100	0	-	north		A Mountain Path //   You are on a mountain path which ascends a steep mountainside.  The trail // curves around the mountain so that you cannot really see what lies ahead.	-	+
+1797898345	cmd	Alaric	57	9202	canyon.are	standing	100	0	-	up		A Mountain Path //   You are on a rocky mountain path leading up and around a steep mountainside. // You sense a glow from the area beyond the mountain, which you cannot see yet.	-	+
+1797898345	cmd	DaBotTwo	17	30449	hyrule.are	fighting	63	0	fight	kick		Your kick grazes Manhandla.	-	-
+1797898346	cmd	Alaric	57	9203	canyon.are	standing	100	0	-	up		Mountainside Tombs //   There are a few stone heaps here and there, the tombs of those who did not // last the arduous journey up the mountain.  Curiously you notice a few	-	+
+1797898347	cmd	Alaric	57	9204	canyon.are	standing	100	0	-	up		A Blind Curve on the Mountain Path. //   This looks like a normal mountain path, but it is NOT!  This section of the // path is habitated by a huge (and of course, man-eating) Cyclops.  The path	-	+
+1797898348	cmd	Alaric	57	9205	canyon.are	standing	100	0	-	up		Vista //   This is a stunning vista overlooking a canyon.  There is a sign here that says: // BEHOLD -- ELEMENTAL CANYON	-	+
+1797898348	cmd	Alaric	57	9206	canyon.are	standing	100	0	-	north		The Overlook //   You see various elemental servants wandering around the canyon.  The noise of // humming coming from the canyon gets louder.  The path makes a steep descent	-	+
+1797898349	cmd	DaBotTwo	17	30449	hyrule.are	fighting	58	0	fight	kick		Your kick hits Manhandla.	-	-
+1797898349	cmd	Alaric	57	9207	canyon.are	standing	100	0	-	down		Entrance to Elemental Canyon //   You are awed by the sounds and sights of great powers at works here. // Elemental servants bustle back and forth doing the biddings of the elemental	-	+
+1797898350	cmd	Alaric	57	9209	canyon.are	standing	100	0	-	north		Elemental Gateway //   To the west a path dips and winds among some flowing firepits.  To the // northeast a path goes toward the river.  Beyond toward the northeast and	-	+
+1797898352	cmd	DaBotTwo	17	30449	hyrule.are	fighting	51	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797898352	cmd	Alaric	57	9210	canyon.are	standing	100	0	-	east		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1797898353	cmd	Alaric	57	9213	canyon.are	standing	100	0	-	north		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1797898354	cmd	Alaric	57	9228	canyon.are	standing	100	0	-	east		By the River //   The water in the river seems to bubble and froth with magic.  Though it // splashes playfully on you, it does not seem wet.  The path leads north closer	-	+
+1797898354	cmd	Alaric	57	9229	canyon.are	standing	100	0	-	north		In the River //   To continue you had to walk right in the river.  Though you walk along in // water up to your knees, you do not seem to get wet.  A bay stretches out to	-	+
+1797898355	cmd	Alaric	57	9229	canyon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797898355	cmd	DaBotTwo	17	30449	hyrule.are	fighting	51	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797898356	cmd	Alaric	57	9230	canyon.are	standing	100	0	-	north		Elemental Bay //   The water is crystal clear here and you can see the bottom of the bay 30 feet // below you.  Then you realize you are walking on the water itself.  Truly	-	+
+1797898357	cmd	Alaric	57	9231	canyon.are	standing	100	0	-	east		Elemental Bay //   The water is crystal clear here and you can see the bottom of the bay 30 feet // below you.  Then you realize you are walking on the water itself.  Truly	-	+
+1797898358	cmd	DaBotTwo	17	30449	hyrule.are	fighting	49	0	fight	time		It is 6 o'clock pm, Day of Thunder, 3rd the Month of Nature. // TOC started up at Mon Dec 21 22:17:47 2026 // The system time is Tue Dec 22 00:12:38 2026	-	+
+1797898358	cmd	DaBotTwo	17	30449	hyrule.are	fighting	49	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797898359	got	Alaric	57	9231	canyon.are	25038	The Journal of Trinidad	trash	59	0	get	the floor
+1797898359	cmd	Alaric	57	9231	canyon.are	standing	100	0	-	get	all	You get The Journal of Trinidad.	-	-
+1797898359	area	Alaric	57	2497	dresden_xmas.are	canyon.are	dresden_xmas.are	15	recall
+1797898359	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797898360	coin	Alaric	57	2497	dresden_xmas.are	+77064570	quests	aquest	-	35387120808
+1797898360	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4394->4394 offered=31 daily=4->4 coin=+77064570 kill=15412914 streak=1 level=57 target=0
+1797898360	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Journal of Trinidad to Questor Thews. // Questor Thews says 'Well done! I knew you were right for the job.'	success:-	+
+1797898361	cmd	DaBotTwo	17	30449	hyrule.are	fighting	36	0	fight	kick		Your kick hits Manhandla.	-	-
+1797898362	laid	-	0	0	-	1298	herb	34	an amaranth plant	9231	canyon.are	scatter
+1797898362	laid	-	0	0	-	1299	component	83	a vial of thessalhydra venom	10104	glitter.are	scatter
+1797898362	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	7	-	aquest	ga no	You safely collect 31 quest points.	-	-
+1797898363	skill	DaBotTwo	17	30449	hyrule.are	parry	78	79	success	(violence)
+1797898364	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=1836/2825 mv=165/1083 align=977 exp=252749 coin=501510440 bank=34885610368 qp=4425 prac=29 train=76 stash=93/350 remorts=3
+1797898364	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   333 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797898364	cmd	DaBotTwo	17	30449	hyrule.are	fighting	33	0	fight	kick		Your kick scratches Manhandla.	-	-
