@@ -33924,3 +33924,28 @@
 1797906616	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1797906616	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
 1797906617	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	A gibdo parries your attack. // A gibdo parries your attack.	-	-
+1797906620	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo parries your attack.	-	-
+1797906626	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906626	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	kick		Your kick injures a gibdo.	-	-
+1797906629	cmd	DaBotTwo	30	30480	hyrule.are	fighting	89	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797906632	cmd	DaBotTwo	30	30480	hyrule.are	fighting	80	0	fight	sweep		You sweep your weapon round at every foe! // Your pound *** DEVASTATES *** a gibdo!	-	-
+1797906638	cmd	DaBotTwo	30	30480	hyrule.are	fighting	83	0	fight	kick		Your kick hits a gibdo.	-	-
+1797906641	cmd	DaBotTwo	30	30480	hyrule.are	fighting	85	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797906642	cmd	DaBotTwo	30	30480	hyrule.are	fighting	85	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797906645	cmd	DaBotTwo	30	30480	hyrule.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
+1797906648	got	DaBotTwo	30	30480	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797906648	got	DaBotTwo	30	30480	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a gibdo
+1797906648	coin	DaBotTwo	30	30480	hyrule.are	+6500	loot	autoloot	corpse of a gibdo	9778095477
+1797906648	coin	DaBotTwo	30	30480	hyrule.are	+206	loot	autoloot	corpse of a gibdo	9778095683
+1797906648	coin	DaBotTwo	30	30480	hyrule.are	+130000	loot	autoloot	corpse of a gibdo	9778225683
+1797906648	coin	DaBotTwo	30	30480	hyrule.are	+62	loot	(violence)	corpse of a gibdo	9778225745
+1797906651	got	DaBotTwo	30	30480	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797906651	cmd	DaBotTwo	30	30480	hyrule.are	standing	74	0	-	get	all	You get a small key.	-	-
+1797906651	cmd	DaBotTwo	30	30480	hyrule.are	standing	74	0	-	get	key	I see no key here.	-	-
+1797906651	cmd	DaBotTwo	30	30480	hyrule.are	standing	74	0	-	get	key	I see no key here.	-	-
+1797906652	cmd	DaBotTwo	30	30480	hyrule.are	standing	74	0	-	wear	all		-	-
+1797906652	cmd	DaBotTwo	30	30483	hyrule.are	standing	74	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1797906652	cmd	DaBotTwo	30	30483	hyrule.are	standing	74	0	-	north		The door is closed.	-	-
+1797906653	cmd	DaBotTwo	30	30483	hyrule.are	standing	74	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797906656	cmd	DaBotTwo	30	30483	hyrule.are	fighting	76	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797906659	cmd	DaBotTwo	30	30483	hyrule.are	fighting	77	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
