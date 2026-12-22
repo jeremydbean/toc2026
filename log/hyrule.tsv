@@ -2006,3 +2006,6 @@
 1797925848	got	DaBotTwo	49	2	W	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1797925849	got	DaBotTwo	49	2	W	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1797925858	enter	DaBotTwo	49	2	W	30200	over	from=out how=enter hp=100
+1797925867	leave	DaBotTwo	49	2	W	30229	over	to=L8 how=down secs=9 hp=100
+1797925867	enter	DaBotTwo	49	2	W	30562	L8	from=over how=down hp=100
+1797925892	cleared	DaBotTwo	49	2	W	30563	L8	foes=0
