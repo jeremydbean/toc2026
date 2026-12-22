@@ -40225,3 +40225,26 @@
 1797932641	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=2 secs=900
 1797932673	cmd	DaBotTwo	49	30582	hyrule.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
 1797932674	cmd	DaBotTwo	49	30583	hyrule.are	standing	97	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
+1797932675	cmd	DaBotTwo	49	30583	hyrule.are	standing	97	0	-	remove	weapon	You do not have that item.	-	-
+1797932675	cmd	DaBotTwo	49	30583	hyrule.are	standing	97	0	-	wield	'short bow'	You stop using Doombite of Mahn-Tor. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797932675	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	10759727180
+1797932675	got	DaBotTwo	49	30583	hyrule.are	30607	a recovery heart	potion	46	160000	autoloot	corpse of a pols voice
+1797932675	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10775727180
+1797932675	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10775758880
+1797932675	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10775759073
+1797932675	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10777209073
+1797932675	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	10777209173
+1797932675	cmd	DaBotTwo	49	30583	hyrule.are	standing	97	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797932678	cmd	DaBotTwo	49	30583	hyrule.are	fighting	97	0	fight	remove	bow	You stop using a short bow.	-	-
+1797932679	cmd	DaBotTwo	49	30583	hyrule.are	fighting	97	0	fight	remove	arrow	You do not have that item.	-	-
+1797932679	cmd	DaBotTwo	49	30583	hyrule.are	fighting	97	0	fight	wear	upgrade	You wield Doombite of Mahn-Tor. // You feel quite confident with Doombite of Mahn-Tor.	-	-
+1797932679	cmd	DaBotTwo	49	30583	hyrule.are	fighting	97	0	fight	wear	all		-	-
+1797932679	cmd	DaBotTwo	49	30583	hyrule.are	fighting	97	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797932681	cmd	DaBotTwo	49	30583	hyrule.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses a blue darknut.	-	-
+1797932686	cmd	DaBotTwo	49	30583	hyrule.are	fighting	99	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797932687	cmd	DaBotTwo	49	30583	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797932691	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797932694	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MASSACRES a blue darknut!	-	-
+1797932700	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797932703	cmd	DaBotTwo	49	30583	hyrule.are	fighting	85	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797932704	cmd	DaBotTwo	49	30583	hyrule.are	fighting	85	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
