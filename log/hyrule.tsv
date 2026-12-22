@@ -1209,3 +1209,7 @@
 1797900216	enter	DaBotTwo	24	2	W	30456	L4	from=over how=enter hp=100
 1797900228	cleared	DaBotTwo	24	2	W	30455	L4	foes=0
 1797900231	got	DaBotTwo	24	2	W	30455	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1797900312	cleared	DaBotTwo	24	2	W	30461	L4	foes=0
+1797900313	got	DaBotTwo	24	2	W	30461	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1797900316	leave	DaBotTwo	24	2	W	30461	L4	to=out how=goto secs=100 hp=69
+1797900316	crumbled	DaBotTwo	24	2	W	2	out	dungeon=4 maps=0 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=-
