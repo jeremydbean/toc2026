@@ -2140,3 +2140,5 @@
 1797940455	cleared	DaBotTwo	50	2	W	30576	L8	foes=0
 1797940455	got	DaBotTwo	50	2	W	30576	L8	obj=30607 obj_name=a_recovery_heart type=potion obj_level=46 how=autoloot from=corpse_of_a_blue_darknut
 1797940462	engage	DaBotTwo	50	2	W	30574	L8	foe=30316 foe_name=ashen_Gleeok foe_hp=100 foe_max=9208 party=1 levels=50 classes=W hps=63 buffs=H
+1797940506	death	DaBotTwo	50	2	W	30574	L8	foe=30316 foe_name=ashen_Gleeok guardian=1 foe_hp=87 secs=44 how=mob foe_hit=8039 foe_max=9208
+1797940506	leave	DaBotTwo	50	2	W	30574	L8	to=out how=death secs=2731 hp=-8
