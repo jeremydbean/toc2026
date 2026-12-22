@@ -36943,3 +36943,22 @@
 1797918359	cmd	DaBotTwo	38	30521	hyrule.are	standing	87	0	-	cast	'icicle' wizzrobe	Your icicle hits a blue wizzrobe.	-	-
 1797918362	cmd	DaBotTwo	38	30521	hyrule.are	fighting	89	0	fight	cast	'icicle' wizzrobe	Your icicle ^^^ DESTROYS ^^^ a blue wizzrobe!	-	-
 1797918365	cmd	DaBotTwo	38	30521	hyrule.are	fighting	89	0	fight	cast	'icicle'	Your icicle grazes a blue wizzrobe.	-	-
+1797918367	cmd	DaBotTwo	38	30521	hyrule.are	fighting	90	0	fight	cast	'icicle'	Your icicle wounds a blue wizzrobe.	-	-
+1797918370	cmd	DaBotTwo	38	30521	hyrule.are	fighting	91	0	fight	cast	'icicle'	Your icicle devastates a blue wizzrobe!	-	-
+1797918373	coin	DaBotTwo	38	30521	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	10041479922
+1797918373	coin	DaBotTwo	38	30521	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	10041479929
+1797918373	coin	DaBotTwo	38	30521	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	10042619929
+1797918373	coin	DaBotTwo	38	30521	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	10042620007
+1797918373	cmd	DaBotTwo	38	30521	hyrule.are	standing	91	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797918374	cmd	DaBotTwo	38	30521	hyrule.are	standing	91	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797918374	laid	-	0	0	-	1253	component	85	a vial of crushed tarrasque scale	13213	solace.are	scatter
+1797918374	cmd	DaBotTwo	38	30525	hyrule.are	standing	93	0	-	down		Level 6: Magical Rod Cellar //   A ladder drops from beneath the loose block into a cramped basement of dark // brick. Brick ledges step across a floor that hums with a faint, prickling	-	+
+1797918375	got	DaBotTwo	38	30525	hyrule.are	30245	a small wand	wand	38	0	get	the floor
+1797918375	cmd	DaBotTwo	38	30525	hyrule.are	standing	93	0	-	get	wand	You get a small wand.	-	-
+1797918375	cmd	DaBotTwo	38	30525	hyrule.are	standing	93	0	-	get	key	I see no key here.	-	-
+1797918376	cmd	DaBotTwo	38	30525	hyrule.are	standing	93	0	-	wear	all		-	-
+1797918376	cmd	DaBotTwo	38	30521	hyrule.are	standing	93	0	-	up		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1797918378	cmd	DaBotTwo	38	30521	hyrule.are	standing	93	0	-	unlock	south	It's not closed.	-	-
+1797918378	cmd	DaBotTwo	38	30521	hyrule.are	standing	93	0	-	open	south	It's already open.	-	-
+1797918378	cmd	DaBotTwo	38	30516	hyrule.are	standing	93	0	-	south		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1797918379	cmd	DaBotTwo	38	30516	hyrule.are	standing	93	0	-	cast	'icicle' like	Your icicle *** DEVASTATES *** a like like!	-	-
