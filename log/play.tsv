@@ -31804,3 +31804,22 @@
 1797903655	cmd	DaBotTwo	30	30482	hyrule.are	fighting	96	0	fight	sweep		You sweep your weapon round at every foe! // A zol parries your attack.	-	-
 1797903661	cmd	DaBotTwo	30	30482	hyrule.are	fighting	93	0	fight	kick		Your kick grazes a zol.	-	-
 1797903664	cmd	DaBotTwo	30	30482	hyrule.are	fighting	93	0	fight	kick		Your kick scratches a zol.	-	-
+1797903666	cmd	DaBotTwo	30	30482	hyrule.are	fighting	94	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797903667	cmd	DaBotTwo	30	30482	hyrule.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // Your slash maims a zol!	-	-
+1797903670	laid	-	0	0	-	1303	herb	34	an amaranth plant	345	plains.are	scatter
+1797903671	skill	DaBotTwo	30	30482	hyrule.are	sword	85	86	success	(violence)
+1797903673	cmd	DaBotTwo	30	30482	hyrule.are	fighting	94	0	fight	kick		Your kick wounds a zol.	-	-
+1797903674	coin	DaBotTwo	30	30482	hyrule.are	+50000	loot	autoloot	corpse of a zol	9486180654
+1797903674	coin	DaBotTwo	30	30482	hyrule.are	+9800	loot	autoloot	corpse of a zol	9486190454
+1797903674	coin	DaBotTwo	30	30482	hyrule.are	+237	loot	autoloot	corpse of a zol	9486190691
+1797903674	coin	DaBotTwo	30	30482	hyrule.are	+540000	loot	autoloot	corpse of a zol	9486730691
+1797903674	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	(violence)	corpse of a zol	9486730749
+1797903676	cmd	DaBotTwo	30	30482	hyrule.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1797903676	got	DaBotTwo	30	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797903676	got	DaBotTwo	30	30482	hyrule.are	16	the guts of a zol	food	0	0	get	the floor
+1797903676	cmd	DaBotTwo	30	30482	hyrule.are	standing	94	0	-	get	all	You get a small key. // You get the guts of a zol.	-	-
+1797903676	cmd	DaBotTwo	30	30482	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1797903677	cmd	DaBotTwo	30	30482	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1797903677	cmd	DaBotTwo	30	30482	hyrule.are	standing	94	0	-	wear	all		-	-
+1797903677	cmd	DaBotTwo	30	30483	hyrule.are	standing	94	0	-	east		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1797903678	cmd	DaBotTwo	30	30484	hyrule.are	standing	94	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
