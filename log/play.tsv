@@ -58438,3 +58438,25 @@
 1797899968	cmd	Alaric	57	15174	campus.are	standing	100	0	-	exits		Obvious exits: // North - A Hallway // East  - A Hallway	-	+
 1797899969	cmd	Alaric	57	15179	campus.are	standing	100	0	-	east		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	-
 1797899969	cmd	Alaric	57	15179	campus.are	standing	100	0	-	exits		Obvious exits: // North - A Hallway // East  - A Classroom	-	+
+1797899970	cmd	Alaric	57	15180	campus.are	standing	100	0	-	south		A Classroom //   This room suddenly dispels the monotony of the halls you were just // passing through.	-	+
+1797899971	cmd	Alaric	57	15180	campus.are	standing	100	0	-	exits		Obvious exits: // North - A Hallway // East  - Mob Chute A	-	+
+1797899973	cmd	Alaric	57	15176	campus.are	standing	100	0	-	down		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	+
+1797899974	cmd	Alaric	57	15176	campus.are	standing	100	0	-	exits		Obvious exits: // North - A Hallway // East  - A Hallway	-	+
+1797899976	cmd	Alaric	57	15179	campus.are	standing	100	0	-	east		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	-
+1797899977	cmd	Alaric	57	15175	campus.are	standing	100	0	-	west		A Hallway //   This hallway leads through the building in most directions. // [Exits: north south west]	-	-
+1797899978	cmd	Alaric	57	15176	campus.are	standing	100	0	-	south		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	+
+1797899978	cmd	Alaric	57	15175	campus.are	standing	100	0	-	south		A Hallway //   This hallway leads through the building in most directions. // [Exits: north south west]	-	-
+1797899979	cmd	Alaric	57	15176	campus.are	standing	100	0	-	south		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	+
+1797899980	cmd	Alaric	57	15179	campus.are	standing	100	0	-	east		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	-
+1797899981	cmd	Alaric	57	15174	campus.are	standing	100	0	-	north		A Hallway //   This hallway leads through the building in all cardinal directions. // [Exits: north east south west up]	-	-
+1797899981	cmd	Alaric	57	15179	campus.are	standing	100	0	-	east		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	-
+1797899982	cmd	Alaric	57	15174	campus.are	standing	100	0	-	north		A Hallway //   This hallway leads through the building in all cardinal directions. // [Exits: north east south west up]	-	-
+1797899982	cmd	Alaric	57	15179	campus.are	standing	100	0	-	east		A Hallway //   This hallway leads through the building in most directions. // [Exits: north east south west]	-	-
+1797899983	cmd	Alaric	57	15174	campus.are	standing	100	0	-	north		A Hallway //   This hallway leads through the building in all cardinal directions. // [Exits: north east south west up]	-	-
+1797899983	cmd	Alaric	57	15175	campus.are	standing	100	0	-	north		A Hallway //   This hallway leads through the building in most directions. // [Exits: north south west]	-	-
+1797899984	cmd	Alaric	57	15180	campus.are	standing	100	0	-	north		A Classroom //   This room suddenly dispels the monotony of the halls you were just // passing through.	-	+
+1797899985	cmd	Alaric	57	15184	campus.are	standing	100	0	-	east		Mob Chute A //   Oops, you are not supposed to be here.  This is a programmer's tool to // disperse mobs all over campus.  Exits go in all directions.  There is a	-	+
+1797899986	cmd	Alaric	57	15009	campus.are	standing	100	0	-	north		University Avenue //   This nicely crafted dirt road runs north-south.  But it ends here.  It is // normally filled with students.  There is a dormitory to west.	-	+
+1797899988	cmd	Alaric	57	15009	campus.are	standing	100	0	-	look	i cor	Corpse of DaBotTwo contains: // ( 5) a scroll of recall //      a mud school diploma	-	+
+1797899992	cmd	Alaric	57	15009	campus.are	standing	100	0	-	get	rime cor	Corpse of DaBotTwo is protected: its owner has not given leave to loot it (NOLOOT).	-	-
+1797899992	outcome	Alaric	57	15009	campus.are	quest-failed	failure	timeout	-	emergency target=obj:25039 level=59 alive=1 area=campus.are there=1 streak=2
