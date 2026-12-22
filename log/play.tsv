@@ -49792,3 +49792,51 @@
 1797977656	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30222	You create a short bow.	-	-
 1797977656	got	DaBotTwo	24	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
 1797977656	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1797977657	got	DaBotTwo	24	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1797977657	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1797977657	got	DaBotTwo	24	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1797977657	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1797977657	got	DaBotTwo	24	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1797977657	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1797977657	got	DaBotTwo	24	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1797977657	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30695	You create four bombs.	-	-
+1797977658	got	DaBotTwo	24	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1797977658	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1797977658	got	DaBotTwo	24	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1797977658	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1797977658	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1797977658	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797977659	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797977662	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797977665	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797977665	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  5: detect magic          5 mana  magic missile        13 mana   // Level  7: armor                10 mana  chill touch          12 mana   //           refresh               9 mana  	-	+
+1797977665	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		armor               82%  blindness           82%  burning hands       82%   // water burst         82%  cancellation        82%  chill touch         82%   // colour spray        82%  curse               82%  detect evil         82%  	-	+
+1797977665	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1797977666	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Duskloop, a signet	-	+
+1797977666	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797977666	cmd	DaBotTwo	24	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797977666	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1797977666	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797977667	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797977667	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797977667	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797977667	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797977668	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1797977668	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797977668	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797977669	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1797977670	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1797977671	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1797977672	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1797977673	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1797977675	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1797977676	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	A keese dodges your attack. // Your pierce injures a keese. // Your pierce decimates a keese!	-	-
+1797977679	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797977681	cmd	DaBotTwo	24	30455	hyrule.are	fighting	97	0	fight	kick		Your kick misses a keese.	-	-
+1797977682	anomaly	DaBotTwo	24	30455	hyrule.are	experience jump	12842 experience in one tick, 2000 a level
+1797977684	cmd	DaBotTwo	24	30455	hyrule.are	fighting	99	0	fight	kick		Your kick grazes a keese.	-	-
+1797977687	coin	DaBotTwo	24	30455	hyrule.are	+30000	loot	autoloot	corpse of a keese	13132236257
+1797977687	coin	DaBotTwo	24	30455	hyrule.are	+700	loot	autoloot	corpse of a keese	13132236957
+1797977687	coin	DaBotTwo	24	30455	hyrule.are	+263	loot	autoloot	corpse of a keese	13132237220
+1797977687	coin	DaBotTwo	24	30455	hyrule.are	+140000	loot	autoloot	corpse of a keese	13132377220
+1797977687	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	13132377260
