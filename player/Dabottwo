@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797915743
+LogO 1797915761
 Vers 4
 Prom ~
 Race human~
@@ -19,7 +19,7 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2a045f027a9b~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 314485
+Plyd 314503
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 30 11 37
 MeleeRatio 1737 11
 Scro 22
-Room 4216
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1 493 1320 1320 233 388
-NewGold 5451
+HMV  20 504 100 1327 100 388
+NewGold 5000
 NewPlat 9981
 NewCopp 1650
 NewSilv 547
@@ -218,7 +218,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 30307 30309 31110 31112-31115 31120 31133-31134 31140-31141 31153 31184 31194 31202 31215 32010 32021 32063 32084 32105 32121 32154 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 30307 30309 31000-31004 31010-31012 31024 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31115 31120 31132-31135 31140-31141 31153 31155 31184 31194 31202 31204 31215 32000 32010 32021 32063 32084 32105 32121 32154 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797915743
+LastOut  1797915761
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -230,7 +230,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  75082
+Exp  74000
 Act  65788
 Comm 24576
 Mounted 0
@@ -258,9 +258,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
-Prac 110
-Trai 39
+Pos  8
+Prac 111
+Trai 38
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -274,8 +274,8 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 493 1320 388
-Cond 0 -1 -1
+HMVP 504 1327 388
+Cond 0 48 100
 Alias / who~
 Sk 88 'aid'
 Sk 88 'armor'
@@ -355,7 +355,7 @@ Sk 88 'whip'
 Sk 88 'archery'
 Sk 88 'disarm'
 Sk 88 'dodge'
-Sk 90 'kick'
+Sk 88 'kick'
 Sk 88 'parry'
 Sk 88 'rescue'
 Sk 88 'second attack'
@@ -369,7 +369,7 @@ Sk 88 'wands'
 Sk 88 'recall'
 Sk 88 'provoke'
 Sk 88 'hamstring'
-Sk 91 'sweeping strike'
+Sk 88 'sweeping strike'
 Sk 88 'bulwark'
 Sk 88 'headsman's blow'
 Sk 88 'war cry'
@@ -386,6 +386,361 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name thornfang axe rare~
+ShD  Thornfang, an axe~
+Desc Thornfang, an axe lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  5 4 7 3 2
+AffD 'socket' 313 -1 18 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 31 13 0 0
+ExDe thornfang axe rare provenance~ Thornfang, an axe, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915754000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name gloomward kite shield rare~
+ShD  Gloomward, a kite shield~
+Desc Gloomward, a kite shield lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 305 -1 1 0 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 3 19 0 0
+Affect -1 37 -1 2 18 0 0
+ExDe gloomward kite shield rare provenance~ Gloomward, a kite shield, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915754001.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name ravenbrow circlet rare~
+ShD  Ravenbrow, a circlet~
+Desc Ravenbrow, a circlet lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 18 0 0 0
+Affect -1 37 -1 3 19 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe ravenbrow circlet rare provenance~ Ravenbrow, a circlet, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915754002.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name mirehide robe rare~
+ShD  Mirehide, a robe~
+Desc Mirehide, a robe lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 -11 17 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 1 2 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe mirehide robe rare provenance~ Mirehide, a robe, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915755000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name ravenmarch leggings rare~
+ShD  Ravenmarch leggings~
+Desc Ravenmarch leggings lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 1 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe ravenmarch leggings rare provenance~ Ravenmarch leggings, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915755001.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name bonetread boots rare~
+ShD  Bonetread boots~
+Desc Bonetread boots lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe bonetread boots rare provenance~ Bonetread boots, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915755002.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name thorngrasp gloves rare~
+ShD  Thorngrasp gloves~
+Desc Thorngrasp gloves lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 37 -1 3 18 0 0
+ExDe thorngrasp gloves rare provenance~ Thorngrasp gloves, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915755003.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name thornguard armguards rare~
+ShD  Thornguard armguards~
+Desc Thornguard armguards lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 317 -1 -6 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe thornguard armguards rare provenance~ Thornguard armguards, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915756000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name duskmantle cape rare~
+ShD  Duskmantle, a cape~
+Desc Duskmantle, a cape lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe duskmantle cape rare provenance~ Duskmantle, a cape, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915756001.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name mirecinch sash rare~
+ShD  Mirecinch, a sash~
+Desc Mirecinch, a sash lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 37 -1 1 1 0 0
+Affect -1 37 -1 1 1 0 0
+ExDe mirecinch sash rare provenance~ Mirecinch, a sash, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915756002.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name stormcuff bracer rare~
+ShD  Stormcuff, a bracer~
+Desc Stormcuff, a bracer lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 37 -1 2 18 0 0
+ExDe stormcuff bracer rare provenance~ Stormcuff, a bracer, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915756003.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name ravenband cuff rare~
+ShD  Ravenband, a cuff~
+Desc Ravenband, a cuff lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 317 -1 -6 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 18 0 0
+ExDe ravenband cuff rare provenance~ Ravenband, a cuff, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915757000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name nightloop ring rare~
+ShD  Nightloop, a ring~
+Desc Nightloop, a ring lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 18 0 0
+ExDe nightloop ring rare provenance~ Nightloop, a ring, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915757001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name embercoil signet rare~
+ShD  Embercoil, a signet~
+Desc Embercoil, a signet lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe embercoil signet rare provenance~ Embercoil, a signet, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915757002.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name mirecharm torc rare~
+ShD  Mirecharm, a torc~
+Desc Mirecharm, a torc lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 305 -1 1 0 0 0
+Affect -1 37 -1 1 18 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe mirecharm torc rare provenance~ Mirecharm, a torc, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915757003.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name gravecharm torc rare~
+ShD  Gravecharm, a torc~
+Desc Gravecharm, a torc lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 -5 17 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 2 18 0 0
+ExDe gravecharm torc rare provenance~ Gravecharm, a torc, item level 37.
+Quality: rare; made for a warrior.
+Made in the warden's hall, 2026-12-22; serial 1797915758000.
+~
 End
 
 #STASH
