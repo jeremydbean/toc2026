@@ -45244,3 +45244,22 @@
 1797957052	area	Alaric	57	9669	newthalo.are	connect.are	newthalo.are	1	walkto
 1797957064	cmd	DaBotTwo	49	30564	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
 1797957065	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797957066	area	Alaric	57	41	connect.are	newthalo.are	connect.are	14	walkto
+1797957067	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	kill	darknut	Your slash *** DEVASTATES *** a blue darknut! // Your slash ^^^ DESTROYS ^^^ a blue darknut! // Your slash *** DEVASTATES *** a blue darknut!	-	-
+1797957067	area	Alaric	57	16000	pirate.are	connect.are	pirate.are	1	walkto
+1797957069	cmd	DaBotTwo	49	30567	hyrule.are	fighting	100	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow *** DEVASTATES *** a blue darknut!	-	-
+1797957072	cmd	Alaric	57	16001	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797957072	cmd	Alaric	57	16002	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797957073	cmd	Alaric	57	16003	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1797957074	cmd	Alaric	57	16004	pirate.are	standing	100	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1797957075	cmd	DaBotTwo	49	30567	hyrule.are	fighting	85	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut dodges your attack.	-	-
+1797957075	cmd	Alaric	57	16005	pirate.are	standing	100	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1797957075	coin	DaBotTwo	49	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	12419099142
+1797957075	coin	DaBotTwo	49	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	12419104142
+1797957075	coin	DaBotTwo	49	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	12419104243
+1797957075	coin	DaBotTwo	49	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	12420324243
+1797957075	coin	DaBotTwo	49	30567	hyrule.are	+104	loot	(violence)	corpse of a blue darknut	12420324347
+1797957077	cmd	Alaric	57	16021	pirate.are	standing	100	0	-	up		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1797957079	cmd	Alaric	57	16016	pirate.are	standing	100	0	-	south		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1797957080	cmd	Alaric	57	16016	pirate.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797957081	cmd	DaBotTwo	49	30567	hyrule.are	standing	88	0	-	hamstring		Hamstring whom?	-	-
