@@ -33974,3 +33974,21 @@
 1797906703	laid	-	0	0	-	916	herb	34	an amaranth plant	2137	hood.are	scatter
 1797906705	cmd	DaBotTwo	30	30482	hyrule.are	fighting	83	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797906706	cmd	DaBotTwo	30	30482	hyrule.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // A zol dodges your attack.	-	-
+1797906712	cmd	DaBotTwo	30	30482	hyrule.are	fighting	83	0	fight	kick		Your kick hits a zol.	-	-
+1797906715	got	DaBotTwo	30	30482	hyrule.are	30695	four bombs	treasure	1	0	kick	-
+1797906715	coin	DaBotTwo	30	30482	hyrule.are	+5800	loot	autoloot	corpse of a zol	9778649054
+1797906715	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	autoloot	corpse of a zol	9778649112
+1797906715	coin	DaBotTwo	30	30482	hyrule.are	+320000	loot	autoloot	corpse of a zol	9778969112
+1797906715	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	kick	corpse of a zol	9778969170
+1797906715	cmd	DaBotTwo	30	30482	hyrule.are	fighting	76	1	fight	kick		Your kick injures a zol. // A zol is DEAD!! // You receive 145 experience points.	-	+
+1797906718	got	DaBotTwo	30	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797906718	got	DaBotTwo	30	30482	hyrule.are	14	the arm of a zol	food	0	0	get	the floor
+1797906718	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	get	all	You get a small key. // You get the arm of a zol.	-	-
+1797906718	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797906718	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797906718	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	wear	all		-	-
+1797906719	cmd	DaBotTwo	30	30483	hyrule.are	standing	76	0	-	east		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1797906719	cmd	DaBotTwo	30	30484	hyrule.are	standing	76	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1797906719	cmd	DaBotTwo	30	30486	hyrule.are	standing	76	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1797906721	cmd	DaBotTwo	30	30486	hyrule.are	standing	76	0	-	kill	gibdo	Your pound DISEMBOWELS a gibdo! // A gibdo dodges your attack. // A gibdo parries your attack.	-	-
+1797906723	cmd	DaBotTwo	30	30486	hyrule.are	fighting	77	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo parries your attack.	-	-
