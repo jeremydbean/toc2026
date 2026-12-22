@@ -30261,3 +30261,30 @@
 1797901564	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
 1797901564	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	wear	all		-	-
 1797901565	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797901566	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797901566	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797901566	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797901567	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	kill	vire	Your pound MUTILATES a vire! // A vire parries your attack.	-	-
+1797901570	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901571	skill	DaBotTwo	24	30463	hyrule.are	mace	82	83	success	(violence)
+1797901572	cmd	DaBotTwo	24	30463	hyrule.are	fighting	96	0	fight	kick		Your kick misses a vire.	-	-
+1797901575	cmd	DaBotTwo	24	30463	hyrule.are	fighting	92	0	fight	kick		Your kick grazes a vire.	-	-
+1797901578	cmd	DaBotTwo	24	30463	hyrule.are	fighting	93	0	fight	kick		Your kick misses a vire.	-	-
+1797901581	cmd	DaBotTwo	24	30463	hyrule.are	fighting	88	0	fight	kick		Your kick hits a vire.	-	-
+1797901584	cmd	DaBotTwo	24	30463	hyrule.are	fighting	88	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901587	cmd	DaBotTwo	24	30463	hyrule.are	fighting	89	0	fight	kick		Your kick misses a vire.	-	-
+1797901590	cmd	DaBotTwo	24	30463	hyrule.are	fighting	81	0	fight	kick		Your kick scratches a vire.	-	-
+1797901592	got	DaBotTwo	24	30463	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797901592	coin	DaBotTwo	24	30463	hyrule.are	+8500	loot	autoloot	corpse of a vire	9483357635
+1797901592	coin	DaBotTwo	24	30463	hyrule.are	+332	loot	autoloot	corpse of a vire	9483357967
+1797901592	coin	DaBotTwo	24	30463	hyrule.are	+260000	loot	autoloot	corpse of a vire	9483617967
+1797901592	coin	DaBotTwo	24	30463	hyrule.are	+48	loot	(violence)	corpse of a vire	9483618015
+1797901594	cmd	DaBotTwo	24	30464	hyrule.are	standing	81	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
+1797901595	cmd	DaBotTwo	24	30464	hyrule.are	standing	81	0	-	kill	like	Your pound grazes a like like. // Your pound wounds a like like.	-	-
+1797901597	cmd	DaBotTwo	24	30464	hyrule.are	fighting	82	0	fight	kick		Your kick hits a like like.	-	-
+1797901600	cmd	DaBotTwo	24	30464	hyrule.are	fighting	75	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901603	cmd	DaBotTwo	24	30464	hyrule.are	fighting	70	0	fight	kick		Your kick grazes a like like.	-	-
+1797901604	laid	-	0	0	-	992	herb	49	a pomegranate	9309	galaxy.are	scatter
+1797901604	laid	-	0	0	-	993	herb	36	a belladonna plant	9331	galaxy.are	scatter
+1797901606	cmd	DaBotTwo	24	30464	hyrule.are	fighting	73	0	fight	kick		Your kick injures a like like.	-	-
+1797901609	cmd	DaBotTwo	24	30464	hyrule.are	fighting	73	0	fight	kick		Your kick mauls a like like.	-	-
