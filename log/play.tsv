@@ -47034,3 +47034,27 @@
 1797969541	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
 1797969900	cmd	DaBotTwo	50	30567	hyrule.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
 1797969901	cmd	DaBotTwo	50	30572	hyrule.are	standing	96	0	-	north		The shutter opens now that the chamber is clear. // Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north	-	+
+1797969902	cmd	DaBotTwo	50	30572	hyrule.are	standing	96	0	-	unlock	north	*Click*	-	-
+1797969903	cmd	DaBotTwo	50	30572	hyrule.are	standing	96	0	-	open	north	Ok.	-	-
+1797969903	cmd	DaBotTwo	50	30576	hyrule.are	standing	96	0	-	north		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
+1797969904	cmd	DaBotTwo	50	30576	hyrule.are	standing	96	0	-	cast	'sunray' darknut	There isn't enough light to use this spell. // You parry a blue darknut's attack.	-	-
+1797969906	cmd	DaBotTwo	50	30576	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a blue darknut!	-	-
+1797969909	cmd	DaBotTwo	50	30576	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue darknut!	-	-
+1797969912	cmd	DaBotTwo	50	30576	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a blue darknut!	-	-
+1797969915	cmd	DaBotTwo	50	30576	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle DISMEMBERS a blue darknut!	-	-
+1797969917	cmd	DaBotTwo	50	30576	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a blue darknut!	-	-
+1797969920	cmd	DaBotTwo	50	30576	hyrule.are	fighting	85	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797969923	cmd	DaBotTwo	50	30576	hyrule.are	fighting	86	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue darknut!	-	-
+1797969926	cmd	DaBotTwo	50	30576	hyrule.are	fighting	86	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797969930	cmd	DaBotTwo	50	30576	hyrule.are	fighting	86	0	fight	cast	'icicle'	Your icicle mauls a blue darknut.	-	-
+1797969933	cmd	DaBotTwo	50	30576	hyrule.are	fighting	86	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a blue darknut!	-	-
+1797969936	cmd	DaBotTwo	50	30576	hyrule.are	fighting	87	0	fight	time		It is 4 o'clock am, Day of Freedom, 18th the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 20:05:36 2026	-	+
+1797969936	cmd	DaBotTwo	50	30576	hyrule.are	fighting	87	0	fight	cast	'icicle'	Your icicle grazes a blue darknut.	-	-
+1797969939	cmd	DaBotTwo	50	30576	hyrule.are	fighting	87	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797969942	cmd	DaBotTwo	50	30576	hyrule.are	fighting	88	0	fight	cast	'icicle'	Your icicle wounds a blue darknut.	-	-
+1797969945	cmd	DaBotTwo	50	30576	hyrule.are	fighting	75	0	fight	cast	'icicle'	Your icicle mauls a blue darknut.	-	-
+1797969948	cmd	DaBotTwo	50	30576	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle devastates a blue darknut!	-	-
+1797969951	cmd	DaBotTwo	50	30576	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle maims a blue darknut!	-	-
+1797969954	cmd	DaBotTwo	50	30576	hyrule.are	fighting	64	0	fight	cast	'icicle'	Your icicle MASSACRES a blue darknut!	-	-
+1797969957	cmd	DaBotTwo	50	30576	hyrule.are	fighting	64	0	fight	cast	'icicle'	Your icicle injures a blue darknut.	-	-
+1797969960	cmd	DaBotTwo	50	30576	hyrule.are	fighting	66	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
