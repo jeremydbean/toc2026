@@ -46757,3 +46757,17 @@
 1797968358	cmd	DaBotTwo	50	30576	hyrule.are	standing	79	0	-	unlock	south	It's not closed.	-	-
 1797968358	cmd	DaBotTwo	50	30576	hyrule.are	standing	79	0	-	open	south	It's already open.	-	-
 1797968358	cmd	DaBotTwo	50	30572	hyrule.are	standing	79	0	-	south		Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north // and west, and the floor between them is slick with old slime. A faint chill	-	+
+1797968359	cmd	DaBotTwo	50	30572	hyrule.are	standing	79	0	-	cast	'icicle' darknut	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968362	cmd	DaBotTwo	50	30572	hyrule.are	fighting	81	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797968364	cmd	DaBotTwo	50	30572	hyrule.are	fighting	81	0	fight	sweep		You sweep your weapon round at every foe! // Your pierce ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968370	cmd	DaBotTwo	50	30572	hyrule.are	fighting	82	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797968371	cmd	DaBotTwo	50	30572	hyrule.are	fighting	82	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797968374	cmd	DaBotTwo	50	30572	hyrule.are	fighting	82	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797968377	cmd	DaBotTwo	50	30572	hyrule.are	fighting	83	0	fight	sweep		You sweep your weapon round at every foe! // Your pierce ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1797968383	cmd	DaBotTwo	50	30572	hyrule.are	fighting	84	0	fight	kick		Your kick hits a blue darknut.	-	-
+1797968385	cmd	DaBotTwo	50	30572	hyrule.are	fighting	85	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797968386	cmd	DaBotTwo	50	30572	hyrule.are	fighting	85	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797968390	cmd	DaBotTwo	50	30572	hyrule.are	fighting	86	0	fight	sweep		You sweep your weapon round at every foe! // Your pierce *** DEVASTATES *** a blue darknut!	-	-
+1797968395	item	DaBotTwo	50	30572	hyrule.are	12	the head of a blue darknut	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1797968395	cmd	DaBotTwo	50	30572	hyrule.are	fighting	88	0	fight	kick		Your kick injures a blue darknut.	-	-
+1797968398	cmd	DaBotTwo	50	30572	hyrule.are	fighting	88	0	fight	kick		Your kick scratches a blue darknut.	-	-
