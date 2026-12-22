@@ -37525,3 +37525,28 @@
 1797918925	cmd	DaBotTwo	43	30540	hyrule.are	fighting	99	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
 1797918928	laid	-	0	0	-	1359	herb	35	a sprig of angelica	7105	sewer.are	scatter
 1797918928	cmd	DaBotTwo	43	30540	hyrule.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // A blue goriya parries your attack.	-	-
+1797918934	cmd	DaBotTwo	43	30540	hyrule.are	fighting	90	0	fight	kick		Your kick misses a blue goriya.	-	-
+1797918937	cmd	DaBotTwo	43	30540	hyrule.are	fighting	90	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797918938	cmd	DaBotTwo	43	30540	hyrule.are	fighting	91	0	fight	headsman		Your headsman's blow misses a blue goriya.	-	-
+1797918943	got	DaBotTwo	43	30540	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797918943	coin	DaBotTwo	43	30540	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	10102483180
+1797918943	coin	DaBotTwo	43	30540	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	10102483389
+1797918943	coin	DaBotTwo	43	30540	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	10102613389
+1797918943	coin	DaBotTwo	43	30540	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	10102613477
+1797918944	cmd	DaBotTwo	43	30540	hyrule.are	standing	93	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797918944	cmd	DaBotTwo	43	30542	hyrule.are	standing	93	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle	-	+
+1797918945	cmd	DaBotTwo	43	30542	hyrule.are	standing	93	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797918946	cmd	DaBotTwo	43	30543	hyrule.are	standing	93	0	-	east		Level 7: Hidden Cistern //   Behind a broken wall lies a small forgotten cistern, its floor sunk a step // lower than the rest of the dungeon and slick with standing water. Moss	-	+
+1797918946	got	DaBotTwo	43	30543	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797918946	cmd	DaBotTwo	43	30543	hyrule.are	standing	93	0	-	get	key	You get a small key.	-	-
+1797918947	cmd	DaBotTwo	43	30543	hyrule.are	standing	93	0	-	get	key	I see no key here.	-	-
+1797918947	cmd	DaBotTwo	43	30543	hyrule.are	standing	93	0	-	wear	all		-	-
+1797918948	cmd	DaBotTwo	43	30542	hyrule.are	standing	93	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
+1797918949	achieved	DaBotTwo	43	30542	hyrule.are	hyrule-digdogger-recorder	15	1640	play
+1797918949	cmd	DaBotTwo	43	30542	hyrule.are	standing	93	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite! //                     ACHIEVEMENT EARNED	-	+
+1797918952	cmd	DaBotTwo	43	30542	hyrule.are	standing	93	0	-	kill	digdogger	A digdogger parries your attack. // Your slash decimates a digdogger! // A digdogger parries your attack.	-	+
+1797918955	cmd	DaBotTwo	43	30542	hyrule.are	fighting	94	0	fight	kill	digdogger	You do the best you can!	-	-
+1797918955	cmd	DaBotTwo	43	30542	hyrule.are	fighting	94	0	fight	headsman		A digdogger is not weak enough yet for the headsman's blow.	-	-
+1797918957	cmd	DaBotTwo	43	30542	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MANGLES a digdogger!	-	-
+1797918962	cmd	DaBotTwo	43	30542	hyrule.are	fighting	86	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797918963	cmd	DaBotTwo	43	30542	hyrule.are	fighting	86	0	fight	kick		Your kick decimates a digdogger!	-	-
