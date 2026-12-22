@@ -37755,3 +37755,35 @@
 1797919936	laid	-	0	0	-	1413	component	79	a glass container of cobwebs	13524	hell.are	scatter
 1797920041	census	-	0	0	-	herbs=142/150 components=72/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
 1797920049	laid	-	0	0	-	1414	component	80	a glass encased wing of a fairy	17165	highland.are	scatter
+1797920055	cmd	DaBotTwo	44	30555	hyrule.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1797920057	cmd	DaBotTwo	44	30555	hyrule.are	standing	97	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1797920061	cmd	DaBotTwo	44	30555	hyrule.are	standing	97	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797920064	cmd	DaBotTwo	44	30555	hyrule.are	standing	97	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797920067	cmd	DaBotTwo	44	30555	hyrule.are	standing	97	0	-	cast	'icicle' goriya	Your icicle ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1797920070	cmd	DaBotTwo	44	30555	hyrule.are	fighting	98	0	fight	cast	'icicle' goriya	Your icicle === OBLITERATES === a blue goriya!	-	-
+1797920073	cmd	DaBotTwo	44	30555	hyrule.are	fighting	100	0	fight	cast	'icicle' goriya	Your icicle ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1797920076	cmd	DaBotTwo	44	30555	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1797920078	cmd	DaBotTwo	44	30555	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle scratches a blue goriya.	-	-
+1797920081	cmd	DaBotTwo	44	30555	hyrule.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797920084	cmd	DaBotTwo	44	30555	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle grazes a blue goriya.	-	-
+1797920087	cmd	DaBotTwo	44	30555	hyrule.are	fighting	96	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797920089	cmd	DaBotTwo	44	30555	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue goriya!	-	-
+1797920090	got	DaBotTwo	44	30555	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797920090	got	DaBotTwo	44	30555	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a blue goriya
+1797920090	got	DaBotTwo	44	30555	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a blue goriya
+1797920090	coin	DaBotTwo	44	30555	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	10104720744
+1797920090	coin	DaBotTwo	44	30555	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	10104720953
+1797920090	coin	DaBotTwo	44	30555	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	10104850953
+1797920090	coin	DaBotTwo	44	30555	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	10104851041
+1797920092	cmd	DaBotTwo	44	30555	hyrule.are	standing	97	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1797920092	item	DaBotTwo	44	30555	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1797920092	cmd	DaBotTwo	44	30555	hyrule.are	standing	97	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1797920093	got	DaBotTwo	44	30555	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797920093	cmd	DaBotTwo	44	30555	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1797920093	cmd	DaBotTwo	44	30555	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797920093	cmd	DaBotTwo	44	30555	hyrule.are	standing	100	0	-	wear	all		-	-
+1797920094	cmd	DaBotTwo	44	30554	hyrule.are	standing	100	0	-	west		The shutter opens now that the chamber is clear. // Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a	-	+
+1797920095	cmd	DaBotTwo	44	30554	hyrule.are	standing	100	0	-	cast	'icicle' goriya	Your icicle >>> ANNIHILATES <<< a blue goriya!	-	-
+1797920098	cmd	DaBotTwo	44	30554	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue goriya!	-	-
+1797920101	cmd	DaBotTwo	44	30554	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle devastates a blue goriya!	-	-
+1797920104	cmd	DaBotTwo	44	30554	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue goriya!	-	-
