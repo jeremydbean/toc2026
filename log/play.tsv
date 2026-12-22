@@ -57498,3 +57498,8 @@
 1797897473	cmd	DaBotTwo	17	30438	hyrule.are	standing	50	0	-	sleep		You go to sleep.	-	-
 1797897528	laid	-	0	0	-	1246	component	86	an inert gelatinous cube	1410	htower.are	scatter
 1797897590	laid	-	0	0	-	1247	herb	48	an alfalfa sprout	4470	dresden_xmas.are	scatter
+1797897596	cmd	DaBotTwo	17	30438	hyrule.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1797897598	cmd	DaBotTwo	17	30438	hyrule.are	standing	98	0	-	kill	darknut	Your slash scratches a red darknut. // Your slash grazes a red darknut.	-	-
+1797897601	cmd	DaBotTwo	17	30438	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a red darknut.	-	-
+1797897603	skill	DaBotTwo	17	30438	hyrule.are	kick	78	79	success	kick
+1797897603	cmd	DaBotTwo	17	30438	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a red darknut. // You have become better at kick!	-	-
