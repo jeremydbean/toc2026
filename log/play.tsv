@@ -43956,3 +43956,24 @@
 1797951798	cmd	DaBotTwo	49	30572	hyrule.are	fighting	9	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797951800	cmd	DaBotTwo	49	30572	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797951802	cmd	DaBotTwo	49	30572	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951805	cmd	DaBotTwo	49	30572	hyrule.are	fighting	12	0	fight	time		It is 5 o'clock pm, Day of the Great Gods, 5th the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 15:03:25 2026	-	+
+1797951805	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951807	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951809	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951811	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951813	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951815	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951817	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951819	cmd	DaBotTwo	49	30572	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951821	cmd	DaBotTwo	49	30572	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951823	skill	DaBotTwo	49	30572	hyrule.are	parry	94	95	success	(violence)
+1797951823	cmd	DaBotTwo	49	30572	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951826	cmd	DaBotTwo	49	30572	hyrule.are	fighting	14	0	fight	time		It is 5 o'clock pm, Day of the Great Gods, 5th the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Tue Dec 22 15:03:46 2026	-	+
+1797951826	cmd	DaBotTwo	49	30572	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951828	cmd	DaBotTwo	49	30572	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951830	cmd	DaBotTwo	49	30572	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797951833	refused	DaBotTwo	49	30572	hyrule.are	incap	0	0	-	sleep		You are hurt far too bad for that.	refusal:position	-
+1797951835	death	DaBotTwo	49	30572	hyrule.are	mob 32157 a blue darknut	killer_lvl=52 last=191 slash hp_before=-3 from=32157 age=0s big=191 slash from=32157 age=0s max_hp=736 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=307 burst_secs=3 cause=(violence)
+1797951835	area	DaBotTwo	49	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1205	death
+1797951838	cmd	DaBotTwo	49	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1797951839	cmd	DaBotTwo	49	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
