@@ -1647,3 +1647,9 @@
 1647	1797926039	corpse	archived	P6b249d2c030bb547	DaBotTwo	c6b2a2bc204816d	carried	DaBotTwo: get	ended (carried): picked up by DaBotTwo; 34 objects left in it	b29be842
 1648	1797926039	corpse	archived	P6b249d2c030bb547	DaBotTwo	c6b2a1acc0317a1	carried	DaBotTwo: get	ended (carried): picked up by DaBotTwo; 37 objects left in it	b79ba453
 1649	1797929717	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	level	-	Dabottwo.20261222_085517.level fnv 9419b529 152328 bytes	9bec9091
+1650	1797931031	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	prepenalty	-	Dabottwo.20261222_091711.prepenalty fnv 6d0ed1c1 152761 bytes	1196d1fe
+1651	1797931031	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	death	-	Dabottwo.20261222_091711.death fnv 6d0ed1c1 152761 bytes	f277ad61
+1652	1797931031	request	pending	P6b249d2c030bb547	DaBotTwo	death:c6b2a401705578a	death	(violence_update)	corpse c6b2a401705578a in room 30572	9d8105bb
+1653	1797931031	corpse	created	P6b249d2c030bb547	DaBotTwo	c6b2a401705578a	death	-	made in room 30572 holding 39 objects; no death snapshot	8644d4d1
+1654	1797931031	request	committed	P6b249d2c030bb547	DaBotTwo	death:c6b2a401705578a	death	-	their save reached the disk	cb5aa00f
+1655	1797931039	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	advance	-	Dabottwo.20261222_091719.advance fnv 504b4f74 124244 bytes	27a52d80

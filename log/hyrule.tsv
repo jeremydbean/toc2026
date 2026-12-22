@@ -2034,3 +2034,5 @@
 1797929974	cleared	DaBotTwo	50	2	W	30583	L8	foes=0
 1797929976	got	DaBotTwo	50	2	W	30586	L8	obj=30416 obj_name=the_Magical_Key type=treasure obj_level=48 how=get from=the_floor
 1797930941	got	DaBotTwo	50	2	W	30572	L8	obj=30607 obj_name=a_recovery_heart type=potion obj_level=46 how=autoloot from=corpse_of_a_blue_darknut
+1797931031	death	DaBotTwo	50	2	W	30572	L8	foe=31207 foe_name=a_red_darknut guardian=0 foe_hp=21 secs=86 how=mob foe_hit=568 foe_max=2679
+1797931031	leave	DaBotTwo	50	2	W	30572	L8	to=out how=death secs=5164 hp=-4
