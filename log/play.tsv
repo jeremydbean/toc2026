@@ -45324,3 +45324,16 @@
 1797957176	cmd	DaBotTwo	49	30567	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1797957178	cmd	DaBotTwo	49	30567	hyrule.are	fighting	39	0	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds a blue darknut.	-	-
 1797957184	cmd	DaBotTwo	49	30567	hyrule.are	fighting	40	0	fight	kick		Your kick wounds a blue darknut.	-	-
+1797957186	cmd	DaBotTwo	49	30567	hyrule.are	fighting	40	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797957187	cmd	DaBotTwo	49	30567	hyrule.are	fighting	40	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797957187	cmd	DaBotTwo	49	30567	hyrule.are	fighting	40	0	fight	headsman		You raise your weapon high over a blue darknut... // Your headsman's blow === OBLITERATES === a blue darknut!	-	-
+1797957193	cmd	DaBotTwo	49	30567	hyrule.are	fighting	22	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797957193	coin	DaBotTwo	49	30567	hyrule.are	+20000000	loot	autoloot	corpse of a blue darknut	12440324347
+1797957193	coin	DaBotTwo	49	30567	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	12440329347
+1797957193	coin	DaBotTwo	49	30567	hyrule.are	+101	loot	autoloot	corpse of a blue darknut	12440329448
+1797957193	coin	DaBotTwo	49	30567	hyrule.are	+1220000	loot	autoloot	corpse of a blue darknut	12441549448
+1797957193	coin	DaBotTwo	49	30567	hyrule.are	+104	loot	sweep	corpse of a blue darknut	12441549552
+1797957193	cmd	DaBotTwo	49	30567	hyrule.are	fighting	22	1	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a blue darknut! // A blue darknut is DEAD!!	-	+
+1797957199	got	DaBotTwo	49	30567	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797957199	cmd	DaBotTwo	49	30567	hyrule.are	standing	25	0	-	get	all	You get a small key.	-	-
+1797957199	cmd	DaBotTwo	49	30567	hyrule.are	standing	25	0	-	sleep		You go to sleep.	-	-
