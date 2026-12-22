@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797931320
+LogO 1797931379
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 330062
+Plyd 330121
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 386 81 49
-MeleeRatio 1852 81
+SkillDamage 359 82 49
+MeleeRatio 1838 82
 Scro 22
-Room 30565
+Room 30566
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  471 677 1737 1737 50 484
-NewGold 5290
-NewPlat 10661
-NewCopp 2122
-NewSilv 706
+HMV  487 677 1737 1737 32 484
+NewGold 177
+NewPlat 10740
+NewCopp 309
+NewSilv 329
 BankCP 0
 IntTime 1797907258
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4447
+AchKills 4449
 AchQuests 0
 AchDeaths 14
 AchExplore 255
@@ -228,7 +228,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797931320
+LastOut  1797931379
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -240,7 +240,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  98480
+Exp  98839
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -276,8 +276,8 @@ Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -971
-Hit   30
-Dam   51
+Hit   27
+Dam   48
 ACs 70 70 70 70
 Attr 21 18 18 18 18 8
 AMod 6 0 0 6 0 0
@@ -399,8 +399,8 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  48  11   4   2    2097152          0
-AffD 'sanctuary'  48   7   0   0        128          0
+AffD 'haste'  48  10   4   2    2097152          0
+AffD 'sanctuary'  48   6   0   0        128          0
 End
 
 #O
@@ -410,7 +410,7 @@ Name doombite mahn-tor longsword epic~
 ShD  Doombite of Mahn-Tor~
 Desc Doombite of Mahn-Tor lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  49
 Cost 4499964
 Cond 100
@@ -787,7 +787,7 @@ End
 #O
 Vnum 30222
 Nest 0
-Wear -1
+Wear 16
 Lev  6
 Cost 25000000
 Cond 100
@@ -919,14 +919,13 @@ End
 #O
 Vnum 30695
 Nest 0
-ShD  three bombs~
+ShD  four bombs~
 ExtF 0
 Wear -1
 Lev  1
 Cost 200000
 Cond 100
 Repd 0
-Val  3 0 0 0 0
 End
 
 #O
@@ -959,6 +958,16 @@ Cost 160000
 Cond 100
 Repd 0
 Spell 1 'heal'
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #O
