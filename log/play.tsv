@@ -36026,3 +36026,18 @@
 1797914101	cmd	DaBotTwo	37	30503	hyrule.are	standing	98	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
 1797914102	cmd	DaBotTwo	37	30505	hyrule.are	standing	98	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
 1797914103	cmd	DaBotTwo	37	30505	hyrule.are	standing	98	0	-	kill	keese	A keese parries your attack. // Your crush MASSACRES a keese! // Your crush DISMEMBERS a keese!	-	-
+1797914106	cmd	DaBotTwo	37	30505	hyrule.are	fighting	99	0	fight	sweep		You sweep your weapon round at every foe! // Your crush *** DEVASTATES *** a keese!	-	-
+1797914111	coin	DaBotTwo	37	30505	hyrule.are	+80000	loot	autoloot	corpse of a keese	9982032028
+1797914111	coin	DaBotTwo	37	30505	hyrule.are	+8300	loot	autoloot	corpse of a keese	9982040328
+1797914111	coin	DaBotTwo	37	30505	hyrule.are	+321	loot	autoloot	corpse of a keese	9982040649
+1797914111	coin	DaBotTwo	37	30505	hyrule.are	+490000	loot	autoloot	corpse of a keese	9982530649
+1797914111	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	9982530715
+1797914112	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	hamstring		Hamstring whom?	-	-
+1797914112	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797914112	got	DaBotTwo	37	30505	hyrule.are	14	the arm of a keese	food	0	0	get	the floor
+1797914112	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the arm of a keese.	-	-
+1797914112	cmd	DaBotTwo	37	30506	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1797914113	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1797914114	laid	-	0	0	-	1106	component	61	a mummy's wrapping	17745	landoz.are	scatter
+1797914115	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your crush hits a blue wizzrobe. // Your crush MUTILATES a blue wizzrobe!	-	-
+1797914117	cmd	DaBotTwo	37	30507	hyrule.are	fighting	100	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
