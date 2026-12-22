@@ -43098,3 +43098,29 @@
 1797946527	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	2	0	-	wear	all	You hold a quiver of arrows in your hands. // You light the Red Candle and hold it. // Not gonna happen. Find a smaller weapon.	-	-
 1797946527	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	2	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1797946527	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797946530	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797946533	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797946534	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: cause light          13 mana  cure light            9 mana   // Level  5: detect magic          5 mana   // Level  6: continual light       7 mana  	-	+
+1797946534	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	practice		aid                 94%  armor               94%  bless               94%   // blindness           94%  water burst         94%  call lightning      94%   // calm                94%  cancellation        94%  cause critical      94%  	-	+
+1797946534	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Glowing) the seventh Triforce shard	-	+
+1797946534	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     the Red Candle // <worn on finger>    Ironcoil of Breas	-	+
+1797946535	cmd	DaBotTwo	49	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797946535	cmd	DaBotTwo	49	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797946535	area	DaBotTwo	49	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1797946535	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797946535	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797946536	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797946536	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797946536	cmd	DaBotTwo	49	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797946536	area	DaBotTwo	49	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797946536	cmd	DaBotTwo	49	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797946537	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	play	recorder 8	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Lion's Thicket	-	+
+1797946544	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'red candle'	You do not have that item.	-	-
+1797946544	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	hold	'blue candle'	You do not have that item.	-	-
+1797946544	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	burn	bush	You touch a dry green bush with the candle flame, revealing a hidden passage!	-	-
+1797946544	cmd	DaBotTwo	49	30229	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797946545	cmd	DaBotTwo	49	30562	hyrule.are	standing	100	0	-	down		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797946545	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	east		Level 8: Eastern Roost //   Droppings streak the walls of this small dead-end chamber, and a faint // chill lingers near the floor no matter how still the air, where a flaming	-	+
+1797946546	cmd	DaBotTwo	49	30563	hyrule.are	standing	100	0	-	kill	keese	A keese parries your attack. // A keese parries your attack. // A keese parries your attack.	-	-
+1797946549	cmd	DaBotTwo	49	30563	hyrule.are	fighting	100	0	fight	headsman		A keese is not weak enough yet for the headsman's blow.	-	-
+1797946551	cmd	DaBotTwo	49	30563	hyrule.are	fighting	97	0	fight	sweep		You sweep your weapon round at every foe! // Your slash grazes a keese.	-	-

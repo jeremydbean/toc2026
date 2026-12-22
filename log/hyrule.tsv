@@ -2219,3 +2219,7 @@
 1797946526	got	DaBotTwo	49	2	W	2	out	obj=30414 obj_name=the_Red_Candle type=light obj_level=42 how=load from=-
 1797946526	got	DaBotTwo	49	2	W	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1797946527	got	DaBotTwo	49	2	W	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1797946536	enter	DaBotTwo	49	2	W	30200	over	from=out how=enter hp=100
+1797946544	seal	DaBotTwo	49	2	W	30229	over	obj=30506 obj_name=a_dry_green_bush dir=5 how=burn
+1797946545	leave	DaBotTwo	49	2	W	30229	over	to=L8 how=down secs=9 hp=100
+1797946545	enter	DaBotTwo	49	2	W	30562	L8	from=over how=down hp=100
