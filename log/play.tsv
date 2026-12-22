@@ -51749,3 +51749,14 @@
 1797981670	cmd	DaBotTwo	31	30488	hyrule.are	standing	71	0	-	sleep		You go to sleep.	-	-
 1797982126	cmd	DaBotTwo	31	30488	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797982127	cmd	DaBotTwo	31	30488	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797982132	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1797982132	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797982132	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1797982133	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797982133	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1797982133	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1797982134	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	cast	'icicle' gibdo	You lost your concentration. // You parry a gibdo's attack.	-	-
+1797982136	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a gibdo!	-	-
+1797982139	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle decimates a gibdo!	-	-
+1797982141	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=8 mobs_fought=5 secs=900
+1797982142	cmd	DaBotTwo	31	30491	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle injures a gibdo.	-	-
