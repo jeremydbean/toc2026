@@ -35580,3 +35580,20 @@
 1797913113	laid	-	0	0	-	1003	herb	48	an alfalfa sprout	20539	emerald.are	scatter
 1797913170	laid	-	0	0	-	1004	herb	53	a huckleberry	682	ofcol.are	scatter
 1797913233	cmd	DaBotTwo	30	30498	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797913234	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1797913234	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1797913234	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1797913235	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	kill	darknut	Your crush DISEMBOWELS a blue darknut! // Your crush scratches a blue darknut.	-	-
+1797913238	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut dodges your attack. // A blue darknut parries your attack.	-	-
+1797913243	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797913244	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	kick		Your kick hits a blue darknut.	-	-
+1797913247	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797913250	cmd	DaBotTwo	30	30497	hyrule.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut parries your attack. // A blue darknut dodges your attack.	-	-
+1797913252	coin	DaBotTwo	30	30497	hyrule.are	+8900	loot	autoloot	corpse of a blue darknut	9932476035
+1797913252	coin	DaBotTwo	30	30497	hyrule.are	+196	loot	autoloot	corpse of a blue darknut	9932476231
+1797913252	coin	DaBotTwo	30	30497	hyrule.are	+870000	loot	autoloot	corpse of a blue darknut	9933346231
+1797913252	coin	DaBotTwo	30	30497	hyrule.are	+66	loot	(violence)	corpse of a blue darknut	9933346297
+1797913256	cmd	DaBotTwo	30	30497	hyrule.are	fighting	87	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1797913258	cmd	DaBotTwo	30	30497	hyrule.are	fighting	89	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797913260	cmd	DaBotTwo	30	30497	hyrule.are	fighting	89	0	fight	kick		Your kick misses a blue darknut.	-	-
+1797913263	cmd	DaBotTwo	30	30497	hyrule.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your crush devastates a blue darknut!	-	-
