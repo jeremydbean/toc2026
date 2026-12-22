@@ -51383,3 +51383,28 @@
 1797980944	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30412	You create the stepladder.	-	-
 1797980945	got	DaBotTwo	30	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
 1797980945	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30695	You create four bombs.	-	-
+1797980945	got	DaBotTwo	30	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1797980945	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1797980945	got	DaBotTwo	30	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1797980945	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1797980945	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1797980946	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797980946	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1797980948	anomaly	DaBotTwo	30	2	limbo_xmas.are	experience jump	11062 experience in one tick, 2000 a level
+1797980949	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1797980952	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797980952	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	spells		Level  5: detect magic          5 mana  magic missile        13 mana   // Level  7: armor                10 mana  chill touch          12 mana   //           refresh               9 mana  	-	+
+1797980952	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	practice		armor               85%  blindness           85%  burning hands       85%   // water burst         85%  call lightning      85%  cancellation        85%   // charm person        85%  chill touch         85%  colour spray        85%  	-	+
+1797980953	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the stepladder	-	+
+1797980953	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Doomcoil, a band	-	+
+1797980953	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797980953	cmd	DaBotTwo	30	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797980954	area	DaBotTwo	30	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1797980954	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797980954	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797980954	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797980954	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	wake		You are already standing.	-	-
+1797980955	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797980955	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797980956	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797980957	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
