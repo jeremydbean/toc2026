@@ -1956,3 +1956,5 @@
 1797920715	got	DaBotTwo	49	2	W	30566	L8	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=headsman from=-
 1797920715	cleared	DaBotTwo	49	2	W	30566	L8	foes=0
 1797920719	got	DaBotTwo	49	2	W	30566	L8	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1797921484	death	DaBotTwo	49	2	W	30567	L8	foe=32157 foe_name=a_blue_darknut guardian=0 foe_hp=51 secs=82 how=mob foe_hit=1731 foe_max=3335
+1797921484	leave	DaBotTwo	49	2	W	30567	L8	to=out how=death secs=1163 hp=-5
