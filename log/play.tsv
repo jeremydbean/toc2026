@@ -32518,3 +32518,92 @@
 1797904487	refused	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	(unknown)		Huh?	refusal:unknown-command	-
 1797904489	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	affect		You are affected by: // Spell: 'infravision' for 59 hours. // Spell: 'blindness' modifies hit roll by -4 for 31 hours.	-	+
 1797904497	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	cast	'cure blindness'	Spell failed.	-	-
+1797904500	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	cast	'cure blindness'	You lost your concentration.	-	-
+1797904505	cmd	DaBotTwo	30	1	limbo_xmas.are	standing	63	0	-	cast	'cure blindness'	Spell failed.	-	-
+1797904510	area	DaBotTwo	30	4207	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	24	recall
+1797904510	cmd	DaBotTwo	30	4207	dresden_xmas.are	standing	63	0	-	recall		You can't see a thing!	-	-
+1797904510	cmd	DaBotTwo	30	4207	dresden_xmas.are	standing	63	0	-	recall		You are already standing at your recall point, Before the Altar.	-	-
+1797904510	cmd	DaBotTwo	30	4208	dresden_xmas.are	standing	63	0	-	west		You can't see a thing!	-	-
+1797904511	coin	DaBotTwo	30	4208	dresden_xmas.are	-1000000	spent	heal	-	9533365550
+1797904511	cmd	DaBotTwo	30	4208	dresden_xmas.are	standing	63	0	-	heal	blind	Someone utters the words 'judicandus noselacri'. // You can see again. // Your vision returns!	-	-
+1797904521	cmd	DaBotTwo	30	4208	dresden_xmas.are	standing	63	0	-	wake		You are already standing.	-	-
+1797904521	cmd	DaBotTwo	30	4208	dresden_xmas.are	standing	63	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797904521	state	DaBotTwo	30	4208	dresden_xmas.are	lvl=30 hp=315/499 mana=1074/1086 mv=123/332 align=-978 exp=60165 coin=9533365550 bank=0 qp=7097 prac=88 train=32 stash=2/50 remorts=2
+1797904521	cmd	DaBotTwo	30	4208	dresden_xmas.are	standing	63	0	-	score		| Name:     DaBotTwo | Level:           30 | Class:     Warrior | // | Played:   84 hours | Sex:           Male | Guild:      Cleric | // | Age:      21 years | Race:         Human | Castle:       None |	-	+
+1797904521	area	DaBotTwo	30	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	11	goto
+1797904521	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	63	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797904522	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	63	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797904522	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	63	0	-	wake		You are already standing.	-	-
+1797904523	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	60165	141	advance
+1797904523	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	60165	0	advance
+1797904523	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	60165	0	advance
+1797904523	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	60165	0	advance
+1797904523	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	60165	0	advance
+1797904523	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	60165	0	advance
+1797904523	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	60165	0	advance
+1797904523	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	60165	0	advance
+1797904523	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	60165	0	advance
+1797904523	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	60165	0	advance
+1797904523	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	60165	0	advance
+1797904523	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	60165	0	advance
+1797904523	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	60165	0	advance
+1797904523	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	60165	0	advance
+1797904523	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	60165	0	advance
+1797904523	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	60165	0	advance
+1797904523	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	60165	0	advance
+1797904523	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	60165	0	advance
+1797904523	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	60165	0	advance
+1797904523	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	60165	0	advance
+1797904523	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	60165	0	advance
+1797904523	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	60165	0	advance
+1797904523	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	60165	0	advance
+1797904523	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	60165	0	advance
+1797904523	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	60165	0	advance
+1797904523	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	60165	0	advance
+1797904523	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	60165	0	advance
+1797904523	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	60165	0	advance
+1797904523	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	60165	0	advance
+1797904523	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	60165	0	advance
+1797904523	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	60165	0	advance
+1797904523	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	60165	0	advance
+1797904523	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	60165	0	advance
+1797904523	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	60165	0	advance
+1797904523	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	60165	0	advance
+1797904523	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	60165	0	advance
+1797904523	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	60165	0	advance
+1797904523	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	60165	0	advance
+1797904523	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	60165	0	advance
+1797904523	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	60165	0	advance
+1797904523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	63	53	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/515 hp, 35/1121 m, 8/340 end 3/91 prac.	-	+
+1797904523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	28	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1797904523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	drop	all	You drop the arm of a pols voice. // You drop a quiver of arrows. // You drop a Blue Candle.	-	+
+1797904523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	purge		Room purged.	-	-
+1797904524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	drop	all	You drop Duskmantle, a cape. // You drop Thornguard vambraces. // You drop Rimegrasp gauntlets.	-	+
+1797904524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	purge		Room purged.	-	-
+1797904524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	drop	all	You drop Ravenward, a tower shield. // You drop Emberfang, a halberd. // You drop Bonewall, a buckler.	-	+
+1797904524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	purge		Room purged.	-	-
+1797904525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797904525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	26	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1797904525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	26	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797904525	got	DaBotTwo	70	2	limbo_xmas.are	39820	Thornreaver, a morning star	weapon	30	1836720	dungeon	-
+1797904525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare weapon warrior	You make Thornreaver, a morning star (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904526	got	DaBotTwo	70	2	limbo_xmas.are	39829	Gravewall, a kite shield	armor	30	1836720	dungeon	-
+1797904526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare shield warrior	You make Gravewall, a kite shield (rare, level 30, for a warrior, 1 socket).	-	-
+1797904526	got	DaBotTwo	70	2	limbo_xmas.are	39824	Doomcrown, a coif	armor	30	1836720	dungeon	-
+1797904526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare head warrior	You make Doomcrown, a coif (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904526	got	DaBotTwo	70	2	limbo_xmas.are	39823	Embershroud, a robe	armor	30	1836720	dungeon	-
+1797904526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare body warrior	You make Embershroud, a robe (rare, level 30, for a warrior, 1 socket).	-	-
+1797904526	got	DaBotTwo	70	2	limbo_xmas.are	39825	Bonemarch greaves	armor	30	1836720	dungeon	-
+1797904526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare legs warrior	You make Bonemarch greaves (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904527	got	DaBotTwo	70	2	limbo_xmas.are	39826	Mirestride sabatons	armor	30	1836720	dungeon	-
+1797904527	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare feet warrior	You make Mirestride sabatons (rare, level 30, for a warrior, 1 socket).	-	-
+1797904527	got	DaBotTwo	70	2	limbo_xmas.are	39827	Bonegrasp gauntlets	armor	30	1836720	dungeon	-
+1797904527	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare hands warrior	You make Bonegrasp gauntlets (rare, level 30, for a warrior, 0 sockets).	-	-
+1797904527	got	DaBotTwo	70	2	limbo_xmas.are	39828	Wrathbrace sleeves	armor	30	1836720	dungeon	-
+1797904527	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare arms warrior	You make Wrathbrace sleeves (rare, level 30, for a warrior, 1 socket).	-	-
+1797904527	got	DaBotTwo	70	2	limbo_xmas.are	39830	Runemantle, a cape	armor	30	1836720	dungeon	-
+1797904527	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare about warrior	You make Runemantle, a cape (rare, level 30, for a warrior, 1 socket).	-	-
+1797904528	got	DaBotTwo	70	2	limbo_xmas.are	39831	Ravencinch, a sash	armor	30	1836720	dungeon	-
+1797904528	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare waist warrior	You make Ravencinch, a sash (rare, level 30, for a warrior, 1 socket).	-	-
+1797904528	got	DaBotTwo	70	2	limbo_xmas.are	39832	Gravecuff, a bracer	armor	30	1836720	dungeon	-
+1797904528	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	dungeon	loot 30 rare wrist warrior	You make Gravecuff, a bracer (rare, level 30, for a warrior, 1 socket).	-	-
