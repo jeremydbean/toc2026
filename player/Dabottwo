@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797915775
+LogO 1797915854
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 314517
+Plyd 314596
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 30 11 37
-MeleeRatio 1737 11
+SkillDamage 30 13 37
+MeleeRatio 1674 13
 Scro 22
-Room 30200
+Room 30507
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  535 535 1327 1327 388 388
-NewGold 5000
+HMV  487 535 1327 1327 223 388
+NewGold 5132
 NewPlat 9981
-NewCopp 1650
-NewSilv 547
+NewCopp 2389
+NewSilv 731
 BankCP 0
 IntTime 1797907258
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4369
+AchKills 4371
 AchQuests 0
 AchDeaths 11
 AchExplore 63
@@ -218,7 +218,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222 30305 30307 30309 31110 31112-31115 31120 31133-31134 31140-31141 31153 31184 31194 31202 31215 32010 32021 32063 32084 32105 32121 32154 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222 30305 30307 30309 31000-31004 31010-31012 31024 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31115 31120 31132-31135 31140-31141 31153 31155 31184 31194 31202 31204 31215 32000 32010 32021 32063 32084 32105 32121 32154 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797915775
+LastOut  1797915854
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -230,7 +230,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7097
-Exp  74000
+Exp  74339
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -389,8 +389,8 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'haste'  37  11   4   2    2097152          0
-AffD 'sanctuary'  37   7   0   0        128          0
+AffD 'haste'  37  10   4   2    2097152          0
+AffD 'sanctuary'  37   6   0   0        128          0
 End
 
 #O
@@ -888,6 +888,16 @@ ExtF 0
 Wear 17
 Lev  8
 Cost 800000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
 Cond 100
 Repd 0
 End
