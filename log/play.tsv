@@ -49516,3 +49516,15 @@
 1797977219	cmd	DaBotTwo	17	30449	hyrule.are	fighting	87	0	fight	kick		Your kick misses Manhandla.	-	-
 1797977222	cmd	DaBotTwo	17	30449	hyrule.are	fighting	71	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
 1797977225	cmd	DaBotTwo	17	30449	hyrule.are	fighting	66	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797977228	cmd	DaBotTwo	17	30449	hyrule.are	fighting	60	0	fight	kick		Your kick misses Manhandla.	-	-
+1797977231	cmd	DaBotTwo	17	30449	hyrule.are	fighting	54	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You decimate Manhandla!	-	-
+1797977233	skill	DaBotTwo	17	30449	hyrule.are	second attack	78	79	success	(violence)
+1797977234	cmd	DaBotTwo	17	30449	hyrule.are	fighting	40	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797977234	cmd	DaBotTwo	17	30449	hyrule.are	fighting	40	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797977235	cmd	DaBotTwo	17	30449	hyrule.are	fighting	40	0	fight	kick		Your kick hits Manhandla.	-	-
+1797977238	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1797977238	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1797977238	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	load	obj 30695	You create four bombs.	-	-
+1797977241	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	kick		Your kick grazes Manhandla.	-	-
+1797977244	cmd	DaBotTwo	17	30444	hyrule.are	fighting	17	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1797977245	cmd	DaBotTwo	17	30444	hyrule.are	standing	17	0	-	sleep		You go to sleep.	-	-
