@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-21.16"
+AP.VERSION = "2026-12-21.17"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -5814,27 +5814,37 @@ function AP:decide_hyrule(now)
 
   -- 3d. Cure blindness/poison/plague before resting so tick()'s sleep-wake check never loops.
   if not self.fighting then
-    if self.blinded and self:can_cast("cure blindness") then
-      self.last_cast = "cure blindness"
-      self:send("cast 'cure blindness'")
+    if self.blinded then
+      if self:can_cast("cure blindness") then
+        self.last_cast = "cure blindness"
+        self:send("cast 'cure blindness'")
+      elseif self.blind_potion_word then
+        self:send("quaff " .. self.blind_potion_word)
+      else
+        self:send("at 4208 heal blind")
+      end
       self:wait(1.5)
       return
-    elseif self.blinded and self.blind_potion_word then
-      self:send("quaff " .. self.blind_potion_word)
+    elseif self.affects and self.affects["poison"] then
+      if self:can_cast("cure poison") then
+        self.last_cast = "cure poison"
+        self:send("cast 'cure poison'")
+      elseif self.poison_potion_word then
+        self:send("quaff " .. self.poison_potion_word)
+      else
+        self:send("at 4208 heal poison")
+      end
       self:wait(1.5)
       return
-    elseif self.affects and self.affects["poison"] and self:can_cast("cure poison") then
-      self.last_cast = "cure poison"
-      self:send("cast 'cure poison'")
-      self:wait(1.5)
-      return
-    elseif self.affects and self.affects["plague"] and self:can_cast("cure disease") then
-      self.last_cast = "cure disease"
-      self:send("cast 'cure disease'")
-      self:wait(1.5)
-      return
-    elseif self.affects and (self.affects["poison"] or self.affects["plague"]) and self.poison_potion_word then
-      self:send("quaff " .. self.poison_potion_word)
+    elseif self.affects and self.affects["plague"] then
+      if self:can_cast("cure disease") then
+        self.last_cast = "cure disease"
+        self:send("cast 'cure disease'")
+      elseif self.poison_potion_word then
+        self:send("quaff " .. self.poison_potion_word)
+      else
+        self:send("at 4208 heal disease")
+      end
       self:wait(1.5)
       return
     end
