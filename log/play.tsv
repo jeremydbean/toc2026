@@ -33310,3 +33310,43 @@
 1797905756	cmd	DaBotTwo	30	30492	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797905757	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	kill	keese	A keese parries your attack. // Your slash DISEMBOWELS a keese!	-	-
 1797905760	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash injures a keese.	-	-
+1797905765	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797905766	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797905768	cmd	DaBotTwo	30	30492	hyrule.are	fighting	91	0	fight	kick		Your kick hits a keese.	-	-
+1797905771	cmd	DaBotTwo	30	30492	hyrule.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // Your slash decimates a keese!	-	-
+1797905776	got	DaBotTwo	30	30492	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a keese
+1797905776	coin	DaBotTwo	30	30492	hyrule.are	+2600	loot	autoloot	corpse of a keese	9681060868
+1797905776	coin	DaBotTwo	30	30492	hyrule.are	+173	loot	autoloot	corpse of a keese	9681061041
+1797905776	coin	DaBotTwo	30	30492	hyrule.are	+470000	loot	autoloot	corpse of a keese	9681531041
+1797905776	coin	DaBotTwo	30	30492	hyrule.are	+54	loot	(violence)	corpse of a keese	9681531095
+1797905777	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
+1797905777	got	DaBotTwo	30	30492	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797905777	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	get	key	You get a small key.	-	-
+1797905777	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	get	key	I see no key here.	-	-
+1797905778	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	wear	all		-	-
+1797905778	cmd	DaBotTwo	30	30488	hyrule.are	standing	87	0	-	south		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797905779	cmd	DaBotTwo	30	30486	hyrule.are	standing	87	0	-	south		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1797905780	cmd	DaBotTwo	30	30484	hyrule.are	standing	87	0	-	south		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1797905781	cmd	DaBotTwo	30	30483	hyrule.are	standing	87	0	-	west		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1797905782	cmd	DaBotTwo	30	30483	hyrule.are	standing	87	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797905785	cmd	DaBotTwo	30	30483	hyrule.are	fighting	87	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797905788	cmd	DaBotTwo	30	30483	hyrule.are	fighting	87	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1797905791	skill	DaBotTwo	30	30483	hyrule.are	second attack	85	86	success	(violence)
+1797905791	coin	DaBotTwo	30	30483	hyrule.are	+16500	loot	autoloot	corpse of a dodongo	9681547595
+1797905791	coin	DaBotTwo	30	30483	hyrule.are	+159	loot	autoloot	corpse of a dodongo	9681547754
+1797905791	coin	DaBotTwo	30	30483	hyrule.are	+200000	loot	autoloot	corpse of a dodongo	9681747754
+1797905791	coin	DaBotTwo	30	30483	hyrule.are	+66	loot	bomb	corpse of a dodongo	9681747820
+1797905791	cmd	DaBotTwo	30	30483	hyrule.are	fighting	77	1	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo! // A dodongo is DEAD!!	-	+
+1797905795	cmd	DaBotTwo	30	30482	hyrule.are	standing	77	0	-	west		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1797905796	cmd	DaBotTwo	30	30482	hyrule.are	standing	77	0	-	west		Alas, you cannot go that way.	-	-
+1797905796	cmd	DaBotTwo	30	30482	hyrule.are	standing	77	0	-	west		Alas, you cannot go that way.	-	-
+1797905796	cmd	DaBotTwo	30	30482	hyrule.are	standing	77	0	-	kill	zol	A zol parries your attack. // A zol parries your attack. // A zol parries your attack.	-	-
+1797905799	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	sweep		You sweep your weapon round at every foe! // A zol dodges your attack.	-	-
+1797905805	cmd	DaBotTwo	30	30482	hyrule.are	fighting	71	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797905805	cmd	DaBotTwo	30	30482	hyrule.are	fighting	71	0	fight	kick		Your kick grazes a zol.	-	-
+1797905808	cmd	DaBotTwo	30	30482	hyrule.are	fighting	65	0	fight	kick		Your kick decimates a zol!	-	-
+1797905810	cmd	DaBotTwo	30	30482	hyrule.are	fighting	66	1	fight	sweep		You sweep your weapon round at every foe! // Your slash misses a zol.	-	-
+1797905816	cmd	DaBotTwo	30	30482	hyrule.are	fighting	66	0	fight	kick		Your kick misses a zol.	-	-
+1797905819	cmd	DaBotTwo	30	30482	hyrule.are	fighting	66	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797905819	cmd	DaBotTwo	30	30482	hyrule.are	fighting	66	0	fight	kick		Your kick misses a zol.	-	-
+1797905822	cmd	DaBotTwo	30	30482	hyrule.are	fighting	59	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
