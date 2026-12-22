@@ -40165,3 +40165,34 @@
 1797931405	cmd	DaBotTwo	49	30566	hyrule.are	standing	72	0	-	east		You are too exhausted.	-	-
 1797931405	cmd	DaBotTwo	49	30566	hyrule.are	standing	72	0	-	sleep		You go to sleep.	-	-
 1797931741	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=1 rare=0 mobs_seen=8 mobs_fought=8 secs=900
+1797931909	cmd	DaBotTwo	49	30566	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797931910	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	east		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797931911	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797931911	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797931911	cmd	DaBotTwo	49	30567	hyrule.are	standing	100	0	-	wear	all		-	-
+1797931912	cmd	DaBotTwo	49	30572	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 8: Locked Crossway //   Two iron-bound doors with dark keyholes face this chamber from the north	-	+
+1797931913	cmd	DaBotTwo	49	30572	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797931914	cmd	DaBotTwo	49	30572	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1797931914	cmd	DaBotTwo	49	30576	hyrule.are	standing	100	0	-	north		Level 8: Chamber of Three Doors //   A plain chamber of grey stone where three very different ways out meet: a // locked door with a keyhole to the south, a heavy iron shutter to the east,	-	+
+1797931914	cmd	DaBotTwo	49	30576	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1797931915	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	north		Level 8: Cartographer's Hall //   Faded lines are scratched into the walls of this hall, as though someone // once tried to chart the lion-shaped dungeon on its very stones and gave up	-	+
+1797931916	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797931916	cmd	DaBotTwo	49	30580	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1797931916	cmd	DaBotTwo	49	30582	hyrule.are	standing	100	0	-	north		Level 8: Northern Crossroads //   A broad chamber where four ways meet: heavy iron shutters to the north and // east, a locked door with a keyhole to the south, and a cracked wall to the	-	+
+1797931917	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 8: Hall of the Shifted Block //   Rows of grey blocks fill this chamber, and green slime glistens in the gaps	-	+
+1797931918	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1797931918	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Doombite of Mahn-Tor. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	-10000	spent	shoot	-	10742055187
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	+200000	loot	autoloot	corpse of a pols voice	10742255187
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	+16000000	loot	autoloot	corpse of a pols voice	10758255187
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	+31700	loot	autoloot	corpse of a pols voice	10758286887
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	+193	loot	autoloot	corpse of a pols voice	10758287080
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	+1450000	loot	autoloot	corpse of a pols voice	10759737080
+1797931918	coin	DaBotTwo	49	30583	hyrule.are	+100	loot	shoot	corpse of a pols voice	10759737180
+1797931918	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1797931921	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1797931922	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	remove	arrow	You do not have that item.	-	-
+1797931922	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	upgrade	You wield Doombite of Mahn-Tor. // You feel quite confident with Doombite of Mahn-Tor.	-	-
+1797931922	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	wear	all		-	-
+1797931922	cmd	DaBotTwo	49	30583	hyrule.are	standing	100	0	-	kill	darknut	Your slash DISEMBOWELS a blue darknut! // A blue darknut dodges your attack. // A blue darknut dodges your attack.	-	+
+1797931925	cmd	DaBotTwo	49	30583	hyrule.are	fighting	100	0	fight	kill	darknut	You do the best you can!	-	-
