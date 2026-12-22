@@ -37070,3 +37070,22 @@
 1797918507	cmd	DaBotTwo	39	30508	hyrule.are	standing	91	0	-	cast	'icicle' vire	Your icicle scratches a vire.	-	-
 1797918509	cmd	DaBotTwo	39	30508	hyrule.are	fighting	90	0	fight	cast	'icicle'	You lost your concentration.	-	-
 1797918512	cmd	DaBotTwo	39	30508	hyrule.are	fighting	91	0	fight	cast	'icicle'	Your icicle decimates a vire!	-	-
+1797918515	cmd	DaBotTwo	39	30508	hyrule.are	fighting	93	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1797918518	cmd	DaBotTwo	39	30508	hyrule.are	fighting	93	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a vire!	-	-
+1797918521	cmd	DaBotTwo	39	30508	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle decimates a vire!	-	-
+1797918524	cmd	DaBotTwo	39	30508	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle wounds a vire.	-	-
+1797918528	cmd	DaBotTwo	39	30508	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle scratches a vire.	-	-
+1797918531	coin	DaBotTwo	39	30508	hyrule.are	+80000	loot	autoloot	corpse of a vire	10047718156
+1797918531	coin	DaBotTwo	39	30508	hyrule.are	+18900	loot	autoloot	corpse of a vire	10047737056
+1797918531	coin	DaBotTwo	39	30508	hyrule.are	+251	loot	autoloot	corpse of a vire	10047737307
+1797918531	coin	DaBotTwo	39	30508	hyrule.are	+1100000	loot	autoloot	corpse of a vire	10048837307
+1797918531	coin	DaBotTwo	39	30508	hyrule.are	+74	loot	cast	corpse of a vire	10048837381
+1797918531	cmd	DaBotTwo	39	30508	hyrule.are	fighting	95	1	fight	cast	'icicle'	Your icicle injures a vire. // A vire is DEAD!! // You receive 153 experience points.	-	+
+1797918535	cmd	DaBotTwo	39	30509	hyrule.are	standing	95	0	-	east		The shutter opens now that the chamber is clear. // Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its	-	+
+1797918535	cmd	DaBotTwo	39	30509	hyrule.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1797918536	cmd	DaBotTwo	39	30509	hyrule.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1797918536	cmd	DaBotTwo	39	30520	hyrule.are	standing	95	0	-	down		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1797918537	cmd	DaBotTwo	39	30514	hyrule.are	standing	95	0	-	south		Level 6: Eastern Bend //   This chamber at the eastern edge of the labyrinth smells of storm and // singed fur. Sparks wink and vanish in the corners, and talon marks score	-	+
+1797918538	cmd	DaBotTwo	39	30514	hyrule.are	standing	95	0	-	cast	'spiritual hammer' vire	You need a hammer to fuel this spell. // You parry a vire's attack. // You parry a vire's attack.	-	-
+1797918541	cmd	DaBotTwo	39	30514	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // A vire dodges your attack.	-	-
+1797918541	skill	DaBotTwo	39	30514	hyrule.are	dodge	88	89	success	(violence)
