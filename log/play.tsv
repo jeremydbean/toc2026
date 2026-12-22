@@ -59649,3 +59649,38 @@
 1797901249	laid	-	0	0	-	894	component	67	a beholder's eye	20133	prison.are	scatter
 1797901250	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a zol.	-	-
 1797901252	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901255	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a zol.	-	-
+1797901258	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a zol.	-	-
+1797901261	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a zol.	-	-
+1797901264	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a zol.	-	-
+1797901267	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901268	got	DaBotTwo	24	30461	hyrule.are	30613	a bottled fairy	potion	20	400000	autoloot	corpse of a zol
+1797901268	coin	DaBotTwo	24	30461	hyrule.are	+2600	loot	autoloot	corpse of a zol	9482703039
+1797901268	coin	DaBotTwo	24	30461	hyrule.are	+115	loot	autoloot	corpse of a zol	9482703154
+1797901268	coin	DaBotTwo	24	30461	hyrule.are	+150000	loot	autoloot	corpse of a zol	9482853154
+1797901268	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	9482853198
+1797901269	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	kill	zol	Your slash injures a zol. // Your slash maims a zol!	-	-
+1797901272	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick misses a zol.	-	-
+1797901275	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick misses a zol.	-	-
+1797901277	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick misses a zol.	-	-
+1797901280	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a zol.	-	-
+1797901283	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797901286	coin	DaBotTwo	24	30461	hyrule.are	+2600	loot	autoloot	corpse of a zol	9482855798
+1797901286	coin	DaBotTwo	24	30461	hyrule.are	+115	loot	autoloot	corpse of a zol	9482855913
+1797901286	coin	DaBotTwo	24	30461	hyrule.are	+150000	loot	autoloot	corpse of a zol	9483005913
+1797901286	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	9483005957
+1797901287	got	DaBotTwo	24	30461	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797901287	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1797901288	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797901288	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	wear	all		-	-
+1797901289	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797901290	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797901290	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797901290	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1797901291	skill	DaBotTwo	24	30463	hyrule.are	axe	82	83	success	kill
+1797901291	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	kill	vire	A vire parries your attack. // Your slash mauls a vire. // You have become better at axe!	-	+
+1797901293	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1797901294	state	DaBotTwo	24	30463	hyrule.are	lvl=24 hp=372/372 mana=884/884 mv=267/284 align=-978 exp=48305 coin=9483005957 bank=0 qp=7097 prac=72 train=25 stash=2/50 remorts=2
+1797901294	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	score		| Name:     DaBotTwo | Level:         24 | Class:     Warrior | // | Played:   83 hours | Sex:         Male | Guild:      Cleric | // | Age:      21 years | Race:       Human | Castle:       None |	-	+
+1797901296	laid	-	0	0	-	900	herb	44	a sprig of aconite	17126	highland.are	scatter
+1797901296	laid	-	0	0	-	901	component	70	a dragon tooth	20557	emerald.are	scatter
