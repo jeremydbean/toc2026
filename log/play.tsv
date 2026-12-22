@@ -45263,3 +45263,34 @@
 1797957079	cmd	Alaric	57	16016	pirate.are	standing	100	0	-	south		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
 1797957080	cmd	Alaric	57	16016	pirate.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
 1797957081	cmd	DaBotTwo	49	30567	hyrule.are	standing	88	0	-	hamstring		Hamstring whom?	-	-
+1797957081	cmd	Alaric	57	16011	pirate.are	standing	100	0	-	up		Aft Deck - Port Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1797957081	cmd	DaBotTwo	49	30567	hyrule.are	standing	88	0	-	kill	darknut	A blue darknut dodges your attack. // A blue darknut parries your attack. // A blue darknut dodges your attack.	-	-
+1797957082	cmd	Alaric	57	16006	pirate.are	standing	100	0	-	south		Southwest Corner of Aft Deck //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1797957084	cmd	DaBotTwo	49	30567	hyrule.are	fighting	73	0	fight	kill	darknut	You do the best you can!	-	-
+1797957084	cmd	DaBotTwo	49	30567	hyrule.are	fighting	73	0	fight	kill	darknut	You do the best you can!	-	-
+1797957084	cmd	DaBotTwo	49	30567	hyrule.are	fighting	73	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797957086	cmd	Alaric	57	16006	pirate.are	standing	100	0	-	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle MUTILATES The angry pirate! [-39]	-	+
+1797957086	cmd	DaBotTwo	49	30567	hyrule.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // Your slash misses a blue darknut.	-	-
+1797957089	cmd	Alaric	57	16006	pirate.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle scratches The angry pirate. [-4]	-	+
+1797957091	cmd	Alaric	57	16006	pirate.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle decimates The angry pirate! [-25]	-	+
+1797957092	cmd	DaBotTwo	49	30567	hyrule.are	fighting	77	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1797957094	cmd	Alaric	57	16006	pirate.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle maims The angry pirate! [-36]	-	+
+1797957095	cmd	DaBotTwo	49	30567	hyrule.are	fighting	78	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797957096	cmd	DaBotTwo	49	30567	hyrule.are	fighting	78	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797957097	cmd	Alaric	57	16006	pirate.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle hits The angry pirate. [-11]	-	+
+1797957099	cmd	DaBotTwo	49	30567	hyrule.are	fighting	79	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797957100	cmd	Alaric	57	16006	pirate.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle MUTILATES The angry pirate! [-38]	-	+
+1797957102	coin	Alaric	57	16006	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	35706926655
+1797957102	coin	Alaric	57	16006	pirate.are	+500	loot	autogold	corpse of The angry pirate	35706927155
+1797957102	coin	Alaric	57	16006	pirate.are	+6	loot	autogold	corpse of The angry pirate	35706927161
+1797957102	coin	Alaric	57	16006	pirate.are	+20000	loot	autogold	corpse of The angry pirate	35706947161
+1797957105	cmd	DaBotTwo	49	30567	hyrule.are	fighting	79	0	fight	kick		Your kick hits a blue darknut.	-	-
+1797957107	area	Alaric	57	2497	dresden_xmas.are	pirate.are	dresden_xmas.are	40	recall
+1797957107	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797957108	cmd	DaBotTwo	49	30567	hyrule.are	fighting	79	0	fight	kick		Your kick maims a blue darknut!	-	-
+1797957108	coin	Alaric	57	2497	dresden_xmas.are	+61651656	quests	aquest	-	35768598817
+1797957108	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4577->4577 offered=27 daily=4->4 coin=+61651656 kill=15412914 streak=2 level=57 target=-1
+1797957108	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	31	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Splendid - you've returned victorious!' // Questor Thews says 'Streak of 3 in a row! A +20% bonus has been added!'	success:-	+
+1797957110	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	astral walk	ga no	Do what?	-	-
+1797957110	cmd	DaBotTwo	49	30567	hyrule.are	fighting	63	0	fight	headsman		A blue darknut is not weak enough yet for the headsman's blow.	-	-
+1797957111	cmd	DaBotTwo	49	30567	hyrule.are	fighting	63	0	fight	sweep		You sweep your weapon round at every foe! // A blue darknut dodges your attack.	-	-
