@@ -33591,3 +33591,31 @@
 1797905945	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
 1797905945	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
 1797905945	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You wield Bonefang, a sabre. // You are skilled with Bonefang, a sabre.	-	-
+1797905945	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1797905946	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797905946	got	DaBotTwo	30	30477	hyrule.are	17	the brains of a pols voice	food	0	0	get	the floor
+1797905946	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	1	-	get	all	You get a small key. // You get the brains of a pols voice.	-	-
+1797905946	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797905946	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797905946	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1797905947	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1797905947	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797905947	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797905948	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1797905949	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	A gibdo parries your attack. // Your slash devastates a gibdo!	-	-
+1797905951	cmd	DaBotTwo	30	30480	hyrule.are	fighting	91	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo parries your attack.	-	-
+1797905957	cmd	DaBotTwo	30	30480	hyrule.are	fighting	91	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797905957	cmd	DaBotTwo	30	30480	hyrule.are	fighting	91	0	fight	kick		Your kick wounds a gibdo.	-	-
+1797905960	cmd	DaBotTwo	30	30480	hyrule.are	fighting	82	0	fight	kick		Your kick hits a gibdo.	-	-
+1797905963	cmd	DaBotTwo	30	30480	hyrule.are	fighting	72	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo parries your attack.	-	-
+1797905969	cmd	DaBotTwo	30	30480	hyrule.are	fighting	67	0	fight	kick		Your kick grazes a gibdo.	-	-
+1797905971	cmd	DaBotTwo	30	30480	hyrule.are	fighting	67	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797905972	cmd	DaBotTwo	30	30480	hyrule.are	fighting	67	0	fight	kick		Your kick mauls a gibdo.	-	-
+1797905975	cmd	DaBotTwo	30	30480	hyrule.are	fighting	67	0	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds a gibdo.	-	-
+1797905981	cmd	DaBotTwo	30	30480	hyrule.are	fighting	38	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797905983	cmd	DaBotTwo	30	30480	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797905984	cmd	DaBotTwo	30	30480	hyrule.are	fighting	39	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797905984	cmd	DaBotTwo	30	30480	hyrule.are	fighting	39	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797905985	laid	-	0	0	-	1554	component	66	a strand of hair	7760	ultima.are	scatter
+1797905987	cmd	DaBotTwo	30	30480	hyrule.are	fighting	20	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797905989	cmd	DaBotTwo	30	30480	hyrule.are	fighting	20	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
