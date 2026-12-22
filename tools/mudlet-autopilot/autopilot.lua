@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.2"
+AP.VERSION = "2026-12-22.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1027,10 +1027,23 @@ function AP:gmcp(name, data)
       local hidden_list, gear_list, gem_list = {}, {}, {}
       local food_count, recall_scrolls = 0, 0
       local vendor_junk = {}
+      local inv_weapons = {}
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
           local is_keep = false
+          if type(it.type) == "string" and it.type:lower() == "weapon" then
+            local is_ranged = string.find(low, "boomerang", 1, true)
+                or string.find(low, "short bow", 1, true)
+                or string.find(low, "silver arrow", 1, true)
+            if not is_ranged then
+              inv_weapons[#inv_weapons + 1] = {
+                name = it.name,
+                target = item_target(it.name),
+                level = tonumber(it.level) or 0,
+              }
+            end
+          end
           if string.find(low, "endless snack", 1, true) then snack = true; is_keep = true end
           if string.find(low, "endless water", 1, true) then jug = true; is_keep = true end
           if string.find(low, "vault key", 1, true) then vkey = true; is_keep = true end
@@ -1146,15 +1159,18 @@ function AP:gmcp(name, data)
       self.poison_potion_word = poison_pot
       self.infra_potion_word = infra_pot
       self.light_item = light_item
+      self.inv_weapons = inv_weapons
     end
     if type(data.equipment) == "table" then
       local bow = false
       local has_light = false
+      local wielded_name = nil
       local hidden_eq, sockets_list = {}, {}
       for _, it in ipairs(data.equipment) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
           if tonumber(it.slot) == 0 then has_light = true end
+          if tonumber(it.slot) == 16 then wielded_name = it.name end
           if string.find(low, "%f[%a]bow%f[%A]")
               or string.find(low, "shortbow", 1, true)
               or string.find(low, "longbow", 1, true)
@@ -1181,6 +1197,7 @@ function AP:gmcp(name, data)
       end
       self.wielding_bow = bow
       self.has_light = has_light
+      self.wielded_weapon_name = wielded_name
       self.hidden_eq = hidden_eq
       local eq_set = {}
       for _, n in ipairs(hidden_eq) do eq_set[n] = true end
@@ -1726,12 +1743,35 @@ function AP:line(text)
       self:send("wear all")
     elseif has(text, "is DEAD!!") then
       self.hy_d_kills = (self.hy_d_kills or 0) + 1
+      self.weapon_immune_hits = 0
+      self.fight_immune_weapons = {}
       if self.hy_restore_weapon then
         self.hy_restore_weapon = false
         self:send("remove bow")
         self:send("remove arrow")
         self:send("wear upgrade")
         self:send("wear all")
+      end
+    end
+  end
+  if has(text, "is DEAD!!") or has(text, "You flee from combat!") then
+    self.weapon_immune_hits = 0
+    self.fight_immune_weapons = {}
+  end
+  if self.running and has(text, "is unaffected by your ") then
+    local atk = string.match(text:lower(), "is unaffected by your ([^!%.]+)")
+    local non_weapon = atk and (
+        atk:find("spell", 1, true) or atk:find("kick", 1, true) or atk:find("bash", 1, true)
+        or atk:find("sweep", 1, true) or atk:find("dirt", 1, true) or atk:find("fists", 1, true)
+        or atk:find("nerve", 1, true) or atk:find("breath", 1, true) or atk:find("blast", 1, true)
+        or atk:find("bolt", 1, true) or atk:find("strike", 1, true) or atk:find("pinch", 1, true)
+    )
+    if atk and not non_weapon then
+      self.weapon_immune_hits = (self.weapon_immune_hits or 0) + 1
+      if self.weapon_immune_hits >= 2 and self:now() >= (self.weapon_swap_cd_at or 0) then
+        self.weapon_swap_cd_at = self:now() + 4
+        self.weapon_immune_hits = 0
+        self:swap_immune_weapon()
       end
     end
   end
@@ -4474,9 +4514,33 @@ local HYRULE_MONK_SLOTS = {
   "wrist", "wrist", "finger", "finger", "neck", "neck",
 }
 local HYRULE_STD_SLOTS = {
-  "weapon", "shield", "head", "body", "legs", "feet", "hands", "arms",
+  "weapon", "weapon", "shield", "head", "body", "legs", "feet", "hands", "arms",
   "about", "waist", "wrist", "wrist", "finger", "finger", "neck", "neck",
 }
+
+-- Swap to a different carried weapon whenever any mob is immune to our current weapon's damage type.
+function AP:swap_immune_weapon()
+  self.fight_immune_weapons = self.fight_immune_weapons or {}
+  if self.wielded_weapon_name then
+    self.fight_immune_weapons[self.wielded_weapon_name:lower()] = true
+  end
+  local lv = self.level or 99
+  for _, w in ipairs(self.inv_weapons or {}) do
+    if w.level <= lv and not self.fight_immune_weapons[w.name:lower()] then
+      self.last_said = nil
+      self:say("foe is unaffected by current weapon; swapping to " .. w.name .. ".")
+      self:send("wield " .. w.target)
+      return true
+    end
+  end
+  if self.wielded_weapon_name then
+    self.last_said = nil
+    self:say("foe is unaffected by current weapon and no backup weapon carried; removing weapon.")
+    self:send("remove weapon")
+    return true
+  end
+  return false
+end
 
 -- Exact multi-word Hyrule item names to purge ONLY when starting combo 2..6 (never blind-purged,
 -- since do_purge falls back to get_char_world if an item isn't carried!).

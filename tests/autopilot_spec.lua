@@ -2286,6 +2286,19 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   eq(#b.ap.hy_results, 1, "records L1 balance result")
   eq(b.ap.hy_results[1].outcome, "CLEAR", "marks L1 as CLEAR")
 
+  -- Weapon immunity detection: swaps to a carried backup weapon against ANY mob unaffected by current weapon.
+  b.ap:gmcp("Char.Items", {
+    equipment = { { slot = 16, name = "a Flaming broadsword" } },
+    inventory = {
+      { name = "a Stout iron mace", type = "weapon", level = 6 },
+      { name = "a short bow", type = "weapon", level = 6 },
+    },
+  })
+  b.take()
+  b.ap:line("Aquamentus is unaffected by your flame!")
+  b.ap:line("Aquamentus is unaffected by your flame!")
+  yes(has(b.take(), "wield 'stout iron mace'"), "swaps to carried backup weapon when foe is unaffected")
+
   -- Boss mechanics: Manhandla (bombs), Digdogger (Recorder), Gohma (short bow), Ganon (Silver Arrow + next combo).
   b.ap:command("hyrule warrior/cleric 3")
   b.ap.hy_kit_stage = nil
