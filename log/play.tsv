@@ -51046,3 +51046,46 @@
 1797980704	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
 1797980704	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
 1797980705	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1797980706	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1797980707	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	kill	keese	Your slash scratches a keese. // A keese parries your attack. // Your slash maims a keese!	-	-
+1797980709	cmd	DaBotTwo	24	30460	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797980712	cmd	DaBotTwo	24	30460	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a keese.	-	-
+1797980712	coin	DaBotTwo	24	30460	hyrule.are	+700	loot	autoloot	corpse of a keese	13132396384
+1797980712	coin	DaBotTwo	24	30460	hyrule.are	+263	loot	autoloot	corpse of a keese	13132396647
+1797980712	coin	DaBotTwo	24	30460	hyrule.are	+140000	loot	autoloot	corpse of a keese	13132536647
+1797980712	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	13132536687
+1797980716	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797980716	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797980716	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797980717	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1797980717	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797980717	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797980718	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1797980719	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	kill	zol	Your slash misses a zol. // Your slash scratches a zol. // Your slash decimates a zol!	-	-
+1797980721	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a zol.	-	-
+1797980724	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a zol.	-	-
+1797980727	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797980730	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick hits a zol.	-	-
+1797980733	cmd	DaBotTwo	24	30461	hyrule.are	fighting	96	0	fight	kick		Your kick hits a zol.	-	-
+1797980733	coin	DaBotTwo	24	30461	hyrule.are	+4600	loot	autoloot	corpse of a zol	13132541287
+1797980733	coin	DaBotTwo	24	30461	hyrule.are	+115	loot	autoloot	corpse of a zol	13132541402
+1797980733	coin	DaBotTwo	24	30461	hyrule.are	+410000	loot	autoloot	corpse of a zol	13132951402
+1797980733	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	13132951446
+1797980737	cmd	DaBotTwo	24	30461	hyrule.are	standing	97	0	-	kill	zol	Your slash maims a zol! // Your slash decimates a zol! // Your slash devastates a zol!	-	-
+1797980739	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kill	zol	You do the best you can!	-	-
+1797980740	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick injures a zol.	-	-
+1797980742	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797980745	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick hits a zol.	-	-
+1797980748	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a zol.	-	-
+1797980748	coin	DaBotTwo	24	30461	hyrule.are	+4600	loot	autoloot	corpse of a zol	13132956046
+1797980748	coin	DaBotTwo	24	30461	hyrule.are	+115	loot	autoloot	corpse of a zol	13132956161
+1797980748	coin	DaBotTwo	24	30461	hyrule.are	+410000	loot	autoloot	corpse of a zol	13133366161
+1797980748	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	13133366205
+1797980752	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797980752	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797980752	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797980753	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1797980753	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1797980753	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797980754	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797980754	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
