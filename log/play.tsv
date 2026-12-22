@@ -51992,3 +51992,31 @@
 1797982199	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1797982199	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
 1797982202	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1797982205	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797982205	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level  5: detect magic          5 mana  magic missile        13 mana   // Level  7: armor                10 mana  chill touch          12 mana   //           refresh               9 mana  	-	+
+1797982205	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		armor               88%  blindness           88%  burning hands       88%   // water burst         88%  call lightning      88%  cancellation        88%   // charm person        88%  chill touch         88%  colour spray        88%  	-	+
+1797982206	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1797982206	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Bonecoil, a ring	-	+
+1797982206	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797982206	cmd	DaBotTwo	37	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797982207	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1797982207	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797982207	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797982207	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797982207	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	0	enter
+1797982207	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797982208	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1797982214	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1797982215	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797982216	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1797982217	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	Your crush mauls a red wizzrobe. // A red wizzrobe parries your attack. // A red wizzrobe parries your attack.	-	-
+1797982220	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe parries your attack.	-	-
+1797982226	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797982226	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	kick		Your kick injures a red wizzrobe.	-	-
+1797982229	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red wizzrobe.	-	-
+1797982232	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe dodges your attack.	-	-
+1797982238	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1797982240	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797982241	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red wizzrobe.	-	-
+1797982243	anomaly	DaBotTwo	37	30502	hyrule.are	experience jump	11454 experience in one tick, 2000 a level
+1797982244	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
