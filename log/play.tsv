@@ -58182,3 +58182,24 @@
 1797899745	cmd	Alaric	57	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
 1797899746	area	Alaric	57	15000	campus.are	school.are	campus.are	1	enter
 1797899746	cmd	Alaric	57	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1797899747	cmd	Alaric	57	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899747	cmd	Alaric	57	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899748	cmd	DaBotTwo	17	30449	hyrule.are	fighting	71	0	fight	time		It is 5 o'clock pm, Day of Freedom, 4th the Month of Nature. // TOC started up at Mon Dec 21 22:17:47 2026 // The system time is Tue Dec 22 00:35:48 2026	-	+
+1797899748	cmd	DaBotTwo	17	30449	hyrule.are	fighting	71	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899749	cmd	Alaric	57	15002	campus.are	standing	100	0	-	exits		Obvious exits: // North - Closed door // East  - Campus Crescent	-	+
+1797899750	cmd	Alaric	57	15026	campus.are	standing	100	0	-	south		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
+1797899751	cmd	Alaric	57	15026	campus.are	standing	100	0	-	exits		Obvious exits: // North - Campus Crescent // East  - Closed door	-	+
+1797899751	cmd	DaBotTwo	17	30449	hyrule.are	fighting	67	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899752	cmd	Alaric	57	15026	campus.are	standing	100	0	-	open		It's locked.	-	-
+1797899753	cmd	Alaric	57	15026	campus.are	standing	100	0	-	open		It's locked.	-	-
+1797899753	cmd	Alaric	57	15026	campus.are	standing	100	0	-	exits		Obvious exits: // North - Campus Crescent // East  - Closed door	-	+
+1797899754	cmd	Alaric	57	15002	campus.are	standing	100	0	-	north		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899754	cmd	DaBotTwo	17	30449	hyrule.are	fighting	62	0	fight	kick		Your kick misses Manhandla.	-	-
+1797899754	cmd	Alaric	57	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1797899757	cmd	DaBotTwo	17	30449	hyrule.are	fighting	57	0	fight	kick		Your kick grazes Manhandla.	-	-
+1797899758	got	Alaric	57	15003	campus.are	39820	a Superior cudgel of the Oak	weapon	11	112288	get	the floor
+1797899758	cmd	Alaric	57	15003	campus.are	standing	100	0	-	get	all	You get a Superior cudgel of the Oak. // Not an upgrade: -64% damage per round over an empty slot.	-	-
+1797899760	cmd	DaBotTwo	17	30449	hyrule.are	fighting	50	0	fight	kick		Your kick misses Manhandla.	-	-
+1797899763	cmd	Alaric	57	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1797899763	cmd	DaBotTwo	17	30449	hyrule.are	fighting	42	0	fight	kick		Your kick scratches Manhandla.	-	-
+1797899765	cmd	Alaric	57	15004	campus.are	standing	100	0	-	exits		Obvious exits: // North - University Avenue // East  - Campus Crescent	-	+
