@@ -44560,3 +44560,38 @@
 1797953395	cmd	DaBotTwo	50	30560	hyrule.are	fighting	95	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797953396	cmd	DaBotTwo	50	30560	hyrule.are	fighting	95	0	fight	headsman		A gibdo is not weak enough yet for the headsman's blow.	-	-
 1797953399	cmd	DaBotTwo	50	30560	hyrule.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a gibdo!	-	-
+1797953404	cmd	DaBotTwo	50	30560	hyrule.are	fighting	86	0	fight	kick		Your kick hits a gibdo.	-	-
+1797953407	cmd	DaBotTwo	50	30560	hyrule.are	fighting	88	0	fight	kick		Your kick hits a gibdo.	-	-
+1797953410	cmd	DaBotTwo	50	30560	hyrule.are	fighting	89	0	fight	headsman		A gibdo is not weak enough yet for the headsman's blow.	-	-
+1797953411	cmd	DaBotTwo	50	30560	hyrule.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your slash wounds a gibdo.	-	-
+1797953417	cmd	DaBotTwo	50	30560	hyrule.are	fighting	91	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797953418	cmd	DaBotTwo	50	30560	hyrule.are	fighting	91	0	fight	kick		Your kick scratches a gibdo.	-	-
+1797953421	cmd	DaBotTwo	50	30560	hyrule.are	fighting	91	0	fight	headsman		You raise your weapon high over a gibdo... // Your headsman's blow injures a gibdo.	-	-
+1797953427	coin	DaBotTwo	50	30560	hyrule.are	+200000	loot	autoloot	corpse of a gibdo	12205578072
+1797953427	coin	DaBotTwo	50	30560	hyrule.are	+5000000	loot	autoloot	corpse of a gibdo	12210578072
+1797953427	coin	DaBotTwo	50	30560	hyrule.are	+35200	loot	autoloot	corpse of a gibdo	12210613272
+1797953427	coin	DaBotTwo	50	30560	hyrule.are	+1	loot	autoloot	corpse of a gibdo	12210613273
+1797953427	coin	DaBotTwo	50	30560	hyrule.are	+980000	loot	autoloot	corpse of a gibdo	12211593273
+1797953427	coin	DaBotTwo	50	30560	hyrule.are	+100	loot	sweep	corpse of a gibdo	12211593373
+1797953427	cmd	DaBotTwo	50	30560	hyrule.are	fighting	94	2	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a gibdo! // A gibdo is DEAD!!	-	+
+1797953434	cmd	DaBotTwo	50	30560	hyrule.are	standing	94	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797953434	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	down		Level 8: Magic Book Cellar //   Beneath the crooked block, a ladder leads down into a narrow basement of // rough brick that smells of dust and old parchment. A single stone ledge	-	+
+1797953434	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	push	block	I see no block here.	-	-
+1797953434	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	down		Alas, you cannot go that way.	-	-
+1797953435	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	push	block	I see no block here.	-	-
+1797953435	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	down		Alas, you cannot go that way.	-	-
+1797953435	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	push	block	I see no block here.	-	-
+1797953435	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	down		Alas, you cannot go that way.	-	-
+1797953436	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	push	block	I see no block here.	-	-
+1797953436	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	down		Alas, you cannot go that way.	-	-
+1797953436	got	DaBotTwo	50	30585	hyrule.are	30415	the Magic Book	armor	48	0	get	the floor
+1797953436	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	get	magic	You get the Magic Book.	-	-
+1797953436	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1797953437	cmd	DaBotTwo	50	30585	hyrule.are	standing	94	0	-	wear	all		-	-
+1797953437	cmd	DaBotTwo	50	30560	hyrule.are	standing	94	0	-	up		Level 8: Spiced Linen Crypt //   Shreds of yellowed linen cling to the corners of this cold crypt, and the // air carries a dry, spiced smell of old embalming. Stone blocks stand in a	-	+
+1797953437	cmd	DaBotTwo	50	30560	hyrule.are	standing	94	0	-	up		Alas, you cannot go that way.	-	-
+1797953438	cmd	DaBotTwo	50	30561	hyrule.are	standing	97	0	-	east		Level 8: Western Antechamber //   A plain chamber of pale grey brick, its floor swept bare save for a few // drifts of ash carried in from the entry stair. A stone lion lies across the	-	+
+1797953439	cmd	DaBotTwo	50	30562	hyrule.are	standing	97	0	-	east		Level 8: Lion's Gate //   Fine grey ash sifts down the stair from the burned bush overhead, settling // on the first flagstones of a stern stone vestibule. Carved lion heads glare	-	+
+1797953440	cmd	DaBotTwo	50	30564	hyrule.are	standing	97	0	-	north		Level 8: Narrow Passage Hall //   A tall, narrow hall of grey stone runs north from the entry, its walls // lined with shallow alcoves where stone lions once crouched. Only their	-	+
+1797953442	cmd	DaBotTwo	50	30567	hyrule.are	standing	97	0	-	north		Level 8: Slime-Slick Crossing //   Glistening trails of green slime crisscross the flagstones of this four-way // chamber, and the floor gives a faint squelch underfoot where large blobs	-	+
+1797953443	cmd	DaBotTwo	50	30567	hyrule.are	standing	97	0	-	kill	darknut	A blue darknut parries your attack. // A blue darknut dodges your attack.	-	-
