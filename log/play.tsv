@@ -39223,3 +39223,33 @@
 1798028930	cmd	DaBotTwo	44	30552	hyrule.are	standing	4	0	-	sleep		You go to sleep.	-	-
 1798029359	cmd	DaBotTwo	44	30552	hyrule.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
 1798029360	cmd	DaBotTwo	44	30552	hyrule.are	standing	95	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798029365	cmd	DaBotTwo	44	30552	hyrule.are	standing	95	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798029368	cmd	DaBotTwo	44	30552	hyrule.are	standing	95	0	-	kill	digdogger	Your blows bounce off a digdogger's great rolling bulk: it is far too big to hurt. Something must make it smaller -- a tune, the old men say. // Your stab misses a digdogger. // A digdogger parries your attack.	-	-
+1798029371	cmd	DaBotTwo	44	30552	hyrule.are	fighting	95	0	fight	kill	digdogger	You do the best you can!	-	-
+1798029371	cmd	DaBotTwo	44	30552	hyrule.are	fighting	95	0	fight	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798029374	cmd	DaBotTwo	44	30552	hyrule.are	fighting	90	0	fight	jab		A digdogger answers to Hyrule; no jab will silence it.	-	-
+1798029374	cmd	DaBotTwo	44	30552	hyrule.are	fighting	90	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798029377	cmd	DaBotTwo	44	30552	hyrule.are	fighting	91	0	fight	circle		A digdogger is watching you; circle a foe busy with someone else.	-	-
+1798029381	cmd	DaBotTwo	44	30552	hyrule.are	fighting	91	0	fight	dirt		A digdogger is blinded by the dirt in its eyes! // Your kicked dirt scratches a digdogger.	-	-
+1798029386	cmd	DaBotTwo	44	30552	hyrule.are	fighting	92	0	fight	kick		Your kick mauls a digdogger.	-	-
+1798029389	cmd	DaBotTwo	44	30552	hyrule.are	fighting	93	0	fight	jab		A digdogger answers to Hyrule; no jab will silence it.	-	-
+1798029390	cmd	DaBotTwo	44	30552	hyrule.are	fighting	93	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798029394	cmd	DaBotTwo	44	30552	hyrule.are	fighting	94	0	fight	circle		A digdogger is watching you; circle a foe busy with someone else.	-	-
+1798029397	cmd	DaBotTwo	44	30552	hyrule.are	fighting	91	0	fight	dirt		It's already been blinded.	-	-
+1798029400	coin	DaBotTwo	44	30552	hyrule.are	+13200	loot	autoloot	corpse of a digdogger	13684514088
+1798029400	coin	DaBotTwo	44	30552	hyrule.are	+454	loot	autoloot	corpse of a digdogger	13684514542
+1798029400	coin	DaBotTwo	44	30552	hyrule.are	+770000	loot	autoloot	corpse of a digdogger	13685284542
+1798029400	coin	DaBotTwo	44	30552	hyrule.are	+92	loot	(violence)	corpse of a digdogger	13685284634
+1798029401	cmd	DaBotTwo	44	30557	hyrule.are	standing	91	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Smoke-Stained Den //   The ceiling of this low den is blackened with old smoke, and great scaly	-	+
+1798029402	cmd	DaBotTwo	44	30557	hyrule.are	standing	91	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798029402	cmd	DaBotTwo	44	30558	hyrule.are	standing	91	0	-	east		Level 7: Grasping Wall Chamber //   Long gouges run down the walls of this chamber as if great hands had // dragged themselves out of the stone and back again, hauling whatever they	-	+
+1798029403	cmd	DaBotTwo	44	30545	hyrule.are	standing	91	0	-	up		Level 7: Stairwell of the Demon //   A narrow stone stair drops away through the floor in one corner of this // chamber, descending into a long, dripping passage that runs far beneath the	-	+
+1798029404	cmd	DaBotTwo	44	30545	hyrule.are	standing	91	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798029405	cmd	DaBotTwo	44	30546	hyrule.are	standing	91	0	-	east		Level 7: Hall of the Horned Ledge //   A long hall of scorched brick ends at a raised ledge where something huge // and horned has worn the stone smooth. The walls are pocked with blackened	-	+
+1798029406	cmd	DaBotTwo	44	30546	hyrule.are	standing	91	0	-	kill	aquamentus	Ancient Aquamentus dodges your attack. // Your stab wounds ancient Aquamentus. // Your stab injures ancient Aquamentus.	-	-
+1798029406	skill	DaBotTwo	44	30546	hyrule.are	dagger	92	93	success	(violence)
+1798029408	cmd	DaBotTwo	44	30546	hyrule.are	fighting	89	0	fight	jab		Ancient Aquamentus answers to Hyrule; no jab will silence it.	-	-
+1798029414	cmd	DaBotTwo	44	30546	hyrule.are	fighting	84	0	fight	hamstring		Ancient Aquamentus stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798029415	cmd	DaBotTwo	44	30546	hyrule.are	fighting	84	0	fight	circle		Ancient Aquamentus is watching you; circle a foe busy with someone else.	-	-
+1798029417	cmd	DaBotTwo	44	30546	hyrule.are	fighting	82	0	fight	dirt		Ancient Aquamentus is blinded by the dirt in its eyes! // Your kicked dirt scratches ancient Aquamentus.	-	-
+1798029423	cmd	DaBotTwo	44	30546	hyrule.are	fighting	79	0	fight	kick		Your kick mauls ancient Aquamentus.	-	-
