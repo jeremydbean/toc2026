@@ -32935,3 +32935,22 @@
 1798007097	cmd	DaBotTwo	30	30482	hyrule.are	fighting	90	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798007100	cmd	DaBotTwo	30	30482	hyrule.are	fighting	87	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
 1798007103	cmd	DaBotTwo	30	30482	hyrule.are	fighting	88	0	fight	trip		Your trip misses a zol.	-	-
+1798007107	cmd	DaBotTwo	30	30482	hyrule.are	fighting	91	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798007109	coin	DaBotTwo	30	30482	hyrule.are	+11400	loot	autoloot	corpse of a zol	13446403860
+1798007109	coin	DaBotTwo	30	30482	hyrule.are	+51	loot	autoloot	corpse of a zol	13446403911
+1798007109	coin	DaBotTwo	30	30482	hyrule.are	+320000	loot	autoloot	corpse of a zol	13446723911
+1798007109	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	(violence)	corpse of a zol	13446723969
+1798007112	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798007113	got	DaBotTwo	30	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798007113	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	get	all	You get a small key.	-	-
+1798007113	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	get	key	I see no key here.	-	-
+1798007113	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	get	key	I see no key here.	-	-
+1798007113	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	wear	all		-	-
+1798007114	cmd	DaBotTwo	30	30483	hyrule.are	standing	91	0	-	east		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1798007114	cmd	DaBotTwo	30	30484	hyrule.are	standing	91	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1798007115	cmd	DaBotTwo	30	30486	hyrule.are	standing	91	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798007116	cmd	DaBotTwo	30	30486	hyrule.are	standing	91	0	-	kill	gibdo	Your slash *** DEVASTATES *** a gibdo! // Your slash DISEMBOWELS a gibdo! // A gibdo dodges your attack.	-	-
+1798007118	cmd	DaBotTwo	30	30486	hyrule.are	fighting	93	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798007120	laid	-	0	0	-	1193	component	78	a vial of demons blood	13471	hell.are	scatter
+1798007121	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798007124	cmd	DaBotTwo	30	30486	hyrule.are	fighting	95	0	fight	trip		Your trip misses a gibdo.	-	-
