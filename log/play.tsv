@@ -40295,3 +40295,16 @@
 1798036983	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
 1798036983	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
 1798036983	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798036984	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	cast	'cause light' goriya	You lost your concentration. // A red goriya's pound misses you.	-	-
+1798036986	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798036989	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798036992	skill	DaBotTwo	6	30410	hyrule.are	cause light	77	78	success	cast
+1798036992	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell hits a red goriya. // You have become better at cause light!	-	-
+1798036995	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798036999	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798037002	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798037005	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a red goriya.	-	-
+1798037019	coin	DaBotTwo	6	30410	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	13682307297
+1798037019	coin	DaBotTwo	6	30410	hyrule.are	+6	loot	autoloot	corpse of a red goriya	13682307303
+1798037019	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13682307311
+1798037020	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	sleep		You go to sleep.	-	-
