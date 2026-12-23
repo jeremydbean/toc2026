@@ -57893,3 +57893,20 @@
 1797998511	moved	-	0	0	-	982	component	83	a vial of thessalhydra venom	86412	0	20167	prison.are	13512	hell.are
 1797998511	moved	-	0	0	-	981	herb	36	a belladonna plant	86412	0	5240	oldthalo.are	24501	abyss.are
 1797998516	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797998517	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1797998517	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1797998517	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1797998518	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	kill	aquamentus	Aquamentus is unaffected by your stab! // Aquamentus dodges your attack.	-	-
+1797998521	cmd	DaBotTwo	6	30413	hyrule.are	fighting	98	0	fight	trip		Your trip misses Aquamentus.	-	-
+1797998524	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1797998524	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	remove	weapon	You do not have that item.	-	-
+1797998525	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	dirt		Your kicked dirt misses Aquamentus.	-	-
+1797998526	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [ 6 Human   T/T   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1797998527	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797998527	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797998530	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	trip		Your trip misses Aquamentus.	-	-
+1797998531	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2404/2825 mv=117/1083 align=977 exp=252749 coin=1181097274 bank=34972824393 qp=4760 prac=29 train=76 stash=93/350 remorts=3
+1797998531	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   335 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797998533	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25042	The Heart of Tifarah	59	coven.are	17
+1797998533	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'Bandits have made off with The Heart of Tifarah!'	-	+
+1797998537	cmd	DaBotTwo	6	30413	hyrule.are	fighting	76	0	fight	trip		You trip Aquamentus and Aquamentus goes down! // Your trip scratches Aquamentus.	-	-
