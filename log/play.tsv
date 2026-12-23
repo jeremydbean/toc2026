@@ -56390,3 +56390,45 @@
 1797993372	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30413	You create the Recorder.	-	-
 1797993372	got	DaBotTwo	43	2	limbo_xmas.are	30405	the sixth Triforce shard	treasure	33	6000000	load	-
 1797993372	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30405	You create the sixth Triforce shard.	-	-
+1797993372	got	DaBotTwo	43	2	limbo_xmas.are	30245	a small wand	wand	38	25000000	load	-
+1797993372	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30245	You create a small wand.	-	-
+1797993373	got	DaBotTwo	43	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1797993373	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30695	You create four bombs.	-	-
+1797993373	got	DaBotTwo	43	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1797993373	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1797993373	got	DaBotTwo	43	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1797993373	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1797993373	got	DaBotTwo	43	2	limbo_xmas.are	30548	enemy bait	food	8	1000000	load	-
+1797993373	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30548	You create enemy bait.	-	-
+1797993374	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // Not gonna happen. Find a smaller weapon.	-	-
+1797993374	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797993374	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1797993377	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1797993380	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797993380	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797993381	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         91%  sanctuary           95%   // ventriloquate       91%  axe                 91%  dagger              91%   // flail               91%  mace                91%  polearm             91%  	-	+
+1797993381	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1797993381	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Graveloop of the Wastes	-	+
+1797993381	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797993382	cmd	DaBotTwo	43	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797993382	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	25	goto
+1797993382	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797993382	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797993382	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797993383	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797993383	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797993383	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797993384	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1797993391	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1797993391	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1797993392	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1797993394	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1797993394	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1797993395	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1797993396	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	A rope parries your attack. // A rope dodges your attack. // Your slash decimates a rope!	-	-
+1797993399	cmd	DaBotTwo	43	30526	hyrule.are	fighting	95	0	fight	headsman		A rope is not weak enough yet for the headsman's blow.	-	-
+1797993401	cmd	DaBotTwo	43	30526	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // A rope parries your attack.	-	-
+1797993407	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797993408	cmd	DaBotTwo	43	30526	hyrule.are	fighting	92	0	fight	dirt		A rope is blinded by the dirt in its eyes! // Your kicked dirt scratches a rope.	-	-
+1797993414	cmd	DaBotTwo	43	30526	hyrule.are	fighting	94	0	fight	headsman		A rope is not weak enough yet for the headsman's blow.	-	-
+1797993414	cmd	DaBotTwo	43	30526	hyrule.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // A rope parries your attack.	-	-
