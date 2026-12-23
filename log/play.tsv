@@ -40099,3 +40099,18 @@
 1798034761	cmd	DaBotTwo	6	30405	hyrule.are	standing	97	0	-	sleep		You go to sleep.	-	-
 1798034954	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=2 secs=900
 1798035101	cmd	DaBotTwo	6	30405	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798035103	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1798035107	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798035107	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798035108	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	wear	all		-	-
+1798035108	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	east		Level 1: Keese-Fouled Gallery //   The vaulted ceiling of this gallery vanishes into darkness, and the stale // air is thick with the musk of roosting bats. Droppings crust the floor	-	+
+1798035108	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798035108	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1798035109	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798035109	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798035110	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	cast	'cause light' wallmaster	Your spell grazes a wallmaster.	-	-
+1798035113	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a wallmaster.	-	-
+1798035116	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a wallmaster.	-	-
+1798035119	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798035122	cmd	DaBotTwo	6	30411	hyrule.are	fighting	97	0	fight	cast	'cause light'	Your spell hits a wallmaster.	-	-
+1798035125	cmd	DaBotTwo	6	30411	hyrule.are	fighting	97	0	fight	cast	'cause light'	Your spell scratches a wallmaster.	-	-
