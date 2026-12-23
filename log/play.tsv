@@ -39735,3 +39735,44 @@
 1798032631	cmd	DaBotTwo	6	30411	hyrule.are	fighting	13	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798032632	cmd	DaBotTwo	6	30411	hyrule.are	standing	13	0	-	sleep		You go to sleep.	-	-
 1798033021	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798033023	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798033027	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1798033027	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1798033027	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1798033028	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1798033028	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1798033028	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1798033028	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1798033029	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1798033029	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1798033029	got	DaBotTwo	6	30411	hyrule.are	30227	a small key	key	1	0	load	-
+1798033029	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1798033029	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798033030	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798033030	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798033030	got	DaBotTwo	6	30413	hyrule.are	30227	a small key	key	1	0	load	-
+1798033030	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1798033030	got	DaBotTwo	6	30413	hyrule.are	30227	a small key	key	1	0	load	-
+1798033030	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1798033031	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	unlock	north	You can't do that, you're fighting!	-	-
+1798033031	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	open	north	I see no door north here.	-	-
+1798033031	refused	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798033031	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	unlock	north	You can't do that, you're fighting!	-	-
+1798033032	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	open	north	I see no door north here.	-	-
+1798033032	refused	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798033032	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798033035	cmd	DaBotTwo	6	30413	hyrule.are	fighting	87	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798033038	cmd	DaBotTwo	6	30413	hyrule.are	fighting	83	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798033040	cmd	DaBotTwo	6	30413	hyrule.are	fighting	79	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798033043	cmd	DaBotTwo	6	30413	hyrule.are	fighting	63	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798033047	cmd	DaBotTwo	6	30413	hyrule.are	fighting	53	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798033054	cmd	DaBotTwo	6	30413	hyrule.are	fighting	39	0	fight	cast	'cure light'	You feel better!	-	-
+1798033057	cmd	DaBotTwo	6	30413	hyrule.are	fighting	46	0	fight	cast	'cure light'	You feel better!	-	-
+1798033060	cmd	DaBotTwo	6	30413	hyrule.are	fighting	45	0	fight	cast	'cure light'	You feel better!	-	-
+1798033063	cmd	DaBotTwo	6	30413	hyrule.are	fighting	55	0	fight	cast	'cure light'	You feel better!	-	-
+1798033065	cmd	DaBotTwo	6	30413	hyrule.are	fighting	53	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798033068	cmd	DaBotTwo	6	30413	hyrule.are	fighting	43	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798033071	cmd	DaBotTwo	6	30413	hyrule.are	fighting	34	0	fight	cast	'cure light'	You feel better!	-	-
+1798033074	cmd	DaBotTwo	6	30413	hyrule.are	fighting	39	0	fight	cast	'cure light'	You feel better!	-	-
+1798033076	cmd	DaBotTwo	6	30413	hyrule.are	fighting	39	0	fight	cast	'cure light'	You feel better!	-	-
+1798033079	cmd	DaBotTwo	6	30413	hyrule.are	fighting	43	0	fight	cast	'cure light'	You feel better!	-	-
