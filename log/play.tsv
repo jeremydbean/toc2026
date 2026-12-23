@@ -30044,3 +30044,26 @@
 1798001421	cmd	DaBotTwo	17	30438	hyrule.are	standing	49	0	-	sleep		You go to sleep.	-	-
 1798001463	moved	-	0	0	-	1156	component	81	a vial of squid ink	86415	0	15120	campus.are	5326	mirror.are
 1798001463	moved	-	0	0	-	1155	herb	48	an alfalfa sprout	86415	0	9608	newthalo.are	18145	icekeep.are
+1798001647	cmd	DaBotTwo	17	30438	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798001648	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	kill	darknut	Your slash hits a red darknut. // A red darknut parries your attack. // Your slash wounds a red darknut.	-	-
+1798001651	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	trip		You trip a red darknut and a red darknut goes down! // Your trip scratches a red darknut.	-	-
+1798001657	cmd	DaBotTwo	17	30438	hyrule.are	fighting	96	0	fight	dirt		A red darknut is blinded by the dirt in its eyes! // Your kicked dirt scratches a red darknut.	-	-
+1798001662	cmd	DaBotTwo	17	30438	hyrule.are	fighting	90	0	fight	trip		You trip a red darknut and a red darknut goes down! // Your trip scratches a red darknut.	-	-
+1798001668	cmd	DaBotTwo	17	30438	hyrule.are	fighting	90	0	fight	trip		You trip a red darknut and a red darknut goes down! // Your trip scratches a red darknut.	-	-
+1798001674	cmd	DaBotTwo	17	30438	hyrule.are	fighting	90	0	fight	dirt		He's already been blinded.	-	-
+1798001674	cmd	DaBotTwo	17	30438	hyrule.are	fighting	90	0	fight	trip		You trip a red darknut and a red darknut goes down! // Your trip scratches a red darknut.	-	-
+1798001680	cmd	DaBotTwo	17	30438	hyrule.are	fighting	90	0	fight	trip		Your trip misses a red darknut.	-	-
+1798001684	cmd	DaBotTwo	17	30438	hyrule.are	fighting	91	0	fight	dirt		He's already been blinded.	-	-
+1798001687	cmd	DaBotTwo	17	30438	hyrule.are	fighting	91	0	fight	trip		You trip a red darknut and a red darknut goes down! // Your trip scratches a red darknut.	-	-
+1798001694	cmd	DaBotTwo	17	30438	hyrule.are	fighting	83	0	fight	trip		Your trip misses a red darknut.	-	-
+1798001700	cmd	DaBotTwo	17	30438	hyrule.are	fighting	78	0	fight	dirt		He's already been blinded.	-	-
+1798001702	coin	DaBotTwo	17	30438	hyrule.are	+600	loot	autoloot	corpse of a red darknut	13392799763
+1798001702	coin	DaBotTwo	17	30438	hyrule.are	+96	loot	autoloot	corpse of a red darknut	13392799859
+1798001702	coin	DaBotTwo	17	30438	hyrule.are	+80000	loot	autoloot	corpse of a red darknut	13392879859
+1798001702	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	(violence)	corpse of a red darknut	13392879897
+1798001703	cmd	DaBotTwo	17	30438	hyrule.are	standing	78	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798001703	cmd	DaBotTwo	17	30454	hyrule.are	standing	78	0	-	down		Level 3: Pitch-Scented Cellar //   Cramped and cool, this brick basement is laid out in narrow ledges over // dark gaps, and it smells of wet timber and pitch. Water drips somewhere	-	+
+1798001704	got	DaBotTwo	17	30454	hyrule.are	30411	the dungeon raft	boat	16	61250000	get	the floor
+1798001704	cmd	DaBotTwo	17	30454	hyrule.are	standing	78	0	-	get	raft	You get the dungeon raft.	-	-
+1798001705	cmd	DaBotTwo	17	30454	hyrule.are	standing	78	0	-	get	key	I see no key here.	-	-
+1798001705	cmd	DaBotTwo	17	30454	hyrule.are	standing	78	0	-	wear	all		-	-
