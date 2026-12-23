@@ -40804,3 +40804,46 @@
 1798038814	cmd	DaBotTwo	6	30402	hyrule.are	standing	88	0	-	wear	all		-	-
 1798038814	rare-passed	Alaric	57	2402	dresden_xmas.are	hermie	98	2301	0	left
 1798038814	cmd	Alaric	57	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798038814	cmd	Alaric	57	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798038815	cmd	Alaric	57	2485	dresden_xmas.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798038815	cmd	Alaric	57	2486	dresden_xmas.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798038815	cmd	DaBotTwo	6	30401	hyrule.are	standing	88	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798038815	cmd	Alaric	57	2487	dresden_xmas.are	standing	100	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798038815	cmd	Alaric	57	2509	dresden_xmas.are	standing	100	0	-	east		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1798038816	cmd	Alaric	57	2508	dresden_xmas.are	standing	100	0	-	north		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1798038816	spotted	Alaric	57	2507	dresden_xmas.are	1365	component	64	a manticore's spine	28285	1	scatter	arrive
+1798038816	cmd	Alaric	57	2507	dresden_xmas.are	standing	100	0	-	east		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1798038816	cmd	DaBotTwo	6	30401	hyrule.are	standing	88	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798038816	passed	Alaric	57	2505	dresden_xmas.are	1365	component	64	a manticore's spine	28285	0	1	scatter	2507	left
+1798038816	cmd	Alaric	57	2505	dresden_xmas.are	standing	100	0	-	north		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1798038816	cmd	DaBotTwo	6	30401	hyrule.are	standing	88	0	-	open	north	Ok.	-	-
+1798038816	cmd	Alaric	57	2506	dresden_xmas.are	standing	100	0	-	north		Dead End. //   As you proceed this way down the alley you suddenly come to a dead end! // Scanning your surroundings you see the buildings on all the sides rise at	-	+
+1798038816	cmd	DaBotTwo	6	30403	hyrule.are	standing	88	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798038817	cmd	Alaric	57	2506	dresden_xmas.are	standing	100	0	-	open	down	Ok.	-	-
+1798038817	area	Alaric	57	7030	sewer.are	dresden_xmas.are	sewer.are	28	down
+1798038817	cmd	Alaric	57	7030	sewer.are	standing	100	0	-	down		The Quadruple Junction Under the Garbage //   You are standing in something that reminds you of an entry to an ant hive. // There are enormous concrete pipes leading north, south, east and west. 	-	+
+1798038817	cmd	DaBotTwo	6	30405	hyrule.are	standing	88	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798038818	cmd	DaBotTwo	6	30405	hyrule.are	standing	88	0	-	kill	stalfos	Your pound misses a stalfos. // Your pound misses a stalfos.	-	-
+1798038822	cmd	Alaric	57	7036	sewer.are	standing	100	0	-	east		The pit //   You stand in a section of a pipe that leads to a dead end. In the floor // there's a pit leading down. There are bars set in the side of the pit wall	-	+
+1798038823	spotted	Alaric	57	7122	sewer.are	1034	component	67	a beholder's eye	32826	1	scatter	arrive
+1798038823	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	down		Under the pit //   You stand in a completely dark cavern leading west. The wall looks weird here. // [Exits: west]	-	+
+1798038826	picked	Alaric	57	7122	sewer.are	1034	component	67	a beholder's eye	32829	3	1	scatter	get
+1798038826	got	Alaric	57	7122	sewer.are	67	a beholder's eye	spell component	0	0	get	the floor
+1798038826	cmd	Alaric	57	7122	sewer.are	standing	100	0	-	get	all	You get a beholder's eye.	-	-
+1798038826	cmd	Alaric	57	7112	sewer.are	standing	100	0	-	west		An odd intersection //   You stand in a rather odd intersection of pipes. The pipes actually don't // resemble pipes anymore. They look more like a real stone tunnel, or a	-	+
+1798038828	cmd	Alaric	57	7112	sewer.are	standing	100	0	-	scan		the maggot                         -to the East. // the slithering snake               -to the West. // the great sewer rat                -to the West.	-	+
+1798038829	cmd	Alaric	57	7112	sewer.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798038830	cmd	Alaric	57	7104	sewer.are	standing	100	0	-	west		A junction in the sewer pipes //   You stand in the middle of what looks like a triple junction of pipes // going east, west and north.	-	+
+1798038832	cmd	Alaric	57	7104	sewer.are	standing	100	0	-	scan		the horrifying Mudmonster          -to the North. // the horrifying Mudmonster          -to the North. // the maggot                         -to the East.	-	+
+1798038834	cmd	Alaric	57	7103	sewer.are	standing	100	0	-	north		A muddy bend in the sewer system //   You are standing in what looks like a bend in the pipe system of the // sewer. The 'floor' is covered completely by mud! This includes covering	-	+
+1798038835	coin	Alaric	57	7103	sewer.are	+200	loot	autogold	corpse of the horrifying Mudmonster	36303005583
+1798038835	coin	Alaric	57	7103	sewer.are	+3	loot	autogold	corpse of the horrifying Mudmonster	36303005586
+1798038835	coin	Alaric	57	7103	sewer.are	+10000	loot	autogold	corpse of the horrifying Mudmonster	36303015586
+1798038835	cmd	Alaric	57	7103	sewer.are	standing	100	8	-	kill	mud	Your punch <<< ERADICATES >>> the horrifying Mudmonster! [-174] // Your punch === OBLITERATES === the horrifying Mudmonster! [-135] // The horrifying Mudmonster is DEAD!!	-	+
+1798038836	laid	-	0	0	-	2323	component	88	a vial of green slime	9515	newthalo.are	scatter
+1798038840	area	Alaric	57	2497	dresden_xmas.are	sewer.are	dresden_xmas.are	23	recall
+1798038840	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798038840	coin	Alaric	57	2497	dresden_xmas.are	+77064570	quests	aquest	-	36380080156
+1798038840	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4792->4792 offered=29 daily=4->4 coin=+77064570 kill=15412914 streak=0 level=57 target=-1
+1798038840	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	28	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Splendid - you've returned victorious!' // Questor Thews says 'Here's your 77p 6g 45s 70c - well earned!'	success:-	+
+1798038841	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ga no	You safely collect 29 quest points.	-	-
