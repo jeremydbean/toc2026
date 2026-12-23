@@ -55380,3 +55380,27 @@
 1797989514	cmd	DaBotTwo	30	30489	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797989517	cmd	DaBotTwo	30	30490	hyrule.are	fighting	4	0	fight	flee		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
 1797989518	cmd	DaBotTwo	30	30490	hyrule.are	standing	4	0	-	sleep		You go to sleep.	-	-
+1797989964	cmd	DaBotTwo	30	30490	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797989965	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1797989965	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1797989966	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1797989966	skill	DaBotTwo	30	30489	hyrule.are	mace	86	87	success	kill
+1797989966	skill	DaBotTwo	30	30489	hyrule.are	enhanced damage	86	87	success	kill
+1797989966	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	kill	digdogger	You have become better at mace! // Your pound *** DEMOLISHES *** Digdogger! // Digdogger dodges your attack.	-	+
+1797989969	cmd	DaBotTwo	30	30489	hyrule.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // Your pound maims Digdogger!	-	-
+1797989975	cmd	DaBotTwo	30	30489	hyrule.are	fighting	79	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797989975	cmd	DaBotTwo	30	30489	hyrule.are	fighting	72	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1797989984	cmd	DaBotTwo	30	30489	hyrule.are	fighting	45	0	fight	dirt		Digdogger is blinded by the dirt in its eyes! // Your kicked dirt scratches Digdogger.	-	-
+1797989984	level	DaBotTwo	31	30489	hyrule.are	30	31	W	2	62322	1002	(violence)
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30673	a pair of sand-lizard boots	armor	33	54450000	autoloot	corpse of Digdogger
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30729	a lizard-crest helm	armor	33	54450000	autoloot	corpse of Digdogger
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30728	an urchin-spine ring	armor	33	54450000	autoloot	corpse of Digdogger
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1797989984	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1797989984	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	13273155042
+1797989984	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	13273161042
+1797989984	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	13273161138
+1797989984	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	13273461138
+1797989984	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	13273461210
