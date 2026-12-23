@@ -34234,3 +34234,22 @@
 1798013327	laid	-	0	0	-	1454	component	81	a vial of squid ink	4430	dresden_xmas.are	scatter
 1798013331	cmd	DaBotTwo	37	30501	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798013332	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798013333	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	A red wizzrobe dodges your attack. // Your slash DISMEMBERS a red wizzrobe!	-	-
+1798013336	cmd	DaBotTwo	37	30502	hyrule.are	fighting	83	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798013338	cmd	DaBotTwo	37	30502	hyrule.are	fighting	83	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798013341	cmd	DaBotTwo	37	30502	hyrule.are	fighting	67	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798013344	cmd	DaBotTwo	37	30502	hyrule.are	fighting	67	0	fight	trip		Your trip misses a red wizzrobe.	-	-
+1798013348	cmd	DaBotTwo	37	30502	hyrule.are	fighting	67	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
+1798013354	cmd	DaBotTwo	37	30502	hyrule.are	fighting	35	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798013354	cmd	DaBotTwo	37	30502	hyrule.are	fighting	35	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798013354	census	-	0	0	-	herbs=147/150 components=79/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=29 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798013354	cmd	DaBotTwo	37	30502	hyrule.are	fighting	35	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798013356	cmd	DaBotTwo	37	30502	hyrule.are	fighting	35	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798013359	cmd	DaBotTwo	37	30502	hyrule.are	fighting	26	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798013362	cmd	DaBotTwo	37	30502	hyrule.are	fighting	20	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798013362	cmd	DaBotTwo	37	30502	hyrule.are	fighting	20	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798013363	cmd	DaBotTwo	37	30502	hyrule.are	fighting	20	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe. // A red wizzrobe's Flaming Aura scratches you.	-	+
+1798013369	cmd	DaBotTwo	37	30501	hyrule.are	fighting	17	0	fight	flee		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798013369	cmd	DaBotTwo	37	30501	hyrule.are	standing	17	0	-	flee		You aren't fighting anyone.	-	-
+1798013370	cmd	DaBotTwo	37	30501	hyrule.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798013401	laid	-	0	0	-	1455	component	58	some pixie dust	9333	galaxy.are	scatter
