@@ -38543,3 +38543,19 @@
 1798027294	cmd	DaBotTwo	39	30508	hyrule.are	fighting	93	0	fight	kick		Your kick wounds a vire.	-	-
 1798027298	cmd	DaBotTwo	39	30508	hyrule.are	fighting	94	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798027301	cmd	DaBotTwo	39	30508	hyrule.are	fighting	94	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798027304	cmd	DaBotTwo	39	30508	hyrule.are	fighting	95	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798027307	cmd	DaBotTwo	39	30508	hyrule.are	fighting	95	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1798027309	skill	DaBotTwo	39	30508	hyrule.are	enhanced damage	89	90	success	(violence)
+1798027309	got	DaBotTwo	39	30508	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a vire
+1798027309	coin	DaBotTwo	39	30508	hyrule.are	+18300	loot	autoloot	corpse of a vire	13625608730
+1798027309	coin	DaBotTwo	39	30508	hyrule.are	+437	loot	autoloot	corpse of a vire	13625609167
+1798027309	coin	DaBotTwo	39	30508	hyrule.are	+850000	loot	autoloot	corpse of a vire	13626459167
+1798027309	coin	DaBotTwo	39	30508	hyrule.are	+74	loot	(violence)	corpse of a vire	13626459241
+1798027315	cmd	DaBotTwo	39	30509	hyrule.are	standing	95	0	-	east		The shutter opens now that the chamber is clear. // Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its	-	+
+1798027315	cmd	DaBotTwo	39	30509	hyrule.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1798027315	cmd	DaBotTwo	39	30509	hyrule.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1798027315	cmd	DaBotTwo	39	30520	hyrule.are	standing	95	0	-	down		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1798027316	cmd	DaBotTwo	39	30514	hyrule.are	standing	95	0	-	south		Level 6: Eastern Bend //   This chamber at the eastern edge of the labyrinth smells of storm and // singed fur. Sparks wink and vanish in the corners, and talon marks score	-	+
+1798027317	cmd	DaBotTwo	39	30514	hyrule.are	standing	95	0	-	kill	vire	A vire parries your attack. // Your slash DISMEMBERS a vire! // A vire parries your attack.	-	+
+1798027320	cmd	DaBotTwo	39	30514	hyrule.are	fighting	95	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798027323	cmd	DaBotTwo	39	30514	hyrule.are	fighting	95	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
