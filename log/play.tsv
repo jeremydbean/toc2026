@@ -56641,3 +56641,40 @@
 1797994705	cmd	DaBotTwo	43	30548	hyrule.are	standing	9	0	-	sleep		You go to sleep.	-	-
 1797994741	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=5 secs=900
 1797995224	cmd	DaBotTwo	43	30548	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797995226	cmd	DaBotTwo	43	30548	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797995226	cmd	DaBotTwo	43	30548	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797995226	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	east		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1797995227	cmd	DaBotTwo	43	30549	hyrule.are	fighting	89	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797995230	cmd	DaBotTwo	43	30549	hyrule.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1797995236	cmd	DaBotTwo	43	30549	hyrule.are	fighting	91	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797995237	cmd	DaBotTwo	43	30549	hyrule.are	fighting	91	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1797995240	got	DaBotTwo	43	30549	hyrule.are	30695	four bombs	treasure	1	0	headsman	-
+1797995240	coin	DaBotTwo	43	30549	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	13391970903
+1797995240	coin	DaBotTwo	43	30549	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	13391971112
+1797995240	coin	DaBotTwo	43	30549	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	13392101112
+1797995240	coin	DaBotTwo	43	30549	hyrule.are	+88	loot	headsman	corpse of a blue goriya	13392101200
+1797995240	cmd	DaBotTwo	43	30549	hyrule.are	fighting	88	2	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow <<< ERADICATES >>> a blue goriya! // A blue goriya is DEAD!!	-	+
+1797995244	cmd	DaBotTwo	43	30554	hyrule.are	standing	88	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a	-	+
+1797995244	cmd	DaBotTwo	43	30554	hyrule.are	standing	88	0	-	north		Alas, you cannot go that way.	-	-
+1797995245	cmd	DaBotTwo	43	30554	hyrule.are	standing	88	0	-	north		Alas, you cannot go that way.	-	-
+1797995245	cmd	DaBotTwo	43	30554	hyrule.are	standing	88	0	-	kill	goriya	Your slash ^^^ DESTROYS ^^^ a blue goriya! // A blue goriya parries your attack.	-	-
+1797995248	cmd	DaBotTwo	43	30554	hyrule.are	fighting	90	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** a blue goriya!	-	-
+1797995253	cmd	DaBotTwo	43	30554	hyrule.are	fighting	92	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797995254	cmd	DaBotTwo	43	30554	hyrule.are	fighting	92	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797995256	cmd	DaBotTwo	43	30554	hyrule.are	fighting	93	0	fight	dirt		Your kicked dirt misses a blue goriya.	-	-
+1797995262	cmd	DaBotTwo	43	30554	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // A blue goriya dodges your attack.	-	-
+1797995267	cmd	DaBotTwo	43	30554	hyrule.are	fighting	72	0	fight	kick		Your kick misses a blue goriya.	-	-
+1797995270	cmd	DaBotTwo	43	30554	hyrule.are	fighting	74	0	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow MASSACRES a blue goriya!	-	-
+1797995276	skill	DaBotTwo	43	30554	hyrule.are	dodge	91	92	success	(violence)
+1797995276	got	DaBotTwo	43	30554	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797995276	got	DaBotTwo	43	30554	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a blue goriya
+1797995276	coin	DaBotTwo	43	30554	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	13392117700
+1797995276	coin	DaBotTwo	43	30554	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	13392117909
+1797995276	coin	DaBotTwo	43	30554	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	13392247909
+1797995276	coin	DaBotTwo	43	30554	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	13392247997
+1797995276	cmd	DaBotTwo	43	30554	hyrule.are	standing	76	0	-	hamstring		Hamstring whom?	-	-
+1797995276	cmd	DaBotTwo	43	30554	hyrule.are	standing	76	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797995276	cmd	DaBotTwo	43	30554	hyrule.are	standing	76	0	-	dirt		But you aren't in combat!	-	-
+1797995277	cmd	DaBotTwo	43	30554	hyrule.are	standing	79	0	-	kill	goriya	A red goriya parries your attack. // A red goriya dodges your attack. // Your slash grazes a red goriya.	-	-
+1797995280	cmd	DaBotTwo	43	30554	hyrule.are	fighting	79	0	fight	headsman		A red goriya is not weak enough yet for the headsman's blow.	-	-
+1797995282	skill	DaBotTwo	43	30554	hyrule.are	parry	91	92	success	(violence)
