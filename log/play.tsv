@@ -32546,3 +32546,16 @@
 1798006458	coin	DaBotTwo	30	30486	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13397000711
 1798006459	cmd	DaBotTwo	30	30486	hyrule.are	standing	40	0	-	hamstring		Hamstring whom?	-	-
 1798006459	cmd	DaBotTwo	30	30486	hyrule.are	standing	40	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798006459	cmd	DaBotTwo	30	30486	hyrule.are	standing	40	0	-	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798006459	got	DaBotTwo	30	30486	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798006459	got	DaBotTwo	30	30486	hyrule.are	16	the guts of a gibdo	food	0	0	get	the floor
+1798006459	cmd	DaBotTwo	30	30486	hyrule.are	standing	46	0	-	get	all	You get a small key. // You get the guts of a gibdo.	-	-
+1798006460	cmd	DaBotTwo	30	30486	hyrule.are	standing	46	0	-	sleep		You go to sleep.	-	-
+1798006464	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798006465	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798006465	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798006465	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	wear	all		-	-
+1798006466	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798006467	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798006469	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	kill	gibdo	Your stab *** DEVASTATES *** a gibdo! // Your stab ^^^ DESTROYS ^^^ a gibdo! // A gibdo dodges your attack.	-	+
+1798006471	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
