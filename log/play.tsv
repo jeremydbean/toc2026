@@ -44387,3 +44387,19 @@
 1798065719	got	DaBotTwo	6	30402	hyrule.are	15	the leg of a stalfos	food	0	0	get	the floor
 1798065719	cmd	DaBotTwo	6	30402	hyrule.are	standing	95	0	-	get	all	You get a small key. // You get the leg of a stalfos.	-	-
 1798065719	cmd	DaBotTwo	6	30402	hyrule.are	standing	95	0	-	sleep		You go to sleep.	-	-
+1798066183	cmd	DaBotTwo	6	30402	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798066184	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798066184	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798066184	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	wear	all		-	-
+1798066185	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798066186	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798066186	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798066186	cmd	DaBotTwo	6	30403	hyrule.are	standing	100	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798066187	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798066188	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	cast	'chill touch' stalfos	Your chilling touch grazes a stalfos.	-	-
+1798066191	cmd	DaBotTwo	6	30405	hyrule.are	fighting	92	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798066193	cmd	DaBotTwo	6	30405	hyrule.are	fighting	92	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066196	cmd	DaBotTwo	6	30405	hyrule.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch scratches a stalfos.	-	-
+1798066199	cmd	DaBotTwo	6	30405	hyrule.are	fighting	92	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066202	cmd	DaBotTwo	6	30405	hyrule.are	fighting	92	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798066205	cmd	DaBotTwo	6	30405	hyrule.are	fighting	92	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch injures a stalfos.	-	-
