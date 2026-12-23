@@ -37423,3 +37423,23 @@
 1798022277	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798022280	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	circle		A blue darknut is watching you; circle a foe busy with someone else.	-	-
 1798022283	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	dirt		He's already been blinded.	-	-
+1798022286	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1798022288	coin	DaBotTwo	30	30497	hyrule.are	+50000	loot	autoloot	corpse of a blue darknut	13566263017
+1798022288	coin	DaBotTwo	30	30497	hyrule.are	+4400	loot	autoloot	corpse of a blue darknut	13566267417
+1798022288	coin	DaBotTwo	30	30497	hyrule.are	+191	loot	autoloot	corpse of a blue darknut	13566267608
+1798022288	coin	DaBotTwo	30	30497	hyrule.are	+970000	loot	autoloot	corpse of a blue darknut	13567237608
+1798022288	coin	DaBotTwo	30	30497	hyrule.are	+66	loot	(violence)	corpse of a blue darknut	13567237674
+1798022290	cmd	DaBotTwo	30	30497	hyrule.are	standing	61	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798022290	cmd	DaBotTwo	30	30499	hyrule.are	standing	61	0	-	down		Level 5: Whistling Brick Cellar //   Dry air whistles faintly through this narrow brick basement, a thin note // like wind across a reed, from somewhere beneath the scraped block above.	-	+
+1798022290	got	DaBotTwo	30	30499	hyrule.are	30413	the Recorder	armor	30	145800000	get	the floor
+1798022290	cmd	DaBotTwo	30	30499	hyrule.are	standing	61	0	-	get	recorder	You get the Recorder.	-	-
+1798022291	cmd	DaBotTwo	30	30499	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798022291	cmd	DaBotTwo	30	30499	hyrule.are	standing	61	0	-	wear	all		-	-
+1798022292	cmd	DaBotTwo	30	30497	hyrule.are	standing	61	0	-	up		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798022293	cmd	DaBotTwo	30	30497	hyrule.are	standing	61	0	-	unlock	east	It's not closed.	-	-
+1798022293	cmd	DaBotTwo	30	30497	hyrule.are	standing	61	0	-	open	east	It's already open.	-	-
+1798022294	cmd	DaBotTwo	30	30498	hyrule.are	standing	61	0	-	east		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1798022294	cmd	DaBotTwo	30	30478	hyrule.are	standing	61	0	-	up		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1798022295	cmd	DaBotTwo	30	30479	hyrule.are	standing	61	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
+1798022297	cmd	DaBotTwo	30	30479	hyrule.are	standing	61	0	-	kill	gibdo	A gibdo parries your attack. // Your stab wounds a gibdo. // A gibdo dodges your attack.	-	-
+1798022297	skill	DaBotTwo	30	30479	hyrule.are	enhanced damage	85	86	success	(violence)
