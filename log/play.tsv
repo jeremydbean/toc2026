@@ -37964,3 +37964,138 @@
 1798024351	area	DaBotTwo	37	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1130	death
 1798024355	cmd	DaBotTwo	37	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
 1798024356	cmd	DaBotTwo	37	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798024358	area	DaBotTwo	37	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1798024358	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798024360	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798024360	level	DaBotTwo	38	2	limbo_xmas.are	37	38	T	2	75140	1155	advance
+1798024360	level	DaBotTwo	39	2	limbo_xmas.are	38	39	T	2	75140	0	advance
+1798024360	level	DaBotTwo	40	2	limbo_xmas.are	39	40	T	2	75140	0	advance
+1798024360	level	DaBotTwo	41	2	limbo_xmas.are	40	41	T	2	75140	0	advance
+1798024360	level	DaBotTwo	42	2	limbo_xmas.are	41	42	T	2	75140	0	advance
+1798024360	level	DaBotTwo	43	2	limbo_xmas.are	42	43	T	2	75140	0	advance
+1798024360	level	DaBotTwo	44	2	limbo_xmas.are	43	44	T	2	75140	0	advance
+1798024360	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	75140	0	advance
+1798024360	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	75140	0	advance
+1798024360	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	75140	0	advance
+1798024360	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	75140	0	advance
+1798024360	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	75140	0	advance
+1798024360	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	75140	0	advance
+1798024360	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	75140	0	advance
+1798024360	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	75140	0	advance
+1798024360	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	75140	0	advance
+1798024360	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	75140	0	advance
+1798024360	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	75140	0	advance
+1798024360	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	75140	0	advance
+1798024360	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	75140	0	advance
+1798024360	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	75140	0	advance
+1798024360	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	75140	0	advance
+1798024360	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	75140	0	advance
+1798024360	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	75140	0	advance
+1798024360	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	75140	0	advance
+1798024360	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	75140	0	advance
+1798024360	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	75140	0	advance
+1798024360	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	75140	0	advance
+1798024360	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	75140	0	advance
+1798024360	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	75140	0	advance
+1798024360	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	75140	0	advance
+1798024360	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	75140	0	advance
+1798024360	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	75140	0	advance
+1798024360	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	50	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/529 hp, 25/1027 m, 8/396 end 3/112 prac.	-	+
+1798024361	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	remove	all		-	-
+1798024361	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	drop	all	You are not carrying anything.	-	-
+1798024361	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	purge		Room purged.	-	-
+1798024361	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	drop	all	You are not carrying anything.	-	-
+1798024362	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	purge		Room purged.	-	-
+1798024362	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	drop	all	You are not carrying anything.	-	-
+1798024362	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	purge		Room purged.	-	-
+1798024362	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798024363	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	29	-	set	char DaBotTwo guild warrior	Your Guild is now warrior.	-	-
+1798024363	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	30	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1798024363	got	DaBotTwo	70	2	limbo_xmas.are	39820	Rimereaver, a dirk	weapon	37	2265288	dungeon	-
+1798024363	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare weapon thief	You make Rimereaver, a dirk (rare, level 37, for a thief, 1 socket).	-	-
+1798024363	got	DaBotTwo	70	2	limbo_xmas.are	39820	Rimefang, a longsword	weapon	37	2265288	dungeon	-
+1798024363	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare weapon thief	You make Rimefang, a longsword (rare, level 37, for a thief, 0 sockets).	-	-
+1798024364	got	DaBotTwo	70	2	limbo_xmas.are	39829	Stormwall, a shield	armor	37	2265288	dungeon	-
+1798024364	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare shield thief	You make Stormwall, a shield (rare, level 37, for a thief, 1 socket).	-	-
+1798024364	got	DaBotTwo	70	2	limbo_xmas.are	39824	Gloombrow, a hood	armor	37	2265288	dungeon	-
+1798024364	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare head thief	You make Gloombrow, a hood (rare, level 37, for a thief, 0 sockets).	-	-
+1798024364	got	DaBotTwo	70	2	limbo_xmas.are	39823	Gloomshroud, a jerkin	armor	37	2265288	dungeon	-
+1798024364	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare body thief	You make Gloomshroud, a jerkin (rare, level 37, for a thief, 0 sockets).	-	-
+1798024364	got	DaBotTwo	70	2	limbo_xmas.are	39825	Wrathguard leggings	armor	37	2265288	dungeon	-
+1798024364	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare legs thief	You make Wrathguard leggings (rare, level 37, for a thief, 0 sockets).	-	-
+1798024365	got	DaBotTwo	70	2	limbo_xmas.are	39826	Raventread sabatons	armor	37	2265288	dungeon	-
+1798024365	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare feet thief	You make Raventread sabatons (rare, level 37, for a thief, 0 sockets).	-	-
+1798024365	got	DaBotTwo	70	2	limbo_xmas.are	39827	Wrathgrip gloves	armor	37	2265288	dungeon	-
+1798024365	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare hands thief	You make Wrathgrip gloves (rare, level 37, for a thief, 1 socket).	-	-
+1798024365	got	DaBotTwo	70	2	limbo_xmas.are	39828	Emberbrace vambraces	armor	37	2265288	dungeon	-
+1798024365	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare arms thief	You make Emberbrace vambraces (rare, level 37, for a thief, 1 socket).	-	-
+1798024365	got	DaBotTwo	70	2	limbo_xmas.are	39830	Ironmantle, a cloak	armor	37	2265288	dungeon	-
+1798024365	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare about thief	You make Ironmantle, a cloak (rare, level 37, for a thief, 1 socket).	-	-
+1798024366	got	DaBotTwo	70	2	limbo_xmas.are	39831	Rimecinch, a girdle	armor	37	2265288	dungeon	-
+1798024366	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare waist thief	You make Rimecinch, a girdle (rare, level 37, for a thief, 0 sockets).	-	-
+1798024366	got	DaBotTwo	70	2	limbo_xmas.are	39832	Duskband, a bracer	armor	37	2265288	dungeon	-
+1798024366	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare wrist thief	You make Duskband, a bracer (rare, level 37, for a thief, 0 sockets).	-	-
+1798024366	got	DaBotTwo	70	2	limbo_xmas.are	39832	Hollowband, a cuff	armor	37	2265288	dungeon	-
+1798024366	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare wrist thief	You make Hollowband, a cuff (rare, level 37, for a thief, 0 sockets).	-	-
+1798024366	got	DaBotTwo	70	2	limbo_xmas.are	39833	Wrathcoil, a signet	armor	37	2265288	dungeon	-
+1798024366	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare finger thief	You make Wrathcoil, a signet (rare, level 37, for a thief, 0 sockets).	-	-
+1798024367	got	DaBotTwo	70	2	limbo_xmas.are	39833	Wrathloop, a band	armor	37	2265288	dungeon	-
+1798024367	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare finger thief	You make Wrathloop, a band (rare, level 37, for a thief, 0 sockets).	-	-
+1798024367	got	DaBotTwo	70	2	limbo_xmas.are	39834	Ravencharm, a torc	armor	37	2265288	dungeon	-
+1798024367	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare neck thief	You make Ravencharm, a torc (rare, level 37, for a thief, 0 sockets).	-	-
+1798024367	got	DaBotTwo	70	2	limbo_xmas.are	39834	Hollowcharm, an amulet	armor	37	2265288	dungeon	-
+1798024367	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	0	-	dungeon	loot 37 rare neck thief	You make Hollowcharm, an amulet (rare, level 37, for a thief, 0 sockets).	-	-
+1798024367	level	DaBotTwo	2	2	limbo_xmas.are	1	2	T	2	2000	7	advance
+1798024367	level	DaBotTwo	3	2	limbo_xmas.are	2	3	T	2	2000	0	advance
+1798024367	level	DaBotTwo	4	2	limbo_xmas.are	3	4	T	2	2000	0	advance
+1798024367	level	DaBotTwo	5	2	limbo_xmas.are	4	5	T	2	2000	0	advance
+1798024367	level	DaBotTwo	6	2	limbo_xmas.are	5	6	T	2	2000	0	advance
+1798024367	level	DaBotTwo	7	2	limbo_xmas.are	6	7	T	2	2000	0	advance
+1798024367	level	DaBotTwo	8	2	limbo_xmas.are	7	8	T	2	2000	0	advance
+1798024367	level	DaBotTwo	9	2	limbo_xmas.are	8	9	T	2	2000	0	advance
+1798024367	level	DaBotTwo	10	2	limbo_xmas.are	9	10	T	2	2000	0	advance
+1798024367	level	DaBotTwo	11	2	limbo_xmas.are	10	11	T	2	2000	0	advance
+1798024367	level	DaBotTwo	12	2	limbo_xmas.are	11	12	T	2	2000	0	advance
+1798024367	level	DaBotTwo	13	2	limbo_xmas.are	12	13	T	2	2000	0	advance
+1798024367	level	DaBotTwo	14	2	limbo_xmas.are	13	14	T	2	2000	0	advance
+1798024367	level	DaBotTwo	15	2	limbo_xmas.are	14	15	T	2	2000	0	advance
+1798024367	level	DaBotTwo	16	2	limbo_xmas.are	15	16	T	2	2000	0	advance
+1798024367	level	DaBotTwo	17	2	limbo_xmas.are	16	17	T	2	2000	0	advance
+1798024367	level	DaBotTwo	18	2	limbo_xmas.are	17	18	T	2	2000	0	advance
+1798024367	level	DaBotTwo	19	2	limbo_xmas.are	18	19	T	2	2000	0	advance
+1798024367	level	DaBotTwo	20	2	limbo_xmas.are	19	20	T	2	2000	0	advance
+1798024367	level	DaBotTwo	21	2	limbo_xmas.are	20	21	T	2	2000	0	advance
+1798024367	level	DaBotTwo	22	2	limbo_xmas.are	21	22	T	2	2000	0	advance
+1798024367	level	DaBotTwo	23	2	limbo_xmas.are	22	23	T	2	2000	0	advance
+1798024367	level	DaBotTwo	24	2	limbo_xmas.are	23	24	T	2	2000	0	advance
+1798024367	level	DaBotTwo	25	2	limbo_xmas.are	24	25	T	2	2000	0	advance
+1798024367	level	DaBotTwo	26	2	limbo_xmas.are	25	26	T	2	2000	0	advance
+1798024367	level	DaBotTwo	27	2	limbo_xmas.are	26	27	T	2	2000	0	advance
+1798024367	level	DaBotTwo	28	2	limbo_xmas.are	27	28	T	2	2000	0	advance
+1798024367	level	DaBotTwo	29	2	limbo_xmas.are	28	29	T	2	2000	0	advance
+1798024367	level	DaBotTwo	30	2	limbo_xmas.are	29	30	T	2	2000	0	advance
+1798024367	level	DaBotTwo	31	2	limbo_xmas.are	30	31	T	2	2000	0	advance
+1798024367	level	DaBotTwo	32	2	limbo_xmas.are	31	32	T	2	2000	0	advance
+1798024367	level	DaBotTwo	33	2	limbo_xmas.are	32	33	T	2	2000	0	advance
+1798024367	level	DaBotTwo	34	2	limbo_xmas.are	33	34	T	2	2000	0	advance
+1798024367	level	DaBotTwo	35	2	limbo_xmas.are	34	35	T	2	2000	0	advance
+1798024367	level	DaBotTwo	36	2	limbo_xmas.are	35	36	T	2	2000	0	advance
+1798024367	level	DaBotTwo	37	2	limbo_xmas.are	36	37	T	2	2000	0	advance
+1798024367	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	53	49	-	advance	DaBotTwo 37	DaBotTwo is now level 37. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 25/125 m, 8/108 end 3/3 prac.	-	+
+1798024368	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	30	-	set	char DaBotTwo str 19	Strength range is 3 to 18	-	-
+1798024368	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	29	-	set	char DaBotTwo int 19	Intelligence range is 3 to 18.	-	-
+1798024368	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	29	-	set	char DaBotTwo wis 19	Wisdom range is 3 to 18.	-	-
+1798024368	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	29	-	set	char DaBotTwo dex 24	Dexterity ranges is 3 to 21.	-	-
+1798024369	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	29	-	set	char DaBotTwo con 24	Constitution range is 3 to 18.	-	-
+1798024369	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (47 cleared).	-	-
+1798024369	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	set	skill DaBotTwo class 88	DaBotTwo class skills set to 88 (45 skills).	-	-
+1798024369	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	set	skill DaBotTwo sanctuary 95	Your sanctuary skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798024370	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	set	skill DaBotTwo haste 95	Your haste skill is now 95.	-	-
+1798024370	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	34	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798024370	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	31	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798024370	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	33	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798024371	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	wear	all	You wear Hollowcharm, an amulet around your neck. // You wear Ravencharm, a torc around your neck. // You wear Wrathloop, a band on your left finger.	-	+
+1798024371	got	DaBotTwo	37	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798024371	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798024371	got	DaBotTwo	37	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798024371	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	8	0	-	load	obj 30232	You create a small boomerang.	-	-
