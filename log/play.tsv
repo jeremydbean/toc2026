@@ -55724,3 +55724,41 @@
 1797990241	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=14 mobs_fought=8 secs=900
 1797990616	cmd	DaBotTwo	37	30511	hyrule.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
 1797990617	cmd	DaBotTwo	37	30515	hyrule.are	standing	95	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and	-	+
+1797990618	cmd	DaBotTwo	37	30516	hyrule.are	standing	95	0	-	east		The shutter opens now that the chamber is clear. // Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and	-	+
+1797990619	cmd	DaBotTwo	37	30516	hyrule.are	standing	95	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797990619	cmd	DaBotTwo	37	30516	hyrule.are	standing	95	0	-	open	north	Ok.	-	-
+1797990620	cmd	DaBotTwo	37	30521	hyrule.are	standing	95	0	-	north		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1797990620	cmd	DaBotTwo	37	30521	hyrule.are	standing	95	0	-	kill	wizzrobe	A red wizzrobe parries your attack. // Your slash injures a red wizzrobe. // Your slash hits a red wizzrobe.	-	-
+1797990623	cmd	DaBotTwo	37	30521	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a red wizzrobe!	-	-
+1797990624	skill	DaBotTwo	37	30521	hyrule.are	polearm	89	90	success	(violence)
+1797990629	cmd	DaBotTwo	37	30521	hyrule.are	fighting	98	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797990629	cmd	DaBotTwo	37	30521	hyrule.are	fighting	98	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1797990632	cmd	DaBotTwo	37	30521	hyrule.are	fighting	97	0	fight	dirt		Your kicked dirt misses a red wizzrobe.	-	-
+1797990637	coin	DaBotTwo	37	30521	hyrule.are	+10100	loot	autoloot	corpse of a red wizzrobe	13320638471
+1797990637	coin	DaBotTwo	37	30521	hyrule.are	+276	loot	autoloot	corpse of a red wizzrobe	13320638747
+1797990637	coin	DaBotTwo	37	30521	hyrule.are	+830000	loot	autoloot	corpse of a red wizzrobe	13321468747
+1797990637	coin	DaBotTwo	37	30521	hyrule.are	+76	loot	sweep	corpse of a red wizzrobe	13321468823
+1797990637	cmd	DaBotTwo	37	30521	hyrule.are	fighting	95	1	fight	sweep		You sweep your weapon round at every foe! // Your slash ^^^ DESTROYS ^^^ a red wizzrobe! // A red wizzrobe is DEAD!!	-	+
+1797990644	cmd	DaBotTwo	37	30521	hyrule.are	standing	95	0	-	kill	wizzrobe	A blue wizzrobe parries your attack. // A blue wizzrobe parries your attack. // A blue wizzrobe dodges your attack.	-	-
+1797990645	skill	DaBotTwo	37	30521	hyrule.are	enhanced damage	88	89	success	(violence)
+1797990647	cmd	DaBotTwo	37	30521	hyrule.are	fighting	95	0	fight	kill	wizzrobe	You do the best you can!	-	-
+1797990647	cmd	DaBotTwo	37	30521	hyrule.are	fighting	95	0	fight	kill	wizzrobe	You do the best you can!	-	-
+1797990648	cmd	DaBotTwo	37	30521	hyrule.are	fighting	95	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797990649	cmd	DaBotTwo	37	30521	hyrule.are	fighting	96	0	fight	sweep		You sweep your weapon round at every foe! // A blue wizzrobe dodges your attack.	-	-
+1797990654	cmd	DaBotTwo	37	30521	hyrule.are	fighting	94	0	fight	dirt		A blue wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue wizzrobe.	-	-
+1797990660	got	DaBotTwo	37	30521	hyrule.are	30695	four bombs	treasure	1	0	kick	-
+1797990660	coin	DaBotTwo	37	30521	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	13321472523
+1797990660	coin	DaBotTwo	37	30521	hyrule.are	+7	loot	autoloot	corpse of a blue wizzrobe	13321472530
+1797990660	coin	DaBotTwo	37	30521	hyrule.are	+1140000	loot	autoloot	corpse of a blue wizzrobe	13322612530
+1797990660	coin	DaBotTwo	37	30521	hyrule.are	+78	loot	kick	corpse of a blue wizzrobe	13322612608
+1797990660	cmd	DaBotTwo	37	30521	hyrule.are	fighting	93	2	fight	kick		Your kick devastates a blue wizzrobe! // A blue wizzrobe is DEAD!! // You receive 284 experience points.	-	+
+1797990663	cmd	DaBotTwo	37	30521	hyrule.are	standing	93	0	-	kick		You aren't fighting anyone.	-	-
+1797990663	cmd	DaBotTwo	37	30521	hyrule.are	standing	93	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1797990664	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	down		Level 6: Magical Rod Cellar //   A ladder drops from beneath the loose block into a cramped basement of dark // brick. Brick ledges step across a floor that hums with a faint, prickling	-	+
+1797990664	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	push	block	I see no block here.	-	-
+1797990664	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	down		Alas, you cannot go that way.	-	-
+1797990664	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	push	block	I see no block here.	-	-
+1797990665	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	down		Alas, you cannot go that way.	-	-
+1797990665	got	DaBotTwo	37	30525	hyrule.are	30245	a small wand	wand	38	0	get	the floor
+1797990665	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	get	wand	You get a small wand.	-	-
+1797990665	cmd	DaBotTwo	37	30525	hyrule.are	standing	93	0	-	get	key	I see no key here.	-	-
