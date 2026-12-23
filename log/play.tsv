@@ -38891,3 +38891,36 @@
 1798027553	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1798027553	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798027554	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798027560	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798027561	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798027562	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798027563	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798027563	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798027564	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798027565	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	Your stab *** DEVASTATES *** a rope! // Your stab MUTILATES a rope! // Your stab MASSACRES a rope!	-	-
+1798027568	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	jab		A rope answers to Hyrule; no jab will silence it.	-	-
+1798027571	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798027574	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	circle		A rope is watching you; circle a foe busy with someone else.	-	-
+1798027577	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	dirt		A rope is blinded by the dirt in its eyes! // Your kicked dirt scratches a rope.	-	-
+1798027583	cmd	DaBotTwo	43	30526	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a rope.	-	-
+1798027586	cmd	DaBotTwo	43	30526	hyrule.are	fighting	98	0	fight	jab		A rope answers to Hyrule; no jab will silence it.	-	-
+1798027586	coin	DaBotTwo	43	30526	hyrule.are	+10100	loot	autoloot	corpse of a rope	13678034796
+1798027586	coin	DaBotTwo	43	30526	hyrule.are	+334	loot	autoloot	corpse of a rope	13678035130
+1798027586	coin	DaBotTwo	43	30526	hyrule.are	+520000	loot	autoloot	corpse of a rope	13678555130
+1798027586	coin	DaBotTwo	43	30526	hyrule.are	+84	loot	(violence)	corpse of a rope	13678555214
+1798027587	got	DaBotTwo	43	30526	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798027587	cmd	DaBotTwo	43	30526	hyrule.are	standing	99	0	-	get	key	You get a small key.	-	-
+1798027587	cmd	DaBotTwo	43	30526	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798027587	cmd	DaBotTwo	43	30526	hyrule.are	standing	99	0	-	wear	all		-	-
+1798027588	cmd	DaBotTwo	43	30529	hyrule.are	standing	99	0	-	north		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798027590	cmd	DaBotTwo	43	30530	hyrule.are	standing	99	0	-	east		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798027591	cmd	DaBotTwo	43	30531	hyrule.are	standing	99	0	-	east		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1798027592	cmd	DaBotTwo	43	30532	hyrule.are	standing	99	0	-	east		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
+1798027594	cmd	DaBotTwo	43	30533	hyrule.are	standing	99	0	-	east		Level 7: Urchin's Hollow //   Coarse sand has drifted across the floor of this chamber, and great round // depressions are pressed into it as though a vast spiked ball had rolled	-	+
+1798027595	cmd	DaBotTwo	43	30534	hyrule.are	standing	99	0	-	east		Level 7: Bone-Strewn Alcove //   The far eastern end of the dungeon gathers into a cramped alcove littered // with skulls, ribs and rusted sword hilts. Some of the bones look disturbed,	-	+
+1798027596	cmd	DaBotTwo	43	30534	hyrule.are	standing	99	0	-	kill	stalfos	Your stab DISEMBOWELS a stalfos! // Your stab DISEMBOWELS a stalfos! // A stalfos parries your attack.	-	-
+1798027598	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	hamstring		A stalfos stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798027601	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	jab		A stalfos answers to Hyrule; no jab will silence it.	-	-
+1798027604	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	circle		A stalfos is watching you; circle a foe busy with someone else.	-	-
+1798027607	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1798027613	cmd	DaBotTwo	43	30534	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a stalfos.	-	-
