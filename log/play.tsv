@@ -32871,3 +32871,31 @@
 1798007033	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
 1798007034	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
 1798007035	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798007037	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1798007039	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1798007039	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Bonefang, a stiletto. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798007039	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	13445044334
+1798007039	coin	DaBotTwo	30	30477	hyrule.are	+7000	loot	autoloot	corpse of a pols voice	13445051334
+1798007039	coin	DaBotTwo	30	30477	hyrule.are	+331	loot	autoloot	corpse of a pols voice	13445051665
+1798007039	coin	DaBotTwo	30	30477	hyrule.are	+210000	loot	autoloot	corpse of a pols voice	13445261665
+1798007039	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	13445261727
+1798007039	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1798007042	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1798007042	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798007043	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You wield Wrathbite, a longsword. // You are skilled with Wrathbite, a longsword.	-	-
+1798007043	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1798007043	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798007043	got	DaBotTwo	30	30477	hyrule.are	15	the leg of a pols voice	food	0	0	get	the floor
+1798007043	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the leg of a pols voice.	-	-
+1798007043	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798007044	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798007044	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1798007044	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798007044	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798007045	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1798007046	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	Your slash *** DEVASTATES *** a gibdo! // A gibdo dodges your attack. // A gibdo parries your attack.	-	-
+1798007049	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798007051	cmd	DaBotTwo	30	30480	hyrule.are	fighting	99	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798007054	census	-	0	0	-	herbs=42/150 components=27/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=12 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=40 mobs_fought=14 secs=900
+1798007054	cmd	DaBotTwo	30	30480	hyrule.are	fighting	99	0	fight	trip		You trip a gibdo and a gibdo goes down! // Your trip scratches a gibdo.	-	-
+1798007058	skill	DaBotTwo	30	30480	hyrule.are	sword	85	86	success	(violence)
