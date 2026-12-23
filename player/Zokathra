@@ -2,7 +2,7 @@
 Name Zokathra~
 Id   56237
 Serial 14490952
-LogO 1798057249
+LogO 1798057285
 Vers 4
 Prom ~
 Race dwarf~
@@ -15,7 +15,7 @@ PsiSpec ~
 PsiKnown astral walk,clairvoyance,confuse,ego whip,enervate,mind leech,mindbar,mindblast,nightmare,project,psionic armor,psychic shield,pyrotechnics,shift,telekinesis,torment,transfusion,psychic scream,dominate mind,psionic storm~
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
-WebNotice 1
+WebNotice 2
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
@@ -23,19 +23,19 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 69
-Plyd 198
+Plyd 234
 ListRemorts ~
 NumRemorts 0
 Note 0
 Scro 22
 Room 3700
-HMV  111 621 175 1188 307 508
+HMV  147 621 208 1188 376 508
 NewGold 0
 NewPlat 0
 NewCopp 0
 NewSilv 0
 BankCP 0
-IntTime 1797045753
+IntTime 1797996153
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -64,7 +64,7 @@ Achv level-35 1797045736
 Achv level-45 1797045736
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1798057249
+LastOut  1798057285
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797045724
@@ -76,9 +76,10 @@ SesPK    0
 SesDead  0
 SesQuest 0
 Exp  1062300
-Act  73980
+Act  90364
 AfBy 512
 Comm 24576
+Invi 69
 Mounted 0
 On_Quest 0
 Quest_Pause 0
@@ -175,6 +176,7 @@ Sk 100 'dispel good'
 Sk 100 'dispel magic'
 Sk 100 'divine protection'
 Sk 100 'dust devil'
+Sk 100 'earthquake'
 Sk 100 'earth travel'
 Sk 100 'embalm'
 Sk 100 'enchant armor'
@@ -193,6 +195,7 @@ Sk 100 'frost shield'
 Sk 100 'gate'
 Sk 100 'giant strength'
 Sk 100 'geyser'
+Sk 100 'harm'
 Sk 100 'haste'
 Sk 100 'haven'
 Sk 100 'heat metal'
@@ -206,6 +209,7 @@ Sk 100 'know alignment'
 Sk 100 'lightning bolt'
 Sk 100 'locate object'
 Sk 100 'magic missile'
+Sk 100 'major globe'
 Sk 100 'mana convert'
 Sk 100 'mass healing'
 Sk 100 'mass invis'
@@ -214,6 +218,7 @@ Sk 100 'maze'
 Sk 100 'meteor swarm'
 Sk 100 'moonbeam'
 Sk 100 'pass door'
+Sk 100 'plague'
 Sk 100 'poison'
 Sk 100 'portal'
 Sk 100 'power gloves'
@@ -246,6 +251,7 @@ Sk 100 'trap the soul'
 Sk 100 'vampiric touch'
 Sk 100 'vengence'
 Sk 100 'death ray'
+Sk 100 'vortex'
 Sk 100 'ventriloquate'
 Sk 100 'waterfall'
 Sk 100 'weaken'
