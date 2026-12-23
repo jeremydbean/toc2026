@@ -56710,3 +56710,14 @@
 1797995358	cmd	DaBotTwo	43	30555	hyrule.are	fighting	37	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // A warm feeling fills your body.	-	-
 1797995359	cmd	DaBotTwo	43	30555	hyrule.are	fighting	52	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
 1797995362	cmd	DaBotTwo	43	30555	hyrule.are	fighting	53	0	fight	kick		Your kick wounds a blue goriya.	-	-
+1797995366	cmd	DaBotTwo	43	30555	hyrule.are	fighting	54	0	fight	sweep		You sweep your weapon round at every foe! // A blue goriya dodges your attack.	-	-
+1797995371	cmd	DaBotTwo	43	30555	hyrule.are	fighting	54	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797995372	cmd	DaBotTwo	43	30555	hyrule.are	fighting	54	0	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow <<< ERADICATES >>> a blue goriya!	-	-
+1797995372	level	DaBotTwo	44	30555	hyrule.are	43	44	W	2	88025	2006	(violence)
+1797995372	coin	DaBotTwo	44	30555	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	13392278222
+1797995372	coin	DaBotTwo	44	30555	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	13392278431
+1797995372	coin	DaBotTwo	44	30555	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	13392408431
+1797995372	coin	DaBotTwo	44	30555	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	13392408519
+1797995378	cmd	DaBotTwo	44	30555	hyrule.are	standing	43	0	-	spells		Level  8: ventriloquate        15 mana   // Level 15: lure                 10 mana   // Level 16: infravision           5 mana  	-	+
+1797995378	cmd	DaBotTwo	44	30555	hyrule.are	standing	43	0	-	practice		haste               95%  infravision         91%  sanctuary           95%   // ventriloquate       91%  axe                 91%  dagger              91%   // flail               91%  mace                91%  polearm             91%  	-	+
+1797995378	cmd	DaBotTwo	44	30555	hyrule.are	standing	43	0	-	sleep		You go to sleep.	-	-
