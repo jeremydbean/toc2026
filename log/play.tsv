@@ -37171,3 +37171,38 @@
 1798021397	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
 1798021398	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
 1798021399	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798021400	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798021401	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1798021402	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798021404	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1798021405	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1798021406	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Ironreaver, a stiletto. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798021406	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	13562020800
+1798021406	coin	DaBotTwo	30	30477	hyrule.are	+7000	loot	autoloot	corpse of a pols voice	13562027800
+1798021406	coin	DaBotTwo	30	30477	hyrule.are	+331	loot	autoloot	corpse of a pols voice	13562028131
+1798021406	coin	DaBotTwo	30	30477	hyrule.are	+210000	loot	autoloot	corpse of a pols voice	13562238131
+1798021406	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	13562238193
+1798021406	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1798021409	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1798021409	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798021409	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You wield Ironreaver, a stiletto. // You are skilled with Ironreaver, a stiletto.	-	-
+1798021410	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1798021410	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798021410	got	DaBotTwo	30	30477	hyrule.are	13	the heart of a pols voice	food	0	0	get	the floor
+1798021410	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the heart of a pols voice.	-	-
+1798021410	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798021410	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798021411	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1798021411	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798021411	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798021411	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1798021413	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	Your stab injures a gibdo. // A gibdo dodges your attack. // Your stab scratches a gibdo.	-	-
+1798021415	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798021418	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798021421	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt scratches a gibdo.	-	-
+1798021426	cleared	-	0	0	-	1370	herb	52	an asparagus shoot	10712	0	scatter	mob 2435	(mobile_update)	0	-
+1798021427	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	kick		Your kick hits a gibdo.	-	-
+1798021430	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	kick		Your kick misses a gibdo.	-	-
+1798021432	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798021434	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798021437	cmd	DaBotTwo	30	30480	hyrule.are	fighting	98	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt grazes a gibdo.	-	-
