@@ -52514,3 +52514,27 @@
 1797983941	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=9 secs=900
 1797984035	cmd	DaBotTwo	37	30511	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797984036	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	south		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1797984037	cmd	DaBotTwo	37	30506	hyrule.are	standing	100	0	-	south		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
+1797984039	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	south		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1797984040	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797984040	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797984040	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	wear	all	You must be level 38 to use a small wand.	-	-
+1797984041	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	kill	keese	A keese parries your attack. // A keese dodges your attack. // Your slash wounds a keese.	-	+
+1797984044	cmd	DaBotTwo	37	30505	hyrule.are	fighting	100	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797984050	cmd	DaBotTwo	37	30505	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797984050	cmd	DaBotTwo	37	30505	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797984053	cmd	DaBotTwo	37	30505	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797984056	coin	DaBotTwo	37	30505	hyrule.are	+8300	loot	autoloot	corpse of a keese	13192186742
+1797984056	coin	DaBotTwo	37	30505	hyrule.are	+321	loot	autoloot	corpse of a keese	13192187063
+1797984056	coin	DaBotTwo	37	30505	hyrule.are	+490000	loot	autoloot	corpse of a keese	13192677063
+1797984056	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	sweep	corpse of a keese	13192677129
+1797984056	cmd	DaBotTwo	37	30505	hyrule.are	fighting	100	1	fight	sweep		You sweep your weapon round at every foe! // Your slash DISMEMBERS a keese! // A keese is DEAD!!	-	+
+1797984062	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797984062	got	DaBotTwo	37	30505	hyrule.are	16	the guts of a keese	food	0	0	get	the floor
+1797984062	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a keese.	-	-
+1797984062	cmd	DaBotTwo	37	30506	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1797984062	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1797984063	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1797984063	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1797984063	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1797984063	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // A blue wizzrobe dodges your attack. // A blue wizzrobe dodges your attack.	-	-
