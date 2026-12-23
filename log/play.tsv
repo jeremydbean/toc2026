@@ -40786,3 +40786,21 @@
 1798038694	cmd	DaBotTwo	6	30401	hyrule.are	standing	92	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
 1798038696	cmd	DaBotTwo	6	30402	hyrule.are	standing	92	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
 1798038697	cmd	DaBotTwo	6	30402	hyrule.are	standing	92	0	-	kill	stalfos	Your pound grazes a stalfos. // Your pound misses a stalfos.	-	-
+1798038789	area	Alaric	57	2497	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1798038794	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [ 6 Human   C/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1798038802	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798038803	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798038809	quest	Alaric	57	2497	dresden_xmas.are	ordinary	kill	7000	the horrifying Mudmonster	12	sewer.are	29
+1798038809	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	24	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Ah, a brave soul! Well met, Alaric.' // Questor Thews tells you 'The criminal known as the horrifying Mudmonster has escaped from prison!'	-	+
+1798038812	coin	DaBotTwo	6	30402	hyrule.are	+50000	loot	autoloot	corpse of a stalfos	13682328200
+1798038812	coin	DaBotTwo	6	30402	hyrule.are	+4	loot	autoloot	corpse of a stalfos	13682328204
+1798038812	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	(violence)	corpse of a stalfos	13682328212
+1798038812	got	DaBotTwo	6	30402	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798038812	cmd	DaBotTwo	6	30402	hyrule.are	standing	88	0	-	get	all	You get a small key.	-	-
+1798038813	cmd	DaBotTwo	6	30402	hyrule.are	standing	88	0	-	get	key	I see no key here.	-	-
+1798038814	cmd	DaBotTwo	6	30402	hyrule.are	standing	88	0	-	get	key	I see no key here.	-	-
+1798038814	rare-seen	Alaric	57	2401	dresden_xmas.are	hermie	98	2301	arrive
+1798038814	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1798038814	cmd	DaBotTwo	6	30402	hyrule.are	standing	88	0	-	wear	all		-	-
+1798038814	rare-passed	Alaric	57	2402	dresden_xmas.are	hermie	98	2301	0	left
+1798038814	cmd	Alaric	57	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
