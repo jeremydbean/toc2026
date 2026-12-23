@@ -52859,3 +52859,80 @@
 1797985548	cmd	DaBotTwo	39	30519	hyrule.are	fighting	90	0	fight	cast	'fireball'	Your fireball <<< ERADICATES >>> Gohma!	-	-
 1797985550	cmd	DaBotTwo	39	30519	hyrule.are	fighting	91	0	fight	cast	'fireball'	Your fireball ^^^ DESTROYS ^^^ Gohma!	-	-
 1797985553	cmd	DaBotTwo	39	30519	hyrule.are	fighting	91	0	fight	cast	'fireball'	Your fireball mauls Gohma.	-	-
+1797985556	cmd	DaBotTwo	39	30519	hyrule.are	fighting	90	0	fight	time		It is 7 o'clock pm, Day of the Moon, 28th the Month of Futility. // TOC started up at Tue Dec 22 03:29:00 2026 // The system time is Wed Dec 23 00:25:56 2026	-	+
+1797985556	skill	DaBotTwo	39	30519	hyrule.are	fireball	89	90	success	cast
+1797985556	cmd	DaBotTwo	39	30519	hyrule.are	fighting	90	0	fight	cast	'fireball'	Your fireball ^^^ DESTROYS ^^^ Gohma! // You have become better at fireball!	-	-
+1797985559	cmd	DaBotTwo	39	30519	hyrule.are	fighting	90	0	fight	remove	weapon	You do not have that item.	-	-
+1797985559	cmd	DaBotTwo	39	30519	hyrule.are	fighting	90	0	fight	wield	'short bow'	You stop using Gloombite, a hatchet. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1797985559	coin	DaBotTwo	39	30519	hyrule.are	-10000	spent	shoot	-	13206425989
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30635	the Dragon's key	key	33	0	guardian-key	-
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30736	a pair of crab-leg greaves	armor	40	80000000	autoloot	corpse of Gohma
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30676	Gohma's carapace shield	armor	40	80000000	autoloot	corpse of Gohma
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30677	a dragon-crested helm	armor	40	80000000	autoloot	corpse of Gohma
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30378	the Heart Guard of the Dragon	armor	40	80000000	autoloot	corpse of Gohma
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30587	the Gohma eye-lance	weapon	40	96000000	autoloot	corpse of Gohma
+1797985559	got	DaBotTwo	39	30519	hyrule.are	30596	the Dragon's Heart Container	armor	40	80000000	autoloot	corpse of Gohma
+1797985559	coin	DaBotTwo	39	30519	hyrule.are	+14700	loot	autoloot	corpse of Gohma	13206440689
+1797985559	coin	DaBotTwo	39	30519	hyrule.are	+370	loot	autoloot	corpse of Gohma	13206441059
+1797985559	coin	DaBotTwo	39	30519	hyrule.are	+670000	loot	autoloot	corpse of Gohma	13207111059
+1797985559	coin	DaBotTwo	39	30519	hyrule.are	+86	loot	shoot	corpse of Gohma	13207111145
+1797985559	cmd	DaBotTwo	39	30519	hyrule.are	fighting	94	2	fight	shoot	gohma	You draw, aim at Gohma and let an arrow fly. // Your arrow scratches Gohma. // Gohma is DEAD!!	-	+
+1797985562	cmd	DaBotTwo	39	30519	hyrule.are	standing	94	0	-	remove	bow	You stop using a short bow.	-	-
+1797985563	cmd	DaBotTwo	39	30519	hyrule.are	standing	94	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1797985563	cmd	DaBotTwo	39	30519	hyrule.are	standing	94	0	-	wear	upgrade	You wield Gloombite, a hatchet. // You feel quite confident with Gloombite, a hatchet.	-	-
+1797985563	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1797985563	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	get	all corpse	I see no corpse here.	-	-
+1797985564	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	get	all	I see nothing here.	-	-
+1797985564	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	get	key	I see no key here.	-	-
+1797985564	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1797985564	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	get	all corpse	I see no corpse here.	-	-
+1797985565	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	get	key	I see no key here.	-	-
+1797985565	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1797985565	cmd	DaBotTwo	39	30519	hyrule.are	standing	90	0	-	open	north	Ok.	-	-
+1797985565	cmd	DaBotTwo	39	30524	hyrule.are	standing	90	0	-	north		Level 6: Dragon's Glowing Sanctum //   Polished red stone glows with a soft golden light in this sanctum, warming // the dragon carvings along its walls, every one turned toward an iron-banded	-	+
+1797985566	cmd	DaBotTwo	39	30524	hyrule.are	standing	90	0	-	cast	'fireball' gohma	They aren't here.	-	-
+1797985566	cmd	DaBotTwo	39	30524	hyrule.are	standing	90	0	-	unlock	chest	*Click*	-	-
+1797985566	cmd	DaBotTwo	39	30524	hyrule.are	standing	90	0	-	open	chest	Ok.	-	-
+1797985567	got	DaBotTwo	39	30524	hyrule.are	30405	the sixth Triforce shard	treasure	33	6000000	get	the Dragon's treasure chest
+1797985567	item	DaBotTwo	39	30524	hyrule.are	30635	the Dragon's key	type=key level=33 worn=1 nested=0 timer=0 cond=100 inside=0	get
+1797985567	cmd	DaBotTwo	39	30524	hyrule.are	standing	90	8	-	get	all chest	You get the sixth Triforce shard from the Dragon's treasure chest. // The Dragon's key crumbles away in your hand, its work done.	-	-
+1797985568	cmd	DaBotTwo	39	30282	hyrule.are	standing	90	0	-	enter	light	You enter the Dragon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Dragon's Gate	-	+
+1797985568	item	DaBotTwo	39	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1797985568	item	DaBotTwo	39	30282	hyrule.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1797985568	item	DaBotTwo	39	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1797985568	cmd	DaBotTwo	39	30282	hyrule.are	standing	90	0	-	enter	portal	You do not see that here.	-	-
+1797985570	area	DaBotTwo	39	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	2210	goto
+1797985570	cmd	DaBotTwo	39	2	limbo_xmas.are	standing	90	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797985572	cmd	DaBotTwo	39	2	limbo_xmas.are	standing	90	0	-	wake		You are already standing.	-	-
+1797985572	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	78411	540	advance
+1797985572	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	78411	0	advance
+1797985572	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	78411	0	advance
+1797985572	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	78411	0	advance
+1797985572	level	DaBotTwo	44	2	limbo_xmas.are	43	44	W	2	78411	0	advance
+1797985572	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	78411	0	advance
+1797985572	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	78411	0	advance
+1797985572	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	78411	0	advance
+1797985572	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	78411	0	advance
+1797985572	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	78411	0	advance
+1797985572	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	78411	0	advance
+1797985572	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	78411	0	advance
+1797985572	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	78411	0	advance
+1797985572	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	78411	0	advance
+1797985572	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	78411	0	advance
+1797985572	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	78411	0	advance
+1797985572	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	78411	0	advance
+1797985572	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	78411	0	advance
+1797985572	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	78411	0	advance
+1797985572	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	78411	0	advance
+1797985572	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	78411	0	advance
+1797985572	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	78411	0	advance
+1797985572	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	78411	0	advance
+1797985572	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	78411	0	advance
+1797985572	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	78411	0	advance
+1797985572	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	78411	0	advance
+1797985572	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	78411	0	advance
+1797985572	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	78411	0	advance
+1797985572	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	78411	0	advance
+1797985572	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	78411	0	advance
+1797985572	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	78411	0	advance
+1797985572	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	90	54	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/657 hp, 35/1419 m, 8/412 end 3/125 prac.	-	+
