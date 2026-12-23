@@ -45504,3 +45504,26 @@
 1798067982	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	cast	'lightning bolt'	Your lightning bolt injures a red darknut.	-	-
 1798067985	cmd	DaBotTwo	17	30440	hyrule.are	fighting	19	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
 1798067986	cmd	DaBotTwo	17	30440	hyrule.are	standing	19	0	-	sleep		You go to sleep.	-	-
+1798068003	state	Alaric	6	9406	mobfact.are	lvl=6 hp=646/852 mana=883/1039 mv=488/830 align=952 exp=12134 coin=2230737914 bank=35060256453 qp=5203 prac=65 train=95 stash=107/350 remorts=4
+1798068003	cmd	Alaric	6	9406	mobfact.are	fighting	75	3	fight	score		| Name:        Alaric | Level:           6 | Class:     Cleric | // | Played:   338 hours | Sex:          Male | Guild:     Cleric | // | Age:       33 years | Race:        Human | Castle:      None |	-	+
+1798068029	area	Alaric	6	4207	dresden_xmas.are	mobfact.are	dresden_xmas.are	101	recall
+1798068029	cmd	Alaric	6	4207	dresden_xmas.are	standing	65	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798068030	area	Alaric	6	3700	school.are	dresden_xmas.are	school.are	1	up
+1798068030	cmd	Alaric	6	3700	school.are	standing	65	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798068031	cmd	Alaric	6	3783	school.are	standing	65	0	-	east		A Gigantic Clown Head //   Before you is the largest clowns head you have ever seen, with all the // makeup intact, to include the big red painted on mouth.  This appears	-	+
+1798068032	cmd	Alaric	6	3783	school.are	standing	65	0	-	practice		armor                1%  bless                1%  cause light          1%   // cure light           1%  refresh              1%  flail               20%   // mace                80%  shadowmeld          50%  scrolls              1%  	-	+
+1798068035	cmd	Alaric	6	3783	school.are	standing	65	0	-	practice	bles	But there is no one here to teach you!	-	-
+1798068036	cmd	Alaric	6	3783	school.are	standing	65	0	-	practice	bles	But there is no one here to teach you!	-	-
+1798068039	cmd	Alaric	6	3783	school.are	standing	65	0	-	practice	bles	But there is no one here to teach you!	-	-
+1798068040	cmd	Alaric	6	3783	school.are	standing	65	0	-	practice	bles	But there is no one here to teach you!	-	-
+1798068040	cmd	Alaric	6	3783	school.are	standing	65	0	-	look		A Gigantic Clown Head //   Before you is the largest clowns head you have ever seen, with all the // makeup intact, to include the big red painted on mouth.  This appears	-	+
+1798068041	cmd	Alaric	6	3700	school.are	standing	65	0	-	west		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798068043	cmd	Alaric	6	3757	school.are	standing	65	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1798068044	cmd	Alaric	6	3759	school.are	standing	65	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1798068046	cmd	Alaric	6	3759	school.are	standing	67	0	-	practice	bless	You practice bless.	-	-
+1798068046	cmd	Alaric	6	3759	school.are	standing	67	0	-	practice	bless	You are now learned at bless.	-	-
+1798068046	cmd	Alaric	6	3759	school.are	standing	67	0	-	practice	bless	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You are already learned at bless.	-	-
+1798068047	cmd	Alaric	6	3759	school.are	standing	67	0	-	practice	bless	You are already learned at bless.	-	-
+1798068047	cmd	Alaric	6	3759	school.are	standing	67	0	-	practice	bless	You are already learned at bless.	-	-
+1798068047	cmd	Alaric	6	3759	school.are	standing	67	0	-	practice		scrolls              1%  cure light           1%  cause light          1%   // bless               75%  refresh              1%  armor                1%   // staves               1%  recall             100%  mace                80%  	-	+
+1798068048	cmd	Alaric	6	3759	school.are	standing	67	0	-	cast		You lost your concentration.	-	-
