@@ -39175,3 +39175,23 @@
 1798028520	coin	DaBotTwo	43	30555	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	13683717142
 1798028523	cmd	DaBotTwo	43	30555	hyrule.are	standing	36	0	-	sleep		You go to sleep.	-	-
 1798028654	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=7 secs=900
+1798028867	cmd	DaBotTwo	43	30555	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798028868	got	DaBotTwo	43	30555	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798028868	cmd	DaBotTwo	43	30555	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798028868	cmd	DaBotTwo	43	30555	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798028869	cmd	DaBotTwo	43	30555	hyrule.are	standing	100	0	-	wear	all		-	-
+1798028869	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	west		Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a // raised stone floor where scraps of goriya armour lie rusting beside red and	-	+
+1798028870	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	south		The shutter opens now that the chamber is clear. // Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall,	-	+
+1798028872	cmd	DaBotTwo	43	30550	hyrule.are	standing	100	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798028873	cmd	DaBotTwo	43	30550	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798028873	cmd	DaBotTwo	43	30550	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798028874	cmd	DaBotTwo	43	30550	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798028874	cmd	DaBotTwo	43	30551	hyrule.are	standing	100	0	-	east		Level 7: Hall of Keyholes //   Two stout doors banded with iron face this chamber from the north and east, // each with a dark keyhole at its heart. Between them the floor is laid in a	-	+
+1798028875	cmd	DaBotTwo	43	30551	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798028875	cmd	DaBotTwo	43	30551	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1798028876	cmd	DaBotTwo	43	30552	hyrule.are	standing	100	0	-	east		Level 7: Spined Sand Pit //   Fine sand has been heaped into ridges across this chamber, ploughed into // furrows by something round, spiked and heavy. Snapped spines jut from the	-	+
+1798028876	cmd	DaBotTwo	43	30552	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798028879	cmd	DaBotTwo	43	30552	hyrule.are	standing	100	0	-	kill	digdogger	A digdogger parries your attack. // A digdogger parries your attack.	-	-
+1798028882	cmd	DaBotTwo	43	30552	hyrule.are	fighting	100	0	fight	kill	digdogger	You do the best you can!	-	-
+1798028882	cmd	DaBotTwo	43	30552	hyrule.are	fighting	100	0	fight	jab		A digdogger answers to Hyrule; no jab will silence it.	-	-
+1798028884	cmd	DaBotTwo	43	30552	hyrule.are	fighting	88	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
