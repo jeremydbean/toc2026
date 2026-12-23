@@ -3982,3 +3982,18 @@
 1798017813	cleared	DaBotTwo	11	2	T	30427	L2	foes=0
 1798017813	got	DaBotTwo	11	2	T	30427	L2	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=get from=the_floor
 1798017858	cleared	DaBotTwo	11	2	T	30430	L2	foes=0
+1798017915	cleared	DaBotTwo	11	2	T	30432	L2	foes=0
+1798017918	engage	DaBotTwo	11	2	T	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=291 party=1 levels=11 classes=T hps=94 buffs=-
+1798017927	guardian-down	DaBotTwo	11	2	T	30435	L2	foe=30218 foe_name=The_Dodongo secs=9 foe_max=291 party=1 levels=11 classes=T hps=50 buffs=-
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30631 obj_name=the_Moon's_key type=key obj_level=8 how=guardian-key from=-
+1798017927	cleared	DaBotTwo	11	2	T	30435	L2	foes=0
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30655 obj_name=a_Dodongo-hide_jerkin type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30711 obj_name=a_moonlit_cloak type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30659 obj_name=a_smoke-grey_moonstone_ring type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798017927	got	DaBotTwo	11	2	T	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798017935	got	DaBotTwo	11	2	T	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798017936	leave	DaBotTwo	11	2	T	30434	L2	to=over how=enter secs=263 hp=50
+1798017936	enter	DaBotTwo	11	2	T	30276	over	from=L2 how=enter hp=50
+1798017938	leave	DaBotTwo	11	2	T	30276	over	to=out how=goto secs=2 hp=50
