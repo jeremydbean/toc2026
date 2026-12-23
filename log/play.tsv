@@ -31959,3 +31959,46 @@
 1798005963	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1798005963	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798005964	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798005965	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798005966	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798005967	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798005969	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798005970	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798005972	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798005973	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your stab maims a keese! // A keese parries your attack. // Your stab grazes a keese.	-	-
+1798005974	coin	DaBotTwo	24	30455	hyrule.are	+2700	loot	autoloot	corpse of a keese	13393554321
+1798005974	coin	DaBotTwo	24	30455	hyrule.are	+293	loot	autoloot	corpse of a keese	13393554614
+1798005974	coin	DaBotTwo	24	30455	hyrule.are	+310000	loot	autoloot	corpse of a keese	13393864614
+1798005974	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	13393864654
+1798005976	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798005976	got	DaBotTwo	24	30455	hyrule.are	16	the guts of a keese	food	0	0	get	the floor
+1798005976	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a keese.	-	-
+1798005976	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798005976	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798005977	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	wear	all		-	-
+1798005977	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798005978	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798005979	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798005980	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	kill	keese	Your stab scratches a keese. // Your stab mauls a keese. // Your stab DISEMBOWELS a keese!	-	+
+1798005980	coin	DaBotTwo	24	30460	hyrule.are	+2700	loot	autoloot	corpse of a keese	13393867354
+1798005980	coin	DaBotTwo	24	30460	hyrule.are	+293	loot	autoloot	corpse of a keese	13393867647
+1798005980	coin	DaBotTwo	24	30460	hyrule.are	+310000	loot	autoloot	corpse of a keese	13394177647
+1798005980	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	13394177687
+1798005985	got	DaBotTwo	24	30460	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798005985	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798005985	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798005986	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all		-	-
+1798005986	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1798005986	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798005986	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1798005987	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	kill	zol	Your stab scratches a zol. // Your stab devastates a zol! // A zol parries your attack.	-	+
+1798005990	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798005993	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798005996	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798005997	laid	-	0	0	-	1034	component	67	a beholder's eye	7122	sewer.are	scatter
+1798006001	coin	DaBotTwo	24	30461	hyrule.are	+5100	loot	autoloot	corpse of a zol	13394182787
+1798006001	coin	DaBotTwo	24	30461	hyrule.are	+86	loot	autoloot	corpse of a zol	13394182873
+1798006001	coin	DaBotTwo	24	30461	hyrule.are	+200000	loot	autoloot	corpse of a zol	13394382873
+1798006001	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	13394382917
+1798006001	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	dirt		But you aren't in combat!	-	-
+1798006003	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	kill	zol	Your stab devastates a zol! // Your stab devastates a zol! // Your stab mauls a zol.	-	-
