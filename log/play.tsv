@@ -33511,3 +33511,28 @@
 1798009084	cmd	DaBotTwo	37	30502	hyrule.are	standing	62	0	-	get	key	I see no key here.	-	-
 1798009084	cmd	DaBotTwo	37	30502	hyrule.are	standing	62	0	-	wear	all		-	-
 1798009085	cmd	DaBotTwo	37	30501	hyrule.are	standing	62	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798009086	cmd	DaBotTwo	37	30501	hyrule.are	standing	62	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798009086	cmd	DaBotTwo	37	30501	hyrule.are	standing	62	0	-	open	west	Ok.	-	-
+1798009087	cmd	DaBotTwo	37	30500	hyrule.are	standing	62	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798009087	cmd	DaBotTwo	37	30503	hyrule.are	standing	62	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798009088	cmd	DaBotTwo	37	30505	hyrule.are	standing	62	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798009089	cmd	DaBotTwo	37	30505	hyrule.are	standing	62	0	-	kill	keese	Your stab grazes a keese. // Your stab maims a keese! // A keese parries your attack.	-	+
+1798009092	cmd	DaBotTwo	37	30505	hyrule.are	fighting	62	0	fight	jab		A keese answers to Hyrule; no jab will silence it.	-	-
+1798009095	cmd	DaBotTwo	37	30505	hyrule.are	fighting	61	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798009098	cmd	DaBotTwo	37	30505	hyrule.are	fighting	62	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
+1798009101	cmd	DaBotTwo	37	30505	hyrule.are	fighting	62	0	fight	trip		Its feet aren't on the ground.	-	-
+1798009104	cmd	DaBotTwo	37	30505	hyrule.are	fighting	62	0	fight	dirt		Your kicked dirt misses a keese.	-	-
+1798009109	cmd	DaBotTwo	37	30505	hyrule.are	fighting	62	0	fight	jab		A keese answers to Hyrule; no jab will silence it.	-	-
+1798009110	cmd	DaBotTwo	37	30505	hyrule.are	fighting	62	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798009113	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
+1798009115	coin	DaBotTwo	37	30505	hyrule.are	+15900	loot	autoloot	corpse of a keese	13503420958
+1798009115	coin	DaBotTwo	37	30505	hyrule.are	+295	loot	autoloot	corpse of a keese	13503421253
+1798009115	coin	DaBotTwo	37	30505	hyrule.are	+110000	loot	autoloot	corpse of a keese	13503531253
+1798009115	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	13503531319
+1798009116	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798009116	cmd	DaBotTwo	37	30505	hyrule.are	standing	60	0	-	get	all	You get a small key.	-	-
+1798009117	cmd	DaBotTwo	37	30506	hyrule.are	standing	60	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798009117	laid	-	0	0	-	1321	herb	42	a marjoram plant	1546	gnome.are	scatter
+1798009118	cmd	DaBotTwo	37	30507	hyrule.are	standing	61	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798009119	cmd	DaBotTwo	37	30507	hyrule.are	standing	61	0	-	kill	wizzrobe	A blue wizzrobe parries your attack. // Your stab decimates a blue wizzrobe! // Your stab devastates a blue wizzrobe!	-	-
+1798009122	cmd	DaBotTwo	37	30507	hyrule.are	fighting	61	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip grazes a blue wizzrobe.	-	-
