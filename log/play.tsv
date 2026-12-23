@@ -45685,3 +45685,107 @@
 1798068449	sightings	Alaric	7	4207	dresden_xmas.are	item	25041:1/1 12:3/0 16:2/0
 1798068449	session	Alaric	7	4207	dresden_xmas.are	quit	1154s	-50 levels	-238648 exp	+123303312 copper	19 kills	0 deaths	1 quests	431 commands	2 refused	coin: quests 123p 30g 33s 12c	spent on: none	exp: kills +8111, flee -10
 1798068894	cmd	DaBotTwo	17	30440	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798068895	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798068900	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798068904	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'lightning bolt' darknut	Your lightning bolt DISMEMBERS a red darknut!	-	-
+1798068907	cmd	DaBotTwo	17	30440	hyrule.are	fighting	93	0	fight	cast	'lightning bolt' darknut	Your lightning bolt ^^^ DESTROYS ^^^ a red darknut!	-	-
+1798068910	cmd	DaBotTwo	17	30440	hyrule.are	fighting	93	0	fight	cast	'lightning bolt' darknut	Your lightning bolt *** DEVASTATES *** a red darknut!	-	-
+1798068912	cmd	DaBotTwo	17	30440	hyrule.are	fighting	93	0	fight	cast	'lightning bolt'	You lost your concentration.	-	-
+1798068915	coin	DaBotTwo	17	30440	hyrule.are	+3700	loot	autoloot	corpse of a red darknut	13682581662
+1798068915	coin	DaBotTwo	17	30440	hyrule.are	+7	loot	autoloot	corpse of a red darknut	13682581669
+1798068915	coin	DaBotTwo	17	30440	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13682651669
+1798068915	coin	DaBotTwo	17	30440	hyrule.are	+38	loot	cast	corpse of a red darknut	13682651707
+1798068915	cmd	DaBotTwo	17	30440	hyrule.are	fighting	85	2	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ a red darknut! // A red darknut is DEAD!! // You receive 182 experience points.	-	+
+1798068918	cmd	DaBotTwo	17	30440	hyrule.are	standing	85	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1798068918	cmd	DaBotTwo	17	30440	hyrule.are	standing	85	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1798068919	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1500	goto
+1798068919	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	85	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798068920	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	85	0	-	wake		You are already standing.	-	-
+1798068921	level	DaBotTwo	18	2	limbo_xmas.are	17	18	M	2	34707	1511	advance
+1798068921	level	DaBotTwo	19	2	limbo_xmas.are	18	19	M	2	34707	0	advance
+1798068921	level	DaBotTwo	20	2	limbo_xmas.are	19	20	M	2	34707	0	advance
+1798068921	level	DaBotTwo	21	2	limbo_xmas.are	20	21	M	2	34707	0	advance
+1798068921	level	DaBotTwo	22	2	limbo_xmas.are	21	22	M	2	34707	0	advance
+1798068921	level	DaBotTwo	23	2	limbo_xmas.are	22	23	M	2	34707	0	advance
+1798068921	level	DaBotTwo	24	2	limbo_xmas.are	23	24	M	2	34707	0	advance
+1798068921	level	DaBotTwo	25	2	limbo_xmas.are	24	25	M	2	34707	0	advance
+1798068921	level	DaBotTwo	26	2	limbo_xmas.are	25	26	M	2	34707	0	advance
+1798068921	level	DaBotTwo	27	2	limbo_xmas.are	26	27	M	2	34707	0	advance
+1798068921	level	DaBotTwo	28	2	limbo_xmas.are	27	28	M	2	34707	0	advance
+1798068921	level	DaBotTwo	29	2	limbo_xmas.are	28	29	M	2	34707	0	advance
+1798068921	level	DaBotTwo	30	2	limbo_xmas.are	29	30	M	2	34707	0	advance
+1798068921	level	DaBotTwo	31	2	limbo_xmas.are	30	31	M	2	34707	0	advance
+1798068921	level	DaBotTwo	32	2	limbo_xmas.are	31	32	M	2	34707	0	advance
+1798068921	level	DaBotTwo	33	2	limbo_xmas.are	32	33	M	2	34707	0	advance
+1798068921	level	DaBotTwo	34	2	limbo_xmas.are	33	34	M	2	34707	0	advance
+1798068921	level	DaBotTwo	35	2	limbo_xmas.are	34	35	M	2	34707	0	advance
+1798068921	level	DaBotTwo	36	2	limbo_xmas.are	35	36	M	2	34707	0	advance
+1798068921	level	DaBotTwo	37	2	limbo_xmas.are	36	37	M	2	34707	0	advance
+1798068921	level	DaBotTwo	38	2	limbo_xmas.are	37	38	M	2	34707	0	advance
+1798068921	level	DaBotTwo	39	2	limbo_xmas.are	38	39	M	2	34707	0	advance
+1798068921	level	DaBotTwo	40	2	limbo_xmas.are	39	40	M	2	34707	0	advance
+1798068921	level	DaBotTwo	41	2	limbo_xmas.are	40	41	M	2	34707	0	advance
+1798068921	level	DaBotTwo	42	2	limbo_xmas.are	41	42	M	2	34707	0	advance
+1798068921	level	DaBotTwo	43	2	limbo_xmas.are	42	43	M	2	34707	0	advance
+1798068921	level	DaBotTwo	44	2	limbo_xmas.are	43	44	M	2	34707	0	advance
+1798068921	level	DaBotTwo	45	2	limbo_xmas.are	44	45	M	2	34707	0	advance
+1798068921	level	DaBotTwo	46	2	limbo_xmas.are	45	46	M	2	34707	0	advance
+1798068921	level	DaBotTwo	47	2	limbo_xmas.are	46	47	M	2	34707	0	advance
+1798068921	level	DaBotTwo	48	2	limbo_xmas.are	47	48	M	2	34707	0	advance
+1798068921	level	DaBotTwo	49	2	limbo_xmas.are	48	49	M	2	34707	0	advance
+1798068921	level	DaBotTwo	50	2	limbo_xmas.are	49	50	M	2	34707	0	advance
+1798068921	level	DaBotTwo	51	2	limbo_xmas.are	50	51	M	2	34707	0	advance
+1798068921	level	DaBotTwo	52	2	limbo_xmas.are	51	52	M	2	34707	0	advance
+1798068921	level	DaBotTwo	53	2	limbo_xmas.are	52	53	M	2	34707	0	advance
+1798068921	level	DaBotTwo	54	2	limbo_xmas.are	53	54	M	2	34707	0	advance
+1798068921	level	DaBotTwo	55	2	limbo_xmas.are	54	55	M	2	34707	0	advance
+1798068921	level	DaBotTwo	56	2	limbo_xmas.are	55	56	M	2	34707	0	advance
+1798068921	level	DaBotTwo	57	2	limbo_xmas.are	56	57	M	2	34707	0	advance
+1798068921	level	DaBotTwo	58	2	limbo_xmas.are	57	58	M	2	34707	0	advance
+1798068921	level	DaBotTwo	59	2	limbo_xmas.are	58	59	M	2	34707	0	advance
+1798068921	level	DaBotTwo	60	2	limbo_xmas.are	59	60	M	2	34707	0	advance
+1798068921	level	DaBotTwo	61	2	limbo_xmas.are	60	61	M	2	34707	0	advance
+1798068921	level	DaBotTwo	62	2	limbo_xmas.are	61	62	M	2	34707	0	advance
+1798068921	level	DaBotTwo	63	2	limbo_xmas.are	62	63	M	2	34707	0	advance
+1798068921	level	DaBotTwo	64	2	limbo_xmas.are	63	64	M	2	34707	0	advance
+1798068921	level	DaBotTwo	65	2	limbo_xmas.are	64	65	M	2	34707	0	advance
+1798068921	level	DaBotTwo	66	2	limbo_xmas.are	65	66	M	2	34707	0	advance
+1798068921	level	DaBotTwo	67	2	limbo_xmas.are	66	67	M	2	34707	0	advance
+1798068921	level	DaBotTwo	68	2	limbo_xmas.are	67	68	M	2	34707	0	advance
+1798068921	level	DaBotTwo	69	2	limbo_xmas.are	68	69	M	2	34707	0	advance
+1798068921	level	DaBotTwo	70	2	limbo_xmas.are	69	70	M	2	34707	0	advance
+1798068921	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	85	73	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/267 hp, 84/1598 m, 8/236 end 5/73 prac.	-	+
+1798068921	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	23	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Stormcharm, a torc.	-	+
+1798068921	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	drop	all	You drop a quiver of arrows. // You drop a Blue Candle. // You drop four bombs.	-	+
+1798068921	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	purge		Room purged.	-	-
+1798068922	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	drop	all	You drop Bloodhide, a hauberk. // You drop Bonebrow, a circlet. // You drop Grimward, a kite shield.	-	+
+1798068922	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	purge		Room purged.	-	-
+1798068922	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	drop	all	You are not carrying anything.	-	-
+1798068922	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	purge		Room purged.	-	-
+1798068923	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798068923	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	32	-	set	char DaBotTwo guild mage	Your Guild is now mage.	-	-
+1798068923	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	30	-	set	char DaBotTwo class mage	Your Class is now mage.	-	-
+1798068923	got	DaBotTwo	70	2	limbo_xmas.are	39820	Ashreaver, a dagger	weapon	24	979968	dungeon	-
+1798068923	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare weapon mage	You make Ashreaver, a dagger (rare, level 24, for a mage, 1 socket).	-	-
+1798068924	got	DaBotTwo	70	2	limbo_xmas.are	39820	Ravenedge, a dirk	weapon	24	979968	dungeon	-
+1798068924	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare weapon mage	You make Ravenedge, a dirk (rare, level 24, for a mage, 1 socket).	-	-
+1798068924	got	DaBotTwo	70	2	limbo_xmas.are	39829	Mirewall, a buckler	armor	24	979968	dungeon	-
+1798068924	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare shield mage	You make Mirewall, a buckler (rare, level 24, for a mage, 0 sockets).	-	-
+1798068924	got	DaBotTwo	70	2	limbo_xmas.are	39824	Ironbrow, a coif	armor	24	979968	dungeon	-
+1798068924	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare head mage	You make Ironbrow, a coif (rare, level 24, for a mage, 1 socket).	-	-
+1798068924	got	DaBotTwo	70	2	limbo_xmas.are	39823	Ravenhide, a breastplate	armor	24	979968	dungeon	-
+1798068924	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare body mage	You make Ravenhide, a breastplate (rare, level 24, for a mage, 2 sockets).	-	-
+1798068925	got	DaBotTwo	70	2	limbo_xmas.are	39825	Nightguard legguards	armor	24	979968	dungeon	-
+1798068925	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare legs mage	You make Nightguard legguards (rare, level 24, for a mage, 0 sockets).	-	-
+1798068925	got	DaBotTwo	70	2	limbo_xmas.are	39826	Doomstride boots	armor	24	979968	dungeon	-
+1798068925	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare feet mage	You make Doomstride boots (rare, level 24, for a mage, 0 sockets).	-	-
+1798068925	got	DaBotTwo	70	2	limbo_xmas.are	39827	Ashgrasp gloves	armor	24	979968	dungeon	-
+1798068925	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare hands mage	You make Ashgrasp gloves (rare, level 24, for a mage, 0 sockets).	-	-
+1798068925	got	DaBotTwo	70	2	limbo_xmas.are	39828	Bloodguard vambraces	armor	24	979968	dungeon	-
+1798068925	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare arms mage	You make Bloodguard vambraces (rare, level 24, for a mage, 0 sockets).	-	-
+1798068926	got	DaBotTwo	70	2	limbo_xmas.are	39830	Bonemantle, a cloak	armor	24	979968	dungeon	-
+1798068926	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare about mage	You make Bonemantle, a cloak (rare, level 24, for a mage, 1 socket).	-	-
+1798068926	got	DaBotTwo	70	2	limbo_xmas.are	39831	Bloodcinch, a belt	armor	24	979968	dungeon	-
+1798068926	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare waist mage	You make Bloodcinch, a belt (rare, level 24, for a mage, 1 socket).	-	-
+1798068926	got	DaBotTwo	70	2	limbo_xmas.are	39832	Ravencuff, a bracer	armor	24	979968	dungeon	-
+1798068926	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	24	0	-	dungeon	loot 24 rare wrist mage	You make Ravencuff, a bracer (rare, level 24, for a mage, 0 sockets).	-	-
