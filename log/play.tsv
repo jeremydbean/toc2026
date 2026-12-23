@@ -31411,3 +31411,43 @@
 1798004347	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	32	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
 1798004348	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	33	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
 1798004348	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	wear	all	You wear Bonecharm, a torc around your neck. // You wear Thorncharm, a torc around your neck. // You wear Gravecoil, a band on your left finger.	-	+
+1798004348	got	DaBotTwo	24	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798004348	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798004348	got	DaBotTwo	24	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798004348	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798004349	got	DaBotTwo	24	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798004349	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30222	You create a short bow.	-	-
+1798004349	got	DaBotTwo	24	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798004349	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798004349	got	DaBotTwo	24	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798004349	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798004349	got	DaBotTwo	24	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798004349	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798004350	got	DaBotTwo	24	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798004350	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798004350	got	DaBotTwo	24	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798004350	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30695	You create four bombs.	-	-
+1798004350	got	DaBotTwo	24	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798004350	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798004350	got	DaBotTwo	24	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798004350	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798004351	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798004351	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798004351	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798004354	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798004354	census	-	0	0	-	herbs=16/150 components=6/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=10 secs=900
+1798004357	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798004357	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798004358	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         82%  sanctuary           95%   // ventriloquate       82%  axe                 82%  dagger              82%   // flail               82%  mace                82%  spear               82%  	-	+
+1798004358	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798004358	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Gravecoil, a band	-	+
+1798004358	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798004359	cmd	DaBotTwo	24	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798004359	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798004359	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798004359	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798004359	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798004360	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798004360	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798004360	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798004360	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
