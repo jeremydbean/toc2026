@@ -45482,3 +45482,25 @@
 1798067955	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'lightning bolt'	You lost your concentration.	-	-
 1798067956	cmd	Alaric	6	9406	mobfact.are	fighting	88	0	fight	cast		Your not skilled enough yet, best go practice some more.	-	-
 1798067958	cmd	DaBotTwo	17	30438	hyrule.are	fighting	84	0	fight	cast	'lightning bolt'	Your lightning bolt DISEMBOWELS a red darknut!	-	-
+1798067961	cmd	DaBotTwo	17	30438	hyrule.are	fighting	78	0	fight	cast	'lightning bolt'	Your lightning bolt MANGLES a red darknut!	-	-
+1798067965	cmd	DaBotTwo	17	30438	hyrule.are	fighting	65	0	fight	cast	'lightning bolt'	Your lightning bolt maims a red darknut!	-	-
+1798067967	cmd	Alaric	6	9406	mobfact.are	fighting	84	0	fight	help	spiritual hammer	'SPIRITUAL HAMMER' // Syntax: cast 'spiritual hammer' <victim> // Throws a mystical hammer at the victim.  You must carry a mace or club	-	+
+1798067968	cmd	DaBotTwo	17	30438	hyrule.are	fighting	57	0	fight	cast	'lightning bolt'	You lost your concentration.	-	-
+1798067971	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798067971	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798067973	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ a red darknut!	-	-
+1798067976	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** a red darknut!	-	-
+1798067976	got	DaBotTwo	17	30438	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red darknut
+1798067976	coin	DaBotTwo	17	30438	hyrule.are	+3700	loot	autoloot	corpse of a red darknut	13682434172
+1798067976	coin	DaBotTwo	17	30438	hyrule.are	+7	loot	autoloot	corpse of a red darknut	13682434179
+1798067976	coin	DaBotTwo	17	30438	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13682504179
+1798067976	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	(violence)	corpse of a red darknut	13682504217
+1798067979	skill	DaBotTwo	17	30438	hyrule.are	dagger	78	79	success	(violence)
+1798067980	item	DaBotTwo	17	30438	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798067980	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You are already blessed. // You feel yourself moving more quickly.	-	+
+1798067980	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	open	1.gift	I see no 1.gift here.	-	-
+1798067980	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798067981	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798067982	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	cast	'lightning bolt'	Your lightning bolt injures a red darknut.	-	-
+1798067985	cmd	DaBotTwo	17	30440	hyrule.are	fighting	19	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798067986	cmd	DaBotTwo	17	30440	hyrule.are	standing	19	0	-	sleep		You go to sleep.	-	-
