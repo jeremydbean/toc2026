@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.4"
+AP.VERSION = "2026-12-22.5"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1367,10 +1367,10 @@ end
 
 -- SPELLS: each row is the spells learned at a level, with what CAST
 -- charges ("magic missile        13 mana"), or n/a when not reached yet.
-function AP:read_spells()
+function AP:read_spells(secs)
   self.spells = {}
   self.spell_blocked = {}
-  self.spells_until = self:now() + 4
+  self.spells_until = self:now() + (secs or 4)
   self.spells_level = nil
   self:send("spells")
 end
@@ -4920,7 +4920,7 @@ function AP:hyrule_kit_step(now)
       self:send("cast 'haste'")
       self:send("restore " .. who)
     end
-    self:read_spells()
+    self:read_spells(15)
     self.reading_practice_until = now + 20
     self.practice_req_at = now
     self:send("practice")
