@@ -55202,3 +55202,26 @@
 1797989075	cmd	DaBotTwo	30	30484	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
 1797989075	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
 1797989076	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	kill	gibdo	A gibdo parries your attack. // A gibdo parries your attack. // A gibdo parries your attack.	-	-
+1797989079	cmd	DaBotTwo	30	30486	hyrule.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
+1797989085	cmd	DaBotTwo	30	30486	hyrule.are	fighting	98	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797989085	cmd	DaBotTwo	30	30486	hyrule.are	fighting	98	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt scratches a gibdo.	-	-
+1797989089	got	DaBotTwo	30	30486	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a gibdo
+1797989089	coin	DaBotTwo	30	30486	hyrule.are	+1200	loot	autoloot	corpse of a gibdo	13265131983
+1797989089	coin	DaBotTwo	30	30486	hyrule.are	+81	loot	autoloot	corpse of a gibdo	13265132064
+1797989089	coin	DaBotTwo	30	30486	hyrule.are	+560000	loot	autoloot	corpse of a gibdo	13265692064
+1797989089	coin	DaBotTwo	30	30486	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13265692126
+1797989091	cmd	DaBotTwo	30	30486	hyrule.are	standing	98	0	-	kick		You aren't fighting anyone.	-	-
+1797989091	got	DaBotTwo	30	30486	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797989091	cmd	DaBotTwo	30	30486	hyrule.are	standing	98	0	-	get	all	You get a small key.	-	-
+1797989091	cmd	DaBotTwo	30	30486	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1797989092	cmd	DaBotTwo	30	30486	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1797989092	cmd	DaBotTwo	30	30486	hyrule.are	standing	98	0	-	wear	all		-	-
+1797989092	cmd	DaBotTwo	30	30488	hyrule.are	standing	98	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797989093	cmd	DaBotTwo	30	30492	hyrule.are	standing	98	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1797989094	cmd	DaBotTwo	30	30492	hyrule.are	standing	98	0	-	kill	gibdo	Your pound *** DEVASTATES *** a gibdo! // Your pound ^^^ DESTROYS ^^^ a gibdo! // Your pound ^^^ DESTROYS ^^^ a gibdo!	-	+
+1797989097	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A gibdo dodges your attack.	-	-
+1797989098	coin	DaBotTwo	30	30492	hyrule.are	+1200	loot	autoloot	corpse of a gibdo	13265693326
+1797989098	coin	DaBotTwo	30	30492	hyrule.are	+81	loot	autoloot	corpse of a gibdo	13265693407
+1797989098	coin	DaBotTwo	30	30492	hyrule.are	+560000	loot	autoloot	corpse of a gibdo	13266253407
+1797989098	coin	DaBotTwo	30	30492	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13266253469
+1797989104	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	kill	keese	Your pound *** DEVASTATES *** a keese! // A keese dodges your attack. // A keese parries your attack.	-	+
