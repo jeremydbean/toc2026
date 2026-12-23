@@ -41006,3 +41006,19 @@
 1798039308	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	legacy		You have no Legacy picks waiting.  LEGACY LIST shows your past lives.	-	-
 1798039313	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	legacy	list	Your past lives: //   1. Your first life, a warrior of the warriors' guild: kept Third Attack (level 15, 75%). //   2. Your second life, a necromancer: kept Tentacles (level 42, 100%).	-	+
 1798039413	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	help	second attack	Passive.  A chance at an extra blow each round.  Even at 100% it does // not guarantee one.  The warriors' guild gives it free. // Minimum level by class (GAINLIST shows who sells it):	-	+
+1798039448	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	spells		Level 42: tentacles            70 mana  	-	-
+1798039449	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=469/1083 align=977 exp=252749 coin=1381485461 bank=35060256453 qp=4854 prac=29 train=76 stash=93/350 remorts=3
+1798039449	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1798039454	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=1 components_held=6 players=2	laid=1 spotted=5 picked=1 passed=4 cleared=0 rare=1 mobs_seen=56 mobs_fought=9 secs=900
+1798039454	got	DaBotTwo	6	30410	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798039454	got	DaBotTwo	6	30410	hyrule.are	30600	a recovery heart	potion	2	20000	autoloot	corpse of a red goriya
+1798039454	coin	DaBotTwo	6	30410	hyrule.are	+6	loot	autoloot	corpse of a red goriya	13682379067
+1798039454	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13682379075
+1798039456	got	DaBotTwo	6	30410	hyrule.are	30232	a small boomerang	weapon	4	0	get	the floor
+1798039456	cmd	DaBotTwo	6	30410	hyrule.are	standing	61	0	-	get	small	You get a small boomerang.	-	-
+1798039456	cmd	DaBotTwo	6	30410	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798039456	cmd	DaBotTwo	6	30410	hyrule.are	standing	61	0	-	wear	all	You hold a recovery heart in your hands.	-	-
+1798039457	cmd	DaBotTwo	6	30411	hyrule.are	standing	61	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798039458	cmd	DaBotTwo	6	30411	hyrule.are	standing	61	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798039459	cmd	DaBotTwo	6	30411	hyrule.are	standing	61	0	-	open	north	Ok.	-	-
+1798039459	cmd	DaBotTwo	6	30413	hyrule.are	standing	61	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
