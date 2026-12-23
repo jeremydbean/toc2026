@@ -2964,3 +2964,8 @@
 1797987617	got	DaBotTwo	6	2	W	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
 1797987617	got	DaBotTwo	6	2	W	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
 1797987617	got	DaBotTwo	6	2	W	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1797987628	got	DaBotTwo	6	2	W	30414	L1	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=get from=the_Eagle's_treasure_chest
+1797987629	leave	DaBotTwo	6	2	W	30414	L1	to=over how=enter secs=230 hp=83
+1797987629	enter	DaBotTwo	6	2	W	30271	over	from=L1 how=enter hp=83
+1797987629	crumbled	DaBotTwo	6	2	W	30271	over	dungeon=1 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1797987631	leave	DaBotTwo	6	2	W	30271	over	to=out how=goto secs=2 hp=83
