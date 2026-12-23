@@ -41223,3 +41223,8 @@
 1798040050	cmd	DaBotTwo	6	30413	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798040052	cmd	DaBotTwo	6	30411	hyrule.are	fighting	18	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798040053	cmd	DaBotTwo	6	30411	hyrule.are	standing	18	0	-	sleep		You go to sleep.	-	-
+1798040196	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798040197	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798040197	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798040197	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798040198	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	kill	aquamentus	Aquamentus parries your attack. // Your pound misses Aquamentus.	-	-
