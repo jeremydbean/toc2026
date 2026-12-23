@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797997596
+LogO 1797997614
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 396338
+Plyd 396356
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 66 52 44
 MeleeRatio 1683 52
 Scro 22
-Room 2
+Room 30400
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,7 +86,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 84 100 223 100 140
+HMV  84 84 223 223 131 140
 NewGold 5000
 NewPlat 13342
 NewCopp 10212
@@ -230,7 +230,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797997596
+LastOut  1797997614
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -279,11 +279,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -5
 Alig  -935
-Hit   13
-Dam   8
-ACs 180 180 180 180
+Hit   17
+Dam   9
+ACs 157 157 157 157
 Attr 16 16 16 20 18 8
-AMod 0 0 0 4 0 0
+AMod 0 0 0 5 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -291,7 +291,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 84 223 140
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 73 'infravision'
 Sk 73 'ventriloquate'
@@ -342,14 +342,14 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'berserk'  42   3  80  17         64          0
-AffD 'berserk'  44   3   8  19         64          0
-AffD 'berserk'  44   3   8  18         64          0
-AffD 'infravision'  44  86   0   0        512          0
-AffD 'sanctuary'  44   8   0   0        128          0
-AffD 'haste'  44  12   4   2    2097152          0
-AffD 'bless'  41  28  -5  24          0          0
-AffD 'bless'  38  28   5  18          0          0
+AffD 'berserk'  42   2  80  17         64          0
+AffD 'berserk'  43   2   8  19         64          0
+AffD 'berserk'  44   2   8  18         64          0
+AffD 'infravision'  44  85   0   0        512          0
+AffD 'sanctuary'  43   7   0   0        128          0
+AffD 'haste'  43  11   4   2    2097152          0
+AffD 'bless'  41  27  -5  24          0          0
+AffD 'bless'  38  27   5  18          0          0
 End
 
 #O
@@ -681,7 +681,7 @@ Name dirk wastes magic~
 ShD  a dirk of the Wastes~
 Desc A dirk of the Wastes lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  6
 Cost 1224
 Cond 100
@@ -700,7 +700,7 @@ Name tower shield magic~
 ShD  a tower shield~
 Desc A tower shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  6
 Cost 1224
 Cond 100
@@ -719,7 +719,7 @@ Name coif fox magic~
 ShD  a coif of the Fox~
 Desc A coif of the Fox lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  6
 Cost 1224
 Cond 100
@@ -738,7 +738,7 @@ Name keen breastplate magic~
 ShD  a Keen breastplate~
 Desc A Keen breastplate lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  6
 Cost 1224
 Cond 100
@@ -758,7 +758,7 @@ Name greaves magic~
 ShD  greaves~
 Desc Greaves lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  6
 Cost 1224
 Cond 100
@@ -778,7 +778,7 @@ Name sabatons hawk magic~
 ShD  sabatons of the Hawk~
 Desc Sabatons of the Hawk lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  6
 Cost 1224
 Cond 100
@@ -797,7 +797,7 @@ Name gauntlets magic~
 ShD  gauntlets~
 Desc Gauntlets lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  6
 Cost 1224
 Cond 100
@@ -816,7 +816,7 @@ Name grim vambraces magic~
 ShD  Grim vambraces~
 Desc Grim vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  6
 Cost 1224
 Cond 100
@@ -835,7 +835,7 @@ Name cape magic~
 ShD  a cape~
 Desc A cape lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  6
 Cost 1224
 Cond 100
@@ -853,7 +853,7 @@ Name belt magic~
 ShD  a belt~
 Desc A belt lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  6
 Cost 1224
 Cond 100
@@ -872,7 +872,7 @@ Name armband magic~
 ShD  an armband~
 Desc An armband lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  6
 Cost 1224
 Cond 100
@@ -891,7 +891,7 @@ Name bracer magic~
 ShD  a bracer~
 Desc A bracer lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  6
 Cost 1224
 Cond 100
@@ -910,7 +910,7 @@ Name band magic~
 ShD  a band~
 Desc A band lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  6
 Cost 1224
 Cond 100
@@ -930,7 +930,7 @@ Name band magic~
 ShD  a band~
 Desc A band lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -950,7 +950,7 @@ Name keen pendant magic~
 ShD  a Keen pendant~
 Desc A Keen pendant lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  6
 Cost 1224
 Cond 100
@@ -970,7 +970,7 @@ Name keen pendant magic~
 ShD  a Keen pendant~
 Desc A Keen pendant lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  6
 Cost 1224
 Cond 100
@@ -981,6 +981,29 @@ ExDe keen pendant magic provenance~ a Keen pendant, item level 6.
 Quality: magic; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1797997594000.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
 End
 
 #STASH
