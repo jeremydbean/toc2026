@@ -39821,3 +39821,21 @@
 1798033707	cmd	DaBotTwo	6	30413	hyrule.are	fighting	44	0	fight	cast	'cure light'	You feel better!	-	-
 1798033710	cmd	DaBotTwo	6	30413	hyrule.are	fighting	45	0	fight	cast	'cure light'	You feel better!	-	-
 1798033713	cmd	DaBotTwo	6	30413	hyrule.are	fighting	50	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798033715	cmd	DaBotTwo	6	30413	hyrule.are	fighting	43	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798033718	cmd	DaBotTwo	6	30413	hyrule.are	fighting	43	0	fight	cast	'cure light'	You lost your concentration.	-	-
+1798033721	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	cast	'cure light'	You feel better!	-	-
+1798033724	cmd	DaBotTwo	6	30413	hyrule.are	fighting	25	0	fight	cast	'cure light'	You feel better!	-	-
+1798033733	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	cast	'cure light'	You feel better!	-	-
+1798033736	cmd	DaBotTwo	6	30413	hyrule.are	fighting	27	0	fight	cast	'cure light'	You lost your concentration.	-	-
+1798033738	cmd	DaBotTwo	6	30413	hyrule.are	fighting	27	0	fight	cast	'cure light'	You lost your concentration.	-	-
+1798033741	cmd	DaBotTwo	6	30413	hyrule.are	fighting	24	0	fight	cast	'cure light'	You don't have enough mana.	-	-
+1798033741	cmd	DaBotTwo	6	30413	hyrule.are	fighting	24	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798033742	cmd	DaBotTwo	6	30413	hyrule.are	fighting	24	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798033746	cmd	DaBotTwo	6	30413	hyrule.are	fighting	16	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798033748	cmd	DaBotTwo	6	30413	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798033751	cmd	DaBotTwo	6	30413	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798033753	refused	DaBotTwo	6	30413	hyrule.are	stunned	-2	0	-	sleep		You are too stunned to do that.	refusal:position	-
+1798033757	death	DaBotTwo	6	30413	hyrule.are	mob 30222 Aquamentus	killer_lvl=10 last=5 pound hp_before=-6 from=30222 age=0s big=6 pound from=30222 age=60s max_hp=83 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=9 burst_secs=3 cause=(violence)
+1798033757	area	DaBotTwo	6	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	4201	death
+1798033761	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	100	0	-	stand		You stand up.	-	-
+1798033762	cmd	DaBotTwo	6	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
