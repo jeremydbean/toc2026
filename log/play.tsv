@@ -38141,3 +38141,13 @@
 1798024383	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	0	enter
 1798024383	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798024384	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798024391	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798024391	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798024392	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798024393	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	Your slash *** DEVASTATES *** a red wizzrobe! // A red wizzrobe parries your attack. // Your slash scratches a red wizzrobe.	-	+
+1798024396	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798024399	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798024402	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798024405	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt grazes a red wizzrobe.	-	-
+1798024411	cmd	DaBotTwo	37	30502	hyrule.are	fighting	95	0	fight	kick		Your kick grazes a red wizzrobe.	-	-
+1798024413	cmd	DaBotTwo	37	30502	hyrule.are	fighting	95	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
