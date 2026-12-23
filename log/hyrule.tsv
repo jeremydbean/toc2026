@@ -3188,3 +3188,17 @@
 1797993237	cleared	DaBotTwo	39	2	W	30512	L6	foes=0
 1797993237	got	DaBotTwo	39	2	W	30512	L6	obj=30615 obj_name=a_bottled_fairy type=potion obj_level=33 how=autoloot from=corpse_of_a_blue_wizzrobe
 1797993246	engage	DaBotTwo	39	2	W	30519	L6	foe=30223 foe_name=Gohma foe_hp=100 foe_max=2208 party=1 levels=39 classes=W hps=91 buffs=SH
+1797993344	guardian-down	DaBotTwo	39	2	W	30519	L6	foe=30223 foe_name=Gohma secs=98 foe_max=2208 party=1 levels=39 classes=W hps=42 buffs=SH
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30635 obj_name=the_Dragon's_key type=key obj_level=33 how=guardian-key from=-
+1797993344	cleared	DaBotTwo	39	2	W	30519	L6	foes=0
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30677 obj_name=a_dragon-crested_helm type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30737 obj_name=a_pair_of_pincer_gauntlets type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30738 obj_name=a_pair_of_shell_vambraces type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30378 obj_name=the_Heart_Guard_of_the_Dragon type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30587 obj_name=the_Gohma_eye-lance type=weapon obj_level=40 how=autoloot from=corpse_of_Gohma
+1797993344	got	DaBotTwo	39	2	W	30519	L6	obj=30596 obj_name=the_Dragon's_Heart_Container type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1797993353	got	DaBotTwo	39	2	W	30524	L6	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=get from=the_Dragon's_treasure_chest
+1797993354	leave	DaBotTwo	39	2	W	30524	L6	to=over how=enter secs=3323 hp=40
+1797993354	enter	DaBotTwo	39	2	W	30282	over	from=L6 how=enter hp=40
+1797993354	crumbled	DaBotTwo	39	2	W	30282	over	dungeon=6 maps=2 compasses=0 keys=3 guardian_keys=0 why=left how=(hyrule_crumble) of=6
+1797993357	leave	DaBotTwo	39	2	W	30282	over	to=out how=goto secs=3 hp=40
