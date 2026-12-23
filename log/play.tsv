@@ -41041,3 +41041,26 @@
 1798039582	cmd	Alaric	57	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1798039583	area	Alaric	57	3700	school.are	dresden_xmas.are	school.are	390	up
 1798039583	cmd	Alaric	57	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798039583	cmd	Alaric	57	3772	school.are	standing	100	0	-	up		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1798039583	cmd	Alaric	57	3795	school.are	standing	100	0	-	up		Strange Blending of Time //   You stand in a room that seems to be some sort of spatial rift in time. You // see old tomes, scripts and ancient quills mixed in with encyclopedias, 2 ring	-	+
+1798039583	area	Alaric	57	15000	campus.are	school.are	campus.are	0	enter
+1798039583	cmd	Alaric	57	15000	campus.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // The Eastern Campus Entrance	-	+
+1798039586	cmd	Alaric	57	15001	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039587	cmd	Alaric	57	15002	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039589	cmd	Alaric	57	15026	campus.are	standing	100	0	-	south		Leonard Hall Lobby //   This is the lobby of the all-males residence.  To the north you can see // Campus Crescent.  To both the east and west you can see locked doors.	-	+
+1798039591	cmd	Alaric	57	15026	campus.are	standing	100	0	-	open		It's locked.	-	-
+1798039592	cmd	Alaric	57	15026	campus.are	standing	100	0	-	worth		You have 1381 platinum, 48 gold, 54 silver, 61 copper // and 252749 experience (39551 exp to level).	-	-
+1798039592	cmd	Alaric	57	15026	campus.are	standing	100	0	-	exits		Obvious exits: // North - Campus Crescent // East  - Closed door	-	+
+1798039594	cmd	Alaric	57	15002	campus.are	standing	100	0	-	north		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039594	cmd	Alaric	57	15003	campus.are	standing	100	0	-	east		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039595	cmd	Alaric	57	15003	campus.are	standing	100	0	-	exits		Obvious exits: // East  - The Crossroads // South - Mary Rotte Cafeteria Entrance	-	+
+1798039596	cmd	Alaric	57	15003	campus.are	standing	100	0	-	scan		the student                        -to the East. // the froshie                        -to the East. // the student                        -to the East.	-	+
+1798039598	cmd	Alaric	57	15004	campus.are	standing	100	0	-	east		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1798039600	cmd	Alaric	57	15004	campus.are	standing	100	2	-	kill	st	Your punch === OBLITERATES === the student! [-142] // Your punch === OBLITERATES === the student! [-137] // The student is DEAD!!	-	+
+1798039606	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798039607	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798039607	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798039607	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798039608	cmd	Alaric	57	15004	campus.are	standing	100	0	-	look	i dab	Corpse of DaBotTwo contains: //      a Keen kite shield //      a helm of Valhalla	-	+
+1798039610	cmd	Alaric	57	15004	campus.are	standing	100	1	-	kill	st	Your punch <<< ERADICATES >>> the student! [-179] // Your punch === OBLITERATES === the student! [-147] // The student is DEAD!!	-	+
+1798039613	cmd	Alaric	57	15004	campus.are	standing	100	10	-	kill	st	Your punch === OBLITERATES === the student! [-147] // Your punch ^^^ DESTROYS ^^^ the student! [-119] // The student is DEAD!!	-	+
