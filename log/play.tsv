@@ -55321,3 +55321,26 @@
 1797989432	cmd	DaBotTwo	30	30478	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797989433	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
 1797989434	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	kill	gibdo	Your pound *** DEVASTATES *** a gibdo! // Your pound ^^^ DESTROYS ^^^ a gibdo! // A gibdo parries your attack.	-	-
+1797989437	cmd	DaBotTwo	30	30479	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your pound *** DEVASTATES *** a gibdo!	-	-
+1797989443	cmd	DaBotTwo	30	30479	hyrule.are	fighting	84	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797989443	cmd	DaBotTwo	30	30479	hyrule.are	fighting	84	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1797989446	cmd	DaBotTwo	30	30479	hyrule.are	fighting	99	0	fight	dirt		Your kicked dirt misses a gibdo.	-	-
+1797989449	got	DaBotTwo	30	30479	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797989449	coin	DaBotTwo	30	30479	hyrule.are	+250000	loot	autoloot	corpse of a gibdo	13269032356
+1797989449	coin	DaBotTwo	30	30479	hyrule.are	+1200	loot	autoloot	corpse of a gibdo	13269033556
+1797989449	coin	DaBotTwo	30	30479	hyrule.are	+81	loot	autoloot	corpse of a gibdo	13269033637
+1797989449	coin	DaBotTwo	30	30479	hyrule.are	+560000	loot	autoloot	corpse of a gibdo	13269593637
+1797989449	coin	DaBotTwo	30	30479	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13269593699
+1797989452	cmd	DaBotTwo	30	30479	hyrule.are	standing	87	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797989452	cmd	DaBotTwo	30	30482	hyrule.are	standing	87	0	-	north		Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that // pools around the blocks set in its corners, and some of the pools are thick	-	+
+1797989452	cmd	DaBotTwo	30	30482	hyrule.are	standing	87	0	-	north		Alas, you cannot go that way.	-	-
+1797989453	cmd	DaBotTwo	30	30483	hyrule.are	standing	87	0	-	east		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1797989454	cmd	DaBotTwo	30	30484	hyrule.are	standing	87	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1797989455	cmd	DaBotTwo	30	30486	hyrule.are	standing	87	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1797989457	cmd	DaBotTwo	30	30488	hyrule.are	standing	87	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1797989458	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1797989459	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797989459	cmd	DaBotTwo	30	30492	hyrule.are	standing	87	0	-	open	west	Ok.	-	-
+1797989460	cmd	DaBotTwo	30	30491	hyrule.are	standing	87	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1797989460	cmd	DaBotTwo	30	30491	hyrule.are	standing	87	0	-	kill	gibdo	Your pound DISMEMBERS a gibdo! // A gibdo parries your attack. // A gibdo parries your attack.	-	-
+1797989463	cmd	DaBotTwo	30	30491	hyrule.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // Your pound ^^^ DESTROYS ^^^ a gibdo!	-	-
