@@ -31488,3 +31488,36 @@
 1798004393	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
 1798004397	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
 1798004402	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798004408	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	trip		You trip a zol and a zol goes down! // Your trip grazes a zol.	-	-
+1798004409	coin	DaBotTwo	24	30461	hyrule.are	+5100	loot	autoloot	corpse of a zol	13394106982
+1798004409	coin	DaBotTwo	24	30461	hyrule.are	+86	loot	autoloot	corpse of a zol	13394107068
+1798004409	coin	DaBotTwo	24	30461	hyrule.are	+200000	loot	autoloot	corpse of a zol	13394307068
+1798004409	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	13394307112
+1798004414	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	hamstring		Hamstring whom?	-	-
+1798004414	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	circle		You circle in the middle of a fight; you are not in one.	-	-
+1798004414	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	kill	zol	Your stab wounds a zol. // Your stab DISEMBOWELS a zol! // Your stab injures a zol.	-	-
+1798004417	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	kill	zol	You do the best you can!	-	-
+1798004417	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798004423	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798004429	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004429	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798004429	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798004433	got	DaBotTwo	24	30461	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a zol
+1798004433	coin	DaBotTwo	24	30461	hyrule.are	+5100	loot	autoloot	corpse of a zol	13394312212
+1798004433	coin	DaBotTwo	24	30461	hyrule.are	+86	loot	autoloot	corpse of a zol	13394312298
+1798004433	coin	DaBotTwo	24	30461	hyrule.are	+200000	loot	autoloot	corpse of a zol	13394512298
+1798004433	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	13394512342
+1798004435	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	dirt		But you aren't in combat!	-	-
+1798004435	item	DaBotTwo	24	30461	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798004435	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1798004436	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004436	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004436	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	wear	all		-	-
+1798004437	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798004438	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798004439	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1798004439	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	east		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798004439	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	kill	vire	Your stab hits a vire. // Your stab scratches a vire. // A vire parries your attack.	-	-
+1798004442	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004445	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798004448	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	trip		Its feet aren't on the ground.	-	-
