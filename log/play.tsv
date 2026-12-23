@@ -34595,3 +34595,21 @@
 1798015461	cmd	DaBotTwo	43	30526	hyrule.are	fighting	95	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798015464	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	circle		A rope is watching you; circle a foe busy with someone else.	-	-
 1798015467	cmd	DaBotTwo	43	30526	hyrule.are	fighting	92	0	fight	trip		You trip a rope and a rope goes down! // Your trip scratches a rope.	-	-
+1798015473	cmd	DaBotTwo	43	30526	hyrule.are	fighting	92	0	fight	dirt		A rope is blinded by the dirt in its eyes! // Your kicked dirt scratches a rope.	-	-
+1798015473	coin	DaBotTwo	43	30526	hyrule.are	+10100	loot	autoloot	corpse of a rope	13503171426
+1798015473	coin	DaBotTwo	43	30526	hyrule.are	+334	loot	autoloot	corpse of a rope	13503171760
+1798015473	coin	DaBotTwo	43	30526	hyrule.are	+520000	loot	autoloot	corpse of a rope	13503691760
+1798015473	coin	DaBotTwo	43	30526	hyrule.are	+84	loot	(violence)	corpse of a rope	13503691844
+1798015480	got	DaBotTwo	43	30526	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798015480	cmd	DaBotTwo	43	30526	hyrule.are	standing	93	0	-	get	key	You get a small key.	-	-
+1798015480	cmd	DaBotTwo	43	30526	hyrule.are	standing	93	0	-	get	key	I see no key here.	-	-
+1798015481	cmd	DaBotTwo	43	30526	hyrule.are	standing	93	0	-	wear	all		-	-
+1798015481	cmd	DaBotTwo	43	30529	hyrule.are	standing	93	0	-	north		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798015481	cmd	DaBotTwo	43	30535	hyrule.are	standing	93	0	-	north		Level 7: Dodongo Den //   Huge three-toed prints are pressed into the soot that coats this chamber, // and the walls are scorched black in broad arcs where swallowed bombs went	-	+
+1798015481	cmd	DaBotTwo	43	30535	hyrule.are	standing	93	0	-	north		The door is closed.	-	-
+1798015482	cmd	DaBotTwo	43	30535	hyrule.are	standing	93	0	-	north		The door is closed.	-	-
+1798015482	cmd	DaBotTwo	43	30535	hyrule.are	standing	93	0	-	north		The door is closed.	-	-
+1798015482	cmd	DaBotTwo	43	30529	hyrule.are	standing	93	0	-	south		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798015483	cmd	DaBotTwo	43	30530	hyrule.are	standing	93	0	-	east		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798015484	cmd	DaBotTwo	43	30531	hyrule.are	standing	93	0	-	east		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1798015485	cmd	DaBotTwo	43	30532	hyrule.are	standing	93	0	-	east		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
