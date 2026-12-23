@@ -54806,3 +54806,14 @@
 1797988790	cmd	DaBotTwo	24	30462	hyrule.are	standing	86	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
 1797988790	cmd	DaBotTwo	24	30462	hyrule.are	standing	86	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
 1797988791	cmd	DaBotTwo	24	30462	hyrule.are	standing	86	0	-	open	north	Ok.	-	-
+1797988791	cmd	DaBotTwo	24	30465	hyrule.are	standing	86	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1797988791	cmd	DaBotTwo	24	30465	hyrule.are	standing	86	0	-	kill	vire	A vire parries your attack. // A vire dodges your attack. // Your slash injures a vire.	-	+
+1797988794	cmd	DaBotTwo	24	30465	hyrule.are	fighting	86	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797988796	cmd	DaBotTwo	24	30465	hyrule.are	fighting	87	0	fight	dirt		Your kicked dirt misses a vire.	-	-
+1797988802	cmd	DaBotTwo	24	30465	hyrule.are	fighting	85	0	fight	kick		Your kick scratches a vire.	-	-
+1797988804	coin	DaBotTwo	24	30465	hyrule.are	+3700	loot	autoloot	corpse of a vire	13262775841
+1797988804	coin	DaBotTwo	24	30465	hyrule.are	+139	loot	autoloot	corpse of a vire	13262775980
+1797988804	coin	DaBotTwo	24	30465	hyrule.are	+140000	loot	autoloot	corpse of a vire	13262915980
+1797988804	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	13262916028
+1797988805	cmd	DaBotTwo	24	30465	hyrule.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
+1797988805	cmd	DaBotTwo	24	30467	hyrule.are	standing	86	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
