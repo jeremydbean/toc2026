@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798016879
+LogO 1798016925
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 415610
+Plyd 415656
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,10 +69,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 5 12 44
-MeleeRatio 2500 12
+SkillDamage 0 1 6
+MeleeRatio 1695 1
 Scro 22
-Room 2
+Room 30402
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,10 +85,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  25 89 102 225 112 140
+HMV  94 94 225 225 123 140
 NewGold 5000
 NewPlat 13457
-NewCopp 8526
+NewCopp 8533
 NewSilv 3636
 BankCP 0
 IntTime 1797993658
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4911
+AchKills 4912
 AchQuests 0
 AchDeaths 31
 AchExplore 255
@@ -230,7 +230,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798016879
+LastOut  1798016925
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -242,7 +242,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7139
-Exp  12000
+Exp  12059
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -278,9 +278,11 @@ Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -924
-ACs 100 100 100 100
+Hit   5
+Dam   1
+ACs 79 79 79 79
 Attr 16 16 16 20 18 8
-AMod 0 0 0 4 0 0
+AMod 1 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -288,7 +290,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 89 225 140
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 73 'infravision'
 Sk 73 'ventriloquate'
@@ -338,9 +340,9 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
-AffD 'sanctuary'  43   8   0   0        128          0
-AffD 'haste'  44  11   4   2    2097152          0
-AffD 'infravision'  41  69   0   0        512          0
+AffD 'sanctuary'  43   7   0   0        128          0
+AffD 'haste'  44  10   4   2    2097152          0
+AffD 'infravision'  40  68   0   0        512          0
 End
 
 #O
@@ -370,7 +372,7 @@ Name keen dirk magic~
 ShD  a Keen dirk~
 Desc A Keen dirk lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  6
 Cost 1224
 Cond 100
@@ -391,7 +393,7 @@ Name tower shield magic~
 ShD  a tower shield~
 Desc A tower shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  6
 Cost 1224
 Cond 100
@@ -410,7 +412,7 @@ Name helm hawk magic~
 ShD  a helm of the Hawk~
 Desc A helm of the Hawk lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  6
 Cost 1224
 Cond 100
@@ -429,7 +431,7 @@ Name grim robe breas magic~
 ShD  a Grim robe of Breas~
 Desc A Grim robe of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  6
 Cost 1224
 Cond 100
@@ -450,7 +452,7 @@ Name leggings valhalla magic~
 ShD  leggings of Valhalla~
 Desc Leggings of Valhalla lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  6
 Cost 1224
 Cond 100
@@ -469,7 +471,7 @@ Name sandals magic~
 ShD  sandals~
 Desc Sandals lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  6
 Cost 1224
 Cond 100
@@ -488,7 +490,7 @@ Name champions gauntlets magic~
 ShD  Champion's gauntlets~
 Desc Champion's gauntlets lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  6
 Cost 1224
 Cond 100
@@ -507,7 +509,7 @@ Name armguards bear magic~
 ShD  armguards of the Bear~
 Desc Armguards of the Bear lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  6
 Cost 1224
 Cond 100
@@ -527,7 +529,7 @@ Name cloak magic~
 ShD  a cloak~
 Desc A cloak lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  6
 Cost 1224
 Cond 100
@@ -546,7 +548,7 @@ Name warding belt magic~
 ShD  a Warding belt~
 Desc A Warding belt lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  6
 Cost 1224
 Cond 100
@@ -565,7 +567,7 @@ Name superior armband magic~
 ShD  a Superior armband~
 Desc A Superior armband lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  6
 Cost 1224
 Cond 100
@@ -584,7 +586,7 @@ Name armband breas magic~
 ShD  an armband of Breas~
 Desc An armband of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  6
 Cost 1224
 Cond 100
@@ -604,7 +606,7 @@ Name signet magic~
 ShD  a signet~
 Desc A signet lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  6
 Cost 1224
 Cond 100
@@ -624,7 +626,7 @@ Name superior band breas magic~
 ShD  a Superior band of Breas~
 Desc A Superior band of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -644,7 +646,7 @@ Name keen amulet magic~
 ShD  a Keen amulet~
 Desc A Keen amulet lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  6
 Cost 1224
 Cond 100
@@ -665,7 +667,7 @@ Name torc valhalla magic~
 ShD  a torc of Valhalla~
 Desc A torc of Valhalla lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  6
 Cost 1224
 Cond 100
@@ -676,6 +678,39 @@ ExDe torc valhalla magic provenance~ a torc of Valhalla, item level 6.
 Quality: magic; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798016877000.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #STASH
