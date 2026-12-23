@@ -35165,3 +35165,6 @@
 1798017063	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
 1798017064	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798017065	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	kill	wallmaster	Your stab scratches a wallmaster. // Your stab scratches a wallmaster. // Your stab misses a wallmaster.	-	-
+1798017068	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	dirt		A wallmaster is blinded by the dirt in its eyes! // Your kicked dirt scratches a wallmaster.	-	-
+1798017083	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
+1798017086	skill	DaBotTwo	6	30411	hyrule.are	dagger	73	74	success	(violence)
