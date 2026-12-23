@@ -58009,3 +58009,150 @@
 1797998610	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	1	0	-	stand		You stand up.	-	-
 1797998610	cmd	Alaric	57	24118	coven.are	standing	100	0	-	west		On a Logging Trail in the Forest Murkmire //   You are on a high, dry, logging trail through the forest Murkmire. The  // towering hardwoods blot out the sky. Underbrush, so thick you can't see 	-	+
 1797998611	cmd	DaBotTwo	6	4216	dresden_xmas.are	standing	1	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1797998612	cmd	Alaric	57	24117	coven.are	standing	100	0	-	north		On a Logging Trail in the Forest Murkmire //   You are on a high, dry, logging trail through the forest Murkmire. To  // the west of you is an old cave blocked by a pile of rubble. The 	-	+
+1797998613	area	DaBotTwo	6	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1797998613	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797998614	got	Alaric	57	24117	coven.are	25042	The Heart of Tifarah	trash	59	0	get	the floor
+1797998614	cmd	Alaric	57	24117	coven.are	standing	100	0	-	get	all	You get The Heart of Tifarah.	-	-
+1797998614	area	Alaric	57	2497	dresden_xmas.are	coven.are	dresden_xmas.are	66	recall
+1797998614	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1797998615	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797998615	coin	Alaric	57	2497	dresden_xmas.are	+61651656	quests	aquest	-	36303005383
+1797998615	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4760->4760 offered=32 daily=4->4 coin=+61651656 kill=15412914 streak=4 level=57 target=0
+1797998615	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	34	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Heart of Tifarah to Questor Thews. // Questor Thews says 'Splendid - you've returned victorious!'	success:-	+
+1797998615	level	DaBotTwo	7	2	limbo_xmas.are	6	7	T	2	12938	1021	advance
+1797998615	level	DaBotTwo	8	2	limbo_xmas.are	7	8	T	2	12938	0	advance
+1797998615	level	DaBotTwo	9	2	limbo_xmas.are	8	9	T	2	12938	0	advance
+1797998615	level	DaBotTwo	10	2	limbo_xmas.are	9	10	T	2	12938	0	advance
+1797998615	level	DaBotTwo	11	2	limbo_xmas.are	10	11	T	2	12938	0	advance
+1797998615	level	DaBotTwo	12	2	limbo_xmas.are	11	12	T	2	12938	0	advance
+1797998615	level	DaBotTwo	13	2	limbo_xmas.are	12	13	T	2	12938	0	advance
+1797998615	level	DaBotTwo	14	2	limbo_xmas.are	13	14	T	2	12938	0	advance
+1797998615	level	DaBotTwo	15	2	limbo_xmas.are	14	15	T	2	12938	0	advance
+1797998615	level	DaBotTwo	16	2	limbo_xmas.are	15	16	T	2	12938	0	advance
+1797998615	level	DaBotTwo	17	2	limbo_xmas.are	16	17	T	2	12938	0	advance
+1797998615	level	DaBotTwo	18	2	limbo_xmas.are	17	18	T	2	12938	0	advance
+1797998615	level	DaBotTwo	19	2	limbo_xmas.are	18	19	T	2	12938	0	advance
+1797998615	level	DaBotTwo	20	2	limbo_xmas.are	19	20	T	2	12938	0	advance
+1797998615	level	DaBotTwo	21	2	limbo_xmas.are	20	21	T	2	12938	0	advance
+1797998615	level	DaBotTwo	22	2	limbo_xmas.are	21	22	T	2	12938	0	advance
+1797998615	level	DaBotTwo	23	2	limbo_xmas.are	22	23	T	2	12938	0	advance
+1797998615	level	DaBotTwo	24	2	limbo_xmas.are	23	24	T	2	12938	0	advance
+1797998615	level	DaBotTwo	25	2	limbo_xmas.are	24	25	T	2	12938	0	advance
+1797998615	level	DaBotTwo	26	2	limbo_xmas.are	25	26	T	2	12938	0	advance
+1797998615	level	DaBotTwo	27	2	limbo_xmas.are	26	27	T	2	12938	0	advance
+1797998615	level	DaBotTwo	28	2	limbo_xmas.are	27	28	T	2	12938	0	advance
+1797998615	level	DaBotTwo	29	2	limbo_xmas.are	28	29	T	2	12938	0	advance
+1797998615	level	DaBotTwo	30	2	limbo_xmas.are	29	30	T	2	12938	0	advance
+1797998615	level	DaBotTwo	31	2	limbo_xmas.are	30	31	T	2	12938	0	advance
+1797998615	level	DaBotTwo	32	2	limbo_xmas.are	31	32	T	2	12938	0	advance
+1797998615	level	DaBotTwo	33	2	limbo_xmas.are	32	33	T	2	12938	0	advance
+1797998615	level	DaBotTwo	34	2	limbo_xmas.are	33	34	T	2	12938	0	advance
+1797998615	level	DaBotTwo	35	2	limbo_xmas.are	34	35	T	2	12938	0	advance
+1797998615	level	DaBotTwo	36	2	limbo_xmas.are	35	36	T	2	12938	0	advance
+1797998615	level	DaBotTwo	37	2	limbo_xmas.are	36	37	T	2	12938	0	advance
+1797998615	level	DaBotTwo	38	2	limbo_xmas.are	37	38	T	2	12938	0	advance
+1797998615	level	DaBotTwo	39	2	limbo_xmas.are	38	39	T	2	12938	0	advance
+1797998615	level	DaBotTwo	40	2	limbo_xmas.are	39	40	T	2	12938	0	advance
+1797998615	level	DaBotTwo	41	2	limbo_xmas.are	40	41	T	2	12938	0	advance
+1797998615	level	DaBotTwo	42	2	limbo_xmas.are	41	42	T	2	12938	0	advance
+1797998615	level	DaBotTwo	43	2	limbo_xmas.are	42	43	T	2	12938	0	advance
+1797998615	level	DaBotTwo	44	2	limbo_xmas.are	43	44	T	2	12938	0	advance
+1797998615	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	12938	0	advance
+1797998615	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	12938	0	advance
+1797998615	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	12938	0	advance
+1797998615	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	12938	0	advance
+1797998615	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	12938	0	advance
+1797998615	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	12938	0	advance
+1797998615	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	12938	0	advance
+1797998615	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	12938	0	advance
+1797998615	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	12938	0	advance
+1797998615	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	12938	0	advance
+1797998615	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	12938	0	advance
+1797998615	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	12938	0	advance
+1797998615	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	12938	0	advance
+1797998615	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	12938	0	advance
+1797998615	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	12938	0	advance
+1797998615	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	12938	0	advance
+1797998615	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	12938	0	advance
+1797998615	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	12938	0	advance
+1797998615	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	12938	0	advance
+1797998615	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	12938	0	advance
+1797998615	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	12938	0	advance
+1797998615	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	12938	0	advance
+1797998615	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	12938	0	advance
+1797998615	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	12938	0	advance
+1797998615	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	12938	0	advance
+1797998615	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	12938	0	advance
+1797998615	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	60	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/97 hp, 17/240 m, 8/148 end 3/20 prac.	-	+
+1797998615	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	remove	all		-	-
+1797998616	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	drop	all	You are not carrying anything.	-	-
+1797998616	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	purge		Room purged.	-	-
+1797998616	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	drop	all	You are not carrying anything.	-	-
+1797998616	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	purge		Room purged.	-	-
+1797998617	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	drop	all	You are not carrying anything.	-	-
+1797998617	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ga no	You safely collect 32 quest points.	-	-
+1797998617	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	purge		Room purged.	-	-
+1797998617	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797998617	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	29	-	set	char DaBotTwo guild thief	Your Guild is now thief.	-	-
+1797998618	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	30	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1797998618	got	DaBotTwo	70	2	limbo_xmas.are	39820	a scourge of the Hawk	weapon	6	1224	dungeon	-
+1797998618	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic weapon thief	You make a scourge of the Hawk (magic, level 6, for a thief, 1 socket).	-	-
+1797998618	got	DaBotTwo	70	2	limbo_xmas.are	39820	a stiletto of the Hawk	weapon	6	1224	dungeon	-
+1797998618	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic weapon thief	You make a stiletto of the Hawk (magic, level 6, for a thief, 1 socket).	-	-
+1797998618	got	DaBotTwo	70	2	limbo_xmas.are	39829	a tower shield	armor	6	1224	dungeon	-
+1797998618	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic shield thief	You make a tower shield (magic, level 6, for a thief, 0 sockets).	-	-
+1797998619	got	DaBotTwo	70	2	limbo_xmas.are	39824	a coif	armor	6	1224	dungeon	-
+1797998619	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic head thief	You make a coif (magic, level 6, for a thief, 1 socket).	-	-
+1797998619	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2429/2825 mv=56/1083 align=977 exp=252749 coin=1242748930 bank=35060256453 qp=4792 prac=29 train=76 stash=93/350 remorts=3
+1797998619	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   335 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1797998619	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Keen hauberk	armor	6	1224	dungeon	-
+1797998619	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic body thief	You make a Keen hauberk (magic, level 6, for a thief, 1 socket).	-	-
+1797998619	got	DaBotTwo	70	2	limbo_xmas.are	39825	Champion's legguards	armor	6	1224	dungeon	-
+1797998619	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic legs thief	You make Champion's legguards (magic, level 6, for a thief, 1 socket).	-	-
+1797998619	got	DaBotTwo	70	2	limbo_xmas.are	39826	sabatons of the Fox	armor	6	1224	dungeon	-
+1797998619	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic feet thief	You make sabatons of the Fox (magic, level 6, for a thief, 0 sockets).	-	-
+1797998620	got	DaBotTwo	70	2	limbo_xmas.are	39827	Champion's gauntlets	armor	6	1224	dungeon	-
+1797998620	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic hands thief	You make Champion's gauntlets (magic, level 6, for a thief, 0 sockets).	-	-
+1797998620	got	DaBotTwo	70	2	limbo_xmas.are	39828	vambraces	armor	6	1224	dungeon	-
+1797998620	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic arms thief	You make vambraces (magic, level 6, for a thief, 0 sockets).	-	-
+1797998620	got	DaBotTwo	70	2	limbo_xmas.are	39830	a mantle	armor	6	1224	dungeon	-
+1797998620	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic about thief	You make a mantle (magic, level 6, for a thief, 0 sockets).	-	-
+1797998620	got	DaBotTwo	70	2	limbo_xmas.are	39831	a sash of the Oak	armor	6	1224	dungeon	-
+1797998620	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic waist thief	You make a sash of the Oak (magic, level 6, for a thief, 0 sockets).	-	-
+1797998621	got	DaBotTwo	70	2	limbo_xmas.are	39832	a bracer of Breas	armor	6	1224	dungeon	-
+1797998621	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic wrist thief	You make a bracer of Breas (magic, level 6, for a thief, 0 sockets).	-	-
+1797998621	got	DaBotTwo	70	2	limbo_xmas.are	39832	an armband	armor	6	1224	dungeon	-
+1797998621	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic wrist thief	You make an armband (magic, level 6, for a thief, 0 sockets).	-	-
+1797998621	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Grim ring	armor	6	1224	dungeon	-
+1797998621	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic finger thief	You make a Grim ring (magic, level 6, for a thief, 0 sockets).	-	-
+1797998621	got	DaBotTwo	70	2	limbo_xmas.are	39833	a band	armor	6	1224	dungeon	-
+1797998621	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic finger thief	You make a band (magic, level 6, for a thief, 1 socket).	-	-
+1797998622	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Keen amulet	armor	6	1224	dungeon	-
+1797998622	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic neck thief	You make a Keen amulet (magic, level 6, for a thief, 1 socket).	-	-
+1797998622	got	DaBotTwo	70	2	limbo_xmas.are	39834	a pendant of Draga	armor	6	1224	dungeon	-
+1797998622	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	8	0	-	dungeon	loot 6 magic neck thief	You make a pendant of Draga (magic, level 6, for a thief, 1 socket).	-	-
+1797998622	level	DaBotTwo	2	2	limbo_xmas.are	1	2	T	2	2000	7	advance
+1797998622	level	DaBotTwo	3	2	limbo_xmas.are	2	3	T	2	2000	0	advance
+1797998622	level	DaBotTwo	4	2	limbo_xmas.are	3	4	T	2	2000	0	advance
+1797998622	level	DaBotTwo	5	2	limbo_xmas.are	4	5	T	2	2000	0	advance
+1797998622	level	DaBotTwo	6	2	limbo_xmas.are	5	6	T	2	2000	0	advance
+1797998622	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	8	41	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 12/32 hp, 17/117 m, 8/108 end 2/2 prac.	-	+
+1797998622	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	28	-	set	char DaBotTwo str 16	Your Strength is now 16.	-	-
+1797998623	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	31	-	set	char DaBotTwo int 16	Your Inteligence is now 16.	-	-
+1797998623	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	29	-	set	char DaBotTwo wis 16	Your Wisdom is now 16.	-	-
+1797998623	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	29	-	set	char DaBotTwo dex 20	Your Dexterity is now 20.	-	-
+1797998623	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	29	-	set	char DaBotTwo con 20	Constitution range is 3 to 18.	-	-
+1797998624	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (46 cleared).	-	-
+1797998624	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (46 skills).	-	-
+1797998624	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	32	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797998624	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	31	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797998625	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	32	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797998625	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	wear	all	You wear a pendant of Draga around your neck. // You wear a Keen amulet around your neck. // You wear a band on your left finger.	-	+
+1797998625	got	DaBotTwo	6	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1797998625	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	load	obj 30695	You create four bombs.	-	-
+1797998625	got	DaBotTwo	6	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1797998625	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	wear	all	You light a Blue Candle and hold it.	-	-
+1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        16 mana   // Level  8: lure                n/a       // Level 12: disguise            n/a      	-	+

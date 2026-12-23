@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797998606
+LogO 1797998625
 Vers 4
 Prom ~
 Race human~
@@ -19,7 +19,7 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2b480e110fd8~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 397348
+Plyd 397367
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -73,7 +73,7 @@ NoteSeq 79
 SkillDamage 7 6 6
 MeleeRatio 2256 6
 Scro 22
-Room 4216
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,8 +86,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1 84 223 223 140 140
-NewGold 5001
+HMV  20 86 100 185 100 140
+NewGold 5000
 NewPlat 13342
 NewCopp 10302
 NewSilv 3764
@@ -230,7 +230,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797998606
+LastOut  1797998625
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -242,7 +242,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7139
-Exp  12938
+Exp  12000
 Act  65788
 Comm 24576
 Mounted 0
@@ -270,9 +270,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
-Prac 17
-Trai 5
+Pos  8
+Prac 11
+Trai 7
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -286,13 +286,13 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 84 223 140
-Cond 0 -1 -1
+HMVP 86 185 140
+Cond 0 48 100
 Alias / who~
 Sk 73 'infravision'
 Sk 73 'ventriloquate'
 Sk 73 'axe'
-Sk 76 'dagger'
+Sk 73 'dagger'
 Sk 73 'flail'
 Sk 73 'mace'
 Sk 73 'polearm'
@@ -307,7 +307,7 @@ Sk 73 'dodge'
 Sk 73 'dual wield'
 Sk 73 'fatality'
 Sk 73 'parry'
-Sk 76 'trip'
+Sk 73 'trip'
 Sk 73 'second attack'
 Sk 73 'despair'
 Sk 73 'haggle'
@@ -338,6 +338,345 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name scourge hawk magic~
+ShD  a scourge of the Hawk~
+Desc A scourge of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  7 1 9 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 18 0 0
+Affect -1 6 -1 1 2 0 0
+ExDe scourge hawk magic provenance~ a scourge of the Hawk, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998618000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stiletto hawk magic~
+ShD  a stiletto of the Hawk~
+Desc A stiletto of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 1 9 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 2 0 0
+Affect -1 6 -1 1 18 0 0
+ExDe stiletto hawk magic provenance~ a stiletto of the Hawk, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998618001.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name tower shield magic~
+ShD  a tower shield~
+Desc A tower shield lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe tower shield magic provenance~ a tower shield, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998618002.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name coif magic~
+ShD  a coif~
+Desc A coif lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe coif magic provenance~ a coif, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998619000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name keen hauberk magic~
+ShD  a Keen hauberk~
+Desc A Keen hauberk lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 18 0 0
+ExDe keen hauberk magic provenance~ a Keen hauberk, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998619001.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name champions legguards magic~
+ShD  Champion's legguards~
+Desc Champion's legguards lie here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe champions legguards magic provenance~ Champion's legguards, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998619002.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sabatons fox magic~
+ShD  sabatons of the Fox~
+Desc Sabatons of the Fox lie here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Affect -1 6 -1 1 2 0 0
+ExDe sabatons fox magic provenance~ sabatons of the Fox, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998619003.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name champions gauntlets magic~
+ShD  Champion's gauntlets~
+Desc Champion's gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe champions gauntlets magic provenance~ Champion's gauntlets, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998620000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name vambraces magic~
+ShD  vambraces~
+Desc Vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe vambraces magic provenance~ vambraces, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998620001.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name mantle magic~
+ShD  a mantle~
+Desc A mantle lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe mantle magic provenance~ a mantle, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998620002.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sash oak magic~
+ShD  a sash of the Oak~
+Desc A sash of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 6 13 0 0
+ExDe sash oak magic provenance~ a sash of the Oak, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998620003.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bracer breas magic~
+ShD  a bracer of Breas~
+Desc A bracer of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Affect -1 6 -1 1 13 0 0
+Affect -1 6 -1 -2 17 0 0
+ExDe bracer breas magic provenance~ a bracer of Breas, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998621000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name armband magic~
+ShD  an armband~
+Desc An armband lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe armband magic provenance~ an armband, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998621001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name grim ring magic~
+ShD  a Grim ring~
+Desc A Grim ring lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 1 19 0 0
+ExDe grim ring magic provenance~ a Grim ring, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998621002.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name band magic~
+ShD  a band~
+Desc A band lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe band magic provenance~ a band, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998621003.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name keen amulet magic~
+ShD  a Keen amulet~
+Desc A Keen amulet lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 18 0 0
+ExDe keen amulet magic provenance~ a Keen amulet, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998622000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name pendant draga magic~
+ShD  a pendant of Draga~
+Desc A pendant of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 19 0 0
+ExDe pendant draga magic provenance~ a pendant of Draga, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797998622001.
+~
 End
 
 #STASH
