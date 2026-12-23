@@ -32559,3 +32559,11 @@
 1798006467	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
 1798006469	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	kill	gibdo	Your stab *** DEVASTATES *** a gibdo! // Your stab ^^^ DESTROYS ^^^ a gibdo! // A gibdo dodges your attack.	-	+
 1798006471	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798006474	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798006477	cmd	DaBotTwo	30	30492	hyrule.are	fighting	92	0	fight	trip		You trip a gibdo and a gibdo goes down! // Your trip scratches a gibdo.	-	-
+1798006479	coin	DaBotTwo	30	30492	hyrule.are	+3400	loot	autoloot	corpse of a gibdo	13397004111
+1798006479	coin	DaBotTwo	30	30492	hyrule.are	+154	loot	autoloot	corpse of a gibdo	13397004265
+1798006479	coin	DaBotTwo	30	30492	hyrule.are	+470000	loot	autoloot	corpse of a gibdo	13397474265
+1798006479	coin	DaBotTwo	30	30492	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13397474327
+1798006484	skill	DaBotTwo	30	30492	hyrule.are	dagger	85	86	success	kill
+1798006484	cmd	DaBotTwo	30	30492	hyrule.are	standing	94	0	-	kill	keese	A keese parries your attack. // You have become better at dagger! // Your stab decimates a keese!	-	+
