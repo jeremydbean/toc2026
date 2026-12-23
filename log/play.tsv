@@ -57910,3 +57910,66 @@
 1797998533	quest	Alaric	57	2497	dresden_xmas.are	ordinary	recover	25042	The Heart of Tifarah	59	coven.are	17
 1797998533	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'Bandits have made off with The Heart of Tifarah!'	-	+
 1797998537	cmd	DaBotTwo	6	30413	hyrule.are	fighting	76	0	fight	trip		You trip Aquamentus and Aquamentus goes down! // Your trip scratches Aquamentus.	-	-
+1797998543	cmd	DaBotTwo	6	30413	hyrule.are	fighting	64	0	fight	remove	weapon	You do not have that item.	-	-
+1797998543	cmd	DaBotTwo	6	30413	hyrule.are	fighting	64	0	fight	dirt		Aquamentus is blinded by the dirt in its eyes! // Your kicked dirt scratches Aquamentus.	-	-
+1797998547	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1797998548	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	run	w 7	Western Christmas Tree Square. // [Exits: north east south west] // Temple Boulevard.	-	+
+1797998548	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	open	gate	Ok.	-	-
+1797998548	area	Alaric	57	6000	haon.are	dresden_xmas.are	haon.are	24	run
+1797998548	cmd	Alaric	57	6003	haon.are	standing	100	0	-	run	w 5	Outside the Western Gates of Dresden. // [Exits: north east west] // The edge of the forest	-	+
+1797998548	area	Alaric	57	24101	coven.are	haon.are	coven.are	0	north
+1797998548	cmd	Alaric	57	24101	coven.are	standing	100	0	-	north		Before the Forest Murkmire //   Ahead of you lies the dark forest Murkmire. You have heard of it  // before, back when you were but a small child. Your grandmother used to 	-	+
+1797998549	cmd	DaBotTwo	6	30413	hyrule.are	fighting	60	0	fight	remove	weapon	You do not have that item.	-	-
+1797998549	cmd	DaBotTwo	6	30413	hyrule.are	fighting	60	0	fight	trip		Your trip misses Aquamentus.	-	-
+1797998553	cmd	DaBotTwo	6	30413	hyrule.are	fighting	55	0	fight	remove	weapon	You do not have that item.	-	-
+1797998553	cmd	DaBotTwo	6	30413	hyrule.are	fighting	55	0	fight	trip		You trip Aquamentus and Aquamentus goes down! // Your trip scratches Aquamentus.	-	-
+1797998556	cmd	Alaric	57	24102	coven.are	standing	100	0	-	north		On a Road in the Forest Murkmire //   You are on a broad road in the forest Murkmire. Above you brooding  // walnuts, oaks, and hickory trees spread their leaves in a high arbor, 	-	+
+1797998558	cmd	Alaric	57	24103	coven.are	standing	100	0	-	west		On a Road in the Forest Murkmire //   You are on a broad road in the forest Murkmire. Above you brooding  // walnuts, oaks, and hickory trees spread their leaves in a high arbor, 	-	+
+1797998559	cmd	Alaric	57	24104	coven.are	standing	100	0	-	north		At an Intersection in the Forest Murkmire //   You have arrived at an intersection in the forest Murkmire. Here the  // forest has been ruthlessly beaten back by loggers and you can once 	-	+
+1797998559	cmd	DaBotTwo	6	30413	hyrule.are	fighting	47	0	fight	remove	weapon	You do not have that item.	-	-
+1797998559	cmd	DaBotTwo	6	30413	hyrule.are	fighting	47	0	fight	dirt		He's already been blinded.	-	-
+1797998559	cmd	DaBotTwo	6	30413	hyrule.are	fighting	47	0	fight	trip		You trip Aquamentus and Aquamentus goes down! // Your trip scratches Aquamentus.	-	-
+1797998560	cmd	Alaric	57	24119	coven.are	standing	100	0	-	west		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. Log 	-	+
+1797998562	cmd	Alaric	57	24119	coven.are	standing	100	0	-	open		Ok.	-	-
+1797998563	cmd	Alaric	57	24119	coven.are	standing	100	0	-	open		Ok.	-	-
+1797998563	cmd	Alaric	57	24119	coven.are	standing	100	0	-	exits		Obvious exits: // North - Inside a Log House // East  - At an Intersection in the Forest Murkmire	-	+
+1797998565	cmd	DaBotTwo	6	30413	hyrule.are	fighting	41	0	fight	remove	weapon	You do not have that item.	-	-
+1797998565	cmd	DaBotTwo	6	30413	hyrule.are	fighting	41	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797998566	cmd	DaBotTwo	6	30413	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797998566	cmd	DaBotTwo	6	30413	hyrule.are	fighting	38	0	fight	trip		Your trip misses Aquamentus.	-	-
+1797998567	cmd	Alaric	57	24121	coven.are	standing	100	0	-	south		Inside a Log House //   You stand inside a log house. It is a simple one room house with a dirt  // floor and mud thatch chinking. There are no windows. The house is 	-	+
+1797998568	cmd	Alaric	57	24119	coven.are	standing	100	0	-	north		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. Log 	-	+
+1797998568	cmd	Alaric	57	24120	coven.are	standing	100	0	-	north		Inside a Log House //   You stand inside a log house. It is a simple one room house with a dirt  // floor and mud thatch chinking. There are no windows. The house is 	-	+
+1797998569	cmd	Alaric	57	24119	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. Log 	-	+
+1797998569	cmd	Alaric	57	24122	coven.are	standing	100	0	-	west		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998570	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	remove	weapon	You do not have that item.	-	-
+1797998570	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	trip		Your trip misses Aquamentus.	-	-
+1797998571	cmd	Alaric	57	24122	coven.are	standing	100	0	-	open		Ok.	-	-
+1797998571	cmd	Alaric	57	24122	coven.are	standing	100	0	-	open		Ok.	-	-
+1797998572	cmd	Alaric	57	24124	coven.are	standing	100	0	-	south		Inside a Log House //   You stand inside a log house. It is a simple one room house with a dirt  // floor and mud thatch chinking. There are no windows. The house is 	-	+
+1797998572	cmd	Alaric	57	24122	coven.are	standing	100	0	-	north		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998573	cmd	Alaric	57	24123	coven.are	standing	100	0	-	north		Inside a Log House //   You stand inside a log house. It is a simple one room house with a dirt  // floor and mud thatch chinking. There are no windows. The house is 	-	+
+1797998573	cmd	Alaric	57	24122	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998574	cmd	Alaric	57	24125	coven.are	standing	100	0	-	west		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998574	cmd	DaBotTwo	6	30413	hyrule.are	fighting	29	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797998574	cmd	DaBotTwo	6	30413	hyrule.are	fighting	29	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797998574	cmd	DaBotTwo	6	30413	hyrule.are	fighting	29	0	fight	dirt		He's already been blinded.	-	-
+1797998575	cmd	Alaric	57	24125	coven.are	standing	100	0	-	open		Ok.	-	-
+1797998576	cmd	Alaric	57	24125	coven.are	standing	100	0	-	exits		Obvious exits: // North - In the Common Room of the Dunkeldorf Inn // East  - Main Street, Dunkeldorf	-	+
+1797998577	cmd	DaBotTwo	6	30413	hyrule.are	fighting	29	0	fight	remove	weapon	You do not have that item.	-	-
+1797998578	cmd	DaBotTwo	6	30413	hyrule.are	fighting	26	0	fight	trip		Your trip misses Aquamentus.	-	-
+1797998579	cmd	Alaric	57	24133	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
+1797998580	cmd	Alaric	57	24135	coven.are	standing	100	0	-	east		The Stables of Dunkeldorf //   The stables of Dunkeldorf are very Spartan, consisting of only six  // stalls and one stable boy. The proprietor is busy brushing a mule while 	-	+
+1797998581	cmd	Alaric	57	24133	coven.are	standing	100	0	-	west		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
+1797998581	cmd	Alaric	57	24134	coven.are	standing	100	0	-	west		The General Store of Dunkeldorf //   You are inside the pitiful general store of Dunkeldorf. The single rack  // of shelves is empty of most goods, and what there is way overpriced. 	-	+
+1797998582	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797998582	cmd	Alaric	57	24133	coven.are	standing	100	0	-	east		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
+1797998582	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797998582	cmd	Alaric	57	24136	coven.are	standing	100	0	-	south		The Village Smithy //   You are in the way at the village smithy. The towns only smith is busy  // working a single anvil and the bellows. About him are a variety of 	-	+
+1797998583	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	remove	weapon	You do not have that item.	-	-
+1797998584	cmd	Alaric	57	24133	coven.are	standing	100	0	-	north		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
+1797998584	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	trip		You trip Aquamentus and Aquamentus goes down! // Your trip scratches Aquamentus.	-	-
+1797998584	cmd	Alaric	57	24125	coven.are	standing	100	0	-	north		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998584	coin	Alaric	57	24125	coven.are	+87432060	bank	interest	bank	36241353727
+1797998585	cmd	Alaric	57	24133	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
+1797998585	cmd	Alaric	57	24136	coven.are	standing	100	0	-	south		The Village Smithy //   You are in the way at the village smithy. The towns only smith is busy  // working a single anvil and the bellows. About him are a variety of 	-	+
