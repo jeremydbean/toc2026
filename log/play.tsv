@@ -33143,3 +33143,22 @@
 1798008102	laid	-	0	0	-	1237	herb	49	a pomegranate	5752	mid_ruin.are	scatter
 1798008102	laid	-	0	0	-	1238	component	64	a manticore's spine	29095	korzath1.are	scatter
 1798008105	cmd	DaBotTwo	30	30491	hyrule.are	fighting	73	0	fight	dirt		Your kicked dirt misses a gibdo.	-	-
+1798008109	skill	DaBotTwo	30	30491	hyrule.are	sword	88	89	success	(violence)
+1798008111	cmd	DaBotTwo	30	30491	hyrule.are	fighting	68	0	fight	trip		Your trip misses a gibdo.	-	-
+1798008114	cmd	DaBotTwo	30	30491	hyrule.are	fighting	68	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798008115	cmd	DaBotTwo	30	30491	hyrule.are	fighting	68	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798008115	cmd	DaBotTwo	30	30491	hyrule.are	fighting	68	0	fight	trip		Your trip misses a gibdo.	-	-
+1798008118	level	DaBotTwo	31	30491	hyrule.are	30	31	T	2	62045	1119	(violence)
+1798008118	coin	DaBotTwo	31	30491	hyrule.are	+3400	loot	autoloot	corpse of a gibdo	13450568692
+1798008118	coin	DaBotTwo	31	30491	hyrule.are	+154	loot	autoloot	corpse of a gibdo	13450568846
+1798008118	coin	DaBotTwo	31	30491	hyrule.are	+470000	loot	autoloot	corpse of a gibdo	13451038846
+1798008118	coin	DaBotTwo	31	30491	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13451038908
+1798008119	cmd	DaBotTwo	31	30491	hyrule.are	standing	61	0	-	dirt		But you aren't in combat!	-	-
+1798008119	cmd	DaBotTwo	31	30491	hyrule.are	standing	61	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798008119	cmd	DaBotTwo	31	30491	hyrule.are	standing	61	0	-	practice		haste               95%  infravision         85%  sanctuary           95%   // ventriloquate       85%  axe                 85%  dagger              85%   // flail               85%  mace                85%  polearm             85%  	-	+
+1798008119	got	DaBotTwo	31	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798008119	cmd	DaBotTwo	31	30491	hyrule.are	standing	61	0	-	get	all	You get a small key.	-	-
+1798008120	area	DaBotTwo	31	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	1104	at
+1798008120	coin	DaBotTwo	31	4208	dresden_xmas.are	-1000000	spent	at	-	13450038908
+1798008120	area	DaBotTwo	31	30491	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798008120	cmd	DaBotTwo	31	30491	hyrule.are	standing	61	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'. // Your sores vanish. // Your sores vanish.	-	-
