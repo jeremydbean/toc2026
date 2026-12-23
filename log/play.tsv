@@ -38559,3 +38559,20 @@
 1798027317	cmd	DaBotTwo	39	30514	hyrule.are	standing	95	0	-	kill	vire	A vire parries your attack. // Your slash DISMEMBERS a vire! // A vire parries your attack.	-	+
 1798027320	cmd	DaBotTwo	39	30514	hyrule.are	fighting	95	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
 1798027323	cmd	DaBotTwo	39	30514	hyrule.are	fighting	95	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798027326	cmd	DaBotTwo	39	30514	hyrule.are	fighting	95	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798027329	cmd	DaBotTwo	39	30514	hyrule.are	fighting	97	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1798027330	skill	DaBotTwo	39	30514	hyrule.are	sword	91	92	success	(violence)
+1798027335	cmd	DaBotTwo	39	30514	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a vire.	-	-
+1798027338	cmd	DaBotTwo	39	30514	hyrule.are	fighting	97	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798027339	cmd	DaBotTwo	39	30514	hyrule.are	fighting	97	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798027342	cmd	DaBotTwo	39	30514	hyrule.are	fighting	98	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798027345	cmd	DaBotTwo	39	30514	hyrule.are	fighting	96	0	fight	dirt		It's already been blinded.	-	-
+1798027348	cmd	DaBotTwo	39	30514	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a vire.	-	-
+1798027348	skill	DaBotTwo	39	30514	hyrule.are	enhanced damage	90	91	success	(violence)
+1798027352	cmd	DaBotTwo	39	30514	hyrule.are	fighting	98	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798027354	coin	DaBotTwo	39	30514	hyrule.are	+18300	loot	autoloot	corpse of a vire	13626477541
+1798027354	coin	DaBotTwo	39	30514	hyrule.are	+437	loot	autoloot	corpse of a vire	13626477978
+1798027354	coin	DaBotTwo	39	30514	hyrule.are	+850000	loot	autoloot	corpse of a vire	13627327978
+1798027354	coin	DaBotTwo	39	30514	hyrule.are	+74	loot	(violence)	corpse of a vire	13627328052
+1798027355	got	DaBotTwo	39	30514	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798027355	cmd	DaBotTwo	39	30514	hyrule.are	standing	98	0	-	get	all	You get a small key.	-	-
