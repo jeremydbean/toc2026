@@ -33230,3 +33230,30 @@
 1798008938	laid	-	0	0	-	1266	herb	35	a sprig of angelica	24576	abyss.are	scatter
 1798008942	cmd	DaBotTwo	31	30490	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798008943	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798008947	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798008950	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798008955	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798008955	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798008955	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798008956	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798008956	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798008956	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798008956	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798008957	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	open	west	I see no door west here.	-	-
+1798008957	refused	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798008957	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798008957	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	open	west	I see no door west here.	-	-
+1798008958	refused	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798008958	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798008958	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	open	west	I see no door west here.	-	-
+1798008958	refused	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798008959	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798008959	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	open	west	I see no door west here.	-	-
+1798008959	refused	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798008959	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798008960	cmd	DaBotTwo	31	30489	hyrule.are	fighting	98	0	fight	open	west	I see no door west here.	-	-
+1798008960	refused	DaBotTwo	31	30489	hyrule.are	fighting	98	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798008960	cmd	DaBotTwo	31	30489	hyrule.are	fighting	98	0	fight	kill	digdogger	You do the best you can!	-	-
+1798008960	cmd	DaBotTwo	31	30489	hyrule.are	fighting	98	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798008961	cmd	DaBotTwo	31	30489	hyrule.are	fighting	94	0	fight	circle		Digdogger is watching you; circle a foe busy with someone else.	-	-
+1798008964	cmd	DaBotTwo	31	30489	hyrule.are	fighting	94	0	fight	trip		You trip Digdogger and Digdogger goes down! // Your trip grazes Digdogger.	-	-
