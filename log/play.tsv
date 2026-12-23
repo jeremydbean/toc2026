@@ -56776,3 +56776,28 @@
 1797995690	cmd	DaBotTwo	44	30546	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
 1797995692	cmd	DaBotTwo	44	30545	hyrule.are	fighting	17	0	fight	flee		Level 7: Stairwell of the Demon //   A narrow stone stair drops away through the floor in one corner of this // chamber, descending into a long, dripping passage that runs far beneath the	-	+
 1797995694	cmd	DaBotTwo	44	30545	hyrule.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1797996067	cmd	DaBotTwo	44	30545	hyrule.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797996068	cmd	DaBotTwo	44	30546	hyrule.are	standing	96	0	-	east		Level 7: Hall of the Horned Ledge //   A long hall of scorched brick ends at a raised ledge where something huge // and horned has worn the stone smooth. The walls are pocked with blackened	-	+
+1797996069	cmd	DaBotTwo	44	30546	hyrule.are	standing	96	0	-	kill	aquamentus	Your slash === OBLITERATES === ancient Aquamentus! // Ancient Aquamentus parries your attack. // Ancient Aquamentus parries your attack.	-	-
+1797996072	cmd	DaBotTwo	44	30546	hyrule.are	fighting	95	0	fight	headsman		Ancient Aquamentus is not weak enough yet for the headsman's blow.	-	-
+1797996075	cmd	DaBotTwo	44	30546	hyrule.are	fighting	92	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797996081	cmd	DaBotTwo	44	30546	hyrule.are	fighting	89	0	fight	hamstring		Ancient Aquamentus stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996081	cmd	DaBotTwo	44	30546	hyrule.are	fighting	89	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1797996089	cmd	DaBotTwo	44	30546	hyrule.are	fighting	74	0	fight	headsman		Ancient Aquamentus is not weak enough yet for the headsman's blow.	-	-
+1797996090	cmd	DaBotTwo	44	30546	hyrule.are	fighting	74	0	fight	sweep		You sweep your weapon round at every foe! // Your slash *** DEVASTATES *** ancient Aquamentus!	-	-
+1797996093	skill	DaBotTwo	44	30546	hyrule.are	polearm	92	93	success	(violence)
+1797996095	cmd	DaBotTwo	44	30546	hyrule.are	fighting	42	0	fight	dirt		Your kicked dirt misses ancient Aquamentus.	-	-
+1797996101	cmd	DaBotTwo	44	30546	hyrule.are	fighting	30	0	fight	hamstring		Ancient Aquamentus stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996101	cmd	DaBotTwo	44	30546	hyrule.are	fighting	30	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1797996102	cmd	DaBotTwo	44	30546	hyrule.are	fighting	30	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1797996102	cmd	DaBotTwo	44	30546	hyrule.are	fighting	30	0	fight	headsman		Ancient Aquamentus is not weak enough yet for the headsman's blow.	-	-
+1797996102	cmd	DaBotTwo	44	30546	hyrule.are	fighting	30	0	fight	sweep		You sweep your weapon round at every foe! // Ancient Aquamentus parries your attack.	-	-
+1797996114	cmd	DaBotTwo	44	30546	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797996114	refused	DaBotTwo	44	30546	hyrule.are	stunned	0	0	-	flee		You are too stunned to do that.	refusal:position	-
+1797996114	refused	DaBotTwo	44	30546	hyrule.are	stunned	0	0	-	flee		You are too stunned to do that.	refusal:position	-
+1797996114	refused	DaBotTwo	44	30546	hyrule.are	stunned	0	0	-	flee		You are too stunned to do that.	refusal:position	-
+1797996115	refused	DaBotTwo	44	30546	hyrule.are	stunned	0	0	-	sleep		You are too stunned to do that.	refusal:position	-
+1797996117	death	DaBotTwo	44	30546	hyrule.are	mob 30314 ancient Aquamentus	killer_lvl=49 last=65 pound hp_before=-2 from=30314 age=0s big=65 pound from=30314 age=0s max_hp=647 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=186 burst_secs=10 cause=(violence)
+1797996117	area	DaBotTwo	44	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	2734	death
+1797996120	cmd	DaBotTwo	44	4216	dresden_xmas.are	resting	8	0	-	stand		You stand up.	-	-
+1797996122	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	8	0	-	restore	dabottwo	DaBotTwo restored.	-	-

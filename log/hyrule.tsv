@@ -3254,3 +3254,6 @@
 1797995665	seal	DaBotTwo	44	2	W	30545	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1797995666	engage	DaBotTwo	44	2	W	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2464 party=1 levels=44 classes=W hps=65 buffs=-
 1797995692	flee	DaBotTwo	44	2	W	30546	L7	foe=30314 foe_name=ancient_Aquamentus guardian=1 foe_hp=60 secs=26 hp=17 foe_hit=1485 foe_max=2464
+1797996069	engage	DaBotTwo	44	2	W	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2464 party=1 levels=44 classes=W hps=96 buffs=-
+1797996117	death	DaBotTwo	44	2	W	30546	L7	foe=30314 foe_name=ancient_Aquamentus guardian=1 foe_hp=72 secs=47 how=mob foe_hit=1790 foe_max=2464
+1797996117	leave	DaBotTwo	44	2	W	30546	L7	to=out how=death secs=2726 hp=-10
