@@ -31521,3 +31521,17 @@
 1798004442	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798004445	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
 1798004448	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004451	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a vire.	-	-
+1798004457	cmd	DaBotTwo	24	30463	hyrule.are	fighting	100	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004457	got	DaBotTwo	24	30463	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a vire
+1798004457	got	DaBotTwo	24	30463	hyrule.are	30603	a recovery heart	potion	20	80000	autoloot	corpse of a vire
+1798004457	coin	DaBotTwo	24	30463	hyrule.are	+8000	loot	autoloot	corpse of a vire	13394520342
+1798004457	coin	DaBotTwo	24	30463	hyrule.are	+205	loot	autoloot	corpse of a vire	13394520547
+1798004457	coin	DaBotTwo	24	30463	hyrule.are	+210000	loot	autoloot	corpse of a vire	13394730547
+1798004457	coin	DaBotTwo	24	30463	hyrule.are	+48	loot	(violence)	corpse of a vire	13394730595
+1798004458	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	hamstring		Hamstring whom?	-	-
+1798004459	item	DaBotTwo	24	30463	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798004459	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 86 silver coins!	-	-
+1798004460	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
+1798004461	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	kill	like	A like like parries your attack. // A like like dodges your attack. // Your stab wounds a like like.	-	-
+1798004464	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
