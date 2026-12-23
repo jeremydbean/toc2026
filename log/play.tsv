@@ -31567,3 +31567,19 @@
 1798004500	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
 1798004500	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
 1798004501	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798004501	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	north	You lack the key: it takes a small key to unlock it.	-	-
+1798004501	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	north	It's locked.	-	-
+1798004502	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1798004502	got	DaBotTwo	24	30462	hyrule.are	30227	a small key	key	1	0	load	-
+1798004502	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1798004502	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798004503	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798004503	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798004504	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	kill	vire	Your stab DISMEMBERS a vire! // Your stab injures a vire. // Your stab MUTILATES a vire!	-	+
+1798004506	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004509	cmd	DaBotTwo	24	30465	hyrule.are	fighting	96	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798004512	cmd	DaBotTwo	24	30465	hyrule.are	fighting	95	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004516	cmd	DaBotTwo	24	30465	hyrule.are	fighting	95	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1798004521	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004522	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004525	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
