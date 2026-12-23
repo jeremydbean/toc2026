@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798015410
+LogO 1798015429
 Vers 4
 Prom ~
 Race human~
@@ -19,15 +19,15 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2b89b208b643~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 37
+Levl 43
 Tru  70
-Plyd 414141
+Plyd 414160
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 7 9 37
 MeleeRatio 1671 9
 Scro 22
-Room 4216
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  1 502 996 996 380 388
-NewGold 5088
+HMV  20 568 100 1154 100 436
+NewGold 5000
 NewPlat 13453
 NewCopp 3326
 NewSilv 1580
@@ -230,7 +230,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798015410
+LastOut  1798015429
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -242,7 +242,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7139
-Exp  74260
+Exp  86000
 Act  65788
 Comm 24576
 Mounted 0
@@ -270,9 +270,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
-Prac 110
-Trai 36
+Pos  8
+Prac 128
+Trai 45
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -286,62 +286,454 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 502 996 388
+HMVP 568 1154 436
 Cond 0 -1 -1
 Alias / who~
 Sk 95 'haste'
-Sk 88 'infravision'
+Sk 91 'infravision'
 Sk 95 'sanctuary'
-Sk 88 'ventriloquate'
-Sk 88 'axe'
-Sk 88 'dagger'
-Sk 88 'flail'
-Sk 88 'mace'
-Sk 88 'polearm'
-Sk 88 'spear'
-Sk 90 'sword'
-Sk 88 'whip'
-Sk 88 'aggrostab'
-Sk 88 'archery'
-Sk 88 'backstab'
-Sk 88 'dirt kicking'
-Sk 88 'dodge'
-Sk 88 'dual wield'
-Sk 88 'fatality'
-Sk 88 'parry'
-Sk 88 'trip'
-Sk 88 'second attack'
-Sk 88 'despair'
-Sk 88 'haggle'
-Sk 88 'hide'
-Sk 88 'lore'
-Sk 88 'listen at door'
-Sk 88 'peek'
-Sk 88 'pick lock'
-Sk 88 'ride'
-Sk 88 'shove'
-Sk 88 'sneak'
-Sk 88 'search'
-Sk 88 'sleight of hand'
-Sk 88 'steal'
-Sk 88 'stealth'
-Sk 88 'track'
-Sk 88 'recall'
-Sk 88 'hamstring'
-Sk 88 'circle'
-Sk 88 'throat jab'
-Sk 88 'tumble'
-Sk 88 'vanish'
-Sk 88 'shadow dance'
-Sk 88 'heroism'
-Sk 88 'lure'
-Sk 88 'disguise'
-Sk 88 'smoke cloud'
+Sk 91 'ventriloquate'
+Sk 91 'axe'
+Sk 91 'dagger'
+Sk 91 'flail'
+Sk 91 'mace'
+Sk 91 'polearm'
+Sk 91 'spear'
+Sk 91 'sword'
+Sk 91 'whip'
+Sk 91 'aggrostab'
+Sk 91 'archery'
+Sk 91 'backstab'
+Sk 91 'dirt kicking'
+Sk 91 'dodge'
+Sk 91 'dual wield'
+Sk 91 'fatality'
+Sk 91 'parry'
+Sk 91 'trip'
+Sk 91 'second attack'
+Sk 91 'despair'
+Sk 91 'haggle'
+Sk 91 'hide'
+Sk 91 'lore'
+Sk 91 'listen at door'
+Sk 91 'peek'
+Sk 91 'pick lock'
+Sk 91 'ride'
+Sk 91 'shove'
+Sk 91 'sneak'
+Sk 91 'search'
+Sk 91 'sleight of hand'
+Sk 91 'steal'
+Sk 91 'stealth'
+Sk 91 'track'
+Sk 91 'recall'
+Sk 91 'hamstring'
+Sk 91 'circle'
+Sk 91 'throat jab'
+Sk 91 'tumble'
+Sk 91 'vanish'
+Sk 91 'shadow dance'
+Sk 91 'heroism'
+Sk 91 'lure'
+Sk 91 'disguise'
+Sk 91 'smoke cloud'
 Grant 'haste'
 Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name bonefang devota shortsword epic~
+ShD  Bonefang of Devota~
+Desc Bonefang of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  1 4 12 3 4
+AffD 'socket' 324 -1 -3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 40 13 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 40 13 0 0
+ExDe bonefang devota shortsword epic provenance~ Bonefang of Devota, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015422000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name thornbite devota dirk epic~
+ShD  Thornbite of Devota~
+Desc Thornbite of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  2 4 11 2 2
+AffD 'socket' 318 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 1 19 0 0
+Affect -1 43 -1 3 18 0 0
+ExDe thornbite devota dirk epic provenance~ Thornbite of Devota, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015423000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name runewall draga shield epic~
+ShD  Runewall of Draga~
+Desc Runewall of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 1 18 0 0
+Affect -1 43 -1 3 18 0 0
+ExDe runewall draga shield epic provenance~ Runewall of Draga, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015423001.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name nightcrown abyss helm epic~
+ShD  Nightcrown of the Abyss~
+Desc Nightcrown of the Abyss lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 302 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 1 19 0 0
+ExDe nightcrown abyss helm epic provenance~ Nightcrown of the Abyss, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015423002.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name ashshroud draga breastplate epic~
+ShD  Ashshroud of Draga~
+Desc Ashshroud of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 317 -1 -11 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 2 1 0 0
+Affect -1 43 -1 40 13 0 0
+Affect -1 43 -1 4 19 0 0
+ExDe ashshroud draga breastplate epic provenance~ Ashshroud of Draga, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015423003.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name gloomguard wastes leggings epic~
+ShD  Gloomguard of the Wastes~
+Desc Gloomguard of the Wastes lie here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 317 -1 -11 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 4 18 0 0
+ExDe gloomguard wastes leggings epic provenance~ Gloomguard of the Wastes, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015424000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name ashtread mahn-tor sandals epic~
+ShD  Ashtread of Mahn-Tor~
+Desc Ashtread of Mahn-Tor lie here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 3 18 0 0
+ExDe ashtread mahn-tor sandals epic provenance~ Ashtread of Mahn-Tor, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015424001.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name ravengrasp wastes gauntlets epic~
+ShD  Ravengrasp of the Wastes~
+Desc Ravengrasp of the Wastes lie here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 2 18 0 0
+ExDe ravengrasp wastes gauntlets epic provenance~ Ravengrasp of the Wastes, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015424002.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name ashbrace devota armguards epic~
+ShD  Ashbrace of Devota~
+Desc Ashbrace of Devota lie here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 -2 17 0 0
+ExDe ashbrace devota armguards epic provenance~ Ashbrace of Devota, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015424003.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name bonemantle draga mantle epic~
+ShD  Bonemantle of Draga~
+Desc Bonemantle of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 2 19 0 0
+Affect -1 43 -1 3 19 0 0
+ExDe bonemantle draga mantle epic provenance~ Bonemantle of Draga, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015425000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name ravenbinding devota belt epic~
+ShD  Ravenbinding of Devota~
+Desc Ravenbinding of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 317 -1 -11 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 1 18 0 0
+ExDe ravenbinding devota belt epic provenance~ Ravenbinding of Devota, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015425001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name thorncuff dresden armband epic~
+ShD  Thorncuff of Dresden~
+Desc Thorncuff of Dresden lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 318 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 2 19 0 0
+Affect -1 43 -1 3 18 0 0
+ExDe thorncuff dresden armband epic provenance~ Thorncuff of Dresden, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015425002.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name embercuff mahn-tor cuff epic~
+ShD  Embercuff of Mahn-Tor~
+Desc Embercuff of Mahn-Tor lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 313 -1 31 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 40 13 0 0
+Affect -1 43 -1 40 13 0 0
+Affect -1 43 -1 2 2 0 0
+ExDe embercuff mahn-tor cuff epic provenance~ Embercuff of Mahn-Tor, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015425003.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name stormloop mahn-tor ring epic~
+ShD  Stormloop of Mahn-Tor~
+Desc Stormloop of Mahn-Tor lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 4 19 0 0
+ExDe stormloop mahn-tor ring epic provenance~ Stormloop of Mahn-Tor, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015426000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name ironcoil valhalla signet epic~
+ShD  Ironcoil of Valhalla~
+Desc Ironcoil of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 324 -1 -3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+Affect -1 43 -1 1 19 0 0
+ExDe ironcoil valhalla signet epic provenance~ Ironcoil of Valhalla, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015426001.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name embercharm wastes amulet epic~
+ShD  Embercharm of the Wastes~
+Desc Embercharm of the Wastes lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 2 19 0 0
+Affect -1 43 -1 2 2 0 0
+ExDe embercharm wastes amulet epic provenance~ Embercharm of the Wastes, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015426002.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name rimecharm devota amulet epic~
+ShD  Rimecharm of Devota~
+Desc Rimecharm of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 3948948
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 3 18 0 0
+ExDe rimecharm devota amulet epic provenance~ Rimecharm of Devota, item level 43.
+Quality: epic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1798015426003.
+~
 End
 
 #STASH
