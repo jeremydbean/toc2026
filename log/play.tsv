@@ -34206,3 +34206,16 @@
 1798012818	laid	-	0	0	-	1440	herb	41	a sprig of mistletoe	7739	ultima.are	scatter
 1798012818	laid	-	0	0	-	1441	herb	37	a sprig of catnip	7675	ultima.are	scatter
 1798012823	cmd	DaBotTwo	37	30501	hyrule.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798012824	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798012825	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	kill	wizzrobe	A red wizzrobe dodges your attack. // A red wizzrobe dodges your attack. // Your slash MUTILATES a red wizzrobe!	-	+
+1798012828	cmd	DaBotTwo	37	30502	hyrule.are	fighting	86	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798012831	cmd	DaBotTwo	37	30502	hyrule.are	fighting	86	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798012834	cmd	DaBotTwo	37	30502	hyrule.are	fighting	76	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798012837	cmd	DaBotTwo	37	30502	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798012837	cmd	DaBotTwo	37	30502	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798012839	cmd	DaBotTwo	37	30502	hyrule.are	fighting	44	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe. // A red wizzrobe's Flaming Aura scratches you.	-	-
+1798012844	cmd	DaBotTwo	37	30502	hyrule.are	fighting	24	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe. // A red wizzrobe's Flaming Aura scratches you.	-	+
+1798012850	cmd	DaBotTwo	37	30502	hyrule.are	fighting	15	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798012850	cmd	DaBotTwo	37	30501	hyrule.are	fighting	15	0	fight	flee		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798012851	cmd	DaBotTwo	37	30501	hyrule.are	standing	15	0	-	flee		You aren't fighting anyone.	-	-
+1798012852	cmd	DaBotTwo	37	30501	hyrule.are	standing	15	0	-	sleep		You go to sleep.	-	-
