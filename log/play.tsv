@@ -54461,3 +54461,7 @@
 1797988138	item	DaBotTwo	17	30444	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1797988138	cmd	DaBotTwo	17	30444	hyrule.are	standing	69	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You feel yourself moving more quickly.	-	+
 1797988139	cmd	DaBotTwo	17	30449	hyrule.are	standing	69	0	-	north		The shutter opens now that the chamber is clear. // Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the	-	+
+1797988141	cmd	DaBotTwo	17	30449	hyrule.are	standing	69	0	-	kill	manhandla	Your slash mauls Manhandla. // Manhandla parries your attack. // Your slash grazes Manhandla.	-	+
+1797988143	cmd	DaBotTwo	17	30449	hyrule.are	fighting	65	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
+1797988146	cmd	DaBotTwo	17	30449	hyrule.are	fighting	62	0	fight	dirt		Your kicked dirt misses Manhandla.	-	-
+1797988152	cmd	DaBotTwo	17	30449	hyrule.are	fighting	53	0	fight	kick		Your kick misses Manhandla.	-	-
