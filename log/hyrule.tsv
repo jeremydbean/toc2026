@@ -4543,3 +4543,7 @@
 1798044591	got	DaBotTwo	11	2	C	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
 1798044591	got	DaBotTwo	11	2	C	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
 1798044591	got	DaBotTwo	11	2	C	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798044599	got	DaBotTwo	11	2	C	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798044601	leave	DaBotTwo	11	2	C	30434	L2	to=over how=enter secs=1052 hp=68
+1798044601	enter	DaBotTwo	11	2	C	30276	over	from=L2 how=enter hp=68
+1798044603	leave	DaBotTwo	11	2	C	30276	over	to=out how=goto secs=2 hp=68
