@@ -35239,3 +35239,20 @@
 1798017276	cmd	DaBotTwo	6	30410	hyrule.are	fighting	97	0	fight	dirt		A red goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a red goriya.	-	-
 1798017291	cmd	DaBotTwo	6	30410	hyrule.are	fighting	97	0	fight	dirt		He's already been blinded.	-	-
 1798017294	item	DaBotTwo	6	30410	hyrule.are	12	the head of a stalfos	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1798017306	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	dirt		A red goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a red goriya.	-	-
+1798017322	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
+1798017329	coin	DaBotTwo	6	30410	hyrule.are	+6	loot	autoloot	corpse of a red goriya	13507423000
+1798017329	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13507423008
+1798017330	got	DaBotTwo	6	30410	hyrule.are	30232	a small boomerang	weapon	4	0	get	the floor
+1798017330	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	all	You get a small boomerang.	-	-
+1798017331	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	small	You already carry a small boomerang; this one is for somebody else.	-	-
+1798017331	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798017331	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	wear	all		-	-
+1798017332	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798017333	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798017333	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798017334	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798017334	skill	DaBotTwo	6	30413	hyrule.are	dagger	74	75	success	kill
+1798017334	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	kill	aquamentus	Your stab grazes Aquamentus. // You have become better at dagger! // Your stab scratches Aquamentus.	-	+
+1798017341	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	dirt		Aquamentus is blinded by the dirt in its eyes! // Your kicked dirt scratches Aquamentus.	-	-
+1798017353	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	0	fight	dirt		Your kicked dirt misses Aquamentus.	-	-
