@@ -41597,3 +41597,11 @@
 1798041739	skill	DaBotTwo	6	30412	hyrule.are	cause light	77	80	mistake	cast
 1798041739	cmd	DaBotTwo	6	30412	hyrule.are	fighting	88	0	fight	cast	'cause light'	You lost your concentration. // You learn from your mistakes, and your cause light skill improves.	-	-
 1798041742	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798041745	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798041748	got	DaBotTwo	6	30412	hyrule.are	30600	a recovery heart	potion	2	20000	autoloot	corpse of a stalfos
+1798041748	coin	DaBotTwo	6	30412	hyrule.are	+4	loot	autoloot	corpse of a stalfos	13682380732
+1798041748	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	cast	corpse of a stalfos	13682380740
+1798041748	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	1	fight	cast	'cause light'	Your spell grazes a stalfos. // A stalfos is DEAD!! // You receive 168 experience points.	-	+
+1798041751	got	DaBotTwo	6	30412	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798041751	cmd	DaBotTwo	6	30412	hyrule.are	standing	92	0	-	get	all	You get a small key.	-	-
+1798041751	cmd	DaBotTwo	6	30412	hyrule.are	standing	92	0	-	sleep		You go to sleep.	-	-
