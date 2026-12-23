@@ -38866,3 +38866,28 @@
 1798027543	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30245	You create a small wand.	-	-
 1798027543	got	DaBotTwo	43	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
 1798027543	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30695	You create four bombs.	-	-
+1798027543	got	DaBotTwo	43	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798027543	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798027544	got	DaBotTwo	43	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798027544	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798027544	got	DaBotTwo	43	2	limbo_xmas.are	30548	enemy bait	food	8	1000000	load	-
+1798027544	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30548	You create enemy bait.	-	-
+1798027544	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798027544	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798027545	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798027548	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798027548	anomaly	DaBotTwo	43	2	limbo_xmas.are	experience jump	6761 experience in one tick, 2000 a level
+1798027551	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798027551	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798027551	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         91%  sanctuary           95%   // ventriloquate       91%  axe                 91%  dagger              91%   // flail               91%  mace                91%  polearm             91%  	-	+
+1798027551	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1798027552	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Nightcoil of Breas	-	+
+1798027552	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798027552	cmd	DaBotTwo	43	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798027552	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	25	goto
+1798027552	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798027553	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798027553	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798027553	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798027553	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798027554	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
