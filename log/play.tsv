@@ -56801,3 +56801,139 @@
 1797996117	area	DaBotTwo	44	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	2734	death
 1797996120	cmd	DaBotTwo	44	4216	dresden_xmas.are	resting	8	0	-	stand		You stand up.	-	-
 1797996122	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	8	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1797996124	area	DaBotTwo	44	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1797996124	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797996126	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1797996126	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	88256	754	advance
+1797996126	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	88256	0	advance
+1797996126	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	88256	0	advance
+1797996126	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	88256	0	advance
+1797996126	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	88256	0	advance
+1797996126	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	88256	0	advance
+1797996126	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	88256	0	advance
+1797996126	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	88256	0	advance
+1797996126	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	88256	0	advance
+1797996126	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	88256	0	advance
+1797996126	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	88256	0	advance
+1797996126	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	88256	0	advance
+1797996126	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	88256	0	advance
+1797996126	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	88256	0	advance
+1797996126	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	88256	0	advance
+1797996126	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	88256	0	advance
+1797996126	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	88256	0	advance
+1797996126	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	88256	0	advance
+1797996126	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	88256	0	advance
+1797996126	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	88256	0	advance
+1797996126	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	88256	0	advance
+1797996126	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	88256	0	advance
+1797996126	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	88256	0	advance
+1797996126	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	88256	0	advance
+1797996126	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	88256	0	advance
+1797996126	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	88256	0	advance
+1797996126	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	49	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/660 hp, 26/1207 m, 8/452 end 3/133 prac.	-	+
+1797996126	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	remove	all		-	-
+1797996127	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	drop	all	You are not carrying anything.	-	-
+1797996127	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	purge		Room purged.	-	-
+1797996127	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	drop	all	You are not carrying anything.	-	-
+1797996127	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	purge		Room purged.	-	-
+1797996128	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	drop	all	You are not carrying anything.	-	-
+1797996128	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	purge		Room purged.	-	-
+1797996128	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	32	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797996128	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	27	-	set	char DaBotTwo guild warrior	Your Guild is now warrior.	-	-
+1797996129	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797996129	got	DaBotTwo	70	2	limbo_xmas.are	39821	Ashfang of Valhalla	weapon	43	3948948	dungeon	-
+1797996129	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic weapon warrior	You make Ashfang of Valhalla (epic, level 43, for a warrior, 3 sockets).	-	-
+1797996129	got	DaBotTwo	70	2	limbo_xmas.are	39820	Hollowbite of Elestair	weapon	43	3948948	dungeon	-
+1797996129	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic weapon warrior	You make Hollowbite of Elestair (epic, level 43, for a warrior, 2 sockets).	-	-
+1797996129	got	DaBotTwo	70	2	limbo_xmas.are	39829	Mireward of Breas	armor	43	3948948	dungeon	-
+1797996129	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic shield warrior	You make Mireward of Breas (epic, level 43, for a warrior, 1 socket).	-	-
+1797996130	got	DaBotTwo	70	2	limbo_xmas.are	39824	Ironbrow of Breas	armor	43	3948948	dungeon	-
+1797996130	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic head warrior	You make Ironbrow of Breas (epic, level 43, for a warrior, 1 socket).	-	-
+1797996130	got	DaBotTwo	70	2	limbo_xmas.are	39823	Grimshroud of Dresden	armor	43	3948948	dungeon	-
+1797996130	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic body warrior	You make Grimshroud of Dresden (epic, level 43, for a warrior, 2 sockets).	-	-
+1797996130	got	DaBotTwo	70	2	limbo_xmas.are	39825	Bonemarch of Valhalla	armor	43	3948948	dungeon	-
+1797996130	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic legs warrior	You make Bonemarch of Valhalla (epic, level 43, for a warrior, 1 socket).	-	-
+1797996130	got	DaBotTwo	70	2	limbo_xmas.are	39826	Nighttread of Mahn-Tor	armor	43	3948948	dungeon	-
+1797996130	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic feet warrior	You make Nighttread of Mahn-Tor (epic, level 43, for a warrior, 1 socket).	-	-
+1797996131	got	DaBotTwo	70	2	limbo_xmas.are	39827	Duskgrip of Draga	armor	43	3948948	dungeon	-
+1797996131	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic hands warrior	You make Duskgrip of Draga (epic, level 43, for a warrior, 1 socket).	-	-
+1797996131	got	DaBotTwo	70	2	limbo_xmas.are	39828	Ravenbrace of Dresden	armor	43	3948948	dungeon	-
+1797996131	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic arms warrior	You make Ravenbrace of Dresden (epic, level 43, for a warrior, 1 socket).	-	-
+1797996131	got	DaBotTwo	70	2	limbo_xmas.are	39830	Thornmantle of the Abyss	armor	43	3948948	dungeon	-
+1797996131	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic about warrior	You make Thornmantle of the Abyss (epic, level 43, for a warrior, 1 socket).	-	-
+1797996131	got	DaBotTwo	70	2	limbo_xmas.are	39831	Ashbinding of Dresden	armor	43	3948948	dungeon	-
+1797996131	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic waist warrior	You make Ashbinding of Dresden (epic, level 43, for a warrior, 1 socket).	-	-
+1797996132	got	DaBotTwo	70	2	limbo_xmas.are	39832	Grimcuff of Valhalla	armor	43	3948948	dungeon	-
+1797996132	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic wrist warrior	You make Grimcuff of Valhalla (epic, level 43, for a warrior, 1 socket).	-	-
+1797996132	got	DaBotTwo	70	2	limbo_xmas.are	39832	Duskcuff of Breas	armor	43	3948948	dungeon	-
+1797996132	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic wrist warrior	You make Duskcuff of Breas (epic, level 43, for a warrior, 1 socket).	-	-
+1797996132	got	DaBotTwo	70	2	limbo_xmas.are	39833	Ravenloop of Valhalla	armor	43	3948948	dungeon	-
+1797996132	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic finger warrior	You make Ravenloop of Valhalla (epic, level 43, for a warrior, 1 socket).	-	-
+1797996132	got	DaBotTwo	70	2	limbo_xmas.are	39833	Boneloop of Dresden	armor	43	3948948	dungeon	-
+1797996132	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic finger warrior	You make Boneloop of Dresden (epic, level 43, for a warrior, 1 socket).	-	-
+1797996133	got	DaBotTwo	70	2	limbo_xmas.are	39834	Ironcharm of the Wastes	armor	43	3948948	dungeon	-
+1797996133	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic neck warrior	You make Ironcharm of the Wastes (epic, level 43, for a warrior, 1 socket).	-	-
+1797996133	got	DaBotTwo	70	2	limbo_xmas.are	39834	Rimecharm of Valhalla	armor	43	3948948	dungeon	-
+1797996133	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	dungeon	loot 43 epic neck warrior	You make Rimecharm of Valhalla (epic, level 43, for a warrior, 1 socket).	-	-
+1797996133	level	DaBotTwo	2	2	limbo_xmas.are	1	2	W	2	2000	7	advance
+1797996133	level	DaBotTwo	3	2	limbo_xmas.are	2	3	W	2	2000	0	advance
+1797996133	level	DaBotTwo	4	2	limbo_xmas.are	3	4	W	2	2000	0	advance
+1797996133	level	DaBotTwo	5	2	limbo_xmas.are	4	5	W	2	2000	0	advance
+1797996133	level	DaBotTwo	6	2	limbo_xmas.are	5	6	W	2	2000	0	advance
+1797996133	level	DaBotTwo	7	2	limbo_xmas.are	6	7	W	2	2000	0	advance
+1797996133	level	DaBotTwo	8	2	limbo_xmas.are	7	8	W	2	2000	0	advance
+1797996133	level	DaBotTwo	9	2	limbo_xmas.are	8	9	W	2	2000	0	advance
+1797996133	level	DaBotTwo	10	2	limbo_xmas.are	9	10	W	2	2000	0	advance
+1797996133	level	DaBotTwo	11	2	limbo_xmas.are	10	11	W	2	2000	0	advance
+1797996133	level	DaBotTwo	12	2	limbo_xmas.are	11	12	W	2	2000	0	advance
+1797996133	level	DaBotTwo	13	2	limbo_xmas.are	12	13	W	2	2000	0	advance
+1797996133	level	DaBotTwo	14	2	limbo_xmas.are	13	14	W	2	2000	0	advance
+1797996133	level	DaBotTwo	15	2	limbo_xmas.are	14	15	W	2	2000	0	advance
+1797996133	level	DaBotTwo	16	2	limbo_xmas.are	15	16	W	2	2000	0	advance
+1797996133	level	DaBotTwo	17	2	limbo_xmas.are	16	17	W	2	2000	0	advance
+1797996133	level	DaBotTwo	18	2	limbo_xmas.are	17	18	W	2	2000	0	advance
+1797996133	level	DaBotTwo	19	2	limbo_xmas.are	18	19	W	2	2000	0	advance
+1797996133	level	DaBotTwo	20	2	limbo_xmas.are	19	20	W	2	2000	0	advance
+1797996133	level	DaBotTwo	21	2	limbo_xmas.are	20	21	W	2	2000	0	advance
+1797996133	level	DaBotTwo	22	2	limbo_xmas.are	21	22	W	2	2000	0	advance
+1797996133	level	DaBotTwo	23	2	limbo_xmas.are	22	23	W	2	2000	0	advance
+1797996133	level	DaBotTwo	24	2	limbo_xmas.are	23	24	W	2	2000	0	advance
+1797996133	level	DaBotTwo	25	2	limbo_xmas.are	24	25	W	2	2000	0	advance
+1797996133	level	DaBotTwo	26	2	limbo_xmas.are	25	26	W	2	2000	0	advance
+1797996133	level	DaBotTwo	27	2	limbo_xmas.are	26	27	W	2	2000	0	advance
+1797996133	level	DaBotTwo	28	2	limbo_xmas.are	27	28	W	2	2000	0	advance
+1797996133	level	DaBotTwo	29	2	limbo_xmas.are	28	29	W	2	2000	0	advance
+1797996133	level	DaBotTwo	30	2	limbo_xmas.are	29	30	W	2	2000	0	advance
+1797996133	level	DaBotTwo	31	2	limbo_xmas.are	30	31	W	2	2000	0	advance
+1797996133	level	DaBotTwo	32	2	limbo_xmas.are	31	32	W	2	2000	0	advance
+1797996133	level	DaBotTwo	33	2	limbo_xmas.are	32	33	W	2	2000	0	advance
+1797996133	level	DaBotTwo	34	2	limbo_xmas.are	33	34	W	2	2000	0	advance
+1797996133	level	DaBotTwo	35	2	limbo_xmas.are	34	35	W	2	2000	0	advance
+1797996133	level	DaBotTwo	36	2	limbo_xmas.are	35	36	W	2	2000	0	advance
+1797996133	level	DaBotTwo	37	2	limbo_xmas.are	36	37	W	2	2000	0	advance
+1797996133	level	DaBotTwo	38	2	limbo_xmas.are	37	38	W	2	2000	0	advance
+1797996133	level	DaBotTwo	39	2	limbo_xmas.are	38	39	W	2	2000	0	advance
+1797996133	level	DaBotTwo	40	2	limbo_xmas.are	39	40	W	2	2000	0	advance
+1797996133	level	DaBotTwo	41	2	limbo_xmas.are	40	41	W	2	2000	0	advance
+1797996133	level	DaBotTwo	42	2	limbo_xmas.are	41	42	W	2	2000	0	advance
+1797996133	level	DaBotTwo	43	2	limbo_xmas.are	42	43	W	2	2000	0	advance
+1797996133	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	64	45	-	advance	DaBotTwo 43	DaBotTwo is now level 43. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 25/125 m, 8/108 end 3/3 prac.	-	+
+1797996133	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	27	-	set	char DaBotTwo str 25	Strength range is 3 to 21	-	-
+1797996134	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	27	-	set	char DaBotTwo int 20	Intelligence range is 3 to 18.	-	-
+1797996134	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	27	-	set	char DaBotTwo wis 20	Wisdom range is 3 to 18.	-	-
+1797996134	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	26	-	set	char DaBotTwo dex 20	Dexterity ranges is 3 to 18.	-	-
+1797996134	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	26	-	set	char DaBotTwo con 25	Constitution range is 3 to 18.	-	-
+1797996135	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (50 cleared).	-	-
+1797996135	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo class 91	DaBotTwo class skills set to 91 (48 skills).	-	-
+1797996135	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo sanctuary 95	Your sanctuary skill is now 95.	-	-
+1797996135	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo haste 95	Your haste skill is now 95.	-	-
+1797996136	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	30	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797996136	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	30	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797996136	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	30	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797996136	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You wear Rimecharm of Valhalla around your neck. // You wear Ironcharm of the Wastes around your neck. // You wear Boneloop of Dresden on your left finger.	-	+
+1797996137	got	DaBotTwo	43	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1797996137	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1797996137	got	DaBotTwo	43	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1797996137	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30232	You create a small boomerang.	-	-
+1797996137	got	DaBotTwo	43	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1797996137	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30222	You create a short bow.	-	-
