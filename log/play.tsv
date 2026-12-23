@@ -44997,3 +44997,34 @@
 1798067372	cmd	Alaric	57	17122	highland.are	standing	100	0	-	south		The Crossroads //   The guards here look nasty.  Better not make any trouble. There is a  // roadsign planted in the center of the crossing. To the north you see a lake.	-	+
 1798067372	cmd	Alaric	57	17121	highland.are	standing	100	0	-	south		A path //   You are approaching a crossroad in the valley. The ground seems more level // here, so you must be coming to the lowest point of the valley.	-	+
 1798067373	cmd	DaBotTwo	11	30432	hyrule.are	fighting	97	0	fight	cast	'shocking grasp'	Your shocking grasp DISMEMBERS a red goriya!	-	-
+1798067373	cmd	Alaric	57	17120	highland.are	standing	100	0	-	south		A path into the valley //   You are walking on a path leading into the valley. You can see the rugged  // landscape.  You also notice the weather must always be rainy in these 	-	+
+1798067374	cmd	Alaric	57	17119	highland.are	standing	100	0	-	south		A path //   You are relieved to feel yourself on solid ground again.  You find yourself // descending a hill into a large a valley.  In the distance you hear sheep 	-	+
+1798067375	cmd	Alaric	57	17120	highland.are	standing	100	0	-	north		A path into the valley //   You are walking on a path leading into the valley. You can see the rugged  // landscape.  You also notice the weather must always be rainy in these 	-	+
+1798067375	cmd	Alaric	57	17121	highland.are	standing	100	0	-	north		A path //   You are approaching a crossroad in the valley. The ground seems more level // here, so you must be coming to the lowest point of the valley.	-	+
+1798067375	cmd	DaBotTwo	11	30432	hyrule.are	fighting	97	0	fight	cast	'shocking grasp'	Your shocking grasp wounds a red goriya.	-	-
+1798067376	cmd	Alaric	57	17122	highland.are	standing	100	0	-	north		The Crossroads //   The guards here look nasty.  Better not make any trouble. There is a  // roadsign planted in the center of the crossing. To the north you see a lake.	-	+
+1798067376	coin	DaBotTwo	11	30432	hyrule.are	+700	loot	autoloot	corpse of a red goriya	13682624943
+1798067376	coin	DaBotTwo	11	30432	hyrule.are	+3	loot	autoloot	corpse of a red goriya	13682624946
+1798067376	coin	DaBotTwo	11	30432	hyrule.are	+70000	loot	autoloot	corpse of a red goriya	13682694946
+1798067376	coin	DaBotTwo	11	30432	hyrule.are	+20	loot	(violence)	corpse of a red goriya	13682694966
+1798067376	cmd	Alaric	57	17123	highland.are	standing	100	0	-	east		Path to the southeastern Beacon Tower //   The path is getting steeper and steeper while it continues uphill. Also,  // the terrain is getting more difficult to handle with many big rocks in you	-	+
+1798067377	cmd	Alaric	57	17124	highland.are	standing	100	0	-	east		A path uphill //   The path continues to get steeper and rougher while it continues uphill.  // It's getting slippery  so watch out that you don't fall on your face and 	-	+
+1798067377	cmd	Alaric	57	17125	highland.are	standing	100	0	-	east		A path uphill //   You didn't think the path could get steeper and rougher, but it does.  As // you struggle upwards, you notice a tower getting more and more distinct in	-	+
+1798067378	cmd	Alaric	57	17126	highland.are	standing	100	0	-	east		A path uphill //   The path is almost vertical and largely obstructed by boulders.  But you // can see the tower now and are relieved that you are almost there.	-	+
+1798067379	cmd	Alaric	57	17127	highland.are	standing	100	0	-	east		A path uphill //   The path is STILL getting harder to follow.  You pray that you have just a // little bit more to go.	-	+
+1798067380	cmd	DaBotTwo	11	30435	hyrule.are	standing	97	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Dodongo's Lair //   A broad, low chamber that stinks of smoke and scorched rock, its floor	-	+
+1798067380	cmd	DaBotTwo	11	30435	hyrule.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
+1798067380	cmd	DaBotTwo	11	30435	hyrule.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
+1798067380	got	Alaric	57	17127	highland.are	25041	The Sceptre of Gravestone	trash	59	0	get	the floor
+1798067380	cmd	Alaric	57	17127	highland.are	standing	100	0	-	get	all	You get The Sceptre of Gravestone.	-	-
+1798067380	cmd	DaBotTwo	11	30435	hyrule.are	standing	97	0	-	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798067381	area	Alaric	57	2497	dresden_xmas.are	highland.are	dresden_xmas.are	56	recall
+1798067381	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798067382	coin	Alaric	57	2497	dresden_xmas.are	+123303312	quests	aquest	-	37290994367
+1798067382	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	rush qp=5134->5134 offered=69 daily=4->4 coin=+123303312 kill=15412914 streak=2 level=57 target=0
+1798067382	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	25	-	aquest	co	You inform Questor Thews you have completed his quest. // You hand The Sceptre of Gravestone to Questor Thews. // Questor Thews says 'Excellent work! The realm is in your debt!'	success:-	+
+1798067383	cmd	DaBotTwo	11	30435	hyrule.are	fighting	80	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798067383	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ga no	You safely collect 69 quest points.	-	-
+1798067385	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2765/2825 mv=138/1083 align=952 exp=252749 coin=2230737914 bank=35060256453 qp=5203 prac=29 train=76 stash=93/350 remorts=3
+1798067385	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   338 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1798067386	cmd	DaBotTwo	11	30435	hyrule.are	fighting	68	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
