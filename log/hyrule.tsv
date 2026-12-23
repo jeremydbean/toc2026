@@ -3977,3 +3977,5 @@
 1798017659	enter	DaBotTwo	11	2	T	30200	over	from=out how=enter hp=100
 1798017673	leave	DaBotTwo	11	2	T	30276	over	to=L2 how=down secs=14 hp=100
 1798017673	enter	DaBotTwo	11	2	T	30418	L2	from=over how=down hp=100
+1798017732	cleared	DaBotTwo	11	2	T	30424	L2	foes=0
+1798017732	got	DaBotTwo	11	2	T	30424	L2	obj=30611 obj_name=a_bottled_fairy type=potion obj_level=8 how=autoloot from=corpse_of_a_red_goriya
