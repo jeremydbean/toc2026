@@ -34581,3 +34581,14 @@
 1798015443	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798015443	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798015443	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798015444	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798015444	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798015444	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798015451	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798015451	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798015452	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798015454	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798015454	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798015455	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798015456	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	A rope parries your attack. // Your stab *** DEVASTATES *** a rope! // A rope parries your attack.	-	+
+1798015458	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	jab		A rope answers to Hyrule; no jab will silence it.	-	-
