@@ -41624,3 +41624,34 @@
 1798042095	cmd	Alaric	57	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
 1798042095	area	Alaric	57	300	plains.are	dresden_xmas.are	plains.are	1534	north
 1798042095	cmd	Alaric	57	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798042096	cmd	Alaric	57	315	plains.are	standing	100	0	-	north		Gallow hill //   You walk in the grassy plains. On this little hill you can see // a gallows, with rotting human tissue hanging from the robe.	-	+
+1798042096	cmd	Alaric	57	320	plains.are	standing	100	0	-	north		Grassy plains //   You walk in some grassy plains. The wind is strong and rough. To the // north you can see the foothills and further on mountain peaks are visible.	-	+
+1798042096	cmd	Alaric	57	322	plains.are	standing	100	0	-	north		Grassy foothills //   You walk in the grassy foothills north of the plains. The wind is rough. // To the north you can see foothills and just behind them mountain peaks	-	+
+1798042096	cmd	Alaric	57	324	plains.are	standing	100	0	-	north		The steep foothills //   You are walking in the steep foothills. It is rather hard to move here. // To the north you can see the mountains towering over you.  Pine trees	-	+
+1798042097	area	Alaric	57	45	connect.are	plains.are	connect.are	2	north
+1798042097	spotted	Alaric	57	45	connect.are	1361	herb	35	a sprig of angelica	31615	1	scatter	arrive
+1798042097	cmd	Alaric	57	45	connect.are	standing	100	0	-	north		Base of Mount Ulmo //   Before you is a mountainous path, which leads upward into the clouds // overhead!	-	+
+1798042097	area	Alaric	57	1000	uargo.are	connect.are	uargo.are	0	north
+1798042097	passed	Alaric	57	1000	uargo.are	1361	herb	35	a sprig of angelica	31615	0	1	scatter	45	left
+1798042097	cmd	Alaric	57	1000	uargo.are	standing	100	0	-	north		A mountain path //   A fresh mountain breeze blows in your face. You walk on a small path,  // which winds its way up the Mount Ulmo. The grassy fields along the dusty 	-	+
+1798042097	cmd	Alaric	57	1001	uargo.are	standing	100	0	-	north		A mountain path //   A steep climb lies ahead and your surroundings are filled with debris, // a few small boulders and various small stones, that have been chipped off	-	+
+1798042097	cmd	Alaric	57	1002	uargo.are	standing	100	0	-	up		A mountain path //   After climbing up the steep path you are now able to see the Mt. Ulmo  // pass right ahead of you. From afar the pass looks more like a small crack	-	+
+1798042098	area	Alaric	57	46	connect.are	uargo.are	connect.are	1	east
+1798042098	cmd	Alaric	57	46	connect.are	standing	100	0	-	east		Steep and Winding Path //   The path continues on its difficult climb upwards. From this vantage point // you can make out the Town of Dresden far to the south, the Village of Ofcol	-	+
+1798042098	cmd	Alaric	57	47	connect.are	standing	100	0	-	up		Chilly Path //   Whew! Sure are feeling winded.. Silently, you hope you are almost to the // top.. Starting to notice a chill in the air.. hmmm.. is that frost forming	-	+
+1798042098	area	Alaric	57	18224	gelidia.are	connect.are	gelidia.are	0	north
+1798042098	cmd	Alaric	57	18224	gelidia.are	standing	100	0	-	north		Outside the gates of Gelidia //   As you stand outside the gates to the town of Gelidia you can // feel the bitter cold that fills the town and the surrounding	-	+
+1798042100	cmd	Alaric	57	18224	gelidia.are	standing	100	0	-	open		Ok.	-	-
+1798042101	cmd	Alaric	57	18223	gelidia.are	standing	100	0	-	north		Inside the gates of Gelidia //   You are inside the gates of Gelidia and are welcomed to the  // town by a gust of cold air.  The road leads off to the north	-	+
+1798042104	cmd	Alaric	57	18223	gelidia.are	standing	100	0	-	kill	town	Your punch misses a townguard of Gelidia. [-0] // Your punch <<< ERADICATES >>> a townguard of Gelidia! [-161]	-	-
+1798042106	coin	Alaric	57	18223	gelidia.are	+1000000	loot	autogold	corpse of a townguard of Gelidia	36612284748
+1798042106	coin	Alaric	57	18223	gelidia.are	+1200	loot	autogold	corpse of a townguard of Gelidia	36612285948
+1798042106	coin	Alaric	57	18223	gelidia.are	+530000	loot	autogold	corpse of a townguard of Gelidia	36612815948
+1798042108	area	Alaric	57	2497	dresden_xmas.are	gelidia.are	dresden_xmas.are	10	recall
+1798042108	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798042110	coin	Alaric	57	2497	dresden_xmas.are	+92477484	quests	aquest	-	36705293432
+1798042110	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4951->4951 offered=42 daily=4->4 coin=+92477484 kill=15412914 streak=5 level=57 target=-1
+1798042110	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 6 in a row! A +50% bonus has been added!'	success:-	+
+1798042111	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	10	-	aquest	ga no	You safely collect 42 quest points.	-	-
+1798042112	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=560/1083 align=977 exp=252749 coin=1645036979 bank=35060256453 qp=4993 prac=29 train=76 stash=93/350 remorts=3
+1798042112	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
