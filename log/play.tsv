@@ -57168,3 +57168,22 @@
 1797996417	cmd	DaBotTwo	43	30549	hyrule.are	fighting	96	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
 1797996420	cmd	DaBotTwo	43	30549	hyrule.are	fighting	96	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1797996423	cmd	DaBotTwo	43	30549	hyrule.are	fighting	96	0	fight	dirt		A blue goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue goriya.	-	-
+1797996429	cmd	DaBotTwo	43	30549	hyrule.are	fighting	98	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797996429	skill	DaBotTwo	43	30549	hyrule.are	dodge	91	92	success	(violence)
+1797996430	cmd	DaBotTwo	43	30549	hyrule.are	fighting	98	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797996433	cmd	DaBotTwo	43	30549	hyrule.are	fighting	92	0	fight	kick		Your kick misses a blue goriya.	-	-
+1797996436	cmd	DaBotTwo	43	30549	hyrule.are	fighting	92	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996439	cmd	DaBotTwo	43	30549	hyrule.are	fighting	94	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797996442	cmd	DaBotTwo	43	30549	hyrule.are	fighting	94	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797996446	cmd	DaBotTwo	43	30549	hyrule.are	fighting	95	0	fight	dirt		He's already been blinded.	-	-
+1797996449	cmd	DaBotTwo	43	30549	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a blue goriya.	-	-
+1797996452	coin	DaBotTwo	43	30549	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	13391051683
+1797996452	coin	DaBotTwo	43	30549	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	13391051892
+1797996452	coin	DaBotTwo	43	30549	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	13391181892
+1797996452	coin	DaBotTwo	43	30549	hyrule.are	+88	loot	headsman	corpse of a blue goriya	13391181980
+1797996452	cmd	DaBotTwo	43	30549	hyrule.are	fighting	98	1	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow >>> ANNIHILATES <<< a blue goriya! // A blue goriya is DEAD!!	-	+
+1797996456	cmd	DaBotTwo	43	30554	hyrule.are	standing	98	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a	-	+
+1797996456	cmd	DaBotTwo	43	30554	hyrule.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1797996457	cmd	DaBotTwo	43	30554	hyrule.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1797996457	cmd	DaBotTwo	43	30554	hyrule.are	standing	98	0	-	kill	goriya	A blue goriya dodges your attack. // A blue goriya parries your attack. // A blue goriya dodges your attack.	-	-
+1797996460	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash hits a blue goriya.	-	-
