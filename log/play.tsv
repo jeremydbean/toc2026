@@ -44936,3 +44936,64 @@
 1798067344	coin	DaBotTwo	11	30427	hyrule.are	+24	loot	cast	corpse of a blue goriya	13682522553
 1798067344	cmd	DaBotTwo	11	30427	hyrule.are	fighting	96	2	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a blue goriya! // A blue goriya is DEAD!! // You receive 137 experience points.	-	+
 1798067344	cmd	Alaric	57	17153	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067346	cmd	Alaric	57	17152	highland.are	standing	100	0	-	east		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067347	cmd	Alaric	57	17185	highland.are	standing	100	0	-	east		A path along a cliff //   Watch out here.  There are mountain goats up the cliff and they will // sometimes kick rocks down.  If one falls on your head you will be history.	-	+
+1798067348	got	DaBotTwo	11	30427	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	get	the floor
+1798067348	cmd	DaBotTwo	11	30427	hyrule.are	standing	96	0	-	get	magical	You get the Magical Boomerang.	-	-
+1798067348	cmd	DaBotTwo	11	30427	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798067349	cmd	Alaric	57	17186	highland.are	standing	100	0	-	east		A path along a cliff //   WATCH IT.  A rock just fell down, missing you by a few centimeters. // [Exits: east west]	-	-
+1798067349	cmd	DaBotTwo	11	30427	hyrule.are	standing	96	0	-	wear	all	You must be level 12 to use the Magical Boomerang.	-	-
+1798067349	cmd	DaBotTwo	11	30426	hyrule.are	standing	96	0	-	west		Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue // walls rising unbroken to a shadowed vault carved with the phases of the	-	+
+1798067349	cmd	DaBotTwo	11	30426	hyrule.are	standing	96	0	-	west		Alas, you cannot go that way.	-	-
+1798067349	cmd	Alaric	57	17187	highland.are	standing	100	0	-	east		A steep climb //   A steep hill forces you to exert yourself on the climb.  A feeling of dread  // comes over you but you have no idea where it comes form.	-	+
+1798067349	cmd	DaBotTwo	11	30426	hyrule.are	standing	96	0	-	west		Alas, you cannot go that way.	-	-
+1798067350	cmd	DaBotTwo	11	30428	hyrule.are	standing	96	0	-	north		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
+1798067350	cmd	Alaric	57	17188	highland.are	standing	100	0	-	north		On the hill //   You are on a hill - but notice you are on the wrong one. // [Exits: north south]	-	-
+1798067351	cmd	DaBotTwo	11	30430	hyrule.are	standing	96	0	-	north		Level 2: Serpent Hall //   Coiled tracks and shed skins cover the floor of this long chamber, and the // air is warm and close with reptile musk. A double row of stone blocks runs	-	+
+1798067351	cmd	Alaric	57	17189	highland.are	standing	100	0	-	north		Down hill //   You are walking down the hill with so much speed you will probably // fall over a rock and break a bone if you are not careful.	-	+
+1798067352	cmd	DaBotTwo	11	30430	hyrule.are	standing	96	0	-	cast	'shocking grasp' rope	Your shocking grasp MUTILATES a rope!	-	-
+1798067352	cmd	Alaric	57	17190	highland.are	standing	100	0	-	north		On another path up hill //   Again you must force yourself to great exertion.  The terrain changes // suddenly from some plants and rocks to a barren place.	-	+
+1798067353	cmd	Alaric	57	17191	highland.are	standing	100	0	-	north		On a hill //   You are again on a hill. This time it's the correct one.  The tower is to  // the east.	-	+
+1798067354	census	-	0	0	-	herbs=150/150 components=99/100 eggs=0 coin_piles=10	herbs_held=1 components_held=8 players=2	laid=0 spotted=1 picked=1 passed=0 cleared=0 rare=0 mobs_seen=41 mobs_fought=5 secs=900
+1798067354	cmd	DaBotTwo	11	30430	hyrule.are	fighting	96	0	fight	cast	'shocking grasp'	Your shocking grasp wounds a rope.	-	-
+1798067356	cmd	Alaric	57	17191	highland.are	standing	100	0	-	open		It's locked.	-	-
+1798067356	cmd	Alaric	57	17191	highland.are	standing	100	0	-	exits		Obvious exits: // East  - Closed door // South - On another path up hill	-	-
+1798067357	cmd	DaBotTwo	11	30430	hyrule.are	fighting	96	0	fight	cast	'shocking grasp'	Your shocking grasp hits a rope.	-	-
+1798067357	cmd	Alaric	57	17190	highland.are	standing	100	0	-	south		On another path up hill //   Again you must force yourself to great exertion.  The terrain changes // suddenly from some plants and rocks to a barren place.	-	+
+1798067358	cmd	Alaric	57	17189	highland.are	standing	100	0	-	south		Down hill //   You are walking down the hill with so much speed you will probably // fall over a rock and break a bone if you are not careful.	-	+
+1798067358	cmd	Alaric	57	17188	highland.are	standing	100	0	-	south		On the hill //   You are on a hill - but notice you are on the wrong one. // [Exits: north south]	-	-
+1798067358	cmd	Alaric	57	17187	highland.are	standing	100	0	-	south		A steep climb //   A steep hill forces you to exert yourself on the climb.  A feeling of dread  // comes over you but you have no idea where it comes form.	-	+
+1798067358	cmd	Alaric	57	17187	highland.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798067359	cmd	Alaric	57	17186	highland.are	standing	100	0	-	west		A path along a cliff //   WATCH IT.  A rock just fell down, missing you by a few centimeters. // [Exits: east west]	-	-
+1798067359	cmd	Alaric	57	17185	highland.are	standing	100	0	-	west		A path along a cliff //   Watch out here.  There are mountain goats up the cliff and they will // sometimes kick rocks down.  If one falls on your head you will be history.	-	+
+1798067360	cmd	Alaric	57	17152	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067360	cmd	DaBotTwo	11	30430	hyrule.are	fighting	95	0	fight	cast	'shocking grasp'	Your shocking grasp DISMEMBERS a rope!	-	-
+1798067360	cmd	Alaric	57	17151	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067361	cmd	Alaric	57	17150	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067361	cmd	Alaric	57	17149	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067362	cmd	Alaric	57	17149	highland.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798067362	cmd	Alaric	57	17148	highland.are	standing	100	0	-	east		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067363	cmd	DaBotTwo	11	30430	hyrule.are	fighting	95	0	fight	cast	'shocking grasp'	Your shocking grasp scratches a rope.	-	-
+1798067363	cmd	Alaric	57	17147	highland.are	standing	100	0	-	east		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067364	coin	DaBotTwo	11	30430	hyrule.are	+1600	loot	autoloot	corpse of a rope	13682524153
+1798067364	coin	DaBotTwo	11	30430	hyrule.are	+70	loot	autoloot	corpse of a rope	13682524223
+1798067364	coin	DaBotTwo	11	30430	hyrule.are	+100000	loot	autoloot	corpse of a rope	13682624223
+1798067364	coin	DaBotTwo	11	30430	hyrule.are	+20	loot	(violence)	corpse of a rope	13682624243
+1798067364	cmd	Alaric	57	17146	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067365	cmd	Alaric	57	17145	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067366	cmd	Alaric	57	17144	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067366	cmd	Alaric	57	17143	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067367	cmd	DaBotTwo	11	30432	hyrule.are	standing	95	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Smoke-Stained Antechamber //   Gouged walls and scattered stone chips mark this chamber below the	-	+
+1798067367	cmd	Alaric	57	17142	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067367	cmd	DaBotTwo	11	30432	hyrule.are	standing	95	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798067367	cmd	DaBotTwo	11	30432	hyrule.are	standing	95	0	-	cast	'shocking grasp' goriya	You lost your concentration. // You dodge a red goriya's attack.	-	-
+1798067368	cmd	Alaric	57	17141	highland.are	standing	100	0	-	south		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067368	laid	-	0	0	-	2924	component	61	a mummy's wrapping	5819	mid_ruin.are	scatter
+1798067368	cmd	Alaric	57	17140	highland.are	standing	100	0	-	west		Path along lake //   This path is muddy in the muddiest sense of the word. You still hear // bagpipes and sheep but its quieter now - perhaps, say too quiet.  The birds 	-	+
+1798067369	cmd	Alaric	57	17139	highland.are	standing	100	0	-	west		Crossroads at the Lake //   You stand on a crossroads in front of you is a lake. A highlander is here. // He says 'Ay mi lads the loch is not safe, turn back lads, much safer.' 	-	+
+1798067370	cmd	DaBotTwo	11	30432	hyrule.are	fighting	97	0	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a red goriya!	-	-
+1798067370	cmd	Alaric	57	17138	highland.are	standing	100	0	-	south		A muddy path //   It's getting more and more muddy.  You wonder if you will ever be able to  // get your boots clean again.  The sound of bagpipes is getting much clearer 	-	+
+1798067371	cmd	Alaric	57	17137	highland.are	standing	100	0	-	south		A muddy path //   The path is getting muddier towards the lake. In front of you, you  can see // a big lake.  You can faintly make out a small island in the middle of the	-	+
+1798067372	cmd	Alaric	57	17122	highland.are	standing	100	0	-	south		The Crossroads //   The guards here look nasty.  Better not make any trouble. There is a  // roadsign planted in the center of the crossing. To the north you see a lake.	-	+
+1798067372	cmd	Alaric	57	17121	highland.are	standing	100	0	-	south		A path //   You are approaching a crossroad in the valley. The ground seems more level // here, so you must be coming to the lowest point of the valley.	-	+
+1798067373	cmd	DaBotTwo	11	30432	hyrule.are	fighting	97	0	fight	cast	'shocking grasp'	Your shocking grasp DISMEMBERS a red goriya!	-	-
