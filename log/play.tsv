@@ -57019,3 +57019,33 @@
 1797996194	cmd	DaBotTwo	43	30534	hyrule.are	standing	99	0	-	east		Level 7: Bone-Strewn Alcove //   The far eastern end of the dungeon gathers into a cramped alcove littered // with skulls, ribs and rusted sword hilts. Some of the bones look disturbed,	-	+
 1797996195	cmd	DaBotTwo	43	30534	hyrule.are	standing	99	0	-	kill	stalfos	Your slash decimates a stalfos! // Your slash MUTILATES a stalfos! // Your slash MUTILATES a stalfos!	-	+
 1797996198	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	headsman		A stalfos is not weak enough yet for the headsman's blow.	-	-
+1797996200	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // Your slash grazes a stalfos.	-	-
+1797996206	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	hamstring		A stalfos stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996206	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1797996212	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	headsman		A stalfos is not weak enough yet for the headsman's blow.	-	-
+1797996213	skill	DaBotTwo	43	30534	hyrule.are	sweeping strike	91	92	success	sweep
+1797996213	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // You have become better at sweeping strike! // Your slash DISEMBOWELS a stalfos!	-	-
+1797996219	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a stalfos.	-	-
+1797996222	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	hamstring		A stalfos stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996222	skill	DaBotTwo	43	30534	hyrule.are	sword	91	92	success	(violence)
+1797996222	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	headsman		A stalfos is not weak enough yet for the headsman's blow.	-	-
+1797996226	cmd	DaBotTwo	43	30534	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A stalfos dodges your attack.	-	-
+1797996231	cmd	DaBotTwo	43	30534	hyrule.are	fighting	95	0	fight	dirt		He's already been blinded.	-	-
+1797996232	cmd	DaBotTwo	43	30534	hyrule.are	fighting	95	0	fight	kick		Your kick decimates a stalfos!	-	-
+1797996235	coin	DaBotTwo	43	30534	hyrule.are	+3400	loot	autoloot	corpse of a stalfos	13388487945
+1797996235	coin	DaBotTwo	43	30534	hyrule.are	+503	loot	autoloot	corpse of a stalfos	13388488448
+1797996235	coin	DaBotTwo	43	30534	hyrule.are	+1030000	loot	autoloot	corpse of a stalfos	13389518448
+1797996235	coin	DaBotTwo	43	30534	hyrule.are	+84	loot	headsman	corpse of a stalfos	13389518532
+1797996235	cmd	DaBotTwo	43	30534	hyrule.are	fighting	92	1	fight	headsman		You raise your weapon high over a stalfos... // Your headsman's blow === OBLITERATES === a stalfos! // A stalfos is DEAD!!	-	+
+1797996238	got	DaBotTwo	43	30534	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797996238	cmd	DaBotTwo	43	30534	hyrule.are	standing	92	0	-	get	all	You get a small key.	-	-
+1797996239	cmd	DaBotTwo	43	30534	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1797996239	cmd	DaBotTwo	43	30534	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1797996239	cmd	DaBotTwo	43	30534	hyrule.are	standing	92	0	-	wear	all		-	-
+1797996239	cmd	DaBotTwo	43	30533	hyrule.are	standing	92	0	-	west		Level 7: Urchin's Hollow //   Coarse sand has drifted across the floor of this chamber, and great round // depressions are pressed into it as though a vast spiked ball had rolled	-	+
+1797996240	cmd	DaBotTwo	43	30532	hyrule.are	standing	92	0	-	west		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
+1797996240	cmd	DaBotTwo	43	30531	hyrule.are	standing	92	0	-	west		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1797996242	cmd	DaBotTwo	43	30530	hyrule.are	standing	92	0	-	west		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1797996243	cmd	DaBotTwo	43	30529	hyrule.are	standing	92	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1797996244	cmd	DaBotTwo	43	30535	hyrule.are	standing	92	0	-	north		Level 7: Dodongo Den //   Huge three-toed prints are pressed into the soot that coats this chamber, // and the walls are scorched black in broad arcs where swallowed bombs went	-	+
+1797996245	cmd	DaBotTwo	43	30536	hyrule.are	standing	92	0	-	east		Level 7: Boomerang Hall //   A square hall of green brick whose walls are gouged with curved nicks where // thrown blades have struck and spun back to red and blue hands. A worn track	-	+
