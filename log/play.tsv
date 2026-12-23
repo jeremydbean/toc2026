@@ -37599,3 +37599,80 @@
 1798023178	cmd	DaBotTwo	31	30489	hyrule.are	fighting	60	0	fight	kick		Your kick injures Digdogger.	-	-
 1798023181	cmd	DaBotTwo	31	30489	hyrule.are	fighting	59	0	fight	kick		Your kick grazes Digdogger.	-	-
 1798023184	cmd	DaBotTwo	31	30489	hyrule.are	fighting	55	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30670	a coat of urchin-spine mail	armor	33	54450000	autoloot	corpse of Digdogger
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30728	an urchin-spine ring	armor	33	54450000	autoloot	corpse of Digdogger
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30671	a pair of spined gauntlets	armor	33	54450000	autoloot	corpse of Digdogger
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798023186	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798023186	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	13571566415
+1798023186	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	13571572415
+1798023186	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	13571572511
+1798023186	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	13571872511
+1798023186	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	13571872583
+1798023187	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	get	all corpse	I see no corpse here.	-	-
+1798023188	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	get	all	I see nothing here.	-	-
+1798023188	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	get	key	I see no key here.	-	-
+1798023188	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1798023189	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	get	all corpse	I see no corpse here.	-	-
+1798023189	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	get	key	I see no key here.	-	-
+1798023190	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798023190	cmd	DaBotTwo	31	30489	hyrule.are	standing	53	0	-	open	north	Ok.	-	-
+1798023190	cmd	DaBotTwo	31	30493	hyrule.are	standing	53	0	-	north		Level 5: Sanctum of Turning Lizards //   Lizards carved in pale grey stone line this quiet sanctum above the // battered den, every one turning its head toward an iron-banded chest locked	-	+
+1798023191	cmd	DaBotTwo	31	30493	hyrule.are	standing	53	0	-	unlock	chest	*Click*	-	-
+1798023192	cmd	DaBotTwo	31	30493	hyrule.are	standing	53	0	-	open	chest	Ok.	-	-
+1798023192	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
+1798023192	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798023192	cmd	DaBotTwo	31	30493	hyrule.are	standing	53	8	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
+1798023194	cmd	DaBotTwo	31	30323	hyrule.are	standing	53	0	-	enter	light	You enter the Lizard's returning light // Your stomach flip flops. Everything goes black for a moment. // The Lizard's Gate	-	+
+1798023194	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798023194	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798023194	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798023194	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798023194	cmd	DaBotTwo	31	30323	hyrule.are	standing	53	0	-	enter	portal	You do not see that here.	-	-
+1798023196	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1813	goto
+1798023196	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	53	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798023198	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	53	0	-	wake		You are already standing.	-	-
+1798023198	level	DaBotTwo	32	2	limbo_xmas.are	31	32	T	2	62519	412	advance
+1798023198	level	DaBotTwo	33	2	limbo_xmas.are	32	33	T	2	62519	0	advance
+1798023198	level	DaBotTwo	34	2	limbo_xmas.are	33	34	T	2	62519	0	advance
+1798023198	level	DaBotTwo	35	2	limbo_xmas.are	34	35	T	2	62519	0	advance
+1798023198	level	DaBotTwo	36	2	limbo_xmas.are	35	36	T	2	62519	0	advance
+1798023198	level	DaBotTwo	37	2	limbo_xmas.are	36	37	T	2	62519	0	advance
+1798023198	level	DaBotTwo	38	2	limbo_xmas.are	37	38	T	2	62519	0	advance
+1798023198	level	DaBotTwo	39	2	limbo_xmas.are	38	39	T	2	62519	0	advance
+1798023198	level	DaBotTwo	40	2	limbo_xmas.are	39	40	T	2	62519	0	advance
+1798023198	level	DaBotTwo	41	2	limbo_xmas.are	40	41	T	2	62519	0	advance
+1798023198	level	DaBotTwo	42	2	limbo_xmas.are	41	42	T	2	62519	0	advance
+1798023198	level	DaBotTwo	43	2	limbo_xmas.are	42	43	T	2	62519	0	advance
+1798023198	level	DaBotTwo	44	2	limbo_xmas.are	43	44	T	2	62519	0	advance
+1798023198	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	62519	0	advance
+1798023198	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	62519	0	advance
+1798023198	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	62519	0	advance
+1798023198	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	62519	0	advance
+1798023198	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	62519	0	advance
+1798023198	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	62519	0	advance
+1798023198	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	62519	0	advance
+1798023198	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	62519	0	advance
+1798023198	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	62519	0	advance
+1798023198	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	62519	0	advance
+1798023198	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	62519	0	advance
+1798023198	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	62519	0	advance
+1798023198	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	62519	0	advance
+1798023198	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	62519	0	advance
+1798023198	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	62519	0	advance
+1798023198	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	62519	0	advance
+1798023198	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	62519	0	advance
+1798023198	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	62519	0	advance
+1798023198	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	62519	0	advance
+1798023198	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	62519	0	advance
+1798023198	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	62519	0	advance
+1798023198	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	62519	0	advance
+1798023198	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	62519	0	advance
+1798023198	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	62519	0	advance
+1798023198	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	62519	0	advance
+1798023198	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	62519	0	advance
+1798023198	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	53	72	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/438 hp, 26/878 m, 8/348 end 3/95 prac.	-	+
+1798023198	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	22	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Bonecharm, a torc.	-	+
+1798023198	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	22	0	-	drop	all	You drop the fifth Triforce shard. // You drop the Lizard's Heart Container. // You drop the Digdogger urchin flail.	-	+

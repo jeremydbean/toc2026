@@ -4154,3 +4154,17 @@
 1798023138	cleared	DaBotTwo	31	2	T	30491	L5	foes=0
 1798023141	got	DaBotTwo	31	2	T	30491	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798023150	engage	DaBotTwo	31	2	T	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=1993 party=1 levels=31 classes=T hps=81 buffs=SH
+1798023186	guardian-down	DaBotTwo	31	2	T	30489	L5	foe=30309 foe_name=Digdogger secs=36 foe_max=1993 party=1 levels=31 classes=T hps=53 buffs=SH
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30634 obj_name=the_Lizard's_key type=key obj_level=27 how=guardian-key from=-
+1798023186	cleared	DaBotTwo	31	2	T	30489	L5	foes=0
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30670 obj_name=a_coat_of_urchin-spine_mail type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30728 obj_name=an_urchin-spine_ring type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30671 obj_name=a_pair_of_spined_gauntlets type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30374 obj_name=the_Heart_Guard_of_the_Lizard type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30586 obj_name=the_Digdogger_urchin_flail type=weapon obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798023186	got	DaBotTwo	31	2	T	30489	L5	obj=30595 obj_name=the_Lizard's_Heart_Container type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798023192	got	DaBotTwo	31	2	T	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1798023194	leave	DaBotTwo	31	2	T	30493	L5	to=over how=enter secs=1792 hp=53
+1798023194	enter	DaBotTwo	31	2	T	30323	over	from=L5 how=enter hp=53
+1798023194	crumbled	DaBotTwo	31	2	T	30323	over	dungeon=5 maps=0 compasses=0 keys=4 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798023196	leave	DaBotTwo	31	2	T	30323	over	to=out how=goto secs=2 hp=53
