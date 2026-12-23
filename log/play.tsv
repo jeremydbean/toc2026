@@ -44585,3 +44585,39 @@
 1798067137	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30232	You create a small boomerang.	-	-
 1798067137	got	DaBotTwo	11	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
 1798067137	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30222	You create a short bow.	-	-
+1798067137	got	DaBotTwo	11	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798067137	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30695	You create four bombs.	-	-
+1798067138	got	DaBotTwo	11	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798067138	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798067138	got	DaBotTwo	11	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798067138	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798067138	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798067138	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798067139	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          9 mana   // Level  3: armor                10 mana  	-	+
+1798067139	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		armor               75%  blindness           75%  burning hands       75%   // chill touch         75%  detect evil         75%  detect good         75%   // detect hidden       75%  detect invis        75%  detect magic        75%  	-	+
+1798067139	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Humming) a short bow	-	+
+1798067139	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Lucky signet of Elestair	-	+
+1798067140	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798067140	cmd	DaBotTwo	11	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798067141	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798067145	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1798067148	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'infravision'	You lost your concentration.	-	-
+1798067153	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	28	goto
+1798067153	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798067153	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798067153	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798067153	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798067154	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798067154	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798067154	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798067154	cmd	DaBotTwo	11	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798067155	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798067156	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798067157	cmd	DaBotTwo	11	30241	hyrule.are	standing	100	0	-	east		Flower Field //   A wide field of tall grass and bright flowers sways in the wind, humming // with bees. Overhead there is a strange whirring, and every so often a great	-	+
+1798067158	cmd	DaBotTwo	11	30242	hyrule.are	standing	100	0	-	east		Rolling Green Downs //   Gentle green hills roll away beneath a broad sky, broken only by a few low // rocks and scrubby bushes. The grass is pocked with small craters where	-	+
+1798067159	cmd	DaBotTwo	11	30243	hyrule.are	standing	100	0	-	east		Eastwood Glade //   A sunny glade sits in a ring of tall trees, the ground churned by heavy, // clawed feet. Broken spear shafts lie in the long grass beside a cold	-	+
+1798067160	cmd	DaBotTwo	11	30244	hyrule.are	standing	100	0	-	east		Pinewood Rise //   Tall pines climb a gentle slope, their needles thick and soft underfoot and // their sap sharp in the air. Muddy tracks of something large and dog-headed	-	+
+1798067161	cmd	DaBotTwo	11	30245	hyrule.are	standing	100	0	-	east		Moblin Hollow //   A shallow hollow among the trees is strewn with trampled grass, chewed // bones and the ashes of a cold campfire. Crude spears lean against a fallen	-	+
+1798067162	cmd	DaBotTwo	11	30261	hyrule.are	standing	100	0	-	north		Wooded Crossroads //   Four forest paths meet in a small trampled clearing ringed by stout trees. // Broken spearheads and torn bits of blue hide lie in the leaf litter. A	-	+
+1798067163	cmd	DaBotTwo	11	30260	hyrule.are	standing	100	0	-	west		The Eastern Dock //   A weathered wooden dock juts out from the grassy bank over open water, its // planks bleached grey and its posts green with weed. Water stretches away	-	+
+1798067164	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	north		The Moon Gate //   A stone entrance stands near the water's edge, its doorway crowned with a // carved crescent moon and its steps worn smooth by the lake's damp. Air	-	+
