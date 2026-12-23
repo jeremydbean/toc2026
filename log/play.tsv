@@ -41779,3 +41779,18 @@
 1798042607	cmd	Alaric	57	5955	mid_ruin.are	standing	100	0	-	north		Inside the South Gate of Midgaard //   This used to be just inside the southern gate of Midgaard.  Now the whole // area has been layed to waiste and now only scorched rubble pilled	-	+
 1798042609	cmd	Alaric	57	5828	mid_ruin.are	standing	100	0	-	west		On the Concourse //   You are walking around the scenic concourse as it continues its path around // the city of Midgaard.  The south gate of the city lies to your east, and	-	+
 1798042609	cmd	Alaric	57	5827	mid_ruin.are	standing	100	0	-	west		On the Concourse //   You are at the southwest corner of the city wall.  The Concourse leads both // north and east.	-	+
+1798042610	cmd	Alaric	57	5971	mid_ruin.are	standing	100	0	-	north		On the Concourse near the park //   You are walking down the Concoruse, along the ruined western wall of // Midgaard.  To the north, the road passes by an overgrown park, to the south,	-	+
+1798042611	cmd	Alaric	57	5970	mid_ruin.are	standing	100	0	-	north		On the Concourse //   The crumbling stone walls of Midgaard rise up to the west.  The concourse // heads towards a bridge to the north, and continues south alongside a	-	+
+1798042611	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	north		Northwest end of Concourse //   You are at the concourse, the city wall is just west.  Looking at the wall // you see that there are lots of holes in the wall.  Also moss and vines seem	-	+
+1798042614	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // North - On the Bridge // East  - Promenade	-	+
+1798042618	area	Alaric	57	10200	tritia.are	mid_ruin.are	tritia.are	39	west
+1798042618	spotted	Alaric	57	10200	tritia.are	950	herb	47	a sprig of saffron	38644	1	scatter	arrive
+1798042618	cmd	Alaric	57	10200	tritia.are	standing	100	0	-	west		The beach //   Some crabs are searching for some food on the warm pink sand. // If you extend your sight to the sea, you can see a ship	-	+
+1798042620	cmd	Alaric	57	10200	tritia.are	standing	100	0	-	exits		Obvious exits: // North - The Steel Bridge // East  - Northwest end of Concourse	-	+
+1798042622	area	Alaric	57	29501	lud.are	tritia.are	lud.are	4	north
+1798042622	passed	Alaric	57	29501	lud.are	950	herb	47	a sprig of saffron	38648	4	1	scatter	10200	left
+1798042622	cmd	Alaric	57	29501	lud.are	standing	100	0	-	north		The Steel Bridge //   Before you swings a rickety, twisted steel bridge standing over the river // Send and leading to the remains of the desolate city known as LUD.  The	-	+
+1798042623	cmd	Alaric	57	29501	lud.are	standing	100	0	-	exits		Obvious exits: // North - In the Water/On the Shore	-	-
+1798042623	cmd	Alaric	57	29501	lud.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798042624	cmd	Alaric	57	29501	lud.are	standing	100	0	-	exits		Obvious exits: // North - In the Water/On the Shore	-	-
+1798042625	cmd	Alaric	57	29502	lud.are	standing	100	0	-	north		In the Water/On the Shore //   You swim through the freezing water of the river Send.  This place better // be worth exploring.  You carefully evade the wooden spears planted in the	-	+
