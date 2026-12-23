@@ -42986,3 +42986,8 @@
 1798049603	cmd	DaBotTwo	17	30440	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798049611	cmd	DaBotTwo	17	30445	hyrule.are	fighting	15	0	fight	flee		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
 1798049613	cmd	DaBotTwo	17	30445	hyrule.are	standing	15	0	-	sleep		You go to sleep.	-	-
+1798049954	cmd	DaBotTwo	17	30445	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798049956	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798049992	skill	DaBotTwo	17	30440	hyrule.are	flail	78	79	success	(violence)
+1798050001	cmd	DaBotTwo	17	30440	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798050001	cmd	DaBotTwo	17	30440	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
