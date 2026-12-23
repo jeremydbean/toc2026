@@ -44781,3 +44781,59 @@
 1798067299	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	32	-	set	char DaBotTwo int 21	Your Inteligence is now 21.	-	-
 1798067299	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	33	-	set	char DaBotTwo wis 17	Your Wisdom is now 17.	-	-
 1798067300	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	33	-	set	char DaBotTwo dex 17	Your Dexterity is now 17.	-	-
+1798067300	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	38	-	set	char DaBotTwo con 21	Your Constitution is now 21.	-	-
+1798067300	got	DaBotTwo	70	2	limbo_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
+1798067300	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1798067300	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	hold	diploma	You hold a mud school diploma in your hands.	-	-
+1798067301	level	DaBotTwo	2	2	limbo_xmas.are	1	2	M	2	2000	9	advance
+1798067301	level	DaBotTwo	3	2	limbo_xmas.are	2	3	M	2	2000	0	advance
+1798067301	level	DaBotTwo	4	2	limbo_xmas.are	3	4	M	2	2000	0	advance
+1798067301	level	DaBotTwo	5	2	limbo_xmas.are	4	5	M	2	2000	0	advance
+1798067301	level	DaBotTwo	6	2	limbo_xmas.are	5	6	M	2	2000	0	advance
+1798067301	level	DaBotTwo	7	2	limbo_xmas.are	6	7	M	2	2000	0	advance
+1798067301	level	DaBotTwo	8	2	limbo_xmas.are	7	8	M	2	2000	0	advance
+1798067301	level	DaBotTwo	9	2	limbo_xmas.are	8	9	M	2	2000	0	advance
+1798067301	level	DaBotTwo	10	2	limbo_xmas.are	9	10	M	2	2000	0	advance
+1798067301	level	DaBotTwo	11	2	limbo_xmas.are	10	11	M	2	2000	0	advance
+1798067301	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	5	41	-	advance	DaBotTwo 11	DaBotTwo is now level 11. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 82/182 m, 8/108 end 5/5 prac.	-	+
+1798067301	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	remove	diploma	You stop using a mud school diploma.	-	-
+1798067301	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	drop	diploma	You drop a mud school diploma.	-	-
+1798067301	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	purge		Room purged.	-	-
+1798067302	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (109 cleared).	-	-
+1798067302	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	set	skill DaBotTwo class 75	DaBotTwo class skills set to 75 (109 skills).	-	-
+1798067302	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	33	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798067302	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	29	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798067303	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	29	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798067303	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	wear	all	You wear a torc around your neck. // You wear a pendant around your neck. // You wear a signet of Elestair on your left finger.	-	+
+1798067303	got	DaBotTwo	11	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798067303	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798067303	got	DaBotTwo	11	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798067303	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798067304	got	DaBotTwo	11	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798067304	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30222	You create a short bow.	-	-
+1798067304	got	DaBotTwo	11	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798067304	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30695	You create four bombs.	-	-
+1798067304	got	DaBotTwo	11	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798067304	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798067304	got	DaBotTwo	11	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798067304	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798067305	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798067305	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798067305	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          9 mana   // Level  3: armor                10 mana  	-	+
+1798067305	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		armor               75%  blindness           75%  burning hands       75%   // chill touch         75%  detect evil         75%  detect good         75%   // detect hidden       75%  detect invis        75%  detect magic        75%  	-	+
+1798067306	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Humming) a short bow	-	+
+1798067306	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a signet of Elestair	-	+
+1798067306	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798067306	cmd	DaBotTwo	11	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798067307	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	17	goto
+1798067307	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798067308	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798067308	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798067309	cmd	DaBotTwo	11	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798067310	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798067311	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798067312	cmd	DaBotTwo	11	30241	hyrule.are	standing	100	0	-	east		Flower Field //   A wide field of tall grass and bright flowers sways in the wind, humming // with bees. Overhead there is a strange whirring, and every so often a great	-	+
+1798067312	quest	Alaric	57	2497	dresden_xmas.are	rush	recover	25041	The Sceptre of Gravestone	59	highland.are	6
+1798067312	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	16	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'A prized artifact - The Sceptre of Gravestone - has gone missing!'	-	+
+1798067313	cmd	DaBotTwo	11	30242	hyrule.are	standing	100	0	-	east		Rolling Green Downs //   Gentle green hills roll away beneath a broad sky, broken only by a few low // rocks and scrubby bushes. The grass is pocked with small craters where	-	+
+1798067314	cmd	DaBotTwo	11	30243	hyrule.are	standing	100	0	-	east		Eastwood Glade //   A sunny glade sits in a ring of tall trees, the ground churned by heavy, // clawed feet. Broken spear shafts lie in the long grass beside a cold	-	+
