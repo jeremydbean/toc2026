@@ -53655,3 +53655,24 @@
 1797987393	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
 1797987394	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
 1797987395	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1797987396	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1797987398	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1797987399	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797987401	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1797987402	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your whip misses a keese. // Your whip grazes a keese. // Your whip misses a keese.	-	+
+1797987405	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1797987407	got	DaBotTwo	6	30400	hyrule.are	30600	a recovery heart	potion	2	20000	autoloot	corpse of a keese
+1797987407	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	13260238642
+1797987407	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	13260238646
+1797987409	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797987409	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1797987409	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797987409	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797987409	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all	You hold a recovery heart in your hands.	-	-
+1797987410	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797987411	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1797987413	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your whip misses a stalfos. // Your whip grazes a stalfos. // Your whip grazes a stalfos.	-	-
+1797987415	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1797987418	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797987421	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1797987424	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
