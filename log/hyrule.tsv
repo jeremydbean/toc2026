@@ -3954,3 +3954,17 @@
 1798017334	engage	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=177 party=1 levels=6 classes=T hps=100 buffs=SH
 1798017427	flee	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=12 secs=92 hp=17 foe_hit=23 foe_max=177
 1798017573	engage	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=31 foe_max=177 party=1 levels=6 classes=T hps=100 buffs=-
+1798017627	guardian-down	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus secs=54 foe_max=177 party=1 levels=6 classes=T hps=20 buffs=-
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1798017627	cleared	DaBotTwo	6	2	T	30413	L1	foes=0
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30704 obj_name=an_eagle-buckled_belt type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30651 obj_name=a_horn-crested_helm type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30705 obj_name=an_Aquamentus_scale_band type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798017627	got	DaBotTwo	6	2	T	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798017638	got	DaBotTwo	6	2	T	30414	L1	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=get from=the_Eagle's_treasure_chest
+1798017638	leave	DaBotTwo	6	2	T	30414	L1	to=over how=enter secs=744 hp=20
+1798017638	enter	DaBotTwo	6	2	T	30271	over	from=L1 how=enter hp=20
+1798017638	crumbled	DaBotTwo	6	2	T	30271	over	dungeon=1 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798017640	leave	DaBotTwo	6	2	T	30271	over	to=out how=goto secs=2 hp=20
