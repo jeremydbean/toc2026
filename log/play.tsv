@@ -54817,3 +54817,44 @@
 1797988804	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	13262916028
 1797988805	cmd	DaBotTwo	24	30465	hyrule.are	standing	86	0	-	kick		You aren't fighting anyone.	-	-
 1797988805	cmd	DaBotTwo	24	30467	hyrule.are	standing	86	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1797988806	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1797988807	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1797988807	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	open	east	It's locked.	-	-
+1797988807	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	east		The door is closed.	-	-
+1797988808	got	DaBotTwo	24	30471	hyrule.are	30227	a small key	key	1	0	load	-
+1797988808	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	load	obj 30227	You create a small key.	-	-
+1797988808	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797988808	cmd	DaBotTwo	24	30471	hyrule.are	standing	86	0	-	open	east	Ok.	-	-
+1797988808	cmd	DaBotTwo	24	30472	hyrule.are	standing	86	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1797988809	cmd	DaBotTwo	24	30473	hyrule.are	standing	86	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1797988810	cmd	DaBotTwo	24	30469	hyrule.are	standing	86	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1797988811	cmd	DaBotTwo	24	30469	hyrule.are	standing	86	0	-	kill	vire	A vire parries your attack. // A vire parries your attack. // Your slash mauls a vire.	-	+
+1797988814	cmd	DaBotTwo	24	30469	hyrule.are	fighting	88	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797988816	cmd	DaBotTwo	24	30469	hyrule.are	fighting	89	0	fight	dirt		Your kicked dirt misses a vire.	-	-
+1797988822	cmd	DaBotTwo	24	30469	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a vire.	-	-
+1797988824	cmd	DaBotTwo	24	30469	hyrule.are	fighting	90	0	fight	kick		Your kick grazes a vire.	-	-
+1797988827	cmd	DaBotTwo	24	30469	hyrule.are	fighting	90	0	fight	kick		Your kick misses a vire.	-	-
+1797988830	cmd	DaBotTwo	24	30469	hyrule.are	fighting	91	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797988831	coin	DaBotTwo	24	30469	hyrule.are	+150000	loot	autoloot	corpse of a vire	13263066028
+1797988831	coin	DaBotTwo	24	30469	hyrule.are	+3700	loot	autoloot	corpse of a vire	13263069728
+1797988831	coin	DaBotTwo	24	30469	hyrule.are	+139	loot	autoloot	corpse of a vire	13263069867
+1797988831	coin	DaBotTwo	24	30469	hyrule.are	+140000	loot	autoloot	corpse of a vire	13263209867
+1797988831	coin	DaBotTwo	24	30469	hyrule.are	+48	loot	(violence)	corpse of a vire	13263209915
+1797988832	cmd	DaBotTwo	24	30469	hyrule.are	standing	91	0	-	kill	vire	A vire dodges your attack. // A vire parries your attack. // Your slash DISEMBOWELS a vire!	-	+
+1797988835	cmd	DaBotTwo	24	30469	hyrule.are	fighting	88	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1797988841	cmd	DaBotTwo	24	30469	hyrule.are	fighting	90	0	fight	kick		Your kick wounds a vire.	-	-
+1797988843	cmd	DaBotTwo	24	30469	hyrule.are	fighting	91	0	fight	kick		Your kick grazes a vire.	-	-
+1797988846	cmd	DaBotTwo	24	30469	hyrule.are	fighting	91	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797988846	cmd	DaBotTwo	24	30469	hyrule.are	fighting	91	0	fight	kick		Your kick misses a vire.	-	-
+1797988849	skill	DaBotTwo	24	30469	hyrule.are	enhanced damage	82	83	success	(violence)
+1797988849	cmd	DaBotTwo	24	30469	hyrule.are	fighting	89	0	fight	dirt		He's already been blinded.	-	-
+1797988852	got	DaBotTwo	24	30469	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797988852	coin	DaBotTwo	24	30469	hyrule.are	+30000	loot	autoloot	corpse of a vire	13263239915
+1797988852	coin	DaBotTwo	24	30469	hyrule.are	+3700	loot	autoloot	corpse of a vire	13263243615
+1797988852	coin	DaBotTwo	24	30469	hyrule.are	+139	loot	autoloot	corpse of a vire	13263243754
+1797988852	coin	DaBotTwo	24	30469	hyrule.are	+140000	loot	autoloot	corpse of a vire	13263383754
+1797988852	coin	DaBotTwo	24	30469	hyrule.are	+48	loot	(violence)	corpse of a vire	13263383802
+1797988853	cmd	DaBotTwo	24	30470	hyrule.are	standing	89	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire.	-	+
+1797988854	cmd	DaBotTwo	24	30470	hyrule.are	standing	89	0	-	kill	gleeok	Gleeok dodges your attack. // Your slash MANGLES Gleeok! // Your slash injures Gleeok.	-	+
+1797988857	cmd	DaBotTwo	24	30470	hyrule.are	fighting	90	0	fight	kick		Your kick misses Gleeok.	-	-
+1797988859	cmd	DaBotTwo	24	30470	hyrule.are	fighting	89	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
