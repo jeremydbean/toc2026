@@ -55344,3 +55344,24 @@
 1797989460	cmd	DaBotTwo	30	30491	hyrule.are	standing	87	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
 1797989460	cmd	DaBotTwo	30	30491	hyrule.are	standing	87	0	-	kill	gibdo	Your pound DISMEMBERS a gibdo! // A gibdo parries your attack. // A gibdo parries your attack.	-	-
 1797989463	cmd	DaBotTwo	30	30491	hyrule.are	fighting	87	0	fight	sweep		You sweep your weapon round at every foe! // Your pound ^^^ DESTROYS ^^^ a gibdo!	-	-
+1797989469	cmd	DaBotTwo	30	30491	hyrule.are	fighting	78	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797989469	cmd	DaBotTwo	30	30491	hyrule.are	fighting	78	0	fight	dirt		Your kicked dirt misses a gibdo.	-	-
+1797989473	coin	DaBotTwo	30	30491	hyrule.are	+1200	loot	autoloot	corpse of a gibdo	13269594899
+1797989473	coin	DaBotTwo	30	30491	hyrule.are	+81	loot	autoloot	corpse of a gibdo	13269594980
+1797989473	coin	DaBotTwo	30	30491	hyrule.are	+560000	loot	autoloot	corpse of a gibdo	13270154980
+1797989473	coin	DaBotTwo	30	30491	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13270155042
+1797989475	cmd	DaBotTwo	30	30491	hyrule.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1797989475	got	DaBotTwo	30	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797989475	cmd	DaBotTwo	30	30491	hyrule.are	standing	76	0	-	get	all	You get a small key.	-	-
+1797989475	cmd	DaBotTwo	30	30491	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797989476	cmd	DaBotTwo	30	30491	hyrule.are	standing	76	0	-	get	key	I see no key here.	-	-
+1797989476	cmd	DaBotTwo	30	30491	hyrule.are	standing	76	0	-	wear	all		-	-
+1797989476	cmd	DaBotTwo	30	30490	hyrule.are	standing	76	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1797989477	cmd	DaBotTwo	30	30490	hyrule.are	standing	76	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797989477	cmd	DaBotTwo	30	30490	hyrule.are	standing	76	0	-	open	west	Ok.	-	-
+1797989478	cmd	DaBotTwo	30	30489	hyrule.are	standing	76	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1797989478	cmd	DaBotTwo	30	30489	hyrule.are	standing	76	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1797989479	cmd	DaBotTwo	30	30489	hyrule.are	standing	76	0	-	kill	digdogger	Digdogger parries your attack. // Your pound *** DEVASTATES *** Digdogger!	-	-
+1797989481	cmd	DaBotTwo	30	30489	hyrule.are	fighting	72	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797989484	cmd	DaBotTwo	30	30489	hyrule.are	fighting	64	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797989487	cmd	DaBotTwo	30	30489	hyrule.are	fighting	64	0	fight	dirt		Your kicked dirt misses Digdogger.	-	-
