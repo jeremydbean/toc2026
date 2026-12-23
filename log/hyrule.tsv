@@ -4711,3 +4711,14 @@
 1798067398	leave	DaBotTwo	11	2	M	30434	L2	to=over how=enter secs=78 hp=54
 1798067398	enter	DaBotTwo	11	2	M	30276	over	from=L2 how=enter hp=54
 1798067400	leave	DaBotTwo	11	2	M	30276	over	to=out how=goto secs=2 hp=54
+1798067413	got	DaBotTwo	17	2	M	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798067413	got	DaBotTwo	17	2	M	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798067413	got	DaBotTwo	17	2	M	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1798067413	got	DaBotTwo	17	2	M	2	out	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1798067414	got	DaBotTwo	17	2	M	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
+1798067414	got	DaBotTwo	17	2	M	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798067414	got	DaBotTwo	17	2	M	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798067414	got	DaBotTwo	17	2	M	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798067419	enter	DaBotTwo	17	2	M	30200	over	from=out how=enter hp=100
+1798067427	leave	DaBotTwo	17	2	M	30205	over	to=L3 how=down secs=8 hp=100
+1798067427	enter	DaBotTwo	17	2	M	30437	L3	from=over how=down hp=100
