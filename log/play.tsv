@@ -32433,3 +32433,51 @@
 1798006322	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1798006322	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798006322	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798006324	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798006325	cmd	DaBotTwo	30	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798006326	cmd	DaBotTwo	30	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798006327	cmd	DaBotTwo	30	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798006328	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		The Withered Thicket //   Open grassland is broken here by clusters of dry, scrubby bushes. One bush // stands alone, its branches brittle and dead, and it looks as if a single	-	+
+1798006329	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
+1798006331	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
+1798006332	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
+1798006333	cmd	DaBotTwo	30	30292	hyrule.are	standing	100	0	-	east		Lake Hylia, North Cliffs //   Brown cliffs rise from the northern edge of Lake Hylia, and the blue water // glints below. The rock is dented by paired springing marks, and one part of	-	+
+1798006334	cmd	DaBotTwo	30	30308	hyrule.are	standing	100	0	-	north		Lone Armos Ridge //   A single weathered stone soldier stands guard on this narrow ridge, its // carved face worn smooth by the wind and its spear chipped at the point.	-	+
+1798006335	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798006336	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798006338	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798006339	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798006340	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1798006341	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798006344	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1798006345	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1798006345	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Emberbite, a stiletto. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798006345	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	13395597460
+1798006345	coin	DaBotTwo	30	30477	hyrule.are	+7000	loot	autoloot	corpse of a pols voice	13395604460
+1798006345	coin	DaBotTwo	30	30477	hyrule.are	+331	loot	autoloot	corpse of a pols voice	13395604791
+1798006345	coin	DaBotTwo	30	30477	hyrule.are	+210000	loot	autoloot	corpse of a pols voice	13395814791
+1798006345	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	13395814853
+1798006345	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1798006348	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1798006349	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You do not have that item.	-	-
+1798006349	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	1	-	wear	upgrade	You wield Emberbite, a stiletto. // You are skilled with Emberbite, a stiletto. // You stop using Bloodmantle, a cloak.	-	+
+1798006349	cmd	DaBotTwo	30	30477	hyrule.are	standing	89	0	-	wear	all		-	-
+1798006349	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798006349	got	DaBotTwo	30	30477	hyrule.are	16	the guts of a pols voice	food	0	0	get	the floor
+1798006349	cmd	DaBotTwo	30	30477	hyrule.are	standing	89	0	-	get	all	You get a small key. // You get the guts of a pols voice.	-	-
+1798006350	cmd	DaBotTwo	30	30477	hyrule.are	standing	89	0	-	get	key	I see no key here.	-	-
+1798006350	cmd	DaBotTwo	30	30477	hyrule.are	standing	89	0	-	get	key	I see no key here.	-	-
+1798006350	cmd	DaBotTwo	30	30477	hyrule.are	standing	89	0	-	wear	all		-	-
+1798006350	cmd	DaBotTwo	30	30476	hyrule.are	standing	89	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798006351	cmd	DaBotTwo	30	30476	hyrule.are	standing	89	0	-	west		Alas, you cannot go that way.	-	-
+1798006351	cmd	DaBotTwo	30	30480	hyrule.are	standing	89	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1798006352	cmd	DaBotTwo	30	30480	hyrule.are	standing	89	0	-	kill	gibdo	Your stab maims a gibdo! // A gibdo dodges your attack. // A gibdo parries your attack.	-	-
+1798006355	cmd	DaBotTwo	30	30480	hyrule.are	fighting	86	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798006357	cmd	DaBotTwo	30	30480	hyrule.are	fighting	90	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798006361	cmd	DaBotTwo	30	30480	hyrule.are	fighting	90	0	fight	trip		You trip a gibdo and a gibdo goes down! // Your trip grazes a gibdo.	-	-
+1798006366	cmd	DaBotTwo	30	30480	hyrule.are	fighting	84	0	fight	dirt		Your kicked dirt misses a gibdo.	-	-
+1798006372	cmd	DaBotTwo	30	30480	hyrule.are	fighting	86	0	fight	trip		You trip a gibdo and a gibdo goes down! // Your trip scratches a gibdo.	-	-
+1798006377	coin	DaBotTwo	30	30480	hyrule.are	+3400	loot	autoloot	corpse of a gibdo	13395818253
+1798006377	coin	DaBotTwo	30	30480	hyrule.are	+154	loot	autoloot	corpse of a gibdo	13395818407
+1798006377	coin	DaBotTwo	30	30480	hyrule.are	+470000	loot	autoloot	corpse of a gibdo	13396288407
+1798006377	coin	DaBotTwo	30	30480	hyrule.are	+62	loot	(violence)	corpse of a gibdo	13396288469
