@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798038571
+LogO 1798038599
 Vers 4
 Prom ~
 Race human~
@@ -19,7 +19,7 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2be4470cfa1f~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 437302
+Plyd 437330
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 17 25 6
 MeleeRatio 1053 25
 Scro 22
-Room 30413
+Room 4216
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  37 106 269 269 140 140
+HMV  1 80 260 260 140 140
 NewGold 5003
 NewPlat 13632
 NewCopp 6793
@@ -99,7 +99,7 @@ PkRec 0
 PkGiv 0
 AchKills 5033
 AchQuests 0
-AchDeaths 34
+AchDeaths 35
 AchExplore 255
 AchMaps 32
 AchCompass 0
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798038571
+LastOut  1798038599
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,7 +246,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7180
-Exp  12984
+Exp  12923
 Act  65788
 Comm 24576
 Mounted 0
@@ -274,19 +274,16 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  5
 Prac 15
 Trai 5
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
 Alig  -906
-Hit   2
-Dam   1
-ACs 69 69 69 69
+ACs 100 100 100 100
 Attr 16 16 20 16 18 8
-AMod 0 0 2 2 0 0
+AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -415,395 +412,6 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'cleric basics'
 Gr 'cleric default'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name mace wastes magic~
-ShD  a mace of the Wastes~
-Desc A mace of the Wastes lies here.~
-ExtF 64
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  4 1 7 7 1
-AffD 'socket' 0 -1 0 0 0 0
-ExDe mace wastes magic provenance~ a mace of the Wastes, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037507000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cudgel owl magic~
-ShD  a cudgel of the Owl~
-Desc A cudgel of the Owl lies here.~
-ExtF 64
-Wear 16
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  4 1 10 7 0
-Affect -1 6 -1 1 4 0 0
-ExDe cudgel owl magic provenance~ a cudgel of the Owl, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037508000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name buckler magic~
-ShD  a buckler~
-Desc A buckler lies here.~
-ExtF 64
-Wear 11
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe buckler magic provenance~ a buckler, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037508001.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name warding coif breas magic~
-ShD  a Warding coif of Breas~
-Desc A Warding coif of Breas lies here.~
-ExtF 64
-Wear 6
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -2 17 0 0
-Affect -1 6 -1 -2 17 0 0
-Affect -1 6 -1 1 13 0 0
-ExDe warding coif breas magic provenance~ a Warding coif of Breas, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037508002.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name champions hauberk magic~
-ShD  a Champion's hauberk~
-Desc A Champion's hauberk lies here.~
-ExtF 64
-Wear 5
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions hauberk magic provenance~ a Champion's hauberk, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037508003.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name keen leggings draga magic~
-ShD  Keen leggings of Draga~
-Desc Keen leggings of Draga lie here.~
-ExtF 64
-Wear 7
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 1 19 0 0
-Affect -1 6 -1 1 18 0 0
-ExDe keen leggings draga magic provenance~ Keen leggings of Draga, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037509000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons fox magic~
-ShD  sabatons of the Fox~
-Desc Sabatons of the Fox lie here.~
-ExtF 64
-Wear 8
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 6 -1 1 2 0 0
-ExDe sabatons fox magic provenance~ sabatons of the Fox, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037509001.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gloves breas magic~
-ShD  gloves of Breas~
-Desc Gloves of Breas lie here.~
-ExtF 64
-Wear 9
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -2 17 0 0
-Affect -1 6 -1 1 13 0 0
-ExDe gloves breas magic provenance~ gloves of Breas, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037509002.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name keen vambraces branani magic~
-ShD  Keen vambraces of Branani~
-Desc Keen vambraces of Branani lie here.~
-ExtF 64
-Wear 10
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -1 24 0 0
-Affect -1 6 -1 1 18 0 0
-ExDe keen vambraces branani magic provenance~ Keen vambraces of Branani, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037509003.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name champions cape magic~
-ShD  a Champion's cape~
-Desc A Champion's cape lies here.~
-ExtF 64
-Wear 12
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions cape magic provenance~ a Champion's cape, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037510000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name warding belt oak magic~
-ShD  a Warding belt of the Oak~
-Desc A Warding belt of the Oak lies here.~
-ExtF 64
-Wear 13
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 6 -1 6 13 0 0
-Affect -1 6 -1 -2 17 0 0
-ExDe warding belt oak magic provenance~ a Warding belt of the Oak, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037510001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name warding bracer elestair magic~
-ShD  a Warding bracer of Elestair~
-Desc A Warding bracer of Elestair lies here.~
-ExtF 64
-Wear 15
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -2 17 0 0
-Affect -1 6 -1 2 12 0 0
-ExDe warding bracer elestair magic provenance~ a Warding bracer of Elestair, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037510002.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cuff devota magic~
-ShD  a cuff of Devota~
-Desc A cuff of Devota lies here.~
-ExtF 64
-Wear 14
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 1 12 0 0
-Affect -1 6 -1 1 4 0 0
-ExDe cuff devota magic provenance~ a cuff of Devota, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037510003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ring fox magic~
-ShD  a ring of the Fox~
-Desc A ring of the Fox lies here.~
-ExtF 64
-Wear 2
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 6 -1 1 2 0 0
-ExDe ring fox magic provenance~ a ring of the Fox, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037511000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name stout ring magic~
-ShD  a Stout ring~
-Desc A Stout ring lies here.~
-ExtF 64
-Wear 1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 6 -1 6 13 0 0
-ExDe stout ring magic provenance~ a Stout ring, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037511001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name arcane pendant branani magic~
-ShD  an Arcane pendant of Branani~
-Desc An Arcane pendant of Branani lies here.~
-ExtF 64
-Wear 4
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 -1 24 0 0
-Affect -1 6 -1 6 12 0 0
-ExDe arcane pendant branani magic provenance~ an Arcane pendant of Branani, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037511002.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name stout amulet oak magic~
-ShD  a Stout amulet of the Oak~
-Desc A Stout amulet of the Oak lies here.~
-ExtF 64
-Wear 3
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 6 -1 6 13 0 0
-Affect -1 6 -1 6 13 0 0
-ExDe stout amulet oak magic provenance~ a Stout amulet of the Oak, item level 6.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-23; serial 1798037511003.
-~
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  5 bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  5 0 0 0 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
 End
 
 #STASH
