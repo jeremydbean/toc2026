@@ -53520,3 +53520,93 @@
 1797987365	cmd	DaBotTwo	44	30546	hyrule.are	standing	37	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
 1797987365	cmd	DaBotTwo	44	30546	hyrule.are	standing	37	0	-	quaff	'recovery heart'	You quaff a recovery heart. // A warm feeling fills your body.	-	-
 1797987365	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	cast	'fireball'	Cast the spell on whom?	-	-
+1797987366	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	cast	'fireball'	Cast the spell on whom?	-	-
+1797987366	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	get	all corpse	I see no corpse here.	-	-
+1797987366	got	DaBotTwo	44	30546	hyrule.are	12	the head of ancient Aquamentus	trash	0	0	get	the floor
+1797987366	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	get	all	You get the head of ancient Aquamentus.	-	-
+1797987366	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	get	key	I see no key here.	-	-
+1797987367	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	wear	all	You must be level 46 to use the Demon's Heart Container. // You must be level 46 to use the Demon's dragonbone sword. // You must be level 46 to use the Heart Guard of the Demon.	-	+
+1797987367	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	get	all corpse	I see no corpse here.	-	-
+1797987367	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	get	key	I see no key here.	-	-
+1797987367	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1797987368	cmd	DaBotTwo	44	30546	hyrule.are	standing	51	0	-	open	east	Ok.	-	-
+1797987368	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	east		Level 7: Demon's Stepped Sanctum //   A hush fills this small, high chamber, broken only by a faint golden hum // from the stones themselves. The floor rises in shallow steps to a dais	-	+
+1797987368	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	get	all corpse	I see no corpse here.	-	-
+1797987368	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	get	key	I see no key here.	-	-
+1797987369	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	unlock	east	I see no door east here.	-	-
+1797987369	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	open	east	I see no door east here.	-	-
+1797987369	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	east		Alas, you cannot go that way.	-	-
+1797987369	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	unlock	chest	*Click*	-	-
+1797987370	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	0	-	open	chest	Ok.	-	-
+1797987370	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
+1797987370	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1797987370	cmd	DaBotTwo	44	30547	hyrule.are	standing	51	28	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1797987371	cmd	DaBotTwo	44	30250	hyrule.are	standing	51	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1797987371	item	DaBotTwo	44	30250	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 7
+1797987372	cmd	DaBotTwo	44	30250	hyrule.are	standing	51	0	-	enter	portal	You do not see that here.	-	-
+1797987374	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1778	goto
+1797987374	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	51	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797987375	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	51	0	-	wake		You are already standing.	-	-
+1797987376	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	88924	793	advance
+1797987376	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	88924	0	advance
+1797987376	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	88924	0	advance
+1797987376	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	88924	0	advance
+1797987376	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	88924	0	advance
+1797987376	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	88924	0	advance
+1797987376	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	88924	0	advance
+1797987376	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	88924	0	advance
+1797987376	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	88924	0	advance
+1797987376	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	88924	0	advance
+1797987376	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	88924	0	advance
+1797987376	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	88924	0	advance
+1797987376	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	88924	0	advance
+1797987376	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	88924	0	advance
+1797987376	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	88924	0	advance
+1797987376	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	88924	0	advance
+1797987376	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	88924	0	advance
+1797987376	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	88924	0	advance
+1797987376	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	88924	0	advance
+1797987376	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	88924	0	advance
+1797987376	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	88924	0	advance
+1797987376	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	88924	0	advance
+1797987376	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	88924	0	advance
+1797987376	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	88924	0	advance
+1797987376	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	88924	0	advance
+1797987376	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	88924	0	advance
+1797987376	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	51	47	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/646 hp, 33/1594 m, 8/452 end 3/133 prac.	-	+
+1797987376	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	34	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Nightcharm of Breas.	-	+
+1797987376	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	drop	all	You drop the seventh Triforce shard. // You drop the head of ancient Aquamentus. // You drop the Demon's Heart Container.	-	+
+1797987376	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	purge		Room purged.	-	-
+1797987377	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	drop	all	You drop the Magical Boomerang. // You drop the second Triforce shard. // You drop a short bow.	-	+
+1797987377	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	purge		Room purged.	-	-
+1797987377	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	drop	all	You drop Nightedge of Valhalla. // You drop Doombite of Mahn-Tor.	-	-
+1797987377	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	purge		Room purged.	-	-
+1797987378	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797987378	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	26	-	set	char DaBotTwo guild warrior	Your Guild is now warrior.	-	-
+1797987378	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797987378	got	DaBotTwo	70	2	limbo_xmas.are	39820	a sabre of Valhalla	weapon	6	1224	dungeon	-
+1797987378	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic weapon warrior	You make a sabre of Valhalla (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987379	got	DaBotTwo	70	2	limbo_xmas.are	39820	a scourge of Mahn-Tor	weapon	6	1224	dungeon	-
+1797987379	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic weapon warrior	You make a scourge of Mahn-Tor (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987379	got	DaBotTwo	70	2	limbo_xmas.are	39829	a shield	armor	6	1224	dungeon	-
+1797987379	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic shield warrior	You make a shield (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987379	got	DaBotTwo	70	2	limbo_xmas.are	39824	a Champion's coif of Draga	armor	6	1224	dungeon	-
+1797987379	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic head warrior	You make a Champion's coif of Draga (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987379	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Stout breastplate of the Boar	armor	6	1224	dungeon	-
+1797987379	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic body warrior	You make a Stout breastplate of the Boar (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987380	got	DaBotTwo	70	2	limbo_xmas.are	39825	greaves	armor	6	1224	dungeon	-
+1797987380	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic legs warrior	You make greaves (magic, level 6, for a warrior, 1 socket).	-	-
+1797987380	got	DaBotTwo	70	2	limbo_xmas.are	39826	Superior sandals	armor	6	1224	dungeon	-
+1797987380	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic feet warrior	You make Superior sandals (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987380	got	DaBotTwo	70	2	limbo_xmas.are	39827	gauntlets	armor	6	1224	dungeon	-
+1797987380	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic hands warrior	You make gauntlets (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987380	got	DaBotTwo	70	2	limbo_xmas.are	39828	sleeves	armor	6	1224	dungeon	-
+1797987380	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic arms warrior	You make sleeves (magic, level 6, for a warrior, 1 socket).	-	-
+1797987381	got	DaBotTwo	70	2	limbo_xmas.are	39830	a cloak	armor	6	1224	dungeon	-
+1797987381	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic about warrior	You make a cloak (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987381	got	DaBotTwo	70	2	limbo_xmas.are	39831	a girdle	armor	6	1224	dungeon	-
+1797987381	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic waist warrior	You make a girdle (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987381	got	DaBotTwo	70	2	limbo_xmas.are	39832	a bracer	armor	6	1224	dungeon	-
+1797987381	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic wrist warrior	You make a bracer (magic, level 6, for a warrior, 0 sockets).	-	-
+1797987381	got	DaBotTwo	70	2	limbo_xmas.are	39832	a bracer	armor	6	1224	dungeon	-
+1797987381	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	dungeon	loot 6 magic wrist warrior	You make a bracer (magic, level 6, for a warrior, 0 sockets).	-	-
