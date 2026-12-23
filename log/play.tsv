@@ -39977,3 +39977,23 @@
 1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: cure light           14 mana   // Level  2: cause light          16 mana  detect magic         16 mana   // Level  3: armor                20 mana  create water         20 mana  	-	+
 1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		armor               73%  bless               73%  cause light         73%   // continual light     73%  create food         73%  create water        73%   // cure blindness      73%  cure light          73%  detect magic        73%  	-	+
 1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a morning star of the Ox	-	-
+1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Warding band	-	+
+1798033778	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798033778	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	spells		Level  1: cure light           14 mana   // Level  2: cause light          16 mana  detect magic         16 mana   // Level  3: armor                20 mana  create water         20 mana  	-	+
+1798033778	state	DaBotTwo	6	2	limbo_xmas.are	lvl=6 hp=92/92 mana=286/286 mv=140/140 align=-906 exp=12000 coin=13682275578 bank=0 qp=7180 prac=16 train=6 stash=2/50 remorts=2
+1798033778	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	score		| Name:      DaBotTwo | Level:          6 | Class:     Cleric | // | Played:   120 hours | Sex:         Male | Guild:     Cleric | // | Age:       23 years | Race:       Human | Castle:      None |	-	+
+1798033778	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	practice		armor               73%  bless               73%  cause light         73%   // continual light     73%  create food         73%  create water        73%   // cure blindness      73%  cure light          73%  detect magic        73%  	-	+
+1798033779	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798033779	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798033779	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798033783	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	cast	'bless'	You lost your concentration.	-	-
+1798033786	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	22	goto
+1798033786	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798033786	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798033787	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798033787	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798033787	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798033787	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798033788	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798033789	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798033790	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
