@@ -3836,3 +3836,6 @@
 1798011571	flee	DaBotTwo	37	2	T	30511	L6	foe=32105 foe_name=a_red_wizzrobe guardian=0 foe_hp=41 secs=35 hp=19 foe_hit=254 foe_max=610
 1798012017	death	DaBotTwo	37	2	T	30507	L6	foe=31215 foe_name=a_blue_wizzrobe guardian=0 foe_hp=78 secs=16 how=mob foe_hit=464 foe_max=590
 1798012017	leave	DaBotTwo	37	2	T	30507	L6	to=out how=death secs=1183 hp=-7
+1798012035	got	DaBotTwo	37	2	T	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798012036	got	DaBotTwo	37	2	T	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798012036	got	DaBotTwo	37	2	T	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
