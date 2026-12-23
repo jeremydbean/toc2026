@@ -33104,3 +33104,18 @@
 1798007954	census	-	0	0	-	herbs=53/150 components=37/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=7 secs=900
 1798008029	laid	-	0	0	-	1226	component	88	a vial of green slime	7444	sewer.are	scatter
 1798008033	cmd	DaBotTwo	30	30479	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798008034	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1798008035	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	kill	zol	Your slash maims a zol! // A zol dodges your attack. // Your slash DISEMBOWELS a zol!	-	-
+1798008038	cmd	DaBotTwo	30	30482	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798008041	cmd	DaBotTwo	30	30482	hyrule.are	fighting	100	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798008044	cmd	DaBotTwo	30	30482	hyrule.are	fighting	100	0	fight	trip		Your trip misses a zol.	-	-
+1798008047	cmd	DaBotTwo	30	30482	hyrule.are	fighting	100	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798008053	cmd	DaBotTwo	30	30482	hyrule.are	fighting	88	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798008059	cmd	DaBotTwo	30	30482	hyrule.are	fighting	88	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798008059	cmd	DaBotTwo	30	30482	hyrule.are	fighting	88	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798008059	cmd	DaBotTwo	30	30482	hyrule.are	fighting	88	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798008064	coin	DaBotTwo	30	30482	hyrule.are	+11400	loot	autoloot	corpse of a zol	13450245183
+1798008064	coin	DaBotTwo	30	30482	hyrule.are	+51	loot	autoloot	corpse of a zol	13450245234
+1798008064	coin	DaBotTwo	30	30482	hyrule.are	+320000	loot	autoloot	corpse of a zol	13450565234
+1798008064	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	(violence)	corpse of a zol	13450565292
+1798008065	cmd	DaBotTwo	30	30482	hyrule.are	standing	89	0	-	dirt		But you aren't in combat!	-	-
