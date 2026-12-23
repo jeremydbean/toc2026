@@ -44313,3 +44313,65 @@
 1798065597	level	DaBotTwo	6	2	limbo_xmas.are	5	6	M	2	2000	0	advance
 1798065597	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	41	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 11/31 hp, 41/141 m, 8/108 end 3/3 prac.	-	+
 1798065597	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	31	-	set	char DaBotTwo str 16	Your Strength is now 16.	-	-
+1798065598	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	77	-	set	char DaBotTwo int 20	Your Inteligence is now 20.	-	-
+1798065598	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	35	-	set	char DaBotTwo wis 16	Your Wisdom is now 16.	-	-
+1798065598	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	36	-	set	char DaBotTwo dex 16	Your Dexterity is now 16.	-	-
+1798065598	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	29	-	set	char DaBotTwo con 20	Constitution range is 3 to 18.	-	-
+1798065599	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (120 cleared).	-	-
+1798065599	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (109 skills).	-	-
+1798065599	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	30	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798065599	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	29	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798065600	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	31	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798065600	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	27	0	-	wear	all	You wear an Arcane amulet of the Sage around your neck. // You wear a torc of the Sage around your neck. // You wear a Superior ring of the Fox on your left finger.	-	+
+1798065600	got	DaBotTwo	6	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798065600	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	20	0	-	load	obj 30695	You create four bombs.	-	-
+1798065600	got	DaBotTwo	6	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798065600	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	20	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798065601	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	20	0	-	wear	all	You light a Blue Candle and hold it.	-	-
+1798065601	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	20	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798065601	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        14 mana  ventriloquate        15 mana   // Level  2: detect magic         16 mana   // Level  3: armor                20 mana  	-	+
+1798065601	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		armor               73%  chill touch         73%  detect magic        73%   // faerie fire         73%  invis               73%  magic missile       73%   // refresh             73%  ventriloquate       73%  dagger              73%  	-	+
+1798065602	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a dagger of Elestair	-	-
+1798065602	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Superior ring of the Fox	-	+
+1798065602	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        14 mana  ventriloquate        15 mana   // Level  2: detect magic         16 mana   // Level  3: armor                20 mana  	-	+
+1798065602	state	DaBotTwo	6	2	limbo_xmas.are	lvl=6 hp=98/98 mana=314/314 mv=140/140 align=-895 exp=12000 coin=13682348574 bank=0 qp=7180 prac=16 train=6 stash=2/50 remorts=2
+1798065602	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:          6 | Class:      Mage | // | Played:   128 hours | Sex:         Male | Guild:      Mage | // | Age:       23 years | Race:       Human | Castle:     None |	-	+
+1798065603	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		armor               73%  chill touch         73%  detect magic        73%   // faerie fire         73%  invis               73%  magic missile       73%   // refresh             73%  ventriloquate       73%  dagger              73%  	-	+
+1798065603	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798065603	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798065603	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	15	goto
+1798065603	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798065604	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798065604	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798065605	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798065606	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798065607	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798065608	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798065609	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798065610	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1798065611	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798065613	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1798065614	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	cast	'chill touch' keese	You lost your concentration. // A keese's bite misses you. // You dodge a keese's attack.	-	-
+1798065617	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a keese.	-	-
+1798065620	skill	DaBotTwo	6	30400	hyrule.are	chill touch	73	74	success	cast
+1798065620	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A keese turns blue and shivers. // Your chilling touch scratches a keese. // You have become better at chill touch!	-	-
+1798065622	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A keese turns blue and shivers. // Your chilling touch grazes a keese.	-	-
+1798065625	coin	DaBotTwo	6	30400	hyrule.are	+10000	loot	autoloot	corpse of a keese	13682358574
+1798065625	coin	DaBotTwo	6	30400	hyrule.are	+3	loot	autoloot	corpse of a keese	13682358577
+1798065625	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	13682358581
+1798065625	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	practice		armor               73%  chill touch         74%  detect magic        73%   // faerie fire         73%  invis               73%  magic missile       73%   // refresh             73%  ventriloquate       73%  dagger              73%  	-	+
+1798065626	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798065626	got	DaBotTwo	6	30400	hyrule.are	17	the brains of a keese	food	0	0	get	the floor
+1798065626	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the brains of a keese.	-	-
+1798065626	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798065626	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798065627	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all		-	-
+1798065627	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798065628	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1798065629	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	cast	'chill touch' stalfos	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798065632	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798065635	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798065638	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798065641	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798065644	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798065647	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-

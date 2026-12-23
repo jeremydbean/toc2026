@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798065597
+LogO 1798065642
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 464328
+Plyd 464373
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,10 +69,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 106 16 17
-MeleeRatio 998 16
+SkillDamage 32 1 6
+MeleeRatio 1250 1
 Scro 22
-Room 2
+Room 30402
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,10 +85,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 74 100 299 100 140
-NewGold 5000
+HMV  98 98 123 314 136 140
+NewGold 5001
 NewPlat 13632
-NewCopp 8074
+NewCopp 8081
 NewSilv 3405
 BankCP 0
 IntTime 1797993658
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 5072
+AchKills 5073
 AchQuests 0
 AchDeaths 37
 AchExplore 255
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798065597
+LastOut  1798065642
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,7 +246,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7180
-Exp  12000
+Exp  12065
 Act  65788
 AfBy 512
 Comm 24576
@@ -281,12 +281,13 @@ Trai 6
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -3
 Alig  -895
-Hit   2
-ACs 80 80 80 80
-Attr 17 17 21 17 18 8
-AMod 0 0 0 0 0 0
+Hit   3
+Dam   1
+ACs 52 52 52 52
+Attr 16 20 16 16 18 8
+AMod 0 2 4 1 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -296,133 +297,122 @@ LLev 0
 HMVP 74 299 140
 Cond 0 -1 -1
 Alias / who~
-Sk 78 'aid'
-Sk 78 'armor'
-Sk 78 'bless'
-Sk 78 'blindness'
-Sk 1 'burning hands'
-Sk 78 'water burst'
-Sk 78 'call lightning'
-Sk 78 'calm'
-Sk 78 'cancellation'
-Sk 78 'cause critical'
-Sk 78 'cause light'
-Sk 78 'cause serious'
-Sk 1 'chill touch'
-Sk 78 'cone of cold'
-Sk 78 'continual light'
-Sk 78 'control weather'
-Sk 78 'create food'
-Sk 78 'create spring'
-Sk 78 'create water'
-Sk 78 'cure blindness'
-Sk 78 'cure critical'
-Sk 78 'cure disease'
-Sk 78 'cure light'
-Sk 78 'cure nightmare'
-Sk 78 'cure poison'
-Sk 78 'cure serious'
-Sk 78 'curse'
-Sk 78 'demonfire'
-Sk 78 'detect evil'
-Sk 78 'detect good'
-Sk 78 'detect hidden'
-Sk 78 'detect invis'
-Sk 78 'detect magic'
-Sk 78 'detect poison'
-Sk 78 'detect traps'
-Sk 78 'dispel evil'
-Sk 78 'dispel good'
-Sk 78 'dispel magic'
-Sk 78 'dust devil'
-Sk 78 'earthquake'
-Sk 78 'energy drain'
-Sk 78 'faerie fire'
-Sk 78 'faerie fog'
-Sk 78 'fire shield'
-Sk 78 'flamestrike'
-Sk 78 'fly'
-Sk 78 'frenzy'
-Sk 78 'frost shield'
-Sk 78 'gate'
-Sk 1 'giant strength'
-Sk 78 'geyser'
-Sk 78 'harm'
-Sk 78 'haven'
-Sk 78 'heat metal'
-Sk 78 'heal'
-Sk 78 'holy word'
-Sk 78 'icicle'
-Sk 78 'identify'
-Sk 78 'infravision'
-Sk 78 'know alignment'
-Sk 78 'lightning bolt'
-Sk 78 'locate object'
-Sk 1 'magic missile'
-Sk 78 'major globe'
-Sk 78 'mana convert'
-Sk 78 'mass healing'
-Sk 78 'mass sanctuary'
-Sk 78 'maze'
-Sk 78 'pass door'
-Sk 78 'plague'
-Sk 78 'poison'
-Sk 78 'portal'
-Sk 78 'protection evil'
-Sk 78 'raise dead'
-Sk 78 'resurrection'
-Sk 78 'divine intervention'
-Sk 78 'refresh'
-Sk 78 'remove curse'
-Sk 78 'rope trick'
-Sk 78 'sanctuary'
-Sk 78 'shield'
-Sk 78 'spiritual hammer'
-Sk 78 'stone skin'
-Sk 78 'summon'
-Sk 78 'sunray'
-Sk 78 'teleport'
-Sk 78 'vortex'
-Sk 78 'ventriloquate'
-Sk 78 'weaken'
-Sk 78 'word of recall'
-Sk 78 'axe'
-Sk 78 'dagger'
-Sk 78 'flail'
-Sk 78 'mace'
-Sk 78 'polearm'
-Sk 78 'spear'
-Sk 78 'sword'
-Sk 78 'whip'
-Sk 78 'archery'
-Sk 78 'dodge'
-Sk 78 'second attack'
-Sk 78 'concoct'
-Sk 78 'despair'
-Sk 78 'meditation'
-Sk 78 'ride'
-Sk 78 'scribe'
-Sk 78 'shove'
-Sk 78 'scrolls'
-Sk 78 'staves'
-Sk 78 'wands'
-Sk 78 'recall'
-Sk 78 'renewal'
-Sk 78 'aegis'
-Sk 78 'guardian angel'
-Sk 78 'divine refuge'
-Sk 78 'hymn of renewal'
-Sk 78 'heroism'
-Sk 78 'lure'
-Sk 78 'disguise'
-Sk 78 'smoke cloud'
+Sk 73 'acid blast'
+Sk 73 'armor'
+Sk 73 'blindness'
+Sk 73 'blizzard'
+Sk 73 'burning hands'
+Sk 73 'water burst'
+Sk 73 'call lightning'
+Sk 73 'cancellation'
+Sk 73 'chain lightning'
+Sk 73 'charm person'
+Sk 74 'chill touch'
+Sk 73 'colour spray'
+Sk 73 'cone of cold'
+Sk 73 'control weather'
+Sk 73 'curse'
+Sk 73 'detect evil'
+Sk 73 'detect good'
+Sk 73 'detect hidden'
+Sk 73 'detect invis'
+Sk 73 'detect magic'
+Sk 73 'detect poison'
+Sk 73 'detect traps'
+Sk 73 'dispel magic'
+Sk 73 'dust devil'
+Sk 73 'earthquake'
+Sk 73 'enchant armor'
+Sk 73 'enchant weapon'
+Sk 73 'energy drain'
+Sk 73 'faerie fire'
+Sk 73 'faerie fog'
+Sk 73 'fireball'
+Sk 73 'fire shield'
+Sk 73 'fly'
+Sk 73 'force sword'
+Sk 73 'frost shield'
+Sk 73 'gate'
+Sk 73 'giant strength'
+Sk 73 'geyser'
+Sk 73 'harm'
+Sk 73 'haste'
+Sk 73 'haven'
+Sk 73 'heat metal'
+Sk 73 'icicle'
+Sk 73 'identify'
+Sk 73 'infravision'
+Sk 73 'invis'
+Sk 73 'know alignment'
+Sk 73 'lightning bolt'
+Sk 73 'locate object'
+Sk 73 'magic missile'
+Sk 73 'major globe'
+Sk 73 'mana convert'
+Sk 73 'mass invis'
+Sk 73 'maze'
+Sk 73 'meteor swarm'
+Sk 73 'pass door'
+Sk 73 'plague'
+Sk 73 'poison'
+Sk 73 'portal'
+Sk 73 'power gloves'
+Sk 73 'protection evil'
+Sk 73 'refresh'
+Sk 73 'rope trick'
+Sk 73 'sanctuary'
+Sk 73 'shield'
+Sk 73 'shocking grasp'
+Sk 73 'sleep'
+Sk 73 'slow'
+Sk 73 'stone skin'
+Sk 73 'summon'
+Sk 73 'sunray'
+Sk 73 'teleport'
+Sk 73 'vortex'
+Sk 73 'ventriloquate'
+Sk 73 'weaken'
+Sk 73 'acid breath'
+Sk 73 'fire breath'
+Sk 73 'frost breath'
+Sk 73 'gas breath'
+Sk 73 'lightning breath'
+Sk 73 'axe'
+Sk 73 'dagger'
+Sk 73 'flail'
+Sk 73 'mace'
+Sk 73 'polearm'
+Sk 73 'spear'
+Sk 73 'sword'
+Sk 73 'whip'
+Sk 73 'archery'
+Sk 73 'dodge'
+Sk 73 'second attack'
+Sk 73 'concoct'
+Sk 73 'despair'
+Sk 73 'meditation'
+Sk 73 'ride'
+Sk 73 'scribe'
+Sk 73 'shove'
+Sk 73 'scrolls'
+Sk 73 'staves'
+Sk 73 'wands'
+Sk 73 'recall'
+Sk 73 'enchant item'
+Sk 73 'mana ward'
+Sk 73 'frozen tomb'
+Sk 73 'spellsurge'
+Sk 73 'heroism'
+Sk 73 'lure'
+Sk 73 'disguise'
+Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'bless'  17  22  -2  24          0          0
-AffD 'bless'  17  22   2  18          0          0
-AffD 'armor'  17  23 -20  17          0          0
-AffD 'infravision'  13  20   0   0        512          0
+AffD 'bless'  17  21  -2  24          0          0
+AffD 'bless'  17  21   2  18          0          0
+AffD 'armor'  16  22 -20  17          0          0
+AffD 'infravision'  12  19   0   0        512          0
 End
 
 #O
@@ -452,7 +442,7 @@ Name dagger oak magic~
 ShD  a dagger of the Oak~
 Desc A dagger of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  6
 Cost 1224
 Cond 100
@@ -472,7 +462,7 @@ Name stout shield breas magic~
 ShD  a Stout shield of Breas~
 Desc A Stout shield of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  6
 Cost 1224
 Cond 100
@@ -492,7 +482,7 @@ Name helm draga magic~
 ShD  a helm of Draga~
 Desc A helm of Draga lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  6
 Cost 1224
 Cond 100
@@ -512,7 +502,7 @@ Name robe owl magic~
 ShD  a robe of the Owl~
 Desc A robe of the Owl lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  6
 Cost 1224
 Cond 100
@@ -532,7 +522,7 @@ Name stout leggings devota magic~
 ShD  Stout leggings of Devota~
 Desc Stout leggings of Devota lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  6
 Cost 1224
 Cond 100
@@ -553,7 +543,7 @@ Name sabatons devota magic~
 ShD  sabatons of Devota~
 Desc Sabatons of Devota lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  6
 Cost 1224
 Cond 100
@@ -573,7 +563,7 @@ Name gloves branani magic~
 ShD  gloves of Branani~
 Desc Gloves of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  6
 Cost 1224
 Cond 100
@@ -593,7 +583,7 @@ Name arcane armguards magic~
 ShD  Arcane armguards~
 Desc Arcane armguards lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  6
 Cost 1224
 Cond 100
@@ -612,7 +602,7 @@ Name champions mantle magic~
 ShD  a Champion's mantle~
 Desc A Champion's mantle lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  6
 Cost 1224
 Cond 100
@@ -631,7 +621,7 @@ Name superior girdle breas magic~
 ShD  a Superior girdle of Breas~
 Desc A Superior girdle of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  6
 Cost 1224
 Cond 100
@@ -653,7 +643,7 @@ Name champions bracer oak magic~
 ShD  a Champion's bracer of the Oak~
 Desc A Champion's bracer of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  6
 Cost 1224
 Cond 100
@@ -673,7 +663,7 @@ Name keen armband ox magic~
 ShD  a Keen armband of the Ox~
 Desc A Keen armband of the Ox lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  6
 Cost 1224
 Cond 100
@@ -694,7 +684,7 @@ Name band owl magic~
 ShD  a band of the Owl~
 Desc A band of the Owl lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  6
 Cost 1224
 Cond 100
@@ -714,7 +704,7 @@ Name superior ring fox magic~
 ShD  a Superior ring of the Fox~
 Desc A Superior ring of the Fox lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -734,7 +724,7 @@ Name torc sage magic~
 ShD  a torc of the Sage~
 Desc A torc of the Sage lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  6
 Cost 1224
 Cond 100
@@ -755,7 +745,7 @@ Name arcane amulet sage magic~
 ShD  an Arcane amulet of the Sage~
 Desc An Arcane amulet of the Sage lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  6
 Cost 1224
 Cond 100
@@ -767,6 +757,51 @@ ExDe arcane amulet sage magic provenance~ an Arcane amulet of the Sage, item lev
 Quality: magic; made for a mage.
 Made in the warden's hall, 2026-12-23; serial 1798065597001.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30227
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 17
+Nest 0
+ShD  the brains of a keese~
+Desc The splattered brains of a keese are lying here.~
+Wear -1
+Time 5
+Cost 0
+Cond 25
+Repd 0
 End
 
 #STASH
