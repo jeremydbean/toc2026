@@ -45397,3 +45397,11 @@
 1798067795	cmd	Alaric	5	3785	school.are	standing	99	0	-	kill	ja	Your pound misses the janitor. [-0] // Your pound scratches the janitor. [-1]	-	-
 1798067806	cmd	Alaric	5	3785	school.are	fighting	99	0	fight	practice		armor                1%  cause light          1%  cure light           1%   // refresh              1%  flail               20%  mace                80%   // shadowmeld          50%  scrolls              1%  staves               1%  	-	+
 1798067815	cmd	Alaric	5	3785	school.are	fighting	98	0	fight	spells		Level  1: cure light           16 mana   // Level  2: cause light          20 mana   // Level  3: armor                25 mana  	-	+
+1798067830	cmd	Alaric	5	3785	school.are	fighting	96	0	fight	alias		(withheld)	-	-
+1798067834	cmd	Alaric	5	3785	school.are	standing	96	0	-	look		A Classroom //   The students in this classroom are all sleeping and a bald old man wearing // robes is standing in the front of the class giving a speech.  On the board	-	+
+1798067836	cmd	Alaric	5	3785	school.are	standing	96	0	-	kill	st	Your pound grazes the sleeping student. [-6] // Your pound scratches the sleeping student. [-1]	-	-
+1798067850	level	Alaric	6	3785	school.are	5	6	C	4	12134	123	(violence)
+1798067851	skill	DaBotTwo	17	30440	hyrule.are	meditation	78	79	success	(char)
+1798067854	area	Alaric	6	2497	dresden_xmas.are	school.are	dresden_xmas.are	289	recall
+1798067854	cmd	Alaric	6	2497	dresden_xmas.are	standing	96	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798067855	cmd	Alaric	6	2401	dresden_xmas.are	standing	96	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
