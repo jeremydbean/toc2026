@@ -30152,3 +30152,89 @@
 1798002063	cmd	DaBotTwo	17	30449	hyrule.are	fighting	3	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798002063	cmd	DaBotTwo	17	30449	hyrule.are	fighting	3	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798002065	refused	DaBotTwo	17	30449	hyrule.are	incap	-1	0	-	sleep		You are hurt far too bad for that.	refusal:position	-
+1798002065	death	DaBotTwo	17	30449	hyrule.are	mob 30305 Manhandla	killer_lvl=23 last=25 pound hp_before=-4 from=30305 age=0s big=25 pound from=30305 age=0s max_hp=267 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=71 burst_secs=6 cause=(violence)
+1798002065	achieved	DaBotTwo	17	30449	hyrule.are	twentyfive-deaths	20	1857	(violence)
+1798002065	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1530	death
+1798002069	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798002070	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798002072	area	DaBotTwo	17	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1798002072	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798002074	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798002074	level	DaBotTwo	18	2	limbo_xmas.are	17	18	T	2	35348	1547	advance
+1798002074	level	DaBotTwo	19	2	limbo_xmas.are	18	19	T	2	35348	0	advance
+1798002074	level	DaBotTwo	20	2	limbo_xmas.are	19	20	T	2	35348	0	advance
+1798002074	level	DaBotTwo	21	2	limbo_xmas.are	20	21	T	2	35348	0	advance
+1798002074	level	DaBotTwo	22	2	limbo_xmas.are	21	22	T	2	35348	0	advance
+1798002074	level	DaBotTwo	23	2	limbo_xmas.are	22	23	T	2	35348	0	advance
+1798002074	level	DaBotTwo	24	2	limbo_xmas.are	23	24	T	2	35348	0	advance
+1798002074	level	DaBotTwo	25	2	limbo_xmas.are	24	25	T	2	35348	0	advance
+1798002074	level	DaBotTwo	26	2	limbo_xmas.are	25	26	T	2	35348	0	advance
+1798002074	level	DaBotTwo	27	2	limbo_xmas.are	26	27	T	2	35348	0	advance
+1798002074	level	DaBotTwo	28	2	limbo_xmas.are	27	28	T	2	35348	0	advance
+1798002074	level	DaBotTwo	29	2	limbo_xmas.are	28	29	T	2	35348	0	advance
+1798002074	level	DaBotTwo	30	2	limbo_xmas.are	29	30	T	2	35348	0	advance
+1798002074	level	DaBotTwo	31	2	limbo_xmas.are	30	31	T	2	35348	0	advance
+1798002074	level	DaBotTwo	32	2	limbo_xmas.are	31	32	T	2	35348	0	advance
+1798002074	level	DaBotTwo	33	2	limbo_xmas.are	32	33	T	2	35348	0	advance
+1798002074	level	DaBotTwo	34	2	limbo_xmas.are	33	34	T	2	35348	0	advance
+1798002074	level	DaBotTwo	35	2	limbo_xmas.are	34	35	T	2	35348	0	advance
+1798002074	level	DaBotTwo	36	2	limbo_xmas.are	35	36	T	2	35348	0	advance
+1798002074	level	DaBotTwo	37	2	limbo_xmas.are	36	37	T	2	35348	0	advance
+1798002074	level	DaBotTwo	38	2	limbo_xmas.are	37	38	T	2	35348	0	advance
+1798002074	level	DaBotTwo	39	2	limbo_xmas.are	38	39	T	2	35348	0	advance
+1798002074	level	DaBotTwo	40	2	limbo_xmas.are	39	40	T	2	35348	0	advance
+1798002074	level	DaBotTwo	41	2	limbo_xmas.are	40	41	T	2	35348	0	advance
+1798002074	level	DaBotTwo	42	2	limbo_xmas.are	41	42	T	2	35348	0	advance
+1798002074	level	DaBotTwo	43	2	limbo_xmas.are	42	43	T	2	35348	0	advance
+1798002074	level	DaBotTwo	44	2	limbo_xmas.are	43	44	T	2	35348	0	advance
+1798002074	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	35348	0	advance
+1798002074	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	35348	0	advance
+1798002074	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	35348	0	advance
+1798002074	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	35348	0	advance
+1798002074	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	35348	0	advance
+1798002074	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	35348	0	advance
+1798002074	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	35348	0	advance
+1798002074	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	35348	0	advance
+1798002074	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	35348	0	advance
+1798002074	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	35348	0	advance
+1798002074	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	35348	0	advance
+1798002074	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	35348	0	advance
+1798002074	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	35348	0	advance
+1798002074	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	35348	0	advance
+1798002074	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	35348	0	advance
+1798002074	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	35348	0	advance
+1798002074	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	35348	0	advance
+1798002074	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	35348	0	advance
+1798002074	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	35348	0	advance
+1798002074	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	35348	0	advance
+1798002074	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	35348	0	advance
+1798002074	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	35348	0	advance
+1798002074	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	35348	0	advance
+1798002074	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	35348	0	advance
+1798002074	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	35348	0	advance
+1798002074	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	35348	0	advance
+1798002074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	57	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/248 hp, 24/499 m, 8/236 end 2/35 prac.	-	+
+1798002074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	remove	all		-	-
+1798002074	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	drop	all	You are not carrying anything.	-	-
+1798002075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	purge		Room purged.	-	-
+1798002075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	drop	all	You are not carrying anything.	-	-
+1798002075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	purge		Room purged.	-	-
+1798002075	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	drop	all	You are not carrying anything.	-	-
+1798002076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	purge		Room purged.	-	-
+1798002076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798002076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	34	-	set	char DaBotTwo guild thief	Your Guild is now thief.	-	-
+1798002076	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	30	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1798002077	got	DaBotTwo	70	2	limbo_xmas.are	39820	Gloomreaver, a stiletto	weapon	17	347072	dungeon	-
+1798002077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare weapon thief	You make Gloomreaver, a stiletto (rare, level 17, for a thief, 1 socket).	-	-
+1798002077	got	DaBotTwo	70	2	limbo_xmas.are	39820	Duskbite, a dagger	weapon	17	347072	dungeon	-
+1798002077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare weapon thief	You make Duskbite, a dagger (rare, level 17, for a thief, 0 sockets).	-	-
+1798002077	got	DaBotTwo	70	2	limbo_xmas.are	39829	Rimewall, a shield	armor	17	347072	dungeon	-
+1798002077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare shield thief	You make Rimewall, a shield (rare, level 17, for a thief, 0 sockets).	-	-
+1798002077	got	DaBotTwo	70	2	limbo_xmas.are	39824	Ashcrown, a helm	armor	17	347072	dungeon	-
+1798002077	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare head thief	You make Ashcrown, a helm (rare, level 17, for a thief, 0 sockets).	-	-
+1798002078	got	DaBotTwo	70	2	limbo_xmas.are	39823	Bloodhide, a hauberk	armor	17	347072	dungeon	-
+1798002078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare body thief	You make Bloodhide, a hauberk (rare, level 17, for a thief, 2 sockets).	-	-
+1798002078	got	DaBotTwo	70	2	limbo_xmas.are	39825	Ravenguard leggings	armor	17	347072	dungeon	-
+1798002078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare legs thief	You make Ravenguard leggings (rare, level 17, for a thief, 0 sockets).	-	-
+1798002078	got	DaBotTwo	70	2	limbo_xmas.are	39826	Stormtread boots	armor	17	347072	dungeon	-
+1798002078	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare feet thief	You make Stormtread boots (rare, level 17, for a thief, 0 sockets).	-	-

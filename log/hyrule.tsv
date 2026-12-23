@@ -3500,3 +3500,5 @@
 1798002009	engage	DaBotTwo	17	2	T	30449	L3	foe=30305 foe_name=Manhandla foe_hp=100 foe_max=637 party=1 levels=17 classes=T hps=100 buffs=-
 1798002056	got	DaBotTwo	17	2	T	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798002062	got	DaBotTwo	17	2	T	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798002065	death	DaBotTwo	17	2	T	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=57 secs=56 how=mob foe_hit=369 foe_max=637
+1798002065	leave	DaBotTwo	17	2	T	30449	L3	to=out how=death secs=1521 hp=-12
