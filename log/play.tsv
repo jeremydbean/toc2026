@@ -31451,3 +31451,40 @@
 1798004360	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
 1798004360	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798004360	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798004362	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798004363	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798004364	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798004365	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798004366	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798004369	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798004370	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your stab mauls a keese. // A keese parries your attack. // A keese parries your attack.	-	+
+1798004373	cmd	DaBotTwo	24	30455	hyrule.are	fighting	99	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004373	got	DaBotTwo	24	30455	hyrule.are	30623	a clock-flask	potion	20	320000	autoloot	corpse of a keese
+1798004373	coin	DaBotTwo	24	30455	hyrule.are	+2700	loot	autoloot	corpse of a keese	13393478516
+1798004373	coin	DaBotTwo	24	30455	hyrule.are	+293	loot	autoloot	corpse of a keese	13393478809
+1798004373	coin	DaBotTwo	24	30455	hyrule.are	+310000	loot	autoloot	corpse of a keese	13393788809
+1798004373	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	13393788849
+1798004374	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798004374	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798004375	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004375	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004375	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	wear	all		-	-
+1798004376	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798004377	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798004379	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798004380	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	kill	keese	Your stab mauls a keese. // Your stab misses a keese. // Your stab mauls a keese.	-	-
+1798004382	coin	DaBotTwo	24	30460	hyrule.are	+2700	loot	autoloot	corpse of a keese	13393791549
+1798004382	coin	DaBotTwo	24	30460	hyrule.are	+293	loot	autoloot	corpse of a keese	13393791842
+1798004382	coin	DaBotTwo	24	30460	hyrule.are	+310000	loot	autoloot	corpse of a keese	13394101842
+1798004382	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	13394101882
+1798004383	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	circle		You circle in the middle of a fight; you are not in one.	-	-
+1798004384	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004384	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004384	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all		-	-
+1798004385	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1798004387	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1798004388	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	kill	zol	Your stab mauls a zol. // Your stab *** DEMOLISHES *** a zol! // Your stab *** DEVASTATES *** a zol!	-	-
+1798004391	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004393	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798004397	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798004402	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
