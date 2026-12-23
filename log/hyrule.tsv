@@ -3249,3 +3249,7 @@
 1797995617	got	DaBotTwo	44	2	W	30555	L7	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1797995622	seal	DaBotTwo	44	2	W	30550	L7	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
 1797995623	seal	DaBotTwo	44	2	W	30550	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
+1797995657	cleared	DaBotTwo	44	2	W	30552	L7	foes=0
+1797995663	seal	DaBotTwo	44	2	W	30557	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
+1797995665	seal	DaBotTwo	44	2	W	30545	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
+1797995666	engage	DaBotTwo	44	2	W	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2464 party=1 levels=44 classes=W hps=65 buffs=-
