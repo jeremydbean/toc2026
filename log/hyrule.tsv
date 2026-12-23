@@ -3633,3 +3633,5 @@
 1798005130	flee	DaBotTwo	24	2	T	30470	L4	foe=30307 foe_name=Gleeok guardian=1 foe_hp=5 secs=40 hp=18 foe_hit=96 foe_max=1884
 1798005524	cleared	DaBotTwo	24	2	T	30469	L4	foes=0
 1798005895	engage	DaBotTwo	24	2	T	30470	L4	foe=30307 foe_name=Gleeok foe_hp=23 foe_max=1884 party=1 levels=24 classes=T hps=99 buffs=-
+1798005932	death	DaBotTwo	24	2	T	30470	L4	foe=30307 foe_name=Gleeok guardian=1 foe_hp=4 secs=36 how=mob foe_hit=88 foe_max=1884
+1798005932	leave	DaBotTwo	24	2	T	30470	L4	to=out how=death secs=1566 hp=-4

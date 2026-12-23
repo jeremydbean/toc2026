@@ -31770,3 +31770,21 @@
 1798005893	cmd	DaBotTwo	24	30469	hyrule.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
 1798005894	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire.	-	+
 1798005895	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	kill	gleeok	Your stab hits Gleeok. // Your stab devastates Gleeok!	-	-
+1798005898	cmd	DaBotTwo	24	30470	hyrule.are	fighting	87	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798005901	cmd	DaBotTwo	24	30470	hyrule.are	fighting	79	0	fight	circle		Gleeok is watching you; circle a foe busy with someone else.	-	-
+1798005904	cmd	DaBotTwo	24	30470	hyrule.are	fighting	78	0	fight	trip		Your trip misses Gleeok.	-	-
+1798005908	cmd	DaBotTwo	24	30470	hyrule.are	fighting	76	0	fight	dirt		Gleeok is blinded by the dirt in its eyes! // Your kicked dirt scratches Gleeok.	-	-
+1798005917	cmd	DaBotTwo	24	30470	hyrule.are	fighting	53	0	fight	trip		Your trip misses Gleeok.	-	-
+1798005921	cmd	DaBotTwo	24	30470	hyrule.are	fighting	35	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798005921	cmd	DaBotTwo	24	30470	hyrule.are	fighting	35	0	fight	circle		Gleeok is watching you; circle a foe busy with someone else.	-	-
+1798005921	cmd	DaBotTwo	24	30470	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798005922	cmd	DaBotTwo	24	30470	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798005922	cmd	DaBotTwo	24	30470	hyrule.are	fighting	33	0	fight	trip		You trip Gleeok and Gleeok goes down! // Your trip scratches Gleeok.	-	-
+1798005932	cmd	DaBotTwo	24	30470	hyrule.are	fighting	2	0	fight	dirt		He's already been blinded.	-	-
+1798005932	death	DaBotTwo	24	30470	hyrule.are	mob 30307 Gleeok	killer_lvl=30 last=25 pound hp_before=11 from=30307 age=0s big=31 pound from=30307 age=24s max_hp=324 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=25 burst_secs=0 cause=(violence)
+1798005932	area	DaBotTwo	24	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1572	death
+1798005932	cmd	DaBotTwo	24	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798005933	cmd	DaBotTwo	24	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798005933	cmd	DaBotTwo	24	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798005936	cmd	DaBotTwo	24	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798005937	cmd	DaBotTwo	24	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
