@@ -43802,3 +43802,13 @@
 1798060896	coin	Alaric	57	13281	solace.are	+3	loot	autogold	corpse of Cleric	37090616485
 1798060896	coin	Alaric	57	13281	solace.are	+10000	loot	autogold	corpse of Cleric	37090626485
 1798060896	cmd	Alaric	57	13281	solace.are	standing	100	11	-	kill	cl	Your punch >>> ANNIHILATES <<< Cleric! [-221] // Your punch ^^^ DESTROYS ^^^ Cleric! [-117] // Cleric is DEAD!!	-	+
+1798060902	area	Alaric	57	2497	dresden_xmas.are	solace.are	dresden_xmas.are	108	recall
+1798060902	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798060902	coin	Alaric	57	2497	dresden_xmas.are	+77064570	quests	aquest	-	37167691055
+1798060902	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=5103->5103 offered=31 daily=4->4 coin=+77064570 kill=15412914 streak=1 level=57 target=-1
+1798060902	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	30	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 2 in a row! A +10% bonus has been added!'	success:-	+
+1798060902	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	7	-	aquest	ga no	You safely collect 31 quest points.	-	-
+1798060903	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2718/2825 mv=262/1083 align=952 exp=252749 coin=2107434602 bank=35060256453 qp=5134 prac=29 train=76 stash=93/350 remorts=3
+1798060903	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   338 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1798060906	sightings	Alaric	57	2497	dresden_xmas.are	mob	201:1/0/0 2411:1/0/0 4451:1/0/0 2434:2/0/0 2435:2/0/0 53:1/0/0 4456:1/0/0 6003:2/0/0 13003:1/0/0 13001:1/0/0 13215:24/0/0 13241:5/0/0 13238:4/0/0 13207:4/0/0 13206:6/0/0 13210:1/0/0 13242:1/0/0 13208:1/0/0 13209:1/0/0 13204:2/0/0 13237:1/0/0 13213:3/0/0 13212:1/0/0 13214:1/0/0 13240:1/0/0 13211:1/0/0 13221:1/0/0 13222:1/0/0 13220:1/0/0 13219:1/0/0 13223:1/0/0 13224:1/0/0 13225:1/0/0 13226:1/0/0 13228:1/0/0 13227:1/0/0 13236:1/1/0 13235:1/0/0 13234:1/0/0 13233:1/0/0
+1798060906	session	Alaric	57	2497	dresden_xmas.are	quit	129s	+0 levels	+0 exp	+77074773 copper	1 kills	0 deaths	1 quests	161 commands	1 refused	coin: loot 1g 2s 3c, quests 77p 6g 45s 70c	spent on: none	exp: none
