@@ -45028,3 +45028,106 @@
 1798067385	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2765/2825 mv=138/1083 align=952 exp=252749 coin=2230737914 bank=35060256453 qp=5203 prac=29 train=76 stash=93/350 remorts=3
 1798067385	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   338 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
 1798067386	cmd	DaBotTwo	11	30435	hyrule.are	fighting	68	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30631	the Moon's key	key	8	0	guardian-key	-
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30658	a crescent-buckled belt	armor	14	9800000	autoloot	corpse of The Dodongo
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30711	a moonlit cloak	armor	14	9800000	autoloot	corpse of The Dodongo
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30659	a smoke-grey moonstone ring	armor	14	9800000	autoloot	corpse of The Dodongo
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30349	the Heart Guard of the Moon	armor	14	9800000	autoloot	corpse of The Dodongo
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30583	a Dodongo tail-club	weapon	14	11760000	autoloot	corpse of The Dodongo
+1798067389	got	DaBotTwo	11	30435	hyrule.are	30592	the Moon's Heart Container	armor	14	9800000	autoloot	corpse of The Dodongo
+1798067389	coin	DaBotTwo	11	30435	hyrule.are	+1700	loot	autoloot	corpse of The Dodongo	13682696666
+1798067389	coin	DaBotTwo	11	30435	hyrule.are	+29	loot	autoloot	corpse of The Dodongo	13682696695
+1798067389	coin	DaBotTwo	11	30435	hyrule.are	+50000	loot	autoloot	corpse of The Dodongo	13682746695
+1798067389	coin	DaBotTwo	11	30435	hyrule.are	+32	loot	bomb	corpse of The Dodongo	13682746727
+1798067389	cmd	DaBotTwo	11	30435	hyrule.are	fighting	54	2	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo! // The Dodongo is DEAD!!	-	+
+1798067393	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	get	all corpse	I see no corpse here.	-	-
+1798067393	got	DaBotTwo	11	30435	hyrule.are	17	the brains of The Dodongo	food	0	0	get	the floor
+1798067393	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	get	all	You get the brains of The Dodongo.	-	-
+1798067393	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	get	key	I see no key here.	-	-
+1798067394	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	wear	all	You must be level 14 to use the Moon's Heart Container. // You must be level 14 to use a Dodongo tail-club. // You must be level 14 to use the Heart Guard of the Moon.	-	+
+1798067394	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	get	all corpse	I see no corpse here.	-	-
+1798067394	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	get	key	I see no key here.	-	-
+1798067394	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	0	-	unlock	west	There is a flash of light as you unlock the door.	-	-
+1798067395	cmd	DaBotTwo	11	30435	hyrule.are	standing	54	1	-	open	west	Ok.	-	-
+1798067395	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	west		Level 2: Crescent Moon Sanctum //   Quiet blue stone walls this sanctum in the dungeon's far northwest, a // crescent moon carved above a triangle of gold leaf. A gentle golden light	-	+
+1798067395	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	get	all corpse	I see no corpse here.	-	-
+1798067395	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	get	key	I see no key here.	-	-
+1798067396	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	unlock	west	I see no door west here.	-	-
+1798067396	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	open	west	I see no door west here.	-	-
+1798067396	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	west		Alas, you cannot go that way.	-	-
+1798067396	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	unlock	chest	*Click*	-	-
+1798067397	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	0	-	open	chest	Ok.	-	-
+1798067397	got	DaBotTwo	11	30434	hyrule.are	30401	the second Triforce shard	treasure	8	2000000	get	the Moon's treasure chest
+1798067397	item	DaBotTwo	11	30434	hyrule.are	30631	the Moon's key	type=key level=8 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798067397	cmd	DaBotTwo	11	30434	hyrule.are	standing	54	10	-	get	all chest	You get the second Triforce shard from the Moon's treasure chest. // The Moon's key crumbles away in your hand, its work done.	-	-
+1798067398	cmd	DaBotTwo	11	30276	hyrule.are	standing	54	0	-	enter	light	You enter the Moon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Moon Gate	-	+
+1798067398	cmd	DaBotTwo	11	30276	hyrule.are	standing	54	0	-	enter	portal	You do not see that here.	-	-
+1798067400	area	DaBotTwo	11	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	92	goto
+1798067400	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	54	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798067401	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	54	0	-	wake		You are already standing.	-	-
+1798067401	level	DaBotTwo	12	2	limbo_xmas.are	11	12	M	2	22790	100	advance
+1798067401	level	DaBotTwo	13	2	limbo_xmas.are	12	13	M	2	22790	0	advance
+1798067401	level	DaBotTwo	14	2	limbo_xmas.are	13	14	M	2	22790	0	advance
+1798067401	level	DaBotTwo	15	2	limbo_xmas.are	14	15	M	2	22790	0	advance
+1798067401	level	DaBotTwo	16	2	limbo_xmas.are	15	16	M	2	22790	0	advance
+1798067401	level	DaBotTwo	17	2	limbo_xmas.are	16	17	M	2	22790	0	advance
+1798067401	level	DaBotTwo	18	2	limbo_xmas.are	17	18	M	2	22790	0	advance
+1798067401	level	DaBotTwo	19	2	limbo_xmas.are	18	19	M	2	22790	0	advance
+1798067401	level	DaBotTwo	20	2	limbo_xmas.are	19	20	M	2	22790	0	advance
+1798067401	level	DaBotTwo	21	2	limbo_xmas.are	20	21	M	2	22790	0	advance
+1798067401	level	DaBotTwo	22	2	limbo_xmas.are	21	22	M	2	22790	0	advance
+1798067401	level	DaBotTwo	23	2	limbo_xmas.are	22	23	M	2	22790	0	advance
+1798067401	level	DaBotTwo	24	2	limbo_xmas.are	23	24	M	2	22790	0	advance
+1798067401	level	DaBotTwo	25	2	limbo_xmas.are	24	25	M	2	22790	0	advance
+1798067401	level	DaBotTwo	26	2	limbo_xmas.are	25	26	M	2	22790	0	advance
+1798067401	level	DaBotTwo	27	2	limbo_xmas.are	26	27	M	2	22790	0	advance
+1798067401	level	DaBotTwo	28	2	limbo_xmas.are	27	28	M	2	22790	0	advance
+1798067401	level	DaBotTwo	29	2	limbo_xmas.are	28	29	M	2	22790	0	advance
+1798067401	level	DaBotTwo	30	2	limbo_xmas.are	29	30	M	2	22790	0	advance
+1798067401	level	DaBotTwo	31	2	limbo_xmas.are	30	31	M	2	22790	0	advance
+1798067401	level	DaBotTwo	32	2	limbo_xmas.are	31	32	M	2	22790	0	advance
+1798067401	level	DaBotTwo	33	2	limbo_xmas.are	32	33	M	2	22790	0	advance
+1798067401	level	DaBotTwo	34	2	limbo_xmas.are	33	34	M	2	22790	0	advance
+1798067401	level	DaBotTwo	35	2	limbo_xmas.are	34	35	M	2	22790	0	advance
+1798067401	level	DaBotTwo	36	2	limbo_xmas.are	35	36	M	2	22790	0	advance
+1798067401	level	DaBotTwo	37	2	limbo_xmas.are	36	37	M	2	22790	0	advance
+1798067401	level	DaBotTwo	38	2	limbo_xmas.are	37	38	M	2	22790	0	advance
+1798067401	level	DaBotTwo	39	2	limbo_xmas.are	38	39	M	2	22790	0	advance
+1798067401	level	DaBotTwo	40	2	limbo_xmas.are	39	40	M	2	22790	0	advance
+1798067401	level	DaBotTwo	41	2	limbo_xmas.are	40	41	M	2	22790	0	advance
+1798067401	level	DaBotTwo	42	2	limbo_xmas.are	41	42	M	2	22790	0	advance
+1798067401	level	DaBotTwo	43	2	limbo_xmas.are	42	43	M	2	22790	0	advance
+1798067401	level	DaBotTwo	44	2	limbo_xmas.are	43	44	M	2	22790	0	advance
+1798067401	level	DaBotTwo	45	2	limbo_xmas.are	44	45	M	2	22790	0	advance
+1798067401	level	DaBotTwo	46	2	limbo_xmas.are	45	46	M	2	22790	0	advance
+1798067401	level	DaBotTwo	47	2	limbo_xmas.are	46	47	M	2	22790	0	advance
+1798067401	level	DaBotTwo	48	2	limbo_xmas.are	47	48	M	2	22790	0	advance
+1798067401	level	DaBotTwo	49	2	limbo_xmas.are	48	49	M	2	22790	0	advance
+1798067401	level	DaBotTwo	50	2	limbo_xmas.are	49	50	M	2	22790	0	advance
+1798067401	level	DaBotTwo	51	2	limbo_xmas.are	50	51	M	2	22790	0	advance
+1798067401	level	DaBotTwo	52	2	limbo_xmas.are	51	52	M	2	22790	0	advance
+1798067401	level	DaBotTwo	53	2	limbo_xmas.are	52	53	M	2	22790	0	advance
+1798067401	level	DaBotTwo	54	2	limbo_xmas.are	53	54	M	2	22790	0	advance
+1798067401	level	DaBotTwo	55	2	limbo_xmas.are	54	55	M	2	22790	0	advance
+1798067401	level	DaBotTwo	56	2	limbo_xmas.are	55	56	M	2	22790	0	advance
+1798067401	level	DaBotTwo	57	2	limbo_xmas.are	56	57	M	2	22790	0	advance
+1798067401	level	DaBotTwo	58	2	limbo_xmas.are	57	58	M	2	22790	0	advance
+1798067401	level	DaBotTwo	59	2	limbo_xmas.are	58	59	M	2	22790	0	advance
+1798067401	level	DaBotTwo	60	2	limbo_xmas.are	59	60	M	2	22790	0	advance
+1798067401	level	DaBotTwo	61	2	limbo_xmas.are	60	61	M	2	22790	0	advance
+1798067401	level	DaBotTwo	62	2	limbo_xmas.are	61	62	M	2	22790	0	advance
+1798067401	level	DaBotTwo	63	2	limbo_xmas.are	62	63	M	2	22790	0	advance
+1798067401	level	DaBotTwo	64	2	limbo_xmas.are	63	64	M	2	22790	0	advance
+1798067401	level	DaBotTwo	65	2	limbo_xmas.are	64	65	M	2	22790	0	advance
+1798067401	level	DaBotTwo	66	2	limbo_xmas.are	65	66	M	2	22790	0	advance
+1798067401	level	DaBotTwo	67	2	limbo_xmas.are	66	67	M	2	22790	0	advance
+1798067401	level	DaBotTwo	68	2	limbo_xmas.are	67	68	M	2	22790	0	advance
+1798067401	level	DaBotTwo	69	2	limbo_xmas.are	68	69	M	2	22790	0	advance
+1798067401	level	DaBotTwo	70	2	limbo_xmas.are	69	70	M	2	22790	0	advance
+1798067401	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	54	62	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/175 hp, 71/1030 m, 8/188 end 3/45 prac.	-	+
+1798067402	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using a torc.	-	+
+1798067402	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You drop the second Triforce shard. // You drop the brains of The Dodongo. // You drop the Moon's Heart Container.	-	+
+1798067402	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798067402	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You drop a Lucky armband of the Ox. // You drop a Warding armband. // You drop a belt of Branani.	-	+
+1798067403	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798067403	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You are not carrying anything.	-	-
