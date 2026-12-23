@@ -41658,3 +41658,28 @@
 1798042154	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=1 components_held=5 players=2	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=5 mobs_fought=2 secs=900
 1798042168	cmd	DaBotTwo	6	30412	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798042169	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798042174	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	cast	'cause light' stalfos	Your spell grazes a stalfos.	-	-
+1798042177	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light' stalfos	Your spell grazes a stalfos.	-	-
+1798042179	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798042182	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798042185	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798042188	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798042190	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798042193	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798042196	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798042196	coin	DaBotTwo	6	30412	hyrule.are	+4	loot	autoloot	corpse of a stalfos	13682380744
+1798042196	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	(violence)	corpse of a stalfos	13682380752
+1798042199	got	DaBotTwo	6	30412	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798042199	got	DaBotTwo	6	30412	hyrule.are	13	the heart of a stalfos	food	0	0	get	the floor
+1798042199	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the heart of a stalfos.	-	-
+1798042199	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798042199	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798042200	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	wear	all		-	-
+1798042200	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798042200	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798042200	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	north		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798042201	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	north	I see no door north here.	-	-
+1798042201	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	north	I see no door north here.	-	-
+1798042201	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798042202	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	cast	'cause light' goriya	Your spell injures a red goriya.	-	-
+1798042204	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
