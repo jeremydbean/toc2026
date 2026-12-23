@@ -57455,3 +57455,99 @@
 1797997583	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
 1797997583	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
 1797997583	cmd	DaBotTwo	44	30547	hyrule.are	standing	52	9	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1797997583	cmd	DaBotTwo	44	30250	hyrule.are	standing	52	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1797997583	item	DaBotTwo	44	30250	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 7
+1797997583	cmd	DaBotTwo	44	30250	hyrule.are	standing	52	0	-	enter	portal	You do not see that here.	-	-
+1797997585	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1435	goto
+1797997585	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	52	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1797997587	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	52	0	-	wake		You are already standing.	-	-
+1797997587	level	DaBotTwo	45	2	limbo_xmas.are	44	45	W	2	88975	542	advance
+1797997587	level	DaBotTwo	46	2	limbo_xmas.are	45	46	W	2	88975	0	advance
+1797997587	level	DaBotTwo	47	2	limbo_xmas.are	46	47	W	2	88975	0	advance
+1797997587	level	DaBotTwo	48	2	limbo_xmas.are	47	48	W	2	88975	0	advance
+1797997587	level	DaBotTwo	49	2	limbo_xmas.are	48	49	W	2	88975	0	advance
+1797997587	level	DaBotTwo	50	2	limbo_xmas.are	49	50	W	2	88975	0	advance
+1797997587	level	DaBotTwo	51	2	limbo_xmas.are	50	51	W	2	88975	0	advance
+1797997587	level	DaBotTwo	52	2	limbo_xmas.are	51	52	W	2	88975	0	advance
+1797997587	level	DaBotTwo	53	2	limbo_xmas.are	52	53	W	2	88975	0	advance
+1797997587	level	DaBotTwo	54	2	limbo_xmas.are	53	54	W	2	88975	0	advance
+1797997587	level	DaBotTwo	55	2	limbo_xmas.are	54	55	W	2	88975	0	advance
+1797997587	level	DaBotTwo	56	2	limbo_xmas.are	55	56	W	2	88975	0	advance
+1797997587	level	DaBotTwo	57	2	limbo_xmas.are	56	57	W	2	88975	0	advance
+1797997587	level	DaBotTwo	58	2	limbo_xmas.are	57	58	W	2	88975	0	advance
+1797997587	level	DaBotTwo	59	2	limbo_xmas.are	58	59	W	2	88975	0	advance
+1797997587	level	DaBotTwo	60	2	limbo_xmas.are	59	60	W	2	88975	0	advance
+1797997587	level	DaBotTwo	61	2	limbo_xmas.are	60	61	W	2	88975	0	advance
+1797997587	level	DaBotTwo	62	2	limbo_xmas.are	61	62	W	2	88975	0	advance
+1797997587	level	DaBotTwo	63	2	limbo_xmas.are	62	63	W	2	88975	0	advance
+1797997587	level	DaBotTwo	64	2	limbo_xmas.are	63	64	W	2	88975	0	advance
+1797997587	level	DaBotTwo	65	2	limbo_xmas.are	64	65	W	2	88975	0	advance
+1797997587	level	DaBotTwo	66	2	limbo_xmas.are	65	66	W	2	88975	0	advance
+1797997587	level	DaBotTwo	67	2	limbo_xmas.are	66	67	W	2	88975	0	advance
+1797997587	level	DaBotTwo	68	2	limbo_xmas.are	67	68	W	2	88975	0	advance
+1797997587	level	DaBotTwo	69	2	limbo_xmas.are	68	69	W	2	88975	0	advance
+1797997587	level	DaBotTwo	70	2	limbo_xmas.are	69	70	W	2	88975	0	advance
+1797997587	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	52	52	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/649 hp, 24/1196 m, 8/452 end 3/134 prac.	-	+
+1797997587	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	remove	all	You stop using Rimecharm of the Wastes. // You stop using Gravecuff of Mahn-Tor. // You stop using Embermarch of Breas.	-	+
+1797997587	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	3	-	drop	all	You drop the seventh Triforce shard. // You drop corpse of DaBotTwo. // You drop the Red Candle.	-	+
+1797997588	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1797997588	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You drop Gravemantle of Breas. // You drop Ironbrace of Elestair. // You drop Thorngrasp of Draga.	-	+
+1797997588	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1797997588	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You drop a quiver of arrows. // You drop a Blue Candle. // You drop two bombs.	-	+
+1797997589	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1797997589	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1797997589	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	31	-	set	char DaBotTwo guild thief	Your Guild is now thief.	-	-
+1797997589	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	29	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1797997590	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Keen dirk	weapon	6	1224	dungeon	-
+1797997590	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic weapon thief	You make a Keen dirk (magic, level 6, for a thief, 1 socket).	-	-
+1797997590	got	DaBotTwo	70	2	limbo_xmas.are	39820	a dirk of the Wastes	weapon	6	1224	dungeon	-
+1797997590	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic weapon thief	You make a dirk of the Wastes (magic, level 6, for a thief, 0 sockets).	-	-
+1797997590	got	DaBotTwo	70	2	limbo_xmas.are	39829	a tower shield	armor	6	1224	dungeon	-
+1797997590	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic shield thief	You make a tower shield (magic, level 6, for a thief, 0 sockets).	-	-
+1797997590	got	DaBotTwo	70	2	limbo_xmas.are	39824	a coif of the Fox	armor	6	1224	dungeon	-
+1797997590	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic head thief	You make a coif of the Fox (magic, level 6, for a thief, 0 sockets).	-	-
+1797997591	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Keen breastplate	armor	6	1224	dungeon	-
+1797997591	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic body thief	You make a Keen breastplate (magic, level 6, for a thief, 0 sockets).	-	-
+1797997591	got	DaBotTwo	70	2	limbo_xmas.are	39825	greaves	armor	6	1224	dungeon	-
+1797997591	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic legs thief	You make greaves (magic, level 6, for a thief, 1 socket).	-	-
+1797997591	got	DaBotTwo	70	2	limbo_xmas.are	39826	sabatons of the Hawk	armor	6	1224	dungeon	-
+1797997591	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic feet thief	You make sabatons of the Hawk (magic, level 6, for a thief, 0 sockets).	-	-
+1797997591	got	DaBotTwo	70	2	limbo_xmas.are	39827	gauntlets	armor	6	1224	dungeon	-
+1797997591	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic hands thief	You make gauntlets (magic, level 6, for a thief, 0 sockets).	-	-
+1797997592	got	DaBotTwo	70	2	limbo_xmas.are	39828	Grim vambraces	armor	6	1224	dungeon	-
+1797997592	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic arms thief	You make Grim vambraces (magic, level 6, for a thief, 0 sockets).	-	-
+1797997592	got	DaBotTwo	70	2	limbo_xmas.are	39830	a cape	armor	6	1224	dungeon	-
+1797997592	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic about thief	You make a cape (magic, level 6, for a thief, 0 sockets).	-	-
+1797997592	got	DaBotTwo	70	2	limbo_xmas.are	39831	a belt	armor	6	1224	dungeon	-
+1797997592	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic waist thief	You make a belt (magic, level 6, for a thief, 0 sockets).	-	-
+1797997592	got	DaBotTwo	70	2	limbo_xmas.are	39832	an armband	armor	6	1224	dungeon	-
+1797997592	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic wrist thief	You make an armband (magic, level 6, for a thief, 0 sockets).	-	-
+1797997593	got	DaBotTwo	70	2	limbo_xmas.are	39832	a bracer	armor	6	1224	dungeon	-
+1797997593	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic wrist thief	You make a bracer (magic, level 6, for a thief, 0 sockets).	-	-
+1797997593	got	DaBotTwo	70	2	limbo_xmas.are	39833	a band	armor	6	1224	dungeon	-
+1797997593	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic finger thief	You make a band (magic, level 6, for a thief, 1 socket).	-	-
+1797997593	got	DaBotTwo	70	2	limbo_xmas.are	39833	a band	armor	6	1224	dungeon	-
+1797997593	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic finger thief	You make a band (magic, level 6, for a thief, 1 socket).	-	-
+1797997593	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Keen pendant	armor	6	1224	dungeon	-
+1797997593	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic neck thief	You make a Keen pendant (magic, level 6, for a thief, 0 sockets).	-	-
+1797997594	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Keen pendant	armor	6	1224	dungeon	-
+1797997594	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 6 magic neck thief	You make a Keen pendant (magic, level 6, for a thief, 0 sockets).	-	-
+1797997594	level	DaBotTwo	2	2	limbo_xmas.are	1	2	T	2	2000	7	advance
+1797997594	level	DaBotTwo	3	2	limbo_xmas.are	2	3	T	2	2000	0	advance
+1797997594	level	DaBotTwo	4	2	limbo_xmas.are	3	4	T	2	2000	0	advance
+1797997594	level	DaBotTwo	5	2	limbo_xmas.are	4	5	T	2	2000	0	advance
+1797997594	level	DaBotTwo	6	2	limbo_xmas.are	5	6	T	2	2000	0	advance
+1797997594	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	33	39	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 12/32 hp, 24/124 m, 8/108 end 4/4 prac.	-	+
+1797997594	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	30	-	set	char DaBotTwo str 16	Your Strength is now 16.	-	-
+1797997594	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	29	-	set	char DaBotTwo int 16	Your Inteligence is now 16.	-	-
+1797997595	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	28	-	set	char DaBotTwo wis 16	Your Wisdom is now 16.	-	-
+1797997595	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	32	-	set	char DaBotTwo dex 20	Your Dexterity is now 20.	-	-
+1797997595	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	32	-	set	char DaBotTwo con 20	Constitution range is 3 to 18.	-	-
+1797997595	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (56 cleared).	-	-
+1797997596	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (46 skills).	-	-
+1797997596	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	32	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1797997596	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	30	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1797997596	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	31	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1797997597	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	wear	all	You wear a Keen pendant around your neck. // You wear a Keen pendant around your neck. // You wear a band on your left finger.	-	+
+1797997597	got	DaBotTwo	6	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1797997597	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	23	0	-	load	obj 30695	You create four bombs.	-	-

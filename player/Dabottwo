@@ -2,13 +2,13 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1797997555
+LogO 1797997596
 Vers 4
 Prom ~
 Race human~
 Sex  1
-Cla  3
-Gui  3
+Cla  2
+Gui  2
 Psionic  1
 PsiGrant 0
 PsiSpec ~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 44
+Levl 6
 Tru  70
-Plyd 396297
+Plyd 396338
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -70,10 +70,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 64 51 44
-MeleeRatio 1701 51
+SkillDamage 66 52 44
+MeleeRatio 1683 52
 Scro 22
-Room 30546
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -86,11 +86,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  475 683 1025 1172 107 444
-NewGold 5475
-NewPlat 13338
-NewCopp 10050
-NewSilv 3659
+HMV  20 84 100 223 100 140
+NewGold 5000
+NewPlat 13342
+NewCopp 10212
+NewSilv 3758
 BankCP 0
 IntTime 1797993658
 IntTotal 0
@@ -98,7 +98,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 4791
+AchKills 4792
 AchQuests 0
 AchDeaths 22
 AchExplore 255
@@ -198,6 +198,7 @@ Achv loot-rare 1797562602
 Achv loot-epic 1797563629
 Achv loot-legendary 1797604522
 Achv epic-5 1797711765
+Achv epic-25 1797997577
 Achv matched-set 1797880270
 Achv gem-first 1797562456
 Achv gem-perfect 1797574958
@@ -220,7 +221,7 @@ AchCount repairs 53
 AchCount dungeon-runs 56
 AchCount dungeon-floors 142
 AchCount dungeon-bosses 56
-AchCount dungeon-epics 11
+AchCount dungeon-epics 28
 AchCount dungeon-legendaries 3
 AchCount gems-combined 44
 AchCount dungeon-bounties 13
@@ -229,7 +230,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1797997555
+LastOut  1797997596
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -241,7 +242,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7139
-Exp  88563
+Exp  12000
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -271,82 +272,76 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 131
-Trai 48
+Prac 17
+Trai 5
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Save  -5
 Alig  -935
-Hit   31
-Dam   51
-ACs 127 127 127 127
-Attr 21 18 18 18 18 8
-AMod 5 0 0 8 0 0
+Hit   13
+Dam   8
+ACs 180 180 180 180
+Attr 16 16 16 20 18 8
+AMod 0 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 635 1172 444
-Cond 0 -1 -1
+HMVP 84 223 140
+Cond 0 48 -1
 Alias / who~
-Sk 95 'haste'
-Sk 91 'infravision'
-Sk 95 'sanctuary'
-Sk 91 'ventriloquate'
-Sk 91 'axe'
-Sk 91 'dagger'
-Sk 91 'flail'
-Sk 91 'mace'
-Sk 91 'polearm'
-Sk 91 'shield block'
-Sk 91 'spear'
-Sk 92 'sword'
-Sk 91 'whip'
-Sk 91 'archery'
-Sk 91 'bash'
-Sk 91 'berserk'
-Sk 91 'danger sense'
-Sk 91 'destruction'
-Sk 91 'dirt kicking'
-Sk 91 'disarm'
-Sk 91 'heroic grip'
-Sk 92 'dodge'
-Sk 92 'enhanced damage'
-Sk 91 'hand to hand'
-Sk 91 'kick'
-Sk 91 'parry'
-Sk 91 'rescue'
-Sk 92 'second attack'
-Sk 91 'third attack'
-Sk 91 'despair'
-Sk 91 'fast healing'
-Sk 91 'door bash'
-Sk 91 'ride'
-Sk 91 'shove'
-Sk 91 'recall'
-Sk 91 'smite'
-Sk 91 'provoke'
-Sk 91 'hamstring'
-Sk 95 'sweeping strike'
-Sk 91 'bulwark'
-Sk 91 'headsman's blow'
-Sk 91 'war cry'
-Sk 91 'throat jab'
-Sk 91 'intimidating roar'
-Sk 91 'last stand'
-Sk 91 'bladestorm'
-Sk 91 'heroism'
-Sk 91 'lure'
-Sk 91 'disguise'
-Sk 91 'smoke cloud'
-Grant 'haste'
-Grant 'sanctuary'
+Sk 73 'infravision'
+Sk 73 'ventriloquate'
+Sk 73 'axe'
+Sk 73 'dagger'
+Sk 73 'flail'
+Sk 73 'mace'
+Sk 73 'polearm'
+Sk 73 'spear'
+Sk 73 'sword'
+Sk 73 'whip'
+Sk 73 'aggrostab'
+Sk 73 'archery'
+Sk 73 'backstab'
+Sk 73 'dirt kicking'
+Sk 73 'dodge'
+Sk 73 'dual wield'
+Sk 73 'fatality'
+Sk 73 'parry'
+Sk 73 'trip'
+Sk 73 'second attack'
+Sk 73 'despair'
+Sk 73 'haggle'
+Sk 73 'hide'
+Sk 73 'lore'
+Sk 73 'listen at door'
+Sk 73 'peek'
+Sk 73 'pick lock'
+Sk 73 'ride'
+Sk 73 'shove'
+Sk 73 'sneak'
+Sk 73 'search'
+Sk 73 'sleight of hand'
+Sk 73 'steal'
+Sk 73 'stealth'
+Sk 73 'track'
+Sk 73 'recall'
+Sk 73 'hamstring'
+Sk 73 'circle'
+Sk 73 'throat jab'
+Sk 73 'tumble'
+Sk 73 'vanish'
+Sk 73 'shadow dance'
+Sk 73 'heroism'
+Sk 73 'lure'
+Sk 73 'disguise'
+Sk 73 'smoke cloud'
 Gr 'rom basics'
-Gr 'warrior basics'
-Gr 'warrior default'
+Gr 'thief basics'
+Gr 'thief default'
 AffD 'berserk'  42   3  80  17         64          0
 AffD 'berserk'  44   3   8  19         64          0
 AffD 'berserk'  44   3   8  18         64          0
@@ -389,7 +384,7 @@ Name hollowbite elestair shortsword epic~
 ShD  Hollowbite of Elestair~
 Desc Hollowbite of Elestair lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -439,7 +434,7 @@ Name ironbrow breas hood epic~
 ShD  Ironbrow of Breas~
 Desc Ironbrow of Breas lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -460,7 +455,7 @@ Name grimshroud dresden robe epic~
 ShD  Grimshroud of Dresden~
 Desc Grimshroud of Dresden lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -485,7 +480,7 @@ Name bonemarch valhalla legguards epic~
 ShD  Bonemarch of Valhalla~
 Desc Bonemarch of Valhalla lie here.~
 ExtF 64
-Wear 7
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -508,7 +503,7 @@ Name nighttread mahn-tor boots epic~
 ShD  Nighttread of Mahn-Tor~
 Desc Nighttread of Mahn-Tor lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -530,7 +525,7 @@ Name duskgrip draga gauntlets epic~
 ShD  Duskgrip of Draga~
 Desc Duskgrip of Draga lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -553,7 +548,7 @@ Name ravenbrace dresden armguards epic~
 ShD  Ravenbrace of Dresden~
 Desc Ravenbrace of Dresden lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -575,7 +570,7 @@ Name thornmantle abyss cloak epic~
 ShD  Thornmantle of the Abyss~
 Desc Thornmantle of the Abyss lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -598,7 +593,7 @@ Name ashbinding dresden belt epic~
 ShD  Ashbinding of Dresden~
 Desc Ashbinding of Dresden lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -619,7 +614,7 @@ Name grimcuff valhalla armband epic~
 ShD  Grimcuff of Valhalla~
 Desc Grimcuff of Valhalla lies here.~
 ExtF 64
-Wear 15
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -642,7 +637,7 @@ Name duskcuff breas cuff epic~
 ShD  Duskcuff of Breas~
 Desc Duskcuff of Breas lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -659,314 +654,333 @@ ExDe duskcuff breas cuff epic provenance~ Duskcuff of Breas, item level 43.
 End
 
 #O
-Vnum 39833
+Vnum 39820
 Nest 0
-Name ravenloop valhalla ring epic~
-ShD  Ravenloop of Valhalla~
-Desc Ravenloop of Valhalla lies here.~
+Name keen dirk magic~
+ShD  a Keen dirk~
+Desc A Keen dirk lies here.~
 ExtF 64
-Wear 2
-Lev  43
-Cost 3948948
-Cond 96
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 18 0 0
-Affect -1 43 -1 3 19 0 0
-ExDe ravenloop valhalla ring epic provenance~ Ravenloop of Valhalla, item level 43.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-23; serial 1797996132002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name boneloop dresden band epic~
-ShD  Boneloop of Dresden~
-Desc Boneloop of Dresden lies here.~
-ExtF 64
-Wear 1
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-AffD 'socket' 319 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 4 19 0 0
-Affect -1 43 -1 -6 17 0 0
-ExDe boneloop dresden band epic provenance~ Boneloop of Dresden, item level 43.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-23; serial 1797996132003.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name ironcharm wastes amulet epic~
-ShD  Ironcharm of the Wastes~
-Desc Ironcharm of the Wastes lies here.~
-ExtF 64
-Wear 4
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 1 18 0 0
-Affect -1 43 -1 3 19 0 0
-ExDe ironcharm wastes amulet epic provenance~ Ironcharm of the Wastes, item level 43.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-23; serial 1797996133000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rimecharm valhalla torc epic~
-ShD  Rimecharm of Valhalla~
-Desc Rimecharm of Valhalla lies here.~
-ExtF 64
-Wear 3
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 4 18 0 0
-ExDe rimecharm valhalla torc epic provenance~ Rimecharm of Valhalla, item level 43.
-Quality: epic; made for a warrior.
-Made in the warden's hall, 2026-12-23; serial 1797996133001.
-~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
 Wear -1
 Lev  6
-Cost 25000000
+Cost 1224
 Cond 100
 Repd 0
+Val  2 1 9 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 1 18 0 0
+ExDe keen dirk magic provenance~ a Keen dirk, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997590000.
+~
 End
 
 #O
-Vnum 30401
+Vnum 39820
 Nest 0
+Name dirk wastes magic~
+ShD  a dirk of the Wastes~
+Desc A dirk of the Wastes lies here.~
+ExtF 64
 Wear -1
-Lev  8
-Cost 2000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  2 1 11 2 1
+ExDe dirk wastes magic provenance~ a dirk of the Wastes, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997590001.
+~
 End
 
 #O
-Vnum 30410
+Vnum 39829
 Nest 0
+Name tower shield magic~
+ShD  a tower shield~
+Desc A tower shield lies here.~
+ExtF 64
 Wear -1
-Lev  12
-Cost 36450000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  2 2 2 2 0
+ExDe tower shield magic provenance~ a tower shield, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997590002.
+~
 End
 
 #O
-Vnum 30402
+Vnum 39824
 Nest 0
+Name coif fox magic~
+ShD  a coif of the Fox~
+Desc A coif of the Fox lies here.~
+ExtF 64
 Wear -1
-Lev  14
-Cost 3000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Affect -1 6 -1 1 2 0 0
+ExDe coif fox magic provenance~ a coif of the Fox, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997590003.
+~
 End
 
 #O
-Vnum 30411
+Vnum 39823
 Nest 0
+Name keen breastplate magic~
+ShD  a Keen breastplate~
+Desc A Keen breastplate lies here.~
+ExtF 64
 Wear -1
-Lev  16
-Cost 61250000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 1 18 0 0
+ExDe keen breastplate magic provenance~ a Keen breastplate, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997591000.
+~
 End
 
 #O
-Vnum 30403
+Vnum 39825
 Nest 0
+Name greaves magic~
+ShD  greaves~
+Desc Greaves lie here.~
+ExtF 64
 Wear -1
-Lev  20
-Cost 4000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe greaves magic provenance~ greaves, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997591001.
+~
 End
 
 #O
-Vnum 30412
+Vnum 39826
 Nest 0
+Name sabatons hawk magic~
+ShD  sabatons of the Hawk~
+Desc Sabatons of the Hawk lie here.~
+ExtF 64
 Wear -1
-Lev  22
-Cost 101250000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Affect -1 6 -1 1 18 0 0
+ExDe sabatons hawk magic provenance~ sabatons of the Hawk, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997591002.
+~
 End
 
 #O
-Vnum 30404
+Vnum 39827
 Nest 0
+Name gauntlets magic~
+ShD  gauntlets~
+Desc Gauntlets lie here.~
+ExtF 64
 Wear -1
-Lev  27
-Cost 5000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  2 2 2 2 0
+ExDe gauntlets magic provenance~ gauntlets, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997591003.
+~
 End
 
 #O
-Vnum 30413
+Vnum 39828
 Nest 0
+Name grim vambraces magic~
+ShD  Grim vambraces~
+Desc Grim vambraces lie here.~
+ExtF 64
 Wear -1
-Lev  30
-Cost 145800000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Affect -1 6 -1 1 19 0 0
+ExDe grim vambraces magic provenance~ Grim vambraces, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997592000.
+~
 End
 
 #O
-Vnum 30405
+Vnum 39830
 Nest 0
+Name cape magic~
+ShD  a cape~
+Desc A cape lies here.~
+ExtF 64
 Wear -1
-Lev  33
-Cost 6000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+ExDe cape magic provenance~ a cape, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997592001.
+~
 End
 
 #O
-Vnum 30245
+Vnum 39831
 Nest 0
+Name belt magic~
+ShD  a belt~
+Desc A belt lies here.~
+ExtF 64
 Wear -1
-Lev  38
-Cost 25000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Spell 3 'acid blast'
+Val  2 2 2 2 0
+ExDe belt magic provenance~ a belt, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997592002.
+~
 End
 
 #O
-Vnum 30695
+Vnum 39832
 Nest 0
-ShD  two bombs~
-ExtF 0
+Name armband magic~
+ShD  an armband~
+Desc An armband lies here.~
+ExtF 64
 Wear -1
-Lev  1
-Cost 200000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  2 0 0 0 0
+Val  2 2 2 2 0
+ExDe armband magic provenance~ an armband, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997592003.
+~
 End
 
 #O
-Vnum 30546
+Vnum 39832
 Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30606
-Nest 0
+Name bracer magic~
+ShD  a bracer~
+Desc A bracer lies here.~
+ExtF 64
 Wear -1
-Lev  40
-Cost 140000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Spell 1 'heal'
+Val  2 2 2 2 0
+ExDe bracer magic provenance~ a bracer, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997593000.
+~
 End
 
 #O
-Vnum 30227
+Vnum 39833
 Nest 0
+Name band magic~
+ShD  a band~
+Desc A band lies here.~
+ExtF 64
 Wear -1
-Lev  1
-Cost 0
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe band magic provenance~ a band, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997593001.
+~
 End
 
 #O
-Vnum 30606
+Vnum 39833
 Nest 0
+Name band magic~
+ShD  a band~
+Desc A band lies here.~
+ExtF 64
 Wear -1
-Lev  40
-Cost 140000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Spell 1 'heal'
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe band magic provenance~ a band, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997593002.
+~
 End
 
 #O
-Vnum 30414
+Vnum 39834
 Nest 0
+Name keen pendant magic~
+ShD  a Keen pendant~
+Desc A Keen pendant lies here.~
+ExtF 64
 Wear -1
-Lev  42
-Cost 120000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  0 0 -1 0 0
+Val  3 3 3 3 0
+Affect -1 6 -1 1 18 0 0
+ExDe keen pendant magic provenance~ a Keen pendant, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997593003.
+~
 End
 
 #O
-Vnum 30606
+Vnum 39834
 Nest 0
+Name keen pendant magic~
+ShD  a Keen pendant~
+Desc A Keen pendant lies here.~
+ExtF 64
 Wear -1
-Lev  40
-Cost 140000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Spell 1 'heal'
+Val  3 3 3 3 0
+Affect -1 6 -1 1 18 0 0
+ExDe keen pendant magic provenance~ a Keen pendant, item level 6.
+Quality: magic; made for a thief.
+Made in the warden's hall, 2026-12-23; serial 1797997594000.
+~
 End
 
 #STASH
