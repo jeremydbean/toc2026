@@ -37121,3 +37121,41 @@
 1798021370	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30222	You create a short bow.	-	-
 1798021371	got	DaBotTwo	30	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
 1798021371	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798021371	got	DaBotTwo	30	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798021371	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798021371	got	DaBotTwo	30	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798021371	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798021371	got	DaBotTwo	30	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798021371	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798021372	got	DaBotTwo	30	2	limbo_xmas.are	30403	the fourth Triforce shard	treasure	20	4000000	load	-
+1798021372	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30403	You create the fourth Triforce shard.	-	-
+1798021372	got	DaBotTwo	30	2	limbo_xmas.are	30412	the stepladder	armor	22	101250000	load	-
+1798021372	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30412	You create the stepladder.	-	-
+1798021372	got	DaBotTwo	30	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798021372	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30695	You create four bombs.	-	-
+1798021372	got	DaBotTwo	30	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798021372	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798021373	got	DaBotTwo	30	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798021373	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798021373	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798021373	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798021373	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798021376	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798021379	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798021380	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798021380	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         85%  sanctuary           95%   // ventriloquate       85%  axe                 85%  dagger              85%   // flail               85%  mace                85%  polearm             85%  	-	+
+1798021380	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the stepladder	-	+
+1798021380	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Grimloop, a band	-	+
+1798021381	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798021381	cmd	DaBotTwo	30	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798021381	area	DaBotTwo	30	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1798021381	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798021381	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798021382	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798021382	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798021382	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798021382	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798021383	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798021383	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798021383	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798021384	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
