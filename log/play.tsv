@@ -34378,3 +34378,18 @@
 1798015378	cmd	DaBotTwo	37	30507	hyrule.are	fighting	67	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
 1798015380	cmd	DaBotTwo	37	30507	hyrule.are	fighting	66	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798015383	cmd	DaBotTwo	37	30507	hyrule.are	fighting	66	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798015386	cmd	DaBotTwo	37	30507	hyrule.are	fighting	57	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798015392	cmd	DaBotTwo	37	30507	hyrule.are	fighting	53	0	fight	dirt		A blue wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue wizzrobe.	-	-
+1798015398	cmd	DaBotTwo	37	30507	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798015398	cmd	DaBotTwo	37	30507	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798015398	cmd	DaBotTwo	37	30507	hyrule.are	fighting	44	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798015398	cmd	DaBotTwo	37	30507	hyrule.are	fighting	44	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798015401	cmd	DaBotTwo	37	30507	hyrule.are	fighting	36	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798015401	cmd	DaBotTwo	37	30507	hyrule.are	fighting	36	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798015403	cmd	DaBotTwo	37	30507	hyrule.are	fighting	36	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798015406	cmd	DaBotTwo	37	30507	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798015408	cmd	DaBotTwo	37	30507	hyrule.are	fighting	1	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798015410	cmd	DaBotTwo	37	30507	hyrule.are	fighting	1	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798015410	death	DaBotTwo	37	30507	hyrule.are	mob 31215 a blue wizzrobe	killer_lvl=39 last=40 magic hp_before=6 from=31215 age=0s big=101 colour spray from=31215 age=7s max_hp=536 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=233 burst_secs=7 cause=(violence)
+1798015410	area	DaBotTwo	37	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	3362	death
+1798015414	cmd	DaBotTwo	37	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
