@@ -31918,3 +31918,44 @@
 1798005950	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	32	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
 1798005950	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	29	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
 1798005951	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	33	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798005951	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	6	0	-	wear	all	You wear Ravencharm, an amulet around your neck. // You wear Duskcharm, a torc around your neck. // You wear Duskloop, a signet on your left finger.	-	+
+1798005951	got	DaBotTwo	24	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798005951	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798005951	got	DaBotTwo	24	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798005951	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798005952	got	DaBotTwo	24	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798005952	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30222	You create a short bow.	-	-
+1798005952	got	DaBotTwo	24	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798005952	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798005952	got	DaBotTwo	24	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798005952	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798005952	got	DaBotTwo	24	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798005952	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798005953	got	DaBotTwo	24	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798005953	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798005953	got	DaBotTwo	24	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798005953	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30695	You create four bombs.	-	-
+1798005953	got	DaBotTwo	24	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798005953	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798005953	got	DaBotTwo	24	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798005953	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798005954	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798005954	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798005954	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798005955	laid	-	0	0	-	1025	component	80	a glass encased wing of a fairy	28132	azeroth.are	scatter
+1798005957	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798005960	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798005960	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798005961	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         82%  sanctuary           95%   // ventriloquate       82%  axe                 82%  dagger              82%   // flail               82%  mace                82%  spear               82%  	-	+
+1798005961	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798005961	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Duskloop, a signet	-	+
+1798005961	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798005962	cmd	DaBotTwo	24	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798005962	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798005962	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798005962	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798005962	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798005963	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798005963	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798005963	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798005964	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
