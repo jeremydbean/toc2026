@@ -40581,3 +40581,13 @@
 1798038303	cmd	DaBotTwo	6	30410	hyrule.are	standing	75	0	-	wear	all		-	-
 1798038304	cmd	DaBotTwo	6	30411	hyrule.are	standing	75	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798038305	cmd	DaBotTwo	6	30411	hyrule.are	standing	75	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798038305	cmd	DaBotTwo	6	30411	hyrule.are	standing	75	0	-	open	north	Ok.	-	-
+1798038306	cmd	DaBotTwo	6	30413	hyrule.are	standing	75	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798038306	cmd	DaBotTwo	6	30413	hyrule.are	standing	75	0	-	kill	aquamentus	Your pound misses Aquamentus. // Your pound misses Aquamentus.	-	-
+1798038324	cmd	DaBotTwo	6	30413	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798038325	cmd	DaBotTwo	6	30413	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798038333	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798038333	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798038343	cmd	DaBotTwo	6	30411	hyrule.are	fighting	23	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798038343	cmd	DaBotTwo	6	30411	hyrule.are	standing	23	0	-	flee		You aren't fighting anyone.	-	-
+1798038344	cmd	DaBotTwo	6	30411	hyrule.are	standing	23	0	-	sleep		You go to sleep.	-	-
