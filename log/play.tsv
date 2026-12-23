@@ -35272,3 +35272,10 @@
 1798017425	cmd	DaBotTwo	6	30413	hyrule.are	fighting	21	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798017427	cmd	DaBotTwo	6	30411	hyrule.are	fighting	17	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798017428	cmd	DaBotTwo	6	30411	hyrule.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798017571	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798017572	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798017572	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798017573	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798017573	cmd	DaBotTwo	6	30413	hyrule.are	fighting	94	0	fight	dirt		Your kicked dirt misses Aquamentus.	-	-
+1798017589	cmd	DaBotTwo	6	30413	hyrule.are	fighting	68	0	fight	dirt		Aquamentus is blinded by the dirt in its eyes! // Your kicked dirt scratches Aquamentus.	-	-
+1798017604	cmd	DaBotTwo	6	30413	hyrule.are	fighting	53	0	fight	dirt		He's already been blinded.	-	-
