@@ -55839,3 +55839,29 @@
 1797991101	coin	DaBotTwo	38	30516	hyrule.are	+370000	loot	autoloot	corpse of a like like	13324395717
 1797991101	coin	DaBotTwo	38	30516	hyrule.are	+74	loot	(violence)	corpse of a like like	13324395791
 1797991102	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797991102	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	hamstring		Hamstring whom?	-	-
+1797991103	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	kick		You aren't fighting anyone.	-	-
+1797991103	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797991107	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	kill	zol	A zol dodges your attack. // Your slash devastates a zol! // A zol parries your attack.	-	+
+1797991110	cmd	DaBotTwo	38	30516	hyrule.are	fighting	88	0	fight	kill	zol	You do the best you can!	-	-
+1797991110	cmd	DaBotTwo	38	30516	hyrule.are	fighting	88	0	fight	sweep		You sweep your weapon round at every foe! // Your slash injures a zol.	-	-
+1797991116	cmd	DaBotTwo	38	30516	hyrule.are	fighting	86	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1797991122	cmd	DaBotTwo	38	30516	hyrule.are	fighting	89	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797991122	cmd	DaBotTwo	38	30516	hyrule.are	fighting	89	0	fight	kick		Your kick misses a zol.	-	-
+1797991125	cmd	DaBotTwo	38	30516	hyrule.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MANGLES a zol!	-	-
+1797991125	coin	DaBotTwo	38	30516	hyrule.are	+9400	loot	autoloot	corpse of a zol	13324405191
+1797991125	coin	DaBotTwo	38	30516	hyrule.are	+227	loot	autoloot	corpse of a zol	13324405418
+1797991125	coin	DaBotTwo	38	30516	hyrule.are	+910000	loot	autoloot	corpse of a zol	13325315418
+1797991125	coin	DaBotTwo	38	30516	hyrule.are	+70	loot	(violence)	corpse of a zol	13325315488
+1797991130	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	kick		You aren't fighting anyone.	-	-
+1797991131	got	DaBotTwo	38	30516	hyrule.are	30485	the Dragon dungeon map	map	33	16000000	get	the floor
+1797991131	got	DaBotTwo	38	30516	hyrule.are	13	the heart of a zol	food	0	0	get	the floor
+1797991131	got	DaBotTwo	38	30516	hyrule.are	14	the arm of a like like	food	0	0	get	the floor
+1797991131	cmd	DaBotTwo	38	30516	hyrule.are	standing	90	0	-	get	all	You get the Dragon dungeon map. // You get the heart of a zol. // You get the arm of a like like.	-	+
+1797991131	cmd	DaBotTwo	38	30515	hyrule.are	standing	90	0	-	west		The shutter opens now that the chamber is clear. // Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and	-	+
+1797991131	cmd	DaBotTwo	38	30515	hyrule.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1797991131	cmd	DaBotTwo	38	30515	hyrule.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1797991132	cmd	DaBotTwo	38	30515	hyrule.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1797991132	cmd	DaBotTwo	38	30515	hyrule.are	standing	90	0	-	south		The shutter opens now that the chamber is clear. // You are too exhausted.	-	-
+1797991133	cmd	DaBotTwo	38	30515	hyrule.are	standing	90	0	-	sleep		You go to sleep.	-	-
+1797991141	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=7 mobs_fought=6 secs=900
