@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.5"
+AP.VERSION = "2026-12-22.6"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -5096,6 +5096,15 @@ function AP:decide_hyrule(now)
   -- 2. Kit calibration before entering the target dungeon.
   if self.hy_kit_stage then
     return self:hyrule_kit_step(now)
+  end
+
+  -- 2b. Stalemate timeout: if a class can't die (e.g. C/C healing) but also can't clear
+  -- within 25 minutes, log STALEMATE and fail forward to the next dungeon/combo.
+  if self.hy_d_start and not self.fighting and (now - self.hy_d_start) >= 1500 then
+    self:hyrule_record_result(now, "STALEMATE (25m timeout)")
+    self.hy_ensure_prereqs = true
+    self:hyrule_advance_next(now)
+    return
   end
 
   local lv = self.hy_level or 1

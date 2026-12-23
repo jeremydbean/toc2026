@@ -2341,7 +2341,20 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   local sgan = b.take()
   yes(has(sgan, "wield 'silver arrow'") and has(sgan, "shoot ganon"), "finishes staggered Ganon with Silver Arrow")
 
+  -- 25-minute stalemate timeout logs STALEMATE and advances to the next dungeon.
+  b.ap:command("hyrule cleric/cleric 3")
+  b.ap.hy_kit_stage = nil
+  b.ap.hy_d_start = b.ap:now() - 1600
+  b.room(30440)
+  b.ap:gmcp("Char.Target", { fighting = false })
+  b.take()
+  b.tick(3)
+  eq(b.ap.hy_results[#b.ap.hy_results].outcome, "STALEMATE (25m timeout)", "logs STALEMATE after 25m timeout")
+  eq(b.ap.hy_level, 4, "advances from stalemated L3 to L4")
+
   -- 3 deaths on a dungeon logs FAIL (3 deaths) and fails forward to the next combo/level.
+  b.ap:command("hyrule warrior/cleric 9")
+  b.ap.hy_kit_stage = nil
   b.ap.hy_d_deaths = 2
   b.ap:line("You have been KILLED!!")
   b.room(4216)
