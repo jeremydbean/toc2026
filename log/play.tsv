@@ -41206,3 +41206,13 @@
 1798040007	cmd	Alaric	57	9219	canyon.are	standing	100	0	-	scan		an elemental mist                  -to the North. // a medium elemental                 -to the North. // a dust cloud                       -to the far North.	-	+
 1798040009	cmd	Alaric	57	9254	canyon.are	standing	100	0	-	north		Mesa East //   A path starts to the north.  The mesa continues to the west. // Or you can climb down to the canyon floor to the south.	-	+
 1798040011	cmd	Alaric	57	9254	canyon.are	standing	100	0	-	scan		a dust cloud                       -to the North. // an elemental mist                  -to the North. // an eddie                           -to the North.	-	+
+1798040012	cmd	Alaric	57	9255	canyon.are	standing	100	0	-	north		Floating in Air //   Last you knew, you were walking on the mesa.  Abruptly the path dropped // from beneath your feet much to quick for you to recover.  Instead of	-	+
+1798040014	cmd	Alaric	57	9255	canyon.are	standing	100	18	-	kill	dust	Your punch <<< ERADICATES >>> a dust cloud! [-153] // A dust cloud is DEAD!! // You have almost finished your QUEST!	-	+
+1798040019	area	Alaric	57	2497	dresden_xmas.are	canyon.are	dresden_xmas.are	31	recall
+1798040019	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798040019	coin	Alaric	57	2497	dresden_xmas.are	+61651656	quests	aquest	-	36565045280
+1798040019	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4890->4890 offered=26 daily=4->4 coin=+61651656 kill=15412914 streak=3 level=57 target=-1
+1798040019	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 4 in a row! A +30% bonus has been added!'	success:-	+
+1798040019	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	8	-	aquest	ga no	You safely collect 26 quest points.	-	-
+1798040021	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=291/1083 align=977 exp=252749 coin=1504788827 bank=35060256453 qp=4916 prac=29 train=76 stash=93/350 remorts=3
+1798040021	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
