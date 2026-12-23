@@ -40526,3 +40526,17 @@
 1798037966	cmd	DaBotTwo	6	30409	hyrule.are	standing	92	0	-	west		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
 1798037967	cmd	DaBotTwo	6	30412	hyrule.are	standing	92	0	-	north		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
 1798037968	cmd	DaBotTwo	6	30412	hyrule.are	standing	92	0	-	kill	stalfos	Your pound misses a stalfos. // Your pound misses a stalfos.	-	-
+1798038052	got	DaBotTwo	6	30412	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798038052	coin	DaBotTwo	6	30412	hyrule.are	+10000	loot	autoloot	corpse of a stalfos	13682288153
+1798038052	coin	DaBotTwo	6	30412	hyrule.are	+4	loot	autoloot	corpse of a stalfos	13682288157
+1798038052	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	(violence)	corpse of a stalfos	13682288165
+1798038052	got	DaBotTwo	6	30412	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798038052	got	DaBotTwo	6	30412	hyrule.are	16	the guts of a stalfos	food	0	0	get	the floor
+1798038052	cmd	DaBotTwo	6	30412	hyrule.are	standing	98	0	-	get	all	You get a small key. // You get the guts of a stalfos.	-	-
+1798038053	cmd	DaBotTwo	6	30412	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798038054	cmd	DaBotTwo	6	30412	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798038054	cmd	DaBotTwo	6	30412	hyrule.are	standing	98	0	-	wear	all		-	-
+1798038055	cmd	DaBotTwo	6	30412	hyrule.are	standing	98	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798038055	cmd	DaBotTwo	6	30412	hyrule.are	standing	98	0	-	open	north	Ok.	-	-
+1798038055	cmd	DaBotTwo	6	30416	hyrule.are	standing	98	0	-	north		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798038056	cmd	DaBotTwo	6	30416	hyrule.are	standing	98	0	-	kill	goriya	Your pound misses a red goriya. // Your pound misses a red goriya.	-	-
