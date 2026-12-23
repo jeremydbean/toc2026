@@ -42799,3 +42799,13 @@
 1798046272	cmd	DaBotTwo	17	30438	hyrule.are	fighting	27	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798046275	cmd	DaBotTwo	17	30440	hyrule.are	fighting	27	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
 1798046276	cmd	DaBotTwo	17	30440	hyrule.are	standing	27	0	-	sleep		You go to sleep.	-	-
+1798046546	cmd	DaBotTwo	17	30440	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798046547	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798046566	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798046567	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798046569	cmd	DaBotTwo	17	30440	hyrule.are	fighting	34	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798046571	cmd	DaBotTwo	17	30440	hyrule.are	standing	34	0	-	sleep		You go to sleep.	-	-
+1798046574	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798046574	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [17 Human   C/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1798046577	quest	Alaric	57	2497	dresden_xmas.are	emergency	kill	17711	An Animated Tree	17	landoz.are	5
+1798046577	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'An Animated Tree has been declared an outlaw!'	-	+
