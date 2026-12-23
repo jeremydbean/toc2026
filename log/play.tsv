@@ -38274,3 +38274,17 @@
 1798025339	cmd	DaBotTwo	37	30521	hyrule.are	fighting	99	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798025342	cmd	DaBotTwo	37	30521	hyrule.are	fighting	99	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
 1798025345	cmd	DaBotTwo	37	30521	hyrule.are	fighting	97	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
+1798025351	cmd	DaBotTwo	37	30521	hyrule.are	fighting	91	0	fight	kick		Your kick grazes a red wizzrobe.	-	-
+1798025354	cmd	DaBotTwo	37	30521	hyrule.are	fighting	91	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798025355	cmd	DaBotTwo	37	30521	hyrule.are	fighting	91	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798025357	skill	DaBotTwo	37	30521	hyrule.are	sword	89	90	success	(violence)
+1798025358	cmd	DaBotTwo	37	30521	hyrule.are	fighting	69	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798025360	level	DaBotTwo	38	30521	hyrule.are	37	38	T	2	76260	993	(violence)
+1798025360	got	DaBotTwo	38	30521	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798025360	coin	DaBotTwo	38	30521	hyrule.are	+19700	loot	autoloot	corpse of a red wizzrobe	13619197250
+1798025360	coin	DaBotTwo	38	30521	hyrule.are	+206	loot	autoloot	corpse of a red wizzrobe	13619197456
+1798025360	coin	DaBotTwo	38	30521	hyrule.are	+370000	loot	autoloot	corpse of a red wizzrobe	13619567456
+1798025360	coin	DaBotTwo	38	30521	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	13619567532
+1798025360	cmd	DaBotTwo	38	30521	hyrule.are	standing	68	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798025361	cmd	DaBotTwo	38	30521	hyrule.are	standing	68	0	-	practice		haste               95%  infravision         88%  sanctuary           95%   // ventriloquate       88%  axe                 88%  dagger              88%   // flail               88%  mace                88%  polearm             88%  	-	+
+1798025362	cmd	DaBotTwo	38	30521	hyrule.are	standing	68	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
