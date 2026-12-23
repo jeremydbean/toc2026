@@ -45566,3 +45566,10 @@
 1798068076	cmd	Alaric	6	9400	mobfact.are	standing	67	0	-	scan		The toxic slime                    -to the North. // Foreman Floyd                      -to the South.	-	-
 1798068077	cmd	Alaric	6	9401	mobfact.are	standing	67	0	-	north		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
 1798068079	cmd	Alaric	6	9401	mobfact.are	standing	67	0	-	kill	sl	Your pound scratches The toxic slime. [-4] // The toxic slime dodges your attack.	-	-
+1798068108	cmd	Alaric	6	9401	mobfact.are	fighting	63	0	fight	skills		Level  1: mace                80%      recall             100%       // Level  2: staves               1%       // Level  3: flail               20%      shadowmeld          50%      	-	+
+1798068119	cmd	Alaric	6	9401	mobfact.are	standing	62	0	-	look		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1798068120	cmd	Alaric	6	9402	mobfact.are	standing	62	0	-	north		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1798068122	cmd	Alaric	6	9402	mobfact.are	standing	62	0	-	kill	fi	Your pound grazes The mutant beastly fido. [-5] // Your pound scratches The mutant beastly fido. [-1]	-	-
+1798068122	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798068124	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798068125	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'lightning bolt' darknut	Your lightning bolt MASSACRES a red darknut!	-	-
