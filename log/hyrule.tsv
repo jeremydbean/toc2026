@@ -4312,3 +4312,17 @@
 1798029402	seal	DaBotTwo	44	2	T	30557	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798029404	seal	DaBotTwo	44	2	T	30545	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798029406	engage	DaBotTwo	44	2	T	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2458 party=1 levels=44 classes=T hps=91 buffs=SH
+1798029526	guardian-down	DaBotTwo	44	2	T	30546	L7	foe=30314 foe_name=ancient_Aquamentus secs=120 foe_max=2458 party=1 levels=44 classes=T hps=49 buffs=SH
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30636 obj_name=the_Demon's_key type=key obj_level=40 how=guardian-key from=-
+1798029526	cleared	DaBotTwo	44	2	T	30546	L7	foes=0
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30744 obj_name=a_pair_of_dragonbone_vambraces type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30747 obj_name=an_ancient-scale_bracer type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30745 obj_name=a_demon-scale_tower_shield type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30382 obj_name=the_Heart_Guard_of_the_Demon type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30588 obj_name=the_Demon's_dragonbone_sword type=weapon obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798029526	got	DaBotTwo	44	2	T	30546	L7	obj=30597 obj_name=the_Demon's_Heart_Container type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798029532	got	DaBotTwo	44	2	T	30547	L7	obj=30406 obj_name=the_seventh_Triforce_shard type=treasure obj_level=40 how=get from=the_Demon's_treasure_chest
+1798029533	leave	DaBotTwo	44	2	T	30547	L7	to=over how=enter secs=1972 hp=49
+1798029533	enter	DaBotTwo	44	2	T	30250	over	from=L7 how=enter hp=49
+1798029533	crumbled	DaBotTwo	44	2	T	30250	over	dungeon=7 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798029536	leave	DaBotTwo	44	2	T	30250	over	to=out how=goto secs=3 hp=49
