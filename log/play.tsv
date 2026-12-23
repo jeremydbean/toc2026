@@ -41439,3 +41439,16 @@
 1798040386	got	DaBotTwo	6	30402	hyrule.are	30227	a small key	key	1	0	get	the floor
 1798040386	cmd	DaBotTwo	6	30402	hyrule.are	standing	87	0	-	get	all	You get a small key.	-	-
 1798040387	cmd	DaBotTwo	6	30402	hyrule.are	standing	87	0	-	sleep		You go to sleep.	-	-
+1798040527	quest	Alaric	57	2497	dresden_xmas.are	ordinary	kill	1123	a seasoned adventurer	8	shire.are	23
+1798040527	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	23	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Welcome, Alaric. The realm needs someone of your skill.' // Questor Thews tells you 'a seasoned adventurer has been declared an outlaw!'	-	+
+1798040532	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1798040532	cmd	Alaric	57	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798040532	cmd	Alaric	57	2420	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798040532	cmd	Alaric	57	2421	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798040533	cmd	Alaric	57	2422	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798040533	cmd	Alaric	57	2423	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798040533	cmd	Alaric	57	2424	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798040533	cmd	Alaric	57	2425	dresden_xmas.are	standing	100	0	-	east		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798040534	cmd	Alaric	57	2426	dresden_xmas.are	standing	100	0	-	east		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798040534	cmd	Alaric	57	2426	dresden_xmas.are	standing	100	0	-	open	east	Ok.	-	-
+1798040534	cmd	Alaric	57	2440	dresden_xmas.are	standing	100	0	-	east		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
