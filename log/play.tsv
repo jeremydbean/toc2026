@@ -41096,3 +41096,7 @@
 1798039668	cmd	DaBotTwo	6	30413	hyrule.are	fighting	23	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798039669	cmd	DaBotTwo	6	30411	hyrule.are	fighting	19	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798039670	cmd	DaBotTwo	6	30411	hyrule.are	standing	19	0	-	sleep		You go to sleep.	-	-
+1798039705	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798039706	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798039706	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798039707	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
