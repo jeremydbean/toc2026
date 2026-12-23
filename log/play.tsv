@@ -44420,3 +44420,19 @@
 1798066454	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
 1798066547	cmd	DaBotTwo	6	30405	hyrule.are	sleeping	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Superior ring of the Fox	-	+
 1798066683	item	DaBotTwo	6	30405	hyrule.are	12	the head of a stalfos	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1798066686	cmd	DaBotTwo	6	30405	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798066687	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	cast	'chill touch' stalfos	Your chilling touch scratches a stalfos.	-	-
+1798066690	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798066693	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798066696	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798066699	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066702	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch grazes a stalfos.	-	-
+1798066705	cmd	DaBotTwo	6	30405	hyrule.are	fighting	95	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066708	cmd	DaBotTwo	6	30405	hyrule.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch hits a stalfos.	-	-
+1798066711	cmd	DaBotTwo	6	30405	hyrule.are	fighting	93	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798066714	cmd	DaBotTwo	6	30405	hyrule.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch scratches a stalfos.	-	-
+1798066717	cmd	DaBotTwo	6	30405	hyrule.are	fighting	93	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066720	cmd	DaBotTwo	6	30405	hyrule.are	fighting	91	0	fight	time		It is 10 o'clock pm, Day of the Bull, 15th the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Wed Dec 23 22:58:40 2026	-	+
+1798066720	cmd	DaBotTwo	6	30405	hyrule.are	fighting	91	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066723	cmd	DaBotTwo	6	30405	hyrule.are	fighting	91	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798066726	cmd	DaBotTwo	6	30405	hyrule.are	fighting	91	0	fight	cast	'magic missile'	Your magic missile scratches a stalfos. // Your magic missile scratches a stalfos.	-	-
