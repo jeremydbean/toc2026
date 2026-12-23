@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.6"
+AP.VERSION = "2026-12-22.7"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -5616,15 +5616,21 @@ function AP:hyrule_kit_step(now)
     self:wait(2.5)
     return
   elseif self.hy_kit_stage == 2 then
-    -- Demote back to authentic mortal target level (`do_advance` revokes immortal kit and sets mortal HP/mana/mv),
-    -- set level-scaled stats &amp; class+guild skills, and equip the freshly-rolled dungeon gear.
-    self:send("advance " .. who .. " " .. tostring(d.target_lv))
+    -- Hold the Mud School Diploma (+10 INT/WIS/CON) and set base stats BEFORE demoting
+    -- so every level gain from 1..d.target_lv rolls realistic max mortal HP/mana!
     local pri = math.min(25, 20 + math.floor(d.target_lv / 8))
     local sec = math.min(23, 16 + math.floor(d.target_lv / 10))
     for _, st in ipairs({ "str", "int", "wis", "dex", "con" }) do
       local v = (st == "con" or st == (CLASS_TRAIN_STATS[c.cls] and CLASS_TRAIN_STATS[c.cls][1])) and pri or sec
       self:send("set char " .. who .. " " .. st .. " " .. tostring(v))
     end
+    self:send("load obj 3715")
+    self:send("hold diploma")
+    -- Demote back to authentic mortal target level (`do_advance` revokes immortal kit and rolls mortal HP/mana/mv).
+    self:send("advance " .. who .. " " .. tostring(d.target_lv))
+    self:send("remove diploma")
+    self:send("drop diploma")
+    self:send("purge")
     local sk_pct = math.min(95, 70 + math.floor(d.target_lv / 2))
     self:send("set skill " .. who .. " reset")
     self:send("set skill " .. who .. " class " .. tostring(sk_pct))
