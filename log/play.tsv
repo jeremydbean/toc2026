@@ -53160,3 +53160,40 @@
 1797985695	cmd	DaBotTwo	43	30540	hyrule.are	fighting	95	0	fight	kick		Your kick grazes a blue goriya.	-	-
 1797985698	cmd	DaBotTwo	43	30540	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a blue goriya.	-	-
 1797985701	cmd	DaBotTwo	43	30540	hyrule.are	fighting	96	0	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1797985704	coin	DaBotTwo	43	30540	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	13257488326
+1797985704	coin	DaBotTwo	43	30540	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	13257488535
+1797985704	coin	DaBotTwo	43	30540	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	13257618535
+1797985704	coin	DaBotTwo	43	30540	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	13257618623
+1797985707	cmd	DaBotTwo	43	30540	hyrule.are	standing	97	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797985707	cmd	DaBotTwo	43	30542	hyrule.are	standing	97	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle	-	+
+1797985707	cmd	DaBotTwo	43	30542	hyrule.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
+1797985708	cmd	DaBotTwo	43	30542	hyrule.are	standing	97	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797985708	cmd	DaBotTwo	43	30543	hyrule.are	standing	97	0	-	east		Level 7: Hidden Cistern //   Behind a broken wall lies a small forgotten cistern, its floor sunk a step // lower than the rest of the dungeon and slick with standing water. Moss	-	+
+1797985709	got	DaBotTwo	43	30543	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797985709	cmd	DaBotTwo	43	30543	hyrule.are	standing	97	0	-	get	key	You get a small key.	-	-
+1797985709	cmd	DaBotTwo	43	30543	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1797985710	cmd	DaBotTwo	43	30543	hyrule.are	standing	97	0	-	wear	all		-	-
+1797985711	cmd	DaBotTwo	43	30542	hyrule.are	standing	97	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
+1797985712	cmd	DaBotTwo	43	30542	hyrule.are	standing	97	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1797985715	cmd	DaBotTwo	43	30542	hyrule.are	standing	97	0	-	kill	digdogger	A digdogger dodges your attack. // Your pound MASSACRES a digdogger! // A digdogger parries your attack.	-	-
+1797985718	cmd	DaBotTwo	43	30542	hyrule.are	fighting	97	0	fight	kill	digdogger	You do the best you can!	-	-
+1797985718	cmd	DaBotTwo	43	30542	hyrule.are	fighting	97	0	fight	headsman		A digdogger is not weak enough yet for the headsman's blow.	-	-
+1797985720	cmd	DaBotTwo	43	30542	hyrule.are	fighting	91	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797985726	cmd	DaBotTwo	43	30542	hyrule.are	fighting	88	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797985726	cmd	DaBotTwo	43	30542	hyrule.are	fighting	88	0	fight	kick		Your kick hits a digdogger.	-	-
+1797985729	cmd	DaBotTwo	43	30542	hyrule.are	fighting	88	0	fight	headsman		You raise your weapon high over a digdogger... // Your headsman's blow <<< ERADICATES >>> a digdogger!	-	-
+1797985735	cmd	DaBotTwo	43	30542	hyrule.are	fighting	89	0	fight	sweep		You sweep your weapon round at every foe! // Your pound maims a digdogger!	-	-
+1797985740	got	DaBotTwo	43	30542	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1797985740	coin	DaBotTwo	43	30542	hyrule.are	+18700	loot	autoloot	corpse of a digdogger	13257637323
+1797985740	coin	DaBotTwo	43	30542	hyrule.are	+540	loot	autoloot	corpse of a digdogger	13257637863
+1797985740	coin	DaBotTwo	43	30542	hyrule.are	+1070000	loot	autoloot	corpse of a digdogger	13258707863
+1797985740	coin	DaBotTwo	43	30542	hyrule.are	+92	loot	(violence)	corpse of a digdogger	13258707955
+1797985741	cmd	DaBotTwo	43	30542	hyrule.are	standing	90	0	-	kick		You aren't fighting anyone.	-	-
+1797985741	cmd	DaBotTwo	43	30542	hyrule.are	standing	90	0	-	hamstring		Hamstring whom?	-	-
+1797985741	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=9 secs=900
+1797985742	cmd	DaBotTwo	43	30541	hyrule.are	standing	90	0	-	west		The shutter opens now that the chamber is clear. // Level 7: Western Moat //   A broad moat cuts across this chamber, its dark water lapping softly	-	+
+1797985743	cmd	DaBotTwo	43	30541	hyrule.are	standing	90	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797985743	cmd	DaBotTwo	43	30541	hyrule.are	standing	90	0	-	open	north	Ok.	-	-
+1797985744	cmd	DaBotTwo	43	30544	hyrule.are	standing	90	0	-	north		Level 7: Hall of Grumbling //   Gnawed bones and an empty clay bowl lie before the north doorway, and a // deep, hungry grumble rises from the stones. GRUMBLE, GRUMBLE... is	-	+
+1797985744	cmd	DaBotTwo	43	30544	hyrule.are	standing	90	0	-	feed	goriya	You offer enemy bait. The hungry guardian devours it and steps aside.	-	-
+1797985744	cmd	DaBotTwo	43	30548	hyrule.are	standing	90	0	-	north		Level 7: Teeming Moat Hall //   Dark water runs in a broad channel around the edges of this crowded hall, // leaving a broad central floor scattered with feathers, droppings and	-	+
