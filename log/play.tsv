@@ -56502,3 +56502,12 @@
 1797993517	cmd	DaBotTwo	43	30542	hyrule.are	standing	92	0	-	east		You are too exhausted.	-	-
 1797993518	cmd	DaBotTwo	43	30542	hyrule.are	standing	92	0	-	sleep		You go to sleep.	-	-
 1797993841	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=8 secs=900
+1797994000	cmd	DaBotTwo	43	30542	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797994001	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	bomb	cracked	You find no cracked surface to bomb there.	-	-
+1797994001	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	east		Level 7: Hidden Cistern //   Behind a broken wall lies a small forgotten cistern, its floor sunk a step // lower than the rest of the dungeon and slick with standing water. Moss	-	+
+1797994002	got	DaBotTwo	43	30543	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797994002	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1797994002	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797994003	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	wear	all	Not gonna happen. Find a smaller weapon.	-	-
+1797994004	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
+1797994005	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
