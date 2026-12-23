@@ -59782,3 +59782,98 @@
 1798000521	moved	-	0	0	-	1106	component	61	a mummy's wrapping	86407	0	17745	landoz.are	1111	shire.are
 1798000521	moved	-	0	0	-	1090	herb	41	a sprig of mistletoe	86466	0	1402	htower.are	9114	dylan.are
 1798000521	moved	-	0	0	-	1089	herb	51	a piece of kelp	86466	0	1409	htower.are	29034	korzath1.are
+1798000521	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	drop	all	You drop a bracer. // You drop a belt. // You drop a Champion's cape.	-	+
+1798000521	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	purge		Room purged.	-	-
+1798000521	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	drop	all	You drop a recovery heart. // You drop a Blue Candle. // You drop three bombs.	-	+
+1798000522	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	purge		Room purged.	-	-
+1798000522	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	32	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798000522	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	28	-	set	char DaBotTwo guild thief	Your Guild is now thief.	-	-
+1798000522	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	29	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1798000523	got	DaBotTwo	70	2	limbo_xmas.are	39820	Stormreaver, a dagger	weapon	17	347072	dungeon	-
+1798000523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare weapon thief	You make Stormreaver, a dagger (rare, level 17, for a thief, 1 socket).	-	-
+1798000523	got	DaBotTwo	70	2	limbo_xmas.are	39820	Emberreaver, a broadsword	weapon	17	347072	dungeon	-
+1798000523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare weapon thief	You make Emberreaver, a broadsword (rare, level 17, for a thief, 1 socket).	-	-
+1798000523	got	DaBotTwo	70	2	limbo_xmas.are	39829	Mireward, a kite shield	armor	17	347072	dungeon	-
+1798000523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare shield thief	You make Mireward, a kite shield (rare, level 17, for a thief, 0 sockets).	-	-
+1798000523	got	DaBotTwo	70	2	limbo_xmas.are	39824	Hollowcrown, a circlet	armor	17	347072	dungeon	-
+1798000523	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare head thief	You make Hollowcrown, a circlet (rare, level 17, for a thief, 2 sockets).	-	-
+1798000524	got	DaBotTwo	70	2	limbo_xmas.are	39823	Gloomhide, a hauberk	armor	17	347072	dungeon	-
+1798000524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare body thief	You make Gloomhide, a hauberk (rare, level 17, for a thief, 0 sockets).	-	-
+1798000524	got	DaBotTwo	70	2	limbo_xmas.are	39825	Mireguard leggings	armor	17	347072	dungeon	-
+1798000524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare legs thief	You make Mireguard leggings (rare, level 17, for a thief, 1 socket).	-	-
+1798000524	got	DaBotTwo	70	2	limbo_xmas.are	39826	Ashtread sabatons	armor	17	347072	dungeon	-
+1798000524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare feet thief	You make Ashtread sabatons (rare, level 17, for a thief, 0 sockets).	-	-
+1798000524	got	DaBotTwo	70	2	limbo_xmas.are	39827	Doomgrasp gloves	armor	17	347072	dungeon	-
+1798000524	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare hands thief	You make Doomgrasp gloves (rare, level 17, for a thief, 1 socket).	-	-
+1798000525	got	DaBotTwo	70	2	limbo_xmas.are	39828	Mirebrace sleeves	armor	17	347072	dungeon	-
+1798000525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare arms thief	You make Mirebrace sleeves (rare, level 17, for a thief, 1 socket).	-	-
+1798000525	got	DaBotTwo	70	2	limbo_xmas.are	39830	Thornmantle, a mantle	armor	17	347072	dungeon	-
+1798000525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare about thief	You make Thornmantle, a mantle (rare, level 17, for a thief, 0 sockets).	-	-
+1798000525	got	DaBotTwo	70	2	limbo_xmas.are	39831	Duskbinding, a belt	armor	17	347072	dungeon	-
+1798000525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare waist thief	You make Duskbinding, a belt (rare, level 17, for a thief, 0 sockets).	-	-
+1798000525	got	DaBotTwo	70	2	limbo_xmas.are	39832	Runecuff, a bracer	armor	17	347072	dungeon	-
+1798000525	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare wrist thief	You make Runecuff, a bracer (rare, level 17, for a thief, 0 sockets).	-	-
+1798000526	got	DaBotTwo	70	2	limbo_xmas.are	39832	Graveband, a cuff	armor	17	347072	dungeon	-
+1798000526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare wrist thief	You make Graveband, a cuff (rare, level 17, for a thief, 0 sockets).	-	-
+1798000526	got	DaBotTwo	70	2	limbo_xmas.are	39833	Hollowloop, a band	armor	17	347072	dungeon	-
+1798000526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare finger thief	You make Hollowloop, a band (rare, level 17, for a thief, 0 sockets).	-	-
+1798000526	got	DaBotTwo	70	2	limbo_xmas.are	39833	Bloodcoil, a band	armor	17	347072	dungeon	-
+1798000526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare finger thief	You make Bloodcoil, a band (rare, level 17, for a thief, 0 sockets).	-	-
+1798000526	got	DaBotTwo	70	2	limbo_xmas.are	39834	Duskcharm, a pendant	armor	17	347072	dungeon	-
+1798000526	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare neck thief	You make Duskcharm, a pendant (rare, level 17, for a thief, 0 sockets).	-	-
+1798000527	got	DaBotTwo	70	2	limbo_xmas.are	39834	Nightcharm, a torc	armor	17	347072	dungeon	-
+1798000527	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	dungeon	loot 17 rare neck thief	You make Nightcharm, a torc (rare, level 17, for a thief, 0 sockets).	-	-
+1798000527	level	DaBotTwo	2	2	limbo_xmas.are	1	2	T	2	2000	7	advance
+1798000527	level	DaBotTwo	3	2	limbo_xmas.are	2	3	T	2	2000	0	advance
+1798000527	level	DaBotTwo	4	2	limbo_xmas.are	3	4	T	2	2000	0	advance
+1798000527	level	DaBotTwo	5	2	limbo_xmas.are	4	5	T	2	2000	0	advance
+1798000527	level	DaBotTwo	6	2	limbo_xmas.are	5	6	T	2	2000	0	advance
+1798000527	level	DaBotTwo	7	2	limbo_xmas.are	6	7	T	2	2000	0	advance
+1798000527	level	DaBotTwo	8	2	limbo_xmas.are	7	8	T	2	2000	0	advance
+1798000527	level	DaBotTwo	9	2	limbo_xmas.are	8	9	T	2	2000	0	advance
+1798000527	level	DaBotTwo	10	2	limbo_xmas.are	9	10	T	2	2000	0	advance
+1798000527	level	DaBotTwo	11	2	limbo_xmas.are	10	11	T	2	2000	0	advance
+1798000527	level	DaBotTwo	12	2	limbo_xmas.are	11	12	T	2	2000	0	advance
+1798000527	level	DaBotTwo	13	2	limbo_xmas.are	12	13	T	2	2000	0	advance
+1798000527	level	DaBotTwo	14	2	limbo_xmas.are	13	14	T	2	2000	0	advance
+1798000527	level	DaBotTwo	15	2	limbo_xmas.are	14	15	T	2	2000	0	advance
+1798000527	level	DaBotTwo	16	2	limbo_xmas.are	15	16	T	2	2000	0	advance
+1798000527	level	DaBotTwo	17	2	limbo_xmas.are	16	17	T	2	2000	0	advance
+1798000527	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	12	42	-	advance	DaBotTwo 17	DaBotTwo is now level 17. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 24/124 m, 8/108 end 2/2 prac.	-	+
+1798000527	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	29	-	set	char DaBotTwo str 17	Your Strength is now 17.	-	-
+1798000527	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	30	-	set	char DaBotTwo int 17	Your Inteligence is now 17.	-	-
+1798000528	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	31	-	set	char DaBotTwo wis 17	Your Wisdom is now 17.	-	-
+1798000528	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	28	-	set	char DaBotTwo dex 22	Dexterity ranges is 3 to 21.	-	-
+1798000528	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	29	-	set	char DaBotTwo con 22	Constitution range is 3 to 18.	-	-
+1798000528	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (46 cleared).	-	-
+1798000529	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	0	-	set	skill DaBotTwo class 78	DaBotTwo class skills set to 78 (46 skills).	-	-
+1798000529	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	30	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798000529	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	29	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798000529	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	29	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798000530	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	8	0	-	wear	all	You wear Nightcharm, a torc around your neck. // You wear Duskcharm, a pendant around your neck. // You wear Bloodcoil, a band on your left finger.	-	+
+1798000530	got	DaBotTwo	17	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798000530	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798000530	got	DaBotTwo	17	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798000530	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798000530	got	DaBotTwo	17	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798000530	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30222	You create a short bow.	-	-
+1798000531	got	DaBotTwo	17	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798000531	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798000531	got	DaBotTwo	17	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798000531	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798000531	got	DaBotTwo	17	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798000531	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30695	You create four bombs.	-	-
+1798000531	got	DaBotTwo	17	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798000531	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798000532	got	DaBotTwo	17	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798000532	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798000532	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798000532	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798000532	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798000533	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	practice		infravision         78%  ventriloquate       78%  axe                 78%   // dagger              78%  flail               78%  mace                78%   // spear               78%  sword               78%  whip                78%  	-	+
+1798000533	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Magical Boomerang	-	+
+1798000533	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Bloodcoil, a band	-	+
+1798000533	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798000534	cmd	DaBotTwo	17	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798000534	area	DaBotTwo	17	15068	campus.are	limbo_xmas.are	campus.are	16	goto
+1798000534	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
