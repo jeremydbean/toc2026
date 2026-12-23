@@ -31583,3 +31583,40 @@
 1798004521	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	trip		Its feet aren't on the ground.	-	-
 1798004522	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798004525	cmd	DaBotTwo	24	30465	hyrule.are	fighting	97	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798004528	cmd	DaBotTwo	24	30465	hyrule.are	fighting	94	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004529	coin	DaBotTwo	24	30465	hyrule.are	+8000	loot	autoloot	corpse of a vire	13394858356
+1798004529	coin	DaBotTwo	24	30465	hyrule.are	+205	loot	autoloot	corpse of a vire	13394858561
+1798004529	coin	DaBotTwo	24	30465	hyrule.are	+210000	loot	autoloot	corpse of a vire	13395068561
+1798004529	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	13395068609
+1798004531	cmd	DaBotTwo	24	30467	hyrule.are	standing	94	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798004532	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798004533	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1798004534	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	open	east	It's locked.	-	-
+1798004534	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	east		The door is closed.	-	-
+1798004534	got	DaBotTwo	24	30471	hyrule.are	30227	a small key	key	1	0	load	-
+1798004534	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	load	obj 30227	You create a small key.	-	-
+1798004534	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798004535	cmd	DaBotTwo	24	30471	hyrule.are	standing	94	0	-	open	east	Ok.	-	-
+1798004535	cmd	DaBotTwo	24	30472	hyrule.are	standing	94	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798004536	cmd	DaBotTwo	24	30473	hyrule.are	standing	94	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798004537	cmd	DaBotTwo	24	30469	hyrule.are	standing	94	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798004538	cmd	DaBotTwo	24	30469	hyrule.are	standing	94	0	-	kill	vire	Your stab MUTILATES a vire! // A vire dodges your attack. // Your stab scratches a vire.	-	-
+1798004541	cmd	DaBotTwo	24	30469	hyrule.are	fighting	95	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004543	cmd	DaBotTwo	24	30469	hyrule.are	fighting	97	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798004547	cmd	DaBotTwo	24	30469	hyrule.are	fighting	98	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004550	cmd	DaBotTwo	24	30469	hyrule.are	fighting	96	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1798004556	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004556	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004559	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798004563	cmd	DaBotTwo	24	30469	hyrule.are	fighting	100	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004566	coin	DaBotTwo	24	30469	hyrule.are	+8000	loot	autoloot	corpse of a vire	13395076609
+1798004566	coin	DaBotTwo	24	30469	hyrule.are	+205	loot	autoloot	corpse of a vire	13395076814
+1798004566	coin	DaBotTwo	24	30469	hyrule.are	+210000	loot	autoloot	corpse of a vire	13395286814
+1798004566	coin	DaBotTwo	24	30469	hyrule.are	+48	loot	(violence)	corpse of a vire	13395286862
+1798004566	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798004567	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	kill	vire	A vire parries your attack. // A vire dodges your attack. // Your stab DISEMBOWELS a vire!	-	-
+1798004570	cmd	DaBotTwo	24	30469	hyrule.are	fighting	97	0	fight	trip		Its feet aren't on the ground.	-	-
+1798004572	cmd	DaBotTwo	24	30469	hyrule.are	fighting	98	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004574	laid	-	0	0	-	985	component	65	a dragon's scale	7858	valley.are	scatter
+1798004575	cmd	DaBotTwo	24	30469	hyrule.are	fighting	95	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798004579	cmd	DaBotTwo	24	30469	hyrule.are	fighting	97	0	fight	trip		Its feet aren't on the ground.	-	-
