@@ -45573,3 +45573,25 @@
 1798068122	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
 1798068124	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
 1798068125	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'lightning bolt' darknut	Your lightning bolt MASSACRES a red darknut!	-	-
+1798068127	cmd	DaBotTwo	17	30438	hyrule.are	fighting	93	0	fight	cast	'lightning bolt'	Your lightning bolt DISMEMBERS a red darknut!	-	-
+1798068130	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'lightning bolt'	Your lightning bolt maims a red darknut!	-	-
+1798068133	cmd	DaBotTwo	17	30438	hyrule.are	fighting	79	0	fight	cast	'lightning bolt'	Your lightning bolt DISEMBOWELS a red darknut!	-	-
+1798068136	cmd	DaBotTwo	17	30438	hyrule.are	fighting	71	0	fight	cast	'lightning bolt'	Your lightning bolt maims a red darknut!	-	-
+1798068139	skill	DaBotTwo	17	30438	hyrule.are	lightning bolt	79	80	success	cast
+1798068139	cmd	DaBotTwo	17	30438	hyrule.are	fighting	71	0	fight	cast	'lightning bolt'	Your lightning bolt wounds a red darknut. // You have become better at lightning bolt!	-	-
+1798068142	cmd	DaBotTwo	17	30438	hyrule.are	fighting	71	0	fight	cast	'lightning bolt'	Your lightning bolt injures a red darknut.	-	-
+1798068145	cmd	Alaric	6	9402	mobfact.are	standing	51	0	-	scan		You don't see anything near you.	-	-
+1798068145	coin	DaBotTwo	17	30438	hyrule.are	+3700	loot	autoloot	corpse of a red darknut	13682507917
+1798068145	coin	DaBotTwo	17	30438	hyrule.are	+7	loot	autoloot	corpse of a red darknut	13682507924
+1798068145	coin	DaBotTwo	17	30438	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13682577924
+1798068145	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	cast	corpse of a red darknut	13682577962
+1798068145	cmd	DaBotTwo	17	30438	hyrule.are	fighting	65	2	fight	cast	'lightning bolt'	Your lightning bolt mauls a red darknut. // A red darknut is DEAD!! // You receive 164 experience points.	-	+
+1798068146	cmd	Alaric	6	9401	mobfact.are	standing	51	0	-	south		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1798068146	cmd	Alaric	6	9400	mobfact.are	standing	51	0	-	south		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
+1798068147	cmd	Alaric	6	9403	mobfact.are	standing	51	0	-	south		Foreman's Office //   This is the ofice of the mob factory foreman. The room is sparsely // furnished with a metal desk, a couple of chairs, a shelf with helmets	-	+
+1798068149	cmd	Alaric	6	9403	mobfact.are	standing	51	0	-	kill	fl	Your pound misses Foreman Floyd. [-0] // Your pound scratches Foreman Floyd. [-3]	-	-
+1798068149	cmd	DaBotTwo	17	30438	hyrule.are	standing	65	0	-	cast	'lightning bolt' darknut	Your lightning bolt maims a red darknut!	-	-
+1798068152	cmd	DaBotTwo	17	30438	hyrule.are	fighting	57	0	fight	cast	'lightning bolt' darknut	You lost your concentration.	-	-
+1798068154	skill	DaBotTwo	17	30438	hyrule.are	dagger	79	80	success	(violence)
+1798068155	cmd	DaBotTwo	17	30438	hyrule.are	fighting	50	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** a red darknut!	-	-
+1798068158	cmd	DaBotTwo	17	30438	hyrule.are	fighting	44	0	fight	cast	'lightning bolt'	Your lightning bolt mauls a red darknut.	-	-
