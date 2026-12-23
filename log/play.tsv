@@ -59309,3 +59309,104 @@
 1798000169	moved	-	0	0	-	1025	herb	38	a foxglove flower	86420	0	9115	dylan.are	17228	highland.are
 1798000169	moved	-	0	0	-	1024	herb	45	a sarsaparilla vine	86420	0	9111	dylan.are	24561	abyss.are
 1798000219	moved	-	0	0	-	1026	herb	34	an amaranth plant	86416	0	2002	catacomb.are	2429	dresden_xmas.are
+1798000225	cmd	DaBotTwo	6	30411	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798000226	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798000226	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798000227	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798000227	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	kill	aquamentus	Your stab misses Aquamentus. // Your stab hits Aquamentus.	-	-
+1798000230	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	trip		Your trip misses Aquamentus.	-	-
+1798000234	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	0	fight	dirt		Aquamentus is blinded by the dirt in its eyes! // Your kicked dirt scratches Aquamentus.	-	-
+1798000242	cmd	DaBotTwo	6	30413	hyrule.are	fighting	80	0	fight	trip		You trip Aquamentus and Aquamentus goes down! // Your trip scratches Aquamentus.	-	-
+1798000242	skill	DaBotTwo	6	30413	hyrule.are	dagger	74	75	success	(violence)
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30630	the Eagle's key	key	2	0	guardian-key	-
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30704	an eagle-buckled belt	armor	8	3200000	autoloot	corpse of Aquamentus
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30653	an Eagle-feather cloak	armor	8	3200000	autoloot	corpse of Aquamentus
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30652	a pair of dragonclaw gloves	armor	8	3200000	autoloot	corpse of Aquamentus
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30339	the Heart Guard of the Eagle	armor	8	3200000	autoloot	corpse of Aquamentus
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30582	an Aquamentus horn-spear	weapon	8	3840000	autoloot	corpse of Aquamentus
+1798000242	got	DaBotTwo	6	30413	hyrule.are	30591	the Eagle's Heart Container	armor	8	3200000	autoloot	corpse of Aquamentus
+1798000242	coin	DaBotTwo	6	30413	hyrule.are	+1400	loot	autoloot	corpse of Aquamentus	13392399482
+1798000242	coin	DaBotTwo	6	30413	hyrule.are	+39	loot	autoloot	corpse of Aquamentus	13392399521
+1798000242	coin	DaBotTwo	6	30413	hyrule.are	+80000	loot	autoloot	corpse of Aquamentus	13392479521
+1798000242	coin	DaBotTwo	6	30413	hyrule.are	+20	loot	(violence)	corpse of Aquamentus	13392479541
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39820	a scourge of the Hawk	weapon	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39820	a stiletto of the Hawk	weapon	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39829	a tower shield	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39824	a coif	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39823	a Keen hauberk	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39825	Champion's legguards	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39826	sabatons of the Fox	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39827	Champion's gauntlets	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39828	vambraces	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39830	a mantle	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39831	a sash of the Oak	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39832	a bracer of Breas	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39832	an armband	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39833	a Grim ring	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39833	a band	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39834	a Keen amulet	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	39834	a pendant of Draga	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	30695	5 bombs	treasure	1	200000	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	30600	a recovery heart	potion	2	20000	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798000250	got	DaBotTwo	6	30413	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798000250	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	get	all corpse	You get a scourge of the Hawk from corpse of DaBotTwo. // Not an upgrade: +18% toughness over a Keen dagger of Branani. // You get a stiletto of the Hawk from corpse of DaBotTwo.	-	+
+1798000250	got	DaBotTwo	6	30413	hyrule.are	11	corpse of DaBotTwo	pc corpse	6	0	get	the floor
+1798000250	got	DaBotTwo	6	30413	hyrule.are	11	corpse of DaBotTwo	pc corpse	6	0	get	the floor
+1798000250	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	17	-	get	all	You get corpse of DaBotTwo. // You get corpse of DaBotTwo.	-	-
+1798000250	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	get	key	I see no key here.	-	-
+1798000250	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	wear	all	You must be level 8 to use the Eagle's Heart Container. // You must be level 8 to use an Aquamentus horn-spear. // You must be level 8 to use the Heart Guard of the Eagle.	-	+
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39821	Ashfang of Valhalla	weapon	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39820	Hollowbite of Elestair	weapon	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39829	Mireward of Breas	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39824	Ironbrow of Breas	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39823	Grimshroud of Dresden	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39825	Bonemarch of Valhalla	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39826	Nighttread of Mahn-Tor	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39827	Duskgrip of Draga	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39828	Ravenbrace of Dresden	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39830	Thornmantle of the Abyss	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39831	Ashbinding of Dresden	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39832	Grimcuff of Valhalla	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39832	Duskcuff of Breas	armor	43	3948948	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39820	a Keen dirk	weapon	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39820	a dirk of the Wastes	weapon	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39829	a tower shield	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39824	a coif of the Fox	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39823	a Keen breastplate	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39825	greaves	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39826	sabatons of the Hawk	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39827	gauntlets	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39828	Grim vambraces	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39830	a cape	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39831	a belt	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39832	an armband	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39832	a bracer	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39833	a band	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39833	a band	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39834	a Keen pendant	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	39834	a Keen pendant	armor	6	1224	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	30695	four bombs	treasure	1	200000	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	30620	a clock-flask	potion	2	80000	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798000251	got	DaBotTwo	6	30413	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798000251	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	get	all corpse	You get Ashfang of Valhalla from corpse of DaBotTwo. // Ashfang of Valhalla binds itself to you. // You get Hollowbite of Elestair from corpse of DaBotTwo.	-	+
+1798000251	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	get	key	I see no key here.	-	-
+1798000251	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1798000251	cmd	DaBotTwo	6	30413	hyrule.are	standing	80	0	-	open	east	Ok.	-	-
+1798000252	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	east		Level 1: Eagle's Golden Sanctum //   Smooth teal stone encloses this small, hushed sanctum, its walls inlaid // with a triangle within a triangle. A soft golden glow hangs in the air	-	+
+1798000252	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	get	all corpse	I see nothing in the corpse.	-	-
+1798000252	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	get	key	I see no key here.	-	-
+1798000252	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	unlock	east	I see no door east here.	-	-
+1798000253	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	open	east	I see no door east here.	-	-
+1798000253	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	east		Alas, you cannot go that way.	-	-
+1798000253	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	wear	'keen hauberk'	You stop using a Superior jerkin of Branani. // You wear a Keen hauberk on your body.	-	-
+1798000253	cmd	DaBotTwo	6	30414	hyrule.are	standing	80	0	-	wear	'sash oak'	You stop using a belt. // You wear a sash of the Oak about your waist.	-	-
+1798000254	cmd	DaBotTwo	6	30414	hyrule.are	standing	75	0	-	wear	'grim ring'	You stop using a ring of Valhalla. // You wear a Grim ring on your left finger.	-	-
+1798000254	cmd	DaBotTwo	6	30414	hyrule.are	standing	75	0	-	get	all corpse	I see nothing in the corpse.	-	-
+1798000254	cmd	DaBotTwo	6	30414	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1798000254	cmd	DaBotTwo	6	30414	hyrule.are	standing	75	0	-	unlock	east	I see no door east here.	-	-
+1798000255	cmd	DaBotTwo	6	30414	hyrule.are	standing	75	0	-	open	east	I see no door east here.	-	-
+1798000255	cmd	DaBotTwo	6	30414	hyrule.are	standing	75	0	-	east		Alas, you cannot go that way.	-	-
