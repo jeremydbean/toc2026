@@ -57049,3 +57049,10 @@
 1797996243	cmd	DaBotTwo	43	30529	hyrule.are	standing	92	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
 1797996244	cmd	DaBotTwo	43	30535	hyrule.are	standing	92	0	-	north		Level 7: Dodongo Den //   Huge three-toed prints are pressed into the soot that coats this chamber, // and the walls are scorched black in broad arcs where swallowed bombs went	-	+
 1797996245	cmd	DaBotTwo	43	30536	hyrule.are	standing	92	0	-	east		Level 7: Boomerang Hall //   A square hall of green brick whose walls are gouged with curved nicks where // thrown blades have struck and spun back to red and blue hands. A worn track	-	+
+1797996246	cmd	DaBotTwo	43	30540	hyrule.are	standing	92	0	-	north		Level 7: Hall of Lingering Chill //   An unnatural chill pools near the floor of this chamber, and the torchless // walls glimmer with a faint, shifting light where a flaming skull bounces	-	+
+1797996248	cmd	DaBotTwo	43	30540	hyrule.are	standing	92	0	-	kill	goriya	Your slash decimates a blue goriya! // Your slash maims a blue goriya! // Your slash ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1797996250	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797996253	skill	DaBotTwo	43	30540	hyrule.are	sweeping strike	92	95	mistake	sweep
+1797996253	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	sweep		You overreach, and your sweep goes wide. // You learn from your mistakes, and your sweeping strike skill improves.	-	-
+1797996259	cmd	DaBotTwo	43	30540	hyrule.are	fighting	91	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996260	cmd	DaBotTwo	43	30540	hyrule.are	fighting	92	0	fight	dirt		Your kicked dirt misses a blue goriya.	-	-
