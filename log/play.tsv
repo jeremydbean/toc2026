@@ -39839,3 +39839,141 @@
 1798033757	area	DaBotTwo	6	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	4201	death
 1798033761	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	100	0	-	stand		You stand up.	-	-
 1798033762	cmd	DaBotTwo	6	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798033764	area	DaBotTwo	6	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1798033764	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798033765	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798033766	level	DaBotTwo	7	2	limbo_xmas.are	6	7	C	2	12930	4221	advance
+1798033766	level	DaBotTwo	8	2	limbo_xmas.are	7	8	C	2	12930	0	advance
+1798033766	level	DaBotTwo	9	2	limbo_xmas.are	8	9	C	2	12930	0	advance
+1798033766	level	DaBotTwo	10	2	limbo_xmas.are	9	10	C	2	12930	0	advance
+1798033766	level	DaBotTwo	11	2	limbo_xmas.are	10	11	C	2	12930	0	advance
+1798033766	level	DaBotTwo	12	2	limbo_xmas.are	11	12	C	2	12930	0	advance
+1798033766	level	DaBotTwo	13	2	limbo_xmas.are	12	13	C	2	12930	0	advance
+1798033766	level	DaBotTwo	14	2	limbo_xmas.are	13	14	C	2	12930	0	advance
+1798033766	level	DaBotTwo	15	2	limbo_xmas.are	14	15	C	2	12930	0	advance
+1798033766	level	DaBotTwo	16	2	limbo_xmas.are	15	16	C	2	12930	0	advance
+1798033766	level	DaBotTwo	17	2	limbo_xmas.are	16	17	C	2	12930	0	advance
+1798033766	level	DaBotTwo	18	2	limbo_xmas.are	17	18	C	2	12930	0	advance
+1798033766	level	DaBotTwo	19	2	limbo_xmas.are	18	19	C	2	12930	0	advance
+1798033766	level	DaBotTwo	20	2	limbo_xmas.are	19	20	C	2	12930	0	advance
+1798033766	level	DaBotTwo	21	2	limbo_xmas.are	20	21	C	2	12930	0	advance
+1798033766	level	DaBotTwo	22	2	limbo_xmas.are	21	22	C	2	12930	0	advance
+1798033766	level	DaBotTwo	23	2	limbo_xmas.are	22	23	C	2	12930	0	advance
+1798033766	level	DaBotTwo	24	2	limbo_xmas.are	23	24	C	2	12930	0	advance
+1798033766	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	12930	0	advance
+1798033766	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	12930	0	advance
+1798033766	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	12930	0	advance
+1798033766	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	12930	0	advance
+1798033766	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	12930	0	advance
+1798033766	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	12930	0	advance
+1798033766	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	12930	0	advance
+1798033766	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	12930	0	advance
+1798033766	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	12930	0	advance
+1798033766	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	12930	0	advance
+1798033766	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	12930	0	advance
+1798033766	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	12930	0	advance
+1798033766	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	12930	0	advance
+1798033766	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	12930	0	advance
+1798033766	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	12930	0	advance
+1798033766	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	12930	0	advance
+1798033766	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	12930	0	advance
+1798033766	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	12930	0	advance
+1798033766	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	12930	0	advance
+1798033766	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	12930	0	advance
+1798033766	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	12930	0	advance
+1798033766	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	12930	0	advance
+1798033766	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	12930	0	advance
+1798033766	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	12930	0	advance
+1798033766	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	12930	0	advance
+1798033766	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	12930	0	advance
+1798033766	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	12930	0	advance
+1798033766	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	12930	0	advance
+1798033766	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	12930	0	advance
+1798033766	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	12930	0	advance
+1798033766	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	12930	0	advance
+1798033766	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	12930	0	advance
+1798033766	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	12930	0	advance
+1798033766	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	12930	0	advance
+1798033766	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	12930	0	advance
+1798033766	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	12930	0	advance
+1798033766	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	12930	0	advance
+1798033766	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	12930	0	advance
+1798033766	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	12930	0	advance
+1798033766	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	12930	0	advance
+1798033766	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	12930	0	advance
+1798033766	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	12930	0	advance
+1798033766	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	12930	0	advance
+1798033766	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	12930	0	advance
+1798033766	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	12930	0	advance
+1798033766	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	12930	0	advance
+1798033766	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	55	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/93 hp, 32/347 m, 8/148 end 4/20 prac.	-	+
+1798033766	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	remove	all		-	-
+1798033766	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You are not carrying anything.	-	-
+1798033766	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798033767	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You are not carrying anything.	-	-
+1798033767	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798033767	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You are not carrying anything.	-	-
+1798033767	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798033768	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	27	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798033768	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	27	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1798033768	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	28	-	set	char DaBotTwo class cleric	Your Class is now cleric.	-	-
+1798033768	got	DaBotTwo	70	2	limbo_xmas.are	39820	a morning star of the Ox	weapon	6	1224	dungeon	-
+1798033768	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic weapon cleric	You make a morning star of the Ox (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033769	got	DaBotTwo	70	2	limbo_xmas.are	39820	a morning star of Branani	weapon	6	1224	dungeon	-
+1798033769	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic weapon cleric	You make a morning star of Branani (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033769	got	DaBotTwo	70	2	limbo_xmas.are	39829	an Arcane shield	armor	6	1224	dungeon	-
+1798033769	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic shield cleric	You make an Arcane shield (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033769	got	DaBotTwo	70	2	limbo_xmas.are	39824	a helm of the Owl	armor	6	1224	dungeon	-
+1798033769	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic head cleric	You make a helm of the Owl (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033769	got	DaBotTwo	70	2	limbo_xmas.are	39823	an Arcane robe of Elestair	armor	6	1224	dungeon	-
+1798033769	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic body cleric	You make an Arcane robe of Elestair (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033770	got	DaBotTwo	70	2	limbo_xmas.are	39825	greaves of the Sage	armor	6	1224	dungeon	-
+1798033770	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic legs cleric	You make greaves of the Sage (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033770	got	DaBotTwo	70	2	limbo_xmas.are	39826	Arcane boots	armor	6	1224	dungeon	-
+1798033770	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic feet cleric	You make Arcane boots (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033770	got	DaBotTwo	70	2	limbo_xmas.are	39827	gloves	armor	6	1224	dungeon	-
+1798033770	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic hands cleric	You make gloves (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033770	got	DaBotTwo	70	2	limbo_xmas.are	39828	sleeves of Breas	armor	6	1224	dungeon	-
+1798033770	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic arms cleric	You make sleeves of Breas (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033771	got	DaBotTwo	70	2	limbo_xmas.are	39830	a cape of the Hawk	armor	6	1224	dungeon	-
+1798033771	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic about cleric	You make a cape of the Hawk (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033771	got	DaBotTwo	70	2	limbo_xmas.are	39831	a girdle of the Hawk	armor	6	1224	dungeon	-
+1798033771	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic waist cleric	You make a girdle of the Hawk (magic, level 6, for a cleric, 1 socket).	-	-
+1798033771	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Superior bracer of the Bear	armor	6	1224	dungeon	-
+1798033771	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic wrist cleric	You make a Superior bracer of the Bear (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033771	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Stout cuff of the Ox	armor	6	1224	dungeon	-
+1798033771	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic wrist cleric	You make a Stout cuff of the Ox (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033772	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Lucky band of Draga	armor	6	1224	dungeon	-
+1798033772	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic finger cleric	You make a Lucky band of Draga (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033772	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Warding band	armor	6	1224	dungeon	-
+1798033772	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic finger cleric	You make a Warding band (magic, level 6, for a cleric, 0 sockets).	-	-
+1798033772	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Keen torc of Elestair	armor	6	1224	dungeon	-
+1798033772	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic neck cleric	You make a Keen torc of Elestair (magic, level 6, for a cleric, 1 socket).	-	-
+1798033772	got	DaBotTwo	70	2	limbo_xmas.are	39834	a torc of Breas	armor	6	1224	dungeon	-
+1798033772	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 6 magic neck cleric	You make a torc of Breas (magic, level 6, for a cleric, 1 socket).	-	-
+1798033773	level	DaBotTwo	2	2	limbo_xmas.are	1	2	C	2	2000	7	advance
+1798033773	level	DaBotTwo	3	2	limbo_xmas.are	2	3	C	2	2000	0	advance
+1798033773	level	DaBotTwo	4	2	limbo_xmas.are	3	4	C	2	2000	0	advance
+1798033773	level	DaBotTwo	5	2	limbo_xmas.are	4	5	C	2	2000	0	advance
+1798033773	level	DaBotTwo	6	2	limbo_xmas.are	5	6	C	2	2000	0	advance
+1798033773	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	9	39	-	advance	DaBotTwo 6	DaBotTwo is now level 6. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 12/32 hp, 32/132 m, 8/108 end 3/3 prac.	-	+
+1798033773	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	29	-	set	char DaBotTwo str 16	Your Strength is now 16.	-	-
+1798033773	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	31	-	set	char DaBotTwo int 16	Your Inteligence is now 16.	-	-
+1798033773	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	28	-	set	char DaBotTwo wis 20	Your Wisdom is now 20.	-	-
+1798033774	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	28	-	set	char DaBotTwo dex 16	Your Dexterity is now 16.	-	-
+1798033774	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	28	-	set	char DaBotTwo con 20	Constitution range is 3 to 18.	-	-
+1798033774	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (116 cleared).	-	-
+1798033774	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	0	-	set	skill DaBotTwo class 73	DaBotTwo class skills set to 73 (116 skills).	-	-
+1798033775	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	29	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798033775	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	29	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798033775	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	31	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798033775	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	25	0	-	wear	all	You wear a torc of Breas around your neck. // You wear a Keen torc of Elestair around your neck. // You wear a Warding band on your left finger.	-	+
+1798033776	got	DaBotTwo	6	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798033776	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	load	obj 30695	You create four bombs.	-	-
+1798033776	got	DaBotTwo	6	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798033776	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798033776	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	wear	all	You light a Blue Candle and hold it.	-	-
+1798033776	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: cure light           14 mana   // Level  2: cause light          16 mana  detect magic         16 mana   // Level  3: armor                20 mana  create water         20 mana  	-	+
+1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		armor               73%  bless               73%  cause light         73%   // continual light     73%  create food         73%  create water        73%   // cure blindness      73%  cure light          73%  detect magic        73%  	-	+
+1798033777	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a morning star of the Ox	-	-
