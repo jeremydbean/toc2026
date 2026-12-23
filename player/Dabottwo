@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798064740
+LogO 1798064779
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 17
+Levl 18
 Tru  70
-Plyd 463471
+Plyd 463510
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 82 15 17
-MeleeRatio 1010 15
+SkillDamage 106 16 17
+MeleeRatio 998 16
 Scro 22
 Room 30440
 Dungeon 0 0 20808 491 577
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  258 258 752 774 228 228
+HMV  169 269 378 818 228 236
 NewGold 5083
 NewPlat 13632
 NewCopp 8029
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798064740
+LastOut  1798064779
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,8 +246,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7180
-Exp  35806
+Exp  36010
 Act  65788
+AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -274,9 +275,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 51
-Trai 18
+Pos  8
+Prac 56
+Trai 19
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -293,7 +294,7 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 226 735 228
+HMVP 237 779 236
 Cond 0 -1 -1
 Alias / who~
 Sk 78 'aid'
@@ -384,7 +385,7 @@ Sk 78 'weaken'
 Sk 78 'word of recall'
 Sk 78 'axe'
 Sk 78 'dagger'
-Sk 79 'flail'
+Sk 80 'flail'
 Sk 78 'mace'
 Sk 78 'polearm'
 Sk 78 'spear'
@@ -415,6 +416,7 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'cleric basics'
 Gr 'cleric default'
+AffD 'infravision'  17  34   0   0        512          0
 AffD 'bless'  16   8  -2  24          0          0
 AffD 'bless'  12   8   2  18          0          0
 AffD 'armor'  14   9 -20  17          0          0
