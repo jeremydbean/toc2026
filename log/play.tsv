@@ -38260,3 +38260,17 @@
 1798025099	coin	DaBotTwo	37	30511	hyrule.are	+760000	loot	autoloot	corpse of a blue wizzrobe	13619177472
 1798025099	coin	DaBotTwo	37	30511	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	13619177550
 1798025100	cmd	DaBotTwo	37	30511	hyrule.are	standing	50	0	-	sleep		You go to sleep.	-	-
+1798025329	cmd	DaBotTwo	37	30511	hyrule.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798025330	cmd	DaBotTwo	37	30515	hyrule.are	standing	98	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and	-	+
+1798025331	sightings	DaBotTwo	37	30516	hyrule.are	mob	31133:8/8/0 31002:13/0/0 32212:2/0/0 32213:2/0/0 31003:2/0/0 32353:2/0/0 31113:10/8/0 32063:24/18/0 32043:4/0/0 31153:4/4/0 30349:2/0/0 32373:2/0/0 30307:2/2/0 31000:11/0/0 32210:2/0/0 31060:2/0/0 31010:2/0/0 32358:4/0/0 31068:4/0/0 31074:6/0/0 32354:2/0/0 32224:4/0/0 32364:2/0/0 31064:2/0/0 32084:6/4/0 31194:21/17/0 31184:7/5/0 31134:9/7/0 31204:2/0/0 31114:6/4/0 32154:9/5/0 15012:2/0/0 30309:2/2/0 32275:2/0/0 32105:11/9/0 31135:4/0/0 31115:5/5/0 32375:2/0/0 32045:3/0/0 31215:10/9/0 31026:1/0/0 32126:12/5/0 32376:1/0/0 31116:3/0/0 32026:1/1/0 31186:2/0/0 32096:3/2/0
+1798025331	sightings	DaBotTwo	37	30516	hyrule.are	mob	31126:1/1/0 31146:6/2/0 32046:3/0/0 32016:1/0/0 30314:1/1/0 31110:4/1/0 31120:4/3/0 31140:2/2/0 32010:1/1/0 32000:2/0/0 32370:1/0/0 30222:1/1/0 32350:2/0/0 31004:2/0/0 31034:1/0/0 31024:1/0/0 31031:6/0/0 31011:2/0/0 31001:1/0/0 32021:4/1/0 31141:2/2/0 32121:1/1/0 30218:1/1/0 31012:2/0/0 31032:3/0/0 32222:1/0/0 31132:3/0/0 31202:6/5/0 32372:2/0/0 31112:6/2/0 32042:2/0/0 30305:1/1/0
+1798025331	sightings	DaBotTwo	37	30516	hyrule.are	item	30227:59/54 30412:2/0 16:10/7 15:6/5 17:5/2 14:5/3 12:2/1 30413:2/0 30486:1/0 30414:1/0 30489:1/0 30480:1/0 30222:1/0 30491:1/0 30411:1/0 30482:1/0 13:3/3
+1798025331	cmd	DaBotTwo	37	30516	hyrule.are	standing	98	0	-	east		The shutter opens now that the chamber is clear. // Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and	-	+
+1798025333	cmd	DaBotTwo	37	30516	hyrule.are	standing	98	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798025333	cmd	DaBotTwo	37	30516	hyrule.are	standing	98	0	-	open	north	Ok.	-	-
+1798025333	cmd	DaBotTwo	37	30521	hyrule.are	standing	98	0	-	north		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1798025334	cmd	DaBotTwo	37	30521	hyrule.are	standing	98	0	-	kill	wizzrobe	Your slash MUTILATES a red wizzrobe! // Your slash *** DEVASTATES *** a red wizzrobe! // Your slash maims a red wizzrobe!	-	-
+1798025336	cmd	DaBotTwo	37	30521	hyrule.are	fighting	99	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798025339	cmd	DaBotTwo	37	30521	hyrule.are	fighting	99	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798025342	cmd	DaBotTwo	37	30521	hyrule.are	fighting	99	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798025345	cmd	DaBotTwo	37	30521	hyrule.are	fighting	97	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
