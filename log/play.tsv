@@ -58156,3 +58156,26 @@
 1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	wear	all	You light a Blue Candle and hold it.	-	-
 1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	21	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        16 mana   // Level  8: lure                n/a       // Level 12: disguise            n/a      	-	+
+1797998626	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		ventriloquate       73%  dagger              73%  whip                73%   // backstab            73%  dirt kicking        73%  dodge               73%   // trip                73%  haggle              73%  hide                73%  	-	+
+1797998627	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a scourge of the Hawk	-	-
+1797998627	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a band	-	+
+1797998627	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        16 mana   // Level  8: lure                n/a       // Level 12: disguise            n/a      	-	+
+1797998627	state	DaBotTwo	6	2	limbo_xmas.are	lvl=6 hp=93/93 mana=185/185 mv=140/140 align=-935 exp=12000 coin=13392386702 bank=0 qp=7139 prac=11 train=7 stash=2/50 remorts=2
+1797998627	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:          6 | Class:     Thief | // | Played:   110 hours | Sex:         Male | Guild:     Thief | // | Age:       22 years | Race:       Human | Castle:     None |	-	+
+1797998628	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		ventriloquate       73%  dagger              73%  whip                73%   // backstab            73%  dirt kicking        73%  dodge               73%   // trip                73%  haggle              73%  hide                73%  	-	+
+1797998628	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1797998628	cmd	DaBotTwo	6	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1797998629	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	16	goto
+1797998629	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1797998630	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1797998630	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1797998632	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1797998633	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1797998634	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1797998635	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1797998636	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1797998637	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1797998639	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797998641	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1797998642	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your stab misses a keese. // Your stab scratches a keese.	-	-
+1797998643	moved	-	0	0	-	983	herb	53	a huckleberry	86422	0	9566	newthalo.are	928	olympus.are
