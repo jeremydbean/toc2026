@@ -30109,3 +30109,12 @@
 1798001870	moved	-	0	0	-	1157	herb	39	a chervil leaf	86503	0	1716	wyvern.are	18252	gelidia.are
 1798001921	moved	-	0	0	-	1161	herb	46	a juniper berry	86429	0	3806	ratslair.are	24222	crypt.are
 1798001941	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=4 secs=900
+1798001993	cmd	DaBotTwo	17	30443	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798001994	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance	-	+
+1798001995	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	kill	keese	Your slash scratches a keese. // Your slash hits a keese. // Your slash grazes a keese.	-	-
+1798001998	cmd	DaBotTwo	17	30444	hyrule.are	fighting	100	0	fight	trip		Its feet aren't on the ground.	-	-
+1798002001	cmd	DaBotTwo	17	30444	hyrule.are	fighting	100	0	fight	dirt		A keese is blinded by the dirt in its eyes! // Your kicked dirt scratches a keese.	-	-
+1798002002	coin	DaBotTwo	17	30444	hyrule.are	+1700	loot	autoloot	corpse of a keese	13392962331
+1798002002	coin	DaBotTwo	17	30444	hyrule.are	+39	loot	autoloot	corpse of a keese	13392962370
+1798002002	coin	DaBotTwo	17	30444	hyrule.are	+80000	loot	autoloot	corpse of a keese	13393042370
+1798002002	coin	DaBotTwo	17	30444	hyrule.are	+28	loot	(violence)	corpse of a keese	13393042398
