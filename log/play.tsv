@@ -57973,3 +57973,39 @@
 1797998584	coin	Alaric	57	24125	coven.are	+87432060	bank	interest	bank	36241353727
 1797998585	cmd	Alaric	57	24133	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
 1797998585	cmd	Alaric	57	24136	coven.are	standing	100	0	-	south		The Village Smithy //   You are in the way at the village smithy. The towns only smith is busy  // working a single anvil and the bellows. About him are a variety of 	-	+
+1797998586	cmd	Alaric	57	24136	coven.are	standing	100	0	-	list		[Lv Price] Item // [ 1    56g 25s] a horseshoe. // [25    11g 25s] a stout sturdy shovel.	-	+
+1797998589	cmd	Alaric	57	24133	coven.are	standing	100	0	-	north		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. 	-	+
+1797998589	cmd	DaBotTwo	6	30413	hyrule.are	fighting	15	0	fight	remove	weapon	You do not have that item.	-	-
+1797998590	cmd	Alaric	57	24125	coven.are	standing	100	0	-	north		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998590	cmd	DaBotTwo	6	30413	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797998591	cmd	Alaric	57	24125	coven.are	standing	100	0	-	open		There is no door to the west, just open passage.	-	-
+1797998591	cmd	Alaric	57	24126	coven.are	standing	100	0	-	west		The Saw Mill //   You stand on the hectic floor of a saw mill. Flowing water from a creek  // turns a huge paddle wheel, which drives through a series of belts a 	-	+
+1797998591	cmd	DaBotTwo	6	30413	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797998593	cmd	DaBotTwo	6	30413	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797998594	cmd	Alaric	57	24126	coven.are	standing	100	0	-	open	down	It's locked.	-	-
+1797998594	cmd	Alaric	57	24126	coven.are	standing	100	0	-	exits		Obvious exits: // East  - Main Street, Dunkeldorf // Down  - Closed crack	-	-
+1797998595	cmd	DaBotTwo	6	30413	hyrule.are	fighting	8	0	fight	remove	weapon	You do not have that item.	-	-
+1797998595	cmd	DaBotTwo	6	30413	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797998598	cmd	Alaric	57	24125	coven.are	standing	100	0	-	east		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998598	cmd	DaBotTwo	6	30413	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797998599	cmd	Alaric	57	24125	coven.are	standing	100	0	-	open		It's already open.	-	-
+1797998599	cmd	Alaric	57	24125	coven.are	standing	100	0	-	exits		Obvious exits: // North - In the Common Room of the Dunkeldorf Inn // East  - Main Street, Dunkeldorf	-	+
+1797998600	cmd	Alaric	57	24127	coven.are	standing	100	0	-	north		In the Common Room of the Dunkeldorf Inn //   You stand in the main common room of the Dunkeldorf Inn. There are five  // tables and benches here, and a main bay window overlooking Main Street. 	-	+
+1797998600	cmd	DaBotTwo	6	30413	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1797998601	cmd	DaBotTwo	6	30413	hyrule.are	fighting	4	0	fight	remove	weapon	You do not have that item.	-	-
+1797998601	cmd	Alaric	57	24125	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998602	cmd	Alaric	57	24122	coven.are	standing	100	0	-	east		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998603	refused	DaBotTwo	6	30413	hyrule.are	stunned	0	0	-	sleep		You are too stunned to do that.	refusal:position	-
+1797998603	cmd	Alaric	57	24123	coven.are	standing	100	0	-	north		Inside a Log House //   You stand inside a log house. It is a simple one room house with a dirt  // floor and mud thatch chinking. There are no windows. The house is 	-	+
+1797998603	cmd	Alaric	57	24123	coven.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797998604	cmd	Alaric	57	24122	coven.are	standing	100	0	-	south		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All // about you people go about their errands with a grim determination. Log	-	+
+1797998604	cmd	Alaric	57	24119	coven.are	standing	100	0	-	east		Main Street, Dunkeldorf //   You stroll down main street in the logging town of Dunkeldorf. All  // about you people go about their errands with a grim determination. Log 	-	+
+1797998605	cmd	Alaric	57	24104	coven.are	standing	100	0	-	east		At an Intersection in the Forest Murkmire //   You have arrived at an intersection in the forest Murkmire. Here the  // forest has been ruthlessly beaten back by loggers and you can once 	-	+
+1797998606	cmd	Alaric	57	24104	coven.are	standing	100	0	-	exits		Obvious exits: // North - On a Road in the Forest Murkmire // South - On a Road in the Forest Murkmire	-	+
+1797998606	death	DaBotTwo	6	30413	hyrule.are	mob 30222 Aquamentus	killer_lvl=10 last=7 pound hp_before=-8 from=30222 age=0s big=8 pound from=30222 age=3s max_hp=84 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=7 burst_secs=0 cause=(violence)
+1797998606	area	DaBotTwo	6	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1003	death
+1797998607	cmd	Alaric	57	24105	coven.are	standing	100	0	-	north		On a Road in the Forest Murkmire //   You are on a broad road in the forest Murkmire. Here the road ends at  // an eastern and western going logging trail. There is a huge rack of 	-	+
+1797998608	cmd	Alaric	57	24105	coven.are	standing	100	0	-	exits		Obvious exits: // East  - On a Logging Trail in the Forest Murkmire // South - At an Intersection in the Forest Murkmire	-	+
+1797998610	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	1	0	-	stand		You stand up.	-	-
+1797998610	cmd	Alaric	57	24118	coven.are	standing	100	0	-	west		On a Logging Trail in the Forest Murkmire //   You are on a high, dry, logging trail through the forest Murkmire. The  // towering hardwoods blot out the sky. Underbrush, so thick you can't see 	-	+
+1797998611	cmd	DaBotTwo	6	4216	dresden_xmas.are	standing	1	0	-	restore	dabottwo	DaBotTwo restored.	-	-

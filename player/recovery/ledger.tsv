@@ -2108,3 +2108,8 @@
 2108	1797997596	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	staffset	-	Dabottwo.20261223_034636.staffset fnv b9e7a0fe 135694 bytes	ed787d5c
 2109	1797997596	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	staffset	-	Dabottwo.20261223_034636_02.staffset fnv de8a9e81 135694 bytes	f4989844
 2110	1797997596	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	staffset	-	Dabottwo.20261223_034636_03.staffset fnv cedf4d7b 135694 bytes	4a4178c1
+2111	1797998606	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	prepenalty	-	Dabottwo.20261223_040326.prepenalty fnv 1d52e3cb 135815 bytes	ba0e37c5
+2112	1797998606	snapshot	committed	P6b249d2c030bb547	DaBotTwo	-	death	-	Dabottwo.20261223_040326.death fnv 5e671724 135815 bytes	113e418a
+2113	1797998606	request	pending	P6b249d2c030bb547	DaBotTwo	death:c6b2b480e110fd8	death	(violence_update)	corpse c6b2b480e110fd8 in room 30413	ca9b794d
+2114	1797998606	corpse	created	P6b249d2c030bb547	DaBotTwo	c6b2b480e110fd8	death	-	made in room 30413 holding 35 objects; no death snapshot	06a8c89f
+2115	1797998606	request	committed	P6b249d2c030bb547	DaBotTwo	death:c6b2b480e110fd8	death	-	their save reached the disk	6fca43f5

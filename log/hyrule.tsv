@@ -3369,3 +3369,5 @@
 1797998402	engage	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=180 party=1 levels=6 classes=T hps=100 buffs=-
 1797998465	flee	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=96 secs=62 hp=19 foe_hit=174 foe_max=180
 1797998518	engage	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=180 party=1 levels=6 classes=T hps=100 buffs=-
+1797998606	death	DaBotTwo	6	2	T	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=98 secs=204 how=mob foe_hit=178 foe_max=180
+1797998606	leave	DaBotTwo	6	2	T	30413	L1	to=out how=death secs=995 hp=-17
