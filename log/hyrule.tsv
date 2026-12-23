@@ -4236,3 +4236,7 @@
 1798027168	cleared	DaBotTwo	39	2	T	30507	L6	foes=0
 1798027192	cleared	DaBotTwo	39	2	T	30505	L6	foes=0
 1798027196	got	DaBotTwo	39	2	T	30505	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798027255	cleared	DaBotTwo	39	2	T	30512	L6	foes=0
+1798027257	leave	DaBotTwo	39	2	T	30512	L6	to=out how=at secs=2866 hp=96
+1798027257	enter	DaBotTwo	39	2	T	30512	L6	from=out how=at hp=96
+1798027261	got	DaBotTwo	39	2	T	30512	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
