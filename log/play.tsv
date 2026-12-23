@@ -56071,3 +56071,34 @@
 1797992941	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=9 mobs_fought=5 secs=900
 1797993121	cmd	DaBotTwo	39	30509	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797993123	cmd	DaBotTwo	39	30509	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797993127	cmd	DaBotTwo	39	30509	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797993130	cmd	DaBotTwo	39	30508	hyrule.are	standing	100	0	-	west		Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner // chamber, and torn blue wing membrane hangs from a crack in the ceiling	-	+
+1797993130	cmd	DaBotTwo	39	30508	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797993130	cmd	DaBotTwo	39	30508	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797993131	cmd	DaBotTwo	39	30508	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797993131	skill	DaBotTwo	39	30508	hyrule.are	enhanced damage	89	90	success	kill
+1797993131	cmd	DaBotTwo	39	30508	hyrule.are	standing	100	0	-	kill	vire	Your slash wounds a vire. // You have become better at enhanced damage! // Your slash hits a vire.	-	+
+1797993134	cmd	DaBotTwo	39	30508	hyrule.are	fighting	98	0	fight	sweep		You sweep your weapon round at every foe! // Your slash MASSACRES a vire!	-	-
+1797993139	cmd	DaBotTwo	39	30508	hyrule.are	fighting	96	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797993140	cmd	DaBotTwo	39	30508	hyrule.are	fighting	96	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1797993148	cmd	DaBotTwo	39	30508	hyrule.are	fighting	94	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1797993154	cmd	DaBotTwo	39	30508	hyrule.are	fighting	94	0	fight	sweep		You sweep your weapon round at every foe! // Your slash DISMEMBERS a vire!	-	-
+1797993160	cmd	DaBotTwo	39	30508	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a vire.	-	-
+1797993161	coin	DaBotTwo	39	30508	hyrule.are	+18900	loot	autoloot	corpse of a vire	13334407569
+1797993161	coin	DaBotTwo	39	30508	hyrule.are	+251	loot	autoloot	corpse of a vire	13334407820
+1797993161	coin	DaBotTwo	39	30508	hyrule.are	+1100000	loot	autoloot	corpse of a vire	13335507820
+1797993161	coin	DaBotTwo	39	30508	hyrule.are	+74	loot	(violence)	corpse of a vire	13335507894
+1797993163	cmd	DaBotTwo	39	30508	hyrule.are	standing	96	0	-	hamstring		Hamstring whom?	-	-
+1797993163	cmd	DaBotTwo	39	30508	hyrule.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1797993163	cmd	DaBotTwo	39	30508	hyrule.are	standing	96	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797993163	cmd	DaBotTwo	39	30508	hyrule.are	standing	96	0	-	dirt		But you aren't in combat!	-	-
+1797993164	cmd	DaBotTwo	39	30512	hyrule.are	standing	96	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by	-	+
+1797993164	cmd	DaBotTwo	39	30512	hyrule.are	standing	96	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797993164	cmd	DaBotTwo	39	30512	hyrule.are	standing	96	0	-	open	north	Ok.	-	-
+1797993164	cmd	DaBotTwo	39	30516	hyrule.are	standing	96	0	-	north		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1797993165	cmd	DaBotTwo	39	30517	hyrule.are	standing	96	0	-	east		Level 6: Ember Hall //   Glowing embers lie scattered in the cracks of this hall as though fire had // rained from nowhere, flung by sorcerers who vanish and reappear between one	-	+
+1797993166	cmd	DaBotTwo	39	30517	hyrule.are	standing	96	0	-	kill	wizzrobe	Your slash wounds a red wizzrobe. // Your slash DISEMBOWELS a red wizzrobe! // Your slash grazes a red wizzrobe.	-	-
+1797993169	cmd	DaBotTwo	39	30517	hyrule.are	fighting	94	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797993172	cmd	DaBotTwo	39	30517	hyrule.are	fighting	95	0	fight	sweep		You sweep your weapon round at every foe! // A red wizzrobe parries your attack.	-	-
+1797993177	cmd	DaBotTwo	39	30517	hyrule.are	fighting	94	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1797993180	cmd	DaBotTwo	39	30517	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a red wizzrobe.	-	-
