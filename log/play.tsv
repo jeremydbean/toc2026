@@ -53372,3 +53372,15 @@
 1797986564	cmd	DaBotTwo	43	30554	hyrule.are	fighting	59	0	fight	sweep		You sweep your weapon round at every foe! // A blue goriya parries your attack.	-	-
 1797986570	cmd	DaBotTwo	43	30554	hyrule.are	fighting	61	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
 1797986571	cmd	DaBotTwo	43	30554	hyrule.are	fighting	61	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797986574	cmd	DaBotTwo	43	30554	hyrule.are	fighting	61	0	fight	kick		Your kick mauls a blue goriya.	-	-
+1797986577	cmd	DaBotTwo	43	30554	hyrule.are	fighting	61	0	fight	sweep		You sweep your weapon round at every foe! // Your pound devastates a blue goriya!	-	-
+1797986583	level	DaBotTwo	44	30554	hyrule.are	43	44	W	2	88047	1004	headsman
+1797986583	coin	DaBotTwo	44	30554	hyrule.are	+600000	loot	autoloot	corpse of a blue goriya	13260189390
+1797986583	coin	DaBotTwo	44	30554	hyrule.are	+16500	loot	autoloot	corpse of a blue goriya	13260205890
+1797986583	coin	DaBotTwo	44	30554	hyrule.are	+209	loot	autoloot	corpse of a blue goriya	13260206099
+1797986583	coin	DaBotTwo	44	30554	hyrule.are	+130000	loot	autoloot	corpse of a blue goriya	13260336099
+1797986583	coin	DaBotTwo	44	30554	hyrule.are	+88	loot	headsman	corpse of a blue goriya	13260336187
+1797986583	cmd	DaBotTwo	44	30554	hyrule.are	fighting	63	39	fight	headsman		You raise your weapon high over a blue goriya... // Your headsman's blow >>> ANNIHILATES <<< a blue goriya! // A blue goriya is DEAD!!	-	+
+1797986586	cmd	DaBotTwo	44	30554	hyrule.are	standing	61	0	-	spells		Level  5: detect magic          5 mana  magic missile        13 mana   // Level  7: armor                10 mana  chill touch          12 mana   //           refresh               9 mana  	-	+
+1797986586	cmd	DaBotTwo	44	30554	hyrule.are	standing	61	0	-	practice		armor               91%  blindness           91%  burning hands       91%   // water burst         91%  call lightning      91%  cancellation        91%   // charm person        91%  chill touch         91%  colour spray        91%  	-	+
+1797986586	cmd	DaBotTwo	44	30554	hyrule.are	standing	61	0	-	kill	goriya	A red goriya parries your attack. // Your pound DISMEMBERS a red goriya!	-	-
