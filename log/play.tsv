@@ -31535,3 +31535,35 @@
 1798004460	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
 1798004461	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	kill	like	A like like parries your attack. // A like like dodges your attack. // Your stab wounds a like like.	-	-
 1798004464	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798004466	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	trip		You trip a like like and a like like goes down! // Your trip scratches a like like.	-	-
+1798004472	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	dirt		A like like is blinded by the dirt in its eyes! // Your kicked dirt scratches a like like.	-	-
+1798004478	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	trip		Your trip misses a like like.	-	-
+1798004481	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004482	cmd	DaBotTwo	24	30464	hyrule.are	fighting	98	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798004482	cmd	DaBotTwo	24	30464	hyrule.are	fighting	98	0	fight	trip		Your trip misses a like like.	-	-
+1798004486	cmd	DaBotTwo	24	30464	hyrule.are	fighting	99	0	fight	dirt		He's already been blinded.	-	-
+1798004488	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	trip		You trip a like like and a like like goes down! // Your trip scratches a like like.	-	-
+1798004490	coin	DaBotTwo	24	30464	hyrule.are	+1100	loot	autoloot	corpse of a like like	13394740295
+1798004490	coin	DaBotTwo	24	30464	hyrule.are	+13	loot	autoloot	corpse of a like like	13394740308
+1798004490	coin	DaBotTwo	24	30464	hyrule.are	+110000	loot	autoloot	corpse of a like like	13394850308
+1798004490	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	(violence)	corpse of a like like	13394850356
+1798004495	laid	-	0	0	-	975	herb	46	a juniper berry	5144	drow1.are	scatter
+1798004495	laid	-	0	0	-	976	herb	35	a sprig of angelica	5124	drow1.are	scatter
+1798004495	laid	-	0	0	-	977	component	59	a patch of lycanthrope fur	7680	ultima.are	scatter
+1798004496	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798004496	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1798004496	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798004496	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798004497	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798004497	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798004497	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798004497	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798004498	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1798004498	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	get	stepladder	You get the stepladder.	-	-
+1798004498	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798004498	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	wear	all		-	-
+1798004498	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1798004499	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798004500	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798004500	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798004501	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
