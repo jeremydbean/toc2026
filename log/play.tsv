@@ -37247,3 +37247,30 @@
 1798021498	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	west		Alas, you cannot go that way.	-	-
 1798021498	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	west		Alas, you cannot go that way.	-	-
 1798021499	cmd	DaBotTwo	30	30482	hyrule.are	standing	76	0	-	kill	zol	A zol parries your attack. // A zol dodges your attack. // A zol dodges your attack.	-	+
+1798021501	skill	DaBotTwo	30	30482	hyrule.are	dagger	86	87	success	(violence)
+1798021501	cmd	DaBotTwo	30	30482	hyrule.are	fighting	76	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798021504	cmd	DaBotTwo	30	30482	hyrule.are	fighting	78	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798021507	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798021513	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	kick		Your kick misses a zol.	-	-
+1798021516	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	kick		Your kick injures a zol.	-	-
+1798021519	cmd	DaBotTwo	30	30482	hyrule.are	fighting	76	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798021519	skill	DaBotTwo	30	30482	hyrule.are	dagger	87	88	success	(violence)
+1798021520	cmd	DaBotTwo	30	30482	hyrule.are	fighting	74	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798021524	cmd	DaBotTwo	30	30482	hyrule.are	fighting	75	0	fight	dirt		He's already been blinded.	-	-
+1798021525	coin	DaBotTwo	30	30482	hyrule.are	+11400	loot	autoloot	corpse of a zol	13563380326
+1798021525	coin	DaBotTwo	30	30482	hyrule.are	+51	loot	autoloot	corpse of a zol	13563380377
+1798021525	coin	DaBotTwo	30	30482	hyrule.are	+320000	loot	autoloot	corpse of a zol	13563700377
+1798021525	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	(violence)	corpse of a zol	13563700435
+1798021525	got	DaBotTwo	30	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798021525	got	DaBotTwo	30	30482	hyrule.are	14	the arm of a zol	food	0	0	get	the floor
+1798021525	cmd	DaBotTwo	30	30482	hyrule.are	standing	75	0	-	get	all	You get a small key. // You get the arm of a zol.	-	-
+1798021526	cmd	DaBotTwo	30	30482	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1798021527	cmd	DaBotTwo	30	30482	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1798021527	cmd	DaBotTwo	30	30482	hyrule.are	standing	75	0	-	wear	all		-	-
+1798021528	cmd	DaBotTwo	30	30483	hyrule.are	standing	75	0	-	east		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1798021529	cmd	DaBotTwo	30	30484	hyrule.are	standing	75	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1798021530	cmd	DaBotTwo	30	30486	hyrule.are	standing	75	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798021531	cmd	DaBotTwo	30	30486	hyrule.are	standing	75	0	-	kill	gibdo	A gibdo dodges your attack. // Your stab injures a gibdo. // A gibdo parries your attack.	-	-
+1798021534	cmd	DaBotTwo	30	30486	hyrule.are	fighting	75	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798021537	cmd	DaBotTwo	30	30486	hyrule.are	fighting	76	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798021540	cmd	DaBotTwo	30	30486	hyrule.are	fighting	66	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt scratches a gibdo.	-	-
