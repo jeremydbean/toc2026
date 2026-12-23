@@ -36320,3 +36320,35 @@
 1798019274	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the	-	+
 1798019275	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	kill	like	Your stab wounds a like like. // A like like parries your attack. // A like like dodges your attack.	-	+
 1798019278	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798019280	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	dirt		A like like is blinded by the dirt in its eyes! // Your kicked dirt scratches a like like.	-	-
+1798019286	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a like like.	-	-
+1798019289	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798019290	cmd	DaBotTwo	24	30464	hyrule.are	fighting	100	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798019293	cmd	DaBotTwo	24	30464	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a like like.	-	-
+1798019296	cmd	DaBotTwo	24	30464	hyrule.are	fighting	98	0	fight	dirt		He's already been blinded.	-	-
+1798019297	coin	DaBotTwo	24	30464	hyrule.are	+1100	loot	autoloot	corpse of a like like	13509664654
+1798019297	coin	DaBotTwo	24	30464	hyrule.are	+13	loot	autoloot	corpse of a like like	13509664667
+1798019297	coin	DaBotTwo	24	30464	hyrule.are	+110000	loot	autoloot	corpse of a like like	13509774667
+1798019297	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	(violence)	corpse of a like like	13509774715
+1798019298	cmd	DaBotTwo	24	30464	hyrule.are	standing	98	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798019298	cmd	DaBotTwo	24	30475	hyrule.are	standing	98	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1798019299	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1798019299	cmd	DaBotTwo	24	30475	hyrule.are	standing	98	0	-	get	stepladder	You get the stepladder.	-	-
+1798019299	cmd	DaBotTwo	24	30475	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798019300	cmd	DaBotTwo	24	30475	hyrule.are	standing	98	0	-	wear	all		-	-
+1798019301	cmd	DaBotTwo	24	30464	hyrule.are	standing	98	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1798019302	cmd	DaBotTwo	24	30463	hyrule.are	standing	98	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798019303	cmd	DaBotTwo	24	30463	hyrule.are	standing	98	0	-	unlock	west	It's not closed.	-	-
+1798019303	cmd	DaBotTwo	24	30463	hyrule.are	standing	98	0	-	open	west	It's already open.	-	-
+1798019303	cmd	DaBotTwo	24	30462	hyrule.are	standing	98	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798019304	cmd	DaBotTwo	24	30462	hyrule.are	standing	98	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798019304	cmd	DaBotTwo	24	30462	hyrule.are	standing	98	0	-	open	north	Ok.	-	-
+1798019305	cmd	DaBotTwo	24	30465	hyrule.are	standing	98	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798019306	cmd	DaBotTwo	24	30465	hyrule.are	standing	98	0	-	kill	vire	A vire parries your attack. // Your stab grazes a vire. // Your stab injures a vire.	-	+
+1798019308	cmd	DaBotTwo	24	30465	hyrule.are	fighting	99	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798019311	cmd	DaBotTwo	24	30465	hyrule.are	fighting	100	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798019314	cmd	DaBotTwo	24	30465	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a vire.	-	-
+1798019318	skill	DaBotTwo	24	30465	hyrule.are	dagger	82	83	success	(violence)
+1798019320	cmd	DaBotTwo	24	30465	hyrule.are	fighting	100	0	fight	kick		Your kick hits a vire.	-	-
+1798019321	skill	DaBotTwo	24	30465	hyrule.are	dagger	83	84	success	(violence)
+1798019323	cmd	DaBotTwo	24	30465	hyrule.are	fighting	100	0	fight	kick		Your kick hits a vire.	-	-
