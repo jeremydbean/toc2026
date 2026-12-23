@@ -4667,3 +4667,8 @@
 1798066289	got	DaBotTwo	6	2	M	30405	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798066748	cleared	DaBotTwo	6	2	M	30405	L1	foes=0
 1798066748	got	DaBotTwo	6	2	M	30405	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798067125	leave	DaBotTwo	6	2	M	30405	L1	to=out how=goto secs=1514 hp=100
+1798067125	crumbled	DaBotTwo	6	2	M	2	out	dungeon=1 maps=0 compasses=0 keys=3 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798067137	got	DaBotTwo	11	2	M	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798067137	got	DaBotTwo	11	2	M	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798067137	got	DaBotTwo	11	2	M	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
