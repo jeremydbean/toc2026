@@ -57085,3 +57085,23 @@
 1797996301	cmd	DaBotTwo	43	30543	hyrule.are	standing	98	0	-	wear	all		-	-
 1797996302	cmd	DaBotTwo	43	30542	hyrule.are	standing	98	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
 1797996303	cmd	DaBotTwo	43	30542	hyrule.are	standing	98	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1797996306	cmd	DaBotTwo	43	30542	hyrule.are	standing	98	0	-	kill	digdogger	Your slash misses a digdogger. // Your slash ^^^ DESTROYS ^^^ a digdogger! // A digdogger dodges your attack.	-	-
+1797996309	cmd	DaBotTwo	43	30542	hyrule.are	fighting	100	0	fight	kill	digdogger	You do the best you can!	-	-
+1797996309	cmd	DaBotTwo	43	30542	hyrule.are	fighting	100	0	fight	headsman		A digdogger is not weak enough yet for the headsman's blow.	-	-
+1797996311	cmd	DaBotTwo	43	30542	hyrule.are	fighting	100	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797996314	cmd	DaBotTwo	43	30542	hyrule.are	fighting	94	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996317	cmd	DaBotTwo	43	30542	hyrule.are	fighting	95	0	fight	dirt		Your kicked dirt misses a digdogger.	-	-
+1797996323	cmd	DaBotTwo	43	30542	hyrule.are	fighting	90	0	fight	headsman		Your headsman's blow misses a digdogger.	-	-
+1797996329	cmd	DaBotTwo	43	30542	hyrule.are	fighting	90	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797996329	cmd	DaBotTwo	43	30542	hyrule.are	fighting	90	0	fight	kick		Your kick decimates a digdogger!	-	-
+1797996332	cmd	DaBotTwo	43	30542	hyrule.are	fighting	91	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996334	cmd	DaBotTwo	43	30542	hyrule.are	fighting	91	0	fight	headsman		Your headsman's blow misses a digdogger.	-	-
+1797996336	coin	DaBotTwo	43	30542	hyrule.are	+18700	loot	autoloot	corpse of a digdogger	13389684029
+1797996336	coin	DaBotTwo	43	30542	hyrule.are	+540	loot	autoloot	corpse of a digdogger	13389684569
+1797996336	coin	DaBotTwo	43	30542	hyrule.are	+1070000	loot	autoloot	corpse of a digdogger	13390754569
+1797996336	coin	DaBotTwo	43	30542	hyrule.are	+92	loot	(violence)	corpse of a digdogger	13390754661
+1797996341	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	west		The shutter opens now that the chamber is clear. // Level 7: Western Moat //   A broad moat cuts across this chamber, its dark water lapping softly	-	+
+1797996341	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	west		Alas, you cannot go that way.	-	-
+1797996341	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	west		Alas, you cannot go that way.	-	-
+1797996341	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797996342	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	open	north	Ok.	-	-
