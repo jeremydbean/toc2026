@@ -58660,3 +58660,81 @@
 1797999211	cmd	Alaric	57	5749	mid_ruin.are	standing	100	0	-	north		Levee //   You are at the levee.  South of here you see the river gently flowing west // now littered with refuse.  The river bank is very low making it possible to	-	+
 1797999212	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip scratches a red goriya.	-	-
 1797999212	cmd	Alaric	57	5745	mid_ruin.are	standing	100	0	-	north		Alley at Levee //   You are standing in the alley which continues east and west.  South of here // you see the levee.  North is the Pet Shop.	-	+
+1797999213	coin	DaBotTwo	6	30416	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	13392457366
+1797999213	coin	DaBotTwo	6	30416	hyrule.are	+5	loot	autoloot	corpse of a red goriya	13392457371
+1797999213	coin	DaBotTwo	6	30416	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13392457379
+1797999214	cmd	Alaric	57	5731	mid_ruin.are	standing	100	0	-	north		The Old Pet Shop //   The Pet Shop is a small crowded store, full of cages and with corpses of // animals of various sorts and sizes.  There is a sign on the wall.	-	+
+1797999215	cmd	Alaric	57	5745	mid_ruin.are	standing	100	0	-	south		Alley at Levee //   You are standing in the alley which continues east and west.  South of here // you see the levee.  North is the Pet Shop.	-	+
+1797999215	cmd	Alaric	57	5746	mid_ruin.are	standing	100	0	-	east		Eastern end of Alley //   You are standing at the eastern end of the alley,  near the city walls. // Wall road loops around the city to your east, and you can see an old	-	+
+1797999216	cmd	Alaric	57	5951	mid_ruin.are	standing	100	0	-	east		Wall Road //   You are walking along the eastern wall of the city, on a road extending // between the east gate and a bridge to the south.  A dark, dirty alley lies	-	+
+1797999216	cmd	Alaric	57	5952	mid_ruin.are	standing	100	0	-	south		Wall Road //   The breached walls of Midgaard tower above you to the east.  An // intersection with a dark alley lies north, and a bridge over the Midgaard	-	+
+1797999217	cmd	Alaric	57	5953	mid_ruin.are	standing	100	0	-	south		On the Bridge //   You are crossing a cracked stone bridge, which spans the Midgaard river. // Below you, the river flows into an opening in the city wall, sealed with	-	+
+1797999217	cmd	Alaric	57	5804	mid_ruin.are	standing	100	0	-	south		Northeast end of Concourse //   You are at the Concourse.  This area has been over-run by various types of // plants and littered with rubble.  The city wall is just east, having seen	-	+
+1797999218	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797999218	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1797999218	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797999218	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797999218	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	wear	all		-	-
+1797999219	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797999219	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1797999219	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1797999219	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1797999220	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1797999220	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797999220	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1797999220	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1797999221	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797999221	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1797999221	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1797999221	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1797999222	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1797999222	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
+1797999222	cmd	Alaric	57	5972	mid_ruin.are	standing	100	0	-	south		On the Concourse at Penny Lane //   You are on a road leading around the inner walls of Midgaard.  To the // north, the concourse heads towards a bridge into northern Midgaard.  To the	-	+
+1797999222	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1797999222	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1797999223	cmd	Alaric	57	5840	mid_ruin.are	standing	100	0	-	west		Penny Lane //   You are on Penny Lane.  The whole area is covered in a black soot and // scorched skeletal remains.  Nothing seems to have grown here.  The narrow	-	+
+1797999223	got	DaBotTwo	6	30417	hyrule.are	30222	a short bow	weapon	6	25000000	get	the floor
+1797999223	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	short	You get a short bow.	-	-
+1797999223	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1797999223	cmd	Alaric	57	5840	mid_ruin.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797999223	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	wear	all		-	-
+1797999224	cmd	Alaric	57	5839	mid_ruin.are	standing	100	0	-	west		Penny Lane //   You are on Penny Lane.  The whole area is covered in a black soot and // scorched skeletal remains.  Nothing seems to have grown here.  Emerald	-	+
+1797999224	cmd	Alaric	57	5832	mid_ruin.are	standing	100	0	-	west		Emerald Avenue //   You are standing on the north end of Emerald Avenue.  To the north is // Austral Square and to the east is the small street Penny Lane.	-	+
+1797999224	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	up		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1797999225	cmd	Alaric	57	5817	mid_ruin.are	standing	100	0	-	south		Emerald Avenue //   You are at Emerald Avenue which continues north and south.  To the west is // the park entrance and to the east is just a huge black stain in the middle	-	+
+1797999226	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1797999226	cmd	Alaric	57	5817	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // North - Emerald Avenue // East  - The Black Stain	-	+
+1797999226	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1797999226	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	east		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1797999227	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	south	It's not closed.	-	-
+1797999227	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	south	It's already open.	-	-
+1797999227	cmd	Alaric	57	5816	mid_ruin.are	standing	100	0	-	west		Eastern Park Entrance //   You are standing at the eastern end of the once beautiful park of Midgaard. // Looking around you see nothing but chaos and destruction.  A small path	-	+
+1797999227	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	south		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
+1797999228	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	south		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
+1797999229	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1797999229	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1797999229	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1797999230	cmd	Alaric	57	5815	mid_ruin.are	standing	100	0	-	west		A path in the park //   You are in the park.  Looking around the park you see that the park now has // been overrun by weeds and in some spots there is nothing but a skeletal	-	+
+1797999230	cmd	Alaric	57	5814	mid_ruin.are	standing	100	0	-	west		The Dried up Pond //   You find yourself in the remains of what you guess to be a small pond.  Now // nothing remains except dirt.  You see an overgrown path to the west and	-	+
+1797999230	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	kill	goriya	Your stab misses a red goriya. // Your stab misses a red goriya.	-	-
+1797999230	cmd	Alaric	57	5813	mid_ruin.are	standing	100	0	-	west		A path in the park //   You are in the park.  Looking around the park you see that the park now has // been overrun by weeds and in some spots there is nothing but a skeletal	-	+
+1797999231	cmd	Alaric	57	5814	mid_ruin.are	standing	100	0	-	east		The Dried up Pond //   You find yourself in the remains of what you guess to be a small pond.  Now // nothing remains except dirt.  You see an overgrown path to the west and	-	+
+1797999232	cmd	Alaric	57	5815	mid_ruin.are	standing	100	0	-	east		A path in the park //   You are in the park.  Looking around the park you see that the park now has // been overrun by weeds and in some spots there is nothing but a skeletal	-	+
+1797999232	cmd	Alaric	57	5809	mid_ruin.are	standing	100	0	-	north		Small path in the park //   You are on a small path running through the overgrown park.  It continues // west and south and just north of here you see the remains of the southern	-	+
+1797999233	cmd	Alaric	57	5808	mid_ruin.are	standing	100	0	-	west		Small path in the park //   You are standing on a small path inside the park.  You notice that most of // the trees have been burned to a crisp and large black spots are in its	-	+
+1797999233	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	trip		Your trip misses a red goriya.	-	-
+1797999233	cmd	Alaric	57	5805	mid_ruin.are	standing	100	0	-	north		Park Entrance //   You are standing just inside the small park of Midgaard.  To the north is // the promenade and a small path leads south into the park.  To your east is	-	+
+1797999234	cmd	Alaric	57	5805	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // North - Promenade // East  - The Ruins of the Park Cafe	-	+
+1797999235	cmd	Alaric	57	5802	mid_ruin.are	standing	100	0	-	north		Promenade //   The river gently flows west just north of here.  The promenade continues // both east and west.  A rickety bridge covered in vines, crosses the river	-	+
+1797999236	cmd	Alaric	57	5805	mid_ruin.are	standing	100	0	-	south		Park Entrance //   You are standing just inside the small park of Midgaard.  To the north is // the promenade and a small path leads south into the park.  To your east is	-	+
+1797999237	cmd	Alaric	57	5806	mid_ruin.are	standing	100	0	-	east		The Ruins of the Park Cafe //   You are inside what remains of Park Cafe. The cafe is built from large // logs, but most of these logs have now been burned leaving large holes in	-	+
+1797999237	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	dirt		A red goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a red goriya.	-	-
+1797999238	cmd	Alaric	57	5806	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // West  - Park Entrance	-	-
+1797999238	cmd	Alaric	57	5805	mid_ruin.are	standing	100	0	-	west		Park Entrance //   You are standing just inside the small park of Midgaard.  To the north is // the promenade and a small path leads south into the park.  To your east is	-	+
+1797999239	cmd	Alaric	57	5802	mid_ruin.are	standing	100	0	-	north		Promenade //   The river gently flows west just north of here.  The promenade continues // both east and west.  A rickety bridge covered in vines, crosses the river	-	+
+1797999239	cmd	Alaric	57	5802	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // North - The South Bridge // East  - Austral Square	-	+
+1797999241	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=1 components_held=5 players=2	laid=1 spotted=3 picked=1 passed=2 cleared=0 rare=0 mobs_seen=60 mobs_fought=7 secs=900
+1797999242	cmd	Alaric	57	5801	mid_ruin.are	standing	100	0	-	west		Promenade //   The river gently flows west just north of here.  You notice that the river // has a pungent smell and it has a blood red tinge to it.  The promenade	-	+
+1797999242	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	west		Northwest end of Concourse //   You are at the concourse, the city wall is just west.  Looking at the wall // you see that there are lots of holes in the wall.  Also moss and vines seem	-	+
+1797999242	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip grazes a red goriya.	-	-
+1797999243	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // North - On the Bridge // East  - Promenade	-	+
