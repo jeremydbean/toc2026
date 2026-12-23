@@ -36017,3 +36017,118 @@
 1798019082	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798019082	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798019083	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You scratch Manhandla.	-	-
+1798019086	cmd	DaBotTwo	17	30449	hyrule.are	fighting	16	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	autoloot	corpse of Manhandla
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30664	a flower-crowned helm	armor	20	20000000	autoloot	corpse of Manhandla
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30719	a Manji-cross sash	armor	20	20000000	autoloot	corpse of Manhandla
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798019086	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798019086	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	13509070025
+1798019086	coin	DaBotTwo	17	30449	hyrule.are	+8700	loot	autoloot	corpse of Manhandla	13509078725
+1798019086	coin	DaBotTwo	17	30449	hyrule.are	+4	loot	autoloot	corpse of Manhandla	13509078729
+1798019086	coin	DaBotTwo	17	30449	hyrule.are	+400000	loot	autoloot	corpse of Manhandla	13509478729
+1798019086	coin	DaBotTwo	17	30449	hyrule.are	+46	loot	(violence)	corpse of Manhandla	13509478775
+1798019088	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	get	all corpse	I see no corpse here.	-	-
+1798019088	got	DaBotTwo	17	30449	hyrule.are	13	the heart of Manhandla	food	0	0	get	the floor
+1798019088	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	get	all	You get the heart of Manhandla.	-	-
+1798019088	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	get	key	I see no key here.	-	-
+1798019088	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798019089	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	get	all corpse	I see no corpse here.	-	-
+1798019090	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	get	key	I see no key here.	-	-
+1798019090	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798019090	cmd	DaBotTwo	17	30449	hyrule.are	standing	16	0	-	open	north	Ok.	-	-
+1798019090	cmd	DaBotTwo	17	30451	hyrule.are	standing	16	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1798019092	cmd	DaBotTwo	17	30451	hyrule.are	standing	16	0	-	unlock	chest	*Click*	-	-
+1798019092	cmd	DaBotTwo	17	30451	hyrule.are	standing	16	0	-	open	chest	Ok.	-	-
+1798019092	got	DaBotTwo	17	30451	hyrule.are	30402	the third Triforce shard	treasure	14	3000000	get	the Manji's treasure chest
+1798019092	item	DaBotTwo	17	30451	hyrule.are	30632	the Manji's key	type=key level=14 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798019092	cmd	DaBotTwo	17	30451	hyrule.are	standing	16	25	-	get	all chest	You get the third Triforce shard from the Manji's treasure chest. // The Manji's key crumbles away in your hand, its work done.	-	-
+1798019094	cmd	DaBotTwo	17	30205	hyrule.are	standing	16	0	-	enter	light	You enter the Manji's returning light // Your stomach flip flops. Everything goes black for a moment. // Grove of the Manji	-	+
+1798019094	cmd	DaBotTwo	17	30205	hyrule.are	standing	16	0	-	enter	portal	You do not see that here.	-	-
+1798019096	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1139	goto
+1798019096	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	16	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798019097	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	22	0	-	wake		You are already standing.	-	-
+1798019098	level	DaBotTwo	18	2	limbo_xmas.are	17	18	T	2	35482	1151	advance
+1798019098	level	DaBotTwo	19	2	limbo_xmas.are	18	19	T	2	35482	0	advance
+1798019098	level	DaBotTwo	20	2	limbo_xmas.are	19	20	T	2	35482	0	advance
+1798019098	level	DaBotTwo	21	2	limbo_xmas.are	20	21	T	2	35482	0	advance
+1798019098	level	DaBotTwo	22	2	limbo_xmas.are	21	22	T	2	35482	0	advance
+1798019098	level	DaBotTwo	23	2	limbo_xmas.are	22	23	T	2	35482	0	advance
+1798019098	level	DaBotTwo	24	2	limbo_xmas.are	23	24	T	2	35482	0	advance
+1798019098	level	DaBotTwo	25	2	limbo_xmas.are	24	25	T	2	35482	0	advance
+1798019098	level	DaBotTwo	26	2	limbo_xmas.are	25	26	T	2	35482	0	advance
+1798019098	level	DaBotTwo	27	2	limbo_xmas.are	26	27	T	2	35482	0	advance
+1798019098	level	DaBotTwo	28	2	limbo_xmas.are	27	28	T	2	35482	0	advance
+1798019098	level	DaBotTwo	29	2	limbo_xmas.are	28	29	T	2	35482	0	advance
+1798019098	level	DaBotTwo	30	2	limbo_xmas.are	29	30	T	2	35482	0	advance
+1798019098	level	DaBotTwo	31	2	limbo_xmas.are	30	31	T	2	35482	0	advance
+1798019098	level	DaBotTwo	32	2	limbo_xmas.are	31	32	T	2	35482	0	advance
+1798019098	level	DaBotTwo	33	2	limbo_xmas.are	32	33	T	2	35482	0	advance
+1798019098	level	DaBotTwo	34	2	limbo_xmas.are	33	34	T	2	35482	0	advance
+1798019098	level	DaBotTwo	35	2	limbo_xmas.are	34	35	T	2	35482	0	advance
+1798019098	level	DaBotTwo	36	2	limbo_xmas.are	35	36	T	2	35482	0	advance
+1798019098	level	DaBotTwo	37	2	limbo_xmas.are	36	37	T	2	35482	0	advance
+1798019098	level	DaBotTwo	38	2	limbo_xmas.are	37	38	T	2	35482	0	advance
+1798019098	level	DaBotTwo	39	2	limbo_xmas.are	38	39	T	2	35482	0	advance
+1798019098	level	DaBotTwo	40	2	limbo_xmas.are	39	40	T	2	35482	0	advance
+1798019098	level	DaBotTwo	41	2	limbo_xmas.are	40	41	T	2	35482	0	advance
+1798019098	level	DaBotTwo	42	2	limbo_xmas.are	41	42	T	2	35482	0	advance
+1798019098	level	DaBotTwo	43	2	limbo_xmas.are	42	43	T	2	35482	0	advance
+1798019098	level	DaBotTwo	44	2	limbo_xmas.are	43	44	T	2	35482	0	advance
+1798019098	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	35482	0	advance
+1798019098	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	35482	0	advance
+1798019098	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	35482	0	advance
+1798019098	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	35482	0	advance
+1798019098	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	35482	0	advance
+1798019098	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	35482	0	advance
+1798019098	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	35482	0	advance
+1798019098	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	35482	0	advance
+1798019098	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	35482	0	advance
+1798019098	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	35482	0	advance
+1798019098	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	35482	0	advance
+1798019098	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	35482	0	advance
+1798019098	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	35482	0	advance
+1798019098	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	35482	0	advance
+1798019098	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	35482	0	advance
+1798019098	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	35482	0	advance
+1798019098	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	35482	0	advance
+1798019098	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	35482	0	advance
+1798019098	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	35482	0	advance
+1798019098	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	35482	0	advance
+1798019098	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	35482	0	advance
+1798019098	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	35482	0	advance
+1798019098	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	35482	0	advance
+1798019098	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	35482	0	advance
+1798019098	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	35482	0	advance
+1798019098	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	35482	0	advance
+1798019098	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	22	58	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/245 hp, 22/490 m, 8/236 end 2/37 prac.	-	+
+1798019098	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Doomcharm, a torc.	-	+
+1798019098	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop the third Triforce shard. // You drop the heart of Manhandla. // You drop the Manji's Heart Container.	-	+
+1798019098	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798019099	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop Ashcoil, a signet. // You drop Stormcuff, a bracer. // You drop Ironband, a cuff.	-	+
+1798019099	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798019099	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You are not carrying anything.	-	-
+1798019099	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798019100	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798019100	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	29	-	set	char DaBotTwo guild warrior	Your Guild is now warrior.	-	-
+1798019100	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	30	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1798019100	got	DaBotTwo	70	2	limbo_xmas.are	39820	Graveedge, a dagger	weapon	24	979968	dungeon	-
+1798019100	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare weapon thief	You make Graveedge, a dagger (rare, level 24, for a thief, 1 socket).	-	-
+1798019101	got	DaBotTwo	70	2	limbo_xmas.are	39820	Duskreaver, a knife	weapon	24	979968	dungeon	-
+1798019101	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare weapon thief	You make Duskreaver, a knife (rare, level 24, for a thief, 0 sockets).	-	-
+1798019101	got	DaBotTwo	70	2	limbo_xmas.are	39829	Emberward, a tower shield	armor	24	979968	dungeon	-
+1798019101	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare shield thief	You make Emberward, a tower shield (rare, level 24, for a thief, 0 sockets).	-	-
+1798019101	got	DaBotTwo	70	2	limbo_xmas.are	39824	Bonebrow, a circlet	armor	24	979968	dungeon	-
+1798019101	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare head thief	You make Bonebrow, a circlet (rare, level 24, for a thief, 2 sockets).	-	-
+1798019101	got	DaBotTwo	70	2	limbo_xmas.are	39823	Embermail, a jerkin	armor	24	979968	dungeon	-
+1798019101	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare body thief	You make Embermail, a jerkin (rare, level 24, for a thief, 1 socket).	-	-
+1798019102	got	DaBotTwo	70	2	limbo_xmas.are	39825	Stormguard greaves	armor	24	979968	dungeon	-
+1798019102	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare legs thief	You make Stormguard greaves (rare, level 24, for a thief, 1 socket).	-	-
+1798019102	got	DaBotTwo	70	2	limbo_xmas.are	39826	Bloodtread boots	armor	24	979968	dungeon	-
+1798019102	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare feet thief	You make Bloodtread boots (rare, level 24, for a thief, 0 sockets).	-	-
+1798019102	got	DaBotTwo	70	2	limbo_xmas.are	39827	Rimegrasp gloves	armor	24	979968	dungeon	-
+1798019102	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare hands thief	You make Rimegrasp gloves (rare, level 24, for a thief, 1 socket).	-	-
+1798019102	got	DaBotTwo	70	2	limbo_xmas.are	39828	Ironguard armguards	armor	24	979968	dungeon	-
+1798019102	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare arms thief	You make Ironguard armguards (rare, level 24, for a thief, 0 sockets).	-	-
