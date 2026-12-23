@@ -41696,3 +41696,9 @@
 1798042284	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	get	the floor
 1798042284	cmd	DaBotTwo	6	30416	hyrule.are	standing	89	0	-	get	all	You get a small key.	-	-
 1798042285	cmd	DaBotTwo	6	30416	hyrule.are	standing	89	0	-	sleep		You go to sleep.	-	-
+1798042551	quest	Alaric	57	2497	dresden_xmas.are	emergency	recover	25038	The Journal of Trinidad	59	mid_ruin.are	5
+1798042551	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	25	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Thank you for answering the call, brave Alaric!' // Questor Thews tells you 'Bandits have made off with The Journal of Trinidad!'	-	+
+1798042556	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1798042556	cmd	Alaric	57	2405	dresden_xmas.are	standing	100	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1798042556	cmd	Alaric	57	2433	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798042557	cmd	Alaric	57	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
