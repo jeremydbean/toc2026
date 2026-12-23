@@ -58526,3 +58526,33 @@
 1797999124	cmd	DaBotTwo	6	30416	hyrule.are	fighting	98	0	fight	dirt		He's already been blinded.	-	-
 1797999124	cmd	DaBotTwo	6	30416	hyrule.are	fighting	98	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip scratches a red goriya.	-	-
 1797999125	cmd	Alaric	57	5971	mid_ruin.are	standing	100	0	-	north		On the Concourse near the park //   You are walking down the Concoruse, along the ruined western wall of // Midgaard.  To the north, the road passes by an overgrown park, to the south,	-	+
+1797999126	cmd	Alaric	57	5970	mid_ruin.are	standing	100	0	-	north		On the Concourse //   The crumbling stone walls of Midgaard rise up to the west.  The concourse // heads towards a bridge to the north, and continues south alongside a	-	+
+1797999126	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	north		Northwest end of Concourse //   You are at the concourse, the city wall is just west.  Looking at the wall // you see that there are lots of holes in the wall.  Also moss and vines seem	-	+
+1797999128	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // North - On the Bridge // East  - Promenade	-	+
+1797999129	cmd	Alaric	57	5751	mid_ruin.are	standing	100	0	-	north		On the Bridge //   You are standing on the stone bridge crosses the river.  The bridge is // built out from the western city wall and the river flows west through an	-	+
+1797999130	cmd	Alaric	57	5751	mid_ruin.are	standing	100	0	-	exits		Obvious exits: // South - Northwest end of Concourse	-	-
+1797999131	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	south		Northwest end of Concourse //   You are at the concourse, the city wall is just west.  Looking at the wall // you see that there are lots of holes in the wall.  Also moss and vines seem	-	+
+1797999131	area	Alaric	57	10200	tritia.are	mid_ruin.are	tritia.are	132	west
+1797999131	cmd	Alaric	57	10200	tritia.are	standing	100	0	-	west		The beach //   Some crabs are searching for some food on the warm pink sand. // If you extend your sight to the sea, you can see a ship	-	+
+1797999131	cmd	DaBotTwo	6	30416	hyrule.are	fighting	98	0	fight	trip		Your trip misses a red goriya.	-	-
+1797999136	area	Alaric	57	5800	mid_ruin.are	tritia.are	mid_ruin.are	5	east
+1797999136	cmd	Alaric	57	5800	mid_ruin.are	standing	100	0	-	east		Northwest end of Concourse //   You are at the concourse, the city wall is just west.  Looking at the wall // you see that there are lots of holes in the wall.  Also moss and vines seem	-	+
+1797999137	cmd	Alaric	57	5801	mid_ruin.are	standing	100	0	-	east		Promenade //   The river gently flows west just north of here.  You notice that the river // has a pungent smell and it has a blood red tinge to it.  The promenade	-	+
+1797999137	cmd	DaBotTwo	6	30416	hyrule.are	fighting	98	0	fight	dirt		He's already been blinded.	-	-
+1797999138	cmd	Alaric	57	5802	mid_ruin.are	standing	100	0	-	east		Promenade //   The river gently flows west just north of here.  The promenade continues // both east and west.  A rickety bridge covered in vines, crosses the river	-	+
+1797999138	cmd	Alaric	57	5803	mid_ruin.are	standing	100	0	-	east		Austral Square //   The Promenade opens here onto Austral Square, on the south bank of the // Midaard River.  The area looks as though it has seen better days.  Cracked	-	+
+1797999139	cmd	Alaric	57	5804	mid_ruin.are	standing	100	0	-	east		Northeast end of Concourse //   You are at the Concourse.  This area has been over-run by various types of // plants and littered with rubble.  The city wall is just east, having seen	-	+
+1797999140	cmd	Alaric	57	5804	mid_ruin.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797999140	cmd	DaBotTwo	6	30416	hyrule.are	fighting	98	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip scratches a red goriya.	-	-
+1797999141	cmd	Alaric	57	5953	mid_ruin.are	standing	100	0	-	north		On the Bridge //   You are crossing a cracked stone bridge, which spans the Midgaard river. // Below you, the river flows into an opening in the city wall, sealed with	-	+
+1797999143	cmd	Alaric	57	5952	mid_ruin.are	standing	100	0	-	north		Wall Road //   The breached walls of Midgaard tower above you to the east.  An // intersection with a dark alley lies north, and a bridge over the Midgaard	-	+
+1797999143	cmd	Alaric	57	5951	mid_ruin.are	standing	100	0	-	north		Wall Road //   You are walking along the eastern wall of the city, on a road extending // between the east gate and a bridge to the south.  A dark, dirty alley lies	-	+
+1797999143	moved	-	0	0	-	991	component	67	a beholder's eye	86546	0	1033	uargo.are	17715	landoz.are
+1797999145	cmd	Alaric	57	5746	mid_ruin.are	standing	100	0	-	west		Eastern end of Alley //   You are standing at the eastern end of the alley,  near the city walls. // Wall road loops around the city to your east, and you can see an old	-	+
+1797999145	cmd	Alaric	57	5750	mid_ruin.are	standing	100	0	-	south		Abandoned Warehouse //   You are inside the only room in the old warehouse.  The place is very dusty // and appears to have been unused for many years.  Rubble litters the floor	-	+
+1797999146	cmd	Alaric	57	5746	mid_ruin.are	standing	100	0	-	north		Eastern end of Alley //   You are standing at the eastern end of the alley,  near the city walls. // Wall road loops around the city to your east, and you can see an old	-	+
+1797999147	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	trip		Your trip misses a red goriya.	-	-
+1797999147	cmd	Alaric	57	5745	mid_ruin.are	standing	100	0	-	west		Alley at Levee //   You are standing in the alley which continues east and west.  South of here // you see the levee.  North is the Pet Shop.	-	+
+1797999147	cmd	Alaric	57	5726	mid_ruin.are	standing	100	0	-	west		The Dark Alley //   You smell a musty smell in the air as you enter.  You notice the remains of // comman square to ther west, while a building now in ruins is to the south.	-	+
+1797999148	cmd	Alaric	57	5725	mid_ruin.are	standing	100	0	-	west		The Common Square //   You see the remains of the common square.  Rubble lays scattered around // here with vines and moss growing over it.  To the west is the poor alley	-	+
+1797999148	cmd	Alaric	57	5724	mid_ruin.are	standing	100	0	-	west		Eastern End of Poor Alley //   You are at the eastern end of what used to be the poor alley. Rubble and // vines seem to have taken over this area, although you would really notice.	-	+
