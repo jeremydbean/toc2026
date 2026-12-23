@@ -43219,3 +43219,82 @@
 1798057008	cmd	DaBotTwo	17	30440	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798057010	cmd	DaBotTwo	17	30445	hyrule.are	fighting	13	0	fight	flee		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
 1798057012	cmd	DaBotTwo	17	30445	hyrule.are	standing	13	0	-	sleep		You go to sleep.	-	-
+1798057036	cmd	DaBotTwo	17	30445	hyrule.are	sleeping	13	0	-	wake		You wake and stand up.	-	-
+1798057036	cmd	DaBotTwo	17	30445	hyrule.are	standing	13	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798057037	state	DaBotTwo	17	30445	hyrule.are	lvl=17 hp=35/252 mana=799/799 mv=224/228 align=-895 exp=34524 coin=13682611124 bank=0 qp=7180 prac=51 train=20 stash=2/50 remorts=2
+1798057037	cmd	DaBotTwo	17	30445	hyrule.are	standing	13	0	-	score		| Name:      DaBotTwo | Level:         17 | Class:     Cleric | // | Played:   126 hours | Sex:         Male | Guild:     Cleric | // | Age:       23 years | Race:       Human | Castle:      None |	-	+
+1798057038	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	10958	goto
+1798057038	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	19	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798057039	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	19	0	-	wake		You are already standing.	-	-
+1798057039	level	DaBotTwo	18	2	limbo_xmas.are	17	18	C	2	34524	10968	advance
+1798057039	level	DaBotTwo	19	2	limbo_xmas.are	18	19	C	2	34524	0	advance
+1798057039	level	DaBotTwo	20	2	limbo_xmas.are	19	20	C	2	34524	0	advance
+1798057039	level	DaBotTwo	21	2	limbo_xmas.are	20	21	C	2	34524	0	advance
+1798057039	level	DaBotTwo	22	2	limbo_xmas.are	21	22	C	2	34524	0	advance
+1798057039	level	DaBotTwo	23	2	limbo_xmas.are	22	23	C	2	34524	0	advance
+1798057039	level	DaBotTwo	24	2	limbo_xmas.are	23	24	C	2	34524	0	advance
+1798057039	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	34524	0	advance
+1798057039	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	34524	0	advance
+1798057039	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	34524	0	advance
+1798057039	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	34524	0	advance
+1798057039	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	34524	0	advance
+1798057039	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	34524	0	advance
+1798057039	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	34524	0	advance
+1798057039	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	34524	0	advance
+1798057039	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	34524	0	advance
+1798057039	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	34524	0	advance
+1798057039	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	34524	0	advance
+1798057039	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	34524	0	advance
+1798057039	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	34524	0	advance
+1798057039	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	34524	0	advance
+1798057039	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	34524	0	advance
+1798057039	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	34524	0	advance
+1798057039	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	34524	0	advance
+1798057039	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	34524	0	advance
+1798057039	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	34524	0	advance
+1798057039	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	34524	0	advance
+1798057039	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	34524	0	advance
+1798057039	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	34524	0	advance
+1798057039	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	34524	0	advance
+1798057039	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	34524	0	advance
+1798057039	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	34524	0	advance
+1798057039	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	34524	0	advance
+1798057039	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	34524	0	advance
+1798057039	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	34524	0	advance
+1798057039	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	34524	0	advance
+1798057039	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	34524	0	advance
+1798057039	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	34524	0	advance
+1798057039	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	34524	0	advance
+1798057039	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	34524	0	advance
+1798057039	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	34524	0	advance
+1798057039	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	34524	0	advance
+1798057039	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	34524	0	advance
+1798057039	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	34524	0	advance
+1798057039	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	34524	0	advance
+1798057039	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	34524	0	advance
+1798057039	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	34524	0	advance
+1798057039	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	34524	0	advance
+1798057039	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	34524	0	advance
+1798057039	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	34524	0	advance
+1798057039	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	34524	0	advance
+1798057039	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	34524	0	advance
+1798057039	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	34524	0	advance
+1798057039	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	56	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/266 hp, 43/842 m, 8/236 end 5/56 prac.	-	+
+1798057040	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Bonecharm, an amulet.	-	+
+1798057040	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop a quiver of arrows. // You drop a Blue Candle. // You drop four bombs.	-	+
+1798057040	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798057040	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop Emberhide, a breastplate. // You drop Oakcrown, a hood. // You drop Oakward, a tower shield.	-	+
+1798057041	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798057041	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You are not carrying anything.	-	-
+1798057041	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798057041	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	33	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798057042	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	31	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1798057042	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	34	-	set	char DaBotTwo class cleric	Your Class is now cleric.	-	-
+1798057042	got	DaBotTwo	70	2	limbo_xmas.are	39820	Oakreaver, a chain flail	weapon	17	347072	dungeon	-
+1798057042	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 17 rare weapon cleric	You make Oakreaver, a chain flail (rare, level 17, for a cleric, 2 sockets).	-	-
+1798057042	got	DaBotTwo	70	2	limbo_xmas.are	39820	Rimereaver, a flail	weapon	17	347072	dungeon	-
+1798057042	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 17 rare weapon cleric	You make Rimereaver, a flail (rare, level 17, for a cleric, 2 sockets).	-	-
+1798057043	got	DaBotTwo	70	2	limbo_xmas.are	39829	Nightward, a shield	armor	17	347072	dungeon	-
+1798057043	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 17 rare shield cleric	You make Nightward, a shield (rare, level 17, for a cleric, 0 sockets).	-	-
+1798057043	got	DaBotTwo	70	2	limbo_xmas.are	39824	Oakbrow, a helm	armor	17	347072	dungeon	-
+1798057043	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 17 rare head cleric	You make Oakbrow, a helm (rare, level 17, for a cleric, 1 socket).	-	-
