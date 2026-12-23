@@ -3688,3 +3688,7 @@
 1798006291	got	DaBotTwo	24	2	T	30470	L4	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=own-corpse from=corpse_of_DaBotTwo
 1798006291	got	DaBotTwo	24	2	T	30470	L4	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=own-corpse from=corpse_of_DaBotTwo
 1798006291	got	DaBotTwo	24	2	T	30470	L4	obj=30412 obj_name=the_stepladder type=armor obj_level=22 how=own-corpse from=corpse_of_DaBotTwo
+1798006298	got	DaBotTwo	24	2	T	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798006298	leave	DaBotTwo	24	2	T	30474	L4	to=over how=enter secs=328 hp=34
+1798006298	enter	DaBotTwo	24	2	T	30253	over	from=L4 how=enter hp=34
+1798006298	leave	DaBotTwo	24	2	T	30253	over	to=out how=goto secs=0 hp=34
