@@ -52731,3 +52731,6 @@
 1797984380	coin	DaBotTwo	38	30517	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	13202412075
 1797984382	cmd	DaBotTwo	38	30517	hyrule.are	standing	51	0	-	sleep		You go to sleep.	-	-
 1797984841	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=10 secs=900
+1797984929	cmd	DaBotTwo	38	30517	hyrule.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1797984930	cmd	DaBotTwo	38	30517	hyrule.are	standing	96	0	-	cast	'fireball' wizzrobe	Your fireball *** DEMOLISHES *** a red wizzrobe!	-	-
+1797984933	cmd	DaBotTwo	38	30517	hyrule.are	fighting	96	0	fight	cast	'fireball'	Your fireball MANGLES a red wizzrobe!	-	-
