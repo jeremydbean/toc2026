@@ -44011,3 +44011,10 @@
 1798064782	cmd	DaBotTwo	18	30438	hyrule.are	standing	62	0	-	south		Alas, you cannot go that way.	-	-
 1798064783	cmd	DaBotTwo	18	30438	hyrule.are	standing	62	0	-	south		Alas, you cannot go that way.	-	-
 1798064783	cmd	DaBotTwo	18	30438	hyrule.are	standing	62	0	-	cast	'icicle' darknut	Your icicle wounds a red darknut.	-	-
+1798064786	cmd	DaBotTwo	18	30438	hyrule.are	fighting	49	0	fight	cast	'cure critical'	You feel better!	-	-
+1798064788	skill	DaBotTwo	18	30438	hyrule.are	cure critical	79	80	success	cast
+1798064788	cmd	DaBotTwo	18	30438	hyrule.are	fighting	44	0	fight	cast	'cure critical'	You feel better! // You have become better at cure critical!	-	-
+1798064791	cmd	DaBotTwo	18	30438	hyrule.are	fighting	54	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798064794	skill	DaBotTwo	18	30438	hyrule.are	cure critical	80	81	success	cast
+1798064794	cmd	DaBotTwo	18	30438	hyrule.are	fighting	42	0	fight	cast	'cure critical'	You feel better! // You have become better at cure critical!	-	-
+1798064797	cmd	DaBotTwo	18	30438	hyrule.are	fighting	49	0	fight	cast	'cure critical'	You feel better!	-	-
