@@ -43935,3 +43935,12 @@
 1798063198	cmd	DaBotTwo	17	30440	hyrule.are	standing	60	0	-	cast	'cure critical'	You feel better!	-	-
 1798063201	cmd	DaBotTwo	17	30440	hyrule.are	standing	68	0	-	sleep		You go to sleep.	-	-
 1798063754	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=1 secs=900
+1798063905	cmd	DaBotTwo	17	30440	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798063906	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798063910	skill	DaBotTwo	17	30440	hyrule.are	bless	78	79	success	cast
+1798063910	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'bless'	You feel righteous. // You have become better at bless!	-	-
+1798063913	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'icicle' darknut	Your icicle scratches a red darknut.	-	-
+1798063916	cmd	DaBotTwo	17	30440	hyrule.are	fighting	94	0	fight	cast	'icicle' darknut	Your icicle injures a red darknut.	-	-
+1798063919	cmd	DaBotTwo	17	30440	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle wounds a red darknut.	-	-
+1798063922	cmd	DaBotTwo	17	30440	hyrule.are	fighting	89	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798063924	cmd	DaBotTwo	17	30440	hyrule.are	fighting	89	0	fight	cast	'icicle'	Your icicle hits a red darknut.	-	-
