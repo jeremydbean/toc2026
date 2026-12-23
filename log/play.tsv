@@ -40311,3 +40311,94 @@
 1798037315	sightings	DaBotTwo	6	30410	hyrule.are	mob	31155:3/1/0 31135:2/1/0 32105:6/6/0 31215:7/6/0 31115:1/1/0 32065:2/2/0 32045:3/0/0 32375:1/0/0 30223:1/1/0 31026:1/0/0 32126:15/6/0 32376:1/0/0 31116:3/0/0 32026:1/1/0 32096:4/3/0 31126:1/1/0 31186:2/0/0 31146:7/2/0 32046:3/0/0 32016:1/0/0 30314:1/1/0 31000:6/0/0 32210:1/0/0 31060:1/0/0 31010:1/0/0 31110:5/2/0 31120:9/7/0 31140:6/6/0 32010:3/3/0 32000:2/0/0 32370:1/0/0 30222:1/1/0 31002:2/0/0
 1798037315	sightings	DaBotTwo	6	30410	hyrule.are	item	30245:1/1 30485:1/1 13:1/1 30227:23/23 16:4/2 12:2/0 30486:1/0 30414:1/0 15:3/3 30489:1/0 30232:1/0 30480:1/0 30222:1/0
 1798037315	session	DaBotTwo	6	30410	hyrule.are	linkdead	33849s	-18 levels	-34505 exp	+288882194 copper	188 kills	9 deaths	0 quests	5972 commands	10 refused	coin: loot 88p 49g 35s 94c, spent 3p 80g	spent on: shoot 5g, at 3p 75g	exp: kills +33474, skilluse +424, flee -230, death -588, drained -152
+1798037501	cmd	DaBotTwo	6	30410	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798037501	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798037501	state	DaBotTwo	6	30410	hyrule.are	lvl=6 hp=92/92 mana=286/286 mv=140/140 align=-906 exp=13674 coin=13682307311 bank=0 qp=7180 prac=16 train=6 stash=2/50 remorts=2
+1798037501	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:          6 | Class:     Cleric | // | Played:   121 hours | Sex:         Male | Guild:     Cleric | // | Age:       23 years | Race:       Human | Castle:      None |	-	+
+1798037503	area	DaBotTwo	6	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	3716	goto
+1798037503	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798037503	item	DaBotTwo	6	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798037503	item	DaBotTwo	6	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798037503	item	DaBotTwo	6	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798037504	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798037505	level	DaBotTwo	7	2	limbo_xmas.are	6	7	C	2	13674	3732	advance
+1798037505	level	DaBotTwo	8	2	limbo_xmas.are	7	8	C	2	13674	0	advance
+1798037505	level	DaBotTwo	9	2	limbo_xmas.are	8	9	C	2	13674	0	advance
+1798037505	level	DaBotTwo	10	2	limbo_xmas.are	9	10	C	2	13674	0	advance
+1798037505	level	DaBotTwo	11	2	limbo_xmas.are	10	11	C	2	13674	0	advance
+1798037505	level	DaBotTwo	12	2	limbo_xmas.are	11	12	C	2	13674	0	advance
+1798037505	level	DaBotTwo	13	2	limbo_xmas.are	12	13	C	2	13674	0	advance
+1798037505	level	DaBotTwo	14	2	limbo_xmas.are	13	14	C	2	13674	0	advance
+1798037505	level	DaBotTwo	15	2	limbo_xmas.are	14	15	C	2	13674	0	advance
+1798037505	level	DaBotTwo	16	2	limbo_xmas.are	15	16	C	2	13674	0	advance
+1798037505	level	DaBotTwo	17	2	limbo_xmas.are	16	17	C	2	13674	0	advance
+1798037505	level	DaBotTwo	18	2	limbo_xmas.are	17	18	C	2	13674	0	advance
+1798037505	level	DaBotTwo	19	2	limbo_xmas.are	18	19	C	2	13674	0	advance
+1798037505	level	DaBotTwo	20	2	limbo_xmas.are	19	20	C	2	13674	0	advance
+1798037505	level	DaBotTwo	21	2	limbo_xmas.are	20	21	C	2	13674	0	advance
+1798037505	level	DaBotTwo	22	2	limbo_xmas.are	21	22	C	2	13674	0	advance
+1798037505	level	DaBotTwo	23	2	limbo_xmas.are	22	23	C	2	13674	0	advance
+1798037505	level	DaBotTwo	24	2	limbo_xmas.are	23	24	C	2	13674	0	advance
+1798037505	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	13674	0	advance
+1798037505	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	13674	0	advance
+1798037505	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	13674	0	advance
+1798037505	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	13674	0	advance
+1798037505	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	13674	0	advance
+1798037505	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	13674	0	advance
+1798037505	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	13674	0	advance
+1798037505	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	13674	0	advance
+1798037505	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	13674	0	advance
+1798037505	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	13674	0	advance
+1798037505	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	13674	0	advance
+1798037505	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	13674	0	advance
+1798037505	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	13674	0	advance
+1798037505	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	13674	0	advance
+1798037505	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	13674	0	advance
+1798037505	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	13674	0	advance
+1798037505	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	13674	0	advance
+1798037505	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	13674	0	advance
+1798037505	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	13674	0	advance
+1798037505	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	13674	0	advance
+1798037505	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	13674	0	advance
+1798037505	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	13674	0	advance
+1798037505	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	13674	0	advance
+1798037505	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	13674	0	advance
+1798037505	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	13674	0	advance
+1798037505	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	13674	0	advance
+1798037505	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	13674	0	advance
+1798037505	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	13674	0	advance
+1798037505	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	13674	0	advance
+1798037505	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	13674	0	advance
+1798037505	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	13674	0	advance
+1798037505	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	13674	0	advance
+1798037505	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	13674	0	advance
+1798037505	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	13674	0	advance
+1798037505	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	13674	0	advance
+1798037505	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	13674	0	advance
+1798037505	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	13674	0	advance
+1798037505	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	13674	0	advance
+1798037505	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	13674	0	advance
+1798037505	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	13674	0	advance
+1798037505	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	13674	0	advance
+1798037505	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	13674	0	advance
+1798037505	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	13674	0	advance
+1798037505	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	13674	0	advance
+1798037505	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	13674	0	advance
+1798037505	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	13674	0	advance
+1798037505	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	56	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/105 hp, 41/327 m, 8/148 end 4/20 prac.	-	+
+1798037505	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	remove	all	You stop using a recovery heart. // You stop using a Blue Candle. // You stop using a torc of Breas.	-	+
+1798037505	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	drop	all	You drop a short bow. // You drop a recovery heart. // You drop a Blue Candle.	-	+
+1798037505	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	purge		Room purged.	-	-
+1798037506	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	drop	all	You drop a morning star of the Ox.	-	-
+1798037506	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	purge		Room purged.	-	-
+1798037506	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	drop	all	You are not carrying anything.	-	-
+1798037506	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	purge		Room purged.	-	-
+1798037507	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798037507	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	31	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1798037507	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	31	-	set	char DaBotTwo class cleric	Your Class is now cleric.	-	-
+1798037507	got	DaBotTwo	70	2	limbo_xmas.are	39820	a mace of the Wastes	weapon	6	1224	dungeon	-
+1798037507	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	dungeon	loot 6 magic weapon cleric	You make a mace of the Wastes (magic, level 6, for a cleric, 1 socket).	-	-
+1798037508	got	DaBotTwo	70	2	limbo_xmas.are	39820	a cudgel of the Owl	weapon	6	1224	dungeon	-
+1798037508	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	dungeon	loot 6 magic weapon cleric	You make a cudgel of the Owl (magic, level 6, for a cleric, 0 sockets).	-	-
+1798037508	got	DaBotTwo	70	2	limbo_xmas.are	39829	a buckler	armor	6	1224	dungeon	-
+1798037508	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	dungeon	loot 6 magic shield cleric	You make a buckler (magic, level 6, for a cleric, 0 sockets).	-	-
