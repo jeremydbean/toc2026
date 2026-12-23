@@ -58603,3 +58603,60 @@
 1797999185	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a red goriya.	-	-
 1797999185	cmd	Alaric	57	6003	haon.are	standing	100	0	-	west		A trail through the dense forest //   You are on a trail leading east and west through the dense forest.  To the // east, the forest gradually seems to become lighter.	-	+
 1797999185	cmd	Alaric	57	6004	haon.are	standing	100	0	-	west		A trail through the dense forest //   You are on a trail leading east and west through the dense forest.  To the // west, the trees are so huge and their crowns so dense that forest remains	-	+
+1797999186	cmd	Alaric	57	6100	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a narrow trail winding its way between the enormous, grey trunks. // The crowns of the trees must be very dense, as they leave the forest floor in	-	+
+1797999186	cmd	Alaric	57	6101	haon.are	standing	100	0	-	west		A narrow trail through the deep, dark forest //   You are on a dusty trail winding its way east-west between huge, ancient // trees whose grey trunks remind you of ancient pillars in an enormous,	-	+
+1797999186	cmd	Alaric	57	6104	haon.are	standing	100	0	-	south		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  You feel // as if the ancient trees observe you in watchful silence. The path continues	-	+
+1797999186	cmd	Alaric	57	6105	haon.are	standing	100	0	-	south		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Ancient grey // trees loom all around you.  The path continues north and west.	-	+
+1797999187	cmd	Alaric	57	6106	haon.are	standing	100	0	-	west		A junction in the deep, dark forest //   You are by a junction where three paths meet.  Ancient grey trees tower above // you on all sides.  Paths lead east, south and west.	-	+
+1797999187	cmd	Alaric	57	6117	haon.are	standing	100	0	-	south		A junction in the deep, dark forest //   You are by a junction where three paths meet.  Ancient, grey trees seem to // observe you silently you from all sides.  Paths lead north, east and west.	-	+
+1797999187	cmd	Alaric	57	6116	haon.are	standing	100	0	-	west		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Giant, grey // trees loom ominously on all sides.  The path continues east and south.	-	+
+1797999187	cmd	Alaric	57	6115	haon.are	standing	100	0	-	south		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  You feel as // if the ancient trees observe you in watchful silence.  The path continues	-	+
+1797999188	cmd	Alaric	57	6114	haon.are	standing	100	0	-	west		A junction in the deep, dark forest //   You are by a junction where three paths meet.  Ancient grey trees tower above // you on all sides.  Paths lead north, east and west.	-	+
+1797999188	cmd	Alaric	57	6122	haon.are	standing	100	0	-	west		A small path in the deep, dark forest //   You are on a narrow path leading through the deep, dark forest.  Giant, grey // trees loom ominously all around.  The path continues east and south.	-	+
+1797999188	cmd	Alaric	57	6123	haon.are	standing	100	0	-	south		A junction on the river bank in the deep, dark forest //   You are by a junction where three paths meet.  Ancient, grey trees seem to // observe you silently you from all around.  To the south a dark river flows	-	+
+1797999188	area	Alaric	57	9774	newthalo.are	haon.are	newthalo.are	10	south
+1797999188	cmd	Alaric	57	9774	newthalo.are	standing	100	0	-	south		On the Dark River //   The river continues east and west meandering through the woods. You // hear the sounds of wood being chopped far off in the distance.	-	+
+1797999189	cmd	Alaric	57	9775	newthalo.are	standing	100	0	-	west		On the Dark River //   The river continues east meandering through the woods. // [Exits: east west southwest]	-	-
+1797999189	area	Alaric	57	5979	mid_ruin.are	newthalo.are	mid_ruin.are	1	west
+1797999189	cmd	Alaric	57	5979	mid_ruin.are	standing	100	0	-	west		On the River //   The river enters from a hole in the eastern city wall.  The hole has been // blocked by several vertically positioned iron bars set into the wall.	-	+
+1797999191	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip scratches a red goriya.	-	-
+1797999192	area	Alaric	57	9775	newthalo.are	mid_ruin.are	newthalo.are	3	east
+1797999192	cmd	Alaric	57	9775	newthalo.are	standing	100	0	-	east		On the Dark River //   The river continues east meandering through the woods. // [Exits: east west southwest]	-	-
+1797999193	area	Alaric	57	5979	mid_ruin.are	newthalo.are	mid_ruin.are	1	west
+1797999193	cmd	Alaric	57	5979	mid_ruin.are	standing	100	0	-	west		On the River //   The river enters from a hole in the eastern city wall.  The hole has been // blocked by several vertically positioned iron bars set into the wall.	-	+
+1797999194	cmd	Alaric	57	5978	mid_ruin.are	standing	100	0	-	west		On the River //   You see the warehouse on the northern riverbank.  East of here the river // passes under the eastern bridge and through the city wall. The banks of the	-	+
+1797999194	cmd	Alaric	57	5977	mid_ruin.are	standing	100	0	-	west		On the River //   The levee is directly north of here.  The river flows in an east west direction. // [Exits: north east west]	-	-
+1797999196	cmd	Alaric	57	5976	mid_ruin.are	standing	100	0	-	west		On the River //   North of here you see the dump.  The river flows from east to west.  The // riverbanks are too steep to climb.  A bridge passes overhead, connecting	-	+
+1797999196	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip scratches a red goriya.	-	-
+1797999197	cmd	Alaric	57	5975	mid_ruin.are	standing	100	0	-	west		On the River //   North of here you see the miserable buildings of the poor alley.  The river // flows west towards the bridge.  The riverbanks are too steep to climb.	-	+
+1797999198	cmd	Alaric	57	5974	mid_ruin.are	standing	100	0	-	west		Under the Bridge //   The arch under the bridge is covered by seaweed for one foot above the // surface of the river.  The water gently flows through an opening in the	-	+
+1797999199	area	Alaric	57	9772	newthalo.are	mid_ruin.are	newthalo.are	6	west
+1797999199	cmd	Alaric	57	9772	newthalo.are	standing	100	0	-	west		On the Dark River //   The river flows to the east under the walls of Dresden and west // snaking through a dark forest.	-	+
+1797999200	cmd	Alaric	57	9773	newthalo.are	standing	100	0	-	west		On the Dark River //   The river continues east and west meandering through the woods. // [Exits: east south west]	-	-
+1797999202	cmd	Alaric	57	9772	newthalo.are	standing	100	0	-	east		On the Dark River //   The river flows to the east under the walls of Dresden and west // snaking through a dark forest.	-	+
+1797999202	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	dirt		A red goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a red goriya.	-	-
+1797999202	area	Alaric	57	2531	dresden_xmas.are	newthalo.are	dresden_xmas.are	3	east
+1797999202	cmd	Alaric	57	2531	dresden_xmas.are	standing	100	0	-	east		The River of Wonders. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999204	cmd	Alaric	57	2530	dresden_xmas.are	standing	100	0	-	east		Tunnel on the River of Wonders. //   Rowing against the current you slowly enter a long dark tunnel that takes you // under the east walls of Dresden.  You can hear the sounds of your paddling	-	+
+1797999204	cmd	Alaric	57	2529	dresden_xmas.are	standing	100	0	-	east		The River of Wonders. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999204	cmd	Alaric	57	2528	dresden_xmas.are	standing	100	0	-	east		The River of Wonders. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999205	cmd	Alaric	57	2527	dresden_xmas.are	standing	100	0	-	east		Under the Bridge of Mermaids. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999206	cmd	Alaric	57	2528	dresden_xmas.are	standing	100	0	-	west		The River of Wonders. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999206	cmd	Alaric	57	2529	dresden_xmas.are	standing	100	0	-	west		The River of Wonders. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999207	cmd	Alaric	57	2530	dresden_xmas.are	standing	100	0	-	west		Tunnel on the River of Wonders. //   Rowing against the current you slowly enter a long dark tunnel that takes you // under the east walls of Dresden.  You can hear the sounds of your paddling	-	+
+1797999207	cmd	Alaric	57	2531	dresden_xmas.are	standing	100	0	-	west		The River of Wonders. //   The river moves at a slow but steady pace to the west.  It meanders through // the southern portion of Dresden and never widens past 50 yards even at the	-	+
+1797999207	area	Alaric	57	9772	newthalo.are	dresden_xmas.are	newthalo.are	5	west
+1797999207	cmd	Alaric	57	9772	newthalo.are	standing	100	0	-	west		On the Dark River //   The river flows to the east under the walls of Dresden and west // snaking through a dark forest.	-	+
+1797999207	cmd	Alaric	57	9773	newthalo.are	standing	100	0	-	west		On the Dark River //   The river continues east and west meandering through the woods. // [Exits: east south west]	-	-
+1797999207	moved	-	0	0	-	993	component	66	a strand of hair	86434	0	29020	korzath1.are	64	connect.are
+1797999207	laid	-	0	0	-	3761	component	87	a vial of grey ooze	29255	korzath2.are	scatter
+1797999208	cmd	Alaric	57	9774	newthalo.are	standing	100	0	-	west		On the Dark River //   The river continues east and west meandering through the woods. You // hear the sounds of wood being chopped far off in the distance.	-	+
+1797999208	cmd	Alaric	57	9775	newthalo.are	standing	100	0	-	west		On the Dark River //   The river continues east meandering through the woods. // [Exits: east west southwest]	-	-
+1797999208	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	trip		Your trip misses a red goriya.	-	-
+1797999208	area	Alaric	57	5979	mid_ruin.are	newthalo.are	mid_ruin.are	1	west
+1797999208	cmd	Alaric	57	5979	mid_ruin.are	standing	100	0	-	west		On the River //   The river enters from a hole in the eastern city wall.  The hole has been // blocked by several vertically positioned iron bars set into the wall.	-	+
+1797999209	cmd	Alaric	57	5978	mid_ruin.are	standing	100	0	-	west		On the River //   You see the warehouse on the northern riverbank.  East of here the river // passes under the eastern bridge and through the city wall. The banks of the	-	+
+1797999210	cmd	Alaric	57	5977	mid_ruin.are	standing	100	0	-	west		On the River //   The levee is directly north of here.  The river flows in an east west direction. // [Exits: north east west]	-	-
+1797999211	cmd	Alaric	57	5749	mid_ruin.are	standing	100	0	-	north		Levee //   You are at the levee.  South of here you see the river gently flowing west // now littered with refuse.  The river bank is very low making it possible to	-	+
+1797999212	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	trip		You trip a red goriya and a red goriya goes down! // Your trip scratches a red goriya.	-	-
+1797999212	cmd	Alaric	57	5745	mid_ruin.are	standing	100	0	-	north		Alley at Levee //   You are standing in the alley which continues east and west.  South of here // you see the levee.  North is the Pet Shop.	-	+
