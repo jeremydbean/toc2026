@@ -45393,3 +45393,7 @@
 1798067769	cmd	Alaric	5	3784	school.are	standing	98	0	-	east		The Hallway //   This is a common school hallway with the UGLY tile floor that most school // administrations seem to love so much.  The lockers on either side of the	-	+
 1798067769	cmd	Alaric	5	3785	school.are	standing	98	0	-	east		A Classroom //   The students in this classroom are all sleeping and a bald old man wearing // robes is standing in the front of the class giving a speech.  On the board	-	+
 1798067771	cmd	Alaric	5	3785	school.are	standing	98	0	-	kill	st	Your pound grazes the sleeping student. [-5] // Your pound misses the sleeping student. [-0]	-	-
+1798067792	cmd	Alaric	5	3785	school.are	standing	99	0	-	look		A Classroom //   The students in this classroom are all sleeping and a bald old man wearing // robes is standing in the front of the class giving a speech.  On the board	-	+
+1798067795	cmd	Alaric	5	3785	school.are	standing	99	0	-	kill	ja	Your pound misses the janitor. [-0] // Your pound scratches the janitor. [-1]	-	-
+1798067806	cmd	Alaric	5	3785	school.are	fighting	99	0	fight	practice		armor                1%  cause light          1%  cure light           1%   // refresh              1%  flail               20%  mace                80%   // shadowmeld          50%  scrolls              1%  staves               1%  	-	+
+1798067815	cmd	Alaric	5	3785	school.are	fighting	98	0	fight	spells		Level  1: cure light           16 mana   // Level  2: cause light          20 mana   // Level  3: armor                25 mana  	-	+
