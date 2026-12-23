@@ -3376,3 +3376,5 @@
 1797998630	enter	DaBotTwo	6	2	T	30200	over	from=out how=enter hp=100
 1797998639	leave	DaBotTwo	6	2	T	30271	over	to=L1 how=down secs=9 hp=100
 1797998639	enter	DaBotTwo	6	2	T	30401	L1	from=over how=down hp=100
+1797998669	cleared	DaBotTwo	6	2	T	30400	L1	foes=0
+1797998670	got	DaBotTwo	6	2	T	30400	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor

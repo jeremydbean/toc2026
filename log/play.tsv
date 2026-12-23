@@ -58179,3 +58179,21 @@
 1797998641	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
 1797998642	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your stab misses a keese. // Your stab scratches a keese.	-	-
 1797998643	moved	-	0	0	-	983	herb	53	a huckleberry	86422	0	9566	newthalo.are	928	olympus.are
+1797998669	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	13392386706
+1797998669	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	13392386710
+1797998670	cmd	DaBotTwo	6	30400	hyrule.are	standing	98	0	-	practice		ventriloquate       73%  dagger              73%  whip                73%   // backstab            73%  dirt kicking        73%  dodge               73%   // trip                73%  haggle              73%  hide                73%  	-	+
+1797998670	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797998670	got	DaBotTwo	6	30400	hyrule.are	13	the heart of a keese	food	0	0	get	the floor
+1797998670	cmd	DaBotTwo	6	30400	hyrule.are	standing	98	0	-	get	all	You get a small key. // You get the heart of a keese.	-	-
+1797998671	cmd	DaBotTwo	6	30400	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1797998671	cmd	DaBotTwo	6	30400	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1797998671	cmd	DaBotTwo	6	30400	hyrule.are	standing	98	0	-	wear	all		-	-
+1797998672	cmd	DaBotTwo	6	30401	hyrule.are	standing	98	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1797998673	cmd	DaBotTwo	6	30402	hyrule.are	standing	98	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1797998674	cmd	DaBotTwo	6	30402	hyrule.are	standing	98	0	-	kill	stalfos	Your stab grazes a stalfos. // Your stab misses a stalfos.	-	-
+1797998677	skill	DaBotTwo	6	30402	hyrule.are	trip	73	74	success	trip
+1797998677	cmd	DaBotTwo	6	30402	hyrule.are	fighting	98	0	fight	trip		You trip a stalfos and a stalfos goes down! // You have become better at trip! // Your trip scratches a stalfos.	-	-
+1797998683	cmd	DaBotTwo	6	30402	hyrule.are	fighting	94	0	fight	dirt		Your kicked dirt misses a stalfos.	-	-
+1797998688	cmd	DaBotTwo	6	30402	hyrule.are	fighting	94	0	fight	trip		You trip a stalfos and a stalfos goes down! // Your trip scratches a stalfos.	-	-
+1797998694	cmd	DaBotTwo	6	30402	hyrule.are	fighting	94	0	fight	trip		You trip a stalfos and a stalfos goes down! // Your trip scratches a stalfos.	-	-
+1797998700	cmd	DaBotTwo	6	30402	hyrule.are	fighting	94	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
