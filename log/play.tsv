@@ -36807,3 +36807,22 @@
 1798019818	cmd	DaBotTwo	30	30484	hyrule.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798020061	cmd	DaBotTwo	30	30484	hyrule.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
 1798020062	cmd	DaBotTwo	30	30486	hyrule.are	standing	96	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798020064	cmd	DaBotTwo	30	30486	hyrule.are	fighting	96	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798020067	cmd	DaBotTwo	30	30486	hyrule.are	fighting	96	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798020070	cmd	DaBotTwo	30	30486	hyrule.are	fighting	72	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt grazes a gibdo.	-	-
+1798020076	cmd	DaBotTwo	30	30486	hyrule.are	fighting	64	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798020078	cmd	DaBotTwo	30	30486	hyrule.are	fighting	56	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798020081	cmd	DaBotTwo	30	30486	hyrule.are	fighting	56	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798020083	cmd	DaBotTwo	30	30486	hyrule.are	fighting	56	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798020086	cmd	DaBotTwo	30	30486	hyrule.are	fighting	57	0	fight	dirt		He's already been blinded.	-	-
+1798020089	skill	DaBotTwo	30	30486	hyrule.are	kick	85	86	success	kick
+1798020089	cmd	DaBotTwo	30	30486	hyrule.are	fighting	57	0	fight	kick		Your kick grazes a gibdo. // You have become better at kick!	-	-
+1798020093	cmd	DaBotTwo	30	30486	hyrule.are	fighting	43	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798020093	cmd	DaBotTwo	30	30486	hyrule.are	fighting	43	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798020094	cmd	DaBotTwo	30	30486	hyrule.are	fighting	43	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798020097	cmd	DaBotTwo	30	30486	hyrule.are	fighting	44	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798020100	cmd	DaBotTwo	30	30486	hyrule.are	fighting	44	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798020103	cmd	DaBotTwo	30	30486	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798020104	cmd	DaBotTwo	30	30486	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798020105	cmd	DaBotTwo	30	30486	hyrule.are	fighting	43	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798020109	cmd	DaBotTwo	30	30486	hyrule.are	fighting	36	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt scratches a gibdo.	-	-
