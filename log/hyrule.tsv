@@ -4193,3 +4193,5 @@
 1798023753	got	DaBotTwo	37	2	T	30511	L6	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=(violence) from=-
 1798024111	cleared	DaBotTwo	37	2	T	30511	L6	foes=0
 1798024111	got	DaBotTwo	37	2	T	30511	L6	obj=30625 obj_name=a_clock-flask type=potion obj_level=33 how=autoloot from=corpse_of_a_blue_wizzrobe
+1798024351	death	DaBotTwo	37	2	T	30511	L6	foe=32105 foe_name=a_red_wizzrobe guardian=0 foe_hp=1 secs=49 how=mob foe_hit=12 foe_max=608
+1798024351	leave	DaBotTwo	37	2	T	30511	L6	to=out how=death secs=1122 hp=-6
