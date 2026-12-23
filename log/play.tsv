@@ -45903,3 +45903,14 @@
 1798069022	cmd	DaBotTwo	24	30457	hyrule.are	standing	84	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
 1798069024	cmd	DaBotTwo	24	30460	hyrule.are	standing	84	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
 1798069025	cmd	DaBotTwo	24	30460	hyrule.are	standing	84	0	-	kill	keese	Your stab misses a keese. // A keese parries your attack. // Your stab grazes a keese.	-	-
+1798069070	coin	DaBotTwo	24	30460	hyrule.are	+2700	loot	autoloot	corpse of a keese	13682687440
+1798069070	coin	DaBotTwo	24	30460	hyrule.are	+293	loot	autoloot	corpse of a keese	13682687733
+1798069070	coin	DaBotTwo	24	30460	hyrule.are	+310000	loot	autoloot	corpse of a keese	13682997733
+1798069070	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	13682997773
+1798069071	got	DaBotTwo	24	30460	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798069071	cmd	DaBotTwo	24	30460	hyrule.are	standing	67	0	-	get	key	You get a small key.	-	-
+1798069071	cmd	DaBotTwo	24	30460	hyrule.are	standing	67	0	-	get	key	I see no key here.	-	-
+1798069071	cmd	DaBotTwo	24	30460	hyrule.are	standing	67	0	-	wear	all		-	-
+1798069072	cmd	DaBotTwo	24	30459	hyrule.are	standing	67	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1798069073	cmd	DaBotTwo	24	30461	hyrule.are	standing	67	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1798069075	cmd	DaBotTwo	24	30461	hyrule.are	standing	67	0	-	kill	zol	A zol parries your attack. // A zol dodges your attack. // Your stab misses a zol.	-	-
