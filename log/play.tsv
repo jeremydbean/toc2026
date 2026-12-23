@@ -41169,3 +41169,40 @@
 1798039985	cmd	Alaric	57	3902	dresden_xmas.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
 1798039986	cmd	Alaric	57	3903	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
 1798039986	cmd	Alaric	57	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1798039986	area	Alaric	57	300	plains.are	dresden_xmas.are	plains.are	345	north
+1798039986	cmd	Alaric	57	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798039986	spotted	Alaric	57	316	plains.are	1327	herb	43	a sprig of hyssop	30818	1	scatter	arrive
+1798039986	cmd	Alaric	57	316	plains.are	standing	100	2	-	west		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. Far to the north you can see the foothills and further on	-	+
+1798039987	passed	Alaric	57	318	plains.are	1327	herb	43	a sprig of hyssop	30819	1	1	scatter	316	left
+1798039987	cmd	Alaric	57	318	plains.are	standing	100	0	-	north		Grassy plains //   You walk in the beautiful grassy plains. The wind is strong and rough. // Far to the north you can see the foothills and further on mountain peaks	-	+
+1798039987	cmd	Alaric	57	319	plains.are	standing	100	0	-	north		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. To the north you can see the foothills and just behind	-	+
+1798039987	cmd	Alaric	57	330	plains.are	standing	100	0	-	north		In front of hut in foothills //   You are standing in the foothills. To the west, well hidden among the small // foothills and pines, you see a small hut. To the north you can see	-	+
+1798039987	cmd	Alaric	57	323	plains.are	standing	100	0	-	north		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
+1798039988	area	Alaric	57	24	connect.are	plains.are	connect.are	2	west
+1798039988	cmd	Alaric	57	24	connect.are	standing	100	0	-	west		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
+1798039988	cmd	Alaric	57	25	connect.are	standing	100	0	-	northwest		The Switchbacks //   You continue climbing a rocky path.  You need to scramble over boulders and // jump crevices to make any progress.  The path twists so often you can never	-	+
+1798039988	area	Alaric	57	9201	canyon.are	connect.are	canyon.are	0	north
+1798039988	cmd	Alaric	57	9201	canyon.are	standing	100	0	-	north		A Mountain Path //   You are on a mountain path which ascends a steep mountainside.  The trail // curves around the mountain so that you cannot really see what lies ahead.	-	+
+1798039990	cmd	Alaric	57	9202	canyon.are	standing	100	0	-	up		A Mountain Path //   You are on a rocky mountain path leading up and around a steep mountainside. // You sense a glow from the area beyond the mountain, which you cannot see yet.	-	+
+1798039990	cmd	Alaric	57	9203	canyon.are	standing	100	0	-	up		Mountainside Tombs //   There are a few stone heaps here and there, the tombs of those who did not // last the arduous journey up the mountain.  Curiously you notice a few	-	+
+1798039991	cmd	Alaric	57	9204	canyon.are	standing	100	0	-	up		A Blind Curve on the Mountain Path. //   This looks like a normal mountain path, but it is NOT!  This section of the // path is habitated by a huge (and of course, man-eating) Cyclops.  The path	-	+
+1798039991	cmd	Alaric	57	9205	canyon.are	standing	100	0	-	up		Vista //   This is a stunning vista overlooking a canyon.  There is a sign here that says: // BEHOLD -- ELEMENTAL CANYON	-	+
+1798039992	cmd	Alaric	57	9206	canyon.are	standing	100	0	-	north		The Overlook //   You see various elemental servants wandering around the canyon.  The noise of // humming coming from the canyon gets louder.  The path makes a steep descent	-	+
+1798039993	cmd	Alaric	57	9207	canyon.are	standing	100	0	-	down		Entrance to Elemental Canyon //   You are awed by the sounds and sights of great powers at works here. // Elemental servants bustle back and forth doing the biddings of the elemental	-	+
+1798039994	cmd	Alaric	57	9209	canyon.are	standing	100	0	-	north		Elemental Gateway //   To the west a path dips and winds among some flowing firepits.  To the // northeast a path goes toward the river.  Beyond toward the northeast and	-	+
+1798039996	cmd	Alaric	57	9209	canyon.are	standing	100	0	-	scan		a small snowflake                  -to the North. // a medium elemental                 -to the North. // a tiny elemental                   -to the far North.	-	+
+1798039998	cmd	Alaric	57	9212	canyon.are	standing	100	0	-	north		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1798039999	cmd	Alaric	57	9212	canyon.are	standing	100	0	-	scan		a tiny elemental                   -to the North. // a tiny elemental                   -to the North. // an illusionist                     -to the far North.	-	+
+1798040001	cmd	Alaric	57	9215	canyon.are	standing	100	0	-	north		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1798040002	cmd	Alaric	57	9215	canyon.are	standing	100	0	-	scan		an illusionist                     -to the North. // a large elemental                  -to the North. // a large elemental                  -to the North.	-	+
+1798040004	cmd	Alaric	57	9218	canyon.are	standing	100	0	-	north		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1798040004	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798040004	cmd	Alaric	57	9218	canyon.are	standing	100	0	-	scan		a tiny elemental                   -to the East. // a tiny elemental                   -to the South. // a tiny elemental                   -to the South.	-	+
+1798040005	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798040005	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798040005	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798040006	cmd	Alaric	57	9218	canyon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798040007	cmd	Alaric	57	9219	canyon.are	standing	100	0	-	east		The Floor of the Canyon //   Various elemental forms wander the floor of the canyon.  Some seem to be // going about their business, while others seem to have no business at	-	+
+1798040007	cmd	Alaric	57	9219	canyon.are	standing	100	0	-	scan		an elemental mist                  -to the North. // a medium elemental                 -to the North. // a dust cloud                       -to the far North.	-	+
+1798040009	cmd	Alaric	57	9254	canyon.are	standing	100	0	-	north		Mesa East //   A path starts to the north.  The mesa continues to the west. // Or you can climb down to the canyon floor to the south.	-	+
+1798040011	cmd	Alaric	57	9254	canyon.are	standing	100	0	-	scan		a dust cloud                       -to the North. // an elemental mist                  -to the North. // an eddie                           -to the North.	-	+
