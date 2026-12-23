@@ -57848,3 +57848,8 @@
 1797998221	cmd	DaBotTwo	6	30413	hyrule.are	fighting	20	0	fight	remove	weapon	You do not have that item.	-	-
 1797998221	cmd	DaBotTwo	6	30413	hyrule.are	fighting	14	0	fight	trip		Your trip misses Aquamentus.	-	-
 1797998225	cmd	DaBotTwo	6	30411	hyrule.are	fighting	14	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1797998225	cmd	DaBotTwo	6	30411	hyrule.are	standing	14	0	-	remove	weapon	You do not have that item.	-	-
+1797998225	cmd	DaBotTwo	6	30411	hyrule.are	standing	14	0	-	flee		You aren't fighting anyone.	-	-
+1797998226	cmd	DaBotTwo	6	30411	hyrule.are	standing	14	0	-	sleep		You go to sleep.	-	-
+1797998227	moved	-	0	0	-	978	herb	42	a marjoram plant	86428	0	29448	world.are	1716	wyvern.are
+1797998227	moved	-	0	0	-	977	herb	41	a sprig of mistletoe	86428	0	29469	world.are	4452	dresden_xmas.are
