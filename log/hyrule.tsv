@@ -3834,3 +3834,5 @@
 1798010944	got	DaBotTwo	37	2	T	30507	L6	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=(violence) from=-
 1798010944	cleared	DaBotTwo	37	2	T	30507	L6	foes=0
 1798011571	flee	DaBotTwo	37	2	T	30511	L6	foe=32105 foe_name=a_red_wizzrobe guardian=0 foe_hp=41 secs=35 hp=19 foe_hit=254 foe_max=610
+1798012017	death	DaBotTwo	37	2	T	30507	L6	foe=31215 foe_name=a_blue_wizzrobe guardian=0 foe_hp=78 secs=16 how=mob foe_hit=464 foe_max=590
+1798012017	leave	DaBotTwo	37	2	T	30507	L6	to=out how=death secs=1183 hp=-7
