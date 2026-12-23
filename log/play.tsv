@@ -55658,3 +55658,24 @@
 1797990074	cmd	DaBotTwo	37	30505	hyrule.are	standing	80	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
 1797990075	cmd	DaBotTwo	37	30505	hyrule.are	standing	80	0	-	kill	keese	A keese parries your attack. // A keese parries your attack. // A keese parries your attack.	-	-
 1797990078	cmd	DaBotTwo	37	30505	hyrule.are	fighting	79	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797990080	skill	DaBotTwo	37	30505	hyrule.are	polearm	88	89	success	(violence)
+1797990084	cmd	DaBotTwo	37	30505	hyrule.are	fighting	74	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797990084	cmd	DaBotTwo	37	30505	hyrule.are	fighting	74	0	fight	dirt		Your kicked dirt misses a keese.	-	-
+1797990089	got	DaBotTwo	37	30505	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a keese
+1797990089	coin	DaBotTwo	37	30505	hyrule.are	+8300	loot	autoloot	corpse of a keese	13316929962
+1797990089	coin	DaBotTwo	37	30505	hyrule.are	+321	loot	autoloot	corpse of a keese	13316930283
+1797990089	coin	DaBotTwo	37	30505	hyrule.are	+490000	loot	autoloot	corpse of a keese	13317420283
+1797990089	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	13317420349
+1797990090	cmd	DaBotTwo	37	30505	hyrule.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1797990090	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1797990090	got	DaBotTwo	37	30505	hyrule.are	15	the leg of a keese	food	0	0	get	the floor
+1797990090	cmd	DaBotTwo	37	30505	hyrule.are	standing	73	0	-	get	all	You get a small key. // You get the leg of a keese.	-	-
+1797990091	cmd	DaBotTwo	37	30506	hyrule.are	standing	73	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1797990092	cmd	DaBotTwo	37	30507	hyrule.are	standing	73	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1797990093	cmd	DaBotTwo	37	30507	hyrule.are	standing	73	0	-	kill	wizzrobe	Your slash *** DEVASTATES *** a blue wizzrobe! // A blue wizzrobe dodges your attack. // Your slash devastates a blue wizzrobe!	-	+
+1797990096	cmd	DaBotTwo	37	30507	hyrule.are	fighting	75	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797990102	cmd	DaBotTwo	37	30507	hyrule.are	fighting	75	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797990102	cmd	DaBotTwo	37	30507	hyrule.are	fighting	75	0	fight	dirt		A blue wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue wizzrobe.	-	-
+1797990108	cmd	DaBotTwo	37	30507	hyrule.are	fighting	73	0	fight	kick		Your kick mauls a blue wizzrobe.	-	-
+1797990110	cmd	DaBotTwo	37	30507	hyrule.are	fighting	69	0	fight	sweep		You overreach, and your sweep goes wide.	-	-
+1797990116	cmd	DaBotTwo	37	30507	hyrule.are	fighting	70	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
