@@ -41794,3 +41794,20 @@
 1798042623	cmd	Alaric	57	29501	lud.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
 1798042624	cmd	Alaric	57	29501	lud.are	standing	100	0	-	exits		Obvious exits: // North - In the Water/On the Shore	-	-
 1798042625	cmd	Alaric	57	29502	lud.are	standing	100	0	-	north		In the Water/On the Shore //   You swim through the freezing water of the river Send.  This place better // be worth exploring.  You carefully evade the wooden spears planted in the	-	+
+1798042626	cmd	Alaric	57	29502	lud.are	standing	100	0	-	exits		Obvious exits: // North - Entrance to The City of Lud // South - The Steel Bridge	-	-
+1798042630	cmd	Alaric	57	29502	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1798042631	cmd	Alaric	57	29502	lud.are	standing	100	0	-	aquest	ab	There is no questmaster here.  Questor Thews waits at the very top of the great oak: // from the Oak Tree Square go UP four times.  AQUEST INFO works anywhere.	-	-
+1798042633	cmd	Alaric	57	29577	lud.are	standing	100	0	-	north		Entrance to The City of Lud //   You climb out of the waters and stand at the entrance to the large // and decimated city of Lud.  The Pube's side of the city lies to the west	-	+
+1798042635	cmd	Alaric	57	29577	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1798042635	cmd	Alaric	57	29502	lud.are	standing	100	0	-	south		In the Water/On the Shore //   You swim through the freezing water of the river Send.  This place better // be worth exploring.  You carefully evade the wooden spears planted in the	-	+
+1798042635	cmd	Alaric	57	29501	lud.are	standing	100	0	-	south		The Steel Bridge //   Before you swings a rickety, twisted steel bridge standing over the river // Send and leading to the remains of the desolate city known as LUD.  The	-	+
+1798042637	cmd	Alaric	57	29501	lud.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1798042643	cmd	Alaric	57	29501	lud.are	standing	100	0	-	look		The Steel Bridge //   Before you swings a rickety, twisted steel bridge standing over the river // Send and leading to the remains of the desolate city known as LUD.  The	-	+
+1798042644	area	Alaric	57	29496	world.are	lud.are	world.are	22	jump
+1798042644	cmd	Alaric	57	29496	world.are	standing	100	0	-	jump	chasm	You take a running start and jump over a jagged black chasm! // Above the City of Lud //   A large sign is attached to a stake that is planted firmly in the	-	+
+1798042646	area	Alaric	57	2497	dresden_xmas.are	world.are	dresden_xmas.are	2	recall
+1798042646	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798042647	outcome	Alaric	57	2497	dresden_xmas.are	quest-failed	failure	abandoned	-	emergency target=obj:25038 level=59 alive=1 area=mid_ruin.are there=0 streak=6
+1798042647	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	15	-	aquest	ab	You tell Questor Thews that you are abandoning your quest. // Questor Thews says 'Very well, Alaric. Your quest obligation is lifted.' // Questor Thews says 'You had a streak of 6 in a row - all gone now!'	failure:abandoned	+
+1798042648	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=452/1083 align=977 exp=252749 coin=1645036979 bank=35060256453 qp=4993 prac=29 train=76 stash=93/350 remorts=3
+1798042648	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
