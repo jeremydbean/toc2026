@@ -4741,3 +4741,5 @@
 1798068944	enter	DaBotTwo	24	2	M	30200	over	from=out how=enter hp=100
 1798068951	leave	DaBotTwo	24	2	M	30253	over	to=L4 how=enter secs=7 hp=100
 1798068951	enter	DaBotTwo	24	2	M	30456	L4	from=over how=enter hp=100
+1798069019	cleared	DaBotTwo	24	2	M	30455	L4	foes=0
+1798069019	got	DaBotTwo	24	2	M	30455	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
