@@ -43635,3 +43635,41 @@
 1798060787	cmd	Alaric	57	2401	dresden_xmas.are	standing	100	0	-	enter	door	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
 1798060788	cmd	Alaric	57	2405	dresden_xmas.are	standing	100	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
 1798060788	cmd	Alaric	57	2433	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798060788	cmd	Alaric	57	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798060788	cmd	Alaric	57	2435	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798060789	cmd	Alaric	57	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798060789	cmd	Alaric	57	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798060789	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798060789	cmd	Alaric	57	2438	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1798060790	cmd	Alaric	57	2439	dresden_xmas.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798060790	area	Alaric	57	6000	haon.are	dresden_xmas.are	haon.are	13	west
+1798060790	cmd	Alaric	57	6000	haon.are	standing	100	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
+1798060790	cmd	Alaric	57	6001	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1798060790	cmd	Alaric	57	6002	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1798060791	cmd	Alaric	57	6011	haon.are	standing	100	0	-	south		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1798060791	cmd	Alaric	57	6008	haon.are	standing	100	0	-	south		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1798060791	cmd	Alaric	57	6007	haon.are	standing	100	0	-	west		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The forest	-	+
+1798060791	cmd	Alaric	57	6012	haon.are	standing	100	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest floor in an unreal twilight illumination.  Paths	-	+
+1798060792	cmd	Alaric	57	6021	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  To the // west there is a cave entrance.  The path continues north and east.	-	+
+1798060792	spotted	Alaric	57	6020	haon.are	1000	herb	46	a juniper berry	55632	1	scatter	arrive
+1798060792	cmd	Alaric	57	6020	haon.are	standing	100	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The path	-	+
+1798060792	passed	Alaric	57	6019	haon.are	1000	herb	46	a juniper berry	55632	0	1	scatter	6020	left
+1798060792	cmd	Alaric	57	6019	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest seems // to become lighter to the east.  The path continues north and east.	-	+
+1798060792	cmd	Alaric	57	6018	haon.are	standing	100	0	-	east		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1798060793	area	Alaric	57	51	connect.are	haon.are	connect.are	3	south
+1798060793	cmd	Alaric	57	51	connect.are	standing	100	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1798060793	area	Alaric	57	13001	lakes.are	connect.are	lakes.are	0	down
+1798060793	cmd	Alaric	57	13001	lakes.are	standing	100	0	-	down		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1798060793	cmd	Alaric	57	13002	lakes.are	standing	100	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
+1798060793	cmd	Alaric	57	13003	lakes.are	standing	100	0	-	west		Entrance to the Town of Solace //   A warm autumn breeze rustles the great vallenwood trees of Solace. The // road that wanders through the trees blazes in the bright colors of autumn.	-	+
+1798060794	area	Alaric	57	13201	solace.are	lakes.are	solace.are	1	north
+1798060794	cmd	Alaric	57	13201	solace.are	standing	100	0	-	north		Gateway to Solace //   This is the gateway to the town of Solace. It keeps the monsters out and // the people in. This is a quiet farming town on the shores of Crystalmir	-	+
+1798060795	cmd	Alaric	57	13202	solace.are	standing	100	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1798060798	cmd	Alaric	57	13202	solace.are	standing	100	0	-	west		The door is closed.	-	-
+1798060798	cmd	Alaric	57	13202	solace.are	standing	100	0	-	open		Ok.	-	-
+1798060799	cmd	Alaric	57	13246	solace.are	standing	100	0	-	west		a House. //   This is a small house off of the main street. It is well furnished and // very tidy. a small fire burns warmly in the fireplace. The sweet smell of	-	+
+1798060800	cmd	Alaric	57	13202	solace.are	standing	100	0	-	east		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1798060801	cmd	Alaric	57	13203	solace.are	standing	100	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1798060801	cmd	Alaric	57	13203	solace.are	standing	100	0	-	open		There is no door to the west, just open passage.	-	-
+1798060802	cmd	Alaric	57	13245	solace.are	standing	100	0	-	west		Cookie's Cookie Cookery. //   This is the cookie shop of who else...Cookie. She's not in right now // but there are many delicious cookies to munch on if you want to wait till	-	+
+1798060802	cmd	Alaric	57	13203	solace.are	standing	100	0	-	east		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
