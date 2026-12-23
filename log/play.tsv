@@ -57105,3 +57105,19 @@
 1797996341	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	west		Alas, you cannot go that way.	-	-
 1797996341	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
 1797996342	cmd	DaBotTwo	43	30541	hyrule.are	standing	92	0	-	open	north	Ok.	-	-
+1797996342	cmd	DaBotTwo	43	30544	hyrule.are	standing	92	0	-	north		Level 7: Hall of Grumbling //   Gnawed bones and an empty clay bowl lie before the north doorway, and a // deep, hungry grumble rises from the stones. GRUMBLE, GRUMBLE... is	-	+
+1797996342	cmd	DaBotTwo	43	30544	hyrule.are	standing	92	0	-	feed	goriya	You offer enemy bait. The hungry guardian devours it and steps aside.	-	-
+1797996342	cmd	DaBotTwo	43	30548	hyrule.are	standing	92	0	-	north		Level 7: Teeming Moat Hall //   Dark water runs in a broad channel around the edges of this crowded hall, // leaving a broad central floor scattered with feathers, droppings and	-	+
+1797996343	cmd	DaBotTwo	43	30548	hyrule.are	standing	92	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797996343	cmd	DaBotTwo	43	30548	hyrule.are	standing	92	0	-	open	east	Ok.	-	-
+1797996344	cmd	DaBotTwo	43	30549	hyrule.are	standing	92	0	-	east		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1797996344	cmd	DaBotTwo	43	30549	hyrule.are	standing	92	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797996344	cmd	DaBotTwo	43	30550	hyrule.are	standing	92	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1797996346	cmd	DaBotTwo	43	30550	hyrule.are	standing	92	0	-	kill	goriya	Your slash MASSACRES a blue goriya! // Your slash MANGLES a blue goriya! // Your slash wounds a blue goriya.	-	-
+1797996348	cmd	DaBotTwo	43	30550	hyrule.are	fighting	95	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797996351	cmd	DaBotTwo	43	30550	hyrule.are	fighting	95	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
+1797996351	skill	DaBotTwo	43	30550	hyrule.are	second attack	91	92	success	(violence)
+1797996354	cmd	DaBotTwo	43	30550	hyrule.are	fighting	91	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797996357	cmd	DaBotTwo	43	30550	hyrule.are	fighting	85	0	fight	dirt		Your kicked dirt misses a blue goriya.	-	-
+1797996363	cmd	DaBotTwo	43	30550	hyrule.are	fighting	88	0	fight	headsman		A blue goriya is not weak enough yet for the headsman's blow.	-	-
+1797996364	cmd	DaBotTwo	43	30550	hyrule.are	fighting	88	0	fight	sweep		You are too tired to sweep your weapon round.	-	-
