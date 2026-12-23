@@ -44630,3 +44630,28 @@
 1798067173	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a red goriya!	-	-
 1798067176	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp mauls a red goriya.	-	-
 1798067179	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'shocking grasp'	Your shocking grasp mauls a red goriya.	-	-
+1798067181	coin	DaBotTwo	11	30424	hyrule.are	+50000	loot	autoloot	corpse of a red goriya	13682398617
+1798067181	coin	DaBotTwo	11	30424	hyrule.are	+700	loot	autoloot	corpse of a red goriya	13682399317
+1798067181	coin	DaBotTwo	11	30424	hyrule.are	+3	loot	autoloot	corpse of a red goriya	13682399320
+1798067181	coin	DaBotTwo	11	30424	hyrule.are	+70000	loot	autoloot	corpse of a red goriya	13682469320
+1798067181	coin	DaBotTwo	11	30424	hyrule.are	+20	loot	(violence)	corpse of a red goriya	13682469340
+1798067183	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798067188	cmd	DaBotTwo	11	30426	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue	-	+
+1798067188	cmd	DaBotTwo	11	30428	hyrule.are	standing	100	0	-	north		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
+1798067188	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	north		Level 2: Serpent Hall //   Coiled tracks and shed skins cover the floor of this long chamber, and the // air is warm and close with reptile musk. A double row of stone blocks runs	-	+
+1798067189	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798067189	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798067189	cmd	DaBotTwo	11	30428	hyrule.are	standing	100	0	-	south		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
+1798067190	cmd	DaBotTwo	11	30426	hyrule.are	standing	100	0	-	south		Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue // walls rising unbroken to a shadowed vault carved with the phases of the	-	+
+1798067191	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	east		Level 2: Eastern Hall of Cuts //   Deep, curving cuts score the walls of this room, sharper and longer than // any wooden boomerang could make, and a scatter of broken masonry lies near	-	+
+1798067192	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	cast	'shocking grasp' goriya	Your shocking grasp injures a blue goriya.	-	-
+1798067194	cmd	DaBotTwo	11	30427	hyrule.are	fighting	90	0	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a blue goriya!	-	-
+1798067197	cmd	DaBotTwo	11	30427	hyrule.are	fighting	90	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1798067200	skill	DaBotTwo	11	30427	hyrule.are	shocking grasp	75	76	success	cast
+1798067200	cmd	DaBotTwo	11	30427	hyrule.are	fighting	90	0	fight	cast	'shocking grasp'	Your shocking grasp maims a blue goriya! // You have become better at shocking grasp!	-	-
+1798067203	cmd	DaBotTwo	11	30427	hyrule.are	fighting	83	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1798067206	cmd	DaBotTwo	11	30427	hyrule.are	fighting	83	0	fight	cast	'shocking grasp'	Your shocking grasp wounds a blue goriya.	-	-
+1798067209	cmd	DaBotTwo	11	30427	hyrule.are	fighting	76	0	fight	wake		You are already fighting!	-	-
+1798067209	cmd	DaBotTwo	11	30427	hyrule.are	fighting	76	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798067209	state	DaBotTwo	11	30427	hyrule.are	lvl=11 hp=121/159 mana=291/656 mv=141/180 align=-895 exp=22104 coin=13682469340 bank=0 qp=7180 prac=21 train=11 stash=2/50 remorts=2
+1798067209	cmd	DaBotTwo	11	30427	hyrule.are	fighting	76	0	fight	score		| Name:      DaBotTwo | Level:         11 | Class:      Mage | // | Played:   129 hours | Sex:         Male | Guild:      Mage | // | Age:       23 years | Race:       Human | Castle:     None |	-	+
