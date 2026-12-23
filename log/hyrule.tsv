@@ -3723,3 +3723,5 @@
 1798006491	cleared	DaBotTwo	30	2	T	30492	L5	foes=0
 1798006492	got	DaBotTwo	30	2	T	30492	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798006500	seal	DaBotTwo	30	2	T	30479	L5	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
+1798006983	death	DaBotTwo	30	2	T	30497	L5	foe=32154 foe_name=a_blue_darknut guardian=0 foe_hp=46 secs=49 how=mob foe_hit=442 foe_max=955
+1798006983	leave	DaBotTwo	30	2	T	30497	L5	to=out how=death secs=604 hp=-5

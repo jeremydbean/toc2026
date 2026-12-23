@@ -32661,3 +32661,16 @@
 1798006952	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	trip		Your trip misses a blue darknut.	-	-
 1798006957	laid	-	0	0	-	1171	component	79	a glass container of cobwebs	29290	korzath2.are	scatter
 1798006958	cmd	DaBotTwo	30	30497	hyrule.are	fighting	49	0	fight	trip		You trip a blue darknut and a blue darknut goes down! // Your trip grazes a blue darknut.	-	-
+1798006964	cmd	DaBotTwo	30	30497	hyrule.are	fighting	30	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798006964	cmd	DaBotTwo	30	30497	hyrule.are	fighting	30	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798006964	cmd	DaBotTwo	30	30497	hyrule.are	fighting	30	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798006966	cmd	DaBotTwo	30	30497	hyrule.are	fighting	30	0	fight	circle		A blue darknut is watching you; circle a foe busy with someone else.	-	-
+1798006969	cmd	DaBotTwo	30	30497	hyrule.are	fighting	22	0	fight	trip		Your trip misses a blue darknut.	-	-
+1798006973	cmd	DaBotTwo	30	30497	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798006974	cmd	DaBotTwo	30	30497	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798006976	cmd	DaBotTwo	30	30497	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798006978	cmd	DaBotTwo	30	30497	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798006980	cmd	DaBotTwo	30	30497	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798006983	cmd	DaBotTwo	30	30497	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798006983	death	DaBotTwo	30	30497	hyrule.are	mob 32154 a blue darknut	killer_lvl=33 last=54 slash hp_before=31 from=32154 age=0s big=54 slash from=32154 age=0s max_hp=456 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=54 burst_secs=0 cause=(violence)
+1798006983	area	DaBotTwo	30	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	604	death
