@@ -43550,3 +43550,27 @@
 1798059720	cmd	DaBotTwo	17	30440	hyrule.are	fighting	86	0	fight	cast	'icicle'	You lost your concentration.	-	-
 1798059722	cmd	DaBotTwo	17	30440	hyrule.are	fighting	80	0	fight	cast	'icicle'	Your icicle maims a red darknut!	-	-
 1798059725	cmd	DaBotTwo	17	30440	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle grazes a red darknut.	-	-
+1798059728	cmd	DaBotTwo	17	30440	hyrule.are	fighting	69	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a red darknut!	-	-
+1798059731	cmd	DaBotTwo	17	30440	hyrule.are	fighting	60	0	fight	cast	'icicle'	Your icicle scratches a red darknut.	-	-
+1798059733	cmd	DaBotTwo	17	30440	hyrule.are	fighting	54	0	fight	cast	'icicle'	Your icicle mauls a red darknut.	-	-
+1798059736	cmd	DaBotTwo	17	30440	hyrule.are	fighting	46	0	fight	cast	'icicle'	Your icicle MUTILATES a red darknut!	-	-
+1798059739	cmd	DaBotTwo	17	30440	hyrule.are	fighting	38	0	fight	cast	'cure critical'	You feel better!	-	-
+1798059742	got	DaBotTwo	17	30440	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red darknut
+1798059742	coin	DaBotTwo	17	30440	hyrule.are	+100000	loot	autoloot	corpse of a red darknut	13682632359
+1798059742	coin	DaBotTwo	17	30440	hyrule.are	+3700	loot	autoloot	corpse of a red darknut	13682636059
+1798059742	coin	DaBotTwo	17	30440	hyrule.are	+7	loot	autoloot	corpse of a red darknut	13682636066
+1798059742	coin	DaBotTwo	17	30440	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13682706066
+1798059742	coin	DaBotTwo	17	30440	hyrule.are	+38	loot	cast	corpse of a red darknut	13682706104
+1798059742	cmd	DaBotTwo	17	30440	hyrule.are	fighting	45	2	fight	cast	'icicle'	Your icicle maims a red darknut! // A red darknut is DEAD!! // You receive 149 experience points.	-	+
+1798059746	item	DaBotTwo	17	30440	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798059746	cmd	DaBotTwo	17	30440	hyrule.are	standing	45	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1798059746	cmd	DaBotTwo	17	30440	hyrule.are	standing	53	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798059746	cmd	DaBotTwo	17	30440	hyrule.are	standing	53	0	-	cast	'cure critical'	You feel better!	-	-
+1798059750	cmd	DaBotTwo	17	30438	hyrule.are	standing	64	0	-	south		The shutter opens now that the chamber is clear. // Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this	-	+
+1798059750	refused	DaBotTwo	17	30438	hyrule.are	fighting	55	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798059750	refused	DaBotTwo	17	30438	hyrule.are	fighting	55	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798059751	cmd	DaBotTwo	17	30438	hyrule.are	fighting	55	0	fight	cast	'icicle'	Your icicle grazes a red darknut.	-	-
+1798059754	cmd	DaBotTwo	17	30438	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle scratches a red darknut.	-	-
+1798059757	cmd	DaBotTwo	17	30438	hyrule.are	fighting	43	0	fight	cast	'cure critical'	You feel better!	-	-
+1798059760	cmd	DaBotTwo	17	30438	hyrule.are	fighting	57	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798059763	cmd	DaBotTwo	17	30438	hyrule.are	fighting	57	0	fight	cast	'icicle'	Your icicle maims a red darknut!	-	-
