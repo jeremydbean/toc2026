@@ -57324,3 +57324,40 @@
 1797997446	moved	-	0	0	-	953	herb	53	a huckleberry	86461	0	10034	glitter.are	20583	emerald.are
 1797997454	cmd	DaBotTwo	44	30554	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1797997455	cmd	DaBotTwo	44	30554	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1797997459	cmd	DaBotTwo	44	30554	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1797997462	cmd	DaBotTwo	44	30554	hyrule.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1797997467	cmd	DaBotTwo	44	30549	hyrule.are	standing	100	0	-	south		The shutter opens now that the chamber is clear. // Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall,	-	+
+1797997467	cmd	DaBotTwo	44	30549	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797997467	cmd	DaBotTwo	44	30549	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797997467	cmd	DaBotTwo	44	30549	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797997468	cmd	DaBotTwo	44	30549	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797997468	cmd	DaBotTwo	44	30549	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1797997468	cmd	DaBotTwo	44	30550	hyrule.are	standing	100	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1797997469	cmd	DaBotTwo	44	30550	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1797997469	cmd	DaBotTwo	44	30550	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1797997470	cmd	DaBotTwo	44	30550	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797997470	cmd	DaBotTwo	44	30551	hyrule.are	standing	100	0	-	east		Level 7: Hall of Keyholes //   Two stout doors banded with iron face this chamber from the north and east, // each with a dark keyhole at its heart. Between them the floor is laid in a	-	+
+1797997471	cmd	DaBotTwo	44	30551	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1797997471	cmd	DaBotTwo	44	30551	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1797997471	cmd	DaBotTwo	44	30552	hyrule.are	standing	100	0	-	east		Level 7: Spined Sand Pit //   Fine sand has been heaped into ridges across this chamber, ploughed into // furrows by something round, spiked and heavy. Snapped spines jut from the	-	+
+1797997472	cmd	DaBotTwo	44	30552	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1797997475	cmd	DaBotTwo	44	30552	hyrule.are	standing	100	0	-	kill	digdogger	A digdogger dodges your attack. // Your slash wounds a digdogger. // A digdogger parries your attack.	-	+
+1797997478	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	kill	digdogger	You do the best you can!	-	-
+1797997478	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	headsman		A digdogger is not weak enough yet for the headsman's blow.	-	-
+1797997480	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	sweep		You sweep your weapon round at every foe! // A digdogger parries your attack.	-	-
+1797997486	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1797997486	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1797997491	cmd	DaBotTwo	44	30552	hyrule.are	fighting	100	0	fight	headsman		You raise your weapon high over a digdogger... // Your headsman's blow <<< ERADICATES >>> a digdogger!	-	-
+1797997495	coin	DaBotTwo	44	30552	hyrule.are	+120000	loot	autoloot	corpse of a digdogger	13392036618
+1797997495	coin	DaBotTwo	44	30552	hyrule.are	+18700	loot	autoloot	corpse of a digdogger	13392055318
+1797997495	coin	DaBotTwo	44	30552	hyrule.are	+540	loot	autoloot	corpse of a digdogger	13392055858
+1797997495	coin	DaBotTwo	44	30552	hyrule.are	+1070000	loot	autoloot	corpse of a digdogger	13393125858
+1797997495	coin	DaBotTwo	44	30552	hyrule.are	+92	loot	(violence)	corpse of a digdogger	13393125950
+1797997495	moved	-	0	0	-	954	herb	39	a chervil leaf	86510	0	10011	glitter.are	2162	hood.are
+1797997496	cmd	DaBotTwo	44	30552	hyrule.are	standing	96	0	-	sweep		Nothing here is fighting you or your group.	-	-
+1797997497	cmd	DaBotTwo	44	30557	hyrule.are	standing	96	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Smoke-Stained Den //   The ceiling of this low den is blackened with old smoke, and great scaly	-	+
+1797997497	cmd	DaBotTwo	44	30557	hyrule.are	standing	96	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797997498	cmd	DaBotTwo	44	30558	hyrule.are	standing	96	0	-	east		Level 7: Grasping Wall Chamber //   Long gouges run down the walls of this chamber as if great hands had // dragged themselves out of the stone and back again, hauling whatever they	-	+
+1797997499	cmd	DaBotTwo	44	30545	hyrule.are	standing	96	0	-	up		Level 7: Stairwell of the Demon //   A narrow stone stair drops away through the floor in one corner of this // chamber, descending into a long, dripping passage that runs far beneath the	-	+
+1797997500	cmd	DaBotTwo	44	30545	hyrule.are	standing	96	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1797997500	cmd	DaBotTwo	44	30546	hyrule.are	standing	96	0	-	east		Level 7: Hall of the Horned Ledge //   A long hall of scorched brick ends at a raised ledge where something huge // and horned has worn the stone smooth. The walls are pocked with blackened	-	+
