@@ -31124,3 +31124,52 @@
 1798003610	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798003611	laid	-	0	0	-	930	herb	43	a sprig of hyssop	17755	landoz.are	scatter
 1798003613	cmd	DaBotTwo	24	30464	hyrule.are	fighting	94	0	fight	trip		Your trip misses a like like.	-	-
+1798003617	cmd	DaBotTwo	24	30464	hyrule.are	fighting	95	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798003620	skill	DaBotTwo	24	30464	hyrule.are	dagger	82	83	success	(violence)
+1798003621	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	trip		You trip a like like and a like like goes down! // Your trip grazes a like like.	-	-
+1798003626	cmd	DaBotTwo	24	30464	hyrule.are	fighting	94	0	fight	dirt		Your kicked dirt misses a like like.	-	-
+1798003632	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798003632	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798003633	cmd	DaBotTwo	24	30464	hyrule.are	fighting	93	0	fight	trip		You trip a like like and a like like goes down! // Your trip grazes a like like.	-	-
+1798003639	cmd	DaBotTwo	24	30464	hyrule.are	fighting	95	0	fight	dirt		A like like is blinded by the dirt in its eyes! // Your kicked dirt scratches a like like.	-	-
+1798003645	cmd	DaBotTwo	24	30464	hyrule.are	fighting	95	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798003645	cmd	DaBotTwo	24	30464	hyrule.are	fighting	95	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
+1798003648	coin	DaBotTwo	24	30464	hyrule.are	+1100	loot	autoloot	corpse of a like like	13394980996
+1798003648	coin	DaBotTwo	24	30464	hyrule.are	+13	loot	autoloot	corpse of a like like	13394981009
+1798003648	coin	DaBotTwo	24	30464	hyrule.are	+110000	loot	autoloot	corpse of a like like	13395091009
+1798003648	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	trip	corpse of a like like	13395091057
+1798003648	cmd	DaBotTwo	24	30464	hyrule.are	fighting	92	1	fight	trip		You trip a like like and a like like goes down! // Your trip grazes a like like. // A like like is DEAD!!	-	+
+1798003655	cmd	DaBotTwo	24	30464	hyrule.are	standing	92	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798003656	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1798003656	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	push	block	I see no block here.	-	-
+1798003656	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	down		Alas, you cannot go that way.	-	-
+1798003656	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	push	block	I see no block here.	-	-
+1798003657	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	down		Alas, you cannot go that way.	-	-
+1798003657	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	push	block	I see no block here.	-	-
+1798003657	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	down		Alas, you cannot go that way.	-	-
+1798003657	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	push	block	I see no block here.	-	-
+1798003658	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	down		Alas, you cannot go that way.	-	-
+1798003658	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	push	block	I see no block here.	-	-
+1798003658	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	down		Alas, you cannot go that way.	-	-
+1798003658	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1798003658	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	get	stepladder	You get the stepladder.	-	-
+1798003659	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1798003659	cmd	DaBotTwo	24	30475	hyrule.are	standing	92	0	-	wear	all		-	-
+1798003659	cmd	DaBotTwo	24	30464	hyrule.are	standing	92	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1798003659	cmd	DaBotTwo	24	30464	hyrule.are	standing	92	0	-	up		Alas, you cannot go that way.	-	-
+1798003660	cmd	DaBotTwo	24	30463	hyrule.are	standing	92	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798003662	cmd	DaBotTwo	24	30463	hyrule.are	standing	92	0	-	unlock	west	It's not closed.	-	-
+1798003662	cmd	DaBotTwo	24	30463	hyrule.are	standing	92	0	-	open	west	It's already open.	-	-
+1798003662	cmd	DaBotTwo	24	30462	hyrule.are	standing	92	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798003663	cmd	DaBotTwo	24	30462	hyrule.are	standing	92	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798003663	cmd	DaBotTwo	24	30462	hyrule.are	standing	92	0	-	open	north	Ok.	-	-
+1798003663	cmd	DaBotTwo	24	30465	hyrule.are	standing	92	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798003664	cmd	DaBotTwo	24	30465	hyrule.are	standing	92	0	-	kill	vire	A vire dodges your attack. // Your stab misses a vire. // Your stab injures a vire.	-	-
+1798003667	cmd	DaBotTwo	24	30465	hyrule.are	fighting	92	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798003670	cmd	DaBotTwo	24	30465	hyrule.are	fighting	93	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798003673	cmd	DaBotTwo	24	30465	hyrule.are	fighting	93	0	fight	trip		Its feet aren't on the ground.	-	-
+1798003676	cmd	DaBotTwo	24	30465	hyrule.are	fighting	93	0	fight	dirt		Your kicked dirt misses a vire.	-	-
+1798003680	laid	-	0	0	-	934	herb	50	a head of cabbage	25024	mountain.are	scatter
+1798003680	laid	-	0	0	-	935	herb	37	a sprig of catnip	25027	mountain.are	scatter
+1798003682	cmd	DaBotTwo	24	30465	hyrule.are	fighting	93	0	fight	trip		Its feet aren't on the ground.	-	-
+1798003682	cmd	DaBotTwo	24	30465	hyrule.are	fighting	93	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
