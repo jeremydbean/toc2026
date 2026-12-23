@@ -45674,3 +45674,13 @@
 1798068407	cmd	Alaric	6	9409	mobfact.are	standing	88	0	-	south		Mob Factory Cafeteria //   You find that you have entered the cafeteria of the mob factory. There // are many workers eating at the numerous tables placed around the room.	-	+
 1798068408	cmd	Alaric	6	9409	mobfact.are	standing	88	0	-	kill	sl	Your pound scratches The toxic slime. [-2] // Your pound scratches The toxic slime. [-1]	-	-
 1798068411	cmd	Alaric	6	9409	mobfact.are	fighting	88	0	fight	skills		Level  1: mace                80%      recall             100%       // Level  2: staves               1%       // Level  3: flail               20%      shadowmeld          50%      	-	+
+1798068445	level	Alaric	7	9409	mobfact.are	6	7	C	4	14101	595	(violence)
+1798068446	cmd	Alaric	7	9409	mobfact.are	standing	80	0	-	wear	ench	You wear an enchanted leather bracer around your left wrist.	-	-
+1798068446	cmd	Alaric	7	9409	mobfact.are	standing	80	0	-	wear	ench	You wear an enchanted leather bracer around your right wrist.	-	-
+1798068447	cmd	Alaric	7	9409	mobfact.are	standing	80	0	-	wear	opal	You wear an opal ring on your left finger.	-	-
+1798068447	cmd	Alaric	7	9409	mobfact.are	standing	80	0	-	wear	opal	You wear an opal ring on your right finger.	-	-
+1798068448	area	Alaric	7	4207	dresden_xmas.are	mobfact.are	dresden_xmas.are	113	recall
+1798068448	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798068449	sightings	Alaric	7	4207	dresden_xmas.are	mob	201:1/0/0 58:1/0/0 2411:1/0/0 4451:1/0/0 2434:8/0/0 29931:1/0/0 2430:4/0/0 2432:1/0/0 4448:1/0/0 4459:5/0/0 17101:4/0/0 17105:1/0/0 17109:12/0/0 17100:1/0/0 17112:1/0/0 4201:1/0/0 4202:1/0/0 3700:1/0/0 3707:1/0/0 3705:1/1/0 3703:1/1/0 3702:1/1/0 3704:1/1/0 3729:2/2/0 3728:2/2/0 3727:1/0/0 3742:1/1/0 3726:2/2/0 3725:1/0/0 2431:1/0/0 2435:3/0/0 4458:6/0/0 4452:1/0/0 2410:1/0/0 9403:2/1/0 3719:1/0/0 3718:1/0/0 10:1/0/0 9405:3/3/0 9401:4/4/0 9402:1/1/0
+1798068449	sightings	Alaric	7	4207	dresden_xmas.are	item	25041:1/1 12:3/0 16:2/0
+1798068449	session	Alaric	7	4207	dresden_xmas.are	quit	1154s	-50 levels	-238648 exp	+123303312 copper	19 kills	0 deaths	1 quests	431 commands	2 refused	coin: quests 123p 30g 33s 12c	spent on: none	exp: kills +8111, flee -10
