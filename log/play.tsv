@@ -45473,3 +45473,12 @@
 1798067934	cmd	Alaric	6	9406	mobfact.are	standing	100	0	-	north		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
 1798067935	cmd	Alaric	6	9406	mobfact.are	standing	100	0	-	kill	he	Your pound scratches The Cityguard head. [-2] // Your pound scratches The Cityguard head. [-3]	-	-
 1798067939	cmd	Alaric	6	9406	mobfact.are	fighting	98	0	fight	skills		Level  1: mace                80%      recall             100%       // Level  2: staves               1%       // Level  3: flail               20%      shadowmeld          50%      	-	+
+1798067949	cmd	DaBotTwo	17	30440	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798067950	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1798067951	cmd	Alaric	6	9406	mobfact.are	fighting	92	0	fight	spells		Level  1: cure light           14 mana   // Level  2: cause light          16 mana   // Level  3: armor                20 mana  	-	+
+1798067954	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798067954	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798067955	refused	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798067955	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'lightning bolt'	You lost your concentration.	-	-
+1798067956	cmd	Alaric	6	9406	mobfact.are	fighting	88	0	fight	cast		Your not skilled enough yet, best go practice some more.	-	-
+1798067958	cmd	DaBotTwo	17	30438	hyrule.are	fighting	84	0	fight	cast	'lightning bolt'	Your lightning bolt DISEMBOWELS a red darknut!	-	-
