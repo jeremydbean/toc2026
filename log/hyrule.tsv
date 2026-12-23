@@ -3769,3 +3769,17 @@
 1798008139	engage	DaBotTwo	31	2	T	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=2010 party=1 levels=31 classes=T hps=61 buffs=SH
 1798008184	flee	DaBotTwo	31	2	T	30489	L5	foe=30309 foe_name=Digdogger guardian=1 foe_hp=3 secs=45 hp=16 foe_hit=79 foe_max=2010
 1798008956	engage	DaBotTwo	31	2	T	30489	L5	foe=30309 foe_name=Digdogger foe_hp=23 foe_max=2010 party=1 levels=31 classes=T hps=100 buffs=SH
+1798008995	guardian-down	DaBotTwo	31	2	T	30489	L5	foe=30309 foe_name=Digdogger secs=39 foe_max=2010 party=1 levels=31 classes=T hps=59 buffs=SH
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30634 obj_name=the_Lizard's_key type=key obj_level=27 how=guardian-key from=-
+1798008995	cleared	DaBotTwo	31	2	T	30489	L5	foes=0
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30733 obj_name=a_lizard's-eye_bracer type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30730 obj_name=a_pair_of_spined_greaves type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30673 obj_name=a_pair_of_sand-lizard_boots type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30374 obj_name=the_Heart_Guard_of_the_Lizard type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30586 obj_name=the_Digdogger_urchin_flail type=weapon obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798008995	got	DaBotTwo	31	2	T	30489	L5	obj=30595 obj_name=the_Lizard's_Heart_Container type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798009001	got	DaBotTwo	31	2	T	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1798009003	leave	DaBotTwo	31	2	T	30493	L5	to=over how=enter secs=883 hp=59
+1798009003	enter	DaBotTwo	31	2	T	30323	over	from=L5 how=enter hp=59
+1798009003	crumbled	DaBotTwo	31	2	T	30323	over	dungeon=5 maps=0 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798009005	leave	DaBotTwo	31	2	T	30323	over	to=out how=goto secs=2 hp=59

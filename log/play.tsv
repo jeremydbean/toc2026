@@ -33267,3 +33267,35 @@
 1798008987	laid	-	0	0	-	1269	component	83	a vial of thessalhydra venom	16009	pirate.are	scatter
 1798008991	cmd	DaBotTwo	31	30489	hyrule.are	fighting	65	0	fight	circle		Digdogger is watching you; circle a foe busy with someone else.	-	-
 1798008992	cmd	DaBotTwo	31	30489	hyrule.are	fighting	65	0	fight	trip		Your trip misses Digdogger.	-	-
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30733	a lizard's-eye bracer	armor	33	54450000	autoloot	corpse of Digdogger
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30730	a pair of spined greaves	armor	33	54450000	autoloot	corpse of Digdogger
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30673	a pair of sand-lizard boots	armor	33	54450000	autoloot	corpse of Digdogger
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798008995	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798008995	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	13453038908
+1798008995	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	13453044908
+1798008995	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	13453045004
+1798008995	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	13453345004
+1798008995	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	13453345076
+1798008997	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	get	all corpse	I see no corpse here.	-	-
+1798008997	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	get	all	I see nothing here.	-	-
+1798008997	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	get	key	I see no key here.	-	-
+1798008998	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1798008998	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	get	all corpse	I see no corpse here.	-	-
+1798008999	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	get	key	I see no key here.	-	-
+1798008999	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798008999	cmd	DaBotTwo	31	30489	hyrule.are	standing	59	0	-	open	north	Ok.	-	-
+1798008999	cmd	DaBotTwo	31	30493	hyrule.are	standing	59	0	-	north		Level 5: Sanctum of Turning Lizards //   Lizards carved in pale grey stone line this quiet sanctum above the // battered den, every one turning its head toward an iron-banded chest locked	-	+
+1798009001	cmd	DaBotTwo	31	30493	hyrule.are	standing	59	0	-	unlock	chest	*Click*	-	-
+1798009001	cmd	DaBotTwo	31	30493	hyrule.are	standing	59	0	-	open	chest	Ok.	-	-
+1798009001	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
+1798009001	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798009001	cmd	DaBotTwo	31	30493	hyrule.are	standing	59	26	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
+1798009003	cmd	DaBotTwo	31	30323	hyrule.are	standing	59	0	-	enter	light	You enter the Lizard's returning light // Your stomach flip flops. Everything goes black for a moment. // The Lizard's Gate	-	+
+1798009003	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798009003	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798009003	cmd	DaBotTwo	31	30323	hyrule.are	standing	59	0	-	enter	portal	You do not see that here.	-	-
+1798009005	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	885	goto
+1798009005	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	59	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
