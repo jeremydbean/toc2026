@@ -40862,3 +40862,17 @@
 1798038876	cmd	DaBotTwo	6	30410	hyrule.are	standing	88	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
 1798038877	cmd	DaBotTwo	6	30411	hyrule.are	standing	88	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798038878	cmd	DaBotTwo	6	30411	hyrule.are	standing	88	0	-	kill	wallmaster	Your pound misses a wallmaster. // Your pound misses a wallmaster.	-	-
+1798038927	cmd	DaBotTwo	6	30401	hyrule.are	standing	79	0	-	unlock	north	It's not closed.	-	-
+1798038928	cmd	DaBotTwo	6	30401	hyrule.are	standing	79	0	-	open	north	It's already open.	-	-
+1798038928	cmd	DaBotTwo	6	30403	hyrule.are	standing	79	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798038929	cmd	DaBotTwo	6	30405	hyrule.are	standing	79	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798038930	cmd	DaBotTwo	6	30406	hyrule.are	standing	79	0	-	east		Level 1: Keese-Fouled Gallery //   The vaulted ceiling of this gallery vanishes into darkness, and the stale // air is thick with the musk of roosting bats. Droppings crust the floor	-	+
+1798038931	cmd	DaBotTwo	6	30410	hyrule.are	standing	79	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798038932	cmd	DaBotTwo	6	30411	hyrule.are	standing	79	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798038933	cmd	DaBotTwo	6	30411	hyrule.are	standing	79	0	-	kill	wallmaster	Your pound misses a wallmaster. // Your pound grazes a wallmaster.	-	-
+1798038953	coin	DaBotTwo	6	30411	hyrule.are	+800	loot	autoloot	corpse of a wallmaster	13682329024
+1798038953	coin	DaBotTwo	6	30411	hyrule.are	+1	loot	autoloot	corpse of a wallmaster	13682329025
+1798038953	coin	DaBotTwo	6	30411	hyrule.are	+10	loot	(violence)	corpse of a wallmaster	13682329035
+1798038954	cmd	DaBotTwo	6	30411	hyrule.are	standing	70	0	-	get	key	I see no key here.	-	-
+1798038955	cmd	DaBotTwo	6	30411	hyrule.are	standing	70	0	-	get	key	I see no key here.	-	-
+1798038955	cmd	DaBotTwo	6	30411	hyrule.are	standing	70	0	-	wear	all		-	-
