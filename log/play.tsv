@@ -39477,3 +39477,43 @@
 1798029627	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the leg of a stalfos.	-	-
 1798029628	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1798030370	cmd	DaBotTwo	6	30402	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798030372	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798030372	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798030372	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	wear	all		-	-
+1798030373	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798030374	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798030375	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798030375	cmd	DaBotTwo	6	30403	hyrule.are	standing	100	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798030375	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798030376	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	cast	'cause light' stalfos	Your spell scratches a stalfos.	-	-
+1798030379	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798030382	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798030385	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798030388	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798030391	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798030394	skill	DaBotTwo	6	30405	hyrule.are	cause light	73	74	success	cast
+1798030394	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos. // You have become better at cause light!	-	-
+1798030398	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell hits a stalfos.	-	-
+1798030401	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798030404	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798030407	cmd	DaBotTwo	6	30405	hyrule.are	fighting	97	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798030410	cmd	DaBotTwo	6	30405	hyrule.are	fighting	89	0	fight	time		It is 5 o'clock pm, Day of Freedom, 25th the Month of the Dragon. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Wed Dec 23 12:53:30 2026	-	+
+1798030410	cmd	DaBotTwo	6	30405	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798030413	cmd	DaBotTwo	6	30405	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798030417	cmd	DaBotTwo	6	30405	hyrule.are	fighting	89	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798030418	coin	DaBotTwo	6	30405	hyrule.are	+4	loot	autoloot	corpse of a stalfos	13682274719
+1798030418	coin	DaBotTwo	6	30405	hyrule.are	+8	loot	(violence)	corpse of a stalfos	13682274727
+1798030420	got	DaBotTwo	6	30405	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798030420	cmd	DaBotTwo	6	30405	hyrule.are	standing	89	0	-	get	all	You get a small key.	-	-
+1798030420	cmd	DaBotTwo	6	30405	hyrule.are	standing	89	2	-	get	key	I see no key here.	-	-
+1798030420	cmd	DaBotTwo	6	30405	hyrule.are	standing	89	0	-	get	key	I see no key here.	-	-
+1798030420	cmd	DaBotTwo	6	30405	hyrule.are	standing	89	0	-	wear	all		-	-
+1798030421	cmd	DaBotTwo	6	30406	hyrule.are	standing	89	0	-	east		Level 1: Keese-Fouled Gallery //   The vaulted ceiling of this gallery vanishes into darkness, and the stale // air is thick with the musk of roosting bats. Droppings crust the floor	-	+
+1798030422	cmd	DaBotTwo	6	30406	hyrule.are	standing	89	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1798030422	cmd	DaBotTwo	6	30410	hyrule.are	standing	89	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798030423	cmd	DaBotTwo	6	30411	hyrule.are	standing	89	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798030424	cmd	DaBotTwo	6	30411	hyrule.are	standing	89	0	-	cast	'cause light' wallmaster	Your spell scratches a wallmaster.	-	-
+1798030427	cmd	DaBotTwo	6	30411	hyrule.are	fighting	89	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798030430	cmd	DaBotTwo	6	30411	hyrule.are	fighting	89	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798030432	cmd	DaBotTwo	6	30411	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell scratches a wallmaster.	-	-
+1798030437	cmd	DaBotTwo	6	30401	hyrule.are	standing	98	0	-	sleep		You go to sleep.	-	-
