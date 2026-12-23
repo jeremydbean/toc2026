@@ -41813,3 +41813,41 @@
 1798042648	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
 1798042752	cmd	DaBotTwo	6	30416	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798042753	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1798042757	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	cast	'cause light' goriya	Your spell scratches a red goriya.	-	-
+1798042760	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'cause light' goriya	Your spell hits a red goriya.	-	-
+1798042763	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798042765	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell grazes a red goriya.	-	-
+1798042768	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell hits a red goriya.	-	-
+1798042771	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798042774	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell hits a red goriya.	-	-
+1798042776	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell hits a red goriya.	-	-
+1798042779	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	Your spell hits a red goriya.	-	-
+1798042782	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798042785	cmd	DaBotTwo	6	30416	hyrule.are	fighting	89	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798042785	coin	DaBotTwo	6	30416	hyrule.are	+6	loot	autoloot	corpse of a red goriya	13682390772
+1798042785	coin	DaBotTwo	6	30416	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13682390780
+1798042788	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798042788	got	DaBotTwo	6	30416	hyrule.are	14	the arm of a red goriya	food	0	0	get	the floor
+1798042788	cmd	DaBotTwo	6	30416	hyrule.are	standing	86	0	-	get	all	You get a small key. // You get the arm of a red goriya.	-	-
+1798042788	cmd	DaBotTwo	6	30416	hyrule.are	standing	86	0	-	get	key	I see no key here.	-	-
+1798042788	cmd	DaBotTwo	6	30416	hyrule.are	standing	86	0	-	get	key	I see no key here.	-	-
+1798042788	cmd	DaBotTwo	6	30416	hyrule.are	standing	86	0	-	wear	all		-	-
+1798042789	cmd	DaBotTwo	6	30416	hyrule.are	standing	86	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798042789	cmd	DaBotTwo	6	30416	hyrule.are	standing	86	0	-	open	west	Ok.	-	-
+1798042789	cmd	DaBotTwo	6	30415	hyrule.are	standing	86	0	-	west		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1798042789	cmd	DaBotTwo	6	30415	hyrule.are	standing	86	0	-	unlock	west	I see no door west here.	-	-
+1798042790	cmd	DaBotTwo	6	30415	hyrule.are	standing	86	0	-	open	west	I see no door west here.	-	-
+1798042790	cmd	DaBotTwo	6	30415	hyrule.are	standing	86	0	-	west		Alas, you cannot go that way.	-	-
+1798042790	cmd	DaBotTwo	6	30415	hyrule.are	standing	86	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798042791	cmd	DaBotTwo	6	30417	hyrule.are	standing	86	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
+1798042792	got	DaBotTwo	6	30417	hyrule.are	30222	a short bow	weapon	6	25000000	get	the floor
+1798042792	cmd	DaBotTwo	6	30417	hyrule.are	standing	97	0	-	get	short	You get a short bow.	-	-
+1798042792	cmd	DaBotTwo	6	30417	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1798042792	cmd	DaBotTwo	6	30417	hyrule.are	standing	97	0	-	wear	all		-	-
+1798042793	cmd	DaBotTwo	6	30415	hyrule.are	standing	97	0	-	up		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1798042794	cmd	DaBotTwo	6	30415	hyrule.are	standing	97	0	-	unlock	east	It's not closed.	-	-
+1798042794	cmd	DaBotTwo	6	30415	hyrule.are	standing	97	0	-	open	east	It's already open.	-	-
+1798042795	cmd	DaBotTwo	6	30416	hyrule.are	standing	97	0	-	east		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798042795	cmd	DaBotTwo	6	30416	hyrule.are	standing	97	0	-	unlock	south	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798042796	cmd	DaBotTwo	6	30416	hyrule.are	standing	97	0	-	open	south	Ok.	-	-
+1798042796	cmd	DaBotTwo	6	30412	hyrule.are	standing	97	0	-	south		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
