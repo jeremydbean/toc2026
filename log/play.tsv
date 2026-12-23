@@ -37561,3 +37561,15 @@
 1798023119	cmd	DaBotTwo	31	30491	hyrule.are	fighting	91	0	fight	kick		Your kick mauls a gibdo.	-	-
 1798023122	cmd	DaBotTwo	31	30491	hyrule.are	fighting	91	0	fight	kick		Your kick misses a gibdo.	-	-
 1798023125	cmd	DaBotTwo	31	30491	hyrule.are	fighting	81	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798023126	skill	DaBotTwo	31	30491	hyrule.are	enhanced damage	87	88	success	(violence)
+1798023128	cmd	DaBotTwo	31	30491	hyrule.are	fighting	79	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798023132	cmd	DaBotTwo	31	30491	hyrule.are	fighting	79	0	fight	dirt		He's already been blinded.	-	-
+1798023135	cmd	DaBotTwo	31	30491	hyrule.are	fighting	79	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798023138	coin	DaBotTwo	31	30491	hyrule.are	+3400	loot	autoloot	corpse of a gibdo	13568096199
+1798023138	coin	DaBotTwo	31	30491	hyrule.are	+154	loot	autoloot	corpse of a gibdo	13568096353
+1798023138	coin	DaBotTwo	31	30491	hyrule.are	+470000	loot	autoloot	corpse of a gibdo	13568566353
+1798023138	coin	DaBotTwo	31	30491	hyrule.are	+62	loot	kick	corpse of a gibdo	13568566415
+1798023138	cmd	DaBotTwo	31	30491	hyrule.are	fighting	81	1	fight	kick		Your kick scratches a gibdo. // A gibdo is DEAD!! // You receive 182 experience points.	-	+
+1798023141	got	DaBotTwo	31	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798023141	cmd	DaBotTwo	31	30491	hyrule.are	standing	81	0	-	get	all	You get a small key.	-	-
+1798023141	cmd	DaBotTwo	31	30491	hyrule.are	standing	81	0	-	cast	'infravision'	Your eyes glow red.	-	-
