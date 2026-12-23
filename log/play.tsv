@@ -34848,3 +34848,22 @@
 1798015894	cmd	DaBotTwo	44	30552	hyrule.are	standing	80	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
 1798015894	cmd	DaBotTwo	44	30552	hyrule.are	standing	80	0	-	practice		haste               95%  infravision         91%  sanctuary           95%   // ventriloquate       91%  axe                 91%  dagger              91%   // flail               91%  mace                91%  polearm             91%  	-	+
 1798015895	cmd	DaBotTwo	44	30552	hyrule.are	standing	80	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798015901	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Smoke-Stained Den //   The ceiling of this low den is blackened with old smoke, and great scaly	-	+
+1798015901	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	north		Alas, you cannot go that way.	-	-
+1798015902	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	north		Alas, you cannot go that way.	-	-
+1798015902	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	north		Alas, you cannot go that way.	-	-
+1798015902	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	bomb	cracked	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798015902	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	east		Alas, you cannot go that way.	-	-
+1798015903	got	DaBotTwo	44	30557	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798015903	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	load	obj 30695	You create four bombs.	-	-
+1798015903	cmd	DaBotTwo	44	30557	hyrule.are	standing	80	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798015903	cmd	DaBotTwo	44	30558	hyrule.are	standing	80	0	-	east		Level 7: Grasping Wall Chamber //   Long gouges run down the walls of this chamber as if great hands had // dragged themselves out of the stone and back again, hauling whatever they	-	+
+1798015904	cmd	DaBotTwo	44	30545	hyrule.are	standing	80	0	-	up		Level 7: Stairwell of the Demon //   A narrow stone stair drops away through the floor in one corner of this // chamber, descending into a long, dripping passage that runs far beneath the	-	+
+1798015905	cmd	DaBotTwo	44	30545	hyrule.are	standing	80	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798015905	cmd	DaBotTwo	44	30546	hyrule.are	standing	80	0	-	east		Level 7: Hall of the Horned Ledge //   A long hall of scorched brick ends at a raised ledge where something huge // and horned has worn the stone smooth. The walls are pocked with blackened	-	+
+1798015906	cmd	DaBotTwo	44	30546	hyrule.are	standing	80	0	-	kill	aquamentus	Ancient Aquamentus parries your attack. // Your stab injures ancient Aquamentus. // Ancient Aquamentus parries your attack.	-	+
+1798015909	cmd	DaBotTwo	44	30546	hyrule.are	fighting	79	0	fight	jab		Ancient Aquamentus answers to Hyrule; no jab will silence it.	-	-
+1798015911	cmd	DaBotTwo	44	30546	hyrule.are	fighting	79	0	fight	hamstring		Ancient Aquamentus stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798015914	laid	-	0	0	-	1536	component	56	a dragons claw	25204	mushroom.are	scatter
+1798015915	cmd	DaBotTwo	44	30546	hyrule.are	fighting	79	0	fight	circle		Ancient Aquamentus is watching you; circle a foe busy with someone else.	-	-
+1798015918	cmd	DaBotTwo	44	30546	hyrule.are	fighting	79	0	fight	trip		Your trip misses ancient Aquamentus.	-	-
