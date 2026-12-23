@@ -58316,3 +58316,13 @@
 1797998962	cmd	DaBotTwo	6	30412	hyrule.are	standing	92	0	-	kill	stalfos	Your stab scratches a stalfos. // Your stab misses a stalfos.	-	-
 1797998964	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	0	fight	trip		Your trip misses a stalfos.	-	-
 1797998968	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	0	fight	dirt		Your kicked dirt misses a stalfos.	-	-
+1797998974	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	0	fight	trip		You trip a stalfos and a stalfos goes down! // Your trip scratches a stalfos.	-	-
+1797998977	cmd	Alaric	57	8	limbo_xmas.are	standing	100	0	-	look		The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the // world.  Candles gutter in the corners, their smoke mingling with the sweet	-	+
+1797998978	area	Alaric	57	2497	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	75	down
+1797998978	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	1	-	down		The world settles gently back around you. // The Oracle closes her eyes and fades from view. // The Questmaster's Globe, above the Oak	-	+
+1797998980	cmd	DaBotTwo	6	30412	hyrule.are	fighting	92	0	fight	trip		You trip a stalfos and a stalfos goes down! // Your trip scratches a stalfos.	-	-
+1797998982	quest	Alaric	57	2497	dresden_xmas.are	rush	recover	25038	The Journal of Trinidad	59	mid_ruin.are	8
+1797998982	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	15	-	aquest	re	You approach Questor Thews and ask for a quest. // Questor Thews says 'Your timing is perfect, Alaric. I have just the task for you.' // Questor Thews tells you 'A prized artifact - The Journal of Trinidad - has gone missing!'	-	+
+1797998982	skill	DaBotTwo	6	30412	hyrule.are	dagger	73	74	success	(violence)
+1797998984	moved	-	0	0	-	990	herb	38	a foxglove flower	86461	0	13240	solace.are	5727	mid_ruin.are
+1797998985	cmd	DaBotTwo	6	30412	hyrule.are	fighting	95	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt grazes a stalfos.	-	-
