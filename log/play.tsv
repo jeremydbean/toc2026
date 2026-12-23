@@ -41064,3 +41064,27 @@
 1798039608	cmd	Alaric	57	15004	campus.are	standing	100	0	-	look	i dab	Corpse of DaBotTwo contains: //      a Keen kite shield //      a helm of Valhalla	-	+
 1798039610	cmd	Alaric	57	15004	campus.are	standing	100	1	-	kill	st	Your punch <<< ERADICATES >>> the student! [-179] // Your punch === OBLITERATES === the student! [-147] // The student is DEAD!!	-	+
 1798039613	cmd	Alaric	57	15004	campus.are	standing	100	10	-	kill	st	Your punch === OBLITERATES === the student! [-147] // Your punch ^^^ DESTROYS ^^^ the student! [-119] // The student is DEAD!!	-	+
+1798039627	cmd	Alaric	57	15004	campus.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1798039628	cmd	Alaric	57	15004	campus.are	standing	100	0	-	aquest	co	There is no questmaster here.  Questor Thews waits at the very top of the great oak: // from the Oak Tree Square go UP four times.  AQUEST INFO works anywhere.	-	-
+1798039628	cmd	Alaric	57	15004	campus.are	standing	100	0	-	aquest	ga no	You have no pending double-or-nothing offer.	-	-
+1798039634	cmd	Alaric	57	15004	campus.are	standing	100	0	-	look		The Crossroads //   Campus Crescent meets University Avenue at this very point... Right // here. (Thus the name Crossroads.)  University runs north-south whilst	-	+
+1798039639	cmd	Alaric	57	15003	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039639	cmd	Alaric	57	15002	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039640	cmd	Alaric	57	15001	campus.are	standing	100	0	-	west		Campus Crescent //   This cobblestone road is not littered in any way, thus displaying the // conscientious behavior of the politically correct students (as they	-	+
+1798039640	cmd	Alaric	57	15000	campus.are	standing	100	0	-	west		The Eastern Campus Entrance //   This gateway is made of limestone, and covered in ivy.  Beyond the // entrance, the university stretches as far as the eye can see.  A sign	-	+
+1798039640	area	Alaric	57	3795	school.are	campus.are	school.are	57	enter
+1798039640	cmd	Alaric	57	3795	school.are	standing	100	0	-	enter	portal	You enter A Portal // Your stomach flip flops. Everything goes black for a moment. // Strange Blending of Time	-	+
+1798039640	cmd	Alaric	57	3772	school.are	standing	100	0	-	down		Newbie Train Station //   This is the Newbie Train Station.  It is supported by taxing the rich and // is provided as a public service for newbies here at Dresden.  You can relax	-	+
+1798039641	cmd	Alaric	57	3700	school.are	standing	100	0	-	down		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798039641	area	Alaric	57	4207	dresden_xmas.are	school.are	dresden_xmas.are	1	down
+1798039641	cmd	Alaric	57	4207	dresden_xmas.are	standing	100	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798039641	cmd	Alaric	57	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798039641	cmd	Alaric	57	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798039642	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798039642	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798039643	coin	Alaric	57	2497	dresden_xmas.are	+61651656	quests	aquest	-	36503393570
+1798039643	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4854->4854 offered=36 daily=4->4 coin=+61651656 kill=15412914 streak=2 level=57 target=-1
+1798039643	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	27	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'Streak of 3 in a row! A +20% bonus has been added!'	success:-	+
+1798039645	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	6	-	aquest	ga no	You safely collect 36 quest points.	-	-
+1798039646	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=303/1083 align=977 exp=252749 coin=1443137117 bank=35060256453 qp=4890 prac=29 train=76 stash=93/350 remorts=3
+1798039646	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
