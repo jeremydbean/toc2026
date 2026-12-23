@@ -42596,3 +42596,8 @@
 1798046033	cmd	DaBotTwo	17	30440	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798046042	cmd	DaBotTwo	17	30440	hyrule.are	fighting	19	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798046044	cmd	DaBotTwo	17	30440	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798046046	cmd	DaBotTwo	17	30440	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798046048	cmd	DaBotTwo	17	30440	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798046051	refused	DaBotTwo	17	30440	hyrule.are	mortal	-2	0	-	sleep		You are hurt far too bad for that.	refusal:position	-
+1798046056	death	DaBotTwo	17	30440	hyrule.are	mob 31202 a red darknut	killer_lvl=19 last=20 slash hp_before=-7 from=31202 age=0s big=25 slash from=31202 age=36s max_hp=236 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=20 burst_secs=0 cause=(violence)
+1798046056	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1434	death

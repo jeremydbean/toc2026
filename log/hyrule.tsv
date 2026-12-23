@@ -4565,3 +4565,5 @@
 1798045125	flee	DaBotTwo	17	2	C	30438	L3	foe=31202 foe_name=a_red_darknut guardian=0 foe_hp=40 secs=121 hp=16 foe_hit=135 foe_max=337
 1798045500	flee	DaBotTwo	17	2	C	30438	L3	foe=31202 foe_name=a_red_darknut guardian=0 foe_hp=56 secs=62 hp=13 foe_hit=191 foe_max=338
 1798045687	flee	DaBotTwo	17	2	C	30440	L3	foe=31202 foe_name=a_red_darknut guardian=0 foe_hp=30 secs=57 hp=14 foe_hit=102 foe_max=336
+1798046056	death	DaBotTwo	17	2	C	30440	L3	foe=31202 foe_name=a_red_darknut guardian=0 foe_hp=11 secs=50 how=mob foe_hit=38 foe_max=336
+1798046056	leave	DaBotTwo	17	2	C	30440	L3	to=out how=death secs=1424 hp=-12
