@@ -41482,3 +41482,15 @@
 1798040554	cmd	Alaric	57	1112	shire.are	standing	100	0	-	scan		a trainee                          -to the East. // a trainee                          -to the East. // a trainee                          -to the East.	-	+
 1798040555	cmd	Alaric	57	1113	shire.are	standing	100	0	-	south		Bywater Road //   You stand on Bywater Road, the busiest street in all of Shiredom.  The road // continues to the north.  The private residences of Shire inhabitants are to	-	+
 1798040556	cmd	Alaric	57	1116	shire.are	standing	100	0	-	south		The Ivy Bush //   You are in the Ivy Bush, one of the most famous inns in all of Shiredom. // Chique Shire urbanites and seasoned travelers fill the confines of the room	-	+
+1798040557	coin	Alaric	57	1116	shire.are	+700	loot	autogold	corpse of a seasoned adventurer	36565045980
+1798040557	coin	Alaric	57	1116	shire.are	+26	loot	autogold	corpse of a seasoned adventurer	36565046006
+1798040557	cmd	Alaric	57	1116	shire.are	standing	100	11	-	kill	ad	Your punch <<< ERADICATES >>> a seasoned adventurer! [-180] // A seasoned adventurer is DEAD!! // You have almost finished your QUEST!	-	+
+1798040561	area	Alaric	57	2497	dresden_xmas.are	shire.are	dresden_xmas.are	25	recall
+1798040561	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798040562	coin	Alaric	57	2497	dresden_xmas.are	+46238742	quests	aquest	-	36611284748
+1798040562	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	ordinary qp=4916->4916 offered=35 daily=4->4 coin=+46238742 kill=15412914 streak=4 level=57 target=-1
+1798040562	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	35	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Well done! I knew you were right for the job.' // Questor Thews says 'Streak of 5 in a row! A +40% bonus has been added!'	success:-	+
+1798040562	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	9	-	aquest	ga no	You safely collect 35 quest points.	-	-
+1798040566	state	Alaric	57	2497	dresden_xmas.are	lvl=57 hp=1494/1494 mana=2825/2825 mv=375/1083 align=977 exp=252749 coin=1551028295 bank=35060256453 qp=4951 prac=29 train=76 stash=93/350 remorts=3
+1798040566	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           57 | Class:     Monk | // | Played:   336 hours | Sex:           Male | Guild:     Monk | // | Age:       33 years | Race:         Dwarf | Castle:    None |	-	+
+1798040570	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	who		[57 Dwarf   Emper ] Alaric, here to help. // [ 6 Human   C/C   ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
