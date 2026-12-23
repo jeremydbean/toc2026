@@ -45344,3 +45344,19 @@
 1798067552	cmd	Alaric	3	4207	dresden_xmas.are	standing	100	45	-	remort		(withheld)	-	-
 1798067555	cmd	Alaric	3	4207	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: //      some pixie dust //      a unicorn horn	-	+
 1798067556	cmd	Alaric	3	4207	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on body>      a sub issue vest	-	+
+1798067561	cmd	Alaric	3	4207	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798067561	cmd	Alaric	3	4207	dresden_xmas.are	standing	100	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798067565	area	Alaric	3	3700	school.are	dresden_xmas.are	school.are	154	up
+1798067565	cmd	Alaric	3	3700	school.are	standing	100	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798067566	cmd	Alaric	3	3757	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1798067566	cmd	Alaric	3	3701	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1798067567	cmd	Alaric	3	3702	school.are	standing	100	0	-	west		The Center Room //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1798067567	cmd	Alaric	3	3703	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1798067568	cmd	Alaric	3	3709	school.are	standing	100	0	-	north		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1798067568	cmd	Alaric	3	3711	school.are	standing	100	0	-	west		A Room in Mud School //   You are in a square white room.  The walls are all blank, with no windows. // Light fluoresces off the ceiling in soft white tones.  Of course, there is a	-	+
+1798067569	cmd	Alaric	3	3712	school.are	standing	100	0	-	down		The Cage Room //   You are in the cage room.  All around are 4 cages.  Light fluoresces off the // ceiling in soft white tones.  Of course, there is a big sign on the wall.	-	+
+1798067569	cmd	Alaric	3	3714	school.are	standing	100	0	-	west		A Cage //   You are in a cage.  Blood and gore are everywhere.  The keepers must be lax // in the upkeep here!  There is a sign on the wall.  The only exit is east.	-	+
+1798067571	cmd	Alaric	3	3714	school.are	standing	100	0	-	kill	man	Your pound scratches the lizard man. [-1] // Your pound scratches the lizard man. [-3]	-	-
+1798067575	cmd	Alaric	3	3712	school.are	standing	100	0	-	east		The Cage Room //   You are in the cage room.  All around are 4 cages.  Light fluoresces off the // ceiling in soft white tones.  Of course, there is a big sign on the wall.	-	+
+1798067575	cmd	Alaric	3	3715	school.are	standing	100	0	-	south		A Cage //   You are in a cage.  Blood and gore are everywhere.  The keepers must be lax // in the upkeep here!  There is a sign on the wall.  The only exit is north.	-	+
+1798067577	cmd	Alaric	3	3715	school.are	standing	100	0	-	kill	man	Your pound scratches the killer. [-2] // Your pound misses the killer. [-0]	-	-
