@@ -37799,3 +37799,26 @@
 1798023212	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
 1798023212	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798023212	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798023215	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798023218	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798023219	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798023219	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         88%  sanctuary           95%   // ventriloquate       88%  axe                 88%  dagger              88%   // flail               88%  mace                88%  polearm             88%  	-	+
+1798023219	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1798023219	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Ironcoil, a band	-	+
+1798023220	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798023220	cmd	DaBotTwo	37	2	limbo_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798023220	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1798023220	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798023220	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798023221	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798023221	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798023221	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798023222	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798023229	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798023229	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798023230	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798023231	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	A red wizzrobe parries your attack. // Your stab maims a red wizzrobe! // A red wizzrobe dodges your attack.	-	-
+1798023234	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798023237	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798023240	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798023243	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
