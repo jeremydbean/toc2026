@@ -31260,3 +31260,23 @@
 1798004289	cmd	DaBotTwo	24	30469	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798004290	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire. // Twin fans of soot spread from the north wall where two long dragon necks	-	+
 1798004291	cmd	DaBotTwo	24	30470	hyrule.are	fighting	97	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004294	cmd	DaBotTwo	24	30470	hyrule.are	fighting	91	0	fight	circle		Gleeok is watching you; circle a foe busy with someone else.	-	-
+1798004298	cmd	DaBotTwo	24	30470	hyrule.are	fighting	81	0	fight	trip		Your trip misses Gleeok.	-	-
+1798004302	cmd	DaBotTwo	24	30470	hyrule.are	fighting	58	0	fight	dirt		Your kicked dirt misses Gleeok.	-	-
+1798004307	cmd	DaBotTwo	24	30470	hyrule.are	fighting	48	0	fight	trip		Your trip misses Gleeok.	-	-
+1798004307	skill	DaBotTwo	24	30470	hyrule.are	dagger	84	85	success	(violence)
+1798004313	cmd	DaBotTwo	24	30470	hyrule.are	fighting	38	0	fight	hamstring		Gleeok stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798004313	cmd	DaBotTwo	24	30470	hyrule.are	fighting	38	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798004314	cmd	DaBotTwo	24	30470	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798004314	cmd	DaBotTwo	24	30470	hyrule.are	fighting	38	0	fight	circle		Gleeok is watching you; circle a foe busy with someone else.	-	-
+1798004315	cmd	DaBotTwo	24	30470	hyrule.are	fighting	38	0	fight	trip		Your trip misses Gleeok.	-	-
+1798004319	cmd	DaBotTwo	24	30470	hyrule.are	fighting	29	0	fight	dirt		Your kicked dirt misses Gleeok.	-	-
+1798004324	cmd	DaBotTwo	24	30470	hyrule.are	fighting	7	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798004325	cmd	DaBotTwo	24	30470	hyrule.are	fighting	7	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798004325	cmd	DaBotTwo	24	30470	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798004325	cmd	DaBotTwo	24	30470	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798004327	refused	DaBotTwo	24	30470	hyrule.are	stunned	0	0	-	sleep		You are too stunned to do that.	refusal:position	-
+1798004328	death	DaBotTwo	24	30470	hyrule.are	mob 30307 Gleeok	killer_lvl=30 last=32 pound hp_before=-2 from=30307 age=0s big=32 pound from=30307 age=0s max_hp=328 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=32 burst_secs=0 cause=(violence)
+1798004328	area	DaBotTwo	24	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	834	death
+1798004332	cmd	DaBotTwo	24	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798004333	cmd	DaBotTwo	24	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
