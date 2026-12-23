@@ -2,13 +2,13 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798029533
+LogO 1798029547
 Vers 4
 Prom ~
 Race human~
 Sex  0
-Cla  2
-Gui  3
+Cla  1
+Gui  1
 Psionic  1
 PsiGrant 0
 PsiSpec ~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 44
+Levl 6
 Tru  70
-Plyd 428264
+Plyd 428278
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 17 43 44
 MeleeRatio 1990 43
 Scro 22
-Room 30250
+Room 2
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  324 661 1087 1181 440 444
-NewGold 5751
+HMV  20 82 100 315 100 140
+NewGold 5000
 NewPlat 13632
 NewCopp 6496
 NewSilv 2682
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798029533
+LastOut  1798029547
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,7 +246,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7180
-Exp  88793
+Exp  12000
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -276,79 +276,143 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 132
-Trai 45
+Prac 16
+Trai 5
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
 Alig  -906
-Hit   47
-Dam   7
-ACs 47 47 47 47
-Attr 18 18 18 21 18 8
-AMod 2 0 0 12 0 0
+ACs 100 100 100 100
+Attr 16 16 20 16 18 8
+AMod 0 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 621 1181 444
-Cond 0 -1 -1
+HMVP 82 315 140
+Cond 0 48 -1
 Alias / who~
-Sk 95 'haste'
-Sk 91 'infravision'
-Sk 95 'sanctuary'
-Sk 91 'ventriloquate'
-Sk 91 'axe'
-Sk 93 'dagger'
-Sk 91 'flail'
-Sk 91 'mace'
-Sk 91 'polearm'
-Sk 92 'shield block'
-Sk 91 'spear'
-Sk 91 'sword'
-Sk 91 'whip'
-Sk 91 'archery'
-Sk 91 'backstab'
-Sk 91 'bash'
-Sk 91 'berserk'
-Sk 91 'danger sense'
-Sk 91 'dirt kicking'
-Sk 91 'disarm'
-Sk 91 'dodge'
-Sk 92 'enhanced damage'
-Sk 91 'hand to hand'
-Sk 91 'kick'
-Sk 91 'parry'
-Sk 91 'rescue'
-Sk 91 'second attack'
-Sk 91 'despair'
-Sk 91 'fast healing'
-Sk 91 'hide'
-Sk 91 'pick lock'
-Sk 91 'ride'
-Sk 91 'shove'
-Sk 91 'sneak'
-Sk 91 'search'
-Sk 91 'steal'
-Sk 91 'recall'
-Sk 91 'hamstring'
-Sk 91 'circle'
-Sk 91 'throat jab'
-Sk 91 'tumble'
-Sk 91 'vanish'
-Sk 91 'shadow dance'
-Sk 91 'heroism'
-Sk 91 'lure'
-Sk 91 'disguise'
-Sk 91 'smoke cloud'
-Grant 'haste'
-Grant 'sanctuary'
+Sk 73 'aid'
+Sk 73 'armor'
+Sk 73 'bless'
+Sk 73 'blindness'
+Sk 73 'water burst'
+Sk 73 'call lightning'
+Sk 73 'calm'
+Sk 73 'cancellation'
+Sk 73 'cause critical'
+Sk 73 'cause light'
+Sk 73 'cause serious'
+Sk 73 'cone of cold'
+Sk 73 'continual light'
+Sk 73 'control weather'
+Sk 73 'create food'
+Sk 73 'create spring'
+Sk 73 'create water'
+Sk 73 'cure blindness'
+Sk 73 'cure critical'
+Sk 73 'cure disease'
+Sk 73 'cure light'
+Sk 73 'cure nightmare'
+Sk 73 'cure poison'
+Sk 73 'cure serious'
+Sk 73 'curse'
+Sk 73 'demonfire'
+Sk 73 'detect evil'
+Sk 73 'detect good'
+Sk 73 'detect hidden'
+Sk 73 'detect invis'
+Sk 73 'detect magic'
+Sk 73 'detect poison'
+Sk 73 'detect traps'
+Sk 73 'dispel evil'
+Sk 73 'dispel good'
+Sk 73 'dispel magic'
+Sk 73 'dust devil'
+Sk 73 'earthquake'
+Sk 73 'energy drain'
+Sk 73 'faerie fire'
+Sk 73 'faerie fog'
+Sk 73 'fire shield'
+Sk 73 'flamestrike'
+Sk 73 'fly'
+Sk 73 'frenzy'
+Sk 73 'frost shield'
+Sk 73 'gate'
+Sk 73 'geyser'
+Sk 73 'harm'
+Sk 73 'haven'
+Sk 73 'heat metal'
+Sk 73 'heal'
+Sk 73 'holy word'
+Sk 73 'icicle'
+Sk 73 'identify'
+Sk 73 'infravision'
+Sk 73 'know alignment'
+Sk 73 'lightning bolt'
+Sk 73 'locate object'
+Sk 73 'major globe'
+Sk 73 'mana convert'
+Sk 73 'mass healing'
+Sk 73 'mass sanctuary'
+Sk 73 'maze'
+Sk 73 'pass door'
+Sk 73 'plague'
+Sk 73 'poison'
+Sk 73 'portal'
+Sk 73 'protection evil'
+Sk 73 'raise dead'
+Sk 73 'resurrection'
+Sk 73 'divine intervention'
+Sk 73 'refresh'
+Sk 73 'remove curse'
+Sk 73 'rope trick'
+Sk 73 'sanctuary'
+Sk 73 'shield'
+Sk 73 'spiritual hammer'
+Sk 73 'stone skin'
+Sk 73 'summon'
+Sk 73 'sunray'
+Sk 73 'teleport'
+Sk 73 'vortex'
+Sk 73 'ventriloquate'
+Sk 73 'weaken'
+Sk 73 'word of recall'
+Sk 73 'axe'
+Sk 73 'dagger'
+Sk 73 'flail'
+Sk 73 'mace'
+Sk 73 'polearm'
+Sk 73 'spear'
+Sk 73 'sword'
+Sk 73 'whip'
+Sk 73 'archery'
+Sk 73 'dodge'
+Sk 73 'second attack'
+Sk 73 'concoct'
+Sk 73 'despair'
+Sk 73 'meditation'
+Sk 73 'ride'
+Sk 73 'scribe'
+Sk 73 'shove'
+Sk 73 'scrolls'
+Sk 73 'staves'
+Sk 73 'wands'
+Sk 73 'recall'
+Sk 73 'renewal'
+Sk 73 'aegis'
+Sk 73 'guardian angel'
+Sk 73 'divine refuge'
+Sk 73 'hymn of renewal'
+Sk 73 'heroism'
+Sk 73 'lure'
+Sk 73 'disguise'
+Sk 73 'smoke cloud'
 Gr 'rom basics'
-Gr 'thief basics'
-Gr 'thief default'
+Gr 'cleric basics'
+Gr 'cleric default'
 AffD 'sanctuary'  44   9   0   0        128          0
 AffD 'haste'  44  12   4   2    2097152          0
 AffD 'infravision'  16   6   0   0        512          0
@@ -358,642 +422,341 @@ End
 #O
 Vnum 39820
 Nest 0
-Name hollowedge mahn-tor knife epic~
-ShD  Hollowedge of Mahn-Tor~
-Desc Hollowedge of Mahn-Tor lies here.~
+Name grim cudgel branani magic~
+ShD  a Grim cudgel of Branani~
+Desc A Grim cudgel of Branani lies here.~
 ExtF 64
 Wear -1
-Lev  43
-Cost 3948948
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  2 4 11 2 6
-AffD 'socket' 313 -1 31 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 1 0 0
-Affect -1 43 -1 2 2 0 0
-ExDe hollowedge mahn-tor knife epic provenance~ Hollowedge of Mahn-Tor, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027532000.
+Val  4 1 9 7 0
+Affect -1 6 -1 1 19 0 0
+Affect -1 6 -1 -1 24 0 0
+ExDe grim cudgel branani magic provenance~ a Grim cudgel of Branani, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029540000.
 ~
 End
 
 #O
 Vnum 39820
 Nest 0
-Name stormfang mahn-tor dagger epic~
-ShD  Stormfang of Mahn-Tor~
-Desc Stormfang of Mahn-Tor lies here.~
+Name flail elestair magic~
+ShD  a flail of Elestair~
+Desc A flail of Elestair lies here.~
 ExtF 64
-Wear 16
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  2 4 12 2 2
-AffD 'socket' 313 -1 31 0 0 0
+Val  6 1 6 8 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 2 0 0
-Affect -1 43 -1 4 19 0 0
-ExDe stormfang mahn-tor dagger epic provenance~ Stormfang of Mahn-Tor, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027532001.
+Affect -1 6 -1 5 12 0 0
+ExDe flail elestair magic provenance~ a flail of Elestair, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029541000.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name doomward devota tower shield epic~
-ShD  Doomward of Devota~
-Desc Doomward of Devota lies here.~
+Name buckler devota magic~
+ShD  a buckler of Devota~
+Desc A buckler of Devota lies here.~
 ExtF 64
-Wear 11
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 319 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-Affect -1 43 -1 1 2 0 0
-ExDe doomward devota tower shield epic provenance~ Doomward of Devota, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027533000.
+Affect -1 6 -1 1 4 0 0
+ExDe buckler devota magic provenance~ a buckler of Devota, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029541001.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name hollowcrown elestair coif epic~
-ShD  Hollowcrown of Elestair~
-Desc Hollowcrown of Elestair lies here.~
+Name arcane helm magic~
+ShD  an Arcane helm~
+Desc An Arcane helm lies here.~
 ExtF 64
-Wear 6
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-Affect -1 43 -1 1 19 0 0
-ExDe hollowcrown elestair coif epic provenance~ Hollowcrown of Elestair, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027533001.
+Affect -1 6 -1 6 12 0 0
+ExDe arcane helm magic provenance~ an Arcane helm, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029541002.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name ashmail devota hauberk epic~
-ShD  Ashmail of Devota~
-Desc Ashmail of Devota lies here.~
+Name jerkin ox magic~
+ShD  a jerkin of the Ox~
+Desc A jerkin of the Ox lies here.~
 ExtF 64
-Wear 5
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 318 -1 3 0 0 0
+Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 1 0 0
-Affect -1 43 -1 2 2 0 0
-Affect -1 43 -1 40 13 0 0
-Affect -1 43 -1 -4 24 0 0
-ExDe ashmail devota hauberk epic provenance~ Ashmail of Devota, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027533002.
+Affect -1 6 -1 1 5 0 0
+ExDe jerkin ox magic provenance~ a jerkin of the Ox, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029541003.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name doomguard wastes leggings epic~
-ShD  Doomguard of the Wastes~
-Desc Doomguard of the Wastes lie here.~
+Name lucky greaves branani magic~
+ShD  Lucky greaves of Branani~
+Desc Lucky greaves of Branani lie here.~
 ExtF 64
-Wear 7
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 4 18 0 0
-ExDe doomguard wastes leggings epic provenance~ Doomguard of the Wastes, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027533003.
+Val  1 1 1 1 0
+Affect -1 6 -1 -1 24 0 0
+Affect -1 6 -1 -1 24 0 0
+ExDe lucky greaves branani magic provenance~ Lucky greaves of Branani, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029542000.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name ironstride dresden sandals epic~
-ShD  Ironstride of Dresden~
-Desc Ironstride of Dresden lie here.~
+Name boots magic~
+ShD  boots~
+Desc Boots lie here.~
 ExtF 64
-Wear 8
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-Affect -1 43 -1 3 18 0 0
-ExDe ironstride dresden sandals epic provenance~ Ironstride of Dresden, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027534000.
+Val  2 2 2 2 0
+ExDe boots magic provenance~ boots, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029542001.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name bloodgrip draga gloves epic~
-ShD  Bloodgrip of Draga~
-Desc Bloodgrip of Draga lie here.~
+Name gauntlets breas magic~
+ShD  gauntlets of Breas~
+Desc Gauntlets of Breas lie here.~
 ExtF 64
-Wear 9
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 302 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 1 2 0 0
-Affect -1 43 -1 4 18 0 0
-ExDe bloodgrip draga gloves epic provenance~ Bloodgrip of Draga, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027534001.
+Affect -1 6 -1 -2 17 0 0
+Affect -1 6 -1 1 13 0 0
+ExDe gauntlets breas magic provenance~ gauntlets of Breas, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029542002.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name gloombrace mahn-tor armguards epic~
-ShD  Gloombrace of Mahn-Tor~
-Desc Gloombrace of Mahn-Tor lie here.~
+Name warding sleeves magic~
+ShD  Warding sleeves~
+Desc Warding sleeves lie here.~
 ExtF 64
-Wear 10
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 18 0 0
-ExDe gloombrace mahn-tor armguards epic provenance~ Gloombrace of Mahn-Tor, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027534002.
+Affect -1 6 -1 -2 17 0 0
+ExDe warding sleeves magic provenance~ Warding sleeves, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029542003.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name ashmantle draga mantle epic~
-ShD  Ashmantle of Draga~
-Desc Ashmantle of Draga lies here.~
+Name keen cloak magic~
+ShD  a Keen cloak~
+Desc A Keen cloak lies here.~
 ExtF 64
-Wear 12
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 301 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-Affect -1 43 -1 3 18 0 0
-ExDe ashmantle draga mantle epic provenance~ Ashmantle of Draga, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027534003.
+Affect -1 6 -1 1 18 0 0
+ExDe keen cloak magic provenance~ a Keen cloak, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029543000.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name oakcinch elestair sash epic~
-ShD  Oakcinch of Elestair~
-Desc Oakcinch of Elestair lies here.~
+Name sash branani magic~
+ShD  a sash of Branani~
+Desc A sash of Branani lies here.~
 ExtF 64
-Wear 13
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 319 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 19 0 0
-ExDe oakcinch elestair sash epic provenance~ Oakcinch of Elestair, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027535000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name stormband wastes armband epic~
-ShD  Stormband of the Wastes~
-Desc Stormband of the Wastes lies here.~
-ExtF 64
-Wear 15
-Lev  43
-Cost 3948948
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 18 0 0
-Affect -1 43 -1 3 18 0 0
-ExDe stormband wastes armband epic provenance~ Stormband of the Wastes, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027535001.
+Affect -1 6 -1 -1 24 0 0
+ExDe sash branani magic provenance~ a sash of Branani, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029543001.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name duskband breas armband epic~
-ShD  Duskband of Breas~
-Desc Duskband of Breas lies here.~
+Name lucky armband bear magic~
+ShD  a Lucky armband of the Bear~
+Desc A Lucky armband of the Bear lies here.~
 ExtF 64
-Wear 14
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-AffD 'socket' 302 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 2 2 0 0
-Affect -1 43 -1 -7 17 0 0
-Affect -1 43 -1 3 18 0 0
-ExDe duskband breas armband epic provenance~ Duskband of Breas, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027535002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name grimloop breas ring epic~
-ShD  Grimloop of Breas~
-Desc Grimloop of Breas lies here.~
-ExtF 64
-Wear 2
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 302 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 4 18 0 0
-ExDe grimloop breas ring epic provenance~ Grimloop of Breas, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027535003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name nightcoil breas ring epic~
-ShD  Nightcoil of Breas~
-Desc Nightcoil of Breas lies here.~
-ExtF 64
-Wear 1
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 319 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-Affect -1 43 -1 1 18 0 0
-ExDe nightcoil breas ring epic provenance~ Nightcoil of Breas, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027536000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name wrathcharm elestair pendant epic~
-ShD  Wrathcharm of Elestair~
-Desc Wrathcharm of Elestair lies here.~
-ExtF 64
-Wear 4
-Lev  43
-Cost 3948948
-Cond 98
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 302 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-ExDe wrathcharm elestair pendant epic provenance~ Wrathcharm of Elestair, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027536001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name ravencharm branani pendant epic~
-ShD  Ravencharm of Branani~
-Desc Ravencharm of Branani lies here.~
-ExtF 64
-Wear 3
-Lev  43
-Cost 3948948
-Cond 100
-Repd 0
-AffD 'socket' 318 -1 3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 -13 17 0 0
-ExDe ravencharm branani pendant epic provenance~ Ravencharm of Branani, item level 43.
-Quality: epic; made for a thief.
-Made in the warden's hall, 2026-12-23; serial 1798027536002.
-~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
 Wear -1
 Lev  6
-Cost 25000000
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 -1 24 0 0
+Affect -1 6 -1 1 1 0 0
+ExDe lucky armband bear magic provenance~ a Lucky armband of the Bear, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029543002.
+~
 End
 
 #O
-Vnum 30401
+Vnum 39832
 Nest 0
+Name champions bracer ox magic~
+ShD  a Champion's bracer of the Ox~
+Desc A Champion's bracer of the Ox lies here.~
+ExtF 64
 Wear -1
-Lev  8
-Cost 2000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  3 3 3 3 0
+Affect -1 6 -1 1 5 0 0
+ExDe champions bracer ox magic provenance~ a Champion's bracer of the Ox, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029543003.
+~
 End
 
 #O
-Vnum 30410
+Vnum 39833
 Nest 0
+Name arcane band magic~
+ShD  an Arcane band~
+Desc An Arcane band lies here.~
+ExtF 64
 Wear -1
-Lev  12
-Cost 36450000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Affect -1 6 -1 4 12 0 0
+ExDe arcane band magic provenance~ an Arcane band, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029544000.
+~
 End
 
 #O
-Vnum 30402
+Vnum 39833
 Nest 0
+Name band bear magic~
+ShD  a band of the Bear~
+Desc A band of the Bear lies here.~
+ExtF 64
 Wear -1
-Lev  14
-Cost 3000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  1 1 1 1 0
+Affect -1 6 -1 1 1 0 0
+ExDe band bear magic provenance~ a band of the Bear, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029544001.
+~
 End
 
 #O
-Vnum 30411
+Vnum 39834
 Nest 0
+Name superior pendant magic~
+ShD  a Superior pendant~
+Desc A Superior pendant lies here.~
+ExtF 64
 Wear -1
-Lev  16
-Cost 61250000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  4 4 4 4 0
+ExDe superior pendant magic provenance~ a Superior pendant, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029544002.
+~
 End
 
 #O
-Vnum 30403
+Vnum 39834
 Nest 0
+Name torc elestair magic~
+ShD  a torc of Elestair~
+Desc A torc of Elestair lies here.~
+ExtF 64
 Wear -1
-Lev  20
-Cost 4000000
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 30412
-Nest 0
-Wear -1
-Lev  22
-Cost 101250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30404
-Nest 0
-Wear -1
-Lev  27
-Cost 5000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30413
-Nest 0
-Wear -1
-Lev  30
-Cost 145800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30405
-Nest 0
-Wear -1
-Lev  33
-Cost 6000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30245
-Nest 0
-Wear -1
-Lev  38
-Cost 25000000
-Cond 100
-Repd 0
-Spell 3 'acid blast'
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 86
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30414
-Nest 0
-Wear -1
-Lev  42
-Cost 120000000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30744
-Nest 0
-Wear -1
-Lev  46
-Cost 105800000
-Cond 100
-Repd 0
-Affect -1 46 -1 3 3 0 0
-End
-
-#O
-Vnum 30747
-Nest 0
-Wear -1
-Lev  46
-Cost 105800000
-Cond 100
-Repd 0
-Affect -1 46 -1 -2 3 0 0
-Affect -1 46 -1 4 20 0 0
-Affect -1 46 -1 -1 5 0 0
-End
-
-#O
-Vnum 30745
-Nest 0
-Wear -1
-Lev  46
-Cost 105800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30382
-Nest 0
-Wear -1
-Lev  46
-Cost 105800000
-Cond 100
-Repd 0
-Affect -1 46 -1 4 21 0 0
-End
-
-#O
-Vnum 30588
-Nest 0
-Wear -1
-Lev  46
-Cost 126960000
-Cond 100
-Repd 0
-Affect -1 46 -1 -25 12 0 0
-End
-
-#O
-Vnum 30597
-Nest 0
-Wear -1
-Lev  46
-Cost 105800000
-Cond 100
-Repd 0
-Affect -1 46 -1 -17 14 0 0
-End
-
-#O
-Vnum 15
-Nest 0
-ShD  the leg of ancient Aquamentus~
-Desc The sliced-off leg of ancient Aquamentus is lying here.~
-Wear -1
-Time 6
-Cost 0
-Cond 25
-Repd 0
-Val  20 0 0 1 0
-End
-
-#O
-Vnum 30406
-Nest 0
-Wear -1
-Lev  40
-Cost 7000000
-Cond 100
-Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 6 12 0 0
+ExDe torc elestair magic provenance~ a torc of Elestair, item level 6.
+Quality: magic; made for a cleric.
+Made in the warden's hall, 2026-12-23; serial 1798029544003.
+~
 End
 
 #STASH
