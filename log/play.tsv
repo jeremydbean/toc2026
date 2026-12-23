@@ -42867,3 +42867,29 @@
 1798046611	cmd	Alaric	57	17718	landoz.are	standing	100	0	-	kill	tre	An Animated Tree is unaffected by your punch! // An Animated Tree is unaffected by your punch!	-	-
 1798046614	cmd	Alaric	57	17718	landoz.are	fighting	100	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An Animated Tree. // Your tentacle DISMEMBERS An Animated Tree! [-48]	-	+
 1798046617	cmd	Alaric	57	17718	landoz.are	fighting	100	9	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing An Animated Tree. // Your tentacle *** DEMOLISHES *** An Animated Tree! [-58]	-	+
+1798046623	cmd	Alaric	57	17717	landoz.are	standing	100	0	-	west		The Haunted Forest //   You are on a small trail in the Haunted Forest.  The trail  // continues to the east and west.	-	+
+1798046623	cmd	Alaric	57	17716	landoz.are	standing	100	0	-	west		The Haunted Forest //   You feel the evil totally surrounding you and you shudder at  // the thought of what might happen to you.  There are strange 	-	+
+1798046624	cmd	Alaric	57	17728	landoz.are	standing	100	0	-	north		The Haunted Forest //   This is an extremely dark section of the Haunted Forest and // you start to feel very uneasy.  You can feel many eyes watching	-	+
+1798046626	cmd	Alaric	57	17716	landoz.are	standing	100	0	-	south		The Haunted Forest //   You feel the evil totally surrounding you and you shudder at  // the thought of what might happen to you.  There are strange 	-	+
+1798046627	cmd	Alaric	57	17715	landoz.are	standing	100	0	-	south		Entrance to the Haunted Forest //   You have reached the entrance to the Haunted Forest.  The  // legends say that this forest was once a happy place but now 	-	+
+1798046627	cmd	Alaric	57	17715	landoz.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798046627	cmd	Alaric	57	17714	landoz.are	standing	100	0	-	south		The path continues //   This path continues along through the woods and you get the  // feeling that you are not alone.  The sudden silence is eerie 	-	+
+1798046628	cmd	Alaric	57	17709	landoz.are	standing	100	0	-	west		Clearing in the woods //   You are at the northern edge of a small clearing.  The  // path continues to the east, west and to the south.	-	+
+1798046628	cmd	Alaric	57	17708	landoz.are	standing	100	0	-	west		Clearing in the woods //   You are at the northern edge of a small clearing.  The  // path continues to the north, south and to the east.	-	+
+1798046628	cmd	Alaric	57	17706	landoz.are	standing	100	0	-	south		Clearing in the woods //   You have reached a small clearing in the woods and the sun  // shines down bright upon you.  You feel a sudden relief to be 	-	+
+1798046629	cmd	Alaric	57	17706	landoz.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798046630	cmd	Alaric	57	17706	landoz.are	standing	100	0	-	nw		Alas, you cannot go that way.	-	-
+1798046631	cmd	Alaric	57	17702	landoz.are	standing	100	0	-	sw		Faint trail through the woods //   You find yourself in a thicker section of the woods.  You can  // hear strange sounds coming from all directions.  It might be 	-	+
+1798046632	cmd	Alaric	57	17703	landoz.are	standing	100	0	-	east		A very dark area of the woods //   This part of the woods is very dense and very dark.  You see  // many pairs of glowing eyes and can't imagine what sort of 	-	+
+1798046634	cmd	Alaric	57	17703	landoz.are	standing	100	0	-	exits		Obvious exits: // East  - A Dead End // South - A Dead End	-	+
+1798046635	cmd	Alaric	57	17704	landoz.are	standing	100	0	-	south		A Dead End //   You have come to the end of the trail.  Your only choice is to // turn back.	-	+
+1798046636	cmd	Alaric	57	17703	landoz.are	standing	100	0	-	north		A very dark area of the woods //   This part of the woods is very dense and very dark.  You see  // many pairs of glowing eyes and can't imagine what sort of 	-	+
+1798046636	cmd	Alaric	57	17702	landoz.are	standing	100	0	-	west		Faint trail through the woods //   You find yourself in a thicker section of the woods.  You can  // hear strange sounds coming from all directions.  It might be 	-	+
+1798046637	cmd	Alaric	57	17701	landoz.are	standing	100	0	-	west		Faint trail through the woods //   You are on a well-worn trail that leads away from the Munchkin // Land and into a very thick section of woods.	-	+
+1798046637	cmd	Alaric	57	17700	landoz.are	standing	100	0	-	west		Entrance to the Land of Oz //   As you enter the Land of Oz you can't help but marvel at the  // beautiful landscape that surrounds you.  In the distance you 	-	+
+1798046638	area	Alaric	57	2497	dresden_xmas.are	landoz.are	dresden_xmas.are	47	recall
+1798046638	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	0	-	recall		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798046639	coin	Alaric	57	2497	dresden_xmas.are	+385322850	quests	aquest	-	37090616282
+1798046639	outcome	Alaric	57	2497	dresden_xmas.are	quest-complete	success	-	-	emergency qp=4993->4993 offered=110 daily=4->4 coin=+385322850 kill=15412914 streak=0 level=57 target=-1
+1798046639	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	26	-	aquest	co	You inform Questor Thews you have completed his quest. // Questor Thews says 'Excellent work! The realm is in your debt!' // Questor Thews says 'You answered the emergency in time - the realm will not forget this!'	success:-	+
+1798046641	cmd	Alaric	57	2497	dresden_xmas.are	standing	100	7	-	aquest	ga no	You safely collect 110 quest points.	-	-
