@@ -31040,3 +31040,20 @@
 1798003501	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
 1798003503	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
 1798003504	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	1	-	kill	keese	Your stab injures a keese. // A keese dodges your attack. // Your stab decimates a keese!	-	+
+1798003506	laid	-	0	0	-	910	herb	50	a head of cabbage	13040	lakes.are	scatter
+1798003506	laid	-	0	0	-	911	component	77	a vial of medusa eye fluid	5658	tarin.are	scatter
+1798003507	cmd	DaBotTwo	24	30455	hyrule.are	fighting	100	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798003508	coin	DaBotTwo	24	30455	hyrule.are	+2700	loot	autoloot	corpse of a keese	13393427817
+1798003508	coin	DaBotTwo	24	30455	hyrule.are	+293	loot	autoloot	corpse of a keese	13393428110
+1798003508	coin	DaBotTwo	24	30455	hyrule.are	+310000	loot	autoloot	corpse of a keese	13393738110
+1798003508	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	13393738150
+1798003509	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798003509	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798003510	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798003510	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798003510	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	wear	all		-	-
+1798003511	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798003513	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798003514	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798003515	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	kill	keese	Your stab scratches a keese. // Your stab MASSACRES a keese! // A keese parries your attack.	-	-
+1798003518	cmd	DaBotTwo	24	30460	hyrule.are	fighting	100	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
