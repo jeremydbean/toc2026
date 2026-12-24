@@ -44449,3 +44449,45 @@
 1798155447	cmd	DaBotTwo	6	30416	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a red goriya.	-	-
 1798155450	cmd	DaBotTwo	6	30416	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a red goriya.	-	-
 1798155453	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798155456	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798155459	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red goriya.	-	-
+1798155462	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	time		It is 3 o'clock am, Day of the Moon, 7th the Month of the Battle. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 23:37:42 2026	-	+
+1798155462	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798155465	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798155468	got	DaBotTwo	6	30416	hyrule.are	30610	a bottled fairy	potion	2	100000	autoloot	corpse of a red goriya
+1798155468	coin	DaBotTwo	6	30416	hyrule.are	+1	loot	autoloot	corpse of a red goriya	14470400732
+1798155468	coin	DaBotTwo	6	30416	hyrule.are	+8	loot	kick	corpse of a red goriya	14470400740
+1798155468	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	1	fight	kick		Your kick scratches a red goriya. // A red goriya is DEAD!! // You receive 126 experience points.	-	+
+1798155471	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798155471	got	DaBotTwo	6	30416	hyrule.are	15	the leg of a red goriya	food	0	0	get	the floor
+1798155471	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the leg of a red goriya.	-	-
+1798155471	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798155472	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798155472	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	wear	all	You hold a bottled fairy in your hands.	-	-
+1798155472	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798155472	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798155473	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1798155473	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798155473	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798155473	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798155474	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798155474	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
+1798155474	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798155474	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798155475	got	DaBotTwo	6	30417	hyrule.are	30222	a short bow	weapon	6	25000000	get	the floor
+1798155475	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	short	You get a short bow.	-	-
+1798155475	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798155475	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	wear	all	You wield a short bow. // You are skilled with a short bow.	-	-
+1798155476	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	up		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1798155477	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1798155477	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1798155478	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	east		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798155478	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	south	It's not closed.	-	-
+1798155478	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	south	It's already open.	-	-
+1798155479	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	south		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
+1798155479	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	south		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
+1798155480	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1798155480	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1798155481	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798155481	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	kill	goriya	Your blast misses a red goriya. // A red goriya parries your attack.	-	-
+1798155484	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
