@@ -36332,3 +36332,38 @@
 1798134243	coin	DaBotTwo	51	40237	dungeon.are	+1	loot	autoloot	corpse of a hellhound	14206703284
 1798134243	coin	DaBotTwo	51	40237	dungeon.are	+96	loot	(violence)	corpse of a hellhound	14206703380
 1798134245	cmd	DaBotTwo	51	40237	dungeon.are	standing	85	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (16/17 cleared), 208 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 6772 experience, 38 quest points.	-	+
+1798134245	cmd	DaBotTwo	51	40237	dungeon.are	standing	85	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798134253	cmd	DaBotTwo	51	40237	dungeon.are	standing	85	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798134253	cmd	DaBotTwo	51	40220	dungeon.are	standing	85	0	-	north		The foot of the cinder stair //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.  The stair you came down has	-	+
+1798134255	cmd	DaBotTwo	51	40221	dungeon.are	standing	85	0	-	north		A Healing Room //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.  This is a healing room.  Nothing is	-	+
+1798134256	cmd	DaBotTwo	51	40221	dungeon.are	standing	85	0	-	unlock	north	*Click*	-	-
+1798134257	cmd	DaBotTwo	51	40221	dungeon.are	standing	85	0	-	open	north	Ok.	-	-
+1798134257	cmd	DaBotTwo	51	40241	dungeon.are	standing	85	0	-	north		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  Old chains hang from the // walls, their links fused together by heat.  An iron-bound chest sits	-	+
+1798134258	cmd	DaBotTwo	51	40241	dungeon.are	standing	85	0	-	unlock	chest	*Click*	-	-
+1798134259	cmd	DaBotTwo	51	40241	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1798134259	got	DaBotTwo	51	40241	dungeon.are	39832	a Sound armband	armor	51	13790502	get	an iron-bound chest
+1798134259	coin	DaBotTwo	51	40241	dungeon.are	+41370000	loot	get	an iron-bound chest	14248073380
+1798134259	cmd	DaBotTwo	51	40241	dungeon.are	standing	85	0	-	get	all chest	You get a Sound armband from an iron-bound chest. // Not an upgrade: -3% damage per round over Ironcuff of Valhalla. // You get 4137 gold coins from an iron-bound chest.	-	-
+1798134260	cmd	DaBotTwo	51	40241	dungeon.are	standing	85	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (16/17 cleared), 208 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 6772 experience, 38 quest points.	-	+
+1798134262	cmd	DaBotTwo	51	40221	dungeon.are	standing	85	0	-	south		A Healing Room //   The stink of sulphur hangs heavy here.  Old chains hang from the walls, // their links fused together by heat.  This is a healing room.  Nothing is	-	+
+1798134264	cmd	DaBotTwo	51	40222	dungeon.are	standing	85	0	-	east		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.  Vents in the floor hiss	-	+
+1798134265	cmd	DaBotTwo	51	40223	dungeon.are	standing	85	0	-	east		You choke and gag on noxious fumes that fill the air. // A sulphur-choked passage //   A channel of molten rock glows sullen red along one wall.  Old chains	-	+
+1798134266	cmd	DaBotTwo	51	40224	dungeon.are	standing	85	0	-	south		A cavern of ash //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1798134268	cmd	DaBotTwo	51	40225	dungeon.are	standing	85	0	-	south		A cinder-strewn gallery //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798134269	cmd	DaBotTwo	51	40238	dungeon.are	standing	85	0	-	east		A forgotten fire shrine //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.  A shrine of pale stone glows here,	-	+
+1798134270	cmd	DaBotTwo	51	40225	dungeon.are	standing	85	0	-	west		A cinder-strewn gallery //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798134272	cmd	DaBotTwo	51	40226	dungeon.are	standing	85	0	-	south		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798134273	cmd	DaBotTwo	51	40240	dungeon.are	standing	85	0	-	east		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1798134274	cmd	DaBotTwo	51	40226	dungeon.are	standing	85	0	-	west		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798134275	cmd	DaBotTwo	51	40227	dungeon.are	standing	85	0	-	south		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.	-	+
+1798134277	cmd	DaBotTwo	51	40228	dungeon.are	standing	85	0	-	south		A smoking fissure //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798134278	cmd	DaBotTwo	51	40228	dungeon.are	standing	85	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798134280	cmd	DaBotTwo	51	40229	dungeon.are	standing	85	0	-	south		A stair going down //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.  Steps of	-	+
+1798134282	cmd	DaBotTwo	51	40229	dungeon.are	standing	85	0	-	kill	foe	Your slash *** DEVASTATES *** Saskia the Faithful! // Your slash ^^^ DESTROYS ^^^ Saskia the Faithful! // Your slash mauls Saskia the Faithful.	-	+
+1798134285	cmd	DaBotTwo	51	40229	dungeon.are	fighting	85	0	fight	kick		Your kick mauls Saskia the Faithful.	-	-
+1798134287	cmd	DaBotTwo	51	40229	dungeon.are	fighting	84	0	fight	kick		Your kick scratches Saskia the Faithful.	-	-
+1798134290	cmd	DaBotTwo	51	40229	dungeon.are	fighting	84	0	fight	kick		Your kick hits Saskia the Faithful.	-	-
+1798134293	cmd	DaBotTwo	51	40229	dungeon.are	fighting	85	0	fight	kick		Your kick scratches Saskia the Faithful.	-	-
+1798134296	cmd	DaBotTwo	51	40229	dungeon.are	fighting	85	0	fight	kick		Your kick scratches Saskia the Faithful.	-	-
+1798134300	cmd	DaBotTwo	51	40229	dungeon.are	fighting	85	0	fight	kick		Your kick mauls Saskia the Faithful.	-	-
+1798134303	cmd	DaBotTwo	51	40229	dungeon.are	fighting	85	0	fight	kick		Your kick devastates Saskia the Faithful!	-	-
