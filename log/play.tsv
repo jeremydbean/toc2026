@@ -45418,3 +45418,90 @@
 1798156665	coin	DaBotTwo	17	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	14472152602
 1798156665	coin	DaBotTwo	17	30449	hyrule.are	+44	loot	bomb	corpse of Manhandla	14472152646
 1798156665	cmd	DaBotTwo	17	30449	hyrule.are	fighting	22	2	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You DISEMBOWEL Manhandla! // Manhandla is DEAD!!	-	+
+1798156669	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	get	all corpse	I see no corpse here.	-	-
+1798156669	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	get	all	I see nothing here.	-	-
+1798156669	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	get	key	I see no key here.	-	-
+1798156669	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798156670	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	get	all corpse	I see no corpse here.	-	-
+1798156670	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	get	key	I see no key here.	-	-
+1798156670	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798156670	cmd	DaBotTwo	17	30449	hyrule.are	standing	22	0	-	open	north	Ok.	-	-
+1798156671	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1798156671	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	get	all corpse	I see no corpse here.	-	-
+1798156671	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	get	key	I see no key here.	-	-
+1798156671	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	unlock	north	I see no door north here.	-	-
+1798156672	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	open	north	I see no door north here.	-	-
+1798156672	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	north		Alas, you cannot go that way.	-	-
+1798156672	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	unlock	chest	*Click*	-	-
+1798156672	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	0	-	open	chest	Ok.	-	-
+1798156673	got	DaBotTwo	17	30451	hyrule.are	30402	the third Triforce shard	treasure	14	3000000	get	the Manji's treasure chest
+1798156673	item	DaBotTwo	17	30451	hyrule.are	30632	the Manji's key	type=key level=14 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798156673	cmd	DaBotTwo	17	30451	hyrule.are	standing	22	9	-	get	all chest	You get the third Triforce shard from the Manji's treasure chest. // The Manji's key crumbles away in your hand, its work done.	-	-
+1798156674	cmd	DaBotTwo	17	30205	hyrule.are	standing	22	0	-	enter	light	You enter the Manji's returning light // Your stomach flip flops. Everything goes black for a moment. // Grove of the Manji	-	+
+1798156675	cmd	DaBotTwo	17	30205	hyrule.are	standing	22	0	-	enter	portal	You do not see that here.	-	-
+1798156676	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	562	goto
+1798156676	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	22	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798156678	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	22	0	-	wake		You are already standing.	-	-
+1798156678	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Monk 	2	38100	578	advance
+1798156678	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	38100	0	advance
+1798156678	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	38100	0	advance
+1798156678	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	22	70	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 17/279 hp, 32/977 m, 8/236 end 2/67 prac.	-	+
+1798156678	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1798156679	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop the third Triforce shard. // You drop the Manji's Heart Container. // You drop the Manhandla bloom-whip.	-	+
+1798156679	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798156679	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop Runecuff, a cuff. // You drop Boneband, a cuff. // You drop Bloodcinch, a girdle.	-	+
+1798156679	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798156680	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You are not carrying anything.	-	-
+1798156680	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798156680	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	36	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798156680	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	30	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
