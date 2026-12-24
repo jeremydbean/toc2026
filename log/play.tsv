@@ -33066,3 +33066,34 @@
 1798128755	cmd	Alaric	45	16005	pirate.are	fighting	98	0	fight	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana   // Level  3: armor                10 mana  	-	+
 1798128758	cmd	DaBotTwo	46	40080	dungeon.are	fighting	68	0	fight	blinding		You cannot hold a weapon and do this.	-	-
 1798128758	cmd	Alaric	45	16005	pirate.are	fighting	98	0	fight	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle wounds The bucaneer. [-20]	-	+
+1798128761	cmd	Alaric	45	16005	pirate.are	fighting	96	0	fight	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle mauls The bucaneer. [-21]	-	+
+1798128761	cmd	DaBotTwo	46	40080	dungeon.are	fighting	67	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798128764	cmd	Alaric	45	16005	pirate.are	fighting	92	0	fight	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle DISEMBOWELS The bucaneer! [-42]	-	+
+1798128764	cmd	DaBotTwo	46	40080	dungeon.are	fighting	67	0	fight	kick		Your kick injures an Efreet.	-	-
+1798128767	coin	Alaric	45	16005	pirate.are	+4000000	loot	autogold	corpse of The bucaneer	37499472358
+1798128767	coin	Alaric	45	16005	pirate.are	+1900	loot	autogold	corpse of The bucaneer	37499474258
+1798128767	coin	Alaric	45	16005	pirate.are	+25	loot	autogold	corpse of The bucaneer	37499474283
+1798128767	coin	Alaric	45	16005	pirate.are	+100000	loot	autogold	corpse of The bucaneer	37499574283
+1798128767	cmd	Alaric	45	16005	pirate.are	fighting	90	2	fight	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle decimates The bucaneer! [-28]	-	+
+1798128768	cmd	DaBotTwo	46	40080	dungeon.are	fighting	67	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798128771	cmd	DaBotTwo	46	40080	dungeon.are	fighting	67	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798128771	skill	DaBotTwo	46	40080	dungeon.are	enhanced damage	98	99	success	(violence)
+1798128772	cmd	Alaric	45	16021	pirate.are	standing	90	0	-	up		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798128772	coin	Alaric	45	16021	pirate.are	+2000000	loot	autogold	corpse of The sailor	37501574283
+1798128772	coin	Alaric	45	16021	pirate.are	+1000	loot	autogold	corpse of The sailor	37501575283
+1798128772	coin	Alaric	45	16021	pirate.are	+13	loot	autogold	corpse of The sailor	37501575296
+1798128772	coin	Alaric	45	16021	pirate.are	+50000	loot	autogold	corpse of The sailor	37501625296
+1798128772	cmd	Alaric	45	16021	pirate.are	standing	90	1	-	kill	sa	The sailor dodges your attack. // The sailor dodges your attack. // Your stab *** DEVASTATES *** The sailor! [-62]	-	+
+1798128774	cmd	DaBotTwo	46	40080	dungeon.are	fighting	67	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798128777	coin	DaBotTwo	46	40080	dungeon.are	+1	loot	autoloot	corpse of an Efreet	14080337054
+1798128777	coin	DaBotTwo	46	40080	dungeon.are	+88	loot	kick	corpse of an Efreet	14080337142
+1798128777	cmd	DaBotTwo	46	40080	dungeon.are	fighting	67	1	fight	kick		Your kick decimates an Efreet! // An Efreet is DEAD!! // You receive 100 experience points.	-	+
+1798128778	cmd	Alaric	45	16022	pirate.are	standing	90	0	-	east		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798128778	cmd	Alaric	45	16023	pirate.are	standing	90	0	-	east		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798128779	cmd	Alaric	45	16028	pirate.are	standing	90	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798128780	cmd	DaBotTwo	46	40080	dungeon.are	standing	67	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 46 (1/17 cleared), 196 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4674 experience, 280 quest points.	-	+
+1798128780	cmd	DaBotTwo	46	40080	dungeon.are	standing	67	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798128781	cmd	Alaric	45	16028	pirate.are	standing	90	0	-	up		Alas, you cannot go that way.	-	-
+1798128782	cmd	Alaric	45	16033	pirate.are	standing	90	0	-	north		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798128783	cmd	Alaric	45	16078	pirate.are	standing	90	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798128784	cmd	Alaric	45	16078	pirate.are	standing	90	0	-	scan		You don't see anything near you.	-	-
