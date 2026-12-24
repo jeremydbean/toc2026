@@ -5852,3 +5852,11 @@
 1798140531	got	DaBotTwo	17	2	Monk 	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
 1798140531	got	DaBotTwo	17	2	Monk 	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
 1798140531	got	DaBotTwo	17	2	Monk 	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1798140531	got	DaBotTwo	17	2	Monk 	2	out	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1798140532	got	DaBotTwo	17	2	Monk 	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
+1798140532	got	DaBotTwo	17	2	Monk 	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798140532	got	DaBotTwo	17	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798140532	got	DaBotTwo	17	2	Monk 	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798140541	enter	DaBotTwo	17	2	Monk 	30200	over	from=out how=enter hp=100
+1798140550	leave	DaBotTwo	17	2	Monk 	30205	over	to=L3 how=down secs=9 hp=100
+1798140550	enter	DaBotTwo	17	2	Monk 	30437	L3	from=over how=down hp=100
