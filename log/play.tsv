@@ -34760,3 +34760,8 @@
 1798131780	cmd	Alaric	45	40006	dungeon.are	standing	95	0	-	kill	sa	The sailor dodges your attack. // Your stab *** DEVASTATES *** The sailor! [-71] // Your stab *** DEVASTATES *** The sailor! [-78]	-	-
 1798131784	level	Alaric	46	40006	dungeon.are	45	46	C	4	92091	-1	(violence)
 1798131784	coin	Alaric	46	40006	dungeon.are	+1	loot	autogold	corpse of The sailor	37510839856
+1798131789	cmd	Alaric	46	40006	dungeon.are	standing	94	0	-	look		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798131791	cmd	Alaric	46	40006	dungeon.are	standing	94	0	-	open		It's locked.	-	-
+1798131794	cmd	Alaric	46	40006	dungeon.are	standing	94	0	-	look	i cor	Corpse of The sailor contains: //      (Magical) an Arcane cudgel of Devota	-	-
+1798131796	got	Alaric	46	40006	dungeon.are	39820	an Arcane cudgel of Devota	weapon	46	1408152	get	corpse of The sailor
+1798131796	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	get	all cor	You get an Arcane cudgel of Devota from corpse of The sailor. // Not an upgrade: -8% damage per round over a Silver star-hilted dagger.	-	-
