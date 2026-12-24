@@ -54282,3 +54282,26 @@
 1798081002	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
 1798081003	cmd	Alaric	15	4208	dresden_xmas.are	standing	91	0	-	wear	quick	You wear a quick sheathe about your waist.	-	-
 1798081005	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798081006	got	Alaric	15	4208	dresden_xmas.are	10027	a Roman-style breastplate	armor	14	2100000	stash	-
+1798081006	cmd	Alaric	15	4208	dresden_xmas.are	standing	91	8	-	stash	get roman	You take a Roman-style breastplate out of your stash.	-	-
+1798081008	cmd	DaBotTwo	6	30410	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081008	cmd	Alaric	15	4208	dresden_xmas.are	standing	91	0	-	wear	roman	You stop using a sub issue vest. // You wear a Roman-style breastplate on your body.	-	-
+1798081010	coin	DaBotTwo	6	30410	hyrule.are	+1	loot	autoloot	corpse of a red goriya	13964268516
+1798081010	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	(violence)	corpse of a red goriya	13964268524
+1798081010	cmd	Alaric	15	4208	dresden_xmas.are	standing	91	0	-	drop	sub	You drop a sub issue vest. // A sub issue vest burst into flames as it hits the ground.	-	-
+1798081011	got	DaBotTwo	6	30410	hyrule.are	30232	a small boomerang	weapon	4	0	get	the floor
+1798081011	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	get	all	You get a small boomerang.	-	-
+1798081011	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	get	small	You already carry a small boomerang; this one is for somebody else.	-	-
+1798081012	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1798081012	cmd	Alaric	15	4208	dresden_xmas.are	standing	91	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798081012	cmd	DaBotTwo	6	30410	hyrule.are	standing	97	0	-	wear	all		-	-
+1798081013	cmd	DaBotTwo	6	30411	hyrule.are	standing	97	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798081013	cmd	Alaric	15	2427	dresden_xmas.are	standing	91	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798081014	cmd	DaBotTwo	6	30411	hyrule.are	standing	97	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798081014	cmd	Alaric	15	2404	dresden_xmas.are	standing	91	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798081014	cmd	DaBotTwo	6	30411	hyrule.are	standing	97	0	-	open	north	Ok.	-	-
+1798081014	cmd	Alaric	15	2401	dresden_xmas.are	standing	91	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798081014	cmd	DaBotTwo	6	30413	hyrule.are	standing	97	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798081015	cmd	DaBotTwo	6	30413	hyrule.are	standing	97	0	-	kill	aquamentus	Your blast misses Aquamentus. // Aquamentus parries your attack.	-	-
+1798081017	cmd	Alaric	15	2401	dresden_xmas.are	standing	91	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You are already blessed.	-	+
+1798081017	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	1	fight	kick		Your kick scratches Aquamentus.	-	-
