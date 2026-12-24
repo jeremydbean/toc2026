@@ -59027,3 +59027,28 @@
 1798084742	cmd	Alaric	38	16002	pirate.are	standing	97	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
 1798084742	cmd	Alaric	38	16003	pirate.are	standing	97	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
 1798084744	cmd	Alaric	38	16003	pirate.are	standing	97	0	-	kill	sa	The sailor parries your attack. // The sailor dodges your attack. // Your stab *** DEVASTATES *** The sailor! [-70]	-	-
+1798084746	cmd	DaBotTwo	30	30489	hyrule.are	fighting	54	0	fight	trip		Your trip misses Digdogger.	-	-
+1798084746	got	Alaric	38	16003	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798084746	cmd	Alaric	38	16003	pirate.are	fighting	97	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798084747	cmd	Alaric	38	16003	pirate.are	fighting	97	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798084750	cmd	DaBotTwo	30	30489	hyrule.are	fighting	52	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798084759	cmd	DaBotTwo	30	30489	hyrule.are	fighting	43	0	fight	trip		Your trip misses Digdogger.	-	-
+1798084760	cmd	Alaric	38	16004	pirate.are	standing	95	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798084761	cmd	Alaric	38	16004	pirate.are	fighting	95	0	fight	kill	sa	You do the best you can!	-	-
+1798084762	cmd	DaBotTwo	30	30489	hyrule.are	fighting	39	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798084764	level	DaBotTwo	31	30489	hyrule.are	30	31	Monk 	2	66908	1239	(violence)
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30728	an urchin-spine ring	armor	33	54450000	autoloot	corpse of Digdogger
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30673	a pair of sand-lizard boots	armor	33	54450000	autoloot	corpse of Digdogger
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30731	an urchin-shell shield	armor	33	54450000	autoloot	corpse of Digdogger
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798084764	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798084764	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	13973109478
+1798084764	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	13973115478
+1798084764	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	13973115574
+1798084764	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	13973415574
+1798084764	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	13973415646
+1798084765	laid	-	0	0	-	2000	herb	41	a sprig of mistletoe	18081	icekeep.are	scatter
+1798084765	laid	-	0	0	-	2001	component	65	a dragon's scale	13246	solace.are	scatter
+1798084768	cmd	Alaric	38	16004	pirate.are	fighting	93	0	fight	kill	sa	You do the best you can!	-	-

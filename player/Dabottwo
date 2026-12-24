@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798084694
+LogO 1798084765
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 30
+Levl 31
 Tru  70
-Plyd 483414
+Plyd 483485
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,10 +69,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 344 9 30
-MeleeRatio 917 9
+SkillDamage 313 10 30
+MeleeRatio 923 10
 Scro 22
-Room 30490
+Room 30489
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  546 546 1660 1660 336 336
-NewGold 403
-NewPlat 13966
-NewCopp 1478
-NewSilv 780
+HMV  226 559 1625 1696 344 344
+NewGold 433
+NewPlat 13969
+NewCopp 1646
+NewSilv 840
 BankCP 0
 IntTime 1798080058
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 5265
+AchKills 5266
 AchQuests 0
 AchDeaths 39
 AchExplore 255
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798084694
+LastOut  1798084765
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,7 +246,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7200
-Exp  66571
+Exp  66908
 Act  65788
 AfBy 18874496
 Comm 24576
@@ -276,8 +276,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 121
-Trai 31
+Prac 124
+Trai 32
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -285,7 +285,7 @@ Save  -3
 Alig  -852
 Hit   14
 Dam   17
-ACs 62 62 62 62
+ACs 41 41 41 41
 Attr 19 19 19 23 23 8
 AMod -5 0 0 11 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
@@ -294,7 +294,7 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 480 1634 336
+HMVP 493 1670 344
 Cond 0 -1 -1
 Alias / who~
 Sk 95 'haste'
@@ -312,7 +312,7 @@ Sk 85 'bash'
 Sk 85 'dirt kicking'
 Sk 85 'disarm'
 Sk 85 'dodge'
-Sk 87 'enhanced damage'
+Sk 88 'enhanced damage'
 Sk 85 'hand to hand'
 Sk 88 'kick'
 Sk 85 'parry'
@@ -344,10 +344,11 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'chill touch'  31   1  -1   1          0          0
-AffD 'sanctuary'  30   1   0   0        128          0
-AffD 'haste'  29   1   3   2    2097152          0
-AffD 'weaken'  25   1  -6   1   16777216          0
+AffD 'iron skin'  30   1 -21  17          0          0
+AffD 'chill touch'  30   0  -1   1          0          0
+AffD 'sanctuary'  29   0   0   0        128          0
+AffD 'haste'  29   0   3   2    2097152          0
+AffD 'weaken'  25   0  -6   1   16777216          0
 End
 
 #O
@@ -864,6 +865,70 @@ Cost 400000
 Cond 100
 Repd 0
 Spell 1 'haste'
+End
+
+#O
+Vnum 30728
+Nest 0
+Wear -1
+Lev  33
+Cost 54450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30673
+Nest 0
+Wear -1
+Lev  33
+Cost 54450000
+Cond 100
+Repd 0
+Affect -1 33 -1 -7 14 0 0
+End
+
+#O
+Vnum 30731
+Nest 0
+Wear -1
+Lev  33
+Cost 54450000
+Cond 100
+Repd 0
+Affect -1 33 -1 1 24 0 0
+End
+
+#O
+Vnum 30374
+Nest 0
+Wear -1
+Lev  33
+Cost 54450000
+Cond 100
+Repd 0
+Affect -1 33 -1 -1 2 0 0
+End
+
+#O
+Vnum 30586
+Nest 0
+Wear -1
+Lev  33
+Cost 65340000
+Cond 100
+Repd 0
+Affect -1 33 -1 -1 21 0 0
+End
+
+#O
+Vnum 30595
+Nest 0
+Wear -1
+Lev  33
+Cost 54450000
+Cond 100
+Repd 0
 End
 
 #STASH
