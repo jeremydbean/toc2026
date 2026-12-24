@@ -31777,3 +31777,30 @@
 1798123618	area	DaBotTwo	44	30250	hyrule.are	-	hyrule.are	-1	login
 1798124195	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=0 secs=900
 1798125095	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798125873	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	look		The Still Pond //   A ring of tall dark trees closes in around a round, perfectly still pond, // its surface black and glassy, and no fairy has ever danced over it. Smooth	-	+
+1798125877	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798125878	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798125878	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798125878	state	DaBotTwo	44	30250	hyrule.are	lvl=44 hp=704/704 mana=2366/2366 mv=449/449 align=-852 exp=95314 coin=14078359005 bank=0 qp=7200 prac=173 train=46 stash=2/50 remorts=2
+1798125878	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           44 | Class:      Monk | // | Played:   145 hours | Sex:           Male | Guild:      Monk | // | Age:       24 years | Race:         Human | Castle:     None |	-	+
+1798125878	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798125879	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7200/5000 quest points (100%). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798125879	area	DaBotTwo	44	4207	dresden_xmas.are	hyrule.are	dresden_xmas.are	2261	recall
+1798125879	cmd	DaBotTwo	44	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798125884	cmd	DaBotTwo	44	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798125885	cmd	DaBotTwo	44	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798125886	cmd	DaBotTwo	44	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798125887	cmd	DaBotTwo	44	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798125889	spotted	DaBotTwo	44	2401	dresden_xmas.are	2408	component	56	a dragons claw	34923	1	scatter	arrive
+1798125889	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798125890	passed	DaBotTwo	44	4649	dresden_xmas.are	2408	component	56	a dragons claw	34924	1	1	scatter	2401	left
+1798125890	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798125891	area	DaBotTwo	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
+1798125891	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798125892	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	compare	'gloomgrasp mahn-tor'	A) Gloomgrasp of Mahn-Tor -- Epic, item level 43 (+1 hidden) // B) Ravengrasp of the Wastes -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798125894	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798125894	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798125895	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	1	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798125895	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4	walkto
+1798125898	spotted	DaBotTwo	44	2434	dresden_xmas.are	2383	component	60	a rakshasa's claw	36565	1	scatter	arrive
+1798125899	passed	DaBotTwo	44	2435	dresden_xmas.are	2383	component	60	a rakshasa's claw	36566	1	1	scatter	2434	left
