@@ -40336,3 +40336,37 @@
 1798141143	cmd	DaBotTwo	24	30464	hyrule.are	standing	83	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
 1798141144	cmd	DaBotTwo	24	30463	hyrule.are	standing	83	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
 1798141145	cmd	DaBotTwo	24	30463	hyrule.are	standing	83	0	-	unlock	west	It's not closed.	-	-
+1798141145	cmd	DaBotTwo	24	30463	hyrule.are	standing	83	0	-	open	west	It's already open.	-	-
+1798141146	cmd	DaBotTwo	24	30462	hyrule.are	standing	83	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798141146	cmd	DaBotTwo	24	30462	hyrule.are	standing	83	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798141147	cmd	DaBotTwo	24	30462	hyrule.are	standing	83	0	-	open	north	Ok.	-	-
+1798141147	cmd	DaBotTwo	24	30465	hyrule.are	standing	83	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798141147	cmd	DaBotTwo	24	30465	hyrule.are	standing	83	0	-	kill	vire	A vire dodges your attack. // A vire dodges your attack. // Your slash injures a vire.	-	-
+1798141150	cmd	DaBotTwo	24	30465	hyrule.are	fighting	83	0	fight	kick		Your kick grazes a vire.	-	-
+1798141153	cmd	DaBotTwo	24	30465	hyrule.are	fighting	83	0	fight	kick		Your kick grazes a vire.	-	-
+1798141156	cmd	DaBotTwo	24	30465	hyrule.are	fighting	82	0	fight	kick		Your kick scratches a vire.	-	-
+1798141159	cmd	DaBotTwo	24	30465	hyrule.are	fighting	81	0	fight	kick		Your kick hits a vire.	-	-
+1798141162	skill	DaBotTwo	24	30465	hyrule.are	dodge	82	83	success	(violence)
+1798141163	cmd	DaBotTwo	24	30465	hyrule.are	fighting	78	0	fight	kick		Your kick scratches a vire.	-	-
+1798141166	cmd	DaBotTwo	24	30465	hyrule.are	fighting	78	0	fight	kick		Your kick scratches a vire.	-	-
+1798141169	cmd	DaBotTwo	24	30465	hyrule.are	fighting	78	0	fight	kick		Your kick scratches a vire.	-	-
+1798141172	cmd	DaBotTwo	24	30465	hyrule.are	fighting	76	0	fight	kick		Your kick scratches a vire.	-	-
+1798141175	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	0	fight	kick		Your kick injures a vire.	-	-
+1798141177	got	DaBotTwo	24	30465	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798141177	got	DaBotTwo	24	30465	hyrule.are	30603	a recovery heart	potion	20	80000	autoloot	corpse of a vire
+1798141177	coin	DaBotTwo	24	30465	hyrule.are	+3100	loot	autoloot	corpse of a vire	14361782393
+1798141177	coin	DaBotTwo	24	30465	hyrule.are	+361	loot	autoloot	corpse of a vire	14361782754
+1798141177	coin	DaBotTwo	24	30465	hyrule.are	+460000	loot	autoloot	corpse of a vire	14362242754
+1798141177	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	14362242802
+1798141179	cmd	DaBotTwo	24	30467	hyrule.are	standing	75	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798141179	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798141181	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798141181	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	open	east	Ok.	-	-
+1798141181	cmd	DaBotTwo	24	30472	hyrule.are	standing	75	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798141182	cmd	DaBotTwo	24	30473	hyrule.are	standing	75	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798141183	cmd	DaBotTwo	24	30469	hyrule.are	standing	75	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798141184	cmd	DaBotTwo	24	30469	hyrule.are	standing	75	0	-	kill	vire	A vire parries your attack. // A vire parries your attack. // A vire parries your attack.	-	-
+1798141187	cmd	DaBotTwo	24	30469	hyrule.are	fighting	76	0	fight	kick		Your kick injures a vire.	-	-
+1798141190	cmd	DaBotTwo	24	30469	hyrule.are	fighting	76	0	fight	kick		Your kick hits a vire.	-	-
+1798141193	cmd	DaBotTwo	24	30469	hyrule.are	fighting	78	0	fight	kick		Your kick injures a vire.	-	-
+1798141196	cmd	DaBotTwo	24	30469	hyrule.are	fighting	78	0	fight	kick		Your kick wounds a vire.	-	-
