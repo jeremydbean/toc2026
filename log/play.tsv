@@ -55006,3 +55006,40 @@
 1798081533	cmd	Alaric	20	29039	korzath1.are	standing	74	0	-	west		Dining Hall //   To the north of you is the inner part of the main formal dining hall. // The doors to the dining hall are open as waiters carry in the silverware,	-	+
 1798081536	cmd	DaBotTwo	11	30430	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a rope.	-	-
 1798081536	cmd	Alaric	20	29039	korzath1.are	standing	74	0	-	kill	wa	A waiter dodges your attack. // Your pound *** DEVASTATES *** a waiter! [-65] // Your pound *** DEMOLISHES *** a waiter! [-57]	-	-
+1798081539	coin	DaBotTwo	11	30430	hyrule.are	+2000	loot	autoloot	corpse of a rope	13964333672
+1798081539	coin	DaBotTwo	11	30430	hyrule.are	+5	loot	autoloot	corpse of a rope	13964333677
+1798081539	coin	DaBotTwo	11	30430	hyrule.are	+20000	loot	autoloot	corpse of a rope	13964353677
+1798081539	coin	DaBotTwo	11	30430	hyrule.are	+20	loot	kick	corpse of a rope	13964353697
+1798081539	cmd	DaBotTwo	11	30430	hyrule.are	fighting	65	1	fight	kick		Your kick grazes a rope. // A rope is DEAD!! // You receive 122 experience points.	-	+
+1798081539	coin	Alaric	20	29039	korzath1.are	+300	loot	autogold	corpse of a waiter	37337471015
+1798081539	coin	Alaric	20	29039	korzath1.are	+5	loot	autogold	corpse of a waiter	37337471020
+1798081539	coin	Alaric	20	29039	korzath1.are	+20000	loot	autogold	corpse of a waiter	37337491020
+1798081539	cmd	Alaric	20	29039	korzath1.are	standing	74	0	-	look	i cor	Corpse of a waiter contains: //      a tuxedo vest //      (Glowing) a carving knife	-	-
+1798081543	cmd	DaBotTwo	11	30432	hyrule.are	standing	65	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Smoke-Stained Antechamber //   Gouged walls and scattered stone chips mark this chamber below the	-	+
+1798081543	cmd	DaBotTwo	11	30432	hyrule.are	standing	65	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798081543	got	Alaric	20	29039	korzath1.are	29015	a carving knife	weapon	15	1000000	get	corpse of a waiter
+1798081543	cmd	Alaric	20	29039	korzath1.are	standing	74	0	-	get	carv cor	You get a carving knife from corpse of a waiter.	-	-
+1798081543	cmd	DaBotTwo	11	30432	hyrule.are	standing	65	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798081543	cmd	DaBotTwo	11	30432	hyrule.are	standing	65	0	-	kill	goriya	Your blast misses a red goriya. // Your blast misses a red goriya.	-	-
+1798081544	cmd	Alaric	20	29039	korzath1.are	standing	74	0	-	wear	ca	You stop using a sub issue mace. // You wield a carving knife. // You fumble and almost drop a carving knife.	-	-
+1798081546	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081548	cmd	Alaric	20	29039	korzath1.are	standing	74	0	-	practice		armor                1%  bless               75%  cause light          1%   // cure light           1%  cure serious        77%  detect evil          1%   // detect good          1%  flamestrike          1%  identify             1%  	-	+
+1798081549	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081552	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick misses a red goriya.	-	-
+1798081553	area	Alaric	20	4207	dresden_xmas.are	korzath1.are	dresden_xmas.are	271	recall
+1798081553	cmd	Alaric	20	4207	dresden_xmas.are	standing	74	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798081554	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081555	area	Alaric	20	3700	school.are	dresden_xmas.are	school.are	2	up
+1798081555	cmd	Alaric	20	3700	school.are	standing	74	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798081555	cmd	Alaric	20	3757	school.are	standing	74	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1798081555	cmd	Alaric	20	3759	school.are	standing	74	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1798081557	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798081557	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice	dagger	You practice dagger.	-	-
+1798081558	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice	dagger	You practice dagger.	-	-
+1798081558	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice	dagger	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice dagger.	-	-
+1798081558	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice	dagger	You practice dagger.	-	-
+1798081559	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice	dagger	You are now learned at dagger.	-	-
+1798081559	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice	dagger	You are already learned at dagger.	-	-
+1798081560	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081561	cmd	Alaric	20	3759	school.are	standing	74	0	-	practice		scrolls              1%  detect evil          1%  detect good          1%   // cure light           1%  cause light          1%  bless               75%   // refresh              1%  armor                1%  staves               1%  	-	+
+1798081563	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	kick		Your kick misses a red goriya.	-	-
