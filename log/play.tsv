@@ -36717,3 +36717,32 @@
 1798135004	cmd	DaBotTwo	51	40000	dungeon.are	standing	61	10	-	dungeon	start	Found for you: Thornward, a tower shield. // Not an upgrade: -2% damage per round over Rimewall, a tower shield (+1 hidden). // Found for you: a Cracked ring.	-	+
 1798135007	cmd	DaBotTwo	51	40000	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798135009	cmd	DaBotTwo	51	40000	dungeon.are	standing	61	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798135017	cmd	DaBotTwo	51	40000	dungeon.are	standing	61	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798135017	cmd	DaBotTwo	51	40000	dungeon.are	standing	61	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798135018	cmd	DaBotTwo	51	40001	dungeon.are	standing	61	0	-	east		A frost-rimed landing //   A low wind moans through the passages, bitterly cold.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798135019	cmd	DaBotTwo	51	40001	dungeon.are	standing	61	0	-	kill	foe	A Giant parries your attack. // Your slash injures a Giant. // A Giant parries your attack.	-	+
+1798135022	cmd	DaBotTwo	51	40001	dungeon.are	fighting	61	0	fight	kick		Your kick mauls a Giant.	-	-
+1798135024	cmd	DaBotTwo	51	40001	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a Giant.	-	-
+1798135027	cmd	DaBotTwo	51	40001	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a Giant.	-	-
+1798135030	cmd	DaBotTwo	51	40001	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a Giant.	-	-
+1798135033	cmd	DaBotTwo	51	40001	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a Giant.	-	-
+1798135036	cmd	DaBotTwo	51	40001	dungeon.are	fighting	62	0	fight	kick		Your kick MUTILATES a Giant!	-	-
+1798135040	cmd	DaBotTwo	51	40001	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a Giant.	-	-
+1798135042	coin	DaBotTwo	51	40001	dungeon.are	+1	loot	autoloot	corpse of a Giant	14264604187
+1798135042	coin	DaBotTwo	51	40001	dungeon.are	+94	loot	(violence)	corpse of a Giant	14264604281
+1798135043	cmd	DaBotTwo	51	40001	dungeon.are	standing	61	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 51 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798135044	cmd	DaBotTwo	51	40001	dungeon.are	standing	61	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798135046	cmd	DaBotTwo	51	40002	dungeon.are	standing	61	0	-	east		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1798135048	cmd	DaBotTwo	51	40002	dungeon.are	standing	51	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! // Your slash *** DEVASTATES *** a Whitish Troll! // Your slash *** DEVASTATES *** a Whitish Troll!	-	-
+1798135050	cmd	DaBotTwo	51	40002	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798135053	cmd	DaBotTwo	51	40002	dungeon.are	fighting	86	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798135056	cmd	DaBotTwo	51	40002	dungeon.are	fighting	84	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798135059	cmd	DaBotTwo	51	40002	dungeon.are	fighting	84	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798135060	coin	DaBotTwo	51	40002	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	14264604282
+1798135060	coin	DaBotTwo	51	40002	dungeon.are	+94	loot	(violence)	corpse of a Whitish Troll	14264604376
+1798135061	cmd	DaBotTwo	51	40002	dungeon.are	standing	81	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 51 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798135062	cmd	DaBotTwo	51	40003	dungeon.are	standing	81	0	-	east		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  Blue light // seeps through the ice from somewhere far above.	-	+
+1798135063	cmd	DaBotTwo	51	40003	dungeon.are	standing	81	0	-	kill	foe	A Blizzard Demon parries your attack. // Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! // Your slash *** DEVASTATES *** A Blizzard Demon!	-	-
+1798135066	cmd	DaBotTwo	51	40003	dungeon.are	fighting	82	0	fight	kick		Your kick mauls A Blizzard Demon.	-	-
+1798135069	cmd	DaBotTwo	51	40003	dungeon.are	fighting	83	0	fight	kick		Your kick decimates A Blizzard Demon!	-	-
+1798135072	cmd	DaBotTwo	51	40003	dungeon.are	fighting	83	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
