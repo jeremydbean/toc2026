@@ -34065,3 +34065,19 @@
 1798130285	level	DaBotTwo	49	40198	dungeon.are	48	49	Monk 	2	105367	607	(violence)
 1798130285	coin	DaBotTwo	49	40198	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	14116856660
 1798130285	coin	DaBotTwo	49	40198	dungeon.are	+92	loot	(violence)	corpse of A Death Knight	14116856752
+1798130286	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 48 (4/21 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1738 experience, 81 quest points.	-	+
+1798130286	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798130287	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798130287	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798130289	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	unlock	north	*Click*	-	-
+1798130289	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	open	north	Ok.	-	-
+1798130289	cmd	DaBotTwo	49	40212	dungeon.are	standing	65	0	-	north		A sealed burial vault //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.  An	-	+
+1798130289	item	DaBotTwo	49	40212	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798130289	item	DaBotTwo	49	40212	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798130290	cmd	DaBotTwo	49	40212	dungeon.are	standing	65	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1798130291	cmd	DaBotTwo	49	40212	dungeon.are	standing	65	0	-	open	chest	It's locked.	-	-
+1798130291	cmd	DaBotTwo	49	40212	dungeon.are	standing	65	0	-	get	all chest	The chest is closed.	-	-
+1798130292	cmd	DaBotTwo	49	40198	dungeon.are	standing	65	0	-	south		A cramped burial cell //   Water drips from the ceiling and pools between the flagstones.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798130294	cmd	DaBotTwo	49	40196	dungeon.are	standing	65	0	-	west		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.  Old	-	+
+1798130295	cmd	DaBotTwo	49	40196	dungeon.are	standing	65	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the wraith! // Your slash === OBLITERATES === the wraith! // Your slash *** DEVASTATES *** the wraith!	-	+
+1798130298	cmd	DaBotTwo	49	40196	dungeon.are	fighting	66	0	fight	kick		Your kick scratches the wraith.	-	-
