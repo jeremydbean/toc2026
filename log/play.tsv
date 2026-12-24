@@ -33788,3 +33788,25 @@
 1798129761	area	DaBotTwo	48	300	plains.are	dresden_xmas.are	plains.are	51	walkto
 1798129763	area	DaBotTwo	48	61	connect.are	plains.are	connect.are	2	walkto
 1798129763	area	DaBotTwo	48	7500	astral.are	connect.are	astral.are	0	walkto
+1798129772	cmd	DaBotTwo	48	7533	astral.are	standing	61	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
+1798129777	area	DaBotTwo	48	4207	dresden_xmas.are	astral.are	dresden_xmas.are	14	recall
+1798129777	cmd	DaBotTwo	48	4207	dresden_xmas.are	standing	61	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798129781	cmd	DaBotTwo	48	4202	dresden_xmas.are	standing	61	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798129782	cmd	DaBotTwo	48	4201	dresden_xmas.are	standing	61	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798129784	cmd	DaBotTwo	48	2427	dresden_xmas.are	standing	61	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798129785	cmd	DaBotTwo	48	2404	dresden_xmas.are	standing	61	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798129787	cmd	DaBotTwo	48	2401	dresden_xmas.are	standing	61	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798129788	cmd	DaBotTwo	48	4649	dresden_xmas.are	standing	61	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798129789	area	DaBotTwo	48	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
+1798129789	cmd	DaBotTwo	48	39800	dungeon.are	standing	61	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798129792	area	DaBotTwo	48	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	west
+1798129792	cmd	DaBotTwo	48	4649	dresden_xmas.are	standing	61	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798129793	cmd	DaBotTwo	48	2401	dresden_xmas.are	standing	61	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798129795	cmd	DaBotTwo	48	2402	dresden_xmas.are	standing	61	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798129796	cmd	DaBotTwo	48	2415	dresden_xmas.are	standing	61	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798129798	cmd	DaBotTwo	48	2470	dresden_xmas.are	standing	61	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798129799	cmd	DaBotTwo	48	2471	dresden_xmas.are	standing	61	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798129800	cmd	DaBotTwo	48	4319	dresden_xmas.are	standing	61	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1798129802	cmd	DaBotTwo	48	4319	dresden_xmas.are	standing	61	0	-	train	hp	Your durability increases!	-	-
+1798129803	cmd	DaBotTwo	48	4319	dresden_xmas.are	standing	61	0	-	train	hp	Your durability increases!	-	-
+1798129804	cmd	DaBotTwo	48	4319	dresden_xmas.are	standing	61	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
