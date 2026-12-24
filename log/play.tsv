@@ -38376,3 +38376,25 @@
 1798138563	cmd	DaBotTwo	52	40204	dungeon.are	standing	79	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (9/21 cleared), 224 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1798138563	cmd	DaBotTwo	52	40205	dungeon.are	standing	79	0	-	south		A tunnel furred with mould //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1798138565	cmd	DaBotTwo	52	40205	dungeon.are	standing	79	0	-	kill	foe	Your slash *** DEVASTATES *** a giant spider! // A giant spider parries your attack. // Your slash decimates a giant spider!	-	-
+1798138568	cmd	DaBotTwo	52	40205	dungeon.are	fighting	80	0	fight	kick		Your kick mauls a giant spider.	-	-
+1798138570	cmd	DaBotTwo	52	40205	dungeon.are	fighting	80	0	fight	kick		Your kick injures a giant spider.	-	-
+1798138573	cmd	DaBotTwo	52	40205	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798138576	cmd	DaBotTwo	52	40205	dungeon.are	fighting	80	0	fight	kick		Your kick maims a giant spider!	-	-
+1798138577	got	DaBotTwo	52	40205	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a giant spider
+1798138577	coin	DaBotTwo	52	40205	dungeon.are	+1	loot	autoloot	corpse of a giant spider	14380252153
+1798138577	coin	DaBotTwo	52	40205	dungeon.are	+100	loot	(violence)	corpse of a giant spider	14380252253
+1798138579	cmd	DaBotTwo	52	40205	dungeon.are	standing	81	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (10/21 cleared), 224 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down	-	+
+1798138579	cmd	DaBotTwo	52	40205	dungeon.are	standing	81	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798138580	cmd	DaBotTwo	52	40206	dungeon.are	standing	81	0	-	south		A forest of pale stalks //   The air is warm and wet, thick with a sweet, rotten smell.  Something has // been dragged through here, leaving a trail of crushed caps.	-	+
+1798138582	cmd	DaBotTwo	52	40206	dungeon.are	standing	81	0	-	kill	foe	A Black Troll dodges your attack. // A Black Troll parries your attack. // A Black Troll dodges your attack.	-	-
+1798138584	cmd	DaBotTwo	52	40206	dungeon.are	fighting	81	0	fight	kick		Your kick maims a Black Troll!	-	-
+1798138587	cmd	DaBotTwo	52	40206	dungeon.are	fighting	81	0	fight	kick		Your kick maims a Black Troll!	-	-
+1798138590	cmd	DaBotTwo	52	40206	dungeon.are	fighting	81	0	fight	kick		Your kick scratches a Black Troll.	-	-
+1798138593	cmd	DaBotTwo	52	40206	dungeon.are	fighting	80	0	fight	kick		Your kick scratches a Black Troll.	-	-
+1798138595	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=28 mobs_fought=26 secs=900
+1798138595	coin	DaBotTwo	52	40206	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	14380252254
+1798138595	coin	DaBotTwo	52	40206	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	14380252352
+1798138596	cmd	DaBotTwo	52	40206	dungeon.are	standing	80	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (11/21 cleared), 224 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down	-	+
+1798138596	cmd	DaBotTwo	52	40209	dungeon.are	standing	81	0	-	south		A chamber of puffball heaps //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1798138598	cmd	DaBotTwo	52	40209	dungeon.are	standing	81	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	+
+1798138601	cmd	DaBotTwo	52	40209	dungeon.are	fighting	80	0	fight	fists		You cannot hold a weapon and do this.	-	-
