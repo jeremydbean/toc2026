@@ -44776,3 +44776,28 @@
 1798155727	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
 1798155727	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		axe                 75%  dagger              75%  flail               75%   // sword               75%  whip                75%  dodge               75%   // hand to hand        75%  kick                75%  parry               75%  	-	+
 1798155727	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Glowing) (Humming) a small boomerang	-	+
+1798155728	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a ring of the Fox	-	+
+1798155733	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798155733	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798155734	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798155734	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798155735	cmd	DaBotTwo	11	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798155737	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798155738	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798155739	cmd	DaBotTwo	11	30241	hyrule.are	standing	100	0	-	east		Flower Field //   A wide field of tall grass and bright flowers sways in the wind, humming // with bees. Overhead there is a strange whirring, and every so often a great	-	+
+1798155740	cmd	DaBotTwo	11	30242	hyrule.are	standing	100	0	-	east		Rolling Green Downs //   Gentle green hills roll away beneath a broad sky, broken only by a few low // rocks and scrubby bushes. The grass is pocked with small craters where	-	+
+1798155741	cmd	DaBotTwo	11	30243	hyrule.are	standing	100	0	-	east		Eastwood Glade //   A sunny glade sits in a ring of tall trees, the ground churned by heavy, // clawed feet. Broken spear shafts lie in the long grass beside a cold	-	+
+1798155742	cmd	DaBotTwo	11	30244	hyrule.are	standing	100	0	-	east		Pinewood Rise //   Tall pines climb a gentle slope, their needles thick and soft underfoot and // their sap sharp in the air. Muddy tracks of something large and dog-headed	-	+
+1798155743	cmd	DaBotTwo	11	30245	hyrule.are	standing	100	0	-	east		Moblin Hollow //   A shallow hollow among the trees is strewn with trampled grass, chewed // bones and the ashes of a cold campfire. Crude spears lean against a fallen	-	+
+1798155744	cmd	DaBotTwo	11	30261	hyrule.are	standing	100	0	-	north		Wooded Crossroads //   Four forest paths meet in a small trampled clearing ringed by stout trees. // Broken spearheads and torn bits of blue hide lie in the leaf litter. A	-	+
+1798155745	cmd	DaBotTwo	11	30260	hyrule.are	standing	100	0	-	west		The Eastern Dock //   A weathered wooden dock juts out from the grassy bank over open water, its // planks bleached grey and its posts green with weed. Water stretches away	-	+
+1798155746	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	north		The Moon Gate //   A stone entrance stands near the water's edge, its doorway crowned with a // carved crescent moon and its steps worn smooth by the lake's damp. Air	-	+
+1798155747	cmd	DaBotTwo	11	30418	hyrule.are	standing	100	0	-	down		Level 2: Crescent Gate //   Pale blue stone surrounds this entrance hall, its walls carved with // crescent moons worn soft by time and a pair of stone dragons crouched	-	+
+1798155749	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Level 2: Blue Antechamber //   Stone blocks stand in two short rows across this chamber, and the blue // walls sweat a faint chill. Shed scales gleam between the floor tiles like	-	+
+1798155750	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1798155751	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1798155752	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	kill	goriya	Your blast misses a red goriya. // Your blast grazes a red goriya.	-	-
+1798155754	anomaly	DaBotTwo	11	30424	hyrule.are	experience jump	9229 experience in one tick, 2150 a level
+1798155754	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798155757	skill	DaBotTwo	11	30424	hyrule.are	kick	75	76	mistake	kick
+1798155757	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red goriya. // You learn from your mistakes, and your kick skill improves.	-	-
