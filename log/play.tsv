@@ -33255,3 +33255,57 @@
 1798128904	coin	Alaric	45	16013	pirate.are	+100000	loot	autogold	corpse of The bucaneer	37508798841
 1798128904	cmd	DaBotTwo	46	40063	dungeon.are	standing	56	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
 1798128905	cmd	Alaric	45	16008	pirate.are	standing	90	0	-	south		Aft Deck South //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798128906	cmd	Alaric	45	16007	pirate.are	standing	90	0	-	west		Aft Deck South //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798128907	cmd	Alaric	45	16012	pirate.are	standing	90	0	-	north		Aft Deck //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798128908	cmd	Alaric	45	16012	pirate.are	standing	90	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle wounds The angry pirate. [-18]	-	+
+1798128911	cmd	Alaric	45	16012	pirate.are	fighting	88	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle scratches The angry pirate. [-2]	-	+
+1798128912	cmd	DaBotTwo	46	40063	dungeon.are	standing	56	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798128913	cmd	DaBotTwo	46	40064	dungeon.are	standing	56	0	-	south		You choke and gag on noxious fumes that fill the air. // A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  The stink of	-	+
+1798128914	cmd	Alaric	45	16012	pirate.are	fighting	88	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle DISEMBOWELS The angry pirate! [-41]	-	+
+1798128914	cmd	DaBotTwo	46	40064	dungeon.are	standing	56	0	-	kill	foe	An Efreet parries your attack. // Your slash *** DEVASTATES *** an Efreet! // Your slash wounds an Efreet.	-	-
+1798128916	cmd	Alaric	45	16012	pirate.are	fighting	87	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle mauls The angry pirate. [-22]	-	+
+1798128917	cmd	DaBotTwo	46	40064	dungeon.are	fighting	55	0	fight	kick		Your kick injures an Efreet.	-	-
+1798128920	cmd	DaBotTwo	46	40064	dungeon.are	fighting	56	0	fight	kick		Your kick MUTILATES an Efreet!	-	-
+1798128922	got	DaBotTwo	46	40064	dungeon.are	39837	a draught of deep mana	potion	46	352038	autoloot	corpse of an Efreet
+1798128922	coin	DaBotTwo	46	40064	dungeon.are	+1	loot	autoloot	corpse of an Efreet	14091998255
+1798128922	coin	DaBotTwo	46	40064	dungeon.are	+86	loot	(violence)	corpse of an Efreet	14091998341
+1798128923	cmd	DaBotTwo	46	40064	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1798128923	cmd	DaBotTwo	46	40064	dungeon.are	standing	56	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 46 (4/17 cleared), 193 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4974 experience, 280 quest points.	-	+
+1798128923	cmd	DaBotTwo	46	40065	dungeon.are	standing	56	0	-	west		A scorched tunnel //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1798128924	cmd	DaBotTwo	46	40076	dungeon.are	standing	56	0	-	north		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798128926	cmd	DaBotTwo	46	40076	dungeon.are	standing	56	0	-	kill	foe	Your slash *** DEVASTATES *** the hellhound! // Your slash devastates the hellhound! // Your slash wounds the hellhound.	-	+
+1798128927	cmd	Alaric	45	16012	pirate.are	fighting	82	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle scratches The angry pirate. [-1]	-	+
+1798128928	cmd	DaBotTwo	46	40076	dungeon.are	fighting	57	0	fight	kick		Your kick hits the hellhound.	-	-
+1798128931	coin	Alaric	45	16012	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	37509798841
+1798128931	coin	Alaric	45	16012	pirate.are	+500	loot	autogold	corpse of The angry pirate	37509799341
+1798128931	coin	Alaric	45	16012	pirate.are	+6	loot	autogold	corpse of The angry pirate	37509799347
+1798128931	coin	Alaric	45	16012	pirate.are	+20000	loot	autogold	corpse of The angry pirate	37509819347
+1798128931	got	DaBotTwo	46	40076	dungeon.are	39830	a Rusted mantle	armor	46	704076	autoloot	corpse of the hellhound
+1798128931	coin	DaBotTwo	46	40076	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14091998342
+1798128931	coin	DaBotTwo	46	40076	dungeon.are	+84	loot	(violence)	corpse of the hellhound	14091998426
+1798128931	cmd	DaBotTwo	46	40076	dungeon.are	standing	57	0	-	kick		You aren't fighting anyone.	-	-
+1798128931	cmd	DaBotTwo	46	40076	dungeon.are	standing	57	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 46 (5/17 cleared), 193 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5074 experience, 280 quest points.	-	+
+1798128932	cmd	Alaric	45	16007	pirate.are	standing	82	0	-	south		Aft Deck South //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798128932	cmd	DaBotTwo	46	40065	dungeon.are	standing	57	0	-	south		A scorched tunnel //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1798128933	cmd	Alaric	45	16006	pirate.are	standing	82	0	-	west		Southwest Corner of Aft Deck //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798128933	cmd	DaBotTwo	46	40066	dungeon.are	standing	57	0	-	west		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1798128935	cmd	DaBotTwo	46	40066	dungeon.are	standing	57	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1798128935	cmd	Alaric	45	16006	pirate.are	fighting	77	0	fight	confuse		The angry pirate looks very confused.	-	-
+1798128936	cmd	DaBotTwo	46	40066	dungeon.are	standing	57	0	-	kill	foe	A champion hellhound parries your attack. // A champion hellhound dodges your attack. // A champion hellhound dodges your attack.	-	-
+1798128938	cmd	Alaric	45	16006	pirate.are	fighting	77	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle decimates The angry pirate! [-26]	-	+
+1798128939	cmd	DaBotTwo	46	40066	dungeon.are	fighting	57	0	fight	kick		Your kick hits a champion hellhound.	-	-
+1798128941	cmd	Alaric	45	16006	pirate.are	fighting	77	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle scratches The angry pirate. [-2]	-	+
+1798128942	cmd	DaBotTwo	46	40066	dungeon.are	fighting	57	0	fight	kick		Your kick hits a champion hellhound.	-	-
+1798128945	cmd	DaBotTwo	46	40066	dungeon.are	fighting	56	0	fight	kick		Your kick devastates a champion hellhound!	-	-
+1798128946	cmd	Alaric	45	16006	pirate.are	fighting	77	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle DISEMBOWELS The angry pirate! [-43]	-	+
+1798128948	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick injures a champion hellhound.	-	-
+1798128950	cmd	Alaric	45	16006	pirate.are	fighting	77	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle mauls The angry pirate. [-22]	-	+
+1798128951	cmd	DaBotTwo	46	40066	dungeon.are	fighting	53	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798128955	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick injures a champion hellhound.	-	-
+1798128957	coin	Alaric	45	16006	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	37510819347
+1798128957	coin	Alaric	45	16006	pirate.are	+500	loot	autogold	corpse of The angry pirate	37510819847
+1798128957	coin	Alaric	45	16006	pirate.are	+6	loot	autogold	corpse of The angry pirate	37510819853
+1798128957	coin	Alaric	45	16006	pirate.are	+20000	loot	autogold	corpse of The angry pirate	37510839853
+1798128957	cmd	Alaric	45	16006	pirate.are	fighting	77	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle devastates The angry pirate! [-32]	-	+
+1798128958	skill	DaBotTwo	46	40066	dungeon.are	sword	96	97	success	(violence)
+1798128958	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick scratches a champion hellhound.	-	-
