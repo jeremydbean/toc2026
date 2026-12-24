@@ -32246,3 +32246,16 @@
 1798126799	cmd	DaBotTwo	44	40012	dungeon.are	fighting	72	0	fight	kick		Your kick injures a hellhound.	-	-
 1798126802	cmd	DaBotTwo	44	40012	dungeon.are	fighting	72	0	fight	kick		Your kick wounds a hellhound.	-	-
 1798126805	cmd	DaBotTwo	44	40012	dungeon.are	fighting	72	0	fight	kick		Your kick scratches a hellhound.	-	-
+1798126808	cmd	DaBotTwo	44	40012	dungeon.are	fighting	72	0	fight	kick		Your kick wounds a hellhound.	-	-
+1798126811	cmd	DaBotTwo	44	40012	dungeon.are	fighting	72	0	fight	kick		Your kick grazes a hellhound.	-	-
+1798126814	cmd	DaBotTwo	44	40012	dungeon.are	fighting	72	0	fight	kick		Your kick mauls a hellhound.	-	-
+1798126818	level	DaBotTwo	45	40012	dungeon.are	44	45	Monk 	2	96778	-1	kick
+1798126818	coin	DaBotTwo	45	40012	dungeon.are	+1	loot	autoloot	corpse of a hellhound	14078274632
+1798126818	coin	DaBotTwo	45	40012	dungeon.are	+82	loot	kick	corpse of a hellhound	14078274714
+1798126818	cmd	DaBotTwo	45	40012	dungeon.are	fighting	72	59	fight	kick		Your kick devastates a hellhound! // A hellhound is DEAD!! // You receive 100 experience points.	-	+
+1798126821	cmd	DaBotTwo	45	40012	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 44 (13/19 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1438 experience, 0 quest points.	-	+
+1798126821	cmd	DaBotTwo	45	40012	dungeon.are	standing	71	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798126821	cmd	DaBotTwo	45	40012	dungeon.are	standing	71	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798126821	cmd	DaBotTwo	45	40011	dungeon.are	standing	71	0	-	north		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798126822	cmd	DaBotTwo	45	40014	dungeon.are	standing	71	0	-	north		A smoking fissure //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
+1798126823	cmd	DaBotTwo	45	40015	dungeon.are	standing	71	0	-	north		A hall of black glass //   The stone underfoot is warm, and in places hot to the touch.  A channel // of molten rock glows sullen red along one wall.	-	+
