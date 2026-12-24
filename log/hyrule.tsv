@@ -4800,3 +4800,6 @@
 1798070948	got	DaBotTwo	30	2	M	30492	L5	obj=30624 obj_name=a_clock-flask type=potion obj_level=27 how=autoloot from=corpse_of_a_keese
 1798070952	got	DaBotTwo	30	2	M	30492	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798070956	seal	DaBotTwo	30	2	M	30479	L5	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
+1798071025	flee	DaBotTwo	30	2	M	30497	L5	foe=32154 foe_name=a_blue_darknut guardian=0 foe_hp=49 secs=65 hp=11 foe_hit=473 foe_max=965
+1798071026	leave	DaBotTwo	30	2	M	30498	L5	to=out how=goto secs=201 hp=11
+1798071026	crumbled	DaBotTwo	30	2	M	2	out	dungeon=5 maps=0 compasses=0 keys=4 guardian_keys=0 why=left how=(hyrule_crumble) of=-
