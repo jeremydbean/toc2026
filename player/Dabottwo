@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798138361
+LogO 1798138428
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 537066
+Plyd 537133
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 134 288 52
-MeleeRatio 1094 288
+SkillDamage 125 291 52
+MeleeRatio 1104 291
 Scro 22
 Room 39800
 Dungeon 197 1798138802 20811 210 577
@@ -85,10 +85,10 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  956 1540 1989 2800 449 513
+HMV  880 1540 2001 2800 469 513
 NewGold 2906
 NewPlat 14309
-NewCopp 1954
+NewCopp 2251
 NewSilv 94
 BankCP 0
 IntTime 1798080058
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 5554
+AchKills 5557
 AchQuests 0
 AchDeaths 39
 AchExplore 255
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798138361
+LastOut  1798138428
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798120901
@@ -248,7 +248,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3220
-Exp  128714
+Exp  129028
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -349,11 +349,11 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'bless'  51   9   4  19          0          0
-AffD 'bless'  52   9   7  18          0          0
-AffD 'iron skin'  51   1 -25  17          0          0
-AffD 'haste'  35  59   3   2    2097152          0
-AffD 'sanctuary'   5  59   0   0        128          0
+AffD 'bless'  50   8   4  19          0          0
+AffD 'bless'  52   8   7  18          0          0
+AffD 'iron skin'  51   0 -25  17          0          0
+AffD 'haste'  34  58   3   2    2097152          0
+AffD 'sanctuary'   4  58   0   0        128          0
 End
 
 #O
@@ -1714,6 +1714,21 @@ ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 52
 Quality: common; made for a monk.
 Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138325000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
