@@ -31285,3 +31285,32 @@
 1798087138	cmd	DaBotTwo	43	30554	hyrule.are	fighting	20	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798087140	cmd	DaBotTwo	43	30554	hyrule.are	fighting	20	0	fight	kick		Your kick mauls a blue goriya.	-	-
 1798087143	cmd	DaBotTwo	43	30554	hyrule.are	fighting	21	0	fight	kick		Your kick grazes a blue goriya.	-	-
+1798087146	cmd	DaBotTwo	43	30554	hyrule.are	fighting	21	0	fight	kick		Your kick scratches a blue goriya.	-	-
+1798087149	cmd	DaBotTwo	43	30554	hyrule.are	fighting	16	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798087151	cmd	DaBotTwo	43	30549	hyrule.are	fighting	16	0	fight	flee		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798087153	cmd	DaBotTwo	43	30549	hyrule.are	standing	16	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798087154	skill	DaBotTwo	43	30549	hyrule.are	iron skin	91	92	success	iron
+1798087154	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts. // You have become better at iron skin!	-	-
+1798087162	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798087162	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798087162	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	north		Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a // raised stone floor where scraps of goriya armour lie rusting beside red and	-	+
+1798087162	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798087163	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798087163	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	kill	goriya	A blue goriya parries your attack. // Your slash DISEMBOWELS a blue goriya! // A blue goriya parries your attack.	-	-
+1798087166	got	DaBotTwo	43	30554	hyrule.are	30695	four bombs	treasure	1	0	kick	-
+1798087166	got	DaBotTwo	43	30554	hyrule.are	30616	a bottled fairy	potion	40	700000	autoloot	corpse of a blue goriya
+1798087166	coin	DaBotTwo	43	30554	hyrule.are	+4700	loot	autoloot	corpse of a blue goriya	14071165850
+1798087166	coin	DaBotTwo	43	30554	hyrule.are	+388	loot	autoloot	corpse of a blue goriya	14071166238
+1798087166	coin	DaBotTwo	43	30554	hyrule.are	+170000	loot	autoloot	corpse of a blue goriya	14071336238
+1798087166	coin	DaBotTwo	43	30554	hyrule.are	+88	loot	kick	corpse of a blue goriya	14071336326
+1798087166	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	1	fight	kick		Your kick MUTILATES a blue goriya! // A blue goriya is DEAD!! // You receive 181 experience points.	-	+
+1798087170	cmd	DaBotTwo	43	30554	hyrule.are	standing	100	0	-	kill	goriya	A red goriya parries your attack. // A red goriya parries your attack. // Your slash MASSACRES a red goriya!	-	+
+1798087173	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kill	goriya	You do the best you can!	-	-
+1798087173	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick devastates a red goriya!	-	-
+1798087176	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798087178	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a red goriya.	-	-
+1798087181	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798087184	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798087188	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798087191	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798087194	cmd	DaBotTwo	43	30554	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red goriya.	-	-
