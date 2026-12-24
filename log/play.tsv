@@ -59421,3 +59421,26 @@
 1798084939	cmd	DaBotTwo	37	30505	hyrule.are	fighting	68	0	fight	kick		Your kick hits a keese.	-	-
 1798084942	cmd	DaBotTwo	37	30505	hyrule.are	fighting	67	0	fight	kick		Your kick scratches a keese.	-	-
 1798084943	cmd	Alaric	40	16079	pirate.are	standing	86	0	-	look		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798084944	cmd	Alaric	40	16078	pirate.are	standing	86	0	-	west		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798084944	coin	DaBotTwo	37	30505	hyrule.are	+19200	loot	autoloot	corpse of a keese	14019855143
+1798084944	coin	DaBotTwo	37	30505	hyrule.are	+363	loot	autoloot	corpse of a keese	14019855506
+1798084944	coin	DaBotTwo	37	30505	hyrule.are	+360000	loot	autoloot	corpse of a keese	14020215506
+1798084944	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	14020215572
+1798084945	cmd	Alaric	40	16078	pirate.are	standing	86	0	-	scan		You don't see anything near you.	-	-
+1798084945	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798084945	got	DaBotTwo	37	30505	hyrule.are	13	the heart of a keese	food	0	0	get	the floor
+1798084945	cmd	DaBotTwo	37	30505	hyrule.are	standing	67	0	-	get	all	You get a small key. // You get the heart of a keese.	-	-
+1798084946	cmd	DaBotTwo	37	30505	hyrule.are	standing	67	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798084946	cmd	Alaric	40	16081	pirate.are	standing	86	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798084947	cmd	Alaric	40	16081	pirate.are	standing	86	0	-	scan		The swashbuckler                   -to the West. // The bucaneer                       -to the West. // The Lookout                        -right above you.	-	-
+1798084948	cmd	DaBotTwo	37	30505	hyrule.are	standing	67	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798084949	cmd	DaBotTwo	37	30506	hyrule.are	standing	67	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798084950	cmd	Alaric	40	16080	pirate.are	standing	86	0	-	west		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798084950	cmd	DaBotTwo	37	30507	hyrule.are	standing	67	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798084951	cmd	Alaric	40	16080	pirate.are	standing	86	0	-	kill	sw	Your stab ^^^ DESTROYS ^^^ The swashbuckler! [-87] // Your stab === OBLITERATES === The swashbuckler! [-124] // Your stab === OBLITERATES === The swashbuckler! [-143]	-	-
+1798084951	cmd	DaBotTwo	37	30507	hyrule.are	standing	67	0	-	kill	wizzrobe	Your slash grazes a blue wizzrobe. // Your slash injures a blue wizzrobe. // A blue wizzrobe dodges your attack.	-	-
+1798084954	laid	-	0	0	-	2083	herb	51	a piece of kelp	13218	solace.are	scatter
+1798084954	laid	-	0	0	-	2084	herb	43	a sprig of hyssop	13209	solace.are	scatter
+1798084954	laid	-	0	0	-	2085	component	64	a manticore's spine	7049	sewer.are	scatter
+1798084954	cmd	DaBotTwo	37	30507	hyrule.are	fighting	68	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash grazes a blue wizzrobe.	-	-
+1798084958	cmd	Alaric	40	16080	pirate.are	fighting	84	0	fight	cast		A warm feeling fills your body.	-	-
