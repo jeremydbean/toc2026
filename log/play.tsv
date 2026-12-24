@@ -44325,3 +44325,29 @@
 1798155254	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
 1798155256	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
 1798155257	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your punch misses a keese. // Your punch misses a keese.	-	-
+1798155260	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798155263	skill	DaBotTwo	6	30400	hyrule.are	kick	73	74	success	kick
+1798155263	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese. // You have become better at kick!	-	-
+1798155266	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick misses a keese.	-	-
+1798155269	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798155272	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798155275	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick misses a keese.	-	-
+1798155278	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798155281	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick misses a keese.	-	-
+1798155284	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798155287	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick misses a keese.	-	-
+1798155290	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	time		It is 12 o'clock am, Day of the Moon, 7th the Month of the Battle. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 23:34:50 2026	-	+
+1798155290	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798155291	coin	DaBotTwo	6	30400	hyrule.are	+2	loot	autoloot	corpse of a keese	14470390161
+1798155291	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	14470390165
+1798155293	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798155293	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798155293	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798155293	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798155294	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all		-	-
+1798155294	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798155294	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1798155295	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your punch misses a stalfos. // Your punch grazes a stalfos.	-	-
+1798155298	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
+1798155301	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a stalfos.	-	-
+1798155304	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
