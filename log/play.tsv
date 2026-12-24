@@ -51567,3 +51567,47 @@
 1798076809	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
 1798076810	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
 1798076811	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798076812	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798076812	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798076812	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798076813	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	cast	'icicle' gibdo	Your icicle maims a gibdo!	-	-
+1798076816	cmd	DaBotTwo	30	30491	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle wounds a gibdo.	-	-
+1798076819	cmd	DaBotTwo	30	30491	hyrule.are	fighting	90	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a gibdo!	-	-
+1798076822	cmd	DaBotTwo	30	30491	hyrule.are	fighting	86	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a gibdo!	-	-
+1798076826	cmd	DaBotTwo	30	30491	hyrule.are	fighting	78	0	fight	cast	'icicle'	Your icicle maims a gibdo!	-	-
+1798076829	cmd	DaBotTwo	30	30491	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle wounds a gibdo.	-	-
+1798076832	cmd	DaBotTwo	30	30491	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a gibdo!	-	-
+1798076835	cmd	DaBotTwo	30	30491	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a gibdo!	-	-
+1798076838	cmd	DaBotTwo	30	30491	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a gibdo!	-	-
+1798076841	cmd	DaBotTwo	30	30491	hyrule.are	fighting	62	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a gibdo!	-	-
+1798076845	coin	DaBotTwo	30	30491	hyrule.are	+3400	loot	autoloot	corpse of a gibdo	13855072658
+1798076845	coin	DaBotTwo	30	30491	hyrule.are	+154	loot	autoloot	corpse of a gibdo	13855072812
+1798076845	coin	DaBotTwo	30	30491	hyrule.are	+470000	loot	autoloot	corpse of a gibdo	13855542812
+1798076845	coin	DaBotTwo	30	30491	hyrule.are	+62	loot	cast	corpse of a gibdo	13855542874
+1798076845	cmd	DaBotTwo	30	30491	hyrule.are	fighting	59	1	fight	cast	'icicle'	Your icicle MANGLES a gibdo! // A gibdo is DEAD!! // You receive 196 experience points.	-	+
+1798076848	got	DaBotTwo	30	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798076848	cmd	DaBotTwo	30	30491	hyrule.are	standing	59	0	-	get	all	You get a small key.	-	-
+1798076848	cmd	DaBotTwo	30	30491	hyrule.are	standing	59	0	-	get	key	I see no key here.	-	-
+1798076848	cmd	DaBotTwo	30	30491	hyrule.are	standing	59	0	-	get	key	I see no key here.	-	-
+1798076848	cmd	DaBotTwo	30	30491	hyrule.are	standing	59	0	-	wear	all		-	-
+1798076849	cmd	DaBotTwo	30	30490	hyrule.are	standing	59	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798076849	cmd	DaBotTwo	30	30490	hyrule.are	standing	59	0	-	west		The door is closed.	-	-
+1798076850	cmd	DaBotTwo	30	30490	hyrule.are	standing	59	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798076850	cmd	DaBotTwo	30	30490	hyrule.are	standing	59	0	-	open	west	Ok.	-	-
+1798076850	cmd	DaBotTwo	30	30489	hyrule.are	standing	59	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798076851	cmd	DaBotTwo	30	30489	hyrule.are	standing	59	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798076851	cmd	DaBotTwo	30	30489	hyrule.are	standing	59	0	-	kill	digdogger	Digdogger parries your attack. // Digdogger parries your attack. // Digdogger dodges your attack.	-	-
+1798076854	cmd	DaBotTwo	30	30489	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Digdogger!	-	-
+1798076857	cmd	DaBotTwo	30	30489	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798076857	cmd	DaBotTwo	30	30489	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798076859	cmd	DaBotTwo	30	30489	hyrule.are	fighting	42	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** Digdogger!	-	-
+1798076862	cmd	DaBotTwo	30	30489	hyrule.are	fighting	37	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798076865	cmd	DaBotTwo	30	30489	hyrule.are	fighting	32	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798076866	cmd	DaBotTwo	30	30489	hyrule.are	fighting	32	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798076867	cmd	DaBotTwo	30	30489	hyrule.are	fighting	32	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798076870	cmd	DaBotTwo	30	30489	hyrule.are	fighting	28	0	fight	cast	'icicle'	Your icicle injures Digdogger.	-	-
+1798076873	cmd	DaBotTwo	30	30489	hyrule.are	fighting	22	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798076874	cmd	DaBotTwo	30	30489	hyrule.are	fighting	22	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798076875	cmd	DaBotTwo	30	30489	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798076877	cmd	DaBotTwo	30	30489	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798076879	cmd	DaBotTwo	30	30489	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
