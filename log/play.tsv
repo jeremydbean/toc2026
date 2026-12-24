@@ -50523,3 +50523,94 @@
 1798075605	cmd	DaBotTwo	17	30438	hyrule.are	fighting	88	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
 1798075608	cmd	DaBotTwo	17	30438	hyrule.are	fighting	82	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
 1798075611	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075615	cmd	DaBotTwo	17	30438	hyrule.are	fighting	80	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075618	cmd	DaBotTwo	17	30438	hyrule.are	fighting	80	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075621	cmd	DaBotTwo	17	30438	hyrule.are	fighting	73	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075624	cmd	DaBotTwo	17	30438	hyrule.are	fighting	68	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075627	cmd	DaBotTwo	17	30438	hyrule.are	fighting	68	0	fight	time		It is 1 o'clock am, Day of the Bull, 22nd the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 01:27:07 2026	-	+
+1798075627	cmd	DaBotTwo	17	30438	hyrule.are	fighting	68	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075630	cmd	DaBotTwo	17	30438	hyrule.are	fighting	61	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075633	cmd	DaBotTwo	17	30438	hyrule.are	fighting	54	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075636	cmd	DaBotTwo	17	30438	hyrule.are	fighting	47	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798075639	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075639	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075641	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798075644	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798075647	cmd	DaBotTwo	17	30438	hyrule.are	fighting	32	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075650	cmd	DaBotTwo	17	30438	hyrule.are	fighting	27	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075650	cmd	DaBotTwo	17	30438	hyrule.are	fighting	27	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075651	cmd	DaBotTwo	17	30438	hyrule.are	fighting	27	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075654	cmd	DaBotTwo	17	30438	hyrule.are	fighting	27	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075657	cmd	DaBotTwo	17	30438	hyrule.are	fighting	22	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075660	cmd	DaBotTwo	17	30440	hyrule.are	fighting	14	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798075663	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	635	goto
+1798075663	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	19	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798075665	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	19	0	-	wake		You are already standing.	-	-
+1798075665	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Necro	2	34510	662	advance
+1798075665	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Necro	2	34510	0	advance
+1798075665	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Necro	2	34510	0	advance
+1798075665	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	54	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/276 hp, 84/1567 m, 8/236 end 5/75 prac.	-	+
+1798075665	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Rimecharm, a torc.	-	+
+1798075666	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop a quiver of arrows. // You drop a Blue Candle. // You drop four bombs.	-	+
+1798075666	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798075666	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop Miremail, a jerkin. // You drop Hollowbrow, a coif. // You drop Stormwall, a kite shield.	-	+
+1798075666	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798075667	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You are not carrying anything.	-	-
+1798075667	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798075667	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	34	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798075667	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	33	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798075668	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	33	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798075668	got	DaBotTwo	70	2	limbo_xmas.are	39820	Boneedge, a stiletto	weapon	24	979968	dungeon	-
+1798075668	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare weapon necromancer	You make Boneedge, a stiletto (rare, level 24, for a necromancer, 1 socket).	-	-
+1798075668	got	DaBotTwo	70	2	limbo_xmas.are	39820	Bloodfang, a dagger	weapon	24	979968	dungeon	-
+1798075668	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 24 rare weapon necromancer	You make Bloodfang, a dagger (rare, level 24, for a necromancer, 2 sockets).	-	-
