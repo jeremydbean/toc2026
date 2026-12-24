@@ -42028,3 +42028,16 @@
 1798143249	cmd	DaBotTwo	37	30507	hyrule.are	fighting	36	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798143249	cmd	DaBotTwo	37	30507	hyrule.are	fighting	37	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
 1798143255	cmd	DaBotTwo	37	30507	hyrule.are	fighting	30	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798143260	cmd	DaBotTwo	37	30507	hyrule.are	fighting	30	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
+1798143266	cmd	DaBotTwo	37	30507	hyrule.are	fighting	23	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798143266	cmd	DaBotTwo	37	30507	hyrule.are	fighting	23	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798143267	cmd	DaBotTwo	37	30507	hyrule.are	fighting	23	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798143272	cmd	DaBotTwo	37	30507	hyrule.are	fighting	19	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
+1798143278	cmd	DaBotTwo	37	30507	hyrule.are	fighting	16	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798143278	cmd	DaBotTwo	37	30507	hyrule.are	fighting	16	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798143279	cmd	DaBotTwo	37	30507	hyrule.are	fighting	16	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798143280	death	DaBotTwo	37	30507	hyrule.are	mob 31215 a blue wizzrobe	killer_lvl=39 last=115 acid blast hp_before=103 from=31215 age=0s big=119 acid blast from=31215 age=49s max_hp=627 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=134 burst_secs=6 cause=(mobile)
+1798143280	area	DaBotTwo	37	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	177	death
+1798143284	refused	DaBotTwo	37	4216	dresden_xmas.are	resting	100	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798143285	cmd	DaBotTwo	37	4216	dresden_xmas.are	resting	100	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798143285	cmd	DaBotTwo	37	4216	dresden_xmas.are	standing	100	0	-	flee		You aren't fighting anyone.	-	-
