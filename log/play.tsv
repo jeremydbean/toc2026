@@ -32678,3 +32678,16 @@
 1798128063	cmd	DaBotTwo	45	40038	dungeon.are	standing	71	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798128063	cmd	DaBotTwo	45	40039	dungeon.are	standing	71	0	-	north		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
 1798128065	cmd	DaBotTwo	45	40039	dungeon.are	standing	71	0	-	kill	foe	An Efreet parries your attack. // Your pound mauls an Efreet. // Your pound *** DEMOLISHES *** an Efreet!	-	+
+1798128068	cmd	DaBotTwo	45	40039	dungeon.are	fighting	72	0	fight	kick		Your kick injures an Efreet.	-	-
+1798128070	cmd	DaBotTwo	45	40039	dungeon.are	fighting	72	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798128073	cmd	DaBotTwo	45	40039	dungeon.are	fighting	69	0	fight	kick		Your kick hits an Efreet.	-	-
+1798128076	cmd	DaBotTwo	45	40039	dungeon.are	fighting	69	0	fight	kick		Your kick hits an Efreet.	-	-
+1798128079	cmd	DaBotTwo	45	40039	dungeon.are	fighting	69	0	fight	kick		Your kick grazes an Efreet.	-	-
+1798128083	cmd	DaBotTwo	45	40039	dungeon.are	fighting	70	0	fight	kick		Your kick hits an Efreet.	-	-
+1798128086	skill	DaBotTwo	45	40039	dungeon.are	kick	93	94	mistake	kick
+1798128086	cmd	DaBotTwo	45	40039	dungeon.are	fighting	67	0	fight	kick		Your kick misses an Efreet. // You learn from your mistakes, and your kick skill improves.	-	-
+1798128089	cmd	DaBotTwo	45	40039	dungeon.are	fighting	68	0	fight	kick		Your kick injures an Efreet.	-	-
+1798128092	cmd	DaBotTwo	45	40039	dungeon.are	fighting	68	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798128093	got	DaBotTwo	45	40039	dungeon.are	39834	a Superior torc of Breas	armor	45	1377540	autoloot	corpse of an Efreet
+1798128093	coin	DaBotTwo	45	40039	dungeon.are	+1	loot	autoloot	corpse of an Efreet	14078275752
+1798128093	coin	DaBotTwo	45	40039	dungeon.are	+86	loot	(violence)	corpse of an Efreet	14078275838
