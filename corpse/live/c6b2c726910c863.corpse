@@ -5,9 +5,9 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 30449
 Level 17
-Timer 10025
+Timer 10014
 Died 1798074985
-Saved 1798078294
+Saved 1798078911
 Snapshot -
 State live
 Why -
@@ -123,8 +123,8 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 305 -1 1 0 0 0
 Affect -1 17 -1 -4 17 0 0
+AffD 'socket' 305 -1 1 0 0 0
 ExDe doomcharm torc rare provenance~ Doomcharm, a torc, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074124002.
@@ -143,9 +143,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 5 12 0 0
+Affect -1 17 -1 1 4 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe grimcharm amulet rare provenance~ Grimcharm, an amulet, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074124001.
@@ -164,9 +164,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -3 0 0 0
-Affect -1 17 -1 -4 17 0 0
 Affect -1 17 -1 1 3 0 0
+Affect -1 17 -1 -4 17 0 0
+AffD 'socket' 317 -1 -3 0 0 0
 ExDe ashcoil signet rare provenance~ Ashcoil, a signet, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074124000.
@@ -185,10 +185,10 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 6 12 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 -2 24 0 0
+AffD 'socket' 312 -1 9 0 0 0
 ExDe runecoil band rare provenance~ Runecoil, a band, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074123003.
@@ -245,9 +245,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-Affect -1 17 -1 -4 17 0 0
 Affect -1 17 -1 2 12 0 0
+Affect -1 17 -1 -4 17 0 0
+AffD 'socket' 313 -1 9 0 0 0
 ExDe embercinch belt rare provenance~ Embercinch, a belt, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074123000.
@@ -267,12 +267,12 @@ Cost 347072
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 1 3 0 0
-Affect -1 17 -1 12 12 0 0
 Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 3 0 0
+Affect -1 17 -1 -2 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe bonemantle cloak rare provenance~ Bonemantle, a cloak, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074122003.
@@ -291,9 +291,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 -2 17 0 0
 Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 -2 17 0 0
+AffD 'socket' 312 -1 9 0 0 0
 ExDe nightbrace sleeves rare provenance~ Nightbrace sleeves, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074122002.
@@ -312,9 +312,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 17 -1 11 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 312 -1 9 0 0 0
 ExDe irongrip gauntlets rare provenance~ Irongrip gauntlets, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074122001.
@@ -333,10 +333,10 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 15 12 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 -2 24 0 0
+AffD 'socket' 313 -1 9 0 0 0
 ExDe bonetread sandals rare provenance~ Bonetread sandals, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074122000.
@@ -355,9 +355,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 303 -1 1 0 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 1 4 0 0
+AffD 'socket' 303 -1 1 0 0 0
 ExDe oakguard legguards rare provenance~ Oakguard legguards, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074121003.
@@ -376,12 +376,12 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 -2 24 0 0
 Affect -1 17 -1 12 12 0 0
 Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 -2 24 0 0
+AffD 'socket' 312 -1 9 0 0 0
 ExDe bloodshroud hauberk rare provenance~ Bloodshroud, a hauberk, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074121002.
@@ -400,12 +400,12 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 2 12 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 2 12 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 9 0 0 0
 ExDe runecrown hood rare provenance~ Runecrown, a hood, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074121001.
@@ -424,8 +424,8 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 303 -1 1 0 0 0
 Affect -1 17 -1 -3 17 0 0
+AffD 'socket' 303 -1 1 0 0 0
 ExDe ashwall shield rare provenance~ Ashwall, a shield, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074121000.
@@ -445,8 +445,8 @@ Cost 347072
 Cond 100
 Repd 0
 Val  2 2 12 2 0
-AffD 'socket' 324 -1 -1 0 0 0
 Affect -1 17 -1 1 4 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe stormfang dagger rare provenance~ Stormfang, a dagger, item level 17.
 Quality: rare; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798074120001.
