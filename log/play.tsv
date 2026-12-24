@@ -49754,3 +49754,11 @@
 1798074838	cmd	DaBotTwo	17	30443	hyrule.are	fighting	24	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
 1798074841	cmd	DaBotTwo	17	30443	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798074843	cmd	DaBotTwo	17	30443	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798074845	cmd	DaBotTwo	17	30448	hyrule.are	fighting	15	0	fight	flee		Level 3: Room of Sliding Blades //   Four spiked traps rest in the corners of this chamber, and the floor // between them is cut with straight, polished grooves where they slam	-	+
+1798074847	cmd	DaBotTwo	17	30448	hyrule.are	standing	15	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798074848	cmd	DaBotTwo	17	30448	hyrule.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798074856	cmd	DaBotTwo	17	30443	hyrule.are	standing	100	0	-	south		Level 3: Eastern Slime Hall //   Glistening sludge coats the floor of this chamber in thick, drying layers, // and the smell of damp moss hangs heavy. A row of blocks lines the far wall.	-	+
+1798074856	refused	DaBotTwo	17	30443	hyrule.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798074857	refused	DaBotTwo	17	30443	hyrule.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798074857	refused	DaBotTwo	17	30443	hyrule.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798074857	cmd	DaBotTwo	17	30443	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
