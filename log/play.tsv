@@ -59774,3 +59774,23 @@
 1798085329	skill	DaBotTwo	37	30521	hyrule.are	sword	88	89	success	(violence)
 1798085329	got	Alaric	42	16013	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
 1798085329	cmd	Alaric	42	16013	pirate.are	fighting	80	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798085329	cmd	Alaric	42	16013	pirate.are	fighting	80	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798085329	cmd	DaBotTwo	37	30521	hyrule.are	fighting	43	0	fight	kick		Your kick decimates a blue wizzrobe!	-	-
+1798085332	cmd	DaBotTwo	37	30521	hyrule.are	fighting	43	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
+1798085333	cmd	Alaric	42	16013	pirate.are	fighting	80	0	fight	cast		A warm feeling fills your body.	-	-
+1798085336	cmd	DaBotTwo	37	30521	hyrule.are	fighting	43	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798085336	cmd	Alaric	42	16013	pirate.are	fighting	90	0	fight	cast		A warm feeling fills your body.	-	-
+1798085336	cmd	DaBotTwo	37	30521	hyrule.are	fighting	43	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798085338	cmd	DaBotTwo	37	30521	hyrule.are	fighting	43	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1798085338	coin	DaBotTwo	37	30521	hyrule.are	+18400	loot	autoloot	corpse of a blue wizzrobe	14022572192
+1798085338	coin	DaBotTwo	37	30521	hyrule.are	+335	loot	autoloot	corpse of a blue wizzrobe	14022572527
+1798085338	coin	DaBotTwo	37	30521	hyrule.are	+360000	loot	autoloot	corpse of a blue wizzrobe	14022932527
+1798085338	coin	DaBotTwo	37	30521	hyrule.are	+78	loot	(violence)	corpse of a blue wizzrobe	14022932605
+1798085342	area	DaBotTwo	37	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	522	at
+1798085342	coin	DaBotTwo	37	4208	dresden_xmas.are	-1000000	spent	at	corpse of a blue wizzrobe	14021932605
+1798085342	area	DaBotTwo	37	30521	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798085342	cmd	DaBotTwo	37	30521	hyrule.are	standing	43	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'. // Your sores vanish. // Your sores vanish.	-	-
+1798085345	area	DaBotTwo	37	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	3	at
+1798085345	coin	DaBotTwo	37	4208	dresden_xmas.are	-1000000	spent	at	-	14020932605
+1798085345	area	DaBotTwo	37	30521	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798085345	cmd	DaBotTwo	37	30521	hyrule.are	standing	43	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'.	-	-
