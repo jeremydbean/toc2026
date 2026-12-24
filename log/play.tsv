@@ -34325,3 +34325,30 @@
 1798130787	cmd	DaBotTwo	49	40236	dungeon.are	standing	70	0	-	east		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
 1798130788	cmd	DaBotTwo	49	40236	dungeon.are	standing	60	0	-	kill	foe	An ominous mummy dodges your attack. // Your slash ^^^ DESTROYS ^^^ An ominous mummy! // An ominous mummy parries your attack.	-	-
 1798130791	cmd	DaBotTwo	49	40236	dungeon.are	fighting	59	0	fight	kick		Your kick decimates An ominous mummy!	-	-
+1798130794	cmd	DaBotTwo	49	40236	dungeon.are	fighting	59	0	fight	kick		Your kick scratches An ominous mummy.	-	-
+1798130797	cmd	DaBotTwo	49	40236	dungeon.are	fighting	60	0	fight	kick		Your kick injures An ominous mummy.	-	-
+1798130800	cmd	DaBotTwo	49	40236	dungeon.are	fighting	58	0	fight	kick		Your kick DISMEMBERS An ominous mummy!	-	-
+1798130803	cmd	DaBotTwo	49	40236	dungeon.are	fighting	57	0	fight	kick		Your kick scratches An ominous mummy.	-	-
+1798130805	got	DaBotTwo	49	40236	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of An ominous mummy
+1798130805	coin	DaBotTwo	49	40236	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	14118348266
+1798130805	coin	DaBotTwo	49	40236	dungeon.are	+92	loot	(violence)	corpse of An ominous mummy	14118348358
+1798130806	cmd	DaBotTwo	49	40236	dungeon.are	standing	57	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 49 (6/22 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3469 experience, 175 quest points.	-	+
+1798130806	cmd	DaBotTwo	49	40236	dungeon.are	standing	57	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798130808	cmd	DaBotTwo	49	40236	dungeon.are	standing	57	0	-	unlock	north	*Click*	-	-
+1798130808	cmd	DaBotTwo	49	40236	dungeon.are	standing	57	0	-	open	north	Ok.	-	-
+1798130809	cmd	DaBotTwo	49	40244	dungeon.are	standing	57	0	-	north		A sealed burial vault //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.  An	-	+
+1798130810	cmd	DaBotTwo	49	40244	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1798130810	cmd	DaBotTwo	49	40244	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1798130811	got	DaBotTwo	49	40244	dungeon.are	39829	Rimewall, a tower shield	armor	49	2999976	get	an iron-bound chest
+1798130811	coin	DaBotTwo	49	40244	dungeon.are	+2240000	loot	get	an iron-bound chest	14120588358
+1798130811	cmd	DaBotTwo	49	40244	dungeon.are	standing	57	0	-	get	all chest	You get Rimewall, a tower shield from an iron-bound chest. // Upgrade: +3% damage per round over an empty slot (+1 hidden). // You get 224 gold coins from an iron-bound chest.	-	-
+1798130811	cmd	DaBotTwo	49	40244	dungeon.are	standing	57	0	-	wear	'rimewall tower shield'	You wear Rimewall, a tower shield as a shield.	-	-
+1798130812	cmd	DaBotTwo	49	40236	dungeon.are	standing	57	0	-	south		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798130813	cmd	DaBotTwo	49	40231	dungeon.are	standing	57	0	-	west		A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798130814	cmd	DaBotTwo	49	40228	dungeon.are	standing	57	0	-	north		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1798130816	cmd	DaBotTwo	49	40228	dungeon.are	standing	57	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798130818	cmd	DaBotTwo	49	40224	dungeon.are	standing	57	0	-	north		A Healing Room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
+1798130820	cmd	DaBotTwo	49	40221	dungeon.are	standing	57	0	-	west		A hall of stone coffins //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798130821	cmd	DaBotTwo	49	40220	dungeon.are	standing	57	0	-	west		The foot of the stair //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  The stair you came	-	+
+1798130822	cmd	DaBotTwo	49	40222	dungeon.are	standing	57	0	-	north		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798130824	cmd	DaBotTwo	49	40225	dungeon.are	standing	57	0	-	north		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
