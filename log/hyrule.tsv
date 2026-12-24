@@ -5047,3 +5047,19 @@
 1798074034	got	DaBotTwo	11	2	Necro	30430	L2	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=cast from=-
 1798074034	cleared	DaBotTwo	11	2	Necro	30430	L2	foes=0
 1798074034	got	DaBotTwo	11	2	Necro	30430	L2	obj=30601 obj_name=a_recovery_heart type=potion obj_level=8 how=autoloot from=corpse_of_a_rope
+1798074090	got	DaBotTwo	11	2	Necro	30432	L2	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=cast from=-
+1798074090	cleared	DaBotTwo	11	2	Necro	30432	L2	foes=0
+1798074095	engage	DaBotTwo	11	2	Necro	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=296 party=1 levels=11 classes=Necro hps=79 buffs=-
+1798074104	guardian-down	DaBotTwo	11	2	Necro	30435	L2	foe=30218 foe_name=The_Dodongo secs=9 foe_max=296 party=1 levels=11 classes=Necro hps=29 buffs=-
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30631 obj_name=the_Moon's_key type=key obj_level=8 how=guardian-key from=-
+1798074104	cleared	DaBotTwo	11	2	Necro	30435	L2	foes=0
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30709 obj_name=a_pair_of_crescent_armbands type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30655 obj_name=a_Dodongo-hide_jerkin type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30710 obj_name=a_Dodongo-plate_shield type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798074104	got	DaBotTwo	11	2	Necro	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798074112	got	DaBotTwo	11	2	Necro	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798074113	leave	DaBotTwo	11	2	Necro	30434	L2	to=over how=enter secs=203 hp=29
+1798074113	enter	DaBotTwo	11	2	Necro	30276	over	from=L2 how=enter hp=29
+1798074115	leave	DaBotTwo	11	2	Necro	30276	over	to=out how=goto secs=2 hp=29
