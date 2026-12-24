@@ -35586,3 +35586,60 @@
 1798133045	cmd	Alaric	47	3532	midennir_xmas.are	standing	92	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
 1798133045	area	Alaric	47	42	connect.are	midennir_xmas.are	connect.are	2	east
 1798133045	cmd	Alaric	47	42	connect.are	standing	92	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
+1798133045	area	Alaric	47	9669	newthalo.are	connect.are	newthalo.are	0	east
+1798133045	cmd	Alaric	47	9669	newthalo.are	standing	92	0	-	east		Outside the West Gate of New Thalos //   You stand outside the city walls, the iron gate to the east. The city lies // in that direction and the road to Dresden lies west.	-	+
+1798133046	cmd	Alaric	47	9523	newthalo.are	standing	92	0	-	east		Inside the West Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazoned with the crest of New Thalos, swings easily on	-	+
+1798133046	cmd	Alaric	47	9524	newthalo.are	standing	92	0	-	east		West Main Street //   This is the main road traveling though the city. To the south you hear // the hammering of the repair shop and to the north is the grassy field	-	+
+1798133046	cmd	DaBotTwo	51	40182	dungeon.are	fighting	70	0	fight	kick		Your kick wounds Faust Bane of Delvers.	-	-
+1798133046	cmd	Alaric	47	9525	newthalo.are	standing	92	0	-	east		West Main Street //   A foreman stands stand here watching over two construction workers // fixing a pothole. The road here branches off north and south into	-	+
+1798133046	cmd	Alaric	47	9526	newthalo.are	standing	92	0	-	east		West Main Street //   You are strolling on the street between the bank and general store. // To the west you hear a roadcrew at work and to the East, the sounds of	-	+
+1798133047	cmd	Alaric	47	9509	newthalo.are	standing	92	0	-	east		The Western Market Square //   This area of the square seems a bit more subdued than the rest. You // notice that most of the outland adventurers mill around the southern	-	+
+1798133047	cmd	Alaric	47	9506	newthalo.are	standing	92	0	-	east		The Center of Market Square //   You are standing on the Center of Market Square, the famous square of // New Thalos. A large, peculiar looking statue is standing in the middle	-	+
+1798133047	cmd	Alaric	47	9517	newthalo.are	standing	92	0	-	east		The Eastern Market Square //   You stand in the market of New Thalos, the gem of the desert. The // market is the hub of the city; all trade and commerce of any significance is	-	+
+1798133047	cmd	Alaric	47	9527	newthalo.are	standing	92	0	-	east		East Main Street //   Here on East Main, you smell the odor of freshly slaughtered meat and // hear the pounding of new metal from the armory.  The Square is to	-	+
+1798133048	cmd	Alaric	47	9528	newthalo.are	standing	92	0	-	east		East Main Street //   You are on East Main Street.  To the North is the beginning of // Guildsman's Row.  To the South is a dark alley.  The road also	-	+
+1798133048	cmd	Alaric	47	9529	newthalo.are	standing	92	0	-	east		East Main Street //   As you walk by the mercenary guild a cold chill causes you to shiver // uncontrollably. You see some shady looking characters lurking about the	-	+
+1798133048	cmd	Alaric	47	9530	newthalo.are	standing	92	0	-	east		East Main Street //   The Main street through eastern New Thalos begins here and heads westward // towards the marketplace. One of the main gates can be seen to the east, and	-	+
+1798133048	got	DaBotTwo	51	40182	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Faust Bane of Delvers
+1798133048	got	DaBotTwo	51	40182	dungeon.are	39823	a Fine jerkin	armor	51	13790502	autoloot	corpse of Faust Bane of Delvers
+1798133048	coin	DaBotTwo	51	40182	dungeon.are	+2	loot	autoloot	corpse of Faust Bane of Delvers	14137749422
+1798133048	coin	DaBotTwo	51	40182	dungeon.are	+102	loot	(violence)	corpse of Faust Bane of Delvers	14137749524
+1798133048	cmd	Alaric	47	9531	newthalo.are	standing	92	0	-	east		Inside the Eastern Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazened with the crest of New Thalos, swings easily on	-	+
+1798133049	cmd	Alaric	47	9531	newthalo.are	standing	92	0	-	open	east	Ok.	-	-
+1798133049	cmd	Alaric	47	9668	newthalo.are	standing	92	0	-	east		Outside the Eastern Gate of New Thalos //   You stand outside the protective walls of the city. The massive iron gate // sits to the west and the unknown awaits you eastward.	-	+
+1798133049	cmd	DaBotTwo	51	40182	dungeon.are	standing	70	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (17/20 cleared), 228 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 2333 experience, 16 quest points.	-	+
+1798133049	cmd	Alaric	47	9790	newthalo.are	standing	92	0	-	east		On a road //   The people of New Thalos take great pride in the services their // city may provide. One of these services is the construction crews	-	+
+1798133049	cmd	Alaric	47	9791	newthalo.are	standing	92	0	-	east		On a road //   You walk along a well used road with beautiful scenery. To the north // tall pine trees form a wall that goes on for miles. Between the road	-	+
+1798133050	cmd	Alaric	47	9792	newthalo.are	standing	92	0	-	east		On a road //   The Dragon Sea can be seen to the east now spreading out to unknown // lands. The road continues east and west. To the south you hear the	-	+
+1798133050	cmd	DaBotTwo	51	40190	dungeon.are	standing	70	0	-	down		Found for you: Cracked legguards. // Not an upgrade: +2% toughness over Hollowguard of Branani. // Found for you: Ravengrasp gloves.	-	+
+1798133050	spotted	Alaric	47	9793	newthalo.are	1032	herb	40	a clove	52550	4	scatter	arrive
+1798133050	cmd	Alaric	47	9793	newthalo.are	standing	92	0	-	east		On a road //   This is the main land route through the land. Merchants can bring their goods // to the coastline and have them ferried onto ships for export. Travel	-	+
+1798133050	passed	Alaric	47	9794	newthalo.are	1032	herb	40	a clove	52550	0	4	scatter	9793	left
+1798133050	cmd	Alaric	47	9794	newthalo.are	standing	92	0	-	east		Near the shore //   The road ends here turning into a small dirt path leading down the // beach and onto a dock. To the south you see the coastline	-	+
+1798133050	area	Alaric	47	41	connect.are	newthalo.are	connect.are	5	north
+1798133050	cmd	Alaric	47	41	connect.are	standing	92	0	-	north		The new pier //   The sharp scent of pine reaches your nose filling it with the longing to be // roming back in the forests of the west. You can all smell the smell of 	-	+
+1798133051	area	Alaric	47	16000	pirate.are	connect.are	pirate.are	1	north
+1798133051	cmd	Alaric	47	16000	pirate.are	standing	92	0	-	north		Beginning of the Pier //   You stand at the beginning of a pier where ships come in and out.  The smells // of fish being loaded on and off the ships here are overwhelming.  There is a	-	+
+1798133051	cmd	DaBotTwo	51	40190	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798133052	cmd	Alaric	47	16001	pirate.are	standing	92	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798133053	cmd	Alaric	47	16002	pirate.are	standing	92	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798133053	cmd	DaBotTwo	51	40192	dungeon.are	standing	70	0	-	east		A cooling lava tube //   Red light pulses dimly through cracks in the rock.  The air shimmers with // heat, and every breath burns.	-	+
+1798133053	cmd	Alaric	47	16003	pirate.are	standing	92	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798133053	cmd	Alaric	47	16004	pirate.are	standing	92	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798133054	cmd	Alaric	47	16005	pirate.are	standing	92	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798133054	cmd	DaBotTwo	51	40192	dungeon.are	standing	70	0	-	kill	foe	The hellhound parries your attack. // Your slash injures the hellhound. // Your slash === OBLITERATES === the hellhound!	-	-
+1798133054	cmd	Alaric	47	16021	pirate.are	standing	92	0	-	up		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798133055	cmd	Alaric	47	16016	pirate.are	standing	92	0	-	south		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798133055	cmd	Alaric	47	16016	pirate.are	standing	92	0	-	south		Alas, you cannot go that way.	-	-
+1798133056	cmd	Alaric	47	16011	pirate.are	standing	92	0	-	up		Aft Deck - Port Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798133057	cmd	DaBotTwo	51	40192	dungeon.are	fighting	71	0	fight	kick		Your kick injures the hellhound.	-	-
+1798133057	cmd	Alaric	47	16006	pirate.are	standing	92	0	-	south		Southwest Corner of Aft Deck //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798133060	cmd	DaBotTwo	51	40192	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798133061	cmd	Alaric	47	16006	pirate.are	standing	92	0	-	kill	pi	Your stab mauls The angry pirate. [-23] // The angry pirate dodges your attack. // Your stab MASSACRES The angry pirate! [-52]	-	+
+1798133062	cmd	DaBotTwo	51	40192	dungeon.are	fighting	71	0	fight	kick		Your kick injures the hellhound.	-	-
+1798133063	cmd	Alaric	47	16006	pirate.are	fighting	90	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle mauls The angry pirate. [-24]	-	+
+1798133065	cmd	DaBotTwo	51	40192	dungeon.are	fighting	72	0	fight	kick		Your kick maims the hellhound!	-	-
+1798133068	cmd	DaBotTwo	51	40192	dungeon.are	fighting	73	0	fight	kick		Your kick injures the hellhound.	-	-
+1798133069	got	DaBotTwo	51	40192	dungeon.are	39831	a Grim sash of Breas	armor	51	27581004	autoloot	corpse of the hellhound
+1798133069	coin	DaBotTwo	51	40192	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14137749525
+1798133069	coin	DaBotTwo	51	40192	dungeon.are	+96	loot	(violence)	corpse of the hellhound	14137749621
