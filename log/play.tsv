@@ -56471,3 +56471,28 @@
 1798082642	cmd	Alaric	26	16004	pirate.are	fighting	86	0	fight	group		Alaric's group: // [26 C] Alaric           1013/1170 hp 2392/2475 mana 1050/1080 mv 53295 xp	-	-
 1798082642	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance	-	+
 1798082643	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	kill	keese	Your slash grazes a keese. // Your slash grazes a keese. // Your slash injures a keese.	-	-
+1798082644	got	Alaric	26	16004	pirate.are	29015	a carving knife	weapon	15	1000000	get	the floor
+1798082644	cmd	Alaric	26	16004	pirate.are	fighting	86	0	fight	get	carv	You get a carving knife.	-	-
+1798082644	cmd	Alaric	26	16004	pirate.are	fighting	86	0	fight	wear	carv	You wield a carving knife. // You are skilled with a carving knife.	-	-
+1798082646	cmd	Alaric	26	16004	pirate.are	fighting	86	0	fight	cast		You feel better!	-	-
+1798082646	cmd	DaBotTwo	17	30444	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a keese.	-	-
+1798082649	coin	DaBotTwo	17	30444	hyrule.are	+2300	loot	autoloot	corpse of a keese	13964647436
+1798082649	coin	DaBotTwo	17	30444	hyrule.are	+101	loot	autoloot	corpse of a keese	13964647537
+1798082649	coin	DaBotTwo	17	30444	hyrule.are	+40000	loot	autoloot	corpse of a keese	13964687537
+1798082649	coin	DaBotTwo	17	30444	hyrule.are	+28	loot	kick	corpse of a keese	13964687565
+1798082649	cmd	DaBotTwo	17	30444	hyrule.are	fighting	98	1	fight	kick		Your kick grazes a keese. // A keese is DEAD!! // You receive 90 experience points.	-	+
+1798082653	cmd	DaBotTwo	17	30449	hyrule.are	standing	98	0	-	north		The shutter opens now that the chamber is clear. // Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the	-	+
+1798082653	cmd	DaBotTwo	17	30449	hyrule.are	standing	98	0	-	north		The door is closed.	-	-
+1798082653	cmd	DaBotTwo	17	30449	hyrule.are	standing	98	0	-	north		The door is closed.	-	-
+1798082654	cmd	DaBotTwo	17	30449	hyrule.are	standing	98	0	-	kill	manhandla	Manhandla dodges your attack. // Your slash injures Manhandla.	-	-
+1798082654	cmd	Alaric	26	16004	pirate.are	fighting	84	0	fight	cast		You feel better!	-	-
+1798082656	cmd	DaBotTwo	17	30449	hyrule.are	fighting	94	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You decimate Manhandla!	-	-
+1798082659	level	Alaric	27	16004	pirate.are	26	27	C	4	54108	60	(violence)
+1798082659	coin	Alaric	27	16004	pirate.are	+1000000	loot	autogold	corpse of The drunk pirate	37365310293
+1798082659	coin	Alaric	27	16004	pirate.are	+500	loot	autogold	corpse of The drunk pirate	37365310793
+1798082659	coin	Alaric	27	16004	pirate.are	+6	loot	autogold	corpse of The drunk pirate	37365310799
+1798082659	coin	Alaric	27	16004	pirate.are	+20000	loot	autogold	corpse of The drunk pirate	37365330799
+1798082659	cmd	DaBotTwo	17	30449	hyrule.are	fighting	89	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798082662	cmd	Alaric	27	16004	pirate.are	standing	84	0	-	look		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798082662	cmd	DaBotTwo	17	30449	hyrule.are	fighting	89	0	fight	kick		Your kick hits Manhandla.	-	-
+1798082663	cmd	Alaric	27	16004	pirate.are	standing	84	0	-	kill	sa	The sailor dodges your attack. // The sailor dodges your attack. // The sailor parries your attack.	-	+
