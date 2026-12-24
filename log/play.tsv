@@ -40182,3 +40182,45 @@
 1798140922	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
 1798140922	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798140923	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798140926	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798140929	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798140929	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798140929	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 82%   // dagger              82%  flail               82%  mace                82%   // spear               82%  sword               82%  whip                82%  	-	+
+1798140929	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798140930	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Emberloop, a ring	-	+
+1798140930	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	25	goto
+1798140930	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798140930	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798140937	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	7	enter
+1798140937	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798140937	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798140937	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798140937	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798140938	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798140938	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798140938	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798140939	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798140940	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798140941	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798140943	sightings	DaBotTwo	24	30253	hyrule.are	mob	31026:1/0/0 4202:3/0/0 2434:2/0/0 39801:3/0/0 39800:3/0/0 2435:7/0/0 4801:3/0/0 4804:3/0/0 4802:3/0/0 4803:3/0/0 4456:3/0/0 7500:3/0/0 7505:6/0/0 7504:8/0/0 7501:1/0/0 7508:2/0/0 10:2/0/0 4458:12/0/0 4451:1/0/0 4449:3/0/0 40:3/0/0 4446:1/0/0 2423:1/0/0 4444:3/0/0 54:1/0/0 2421:1/0/0 39810:281/272/28 4201:2/0/0 39870:3/0/0 39811:19/19/0 39818:2/2/0 39812:4/4/0 201:1/0/0 59:2/0/0 58:2/0/0 2411:1/0/0 2433:1/0/0 39871:1/0/0 2424:1/0/0 7506:1/0/0 15012:3/0/0 31002:6/0/0 31000:6/0/0 32210:1/0/0 31060:1/0/0 31010:1/0/0 31110:4/1/0 31120:4/3/0 31140:2/2/0 32010:1/1/0 32000:2/0/0
+1798140943	sightings	DaBotTwo	24	30253	hyrule.are	mob	32370:1/0/0 30222:1/1/0 15011:1/0/0 32350:2/0/0 31004:2/0/0 31034:1/0/0 31024:1/0/0 31031:6/0/0 31011:2/0/0 31001:1/0/0 32021:4/1/0 31141:2/2/0 32121:1/1/0 30218:1/1/0 15013:1/0/0 32212:1/0/0 31012:2/0/0 31032:3/0/0 32222:1/0/0 31132:3/0/0 31202:6/5/0 32372:2/0/0 31112:5/1/0 32042:2/0/0 30305:1/1/0 32213:1/0/0 31003:1/0/0
+1798140943	sightings	DaBotTwo	24	30253	hyrule.are	item	4446:3/0 39804:2/2 16:6/1 13:6/1 15:4/0 17:5/1 12:5/0 39800:7/7 14:6/0 30227:9/6 30489:1/0 30232:1/0 30480:1/0 30222:1/0 30410:1/0 30491:1/0 30411:1/0 30482:1/0
+1798140943	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798140944	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798140946	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798140947	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your slash hits a keese. // A keese parries your attack. // Your slash misses a keese.	-	-
+1798140950	cmd	DaBotTwo	24	30455	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798140952	cmd	DaBotTwo	24	30455	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798140955	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a keese.	-	-
+1798140958	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a keese.	-	-
+1798140961	coin	DaBotTwo	24	30455	hyrule.are	+5300	loot	autoloot	corpse of a keese	14360065410
+1798140961	coin	DaBotTwo	24	30455	hyrule.are	+243	loot	autoloot	corpse of a keese	14360065653
+1798140961	coin	DaBotTwo	24	30455	hyrule.are	+400000	loot	autoloot	corpse of a keese	14360465653
+1798140961	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	14360465693
+1798140961	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798140961	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	all	You get a small key.	-	-
+1798140962	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798140963	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798140963	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	wear	all		-	-
+1798140964	cmd	DaBotTwo	24	30456	hyrule.are	standing	99	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798140965	cmd	DaBotTwo	24	30457	hyrule.are	standing	99	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
