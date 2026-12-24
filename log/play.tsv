@@ -45386,3 +45386,35 @@
 1798156614	cmd	DaBotTwo	17	30449	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798156616	cmd	DaBotTwo	17	30449	hyrule.are	fighting	41	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You scratch Manhandla.	-	-
 1798156619	cmd	DaBotTwo	17	30449	hyrule.are	fighting	34	0	fight	kick		Your kick misses Manhandla.	-	-
+1798156622	cmd	DaBotTwo	17	30449	hyrule.are	fighting	25	0	fight	kick		Your kick misses Manhandla.	-	-
+1798156625	cmd	DaBotTwo	17	30444	hyrule.are	fighting	10	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798156626	cmd	DaBotTwo	17	30444	hyrule.are	standing	10	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798156628	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798156629	cmd	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You injure Manhandla.	-	-
+1798156632	cmd	DaBotTwo	17	30449	hyrule.are	fighting	95	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798156635	cmd	DaBotTwo	17	30449	hyrule.are	fighting	91	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798156639	cmd	DaBotTwo	17	30449	hyrule.are	fighting	83	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
+1798156641	cmd	DaBotTwo	17	30449	hyrule.are	fighting	79	0	fight	kick		Your kick misses Manhandla.	-	-
+1798156645	cmd	DaBotTwo	17	30449	hyrule.are	fighting	72	0	fight	kick		Your kick hits Manhandla.	-	-
+1798156648	cmd	DaBotTwo	17	30449	hyrule.are	fighting	69	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798156648	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798156648	cmd	DaBotTwo	17	30449	hyrule.are	fighting	69	0	fight	load	obj 30695	You create four bombs.	-	-
+1798156651	cmd	DaBotTwo	17	30449	hyrule.are	fighting	61	0	fight	kick		Your kick injures Manhandla.	-	-
+1798156654	cmd	DaBotTwo	17	30449	hyrule.are	fighting	53	0	fight	kick		Your kick hits Manhandla.	-	-
+1798156657	cmd	DaBotTwo	17	30449	hyrule.are	fighting	41	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You decimate Manhandla!	-	-
+1798156660	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798156660	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798156661	cmd	DaBotTwo	17	30449	hyrule.are	fighting	25	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30718	a four-petal shield	armor	20	20000000	autoloot	corpse of Manhandla
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30662	a pair of four-bloom gauntlets	armor	20	20000000	autoloot	corpse of Manhandla
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	autoloot	corpse of Manhandla
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798156665	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798156665	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	14471805146
+1798156665	coin	DaBotTwo	17	30449	hyrule.are	+7400	loot	autoloot	corpse of Manhandla	14471812546
+1798156665	coin	DaBotTwo	17	30449	hyrule.are	+56	loot	autoloot	corpse of Manhandla	14471812602
+1798156665	coin	DaBotTwo	17	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	14472152602
+1798156665	coin	DaBotTwo	17	30449	hyrule.are	+44	loot	bomb	corpse of Manhandla	14472152646
+1798156665	cmd	DaBotTwo	17	30449	hyrule.are	fighting	22	2	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You DISEMBOWEL Manhandla! // Manhandla is DEAD!!	-	+
