@@ -48829,3 +48829,166 @@
 1798073820	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798073821	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	cast	'cause light'	You lost your concentration.	-	-
 1798073823	cmd	DaBotTwo	6	30413	hyrule.are	fighting	35	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798073826	cmd	DaBotTwo	6	30413	hyrule.are	fighting	31	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073829	cmd	DaBotTwo	6	30413	hyrule.are	fighting	27	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798073829	cmd	DaBotTwo	6	30413	hyrule.are	fighting	27	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798073835	cmd	DaBotTwo	6	30413	hyrule.are	fighting	4	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798073838	refused	DaBotTwo	6	30413	hyrule.are	stunned	0	0	-	cast	'cause light'	You are too stunned to do that.	refusal:position	-
+1798073838	refused	DaBotTwo	6	30413	hyrule.are	stunned	0	0	-	flee		You are too stunned to do that.	refusal:position	-
+1798073838	refused	DaBotTwo	6	30413	hyrule.are	stunned	0	0	-	flee		You are too stunned to do that.	refusal:position	-
+1798073839	refused	DaBotTwo	6	30413	hyrule.are	stunned	-1	0	-	flee		You are too stunned to do that.	refusal:position	-
+1798073839	refused	DaBotTwo	6	30413	hyrule.are	stunned	-1	0	-	flee		You are too stunned to do that.	refusal:position	-
+1798073839	cmd	DaBotTwo	6	30413	hyrule.are	stunned	-1	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798073840	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	cast	'cause light' aquamentus	Your spell grazes Aquamentus.	-	-
+1798073843	cmd	DaBotTwo	6	30413	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798073846	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	0	fight	cast	'cause light'	Your spell hits Aquamentus.	-	-
+1798073849	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798073852	cmd	DaBotTwo	6	30413	hyrule.are	fighting	88	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073855	cmd	DaBotTwo	6	30413	hyrule.are	fighting	85	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798073858	cmd	DaBotTwo	6	30413	hyrule.are	fighting	81	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798073862	cmd	DaBotTwo	6	30413	hyrule.are	fighting	76	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30630	the Eagle's key	key	2	0	guardian-key	-
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30703	a pair of horn-guard sleeves	armor	8	3200000	autoloot	corpse of Aquamentus
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30651	a horn-crested helm	armor	8	3200000	autoloot	corpse of Aquamentus
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30650	a coat of Aquamentus scale	armor	8	3200000	autoloot	corpse of Aquamentus
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30339	the Heart Guard of the Eagle	armor	8	3200000	autoloot	corpse of Aquamentus
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30582	an Aquamentus horn-spear	weapon	8	3840000	autoloot	corpse of Aquamentus
+1798073862	got	DaBotTwo	6	30413	hyrule.are	30591	the Eagle's Heart Container	armor	8	3200000	autoloot	corpse of Aquamentus
+1798073862	coin	DaBotTwo	6	30413	hyrule.are	+400	loot	autoloot	corpse of Aquamentus	13847275293
+1798073862	coin	DaBotTwo	6	30413	hyrule.are	+53	loot	autoloot	corpse of Aquamentus	13847275346
+1798073862	coin	DaBotTwo	6	30413	hyrule.are	+100000	loot	autoloot	corpse of Aquamentus	13847375346
+1798073862	coin	DaBotTwo	6	30413	hyrule.are	+20	loot	(violence)	corpse of Aquamentus	13847375366
+1798073866	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	get	all corpse	I see no corpse here.	-	-
+1798073866	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	get	all	I see nothing here.	-	-
+1798073866	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	get	key	I see no key here.	-	-
+1798073867	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	wear	all	You must be level 8 to use the Eagle's Heart Container. // You must be level 8 to use an Aquamentus horn-spear. // You must be level 8 to use the Heart Guard of the Eagle.	-	+
+1798073867	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	get	all corpse	I see no corpse here.	-	-
+1798073867	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	get	key	I see no key here.	-	-
+1798073867	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1798073868	cmd	DaBotTwo	6	30413	hyrule.are	standing	68	0	-	open	east	Ok.	-	-
+1798073868	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	east		Level 1: Eagle's Golden Sanctum //   Smooth teal stone encloses this small, hushed sanctum, its walls inlaid // with a triangle within a triangle. A soft golden glow hangs in the air	-	+
+1798073868	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	get	all corpse	I see no corpse here.	-	-
+1798073868	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	get	key	I see no key here.	-	-
+1798073869	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	unlock	east	I see no door east here.	-	-
+1798073869	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	open	east	I see no door east here.	-	-
+1798073869	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	east		Alas, you cannot go that way.	-	-
+1798073869	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1798073870	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	0	-	open	chest	Ok.	-	-
+1798073870	got	DaBotTwo	6	30414	hyrule.are	30400	the first Triforce shard	treasure	2	1000000	get	the Eagle's treasure chest
+1798073870	item	DaBotTwo	6	30414	hyrule.are	30630	the Eagle's key	type=key level=2 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798073870	cmd	DaBotTwo	6	30414	hyrule.are	standing	68	27	-	get	all chest	You get the first Triforce shard from the Eagle's treasure chest. // The Eagle's key crumbles away in your hand, its work done.	-	-
+1798073871	cmd	DaBotTwo	6	30271	hyrule.are	standing	68	0	-	enter	light	You enter the Eagle's returning light // Your stomach flip flops. Everything goes black for a moment. // The Eagle's Gate	-	+
+1798073871	item	DaBotTwo	6	30271	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798073872	cmd	DaBotTwo	6	30271	hyrule.are	standing	68	0	-	enter	portal	You do not see that here.	-	-
+1798073873	area	DaBotTwo	6	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	649	goto
+1798073873	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	68	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798073875	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	68	0	-	wake		You are already standing.	-	-
+1798073875	level	DaBotTwo	7	2	limbo_xmas.are	6	7	Necro	2	13548	664	advance
+1798073875	level	DaBotTwo	8	2	limbo_xmas.are	7	8	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	9	2	limbo_xmas.are	8	9	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	10	2	limbo_xmas.are	9	10	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	11	2	limbo_xmas.are	10	11	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	12	2	limbo_xmas.are	11	12	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	13	2	limbo_xmas.are	12	13	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	14	2	limbo_xmas.are	13	14	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	15	2	limbo_xmas.are	14	15	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	16	2	limbo_xmas.are	15	16	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	17	2	limbo_xmas.are	16	17	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Necro	2	13548	0	advance
+1798073875	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Necro	2	13548	0	advance
+1798073875	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	68	61	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/102 hp, 61/606 m, 8/148 end 3/23 prac.	-	+
+1798073875	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	remove	all	You stop using a recovery heart. // You stop using a Blue Candle. // You stop using an Arcane amulet.	-	+
+1798073876	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	drop	all	You drop the first Triforce shard. // You drop the Eagle's Heart Container. // You drop an Aquamentus horn-spear.	-	+
+1798073876	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	purge		Room purged.	-	-
+1798073876	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	drop	all	You drop an Arcane cloak of Devota. // You drop Superior vambraces of the Sage. // You drop Arcane gauntlets of Devota.	-	+
+1798073876	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	purge		Room purged.	-	-
+1798073877	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	drop	all	You are not carrying anything.	-	-
+1798073877	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	purge		Room purged.	-	-
+1798073877	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798073877	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	31	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798073878	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	30	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798073878	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Lucky knife	weapon	11	112288	dungeon	-
+1798073878	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic weapon necromancer	You make a Lucky knife (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073878	got	DaBotTwo	70	2	limbo_xmas.are	39820	a dagger of Elestair	weapon	11	112288	dungeon	-
+1798073878	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic weapon necromancer	You make a dagger of Elestair (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073878	got	DaBotTwo	70	2	limbo_xmas.are	39829	a Lucky shield	armor	11	112288	dungeon	-
+1798073878	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic shield necromancer	You make a Lucky shield (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073879	got	DaBotTwo	70	2	limbo_xmas.are	39824	a Warding helm of the Ox	armor	11	112288	dungeon	-
+1798073879	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic head necromancer	You make a Warding helm of the Ox (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073879	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Champion's jerkin	armor	11	112288	dungeon	-
+1798073879	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic body necromancer	You make a Champion's jerkin (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073879	got	DaBotTwo	70	2	limbo_xmas.are	39825	leggings of the Sage	armor	11	112288	dungeon	-
+1798073879	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic legs necromancer	You make leggings of the Sage (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073879	got	DaBotTwo	70	2	limbo_xmas.are	39826	sabatons of Devota	armor	11	112288	dungeon	-
+1798073879	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic feet necromancer	You make sabatons of Devota (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073880	got	DaBotTwo	70	2	limbo_xmas.are	39827	gauntlets of the Ox	armor	11	112288	dungeon	-
+1798073880	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic hands necromancer	You make gauntlets of the Ox (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073880	got	DaBotTwo	70	2	limbo_xmas.are	39828	sleeves of the Sage	armor	11	112288	dungeon	-
+1798073880	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic arms necromancer	You make sleeves of the Sage (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073880	got	DaBotTwo	70	2	limbo_xmas.are	39830	a mantle of Devota	armor	11	112288	dungeon	-
+1798073880	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic about necromancer	You make a mantle of Devota (magic, level 11, for a necromancer, 1 socket).	-	-
+1798073880	got	DaBotTwo	70	2	limbo_xmas.are	39831	a girdle of Devota	armor	11	112288	dungeon	-
+1798073880	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic waist necromancer	You make a girdle of Devota (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073881	got	DaBotTwo	70	2	limbo_xmas.are	39832	a bracer of the Sage	armor	11	112288	dungeon	-
+1798073881	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic wrist necromancer	You make a bracer of the Sage (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073881	got	DaBotTwo	70	2	limbo_xmas.are	39832	an Arcane armband	armor	11	112288	dungeon	-
+1798073881	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic wrist necromancer	You make an Arcane armband (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073881	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Warding ring of the Owl	armor	11	112288	dungeon	-
+1798073881	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic finger necromancer	You make a Warding ring of the Owl (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073881	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Champion's ring	armor	11	112288	dungeon	-
+1798073881	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic finger necromancer	You make a Champion's ring (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073882	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Champion's amulet	armor	11	112288	dungeon	-
+1798073882	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic neck necromancer	You make a Champion's amulet (magic, level 11, for a necromancer, 0 sockets).	-	-
+1798073882	got	DaBotTwo	70	2	limbo_xmas.are	39834	a pendant	armor	11	112288	dungeon	-
+1798073882	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	7	0	-	dungeon	loot 11 magic neck necromancer	You make a pendant (magic, level 11, for a necromancer, 0 sockets).	-	-
