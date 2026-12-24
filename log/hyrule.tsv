@@ -6255,3 +6255,16 @@
 1798155979	cleared	DaBotTwo	11	2	Monk 	30430	L2	foes=0
 1798156066	cleared	DaBotTwo	11	2	Monk 	30432	L2	foes=0
 1798156068	engage	DaBotTwo	11	2	Monk 	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=281 party=1 levels=11 classes=Monk  hps=66 buffs=-
+1798156077	guardian-down	DaBotTwo	11	2	Monk 	30435	L2	foe=30218 foe_name=The_Dodongo secs=9 foe_max=281 party=1 levels=11 classes=Monk  hps=52 buffs=-
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30631 obj_name=the_Moon's_key type=key obj_level=8 how=guardian-key from=-
+1798156077	cleared	DaBotTwo	11	2	Monk 	30435	L2	foes=0
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30707 obj_name=a_Dodongo_skull_cap type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30710 obj_name=a_Dodongo-plate_shield type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30656 obj_name=a_pair_of_pebbled-hide_leggings type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798156077	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798156085	got	DaBotTwo	11	2	Monk 	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798156087	leave	DaBotTwo	11	2	Monk 	30434	L2	to=over how=enter secs=340 hp=52
+1798156087	enter	DaBotTwo	11	2	Monk 	30276	over	from=L2 how=enter hp=52
+1798156089	leave	DaBotTwo	11	2	Monk 	30276	over	to=out how=goto secs=2 hp=52
