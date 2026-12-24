@@ -4889,3 +4889,10 @@
 1798072269	got	DaBotTwo	37	2	M	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798072269	got	DaBotTwo	37	2	M	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798072269	got	DaBotTwo	37	2	M	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798072279	enter	DaBotTwo	37	2	M	30200	over	from=out how=enter hp=100
+1798072286	leave	DaBotTwo	37	2	M	30282	over	to=L6 how=down secs=7 hp=100
+1798072286	enter	DaBotTwo	37	2	M	30501	L6	from=over how=down hp=100
+1798072304	cleared	DaBotTwo	37	2	M	30502	L6	foes=0
+1798072307	got	DaBotTwo	37	2	M	30502	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798072318	cleared	DaBotTwo	37	2	M	30505	L6	foes=0
+1798072318	got	DaBotTwo	37	2	M	30505	L6	obj=30605 obj_name=a_recovery_heart type=potion obj_level=33 how=autoloot from=corpse_of_a_keese
