@@ -54733,3 +54733,65 @@
 1798081260	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
 1798081261	cmd	Alaric	18	4207	dresden_xmas.are	standing	85	0	-	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana   // Level  3: armor                10 mana  	-	+
 1798081261	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798081262	cmd	DaBotTwo	11	30241	hyrule.are	standing	100	0	-	east		Flower Field //   A wide field of tall grass and bright flowers sways in the wind, humming // with bees. Overhead there is a strange whirring, and every so often a great	-	+
+1798081263	cmd	DaBotTwo	11	30242	hyrule.are	standing	100	0	-	east		Rolling Green Downs //   Gentle green hills roll away beneath a broad sky, broken only by a few low // rocks and scrubby bushes. The grass is pocked with small craters where	-	+
+1798081264	cmd	DaBotTwo	11	30243	hyrule.are	standing	100	0	-	east		Eastwood Glade //   A sunny glade sits in a ring of tall trees, the ground churned by heavy, // clawed feet. Broken spear shafts lie in the long grass beside a cold	-	+
+1798081265	anomaly	DaBotTwo	11	30243	hyrule.are	experience jump	9838 experience in one tick, 2150 a level
+1798081265	laid	-	0	0	-	1289	herb	46	a juniper berry	2160	hood.are	scatter
+1798081265	laid	-	0	0	-	1290	herb	47	a sprig of saffron	2170	hood.are	scatter
+1798081265	laid	-	0	0	-	1291	component	64	a manticore's spine	3808	ratslair.are	scatter
+1798081265	cmd	DaBotTwo	11	30244	hyrule.are	standing	100	0	-	east		Pinewood Rise //   Tall pines climb a gentle slope, their needles thick and soft underfoot and // their sap sharp in the air. Muddy tracks of something large and dog-headed	-	+
+1798081266	cmd	DaBotTwo	11	30245	hyrule.are	standing	100	0	-	east		Moblin Hollow //   A shallow hollow among the trees is strewn with trampled grass, chewed // bones and the ashes of a cold campfire. Crude spears lean against a fallen	-	+
+1798081267	cmd	Alaric	18	4207	dresden_xmas.are	standing	85	0	-	wake		You are already standing.	-	-
+1798081267	cmd	DaBotTwo	11	30261	hyrule.are	standing	100	0	-	north		Wooded Crossroads //   Four forest paths meet in a small trampled clearing ringed by stout trees. // Broken spearheads and torn bits of blue hide lie in the leaf litter. A	-	+
+1798081268	cmd	Alaric	18	4207	dresden_xmas.are	standing	85	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798081268	cmd	DaBotTwo	11	30260	hyrule.are	standing	100	0	-	west		The Eastern Dock //   A weathered wooden dock juts out from the grassy bank over open water, its // planks bleached grey and its posts green with weed. Water stretches away	-	+
+1798081269	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	north		The Moon Gate //   A stone entrance stands near the water's edge, its doorway crowned with a // carved crescent moon and its steps worn smooth by the lake's damp. Air	-	+
+1798081270	cmd	DaBotTwo	11	30418	hyrule.are	standing	100	0	-	down		Level 2: Crescent Gate //   Pale blue stone surrounds this entrance hall, its walls carved with // crescent moons worn soft by time and a pair of stone dragons crouched	-	+
+1798081272	cmd	Alaric	18	2427	dresden_xmas.are	standing	85	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1798081272	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Level 2: Blue Antechamber //   Stone blocks stand in two short rows across this chamber, and the blue // walls sweat a faint chill. Shed scales gleam between the floor tiles like	-	+
+1798081273	cmd	Alaric	18	2404	dresden_xmas.are	standing	85	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798081273	cmd	Alaric	18	2401	dresden_xmas.are	standing	85	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798081273	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1798081274	cmd	Alaric	18	2426	dresden_xmas.are	standing	85	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798081274	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1798081275	cmd	Alaric	18	2426	dresden_xmas.are	standing	85	0	-	open		Ok.	-	-
+1798081275	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	kill	goriya	Your blast misses a red goriya. // Your blast misses a red goriya. // Your blast misses a red goriya.	-	-
+1798081276	area	Alaric	18	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	32	run
+1798081276	area	Alaric	18	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798081276	area	Alaric	18	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798081276	cmd	Alaric	18	9506	newthalo.are	standing	85	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798081278	cmd	Alaric	18	9515	newthalo.are	standing	85	0	-	north		The Northern Market Square //   You stand in one of the most heavily used parts of town. To the north lies // the Palace of New Thalos and the Casbah; east west and south of here the	-	+
+1798081278	cmd	Alaric	18	9518	newthalo.are	standing	85	0	-	north		Sultan's Walk //   This cobblestone road aides your journey through town. Traveling north will // take you by the palace and the Dancing Daemon Inn, and south will put you on	-	+
+1798081278	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	kick		Your kick hits a red goriya.	-	-
+1798081278	cmd	Alaric	18	9519	newthalo.are	standing	85	0	-	north		Sultan's Walk //   This part of the road travels between one of the sturdy walls of the // Palace and the Dancing Daemon. To the east you peer through a small	-	+
+1798081279	cmd	Alaric	18	9520	newthalo.are	standing	85	0	-	north		Sultan's Walk //   The road here between the palace and the Dancing Daemon Inn seems well // worn by the travel of horses, carts, and leather boots. From the west you	-	+
+1798081279	cmd	Alaric	18	9521	newthalo.are	standing	85	0	-	north		Sultan's Walk //   The main road north from the square continues here, surrounded by the walls // of the palace and the Daemon. To the north you see the heavily guarded gate	-	+
+1798081279	cmd	Alaric	18	9522	newthalo.are	standing	85	0	-	north		Inside the Northern Gate of New Thalos //   Two large stone towers rise up to greet you with a massive iron gate // swinging between on ornately crafted hinges and emblazened with the crest of	-	+
+1798081279	cmd	Alaric	18	9667	newthalo.are	standing	85	0	-	north		Outside the Northern Gate of New Thalos //   You stand outside the gate of New Thalos. The city lies to the south, and // wilderness to the north.  The Sands of Sorrow continues to the east	-	+
+1798081280	cmd	Alaric	18	9781	newthalo.are	standing	85	0	-	north		On the Plains //   You stand on an open expanse of grass extending in all directions. To // the south of you stand the might northern gates of New Thalos. East	-	+
+1798081280	cmd	Alaric	18	9782	newthalo.are	standing	85	0	-	north		On the Plains //   You stand on an open field of grass. The forest to the north is // closer but still a good distance away. To the south a small dirt	-	+
+1798081281	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081281	cmd	Alaric	18	9783	newthalo.are	standing	85	0	-	north		Edge of the forest //   You stand at the edge of a huge forest. The line of trees // continues as far as the eye can see to the east and west. A large	-	+
+1798081282	area	Alaric	18	64	connect.are	newthalo.are	connect.are	6	north
+1798081282	cmd	Alaric	18	64	connect.are	standing	85	0	-	north		Misty Clearing //   As you emerge from the forest, your head  slowly begins to  swim, and you // get  the  distinct  feeling  that you are very close to a highly powerful	-	+
+1798081282	area	Alaric	18	29001	korzath1.are	connect.are	korzath1.are	0	north
+1798081282	cmd	Alaric	18	29001	korzath1.are	standing	85	0	-	north		Entrance to the Fortress //   You stand before the entrance to Korzath's mighty fortress.  The // fortress is built into the lower side of the mountain here.  The entrance	-	+
+1798081283	cmd	Alaric	18	29002	korzath1.are	standing	85	0	-	north		Inside Korzath's Private Fortress //   The paved path leading to the fortress stops at the entrance to the // hallway that you now stand in.  High above, you can see the stalagmites	-	+
+1798081283	cmd	Alaric	18	29003	korzath1.are	standing	85	0	-	north		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1798081284	cmd	DaBotTwo	11	30424	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a red goriya.	-	-
+1798081284	cmd	Alaric	18	29060	korzath1.are	standing	85	0	-	ne		Corridor //   At the end of this stank corridor is a large steel door in the // eastern wall.	-	+
+1798081286	cmd	Alaric	18	29060	korzath1.are	standing	85	0	-	kill	ch	Your pound *** DEVASTATES *** Security Chief! [-76] // Your pound devastates Security Chief! [-29] // Your pound misses Security Chief. [-0]	-	+
+1798081286	cmd	DaBotTwo	11	30424	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798081289	cmd	Alaric	18	29060	korzath1.are	fighting	85	0	fight	cast		You lost your concentration.	-	-
+1798081289	cmd	DaBotTwo	11	30424	hyrule.are	fighting	97	0	fight	kick		Your kick misses a red goriya.	-	-
+1798081292	skill	Alaric	18	29060	korzath1.are	cure serious	76	77	success	cast
+1798081292	cmd	Alaric	18	29060	korzath1.are	fighting	84	0	fight	cast		You feel better! // You have become better at cure serious!	-	-
+1798081292	cmd	DaBotTwo	11	30424	hyrule.are	fighting	97	0	fight	kick		Your kick misses a red goriya.	-	-
+1798081295	cmd	Alaric	18	29060	korzath1.are	fighting	86	0	fight	cast		You feel better!	-	-
+1798081295	cmd	DaBotTwo	11	30424	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a red goriya.	-	-
+1798081298	coin	Alaric	18	29060	korzath1.are	+1000000	loot	autogold	corpse of Security Chief	37331960941
+1798081298	coin	Alaric	18	29060	korzath1.are	+500	loot	autogold	corpse of Security Chief	37331961441
+1798081298	coin	Alaric	18	29060	korzath1.are	+6	loot	autogold	corpse of Security Chief	37331961447
+1798081298	coin	Alaric	18	29060	korzath1.are	+20000	loot	autogold	corpse of Security Chief	37331981447
+1798081299	cmd	DaBotTwo	11	30424	hyrule.are	fighting	97	0	fight	kick		Your kick misses a red goriya.	-	-
