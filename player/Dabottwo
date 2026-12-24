@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798143908
+LogO 1798143931
 Vers 4
 Prom ~
 Race human~
@@ -19,15 +19,15 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2d7fa407e86b~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 38
+Levl 37
 Tru  70
-Plyd 542613
+Plyd 542636
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 70 10 37
 MeleeRatio 1102 10
 Scro 22
-Room 4216
+Room 2
 Dungeon 0 1798138802 20811 259 577
 DRenown 1828 1828 0 20811 95 20811 15 0 0 20811 2973 11 7 4 4 2 25 25 8 1 0 10 1 1 forge
 DMastery drowned 3
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  1 577 1934 2045 387 402
-NewGold 304
+HMV  20 568 100 2007 100 394
+NewGold 5000
 NewPlat 14420
 NewCopp 2013
 NewSilv 1081
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798143908
+LastOut  1798143931
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798120901
@@ -248,7 +248,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3269
-Exp  81795
+Exp  79550
 Act  65788
 Comm 24576
 Mounted 0
@@ -276,8 +276,8 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
-Prac 151
+Pos  8
+Prac 145
 Trai 38
 Tutorial 1 1075834879
 TutSchool 1
@@ -292,8 +292,8 @@ TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 577 2045 402
-Cond 0 -1 -1
+HMVP 568 2007 394
+Cond 0 48 100
 Alias / who~
 Sk 95 'haste'
 Sk 95 'sanctuary'
@@ -303,19 +303,19 @@ Sk 88 'flail'
 Sk 88 'mace'
 Sk 88 'polearm'
 Sk 88 'spear'
-Sk 89 'sword'
+Sk 88 'sword'
 Sk 88 'whip'
 Sk 88 'archery'
 Sk 88 'bash'
 Sk 88 'dirt kicking'
 Sk 88 'disarm'
 Sk 88 'dodge'
-Sk 91 'enhanced damage'
+Sk 88 'enhanced damage'
 Sk 88 'hand to hand'
-Sk 89 'kick'
+Sk 88 'kick'
 Sk 88 'parry'
 Sk 88 'trip'
-Sk 89 'second attack'
+Sk 88 'second attack'
 Sk 88 'blinding fists'
 Sk 88 'crane dance'
 Sk 88 'fists of fury'
@@ -342,6 +342,343 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
+End
+
+#O
+Vnum 39822
+Nest 0
+Name irongrip fist wraps rare~
+ShD  Irongrip fist wraps~
+Desc Irongrip fist wraps lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 317 -1 -6 0 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 1 18 0 0
+ExDe irongrip fist wraps rare provenance~ Irongrip fist wraps, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143921000.
+~
+End
+
+#O
+Vnum 39822
+Nest 0
+Name irongrip fist wraps rare~
+ShD  Irongrip fist wraps~
+Desc Irongrip fist wraps lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 317 -1 -6 0 0 0
+Affect -1 37 -1 1 18 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe irongrip fist wraps rare provenance~ Irongrip fist wraps, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143922000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name ironcrown hood rare~
+ShD  Ironcrown, a hood~
+Desc Ironcrown, a hood lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 313 -1 18 0 0 0
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 23 13 0 0
+Affect -1 37 -1 2 2 0 0
+Affect -1 37 -1 31 13 0 0
+ExDe ironcrown hood rare provenance~ Ironcrown, a hood, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143922001.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name emberhide breastplate rare~
+ShD  Emberhide, a breastplate~
+Desc Emberhide, a breastplate lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 -11 17 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 3 19 0 0
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 8 13 0 0
+ExDe emberhide breastplate rare provenance~ Emberhide, a breastplate, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143922002.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name bloodguard greaves rare~
+ShD  Bloodguard greaves~
+Desc Bloodguard greaves lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -6 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 18 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe bloodguard greaves rare provenance~ Bloodguard greaves, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143922003.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name oaktread sandals rare~
+ShD  Oaktread sandals~
+Desc Oaktread sandals lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 23 13 0 0
+Affect -1 37 -1 4 13 0 0
+Affect -1 37 -1 -3 24 0 0
+ExDe oaktread sandals rare provenance~ Oaktread sandals, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143923000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name hollowguard sleeves rare~
+ShD  Hollowguard sleeves~
+Desc Hollowguard sleeves lie here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe hollowguard sleeves rare provenance~ Hollowguard sleeves, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143923001.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name grimmantle mantle rare~
+ShD  Grimmantle, a mantle~
+Desc Grimmantle, a mantle lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 37 -1 1 2 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe grimmantle mantle rare provenance~ Grimmantle, a mantle, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143923002.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name mirecinch sash rare~
+ShD  Mirecinch, a sash~
+Desc Mirecinch, a sash lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe mirecinch sash rare provenance~ Mirecinch, a sash, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143923003.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name ashband cuff rare~
+ShD  Ashband, a cuff~
+Desc Ashband, a cuff lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 324 -1 -2 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe ashband cuff rare provenance~ Ashband, a cuff, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143924000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bonecuff armband rare~
+ShD  Bonecuff, an armband~
+Desc Bonecuff, an armband lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe bonecuff armband rare provenance~ Bonecuff, an armband, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143924001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name ravencoil signet rare~
+ShD  Ravencoil, a signet~
+Desc Ravencoil, a signet lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 19 0 0
+ExDe ravencoil signet rare provenance~ Ravencoil, a signet, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143924002.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name gravecoil signet rare~
+ShD  Gravecoil, a signet~
+Desc Gravecoil, a signet lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe gravecoil signet rare provenance~ Gravecoil, a signet, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143924003.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name nightcharm pendant rare~
+ShD  Nightcharm, a pendant~
+Desc Nightcharm, a pendant lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 1 2 0 0
+Affect -1 37 -1 2 2 0 0
+Affect -1 37 -1 3 19 0 0
+Affect -1 37 -1 -3 17 0 0
+ExDe nightcharm pendant rare provenance~ Nightcharm, a pendant, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143925000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name ashcharm pendant rare~
+ShD  Ashcharm, a pendant~
+Desc Ashcharm, a pendant lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 -4 17 0 0
+Affect -1 37 -1 2 2 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 2 18 0 0
+ExDe ashcharm pendant rare provenance~ Ashcharm, a pendant, item level 37.
+Quality: rare; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798143925001.
+~
 End
 
 #STASH
