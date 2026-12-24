@@ -33747,3 +33747,40 @@
 1798129694	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	compare	'boots hawk'	A) boots of the Hawk -- Magic, item level 47 // B) Ironstride of the Abyss -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798129695	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	compare	'sound mantle'	A) a Sound mantle -- Common, item level 47 // B) Oakmantle of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798129697	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	compare	'stout hauberk hawk'	A) a Stout hauberk of the Hawk -- Magic, item level 47 // B) a suit of demon-scale plate, item level 46 (worn) //                        A            B	-	+
+1798129699	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	compare	'moth-eaten gauntlets'	A) Moth-eaten gauntlets -- Junk, item level 46 // B) Ravengrasp of the Wastes -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798129701	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	compare	'rusted mantle'	A) a Rusted mantle -- Junk, item level 46 // B) Oakmantle of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798129703	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39830	a Lucky mantle of the Fox	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39830	a Cracked cape	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39823	a Battleworn breastplate	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39830	a Battleworn cloak	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39826	Frayed boots	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39826	boots of the Hawk	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39830	a Sound mantle	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39823	a Stout hauberk of the Hawk	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	item	DaBotTwo	48	39800	dungeon.are	39830	a Rusted mantle	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798129703	coin	DaBotTwo	48	39800	dungeon.are	+8954010	other	salvage	-	14112455344
+1798129703	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 8p 95g 40s 10c.	-	-
+1798129703	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	remove	'nightloop elestair'	You stop using Nightloop of Elestair.	-	-
+1798129704	item	DaBotTwo	48	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798129704	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	socket	'clear amethyst' 'nightloop elestair'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // Nightloop of Elestair has 1 socket: //   1) a clear amethyst	-	-
+1798129704	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	wear	'nightloop elestair'	You wear Nightloop of Elestair on your left finger.	-	-
+1798129705	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	remove	'stormcoil wastes'	You stop using Stormcoil of the Wastes.	-	-
+1798129705	item	DaBotTwo	48	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798129705	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	socket	'clear emerald' 'stormcoil wastes'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Stormcoil of the Wastes has 1 socket: //   1) a clear emerald	-	-
+1798129705	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	wear	'stormcoil wastes'	You wear Stormcoil of the Wastes on your right finger.	-	-
+1798129707	state	DaBotTwo	48	39800	dungeon.are	lvl=48 hp=807/1336 mana=2499/2623 mv=481/481 align=-852 exp=103609 coin=14112455344 bank=0 qp=7717 prac=185 train=4 stash=2/50 remorts=2
+1798129707	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	score		| Name:      DaBotTwo | Level:           48 | Class:      Monk | // | Played:   146 hours | Sex:           Male | Guild:      Monk | // | Age:       24 years | Race:         Human | Castle:     None |	-	+
+1798129707	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798129710	cmd	DaBotTwo	48	39800	dungeon.are	standing	60	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798129710	area	DaBotTwo	48	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	828	walkto
+1798129727	cmd	DaBotTwo	48	4805	dresden_xmas.are	standing	60	0	-	gain	list	This trainer raises stats (TRAIN), not skills.  Visit a guildmaster to GAIN skills (GAINLIST TRAINERS).	-	-
+1798129729	cmd	DaBotTwo	48	4805	dresden_xmas.are	standing	60	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798129731	cmd	DaBotTwo	48	4805	dresden_xmas.are	standing	60	0	-	practice	telekinesis max	But there is no one here to teach you!	-	-
+1798129733	cmd	DaBotTwo	48	4805	dresden_xmas.are	standing	60	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798129736	cmd	DaBotTwo	48	4806	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 185 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798129737	cmd	DaBotTwo	48	4806	dresden_xmas.are	standing	60	0	-	practice		nerve damage        91%  steel fist          91%  stunning blow       91%   // fast healing        91%  hand to hand        91%  kick                95%   // dodge               93%  parry               92%  dirt kicking        91%  	-	+
+1798129739	cmd	DaBotTwo	48	4806	dresden_xmas.are	standing	60	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798129741	cmd	DaBotTwo	48	4807	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 185 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798129743	cmd	DaBotTwo	48	4807	dresden_xmas.are	standing	60	0	-	practice		blinding fists      91%  crane dance         91%  fists of fury       91%   // herbal brewing      91%  iron skin           92%  levitate            91%   // disarm              91%  meditation          91%  second attack       95%  	-	+
