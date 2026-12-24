@@ -5154,3 +5154,16 @@
 1798076168	engage	DaBotTwo	24	2	Necro	30470	L4	foe=30307 foe_name=Gleeok foe_hp=21 foe_max=1881 party=1 levels=24 classes=Necro hps=100 buffs=SH
 1798076206	flee	DaBotTwo	24	2	Necro	30470	L4	foe=30307 foe_name=Gleeok guardian=1 foe_hp=9 secs=229 hp=17 foe_hit=186 foe_max=1881
 1798076216	engage	DaBotTwo	24	2	Necro	30470	L4	foe=30307 foe_name=Gleeok foe_hp=9 foe_max=1881 party=1 levels=24 classes=Necro hps=100 buffs=SH
+1798076252	guardian-down	DaBotTwo	24	2	Necro	30470	L4	foe=30307 foe_name=Gleeok secs=275 foe_max=1881 party=1 levels=24 classes=Necro hps=65 buffs=S
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30633 obj_name=the_Snake's_key type=key obj_level=20 how=guardian-key from=-
+1798076252	cleared	DaBotTwo	24	2	Necro	30470	L4	foes=0
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30721 obj_name=a_coiled-serpent_ring type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30726 obj_name=a_venom-green_bracer type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30724 obj_name=a_twin-headed_mantle type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30369 obj_name=the_Heart_Guard_of_the_Snake type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30585 obj_name=the_Gleeok_twin-fang_glaive type=weapon obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798076252	got	DaBotTwo	24	2	Necro	30470	L4	obj=30594 obj_name=the_Snake's_Heart_Container type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798076260	got	DaBotTwo	24	2	Necro	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798076262	leave	DaBotTwo	24	2	Necro	30474	L4	to=over how=enter secs=559 hp=65
+1798076262	enter	DaBotTwo	24	2	Necro	30253	over	from=L4 how=enter hp=65
+1798076264	leave	DaBotTwo	24	2	Necro	30253	over	to=out how=goto secs=2 hp=65
