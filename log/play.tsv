@@ -46880,3 +46880,21 @@
 1798071187	cmd	DaBotTwo	30	30479	hyrule.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1798071527	cmd	DaBotTwo	30	30479	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798071528	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798071534	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798071537	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	north		Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that // pools around the blocks set in its corners, and some of the pools are thick	-	+
+1798071537	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798071537	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798071538	cmd	DaBotTwo	30	30483	hyrule.are	standing	100	0	-	east		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1798071538	cmd	DaBotTwo	30	30484	hyrule.are	standing	100	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1798071539	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798071540	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798071541	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798071542	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	unlock	west	You lack the key: it takes a small key to unlock it.	-	-
+1798071542	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	open	west	It's locked.	-	-
+1798071543	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	west		The door is closed.	-	-
+1798071543	got	DaBotTwo	30	30492	hyrule.are	30227	a small key	key	1	0	load	-
+1798071543	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	load	obj 30227	You create a small key.	-	-
+1798071543	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798071543	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798071544	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798071544	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	cast	'acid blast' gibdo	Your acid blast <<< ERADICATES >>> a gibdo!	-	-
