@@ -4872,3 +4872,6 @@
 1798072161	cleared	DaBotTwo	38	2	M	30516	L6	foes=0
 1798072164	got	DaBotTwo	38	2	M	30516	L6	obj=30485 obj_name=the_Dragon_dungeon_map type=map obj_level=33 how=get from=the_floor
 1798072176	got	DaBotTwo	38	2	M	30516	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=load from=-
+1798072250	flee	DaBotTwo	38	2	M	30512	L6	foe=31215 foe_name=a_blue_wizzrobe guardian=0 foe_hp=32 secs=55 hp=18 foe_hit=189 foe_max=589
+1798072252	leave	DaBotTwo	38	2	M	30516	L6	to=out how=goto secs=588 hp=19
+1798072252	crumbled	DaBotTwo	38	2	M	2	out	dungeon=6 maps=1 compasses=0 keys=0 guardian_keys=0 why=left how=(hyrule_crumble) of=6

@@ -47357,3 +47357,67 @@
 1798072190	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 191 experience points.	-	+
 1798072194	cmd	DaBotTwo	38	30512	hyrule.are	standing	63	0	-	cast	'acid blast' wizzrobe	Your acid blast ^^^ DESTROYS ^^^ a blue wizzrobe!	-	-
 1798072197	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a blue wizzrobe!	-	-
+1798072200	skill	DaBotTwo	38	30512	hyrule.are	acid blast	92	93	success	cast
+1798072200	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a blue wizzrobe! // You have become better at acid blast!	-	-
+1798072202	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	0	fight	wake		You are already fighting!	-	-
+1798072203	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798072203	state	DaBotTwo	38	30512	hyrule.are	lvl=38 hp=324/529 mana=2544/3344 mv=355/396 align=-888 exp=76399 coin=13790148554 bank=0 qp=7180 prac=149 train=38 stash=2/50 remorts=2
+1798072203	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	0	fight	score		| Name:      DaBotTwo | Level:           38 | Class:      Mage | // | Played:   130 hours | Sex:           Male | Guild:      Mage | // | Age:       23 years | Race:         Human | Castle:     None |	-	+
+1798072212	cmd	DaBotTwo	38	30512	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798072212	cmd	DaBotTwo	38	30512	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798072220	cmd	DaBotTwo	38	30512	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798072220	cmd	DaBotTwo	38	30512	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798072229	cmd	DaBotTwo	38	30512	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798072229	cmd	DaBotTwo	38	30512	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798072237	cmd	DaBotTwo	38	30512	hyrule.are	fighting	26	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798072237	cmd	DaBotTwo	38	30512	hyrule.are	fighting	26	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798072246	cmd	DaBotTwo	38	30512	hyrule.are	fighting	20	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798072246	cmd	DaBotTwo	38	30512	hyrule.are	fighting	20	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798072248	cmd	DaBotTwo	38	30512	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798072250	cmd	DaBotTwo	38	30516	hyrule.are	fighting	18	0	fight	flee		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798072250	cmd	DaBotTwo	38	30516	hyrule.are	standing	19	0	-	practice		acid blast          93%  armor               88%  blindness           88%   // blizzard            88%  burning hands       88%  water burst         88%   // call lightning      88%  cancellation        88%  chain lightning     88%  	-	+
+1798072252	area	DaBotTwo	38	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	595	goto
+1798072252	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	19	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798072252	item	DaBotTwo	38	2	limbo_xmas.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798072253	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	19	0	-	wake		You are already standing.	-	-
+1798072253	level	DaBotTwo	39	2	limbo_xmas.are	38	39	M	2	76389	112	advance
+1798072253	level	DaBotTwo	40	2	limbo_xmas.are	39	40	M	2	76389	0	advance
+1798072253	level	DaBotTwo	41	2	limbo_xmas.are	40	41	M	2	76389	0	advance
+1798072253	level	DaBotTwo	42	2	limbo_xmas.are	41	42	M	2	76389	0	advance
+1798072253	level	DaBotTwo	43	2	limbo_xmas.are	42	43	M	2	76389	0	advance
+1798072253	level	DaBotTwo	44	2	limbo_xmas.are	43	44	M	2	76389	0	advance
+1798072253	level	DaBotTwo	45	2	limbo_xmas.are	44	45	M	2	76389	0	advance
+1798072253	level	DaBotTwo	46	2	limbo_xmas.are	45	46	M	2	76389	0	advance
+1798072253	level	DaBotTwo	47	2	limbo_xmas.are	46	47	M	2	76389	0	advance
+1798072253	level	DaBotTwo	48	2	limbo_xmas.are	47	48	M	2	76389	0	advance
+1798072253	level	DaBotTwo	49	2	limbo_xmas.are	48	49	M	2	76389	0	advance
+1798072253	level	DaBotTwo	50	2	limbo_xmas.are	49	50	M	2	76389	0	advance
+1798072253	level	DaBotTwo	51	2	limbo_xmas.are	50	51	M	2	76389	0	advance
+1798072253	level	DaBotTwo	52	2	limbo_xmas.are	51	52	M	2	76389	0	advance
+1798072253	level	DaBotTwo	53	2	limbo_xmas.are	52	53	M	2	76389	0	advance
+1798072253	level	DaBotTwo	54	2	limbo_xmas.are	53	54	M	2	76389	0	advance
+1798072253	level	DaBotTwo	55	2	limbo_xmas.are	54	55	M	2	76389	0	advance
+1798072253	level	DaBotTwo	56	2	limbo_xmas.are	55	56	M	2	76389	0	advance
+1798072253	level	DaBotTwo	57	2	limbo_xmas.are	56	57	M	2	76389	0	advance
+1798072253	level	DaBotTwo	58	2	limbo_xmas.are	57	58	M	2	76389	0	advance
+1798072253	level	DaBotTwo	59	2	limbo_xmas.are	58	59	M	2	76389	0	advance
+1798072253	level	DaBotTwo	60	2	limbo_xmas.are	59	60	M	2	76389	0	advance
+1798072253	level	DaBotTwo	61	2	limbo_xmas.are	60	61	M	2	76389	0	advance
+1798072253	level	DaBotTwo	62	2	limbo_xmas.are	61	62	M	2	76389	0	advance
+1798072253	level	DaBotTwo	63	2	limbo_xmas.are	62	63	M	2	76389	0	advance
+1798072253	level	DaBotTwo	64	2	limbo_xmas.are	63	64	M	2	76389	0	advance
+1798072253	level	DaBotTwo	65	2	limbo_xmas.are	64	65	M	2	76389	0	advance
+1798072253	level	DaBotTwo	66	2	limbo_xmas.are	65	66	M	2	76389	0	advance
+1798072253	level	DaBotTwo	67	2	limbo_xmas.are	66	67	M	2	76389	0	advance
+1798072253	level	DaBotTwo	68	2	limbo_xmas.are	67	68	M	2	76389	0	advance
+1798072253	level	DaBotTwo	69	2	limbo_xmas.are	68	69	M	2	76389	0	advance
+1798072253	level	DaBotTwo	70	2	limbo_xmas.are	69	70	M	2	76389	0	advance
+1798072253	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	47	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/542 hp, 83/3427 m, 8/404 end 4/153 prac.	-	+
+1798072254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	10	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Hollowcharm, an amulet.	-	+
+1798072254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	0	-	drop	all	You drop the guts of a like like. // You drop a small wand. // You drop a quiver of arrows.	-	+
+1798072254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	0	-	purge		Room purged.	-	-
+1798072254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	0	-	drop	all	You drop Bloodband, a bracer. // You drop Gloomband, a bracer. // You drop Doomcinch, a belt.	-	+
+1798072255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	0	-	purge		Room purged.	-	-
+1798072255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	0	-	drop	all	You are not carrying anything.	-	-
+1798072255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	0	-	purge		Room purged.	-	-
+1798072255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	11	33	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
