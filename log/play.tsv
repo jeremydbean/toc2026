@@ -41960,3 +41960,38 @@
 1798143129	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	kick		Your kick injures a red wizzrobe.	-	-
 1798143132	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
 1798143135	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	kick		Your kick hits a red wizzrobe.	-	-
+1798143138	cmd	DaBotTwo	37	30502	hyrule.are	fighting	88	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798143141	cmd	DaBotTwo	37	30502	hyrule.are	fighting	82	0	fight	kick		Your kick mauls a red wizzrobe.	-	-
+1798143144	cmd	DaBotTwo	37	30502	hyrule.are	fighting	82	0	fight	kick		Your kick hits a red wizzrobe.	-	-
+1798143144	skill	DaBotTwo	37	30502	hyrule.are	enhanced damage	88	89	success	(violence)
+1798143147	cmd	DaBotTwo	37	30502	hyrule.are	fighting	82	0	fight	kick		Your kick misses a red wizzrobe.	-	-
+1798143151	cmd	DaBotTwo	37	30502	hyrule.are	fighting	74	0	fight	kick		Your kick grazes a red wizzrobe.	-	-
+1798143154	cmd	DaBotTwo	37	30502	hyrule.are	fighting	67	0	fight	kick		Your kick misses a red wizzrobe.	-	-
+1798143157	cmd	DaBotTwo	37	30502	hyrule.are	fighting	61	0	fight	time		It is 2 o'clock pm, Day of the Great Gods, 33rd the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 20:12:37 2026	-	+
+1798143157	skill	DaBotTwo	37	30502	hyrule.are	kick	88	89	success	kick
+1798143157	cmd	DaBotTwo	37	30502	hyrule.are	fighting	61	0	fight	kick		Your kick grazes a red wizzrobe. // You have become better at kick!	-	-
+1798143160	cmd	DaBotTwo	37	30502	hyrule.are	fighting	61	0	fight	kick		Your kick hits a red wizzrobe.	-	-
+1798143162	coin	DaBotTwo	37	30502	hyrule.are	+19800	loot	autoloot	corpse of a red wizzrobe	14420050201
+1798143162	coin	DaBotTwo	37	30502	hyrule.are	+421	loot	autoloot	corpse of a red wizzrobe	14420050622
+1798143162	coin	DaBotTwo	37	30502	hyrule.are	+730000	loot	autoloot	corpse of a red wizzrobe	14420780622
+1798143162	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	14420780698
+1798143163	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798143163	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	get	all	You get a small key.	-	-
+1798143164	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798143170	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798143176	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798143176	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798143176	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798143177	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798143177	cmd	DaBotTwo	37	30502	hyrule.are	standing	61	0	-	wear	all		-	-
+1798143177	cmd	DaBotTwo	37	30501	hyrule.are	standing	61	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798143177	cmd	DaBotTwo	37	30501	hyrule.are	standing	61	0	-	west		The door is closed.	-	-
+1798143178	cmd	DaBotTwo	37	30501	hyrule.are	standing	61	0	-	west		The door is closed.	-	-
+1798143178	cmd	DaBotTwo	37	30501	hyrule.are	standing	61	0	-	west		The door is closed.	-	-
+1798143178	cmd	DaBotTwo	37	30501	hyrule.are	standing	61	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798143179	cmd	DaBotTwo	37	30501	hyrule.are	standing	61	0	-	open	west	Ok.	-	-
+1798143179	cmd	DaBotTwo	37	30500	hyrule.are	standing	61	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798143179	cmd	DaBotTwo	37	30503	hyrule.are	standing	61	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798143181	cmd	DaBotTwo	37	30505	hyrule.are	standing	61	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798143182	cmd	DaBotTwo	37	30505	hyrule.are	standing	61	0	-	kill	keese	Your slash scratches a keese. // A keese parries your attack. // A keese parries your attack.	-	+
+1798143184	cmd	DaBotTwo	37	30505	hyrule.are	fighting	61	0	fight	kick		Your kick scratches a keese.	-	-
