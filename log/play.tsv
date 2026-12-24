@@ -56892,3 +56892,47 @@
 1798082786	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
 1798082786	state	Alaric	27	29061	korzath1.are	lvl=27 hp=1085/1185 mana=2548/2548 mv=1028/1090 align=699 exp=55252 coin=2222576644 bank=35147907094 qp=5203 prac=148 train=102 stash=99/350 remorts=4
 1798082786	cmd	Alaric	27	29061	korzath1.are	fighting	91	3	fight	score		| Name:        Alaric | Level:           27 | Class:     Cleric | // | Played:   339 hours | Sex:           Male | Guild:     Cleric | // | Age:       33 years | Race:         Human | Castle:      None |	-	+
+1798082788	coin	Alaric	27	29061	korzath1.are	+1000000	loot	autogold	corpse of a security guard	37371483738
+1798082788	coin	Alaric	27	29061	korzath1.are	+700	loot	autogold	corpse of a security guard	37371484438
+1798082788	coin	Alaric	27	29061	korzath1.are	+10	loot	autogold	corpse of a security guard	37371484448
+1798082788	coin	Alaric	27	29061	korzath1.are	+40000	loot	autogold	corpse of a security guard	37371524448
+1798082790	cmd	Alaric	27	29061	korzath1.are	standing	91	0	-	wake		You are already standing.	-	-
+1798082790	cmd	Alaric	27	29061	korzath1.are	standing	91	0	-	look		Corridor //   The small corridor leads south.  You notice that the lights that // illuminate the corridor come from tubes over your head instead of torches	-	+
+1798082792	cmd	Alaric	27	29062	korzath1.are	standing	91	0	-	south		Corridor //   Security guards line this corridor wanting to check the identifications // of everyone who comes and goes.	-	+
+1798082793	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798082793	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798082793	cmd	Alaric	27	29063	korzath1.are	standing	91	0	-	south		Corridor //   Security guards and the Heads of Security are keeping an eye out for // anyone looking suspicious.  You notice a hole in the west wall and inside	-	+
+1798082793	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798082793	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798082794	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798082794	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798082794	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798082794	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798082795	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798082795	census	-	0	0	-	herbs=69/150 components=29/100 eggs=0 coin_piles=10	herbs_held=1 components_held=8 players=2	laid=19 spotted=1 picked=0 passed=1 cleared=0 rare=1 mobs_seen=81 mobs_fought=37 secs=900
+1798082795	cmd	Alaric	27	29063	korzath1.are	standing	91	0	-	kill	he	Your chop DISMEMBERS a head of security! [-48] // Your chop decimates a head of security! [-26] // Your chop maims a head of security! [-35]	-	-
+1798082796	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798082797	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798082799	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798082800	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798082802	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798082803	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your blast scratches a keese. // A keese dodges your attack. // Your blast injures a keese.	-	-
+1798082806	cmd	DaBotTwo	24	30455	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798082808	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798082812	cmd	DaBotTwo	24	30455	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a keese.	-	-
+1798082815	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a keese.	-	-
+1798082815	coin	DaBotTwo	24	30455	hyrule.are	+5300	loot	autoloot	corpse of a keese	13965310365
+1798082815	coin	DaBotTwo	24	30455	hyrule.are	+243	loot	autoloot	corpse of a keese	13965310608
+1798082815	coin	DaBotTwo	24	30455	hyrule.are	+400000	loot	autoloot	corpse of a keese	13965710608
+1798082815	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	13965710648
+1798082818	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798082818	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	get	all	You get a small key.	-	-
+1798082818	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798082818	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798082819	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	wear	all		-	-
+1798082819	cmd	DaBotTwo	24	30456	hyrule.are	standing	98	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798082819	cmd	DaBotTwo	24	30456	hyrule.are	standing	98	0	-	east		Alas, you cannot go that way.	-	-
+1798082820	cmd	DaBotTwo	24	30457	hyrule.are	standing	98	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798082821	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798082822	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	kill	keese	Your blast hits a keese. // Your blast wounds a keese. // Your blast hits a keese.	-	-
+1798082825	cmd	DaBotTwo	24	30460	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a keese.	-	-
