@@ -32155,3 +32155,14 @@
 1798126562	cmd	DaBotTwo	44	40005	dungeon.are	standing	65	0	-	west		A hall of fused stone pillars //   The air shimmers with heat, and every breath burns.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
 1798126564	cmd	DaBotTwo	44	40006	dungeon.are	standing	65	0	-	west		A ruined forge //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
 1798126565	cmd	DaBotTwo	44	40007	dungeon.are	standing	65	0	-	west		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  Black glass // crunches underfoot where the rock once ran like water.  A narrow crawlway	-	+
+1798126566	cmd	DaBotTwo	44	40008	dungeon.are	standing	65	0	-	north		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Old chains // hang from the walls, their links fused together by heat.  Vents in the	-	+
+1798126567	cmd	DaBotTwo	44	40009	dungeon.are	standing	65	0	-	north		You choke and gag on noxious fumes that fill the air. // A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  The walls are	-	+
+1798126569	cmd	DaBotTwo	44	40010	dungeon.are	standing	65	0	-	east		A hall of fused stone pillars //   Embers drift past on a hot wind from somewhere deeper.  Old chains hang // from the walls, their links fused together by heat.	-	+
+1798126570	cmd	DaBotTwo	44	40010	dungeon.are	standing	65	0	-	kill	foe	Your slash DISEMBOWELS an Efreet! // Your slash hits an Efreet. // Your slash MASSACRES an Efreet!	-	+
+1798126570	skill	DaBotTwo	44	40010	dungeon.are	enhanced damage	95	96	success	(violence)
+1798126573	cmd	DaBotTwo	44	40010	dungeon.are	fighting	64	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798126575	cmd	DaBotTwo	44	40010	dungeon.are	fighting	64	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798126578	cmd	DaBotTwo	44	40010	dungeon.are	fighting	64	0	fight	kick		Your kick grazes an Efreet.	-	-
+1798126581	cmd	DaBotTwo	44	40010	dungeon.are	fighting	64	0	fight	kick		Your kick hits an Efreet.	-	-
+1798126584	cmd	DaBotTwo	44	40010	dungeon.are	fighting	65	0	fight	kick		Your kick decimates an Efreet!	-	-
+1798126587	cmd	DaBotTwo	44	40010	dungeon.are	fighting	65	0	fight	kick		Your kick hits an Efreet.	-	-
