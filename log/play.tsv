@@ -38612,3 +38612,19 @@
 1798139038	cmd	DaBotTwo	52	40227	dungeon.are	fighting	65	0	fight	kick		Your kick MUTILATES The nasty, old troll!	-	-
 1798139041	cmd	DaBotTwo	52	40227	dungeon.are	fighting	65	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
 1798139045	cmd	DaBotTwo	52	40227	dungeon.are	fighting	65	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798139048	cmd	DaBotTwo	52	40227	dungeon.are	fighting	66	0	fight	kick		Your kick MUTILATES The nasty, old troll!	-	-
+1798139049	coin	DaBotTwo	52	40227	dungeon.are	+14060000	loot	autoloot	corpse of The nasty, old troll	14478673579
+1798139049	coin	DaBotTwo	52	40227	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	14478673580
+1798139049	coin	DaBotTwo	52	40227	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	14478673680
+1798139051	cmd	DaBotTwo	52	40227	dungeon.are	standing	66	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 52 (7/18 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5114 experience, 38 quest points.	-	+
+1798139051	got	DaBotTwo	52	40227	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798139051	cmd	DaBotTwo	52	40227	dungeon.are	standing	66	0	-	get	key	You get a tarnished vault key.	-	-
+1798139051	cmd	DaBotTwo	52	40227	dungeon.are	standing	66	0	-	unlock	south	*Click*	-	-
+1798139051	cmd	DaBotTwo	52	40227	dungeon.are	standing	66	0	-	open	south	Ok.	-	-
+1798139052	cmd	DaBotTwo	52	40241	dungeon.are	standing	66	0	-	south		A sealed spore cellar //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798139053	cmd	DaBotTwo	52	40241	dungeon.are	standing	66	0	-	unlock	chest	*Click*	-	-
+1798139053	cmd	DaBotTwo	52	40241	dungeon.are	standing	66	0	-	open	chest	Ok.	-	-
+1798139054	got	DaBotTwo	52	40241	dungeon.are	39824	a Moth-eaten coif	armor	52	14060904	get	an iron-bound chest
+1798139054	coin	DaBotTwo	52	40241	dungeon.are	+42180000	loot	get	an iron-bound chest	14520853680
+1798139054	cmd	DaBotTwo	52	40241	dungeon.are	standing	66	0	-	get	all chest	You get a Moth-eaten coif from an iron-bound chest. // Not an upgrade: -3% damage per round over Gloomcrown of Draga. // You get 4218 gold coins from an iron-bound chest.	-	-
+1798139055	cmd	DaBotTwo	52	40241	dungeon.are	standing	67	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
