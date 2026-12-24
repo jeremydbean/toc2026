@@ -30483,3 +30483,59 @@
 1798086175	cmd	Alaric	44	16020	pirate.are	standing	92	0	-	down		Main Deck of the Royal Eagle - Starboard //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
 1798086176	cmd	Alaric	44	16019	pirate.are	standing	92	0	-	west		Main Deck of the Royal Eagle //   You are aboard the Royal Eagle - the flag ship of the Krondorian fleet.  She // seems to have been out to sea many times on many voyages.  Crewmen are	-	+
 1798086176	cmd	Alaric	44	16018	pirate.are	standing	92	0	-	west		Main Deck of the Royal Eagle //   You are aboard the Royal Eagle - the flag ship of the Krondorian fleet.  She // seems to have been out to sea many times on many voyages.  Crewmen are	-	+
+1798086177	cmd	Alaric	44	16023	pirate.are	standing	92	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798086177	cmd	Alaric	44	16028	pirate.are	standing	92	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798086178	cmd	Alaric	44	16033	pirate.are	standing	92	0	-	north		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798086180	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Level 6: Threshold of the Nest //   Grooves cut by sliding blades scar the floor, and blue scorch marks stain // the walls of this hall. From behind the locked door in the north wall comes	-	+
+1798086180	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798086180	cmd	Alaric	44	16033	pirate.are	standing	92	0	-	kill	mi	The midshipman parries your attack. // The midshipman parries your attack. // Your stab === OBLITERATES === The midshipman! [-130]	-	+
+1798086180	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798086181	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798086181	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798086181	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798086181	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798086182	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798086182	cmd	DaBotTwo	38	30519	hyrule.are	standing	100	0	-	north		Level 6: Gohma's Nest //   Shed carapace fragments and deep scuttle marks crisscross the floor of this // lair, and the walls are gouged by great pincers. Broken arrows lie thick	-	+
+1798086183	cmd	DaBotTwo	38	30519	hyrule.are	standing	100	0	-	kill	gohma	Your slash mauls Gohma. // Gohma parries your attack. // Your slash scratches Gohma.	-	+
+1798086185	cmd	DaBotTwo	38	30519	hyrule.are	fighting	100	0	fight	kick		Your kick grazes Gohma.	-	-
+1798086188	cmd	DaBotTwo	38	30519	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086188	cmd	Alaric	44	16038	pirate.are	standing	92	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798086189	cmd	Alaric	44	16038	pirate.are	standing	92	0	-	kill	mi	Your stab *** DEVASTATES *** The midshipman! [-69] // The midshipman walks off to the north. // The midshipman has fled!	-	-
+1798086191	cmd	DaBotTwo	38	30519	hyrule.are	fighting	94	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086192	refused	Alaric	44	16038	pirate.are	fighting	91	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798086194	cmd	DaBotTwo	38	30519	hyrule.are	fighting	91	0	fight	kick		Your kick grazes Gohma.	-	-
+1798086195	cmd	Alaric	44	16038	pirate.are	fighting	90	0	fight	cast		A warm feeling fills your body.	-	-
+1798086198	cmd	DaBotTwo	38	30519	hyrule.are	fighting	85	0	fight	kick		Your kick hits Gohma.	-	-
+1798086200	coin	Alaric	44	16038	pirate.are	+1000000	loot	autogold	corpse of The drunk pirate	37494421244
+1798086200	coin	Alaric	44	16038	pirate.are	+500	loot	autogold	corpse of The drunk pirate	37494421744
+1798086200	coin	Alaric	44	16038	pirate.are	+6	loot	autogold	corpse of The drunk pirate	37494421750
+1798086200	coin	Alaric	44	16038	pirate.are	+20000	loot	autogold	corpse of The drunk pirate	37494441750
+1798086200	skill	DaBotTwo	38	30519	hyrule.are	enhanced damage	93	94	success	(violence)
+1798086201	cmd	DaBotTwo	38	30519	hyrule.are	fighting	82	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086203	cmd	Alaric	44	16033	pirate.are	standing	100	0	-	south		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798086204	cmd	Alaric	44	16078	pirate.are	standing	100	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798086204	cmd	DaBotTwo	38	30519	hyrule.are	fighting	80	0	fight	kick		Your kick injures Gohma.	-	-
+1798086205	cmd	Alaric	44	16078	pirate.are	standing	100	0	-	scan		You don't see anything near you.	-	-
+1798086206	cmd	Alaric	44	16081	pirate.are	standing	100	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798086207	cmd	Alaric	44	16081	pirate.are	standing	100	0	-	scan		The swashbuckler                   -to the West. // The Lookout                        -right above you.	-	-
+1798086207	cmd	DaBotTwo	38	30519	hyrule.are	fighting	76	0	fight	kick		Your kick misses Gohma.	-	-
+1798086209	cmd	Alaric	44	16080	pirate.are	standing	100	0	-	west		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798086210	cmd	Alaric	44	16080	pirate.are	standing	100	0	-	kill	sw	Your stab *** DEMOLISHES *** The swashbuckler! [-58] // The swashbuckler parries your attack. // Your stab ^^^ DESTROYS ^^^ The swashbuckler! [-118]	-	+
+1798086210	cmd	DaBotTwo	38	30519	hyrule.are	fighting	76	0	fight	kick		Your kick maims Gohma!	-	-
+1798086213	cmd	DaBotTwo	38	30519	hyrule.are	fighting	75	0	fight	kick		Your kick misses Gohma.	-	-
+1798086216	cmd	DaBotTwo	38	30519	hyrule.are	fighting	74	0	fight	time		It is 3 o'clock am, Day of the Bull, 29th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 04:23:36 2026	-	+
+1798086217	cmd	DaBotTwo	38	30519	hyrule.are	fighting	74	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086219	cmd	DaBotTwo	38	30519	hyrule.are	fighting	71	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086223	cmd	DaBotTwo	38	30519	hyrule.are	fighting	71	0	fight	kick		Your kick grazes Gohma.	-	-
+1798086226	cmd	DaBotTwo	38	30519	hyrule.are	fighting	70	0	fight	kick		Your kick injures Gohma.	-	-
+1798086229	cmd	DaBotTwo	38	30519	hyrule.are	fighting	66	0	fight	kick		Your kick injures Gohma.	-	-
+1798086232	cmd	DaBotTwo	38	30519	hyrule.are	fighting	64	0	fight	kick		Your kick misses Gohma.	-	-
+1798086235	cmd	DaBotTwo	38	30519	hyrule.are	fighting	60	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086236	level	Alaric	45	16080	pirate.are	44	45	C	4	90368	439	(violence)
+1798086236	coin	Alaric	45	16080	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37495441750
+1798086236	coin	Alaric	45	16080	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37495442350
+1798086236	coin	Alaric	45	16080	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37495442358
+1798086236	coin	Alaric	45	16080	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37495472358
+1798086239	cmd	DaBotTwo	38	30519	hyrule.are	fighting	60	0	fight	kick		Your kick injures Gohma.	-	-
+1798086241	area	Alaric	45	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	392	recall
+1798086241	cmd	Alaric	45	4207	dresden_xmas.are	standing	92	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
