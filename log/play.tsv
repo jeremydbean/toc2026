@@ -41663,3 +41663,45 @@
 1798142932	cmd	DaBotTwo	30	30491	hyrule.are	fighting	25	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798142934	cmd	DaBotTwo	30	30491	hyrule.are	fighting	25	0	fight	kick		Your kick scratches a gibdo.	-	-
 1798142937	cmd	DaBotTwo	30	30491	hyrule.are	fighting	27	0	fight	kick		Your kick grazes a gibdo.	-	-
+1798142940	cmd	DaBotTwo	30	30491	hyrule.are	fighting	27	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798142940	cmd	DaBotTwo	30	30491	hyrule.are	fighting	24	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798142942	cmd	DaBotTwo	30	30491	hyrule.are	fighting	24	0	fight	kick		Your kick grazes a gibdo.	-	-
+1798142945	cmd	DaBotTwo	30	30491	hyrule.are	fighting	22	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798142948	cmd	DaBotTwo	30	30491	hyrule.are	fighting	22	0	fight	kick		Your kick decimates a gibdo!	-	-
+1798142951	cmd	DaBotTwo	30	30490	hyrule.are	fighting	18	0	fight	flee		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798142953	cmd	DaBotTwo	30	30490	hyrule.are	standing	18	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798142954	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798142962	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798142962	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	east		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798142962	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	east		The door is closed.	-	-
+1798142962	refused	DaBotTwo	30	30491	hyrule.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798142963	refused	DaBotTwo	30	30491	hyrule.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798142963	cmd	DaBotTwo	30	30491	hyrule.are	fighting	100	0	fight	kill	gibdo	You do the best you can!	-	-
+1798142965	cmd	DaBotTwo	30	30491	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798142967	got	DaBotTwo	30	30491	hyrule.are	30604	a recovery heart	potion	27	100000	autoloot	corpse of a gibdo
+1798142967	coin	DaBotTwo	30	30491	hyrule.are	+14800	loot	autoloot	corpse of a gibdo	14367194133
+1798142967	coin	DaBotTwo	30	30491	hyrule.are	+38	loot	autoloot	corpse of a gibdo	14367194171
+1798142967	coin	DaBotTwo	30	30491	hyrule.are	+710000	loot	autoloot	corpse of a gibdo	14367904171
+1798142967	coin	DaBotTwo	30	30491	hyrule.are	+62	loot	(violence)	corpse of a gibdo	14367904233
+1798142968	got	DaBotTwo	30	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798142968	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798142968	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798142969	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798142969	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	wear	all		-	-
+1798142970	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798142971	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798142971	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798142971	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798142972	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798142972	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	kill	digdogger	Digdogger parries your attack. // Your slash misses Digdogger. // Digdogger dodges your attack.	-	-
+1798142975	cmd	DaBotTwo	30	30489	hyrule.are	fighting	97	0	fight	kick		Your kick hits Digdogger.	-	-
+1798142978	cmd	DaBotTwo	30	30489	hyrule.are	fighting	94	0	fight	kick		Your kick scratches Digdogger.	-	-
+1798142979	skill	DaBotTwo	30	30489	hyrule.are	enhanced damage	89	90	success	(violence)
+1798142981	cmd	DaBotTwo	30	30489	hyrule.are	fighting	93	0	fight	kick		Your kick grazes Digdogger.	-	-
+1798142984	cmd	DaBotTwo	30	30489	hyrule.are	fighting	88	0	fight	kick		Your kick scratches Digdogger.	-	-
+1798142987	cmd	DaBotTwo	30	30489	hyrule.are	fighting	88	0	fight	kick		Your kick misses Digdogger.	-	-
+1798142990	cmd	DaBotTwo	30	30489	hyrule.are	fighting	85	0	fight	kick		Your kick hits Digdogger.	-	-
+1798142993	cmd	DaBotTwo	30	30489	hyrule.are	fighting	84	0	fight	kick		Your kick scratches Digdogger.	-	-
+1798142996	cmd	DaBotTwo	30	30489	hyrule.are	fighting	80	0	fight	kick		Your kick grazes Digdogger.	-	-
+1798142999	cmd	DaBotTwo	30	30489	hyrule.are	fighting	80	0	fight	kick		Your kick misses Digdogger.	-	-
+1798143002	cmd	DaBotTwo	30	30489	hyrule.are	fighting	78	0	fight	kick		Your kick hits Digdogger.	-	-

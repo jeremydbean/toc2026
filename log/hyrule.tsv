@@ -6001,3 +6001,8 @@
 1798142853	cleared	DaBotTwo	30	2	Monk 	30479	L5	foes=0
 1798142855	leave	DaBotTwo	30	2	Monk 	30479	L5	to=out how=at secs=740 hp=65
 1798142855	enter	DaBotTwo	30	2	Monk 	30479	L5	from=out how=at hp=65
+1798142951	flee	DaBotTwo	30	2	Monk 	30491	L5	foe=31194 foe_name=a_gibdo guardian=0 foe_hp=7 secs=84 hp=18 foe_hit=47 foe_max=670
+1798142967	cleared	DaBotTwo	30	2	Monk 	30491	L5	foes=0
+1798142967	got	DaBotTwo	30	2	Monk 	30491	L5	obj=30604 obj_name=a_recovery_heart type=potion obj_level=27 how=autoloot from=corpse_of_a_gibdo
+1798142968	got	DaBotTwo	30	2	Monk 	30491	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798142972	engage	DaBotTwo	30	2	Monk 	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=1993 party=1 levels=30 classes=Monk  hps=100 buffs=SH
