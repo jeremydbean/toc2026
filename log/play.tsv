@@ -55485,3 +55485,17 @@
 1798081855	area	Alaric	22	4207	dresden_xmas.are	korzath1.are	dresden_xmas.are	273	recall
 1798081855	cmd	Alaric	22	4207	dresden_xmas.are	standing	75	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1798081855	cmd	Alaric	22	4208	dresden_xmas.are	standing	75	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798081857	cmd	DaBotTwo	17	30438	hyrule.are	fighting	43	0	fight	kick		Your kick misses a red darknut.	-	-
+1798081859	got	Alaric	22	4208	dresden_xmas.are	9213	some platinum arm bands	armor	22	55660000	stash	-
+1798081859	cmd	Alaric	22	4208	dresden_xmas.are	standing	75	8	-	stash	get plati	You take some platinum arm bands out of your stash.	-	-
+1798081859	got	Alaric	22	4208	dresden_xmas.are	9214	some platinum leg bands	armor	22	50600000	stash	-
+1798081859	cmd	Alaric	22	4208	dresden_xmas.are	standing	75	7	-	stash	get plati	You take some platinum leg bands out of your stash.	-	-
+1798081860	cmd	Alaric	22	4208	dresden_xmas.are	standing	75	0	-	wear	pla	You wear some platinum leg bands on your legs.	-	-
+1798081860	cmd	Alaric	22	4208	dresden_xmas.are	standing	75	0	-	wear	pla	You wear some platinum arm bands on your arms.	-	-
+1798081860	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	kick		Your kick hits a red darknut.	-	-
+1798081864	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798081864	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798081865	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081866	cleared	-	0	0	-	1034	component	65	a dragon's scale	1366	0	scatter	mob 2435	(mobile_update)	0	-
+1798081868	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081870	cmd	Alaric	22	4208	dresden_xmas.are	standing	76	1	-	gainlist		Abilities for a level 22 cleric of the cleric guild: 29 learned, 90 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X detection (group, 4 trains): detect hidden 9, detect invis 7, detect magic	-	+
