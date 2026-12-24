@@ -41559,3 +41559,44 @@
 1798142749	cmd	DaBotTwo	30	30497	hyrule.are	standing	35	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798142751	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1798142757	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798142763	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798142766	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798142766	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798142767	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	down		Level 5: Whistling Brick Cellar //   Dry air whistles faintly through this narrow brick basement, a thin note // like wind across a reed, from somewhere beneath the scraped block above.	-	+
+1798142767	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798142767	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798142767	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798142768	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798142768	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798142768	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798142768	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	push	block	I see no block here.	-	-
+1798142769	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798142769	got	DaBotTwo	30	30499	hyrule.are	30413	the Recorder	armor	30	145800000	get	the floor
+1798142769	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	get	recorder	You get the Recorder.	-	-
+1798142769	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798142769	cmd	DaBotTwo	30	30499	hyrule.are	standing	100	0	-	wear	all		-	-
+1798142770	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	up		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798142770	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1798142770	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1798142770	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	east		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1798142771	cmd	DaBotTwo	30	30478	hyrule.are	standing	100	0	-	up		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1798142772	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
+1798142773	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	kill	gibdo	Your slash grazes a gibdo. // A gibdo parries your attack. // Your slash mauls a gibdo.	-	-
+1798142776	cmd	DaBotTwo	30	30479	hyrule.are	fighting	100	0	fight	kick		Your kick mauls a gibdo.	-	-
+1798142779	cmd	DaBotTwo	30	30479	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a gibdo.	-	-
+1798142782	cmd	DaBotTwo	30	30479	hyrule.are	fighting	95	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798142785	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798142788	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798142792	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798142795	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	kick		Your kick hits a gibdo.	-	-
+1798142798	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798142801	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	kick		Your kick grazes a gibdo.	-	-
+1798142804	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798142805	skill	DaBotTwo	30	30479	hyrule.are	second attack	85	86	success	(violence)
+1798142808	cmd	DaBotTwo	30	30479	hyrule.are	fighting	86	0	fight	kick		Your kick wounds a gibdo.	-	-
+1798142811	cmd	DaBotTwo	30	30479	hyrule.are	fighting	82	0	fight	kick		Your kick misses a gibdo.	-	-
+1798142814	cmd	DaBotTwo	30	30479	hyrule.are	fighting	71	0	fight	kick		Your kick injures a gibdo.	-	-
+1798142817	cmd	DaBotTwo	30	30479	hyrule.are	fighting	71	0	fight	kick		Your kick misses a gibdo.	-	-
+1798142821	cmd	DaBotTwo	30	30479	hyrule.are	fighting	71	0	fight	kick		Your kick misses a gibdo.	-	-
+1798142824	cmd	DaBotTwo	30	30479	hyrule.are	fighting	71	0	fight	time		It is 8 o'clock am, Day of the Great Gods, 33rd the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 20:07:04 2026	-	+
+1798142824	cmd	DaBotTwo	30	30479	hyrule.are	fighting	71	0	fight	kick		Your kick scratches a gibdo.	-	-
