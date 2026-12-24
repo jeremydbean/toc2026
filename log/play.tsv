@@ -38347,3 +38347,32 @@
 1798138528	cmd	DaBotTwo	52	40201	dungeon.are	standing	77	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (7/21 cleared), 225 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1798138528	cmd	DaBotTwo	52	40202	dungeon.are	standing	77	0	-	east		A cave of glowing caps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
 1798138528	cmd	DaBotTwo	52	40202	dungeon.are	standing	77	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
+1798138531	cmd	DaBotTwo	52	40202	dungeon.are	fighting	77	0	fight	kick		Your kick devastates The nasty, old troll!	-	-
+1798138534	cmd	DaBotTwo	52	40202	dungeon.are	fighting	78	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798138536	cmd	DaBotTwo	52	40202	dungeon.are	fighting	78	0	fight	kick		Your kick mauls The nasty, old troll.	-	-
+1798138539	cmd	DaBotTwo	52	40202	dungeon.are	fighting	79	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798138543	coin	DaBotTwo	52	40202	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	14338071959
+1798138543	coin	DaBotTwo	52	40202	dungeon.are	+96	loot	kick	corpse of The nasty, old troll	14338072055
+1798138543	cmd	DaBotTwo	52	40202	dungeon.are	fighting	79	1	fight	kick		Your kick maims The nasty, old troll! // The nasty, old troll is DEAD!! // You receive 100 experience points.	-	+
+1798138546	cmd	DaBotTwo	52	40202	dungeon.are	standing	79	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (8/21 cleared), 225 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798138546	cmd	DaBotTwo	52	40202	dungeon.are	standing	79	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798138547	cmd	DaBotTwo	52	40202	dungeon.are	standing	79	0	-	unlock	east	*Click*	-	-
+1798138547	cmd	DaBotTwo	52	40202	dungeon.are	standing	79	0	-	open	east	Ok.	-	-
+1798138547	cmd	DaBotTwo	52	40203	dungeon.are	standing	79	0	-	east		A sealed spore cellar //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Every step raises a puff of drifting spores that glitter in the	-	+
+1798138549	cmd	DaBotTwo	52	40203	dungeon.are	standing	79	0	-	unlock	chest	*Click*	-	-
+1798138549	cmd	DaBotTwo	52	40203	dungeon.are	standing	79	0	-	open	chest	Ok.	-	-
+1798138549	got	DaBotTwo	52	40203	dungeon.are	39904	a flawless ruby	treasure	24	1224960	get	an iron-bound chest
+1798138549	got	DaBotTwo	52	40203	dungeon.are	39832	a bracer of Breas	armor	52	28121808	get	an iron-bound chest
+1798138549	coin	DaBotTwo	52	40203	dungeon.are	+42180000	loot	get	an iron-bound chest	14380252055
+1798138549	cmd	DaBotTwo	52	40203	dungeon.are	standing	79	0	-	get	all chest	You get a flawless ruby from an iron-bound chest. // You get a bracer of Breas from an iron-bound chest. // Not an upgrade: +4% toughness over Ironcuff of Valhalla.	-	+
+1798138550	cmd	DaBotTwo	52	40202	dungeon.are	standing	79	0	-	west		A cave of glowing caps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798138552	cmd	DaBotTwo	52	40201	dungeon.are	standing	79	0	-	west		A chamber of puffball heaps //   Something has been dragged through here, leaving a trail of crushed caps. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798138553	cmd	DaBotTwo	52	40204	dungeon.are	standing	79	0	-	west		A slime-slick passage //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798138554	cmd	DaBotTwo	52	40204	dungeon.are	standing	79	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! // Your slash === OBLITERATES === A Dwarven Miner! // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner!	-	-
+1798138557	cmd	DaBotTwo	52	40204	dungeon.are	fighting	78	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1798138560	cmd	DaBotTwo	52	40204	dungeon.are	fighting	78	0	fight	kick		Your kick MUTILATES A Dwarven Miner!	-	-
+1798138562	coin	DaBotTwo	52	40204	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	14380252056
+1798138562	coin	DaBotTwo	52	40204	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Miner	14380252152
+1798138563	cmd	DaBotTwo	52	40204	dungeon.are	standing	79	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (9/21 cleared), 224 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798138563	cmd	DaBotTwo	52	40205	dungeon.are	standing	79	0	-	south		A tunnel furred with mould //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798138565	cmd	DaBotTwo	52	40205	dungeon.are	standing	79	0	-	kill	foe	Your slash *** DEVASTATES *** a giant spider! // A giant spider parries your attack. // Your slash decimates a giant spider!	-	-
