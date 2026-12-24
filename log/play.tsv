@@ -42693,3 +42693,39 @@
 1798143933	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30411	You create the dungeon raft.	-	-
 1798143933	got	DaBotTwo	37	2	limbo_xmas.are	30403	the fourth Triforce shard	treasure	20	4000000	load	-
 1798143933	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30403	You create the fourth Triforce shard.	-	-
+1798143934	got	DaBotTwo	37	2	limbo_xmas.are	30412	the stepladder	armor	22	101250000	load	-
+1798143934	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30412	You create the stepladder.	-	-
+1798143934	got	DaBotTwo	37	2	limbo_xmas.are	30404	the fifth Triforce shard	treasure	27	5000000	load	-
+1798143934	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30404	You create the fifth Triforce shard.	-	-
+1798143934	got	DaBotTwo	37	2	limbo_xmas.are	30413	the Recorder	armor	30	145800000	load	-
+1798143934	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30413	You create the Recorder.	-	-
+1798143934	got	DaBotTwo	37	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798143934	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30695	You create four bombs.	-	-
+1798143935	got	DaBotTwo	37	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798143935	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798143935	got	DaBotTwo	37	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798143935	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798143935	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
+1798143935	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798143936	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798143939	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798143942	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798143942	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798143942	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 88%   // dagger              88%  flail               88%  mace                88%   // polearm             88%  spear               88%  sword               88%  	-	+
+1798143942	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1798143943	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Gravecoil, a signet	-	+
+1798143943	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798143943	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798143943	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798143943	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	iron		You lost your concentration.	-	-
+1798143945	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798143947	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798143948	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	5	enter
+1798143948	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798143949	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798143956	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798143956	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798143958	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798143959	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	Your slash maims a red wizzrobe! // Your slash mauls a red wizzrobe. // Your slash maims a red wizzrobe!	-	-
+1798143962	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798143964	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
