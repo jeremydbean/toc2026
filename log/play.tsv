@@ -33360,3 +33360,18 @@
 1798129006	cmd	DaBotTwo	46	40060	dungeon.are	standing	100	0	-	north		The foot of the cinder stair //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.  The stair you came down	-	+
 1798129007	cmd	DaBotTwo	46	40060	dungeon.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798129010	cmd	DaBotTwo	46	40060	dungeon.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798129017	cmd	Alaric	45	4208	dresden_xmas.are	standing	78	0	-	inventory		You are carrying: // ( 2) a dragons claw //      A *NEWBIE* pack!	-	+
+1798129018	cmd	DaBotTwo	46	40073	dungeon.are	standing	100	0	-	west		A Healing Room //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.  This is a healing room.	-	+
+1798129019	cmd	DaBotTwo	46	40073	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798129020	cmd	Alaric	45	4208	dresden_xmas.are	standing	78	0	-	look	i new	A *NEWBIE* pack! contains: //      (Magical) (Glowing) a broach of life //      (Magical) (Shining) A Precious Starjewel	-	+
+1798129020	cmd	DaBotTwo	46	40077	dungeon.are	standing	100	0	-	north		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
+1798129022	cmd	DaBotTwo	46	40077	dungeon.are	standing	100	0	-	kill	foe	An Efreet parries your attack. // Your slash ^^^ DESTROYS ^^^ an Efreet! // An Efreet dodges your attack.	-	-
+1798129024	cmd	DaBotTwo	46	40077	dungeon.are	fighting	98	0	fight	kick		Your kick hits an Efreet.	-	-
+1798129027	cmd	DaBotTwo	46	40077	dungeon.are	fighting	99	0	fight	kick		Your kick grazes an Efreet.	-	-
+1798129029	cmd	Alaric	45	4208	dresden_xmas.are	standing	78	18	-	stash	put new	You put A *NEWBIE* pack! away for safe keeping.	-	-
+1798129030	cmd	DaBotTwo	46	40077	dungeon.are	fighting	99	0	fight	kick		Your kick hits an Efreet.	-	-
+1798129032	cmd	Alaric	45	4208	dresden_xmas.are	standing	78	0	-	inventory		You are carrying: // ( 2) a dragons claw //      (Magical) (Translucent) A Precious Starjewel	-	+
+1798129033	cmd	DaBotTwo	46	40077	dungeon.are	fighting	99	0	fight	kick		Your kick grazes an Efreet.	-	-
+1798129033	got	DaBotTwo	46	40077	dungeon.are	39837	a draught of deep healing	potion	46	352038	autoloot	corpse of an Efreet
+1798129033	coin	DaBotTwo	46	40077	dungeon.are	+1	loot	autoloot	corpse of an Efreet	14091998607
+1798129033	coin	DaBotTwo	46	40077	dungeon.are	+88	loot	(violence)	corpse of an Efreet	14091998695
