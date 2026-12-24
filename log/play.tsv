@@ -43345,3 +43345,10 @@
 1798144802	cmd	DaBotTwo	43	30535	hyrule.are	standing	62	0	-	north		Level 7: Dodongo Den //   Huge three-toed prints are pressed into the soot that coats this chamber, // and the walls are scorched black in broad arcs where swallowed bombs went	-	+
 1798144803	cmd	DaBotTwo	43	30536	hyrule.are	standing	62	0	-	east		Level 7: Boomerang Hall //   A square hall of green brick whose walls are gouged with curved nicks where // thrown blades have struck and spun back to red and blue hands. A worn track	-	+
 1798144805	cmd	DaBotTwo	43	30540	hyrule.are	standing	62	0	-	north		Level 7: Hall of Lingering Chill //   An unnatural chill pools near the floor of this chamber, and the torchless // walls glimmer with a faint, shifting light where a flaming skull bounces	-	+
+1798144806	cmd	DaBotTwo	43	30540	hyrule.are	standing	62	0	-	kill	goriya	A blue goriya parries your attack. // Your slash MUTILATES a blue goriya! // A blue goriya dodges your attack.	-	+
+1798144808	skill	DaBotTwo	43	30540	hyrule.are	enhanced damage	91	92	success	(violence)
+1798144809	cmd	DaBotTwo	43	30540	hyrule.are	fighting	58	0	fight	kick		Your kick grazes a blue goriya.	-	-
+1798144811	cmd	DaBotTwo	43	30540	hyrule.are	fighting	58	0	fight	kick		Your kick scratches a blue goriya.	-	-
+1798144814	cmd	DaBotTwo	43	30540	hyrule.are	fighting	58	0	fight	kick		Your kick hits a blue goriya.	-	-
+1798144818	cmd	DaBotTwo	43	30540	hyrule.are	fighting	59	0	fight	kick		Your kick mauls a blue goriya.	-	-
+1798144821	cmd	DaBotTwo	43	30540	hyrule.are	fighting	59	0	fight	kick		Your kick misses a blue goriya.	-	-
