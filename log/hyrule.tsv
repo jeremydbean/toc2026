@@ -5420,3 +5420,13 @@
 1798081110	engage	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=54 foe_max=175 party=1 levels=6 classes=Monk  hps=100 buffs=-
 1798081190	flee	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=18 secs=175 hp=9 foe_hit=32 foe_max=175
 1798081194	engage	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=18 foe_max=175 party=1 levels=6 classes=Monk  hps=100 buffs=-
+1798081223	guardian-down	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus secs=208 foe_max=175 party=1 levels=6 classes=Monk  hps=69 buffs=-
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1798081223	cleared	DaBotTwo	6	2	Monk 	30413	L1	foes=0
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30705 obj_name=an_Aquamentus_scale_band type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30704 obj_name=an_eagle-buckled_belt type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30653 obj_name=an_Eagle-feather_cloak type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798081223	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798081230	got	DaBotTwo	6	2	Monk 	30414	L1	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=get from=the_Eagle's_treasure_chest
