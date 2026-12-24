@@ -33784,3 +33784,7 @@
 1798129739	cmd	DaBotTwo	48	4806	dresden_xmas.are	standing	60	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798129741	cmd	DaBotTwo	48	4807	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 185 practices (GAIN CONVERT: 10 practices for one 	-	+
 1798129743	cmd	DaBotTwo	48	4807	dresden_xmas.are	standing	60	0	-	practice		blinding fists      91%  crane dance         91%  fists of fury       91%   // herbal brewing      91%  iron skin           92%  levitate            91%   // disarm              91%  meditation          91%  second attack       95%  	-	+
+1798129745	cmd	DaBotTwo	48	4807	dresden_xmas.are	standing	60	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 42 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798129761	area	DaBotTwo	48	300	plains.are	dresden_xmas.are	plains.are	51	walkto
+1798129763	area	DaBotTwo	48	61	connect.are	plains.are	connect.are	2	walkto
+1798129763	area	DaBotTwo	48	7500	astral.are	connect.are	astral.are	0	walkto
