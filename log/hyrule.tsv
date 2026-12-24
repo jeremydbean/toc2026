@@ -5313,3 +5313,11 @@
 1798078144	cleared	DaBotTwo	43	2	Necro	30542	L7	foes=0
 1798078154	seal	DaBotTwo	43	2	Necro	30544	L7	obj=30508 obj_name=a_hungry_Goriya_guardian dir=0 how=feed
 1798078156	seal	DaBotTwo	43	2	Necro	30549	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
+1798078212	got	DaBotTwo	43	2	Necro	30550	L7	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=cast from=-
+1798078240	cleared	DaBotTwo	43	2	Necro	30550	L7	foes=0
+1798078246	got	DaBotTwo	43	2	Necro	30559	L7	obj=30414 obj_name=the_Red_Candle type=light obj_level=42 how=get from=the_floor
+1798078284	flee	DaBotTwo	43	2	Necro	30549	L7	foe=32126 foe_name=a_blue_goriya guardian=0 foe_hp=14 secs=34 hp=11 foe_hit=200 foe_max=1424
+1798078294	leave	DaBotTwo	43	2	Necro	30548	L7	to=out how=shutdown secs=346 hp=100
+1798078306	enter	DaBotTwo	43	2	Necro	30548	L7	from=out how=login hp=100
+1798078310	leave	DaBotTwo	43	2	Necro	30548	L7	to=out how=goto secs=4 hp=100
+1798078310	crumbled	DaBotTwo	43	2	Necro	2	out	dungeon=7 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
