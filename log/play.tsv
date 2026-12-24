@@ -30112,3 +30112,31 @@
 1798085777	cmd	DaBotTwo	38	30508	hyrule.are	fighting	22	0	fight	fists		You cannot hold a weapon and do this.	-	-
 1798085778	laid	-	0	0	-	2170	component	73	a roper's tentacle	9956	valhalla.are	scatter
 1798085780	cmd	DaBotTwo	38	30508	hyrule.are	fighting	23	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798085783	cmd	DaBotTwo	38	30508	hyrule.are	fighting	21	0	fight	kick		Your kick hits a vire.	-	-
+1798085786	cmd	DaBotTwo	38	30508	hyrule.are	fighting	21	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798085787	cmd	DaBotTwo	38	30508	hyrule.are	fighting	21	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798085788	cmd	DaBotTwo	38	30508	hyrule.are	fighting	21	0	fight	kick		Your kick misses a vire.	-	-
+1798085792	got	DaBotTwo	38	30508	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a vire
+1798085792	coin	DaBotTwo	38	30508	hyrule.are	+9700	loot	autoloot	corpse of a vire	14018843871
+1798085792	coin	DaBotTwo	38	30508	hyrule.are	+376	loot	autoloot	corpse of a vire	14018844247
+1798085792	coin	DaBotTwo	38	30508	hyrule.are	+630000	loot	autoloot	corpse of a vire	14019474247
+1798085792	coin	DaBotTwo	38	30508	hyrule.are	+74	loot	kick	corpse of a vire	14019474321
+1798085792	cmd	DaBotTwo	38	30508	hyrule.are	fighting	20	1	fight	kick		Your kick injures a vire. // A vire is DEAD!! // You receive 137 experience points.	-	+
+1798085793	cmd	Alaric	43	16080	pirate.are	fighting	91	0	fight	cast		A warm feeling fills your body.	-	-
+1798085796	cmd	DaBotTwo	38	30508	hyrule.are	standing	20	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798085796	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798085796	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798085797	level	Alaric	44	16080	pirate.are	43	44	C	4	88260	345	(violence)
+1798085797	coin	Alaric	44	16080	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37479053749
+1798085797	coin	Alaric	44	16080	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37479054349
+1798085797	coin	Alaric	44	16080	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37479054357
+1798085797	coin	Alaric	44	16080	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37479084357
+1798085798	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798085800	cmd	DaBotTwo	38	30509	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its	-	+
+1798085800	cmd	Alaric	44	16080	pirate.are	standing	98	0	-	wake		You are already standing.	-	-
+1798085800	cmd	Alaric	44	16080	pirate.are	standing	98	0	-	look		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798085801	cmd	DaBotTwo	38	30520	hyrule.are	standing	100	0	-	down		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1798085801	area	Alaric	44	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	730	recall
+1798085801	cmd	Alaric	44	4207	dresden_xmas.are	standing	98	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798085802	cmd	Alaric	44	4208	dresden_xmas.are	standing	98	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798085802	cmd	DaBotTwo	38	30514	hyrule.are	standing	100	0	-	south		Level 6: Eastern Bend //   This chamber at the eastern edge of the labyrinth smells of storm and // singed fur. Sparks wink and vanish in the corners, and talon marks score	-	+
