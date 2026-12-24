@@ -58933,3 +58933,33 @@
 1798084694	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
 1798084696	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	0	-	inventory		You are carrying: //      A *NEWBIE* pack! //      (Magical) (Shining) A Precious Starjewel	-	+
 1798084698	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	0	-	drop	stark	You do not have that item.	-	-
+1798084701	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	0	-	drop	starj	You drop (Shining) A Precious Starjewel.	-	-
+1798084702	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798084702	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798084702	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798084702	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798084703	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798084703	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798084703	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798084703	coin	Alaric	38	4208	dresden_xmas.are	+66	loot	sacrifice	-	37431921059
+1798084703	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	0	-	sacrifice	star	The Gods give you 66 copper coins for your sacrifice.	-	-
+1798084703	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798084704	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798084704	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798084704	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798084704	refused	DaBotTwo	30	30489	hyrule.are	fighting	97	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798084705	cmd	DaBotTwo	30	30489	hyrule.are	fighting	97	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798084705	cmd	DaBotTwo	30	30489	hyrule.are	fighting	97	0	fight	open	west	I see no door west here.	-	-
+1798084705	refused	DaBotTwo	30	30489	hyrule.are	fighting	97	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798084705	cmd	DaBotTwo	30	30489	hyrule.are	fighting	95	0	fight	kill	digdogger	You do the best you can!	-	-
+1798084706	cmd	DaBotTwo	30	30489	hyrule.are	fighting	95	0	fight	kick		Your kick grazes Digdogger.	-	-
+1798084708	cmd	DaBotTwo	30	30489	hyrule.are	fighting	95	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798084709	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	17	-	stash	put starl	You put Starlight away for safe keeping.	-	-
+1798084711	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	0	-	wake		You are already standing.	-	-
+1798084711	cmd	Alaric	38	4208	dresden_xmas.are	standing	95	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798084713	cmd	Alaric	38	4207	dresden_xmas.are	standing	95	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798084713	cmd	Alaric	38	4202	dresden_xmas.are	standing	95	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798084714	cmd	Alaric	38	4201	dresden_xmas.are	standing	95	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798084714	cmd	Alaric	38	2427	dresden_xmas.are	standing	95	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798084714	cmd	Alaric	38	2427	dresden_xmas.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1798084714	cmd	Alaric	38	2404	dresden_xmas.are	standing	95	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
