@@ -51611,3 +51611,44 @@
 1798076875	cmd	DaBotTwo	30	30489	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798076877	cmd	DaBotTwo	30	30489	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798076879	cmd	DaBotTwo	30	30489	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798076881	cmd	DaBotTwo	30	30490	hyrule.are	fighting	10	0	fight	flee		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798076883	cmd	DaBotTwo	30	30490	hyrule.are	standing	10	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798076885	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798076885	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798076885	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798076886	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	cast	'icicle' digdogger	Your icicle decimates Digdogger!	-	-
+1798076889	cmd	DaBotTwo	30	30489	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle mauls Digdogger.	-	-
+1798076892	cmd	DaBotTwo	30	30489	hyrule.are	fighting	87	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798076895	cmd	DaBotTwo	30	30489	hyrule.are	fighting	85	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798076899	cmd	DaBotTwo	30	30489	hyrule.are	fighting	81	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798076902	cmd	DaBotTwo	30	30489	hyrule.are	fighting	75	0	fight	cast	'icicle'	Your icicle wounds Digdogger.	-	-
+1798076905	cmd	DaBotTwo	30	30489	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle maims Digdogger!	-	-
+1798076908	cmd	DaBotTwo	30	30489	hyrule.are	fighting	66	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798076911	cmd	DaBotTwo	30	30489	hyrule.are	fighting	66	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Digdogger!	-	-
+1798076915	cmd	DaBotTwo	30	30489	hyrule.are	fighting	60	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798076918	cmd	DaBotTwo	30	30489	hyrule.are	fighting	54	0	fight	cast	'icicle'	Your icicle MUTILATES Digdogger!	-	-
+1798076921	cmd	DaBotTwo	30	30489	hyrule.are	fighting	49	0	fight	time		It is 9 o'clock pm, Day of the Bull, 22nd the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 01:48:41 2026	-	+
+1798076921	cmd	DaBotTwo	30	30489	hyrule.are	fighting	49	0	fight	cast	'icicle'	Your icicle MANGLES Digdogger!	-	-
+1798076924	cmd	DaBotTwo	30	30489	hyrule.are	fighting	45	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Digdogger!	-	-
+1798076927	cmd	DaBotTwo	30	30489	hyrule.are	fighting	43	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798076927	cmd	DaBotTwo	30	30489	hyrule.are	fighting	43	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798076929	cmd	DaBotTwo	30	30489	hyrule.are	fighting	39	0	fight	cast	'icicle'	Your icicle DISMEMBERS Digdogger!	-	-
+1798076932	cmd	DaBotTwo	30	30489	hyrule.are	fighting	37	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798076935	cmd	DaBotTwo	30	30489	hyrule.are	fighting	37	0	fight	cast	'icicle'	Your icicle MANGLES Digdogger!	-	-
+1798076938	cmd	DaBotTwo	30	30489	hyrule.are	fighting	30	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798076939	cmd	DaBotTwo	30	30489	hyrule.are	fighting	30	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798076940	cmd	DaBotTwo	30	30489	hyrule.are	fighting	26	0	fight	cast	'icicle'	Your icicle decimates Digdogger!	-	-
+1798076943	level	DaBotTwo	31	30489	hyrule.are	30	31	Necro	2	62168	667	cast
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30730	a pair of spined greaves	armor	33	54450000	autoloot	corpse of Digdogger
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30672	a pair of lizard-hide armguards	armor	33	54450000	autoloot	corpse of Digdogger
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30729	a lizard-crest helm	armor	33	54450000	autoloot	corpse of Digdogger
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798076943	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798076943	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	13858542874
+1798076943	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	13858548874
+1798076943	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	13858548970
+1798076943	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	13858848970
+1798076943	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	cast	corpse of Digdogger	13858849042
+1798076943	cmd	DaBotTwo	31	30489	hyrule.are	fighting	23	62	fight	cast	'icicle'	Your icicle MUTILATES Digdogger! // Digdogger is DEAD!! // You receive 327 experience points.	-	+
