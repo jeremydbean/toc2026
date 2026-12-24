@@ -50834,3 +50834,46 @@
 1798075861	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	cast	corpse of a like like	13848648869
 1798075861	skill	DaBotTwo	24	30464	hyrule.are	icicle	85	86	success	cast
 1798075861	cmd	DaBotTwo	24	30464	hyrule.are	fighting	54	2	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a like like! // A like like is DEAD!! // You receive 147 experience points.	-	+
+1798075865	cmd	DaBotTwo	24	30464	hyrule.are	standing	54	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798075865	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798075866	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798075866	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1798075867	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1798075867	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	get	stepladder	You get the stepladder.	-	-
+1798075867	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798075868	cmd	DaBotTwo	24	30475	hyrule.are	standing	100	0	-	wear	all		-	-
+1798075868	cmd	DaBotTwo	24	30464	hyrule.are	standing	100	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1798075869	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798075871	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798075871	cmd	DaBotTwo	24	30463	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798075871	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798075872	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798075872	cmd	DaBotTwo	24	30462	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798075872	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798075873	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	cast	'icicle' vire	Your icicle mauls a vire.	-	-
+1798075876	cmd	DaBotTwo	24	30465	hyrule.are	fighting	98	0	fight	cast	'icicle'	Your icicle maims a vire!	-	-
+1798075880	cmd	DaBotTwo	24	30465	hyrule.are	fighting	95	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798075883	cmd	DaBotTwo	24	30465	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
+1798075886	cmd	DaBotTwo	24	30465	hyrule.are	fighting	92	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798075889	cmd	DaBotTwo	24	30465	hyrule.are	fighting	90	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
+1798075892	cmd	DaBotTwo	24	30465	hyrule.are	fighting	87	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798075895	cmd	DaBotTwo	24	30465	hyrule.are	fighting	87	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
+1798075898	cmd	DaBotTwo	24	30465	hyrule.are	fighting	84	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798075902	coin	DaBotTwo	24	30465	hyrule.are	+8000	loot	autoloot	corpse of a vire	13848656869
+1798075902	coin	DaBotTwo	24	30465	hyrule.are	+205	loot	autoloot	corpse of a vire	13848657074
+1798075902	coin	DaBotTwo	24	30465	hyrule.are	+210000	loot	autoloot	corpse of a vire	13848867074
+1798075902	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	cast	corpse of a vire	13848867122
+1798075902	cmd	DaBotTwo	24	30465	hyrule.are	fighting	80	1	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a vire! // A vire is DEAD!! // You receive 110 experience points.	-	+
+1798075906	cmd	DaBotTwo	24	30467	hyrule.are	standing	80	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798075906	cmd	DaBotTwo	24	30471	hyrule.are	standing	80	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798075906	cmd	DaBotTwo	24	30471	hyrule.are	standing	80	0	-	north		Alas, you cannot go that way.	-	-
+1798075907	cmd	DaBotTwo	24	30471	hyrule.are	standing	80	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798075907	cmd	DaBotTwo	24	30471	hyrule.are	standing	80	0	-	open	east	Ok.	-	-
+1798075907	cmd	DaBotTwo	24	30472	hyrule.are	standing	80	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798075908	cmd	DaBotTwo	24	30473	hyrule.are	standing	80	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798075909	cmd	DaBotTwo	24	30469	hyrule.are	standing	80	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798075910	cmd	DaBotTwo	24	30469	hyrule.are	standing	80	0	-	cast	'icicle' vire	Your icicle maims a vire!	-	-
+1798075913	cmd	DaBotTwo	24	30469	hyrule.are	fighting	77	0	fight	cast	'icicle'	Your icicle devastates a vire!	-	-
+1798075917	cmd	DaBotTwo	24	30469	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle maims a vire!	-	-
+1798075920	cmd	DaBotTwo	24	30469	hyrule.are	fighting	71	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
+1798075923	cmd	DaBotTwo	24	30469	hyrule.are	fighting	71	0	fight	cast	'icicle'	Your icicle mauls a vire.	-	-
