@@ -34980,3 +34980,16 @@
 1798132310	cmd	DaBotTwo	51	40160	dungeon.are	standing	98	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798132310	cmd	DaBotTwo	51	40162	dungeon.are	standing	98	0	-	east		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.  Vents in the floor hiss	-	+
 1798132312	cmd	DaBotTwo	51	40162	dungeon.are	standing	98	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant dodges your attack. // A Scorched Giant parries your attack.	-	-
+1798132314	cmd	DaBotTwo	51	40162	dungeon.are	fighting	97	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798132315	level	Alaric	47	40068	dungeon.are	46	47	C	4	94014	531	(violence)
+1798132315	coin	Alaric	47	40068	dungeon.are	+1	loot	autogold	corpse of An Assassin	37518539874
+1798132316	cmd	DaBotTwo	51	40162	dungeon.are	fighting	97	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798132317	cmd	Alaric	47	40068	dungeon.are	standing	94	0	-	look	i cor	Corpse of An Assassin contains: //      a Cracked hood	-	-
+1798132319	got	Alaric	47	40068	dungeon.are	39824	a Cracked hood	armor	47	719382	get	corpse of An Assassin
+1798132319	cmd	Alaric	47	40068	dungeon.are	standing	94	0	-	get	all cor	You get a Cracked hood from corpse of An Assassin. // Not an upgrade: -1% damage per round over a great war helmet.	-	-
+1798132320	cmd	Alaric	47	40068	dungeon.are	standing	94	0	-	look		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798132320	cmd	DaBotTwo	51	40162	dungeon.are	fighting	97	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798132321	cmd	Alaric	47	40072	dungeon.are	standing	94	0	-	south		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798132321	cmd	Alaric	47	40072	dungeon.are	standing	94	0	-	south		The swashbuckler lunges into your path before you can get away! // The swashbuckler's slash grazes you. [-8] // Your Flaming Aura scratches The swashbuckler. [-4]	-	-
+1798132323	cmd	DaBotTwo	51	40162	dungeon.are	fighting	97	0	fight	kick		Your kick devastates A Scorched Giant!	-	-
+1798132326	cmd	DaBotTwo	51	40162	dungeon.are	fighting	98	0	fight	kick		Your kick devastates A Scorched Giant!	-	-
