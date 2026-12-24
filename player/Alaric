@@ -2,7 +2,7 @@
 Name Alaric~
 Id   22012
 Serial 1251902
-LogO 1798084012
+LogO 1798084023
 Vers 4
 Prom ~
 Race human~
@@ -25,7 +25,7 @@ BestVer 2
 AbilRel 30
 Cast none
 Levl 34
-Plyd 1223959
+Plyd 1223970
 ListRemorts 3  3  5  2  2  4 ~
 NumRemorts 4
 LegacyLife 1 3 0
@@ -160,7 +160,7 @@ Room 4208
 Dungeon 0 1797044591 20799 140 1816
 DRenown 59 59 0 20799 29 20799 1 0 0 20799 2971 4 9 6 1 1 5 1 3 3 3 11 5 1 -
 DMastery drowned 1
-HMV  1151 1298 1855 3040 307 1191
+HMV  1159 1298 1865 3071 324 1191
 NewGold 263
 NewPlat 2259
 NewCopp 622
@@ -352,7 +352,7 @@ AchSet bestiary-slain 600 623-624 706 730 762 1105 1109 1123 1127 1312 1360 1502
 AchSet bestiary-seen 101-113 300 309 600 623-624 706 730 762 1100 1103-1106 1108-1112 1114-1115 1121-1128 1133 1302 1312 1360 1502 1518 1524 1601-1604 1608 1614-1615 1706 2001-2003 2005-2007 2011 2016 2101-2102 2106 2200-2202 2205 2207 2221 2223 2225-2227 2240-2243 2309 2319-2324 2425 2430-2435 2442 2907 3500-3501 3506 3623 3700 3702-3705 3725-3729 3742 4000-4005 4050-4058 4100-4102 4104-4107 4150-4154 4157-4160 4444-4459 4468-4469 4473 4600 4610 4613 4619 4625-4626 5005 5010-5011 5100 5105-5106 5200 5301-5304 5308 5321-5324 5326-5327 5330-5334 5701-5703 5706-5707 5711 5715-5716 5721-5726 6000 6003 6005 6100-6103 6112 6301 6416 6500-6502 6505 6507-6508 6514 6516-6517 7000-7006 7013 7200-7201 7203 7500 7504-7506 7510 7515 7601 7604 7607 7612-7613 7616 7619-7623 7625-7629 7631 7633-7634 7636 7638-7640 7642 7644-7646 7652 7654-7655 7663-7669 7800-7802 7805 8004-8005 8009 8707 8901-8903 8905-8907 9101 9201-9207 9210 9214 9216-9225 9232-9237 9306 9401-9403 9405-9407 9519-9520 9533 9537-9538 9540-9544 9556 9561-9562 9568 9578 9582 9592 10000-10001 10005-10006 10012 10021 10032 10034-10038 10203 11010 12001 12011 13002-13006 13008-13011 13014-13015 13201 13204-13207 13212-13213 13215-13216 13228 13233-13238 13240-13242 13245-13247 13434 13437 13440 14013 15005-15007 15011-15023 15025-15029 15038-15039 15041-15043 15045 16000 16004 16006-16012 16014 17100-17101 17105 17109 17112 17116 17703-17705 17711 17714-17715 18008 18200-18201 18209 19103 19105-19106 19109-19112 19115-19119 19124 19126 19131 19134 19136-19137 20524 20591 24003 24101 24103-24104 24202 25008 25011 25100 25103-25114 25200-25202 25208-25211 25214 28102-28103 28106 28114 28117-28119 29001-29002 29004-29005 29008 29012-29013 29019 29021-29025 29030-29032 29201-29205 29232 29350-29351 29353 29403-29404 29910 31110 31120 ~
 AchSet bestiary-holiday 102434-102435 102442 104458 104468 129910 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204452 204456-204459 204468-204469 ~
-LastOut  1798084012
+LastOut  1798084023
 Rested 0 0
 Daily 4 20751 3 1 20751
 SesLogin 1798074571
@@ -406,11 +406,11 @@ Tutorial 0 1573388
 HeraldPamphlet 1
 Save  5
 Alig  738
-Hit   48
-Dam   106
-ACs -106 -113 -117 -8
+Hit   51
+Dam   103
+ACs -82 -88 -93 11
 Attr 13 13 13 13 18 10
-AMod 37 25 25 23 25 1
+AMod 37 25 25 27 25 1
 Pass $6$.8oKP1ci6PhTxflR$Tj3HKMadRMx/GlOZQLFR9iyf.X0pitvVd5..urQwPrNPp4i/BwYQQWx6drlTiybnHP2fS88q76p1tqMMRxzSe.~
 Titl , here to help.~
 TitleSet 1
@@ -492,55 +492,55 @@ Gr 'cleric default'
 Gr 'cleric guild'
 Gr 'curative'
 Gr 'healing'
-AffD 'empower'  22   7  50  16          0          0
-AffD 'empower'  22   7 -100  17          0          0
-AffD 'empower'  20   7  20  19          0          0
-AffD 'empower'  21   7  20  18          0          0
-AffD 'empower'  21   7  15   5          0          0
-AffD 'empower'  19   7  11   2          0          0
-AffD 'empower'  18   7  15   4          0          0
-AffD 'empower'  20   7  15   3          0          0
-AffD 'giant strength'  20  20  15   1          0          0
-AffD 'divine protection'  17  20   0   0          0       4096
-AffD 'fire shield'  23  20   0   0          0          8
-AffD 'protection evil'  23  20   0   0       8192          0
-AffD 'pass door'  19  20   0   0    1048576          0
-AffD 'fly'  21  20   0   0     524288          0
-AffD 'haste'  16  20   4   2    2097152          0
-AffD 'sanctuary'  17  20   0   0        128          0
-AffD 'empower'  22   7   0   0          0          0
-AffD 'giant strength'   0  20  15   1          0          0
-AffD 'divine protection'   0  20   0   0          0       4096
-AffD 'fire shield'   0  20   0   0          0          8
-AffD 'protection evil'   0  20   0   0       8192          0
-AffD 'pass door'   2  20   0   0    1048576          0
-AffD 'fly'   0  20   0   0     524288          0
-AffD 'haste'   0  20   4   2    2097152          0
-AffD 'sanctuary'   0  20   0   0        128          0
-AffD 'shroud'  58  20 -35  17          0          0
-AffD 'power gloves'  62  20  35  19          0          0
-AffD 'detect evil'  65  20   0   0          4          0
-AffD 'detect good'  60  20   0   0          0          2
-AffD 'detect magic'  63  20   0   0         16          0
-AffD 'detect hidden'  55  20   0   0         32          0
-AffD 'detect invis'  62  20   0   0          8          0
-AffD 'infravision'  60  20   0   0        512          0
-AffD 'frenzy'  63  20 110  17          0          0
-AffD 'frenzy'  62  20  11  19          0          0
-AffD 'frenzy'  62  20  11  18          0          0
-AffD 'giant strength'  61  20   4   1          0          0
-AffD 'divine protection'  59  20   0   0          0       4096
-AffD 'fire shield'  58  20   0   0          0          8
-AffD 'protection evil'  59  20   0   0       8192          0
-AffD 'pass door'  59  20   0   0    1048576          0
-AffD 'fly'  60  20   0   0     524288          0
-AffD 'haste'  58  20   4   2    2097152          0
-AffD 'sanctuary'  56  20   0   0        128          0
-AffD 'stone skin'  53  20 -40  17          0          0
-AffD 'shield'  57  20 -20  17          0          0
-AffD 'armor'  62  20 -20  17          0          0
-AffD 'bless'   0  20  -1  24          0          0
-AffD 'bless'   0  20   1  18          0          0
+AffD 'empower'  22   6  50  16          0          0
+AffD 'empower'  22   6 -100  17          0          0
+AffD 'empower'  19   6  20  19          0          0
+AffD 'empower'  21   6  20  18          0          0
+AffD 'empower'  20   6  15   5          0          0
+AffD 'empower'  18   6  11   2          0          0
+AffD 'empower'  18   6  15   4          0          0
+AffD 'empower'  19   6  15   3          0          0
+AffD 'giant strength'  20  19  15   1          0          0
+AffD 'divine protection'  16  19   0   0          0       4096
+AffD 'fire shield'  23  19   0   0          0          8
+AffD 'protection evil'  23  19   0   0       8192          0
+AffD 'pass door'  19  19   0   0    1048576          0
+AffD 'fly'  21  19   0   0     524288          0
+AffD 'haste'  16  19   4   2    2097152          0
+AffD 'sanctuary'  17  19   0   0        128          0
+AffD 'empower'  22   6   0   0          0          0
+AffD 'giant strength'   0  19  15   1          0          0
+AffD 'divine protection'   0  19   0   0          0       4096
+AffD 'fire shield'   0  19   0   0          0          8
+AffD 'protection evil'   0  19   0   0       8192          0
+AffD 'pass door'   2  19   0   0    1048576          0
+AffD 'fly'   0  19   0   0     524288          0
+AffD 'haste'   0  19   4   2    2097152          0
+AffD 'sanctuary'   0  19   0   0        128          0
+AffD 'shroud'  58  19 -35  17          0          0
+AffD 'power gloves'  61  19  35  19          0          0
+AffD 'detect evil'  65  19   0   0          4          0
+AffD 'detect good'  59  19   0   0          0          2
+AffD 'detect magic'  63  19   0   0         16          0
+AffD 'detect hidden'  55  19   0   0         32          0
+AffD 'detect invis'  62  19   0   0          8          0
+AffD 'infravision'  60  19   0   0        512          0
+AffD 'frenzy'  63  19 110  17          0          0
+AffD 'frenzy'  62  19  11  19          0          0
+AffD 'frenzy'  62  19  11  18          0          0
+AffD 'giant strength'  61  19   4   1          0          0
+AffD 'divine protection'  59  19   0   0          0       4096
+AffD 'fire shield'  58  19   0   0          0          8
+AffD 'protection evil'  59  19   0   0       8192          0
+AffD 'pass door'  58  19   0   0    1048576          0
+AffD 'fly'  60  19   0   0     524288          0
+AffD 'haste'  58  19   4   2    2097152          0
+AffD 'sanctuary'  55  19   0   0        128          0
+AffD 'stone skin'  53  19 -40  17          0          0
+AffD 'shield'  57  19 -20  17          0          0
+AffD 'armor'  62  19 -20  17          0          0
+AffD 'bless'   0  19  -1  24          0          0
+AffD 'bless'   0  19   1  18          0          0
 End
 
 #O
@@ -1012,7 +1012,7 @@ End
 #O
 Vnum 1395
 Nest 0
-Wear 4
+Wear -1
 Lev  22
 Cost 50000000
 Cond 100
@@ -1024,7 +1024,7 @@ End
 #O
 Vnum 1395
 Nest 0
-Wear 3
+Wear -1
 Lev  23
 Cost 50000000
 Cond 100
@@ -1144,6 +1144,374 @@ Lev  43
 Cost 27000000
 Cond 90
 Repd 0
+End
+
+#O
+Vnum 10059
+Nest 0
+Wear -1
+Lev  33
+Cost 40000000
+Cond 94
+Repd 0
+Affect -1 33 -1 1 17 0 0
+End
+
+#O
+Vnum 10059
+Nest 0
+Wear 3
+Lev  33
+Cost 40000000
+Cond 71
+Repd 0
+Affect -1 33 -1 13 17 0 0
+End
+
+#O
+Vnum 29032
+Nest 0
+Name newbie pack starter~
+ShD  A *NEWBIE* pack!~
+Desc A *NEWBIE* pack! has been left here.~
+Wear -1
+Lev  29
+Cost 5000000
+Cond 100
+Repd 1
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 20301
+Nest 1
+Wear -1
+Lev  1
+Cost 1000000
+Cond 100
+Repd 0
+Spell 1 'haste'
+Spell 2 'heal'
+Spell 3 'fire shield'
+End
+
+#O
+Vnum 3092
+Nest 1
+Wear -1
+Cost 1500000
+Cond 100
+Repd 0
+Spell 1 'detect invis'
+Spell 2 'detect magic'
+Spell 3 'detect hidden'
+End
+
+#O
+Vnum 3092
+Nest 1
+Wear -1
+Cost 1500000
+Cond 100
+Repd 0
+Spell 1 'detect invis'
+Spell 2 'detect magic'
+Spell 3 'detect hidden'
+End
+
+#O
+Vnum 3092
+Nest 1
+Wear -1
+Cost 1500000
+Cond 100
+Repd 0
+Spell 1 'detect invis'
+Spell 2 'detect magic'
+Spell 3 'detect hidden'
+End
+
+#O
+Vnum 30491
+Nest 1
+Wear -1
+Lev  31
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30482
+Nest 1
+Wear -1
+Lev  31
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30489
+Nest 1
+Wear -1
+Lev  11
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30480
+Nest 1
+Wear -1
+Lev  11
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30411
+Nest 1
+Wear -1
+Lev  35
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3715
+Nest 1
+Wear -1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3715
+Nest 1
+Wear -1
+Cost 0
+Cond 100
+Repd 10
+End
+
+#O
+Vnum 29924
+Nest 1
+Wear -1
+Cost 50000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 721
+Nest 1
+Wear -1
+Lev  48
+Cost 9500000
+Cond 100
+Repd 0
+Affect -1 48 -1 4 24 0 0
+End
+
+#O
+Vnum 29208
+Nest 1
+Wear -1
+Lev  51
+Cost 30000000
+Cond 100
+Repd 0
+Affect -1 51 -1 9 17 0 0
+End
+
+#O
+Vnum 29208
+Nest 1
+Wear -1
+Lev  51
+Cost 30000000
+Cond 100
+Repd 0
+Affect -1 51 -1 -4 5 0 0
+End
+
+#O
+Vnum 30359
+Nest 1
+Wear -1
+Lev  40
+Cost 80000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 3737
+Nest 1
+Wear -1
+Lev  1
+Cost 100000
+Cond 77
+Repd 10
+Val  2 2 4 0 0
+End
+
+#O
+Vnum 10059
+Nest 1
+Wear -1
+Lev  33
+Cost 40000000
+Cond 91
+Repd 0
+Affect -1 33 -1 -1 23 0 0
+End
+
+#O
+Vnum 2321
+Nest 1
+Wear -1
+Lev  29
+Cost 30000000
+Cond 100
+Repd 0
+Affect -1 29 -1 -2 5 0 0
+End
+
+#O
+Vnum 10049
+Nest 0
+Wear -1
+Lev  32
+Cost 23000000
+Cond 98
+Repd 0
+Affect -1 32 -1 -4 4 0 0
+Affect -1 32 -1 2 24 0 0
+Affect -1 32 -1 3 22 0 0
+Affect -1 32 -1 -4 4 0 0
 End
 
 #STASH
@@ -1525,20 +1893,6 @@ Affect -1 35 -1 -19 12 0 0
 End
 
 #O
-Vnum 10049
-Nest 0
-Wear -1
-Lev  32
-Cost 23000000
-Cond 98
-Repd 0
-Affect -1 32 -1 -4 4 0 0
-Affect -1 32 -1 2 24 0 0
-Affect -1 32 -1 3 22 0 0
-Affect -1 32 -1 -4 4 0 0
-End
-
-#O
 Vnum 10047
 Nest 0
 Wear -1
@@ -1559,338 +1913,6 @@ Cost 20000000
 Cond 100
 Repd 0
 Affect -1 51 -1 4 22 0 0
-End
-
-#O
-Vnum 29032
-Nest 0
-Name newbie pack starter~
-ShD  A *NEWBIE* pack!~
-Desc A *NEWBIE* pack! has been left here.~
-Wear -1
-Lev  29
-Cost 5000000
-Cond 100
-Repd 1
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 20301
-Nest 1
-Wear -1
-Lev  1
-Cost 1000000
-Cond 100
-Repd 0
-Spell 1 'haste'
-Spell 2 'heal'
-Spell 3 'fire shield'
-End
-
-#O
-Vnum 3092
-Nest 1
-Wear -1
-Cost 1500000
-Cond 100
-Repd 0
-Spell 1 'detect invis'
-Spell 2 'detect magic'
-Spell 3 'detect hidden'
-End
-
-#O
-Vnum 3092
-Nest 1
-Wear -1
-Cost 1500000
-Cond 100
-Repd 0
-Spell 1 'detect invis'
-Spell 2 'detect magic'
-Spell 3 'detect hidden'
-End
-
-#O
-Vnum 3092
-Nest 1
-Wear -1
-Cost 1500000
-Cond 100
-Repd 0
-Spell 1 'detect invis'
-Spell 2 'detect magic'
-Spell 3 'detect hidden'
-End
-
-#O
-Vnum 30491
-Nest 1
-Wear -1
-Lev  31
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30482
-Nest 1
-Wear -1
-Lev  31
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30489
-Nest 1
-Wear -1
-Lev  11
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30480
-Nest 1
-Wear -1
-Lev  11
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30411
-Nest 1
-Wear -1
-Lev  35
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3715
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3715
-Nest 1
-Wear -1
-Cost 0
-Cond 100
-Repd 10
-End
-
-#O
-Vnum 29924
-Nest 1
-Wear -1
-Cost 50000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 721
-Nest 1
-Wear -1
-Lev  48
-Cost 9500000
-Cond 100
-Repd 0
-Affect -1 48 -1 4 24 0 0
-End
-
-#O
-Vnum 29208
-Nest 1
-Wear -1
-Lev  51
-Cost 30000000
-Cond 100
-Repd 0
-Affect -1 51 -1 9 17 0 0
-End
-
-#O
-Vnum 29208
-Nest 1
-Wear -1
-Lev  51
-Cost 30000000
-Cond 100
-Repd 0
-Affect -1 51 -1 -4 5 0 0
-End
-
-#O
-Vnum 30359
-Nest 1
-Wear -1
-Lev  40
-Cost 80000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 3737
-Nest 1
-Wear -1
-Lev  1
-Cost 100000
-Cond 77
-Repd 10
-Val  2 2 4 0 0
-End
-
-#O
-Vnum 10059
-Nest 1
-Wear -1
-Lev  33
-Cost 40000000
-Cond 91
-Repd 0
-Affect -1 33 -1 -1 23 0 0
-End
-
-#O
-Vnum 2321
-Nest 1
-Wear -1
-Lev  29
-Cost 30000000
-Cond 100
-Repd 0
-Affect -1 29 -1 -2 5 0 0
 End
 
 #O
@@ -1991,28 +2013,6 @@ Lev  50
 Cost 40000000
 Cond 96
 Repd 0
-End
-
-#O
-Vnum 10059
-Nest 0
-Wear -1
-Lev  33
-Cost 40000000
-Cond 71
-Repd 0
-Affect -1 33 -1 13 17 0 0
-End
-
-#O
-Vnum 10059
-Nest 0
-Wear -1
-Lev  33
-Cost 40000000
-Cond 94
-Repd 0
-Affect -1 33 -1 1 17 0 0
 End
 
 #O
