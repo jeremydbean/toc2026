@@ -55560,3 +55560,34 @@
 1798081908	cmd	Alaric	22	4640	dresden_xmas.are	standing	76	0	-	practice	second	You are already learned at second attack.	-	-
 1798081911	cmd	DaBotTwo	17	30438	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a red darknut.	-	-
 1798081913	cmd	Alaric	22	4207	dresden_xmas.are	standing	76	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798081914	cmd	DaBotTwo	17	30438	hyrule.are	fighting	96	0	fight	kick		Your kick injures a red darknut.	-	-
+1798081915	cmd	Alaric	22	4208	dresden_xmas.are	standing	76	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798081916	coin	Alaric	22	4208	dresden_xmas.are	-1300000	spent	heal	-	37342455484
+1798081916	cmd	Alaric	22	4208	dresden_xmas.are	standing	76	0	-	heal	ref	Santa Claus utters the words 'candusima'. // You feel fully refreshed! (13 castings, 130 gold.)	-	-
+1798081917	cmd	DaBotTwo	17	30438	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081920	cmd	Alaric	22	2427	dresden_xmas.are	standing	76	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798081920	cmd	Alaric	22	2404	dresden_xmas.are	standing	76	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798081920	laid	-	0	0	-	1456	herb	35	a sprig of angelica	3724	school.are	scatter
+1798081920	cmd	Alaric	22	2401	dresden_xmas.are	standing	76	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798081920	cmd	Alaric	22	2426	dresden_xmas.are	standing	76	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798081920	cmd	DaBotTwo	17	30438	hyrule.are	fighting	95	0	fight	kick		Your kick misses a red darknut.	-	-
+1798081921	cmd	Alaric	22	2426	dresden_xmas.are	standing	76	0	-	open		Ok.	-	-
+1798081921	area	Alaric	22	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	66	run
+1798081921	area	Alaric	22	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798081921	area	Alaric	22	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798081921	cmd	Alaric	22	9506	newthalo.are	standing	76	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798081922	cmd	Alaric	22	9781	newthalo.are	standing	76	0	-	run	n 8	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798081923	cmd	Alaric	22	9782	newthalo.are	standing	76	0	-	north		On the Plains //   You stand on an open field of grass. The forest to the north is // closer but still a good distance away. To the south a small dirt	-	+
+1798081923	cmd	Alaric	22	9783	newthalo.are	standing	76	0	-	north		Edge of the forest //   You stand at the edge of a huge forest. The line of trees // continues as far as the eye can see to the east and west. A large	-	+
+1798081923	area	Alaric	22	64	connect.are	newthalo.are	connect.are	2	north
+1798081923	cmd	Alaric	22	64	connect.are	standing	76	0	-	north		Misty Clearing //   As you emerge from the forest, your head  slowly begins to  swim, and you // get  the  distinct  feeling  that you are very close to a highly powerful	-	+
+1798081923	area	Alaric	22	29001	korzath1.are	connect.are	korzath1.are	0	north
+1798081923	cmd	Alaric	22	29001	korzath1.are	standing	76	0	-	north		Entrance to the Fortress //   You stand before the entrance to Korzath's mighty fortress.  The // fortress is built into the lower side of the mountain here.  The entrance	-	+
+1798081924	cmd	Alaric	22	29002	korzath1.are	standing	76	0	-	north		Inside Korzath's Private Fortress //   The paved path leading to the fortress stops at the entrance to the // hallway that you now stand in.  High above, you can see the stalagmites	-	+
+1798081924	cmd	DaBotTwo	17	30438	hyrule.are	fighting	95	0	fight	kick		Your kick hits a red darknut.	-	-
+1798081924	cmd	Alaric	22	29003	korzath1.are	standing	76	0	-	north		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1798081925	cmd	Alaric	22	29060	korzath1.are	standing	76	0	-	ne		Corridor //   At the end of this stank corridor is a large steel door in the // eastern wall.	-	+
+1798081926	skill	DaBotTwo	17	30438	hyrule.are	parry	78	79	success	(violence)
+1798081927	cmd	DaBotTwo	17	30438	hyrule.are	fighting	95	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798081927	cmd	Alaric	22	29003	korzath1.are	standing	76	0	-	sw		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1798081928	cmd	Alaric	22	29005	korzath1.are	standing	76	0	-	nw		Before an Iron Door //   From the looks of this door it seems you might be nearing the barracks // where Korzath's small fortress militia is housed.  Korzath's family made	-	+
