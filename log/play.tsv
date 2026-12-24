@@ -33996,3 +33996,19 @@
 1798130158	cmd	DaBotTwo	48	40178	dungeon.are	fighting	70	0	fight	kick		Your kick wounds Velka the Grim.	-	-
 1798130161	cmd	DaBotTwo	48	40178	dungeon.are	fighting	69	0	fight	kick		Your kick hits Velka the Grim.	-	-
 1798130164	cmd	DaBotTwo	48	40178	dungeon.are	fighting	67	0	fight	kick		Your kick injures Velka the Grim.	-	-
+1798130167	cmd	DaBotTwo	48	40178	dungeon.are	fighting	67	0	fight	kick		Your kick misses Velka the Grim.	-	-
+1798130171	skill	DaBotTwo	48	40178	dungeon.are	kick	95	96	mistake	kick
+1798130171	cmd	DaBotTwo	48	40178	dungeon.are	fighting	68	0	fight	kick		Your kick misses Velka the Grim. // You learn from your mistakes, and your kick skill improves.	-	-
+1798130171	got	DaBotTwo	48	40178	dungeon.are	39826	Plain sandals	armor	48	734688	autoloot	corpse of Velka the Grim
+1798130171	coin	DaBotTwo	48	40178	dungeon.are	+2	loot	autoloot	corpse of Velka the Grim	14114656284
+1798130171	coin	DaBotTwo	48	40178	dungeon.are	+96	loot	(violence)	corpse of Velka the Grim	14114656380
+1798130174	cmd	DaBotTwo	48	40178	dungeon.are	standing	68	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 48 (11/20 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +0.6 levels (cap 0), 1328 experience, 81 quest points.	-	+
+1798130174	cmd	DaBotTwo	48	40178	dungeon.are	standing	68	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798130174	cmd	DaBotTwo	48	40178	dungeon.are	standing	68	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798130177	cmd	DaBotTwo	48	40190	dungeon.are	standing	68	0	-	down		Found for you: a Fine mantle. // Not an upgrade: -4% damage per round over Oakmantle of Dresden. // Found for you: a Cracked torc.	-	+
+1798130178	cmd	DaBotTwo	48	40190	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798130180	cmd	DaBotTwo	48	40195	dungeon.are	standing	68	0	-	east		A low vaulted crypt //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1798130181	cmd	DaBotTwo	48	40195	dungeon.are	standing	68	0	-	kill	foe	The wraith dodges your attack. // The wraith parries your attack. // Your slash *** DEVASTATES *** the wraith!	-	-
+1798130184	cmd	DaBotTwo	48	40195	dungeon.are	fighting	69	0	fight	kick		Your kick grazes the wraith.	-	-
+1798130186	cmd	DaBotTwo	48	40195	dungeon.are	fighting	69	0	fight	kick		Your kick hits the wraith.	-	-
+1798130189	cmd	DaBotTwo	48	40195	dungeon.are	fighting	70	0	fight	kick		Your kick MUTILATES the wraith!	-	-
