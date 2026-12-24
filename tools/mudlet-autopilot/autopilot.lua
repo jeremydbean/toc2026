@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.9"
+AP.VERSION = "2026-12-22.10"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4758,9 +4758,10 @@ function AP:hyrule_print_report()
   self:say(string.format("Hyrule balance report (%d dungeon run(s)):", #res))
   for _, r in ipairs(res) do
     self.last_said = nil
+    local saved = r.est_rest_secs or 0
     self:say(string.format(
-      "  %-15s | L%d %-14s (lv%2d %-5s) | %4ds | kills=%2d deaths=%d flees=%d minHP=%3d%% | %s",
-      r.combo, r.dungeon, r.title, r.target_lv, r.gear, r.secs,
+      "  %-15s | L%d %-14s (lv%2d %-5s) | %4ds (+%4ds rest=%2d, mortal~%4ds) | kills=%2d deaths=%d flees=%d minHP=%3d%% | %s",
+      r.combo, r.dungeon, r.title, r.target_lv, r.gear, r.secs, saved, r.restores or 0, r.secs + saved,
       r.kills, r.deaths, r.flees, r.min_hp, r.outcome))
   end
 end
@@ -4776,6 +4777,8 @@ function AP:hyrule_record_result(now, outcome)
     target_lv = d and d.target_lv or (self.level or 0),
     gear = d and d.gear_quality or "?",
     secs = math.max(1, math.floor(now - (self.hy_d_start or now))),
+    restores = self.hy_d_restores or 0,
+    est_rest_secs = self.hy_d_est_rest_secs or 0,
     kills = self.hy_d_kills or 0,
     deaths = self.hy_d_deaths or 0,
     flees = self.hy_d_flees or 0,
@@ -4785,9 +4788,10 @@ function AP:hyrule_record_result(now, outcome)
   self.hy_results[#self.hy_results + 1] = rec
   self.last_said = nil
   self:say(string.format(
-    "[HYRULE RESULT] %s L%d (%s, lv%d %s): %s in %ds (kills=%d, deaths=%d, flees=%d, minHP=%d%%)",
+    "[HYRULE RESULT] %s L%d (%s, lv%d %s): %s in %ds (restores=%d, ~%ds sleep saved, est mortal=%ds | kills=%d, deaths=%d, flees=%d, minHP=%d%%)",
     rec.combo, rec.dungeon, rec.title, rec.target_lv, rec.gear,
-    rec.outcome, rec.secs, rec.kills, rec.deaths, rec.flees, rec.min_hp))
+    rec.outcome, rec.secs, rec.restores, rec.est_rest_secs, rec.secs + rec.est_rest_secs,
+    rec.kills, rec.deaths, rec.flees, rec.min_hp))
 end
 
 function AP:hyrule_advance_next(now)
@@ -4949,6 +4953,8 @@ function AP:hyrule_kit_step(now)
       self.hy_d_deaths = 0
       self.hy_d_flees = 0
       self.hy_d_kills = 0
+      self.hy_d_restores = 0
+      self.hy_d_est_rest_secs = 0
       self.hy_d_min_hp = 100
     end
     self.hy_death_rekit = false
@@ -5217,19 +5223,39 @@ function AP:decide_hyrule(now)
   local low = self:hp_pct() < self.cfg.rest_below_hp or self.tired or self.need_rest
       or (self:uses_mana() and self:mana_pct() < self.cfg.rest_below_mana)
   if low and not self.fighting and not skip_rest_buff then
-    if self:hp_pct() < self.cfg.rest_below_hp and self:heal_spell() then
-      self:send("cast '" .. self:heal_spell() .. "'")
-      self:wait(3.2)
+    -- Use carried potions and heal spells first, just like a real player.
+    if self:hp_pct() < self.cfg.rest_below_hp then
+      if self:quaff_draught(true, false) then
+        self:wait(1.5)
+        return
+      end
+      if self:heal_spell() then
+        self:send("cast '" .. self:heal_spell() .. "'")
+        self:wait(3.2)
+        return
+      end
+    end
+    if self:uses_mana() and self:mana_pct() < self.cfg.rest_below_mana
+        and self:quaff_draught(false, true) then
+      self:wait(1.5)
       return
     end
-    if now >= (self.sleep_blocked_until or 0) then
-      self:say("resting in Hyrule to recover vitals.")
-      self.slept_at = now
-      self:send("sleep")
-      self.sleeping = true
-      self:wait(2)
-      return
-    end
+    -- Out of potions/heals: fast-forward the out-of-combat sleep regen with `restore`
+    -- while tracking the restore count and estimated mortal sleep time saved (~22% per 45s tick).
+    local miss_hp = math.max(0, 95 - self:hp_pct())
+    local miss_mn = self:uses_mana() and math.max(0, 95 - self:mana_pct()) or 0
+    local est_secs = math.max(45, math.ceil(math.max(miss_hp, miss_mn) / 22) * 45)
+    self.hy_d_restores = (self.hy_d_restores or 0) + 1
+    self.hy_d_est_rest_secs = (self.hy_d_est_rest_secs or 0) + est_secs
+    local who = (self.char_name and self.char_name ~= "") and self.char_name:lower() or "self"
+    self.tired = false
+    self.need_rest = false
+    self.last_said = nil
+    self:say(string.format("fast-restoring between fights (#%d; ~%ds mortal sleep saved).",
+      self.hy_d_restores, est_secs))
+    self:send("restore " .. who)
+    self:wait(1.5)
+    return
   end
 
   -- 5. Maintain buffs between fights.
