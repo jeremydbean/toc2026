@@ -59289,3 +59289,18 @@
 1798084801	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798084801	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
 1798084802	cmd	Alaric	38	16005	pirate.are	fighting	91	0	fight	cast		A warm feeling fills your body.	-	-
+1798084804	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798084806	skill	Alaric	38	16005	pirate.are	dodge	78	79	success	(violence)
+1798084806	anomaly	DaBotTwo	37	2	limbo_xmas.are	experience jump	12642 experience in one tick, 2150 a level
+1798084806	laid	-	0	0	-	2043	herb	52	an asparagus shoot	29572	lud.are	scatter
+1798084806	laid	-	0	0	-	2044	herb	40	a clove	29519	lud.are	scatter
+1798084807	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798084808	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798084808	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 88%   // dagger              88%  flail               88%  mace                88%   // polearm             88%  spear               88%  sword               88%  	-	+
+1798084808	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1798084808	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Wrathcoil, a signet	-	+
+1798084809	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798084809	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798084809	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798084809	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798084815	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
