@@ -30559,3 +30559,63 @@
 1798086270	cmd	Alaric	45	4208	dresden_xmas.are	standing	93	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1798086270	cmd	Alaric	45	4208	dresden_xmas.are	standing	93	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) lucky clover // <worn on finger>    a pirate's ring	-	+
 1798086270	cmd	DaBotTwo	38	30519	hyrule.are	fighting	47	0	fight	kick		Your kick grazes Gohma.	-	-
+1798086273	cmd	Alaric	45	2427	dresden_xmas.are	standing	93	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798086273	cmd	Alaric	45	2404	dresden_xmas.are	standing	93	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798086273	cmd	Alaric	45	2401	dresden_xmas.are	standing	93	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798086274	cmd	DaBotTwo	38	30519	hyrule.are	fighting	46	0	fight	kick		Your kick scratches Gohma.	-	-
+1798086276	cmd	Alaric	45	2401	dresden_xmas.are	standing	93	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You are already blessed.	-	+
+1798086277	cmd	DaBotTwo	38	30519	hyrule.are	fighting	41	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798086277	cmd	DaBotTwo	38	30519	hyrule.are	fighting	41	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798086278	state	Alaric	45	2401	dresden_xmas.are	lvl=45 hp=1480/1480 mana=3922/3922 mv=1255/1255 align=902 exp=90368 coin=2347565264 bank=35147907094 qp=5203 prac=230 train=112 stash=95/350 remorts=4
+1798086278	cmd	Alaric	45	2401	dresden_xmas.are	standing	100	5	-	score		| Name:        Alaric | Level:           45 | Class:     Cleric | // | Played:   340 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798086278	cmd	DaBotTwo	38	30519	hyrule.are	fighting	38	0	fight	kick		Your kick devastates Gohma!	-	-
+1798086282	cmd	DaBotTwo	38	30519	hyrule.are	fighting	35	0	fight	kick		Your kick injures Gohma.	-	-
+1798086285	cmd	DaBotTwo	38	30519	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798086285	cmd	DaBotTwo	38	30519	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798086286	cmd	DaBotTwo	38	30519	hyrule.are	fighting	33	0	fight	kick		Your kick decimates Gohma!	-	-
+1798086287	laid	-	0	0	-	2234	herb	34	an amaranth plant	25150	underdrk.are	scatter
+1798086289	cmd	Alaric	45	2401	dresden_xmas.are	standing	100	0	-	practice		armor                1%  bless               75%  cause light          1%   // cure blindness      75%  cure critical        1%  cure disease         1%   // cure light           1%  cure nightmare       1%  cure poison          1%  	-	+
+1798086290	cmd	DaBotTwo	38	30519	hyrule.are	fighting	30	0	fight	kick		Your kick grazes Gohma.	-	-
+1798086293	cmd	DaBotTwo	38	30519	hyrule.are	fighting	29	0	fight	kick		Your kick misses Gohma.	-	-
+1798086296	cmd	DaBotTwo	38	30519	hyrule.are	fighting	27	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798086296	cmd	DaBotTwo	38	30519	hyrule.are	fighting	27	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798086297	cmd	DaBotTwo	38	30519	hyrule.are	fighting	25	0	fight	kick		Your kick decimates Gohma!	-	-
+1798086299	cmd	Alaric	45	2405	dresden_xmas.are	standing	100	0	-	west		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1798086299	cmd	Alaric	45	2433	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798086299	cmd	Alaric	45	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798086300	cmd	Alaric	45	2435	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798086300	cmd	Alaric	45	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798086300	cmd	Alaric	45	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798086300	cmd	Alaric	45	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798086301	cmd	Alaric	45	2438	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1798086301	cmd	DaBotTwo	38	30519	hyrule.are	fighting	25	0	fight	kick		Your kick maims Gohma!	-	-
+1798086301	cmd	Alaric	45	2439	dresden_xmas.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798086301	cmd	Alaric	45	3900	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1798086301	cmd	Alaric	45	3901	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1798086302	cmd	Alaric	45	3902	dresden_xmas.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
+1798086302	cmd	Alaric	45	3903	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1798086302	cmd	Alaric	45	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1798086302	area	Alaric	45	300	plains.are	dresden_xmas.are	plains.are	61	north
+1798086302	cmd	Alaric	45	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798086303	cmd	Alaric	45	315	plains.are	standing	100	0	-	north		Gallow hill //   You walk in the grassy plains. On this little hill you can see // a gallows, with rotting human tissue hanging from the robe.	-	+
+1798086303	area	Alaric	45	61	connect.are	plains.are	connect.are	1	up
+1798086303	cmd	Alaric	45	61	connect.are	standing	100	0	-	up		Before the Rainbow //   Above you spans the most beautiful rainbow you have ever seen. Below // you spans the great plains of the north.	-	+
+1798086303	area	Alaric	45	7500	astral.are	connect.are	astral.are	0	up
+1798086303	cmd	Alaric	45	7500	astral.are	standing	100	0	-	up		The Bottom of the Rainbow //   You are standing before a shimmering rainbow arching high up into the // sky.  You feel somehow separated from the natural world, even though the	-	+
+1798086303	cmd	Alaric	45	7501	astral.are	standing	100	0	-	up		On the Rainbow //   You are standing on the rainbow, surrounded by many beams of multicolored // light.  Through the bottom of the rainbow you can barely make out the Temple	-	+
+1798086304	cmd	Alaric	45	7502	astral.are	standing	100	0	-	up		On the Rainbow //   You are standing on the rainbow, surrounded by many beams of multicolored // light.  Through the bottom of the rainbow you see the City of Midgaard and the 	-	+
+1798086304	cmd	DaBotTwo	38	30519	hyrule.are	fighting	24	0	fight	kick		Your kick mauls Gohma.	-	-
+1798086304	cmd	Alaric	45	7503	astral.are	standing	100	0	-	up		On the Rainbow //   You are standing on the rainbow, surrounded by many beams of multicolored // light.  The rainbow extends above and below you as far as you can see.	-	+
+1798086304	cmd	Alaric	45	7504	astral.are	standing	100	0	-	up		On the Rainbow //   You are nearing the end of the rainbow.  The beams of multicolored // light have begun to merge and solidify.  All around you, you see glowing	-	+
+1798086304	cmd	Alaric	45	7505	astral.are	standing	100	0	-	up		The Glowing Bridge at the Rainbow's End //   After a long climb you have reached the end of the rainbow.  The brilliant // colors have twisted and merged into a beautiful glowing bridge that leads	-	+
+1798086305	cmd	Alaric	45	7506	astral.are	standing	100	0	-	north		The Astral Gate //   Here the bridge ends before a massive, pearly-colored gate beyond which // you can see a field of blackness filled with silvery snake-like tendrils,	-	+
+1798086305	cmd	Alaric	45	7506	astral.are	standing	100	0	-	open	north	Ok.	-	-
+1798086305	cmd	Alaric	45	7507	astral.are	standing	100	0	-	north		Into the Astral Plane //   You step through the gate, and into another reality... //    You find yourself floating in a field of blackness, filled with tiny	-	+
+1798086305	cmd	Alaric	45	7512	astral.are	standing	100	0	-	down		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086306	cmd	Alaric	45	7517	astral.are	standing	100	0	-	down		Roaming the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086307	cmd	DaBotTwo	38	30519	hyrule.are	fighting	21	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798086307	cmd	DaBotTwo	38	30519	hyrule.are	fighting	20	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798086309	cmd	DaBotTwo	38	30513	hyrule.are	fighting	17	0	fight	flee		Level 6: Threshold of the Nest //   Grooves cut by sliding blades scar the floor, and blue scorch marks stain // the walls of this hall. From behind the locked door in the north wall comes	-	+
+1798086309	cmd	Alaric	45	7512	astral.are	standing	100	0	-	north		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086309	cmd	Alaric	45	7515	astral.are	standing	100	0	-	up		Roaming the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086310	cmd	Alaric	45	7510	astral.are	standing	100	0	-	north		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
