@@ -50069,3 +50069,72 @@
 1798075080	cmd	DaBotTwo	17	30440	hyrule.are	fighting	61	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
 1798075083	cmd	DaBotTwo	17	30440	hyrule.are	fighting	55	0	fight	time		It is 4 o'clock pm, Day of the Moon, 21st the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 01:18:03 2026	-	+
 1798075083	cmd	DaBotTwo	17	30440	hyrule.are	fighting	55	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075086	cmd	DaBotTwo	17	30440	hyrule.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075089	cmd	DaBotTwo	17	30440	hyrule.are	fighting	50	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch mauls a red darknut.	-	-
+1798075092	cmd	DaBotTwo	17	30440	hyrule.are	fighting	50	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798075095	cmd	DaBotTwo	17	30440	hyrule.are	fighting	46	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075097	achieved	Alaric	7	13217	solace.are	close-call-flee	10	2625	flee
+1798075097	cmd	Alaric	7	13217	solace.are	fighting	4	1	fight	flee		Small Alleyway. //   You are walking down a small alleyway along the north wall of the town. // [Exits: east west]	-	+
+1798075099	cmd	DaBotTwo	17	30440	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075099	cmd	DaBotTwo	17	30440	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075100	cmd	DaBotTwo	17	30440	hyrule.are	fighting	37	0	fight	cast	'chill touch'	Your chilling touch injures a red darknut.	-	-
+1798075101	area	Alaric	7	4207	dresden_xmas.are	solace.are	dresden_xmas.are	207	recall
+1798075101	cmd	Alaric	7	4207	dresden_xmas.are	standing	4	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798075102	cmd	Alaric	7	4208	dresden_xmas.are	standing	4	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798075103	cmd	DaBotTwo	17	30440	hyrule.are	fighting	32	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37362345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37357345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37352345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37347345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37342345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37337345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37332345008
+1798075104	coin	Alaric	7	4208	dresden_xmas.are	-5000000	spent	heal	-	37327345008
+1798075104	cmd	Alaric	7	4208	dresden_xmas.are	standing	4	0	-	heal	heal	Santa Claus utters the words 'pzar'. // A warm feeling fills your body, and you are whole. (8 castings, 4000 gold.)	-	-
+1798075107	cmd	DaBotTwo	17	30440	hyrule.are	fighting	26	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075110	cmd	DaBotTwo	17	30440	hyrule.are	fighting	23	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075110	cmd	DaBotTwo	17	30440	hyrule.are	fighting	23	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075111	cmd	DaBotTwo	17	30440	hyrule.are	fighting	23	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075113	cmd	Alaric	7	4207	dresden_xmas.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798075114	cmd	Alaric	7	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798075114	cmd	Alaric	7	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798075114	cmd	Alaric	7	2433	dresden_xmas.are	standing	100	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798075114	cmd	Alaric	7	2434	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798075114	cmd	DaBotTwo	17	30440	hyrule.are	fighting	23	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798075115	cmd	Alaric	7	2435	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798075115	cmd	Alaric	7	2436	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798075115	cmd	Alaric	7	2437	dresden_xmas.are	standing	100	0	-	west		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798075115	cmd	Alaric	7	2438	dresden_xmas.are	standing	100	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798075116	cmd	Alaric	7	2438	dresden_xmas.are	standing	100	0	-	open	west	Ok.	-	-
+1798075116	cmd	Alaric	7	2439	dresden_xmas.are	standing	100	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798075116	area	Alaric	7	6000	haon.are	dresden_xmas.are	haon.are	15	west
+1798075116	cmd	Alaric	7	6000	haon.are	standing	100	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
+1798075116	cmd	Alaric	7	6001	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1798075117	cmd	Alaric	7	6002	haon.are	standing	100	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1798075117	cmd	Alaric	7	6011	haon.are	standing	100	0	-	south		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1798075117	cmd	Alaric	7	6008	haon.are	standing	100	0	-	south		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1798075117	cmd	Alaric	7	6007	haon.are	standing	100	0	-	west		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The forest	-	+
+1798075117	cmd	DaBotTwo	17	30445	hyrule.are	fighting	15	0	fight	flee		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798075118	cmd	Alaric	7	6012	haon.are	standing	100	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest floor in an unreal twilight illumination.  Paths	-	+
+1798075118	cmd	Alaric	7	6021	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  To the // west there is a cave entrance.  The path continues north and east.	-	+
+1798075118	cmd	Alaric	7	6020	haon.are	standing	100	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The path	-	+
+1798075118	cmd	Alaric	7	6019	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest seems // to become lighter to the east.  The path continues north and east.	-	+
+1798075119	cmd	Alaric	7	6018	haon.are	standing	100	0	-	east		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1798075119	cmd	DaBotTwo	17	30445	hyrule.are	standing	15	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798075119	area	Alaric	7	51	connect.are	haon.are	connect.are	3	south
+1798075119	cmd	Alaric	7	51	connect.are	standing	100	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1798075119	area	Alaric	7	13001	lakes.are	connect.are	lakes.are	0	down
+1798075119	cmd	Alaric	7	13001	lakes.are	standing	100	0	-	down		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1798075119	cmd	Alaric	7	13002	lakes.are	standing	100	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
+1798075120	cmd	Alaric	7	13003	lakes.are	standing	100	0	-	west		Entrance to the Town of Solace //   A warm autumn breeze rustles the great vallenwood trees of Solace. The // road that wanders through the trees blazes in the bright colors of autumn.	-	+
+1798075120	area	Alaric	7	13201	solace.are	lakes.are	solace.are	1	north
+1798075120	cmd	Alaric	7	13201	solace.are	standing	100	0	-	north		Gateway to Solace //   This is the gateway to the town of Solace. It keeps the monsters out and // the people in. This is a quiet farming town on the shores of Crystalmir	-	+
+1798075120	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798075121	cmd	Alaric	7	13201	solace.are	standing	100	0	-	kill	to	Your pound misses Townguard. [-0] // Townguard parries your attack.	-	-
+1798075121	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075124	cmd	Alaric	7	13201	solace.are	fighting	98	0	fight	affect		You are not affected by any spells.	-	-
+1798075125	cmd	DaBotTwo	17	30440	hyrule.are	fighting	95	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075125	cmd	Alaric	7	13201	solace.are	fighting	98	0	fight	cast		You can't concentrate enough.	-	-
+1798075126	cmd	Alaric	7	13201	solace.are	fighting	98	0	fight	cast		You can't concentrate enough.	-	-
+1798075128	cmd	DaBotTwo	17	30440	hyrule.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075131	cmd	DaBotTwo	17	30440	hyrule.are	fighting	98	0	fight	cast	'chill touch'	You lost your concentration.	-	-
