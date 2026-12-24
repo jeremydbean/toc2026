@@ -5978,3 +5978,6 @@
 1798142079	got	DaBotTwo	30	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798142080	got	DaBotTwo	30	2	Monk 	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1798142095	enter	DaBotTwo	30	2	Monk 	30200	over	from=out how=enter hp=100
+1798142115	leave	DaBotTwo	30	2	Monk 	30323	over	to=L5 how=down secs=20 hp=100
+1798142115	enter	DaBotTwo	30	2	Monk 	30476	L5	from=over how=down hp=100
+1798142119	cleared	DaBotTwo	30	2	Monk 	30477	L5	foes=0

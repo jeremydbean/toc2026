@@ -41214,3 +41214,21 @@
 1798142103	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
 1798142104	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
 1798142105	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
+1798142105	anomaly	DaBotTwo	30	30291	hyrule.are	experience jump	11845 experience in one tick, 2150 a level
+1798142106	cmd	DaBotTwo	30	30292	hyrule.are	standing	100	0	-	east		Lake Hylia, North Cliffs //   Brown cliffs rise from the northern edge of Lake Hylia, and the blue water // glints below. The rock is dented by paired springing marks, and one part of	-	+
+1798142107	cmd	DaBotTwo	30	30308	hyrule.are	standing	100	0	-	north		Lone Armos Ridge //   A single weathered stone soldier stands guard on this narrow ridge, its // carved face worn smooth by the wind and its spear chipped at the point.	-	+
+1798142109	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798142110	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798142111	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798142112	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798142113	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1798142115	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798142117	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1798142118	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1798142118	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using the Magical Boomerang. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798142119	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	14362134670
+1798142119	coin	DaBotTwo	30	30477	hyrule.are	+11900	loot	autoloot	corpse of a pols voice	14362146570
+1798142119	coin	DaBotTwo	30	30477	hyrule.are	+368	loot	autoloot	corpse of a pols voice	14362146938
+1798142119	coin	DaBotTwo	30	30477	hyrule.are	+910000	loot	autoloot	corpse of a pols voice	14363056938
+1798142119	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	14363057000
+1798142119	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
