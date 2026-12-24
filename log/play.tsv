@@ -33309,3 +33309,27 @@
 1798128957	cmd	Alaric	45	16006	pirate.are	fighting	77	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle devastates The angry pirate! [-32]	-	+
 1798128958	skill	DaBotTwo	46	40066	dungeon.are	sword	96	97	success	(violence)
 1798128958	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798128961	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick wounds a champion hellhound.	-	-
+1798128962	cmd	Alaric	45	16011	pirate.are	standing	77	0	-	north		Aft Deck - Port Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798128963	cmd	Alaric	45	16016	pirate.are	standing	77	0	-	down		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798128964	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798128964	area	Alaric	45	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	223	recall
+1798128964	cmd	Alaric	45	4207	dresden_xmas.are	standing	77	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798128966	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798128967	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	3	-	stash		Your stash holds 95 of 350 things. //     1) (Magical) (Glowing) Starlight //     2) (Invis) (Magical) a sapphire ring	-	+
+1798128967	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick maims a champion hellhound!	-	-
+1798128971	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	time		It is 9 o'clock pm, Day of Deception, 23rd the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 16:16:11 2026	-	+
+1798128971	cmd	DaBotTwo	46	40066	dungeon.are	fighting	54	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798128974	coin	DaBotTwo	46	40066	dungeon.are	+1	loot	autoloot	corpse of a champion hellhound	14091998427
+1798128974	coin	DaBotTwo	46	40066	dungeon.are	+92	loot	kick	corpse of a champion hellhound	14091998519
+1798128974	cmd	DaBotTwo	46	40066	dungeon.are	fighting	53	1	fight	kick		Your kick decimates a champion hellhound! // A champion hellhound is DEAD!! // You receive 138 experience points.	-	+
+1798128977	cmd	DaBotTwo	46	40066	dungeon.are	fighting	50	0	fight	dungeon		Forge of the Ashen King, floor 3 of 4 at level 46 (6/17 cleared), 192 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 5212 experience, 280 quest points.	-	+
+1798128977	cmd	DaBotTwo	46	40066	dungeon.are	fighting	50	0	fight	bash		You SLAM into The flaming beast from hell, and send it flying! // Your bash scratches The flaming beast from hell.	-	-
+1798128978	got	Alaric	45	4208	dresden_xmas.are	717	a white bracer	armor	40	4500000	stash	-
+1798128978	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	7	-	stash	get white	You take a white bracer out of your stash.	-	-
+1798128979	got	Alaric	45	4208	dresden_xmas.are	717	a white bracer	armor	40	4500000	stash	-
+1798128979	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	7	-	stash	get white	You take a white bracer out of your stash.	-	-
+1798128980	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) lucky clover // <worn on finger>    a pirate's ring	-	+
+1798128982	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	0	-	remove	ony	You stop using an onyx bracelet.	-	-
+1798128982	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	0	-	remove	ony	You stop using an onyx bracelet.	-	-
+1798128983	cmd	DaBotTwo	46	40066	dungeon.are	fighting	51	0	fight	kick		Your kick devastates The flaming beast from hell!	-	-
