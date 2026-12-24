@@ -33097,3 +33097,24 @@
 1798128782	cmd	Alaric	45	16033	pirate.are	standing	90	0	-	north		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
 1798128783	cmd	Alaric	45	16078	pirate.are	standing	90	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
 1798128784	cmd	Alaric	45	16078	pirate.are	standing	90	0	-	scan		You don't see anything near you.	-	-
+1798128785	cmd	Alaric	45	16081	pirate.are	standing	90	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798128786	cmd	Alaric	45	16081	pirate.are	standing	90	0	-	scan		The swashbuckler                   -to the West. // The Lookout                        -right above you.	-	-
+1798128786	cmd	DaBotTwo	46	40080	dungeon.are	standing	67	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798128787	cmd	DaBotTwo	46	40060	dungeon.are	standing	67	0	-	south		The foot of the cinder stair //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.  The stair you came down	-	+
+1798128787	cmd	Alaric	45	16080	pirate.are	standing	90	0	-	west		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798128788	cmd	Alaric	45	16080	pirate.are	standing	90	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle MANGLES The swashbuckler! [-55]	-	+
+1798128788	cmd	DaBotTwo	46	40061	dungeon.are	standing	67	0	-	south		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // stink of sulphur hangs heavy here.	-	+
+1798128789	cmd	DaBotTwo	46	40061	dungeon.are	standing	67	0	-	kill	foe	The hellhound parries your attack. // The hellhound dodges your attack. // The hellhound parries your attack.	-	-
+1798128791	cmd	Alaric	45	16080	pirate.are	fighting	89	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle scratches The swashbuckler. [-4]	-	+
+1798128792	cmd	DaBotTwo	46	40061	dungeon.are	fighting	67	0	fight	kick		Your kick wounds the hellhound.	-	-
+1798128793	cmd	Alaric	45	16080	pirate.are	fighting	89	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle DISMEMBERS The swashbuckler! [-46]	-	+
+1798128795	cmd	DaBotTwo	46	40061	dungeon.are	fighting	68	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798128796	cmd	Alaric	45	16080	pirate.are	fighting	87	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle scratches The swashbuckler. [-3]	-	+
+1798128798	cmd	DaBotTwo	46	40061	dungeon.are	fighting	68	0	fight	kick		Your kick mauls the hellhound.	-	-
+1798128798	laid	-	0	0	-	2572	component	66	a strand of hair	2553	limbo_xmas.are	scatter
+1798128799	coin	Alaric	45	16080	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37502625296
+1798128799	coin	Alaric	45	16080	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37502625896
+1798128799	coin	Alaric	45	16080	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37502625904
+1798128799	coin	Alaric	45	16080	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37502655904
+1798128799	cmd	Alaric	45	16080	pirate.are	fighting	86	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle maims The swashbuckler! [-34]	-	+
+1798128801	cmd	DaBotTwo	46	40061	dungeon.are	fighting	69	0	fight	kick		Your kick hits the hellhound.	-	-
