@@ -33174,3 +33174,58 @@
 1798128843	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'superior band'	A) a Superior band -- Magic, item level 46 // B) Nightloop of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798128844	cmd	Alaric	45	16010	pirate.are	fighting	80	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle injures The angry pirate. [-15]	-	+
 1798128845	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'superior torc breas'	A) a Superior torc of Breas -- Magic, item level 45 // B) Ashcharm of Breas -- Epic, item level 43 (worn) //                        A            B	-	+
+1798128846	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'sturdy armguards'	A) Sturdy armguards -- Common, item level 45 // B) Lucky sleeves -- Magic, item level 45 (worn) //                        A            B	-	+
+1798128847	cmd	Alaric	45	16010	pirate.are	fighting	79	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle injures The angry pirate. [-14]	-	+
+1798128848	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'battleworn hauberk'	A) a Battleworn hauberk -- Junk, item level 45 // B) Ashhide of the Wastes -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798128849	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'battleworn coif'	A) a Battleworn coif -- Junk, item level 45 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798128850	cmd	Alaric	45	16010	pirate.are	fighting	78	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle scratches The angry pirate. [-3]	-	+
+1798128851	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'fine torc'	A) a Fine torc -- Common, item level 44 // B) Ashcharm of Breas -- Epic, item level 43 (worn) //                        A            B	-	+
+1798128852	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'plain band'	A) a Plain band -- Common, item level 44 // B) Nightloop of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798128854	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	compare	'ironguard dresden'	A) Ironguard of Dresden -- Epic, item level 43 (+1 hidden) // B) Lucky sleeves -- Magic, item level 45 (worn) //                        A            B	-	+
+1798128856	cmd	DaBotTwo	46	39800	dungeon.are	standing	63	0	-	wear	upgrade	You stop using a Moth-eaten morning star. // You wield the Demon's dragonbone sword. // You feel quite confident with the Demon's dragonbone sword.	-	+
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39822	Keen fist wraps of Devota	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39823	a Sound hauberk	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39822	fist wraps of Draga	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	got	DaBotTwo	46	39800	dungeon.are	39923	a clear amethyst	treasure	18	367488	salvage	-
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39833	a Superior band	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39834	a Superior torc of Breas	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39828	Sturdy armguards	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39823	a Battleworn hauberk	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39820	a Moth-eaten morning star	type=weapon level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39824	a Battleworn coif	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39834	a Fine torc	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39833	a Plain band	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798128856	coin	DaBotTwo	46	39800	dungeon.are	+10300938	other	salvage	-	14092748169
+1798128856	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // A daily bounty complete: Salvage 4 dungeon pieces at Mirabel's bench. // You earn 30 Dungeon Marks (a bounty).	-	+
+1798128856	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	remove	'mirecharm devota'	You stop using Mirecharm of Devota.	-	-
+1798128856	item	DaBotTwo	46	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798128856	cmd	DaBotTwo	46	39800	dungeon.are	standing	59	0	-	socket	'clear amethyst' 'mirecharm devota'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // Mirecharm of Devota has 1 socket: //   1) a clear amethyst	-	-
+1798128857	cmd	DaBotTwo	46	39800	dungeon.are	standing	59	0	-	wear	'mirecharm devota'	You wear Mirecharm of Devota around your neck.	-	-
+1798128857	coin	Alaric	45	16010	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	37504676410
+1798128857	coin	Alaric	45	16010	pirate.are	+500	loot	autogold	corpse of The angry pirate	37504676910
+1798128857	coin	Alaric	45	16010	pirate.are	+6	loot	autogold	corpse of The angry pirate	37504676916
+1798128857	coin	Alaric	45	16010	pirate.are	+20000	loot	autogold	corpse of The angry pirate	37504696916
+1798128857	cmd	Alaric	45	16010	pirate.are	fighting	74	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle wounds The angry pirate. [-18]	-	+
+1798128858	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	compare	'ashhide wastes'	A) Ashhide of the Wastes -- Epic, item level 43 (+1 hidden) // B) a suit of demon-scale plate, item level 46 (worn) //                        A            B	-	+
+1798128859	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	remove	'ashcharm breas'	You stop using Ashcharm of Breas.	-	-
+1798128859	item	DaBotTwo	46	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798128859	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	socket	'clear amethyst' 'ashcharm breas'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // Ashcharm of Breas has 1 socket: //   1) a clear amethyst	-	-
+1798128860	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	wear	'ashcharm breas'	You wear Ashcharm of Breas around your neck.	-	-
+1798128861	cmd	Alaric	45	16009	pirate.are	standing	74	0	-	west		Aft Deck South //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798128862	cmd	Alaric	45	16014	pirate.are	standing	74	0	-	north		Aft Deck //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798128862	cmd	DaBotTwo	46	39800	dungeon.are	standing	58	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798128862	area	DaBotTwo	46	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2431	walkto
+1798128863	cmd	Alaric	45	16013	pirate.are	standing	74	0	-	west		Center Aft Deck //   You are standing on the aft deck of the ship.  This happens to be the // place from which the captain shouts orders to his crew to get the ship	-	+
+1798128865	cmd	Alaric	45	16013	pirate.are	standing	74	0	-	kill	bu	The bucaneer parries your attack. // Your stab misses The bucaneer. [-0] // The bucaneer parries your attack.	-	+
+1798128868	cmd	Alaric	45	16013	pirate.are	fighting	72	0	fight	cast		A warm feeling fills your body.	-	-
+1798128869	coin	DaBotTwo	46	4208	dresden_xmas.are	-750000	spent	heal	-	14091998169
+1798128869	cmd	DaBotTwo	46	4208	dresden_xmas.are	standing	58	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798128871	cmd	Alaric	45	16013	pirate.are	fighting	81	0	fight	cast		A warm feeling fills your body.	-	-
+1798128873	cmd	DaBotTwo	46	4207	dresden_xmas.are	standing	58	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798128873	cmd	Alaric	45	16013	pirate.are	fighting	90	0	fight	cast		A warm feeling fills your body.	-	-
+1798128874	cmd	DaBotTwo	46	4202	dresden_xmas.are	standing	58	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798128875	cmd	DaBotTwo	46	4201	dresden_xmas.are	standing	58	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798128877	cmd	DaBotTwo	46	2427	dresden_xmas.are	standing	58	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798128878	cmd	DaBotTwo	46	2404	dresden_xmas.are	standing	58	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798128879	cmd	DaBotTwo	46	2401	dresden_xmas.are	standing	58	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798128881	cmd	DaBotTwo	46	4649	dresden_xmas.are	standing	58	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
