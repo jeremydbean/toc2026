@@ -52307,3 +52307,17 @@
 1798077723	cmd	DaBotTwo	38	30520	hyrule.are	standing	67	0	-	down		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
 1798077724	cmd	DaBotTwo	38	30514	hyrule.are	standing	67	0	-	south		Level 6: Eastern Bend //   This chamber at the eastern edge of the labyrinth smells of storm and // singed fur. Sparks wink and vanish in the corners, and talon marks score	-	+
 1798077725	cmd	DaBotTwo	38	30513	hyrule.are	standing	67	0	-	west		Level 6: Threshold of the Nest //   Grooves cut by sliding blades scar the floor, and blue scorch marks stain // the walls of this hall. From behind the locked door in the north wall comes	-	+
+1798077726	cmd	DaBotTwo	38	30513	hyrule.are	standing	67	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798077727	cmd	DaBotTwo	38	30513	hyrule.are	standing	67	0	-	open	north	Ok.	-	-
+1798077727	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	north		Level 6: Gohma's Nest //   Shed carapace fragments and deep scuttle marks crisscross the floor of this // lair, and the walls are gouged by great pincers. Broken arrows lie thick	-	+
+1798077728	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	cast	'icicle' gohma	Your icicle injures Gohma.	-	-
+1798077731	cmd	DaBotTwo	38	30519	hyrule.are	fighting	64	0	fight	cast	'icicle'	Your icicle decimates Gohma!	-	-
+1798077734	cmd	DaBotTwo	38	30519	hyrule.are	fighting	60	0	fight	cast	'icicle'	Your icicle hits Gohma.	-	-
+1798077737	cmd	DaBotTwo	38	30519	hyrule.are	fighting	54	0	fight	cast	'icicle'	Your icicle decimates Gohma!	-	-
+1798077740	cmd	DaBotTwo	38	30519	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle MUTILATES Gohma!	-	-
+1798077743	cmd	DaBotTwo	38	30519	hyrule.are	fighting	47	0	fight	cast	'icicle'	Your icicle decimates Gohma!	-	-
+1798077746	cmd	DaBotTwo	38	30519	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798077746	cmd	DaBotTwo	38	30519	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798077747	skill	DaBotTwo	38	30519	hyrule.are	icicle	90	91	success	cast
+1798077747	cmd	DaBotTwo	38	30519	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle injures Gohma. // You have become better at icicle!	-	-
+1798077750	cmd	DaBotTwo	38	30519	hyrule.are	fighting	48	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** Gohma!	-	-
