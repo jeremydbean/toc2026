@@ -55907,3 +55907,130 @@
 1798082244	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	559	death
 1798082245	got	Alaric	24	4208	dresden_xmas.are	1395	a spiked collar	armor	22	50000000	stash	-
 1798082245	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	8	-	stash	get spike	You take a spiked collar out of your stash.	-	-
+1798082245	got	Alaric	24	4208	dresden_xmas.are	1395	a spiked collar	armor	23	50000000	stash	-
+1798082245	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	20	-	stash	get spike	You take a spiked collar out of your stash.	-	-
+1798082245	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	bomb	manhandla	You find no cracked surface to bomb there.	-	-
+1798082246	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798082246	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798082246	refused	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798082246	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	bomb	manhandla	You find no cracked surface to bomb there.	-	-
+1798082247	refused	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798082247	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	0	-	wear	spike	You stop using a Blue rimmed, white cloak. // You wear a spiked collar around your neck.	-	-
+1798082247	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798082247	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798082247	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	bomb	manhandla	You find no cracked surface to bomb there.	-	-
+1798082248	refused	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798082248	refused	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798082248	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798082248	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	0	-	remove	blue	You stop using a Blue rimmed, white cloak.	-	-
+1798082248	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798082249	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798082249	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798082249	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798082249	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798082250	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798082250	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	0	-	wear	spike	You wear a spiked collar around your neck.	-	-
+1798082250	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798082250	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798082251	area	DaBotTwo	17	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1798082251	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798082252	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798082252	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Monk 	2	37722	580	advance
+1798082252	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	37722	0	advance
+1798082252	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	37722	0	advance
+1798082252	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	60	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/275 hp, 32/977 m, 8/236 end 2/67 prac.	-	+
+1798082253	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	15	-	stash	put blue	You put a Blue rimmed, white cloak away for safe keeping.	-	-
+1798082253	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	remove	all		-	-
+1798082253	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	6	-	stash	put blue	You put a Blue rimmed, white cloak away for safe keeping.	-	-
+1798082253	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	drop	all	You are not carrying anything.	-	-
+1798082253	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	purge		Room purged.	-	-
+1798082253	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	drop	all	You are not carrying anything.	-	-
+1798082254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	purge		Room purged.	-	-
+1798082254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	drop	all	You are not carrying anything.	-	-
+1798082254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	purge		Room purged.	-	-
+1798082254	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798082255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	29	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798082255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	29	-	set	char DaBotTwo class monk	Your Class is now monk.	-	-
+1798082255	got	DaBotTwo	70	2	limbo_xmas.are	39822	Gravegrasp fist wraps	armor	17	347072	dungeon	-
+1798082255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare fist monk	You make Gravegrasp fist wraps (rare, level 17, for a monk, 1 socket).	-	-
+1798082255	got	DaBotTwo	70	2	limbo_xmas.are	39822	Bonegrip fist wraps	armor	17	347072	dungeon	-
+1798082255	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare fist monk	You make Bonegrip fist wraps (rare, level 17, for a monk, 1 socket).	-	-
+1798082256	got	DaBotTwo	70	2	limbo_xmas.are	39824	Bonecrown, a hood	armor	17	347072	dungeon	-
+1798082256	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare head monk	You make Bonecrown, a hood (rare, level 17, for a monk, 1 socket).	-	-
+1798082256	got	DaBotTwo	70	2	limbo_xmas.are	39823	Gloomhide, a hauberk	armor	17	347072	dungeon	-
+1798082256	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare body monk	You make Gloomhide, a hauberk (rare, level 17, for a monk, 0 sockets).	-	-
+1798082256	got	DaBotTwo	70	2	limbo_xmas.are	39825	Duskguard greaves	armor	17	347072	dungeon	-
+1798082256	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare legs monk	You make Duskguard greaves (rare, level 17, for a monk, 0 sockets).	-	-
+1798082256	got	DaBotTwo	70	2	limbo_xmas.are	39826	Nightstride sandals	armor	17	347072	dungeon	-
+1798082256	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare feet monk	You make Nightstride sandals (rare, level 17, for a monk, 0 sockets).	-	-
+1798082257	got	DaBotTwo	70	2	limbo_xmas.are	39828	Ironguard armguards	armor	17	347072	dungeon	-
+1798082257	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare arms monk	You make Ironguard armguards (rare, level 17, for a monk, 1 socket).	-	-
+1798082257	got	DaBotTwo	70	2	limbo_xmas.are	39830	Bloodmantle, a cloak	armor	17	347072	dungeon	-
+1798082257	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare about monk	You make Bloodmantle, a cloak (rare, level 17, for a monk, 0 sockets).	-	-
+1798082257	got	DaBotTwo	70	2	limbo_xmas.are	39831	Rimecinch, a girdle	armor	17	347072	dungeon	-
+1798082257	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare waist monk	You make Rimecinch, a girdle (rare, level 17, for a monk, 1 socket).	-	-
+1798082257	got	DaBotTwo	70	2	limbo_xmas.are	39832	Gloomcuff, a cuff	armor	17	347072	dungeon	-
+1798082257	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare wrist monk	You make Gloomcuff, a cuff (rare, level 17, for a monk, 0 sockets).	-	-
+1798082258	got	Alaric	24	4208	dresden_xmas.are	4619	a great war helmet	armor	25	250000000	stash	-
+1798082258	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	7	-	stash	get great	You take a great war helmet out of your stash.	-	-
+1798082258	got	DaBotTwo	70	2	limbo_xmas.are	39832	Bloodband, an armband	armor	17	347072	dungeon	-
+1798082258	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare wrist monk	You make Bloodband, an armband (rare, level 17, for a monk, 0 sockets).	-	-
+1798082258	got	DaBotTwo	70	2	limbo_xmas.are	39833	Nightloop, a band	armor	17	347072	dungeon	-
+1798082258	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare finger monk	You make Nightloop, a band (rare, level 17, for a monk, 0 sockets).	-	-
+1798082258	got	DaBotTwo	70	2	limbo_xmas.are	39833	Runecoil, a signet	armor	17	347072	dungeon	-
+1798082258	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare finger monk	You make Runecoil, a signet (rare, level 17, for a monk, 0 sockets).	-	-
+1798082258	got	DaBotTwo	70	2	limbo_xmas.are	39834	Ravencharm, a torc	armor	17	347072	dungeon	-
+1798082258	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare neck monk	You make Ravencharm, a torc (rare, level 17, for a monk, 1 socket).	-	-
+1798082259	got	DaBotTwo	70	2	limbo_xmas.are	39834	Thorncharm, a torc	armor	17	347072	dungeon	-
+1798082259	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	25	0	-	dungeon	loot 17 rare neck monk	You make Thorncharm, a torc (rare, level 17, for a monk, 1 socket).	-	-
+1798082260	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
