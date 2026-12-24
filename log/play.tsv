@@ -49548,3 +49548,59 @@
 1798074540	cmd	DaBotTwo	17	30438	hyrule.are	fighting	29	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798074542	cmd	DaBotTwo	17	30440	hyrule.are	fighting	22	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
 1798074544	cmd	DaBotTwo	17	30440	hyrule.are	standing	22	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798074545	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798074546	cmd	DaBotTwo	17	30438	hyrule.are	fighting	93	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch wounds a red darknut.	-	-
+1798074549	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798074553	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch devastates a red darknut!	-	-
+1798074554	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=52 mobs_fought=11 secs=900
+1798074556	cmd	DaBotTwo	17	30438	hyrule.are	fighting	78	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798074559	cmd	DaBotTwo	17	30438	hyrule.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798074562	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798074563	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798074564	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798074567	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798074570	cmd	DaBotTwo	17	30440	hyrule.are	fighting	31	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798074571	area	Alaric	7	4207	dresden_xmas.are	-	dresden_xmas.are	-1	login
+1798074571	refused	Alaric	7	4207	dresden_xmas.are	standing	80	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1798074571	refused	Alaric	7	4207	dresden_xmas.are	standing	80	1	-	(unknown)		Huh?	refusal:unknown-command	-
+1798074572	cmd	DaBotTwo	17	30440	hyrule.are	standing	31	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798074572	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	who		[ 7 Human   C/C   ] Alaric, here to help. // [17 Human   Necro ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1798074573	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798074574	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	wake		You are already standing.	-	-
+1798074574	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798074575	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798074578	cmd	DaBotTwo	17	30438	hyrule.are	fighting	82	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798074581	cmd	DaBotTwo	17	30438	hyrule.are	fighting	71	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798074584	cmd	DaBotTwo	17	30438	hyrule.are	fighting	57	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798074586	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	skills		Level  1: mace                80%      recall             100%       // Level  2: staves               1%       // Level  3: flail               20%      shadowmeld          50%      	-	+
+1798074587	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798074588	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798074588	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	spells		Level  1: cure light           12 mana   // Level  2: cause light          14 mana   // Level  3: armor                16 mana  	-	+
+1798074589	cmd	Alaric	7	4207	dresden_xmas.are	standing	80	0	-	affect		You are affected by: // Spell: 'bless'. // Spell: 'bless'.	-	-
+1798074589	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798074592	cmd	DaBotTwo	17	30440	hyrule.are	fighting	33	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798074593	cmd	Alaric	7	4202	dresden_xmas.are	standing	80	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798074593	cmd	DaBotTwo	17	30440	hyrule.are	standing	33	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798074594	cmd	Alaric	7	4201	dresden_xmas.are	standing	80	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798074594	cmd	Alaric	7	2433	dresden_xmas.are	standing	80	0	-	north		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to Oak // Tree Square. To the west are the broad steps that lead up to the temple of	-	+
+1798074594	cmd	Alaric	7	2405	dresden_xmas.are	standing	80	0	-	east		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
+1798074594	cmd	Alaric	7	2406	dresden_xmas.are	standing	80	0	-	north		Northwestern Christmas Tree Square. //   This is the northwestern corner of Christmas Tree Square. // Colored lights have been hung around the square for the holiday season.	-	+
+1798074595	cmd	Alaric	7	2402	dresden_xmas.are	standing	80	0	-	east		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798074595	cmd	Alaric	7	2415	dresden_xmas.are	standing	80	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798074595	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798074595	cmd	Alaric	7	2496	dresden_xmas.are	standing	80	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798074595	cmd	Alaric	7	2416	dresden_xmas.are	standing	80	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798074596	cmd	Alaric	7	2479	dresden_xmas.are	standing	80	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798074596	cmd	Alaric	7	2480	dresden_xmas.are	standing	80	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798074596	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	You lost your concentration. // You dodge a red darknut's attack.	-	-
+1798074596	cmd	Alaric	7	2481	dresden_xmas.are	standing	80	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798074596	cmd	Alaric	7	2514	dresden_xmas.are	standing	80	0	-	north		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1798074597	cmd	Alaric	7	2505	dresden_xmas.are	standing	80	0	-	east		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1798074597	area	Alaric	7	9400	mobfact.are	dresden_xmas.are	mobfact.are	26	east
+1798074597	cmd	Alaric	7	9400	mobfact.are	standing	80	0	-	east		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
+1798074599	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798074599	cmd	Alaric	7	9400	mobfact.are	standing	80	0	-	scan		The toxic slime                    -to the North. // The factory worker                 -to the East. // Foreman Floyd                      -to the South.	-	-
+1798074601	cmd	Alaric	7	9407	mobfact.are	standing	80	0	-	east		Entrance Hallway to Mob Factory //   You are standing in the entrance hallway of the mob factory. The sound // of machinery gets louder now, and you can hear people shouting in the	-	+
+1798074602	cmd	Alaric	7	9407	mobfact.are	standing	80	0	-	kill	wo	Your pound misses The factory worker. [-0] // Your pound grazes The factory worker. [-5]	-	-
+1798074602	cmd	DaBotTwo	17	30438	hyrule.are	fighting	86	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798074604	coin	Alaric	7	9407	mobfact.are	+87650641	bank	interest	bank	37378645008
