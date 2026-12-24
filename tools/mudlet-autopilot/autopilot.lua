@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.10"
+AP.VERSION = "2026-12-23.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4497,6 +4497,7 @@ local HYRULE_COMBOS = {
   { cls = "cleric",      guild = "cleric"  },
   { cls = "mage",        guild = "mage"    },
   { cls = "necromancer", guild = "none"    },
+  { cls = "monk",        guild = "none"    },
 }
 
 -- Prerequisite progression tool object vnums by the dungeon level that awards them.
@@ -4513,7 +4514,7 @@ local HYRULE_PREREQ_TOOLS = {
 }
 
 local HYRULE_MONK_SLOTS = {
-  "fist", "head", "body", "legs", "feet", "arms", "about", "waist",
+  "fist", "fist", "head", "body", "legs", "feet", "arms", "about", "waist",
   "wrist", "wrist", "finger", "finger", "neck", "neck",
 }
 local HYRULE_STD_SLOTS = {
