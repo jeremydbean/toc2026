@@ -53602,3 +53602,10 @@
 1798079285	cmd	DaBotTwo	44	30547	hyrule.are	standing	60	0	-	open	east	I see no door east here.	-	-
 1798079285	cmd	DaBotTwo	44	30547	hyrule.are	standing	60	0	-	east		Alas, you cannot go that way.	-	-
 1798079285	cmd	DaBotTwo	44	30547	hyrule.are	standing	60	0	-	unlock	chest	*Click*	-	-
+1798079285	cmd	DaBotTwo	44	30547	hyrule.are	standing	60	0	-	open	chest	Ok.	-	-
+1798079286	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
+1798079286	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798079286	cmd	DaBotTwo	44	30547	hyrule.are	standing	60	12	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1798079287	cmd	DaBotTwo	44	30250	hyrule.are	standing	60	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1798079287	item	DaBotTwo	44	30250	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 7
+1798079287	cmd	DaBotTwo	44	30250	hyrule.are	standing	60	0	-	enter	portal	You do not see that here.	-	-
