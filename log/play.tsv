@@ -58626,3 +58626,14 @@
 1798084320	cmd	DaBotTwo	30	30497	hyrule.are	fighting	21	0	fight	kick		Your kick hits a blue darknut.	-	-
 1798084323	cmd	DaBotTwo	30	30497	hyrule.are	fighting	21	0	fight	kick		Your kick scratches a blue darknut.	-	-
 1798084326	cmd	DaBotTwo	30	30497	hyrule.are	fighting	21	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1798084329	cmd	DaBotTwo	30	30498	hyrule.are	fighting	12	0	fight	flee		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1798084330	cmd	DaBotTwo	30	30498	hyrule.are	standing	12	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798084332	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798084337	laid	-	0	0	-	1955	herb	38	a foxglove flower	9566	newthalo.are	scatter
+1798084337	laid	-	0	0	-	1956	herb	43	a sprig of hyssop	9567	newthalo.are	scatter
+1798084338	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798084338	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	iron		You lost your concentration.	-	-
+1798084339	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798084339	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798084339	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798084340	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	kick		Your kick hits a blue darknut.	-	-
