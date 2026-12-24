@@ -48428,3 +48428,86 @@
 1798073189	cmd	DaBotTwo	44	30546	hyrule.are	fighting	20	39	fight	cast	'acid blast'	Your acid blast DISMEMBERS ancient Aquamentus! // Ancient Aquamentus is DEAD!! // You receive 552 experience points.	-	+
 1798073192	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1798073192	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	practice		acid blast          93%  armor               91%  blindness           91%   // blizzard            91%  burning hands       91%  water burst         91%   // call lightning      91%  cancellation        91%  chain lightning     91%  	-	+
+1798073192	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	get	all corpse	I see no corpse here.	-	-
+1798073193	got	DaBotTwo	44	30546	hyrule.are	15	the leg of ancient Aquamentus	food	0	0	get	the floor
+1798073193	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	get	all	You get the leg of ancient Aquamentus.	-	-
+1798073193	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	get	key	I see no key here.	-	-
+1798073193	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	wear	all	You must be level 46 to use the Demon's Heart Container. // You must be level 46 to use the Demon's dragonbone sword. // You must be level 46 to use the Heart Guard of the Demon.	-	+
+1798073193	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	get	all corpse	I see no corpse here.	-	-
+1798073194	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	get	key	I see no key here.	-	-
+1798073194	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1798073194	cmd	DaBotTwo	44	30546	hyrule.are	standing	19	0	-	open	east	Ok.	-	-
+1798073194	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	east		Level 7: Demon's Stepped Sanctum //   A hush fills this small, high chamber, broken only by a faint golden hum // from the stones themselves. The floor rises in shallow steps to a dais	-	+
+1798073195	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	get	all corpse	I see no corpse here.	-	-
+1798073195	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	get	key	I see no key here.	-	-
+1798073195	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	unlock	east	I see no door east here.	-	-
+1798073195	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	open	east	I see no door east here.	-	-
+1798073196	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	east		Alas, you cannot go that way.	-	-
+1798073196	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	unlock	chest	*Click*	-	-
+1798073196	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	0	-	open	chest	Ok.	-	-
+1798073196	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
+1798073196	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798073196	cmd	DaBotTwo	44	30547	hyrule.are	standing	19	8	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1798073198	cmd	DaBotTwo	44	30250	hyrule.are	standing	19	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1798073198	item	DaBotTwo	44	30250	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 7
+1798073198	cmd	DaBotTwo	44	30250	hyrule.are	standing	19	0	-	enter	portal	You do not see that here.	-	-
+1798073200	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	420	goto
+1798073200	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	19	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798073201	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	19	0	-	wake		You are already standing.	-	-
+1798073202	level	DaBotTwo	45	2	limbo_xmas.are	44	45	M	2	88468	13	advance
+1798073202	level	DaBotTwo	46	2	limbo_xmas.are	45	46	M	2	88468	0	advance
+1798073202	level	DaBotTwo	47	2	limbo_xmas.are	46	47	M	2	88468	0	advance
+1798073202	level	DaBotTwo	48	2	limbo_xmas.are	47	48	M	2	88468	0	advance
+1798073202	level	DaBotTwo	49	2	limbo_xmas.are	48	49	M	2	88468	0	advance
+1798073202	level	DaBotTwo	50	2	limbo_xmas.are	49	50	M	2	88468	0	advance
+1798073202	level	DaBotTwo	51	2	limbo_xmas.are	50	51	M	2	88468	0	advance
+1798073202	level	DaBotTwo	52	2	limbo_xmas.are	51	52	M	2	88468	0	advance
+1798073202	level	DaBotTwo	53	2	limbo_xmas.are	52	53	M	2	88468	0	advance
+1798073202	level	DaBotTwo	54	2	limbo_xmas.are	53	54	M	2	88468	0	advance
+1798073202	level	DaBotTwo	55	2	limbo_xmas.are	54	55	M	2	88468	0	advance
+1798073202	level	DaBotTwo	56	2	limbo_xmas.are	55	56	M	2	88468	0	advance
+1798073202	level	DaBotTwo	57	2	limbo_xmas.are	56	57	M	2	88468	0	advance
+1798073202	level	DaBotTwo	58	2	limbo_xmas.are	57	58	M	2	88468	0	advance
+1798073202	level	DaBotTwo	59	2	limbo_xmas.are	58	59	M	2	88468	0	advance
+1798073202	level	DaBotTwo	60	2	limbo_xmas.are	59	60	M	2	88468	0	advance
+1798073202	level	DaBotTwo	61	2	limbo_xmas.are	60	61	M	2	88468	0	advance
+1798073202	level	DaBotTwo	62	2	limbo_xmas.are	61	62	M	2	88468	0	advance
+1798073202	level	DaBotTwo	63	2	limbo_xmas.are	62	63	M	2	88468	0	advance
+1798073202	level	DaBotTwo	64	2	limbo_xmas.are	63	64	M	2	88468	0	advance
+1798073202	level	DaBotTwo	65	2	limbo_xmas.are	64	65	M	2	88468	0	advance
+1798073202	level	DaBotTwo	66	2	limbo_xmas.are	65	66	M	2	88468	0	advance
+1798073202	level	DaBotTwo	67	2	limbo_xmas.are	66	67	M	2	88468	0	advance
+1798073202	level	DaBotTwo	68	2	limbo_xmas.are	67	68	M	2	88468	0	advance
+1798073202	level	DaBotTwo	69	2	limbo_xmas.are	68	69	M	2	88468	0	advance
+1798073202	level	DaBotTwo	70	2	limbo_xmas.are	69	70	M	2	88468	0	advance
+1798073202	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	46	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 12/628 hp, 83/3891 m, 8/452 end 4/180 prac.	-	+
+1798073202	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	12	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Gloomcharm of Mahn-Tor.	-	+
+1798073202	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	drop	all	You drop the seventh Triforce shard. // You drop the leg of ancient Aquamentus. // You drop the Demon's Heart Container.	-	+
+1798073202	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	purge		Room purged.	-	-
+1798073203	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	drop	all	You drop the Magical Boomerang. // You drop the second Triforce shard. // You drop a short bow.	-	+
+1798073203	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	purge		Room purged.	-	-
+1798073203	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	drop	all	You drop Emberreaver of Elestair. // You drop Hollowbite of Dresden.	-	-
+1798073203	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	purge		Room purged.	-	-
+1798073204	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	29	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798073204	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	29	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798073204	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	30	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798073204	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Superior knife of Branani	weapon	6	1224	dungeon	-
+1798073204	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic weapon necromancer	You make a Superior knife of Branani (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073205	got	DaBotTwo	70	2	limbo_xmas.are	39820	an Arcane dagger	weapon	6	1224	dungeon	-
+1798073205	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic weapon necromancer	You make an Arcane dagger (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073205	got	DaBotTwo	70	2	limbo_xmas.are	39829	a Warding buckler	armor	6	1224	dungeon	-
+1798073205	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic shield necromancer	You make a Warding buckler (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073205	got	DaBotTwo	70	2	limbo_xmas.are	39824	a coif of the Sage	armor	6	1224	dungeon	-
+1798073205	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic head necromancer	You make a coif of the Sage (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073205	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Stout hauberk of Branani	armor	6	1224	dungeon	-
+1798073205	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic body necromancer	You make a Stout hauberk of Branani (magic, level 6, for a necromancer, 1 socket).	-	-
+1798073206	got	DaBotTwo	70	2	limbo_xmas.are	39825	legguards of Elestair	armor	6	1224	dungeon	-
+1798073206	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic legs necromancer	You make legguards of Elestair (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073206	got	DaBotTwo	70	2	limbo_xmas.are	39826	sabatons of Breas	armor	6	1224	dungeon	-
+1798073206	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic feet necromancer	You make sabatons of Breas (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073206	got	DaBotTwo	70	2	limbo_xmas.are	39827	Arcane gauntlets of Devota	armor	6	1224	dungeon	-
+1798073206	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic hands necromancer	You make Arcane gauntlets of Devota (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073206	got	DaBotTwo	70	2	limbo_xmas.are	39828	Superior vambraces of the Sage	armor	6	1224	dungeon	-
+1798073206	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic arms necromancer	You make Superior vambraces of the Sage (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798073207	got	DaBotTwo	70	2	limbo_xmas.are	39830	an Arcane cloak of Devota	armor	6	1224	dungeon	-
+1798073207	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	13	0	-	dungeon	loot 6 magic about necromancer	You make an Arcane cloak of Devota (magic, level 6, for a necromancer, 0 sockets).	-	-
