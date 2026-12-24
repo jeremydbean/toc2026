@@ -389,9 +389,9 @@ OFF_FAST_LETTER = "H"
 # seven and no world one, so its enemies came down from 1.1; band 7 won six
 # of ten in Hyrule against one of six in the world, so they went up from
 # 0.74. Bands 8 and 9 matched the world as they were.
-BAND_HP_CALIBRATION = {1: 1.5, 2: 1.05, 3: 0.80, 4: 0.85, 5: 0.55, 6: 0.60,
+BAND_HP_CALIBRATION = {1: 1.5, 2: 1.05, 3: 0.62, 4: 0.85, 5: 0.55, 6: 0.60,
                        7: 0.55, 8: 0.58, 9: 0.50}
-BAND_DAMAGE_CALIBRATION = {1: 1.2, 2: 0.80, 3: 0.75, 4: 0.80, 5: 0.62, 6: 0.62,
+BAND_DAMAGE_CALIBRATION = {1: 1.2, 2: 0.80, 3: 0.60, 4: 0.80, 5: 0.62, 6: 0.62,
                            7: 0.60, 8: 0.60, 9: 0.62}
 
 
@@ -677,7 +677,7 @@ BOSS_STATS = {
     # dungeon: (level, hit points, average damage per blow)
     1: (10, 180, 9),       # Aquamentus: his sanctuary is taken off (GUARDIAN_AFFECTS_REMOVED)
     2: (16, 290, 18),      # Dodongo
-    3: (23, 620, 22),      # Manhandla
+    3: (22, 500, 18),      # Manhandla
     4: (30, 1880, 24),     # Gleeok, two heads
     5: (36, 2000, 29),     # Digdogger: the Recorder takes it to a third
     6: (43, 2200, 34),     # Gohma: haste; her sanctuary is taken off (GUARDIAN_AFFECTS_REMOVED)
