@@ -41200,3 +41200,17 @@
 1798142088	area	DaBotTwo	30	15068	campus.are	limbo_xmas.are	campus.are	26	goto
 1798142088	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798142088	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798142088	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	cast	'haste'	You lost your concentration.	-	-
+1798142095	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798142095	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	7	enter
+1798142095	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798142095	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798142096	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798142097	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798142098	cmd	DaBotTwo	30	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798142099	cmd	DaBotTwo	30	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798142101	cmd	DaBotTwo	30	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798142102	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		The Withered Thicket //   Open grassland is broken here by clusters of dry, scrubby bushes. One bush // stands alone, its branches brittle and dead, and it looks as if a single	-	+
+1798142103	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
+1798142104	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
+1798142105	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
