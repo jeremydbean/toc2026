@@ -47264,3 +47264,34 @@
 1798071796	cmd	DaBotTwo	37	30521	hyrule.are	fighting	42	2	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 302 experience points.	-	+
 1798071800	cmd	DaBotTwo	37	30521	hyrule.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1798071854	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=11 secs=900
+1798072092	cmd	DaBotTwo	37	30521	hyrule.are	sleeping	66	0	-	restore	self		-	-
+1798072093	cmd	DaBotTwo	37	30521	hyrule.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798072094	cmd	DaBotTwo	37	30521	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798072100	cmd	DaBotTwo	37	30521	hyrule.are	standing	100	0	-	cast	'acid blast' wizzrobe	Your acid blast <<< ERADICATES >>> a blue wizzrobe!	-	-
+1798072103	cmd	DaBotTwo	37	30521	hyrule.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** a blue wizzrobe!	-	-
+1798072106	cmd	DaBotTwo	37	30521	hyrule.are	fighting	97	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a blue wizzrobe!	-	-
+1798072109	cmd	DaBotTwo	37	30521	hyrule.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a blue wizzrobe!	-	-
+1798072111	got	DaBotTwo	37	30521	hyrule.are	30695	four bombs	treasure	1	0	cast	-
+1798072111	got	DaBotTwo	37	30521	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a blue wizzrobe
+1798072111	coin	DaBotTwo	37	30521	hyrule.are	+12100	loot	autoloot	corpse of a blue wizzrobe	13787923991
+1798072111	coin	DaBotTwo	37	30521	hyrule.are	+329	loot	autoloot	corpse of a blue wizzrobe	13787924320
+1798072111	coin	DaBotTwo	37	30521	hyrule.are	+760000	loot	autoloot	corpse of a blue wizzrobe	13788684320
+1798072111	coin	DaBotTwo	37	30521	hyrule.are	+78	loot	cast	corpse of a blue wizzrobe	13788684398
+1798072111	cmd	DaBotTwo	37	30521	hyrule.are	fighting	94	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a blue wizzrobe! // A blue wizzrobe is DEAD!! // You receive 307 experience points.	-	+
+1798072115	cmd	DaBotTwo	37	30521	hyrule.are	standing	94	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798072116	cmd	DaBotTwo	37	30525	hyrule.are	standing	94	0	-	down		Level 6: Magical Rod Cellar //   A ladder drops from beneath the loose block into a cramped basement of dark // brick. Brick ledges step across a floor that hums with a faint, prickling	-	+
+1798072116	cmd	DaBotTwo	37	30525	hyrule.are	standing	94	0	-	push	block	I see no block here.	-	-
+1798072116	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	down		Alas, you cannot go that way.	-	-
+1798072116	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	push	block	I see no block here.	-	-
+1798072117	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	down		Alas, you cannot go that way.	-	-
+1798072117	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	push	block	I see no block here.	-	-
+1798072117	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	down		Alas, you cannot go that way.	-	-
+1798072117	got	DaBotTwo	37	30525	hyrule.are	30245	a small wand	wand	38	0	get	the floor
+1798072117	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	get	wand	You get a small wand.	-	-
+1798072118	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1798072118	cmd	DaBotTwo	37	30525	hyrule.are	standing	95	0	-	wear	all	You must be level 38 to use a small wand.	-	-
+1798072118	cmd	DaBotTwo	37	30521	hyrule.are	standing	95	0	-	up		Level 6: Room of the Loose Block //   Faint glyphs circle the floor of this northern chamber, and one of its // blocks sits slightly askew, its base scraped bare of soot where it has been	-	+
+1798072119	cmd	DaBotTwo	37	30521	hyrule.are	standing	95	0	-	unlock	south	It's not closed.	-	-
+1798072119	cmd	DaBotTwo	37	30521	hyrule.are	standing	95	0	-	open	south	It's already open.	-	-
+1798072119	cmd	DaBotTwo	37	30516	hyrule.are	standing	95	0	-	south		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798072120	cmd	DaBotTwo	37	30516	hyrule.are	standing	95	0	-	cast	'acid blast' like	Your acid blast *** DEVASTATES *** a like like!	-	-
