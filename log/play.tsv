@@ -48805,3 +48805,12 @@
 1798073762	cmd	DaBotTwo	6	30413	hyrule.are	fighting	27	0	fight	cast	'cause light'	You lost your concentration.	-	-
 1798073765	skill	DaBotTwo	6	30413	hyrule.are	cause light	76	77	mistake	cast
 1798073765	cmd	DaBotTwo	6	30413	hyrule.are	fighting	27	0	fight	cast	'cause light'	You lost your concentration. // You learn from your mistakes, and your cause light skill improves.	-	-
+1798073768	cmd	DaBotTwo	6	30413	hyrule.are	fighting	23	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798073771	cmd	DaBotTwo	6	30413	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798073773	cmd	DaBotTwo	6	30411	hyrule.are	fighting	18	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798073774	cmd	DaBotTwo	6	30411	hyrule.are	standing	18	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798073776	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798073776	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798073776	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798073777	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	cast	'cause light' aquamentus	You lost your concentration. // You dodge Aquamentus's attack.	-	-
+1798073780	cmd	DaBotTwo	6	30413	hyrule.are	fighting	93	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
