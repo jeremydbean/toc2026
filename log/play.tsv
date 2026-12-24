@@ -57842,3 +57842,66 @@
 1798083540	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
 1798083540	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	gain		group              cost  group              cost  group              cost  // curative           4      // skill              cost  skill              cost  skill              cost 	-	+
 1798083544	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	gain	curative	Qualo the healer trains you in the art of curative	-	-
+1798083544	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	practice		cure blindness       1%  cure disease         1%  cure poison          1%   // cure nightmare       1%  dodge               76%  dual wield         100%   // enhanced damage    100%  third attack        75%  	-	+
+1798083547	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798083547	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798083547	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798083547	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798083548	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798083548	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798083548	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798083549	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798083550	cmd	DaBotTwo	30	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798083551	cmd	DaBotTwo	30	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798083553	cmd	DaBotTwo	30	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798083554	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		The Withered Thicket //   Open grassland is broken here by clusters of dry, scrubby bushes. One bush // stands alone, its branches brittle and dead, and it looks as if a single	-	+
+1798083555	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
+1798083556	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
+1798083558	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
+1798083558	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	practice	cure blindness	You practice cure blindness.	-	-
+1798083559	cmd	DaBotTwo	30	30292	hyrule.are	standing	100	0	-	east		Lake Hylia, North Cliffs //   Brown cliffs rise from the northern edge of Lake Hylia, and the blue water // glints below. The rock is dented by paired springing marks, and one part of	-	+
+1798083559	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	practice	cure blindness	You are now learned at cure blindness.	-	-
+1798083560	cmd	DaBotTwo	30	30308	hyrule.are	standing	100	0	-	north		Lone Armos Ridge //   A single weathered stone soldier stands guard on this narrow ridge, its // carved face worn smooth by the wind and its spear chipped at the point.	-	+
+1798083561	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798083562	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798083563	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798083565	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798083566	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1798083567	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798083567	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	alias		(withheld)	-	-
+1798083569	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1798083570	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1798083571	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	help	heal	HEAL // Syntax: heal //         heal <spell>	-	+
+1798083571	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using the Magical Boomerang. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798083571	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	13967339915
+1798083571	coin	DaBotTwo	30	30477	hyrule.are	+11900	loot	autoloot	corpse of a pols voice	13967351815
+1798083571	coin	DaBotTwo	30	30477	hyrule.are	+368	loot	autoloot	corpse of a pols voice	13967352183
+1798083571	coin	DaBotTwo	30	30477	hyrule.are	+910000	loot	autoloot	corpse of a pols voice	13968262183
+1798083571	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	13968262245
+1798083571	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1798083574	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1798083574	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798083574	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798083575	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands. // You wield the Magical Boomerang. // You are skilled with the Magical Boomerang.	-	-
+1798083575	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	0	-	help	healspell	'CURE LIGHT' 'CURE SERIOUS' 'CURE CRITICAL' HEALSPELL 'MASS HEALING' // Syntax: cast 'cure light'    <character> //         cast 'cure serious'  <character>	-	+
+1798083575	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798083575	got	DaBotTwo	30	30477	hyrule.are	16	the guts of a pols voice	food	0	0	get	the floor
+1798083575	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a pols voice.	-	-
+1798083575	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798083575	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798083576	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798083576	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1798083576	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798083577	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1798083578	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	Your slash grazes a gibdo. // Your slash grazes a gibdo. // A gibdo parries your attack.	-	+
+1798083578	skill	DaBotTwo	30	30480	hyrule.are	sword	85	86	success	(violence)
+1798083581	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798083583	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798083586	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798083590	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	kick		Your kick misses a gibdo.	-	-
+1798083593	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	0	fight	kick		Your kick wounds a gibdo.	-	-
+1798083595	laid	-	0	0	-	1874	component	83	a vial of thessalhydra venom	17166	highland.are	scatter
+1798083595	refused	Alaric	31	4635	dresden_xmas.are	standing	83	1	-	(unknown)		Huh? Did you mean GAINLIST?	refusal:unknown-command	-
+1798083596	cmd	DaBotTwo	30	30480	hyrule.are	fighting	95	0	fight	kick		Your kick injures a gibdo.	-	-
+1798083598	cmd	Alaric	31	4635	dresden_xmas.are	standing	83	1	-	gainlist		Abilities for a level 31 cleric of the cleric guild: 33 learned, 86 not yet. // Not yet learned (X usable now, - at a later level), and what to GAIN: //  X detection (group, 4 trains): detect hidden 9, detect invis 7, detect magic	-	+
+1798083599	cmd	DaBotTwo	30	30480	hyrule.are	fighting	87	0	fight	kick		Your kick scratches a gibdo.	-	-
