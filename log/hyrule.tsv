@@ -4766,3 +4766,6 @@
 1798070609	enter	DaBotTwo	30	2	M	30476	L5	from=over how=down hp=100
 1798070612	cleared	DaBotTwo	30	2	M	30477	L5	foes=0
 1798070616	got	DaBotTwo	30	2	M	30477	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798070728	flee	DaBotTwo	30	2	M	30480	L5	foe=31194 foe_name=a_gibdo guardian=0 foe_hp=93 secs=109 hp=18 foe_hit=623 foe_max=668
+1798070757	leave	DaBotTwo	30	2	M	30476	L5	to=out how=goto secs=148 hp=18
+1798070757	crumbled	DaBotTwo	30	2	M	2	out	dungeon=5 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
