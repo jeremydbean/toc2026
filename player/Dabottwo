@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798072757
+LogO 1798072766
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 471488
+Plyd 471497
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 560 100 3585 100 436
+HMV  603 603 3639 3725 436 436
 NewGold 5000
 NewPlat 13793
 NewCopp 311
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798072757
+LastOut  1798072766
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -248,7 +248,7 @@ SesQuest 0
 QuestPnts 7180
 Exp  86000
 Act  65788
-AfBy 2097664
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -281,10 +281,12 @@ Trai 45
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
+Save  -46
 Alig  -881
-ACs 20 20 20 20
+Dam   4
+ACs -2 -2 -2 -2
 Attr 20 25 20 20 25 8
-AMod 3 0 0 4 0 0
+AMod 0 16 18 4 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -292,7 +294,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 560 3585 436
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 91 'acid blast'
 Sk 91 'armor'
@@ -408,12 +410,11 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'  37  20 -20  17          0          0
-AffD 'haste'  37   5   4   2    2097152          0
-AffD 'infravision'  25  34   0   0        512          0
-AffD 'giant strength'  23   0   3   1          0          0
-AffD 'stone skin'  24   0 -40  17          0          0
-AffD 'shield'  25   8 -20  17          0          0
+AffD 'sanctuary'  43   9   0   0        128          0
+AffD 'armor'  37  19 -20  17          0          0
+AffD 'haste'  37   4   4   2    2097152          0
+AffD 'infravision'  25  33   0   0        512          0
+AffD 'shield'  25   7 -20  17          0          0
 End
 
 #O
@@ -446,7 +447,7 @@ Name emberreaver elestair stiletto epic~
 ShD  Emberreaver of Elestair~
 Desc Emberreaver of Elestair lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  43
 Cost 3948948
 Cond 100
@@ -469,7 +470,7 @@ Name rimewall branani tower shield epic~
 ShD  Rimewall of Branani~
 Desc Rimewall of Branani lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  43
 Cost 3948948
 Cond 100
@@ -493,7 +494,7 @@ Name gloombrow mahn-tor coif epic~
 ShD  Gloombrow of Mahn-Tor~
 Desc Gloombrow of Mahn-Tor lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  43
 Cost 3948948
 Cond 100
@@ -516,7 +517,7 @@ Name doomhide devota breastplate epic~
 ShD  Doomhide of Devota~
 Desc Doomhide of Devota lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  43
 Cost 3948948
 Cond 100
@@ -540,7 +541,7 @@ Name bonemarch abyss greaves epic~
 ShD  Bonemarch of the Abyss~
 Desc Bonemarch of the Abyss lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  43
 Cost 3948948
 Cond 100
@@ -563,7 +564,7 @@ Name oakstride breas sandals epic~
 ShD  Oakstride of Breas~
 Desc Oakstride of Breas lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  43
 Cost 3948948
 Cond 100
@@ -588,7 +589,7 @@ Name embergrip elestair gauntlets epic~
 ShD  Embergrip of Elestair~
 Desc Embergrip of Elestair lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  43
 Cost 3948948
 Cond 100
@@ -611,7 +612,7 @@ Name runeguard branani sleeves epic~
 ShD  Runeguard of Branani~
 Desc Runeguard of Branani lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  43
 Cost 3948948
 Cond 100
@@ -633,7 +634,7 @@ Name nightmantle breas cloak epic~
 ShD  Nightmantle of Breas~
 Desc Nightmantle of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  43
 Cost 3948948
 Cond 100
@@ -656,7 +657,7 @@ Name emberbinding dresden girdle epic~
 ShD  Emberbinding of Dresden~
 Desc Emberbinding of Dresden lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  43
 Cost 3948948
 Cond 100
@@ -678,7 +679,7 @@ Name mirecuff elestair armband epic~
 ShD  Mirecuff of Elestair~
 Desc Mirecuff of Elestair lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  43
 Cost 3948948
 Cond 100
@@ -700,7 +701,7 @@ Name boneband devota bracer epic~
 ShD  Boneband of Devota~
 Desc Boneband of Devota lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  43
 Cost 3948948
 Cond 100
@@ -723,7 +724,7 @@ Name oakloop dresden band epic~
 ShD  Oakloop of Dresden~
 Desc Oakloop of Dresden lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  43
 Cost 3948948
 Cond 100
@@ -745,7 +746,7 @@ Name bonecoil draga band epic~
 ShD  Bonecoil of Draga~
 Desc Bonecoil of Draga lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  43
 Cost 3948948
 Cond 100
@@ -766,7 +767,7 @@ Name oakcharm draga pendant epic~
 ShD  Oakcharm of Draga~
 Desc Oakcharm of Draga lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  43
 Cost 3948948
 Cond 100
@@ -789,7 +790,7 @@ Name gloomcharm mahn-tor pendant epic~
 ShD  Gloomcharm of Mahn-Tor~
 Desc Gloomcharm of Mahn-Tor lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  43
 Cost 3948948
 Cond 100
@@ -803,6 +804,182 @@ ExDe gloomcharm mahn-tor pendant epic provenance~ Gloomcharm of Mahn-Tor, item l
 Quality: epic; made for a mage.
 Made in the warden's hall, 2026-12-24; serial 1798072751002.
 ~
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30401
+Nest 0
+Wear -1
+Lev  8
+Cost 2000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30410
+Nest 0
+Wear -1
+Lev  12
+Cost 36450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30402
+Nest 0
+Wear -1
+Lev  14
+Cost 3000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30411
+Nest 0
+Wear -1
+Lev  16
+Cost 61250000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30403
+Nest 0
+Wear -1
+Lev  20
+Cost 4000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30412
+Nest 0
+Wear -1
+Lev  22
+Cost 101250000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30404
+Nest 0
+Wear -1
+Lev  27
+Cost 5000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30413
+Nest 0
+Wear -1
+Lev  30
+Cost 145800000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30405
+Nest 0
+Wear -1
+Lev  33
+Cost 6000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30245
+Nest 0
+Wear -1
+Lev  38
+Cost 25000000
+Cond 100
+Repd 0
+Spell 3 'acid blast'
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30548
+Nest 0
+ExtF 0
+Wear -1
+Lev  8
+Cost 1000000
+Cond 100
+Repd 0
 End
 
 #STASH
