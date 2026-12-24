@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798131416
+LogO 1798131466
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 50
+Levl 51
 Tru  70
-Plyd 530121
+Plyd 530171
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 121 144 50
 MeleeRatio 1364 144
 Scro 22
-Room 39800
+Room 2497
 Dungeon 0 1798131017 20808 491 577
 DRenown 1780 1780 0 20811 47 20811 15 0 0 20811 2973 11 7 4 4 2 25 25 8 1 0 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  755 1402 2272 2701 497 497
-NewGold 858
-NewPlat 14112
-NewCopp 4429
-NewSilv 53
+HMV  765 1417 2284 2749 494 505
+NewGold 74
+NewPlat 14135
+NewCopp 69
+NewSilv 26
 BankCP 0
 IntTime 1798080058
 IntTotal 0
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7505 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798131416
+LastOut  1798131466
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798120901
@@ -247,8 +247,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 8010
-Exp  107526
+QuestPnts 3010
+Exp  109650
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -278,25 +278,25 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 191
-Trai 2
+Prac 194
+Trai 3
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -10
+Save  -12
 Alig  -852
 Hit   39
 Dam   57
-ACs -24 -24 -24 -24
+ACs -3 -3 -3 -3
 Attr 20 20 20 25 25 8
-AMod 4 0 0 11 3 0
+AMod 4 1 0 12 3 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 1251 2600 498
+HMVP 1266 2642 506
 Cond 0 -1 -1
 Alias / who~
 Sk 95 'haste'
@@ -350,11 +350,10 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'iron skin'  50   0 -25  17          0          0
-AffD 'bless'  48   2   4  19          0          0
-AffD 'bless'  49   2   7  18          0          0
-AffD 'sanctuary'  24  54   0   0        128          0
-AffD 'haste'  28  54   4   2    2097152          0
+AffD 'bless'  48   1   4  19          0          0
+AffD 'bless'  49   1   7  18          0          0
+AffD 'sanctuary'  24  53   0   0        128          0
+AffD 'haste'  27  53   4   2    2097152          0
 End
 
 #O
@@ -529,9 +528,9 @@ Cost 3948948
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 23 -1 1 2 0 0
 Affect -1 43 -1 4 19 0 0
 Affect -1 43 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 318 -1 3 0 0 0
 ExDe oakmantle dresden cape epic provenance~ Oakmantle of Dresden, item level 43.
 Quality: epic; made for a monk.
@@ -551,8 +550,9 @@ Lev  43
 Cost 3948948
 Cond 100
 Repd 0
+AffD 'socket' 134 -1 -1 24 0 0
+AffD 'socket' 34 -1 -2 17 0 0
 Affect -1 43 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 318 -1 3 0 0 0
 ExDe stormcinch dresden girdle epic provenance~ Stormcinch of Dresden, item level 43.
 Quality: epic; made for a monk.
@@ -572,10 +572,11 @@ Lev  43
 Cost 3948948
 Cond 100
 Repd 0
+AffD 'socket' 155 -1 6 12 0 0
+AffD 'socket' 55 -1 1 3 0 0
 Affect -1 43 -1 2 2 0 0
 Affect -1 43 -1 3 18 0 0
 Affect -1 43 -1 3 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 319 -1 3 0 0 0
 ExDe ironcuff valhalla armband epic provenance~ Ironcuff of Valhalla, item level 43.
 Quality: epic; made for a monk.
@@ -595,10 +596,11 @@ Lev  43
 Cost 3948948
 Cond 100
 Repd 0
+AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
 Affect -1 43 -1 3 18 0 0
 Affect -1 43 -1 3 19 0 0
 Affect -1 43 -1 2 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 319 -1 3 0 0 0
 ExDe boneband wastes bracer epic provenance~ Boneband of the Wastes, item level 43.
 Quality: epic; made for a monk.
@@ -1145,63 +1147,6 @@ End
 #O
 Vnum 39824
 Nest 0
-Name cracked coif junk~
-ShD  a Cracked coif~
-Desc A Cracked coif lies here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe cracked coif junk provenance~ a Cracked coif, item level 48.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798129922000.
-~
-End
-
-#O
-Vnum 39925
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130024000.
-~
-End
-
-#O
-Vnum 39945
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
 Name bloodcrown coif rare~
 ShD  Bloodcrown, a coif~
 Desc Bloodcrown, a coif lies here.~
@@ -1225,87 +1170,6 @@ ExDe bloodcrown coif rare provenance~ Bloodcrown, a coif, item level 48.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name warding legguards oak magic~
-ShD  Warding legguards of the Oak~
-Desc Warding legguards of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  48
-Cost 1469376
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 48 -1 -10 17 0 0
-Affect -1 48 -1 20 13 0 0
-ExDe warding legguards oak magic provenance~ Warding legguards of the Oak, item level 48.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130090000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain sandals common provenance~ Plain sandals, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130171000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  48
-Cost 734688
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 48.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130177000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name warding helm fox magic~
-ShD  a Warding helm of the Fox~
-Desc A Warding helm of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 -10 17 0 0
-Affect -1 49 -1 2 2 0 0
-ExDe warding helm fox magic provenance~ a Warding helm of the Fox, item level 49.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130402000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1321,103 +1185,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name superior torc draga magic~
-ShD  a Superior torc of Draga~
-Desc A Superior torc of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 19 0 0
-ExDe superior torc draga magic provenance~ a Superior torc of Draga, item level 49.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130435000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine boots common provenance~ Fine boots, item level 49.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 2 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130465000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine sleeves common~
-ShD  Fine sleeves~
-Desc Fine sleeves lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine sleeves common provenance~ Fine sleeves, item level 49.
-Quality: common; made for a necromancer.
-Found by DaBotTwo on floor 2 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130510000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 49.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130604000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name helm oak magic~
-ShD  a helm of the Oak~
-Desc A helm of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 30 13 0 0
-ExDe helm oak magic provenance~ a helm of the Oak, item level 49.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130757000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1430,16 +1197,6 @@ Cond 100
 Repd 0
 Val  49 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #O
@@ -1465,27 +1222,6 @@ ExDe rimewall tower shield rare provenance~ Rimewall, a tower shield, item level
 End
 
 #O
-Vnum 39829
-Nest 0
-Name tower shield bear magic~
-ShD  a tower shield of the Bear~
-Desc A tower shield of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  49
-Cost 1499988
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 2 1 0 0
-ExDe tower shield bear magic provenance~ a tower shield of the Bear, item level 49.
-Quality: magic; made for a warrior.
-Found by DaBotTwo on floor 3 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130916000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1498,42 +1234,6 @@ Cond 100
 Repd 0
 Val  49 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted sabatons junk~
-ShD  Rusted sabatons~
-Desc Rusted sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 50.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798131036000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound belt common~
-ShD  a Sound belt~
-Desc A Sound belt lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound belt common provenance~ a Sound belt, item level 50.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798131069000.
-~
 End
 
 #O
@@ -1579,55 +1279,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy shield common~
-ShD  a Sturdy shield~
-Desc A Sturdy shield lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy shield common provenance~ a Sturdy shield, item level 50.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 4 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798131261000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name superior hauberk oak magic~
-ShD  a Superior hauberk of the Oak~
-Desc A Superior hauberk of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  50
-Cost 27040200
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 50 -1 31 13 0 0
-ExDe superior hauberk oak magic provenance~ a Superior hauberk of the Oak, item level 50.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798131414000.
-~
-End
-
-#O
-Vnum 39924
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #STASH

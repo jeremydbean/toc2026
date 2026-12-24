@@ -34632,3 +34632,65 @@
 1798131416	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'superior hauberk oak'	A) a Superior hauberk of the Oak -- Magic, item level 50 // B) a suit of demon-scale plate, item level 46 (worn) //                        A            B	-	+
 1798131418	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'sturdy shield'	A) a Sturdy shield -- Common, item level 50 // B) Rimewall, a tower shield -- Rare, item level 49 (worn) (+1 hidden) //                        A            B	-	+
 1798131420	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'sound belt'	A) a Sound belt -- Common, item level 50 // B) Stormcinch of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131422	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'rusted sabatons'	A) Rusted sabatons -- Junk, item level 50 // B) Ironstride of the Abyss -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131423	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'tower shield bear'	A) a tower shield of the Bear -- Magic, item level 49 // B) Rimewall, a tower shield -- Rare, item level 49 (worn) (+1 hidden) //                        A            B	-	+
+1798131425	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'helm oak'	A) a helm of the Oak -- Magic, item level 49 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131426	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'battleworn gauntlets'	A) Battleworn gauntlets -- Junk, item level 49 // B) Ravengrasp of the Wastes -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131428	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'fine sleeves'	A) Fine sleeves -- Common, item level 49 // B) Lucky sleeves -- Magic, item level 45 (worn) //                        A            B	-	+
+1798131430	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'fine boots'	A) Fine boots -- Common, item level 49 // B) Ironstride of the Abyss -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131432	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'superior torc draga'	A) a Superior torc of Draga -- Magic, item level 49 // B) Ashcharm of Breas -- Epic, item level 43 (worn) //                        A            B	-	+
+1798131433	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'warding helm fox'	A) a Warding helm of the Fox -- Magic, item level 49 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131435	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'fine mantle'	A) a Fine mantle -- Common, item level 48 // B) Oakmantle of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131436	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'plain sandals'	A) Plain sandals -- Common, item level 48 // B) Ironstride of the Abyss -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131438	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'warding legguards oak'	A) Warding legguards of the Oak -- Magic, item level 48 // B) Hollowguard of Branani -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131440	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'bloodcrown coif'	A) Bloodcrown, a coif -- Rare, item level 48 (+1 hidden) // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131441	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'plain vambraces'	A) Plain vambraces -- Common, item level 48 // B) Lucky sleeves -- Magic, item level 45 (worn) //                        A            B	-	+
+1798131443	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	compare	'cracked coif'	A) a Cracked coif -- Junk, item level 48 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798131445	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39823	a Superior hauberk of the Oak	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39829	a Sturdy shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39831	a Sound belt	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39826	Rusted sabatons	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39829	a tower shield of the Bear	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39824	a helm of the Oak	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39828	Fine sleeves	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39826	Fine boots	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39834	a Superior torc of Draga	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39824	a Warding helm of the Fox	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39830	a Fine mantle	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39826	Plain sandals	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39825	Warding legguards of the Oak	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39828	Plain vambraces	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	item	DaBotTwo	50	39800	dungeon.are	39824	a Cracked coif	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798131445	coin	DaBotTwo	50	39800	dungeon.are	+15152940	other	salvage	-	14135742669
+1798131445	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 16 pieces: 15p 15g 29s 40c.	-	-
+1798131446	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	remove	'boneband wastes'	You stop using Boneband of the Wastes.	-	-
+1798131446	item	DaBotTwo	50	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798131446	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	socket	'perfect amethyst' 'boneband wastes'	Mirabel sets a perfect amethyst with a few quick turns of her pliers. // Boneband of the Wastes has 1 socket: //   1) a perfect amethyst	-	-
+1798131446	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	wear	'boneband wastes'	You wear Boneband of the Wastes around your left wrist.	-	-
+1798131448	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	remove	'ironcuff valhalla'	You stop using Ironcuff of Valhalla.	-	-
+1798131448	item	DaBotTwo	50	39800	dungeon.are	39945	a perfect sapphire	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798131448	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	socket	'perfect sapphire' 'ironcuff valhalla'	Mirabel sets a perfect sapphire with a few quick turns of her pliers. // Ironcuff of Valhalla has 1 socket: //   1) a perfect sapphire	-	-
+1798131448	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	wear	'ironcuff valhalla'	You wear Ironcuff of Valhalla around your right wrist.	-	-
+1798131450	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	remove	'stormcinch dresden'	You stop using Stormcinch of Dresden.	-	-
+1798131450	item	DaBotTwo	50	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798131450	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	socket	'flawless amethyst' 'stormcinch dresden'	Mirabel sets a flawless amethyst with a few quick turns of her pliers. // Stormcinch of Dresden has 1 socket: //   1) a flawless amethyst	-	-
+1798131450	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	wear	'stormcinch dresden'	You wear Stormcinch of Dresden about your waist.	-	-
+1798131452	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	remove	'oakmantle dresden'	You stop using Oakmantle of Dresden.	-	-
+1798131452	item	DaBotTwo	50	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798131452	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	socket	'clear emerald' 'oakmantle dresden'	Mirabel sets a clear emerald with a few quick turns of her pliers. // Oakmantle of Dresden has 1 socket: //   1) a clear emerald	-	-
+1798131452	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	wear	'oakmantle dresden'	You wear Oakmantle of Dresden about your body.	-	-
+1798131454	cmd	DaBotTwo	50	39800	dungeon.are	standing	53	0	-	aquest	points	Quest Points: 8010	-	-
+1798131457	area	DaBotTwo	50	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1642	west
+1798131457	cmd	DaBotTwo	50	4649	dresden_xmas.are	standing	53	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798131458	cmd	DaBotTwo	50	2401	dresden_xmas.are	standing	53	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798131460	cmd	DaBotTwo	50	2410	dresden_xmas.are	standing	53	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798131461	cmd	DaBotTwo	50	2411	dresden_xmas.are	standing	53	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1798131463	cmd	DaBotTwo	50	2414	dresden_xmas.are	standing	53	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1798131464	cmd	DaBotTwo	50	2497	dresden_xmas.are	standing	54	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798131466	level	DaBotTwo	51	2497	dresden_xmas.are	50	51	Monk 	2	109650	526	aquest
+1798131466	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	54	39	-	aquest	buy hero	You raise a level!  Your gain is: 15/1417 hp, 42/2749 m, 8/505 end 3/194 prac. // [INFO] DaBotTwo is now a hero!	-	-
+1798131466	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	53	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798131466	cmd	DaBotTwo	51	2497	dresden_xmas.are	standing	53	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798131466	cmd	DaBotTwo	51	4207	dresden_xmas.are	standing	53	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
