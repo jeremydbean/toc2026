@@ -5867,3 +5867,20 @@
 1798140805	cleared	DaBotTwo	17	2	Monk 	30443	L3	foes=0
 1798140820	cleared	DaBotTwo	17	2	Monk 	30444	L3	foes=0
 1798140823	engage	DaBotTwo	17	2	Monk 	30449	L3	foe=30305 foe_name=Manhandla foe_hp=100 foe_max=503 party=1 levels=17 classes=Monk  hps=70 buffs=SH
+1798140858	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798140881	flee	DaBotTwo	17	2	Monk 	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=4 secs=58 hp=17 foe_hit=25 foe_max=503
+1798140885	engage	DaBotTwo	17	2	Monk 	30449	L3	foe=30305 foe_name=Manhandla foe_hp=4 foe_max=503 party=1 levels=17 classes=Monk  hps=100 buffs=SH
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798140895	guardian-down	DaBotTwo	17	2	Monk 	30449	L3	foe=30305 foe_name=Manhandla secs=72 foe_max=503 party=1 levels=17 classes=Monk  hps=90 buffs=SH
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30632 obj_name=the_Manji's_key type=key obj_level=14 how=guardian-key from=-
+1798140895	cleared	DaBotTwo	17	2	Monk 	30449	L3	foes=0
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30662 obj_name=a_pair_of_four-bloom_gauntlets type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30714 obj_name=a_ring_of_braided_thorn type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30719 obj_name=a_Manji-cross_sash type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30359 obj_name=the_Heart_Guard_of_the_Manji type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30584 obj_name=the_Manhandla_bloom-whip type=weapon obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798140895	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30593 obj_name=the_Manji's_Heart_Container type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798140901	got	DaBotTwo	17	2	Monk 	30451	L3	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=get from=the_Manji's_treasure_chest
+1798140903	leave	DaBotTwo	17	2	Monk 	30451	L3	to=over how=enter secs=353 hp=90
+1798140903	enter	DaBotTwo	17	2	Monk 	30205	over	from=L3 how=enter hp=90
+1798140905	leave	DaBotTwo	17	2	Monk 	30205	over	to=out how=goto secs=2 hp=90
