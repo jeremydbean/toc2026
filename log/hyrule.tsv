@@ -6015,3 +6015,8 @@
 1798143063	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30374 obj_name=the_Heart_Guard_of_the_Lizard type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
 1798143063	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30586 obj_name=the_Digdogger_urchin_flail type=weapon obj_level=33 how=autoloot from=corpse_of_Digdogger
 1798143063	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30595 obj_name=the_Lizard's_Heart_Container type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798143069	got	DaBotTwo	31	2	Monk 	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1798143071	leave	DaBotTwo	31	2	Monk 	30493	L5	to=over how=enter secs=216 hp=19
+1798143071	enter	DaBotTwo	31	2	Monk 	30323	over	from=L5 how=enter hp=19
+1798143071	crumbled	DaBotTwo	31	2	Monk 	30323	over	dungeon=5 maps=0 compasses=0 keys=3 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798143073	leave	DaBotTwo	31	2	Monk 	30323	over	to=out how=goto secs=2 hp=19

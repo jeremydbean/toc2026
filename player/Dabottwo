@@ -2,13 +2,13 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798143063
+LogO 1798143077
 Vers 4
 Prom ~
 Race human~
 Sex  1
-Cla  4
-Gui  4
+Cla  3
+Gui  11
 Psionic  1
 PsiGrant 0
 PsiSpec ~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 31
+Levl 70
 Tru  70
-Plyd 541768
+Plyd 541782
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 367 11 30
 MeleeRatio 1004 11
 Scro 22
-Room 30489
+Room 2
 Dungeon 0 1798138802 20811 259 577
 DRenown 1828 1828 0 20811 95 20811 15 0 0 20811 2973 11 7 4 4 2 25 25 8 1 0 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  98 508 1605 1682 335 343
-NewGold 88
-NewPlat 14367
-NewCopp 133
-NewSilv 241
+HMV  98 1034 1605 3088 331 656
+NewGold 118
+NewPlat 14370
+NewCopp 301
+NewSilv 301
 BankCP 0
 IntTime 1798080058
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 5644
+AchKills 5645
 AchQuests 0
 AchDeaths 40
 AchExplore 255
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798143063
+LastOut  1798143077
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798120901
@@ -248,7 +248,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3269
-Exp  66918
+Exp  1154650
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -278,575 +278,584 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 123
-Trai 32
+Prac 240
+Trai 71
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -841
-Hit   13
-Dam   25
-ACs 37 37 37 37
+ACs 79 79 79 79
 Attr 19 19 19 23 23 8
-AMod -3 0 2 5 0 0
+AMod -5 0 0 3 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 478 1682 343
+HMVP 1034 3088 656
 Cond 0 -1 -1
 Alias / who~
-Sk 95 'haste'
-Sk 95 'sanctuary'
-Sk 85 'axe'
-Sk 85 'dagger'
-Sk 85 'flail'
-Sk 85 'mace'
-Sk 85 'polearm'
-Sk 85 'spear'
-Sk 90 'sword'
-Sk 85 'whip'
-Sk 85 'archery'
-Sk 85 'bash'
-Sk 85 'dirt kicking'
-Sk 85 'disarm'
-Sk 85 'dodge'
-Sk 91 'enhanced damage'
-Sk 85 'hand to hand'
-Sk 86 'kick'
-Sk 86 'parry'
-Sk 85 'trip'
-Sk 86 'second attack'
-Sk 85 'blinding fists'
-Sk 85 'crane dance'
-Sk 85 'fists of fury'
-Sk 85 'herbal brewing'
-Sk 85 'iron skin'
-Sk 85 'levitate'
-Sk 85 'nerve damage'
-Sk 85 'steel fist'
-Sk 85 'stunning blow'
-Sk 85 'despair'
-Sk 85 'fast healing'
-Sk 85 'meditation'
-Sk 85 'ride'
-Sk 85 'shove'
-Sk 85 'recall'
-Sk 85 'provoke'
-Sk 85 'still mind'
-Sk 85 'feign death'
-Sk 85 'touch of karma'
-Sk 85 'seven-sided strike'
-Sk 85 'heroism'
+Sk 100 'aid'
+Sk 100 'acid blast'
+Sk 100 'animate parts'
+Sk 100 'armor'
+Sk 100 'bless'
+Sk 100 'blindness'
+Sk 100 'blizzard'
+Sk 100 'burning hands'
+Sk 100 'water burst'
+Sk 100 'call lightning'
+Sk 100 'calm'
+Sk 100 'cancellation'
+Sk 100 'cause critical'
+Sk 100 'cause light'
+Sk 100 'cause serious'
+Sk 100 'chain lightning'
+Sk 100 'change sex'
+Sk 100 'charm person'
+Sk 100 'chill touch'
+Sk 100 'colour spray'
+Sk 100 'cone of cold'
+Sk 100 'continual light'
+Sk 100 'control weather'
+Sk 100 'create food'
+Sk 100 'create spring'
+Sk 100 'create water'
+Sk 100 'create skeleton'
+Sk 100 'create wraith'
+Sk 100 'create vampire'
+Sk 100 'butcher'
+Sk 100 'bewitch weapon'
+Sk 100 'cure blindness'
+Sk 100 'cure critical'
+Sk 100 'cure disease'
+Sk 100 'cure light'
+Sk 100 'cure nightmare'
+Sk 100 'cure poison'
+Sk 100 'cure serious'
+Sk 100 'curse'
+Sk 100 'death shroud'
+Sk 100 'demonfire'
+Sk 100 'detect evil'
+Sk 100 'detect good'
+Sk 100 'detect hidden'
+Sk 100 'detect invis'
+Sk 100 'detect magic'
+Sk 100 'detect poison'
+Sk 100 'detect traps'
+Sk 100 'dispel evil'
+Sk 100 'dispel good'
+Sk 100 'dispel magic'
+Sk 100 'divine protection'
+Sk 100 'dust devil'
+Sk 100 'earthquake'
+Sk 100 'earth travel'
+Sk 100 'embalm'
+Sk 100 'enchant armor'
+Sk 100 'enchant weapon'
+Sk 100 'energy drain'
+Sk 100 'evil eye'
+Sk 100 'faerie fire'
+Sk 100 'faerie fog'
+Sk 100 'fireball'
+Sk 100 'fire shield'
+Sk 100 'flamestrike'
+Sk 100 'fly'
+Sk 100 'force sword'
+Sk 100 'frenzy'
+Sk 100 'frost shield'
+Sk 100 'gate'
+Sk 100 'giant strength'
+Sk 100 'geyser'
+Sk 100 'harm'
+Sk 100 'haste'
+Sk 100 'haven'
+Sk 100 'heat metal'
+Sk 100 'heal'
+Sk 100 'holy word'
+Sk 100 'icicle'
+Sk 100 'identify'
+Sk 100 'infravision'
+Sk 100 'invis'
+Sk 100 'know alignment'
+Sk 100 'lightning bolt'
+Sk 100 'locate object'
+Sk 100 'magic missile'
+Sk 100 'major globe'
+Sk 100 'mana convert'
+Sk 100 'mass healing'
+Sk 100 'mass invis'
+Sk 100 'mass sanctuary'
+Sk 100 'maze'
+Sk 100 'meteor swarm'
+Sk 100 'moonbeam'
+Sk 100 'pass door'
+Sk 100 'plague'
+Sk 100 'poison'
+Sk 100 'portal'
+Sk 100 'power gloves'
+Sk 100 'protection evil'
+Sk 100 'raise dead'
+Sk 100 'resurrection'
+Sk 100 'divine intervention'
+Sk 100 'refresh'
+Sk 100 'remove align'
+Sk 100 'remove curse'
+Sk 100 'restore mana'
+Sk 100 'rope trick'
+Sk 100 'sanctuary'
+Sk 100 'shield'
+Sk 100 'shroud'
+Sk 100 'ghostly presence'
+Sk 100 'shock sphere'
+Sk 100 'shocking grasp'
+Sk 100 'skeletal hands'
+Sk 100 'sleep'
+Sk 100 'slow'
+Sk 100 'spiritual hammer'
+Sk 100 'stinking cloud'
+Sk 100 'stone skin'
+Sk 100 'summon'
+Sk 100 'sunray'
+Sk 100 'teleport'
+Sk 100 'tentacles'
+Sk 100 'trap the soul'
+Sk 100 'vampiric touch'
+Sk 100 'vengence'
+Sk 100 'death ray'
+Sk 100 'vortex'
+Sk 100 'ventriloquate'
+Sk 100 'waterfall'
+Sk 100 'weaken'
+Sk 100 'word of recall'
+Sk 100 'acid breath'
+Sk 100 'dispel breath'
+Sk 100 'neutrality field'
+Sk 100 'fire breath'
+Sk 100 'frost breath'
+Sk 100 'gas breath'
+Sk 100 'lightning breath'
+Sk 100 'general purpose'
+Sk 100 'high explosive'
+Sk 100 'cause madness'
+Sk 100 'astral walk'
+Sk 100 'clairvoyance'
+Sk 100 'confuse'
+Sk 100 'ego whip'
+Sk 100 'mindbar'
+Sk 100 'mindblast'
+Sk 100 'mind leech'
+Sk 100 'nightmare'
+Sk 100 'project'
+Sk 100 'psionic armor'
+Sk 100 'psychic shield'
+Sk 100 'pyrotechnics'
+Sk 100 'enervate'
+Sk 100 'shift'
+Sk 100 'telekinesis'
+Sk 100 'torment'
+Sk 100 'transfusion'
+Sk 100 'axe'
+Sk 100 'dagger'
+Sk 100 'flail'
+Sk 100 'mace'
+Sk 100 'polearm'
+Sk 100 'shield block'
+Sk 100 'spear'
+Sk 100 'sword'
+Sk 100 'whip'
+Sk 100 'aggrostab'
+Sk 100 'archery'
+Sk 100 'backstab'
+Sk 100 'bash'
+Sk 100 'berserk'
+Sk 100 'danger sense'
+Sk 100 'destruction'
+Sk 100 'dirt kicking'
+Sk 100 'disarm'
+Sk 100 'heroic grip'
+Sk 100 'dodge'
+Sk 100 'dual wield'
+Sk 100 'enhanced damage'
+Sk 100 'fatality'
+Sk 100 'hand to hand'
+Sk 100 'kick'
+Sk 100 'parry'
+Sk 100 'rescue'
+Sk 100 'trip'
+Sk 100 'second attack'
+Sk 100 'third attack'
+Sk 100 'blinding fists'
+Sk 100 'crane dance'
+Sk 100 'fists of fury'
+Sk 100 'herbal brewing'
+Sk 100 'iron skin'
+Sk 100 'dshield'
+Sk 100 'baura'
+Sk 100 'levitate'
+Sk 100 'nerve damage'
+Sk 100 'steel fist'
+Sk 100 'stunning blow'
+Sk 100 'concoct'
+Sk 100 'despair'
+Sk 100 'fast healing'
+Sk 100 'haggle'
+Sk 100 'hide'
+Sk 100 'lore'
+Sk 100 'listen at door'
+Sk 100 'meditation'
+Sk 100 'peek'
+Sk 100 'phase'
+Sk 100 'pick lock'
+Sk 100 'door bash'
+Sk 100 'ride'
+Sk 100 'scribe'
+Sk 100 'shove'
+Sk 100 'sneak'
+Sk 100 'search'
+Sk 100 'sleight of hand'
+Sk 100 'steal'
+Sk 100 'shadowmeld'
+Sk 100 'stealth'
+Sk 100 'scrolls'
+Sk 100 'staves'
+Sk 100 'track'
+Sk 100 'wands'
+Sk 100 'recall'
+Sk 100 'enchant item'
+Sk 100 'smite'
+Sk 100 'empower'
+Sk 100 'titanic'
+Sk 100 'luck'
+Sk 100 'provoke'
+Sk 100 'hamstring'
+Sk 100 'sweeping strike'
+Sk 100 'bulwark'
+Sk 100 'headsman's blow'
+Sk 100 'war cry'
+Sk 100 'circle'
+Sk 100 'throat jab'
+Sk 100 'tumble'
+Sk 100 'renewal'
+Sk 100 'aegis'
+Sk 100 'guardian angel'
+Sk 100 'still mind'
+Sk 100 'mana ward'
+Sk 100 'corpse burst'
+Sk 100 'silence'
+Sk 100 'frozen tomb'
+Sk 100 'vanish'
+Sk 100 'divine refuge'
+Sk 100 'feign death'
+Sk 100 'soul exchange'
+Sk 100 'intimidating roar'
+Sk 100 'last stand'
+Sk 100 'spellsurge'
+Sk 100 'hymn of renewal'
+Sk 100 'shadow dance'
+Sk 100 'bladestorm'
+Sk 100 'touch of karma'
+Sk 100 'seven-sided strike'
+Sk 100 'army of the dead'
+Sk 100 'heroism'
+Sk 100 'escape grace'
+Sk 100 'cowering'
+Sk 100 'heroism spent'
+Sk 100 'lure'
+Sk 100 'disguise'
+Sk 100 'smoke cloud'
+Sk 100 'sneezing'
+Sk 100 'pranks'
+Sk 100 'psychic scream'
+Sk 100 'dominate mind'
+Sk 100 'psionic storm'
+Sk 100 'ascendance'
+KitSk 0 'aid'
+KitSk 0 'acid blast'
+KitSk 0 'animate parts'
+KitSk 0 'armor'
+KitSk 0 'bless'
+KitSk 0 'blindness'
+KitSk 0 'blizzard'
+KitSk 0 'burning hands'
+KitSk 0 'water burst'
+KitSk 0 'call lightning'
+KitSk 0 'calm'
+KitSk 0 'cancellation'
+KitSk 0 'cause critical'
+KitSk 0 'cause light'
+KitSk 0 'cause serious'
+KitSk 0 'chain lightning'
+KitSk 0 'change sex'
+KitSk 0 'charm person'
+KitSk 0 'chill touch'
+KitSk 0 'colour spray'
+KitSk 0 'cone of cold'
+KitSk 0 'continual light'
+KitSk 0 'control weather'
+KitSk 0 'create food'
+KitSk 0 'create spring'
+KitSk 0 'create water'
+KitSk 0 'create skeleton'
+KitSk 0 'create wraith'
+KitSk 0 'create vampire'
+KitSk 0 'butcher'
+KitSk 0 'bewitch weapon'
+KitSk 0 'cure blindness'
+KitSk 0 'cure critical'
+KitSk 0 'cure disease'
+KitSk 0 'cure light'
+KitSk 0 'cure nightmare'
+KitSk 0 'cure poison'
+KitSk 0 'cure serious'
+KitSk 0 'curse'
+KitSk 0 'death shroud'
+KitSk 0 'demonfire'
+KitSk 0 'detect evil'
+KitSk 0 'detect good'
+KitSk 0 'detect hidden'
+KitSk 0 'detect invis'
+KitSk 0 'detect magic'
+KitSk 0 'detect poison'
+KitSk 0 'detect traps'
+KitSk 0 'dispel evil'
+KitSk 0 'dispel good'
+KitSk 0 'dispel magic'
+KitSk 0 'divine protection'
+KitSk 0 'dust devil'
+KitSk 0 'earthquake'
+KitSk 0 'earth travel'
+KitSk 0 'embalm'
+KitSk 0 'enchant armor'
+KitSk 0 'enchant weapon'
+KitSk 0 'energy drain'
+KitSk 0 'evil eye'
+KitSk 0 'faerie fire'
+KitSk 0 'faerie fog'
+KitSk 0 'fireball'
+KitSk 0 'fire shield'
+KitSk 0 'flamestrike'
+KitSk 0 'fly'
+KitSk 0 'force sword'
+KitSk 0 'frenzy'
+KitSk 0 'frost shield'
+KitSk 0 'gate'
+KitSk 0 'giant strength'
+KitSk 0 'geyser'
+KitSk 0 'harm'
+KitSk 95 'haste'
+KitSk 0 'haven'
+KitSk 0 'heat metal'
+KitSk 0 'heal'
+KitSk 0 'holy word'
+KitSk 0 'icicle'
+KitSk 0 'identify'
+KitSk 0 'infravision'
+KitSk 0 'invis'
+KitSk 0 'know alignment'
+KitSk 0 'lightning bolt'
+KitSk 0 'locate object'
+KitSk 0 'magic missile'
+KitSk 0 'major globe'
+KitSk 0 'mana convert'
+KitSk 0 'mass healing'
+KitSk 0 'mass invis'
+KitSk 0 'mass sanctuary'
+KitSk 0 'maze'
+KitSk 0 'meteor swarm'
+KitSk 0 'moonbeam'
+KitSk 0 'pass door'
+KitSk 0 'plague'
+KitSk 0 'poison'
+KitSk 0 'portal'
+KitSk 0 'power gloves'
+KitSk 0 'protection evil'
+KitSk 0 'raise dead'
+KitSk 0 'resurrection'
+KitSk 0 'divine intervention'
+KitSk 0 'refresh'
+KitSk 0 'remove align'
+KitSk 0 'remove curse'
+KitSk 0 'restore mana'
+KitSk 0 'rope trick'
+KitSk 95 'sanctuary'
+KitSk 0 'shield'
+KitSk 0 'shroud'
+KitSk 0 'ghostly presence'
+KitSk 0 'shock sphere'
+KitSk 0 'shocking grasp'
+KitSk 0 'skeletal hands'
+KitSk 0 'sleep'
+KitSk 0 'slow'
+KitSk 0 'spiritual hammer'
+KitSk 0 'stinking cloud'
+KitSk 0 'stone skin'
+KitSk 0 'summon'
+KitSk 0 'sunray'
+KitSk 0 'teleport'
+KitSk 0 'tentacles'
+KitSk 0 'trap the soul'
+KitSk 0 'vampiric touch'
+KitSk 0 'vengence'
+KitSk 0 'death ray'
+KitSk 0 'vortex'
+KitSk 0 'ventriloquate'
+KitSk 0 'waterfall'
+KitSk 0 'weaken'
+KitSk 0 'word of recall'
+KitSk 0 'acid breath'
+KitSk 0 'dispel breath'
+KitSk 0 'neutrality field'
+KitSk 0 'fire breath'
+KitSk 0 'frost breath'
+KitSk 0 'gas breath'
+KitSk 0 'lightning breath'
+KitSk 0 'general purpose'
+KitSk 0 'high explosive'
+KitSk 0 'cause madness'
+KitSk 0 'astral walk'
+KitSk 0 'clairvoyance'
+KitSk 0 'confuse'
+KitSk 0 'ego whip'
+KitSk 0 'mindbar'
+KitSk 0 'mindblast'
+KitSk 0 'mind leech'
+KitSk 0 'nightmare'
+KitSk 0 'project'
+KitSk 0 'psionic armor'
+KitSk 0 'psychic shield'
+KitSk 0 'pyrotechnics'
+KitSk 0 'enervate'
+KitSk 0 'shift'
+KitSk 0 'telekinesis'
+KitSk 0 'torment'
+KitSk 0 'transfusion'
+KitSk 85 'axe'
+KitSk 85 'dagger'
+KitSk 85 'flail'
+KitSk 85 'mace'
+KitSk 85 'polearm'
+KitSk 0 'shield block'
+KitSk 85 'spear'
+KitSk 90 'sword'
+KitSk 85 'whip'
+KitSk 0 'aggrostab'
+KitSk 85 'archery'
+KitSk 0 'backstab'
+KitSk 85 'bash'
+KitSk 0 'berserk'
+KitSk 0 'danger sense'
+KitSk 0 'destruction'
+KitSk 85 'dirt kicking'
+KitSk 85 'disarm'
+KitSk 0 'heroic grip'
+KitSk 85 'dodge'
+KitSk 0 'dual wield'
+KitSk 91 'enhanced damage'
+KitSk 0 'fatality'
+KitSk 85 'hand to hand'
+KitSk 86 'kick'
+KitSk 86 'parry'
+KitSk 0 'rescue'
+KitSk 85 'trip'
+KitSk 86 'second attack'
+KitSk 0 'third attack'
+KitSk 85 'blinding fists'
+KitSk 85 'crane dance'
+KitSk 85 'fists of fury'
+KitSk 85 'herbal brewing'
+KitSk 85 'iron skin'
+KitSk 0 'dshield'
+KitSk 0 'baura'
+KitSk 85 'levitate'
+KitSk 85 'nerve damage'
+KitSk 85 'steel fist'
+KitSk 85 'stunning blow'
+KitSk 0 'concoct'
+KitSk 85 'despair'
+KitSk 85 'fast healing'
+KitSk 0 'haggle'
+KitSk 0 'hide'
+KitSk 0 'lore'
+KitSk 0 'listen at door'
+KitSk 85 'meditation'
+KitSk 0 'peek'
+KitSk 0 'phase'
+KitSk 0 'pick lock'
+KitSk 0 'door bash'
+KitSk 85 'ride'
+KitSk 0 'scribe'
+KitSk 85 'shove'
+KitSk 0 'sneak'
+KitSk 0 'search'
+KitSk 0 'sleight of hand'
+KitSk 0 'steal'
+KitSk 0 'shadowmeld'
+KitSk 0 'stealth'
+KitSk 0 'scrolls'
+KitSk 0 'staves'
+KitSk 0 'track'
+KitSk 0 'wands'
+KitSk 85 'recall'
+KitSk 0 'enchant item'
+KitSk 0 'smite'
+KitSk 0 'empower'
+KitSk 0 'titanic'
+KitSk 0 'luck'
+KitSk 85 'provoke'
+KitSk 0 'hamstring'
+KitSk 0 'sweeping strike'
+KitSk 0 'bulwark'
+KitSk 0 'headsman's blow'
+KitSk 0 'war cry'
+KitSk 0 'circle'
+KitSk 0 'throat jab'
+KitSk 0 'tumble'
+KitSk 0 'renewal'
+KitSk 0 'aegis'
+KitSk 0 'guardian angel'
+KitSk 85 'still mind'
+KitSk 0 'mana ward'
+KitSk 0 'corpse burst'
+KitSk 0 'silence'
+KitSk 0 'frozen tomb'
+KitSk 0 'vanish'
+KitSk 0 'divine refuge'
+KitSk 85 'feign death'
+KitSk 0 'soul exchange'
+KitSk 0 'intimidating roar'
+KitSk 0 'last stand'
+KitSk 0 'spellsurge'
+KitSk 0 'hymn of renewal'
+KitSk 0 'shadow dance'
+KitSk 0 'bladestorm'
+KitSk 85 'touch of karma'
+KitSk 85 'seven-sided strike'
+KitSk 0 'army of the dead'
+KitSk 85 'heroism'
+KitSk 0 'escape grace'
+KitSk 0 'cowering'
+KitSk 0 'heroism spent'
+KitSk 0 'lure'
+KitSk 0 'disguise'
+KitSk 0 'smoke cloud'
+KitSk 0 'sneezing'
+KitSk 0 'pranks'
+KitSk 0 'psychic scream'
+KitSk 0 'dominate mind'
+KitSk 0 'psionic storm'
+KitSk 0 'ascendance'
 Grant 'haste'
 Grant 'sanctuary'
 Gr 'rom basics'
-Gr 'monk basics'
-Gr 'monk default'
+Gr 'warrior basics'
+Gr 'warrior default'
 AffD 'iron skin'  30   1  32  25          0          0
 AffD 'iron skin'  30   1 -21  17          0          0
 AffD 'chill touch'  30  18  -5   1          0          0
 AffD 'haste'  30   6   3   2    2097152          0
 AffD 'sanctuary'  28   1   0   0        128          0
-End
-
-#O
-Vnum 39822
-Nest 0
-Name hollowgrasp fist wraps rare~
-ShD  Hollowgrasp fist wraps~
-Desc Hollowgrasp fist wraps lie here.~
-ExtF 64
-Wear 9
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 318 -1 2 0 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 3 19 0 0
-ExDe hollowgrasp fist wraps rare provenance~ Hollowgrasp fist wraps, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142067000.
-~
-End
-
-#O
-Vnum 39822
-Nest 0
-Name thorngrip fist wraps rare~
-ShD  Thorngrip fist wraps~
-Desc Thorngrip fist wraps lie here.~
-ExtF 64
-Wear -1
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-Affect -1 30 -1 1 12 0 0
-Affect -1 30 -1 2 18 0 0
-Affect -1 30 -1 1 2 0 0
-Affect -1 30 -1 3 19 0 0
-ExDe thorngrip fist wraps rare provenance~ Thorngrip fist wraps, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142067001.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name doomcrown helm rare~
-ShD  Doomcrown, a helm~
-Desc Doomcrown, a helm lies here.~
-ExtF 64
-Wear 6
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 3 18 0 0
-Affect -1 30 -1 2 19 0 0
-ExDe doomcrown helm rare provenance~ Doomcrown, a helm, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142067002.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name duskshroud hauberk rare~
-ShD  Duskshroud, a hauberk~
-Desc Duskshroud, a hauberk lies here.~
-ExtF 64
-Wear 5
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 4 0 0
-Affect -1 30 -1 2 1 0 0
-Affect -1 30 -1 3 18 0 0
-ExDe duskshroud hauberk rare provenance~ Duskshroud, a hauberk, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142067003.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name thornguard leggings rare~
-ShD  Thornguard leggings~
-Desc Thornguard leggings lie here.~
-ExtF 64
-Wear 7
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-Affect -1 30 -1 3 19 0 0
-Affect -1 30 -1 1 19 0 0
-ExDe thornguard leggings rare provenance~ Thornguard leggings, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142068000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name raventread sabatons rare~
-ShD  Raventread sabatons~
-Desc Raventread sabatons lie here.~
-ExtF 64
-Wear 8
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 3 19 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 1 18 0 0
-ExDe raventread sabatons rare provenance~ Raventread sabatons, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142068001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name doombrace armguards rare~
-ShD  Doombrace armguards~
-Desc Doombrace armguards lie here.~
-ExtF 64
-Wear 10
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 18 0 0
-ExDe doombrace armguards rare provenance~ Doombrace armguards, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142068002.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name duskmantle mantle rare~
-ShD  Duskmantle, a mantle~
-Desc Duskmantle, a mantle lies here.~
-ExtF 64
-Wear 12
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 317 -1 -5 0 0 0
-Affect -1 30 -1 3 19 0 0
-Affect -1 30 -1 2 2 0 0
-Affect -1 30 -1 -7 17 0 0
-Affect -1 30 -1 8 13 0 0
-ExDe duskmantle mantle rare provenance~ Duskmantle, a mantle, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142068003.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name mirebinding girdle rare~
-ShD  Mirebinding, a girdle~
-Desc Mirebinding, a girdle lies here.~
-ExtF 64
-Wear 13
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 19 0 0
-ExDe mirebinding girdle rare provenance~ Mirebinding, a girdle, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142069000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name runeband bracer rare~
-ShD  Runeband, a bracer~
-Desc Runeband, a bracer lies here.~
-ExtF 64
-Wear 15
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe runeband bracer rare provenance~ Runeband, a bracer, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142069001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name bloodcuff armband rare~
-ShD  Bloodcuff, an armband~
-Desc Bloodcuff, an armband lies here.~
-ExtF 64
-Wear 14
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
-Affect -1 30 -1 1 18 0 0
-ExDe bloodcuff armband rare provenance~ Bloodcuff, an armband, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142069002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name mireloop signet rare~
-ShD  Mireloop, a signet~
-Desc Mireloop, a signet lies here.~
-ExtF 64
-Wear 2
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 19 0 0
-ExDe mireloop signet rare provenance~ Mireloop, a signet, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142069003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name stormcoil ring rare~
-ShD  Stormcoil, a ring~
-Desc Stormcoil, a ring lies here.~
-ExtF 64
-Wear 1
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 319 -1 2 0 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 1 18 0 0
-ExDe stormcoil ring rare provenance~ Stormcoil, a ring, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142070000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name wrathcharm torc rare~
-ShD  Wrathcharm, a torc~
-Desc Wrathcharm, a torc lies here.~
-ExtF 64
-Wear 4
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 18 0 0
-ExDe wrathcharm torc rare provenance~ Wrathcharm, a torc, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142070001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name mirecharm pendant rare~
-ShD  Mirecharm, a pendant~
-Desc Mirecharm, a pendant lies here.~
-ExtF 64
-Wear 3
-Lev  30
-Cost 1836720
-Cond 100
-Repd 0
-AffD 'socket' 317 -1 -5 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 20 13 0 0
-Affect -1 30 -1 2 13 0 0
-Affect -1 30 -1 -7 17 0 0
-ExDe mirecharm pendant rare provenance~ Mirecharm, a pendant, item level 30.
-Quality: rare; made for a monk.
-Made in the warden's hall, 2026-12-24; serial 1798142070002.
-~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30401
-Nest 0
-Wear -1
-Lev  8
-Cost 2000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear 16
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30402
-Nest 0
-Wear -1
-Lev  14
-Cost 3000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30411
-Nest 0
-Wear -1
-Lev  16
-Cost 61250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30403
-Nest 0
-Wear -1
-Lev  20
-Cost 4000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30412
-Nest 0
-Wear -1
-Lev  22
-Cost 101250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  two bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  2 0 0 0 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30227
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30413
-Nest 0
-Wear -1
-Lev  30
-Cost 145800000
-Cond 100
-Repd 0
 End
 
 #STASH
