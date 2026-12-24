@@ -36303,3 +36303,32 @@
 1798134175	cmd	DaBotTwo	51	40235	dungeon.are	standing	86	0	-	west		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Embers drift past on a // hot wind from somewhere deeper.	-	+
 1798134176	cmd	DaBotTwo	51	40235	dungeon.are	standing	86	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798134179	cmd	DaBotTwo	51	40236	dungeon.are	standing	86	0	-	north		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Red light // pulses dimly through cracks in the rock.	-	+
+1798134180	cmd	DaBotTwo	51	40236	dungeon.are	standing	86	0	-	kill	foe	The hellhound parries your attack. // Your slash injures the hellhound. // The hellhound dodges your attack.	-	-
+1798134183	cmd	DaBotTwo	51	40236	dungeon.are	fighting	86	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798134185	cmd	DaBotTwo	51	40236	dungeon.are	fighting	87	0	fight	kick		Your kick maims the hellhound!	-	-
+1798134188	cmd	DaBotTwo	51	40236	dungeon.are	fighting	84	0	fight	kick		Your kick grazes the hellhound.	-	-
+1798134192	cmd	DaBotTwo	51	40236	dungeon.are	fighting	84	0	fight	kick		Your kick injures the hellhound.	-	-
+1798134195	cmd	DaBotTwo	51	40236	dungeon.are	fighting	85	0	fight	kick		Your kick wounds the hellhound.	-	-
+1798134198	cmd	DaBotTwo	51	40236	dungeon.are	fighting	85	0	fight	kick		Your kick injures the hellhound.	-	-
+1798134201	cmd	DaBotTwo	51	40236	dungeon.are	fighting	85	0	fight	kick		Your kick mauls the hellhound.	-	-
+1798134204	cmd	DaBotTwo	51	40236	dungeon.are	fighting	86	0	fight	kick		Your kick decimates the hellhound!	-	-
+1798134208	cmd	DaBotTwo	51	40236	dungeon.are	fighting	85	0	fight	kick		Your kick grazes the hellhound.	-	-
+1798134211	cmd	DaBotTwo	51	40236	dungeon.are	fighting	85	0	fight	kick		Your kick hits the hellhound.	-	-
+1798134213	got	DaBotTwo	51	40236	dungeon.are	39831	a Warding belt of Draga	armor	51	27581004	autoloot	corpse of the hellhound
+1798134213	coin	DaBotTwo	51	40236	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14206703181
+1798134213	coin	DaBotTwo	51	40236	dungeon.are	+102	loot	(violence)	corpse of the hellhound	14206703283
+1798134214	cmd	DaBotTwo	51	40236	dungeon.are	standing	85	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (15/17 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 6672 experience, 38 quest points.	-	+
+1798134215	cmd	DaBotTwo	51	40236	dungeon.are	standing	85	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798134217	cmd	DaBotTwo	51	40237	dungeon.are	standing	85	0	-	north		A smoking fissure //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.	-	+
+1798134218	cmd	DaBotTwo	51	40237	dungeon.are	standing	85	0	-	kill	foe	Your slash *** DEMOLISHES *** a hellhound! // Your slash grazes a hellhound. // A hellhound parries your attack.	-	+
+1798134221	cmd	DaBotTwo	51	40237	dungeon.are	fighting	85	0	fight	kick		Your kick mauls a hellhound.	-	-
+1798134224	cmd	DaBotTwo	51	40237	dungeon.are	fighting	85	0	fight	kick		Your kick grazes a hellhound.	-	-
+1798134227	cmd	DaBotTwo	51	40237	dungeon.are	fighting	85	0	fight	kick		Your kick DISEMBOWELS a hellhound!	-	-
+1798134230	cmd	DaBotTwo	51	40237	dungeon.are	fighting	85	0	fight	kick		Your kick injures a hellhound.	-	-
+1798134233	cmd	DaBotTwo	51	40237	dungeon.are	fighting	86	0	fight	kick		Your kick scratches a hellhound.	-	-
+1798134236	cmd	DaBotTwo	51	40237	dungeon.are	fighting	86	0	fight	kick		Your kick scratches a hellhound.	-	-
+1798134239	cmd	DaBotTwo	51	40237	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a hellhound.	-	-
+1798134242	cmd	DaBotTwo	51	40237	dungeon.are	fighting	85	0	fight	kick		Your kick mauls a hellhound.	-	-
+1798134243	coin	DaBotTwo	51	40237	dungeon.are	+1	loot	autoloot	corpse of a hellhound	14206703284
+1798134243	coin	DaBotTwo	51	40237	dungeon.are	+96	loot	(violence)	corpse of a hellhound	14206703380
+1798134245	cmd	DaBotTwo	51	40237	dungeon.are	standing	85	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (16/17 cleared), 208 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 6772 experience, 38 quest points.	-	+
