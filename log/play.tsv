@@ -42765,3 +42765,27 @@
 1798144024	cmd	DaBotTwo	37	30501	hyrule.are	standing	63	0	-	open	west	Ok.	-	-
 1798144024	cmd	DaBotTwo	37	30500	hyrule.are	standing	63	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
 1798144025	cmd	DaBotTwo	37	30503	hyrule.are	standing	63	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798144026	cmd	DaBotTwo	37	30505	hyrule.are	standing	63	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798144027	cmd	DaBotTwo	37	30505	hyrule.are	standing	63	0	-	kill	keese	A keese parries your attack. // Your slash devastates a keese! // Your slash scratches a keese.	-	-
+1798144030	cmd	DaBotTwo	37	30505	hyrule.are	fighting	63	0	fight	kick		Your kick grazes a keese.	-	-
+1798144032	cmd	DaBotTwo	37	30505	hyrule.are	fighting	63	0	fight	kick		Your kick hits a keese.	-	-
+1798144036	cmd	DaBotTwo	37	30505	hyrule.are	fighting	63	0	fight	kick		Your kick injures a keese.	-	-
+1798144039	cmd	DaBotTwo	37	30505	hyrule.are	fighting	63	0	fight	kick		Your kick hits a keese.	-	-
+1798144042	cmd	DaBotTwo	37	30505	hyrule.are	fighting	63	0	fight	kick		Your kick decimates a keese!	-	-
+1798144045	cmd	DaBotTwo	37	30505	hyrule.are	fighting	64	0	fight	kick		Your kick scratches a keese.	-	-
+1798144049	cmd	DaBotTwo	37	30505	hyrule.are	fighting	64	0	fight	kick		Your kick scratches a keese.	-	-
+1798144051	coin	DaBotTwo	37	30505	hyrule.are	+80000	loot	autoloot	corpse of a keese	14470940410
+1798144051	coin	DaBotTwo	37	30505	hyrule.are	+19200	loot	autoloot	corpse of a keese	14470959610
+1798144051	coin	DaBotTwo	37	30505	hyrule.are	+363	loot	autoloot	corpse of a keese	14470959973
+1798144051	coin	DaBotTwo	37	30505	hyrule.are	+360000	loot	autoloot	corpse of a keese	14471319973
+1798144051	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	14471320039
+1798144052	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798144052	got	DaBotTwo	37	30505	hyrule.are	14	the arm of a keese	food	0	0	get	the floor
+1798144052	cmd	DaBotTwo	37	30505	hyrule.are	standing	64	0	-	get	all	You get a small key. // You get the arm of a keese.	-	-
+1798144053	cmd	DaBotTwo	37	30505	hyrule.are	standing	64	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798144055	cmd	DaBotTwo	37	30505	hyrule.are	standing	64	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798144056	cmd	DaBotTwo	37	30506	hyrule.are	standing	64	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798144057	cmd	DaBotTwo	37	30507	hyrule.are	standing	64	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798144059	cmd	DaBotTwo	37	30507	hyrule.are	standing	64	0	-	kill	wizzrobe	A blue wizzrobe parries your attack. // Your slash decimates a blue wizzrobe! // A blue wizzrobe dodges your attack.	-	-
+1798144061	cmd	DaBotTwo	37	30507	hyrule.are	fighting	54	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1798144064	cmd	DaBotTwo	37	30507	hyrule.are	fighting	50	0	fight	kick		Your kick hits a blue wizzrobe.	-	-
