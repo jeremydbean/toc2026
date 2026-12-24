@@ -57145,3 +57145,18 @@
 1798083061	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	13967457757
 1798083063	got	Alaric	28	4208	dresden_xmas.are	10042	a Sharp scalpel	weapon	23	13000000	stash	corpse of a vire
 1798083063	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	9	-	stash	get scal	You take a Sharp scalpel out of your stash.	-	-
+1798083065	cmd	DaBotTwo	24	30467	hyrule.are	standing	59	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798083065	cmd	DaBotTwo	24	30471	hyrule.are	standing	59	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798083065	cmd	DaBotTwo	24	30471	hyrule.are	standing	59	0	-	north		Alas, you cannot go that way.	-	-
+1798083065	cmd	DaBotTwo	24	30471	hyrule.are	standing	59	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798083066	cmd	DaBotTwo	24	30471	hyrule.are	standing	59	0	-	open	east	Ok.	-	-
+1798083066	cmd	DaBotTwo	24	30472	hyrule.are	standing	59	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798083066	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	0	-	secondary	scal	You stop using a carving knife. // You wield a Sharp scalpel as your second weapon.	-	-
+1798083066	cmd	DaBotTwo	24	30473	hyrule.are	standing	59	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798083067	cmd	DaBotTwo	24	30469	hyrule.are	standing	59	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798083068	cmd	DaBotTwo	24	30469	hyrule.are	standing	59	0	-	kill	vire	Your blast wounds a vire. // A vire dodges your attack. // Your blast decimates a vire!	-	+
+1798083071	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	7	-	stash	put carv	You put a carving knife away for safe keeping.	-	-
+1798083071	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	5	-	stash	put carv	You put a carving knife away for safe keeping.	-	-
+1798083071	cmd	DaBotTwo	24	30469	hyrule.are	fighting	57	0	fight	kick		Your kick scratches a vire.	-	-
+1798083074	cmd	DaBotTwo	24	30469	hyrule.are	fighting	57	0	fight	kick		Your kick grazes a vire.	-	-
+1798083077	cmd	DaBotTwo	24	30469	hyrule.are	fighting	57	0	fight	kick		Your kick hits a vire.	-	-
