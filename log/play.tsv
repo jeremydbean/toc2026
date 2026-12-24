@@ -50710,3 +50710,51 @@
 1798075681	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
 1798075681	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798075681	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798075684	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798075687	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798075687	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798075688	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		animate parts       82%  armor               82%  blindness           82%   // cancellation        82%  cause light         82%  cause serious       82%   // chill touch         82%  create skeleton     82%  butcher             82%  	-	+
+1798075688	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798075688	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Grimcoil, a signet	-	+
+1798075688	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798075689	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798075695	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	32	goto
+1798075695	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798075696	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798075696	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798075696	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798075696	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798075697	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798075698	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798075699	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798075700	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798075702	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798075703	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798075705	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798075706	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	cast	'icicle' keese	Your icicle *** DEVASTATES *** a keese!	-	-
+1798075710	cmd	DaBotTwo	24	30455	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a keese!	-	-
+1798075713	coin	DaBotTwo	24	30455	hyrule.are	+2700	loot	autoloot	corpse of a keese	13847285629
+1798075713	coin	DaBotTwo	24	30455	hyrule.are	+293	loot	autoloot	corpse of a keese	13847285922
+1798075713	coin	DaBotTwo	24	30455	hyrule.are	+310000	loot	autoloot	corpse of a keese	13847595922
+1798075713	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	cast	corpse of a keese	13847595962
+1798075713	cmd	DaBotTwo	24	30455	hyrule.are	fighting	96	1	fight	cast	'icicle'	Your icicle MANGLES a keese! // A keese is DEAD!! // You receive 48 experience points.	-	+
+1798075716	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798075716	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	get	all	You get a small key.	-	-
+1798075716	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798075716	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798075717	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	wear	all		-	-
+1798075717	cmd	DaBotTwo	24	30456	hyrule.are	standing	96	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798075717	cmd	DaBotTwo	24	30456	hyrule.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1798075718	cmd	DaBotTwo	24	30457	hyrule.are	standing	96	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798075719	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798075721	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	cast	'icicle' keese	Your icicle === OBLITERATES === a keese!	-	-
+1798075723	anomaly	DaBotTwo	24	30460	hyrule.are	experience jump	13538 experience in one tick, 2000 a level
+1798075724	got	DaBotTwo	24	30460	hyrule.are	30603	a recovery heart	potion	20	80000	autoloot	corpse of a keese
+1798075724	coin	DaBotTwo	24	30460	hyrule.are	+2700	loot	autoloot	corpse of a keese	13847598662
+1798075724	coin	DaBotTwo	24	30460	hyrule.are	+293	loot	autoloot	corpse of a keese	13847598955
+1798075724	coin	DaBotTwo	24	30460	hyrule.are	+310000	loot	autoloot	corpse of a keese	13847908955
+1798075724	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	cast	corpse of a keese	13847908995
+1798075724	cmd	DaBotTwo	24	30460	hyrule.are	fighting	97	2	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a keese! // A keese is DEAD!! // You receive 59 experience points.	-	+
+1798075728	got	DaBotTwo	24	30460	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798075728	cmd	DaBotTwo	24	30460	hyrule.are	standing	97	0	-	get	key	You get a small key.	-	-
+1798075728	cmd	DaBotTwo	24	30460	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
