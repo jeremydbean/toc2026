@@ -57168,3 +57168,26 @@
 1798083089	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	0	-	wake		You are already standing.	-	-
 1798083090	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1798083092	cmd	DaBotTwo	24	30469	hyrule.are	fighting	53	0	fight	kick		Your kick grazes a vire.	-	-
+1798083093	cmd	Alaric	28	2427	dresden_xmas.are	standing	70	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798083094	cmd	Alaric	28	2404	dresden_xmas.are	standing	70	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798083094	cmd	Alaric	28	2401	dresden_xmas.are	standing	70	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798083095	cmd	DaBotTwo	24	30469	hyrule.are	fighting	51	0	fight	kick		Your kick misses a vire.	-	-
+1798083095	cmd	Alaric	28	2401	dresden_xmas.are	standing	70	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You are already blessed.	-	+
+1798083098	cmd	DaBotTwo	24	30469	hyrule.are	fighting	50	0	fight	kick		Your kick misses a vire.	-	-
+1798083101	cmd	DaBotTwo	24	30469	hyrule.are	fighting	49	0	fight	time		It is 1 o'clock am, Day of the Sun, 27th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 03:31:41 2026	-	+
+1798083101	cmd	DaBotTwo	24	30469	hyrule.are	fighting	49	0	fight	kick		Your kick scratches a vire.	-	-
+1798083103	cmd	Alaric	28	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798083103	cmd	Alaric	28	2420	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798083104	cmd	Alaric	28	2421	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798083104	cmd	Alaric	28	2422	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798083104	cmd	DaBotTwo	24	30469	hyrule.are	fighting	49	0	fight	kick		Your kick scratches a vire.	-	-
+1798083104	cmd	Alaric	28	2423	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798083104	cmd	Alaric	28	2424	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798083105	cmd	Alaric	28	2425	dresden_xmas.are	standing	100	0	-	east		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798083105	cmd	Alaric	28	2426	dresden_xmas.are	standing	100	0	-	east		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798083105	cmd	Alaric	28	2426	dresden_xmas.are	standing	100	0	-	open	east	Ok.	-	-
+1798083105	cmd	Alaric	28	2440	dresden_xmas.are	standing	100	0	-	east		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798083106	area	Alaric	28	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	51	east
+1798083106	cmd	Alaric	28	3503	midennir_xmas.are	standing	100	0	-	east		City Entrance //   You stand on the outskirts of Dresden, the capital. The road leads east // into the frosted forest, and to the west it becomes the main street of the	-	+
+1798083106	cmd	Alaric	28	3502	midennir_xmas.are	standing	100	0	-	east		The Cross Roads //   Here, the great eastern road intersects with an older road. A light snowfall // has blanketed the intersection; you can still make out the wheel ruts of	-	+
+1798083106	cmd	Alaric	28	3525	midennir_xmas.are	standing	100	0	-	east		Along the Eastern Road //   You are walking along a snow-dusted road between Dresden and the eastern // lands. A northern road crosses to the west, towards Dresden.  	-	+
