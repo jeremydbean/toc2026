@@ -50353,3 +50353,55 @@
 1798075397	cmd	DaBotTwo	17	30438	hyrule.are	fighting	14	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798075399	cmd	Alaric	8	4640	dresden_xmas.are	standing	63	0	-	gain	second attack	Dominic the master of ceremonies trains you in the art of second attack.	-	-
 1798075399	cmd	DaBotTwo	17	30438	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798075400	cmd	Alaric	8	4640	dresden_xmas.are	standing	63	0	-	skills		Level  1: mace                82%      recall             100%       // Level  2: staves               1%       // Level  3: flail               20%      shadowmeld          50%      	-	+
+1798075401	cmd	DaBotTwo	17	30440	hyrule.are	fighting	10	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798075402	cmd	DaBotTwo	17	30440	hyrule.are	standing	10	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798075403	cmd	Alaric	8	4640	dresden_xmas.are	standing	63	0	-	practice		cure light           1%  cure serious        75%   // You have 69 practice sessions left.	-	-
+1798075404	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798075405	cmd	DaBotTwo	17	30438	hyrule.are	fighting	92	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798075408	cmd	Alaric	8	4640	dresden_xmas.are	standing	63	0	-	cast		You feel better!	-	-
+1798075408	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075411	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075412	cmd	Alaric	8	4640	dresden_xmas.are	standing	65	0	-	cast		You feel better!	-	-
+1798075415	cmd	DaBotTwo	17	30438	hyrule.are	fighting	80	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798075417	cmd	Alaric	8	4635	dresden_xmas.are	standing	66	0	-	south		Temple of Breas. //   You are in a large room filled with benches down the center of the room.  On // the walls to either side are a number of very tall stained glass windows	-	+
+1798075418	cmd	Alaric	8	4636	dresden_xmas.are	standing	66	0	-	south		Temple of Breas. //   You are in a large room filled with benches down the center of the room.  On // the walls to either side are a number of very tall stained glass windows	-	+
+1798075418	cmd	Alaric	8	4631	dresden_xmas.are	standing	66	0	-	east		Temple of Breas. //   As you enter the Temple you are in awe at what you see.  You are in a large // room filled with benches down the center of the room.  On the walls to either	-	+
+1798075418	cmd	Alaric	8	4642	dresden_xmas.are	standing	66	0	-	south		Entrance to Temple Proper. //   You are climbing a three-way stairway that meets up at the entrance to the // temple.  The open doorway leads into the Temple Proper.	-	+
+1798075418	cmd	DaBotTwo	17	30438	hyrule.are	fighting	67	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075418	cmd	Alaric	8	4605	dresden_xmas.are	standing	66	0	-	south		Courtyard. //   You are in an open courtyard made of packed dirt.  There are a number of doors // leading from the courtyard and there is a well to the east.  To the north is	-	+
+1798075419	cmd	Alaric	8	4602	dresden_xmas.are	standing	66	0	-	south		Courtyard. //   You are in an open courtyard made of packed dirt.  There are a number of doors // leading from the courtyard and there is a well in the northeast corner.	-	+
+1798075419	cmd	Alaric	8	4601	dresden_xmas.are	standing	66	0	-	south		Entrance to the Temple of Breas. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798075419	cmd	Alaric	8	2437	dresden_xmas.are	standing	66	0	-	south		Temple Boulevard. //   You are on a very well made stone road that goes from the West Gates to // Christmas Tree Square.	-	+
+1798075419	cmd	Alaric	8	2438	dresden_xmas.are	standing	66	0	-	west		Inside the Western Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798075420	cmd	Alaric	8	2438	dresden_xmas.are	standing	66	0	-	open	west	Ok.	-	-
+1798075420	cmd	Alaric	8	2439	dresden_xmas.are	standing	66	0	-	west		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798075420	area	Alaric	8	6000	haon.are	dresden_xmas.are	haon.are	100	west
+1798075420	cmd	Alaric	8	6000	haon.are	standing	66	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
+1798075420	cmd	Alaric	8	6001	haon.are	standing	66	0	-	west		A trail through the light forest //   You are on a trail leading through the forest.  To the east is the forest // edge and to the west, the trail leads further into the forest.	-	+
+1798075421	cmd	Alaric	8	6002	haon.are	standing	66	0	-	west		A trail through the light forest //   You are on a narrow trail leading east and west through the forest.  To the // west, the forest gradually becomes more dense.  A small forest path leads	-	+
+1798075421	cmd	Alaric	8	6011	haon.are	standing	66	0	-	south		A small path through the light forest //   You are on a small path leading through the forest.  The trees are tall and // slender.  Paths lead north and south.	-	+
+1798075421	cmd	Alaric	8	6008	haon.are	standing	66	0	-	south		The forest clearing //   You are in a clearing in the forest.  Lots of fresh stumps of varying sizes // protrude from the ground and heavy logs are stacked neatly in a big pile	-	+
+1798075421	cmd	DaBotTwo	17	30438	hyrule.are	fighting	60	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075422	cmd	Alaric	8	6007	haon.are	standing	66	0	-	west		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The forest	-	+
+1798075422	cmd	Alaric	8	6012	haon.are	standing	66	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest floor in an unreal twilight illumination.  Paths	-	+
+1798075422	cmd	Alaric	8	6021	haon.are	standing	66	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  To the // west there is a cave entrance.  The path continues north and east.	-	+
+1798075422	cmd	Alaric	8	6020	haon.are	standing	66	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The path	-	+
+1798075423	cmd	Alaric	8	6019	haon.are	standing	66	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest seems // to become lighter to the east.  The path continues north and east.	-	+
+1798075423	cmd	Alaric	8	6018	haon.are	standing	66	0	-	east		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1798075423	area	Alaric	8	51	connect.are	haon.are	connect.are	3	south
+1798075423	cmd	Alaric	8	51	connect.are	standing	66	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1798075423	area	Alaric	8	13001	lakes.are	connect.are	lakes.are	0	down
+1798075423	cmd	Alaric	8	13001	lakes.are	standing	66	0	-	down		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1798075424	cmd	Alaric	8	13002	lakes.are	standing	66	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
+1798075424	cmd	Alaric	8	13003	lakes.are	standing	66	0	-	west		Entrance to the Town of Solace //   A warm autumn breeze rustles the great vallenwood trees of Solace. The // road that wanders through the trees blazes in the bright colors of autumn.	-	+
+1798075424	area	Alaric	8	13201	solace.are	lakes.are	solace.are	1	north
+1798075424	cmd	Alaric	8	13201	solace.are	standing	66	0	-	north		Gateway to Solace //   This is the gateway to the town of Solace. It keeps the monsters out and // the people in. This is a quiet farming town on the shores of Crystalmir	-	+
+1798075425	cmd	DaBotTwo	17	30438	hyrule.are	fighting	53	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798075426	cmd	Alaric	8	13201	solace.are	standing	66	0	-	kill	to	Townguard dodges your attack. // Your pound scratches Townguard. [-4]	-	-
+1798075428	cmd	DaBotTwo	17	30438	hyrule.are	fighting	53	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075429	cmd	Alaric	8	13201	solace.are	fighting	65	0	fight	cast		You lost your concentration.	-	-
+1798075431	cmd	DaBotTwo	17	30438	hyrule.are	fighting	45	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075431	cmd	Alaric	8	13201	solace.are	fighting	64	0	fight	cast		You lost your concentration.	-	-
+1798075434	cmd	DaBotTwo	17	30438	hyrule.are	fighting	48	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch wounds a red darknut.	-	-
+1798075434	cmd	Alaric	8	13201	solace.are	fighting	63	0	fight	cast		You feel better!	-	-
