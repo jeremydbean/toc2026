@@ -57084,3 +57084,64 @@
 1798083012	cmd	DaBotTwo	24	30475	hyrule.are	standing	71	0	-	down		Alas, you cannot go that way.	-	-
 1798083012	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
 1798083012	cmd	DaBotTwo	24	30475	hyrule.are	standing	71	0	-	get	stepladder	You get the stepladder.	-	-
+1798083012	cmd	DaBotTwo	24	30475	hyrule.are	standing	71	0	-	get	key	I see no key here.	-	-
+1798083013	cmd	DaBotTwo	24	30475	hyrule.are	standing	71	0	-	wear	all		-	-
+1798083013	cmd	DaBotTwo	24	30464	hyrule.are	standing	71	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1798083013	cmd	DaBotTwo	24	30464	hyrule.are	standing	71	0	-	up		Alas, you cannot go that way.	-	-
+1798083013	cmd	DaBotTwo	24	30464	hyrule.are	standing	71	0	-	up		Alas, you cannot go that way.	-	-
+1798083014	cmd	DaBotTwo	24	30463	hyrule.are	standing	71	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798083014	cmd	DaBotTwo	24	30463	hyrule.are	standing	71	0	-	unlock	west	It's not closed.	-	-
+1798083015	cmd	DaBotTwo	24	30463	hyrule.are	standing	71	0	-	open	west	It's already open.	-	-
+1798083015	cmd	DaBotTwo	24	30462	hyrule.are	standing	71	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798083015	cmd	DaBotTwo	24	30462	hyrule.are	standing	71	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798083016	cmd	DaBotTwo	24	30462	hyrule.are	standing	71	0	-	open	north	Ok.	-	-
+1798083016	cmd	DaBotTwo	24	30465	hyrule.are	standing	71	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798083016	cmd	DaBotTwo	24	30465	hyrule.are	standing	71	0	-	kill	vire	Your blast hits a vire. // Your blast grazes a vire. // A vire parries your attack.	-	-
+1798083019	cmd	Alaric	28	29066	korzath1.are	fighting	68	0	fight	cast		You feel better!	-	-
+1798083019	cmd	DaBotTwo	24	30465	hyrule.are	fighting	71	0	fight	kick		Your kick scratches a vire.	-	-
+1798083021	cmd	Alaric	28	29066	korzath1.are	fighting	70	0	fight	cast		You feel better!	-	-
+1798083022	cmd	DaBotTwo	24	30465	hyrule.are	fighting	69	0	fight	kick		Your kick misses a vire.	-	-
+1798083022	coin	Alaric	28	29066	korzath1.are	+1000000	loot	autogold	corpse of a head of security	37375666782
+1798083022	coin	Alaric	28	29066	korzath1.are	+800	loot	autogold	corpse of a head of security	37375667582
+1798083022	coin	Alaric	28	29066	korzath1.are	+12	loot	autogold	corpse of a head of security	37375667594
+1798083022	coin	Alaric	28	29066	korzath1.are	+50000	loot	autogold	corpse of a head of security	37375717594
+1798083025	cmd	DaBotTwo	24	30465	hyrule.are	fighting	68	0	fight	kick		Your kick misses a vire.	-	-
+1798083027	cmd	DaBotTwo	24	30465	hyrule.are	fighting	68	0	fight	kick		Your kick scratches a vire.	-	-
+1798083030	cmd	DaBotTwo	24	30465	hyrule.are	fighting	66	0	fight	kick		Your kick grazes a vire.	-	-
+1798083033	cmd	DaBotTwo	24	30465	hyrule.are	fighting	66	0	fight	kick		Your kick grazes a vire.	-	-
+1798083036	cmd	Alaric	28	29066	korzath1.are	standing	71	0	-	look		Service Hallway //   The walls of this hallway are covered in sheer metal.  You marvel at // how much armor could be made with the metal used in lining the hall.	-	+
+1798083036	cmd	Alaric	28	29067	korzath1.are	standing	71	0	-	east		Service Hallway //   The hallway continues to the east and west.  To the north is a storage // room.  The various noises of clanging metals can be heard to the east.	-	+
+1798083037	cmd	DaBotTwo	24	30465	hyrule.are	fighting	64	0	fight	kick		Your kick scratches a vire.	-	-
+1798083038	cmd	Alaric	28	29067	korzath1.are	standing	71	0	-	kill	gu	A security guard parries your attack. // A security guard parries your attack. // A security guard parries your attack.	-	-
+1798083040	cmd	DaBotTwo	24	30465	hyrule.are	fighting	62	0	fight	kick		Your kick wounds a vire.	-	-
+1798083043	cmd	DaBotTwo	24	30465	hyrule.are	fighting	62	0	fight	kick		Your kick scratches a vire.	-	-
+1798083046	cmd	DaBotTwo	24	30465	hyrule.are	fighting	61	0	fight	kick		Your kick grazes a vire.	-	-
+1798083049	cmd	DaBotTwo	24	30465	hyrule.are	fighting	61	0	fight	time		It is 12 o'clock am, Day of the Sun, 27th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 03:30:49 2026	-	+
+1798083049	cmd	DaBotTwo	24	30465	hyrule.are	fighting	61	0	fight	kick		Your kick hits a vire.	-	-
+1798083049	coin	Alaric	28	29067	korzath1.are	+1000000	loot	autogold	corpse of a security guard	37376717594
+1798083049	coin	Alaric	28	29067	korzath1.are	+700	loot	autogold	corpse of a security guard	37376718294
+1798083049	coin	Alaric	28	29067	korzath1.are	+10	loot	autogold	corpse of a security guard	37376718304
+1798083049	coin	Alaric	28	29067	korzath1.are	+40000	loot	autogold	corpse of a security guard	37376758304
+1798083052	cmd	Alaric	28	29066	korzath1.are	standing	70	0	-	west		Service Hallway //   The walls of this hallway are covered in sheer metal.  You marvel at // how much armor could be made with the metal used in lining the hall.	-	+
+1798083052	cmd	DaBotTwo	24	30465	hyrule.are	fighting	61	0	fight	kick		Your kick scratches a vire.	-	-
+1798083052	cmd	Alaric	28	29065	korzath1.are	standing	70	0	-	west		Service Hallway //   The service hallway leads east towards the main work centers of the // fortress.  You wonder what all the noises are that are coming from that	-	+
+1798083053	cmd	Alaric	28	29065	korzath1.are	standing	70	0	-	west		Alas, you cannot go that way.	-	-
+1798083053	cmd	Alaric	28	29063	korzath1.are	standing	70	0	-	north		Corridor //   Security guards and the Heads of Security are keeping an eye out for // anyone looking suspicious.  You notice a hole in the west wall and inside	-	+
+1798083054	cmd	Alaric	28	29062	korzath1.are	standing	70	0	-	north		Corridor //   Security guards line this corridor wanting to check the identifications // of everyone who comes and goes.	-	+
+1798083054	cmd	Alaric	28	29061	korzath1.are	standing	70	0	-	north		Corridor //   The small corridor leads south.  You notice that the lights that // illuminate the corridor come from tubes over your head instead of torches	-	+
+1798083054	cmd	Alaric	28	29061	korzath1.are	standing	70	0	-	north		Alas, you cannot go that way.	-	-
+1798083055	cmd	DaBotTwo	24	30465	hyrule.are	fighting	59	0	fight	kick		Your kick misses a vire.	-	-
+1798083055	area	Alaric	28	4207	dresden_xmas.are	korzath1.are	dresden_xmas.are	326	recall
+1798083055	cmd	Alaric	28	4207	dresden_xmas.are	standing	70	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798083055	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798083058	got	Alaric	28	4208	dresden_xmas.are	10042	a Sharp scalpel	weapon	23	13000000	stash	-
+1798083058	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	18	-	stash	get scal	You take a Sharp scalpel out of your stash.	-	-
+1798083058	cmd	DaBotTwo	24	30465	hyrule.are	fighting	59	0	fight	kick		Your kick grazes a vire.	-	-
+1798083060	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	0	-	wear	scal	You stop using a carving knife. // You wield a Sharp scalpel. // You are skilled with a Sharp scalpel.	-	-
+1798083061	cmd	DaBotTwo	24	30465	hyrule.are	fighting	59	0	fight	kick		Your kick grazes a vire.	-	-
+1798083061	coin	DaBotTwo	24	30465	hyrule.are	+3100	loot	autoloot	corpse of a vire	13966997348
+1798083061	coin	DaBotTwo	24	30465	hyrule.are	+361	loot	autoloot	corpse of a vire	13966997709
+1798083061	coin	DaBotTwo	24	30465	hyrule.are	+460000	loot	autoloot	corpse of a vire	13967457709
+1798083061	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	(violence)	corpse of a vire	13967457757
+1798083063	got	Alaric	28	4208	dresden_xmas.are	10042	a Sharp scalpel	weapon	23	13000000	stash	corpse of a vire
+1798083063	cmd	Alaric	28	4208	dresden_xmas.are	standing	70	9	-	stash	get scal	You take a Sharp scalpel out of your stash.	-	-
