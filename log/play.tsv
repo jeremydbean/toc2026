@@ -53887,3 +53887,25 @@
 1798080717	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
 1798080719	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
 1798080720	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your punch hits a keese. // Your punch misses a keese.	-	-
+1798080723	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick misses a keese.	-	-
+1798080726	cmd	Alaric	8	13201	solace.are	standing	100	0	-	kill	to	Your pound MANGLES Townguard! [-56] // Your pound DISMEMBERS Townguard! [-45] // Your pound MUTILATES Townguard! [-37]	-	-
+1798080726	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick misses a keese.	-	-
+1798080728	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a keese.	-	-
+1798080731	level	Alaric	9	13201	solace.are	8	9	C	4	18301	-1	(violence)
+1798080731	coin	Alaric	9	13201	solace.are	+200	loot	autogold	corpse of Townguard	37326075817
+1798080731	coin	Alaric	9	13201	solace.are	+3	loot	autogold	corpse of Townguard	37326075820
+1798080731	coin	Alaric	9	13201	solace.are	+10000	loot	autogold	corpse of Townguard	37326085820
+1798080731	coin	DaBotTwo	6	30400	hyrule.are	+2	loot	autoloot	corpse of a keese	13964247936
+1798080731	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	13964247940
+1798080731	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798080731	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798080732	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798080732	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798080732	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all		-	-
+1798080733	cmd	Alaric	9	13201	solace.are	standing	98	0	-	kill	to	They aren't here.	-	-
+1798080733	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798080734	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1798080734	cmd	Alaric	9	13201	solace.are	standing	98	0	-	look		Gateway to Solace //   This is the gateway to the town of Solace. It keeps the monsters out and // the people in. This is a quiet farming town on the shores of Crystalmir	-	+
+1798080735	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your punch misses a stalfos. // Your punch misses a stalfos.	-	-
+1798080735	cmd	Alaric	9	13202	solace.are	standing	98	0	-	north		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1798080736	cmd	Alaric	9	13202	solace.are	standing	98	0	-	kill	to	Your pound MUTILATES Townguard! [-40] // Townguard dodges your attack. // Your pound MASSACRES Townguard! [-51]	-	-
