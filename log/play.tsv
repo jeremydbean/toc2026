@@ -42221,3 +42221,32 @@
 1798143313	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	26	goto
 1798143313	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798143313	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798143321	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798143321	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798143321	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798143321	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798143321	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798143322	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798143322	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798143329	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798143329	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798143330	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798143332	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798143332	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798143332	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	wear	all		-	-
+1798143333	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798143334	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798143335	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798143335	cmd	DaBotTwo	37	30500	hyrule.are	standing	100	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798143335	cmd	DaBotTwo	37	30503	hyrule.are	standing	100	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798143337	cmd	DaBotTwo	37	30505	hyrule.are	standing	100	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798143338	cmd	DaBotTwo	37	30506	hyrule.are	standing	100	0	-	north		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
+1798143339	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	north		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1798143340	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your slash hits a blue wizzrobe. // A blue wizzrobe parries your attack.	-	+
+1798143343	cmd	DaBotTwo	37	30507	hyrule.are	fighting	97	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798143346	cmd	DaBotTwo	37	30507	hyrule.are	fighting	97	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798143349	cmd	DaBotTwo	37	30507	hyrule.are	fighting	81	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798143352	cmd	DaBotTwo	37	30507	hyrule.are	fighting	79	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
+1798143356	cmd	DaBotTwo	37	30507	hyrule.are	fighting	79	0	fight	kick		Your kick grazes a blue wizzrobe.	-	-
+1798143359	cmd	DaBotTwo	37	30507	hyrule.are	fighting	81	0	fight	kick		Your kick injures a blue wizzrobe.	-	-
+1798143362	cmd	DaBotTwo	37	30507	hyrule.are	fighting	81	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
