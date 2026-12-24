@@ -34777,3 +34777,22 @@
 1798131819	cmd	Alaric	46	40008	dungeon.are	standing	95	0	-	look	i cor	Corpse of the warrior-woman contains: //      Nothing.	-	-
 1798131821	cmd	Alaric	46	40009	dungeon.are	standing	95	0	-	west		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1798131824	cmd	Alaric	46	40009	dungeon.are	standing	94	0	-	kill	pi	The pirate dodges your attack. // The pirate dodges your attack. // Your stab ^^^ DESTROYS ^^^ The pirate! [-87]	-	+
+1798131841	coin	Alaric	46	40009	dungeon.are	+1	loot	autogold	corpse of The pirate	37512209858
+1798131842	cmd	Alaric	46	40009	dungeon.are	standing	90	0	-	look	i cor	Corpse of The pirate contains: //      Nothing.	-	-
+1798131843	cmd	Alaric	46	40009	dungeon.are	standing	90	0	-	look		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798131844	cmd	Alaric	46	40010	dungeon.are	standing	90	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-10] // A barracks of filthy cots	-	+
+1798131847	cmd	Alaric	46	40010	dungeon.are	standing	89	0	-	kill	ma	The First Mate parries your attack. // Your stab MANGLES The First Mate! [-54] // Your stab MASSACRES The First Mate! [-51]	-	+
+1798131847	skill	Alaric	46	40010	dungeon.are	second attack	80	81	success	(violence)
+1798131850	coin	Alaric	46	40010	dungeon.are	+1	loot	autogold	corpse of The First Mate	37512209859
+1798131853	cmd	Alaric	46	40010	dungeon.are	standing	87	0	-	look	i cor	Corpse of The First Mate contains: //      a draught of deep healing	-	-
+1798131856	got	Alaric	46	40010	dungeon.are	39837	a draught of deep healing	potion	46	352038	get	corpse of The First Mate
+1798131856	cmd	Alaric	46	40010	dungeon.are	standing	87	0	-	get	all cor	You get a draught of deep healing from corpse of The First Mate.	-	-
+1798131857	cmd	Alaric	46	40010	dungeon.are	standing	87	0	-	cast		You lost your concentration.	-	-
+1798131862	cmd	Alaric	46	40010	dungeon.are	standing	87	0	-	cast		A warm feeling fills your body.	-	-
+1798131867	cmd	Alaric	46	40011	dungeon.are	standing	96	0	-	south		A storeroom of plunder //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798131870	cmd	Alaric	46	40012	dungeon.are	standing	96	0	-	east		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798131871	cmd	Alaric	46	40012	dungeon.are	standing	96	0	-	scan		Katla the Hollow-Eyed              -to the North. // The angry pirate                   -to the South. // A Journeyman Assassin              -to the West.	-	-
+1798131872	cmd	Alaric	46	40012	dungeon.are	standing	96	0	-	kill	dr	Your stab ^^^ DESTROYS ^^^ The drunk pirate! [-85] // Your stab ^^^ DESTROYS ^^^ The drunk pirate! [-104] // The drunk pirate parries your attack.	-	+
+1798131876	cmd	Alaric	46	40012	dungeon.are	fighting	96	0	fight	open	book	That's not a container.	-	-
+1798131877	coin	Alaric	46	40012	dungeon.are	+1	loot	autogold	corpse of The drunk pirate	37512209860
+1798131879	cmd	Alaric	46	40012	dungeon.are	standing	97	0	-	look	book	A wanted poster, folded small. The face has been scratched out and // "he's already inside" written across it. // Scrawled in the margin, in a hurried hand:	-	+
