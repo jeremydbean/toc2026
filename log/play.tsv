@@ -59627,3 +59627,23 @@
 1798085104	cmd	DaBotTwo	37	30511	hyrule.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798085104	cmd	DaBotTwo	37	30511	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your slash injures a blue wizzrobe. // A blue wizzrobe dodges your attack.	-	-
 1798085105	cmd	Alaric	41	16004	pirate.are	standing	93	0	-	kill	sa	Your stab *** DEVASTATES *** The sailor! [-77] // Your stab ^^^ DESTROYS ^^^ The sailor! [-84] // Your stab ^^^ DESTROYS ^^^ The sailor! [-109]	-	+
+1798085107	cmd	DaBotTwo	37	30511	hyrule.are	fighting	96	0	fight	kill	wizzrobe	You do the best you can!	-	-
+1798085107	cmd	DaBotTwo	37	30511	hyrule.are	fighting	96	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
+1798085111	cmd	Alaric	41	16003	pirate.are	standing	92	0	-	south		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798085112	coin	Alaric	41	16003	pirate.are	+2000000	loot	autogold	corpse of The sailor	37460584329
+1798085112	coin	Alaric	41	16003	pirate.are	+1000	loot	autogold	corpse of The sailor	37460585329
+1798085112	coin	Alaric	41	16003	pirate.are	+13	loot	autogold	corpse of The sailor	37460585342
+1798085112	coin	Alaric	41	16003	pirate.are	+50000	loot	autogold	corpse of The sailor	37460635342
+1798085112	cmd	Alaric	41	16003	pirate.are	standing	92	1	-	kill	sa	Your stab ^^^ DESTROYS ^^^ The sailor! [-120] // The sailor is DEAD!! // You receive 32 experience points.	-	+
+1798085113	cmd	DaBotTwo	37	30511	hyrule.are	fighting	92	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798085116	cmd	Alaric	41	16004	pirate.are	standing	92	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798085117	cmd	Alaric	41	16005	pirate.are	standing	92	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798085117	cmd	Alaric	41	16005	pirate.are	standing	92	0	-	kill	bu	The bucaneer dodges your attack. // The bucaneer parries your attack. // The bucaneer dodges your attack.	-	+
+1798085119	cmd	DaBotTwo	37	30511	hyrule.are	fighting	92	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
+1798085124	cmd	DaBotTwo	37	30511	hyrule.are	fighting	90	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798085125	got	Alaric	41	16005	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798085125	cmd	Alaric	41	16005	pirate.are	fighting	89	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798085125	laid	-	0	0	-	2111	herb	46	a juniper berry	1321	htower.are	scatter
+1798085125	laid	-	0	0	-	2112	component	54	eye of newt	29514	lud.are	scatter
+1798085125	cmd	Alaric	41	16005	pirate.are	fighting	90	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798085130	cmd	DaBotTwo	37	30511	hyrule.are	fighting	91	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
