@@ -31826,3 +31826,43 @@
 1798125962	cmd	DaBotTwo	44	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1798125963	cmd	DaBotTwo	44	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1798125965	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798125966	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798125968	area	DaBotTwo	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	13	east
+1798125968	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798125970	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798125970	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798125972	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798125973	cmd	DaBotTwo	44	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798125974	cmd	DaBotTwo	44	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798125975	cmd	DaBotTwo	44	2470	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798125977	cmd	DaBotTwo	44	2471	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798125978	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1798125980	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1798125981	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1798125982	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	con	Your constitution is already at maximum.	-	-
+1798125983	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	str	Your strength is already at maximum.	-	-
+1798125984	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125986	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125987	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1798125988	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125989	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125990	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125991	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125993	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125994	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125995	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125995	census	-	0	0	-	herbs=150/150 components=99/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=2 picked=0 passed=2 cleared=1 rare=0 mobs_seen=27 mobs_fought=0 secs=900
+1798125996	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	time		It is 7 o'clock pm, Day of the Moon, 21st the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 15:26:36 2026	-	+
+1798125996	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125997	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798125999	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1798126000	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126001	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126002	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126003	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126004	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126006	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126007	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126008	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	time		It is 8 o'clock pm, Day of the Moon, 21st the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 15:26:48 2026	-	+
+1798126008	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798126009	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
