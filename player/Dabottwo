@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798144446
+LogO 1798144519
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 543151
+Plyd 543224
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  597 657 1966 2007 394 394
+HMV  408 657 1972 2007 394 394
 NewGold 5379
 NewPlat 14420
 NewCopp 5172
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798144446
+LastOut  1798144519
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798120901
@@ -248,7 +248,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3269
-Exp  81433
+Exp  81439
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -316,7 +316,7 @@ Sk 88 'disarm'
 Sk 88 'dodge'
 Sk 90 'enhanced damage'
 Sk 88 'hand to hand'
-Sk 92 'kick'
+Sk 93 'kick'
 Sk 88 'parry'
 Sk 88 'trip'
 Sk 88 'second attack'
@@ -346,12 +346,12 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'iron skin'  37   1  64  25          0          0
-AffD 'iron skin'  36   1 -22  17          0          0
-AffD 'change sex'  39  76  -1   6          0          0
-AffD 'chill touch'  37   8  -2   1          0          0
-AffD 'haste'  35   4   4   2    2097152          0
-AffD 'sanctuary'  34   1   0   0        128          0
+AffD 'iron skin'  36   0  64  25          0          0
+AffD 'iron skin'  36   0 -22  17          0          0
+AffD 'change sex'  38  75  -1   6          0          0
+AffD 'chill touch'  36   7  -2   1          0          0
+AffD 'haste'  35   3   4   2    2097152          0
+AffD 'sanctuary'  34   0   0   0        128          0
 End
 
 #O
@@ -834,18 +834,6 @@ Wear 17
 Lev  8
 Cost 800000
 Cond 100
-Repd 0
-End
-
-#O
-Vnum 14
-Nest 0
-ShD  the arm of a keese~
-Desc The sliced-off arm of a keese is lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
 Repd 0
 End
 
