@@ -5691,3 +5691,5 @@
 1798086158	cleared	DaBotTwo	38	2	Monk 	30512	L6	foes=0
 1798086183	engage	DaBotTwo	38	2	Monk 	30519	L6	foe=30223 foe_name=Gohma foe_hp=100 foe_max=2207 party=1 levels=38 classes=Monk  hps=100 buffs=SH
 1798086309	flee	DaBotTwo	38	2	Monk 	30519	L6	foe=30223 foe_name=Gohma guardian=1 foe_hp=43 secs=125 hp=17 foe_hit=964 foe_max=2207
+1798086312	leave	DaBotTwo	38	2	Monk 	30513	L6	to=out how=goto secs=673 hp=17
+1798086312	crumbled	DaBotTwo	38	2	Monk 	2	out	dungeon=6 maps=1 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=6

@@ -30619,3 +30619,161 @@
 1798086309	cmd	Alaric	45	7512	astral.are	standing	100	0	-	north		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
 1798086309	cmd	Alaric	45	7515	astral.are	standing	100	0	-	up		Roaming the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
 1798086310	cmd	Alaric	45	7510	astral.are	standing	100	0	-	north		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086311	cmd	Alaric	45	7515	astral.are	standing	100	0	-	north		Roaming the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086311	cmd	Alaric	45	7520	astral.are	standing	100	0	-	south		Wandering the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086311	cmd	Alaric	45	7511	astral.are	standing	100	0	-	down		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086312	area	DaBotTwo	38	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	673	goto
+1798086312	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	17	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798086312	item	DaBotTwo	38	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798086312	item	DaBotTwo	38	2	limbo_xmas.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798086312	cmd	Alaric	45	7512	astral.are	standing	100	0	-	south		Exploring the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086313	cmd	Alaric	45	7515	astral.are	standing	100	0	-	up		Roaming the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086313	cmd	Alaric	45	7520	astral.are	standing	100	0	-	south		Wandering the Astral Plane //   You find yourself floating in a field of blackness, filled with tiny // tendrils	-	+
+1798086313	cmd	Alaric	45	7535	astral.are	standing	100	0	-	west		Lost in the Astral Plane //   You find yourself in a field of blackness, filled with tiny tendrils // of silvery light and insubstantial shining motes of dust.  The weightlessness	-	+
+1798086313	cmd	Alaric	45	7532	astral.are	standing	100	0	-	up		Traversing the Astral Plane //   You find yourself deep within in a dark field filled with tiny tendrils // of silvery light and insubstantial shining motes of dust.  The weightlessness	-	+
+1798086314	cmd	Alaric	45	7548	astral.are	standing	100	0	-	west		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1798086314	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	17	0	-	wake		You are already standing.	-	-
+1798086314	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	83420	688	advance
+1798086314	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	83420	0	advance
+1798086314	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	83420	0	advance
+1798086314	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	17	53	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/615 hp, 37/2076 m, 8/411 end 3/151 prac.	-	+
+1798086314	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1798086314	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You drop a small wand. // You drop a quiver of arrows. // You drop a Blue Candle.	-	+
+1798086315	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798086315	cmd	Alaric	45	7549	astral.are	standing	100	0	-	south		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1798086315	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You drop Ironcuff, a cuff. // You drop Wrathbinding, a belt. // You drop Miremantle, a cloak.	-	+
+1798086315	cmd	Alaric	45	7545	astral.are	standing	100	0	-	east		Deep Within the Astral Plane //   You have travelled deep inside the astral field.  Here the fabric of the // field has become twisted and warped due to the proximity of another plane of	-	+
+1798086315	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798086315	cmd	Alaric	45	7580	astral.are	standing	100	0	-	west		Before the temple //   You stand before a non-descript temple. Rising up from the center is a // three story high windowless tower.There is a wooden door to the west	-	+
+1798086315	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	drop	all	You are not carrying anything.	-	-
+1798086316	cmd	Alaric	45	7581	astral.are	standing	100	0	-	west		In the temple //   You stand inside a strange temple. Mist covers the floor and exits lead off // in all the cardinal directions.	-	+
+1798086316	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	purge		Room purged.	-	-
+1798086316	cmd	Alaric	45	7586	astral.are	standing	100	0	-	west		A hallway //   This is an East/West hallway. There is a staircase leading up to a door // that glows green.	-	+
+1798086316	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798086316	cmd	Alaric	45	7586	astral.are	standing	100	0	-	open	up	Ok.	-	-
+1798086316	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	31	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798086316	cmd	Alaric	45	7597	astral.are	standing	100	0	-	up		On a spiral staircase //   This is a staircase leading up to the top of the temple tower.  You can // continue up or down.	-	+
+1798086316	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	30	-	set	char DaBotTwo class monk	Your Class is now monk.	-	-
+1798086317	cmd	Alaric	45	7598	astral.are	standing	100	0	-	up		At the door //   Before you is the door to the master of the temple.  A door stands in your // path to him, glowing blue.	-	+
+1798086317	got	DaBotTwo	70	2	limbo_xmas.are	39822	Gloomgrasp of Mahn-Tor	armor	43	3948948	dungeon	-
+1798086317	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic fist monk	You make Gloomgrasp of Mahn-Tor (epic, level 43, for a monk, 1 socket).	-	-
+1798086317	cmd	Alaric	45	7598	astral.are	standing	100	0	-	open	up	Ok.	-	-
+1798086317	got	DaBotTwo	70	2	limbo_xmas.are	39822	Ravengrasp of the Wastes	armor	43	3948948	dungeon	-
+1798086317	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic fist monk	You make Ravengrasp of the Wastes (epic, level 43, for a monk, 1 socket).	-	-
+1798086317	cmd	Alaric	45	7599	astral.are	standing	100	0	-	up		Study of the Sage //   This chamber is devoid of all things material.  Floating above you is the // master of the temple, Salir.  He looks down on you as you enter and says,	-	+
+1798086317	got	DaBotTwo	70	2	limbo_xmas.are	39824	Gloomcrown of Draga	armor	43	3948948	dungeon	-
+1798086317	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic head monk	You make Gloomcrown of Draga (epic, level 43, for a monk, 2 sockets).	-	-
+1798086317	got	DaBotTwo	70	2	limbo_xmas.are	39823	Ashhide of the Wastes	armor	43	3948948	dungeon	-
+1798086317	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic body monk	You make Ashhide of the Wastes (epic, level 43, for a monk, 2 sockets).	-	-
+1798086318	got	DaBotTwo	70	2	limbo_xmas.are	39825	Hollowguard of Branani	armor	43	3948948	dungeon	-
+1798086318	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic legs monk	You make Hollowguard of Branani (epic, level 43, for a monk, 1 socket).	-	-
+1798086318	got	DaBotTwo	70	2	limbo_xmas.are	39826	Ironstride of the Abyss	armor	43	3948948	dungeon	-
+1798086318	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic feet monk	You make Ironstride of the Abyss (epic, level 43, for a monk, 1 socket).	-	-
+1798086318	got	DaBotTwo	70	2	limbo_xmas.are	39828	Ironguard of Dresden	armor	43	3948948	dungeon	-
+1798086318	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic arms monk	You make Ironguard of Dresden (epic, level 43, for a monk, 1 socket).	-	-
+1798086318	got	DaBotTwo	70	2	limbo_xmas.are	39830	Oakmantle of Dresden	armor	43	3948948	dungeon	-
+1798086318	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic about monk	You make Oakmantle of Dresden (epic, level 43, for a monk, 1 socket).	-	-
+1798086319	got	DaBotTwo	70	2	limbo_xmas.are	39831	Stormcinch of Dresden	armor	43	3948948	dungeon	-
+1798086319	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic waist monk	You make Stormcinch of Dresden (epic, level 43, for a monk, 1 socket).	-	-
+1798086319	got	DaBotTwo	70	2	limbo_xmas.are	39832	Ironcuff of Valhalla	armor	43	3948948	dungeon	-
+1798086319	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic wrist monk	You make Ironcuff of Valhalla (epic, level 43, for a monk, 1 socket).	-	-
+1798086319	got	DaBotTwo	70	2	limbo_xmas.are	39832	Boneband of the Wastes	armor	43	3948948	dungeon	-
+1798086319	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic wrist monk	You make Boneband of the Wastes (epic, level 43, for a monk, 1 socket).	-	-
+1798086319	cmd	Alaric	45	7599	astral.are	standing	100	0	-	practice		astral walk          1%  clairvoyance         1%  confuse              1%   // ego whip             1%  mindbar              1%  mindblast            1%   // project              1%  psionic armor        1%  psychic shield       1%  	-	+
+1798086319	got	DaBotTwo	70	2	limbo_xmas.are	39833	Stormcoil of the Wastes	armor	43	3948948	dungeon	-
+1798086319	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic finger monk	You make Stormcoil of the Wastes (epic, level 43, for a monk, 1 socket).	-	-
+1798086320	got	DaBotTwo	70	2	limbo_xmas.are	39833	Nightloop of Elestair	armor	43	3948948	dungeon	-
+1798086320	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic finger monk	You make Nightloop of Elestair (epic, level 43, for a monk, 1 socket).	-	-
+1798086320	got	DaBotTwo	70	2	limbo_xmas.are	39834	Ashcharm of Breas	armor	43	3948948	dungeon	-
+1798086320	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic neck monk	You make Ashcharm of Breas (epic, level 43, for a monk, 1 socket).	-	-
+1798086320	got	DaBotTwo	70	2	limbo_xmas.are	39834	Mirecharm of Devota	armor	43	3948948	dungeon	-
+1798086320	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	dungeon	loot 43 epic neck monk	You make Mirecharm of Devota (epic, level 43, for a monk, 1 socket).	-	-
+1798086322	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	31	-	set	char DaBotTwo str 20	Your Strength is now 20.	-	-
+1798086322	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	31	-	set	char DaBotTwo int 20	Your Inteligence is now 20.	-	-
+1798086322	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	31	-	set	char DaBotTwo wis 20	Your Wisdom is now 20.	-	-
+1798086322	cmd	Alaric	45	7599	astral.are	standing	100	0	-	practice	astral	You practice astral walk.	-	-
+1798086322	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	33	-	set	char DaBotTwo dex 25	Your Dexterity is now 25.	-	-
+1798086323	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	34	-	set	char DaBotTwo con 25	Your Constitution is now 25.	-	-
+1798086323	got	DaBotTwo	70	2	limbo_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
+1798086323	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1798086323	cmd	Alaric	45	7599	astral.are	standing	100	0	-	practice	astral	You practice astral walk.	-	-
+1798086323	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	9	0	-	hold	diploma	You hold a mud school diploma in your hands.	-	-
+1798086323	level	DaBotTwo	2	2	limbo_xmas.are	1	2	Monk 	2	2075	9	advance
+1798086323	level	DaBotTwo	3	2	limbo_xmas.are	2	3	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	4	2	limbo_xmas.are	3	4	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	5	2	limbo_xmas.are	4	5	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	6	2	limbo_xmas.are	5	6	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	7	2	limbo_xmas.are	6	7	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	8	2	limbo_xmas.are	7	8	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	9	2	limbo_xmas.are	8	9	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	10	2	limbo_xmas.are	9	10	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	11	2	limbo_xmas.are	10	11	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	12	2	limbo_xmas.are	11	12	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	13	2	limbo_xmas.are	12	13	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	14	2	limbo_xmas.are	13	14	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	15	2	limbo_xmas.are	14	15	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	16	2	limbo_xmas.are	15	16	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	17	2	limbo_xmas.are	16	17	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	2075	0	advance
+1798086323	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	2075	0	advance
+1798086323	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	9	52	-	advance	DaBotTwo 43	DaBotTwo is now level 43. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 15/35 hp, 54/154 m, 8/108 end 4/4 prac.	-	+
+1798086324	cmd	Alaric	45	7599	astral.are	standing	100	0	-	practice	astral	(Tip: PRACTICE <skill> <number> or PRACTICE <skill> MAX spends several sessions at once.) // You practice astral walk.	-	-
+1798086324	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	remove	diploma	You stop using a mud school diploma.	-	-
+1798086324	cmd	Alaric	45	7599	astral.are	standing	100	0	-	practice	astral	You practice astral walk.	-	-
+1798086324	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	drop	diploma	You drop a mud school diploma.	-	-
+1798086324	cmd	Alaric	45	7599	astral.are	standing	100	0	-	practice	astral	You practice astral walk.	-	-
+1798086324	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	purge		Room purged.	-	-
+1798086324	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (42 cleared).	-	-
