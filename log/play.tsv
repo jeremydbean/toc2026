@@ -53753,3 +53753,83 @@
 1798080665	cmd	Alaric	8	6012	haon.are	standing	100	0	-	south		An intersection in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest floor in an unreal twilight illumination.  Paths	-	+
 1798080665	cmd	Alaric	8	6021	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  To the // west there is a cave entrance.  The path continues north and east.	-	+
 1798080665	cmd	Alaric	8	6020	haon.are	standing	100	0	-	east		A small path in the dense forest //   You are on a small path leading through the dense forest.  The crowns of the // old trees leave the forest in an unreal twilight illumination.  The path	-	+
+1798080665	cmd	Alaric	8	6019	haon.are	standing	100	0	-	south		A small path in the dense forest //   You are on a small path leading through the dense forest.  The forest seems // to become lighter to the east.  The path continues north and east.	-	+
+1798080666	cmd	Alaric	8	6018	haon.are	standing	100	0	-	east		An intersection in the light forest //   You are on a small path leading through the forest.  A path leads north // to a small field and other paths lead east and west into the dense forest.	-	+
+1798080666	area	Alaric	8	51	connect.are	haon.are	connect.are	3	south
+1798080666	cmd	Alaric	8	51	connect.are	standing	100	0	-	south		The top of the cliff. //   You are standing on the ledge of a huge cliff on the side of a valley // with a beautiful lake and tiny village nestled in it.  It looks so	-	+
+1798080666	area	Alaric	8	13001	lakes.are	connect.are	lakes.are	0	down
+1798080666	cmd	Alaric	8	13001	lakes.are	standing	100	0	-	down		Rock Outcropping //   >From this rock outcropping the valley below seems peaceful, untouched. // Dense forests of pine carpet the mountainsides, broken only by thick aspen	-	+
+1798080666	cmd	Alaric	8	13002	lakes.are	standing	100	0	-	down		Small Grove //   Suddenly, soft music begins. Its source is slim, beautiful girl. Lyre in // hand, she sits gracefully as she plays; nearby, a large plainsman raises	-	+
+1798080667	cmd	Alaric	8	13003	lakes.are	standing	100	0	-	west		Entrance to the Town of Solace //   A warm autumn breeze rustles the great vallenwood trees of Solace. The // road that wanders through the trees blazes in the bright colors of autumn.	-	+
+1798080667	area	Alaric	8	13201	solace.are	lakes.are	solace.are	1	north
+1798080667	cmd	Alaric	8	13201	solace.are	standing	100	0	-	north		Gateway to Solace //   This is the gateway to the town of Solace. It keeps the monsters out and // the people in. This is a quiet farming town on the shores of Crystalmir	-	+
+1798080668	cmd	Alaric	8	13201	solace.are	standing	100	0	-	kill	to	Your pound *** DEVASTATES *** Townguard! [-64] // Your pound MUTILATES Townguard! [-37] // Your pound *** DEVASTATES *** Townguard! [-69]	-	-
+1798080671	coin	Alaric	8	13201	solace.are	+200	loot	autogold	corpse of Townguard	37326065614
+1798080671	coin	Alaric	8	13201	solace.are	+3	loot	autogold	corpse of Townguard	37326065617
+1798080671	coin	Alaric	8	13201	solace.are	+10000	loot	autogold	corpse of Townguard	37326075617
+1798080684	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798080685	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798080685	state	DaBotTwo	44	30250	hyrule.are	lvl=44 hp=649/649 mana=3778/3778 mv=444/444 align=-863 exp=88511 coin=13970197934 bank=0 qp=7180 prac=173 train=45 stash=2/50 remorts=2
+1798080685	cmd	DaBotTwo	44	30250	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           44 | Class:     Necromancer | // | Played:   133 hours | Sex:           Male | Guild:           Necro | // | Age:       23 years | Race:         Human | Castle:           None |	-	+
+1798080686	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	2349	goto
+1798080686	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798080687	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798080688	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Necro	2	88511	1838	advance
+1798080688	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Necro	2	88511	0	advance
+1798080688	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Necro	2	88511	0	advance
+1798080688	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	50	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/664 hp, 82/3860 m, 8/452 end 4/177 prac.	-	+
+1798080688	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	64	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Rimecharm of Mahn-Tor.	-	+
+1798080688	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	drop	all	You drop the seventh Triforce shard. // You drop the Demon's Heart Container. // You drop the Demon's dragonbone sword.	-	+
+1798080688	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	purge		Room purged.	-	-
+1798080689	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	drop	all	You drop the second Triforce shard. // You drop a short bow. // You drop a small boomerang.	-	+
+1798080689	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	purge		Room purged.	-	-
+1798080689	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	drop	all	You drop Thornbite of the Wastes.	-	-
+1798080689	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	purge		Room purged.	-	-
+1798080690	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	28	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798080690	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	27	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798080690	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	29	-	set	char DaBotTwo class monk	Your Class is now monk.	-	-
+1798080690	got	DaBotTwo	70	2	limbo_xmas.are	39822	fist wraps	armor	6	1224	dungeon	-
+1798080690	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic fist monk	You make fist wraps (magic, level 6, for a monk, 0 sockets).	-	-
+1798080691	got	DaBotTwo	70	2	limbo_xmas.are	39822	Stout fist wraps of the Oak	armor	6	1224	dungeon	-
+1798080691	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic fist monk	You make Stout fist wraps of the Oak (magic, level 6, for a monk, 0 sockets).	-	-
+1798080691	got	DaBotTwo	70	2	limbo_xmas.are	39824	a Grim circlet	armor	6	1224	dungeon	-
+1798080691	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic head monk	You make a Grim circlet (magic, level 6, for a monk, 0 sockets).	-	-
+1798080691	got	DaBotTwo	70	2	limbo_xmas.are	39823	a hauberk of the Hawk	armor	6	1224	dungeon	-
+1798080691	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic body monk	You make a hauberk of the Hawk (magic, level 6, for a monk, 1 socket).	-	-
+1798080691	got	DaBotTwo	70	2	limbo_xmas.are	39825	greaves	armor	6	1224	dungeon	-
+1798080691	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic legs monk	You make greaves (magic, level 6, for a monk, 1 socket).	-	-
+1798080692	got	DaBotTwo	70	2	limbo_xmas.are	39826	Warding boots	armor	6	1224	dungeon	-
+1798080692	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic feet monk	You make Warding boots (magic, level 6, for a monk, 0 sockets).	-	-
+1798080692	got	DaBotTwo	70	2	limbo_xmas.are	39828	armguards	armor	6	1224	dungeon	-
+1798080692	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic arms monk	You make armguards (magic, level 6, for a monk, 0 sockets).	-	-
+1798080692	got	DaBotTwo	70	2	limbo_xmas.are	39830	a mantle	armor	6	1224	dungeon	-
+1798080692	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic about monk	You make a mantle (magic, level 6, for a monk, 0 sockets).	-	-
+1798080692	got	DaBotTwo	70	2	limbo_xmas.are	39831	a girdle	armor	6	1224	dungeon	-
+1798080692	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic waist monk	You make a girdle (magic, level 6, for a monk, 0 sockets).	-	-
+1798080693	got	DaBotTwo	70	2	limbo_xmas.are	39832	an armband of the Fox	armor	6	1224	dungeon	-
+1798080693	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic wrist monk	You make an armband of the Fox (magic, level 6, for a monk, 0 sockets).	-	-
+1798080693	got	DaBotTwo	70	2	limbo_xmas.are	39832	a cuff of the Fox	armor	6	1224	dungeon	-
+1798080693	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	70	0	-	dungeon	loot 6 magic wrist monk	You make a cuff of the Fox (magic, level 6, for a monk, 0 sockets).	-	-
