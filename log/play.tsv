@@ -35345,3 +35345,19 @@
 1798132793	cmd	DaBotTwo	51	40165	dungeon.are	standing	92	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798132794	cmd	DaBotTwo	51	40172	dungeon.are	standing	92	0	-	east		A cinder-strewn gallery //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.	-	+
 1798132795	cmd	DaBotTwo	51	40172	dungeon.are	standing	92	0	-	kill	foe	The Great Red Dragon parries your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! // The Great Red Dragon parries your attack.	-	-
+1798132798	cmd	DaBotTwo	51	40172	dungeon.are	fighting	93	0	fight	kick		Your kick hits the Great Red Dragon.	-	-
+1798132800	cmd	DaBotTwo	51	40172	dungeon.are	fighting	93	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1798132803	cmd	DaBotTwo	51	40172	dungeon.are	fighting	94	0	fight	kick		Your kick maims the Great Red Dragon!	-	-
+1798132805	achieved	Alaric	47	40100	dungeon.are	theme-bandit	10	2635	(violence)
+1798132805	achieved	Alaric	47	40100	dungeon.are	fast-normal	20	2655	(violence)
+1798132805	got	Alaric	47	40100	dungeon.are	39933	a clear topaz	treasure	18	367488	(violence)	-
+1798132805	coin	Alaric	47	40100	dungeon.are	+2	loot	autogold	corpse of Corvin Blackrook the Bandit Lord	37520689888
+1798132805	coin	DaBotTwo	51	40172	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	14137749029
+1798132805	coin	DaBotTwo	51	40172	dungeon.are	+96	loot	(violence)	corpse of the Great Red Dragon	14137749125
+1798132806	cmd	DaBotTwo	51	40172	dungeon.are	standing	94	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (13/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1716 experience, 0 quest points.	-	+
+1798132806	cmd	DaBotTwo	51	40177	dungeon.are	standing	94	0	-	north		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798132807	cmd	DaBotTwo	51	40177	dungeon.are	standing	94	0	-	kill	foe	The Great Red Dragon dodges your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! // Your slash wounds the Great Red Dragon.	-	-
+1798132809	cmd	DaBotTwo	51	40177	dungeon.are	fighting	94	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1798132810	got	Alaric	47	40100	dungeon.are	39824	Gravebrow, a circlet	armor	47	2877528	get	corpse of Corvin Blackrook the Bandit Lord
+1798132810	got	Alaric	47	40100	dungeon.are	39933	a clear topaz	treasure	18	367488	get	corpse of Corvin Blackrook the Bandit Lord
+1798132810	cmd	Alaric	47	40100	dungeon.are	standing	90	0	-	get	all cor	You get Gravebrow, a circlet from corpse of Corvin Blackrook the Bandit Lord. // Not an upgrade: -1% damage per round over a great war helmet (+1 hidden). // You get a clear topaz from corpse of Corvin Blackrook the Bandit Lord.	-	-
