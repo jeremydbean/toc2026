@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798073466
+LogO 1798073530
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 472197
+Plyd 472261
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  90 90 30 545 140 140
+HMV  90 90 12 545 140 140
 NewGold 5000
 NewPlat 13797
 NewCopp 5542
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798073466
+LastOut  1798073530
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -368,10 +368,10 @@ Sk 73 'heroism'
 Gr 'rom basics'
 Gr 'necro basics'
 Gr 'necro default'
-AffD 'giant strength'  40  32   4   1          0          0
-AffD 'stone skin'  41  32 -40  17          0          0
-AffD 'armor'  36   8 -20  17          0          0
-AffD 'infravision'  21  22   0   0        512          0
+AffD 'giant strength'  40  31   4   1          0          0
+AffD 'stone skin'  41  31 -40  17          0          0
+AffD 'armor'  36   7 -20  17          0          0
+AffD 'infravision'  21  21   0   0        512          0
 End
 
 #O
@@ -754,7 +754,7 @@ Nest 0
 ShD  the guts of a keese~
 Desc A steaming pile of a keese's entrails is lying here.~
 Wear -1
-Time 4
+Time 3
 Cost 0
 Cond 25
 Repd 0
@@ -777,7 +777,7 @@ Nest 0
 ShD  the guts of a stalfos~
 Desc A steaming pile of a stalfos's entrails is lying here.~
 Wear -1
-Time 5
+Time 4
 Cost 0
 Cond 25
 Repd 0
@@ -799,7 +799,7 @@ Nest 0
 ShD  the heart of a stalfos~
 Desc The torn-out heart of a stalfos is lying here.~
 Wear -1
-Time 6
+Time 5
 Cost 0
 Cond 25
 Repd 0
