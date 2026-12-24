@@ -43403,3 +43403,17 @@
 1798144931	cmd	DaBotTwo	43	30540	hyrule.are	fighting	27	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798144932	cmd	DaBotTwo	43	30540	hyrule.are	fighting	27	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798144933	cmd	DaBotTwo	43	30540	hyrule.are	fighting	27	0	fight	kick		Your kick grazes a blue goriya.	-	-
+1798144936	cmd	DaBotTwo	43	30540	hyrule.are	fighting	21	0	fight	kick		Your kick wounds a blue goriya.	-	-
+1798144939	cmd	DaBotTwo	43	30540	hyrule.are	fighting	21	0	fight	kick		Your kick hits a blue goriya.	-	-
+1798144943	cmd	DaBotTwo	43	30536	hyrule.are	fighting	17	0	fight	flee		Level 7: Boomerang Hall //   A square hall of green brick whose walls are gouged with curved nicks where // thrown blades have struck and spun back to red and blue hands. A worn track	-	+
+1798144944	cmd	DaBotTwo	43	30536	hyrule.are	standing	17	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798144946	cmd	DaBotTwo	43	30536	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798144952	cmd	DaBotTwo	43	30536	hyrule.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798144958	cmd	DaBotTwo	43	30536	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798144958	cmd	DaBotTwo	43	30536	hyrule.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798144959	cmd	DaBotTwo	43	30540	hyrule.are	standing	100	0	-	north		Level 7: Hall of Lingering Chill //   An unnatural chill pools near the floor of this chamber, and the torchless // walls glimmer with a faint, shifting light where a flaming skull bounces	-	+
+1798144959	cmd	DaBotTwo	43	30540	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798144959	cmd	DaBotTwo	43	30540	hyrule.are	standing	100	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798144959	refused	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798144960	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	kill	goriya	You do the best you can!	-	-
+1798144962	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
