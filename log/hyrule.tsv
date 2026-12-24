@@ -5745,3 +5745,16 @@
 1798087559	seal	DaBotTwo	44	2	Monk 	30557	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798087562	seal	DaBotTwo	44	2	Monk 	30545	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798087563	engage	DaBotTwo	44	2	Monk 	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2446 party=1 levels=44 classes=Monk  hps=100 buffs=SH
+1798087725	guardian-down	DaBotTwo	44	2	Monk 	30546	L7	foe=30314 foe_name=ancient_Aquamentus secs=162 foe_max=2446 party=1 levels=44 classes=Monk  hps=30 buffs=SH
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30636 obj_name=the_Demon's_key type=key obj_level=40 how=guardian-key from=-
+1798087725	cleared	DaBotTwo	44	2	Monk 	30546	L7	foes=0
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30681 obj_name=a_chipped-horn_crown type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30680 obj_name=a_suit_of_demon-scale_plate type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30743 obj_name=a_pair_of_ashstride_boots type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30382 obj_name=the_Heart_Guard_of_the_Demon type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30588 obj_name=the_Demon's_dragonbone_sword type=weapon obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798087725	got	DaBotTwo	44	2	Monk 	30546	L7	obj=30597 obj_name=the_Demon's_Heart_Container type=armor obj_level=46 how=autoloot from=corpse_of_ancient_Aquamentus
+1798087744	got	DaBotTwo	44	2	Monk 	30547	L7	obj=30406 obj_name=the_seventh_Triforce_shard type=treasure obj_level=40 how=get from=the_Demon's_treasure_chest
+1798087744	leave	DaBotTwo	44	2	Monk 	30547	L7	to=over how=enter secs=1394 hp=30
+1798087744	enter	DaBotTwo	44	2	Monk 	30250	over	from=L7 how=enter hp=30
+1798087744	crumbled	DaBotTwo	44	2	Monk 	30250	over	dungeon=7 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
