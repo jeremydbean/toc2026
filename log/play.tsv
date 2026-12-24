@@ -32302,3 +32302,27 @@
 1798126922	cmd	DaBotTwo	45	40017	dungeon.are	standing	61	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798126924	cmd	DaBotTwo	45	40018	dungeon.are	standing	61	0	-	north		A hall of black glass //   The stink of sulphur hangs heavy here.  A channel of molten rock glows // sullen red along one wall.	-	+
 1798126925	cmd	DaBotTwo	45	40019	dungeon.are	standing	61	0	-	east		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798126927	cmd	DaBotTwo	45	40020	dungeon.are	standing	61	0	-	south		A chamber of cracked basalt //   Red light pulses dimly through cracks in the rock.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1798126928	cmd	DaBotTwo	45	40020	dungeon.are	standing	61	0	-	shove	foe north	Aggresive monsters can't be shoved around.	-	-
+1798126930	cmd	DaBotTwo	45	40020	dungeon.are	standing	61	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798126933	cmd	DaBotTwo	45	40020	dungeon.are	fighting	62	0	fight	kick		Your kick misses a champion hellhound.	-	-
+1798126936	cmd	DaBotTwo	45	40020	dungeon.are	fighting	62	0	fight	kick		Your kick mauls a champion hellhound.	-	-
+1798126940	cmd	DaBotTwo	45	40020	dungeon.are	fighting	60	0	fight	kick		Your kick mauls a champion hellhound.	-	-
+1798126943	skill	DaBotTwo	45	40020	dungeon.are	kick	92	93	success	kick
+1798126943	cmd	DaBotTwo	45	40020	dungeon.are	fighting	58	0	fight	kick		Your kick grazes a champion hellhound. // You have become better at kick!	-	-
+1798126946	cmd	DaBotTwo	45	40020	dungeon.are	fighting	56	0	fight	kick		Your kick mauls a champion hellhound.	-	-
+1798126949	cmd	DaBotTwo	45	40020	dungeon.are	fighting	56	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798126952	cmd	DaBotTwo	45	40020	dungeon.are	fighting	54	0	fight	kick		Your kick grazes a champion hellhound.	-	-
+1798126956	cmd	DaBotTwo	45	40020	dungeon.are	fighting	53	0	fight	kick		Your kick grazes a champion hellhound.	-	-
+1798126959	cmd	DaBotTwo	45	40020	dungeon.are	fighting	52	0	fight	kick		Your kick wounds a champion hellhound.	-	-
+1798126962	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798126966	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	time		It is 11 o'clock am, Day of the Bull, 22nd the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 15:42:46 2026	-	+
+1798126966	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick injures a champion hellhound.	-	-
+1798126969	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick misses a champion hellhound.	-	-
+1798126973	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick wounds a champion hellhound.	-	-
+1798126976	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick grazes a champion hellhound.	-	-
+1798126979	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick grazes a champion hellhound.	-	-
+1798126981	skill	DaBotTwo	45	40020	dungeon.are	sword	95	96	success	(violence)
+1798126982	cmd	DaBotTwo	45	40020	dungeon.are	fighting	50	0	fight	kick		Your kick scratches a champion hellhound.	-	-
+1798126984	coin	DaBotTwo	45	40020	dungeon.are	+1	loot	autoloot	corpse of a champion hellhound	14078274889
+1798126984	coin	DaBotTwo	45	40020	dungeon.are	+88	loot	(violence)	corpse of a champion hellhound	14078274977
