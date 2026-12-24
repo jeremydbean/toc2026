@@ -34814,3 +34814,9 @@
 1798131959	cmd	Alaric	46	40046	dungeon.are	standing	92	0	-	west		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798131960	cmd	Alaric	46	40047	dungeon.are	standing	92	0	-	west		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1798131961	cmd	Alaric	46	40047	dungeon.are	standing	92	0	-	north		The drunk pirate lunges into your path before you can get away! // The drunk pirate's beating grazes you. [-6] // Your Flaming Aura scratches The drunk pirate. [-3]	-	-
+1798131970	coin	Alaric	46	40047	dungeon.are	+1	loot	autogold	corpse of The drunk pirate	37512209863
+1798131971	cmd	Alaric	46	40047	dungeon.are	standing	89	0	-	look	i cor	Corpse of The drunk pirate contains: //      Nothing.	-	-
+1798131972	cmd	Alaric	46	40047	dungeon.are	standing	89	0	-	look		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798131973	cmd	Alaric	46	40048	dungeon.are	standing	89	0	-	north		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798131975	cmd	Alaric	46	40048	dungeon.are	standing	89	0	-	open		It's locked.	-	-
+1798131977	cmd	Alaric	46	40048	dungeon.are	standing	89	0	-	unlock	north	*Click*	-	-
