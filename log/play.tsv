@@ -34802,3 +34802,15 @@
 1798131891	cmd	Alaric	46	40013	dungeon.are	standing	97	0	-	kill	ka	Katla the Hollow-Eyed parries your attack. // Katla the Hollow-Eyed parries your attack. // Katla the Hollow-Eyed parries your attack.	-	+
 1798131894	cmd	Alaric	46	40013	dungeon.are	fighting	95	0	fight	confuse		Katla the Hollow-Eyed looks very confused.	-	-
 1798131914	cmd	Alaric	46	40013	dungeon.are	fighting	93	0	fight	confuse		Katla the Hollow-Eyed looks very confused.	-	-
+1798131942	cmd	Alaric	46	40013	dungeon.are	fighting	94	0	fight	skills		Level  1: mace                87%      recall             100%       // Level  2: staves               1%       // Level  3: flail               20%      shadowmeld          50%      	-	+
+1798131949	coin	Alaric	46	40013	dungeon.are	+2	loot	autogold	corpse of Katla the Hollow-Eyed	37512209862
+1798131951	cmd	Alaric	46	40013	dungeon.are	standing	92	0	-	look	i cor	Corpse of Katla the Hollow-Eyed contains: //      a tarnished vault key //      a Fine pendant	-	-
+1798131953	got	Alaric	46	40013	dungeon.are	39800	a tarnished vault key	key	1	0	get	corpse of Katla the Hollow-Eyed
+1798131953	got	Alaric	46	40013	dungeon.are	39834	a Fine pendant	armor	46	704076	get	corpse of Katla the Hollow-Eyed
+1798131953	cmd	Alaric	46	40013	dungeon.are	standing	92	0	-	get	all cor	You get a tarnished vault key from corpse of Katla the Hollow-Eyed. // You get a Fine pendant from corpse of Katla the Hollow-Eyed. // Not an upgrade: -1% damage per round over (Shining) A Precious Starjewel.	-	-
+1798131954	cmd	Alaric	46	40013	dungeon.are	standing	92	0	-	look		A smugglers' stair going down //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.  A	-	+
+1798131955	cmd	Alaric	46	40030	dungeon.are	standing	92	0	-	down		Found for you: a Lucky sash of the Ox. // About the same as a quick sheathe. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798131956	cmd	Alaric	46	40031	dungeon.are	standing	92	0	-	south		A forgotten shrine //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.  A shrine of	-	+
+1798131959	cmd	Alaric	46	40046	dungeon.are	standing	92	0	-	west		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798131960	cmd	Alaric	46	40047	dungeon.are	standing	92	0	-	west		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798131961	cmd	Alaric	46	40047	dungeon.are	standing	92	0	-	north		The drunk pirate lunges into your path before you can get away! // The drunk pirate's beating grazes you. [-6] // Your Flaming Aura scratches The drunk pirate. [-3]	-	-
