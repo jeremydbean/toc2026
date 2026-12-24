@@ -47310,3 +47310,50 @@
 1798072144	cmd	DaBotTwo	38	30516	hyrule.are	standing	74	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
 1798072144	cmd	DaBotTwo	38	30516	hyrule.are	standing	74	0	-	practice		acid blast          92%  armor               88%  blindness           88%   // blizzard            88%  burning hands       88%  water burst         88%   // call lightning      88%  cancellation        88%  chain lightning     88%  	-	+
 1798072145	cmd	DaBotTwo	38	30516	hyrule.are	standing	74	0	-	kill	zol	Your stab misses a zol. // Your stab misses a zol. // Your stab misses a zol.	-	+
+1798072147	cmd	DaBotTwo	38	30516	hyrule.are	fighting	74	0	fight	cast	'acid blast' zol	Your acid blast >>> ANNIHILATES <<< a zol!	-	-
+1798072150	cmd	DaBotTwo	38	30516	hyrule.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a zol!	-	-
+1798072153	cmd	DaBotTwo	38	30516	hyrule.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a zol!	-	-
+1798072156	cmd	DaBotTwo	38	30516	hyrule.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a zol!	-	-
+1798072158	cmd	DaBotTwo	38	30516	hyrule.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a zol!	-	-
+1798072161	coin	DaBotTwo	38	30516	hyrule.are	+12200	loot	autoloot	corpse of a zol	13788928136
+1798072161	coin	DaBotTwo	38	30516	hyrule.are	+366	loot	autoloot	corpse of a zol	13788928502
+1798072161	coin	DaBotTwo	38	30516	hyrule.are	+830000	loot	autoloot	corpse of a zol	13789758502
+1798072161	coin	DaBotTwo	38	30516	hyrule.are	+70	loot	cast	corpse of a zol	13789758572
+1798072161	cmd	DaBotTwo	38	30516	hyrule.are	fighting	64	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a zol! // A zol is DEAD!! // You receive 129 experience points.	-	+
+1798072164	got	DaBotTwo	38	30516	hyrule.are	30485	the Dragon dungeon map	map	33	16000000	get	the floor
+1798072164	got	DaBotTwo	38	30516	hyrule.are	16	the guts of a like like	food	0	0	get	the floor
+1798072164	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	get	all	You get the Dragon dungeon map. // You get the guts of a like like. // You can't take that.	-	-
+1798072164	cmd	DaBotTwo	38	30515	hyrule.are	standing	64	0	-	west		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
+1798072165	cmd	DaBotTwo	38	30515	hyrule.are	standing	64	0	-	west		Alas, you cannot go that way.	-	-
+1798072165	cmd	DaBotTwo	38	30515	hyrule.are	standing	64	0	-	west		Alas, you cannot go that way.	-	-
+1798072165	cmd	DaBotTwo	38	30511	hyrule.are	standing	64	0	-	south		Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces // blistered and cracked by stray spells, and the floor before them is pocked	-	+
+1798072166	cmd	DaBotTwo	38	30507	hyrule.are	standing	64	0	-	south		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1798072167	cmd	DaBotTwo	38	30506	hyrule.are	standing	64	0	-	south		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
+1798072168	cmd	DaBotTwo	38	30505	hyrule.are	standing	64	0	-	south		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798072169	cmd	DaBotTwo	38	30505	hyrule.are	standing	64	0	-	get	key	I see no key here.	-	-
+1798072170	cmd	DaBotTwo	38	30505	hyrule.are	standing	64	0	-	get	key	I see no key here.	-	-
+1798072170	cmd	DaBotTwo	38	30505	hyrule.are	standing	64	0	-	wear	all		-	-
+1798072171	cmd	DaBotTwo	38	30506	hyrule.are	standing	64	0	-	north		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
+1798072172	cmd	DaBotTwo	38	30507	hyrule.are	standing	64	0	-	north		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1798072173	cmd	DaBotTwo	38	30511	hyrule.are	standing	64	0	-	north		Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces // blistered and cracked by stray spells, and the floor before them is pocked	-	+
+1798072174	cmd	DaBotTwo	38	30515	hyrule.are	standing	64	0	-	north		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
+1798072175	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	east		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798072176	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	unlock	south	You lack the key: it takes a small key to unlock it.	-	-
+1798072176	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	open	south	It's locked.	-	-
+1798072176	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	south		The door is closed.	-	-
+1798072176	got	DaBotTwo	38	30516	hyrule.are	30227	a small key	key	1	0	load	-
+1798072176	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	load	obj 30227	You create a small key.	-	-
+1798072177	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	unlock	south	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798072177	cmd	DaBotTwo	38	30516	hyrule.are	standing	64	0	-	open	south	Ok.	-	-
+1798072177	cmd	DaBotTwo	38	30512	hyrule.are	standing	64	0	-	south		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798072178	cmd	DaBotTwo	38	30512	hyrule.are	standing	64	0	-	cast	'acid blast' wizzrobe	Your acid blast ^^^ DESTROYS ^^^ a red wizzrobe!	-	-
+1798072181	cmd	DaBotTwo	38	30512	hyrule.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe!	-	-
+1798072184	cmd	DaBotTwo	38	30512	hyrule.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe!	-	-
+1798072187	cmd	DaBotTwo	38	30512	hyrule.are	fighting	64	0	fight	cast	'acid blast'	Your acid blast MUTILATES a red wizzrobe!	-	-
+1798072190	coin	DaBotTwo	38	30512	hyrule.are	+19700	loot	autoloot	corpse of a red wizzrobe	13789778272
+1798072190	coin	DaBotTwo	38	30512	hyrule.are	+206	loot	autoloot	corpse of a red wizzrobe	13789778478
+1798072190	coin	DaBotTwo	38	30512	hyrule.are	+370000	loot	autoloot	corpse of a red wizzrobe	13790148478
+1798072190	coin	DaBotTwo	38	30512	hyrule.are	+76	loot	cast	corpse of a red wizzrobe	13790148554
+1798072190	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	1	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 191 experience points.	-	+
+1798072194	cmd	DaBotTwo	38	30512	hyrule.are	standing	63	0	-	cast	'acid blast' wizzrobe	Your acid blast ^^^ DESTROYS ^^^ a blue wizzrobe!	-	-
+1798072197	cmd	DaBotTwo	38	30512	hyrule.are	fighting	61	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a blue wizzrobe!	-	-
