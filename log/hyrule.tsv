@@ -4747,3 +4747,5 @@
 1798069071	got	DaBotTwo	24	2	M	30460	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798069811	flee	DaBotTwo	24	2	M	30461	L4	foe=31133 foe_name=a_zol guardian=0 foe_hp=48 secs=99 hp=15 foe_hit=175 foe_max=362
 1798070356	flee	DaBotTwo	24	2	M	30461	L4	foe=31133 foe_name=a_zol guardian=0 foe_hp=71 secs=69 hp=15 foe_hit=258 foe_max=362
+1798070566	leave	DaBotTwo	24	2	M	30462	L4	to=out how=goto secs=1615 hp=100
+1798070566	crumbled	DaBotTwo	24	2	M	2	out	dungeon=4 maps=0 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=-
