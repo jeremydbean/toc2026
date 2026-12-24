@@ -48691,3 +48691,35 @@
 1798073578	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
 1798073581	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	time		It is 3 o'clock pm, Day of the Sun, 20th the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 00:53:01 2026	-	+
 1798073582	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798073585	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073588	skill	DaBotTwo	6	30412	hyrule.are	cause light	75	76	success	cast
+1798073588	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell scratches a stalfos. // You have become better at cause light!	-	-
+1798073591	coin	DaBotTwo	6	30412	hyrule.are	+10000	loot	autoloot	corpse of a stalfos	13847254853
+1798073591	coin	DaBotTwo	6	30412	hyrule.are	+4	loot	autoloot	corpse of a stalfos	13847254857
+1798073591	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	cast	corpse of a stalfos	13847254865
+1798073591	cmd	DaBotTwo	6	30412	hyrule.are	fighting	96	1	fight	cast	'cause light'	Your spell grazes a stalfos. // A stalfos is DEAD!! // You receive 173 experience points.	-	+
+1798073594	got	DaBotTwo	6	30412	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798073594	got	DaBotTwo	6	30412	hyrule.are	16	the guts of a stalfos	food	0	0	get	the floor
+1798073594	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	get	all	You get a small key. // You get the guts of a stalfos.	-	-
+1798073594	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798073594	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798073594	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	wear	all		-	-
+1798073595	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798073595	cmd	DaBotTwo	6	30412	hyrule.are	standing	96	0	-	open	north	Ok.	-	-
+1798073595	cmd	DaBotTwo	6	30416	hyrule.are	standing	96	0	-	north		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798073596	cmd	DaBotTwo	6	30416	hyrule.are	standing	96	0	-	unlock	north	I see no door north here.	-	-
+1798073596	cmd	DaBotTwo	6	30416	hyrule.are	standing	96	0	-	open	north	I see no door north here.	-	-
+1798073596	cmd	DaBotTwo	6	30416	hyrule.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1798073596	cmd	DaBotTwo	6	30416	hyrule.are	standing	96	0	-	cast	'cause light' goriya	Your spell scratches a red goriya.	-	-
+1798073599	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073602	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell hits a red goriya.	-	-
+1798073605	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073608	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798073611	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073614	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073617	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073620	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell injures a red goriya.	-	-
+1798073623	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	Your spell scratches a red goriya.	-	-
+1798073626	cmd	DaBotTwo	6	30416	hyrule.are	fighting	96	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798073629	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	time		It is 4 o'clock pm, Day of the Sun, 20th the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 00:53:49 2026	-	+
+1798073629	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell grazes a red goriya.	-	-
