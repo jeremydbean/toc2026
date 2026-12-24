@@ -38960,3 +38960,42 @@
 1798139744	cmd	DaBotTwo	52	40269	dungeon.are	fighting	62	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
 1798139744	state	DaBotTwo	52	40269	dungeon.are	lvl=52 hp=961/1540 mana=1794/2800 mv=513/513 align=-852 exp=133862 coin=14675527517 bank=0 qp=3269 prac=197 train=0 stash=2/50 remorts=2
 1798139744	cmd	DaBotTwo	52	40269	dungeon.are	fighting	62	0	fight	score		| Name:      DaBotTwo | Level:           52 | Class:      Monk | // | Played:   149 hours | Sex:           Male | Guild:      Monk | // | Age:       24 years | Race:         Human | Castle:     None |	-	+
+1798139839	cmd	DaBotTwo	52	40269	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798139845	got	DaBotTwo	52	40269	dungeon.are	39833	a signet of the Hawk	armor	52	28121808	autoloot	corpse of Saskia the Stonehearted
+1798139845	coin	DaBotTwo	52	40269	dungeon.are	+2	loot	autoloot	corpse of Saskia the Stonehearted	14675527519
+1798139845	coin	DaBotTwo	52	40269	dungeon.are	+104	loot	(violence)	corpse of Saskia the Stonehearted	14675527623
+1798139845	cmd	DaBotTwo	52	40269	dungeon.are	standing	81	0	-	dungeon		Caverns of the Pale Bloom, floor 4 of 4 at level 52 (9/17 cleared), 203 min left. // Below waits Old Puffcap Grandfather of the Bloom: Frenzied. // This run: +0.5 levels (cap 0), 7730 experience, 65 quest points.	-	+
+1798139845	cmd	DaBotTwo	52	40269	dungeon.are	standing	82	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798139846	item	DaBotTwo	52	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798139846	item	DaBotTwo	52	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798139846	item	DaBotTwo	52	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=21 cond=100 inside=0	dungeon
+1798139846	cmd	DaBotTwo	52	39800	dungeon.are	standing	82	9	-	dungeon	leave	You find your way back up to the warden's hall. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798139846	area	DaBotTwo	52	2	limbo_xmas.are	dungeon.are	limbo_xmas.are	2246	goto
+1798139846	cmd	DaBotTwo	52	2	limbo_xmas.are	standing	82	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798139848	cmd	DaBotTwo	52	2	limbo_xmas.are	standing	82	0	-	wake		You are already standing.	-	-
+1798139848	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	134179	4523	advance
+1798139848	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	134179	0	advance
+1798139848	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	134179	0	advance
+1798139848	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	82	53	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/1555 hp, 44/2844 m, 8/521 end 3/200 prac.	-	+
+1798139849	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	68	0	-	remove	all	You stop using Mirecoil, a signet. // You stop using Rimebrace vambraces. // You stop using Runemarch greaves.	-	+
+1798139849	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	0	-	drop	all	You drop a signet of the Hawk. // You drop a draught of deep healing. // You drop a Cracked kite shield.	-	+
+1798139849	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	0	-	purge		Room purged.	-	-
+1798139849	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	0	-	drop	all	You drop a Fine torc. // You drop a Grim belt of Devota. // You drop a Sound pendant.	-	+
+1798139850	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	0	-	purge		Room purged.	-	-
+1798139850	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	0	-	drop	all	You drop a Grim sash of Breas. // You drop a draught of deep mana. // You drop a draught of deep healing.	-	+
+1798139850	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	77	0	-	purge		Room purged.	-	-
