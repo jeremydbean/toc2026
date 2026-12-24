@@ -34897,3 +34897,42 @@
 1798132193	cmd	Alaric	46	40078	dungeon.are	fighting	91	0	fight	unlock	north	You can't do that, you're fighting!	-	-
 1798132194	cmd	Alaric	46	40078	dungeon.are	fighting	91	0	fight	confuse		You lost your concentration.	-	-
 1798132197	cmd	Alaric	46	40078	dungeon.are	fighting	89	0	fight	cast		A warm feeling fills your body.	-	-
+1798132207	coin	Alaric	46	40078	dungeon.are	+1	loot	autogold	corpse of An Assassin	37516429870
+1798132208	cmd	Alaric	46	40078	dungeon.are	standing	93	0	-	look	i cor	Corpse of An Assassin contains: //      Nothing.	-	-
+1798132209	cmd	Alaric	46	40078	dungeon.are	standing	93	0	-	north		The vault's iron door is bound shut: only its key opens it.	-	-
+1798132213	cmd	Alaric	46	40078	dungeon.are	standing	93	0	-	unlock	north	*Click*	-	-
+1798132213	cmd	Alaric	46	40078	dungeon.are	standing	93	0	-	look		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798132214	cmd	Alaric	46	40078	dungeon.are	standing	93	0	-	open		Ok.	-	-
+1798132214	cmd	Alaric	46	40085	dungeon.are	standing	93	0	-	north		A locked strongroom //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  An	-	+
+1798132217	cmd	Alaric	46	40085	dungeon.are	standing	93	0	-	unlock	ch	*Click*	-	-
+1798132219	cmd	Alaric	46	40085	dungeon.are	standing	93	0	-	open	chest	Ok.	-	-
+1798132220	got	Alaric	46	40085	dungeon.are	39833	a Plain signet	armor	46	704076	get	an iron-bound chest
+1798132220	coin	Alaric	46	40085	dungeon.are	+2110000	loot	get	an iron-bound chest	37518539870
+1798132220	cmd	Alaric	46	40085	dungeon.are	standing	93	0	-	get	all che	You get a Plain signet from an iron-bound chest. // Not an upgrade: -1% damage per round over a pirate's ring. // You get 211 gold coins from an iron-bound chest.	-	-
+1798132221	cmd	Alaric	46	40078	dungeon.are	standing	93	0	-	south		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798132222	cmd	Alaric	46	40081	dungeon.are	standing	93	0	-	east		A hall of dice tables //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798132223	cmd	Alaric	46	40081	dungeon.are	standing	93	0	-	west		The angry pirate lunges into your path before you can get away! // You dodge The angry pirate's attack.	-	-
+1798132225	refused	Alaric	46	40081	dungeon.are	fighting	93	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132226	cmd	Alaric	46	40081	dungeon.are	fighting	92	0	fight	look	book	A bandit's ledger of takings, with a note on the last page: //   "Split the chest four ways, they said.  Then three, after Rook.  Then //   two, after Hesk.  I sleep with the key in my boot now, and I do not	-	+
+1798132237	coin	Alaric	46	40081	dungeon.are	+1	loot	autogold	corpse of The angry pirate	37518539871
+1798132238	cmd	Alaric	46	40081	dungeon.are	standing	88	0	-	look	i cor	Corpse of The angry pirate contains: //      a draught of deep healing	-	-
+1798132240	got	Alaric	46	40081	dungeon.are	39837	a draught of deep healing	potion	46	352038	get	corpse of The angry pirate
+1798132240	cmd	Alaric	46	40081	dungeon.are	standing	88	0	-	get	all cor	You get a draught of deep healing from corpse of The angry pirate.	-	-
+1798132240	cmd	Alaric	46	40078	dungeon.are	standing	88	0	-	west		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798132241	cmd	Alaric	46	40074	dungeon.are	standing	88	0	-	west		A rough-cut stair landing //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798132241	cmd	Alaric	46	40071	dungeon.are	standing	88	0	-	north		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798132241	cmd	Alaric	46	40084	dungeon.are	standing	88	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1798132243	cmd	Alaric	46	40071	dungeon.are	standing	88	0	-	east		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798132244	cmd	Alaric	46	40067	dungeon.are	standing	88	0	-	north		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798132244	cmd	Alaric	46	40064	dungeon.are	standing	88	0	-	north		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798132244	cmd	Alaric	46	40064	dungeon.are	standing	88	0	-	east		The midshipman lunges into your path before you can get away! // You dodge The midshipman's attack.	-	-
+1798132245	refused	Alaric	46	40064	dungeon.are	fighting	88	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132255	coin	Alaric	46	40064	dungeon.are	+1	loot	autogold	corpse of The midshipman	37518539872
+1798132256	cmd	Alaric	46	40064	dungeon.are	standing	86	0	-	look	i cor	Corpse of The midshipman contains: //      Nothing.	-	-
+1798132257	cmd	Alaric	46	40061	dungeon.are	standing	86	0	-	east		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.  This is a	-	+
+1798132257	cmd	Alaric	46	40060	dungeon.are	standing	87	0	-	east		The foot of the hidden stair //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.  The	-	+
+1798132258	cmd	Alaric	46	40062	dungeon.are	standing	87	0	-	east		A hall of dice tables //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798132259	cmd	Alaric	46	40065	dungeon.are	standing	87	0	-	east		A cramped holding cell //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798132261	cmd	DaBotTwo	51	4207	dresden_xmas.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1798132261	cmd	Alaric	46	40065	dungeon.are	standing	87	0	-	south		An Assassin lunges into your path before you can get away! // An Assassin's punch injures you. [-15] // Your Flaming Aura hits An Assassin. [-9]	-	-
+1798132262	cmd	DaBotTwo	51	4202	dresden_xmas.are	standing	97	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
