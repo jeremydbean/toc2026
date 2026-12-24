@@ -34765,3 +34765,15 @@
 1798131794	cmd	Alaric	46	40006	dungeon.are	standing	94	0	-	look	i cor	Corpse of The sailor contains: //      (Magical) an Arcane cudgel of Devota	-	-
 1798131796	got	Alaric	46	40006	dungeon.are	39820	an Arcane cudgel of Devota	weapon	46	1408152	get	corpse of The sailor
 1798131796	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	get	all cor	You get an Arcane cudgel of Devota from corpse of The sailor. // Not an upgrade: -8% damage per round over a Silver star-hilted dagger.	-	-
+1798131803	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	unlock	north	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1798131804	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1798131806	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	look	i ch	An old chest contains: //      137 gold coins	-	-
+1798131808	coin	Alaric	46	40006	dungeon.are	+1370000	loot	get	an old chest	37512209856
+1798131808	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	get	all ch	You get 137 gold coins from an old chest.	-	-
+1798131809	cmd	Alaric	46	40006	dungeon.are	standing	95	0	-	look		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798131810	cmd	Alaric	46	40008	dungeon.are	standing	95	0	-	south		A hall of dice tables //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798131813	cmd	Alaric	46	40008	dungeon.are	standing	95	0	-	kill	wo	Your stab MUTILATES the warrior-woman! [-38] // Your stab ^^^ DESTROYS ^^^ the warrior-woman! [-98] // Your stab misses the warrior-woman. [-0]	-	-
+1798131817	coin	Alaric	46	40008	dungeon.are	+1	loot	autogold	corpse of the warrior-woman	37512209857
+1798131819	cmd	Alaric	46	40008	dungeon.are	standing	95	0	-	look	i cor	Corpse of the warrior-woman contains: //      Nothing.	-	-
+1798131821	cmd	Alaric	46	40009	dungeon.are	standing	95	0	-	west		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798131824	cmd	Alaric	46	40009	dungeon.are	standing	94	0	-	kill	pi	The pirate dodges your attack. // The pirate dodges your attack. // Your stab ^^^ DESTROYS ^^^ The pirate! [-87]	-	+
