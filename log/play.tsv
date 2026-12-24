@@ -32077,3 +32077,23 @@
 1798126378	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the hellhound.	-	-
 1798126381	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the hellhound.	-	-
 1798126384	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick mauls the hellhound.	-	-
+1798126387	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798126390	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick misses the hellhound.	-	-
+1798126393	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick grazes the hellhound.	-	-
+1798126396	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick mauls the hellhound.	-	-
+1798126400	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	time		It is 1 o'clock am, Day of the Bull, 22nd the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 15:33:20 2026	-	+
+1798126400	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798126403	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick hits the hellhound.	-	-
+1798126405	coin	DaBotTwo	44	40008	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14078350652
+1798126405	coin	DaBotTwo	44	40008	dungeon.are	+80	loot	(violence)	corpse of the hellhound	14078350732
+1798126406	cmd	DaBotTwo	44	40008	dungeon.are	standing	54	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 44 (7/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 769 experience, 0 quest points.	-	+
+1798126406	cmd	DaBotTwo	44	39800	dungeon.are	standing	54	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798126409	cmd	DaBotTwo	44	39800	dungeon.are	standing	54	0	-	compare	'moth-eaten belt'	A) a Moth-eaten belt -- Junk, item level 44 // B) Stormcinch of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798126411	cmd	DaBotTwo	44	39800	dungeon.are	standing	54	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798126411	item	DaBotTwo	44	39800	dungeon.are	39831	a Moth-eaten belt	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798126411	coin	DaBotTwo	44	39800	dungeon.are	+673464	other	salvage	-	14079024196
+1798126411	cmd	DaBotTwo	44	39800	dungeon.are	standing	54	0	-	salvage	magic all	Mirabel breaks a Moth-eaten belt down at her bench. // 1 piece: 67g 34s 64c.	-	-
+1798126412	cmd	DaBotTwo	44	39800	dungeon.are	standing	54	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798126412	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	317	walkto
+1798126418	coin	DaBotTwo	44	4208	dresden_xmas.are	-750000	spent	heal	-	14078274196
+1798126418	cmd	DaBotTwo	44	4208	dresden_xmas.are	standing	56	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
