@@ -55888,3 +55888,22 @@
 1798082214	cmd	DaBotTwo	17	30449	hyrule.are	fighting	43	0	fight	bash		Your bash misses Manhandla. // You fall flat on your face!	-	-
 1798082218	cmd	Alaric	24	29066	korzath1.are	fighting	70	0	fight	cast		You feel better!	-	-
 1798082222	cmd	DaBotTwo	17	30449	hyrule.are	fighting	32	0	fight	trip		You trip Manhandla and Manhandla goes down! // Your trip grazes Manhandla.	-	-
+1798082227	cmd	Alaric	24	29066	korzath1.are	fighting	70	0	fight	cast		You feel better!	-	-
+1798082228	cmd	DaBotTwo	17	30449	hyrule.are	fighting	21	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
+1798082231	cmd	DaBotTwo	17	30449	hyrule.are	fighting	15	0	fight	bash		Your bash misses Manhandla. // You fall flat on your face!	-	-
+1798082232	coin	Alaric	24	29066	korzath1.are	+1000000	loot	autogold	corpse of a head of security	37350780963
+1798082232	coin	Alaric	24	29066	korzath1.are	+800	loot	autogold	corpse of a head of security	37350781763
+1798082232	coin	Alaric	24	29066	korzath1.are	+12	loot	autogold	corpse of a head of security	37350781775
+1798082232	coin	Alaric	24	29066	korzath1.are	+50000	loot	autogold	corpse of a head of security	37350831775
+1798082235	cmd	Alaric	24	29066	korzath1.are	standing	72	0	-	look		Service Hallway //   The walls of this hallway are covered in sheer metal.  You marvel at // how much armor could be made with the metal used in lining the hall.	-	+
+1798082236	area	Alaric	24	4207	dresden_xmas.are	korzath1.are	dresden_xmas.are	313	recall
+1798082236	cmd	Alaric	24	4207	dresden_xmas.are	standing	72	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798082237	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798082240	cmd	DaBotTwo	17	30449	hyrule.are	fighting	5	0	fight	trip		You trip Manhandla and Manhandla goes down! // Your trip scratches Manhandla.	-	-
+1798082240	got	Alaric	24	4208	dresden_xmas.are	2390	gauntlets of ogre power	armor	23	100000000	stash	-
+1798082240	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	9	-	stash	get ogr	You take gauntlets of ogre power out of your stash.	-	-
+1798082242	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	0	-	wear	og	You wear gauntlets of ogre power on your hands.	-	-
+1798082244	death	DaBotTwo	17	30449	hyrule.are	mob 30305 Manhandla	killer_lvl=22 last=17 pound hp_before=-1 from=30305 age=0s big=19 pound from=30305 age=3s max_hp=308 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=41 burst_secs=6 cause=(violence)
+1798082244	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	559	death
+1798082245	got	Alaric	24	4208	dresden_xmas.are	1395	a spiked collar	armor	22	50000000	stash	-
+1798082245	cmd	Alaric	24	4208	dresden_xmas.are	standing	72	8	-	stash	get spike	You take a spiked collar out of your stash.	-	-
