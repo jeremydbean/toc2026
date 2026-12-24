@@ -40475,3 +40475,25 @@
 1798141439	cmd	DaBotTwo	24	30470	hyrule.are	fighting	28	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798141440	cmd	DaBotTwo	24	30470	hyrule.are	fighting	28	0	fight	kick		Your kick misses Gleeok.	-	-
 1798141444	cmd	DaBotTwo	24	30470	hyrule.are	fighting	26	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798141447	cmd	DaBotTwo	24	30470	hyrule.are	fighting	23	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798141447	cmd	DaBotTwo	24	30470	hyrule.are	fighting	23	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798141449	cmd	DaBotTwo	24	30470	hyrule.are	fighting	23	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798141452	cmd	DaBotTwo	24	30470	hyrule.are	fighting	22	0	fight	kick		Your kick grazes Gleeok.	-	-
+1798141455	cmd	DaBotTwo	24	30470	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141458	cmd	DaBotTwo	24	30470	hyrule.are	fighting	15	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141460	cmd	DaBotTwo	24	30470	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141462	cmd	DaBotTwo	24	30470	hyrule.are	fighting	9	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141464	cmd	DaBotTwo	24	30470	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141471	cmd	DaBotTwo	24	30470	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141472	cmd	DaBotTwo	24	30470	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141472	cmd	DaBotTwo	24	30470	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141474	cmd	DaBotTwo	24	30470	hyrule.are	fighting	3	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141476	cmd	DaBotTwo	24	30470	hyrule.are	fighting	3	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141478	cmd	DaBotTwo	24	30470	hyrule.are	fighting	2	0	fight	time		It is 10 o'clock am, Day of Freedom, 32nd the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 19:44:38 2026	-	+
+1798141478	cmd	DaBotTwo	24	30470	hyrule.are	fighting	2	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141480	cmd	DaBotTwo	24	30470	hyrule.are	fighting	2	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141482	cmd	DaBotTwo	24	30470	hyrule.are	fighting	2	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798141484	death	DaBotTwo	24	30470	hyrule.are	mob 30307 Gleeok	killer_lvl=30 last=17 pound hp_before=0 from=30307 age=0s big=17 pound from=30307 age=0s max_hp=382 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=29 burst_secs=2 cause=(violence)
+1798141484	area	DaBotTwo	24	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	547	death
+1798141487	cmd	DaBotTwo	24	4216	dresden_xmas.are	resting	16	0	-	stand		You stand up.	-	-
+1798141488	cmd	DaBotTwo	24	4216	dresden_xmas.are	standing	16	0	-	restore	dabottwo	DaBotTwo restored.	-	-
