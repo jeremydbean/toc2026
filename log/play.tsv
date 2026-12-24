@@ -43890,3 +43890,26 @@
 1798145924	cmd	DaBotTwo	44	30546	hyrule.are	fighting	10	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798145925	cmd	DaBotTwo	44	30546	hyrule.are	fighting	7	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798145925	cmd	DaBotTwo	44	30546	hyrule.are	fighting	7	0	fight	bash		Your bash misses ancient Aquamentus. // You fall flat on your face!	-	-
+1798145934	cmd	DaBotTwo	44	30546	hyrule.are	fighting	3	0	fight	trip		Your trip misses ancient Aquamentus.	-	-
+1798145937	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	quaff	'bottled fairy'	You are hurt far too bad for that.	refusal:position	-
+1798145938	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	quaff	'recovery heart'	You are hurt far too bad for that.	refusal:position	-
+1798145938	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145938	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145938	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145939	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145939	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145939	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145939	refused	DaBotTwo	44	30546	hyrule.are	mortal	-1	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798145939	death	DaBotTwo	44	30546	hyrule.are	mob 30314 ancient Aquamentus	killer_lvl=49 last=28 pound hp_before=-9 from=30314 age=0s big=28 pound from=30314 age=0s max_hp=712 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=60 burst_secs=4 cause=(violence)
+1798145939	area	DaBotTwo	44	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1313	death
+1798145940	cmd	DaBotTwo	44	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798145940	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798145940	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798145940	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	0	0	-	time		It is 12 o'clock pm, Day of the Moon, 35th the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 20:59:00 2026	-	+
+1798145941	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798145941	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798145941	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798145943	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798145944	cmd	DaBotTwo	44	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798145946	area	DaBotTwo	44	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	7	goto
+1798145946	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+

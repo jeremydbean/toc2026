@@ -6161,3 +6161,5 @@
 1798145801	got	DaBotTwo	44	2	Monk 	30558	L7	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798145802	seal	DaBotTwo	44	2	Monk 	30545	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798145803	engage	DaBotTwo	44	2	Monk 	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2451 party=1 levels=44 classes=Monk  hps=68 buffs=SH
+1798145939	death	DaBotTwo	44	2	Monk 	30546	L7	foe=30314 foe_name=ancient_Aquamentus guardian=1 foe_hp=16 secs=135 how=mob foe_hit=416 foe_max=2451
+1798145939	leave	DaBotTwo	44	2	Monk 	30546	L7	to=out how=death secs=1305 hp=-5
