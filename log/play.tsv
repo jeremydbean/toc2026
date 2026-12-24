@@ -58054,3 +58054,27 @@
 1798083706	cmd	Alaric	31	16003	pirate.are	standing	98	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
 1798083708	cmd	Alaric	31	16003	pirate.are	standing	98	0	-	kill	sa	The sailor dodges your attack. // Your blast *** DEMOLISHES *** The sailor! [-60] // Your blast devastates The sailor! [-29]	-	+
 1798083711	cmd	DaBotTwo	30	30482	hyrule.are	fighting	47	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798083713	skill	Alaric	31	16003	pirate.are	dagger	84	85	success	(violence)
+1798083713	coin	DaBotTwo	30	30482	hyrule.are	+50000	loot	autoloot	corpse of a zol	13969674784
+1798083713	coin	DaBotTwo	30	30482	hyrule.are	+4000	loot	autoloot	corpse of a zol	13969678784
+1798083713	coin	DaBotTwo	30	30482	hyrule.are	+32	loot	autoloot	corpse of a zol	13969678816
+1798083713	coin	DaBotTwo	30	30482	hyrule.are	+520000	loot	autoloot	corpse of a zol	13970198816
+1798083713	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	(violence)	corpse of a zol	13970198874
+1798083715	cmd	Alaric	31	16003	pirate.are	fighting	94	0	fight	cast		A warm feeling fills your body.	-	-
+1798083717	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	bash		But you aren't fighting anyone!	-	-
+1798083717	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	trip		But you aren't fighting anyone!	-	-
+1798083718	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	bash		But you aren't fighting anyone!	-	-
+1798083718	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	trip		But you aren't fighting anyone!	-	-
+1798083718	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	bash		But you aren't fighting anyone!	-	-
+1798083718	got	DaBotTwo	30	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798083718	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	get	all	You get a small key.	-	-
+1798083719	cmd	DaBotTwo	30	30482	hyrule.are	standing	47	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798083719	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798083719	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798083719	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798083722	coin	Alaric	31	16003	pirate.are	+2000000	loot	autogold	corpse of The sailor	37396187015
+1798083722	coin	Alaric	31	16003	pirate.are	+1000	loot	autogold	corpse of The sailor	37396188015
+1798083722	coin	Alaric	31	16003	pirate.are	+13	loot	autogold	corpse of The sailor	37396188028
+1798083722	coin	Alaric	31	16003	pirate.are	+50000	loot	autogold	corpse of The sailor	37396238028
+1798083725	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
+1798083726	cmd	Alaric	31	16004	pirate.are	standing	96	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
