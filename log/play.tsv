@@ -38438,3 +38438,14 @@
 1798138659	cmd	DaBotTwo	52	40213	dungeon.are	standing	83	0	-	west		A bend of rotting timbers //   Puffballs the size of barrels lean against each other, ready to burst. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1798138661	cmd	DaBotTwo	52	40213	dungeon.are	standing	84	0	-	kill	foe	A giant spider dodges your attack. // A giant spider parries your attack. // Your slash ^^^ DESTROYS ^^^ a giant spider!	-	+
 1798138663	cmd	DaBotTwo	52	40213	dungeon.are	fighting	85	0	fight	kick		Your kick wounds a giant spider.	-	-
+1798138666	cmd	DaBotTwo	52	40213	dungeon.are	fighting	85	0	fight	kick		Your kick injures a giant spider.	-	-
+1798138669	cmd	DaBotTwo	52	40213	dungeon.are	fighting	85	0	fight	kick		Your kick mauls a giant spider.	-	-
+1798138672	cmd	DaBotTwo	52	40213	dungeon.are	fighting	86	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798138675	cmd	DaBotTwo	52	40213	dungeon.are	fighting	86	0	fight	kick		Your kick MUTILATES a giant spider!	-	-
+1798138679	coin	DaBotTwo	52	40213	dungeon.are	+1	loot	autoloot	corpse of a giant spider	14380252753
+1798138679	coin	DaBotTwo	52	40213	dungeon.are	+100	loot	kick	corpse of a giant spider	14380252853
+1798138679	cmd	DaBotTwo	52	40213	dungeon.are	fighting	86	1	fight	kick		Your kick maims a giant spider! // A giant spider is DEAD!! // You receive 100 experience points.	-	+
+1798138682	cmd	DaBotTwo	52	40213	dungeon.are	standing	86	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (16/21 cleared), 222 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down	-	+
+1798138682	got	DaBotTwo	52	40213	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798138682	cmd	DaBotTwo	52	40213	dungeon.are	standing	86	0	-	get	key	You get a tarnished vault key.	-	-
+1798138682	cmd	DaBotTwo	52	40213	dungeon.are	standing	86	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
