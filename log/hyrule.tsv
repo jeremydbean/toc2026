@@ -5807,3 +5807,23 @@
 1798140089	got	DaBotTwo	6	2	Monk 	30416	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798140136	cleared	DaBotTwo	6	2	Monk 	30410	L1	foes=0
 1798140140	engage	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=176 party=1 levels=6 classes=Monk  hps=100 buffs=SH
+1798140247	guardian-down	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus secs=106 foe_max=176 party=1 levels=6 classes=Monk  hps=53 buffs=SH
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1798140247	cleared	DaBotTwo	6	2	Monk 	30413	L1	foes=0
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30705 obj_name=an_Aquamentus_scale_band type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30650 obj_name=a_coat_of_Aquamentus_scale type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30704 obj_name=an_eagle-buckled_belt type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798140247	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798140256	leave	DaBotTwo	6	2	Monk 	30414	L1	to=over how=enter secs=378 hp=53
+1798140256	enter	DaBotTwo	6	2	Monk 	30271	over	from=L1 how=enter hp=53
+1798140256	crumbled	DaBotTwo	6	2	Monk 	30271	over	dungeon=1 maps=0 compasses=0 keys=1 guardian_keys=1 why=left how=(hyrule_crumble) of=1
+1798140258	leave	DaBotTwo	6	2	Monk 	30271	over	to=out how=goto secs=2 hp=53
+1798140274	got	DaBotTwo	11	2	Monk 	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798140274	got	DaBotTwo	11	2	Monk 	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798140274	got	DaBotTwo	11	2	Monk 	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1798140274	got	DaBotTwo	11	2	Monk 	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798140275	got	DaBotTwo	11	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798140275	got	DaBotTwo	11	2	Monk 	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798140282	enter	DaBotTwo	11	2	Monk 	30200	over	from=out how=enter hp=100
