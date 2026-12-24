@@ -35078,3 +35078,63 @@
 1798132439	cmd	DaBotTwo	51	40179	dungeon.are	fighting	85	0	fight	kick		Your kick mauls the Great Red Dragon.	-	-
 1798132441	cmd	DaBotTwo	51	40179	dungeon.are	fighting	85	0	fight	kick		Your kick maims the Great Red Dragon!	-	-
 1798132444	cmd	DaBotTwo	51	40179	dungeon.are	fighting	84	0	fight	kick		Your kick DISMEMBERS the Great Red Dragon!	-	-
+1798132447	cmd	DaBotTwo	51	40179	dungeon.are	fighting	84	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1798132447	coin	Alaric	47	40083	dungeon.are	+2	loot	autogold	corpse of Wendel the Silent	37518539879
+1798132450	got	Alaric	47	40083	dungeon.are	29901	a small wrapped gift	treasure	0	10000	get	corpse of Wendel the Silent
+1798132450	got	Alaric	47	40083	dungeon.are	39824	a Sturdy helm	armor	47	719382	get	corpse of Wendel the Silent
+1798132450	cmd	Alaric	47	40083	dungeon.are	standing	92	0	-	get	all cor	You get a small wrapped gift from corpse of Wendel the Silent. // You get a Sturdy helm from corpse of Wendel the Silent. // Not an upgrade: -1% damage per round over a great war helmet.	-	-
+1798132450	cmd	DaBotTwo	51	40179	dungeon.are	fighting	85	0	fight	kick		Your kick scratches the Great Red Dragon.	-	-
+1798132450	coin	DaBotTwo	51	40179	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	14135743161
+1798132450	coin	DaBotTwo	51	40179	dungeon.are	+94	loot	(violence)	corpse of the Great Red Dragon	14135743255
+1798132451	cmd	Alaric	47	40083	dungeon.are	standing	92	0	-	look		A smugglers' stair going down //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A narrow	-	+
+1798132452	cmd	Alaric	47	40090	dungeon.are	standing	92	0	-	down		Found for you: a Sturdy amulet. // Not an upgrade: -1% damage per round over (Shining) A Precious Starjewel. // {0RSomething rare walks this floor: Big Rolf the Gaoler.	-	+
+1798132453	cmd	DaBotTwo	51	40179	dungeon.are	standing	83	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (6/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 640 experience, 0 quest points.	-	+
+1798132454	cmd	DaBotTwo	51	39800	dungeon.are	standing	83	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798132454	cmd	Alaric	47	40091	dungeon.are	standing	92	0	-	east		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798132455	cmd	Alaric	47	40091	dungeon.are	standing	92	0	-	east		The sailor lunges into your path before you can get away! // You dodge The sailor's attack.	-	-
+1798132455	cmd	DaBotTwo	51	39800	dungeon.are	standing	83	0	-	compare	'fine hood'	A) a Fine hood -- Common, item level 51 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798132455	refused	Alaric	47	40091	dungeon.are	fighting	92	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132456	refused	Alaric	47	40091	dungeon.are	fighting	92	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132457	cmd	DaBotTwo	51	39800	dungeon.are	standing	83	0	-	wear	upgrade	You stop using Lucky sleeves. // You wear Ironguard of Dresden on your arms.	-	-
+1798132457	item	DaBotTwo	51	39800	dungeon.are	39828	Fine sleeves	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798132457	item	DaBotTwo	51	39800	dungeon.are	39824	a Fine hood	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798132457	item	DaBotTwo	51	39800	dungeon.are	39828	Lucky sleeves	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798132457	coin	DaBotTwo	51	39800	dungeon.are	+2755080	other	salvage	-	14138498335
+1798132457	cmd	DaBotTwo	51	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 2p 75g 50s 80c.	-	-
+1798132458	cmd	DaBotTwo	51	39800	dungeon.are	standing	83	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798132458	area	DaBotTwo	51	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	163	walkto
+1798132464	coin	DaBotTwo	51	4208	dresden_xmas.are	-750000	spent	heal	-	14137748335
+1798132464	cmd	DaBotTwo	51	4208	dresden_xmas.are	standing	83	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798132468	cmd	DaBotTwo	51	4207	dresden_xmas.are	standing	83	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798132469	cmd	DaBotTwo	51	4202	dresden_xmas.are	standing	83	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798132471	cmd	DaBotTwo	51	4201	dresden_xmas.are	standing	83	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798132471	coin	Alaric	47	40091	dungeon.are	+1	loot	autogold	corpse of The sailor	37518539880
+1798132472	cmd	DaBotTwo	51	2427	dresden_xmas.are	standing	83	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798132474	cmd	Alaric	47	40091	dungeon.are	standing	88	0	-	look	i cor	Corpse of The sailor contains: //      a draught of deep healing	-	-
+1798132474	cmd	DaBotTwo	51	2404	dresden_xmas.are	standing	83	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798132475	cmd	DaBotTwo	51	2401	dresden_xmas.are	standing	83	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798132476	got	Alaric	47	40091	dungeon.are	39837	a draught of deep healing	potion	47	359691	get	corpse of The sailor
+1798132476	cmd	Alaric	47	40091	dungeon.are	standing	88	0	-	get	all cor	You get a draught of deep healing from corpse of The sailor.	-	-
+1798132476	cmd	Alaric	47	40091	dungeon.are	standing	88	0	-	look		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798132477	cmd	DaBotTwo	51	4649	dresden_xmas.are	standing	83	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798132477	cmd	Alaric	47	40092	dungeon.are	standing	88	0	-	east		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  This	-	+
+1798132478	cmd	Alaric	47	40110	dungeon.are	standing	88	0	-	south		A hall of dice tables //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798132478	area	DaBotTwo	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798132478	cmd	DaBotTwo	51	39800	dungeon.are	standing	83	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798132478	cmd	Alaric	47	40110	dungeon.are	standing	88	0	-	south		An Assassin lunges into your path before you can get away! // An Assassin's punch injures you. [-13] // Your Flaming Aura grazes An Assassin. [-7]	-	-
+1798132479	refused	Alaric	47	40110	dungeon.are	fighting	88	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132480	cmd	DaBotTwo	51	40179	dungeon.are	standing	83	0	-	dungeon	return	You step back through your portal. // A smoking corridor //   The stink of sulphur hangs heavy here.  The walls are streaked with soot	-	+
+1798132483	cmd	DaBotTwo	51	40179	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798132485	cmd	DaBotTwo	51	40184	dungeon.are	standing	83	0	-	south		You choke and gag on noxious fumes that fill the air. // A ruined forge //   A channel of molten rock glows sullen red along one wall.  The walls are	-	+
+1798132486	cmd	DaBotTwo	51	40184	dungeon.are	standing	83	0	-	kill	foe	The hellhound parries your attack. // The hellhound parries your attack. // Your slash ^^^ DESTROYS ^^^ the hellhound!	-	+
+1798132489	cmd	DaBotTwo	51	40184	dungeon.are	fighting	83	0	fight	kick		Your kick wounds the hellhound.	-	-
+1798132492	cmd	DaBotTwo	51	40184	dungeon.are	fighting	81	0	fight	kick		Your kick devastates the hellhound!	-	-
+1798132492	coin	Alaric	47	40110	dungeon.are	+1	loot	autogold	corpse of An Assassin	37518539881
+1798132494	cmd	DaBotTwo	51	40184	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the hellhound.	-	-
+1798132495	cmd	Alaric	47	40110	dungeon.are	standing	85	0	-	look	i cor	A stinking corpse contains: //      a Plain robe	-	-
+1798132498	got	Alaric	47	40110	dungeon.are	39823	a Plain robe	armor	47	719382	get	a stinking corpse
+1798132498	cmd	Alaric	47	40110	dungeon.are	standing	85	0	-	get	all cor	You get a Plain robe from a stinking corpse. // Not an upgrade: -9% toughness over some Black velvet robes.	-	-
+1798132498	cmd	DaBotTwo	51	40184	dungeon.are	fighting	82	0	fight	kick		Your kick injures the hellhound.	-	-
+1798132498	cmd	Alaric	47	40111	dungeon.are	standing	85	0	-	south		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798132500	cmd	Alaric	47	40110	dungeon.are	standing	85	0	-	north		A hall of dice tables //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798132501	cmd	Alaric	47	40092	dungeon.are	standing	85	0	-	north		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  This	-	+
