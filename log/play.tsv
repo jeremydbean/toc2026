@@ -55354,3 +55354,43 @@
 1798081695	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	west		Level 3: Ooze Chamber //   Thick, glistening puddles of slime spread across this square chamber, and // the stone is stained a sickly green where they have dried. Some of the	-	+
 1798081696	cmd	DaBotTwo	17	30439	hyrule.are	standing	100	0	-	north		Level 3: Streaked Hall //   Long streaks of slime run down the walls of this hall, as if something // heavy had tried to climb them and slid back down. The air is damp and	-	+
 1798081697	cmd	Alaric	21	29063	korzath1.are	standing	81	0	-	kill	he	A head of security parries your attack. // Your chop misses a head of security. [-0] // Your chop hits a head of security. [-12]	-	-
+1798081697	cmd	DaBotTwo	17	30442	hyrule.are	standing	100	0	-	north		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1798081698	cmd	DaBotTwo	17	30441	hyrule.are	standing	100	0	-	west		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
+1798081699	cmd	DaBotTwo	17	30446	hyrule.are	standing	100	0	-	north		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
+1798081700	cmd	Alaric	21	29063	korzath1.are	fighting	80	0	fight	get	just	I see no just here.	-	-
+1798081700	cmd	Alaric	21	29063	korzath1.are	fighting	80	0	fight	wear	just	You do not have that item.	-	-
+1798081700	got	Alaric	21	29063	korzath1.are	29015	a carving knife	weapon	15	1000000	get	the floor
+1798081700	cmd	Alaric	21	29063	korzath1.are	fighting	80	0	fight	get	ca	You get a carving knife.	-	-
+1798081700	cmd	DaBotTwo	17	30445	hyrule.are	standing	100	0	-	west		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798081701	cmd	Alaric	21	29063	korzath1.are	fighting	79	0	fight	wear	ca	You wield a carving knife. // You are skilled with a carving knife.	-	-
+1798081701	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798081702	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	kill	darknut	Your slash misses a red darknut. // Your slash misses a red darknut. // Your slash injures a red darknut.	-	-
+1798081703	cmd	Alaric	21	29063	korzath1.are	fighting	79	0	fight	cast		You feel better!	-	-
+1798081705	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798081706	cmd	Alaric	21	29063	korzath1.are	fighting	80	0	fight	cast		You feel better!	-	-
+1798081708	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081708	cmd	Alaric	21	29063	korzath1.are	fighting	80	0	fight	cast		You feel better!	-	-
+1798081711	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081711	cmd	Alaric	21	29063	korzath1.are	fighting	81	0	fight	cast		You feel better!	-	-
+1798081714	cmd	DaBotTwo	17	30440	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081716	cmd	Alaric	21	29063	korzath1.are	fighting	81	0	fight	cast		You feel better!	-	-
+1798081717	cmd	DaBotTwo	17	30440	hyrule.are	fighting	93	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081720	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081722	skill	DaBotTwo	17	30440	hyrule.are	second attack	78	79	success	(violence)
+1798081723	cmd	Alaric	21	29063	korzath1.are	fighting	80	0	fight	cast		You feel better!	-	-
+1798081723	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081726	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081726	cmd	Alaric	21	29063	korzath1.are	fighting	81	0	fight	cast		You feel better!	-	-
+1798081729	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081729	cmd	Alaric	21	29063	korzath1.are	fighting	81	0	fight	cast		You feel better!	-	-
+1798081732	cmd	Alaric	21	29063	korzath1.are	fighting	83	0	fight	cast		You lost your concentration.	-	-
+1798081732	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798081735	cmd	Alaric	21	29063	korzath1.are	fighting	81	0	fight	cast		You feel better!	-	-
+1798081735	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081737	cmd	Alaric	21	29063	korzath1.are	fighting	83	0	fight	cast		You feel better!	-	-
+1798081738	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	time		It is 2 o'clock am, Day of the Great Gods, 26th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 03:08:58 2026	-	+
+1798081738	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081740	cmd	Alaric	21	29063	korzath1.are	fighting	84	0	fight	cast		You feel better!	-	-
+1798081741	cmd	DaBotTwo	17	30440	hyrule.are	fighting	90	0	fight	kick		Your kick misses a red darknut.	-	-
+1798081744	cmd	DaBotTwo	17	30440	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798081745	laid	-	0	0	-	1430	herb	45	a sarsaparilla vine	4377	dresden_xmas.are	scatter
