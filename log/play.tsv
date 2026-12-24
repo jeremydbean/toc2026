@@ -34745,3 +34745,18 @@
 1798131738	cmd	Alaric	45	40000	dungeon.are	standing	78	0	-	look		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.  The	-	+
 1798131739	cmd	Alaric	45	40001	dungeon.are	standing	78	0	-	west		A forgotten shrine //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  A shrine of pale	-	+
 1798131741	cmd	Alaric	45	40001	dungeon.are	standing	78	0	-	kill	bu	Your stab ^^^ DESTROYS ^^^ The bucaneer! [-86] // Your stab misses The bucaneer. [-0] // Your stab maims The bucaneer! [-34]	-	+
+1798131754	cmd	Alaric	45	40001	dungeon.are	fighting	76	0	fight	cast		A warm feeling fills your body.	-	-
+1798131754	coin	Alaric	45	40001	dungeon.are	+1	loot	autogold	corpse of The bucaneer	37510839854
+1798131759	cmd	Alaric	45	40001	dungeon.are	standing	86	0	-	look	i cor	Corpse of The bucaneer contains: //      Nothing.	-	-
+1798131760	cmd	Alaric	45	40001	dungeon.are	standing	86	0	-	look		A forgotten shrine //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  A shrine of pale	-	+
+1798131763	cmd	Alaric	45	40001	dungeon.are	standing	86	0	-	scan		The swashbuckler                   -to the South.	-	-
+1798131766	cmd	Alaric	45	40004	dungeon.are	standing	86	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798131767	cmd	Alaric	45	40004	dungeon.are	standing	86	0	-	kill	sw	Your stab *** DEVASTATES *** The swashbuckler! [-61] // Your stab *** DEVASTATES *** The swashbuckler! [-79] // The swashbuckler dodges your attack.	-	+
+1798131769	coin	Alaric	45	40004	dungeon.are	+1	loot	autogold	corpse of The swashbuckler	37510839855
+1798131769	cmd	Alaric	45	40004	dungeon.are	standing	86	0	-	cast		A warm feeling fills your body.	-	-
+1798131774	cmd	Alaric	45	40004	dungeon.are	standing	95	0	-	look	i cor	Corpse of The swashbuckler contains: //      Nothing.	-	-
+1798131776	cmd	Alaric	45	40005	dungeon.are	standing	95	0	-	east		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798131778	cmd	Alaric	45	40006	dungeon.are	standing	95	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798131780	cmd	Alaric	45	40006	dungeon.are	standing	95	0	-	kill	sa	The sailor dodges your attack. // Your stab *** DEVASTATES *** The sailor! [-71] // Your stab *** DEVASTATES *** The sailor! [-78]	-	-
+1798131784	level	Alaric	46	40006	dungeon.are	45	46	C	4	92091	-1	(violence)
+1798131784	coin	Alaric	46	40006	dungeon.are	+1	loot	autogold	corpse of The sailor	37510839856
