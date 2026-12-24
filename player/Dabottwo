@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798139848
+LogO 1798139860
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 70
+Levl 6
 Tru  70
-Plyd 538553
+Plyd 538565
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  1268 1856 1813 3582 513 658
-NewGold 36650
+HMV  20 96 100 364 100 140
+NewGold 5000
 NewPlat 14309
 NewCopp 6023
 NewSilv 216
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798139848
+LastOut  1798139860
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798120901
@@ -248,7 +248,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3269
-Exp  1154650
+Exp  12900
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -278,576 +278,66 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 251
-Trai 18
+Prac 22
+Trai 6
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -16
+Save  -6
 Alig  -852
-Hit   29
-Dam   65
-ACs -26 -26 -26 -26
-Attr 20 20 20 25 25 8
-AMod 9 1 0 9 5 0
+Hit   6
+ACs 100 100 100 100
+Attr 16 16 16 20 20 8
+AMod 0 0 0 3 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 1636 3467 659
-Cond 0 -1 -1
+HMVP 96 364 140
+Cond 0 48 -1
 Alias / who~
-Sk 100 'aid'
-Sk 100 'acid blast'
-Sk 100 'animate parts'
-Sk 100 'armor'
-Sk 100 'bless'
-Sk 100 'blindness'
-Sk 100 'blizzard'
-Sk 100 'burning hands'
-Sk 100 'water burst'
-Sk 100 'call lightning'
-Sk 100 'calm'
-Sk 100 'cancellation'
-Sk 100 'cause critical'
-Sk 100 'cause light'
-Sk 100 'cause serious'
-Sk 100 'chain lightning'
-Sk 100 'change sex'
-Sk 100 'charm person'
-Sk 100 'chill touch'
-Sk 100 'colour spray'
-Sk 100 'cone of cold'
-Sk 100 'continual light'
-Sk 100 'control weather'
-Sk 100 'create food'
-Sk 100 'create spring'
-Sk 100 'create water'
-Sk 100 'create skeleton'
-Sk 100 'create wraith'
-Sk 100 'create vampire'
-Sk 100 'butcher'
-Sk 100 'bewitch weapon'
-Sk 100 'cure blindness'
-Sk 100 'cure critical'
-Sk 100 'cure disease'
-Sk 100 'cure light'
-Sk 100 'cure nightmare'
-Sk 100 'cure poison'
-Sk 100 'cure serious'
-Sk 100 'curse'
-Sk 100 'death shroud'
-Sk 100 'demonfire'
-Sk 100 'detect evil'
-Sk 100 'detect good'
-Sk 100 'detect hidden'
-Sk 100 'detect invis'
-Sk 100 'detect magic'
-Sk 100 'detect poison'
-Sk 100 'detect traps'
-Sk 100 'dispel evil'
-Sk 100 'dispel good'
-Sk 100 'dispel magic'
-Sk 100 'divine protection'
-Sk 100 'dust devil'
-Sk 100 'earthquake'
-Sk 100 'earth travel'
-Sk 100 'embalm'
-Sk 100 'enchant armor'
-Sk 100 'enchant weapon'
-Sk 100 'energy drain'
-Sk 100 'evil eye'
-Sk 100 'faerie fire'
-Sk 100 'faerie fog'
-Sk 100 'fireball'
-Sk 100 'fire shield'
-Sk 100 'flamestrike'
-Sk 100 'fly'
-Sk 100 'force sword'
-Sk 100 'frenzy'
-Sk 100 'frost shield'
-Sk 100 'gate'
-Sk 100 'giant strength'
-Sk 100 'geyser'
-Sk 100 'harm'
-Sk 100 'haste'
-Sk 100 'haven'
-Sk 100 'heat metal'
-Sk 100 'heal'
-Sk 100 'holy word'
-Sk 100 'icicle'
-Sk 100 'identify'
-Sk 100 'infravision'
-Sk 100 'invis'
-Sk 100 'know alignment'
-Sk 100 'lightning bolt'
-Sk 100 'locate object'
-Sk 100 'magic missile'
-Sk 100 'major globe'
-Sk 100 'mana convert'
-Sk 100 'mass healing'
-Sk 100 'mass invis'
-Sk 100 'mass sanctuary'
-Sk 100 'maze'
-Sk 100 'meteor swarm'
-Sk 100 'moonbeam'
-Sk 100 'pass door'
-Sk 100 'plague'
-Sk 100 'poison'
-Sk 100 'portal'
-Sk 100 'power gloves'
-Sk 100 'protection evil'
-Sk 100 'raise dead'
-Sk 100 'resurrection'
-Sk 100 'divine intervention'
-Sk 100 'refresh'
-Sk 100 'remove align'
-Sk 100 'remove curse'
-Sk 100 'restore mana'
-Sk 100 'rope trick'
-Sk 100 'sanctuary'
-Sk 100 'shield'
-Sk 100 'shroud'
-Sk 100 'ghostly presence'
-Sk 100 'shock sphere'
-Sk 100 'shocking grasp'
-Sk 100 'skeletal hands'
-Sk 100 'sleep'
-Sk 100 'slow'
-Sk 100 'spiritual hammer'
-Sk 100 'stinking cloud'
-Sk 100 'stone skin'
-Sk 100 'summon'
-Sk 100 'sunray'
-Sk 100 'teleport'
-Sk 100 'tentacles'
-Sk 100 'trap the soul'
-Sk 100 'vampiric touch'
-Sk 100 'vengence'
-Sk 100 'death ray'
-Sk 100 'vortex'
-Sk 100 'ventriloquate'
-Sk 100 'waterfall'
-Sk 100 'weaken'
-Sk 100 'word of recall'
-Sk 100 'acid breath'
-Sk 100 'dispel breath'
-Sk 100 'neutrality field'
-Sk 100 'fire breath'
-Sk 100 'frost breath'
-Sk 100 'gas breath'
-Sk 100 'lightning breath'
-Sk 100 'general purpose'
-Sk 100 'high explosive'
-Sk 100 'cause madness'
-Sk 100 'astral walk'
-Sk 100 'clairvoyance'
-Sk 100 'confuse'
-Sk 100 'ego whip'
-Sk 100 'mindbar'
-Sk 100 'mindblast'
-Sk 100 'mind leech'
-Sk 100 'nightmare'
-Sk 100 'project'
-Sk 100 'psionic armor'
-Sk 100 'psychic shield'
-Sk 100 'pyrotechnics'
-Sk 100 'enervate'
-Sk 100 'shift'
-Sk 100 'telekinesis'
-Sk 100 'torment'
-Sk 100 'transfusion'
-Sk 100 'axe'
-Sk 100 'dagger'
-Sk 100 'flail'
-Sk 100 'mace'
-Sk 100 'polearm'
-Sk 100 'shield block'
-Sk 100 'spear'
-Sk 100 'sword'
-Sk 100 'whip'
-Sk 100 'aggrostab'
-Sk 100 'archery'
-Sk 100 'backstab'
-Sk 100 'bash'
-Sk 100 'berserk'
-Sk 100 'danger sense'
-Sk 100 'destruction'
-Sk 100 'dirt kicking'
-Sk 100 'disarm'
-Sk 100 'heroic grip'
-Sk 100 'dodge'
-Sk 100 'dual wield'
-Sk 100 'enhanced damage'
-Sk 100 'fatality'
-Sk 100 'hand to hand'
-Sk 100 'kick'
-Sk 100 'parry'
-Sk 100 'rescue'
-Sk 100 'trip'
-Sk 100 'second attack'
-Sk 100 'third attack'
-Sk 100 'blinding fists'
-Sk 100 'crane dance'
-Sk 100 'fists of fury'
-Sk 100 'herbal brewing'
-Sk 100 'iron skin'
-Sk 100 'dshield'
-Sk 100 'baura'
-Sk 100 'levitate'
-Sk 100 'nerve damage'
-Sk 100 'steel fist'
-Sk 100 'stunning blow'
-Sk 100 'concoct'
-Sk 100 'despair'
-Sk 100 'fast healing'
-Sk 100 'haggle'
-Sk 100 'hide'
-Sk 100 'lore'
-Sk 100 'listen at door'
-Sk 100 'meditation'
-Sk 100 'peek'
-Sk 100 'phase'
-Sk 100 'pick lock'
-Sk 100 'door bash'
-Sk 100 'ride'
-Sk 100 'scribe'
-Sk 100 'shove'
-Sk 100 'sneak'
-Sk 100 'search'
-Sk 100 'sleight of hand'
-Sk 100 'steal'
-Sk 100 'shadowmeld'
-Sk 100 'stealth'
-Sk 100 'scrolls'
-Sk 100 'staves'
-Sk 100 'track'
-Sk 100 'wands'
-Sk 100 'recall'
-Sk 100 'enchant item'
-Sk 100 'smite'
-Sk 100 'empower'
-Sk 100 'titanic'
-Sk 100 'luck'
-Sk 100 'provoke'
-Sk 100 'hamstring'
-Sk 100 'sweeping strike'
-Sk 100 'bulwark'
-Sk 100 'headsman's blow'
-Sk 100 'war cry'
-Sk 100 'circle'
-Sk 100 'throat jab'
-Sk 100 'tumble'
-Sk 100 'renewal'
-Sk 100 'aegis'
-Sk 100 'guardian angel'
-Sk 100 'still mind'
-Sk 100 'mana ward'
-Sk 100 'corpse burst'
-Sk 100 'silence'
-Sk 100 'frozen tomb'
-Sk 100 'vanish'
-Sk 100 'divine refuge'
-Sk 100 'feign death'
-Sk 100 'soul exchange'
-Sk 100 'intimidating roar'
-Sk 100 'last stand'
-Sk 100 'spellsurge'
-Sk 100 'hymn of renewal'
-Sk 100 'shadow dance'
-Sk 100 'bladestorm'
-Sk 100 'touch of karma'
-Sk 100 'seven-sided strike'
-Sk 100 'army of the dead'
-Sk 100 'heroism'
-Sk 100 'escape grace'
-Sk 100 'cowering'
-Sk 100 'heroism spent'
-Sk 100 'lure'
-Sk 100 'disguise'
-Sk 100 'smoke cloud'
-Sk 100 'sneezing'
-Sk 100 'pranks'
-Sk 100 'psychic scream'
-Sk 100 'dominate mind'
-Sk 100 'psionic storm'
-Sk 100 'ascendance'
-KitSk 0 'aid'
-KitSk 0 'acid blast'
-KitSk 0 'animate parts'
-KitSk 0 'armor'
-KitSk 0 'bless'
-KitSk 0 'blindness'
-KitSk 0 'blizzard'
-KitSk 0 'burning hands'
-KitSk 0 'water burst'
-KitSk 0 'call lightning'
-KitSk 0 'calm'
-KitSk 0 'cancellation'
-KitSk 0 'cause critical'
-KitSk 0 'cause light'
-KitSk 0 'cause serious'
-KitSk 0 'chain lightning'
-KitSk 0 'change sex'
-KitSk 0 'charm person'
-KitSk 0 'chill touch'
-KitSk 0 'colour spray'
-KitSk 0 'cone of cold'
-KitSk 0 'continual light'
-KitSk 0 'control weather'
-KitSk 0 'create food'
-KitSk 0 'create spring'
-KitSk 0 'create water'
-KitSk 0 'create skeleton'
-KitSk 0 'create wraith'
-KitSk 0 'create vampire'
-KitSk 0 'butcher'
-KitSk 0 'bewitch weapon'
-KitSk 0 'cure blindness'
-KitSk 0 'cure critical'
-KitSk 0 'cure disease'
-KitSk 0 'cure light'
-KitSk 0 'cure nightmare'
-KitSk 0 'cure poison'
-KitSk 0 'cure serious'
-KitSk 0 'curse'
-KitSk 0 'death shroud'
-KitSk 0 'demonfire'
-KitSk 0 'detect evil'
-KitSk 0 'detect good'
-KitSk 0 'detect hidden'
-KitSk 0 'detect invis'
-KitSk 0 'detect magic'
-KitSk 0 'detect poison'
-KitSk 0 'detect traps'
-KitSk 0 'dispel evil'
-KitSk 0 'dispel good'
-KitSk 0 'dispel magic'
-KitSk 0 'divine protection'
-KitSk 0 'dust devil'
-KitSk 0 'earthquake'
-KitSk 0 'earth travel'
-KitSk 0 'embalm'
-KitSk 0 'enchant armor'
-KitSk 0 'enchant weapon'
-KitSk 0 'energy drain'
-KitSk 0 'evil eye'
-KitSk 0 'faerie fire'
-KitSk 0 'faerie fog'
-KitSk 0 'fireball'
-KitSk 0 'fire shield'
-KitSk 0 'flamestrike'
-KitSk 0 'fly'
-KitSk 0 'force sword'
-KitSk 0 'frenzy'
-KitSk 0 'frost shield'
-KitSk 0 'gate'
-KitSk 0 'giant strength'
-KitSk 0 'geyser'
-KitSk 0 'harm'
-KitSk 95 'haste'
-KitSk 0 'haven'
-KitSk 0 'heat metal'
-KitSk 0 'heal'
-KitSk 0 'holy word'
-KitSk 0 'icicle'
-KitSk 0 'identify'
-KitSk 0 'infravision'
-KitSk 0 'invis'
-KitSk 0 'know alignment'
-KitSk 0 'lightning bolt'
-KitSk 0 'locate object'
-KitSk 0 'magic missile'
-KitSk 0 'major globe'
-KitSk 0 'mana convert'
-KitSk 0 'mass healing'
-KitSk 0 'mass invis'
-KitSk 0 'mass sanctuary'
-KitSk 0 'maze'
-KitSk 0 'meteor swarm'
-KitSk 0 'moonbeam'
-KitSk 0 'pass door'
-KitSk 0 'plague'
-KitSk 0 'poison'
-KitSk 0 'portal'
-KitSk 0 'power gloves'
-KitSk 0 'protection evil'
-KitSk 0 'raise dead'
-KitSk 0 'resurrection'
-KitSk 0 'divine intervention'
-KitSk 0 'refresh'
-KitSk 0 'remove align'
-KitSk 0 'remove curse'
-KitSk 0 'restore mana'
-KitSk 0 'rope trick'
-KitSk 95 'sanctuary'
-KitSk 0 'shield'
-KitSk 0 'shroud'
-KitSk 0 'ghostly presence'
-KitSk 0 'shock sphere'
-KitSk 0 'shocking grasp'
-KitSk 0 'skeletal hands'
-KitSk 0 'sleep'
-KitSk 0 'slow'
-KitSk 0 'spiritual hammer'
-KitSk 0 'stinking cloud'
-KitSk 0 'stone skin'
-KitSk 0 'summon'
-KitSk 0 'sunray'
-KitSk 0 'teleport'
-KitSk 0 'tentacles'
-KitSk 0 'trap the soul'
-KitSk 0 'vampiric touch'
-KitSk 0 'vengence'
-KitSk 0 'death ray'
-KitSk 0 'vortex'
-KitSk 0 'ventriloquate'
-KitSk 0 'waterfall'
-KitSk 0 'weaken'
-KitSk 0 'word of recall'
-KitSk 0 'acid breath'
-KitSk 0 'dispel breath'
-KitSk 0 'neutrality field'
-KitSk 0 'fire breath'
-KitSk 0 'frost breath'
-KitSk 0 'gas breath'
-KitSk 0 'lightning breath'
-KitSk 0 'general purpose'
-KitSk 0 'high explosive'
-KitSk 0 'cause madness'
-KitSk 0 'astral walk'
-KitSk 0 'clairvoyance'
-KitSk 1 'confuse'
-KitSk 0 'ego whip'
-KitSk 1 'mindbar'
-KitSk 0 'mindblast'
-KitSk 0 'mind leech'
-KitSk 0 'nightmare'
-KitSk 0 'project'
-KitSk 0 'psionic armor'
-KitSk 0 'psychic shield'
-KitSk 0 'pyrotechnics'
-KitSk 0 'enervate'
-KitSk 0 'shift'
-KitSk 1 'telekinesis'
-KitSk 1 'torment'
-KitSk 0 'transfusion'
-KitSk 91 'axe'
-KitSk 91 'dagger'
-KitSk 91 'flail'
-KitSk 94 'mace'
-KitSk 91 'polearm'
-KitSk 0 'shield block'
-KitSk 91 'spear'
-KitSk 91 'whip'
-KitSk 0 'aggrostab'
-KitSk 91 'archery'
-KitSk 0 'backstab'
-KitSk 94 'bash'
-KitSk 0 'berserk'
-KitSk 0 'danger sense'
-KitSk 0 'destruction'
-KitSk 91 'dirt kicking'
-KitSk 91 'disarm'
-KitSk 0 'heroic grip'
-KitSk 96 'dodge'
-KitSk 0 'dual wield'
-KitSk 0 'fatality'
-KitSk 91 'hand to hand'
-KitSk 96 'parry'
-KitSk 0 'rescue'
-KitSk 91 'trip'
-KitSk 97 'second attack'
-KitSk 0 'third attack'
-KitSk 91 'blinding fists'
-KitSk 91 'crane dance'
-KitSk 91 'fists of fury'
-KitSk 91 'herbal brewing'
-KitSk 92 'iron skin'
-KitSk 0 'dshield'
-KitSk 0 'baura'
-KitSk 91 'levitate'
-KitSk 91 'nerve damage'
-KitSk 91 'steel fist'
-KitSk 91 'stunning blow'
-KitSk 0 'concoct'
-KitSk 91 'despair'
-KitSk 91 'fast healing'
-KitSk 0 'haggle'
-KitSk 0 'hide'
-KitSk 0 'lore'
-KitSk 0 'listen at door'
-KitSk 92 'meditation'
-KitSk 0 'peek'
-KitSk 0 'phase'
-KitSk 0 'pick lock'
-KitSk 0 'door bash'
-KitSk 91 'ride'
-KitSk 0 'scribe'
-KitSk 91 'shove'
-KitSk 0 'sneak'
-KitSk 0 'search'
-KitSk 0 'sleight of hand'
-KitSk 0 'steal'
-KitSk 0 'shadowmeld'
-KitSk 0 'stealth'
-KitSk 0 'scrolls'
-KitSk 0 'staves'
-KitSk 0 'track'
-KitSk 0 'wands'
-KitSk 91 'recall'
-KitSk 0 'enchant item'
-KitSk 0 'smite'
-KitSk 0 'empower'
-KitSk 0 'titanic'
-KitSk 0 'luck'
-KitSk 91 'provoke'
-KitSk 0 'hamstring'
-KitSk 0 'sweeping strike'
-KitSk 0 'bulwark'
-KitSk 0 'headsman's blow'
-KitSk 0 'war cry'
-KitSk 0 'circle'
-KitSk 0 'throat jab'
-KitSk 0 'tumble'
-KitSk 0 'renewal'
-KitSk 0 'aegis'
-KitSk 0 'guardian angel'
-KitSk 91 'still mind'
-KitSk 0 'mana ward'
-KitSk 0 'corpse burst'
-KitSk 0 'silence'
-KitSk 0 'frozen tomb'
-KitSk 0 'vanish'
-KitSk 0 'divine refuge'
-KitSk 91 'feign death'
-KitSk 0 'soul exchange'
-KitSk 0 'intimidating roar'
-KitSk 0 'last stand'
-KitSk 0 'spellsurge'
-KitSk 0 'hymn of renewal'
-KitSk 0 'shadow dance'
-KitSk 0 'bladestorm'
-KitSk 91 'touch of karma'
-KitSk 91 'seven-sided strike'
-KitSk 0 'army of the dead'
-KitSk 91 'heroism'
-KitSk 0 'escape grace'
-KitSk 0 'cowering'
-KitSk 0 'heroism spent'
-KitSk 0 'lure'
-KitSk 0 'disguise'
-KitSk 0 'smoke cloud'
-KitSk 0 'sneezing'
-KitSk 0 'pranks'
-KitSk 0 'psychic scream'
-KitSk 0 'dominate mind'
-KitSk 0 'psionic storm'
-KitSk 0 'ascendance'
-Grant 'haste'
-Grant 'sanctuary'
+Sk 73 'axe'
+Sk 73 'dagger'
+Sk 73 'flail'
+Sk 73 'mace'
+Sk 73 'polearm'
+Sk 73 'spear'
+Sk 73 'sword'
+Sk 73 'whip'
+Sk 73 'archery'
+Sk 73 'bash'
+Sk 73 'dirt kicking'
+Sk 73 'disarm'
+Sk 73 'dodge'
+Sk 73 'enhanced damage'
+Sk 73 'hand to hand'
+Sk 73 'kick'
+Sk 73 'parry'
+Sk 73 'trip'
+Sk 73 'second attack'
+Sk 73 'blinding fists'
+Sk 73 'crane dance'
+Sk 73 'fists of fury'
+Sk 73 'herbal brewing'
+Sk 73 'iron skin'
+Sk 73 'levitate'
+Sk 73 'nerve damage'
+Sk 73 'steel fist'
+Sk 73 'stunning blow'
+Sk 73 'despair'
+Sk 73 'fast healing'
+Sk 73 'meditation'
+Sk 73 'ride'
+Sk 73 'shove'
+Sk 73 'recall'
+Sk 73 'provoke'
+Sk 73 'still mind'
+Sk 73 'feign death'
+Sk 73 'touch of karma'
+Sk 73 'seven-sided strike'
+Sk 73 'heroism'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
@@ -886,7 +376,7 @@ Name ravengrasp wastes fist wraps epic~
 ShD  Ravengrasp of the Wastes~
 Desc Ravengrasp of the Wastes lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -908,7 +398,7 @@ Name gloomcrown draga coif epic~
 ShD  Gloomcrown of Draga~
 Desc Gloomcrown of Draga lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -981,7 +471,7 @@ Name ironstride abyss sandals epic~
 ShD  Ironstride of the Abyss~
 Desc Ironstride of the Abyss lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1028,7 +518,7 @@ Name oakmantle dresden cape epic~
 ShD  Oakmantle of Dresden~
 Desc Oakmantle of Dresden lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1073,7 +563,7 @@ Name ironcuff valhalla armband epic~
 ShD  Ironcuff of Valhalla~
 Desc Ironcuff of Valhalla lies here.~
 ExtF 64
-Wear 15
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1097,7 +587,7 @@ Name boneband wastes bracer epic~
 ShD  Boneband of the Wastes~
 Desc Boneband of the Wastes lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1121,7 +611,7 @@ Name stormcoil wastes band epic~
 ShD  Stormcoil of the Wastes~
 Desc Stormcoil of the Wastes lies here.~
 ExtF 64
-Wear 2
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1168,7 +658,7 @@ Name ashcharm breas amulet epic~
 ShD  Ashcharm of Breas~
 Desc Ashcharm of Breas lies here.~
 ExtF 64
-Wear 4
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1191,7 +681,7 @@ Name mirecharm devota torc epic~
 ShD  Mirecharm of Devota~
 Desc Mirecharm of Devota lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  43
 Cost 3948948
 Cond 100
@@ -1356,7 +846,7 @@ End
 Vnum 30546
 Nest 0
 ExtF 0
-Wear 0
+Wear -1
 Lev  5
 Cost 600000
 Cond 96
@@ -1400,7 +890,7 @@ End
 #O
 Vnum 30680
 Nest 0
-Wear 5
+Wear -1
 Lev  46
 Cost 105800000
 Cond 100
@@ -1433,7 +923,7 @@ End
 #O
 Vnum 30588
 Nest 0
-Wear 16
+Wear -1
 Lev  46
 Cost 126960000
 Cond 100
@@ -1444,7 +934,7 @@ End
 #O
 Vnum 30597
 Nest 0
-Wear 17
+Wear -1
 Lev  46
 Cost 105800000
 Cond 100
@@ -1506,725 +996,203 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39808
+Vnum 39822
 Nest 0
+Name fist wraps magic~
+ShD  fist wraps~
+Desc Fist wraps lie here.~
+ExtF 64
 Wear -1
-Lev  1
-Cost 0
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
+Val  2 2 2 2 0
+ExDe fist wraps magic provenance~ fist wraps, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139851000.
+~
 End
 
 #O
-Vnum 39808
+Vnum 39822
 Nest 0
+Name superior fist wraps magic~
+ShD  Superior fist wraps~
+Desc Superior fist wraps lie here.~
+ExtF 64
 Wear -1
-Lev  1
-Cost 0
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  45
-Cost 344385
-Cond 100
-Repd 0
-Val  45 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  46
-Cost 352038
-Cond 100
-Repd 0
-Val  46 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  47
-Cost 359691
-Cond 100
-Repd 0
-Val  47 107 -1 -1 2
-Spell 1 'restore mana'
+Val  2 2 2 2 0
+ExDe superior fist wraps magic provenance~ Superior fist wraps, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139851001.
+~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name bloodcrown coif rare~
-ShD  Bloodcrown, a coif~
-Desc Bloodcrown, a coif lies here.~
+Name hood magic~
+ShD  a hood~
+Desc A hood lies here.~
 ExtF 64
 Wear -1
-Lev  48
-Cost 2938752
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 2 0 0 0
+Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 48 -1 36 13 0 0
-Affect -1 48 -1 2 2 0 0
-Affect -1 48 -1 3 18 0 0
-Affect -1 48 -1 2 2 0 0
-ExDe bloodcrown coif rare provenance~ Bloodcrown, a coif, item level 48.
-Quality: rare; made for a monk.
-Found by DaBotTwo on floor 1 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798129817001.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  49
-Cost 374997
-Cond 100
-Repd 0
-Val  49 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  49
-Cost 374997
-Cond 100
-Repd 0
-Val  49 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name rimewall tower shield rare~
-ShD  Rimewall, a tower shield~
-Desc Rimewall, a tower shield lies here.~
-ExtF 64
-Wear 11
-Lev  49
-Cost 2999976
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 301 -1 1 0 0 0
-Affect -1 49 -1 2 19 0 0
-Affect -1 49 -1 4 19 0 0
-ExDe rimewall tower shield rare provenance~ Rimewall, a tower shield, item level 49.
-Quality: rare; made for a monk.
-Found by DaBotTwo on floor 3 of Ossuary of the Drowned Kings (run 193), 2026-12-24; serial 1798130614000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  49
-Cost 374997
-Cond 100
-Repd 0
-Val  49 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name grim sash breas magic~
-ShD  a Grim sash of Breas~
-Desc A Grim sash of Breas lies here.~
-ExtF 64
-Wear 13
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 164 -1 1 13 0 0
-AffD 'socket' 164 -1 -1 24 0 0
-AffD 'socket' 64 -1 6 12 0 0
-Affect -1 51 -1 -8 17 0 0
-Affect -1 51 -1 24 13 0 0
-Affect -1 51 -1 3 19 0 0
-ExDe grim sash breas magic provenance~ a Grim sash of Breas, item level 51.
+ExDe hood magic provenance~ a hood, item level 6.
 Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of The Ember Deep (run 195), 2026-12-24; serial 1798133069000.
+Made in the warden's hall, 2026-12-24; serial 1798139852000.
 ~
 End
 
 #O
-Vnum 39834
+Vnum 39823
 Nest 0
-Name grimcharm torc rare~
-ShD  Grimcharm, a torc~
-Desc Grimcharm, a torc lies here.~
+Name superior hauberk oak magic~
+ShD  a Superior hauberk of the Oak~
+Desc A Superior hauberk of the Oak lies here.~
 ExtF 64
 Wear -1
-Lev  51
-Cost 55162008
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 319 -1 2 0 0 0
-Affect -1 51 -1 2 2 0 0
-Affect -1 51 -1 4 18 0 0
-Affect -1 51 -1 2 1 0 0
-Affect -1 51 -1 42 13 0 0
-ExDe grimcharm torc rare provenance~ Grimcharm, a torc, item level 51.
-Quality: rare; made for a monk.
-Found by DaBotTwo on floor 2 of The Ember Deep (run 195), 2026-12-24; serial 1798133364000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name gloomcoil mahn-tor ring epic~
-ShD  Gloomcoil of Mahn-Tor~
-Desc Gloomcoil of Mahn-Tor lies here.~
-ExtF 192
-Wear -1
-Lev  51
-Cost 82743012
-Cond 100
-Repd 0
-AffD 'socket' 319 -1 4 0 0 0
+Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 1 13 0 0
-Affect -1 51 -1 2 2 0 0
-Affect -1 51 -1 2 4 0 0
-ExDe gloomcoil mahn-tor ring epic provenance~ Gloomcoil of Mahn-Tor, item level 51.
-Quality: epic; made for a monk.
-Found by DaBotTwo on floor 2 of The Ember Deep (run 195), 2026-12-24; serial 1798133835000.
+Affect -1 6 -1 6 13 0 0
+ExDe superior hauberk oak magic provenance~ a Superior hauberk of the Oak, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139852001.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39954
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
 Vnum 39825
 Nest 0
-Name runemarch greaves rare~
-ShD  Runemarch greaves~
-Desc Runemarch greaves lie here.~
+Name stout legguards magic~
+ShD  Stout legguards~
+Desc Stout legguards lie here.~
 ExtF 64
-Wear 7
-Lev  52
-Cost 56243616
+Wear -1
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 319 -1 2 0 0 0
-Affect -1 52 -1 -14 17 0 0
-Affect -1 52 -1 2 1 0 0
-Affect -1 52 -1 4 19 0 0
-ExDe runemarch greaves rare provenance~ Runemarch greaves, item level 52.
-Quality: rare; made for a monk.
-Found by DaBotTwo on floor 3 of The Icebound Warrens (run 196), 2026-12-24; serial 1798136376000.
+Affect -1 6 -1 6 13 0 0
+ExDe stout legguards magic provenance~ Stout legguards, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139852002.
 ~
 End
 
 #O
-Vnum 39837
+Vnum 39826
 Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
+Name sandals devota magic~
+ShD  sandals of Devota~
+Desc Sandals of Devota lie here.~
+ExtF 64
 Wear -1
-Lev  52
-Cost 7030452
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  52 104 -1 -1 0
-Spell 1 'refresh'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion second wind~
-ShD  a draught of second wind~
-Desc A draught of second wind lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 104 -1 -1 0
-Spell 1 'refresh'
+Val  1 1 1 1 0
+Affect -1 6 -1 4 12 0 0
+Affect -1 6 -1 1 4 0 0
+ExDe sandals devota magic provenance~ sandals of Devota, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139852003.
+~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name rimebrace vambraces rare~
-ShD  Rimebrace vambraces~
-Desc Rimebrace vambraces lie here.~
+Name sleeves oak magic~
+ShD  sleeves of the Oak~
+Desc Sleeves of the Oak lie here.~
 ExtF 64
-Wear 10
-Lev  52
-Cost 56243616
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 43 13 0 0
-Affect -1 52 -1 2 5 0 0
-Affect -1 52 -1 2 1 0 0
-ExDe rimebrace vambraces rare provenance~ Rimebrace vambraces, item level 52.
-Quality: rare; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798137682000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked kite shield junk~
-ShD  a Cracked kite shield~
-Desc A Cracked kite shield lies here.~
 Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked kite shield junk provenance~ a Cracked kite shield, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798137706000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name mirecoil signet rare~
-ShD  Mirecoil, a signet~
-Desc Mirecoil, a signet lies here.~
-ExtF 64
-Wear 1
-Lev  52
-Cost 56243616
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 4 19 0 0
-Affect -1 52 -1 3 19 0 0
-ExDe mirecoil signet rare provenance~ Mirecoil, a signet, item level 52.
-Quality: rare; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798137727000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine cuff common~
-ShD  a Fine cuff~
-Desc A Fine cuff lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cuff common provenance~ a Fine cuff, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798137787000.
+Affect -1 6 -1 6 13 0 0
+ExDe sleeves oak magic provenance~ sleeves of the Oak, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139853000.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
+Name cape owl magic~
+ShD  a cape of the Owl~
+Desc A cape of the Owl lies here.~
+ExtF 64
 Wear -1
-Lev  52
-Cost 14060904
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798137901000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sound pendant common~
-ShD  a Sound pendant~
-Desc A Sound pendant lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound pendant common provenance~ a Sound pendant, item level 52.
-Quality: common; made for a necromancer.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138001000.
+Val  1 1 1 1 0
+Affect -1 6 -1 1 4 0 0
+ExDe cape owl magic provenance~ a cape of the Owl, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139853001.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name grim belt devota magic~
-ShD  a Grim belt of Devota~
-Desc A Grim belt of Devota lies here.~
+Name girdle ox magic~
+ShD  a girdle of the Ox~
+Desc A girdle of the Ox lies here.~
 ExtF 64
 Wear -1
-Lev  52
-Cost 28121808
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  15 15 15 15 0
+Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 3 19 0 0
-Affect -1 52 -1 24 12 0 0
-Affect -1 52 -1 1 4 0 0
-ExDe grim belt devota magic provenance~ a Grim belt of Devota, item level 52.
+Affect -1 6 -1 1 5 0 0
+ExDe girdle ox magic provenance~ a girdle of the Ox, item level 6.
 Quality: magic; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138001001.
+Made in the warden's hall, 2026-12-24; serial 1798139853002.
 ~
 End
 
 #O
-Vnum 39834
+Vnum 39832
 Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
+Name warding armband magic~
+ShD  a Warding armband~
+Desc A Warding armband lies here.~
+ExtF 64
 Wear -1
-Lev  52
-Cost 14060904
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  13 13 13 13 0
-ExDe fine torc common provenance~ a Fine torc, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138172000.
+Affect -1 6 -1 -2 17 0 0
+ExDe warding armband magic provenance~ a Warding armband, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139853003.
 ~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy tower shield common~
-ShD  a Sturdy tower shield~
-Desc A Sturdy tower shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 1 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138325000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #O
@@ -2235,311 +1203,96 @@ ShD  a bracer of Breas~
 Desc A bracer of Breas lies here.~
 ExtF 64
 Wear -1
-Lev  52
-Cost 28121808
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  14 14 14 14 0
-Affect -1 52 -1 -8 17 0 0
-Affect -1 52 -1 24 13 0 0
-ExDe bracer breas magic provenance~ a bracer of Breas, item level 52.
+Affect -1 6 -1 -2 17 0 0
+ExDe bracer breas magic provenance~ a bracer of Breas, item level 6.
 Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138334000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name cracked legguards junk~
-ShD  Cracked legguards~
-Desc Cracked legguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked legguards junk provenance~ Cracked legguards, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138607000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name arcane ring magic~
-ShD  an Arcane ring~
-Desc An Arcane ring lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 32 12 0 0
-ExDe arcane ring magic provenance~ an Arcane ring, item level 52.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 2 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138826000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name arcane vambraces owl magic~
-ShD  Arcane vambraces of the Owl~
-Desc Arcane vambraces of the Owl lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 17 12 0 0
-Affect -1 52 -1 2 4 0 0
-ExDe arcane vambraces owl magic provenance~ Arcane vambraces of the Owl, item level 52.
-Quality: magic; made for a cleric.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138868000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 52.
-Quality: common; made for a thief.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138967000.
+Made in the warden's hall, 2026-12-24; serial 1798139854000.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name signet fox magic~
-ShD  a signet of the Fox~
-Desc A signet of the Fox lies here.~
+Name signet magic~
+ShD  a signet~
+Desc A signet lies here.~
 ExtF 64
 Wear -1
-Lev  52
-Cost 28121808
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 2 2 0 0
-ExDe signet fox magic provenance~ a signet of the Fox, item level 52.
-Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138992000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten coif junk~
-ShD  a Moth-eaten coif~
-Desc A Moth-eaten coif lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten coif junk provenance~ a Moth-eaten coif, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138836000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name grim cape branani magic~
-ShD  a Grim cape of Branani~
-Desc A Grim cape of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  5 5 5 5 0
+Val  2 2 2 2 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 -3 24 0 0
-Affect -1 52 -1 3 19 0 0
-ExDe grim cape branani magic provenance~ a Grim cape of Branani, item level 52.
+ExDe signet magic provenance~ a signet, item level 6.
 Quality: magic; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798138836001.
+Made in the warden's hall, 2026-12-24; serial 1798139854001.
 ~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gloves junk~
-ShD  Battleworn gloves~
-Desc Battleworn gloves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798139229000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cape common~
-ShD  a Sturdy cape~
-Desc A Sturdy cape lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cape common provenance~ a Sturdy cape, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798139247000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798139279000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 52.
-Quality: common; made for a monk.
-Found by DaBotTwo on floor 3 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798139427000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked kite shield junk~
-ShD  a Cracked kite shield~
-Desc A Cracked kite shield lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked kite shield junk provenance~ a Cracked kite shield, item level 52.
-Quality: junk; made for a monk.
-Found by DaBotTwo on floor 4 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798139463000.
-~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
 Vnum 39833
 Nest 0
-Name signet hawk magic~
-ShD  a signet of the Hawk~
-Desc A signet of the Hawk lies here.~
+Name band magic~
+ShD  a band~
+Desc A band lies here.~
 ExtF 64
 Wear -1
-Lev  52
-Cost 28121808
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  10 10 10 10 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 1 2 0 0
-ExDe signet hawk magic provenance~ a signet of the Hawk, item level 52.
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe band magic provenance~ a band, item level 6.
 Quality: magic; made for a monk.
-Found by DaBotTwo on floor 4 of Caverns of the Pale Bloom (run 197), 2026-12-24; serial 1798139845000.
+Made in the warden's hall, 2026-12-24; serial 1798139854002.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name lucky torc magic~
+ShD  a Lucky torc~
+Desc A Lucky torc lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+Affect -1 6 -1 -1 24 0 0
+ExDe lucky torc magic provenance~ a Lucky torc, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139854003.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name lucky amulet hawk magic~
+ShD  a Lucky amulet of the Hawk~
+Desc A Lucky amulet of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 6 -1 -1 24 0 0
+Affect -1 6 -1 1 18 0 0
+Affect -1 6 -1 1 2 0 0
+ExDe lucky amulet hawk magic provenance~ a Lucky amulet of the Hawk, item level 6.
+Quality: magic; made for a monk.
+Made in the warden's hall, 2026-12-24; serial 1798139855000.
 ~
 End
 
