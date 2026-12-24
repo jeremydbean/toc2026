@@ -51385,3 +51385,15 @@
 1798076520	cmd	DaBotTwo	30	30492	hyrule.are	fighting	71	0	fight	time		It is 3 o'clock pm, Day of the Bull, 22nd the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 01:42:00 2026	-	+
 1798076520	cmd	DaBotTwo	30	30492	hyrule.are	fighting	71	0	fight	cast	'icicle'	Your icicle maims a gibdo!	-	-
 1798076523	cmd	DaBotTwo	30	30492	hyrule.are	fighting	69	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798076526	cmd	DaBotTwo	30	30492	hyrule.are	fighting	69	0	fight	cast	'icicle'	Your icicle decimates a gibdo!	-	-
+1798076530	cmd	DaBotTwo	30	30492	hyrule.are	fighting	69	0	fight	cast	'icicle'	Your icicle DISMEMBERS a gibdo!	-	-
+1798076533	skill	DaBotTwo	30	30492	hyrule.are	icicle	86	89	mistake	cast
+1798076533	cmd	DaBotTwo	30	30492	hyrule.are	fighting	69	0	fight	cast	'icicle'	You lost your concentration. // You learn from your mistakes, and your icicle skill improves.	-	-
+1798076536	coin	DaBotTwo	30	30492	hyrule.are	+50000	loot	autoloot	corpse of a gibdo	13851582019
+1798076536	coin	DaBotTwo	30	30492	hyrule.are	+3400	loot	autoloot	corpse of a gibdo	13851585419
+1798076536	coin	DaBotTwo	30	30492	hyrule.are	+154	loot	autoloot	corpse of a gibdo	13851585573
+1798076536	coin	DaBotTwo	30	30492	hyrule.are	+470000	loot	autoloot	corpse of a gibdo	13852055573
+1798076536	coin	DaBotTwo	30	30492	hyrule.are	+62	loot	cast	corpse of a gibdo	13852055635
+1798076536	cmd	DaBotTwo	30	30492	hyrule.are	fighting	66	1	fight	cast	'icicle'	Your icicle DISEMBOWELS a gibdo! // A gibdo is DEAD!! // You receive 208 experience points.	-	+
+1798076540	cmd	DaBotTwo	30	30492	hyrule.are	standing	68	0	-	cast	'icicle' keese	Your icicle ^^^ DESTROYS ^^^ a keese!	-	-
+1798076543	cmd	DaBotTwo	30	30492	hyrule.are	fighting	66	0	fight	cast	'icicle'	You lost your concentration.	-	-
