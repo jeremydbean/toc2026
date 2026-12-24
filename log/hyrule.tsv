@@ -4948,3 +4948,8 @@
 1798072761	got	DaBotTwo	43	2	M	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798072761	got	DaBotTwo	43	2	M	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1798072761	got	DaBotTwo	43	2	M	2	out	obj=30548 obj_name=enemy_bait type=food obj_level=8 how=load from=-
+1798072780	enter	DaBotTwo	43	2	M	30200	over	from=out how=enter hp=100
+1798072788	seal	DaBotTwo	43	2	M	30250	over	obj=30507 obj_name=a_still_pool dir=5 how=play
+1798072788	leave	DaBotTwo	43	2	M	30250	over	to=L7 how=down secs=8 hp=100
+1798072788	enter	DaBotTwo	43	2	M	30527	L7	from=over how=down hp=100
+1798072790	seal	DaBotTwo	43	2	M	30530	L7	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb

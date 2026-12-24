@@ -48118,3 +48118,22 @@
 1798072770	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798072770	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798072770	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1798072777	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1798072780	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	11	enter
+1798072780	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798072781	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798072781	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798072781	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798072781	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798072782	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798072788	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798072788	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798072789	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798072790	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798072790	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798072791	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798072792	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	cast	'acid blast' rope	Your acid blast DISMEMBERS a rope!	-	-
+1798072795	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a rope!	-	-
+1798072798	cmd	DaBotTwo	43	30526	hyrule.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a rope!	-	-
+1798072801	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a rope!	-	-
+1798072804	cmd	DaBotTwo	43	30526	hyrule.are	fighting	93	0	fight	cast	'acid blast'	You lost your concentration.	-	-
