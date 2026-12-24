@@ -57239,3 +57239,13 @@
 1798083115	cmd	DaBotTwo	24	30469	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
 1798083116	cmd	Alaric	28	16001	pirate.are	standing	100	0	-	kill	sa	The sailor parries your attack. // Your blast *** DEVASTATES *** The sailor! [-70] // Your blast decimates The sailor! [-28]	-	+
 1798083117	cmd	DaBotTwo	24	30469	hyrule.are	fighting	98	0	fight	kick		Your kick grazes a vire.	-	-
+1798083120	cmd	DaBotTwo	24	30469	hyrule.are	fighting	98	0	fight	kick		Your kick misses a vire.	-	-
+1798083123	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	kick		Your kick hits a vire.	-	-
+1798083125	got	Alaric	28	16001	pirate.are	10042	a Sharp scalpel	weapon	23	13000000	get	the floor
+1798083125	cmd	Alaric	28	16001	pirate.are	fighting	98	0	fight	get	scal	You get a Sharp scalpel.	-	-
+1798083125	cmd	Alaric	28	16001	pirate.are	fighting	98	0	fight	wear	scal	You wield a Sharp scalpel. // You are skilled with a Sharp scalpel.	-	-
+1798083126	cmd	DaBotTwo	24	30469	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a vire.	-	-
+1798083127	skill	Alaric	28	16001	pirate.are	dagger	83	84	success	(violence)
+1798083129	cmd	DaBotTwo	24	30469	hyrule.are	fighting	94	0	fight	kick		Your kick grazes a vire.	-	-
+1798083132	cmd	DaBotTwo	24	30469	hyrule.are	fighting	94	0	fight	kick		Your kick misses a vire.	-	-
+1798083133	cmd	Alaric	28	16001	pirate.are	fighting	98	0	fight	practice		armor                1%  bless               75%  cause light          1%   // cure light           1%  cure serious        80%  detect evil          1%   // detect good          1%  flamestrike          1%  identify             1%  	-	+
