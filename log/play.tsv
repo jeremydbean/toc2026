@@ -33843,3 +33843,17 @@
 1798129859	cmd	DaBotTwo	48	40163	dungeon.are	standing	64	0	-	east		A sunken mourning chapel //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
 1798129860	cmd	DaBotTwo	48	40163	dungeon.are	standing	64	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Death Knight! // Your slash *** DEVASTATES *** A Death Knight! // Your slash MUTILATES A Death Knight!	-	-
 1798129863	cmd	DaBotTwo	48	40163	dungeon.are	fighting	65	0	fight	kick		Your kick scratches A Death Knight.	-	-
+1798129866	cmd	DaBotTwo	48	40163	dungeon.are	fighting	65	0	fight	kick		Your kick scratches A Death Knight.	-	-
+1798129868	skill	DaBotTwo	48	40163	dungeon.are	sword	99	100	success	(violence)
+1798129869	cmd	DaBotTwo	48	40163	dungeon.are	fighting	65	0	fight	kick		Your kick misses A Death Knight.	-	-
+1798129872	cmd	DaBotTwo	48	40163	dungeon.are	fighting	63	0	fight	kick		Your kick decimates A Death Knight!	-	-
+1798129875	cmd	DaBotTwo	48	40163	dungeon.are	fighting	61	0	fight	kick		Your kick devastates A Death Knight!	-	-
+1798129877	coin	DaBotTwo	48	40163	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	14112455438
+1798129877	coin	DaBotTwo	48	40163	dungeon.are	+88	loot	(violence)	corpse of A Death Knight	14112455526
+1798129878	cmd	DaBotTwo	48	40163	dungeon.are	standing	59	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 48 (2/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798129879	cmd	DaBotTwo	48	40164	dungeon.are	standing	59	0	-	east		A narrow burial passage //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.	-	+
+1798129879	cmd	DaBotTwo	48	40164	dungeon.are	standing	59	0	-	kill	foe	The wraith parries your attack. // The wraith parries your attack. // The wraith parries your attack.	-	+
+1798129882	cmd	DaBotTwo	48	40164	dungeon.are	fighting	60	0	fight	kick		Your kick hits the wraith.	-	-
+1798129884	cmd	DaBotTwo	48	40164	dungeon.are	fighting	60	0	fight	kick		Your kick grazes the wraith.	-	-
+1798129887	cmd	DaBotTwo	48	40164	dungeon.are	fighting	61	0	fight	kick		Your kick DISEMBOWELS the wraith!	-	-
+1798129890	cmd	DaBotTwo	48	40164	dungeon.are	fighting	61	0	fight	kick		Your kick injures the wraith.	-	-
