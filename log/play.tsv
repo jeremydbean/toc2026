@@ -47831,3 +47831,18 @@
 1798072624	cmd	DaBotTwo	38	30515	hyrule.are	standing	73	0	-	west		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
 1798072624	cmd	DaBotTwo	38	30516	hyrule.are	standing	73	0	-	east		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
 1798072625	cmd	DaBotTwo	38	30516	hyrule.are	standing	73	0	-	unlock	south	It's not closed.	-	-
+1798072625	cmd	DaBotTwo	38	30516	hyrule.are	standing	73	0	-	open	south	It's already open.	-	-
+1798072626	cmd	DaBotTwo	38	30512	hyrule.are	standing	73	0	-	south		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798072626	cmd	DaBotTwo	38	30508	hyrule.are	standing	73	0	-	south		Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner // chamber, and torn blue wing membrane hangs from a crack in the ceiling	-	+
+1798072628	cmd	DaBotTwo	38	30509	hyrule.are	standing	73	0	-	east		Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its // center, laid down by blue-robed spellcasters who pass through walls. In the	-	+
+1798072629	cmd	DaBotTwo	38	30520	hyrule.are	standing	73	0	-	down		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1798072630	cmd	DaBotTwo	38	30514	hyrule.are	standing	73	0	-	south		Level 6: Eastern Bend //   This chamber at the eastern edge of the labyrinth smells of storm and // singed fur. Sparks wink and vanish in the corners, and talon marks score	-	+
+1798072631	cmd	DaBotTwo	38	30513	hyrule.are	standing	73	0	-	west		Level 6: Threshold of the Nest //   Grooves cut by sliding blades scar the floor, and blue scorch marks stain // the walls of this hall. From behind the locked door in the north wall comes	-	+
+1798072632	cmd	DaBotTwo	38	30513	hyrule.are	standing	73	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798072633	cmd	DaBotTwo	38	30513	hyrule.are	standing	73	0	-	open	north	Ok.	-	-
+1798072633	cmd	DaBotTwo	38	30519	hyrule.are	standing	73	0	-	north		Level 6: Gohma's Nest //   Shed carapace fragments and deep scuttle marks crisscross the floor of this // lair, and the walls are gouged by great pincers. Broken arrows lie thick	-	+
+1798072634	cmd	DaBotTwo	38	30519	hyrule.are	standing	73	0	-	cast	'acid blast' gohma	Your acid blast DISEMBOWELS Gohma!	-	-
+1798072637	cmd	DaBotTwo	38	30519	hyrule.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Gohma!	-	-
+1798072640	cmd	DaBotTwo	38	30519	hyrule.are	fighting	69	0	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< Gohma!	-	-
+1798072643	cmd	DaBotTwo	38	30519	hyrule.are	fighting	70	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Gohma!	-	-
+1798072646	cmd	DaBotTwo	38	30519	hyrule.are	fighting	68	0	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** Gohma!	-	-
