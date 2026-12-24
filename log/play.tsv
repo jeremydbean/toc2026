@@ -35810,3 +35810,46 @@
 1798133215	cmd	DaBotTwo	51	40200	dungeon.are	fighting	67	0	fight	kick		Your kick grazes A Scorched Giant.	-	-
 1798133218	cmd	DaBotTwo	51	40200	dungeon.are	fighting	68	0	fight	fists		You cannot hold a weapon and do this.	-	-
 1798133221	cmd	DaBotTwo	51	40200	dungeon.are	fighting	68	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798133224	cmd	DaBotTwo	51	40200	dungeon.are	fighting	68	0	fight	kick		Your kick DISEMBOWELS A Scorched Giant!	-	-
+1798133227	cmd	DaBotTwo	51	40200	dungeon.are	fighting	68	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798133231	cmd	DaBotTwo	51	40200	dungeon.are	fighting	68	0	fight	kick		Your kick decimates A Scorched Giant!	-	-
+1798133231	coin	DaBotTwo	51	40200	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	14137750113
+1798133231	coin	DaBotTwo	51	40200	dungeon.are	+100	loot	(violence)	corpse of A Scorched Giant	14137750213
+1798133234	cmd	DaBotTwo	51	40200	dungeon.are	fighting	67	0	fight	kick		Your kick decimates the hellhound!	-	-
+1798133237	cmd	DaBotTwo	51	40200	dungeon.are	fighting	67	0	fight	kick		Your kick devastates the hellhound!	-	-
+1798133240	cmd	DaBotTwo	51	40200	dungeon.are	fighting	67	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798133240	coin	Alaric	47	16006	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	37534087765
+1798133240	coin	Alaric	47	16006	pirate.are	+500	loot	autogold	corpse of The angry pirate	37534088265
+1798133240	coin	Alaric	47	16006	pirate.are	+6	loot	autogold	corpse of The angry pirate	37534088271
+1798133240	coin	Alaric	47	16006	pirate.are	+20000	loot	autogold	corpse of The angry pirate	37534108271
+1798133243	cmd	DaBotTwo	51	40200	dungeon.are	fighting	67	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798133244	got	Alaric	47	16006	pirate.are	16022	a gold dagger	weapon	41	18910000	get	corpse of The angry pirate
+1798133244	cmd	Alaric	47	16006	pirate.are	standing	97	0	-	get	dag cor	You get a gold dagger from corpse of The angry pirate.	-	-
+1798133247	cmd	Alaric	47	16006	pirate.are	standing	97	0	-	compare	dagger	A) a gold dagger (level 41) // B) a Silver star-hilted dagger (level 32), worn // Slot: wield.  Your damage: 50% spells (flamestrike), 50% weapons.	-	+
+1798133247	cmd	DaBotTwo	51	40200	dungeon.are	fighting	68	0	fight	kick		Your kick devastates the hellhound!	-	-
+1798133249	coin	DaBotTwo	51	40200	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14137750214
+1798133249	coin	DaBotTwo	51	40200	dungeon.are	+98	loot	(violence)	corpse of the hellhound	14137750312
+1798133250	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	kick		You aren't fighting anyone.	-	-
+1798133250	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 51 (8/21 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 3179 experience, 16 quest points.	-	+
+1798133251	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798133253	cmd	DaBotTwo	51	40203	dungeon.are	standing	68	0	-	east		A cinder-strewn gallery //   Red light pulses dimly through cracks in the rock.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1798133254	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	west		A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798133255	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	unlock	west	*Click*	-	-
+1798133256	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	open	west	Ok.	-	-
+1798133256	cmd	DaBotTwo	51	40204	dungeon.are	standing	68	0	-	west		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  Ash drifts down from // cracks in the ceiling like grey snow.  An iron-bound chest sits here, its	-	+
+1798133257	cmd	DaBotTwo	51	40204	dungeon.are	standing	68	0	-	unlock	chest	*Click*	-	-
+1798133257	cmd	Alaric	47	16006	pirate.are	standing	97	0	-	remove	pra	You stop using (Chanted) Prayers to the Creator.	-	-
+1798133257	cmd	DaBotTwo	51	40204	dungeon.are	standing	68	0	-	open	chest	Ok.	-	-
+1798133258	got	DaBotTwo	51	40204	dungeon.are	39964	a flawless diamond	treasure	24	1224960	get	an iron-bound chest
+1798133258	got	DaBotTwo	51	40204	dungeon.are	39825	Cracked legguards	armor	51	13790502	get	an iron-bound chest
+1798133258	coin	DaBotTwo	51	40204	dungeon.are	+41370000	loot	get	an iron-bound chest	14179120312
+1798133258	cmd	DaBotTwo	51	40204	dungeon.are	standing	68	0	-	get	all chest	You get a flawless diamond from an iron-bound chest. // You get Cracked legguards from an iron-bound chest. // Not an upgrade: +2% toughness over Hollowguard of Branani.	-	+
+1798133258	cmd	Alaric	47	16006	pirate.are	standing	97	0	-	wear	pr	You stop using a Silver star-hilted dagger. // You wield a small wrapped gift.	-	-
+1798133259	cmd	DaBotTwo	51	40200	dungeon.are	standing	68	0	-	east		A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798133260	cmd	Alaric	47	16006	pirate.are	standing	97	0	-	compare	dagger	A gold dagger is not something you can wear.	-	-
+1798133260	cmd	DaBotTwo	51	40198	dungeon.are	standing	68	0	-	south		A cooling lava tube //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798133262	cmd	DaBotTwo	51	40194	dungeon.are	standing	68	0	-	south		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  The stink of // sulphur hangs heavy here.	-	+
+1798133263	cmd	DaBotTwo	51	40190	dungeon.are	standing	70	0	-	south		The foot of the cinder stair //   Old chains hang from the walls, their links fused together by heat.  Black // glass crunches underfoot where the rock once ran like water.  The stair	-	+
+1798133265	cmd	DaBotTwo	51	40191	dungeon.are	standing	70	0	-	south		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.  This is a healing room.	-	+
+1798133266	cmd	DaBotTwo	51	40191	dungeon.are	standing	70	0	-	fill	skin spring	Your container is full.	-	-
+1798133267	cmd	DaBotTwo	51	40195	dungeon.are	standing	70	0	-	south		A smoking fissure //   The stone underfoot is warm, and in places hot to the touch.  A broken // anvil lies half sunk in hardened slag.	-	+
