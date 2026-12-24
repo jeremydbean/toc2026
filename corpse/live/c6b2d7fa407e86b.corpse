@@ -5,13 +5,13 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 30512
 Level 38
-Timer 10080
+Timer 10076
 Died 1798143908
-Saved 1798143909
+Saved 1798144116
 Snapshot -
 State live
 Why -
-Objects 33
+Objects 32
 Vers 4
 End
 
@@ -25,18 +25,6 @@ Cond 100
 Repd 0
 Spell 1 'heal'
 Spell 2 'cure critical'
-End
-
-#O
-Vnum 14
-Nest 0
-ShD  the arm of a like like~
-Desc The sliced-off arm of a like like is lying here.~
-Wear -1
-Time 4
-Cost 0
-Cond 25
-Repd 0
 End
 
 #O
