@@ -40704,3 +40704,34 @@
 1798141557	cmd	DaBotTwo	24	30460	hyrule.are	standing	99	0	-	wear	all		-	-
 1798141557	cmd	DaBotTwo	24	30459	hyrule.are	standing	99	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
 1798141558	cmd	DaBotTwo	24	30461	hyrule.are	standing	99	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1798141560	cmd	DaBotTwo	24	30461	hyrule.are	standing	99	0	-	kill	zol	Your slash hits a zol. // Your slash mauls a zol. // A zol parries your attack.	-	+
+1798141562	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a zol.	-	-
+1798141565	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick misses a zol.	-	-
+1798141568	skill	DaBotTwo	24	30461	hyrule.are	dodge	82	83	success	(violence)
+1798141568	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a zol.	-	-
+1798141572	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick mauls a zol.	-	-
+1798141575	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a zol.	-	-
+1798141578	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a zol.	-	-
+1798141581	cmd	DaBotTwo	24	30461	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a zol.	-	-
+1798141584	cmd	DaBotTwo	24	30461	hyrule.are	fighting	96	0	fight	kick		Your kick misses a zol.	-	-
+1798141586	coin	DaBotTwo	24	30461	hyrule.are	+30000	loot	autoloot	corpse of a zol	14360970986
+1798141586	coin	DaBotTwo	24	30461	hyrule.are	+4900	loot	autoloot	corpse of a zol	14360975886
+1798141586	coin	DaBotTwo	24	30461	hyrule.are	+195	loot	autoloot	corpse of a zol	14360976081
+1798141586	coin	DaBotTwo	24	30461	hyrule.are	+140000	loot	autoloot	corpse of a zol	14361116081
+1798141586	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	14361116125
+1798141589	cmd	DaBotTwo	24	30461	hyrule.are	standing	95	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
+1798141595	skill	DaBotTwo	24	30461	hyrule.are	sword	82	83	success	kill
+1798141595	cmd	DaBotTwo	24	30461	hyrule.are	standing	95	0	-	kill	zol	Your slash wounds a zol. // You have become better at sword! // Your slash scratches a zol.	-	+
+1798141597	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	0	fight	kill	zol	You do the best you can!	-	-
+1798141598	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	0	fight	kill	zol	You do the best you can!	-	-
+1798141598	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	0	fight	kick		Your kick misses a zol.	-	-
+1798141601	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	0	fight	kick		Your kick grazes a zol.	-	-
+1798141603	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a zol.	-	-
+1798141606	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	0	fight	kick		Your kick scratches a zol.	-	-
+1798141609	cmd	DaBotTwo	24	30461	hyrule.are	fighting	95	2	fight	kick		Your kick wounds a zol.	-	-
+1798141612	cmd	DaBotTwo	24	30461	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a zol.	-	-
+1798141614	skill	DaBotTwo	24	30461	hyrule.are	kick	82	85	mistake	kick
+1798141614	cmd	DaBotTwo	24	30461	hyrule.are	fighting	92	0	fight	kick		Your kick misses a zol. // You learn from your mistakes, and your kick skill improves.	-	-
+1798141617	cmd	DaBotTwo	24	30461	hyrule.are	fighting	90	0	fight	kick		Your kick misses a zol.	-	-
+1798141621	cmd	DaBotTwo	24	30461	hyrule.are	fighting	89	0	fight	kick		Your kick injures a zol.	-	-
+1798141624	cmd	DaBotTwo	24	30461	hyrule.are	fighting	89	0	fight	kick		Your kick grazes a zol.	-	-
