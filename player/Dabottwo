@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798073213
+LogO 1798073236
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 471944
+Plyd 471967
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 1559 38 43
 MeleeRatio 1100 38
 Scro 22
-Room 2
+Room 30400
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 84 100 517 100 140
+HMV  90 90 527 545 140 140
 NewGold 5000
 NewPlat 13797
 NewCopp 5511
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798073213
+LastOut  1798073236
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -281,10 +281,11 @@ Trai 6
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
+Save  -3
 Alig  -881
-ACs 20 20 20 20
+ACs 0 0 0 0
 Attr 16 20 16 16 20 8
-AMod 4 0 0 0 0 0
+AMod 4 2 5 0 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -292,7 +293,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 84 517 140
-Cond 0 48 -1
+Cond 0 -1 -1
 Alias / who~
 Sk 73 'animate parts'
 Sk 73 'armor'
@@ -367,12 +368,12 @@ Sk 73 'heroism'
 Gr 'rom basics'
 Gr 'necro basics'
 Gr 'necro default'
-AffD 'giant strength'  41  37   4   1          0          0
-AffD 'stone skin'  41  37 -40  17          0          0
-AffD 'sanctuary'  40   3   0   0        128          0
-AffD 'armor'  37  13 -20  17          0          0
-AffD 'infravision'  23  27   0   0        512          0
-AffD 'shield'  25   1 -20  17          0          0
+AffD 'giant strength'  41  36   4   1          0          0
+AffD 'stone skin'  41  36 -40  17          0          0
+AffD 'sanctuary'  39   2   0   0        128          0
+AffD 'armor'  37  12 -20  17          0          0
+AffD 'infravision'  22  26   0   0        512          0
+AffD 'shield'  25   0 -20  17          0          0
 End
 
 #O
@@ -402,7 +403,7 @@ Name arcane dagger magic~
 ShD  an Arcane dagger~
 Desc An Arcane dagger lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  6
 Cost 1224
 Cond 100
@@ -422,7 +423,7 @@ Name warding buckler magic~
 ShD  a Warding buckler~
 Desc A Warding buckler lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  6
 Cost 1224
 Cond 100
@@ -441,7 +442,7 @@ Name coif sage magic~
 ShD  a coif of the Sage~
 Desc A coif of the Sage lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  6
 Cost 1224
 Cond 100
@@ -461,7 +462,7 @@ Name stout hauberk branani magic~
 ShD  a Stout hauberk of Branani~
 Desc A Stout hauberk of Branani lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  6
 Cost 1224
 Cond 100
@@ -482,7 +483,7 @@ Name legguards elestair magic~
 ShD  legguards of Elestair~
 Desc Legguards of Elestair lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  6
 Cost 1224
 Cond 100
@@ -501,7 +502,7 @@ Name sabatons breas magic~
 ShD  sabatons of Breas~
 Desc Sabatons of Breas lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  6
 Cost 1224
 Cond 100
@@ -520,7 +521,7 @@ Name arcane gauntlets devota magic~
 ShD  Arcane gauntlets of Devota~
 Desc Arcane gauntlets of Devota lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  6
 Cost 1224
 Cond 100
@@ -540,7 +541,7 @@ Name superior vambraces sage magic~
 ShD  Superior vambraces of the Sage~
 Desc Superior vambraces of the Sage lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  6
 Cost 1224
 Cond 100
@@ -559,7 +560,7 @@ Name arcane cloak devota magic~
 ShD  an Arcane cloak of Devota~
 Desc An Arcane cloak of Devota lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  6
 Cost 1224
 Cond 100
@@ -579,7 +580,7 @@ Name warding belt owl magic~
 ShD  a Warding belt of the Owl~
 Desc A Warding belt of the Owl lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  6
 Cost 1224
 Cond 100
@@ -600,7 +601,7 @@ Name armband ox magic~
 ShD  an armband of the Ox~
 Desc An armband of the Ox lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  6
 Cost 1224
 Cond 100
@@ -620,7 +621,7 @@ Name champions bracer magic~
 ShD  a Champion's bracer~
 Desc A Champion's bracer lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  6
 Cost 1224
 Cond 100
@@ -639,7 +640,7 @@ Name arcane band branani magic~
 ShD  an Arcane band of Branani~
 Desc An Arcane band of Branani lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  6
 Cost 1224
 Cond 100
@@ -659,7 +660,7 @@ Name warding ring owl magic~
 ShD  a Warding ring of the Owl~
 Desc A Warding ring of the Owl lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -679,7 +680,7 @@ Name lucky pendant devota magic~
 ShD  a Lucky pendant of Devota~
 Desc A Lucky pendant of Devota lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  6
 Cost 1224
 Cond 100
@@ -702,7 +703,7 @@ Name arcane amulet magic~
 ShD  an Arcane amulet~
 Desc An Arcane amulet lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  6
 Cost 1224
 Cond 100
@@ -713,6 +714,29 @@ ExDe arcane amulet magic provenance~ an Arcane amulet, item level 6.
 Quality: magic; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798073208003.
 ~
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
 End
 
 #STASH
