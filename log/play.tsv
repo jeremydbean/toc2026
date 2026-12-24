@@ -31949,3 +31949,13 @@
 1798126097	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Plain bracer. // Not an upgrade: -5% damage per round over Ironcuff of Valhalla. // Hollis Vane unlocks the grille.  "Forge of the Ashen King," he says.	-	+
 1798126101	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1798126102	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798126110	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798126110	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	1	-	crane		You do not have the stamina.	-	-
+1798126111	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	south		A forgotten fire shrine //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.  A shrine of pale stone	-	+
+1798126112	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798126114	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	kill	foe	The flaming beast from hell parries your attack. // The flaming beast from hell parries your attack. // The flaming beast from hell parries your attack.	-	-
+1798126117	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	kick		Your kick maims The flaming beast from hell!	-	-
+1798126119	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	kick		Your kick injures The flaming beast from hell.	-	-
+1798126122	laid	-	0	0	-	2444	component	59	a patch of lycanthrope fur	10205	tritia.are	scatter
+1798126122	cmd	DaBotTwo	44	40001	dungeon.are	fighting	100	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1798126125	cmd	DaBotTwo	44	40001	dungeon.are	fighting	98	0	fight	kick		Your kick hits The flaming beast from hell.	-	-
