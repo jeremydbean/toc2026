@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798085566
+LogO 1798085626
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 37
+Levl 38
 Tru  70
-Plyd 484286
+Plyd 484346
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 51 9 37
-MeleeRatio 1082 9
+SkillDamage 54 10 37
+MeleeRatio 1059 10
 Scro 22
 Room 30512
 Dungeon 0 0 20808 491 577
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  567 583 1937 2003 368 394
+HMV  433 599 1937 2039 368 403
 NewGold 160
 NewPlat 14020
 NewCopp 161
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798085566
+LastOut  1798085626
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,9 +246,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7200
-Exp  81647
+Exp  81876
 Act  65788
-AfBy 2097280
+AfBy 10485888
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -276,8 +276,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 145
-Trai 39
+Prac 148
+Trai 40
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
@@ -287,14 +287,14 @@ Hit   19
 Dam   16
 ACs 4 4 4 4
 Attr 19 19 19 24 24 8
-AMod 1 0 2 13 1 0
+AMod -4 0 2 13 1 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 560 2003 394
+HMVP 576 2039 403
 Cond 0 -1 -1
 Alias / who~
 Sk 95 'haste'
@@ -344,6 +344,7 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
+AffD 'plague'  28  38  -5   1    8388608          0
 AffD 'sanctuary'  37   8   0   0        128          0
 AffD 'iron skin'  37   0  32  25          0          0
 AffD 'iron skin'  37   0 -22  17          0          0
@@ -859,7 +860,7 @@ Nest 0
 ShD  the arm of a like like~
 Desc The sliced-off arm of a like like is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
