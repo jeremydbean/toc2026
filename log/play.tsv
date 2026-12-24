@@ -34857,3 +34857,25 @@
 1798132043	cmd	Alaric	46	40040	dungeon.are	standing	100	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. [-5] // A smugglers' stair going down	-	+
 1798132046	cmd	Alaric	46	40040	dungeon.are	standing	99	0	-	kill	q	Your stab ^^^ DESTROYS ^^^ Quorra the Grey Ward! [-90] // Quorra the Grey Ward parries your attack. // Quorra the Grey Ward dodges your attack.	-	-
 1798132049	cmd	Alaric	46	40040	dungeon.are	fighting	99	0	fight	confuse		Quorra the Grey Ward looks very confused.	-	-
+1798132098	cmd	Alaric	46	40040	dungeon.are	fighting	100	0	fight	confuse		Quorra the Grey Ward looks very confused.	-	-
+1798132111	coin	Alaric	46	40040	dungeon.are	+2	loot	autogold	corpse of Quorra the Grey Ward	37514319867
+1798132113	cmd	Alaric	46	40040	dungeon.are	standing	100	0	-	look	i cor	Corpse of Quorra the Grey Ward contains: //      a Battleworn belt	-	-
+1798132116	got	Alaric	46	40040	dungeon.are	39831	a Battleworn belt	armor	46	704076	get	corpse of Quorra the Grey Ward
+1798132116	cmd	Alaric	46	40040	dungeon.are	standing	100	0	-	get	all cor	You get a Battleworn belt from corpse of Quorra the Grey Ward. // Not an upgrade: -1% damage per round over a quick sheathe.	-	-
+1798132118	cmd	Alaric	46	40060	dungeon.are	standing	100	0	-	down		Found for you: a Plain signet. // Not an upgrade: -1% damage per round over a pirate's ring. // Found for you: a Plain girdle.	-	+
+1798132120	cmd	Alaric	46	40060	dungeon.are	standing	100	0	-	open		It's locked.	-	-
+1798132122	cmd	Alaric	46	40060	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1798132122	cmd	Alaric	46	40060	dungeon.are	standing	100	0	-	open		Ok.	-	-
+1798132123	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	south		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798132125	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	open	ch	It's locked.	-	-
+1798132126	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	look	i ch	It is closed.	-	-
+1798132127	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	unlock	ch	*Click*	-	-
+1798132128	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798132130	got	Alaric	46	40086	dungeon.are	39831	a Plain girdle	armor	46	704076	get	an iron-bound chest
+1798132130	coin	Alaric	46	40086	dungeon.are	+2110000	loot	get	an iron-bound chest	37516429867
+1798132130	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	get	all chest	You get a Plain girdle from an iron-bound chest. // Not an upgrade: -1% damage per round over a quick sheathe. // You get 211 gold coins from an iron-bound chest.	-	-
+1798132131	cmd	Alaric	46	40086	dungeon.are	standing	100	0	-	look		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798132132	cmd	Alaric	46	40060	dungeon.are	standing	100	0	-	north		The foot of the hidden stair //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.  The	-	+
+1798132134	cmd	Alaric	46	40061	dungeon.are	standing	100	0	-	west		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.  This is a	-	+
+1798132134	cmd	Alaric	46	40064	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798132135	cmd	Alaric	46	40067	dungeon.are	standing	100	0	-	south		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
