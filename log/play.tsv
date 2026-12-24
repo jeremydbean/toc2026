@@ -33444,3 +33444,33 @@
 1798129128	cmd	DaBotTwo	47	40070	dungeon.are	standing	83	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798129130	cmd	DaBotTwo	47	40069	dungeon.are	standing	83	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A hall of fused stone pillars	-	+
 1798129131	cmd	DaBotTwo	47	40069	dungeon.are	standing	83	0	-	kill	foe	The Great Red Dragon dodges your attack. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon! // The Great Red Dragon parries your attack.	-	-
+1798129134	cmd	DaBotTwo	47	40069	dungeon.are	fighting	81	0	fight	kick		Your kick wounds the Great Red Dragon.	-	-
+1798129137	cmd	DaBotTwo	47	40069	dungeon.are	fighting	79	0	fight	kick		Your kick scratches the Great Red Dragon.	-	-
+1798129138	skill	DaBotTwo	47	40069	dungeon.are	dodge	91	92	success	(violence)
+1798129138	skill	DaBotTwo	47	40069	dungeon.are	sword	97	98	success	(violence)
+1798129139	cmd	DaBotTwo	47	40069	dungeon.are	fighting	79	0	fight	kick		Your kick scratches the Great Red Dragon.	-	-
+1798129142	cmd	DaBotTwo	47	40069	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the Great Red Dragon.	-	-
+1798129145	cmd	DaBotTwo	47	40069	dungeon.are	fighting	78	0	fight	kick		Your kick hits the Great Red Dragon.	-	-
+1798129147	got	DaBotTwo	47	40069	dungeon.are	39837	a draught of deep healing	potion	47	359691	autoloot	corpse of the Great Red Dragon
+1798129147	coin	DaBotTwo	47	40069	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	14091999058
+1798129147	coin	DaBotTwo	47	40069	dungeon.are	+92	loot	(violence)	corpse of the Great Red Dragon	14091999150
+1798129148	cmd	DaBotTwo	47	40069	dungeon.are	standing	77	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 46 (13/17 cleared), 190 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 5948 experience, 280 quest points.	-	+
+1798129149	cmd	DaBotTwo	47	40068	dungeon.are	standing	77	0	-	south		A ruined forge //   Red light pulses dimly through cracks in the rock.  The stone underfoot // is warm, and in places hot to the touch.	-	+
+1798129149	cmd	DaBotTwo	47	40067	dungeon.are	standing	77	0	-	south		A stair going down //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.  Steps of black glass lead down toward	-	+
+1798129150	cmd	DaBotTwo	47	40067	dungeon.are	standing	77	0	-	kill	foe	Faust the Grey Ward parries your attack. // Faust the Grey Ward dodges your attack. // Faust the Grey Ward parries your attack.	-	-
+1798129153	cmd	DaBotTwo	47	40067	dungeon.are	fighting	77	0	fight	kick		Your kick grazes Faust the Grey Ward.	-	-
+1798129156	cmd	DaBotTwo	47	40067	dungeon.are	fighting	77	0	fight	kick		Your kick scratches Faust the Grey Ward.	-	-
+1798129159	cmd	DaBotTwo	47	40067	dungeon.are	fighting	76	0	fight	kick		Your kick misses Faust the Grey Ward.	-	-
+1798129161	cmd	DaBotTwo	47	40067	dungeon.are	fighting	75	0	fight	kick		Your kick wounds Faust the Grey Ward.	-	-
+1798129165	cmd	DaBotTwo	47	40067	dungeon.are	fighting	75	0	fight	kick		Your kick grazes Faust the Grey Ward.	-	-
+1798129168	cmd	DaBotTwo	47	40067	dungeon.are	fighting	75	0	fight	kick		Your kick grazes Faust the Grey Ward.	-	-
+1798129171	cmd	DaBotTwo	47	40067	dungeon.are	fighting	73	0	fight	kick		Your kick mauls Faust the Grey Ward.	-	-
+1798129174	cmd	DaBotTwo	47	40067	dungeon.are	fighting	74	0	fight	kick		Your kick grazes Faust the Grey Ward.	-	-
+1798129177	cmd	DaBotTwo	47	40067	dungeon.are	fighting	74	0	fight	kick		Your kick devastates Faust the Grey Ward!	-	-
+1798129181	cmd	DaBotTwo	47	40067	dungeon.are	fighting	74	0	fight	kick		Your kick grazes Faust the Grey Ward.	-	-
+1798129184	cmd	DaBotTwo	47	40067	dungeon.are	fighting	74	0	fight	time		It is 12 o'clock am, Day of Thunder, 24th the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 16:19:44 2026	-	+
+1798129184	cmd	DaBotTwo	47	40067	dungeon.are	fighting	74	0	fight	kick		Your kick scratches Faust the Grey Ward.	-	-
+1798129187	cmd	DaBotTwo	47	40067	dungeon.are	fighting	75	0	fight	kick		Your kick decimates Faust the Grey Ward!	-	-
+1798129190	cmd	DaBotTwo	47	40067	dungeon.are	fighting	75	0	fight	kick		Your kick grazes Faust the Grey Ward.	-	-
+1798129194	cmd	DaBotTwo	47	40067	dungeon.are	fighting	76	0	fight	kick		Your kick wounds Faust the Grey Ward.	-	-
+1798129197	cmd	DaBotTwo	47	40067	dungeon.are	fighting	74	0	fight	kick		Your kick MUTILATES Faust the Grey Ward!	-	-
