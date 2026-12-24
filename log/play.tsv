@@ -34846,3 +34846,10 @@
 1798132021	cmd	Alaric	46	40045	dungeon.are	standing	88	0	-	north		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1798132023	cmd	Alaric	46	40044	dungeon.are	standing	88	0	-	north		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
 1798132024	cmd	Alaric	46	40043	dungeon.are	standing	88	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-9] // A cramped holding cell	-	+
+1798132025	cmd	Alaric	46	40042	dungeon.are	standing	87	0	-	north		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798132027	cmd	Alaric	46	40041	dungeon.are	standing	87	0	-	east		A rigged corridor //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1798132029	cmd	Alaric	46	40041	dungeon.are	standing	87	0	-	east		The warrior-woman lunges into your path before you can get away! // The warrior-woman's punch wounds you. [-18] // Your Flaming Aura hits the warrior-woman. [-10]	-	-
+1798132036	coin	Alaric	46	40041	dungeon.are	+1	loot	autogold	corpse of the warrior-woman	37514319865
+1798132037	cmd	Alaric	46	40041	dungeon.are	standing	85	0	-	look	i cor	Corpse of the warrior-woman contains: //      a draught of deep healing	-	-
+1798132039	got	Alaric	46	40041	dungeon.are	39837	a draught of deep healing	potion	46	352038	get	corpse of the warrior-woman
+1798132039	cmd	Alaric	46	40041	dungeon.are	standing	85	0	-	get	all cor	You get a draught of deep healing from corpse of the warrior-woman.	-	-
