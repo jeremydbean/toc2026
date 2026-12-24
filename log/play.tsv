@@ -38335,3 +38335,15 @@
 1798138498	cmd	DaBotTwo	52	40200	dungeon.are	standing	78	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
 1798138505	cmd	DaBotTwo	52	40200	dungeon.are	standing	78	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798138506	cmd	DaBotTwo	52	40201	dungeon.are	standing	78	0	-	north		A chamber of puffball heaps //   Something has been dragged through here, leaving a trail of crushed caps. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798138507	cmd	DaBotTwo	52	40201	dungeon.are	standing	78	0	-	kill	foe	Your slash === OBLITERATES === A Dwarven Miner! // Your slash MANGLES A Dwarven Miner! // A Dwarven Miner parries your attack.	-	+
+1798138510	cmd	DaBotTwo	52	40201	dungeon.are	fighting	78	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798138513	cmd	DaBotTwo	52	40201	dungeon.are	fighting	78	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798138515	cmd	DaBotTwo	52	40201	dungeon.are	fighting	77	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798138518	cmd	DaBotTwo	52	40201	dungeon.are	fighting	77	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1798138521	cmd	DaBotTwo	52	40201	dungeon.are	fighting	76	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798138525	cmd	DaBotTwo	52	40201	dungeon.are	fighting	77	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798138526	coin	DaBotTwo	52	40201	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	14338071858
+1798138526	coin	DaBotTwo	52	40201	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	14338071958
+1798138528	cmd	DaBotTwo	52	40201	dungeon.are	standing	77	0	-	dungeon		Caverns of the Pale Bloom, floor 2 of 4 at level 52 (7/21 cleared), 225 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798138528	cmd	DaBotTwo	52	40202	dungeon.are	standing	77	0	-	east		A cave of glowing caps //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Puffballs the size of barrels lean against each other, ready to	-	+
+1798138528	cmd	DaBotTwo	52	40202	dungeon.are	standing	77	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
