@@ -43245,3 +43245,29 @@
 1798144619	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798144619	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798144619	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798144626	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798144626	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798144626	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	7	enter
+1798144626	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798144627	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798144627	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798144627	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798144634	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798144634	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798144636	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798144637	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798144637	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798144638	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798144639	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	A rope dodges your attack. // Your slash maims a rope! // A rope parries your attack.	-	+
+1798144642	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798144644	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798144647	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798144651	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick injures a rope.	-	-
+1798144654	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a rope.	-	-
+1798144655	skill	DaBotTwo	43	30526	hyrule.are	sword	91	92	success	(violence)
+1798144657	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a rope.	-	-
+1798144660	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick decimates a rope!	-	-
+1798144663	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a rope.	-	-
+1798144666	anomaly	DaBotTwo	43	30526	hyrule.are	experience jump	10729 experience in one tick, 2150 a level
+1798144667	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a rope.	-	-
+1798144670	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick wounds a rope.	-	-
