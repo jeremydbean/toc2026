@@ -46811,3 +46811,23 @@
 1798071097	cmd	DaBotTwo	30	30486	hyrule.are	standing	100	0	-	south		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
 1798071098	cmd	DaBotTwo	30	30484	hyrule.are	standing	100	0	-	south		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
 1798071099	cmd	DaBotTwo	30	30483	hyrule.are	standing	100	0	-	west		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1798071100	cmd	DaBotTwo	30	30482	hyrule.are	standing	100	0	-	west		Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that // pools around the blocks set in its corners, and some of the pools are thick	-	+
+1798071101	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	south		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
+1798071102	cmd	DaBotTwo	30	30479	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798071102	cmd	DaBotTwo	30	30478	hyrule.are	standing	100	0	-	west		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1798071103	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	down		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1798071104	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798071104	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798071105	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798071105	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	cast	'acid blast' darknut	Your acid blast ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1798071108	cmd	DaBotTwo	30	30497	hyrule.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a blue darknut!	-	-
+1798071112	cmd	DaBotTwo	30	30497	hyrule.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast === OBLITERATES === a blue darknut!	-	-
+1798071115	cmd	DaBotTwo	30	30497	hyrule.are	fighting	90	0	fight	cast	'acid blast'	You lost your concentration.	-	-
+1798071118	cmd	DaBotTwo	30	30497	hyrule.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a blue darknut!	-	-
+1798071121	coin	DaBotTwo	30	30497	hyrule.are	+50000	loot	autoloot	corpse of a blue darknut	13782097956
+1798071121	coin	DaBotTwo	30	30497	hyrule.are	+4400	loot	autoloot	corpse of a blue darknut	13782102356
+1798071121	coin	DaBotTwo	30	30497	hyrule.are	+191	loot	autoloot	corpse of a blue darknut	13782102547
+1798071121	coin	DaBotTwo	30	30497	hyrule.are	+970000	loot	autoloot	corpse of a blue darknut	13783072547
+1798071121	coin	DaBotTwo	30	30497	hyrule.are	+66	loot	cast	corpse of a blue darknut	13783072613
+1798071121	cmd	DaBotTwo	30	30497	hyrule.are	fighting	85	1	fight	cast	'acid blast'	Your acid blast *** DEVASTATES *** a blue darknut! // A blue darknut is DEAD!! // You receive 216 experience points.	-	+
+1798071125	cmd	DaBotTwo	30	30497	hyrule.are	standing	85	0	-	cast	'acid blast' darknut	Your acid blast >>> ANNIHILATES <<< a blue darknut!	-	-
