@@ -54700,3 +54700,36 @@
 1798081246	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	drop	diploma	You drop a mud school diploma.	-	-
 1798081246	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	purge		Room purged.	-	-
 1798081246	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (40 cleared).	-	-
+1798081246	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	set	skill DaBotTwo class 75	DaBotTwo class skills set to 75 (40 skills).	-	-
+1798081247	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	41	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798081247	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	33	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798081247	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	30	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798081247	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	wear	all	You wear a pendant around your neck. // You wear a torc around your neck. // You wear a band of Draga on your left finger.	-	+
+1798081248	got	DaBotTwo	11	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798081248	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798081249	got	DaBotTwo	11	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798081249	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798081249	got	DaBotTwo	11	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798081249	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	load	obj 30222	You create a short bow.	-	-
+1798081249	got	DaBotTwo	11	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798081249	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	load	obj 30695	You create four bombs.	-	-
+1798081250	got	DaBotTwo	11	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798081250	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798081250	got	DaBotTwo	11	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798081250	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798081250	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield a short bow.	-	+
+1798081250	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798081251	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1798081251	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		axe                 75%  dagger              75%  flail               75%   // sword               75%  whip                75%  dodge               75%   // hand to hand        75%  kick                75%  parry               75%  	-	+
+1798081251	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Glowing) (Humming) a small boomerang	-	+
+1798081251	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a band of Draga	-	+
+1798081253	cmd	Alaric	18	4207	dresden_xmas.are	standing	85	0	-	wake		You are already standing.	-	-
+1798081254	cmd	Alaric	18	4207	dresden_xmas.are	standing	85	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798081257	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798081257	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798081258	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798081258	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798081259	cmd	DaBotTwo	11	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798081260	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798081261	cmd	Alaric	18	4207	dresden_xmas.are	standing	85	0	-	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana   // Level  3: armor                10 mana  	-	+
+1798081261	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+

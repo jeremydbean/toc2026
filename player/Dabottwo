@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798081245
+LogO 1798081247
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 479965
+Plyd 479967
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 173 100 632 100 180
-NewGold 5008
+HMV  173 173 632 632 170 180
+NewGold 5000
 NewPlat 13914
 NewCopp 7319
 NewSilv 2431
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798081245
+LastOut  1798081247
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -284,7 +284,7 @@ HeraldPamphlet 1
 Alig  -859
 ACs 100 100 100 100
 Attr 17 17 17 21 21 8
-AMod 0 10 10 0 10 0
+AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -292,48 +292,48 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 173 632 180
-Cond 0 -1 -1
+Cond 0 48 -1
 Alias / who~
-Sk 73 'axe'
-Sk 73 'dagger'
-Sk 73 'flail'
-Sk 73 'mace'
-Sk 73 'polearm'
-Sk 73 'spear'
-Sk 73 'sword'
-Sk 73 'whip'
-Sk 73 'archery'
-Sk 73 'bash'
-Sk 73 'dirt kicking'
-Sk 73 'disarm'
-Sk 73 'dodge'
-Sk 73 'enhanced damage'
-Sk 73 'hand to hand'
-Sk 74 'kick'
-Sk 73 'parry'
-Sk 73 'trip'
-Sk 73 'second attack'
-Sk 73 'blinding fists'
-Sk 73 'crane dance'
-Sk 73 'fists of fury'
-Sk 73 'herbal brewing'
-Sk 73 'iron skin'
-Sk 73 'levitate'
-Sk 73 'nerve damage'
-Sk 73 'steel fist'
-Sk 73 'stunning blow'
-Sk 73 'despair'
-Sk 73 'fast healing'
-Sk 73 'meditation'
-Sk 73 'ride'
-Sk 73 'shove'
-Sk 73 'recall'
-Sk 73 'provoke'
-Sk 73 'still mind'
-Sk 73 'feign death'
-Sk 73 'touch of karma'
-Sk 73 'seven-sided strike'
-Sk 73 'heroism'
+Sk 75 'axe'
+Sk 75 'dagger'
+Sk 75 'flail'
+Sk 75 'mace'
+Sk 75 'polearm'
+Sk 75 'spear'
+Sk 75 'sword'
+Sk 75 'whip'
+Sk 75 'archery'
+Sk 75 'bash'
+Sk 75 'dirt kicking'
+Sk 75 'disarm'
+Sk 75 'dodge'
+Sk 75 'enhanced damage'
+Sk 75 'hand to hand'
+Sk 75 'kick'
+Sk 75 'parry'
+Sk 75 'trip'
+Sk 75 'second attack'
+Sk 75 'blinding fists'
+Sk 75 'crane dance'
+Sk 75 'fists of fury'
+Sk 75 'herbal brewing'
+Sk 75 'iron skin'
+Sk 75 'levitate'
+Sk 75 'nerve damage'
+Sk 75 'steel fist'
+Sk 75 'stunning blow'
+Sk 75 'despair'
+Sk 75 'fast healing'
+Sk 75 'meditation'
+Sk 75 'ride'
+Sk 75 'shove'
+Sk 75 'recall'
+Sk 75 'provoke'
+Sk 75 'still mind'
+Sk 75 'feign death'
+Sk 75 'touch of karma'
+Sk 75 'seven-sided strike'
+Sk 75 'heroism'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
@@ -634,15 +634,6 @@ ExDe pendant magic provenance~ a pendant, item level 11.
 Quality: magic; made for a monk.
 Made in the warden's hall, 2026-12-24; serial 1798081242001.
 ~
-End
-
-#O
-Vnum 3715
-Nest 0
-Wear 17
-Cost 0
-Cond 100
-Repd 0
 End
 
 #STASH
