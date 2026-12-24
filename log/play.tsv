@@ -50462,3 +50462,34 @@
 1798075502	cmd	Alaric	8	13201	solace.are	fighting	58	0	fight	cast		You feel better!	-	-
 1798075504	cmd	DaBotTwo	17	30438	hyrule.are	fighting	48	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
 1798075504	cmd	Alaric	8	13201	solace.are	fighting	59	0	fight	cast		You lost your concentration.	-	-
+1798075507	cmd	DaBotTwo	17	30438	hyrule.are	fighting	48	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798075507	cmd	Alaric	8	13201	solace.are	fighting	57	0	fight	cast		You feel better!	-	-
+1798075510	cmd	Alaric	8	13201	solace.are	fighting	57	0	fight	cast		You feel better!	-	-
+1798075510	cmd	DaBotTwo	17	30438	hyrule.are	fighting	41	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075510	cmd	DaBotTwo	17	30438	hyrule.are	fighting	41	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075511	cmd	DaBotTwo	17	30438	hyrule.are	fighting	35	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075513	cmd	Alaric	8	13202	solace.are	fighting	58	0	fight	flee		Main Road //   This is the main road in Solace. Down the street you can see various // shops and houses.	-	+
+1798075514	cmd	DaBotTwo	17	30438	hyrule.are	fighting	28	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075515	area	Alaric	8	4207	dresden_xmas.are	solace.are	dresden_xmas.are	91	recall
+1798075515	cmd	Alaric	8	4207	dresden_xmas.are	standing	58	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798075516	cmd	Alaric	8	4202	dresden_xmas.are	standing	58	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798075517	cmd	Alaric	8	4203	dresden_xmas.are	standing	58	0	-	north		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798075517	cmd	Alaric	8	4210	dresden_xmas.are	standing	58	0	-	north		Room of Peace and Healing. //   There are two cots in this room as well as a wash basin and a few towels. // This room is for those who need healing and rest without fear of being	-	+
+1798075517	cmd	DaBotTwo	17	30438	hyrule.are	fighting	21	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075518	cmd	Alaric	8	4210	dresden_xmas.are	standing	58	0	-	sleep		You go to sleep.	-	-
+1798075520	state	Alaric	8	4210	dresden_xmas.are	lvl=8 hp=515/883 mana=279/1232 mv=425/869 align=987 exp=16006 coin=2178148117 bank=35147907094 qp=5203 prac=69 train=83 stash=107/350 remorts=4
+1798075520	cmd	Alaric	8	4210	dresden_xmas.are	sleeping	58	2	-	score		| Name:        Alaric | Level:           8 | Class:     Cleric | // | Played:   338 hours | Sex:          Male | Guild:     Cleric | // | Age:       33 years | Race:        Human | Castle:      None |	-	+
+1798075520	cmd	DaBotTwo	17	30440	hyrule.are	fighting	16	0	fight	flee		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798075522	cmd	DaBotTwo	17	30440	hyrule.are	standing	16	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798075523	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798075524	coin	DaBotTwo	17	30438	hyrule.are	+3700	loot	autoloot	corpse of a red darknut	13847442884
+1798075524	coin	DaBotTwo	17	30438	hyrule.are	+7	loot	autoloot	corpse of a red darknut	13847442891
+1798075524	coin	DaBotTwo	17	30438	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13847512891
+1798075524	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	cast	corpse of a red darknut	13847512929
+1798075524	cmd	DaBotTwo	17	30438	hyrule.are	fighting	93	2	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut. // A red darknut is DEAD!!	-	+
+1798075528	cmd	DaBotTwo	17	30438	hyrule.are	standing	93	0	-	cast	'chill touch' darknut	You lost your concentration. // You dodge a red darknut's attack.	-	-
+1798075531	sightings	Alaric	8	4210	dresden_xmas.are	mob	4202:1/0/0 53:1/0/0 4458:8/0/0 2435:3/0/0 58:1/0/0 2434:6/0/0 4459:1/0/0 4452:1/0/0 2410:1/0/0 9406:7/7/0 9403:4/0/0 9401:2/2/0 9405:2/2/0 4201:1/0/0 10:1/0/0 2411:1/0/0 4444:1/0/0 4456:1/0/0 6003:2/0/0 13003:1/0/0 13001:1/0/0 13215:5/2/0 9407:1/1/0 3719:1/0/0 3718:1/0/0 4600:1/0/0 4616:5/0/0 36:1/0/0 33:1/0/0 4620:1/0/0 35:1/0/0 30:1/0/0 4626:1/0/0 4625:1/0/0 4621:1/0/0 13241:1/0/0
+1798075531	sightings	Alaric	8	4210	dresden_xmas.are	item	13:1/0 16:1/0 4622:3/0
+1798075531	session	Alaric	8	4210	dresden_xmas.are	quit	960s	+1 levels	+1905 exp	-52589797 copper	13 kills	0 deaths	0 quests	279 commands	3 refused	coin: loot 1g 2s 3c, spent 52p 60g	spent on: heal 52p 60g	exp: kills +1917, skilluse +8, flee -20
+1798075531	cmd	DaBotTwo	17	30438	hyrule.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075534	cmd	DaBotTwo	17	30438	hyrule.are	fighting	93	0	fight	cast	'chill touch'	You lost your concentration.	-	-
