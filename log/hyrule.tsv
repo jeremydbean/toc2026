@@ -5098,3 +5098,6 @@
 1798074925	engage	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla foe_hp=100 foe_max=612 party=1 levels=17 classes=Necro hps=95 buffs=-
 1798074945	flee	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=88 secs=20 hp=18 foe_hit=542 foe_max=612
 1798074950	engage	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla foe_hp=88 foe_max=612 party=1 levels=17 classes=Necro hps=100 buffs=-
+1798074971	got	DaBotTwo	17	2	Necro	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798074985	death	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=77 secs=60 how=mob foe_hit=477 foe_max=612
+1798074985	leave	DaBotTwo	17	2	Necro	30449	L3	to=out how=death secs=824 hp=-5

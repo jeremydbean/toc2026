@@ -1,0 +1,476 @@
+#CORPSE
+Id c6b2c726910c863
+Owner DaBotTwo
+Uid P6b249d2c030bb547
+Owned 1
+Room 30449
+Level 17
+Timer 10080
+Died 1798074985
+Saved 1798074985
+Snapshot -
+State live
+Why -
+Objects 26
+Vers 4
+End
+
+#O
+Vnum 30695
+Nest 0
+ShD  three bombs~
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+Val  3 0 0 0 0
+End
+
+#O
+Vnum 30411
+Nest 0
+Wear -1
+Lev  16
+Cost 61250000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear -1
+Lev  8
+Cost 800000
+Cond 99
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear -1
+Lev  5
+Cost 600000
+Cond 95
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30410
+Nest 0
+Wear -1
+Lev  12
+Cost 36450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30401
+Nest 0
+Wear -1
+Lev  8
+Cost 2000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name doomcharm torc rare~
+ShD  Doomcharm, a torc~
+Desc Doomcharm, a torc lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 305 -1 1 0 0 0
+Affect -1 17 -1 -4 17 0 0
+ExDe doomcharm torc rare provenance~ Doomcharm, a torc, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074124002.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name grimcharm amulet rare~
+ShD  Grimcharm, an amulet~
+Desc Grimcharm, an amulet lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 5 12 0 0
+ExDe grimcharm amulet rare provenance~ Grimcharm, an amulet, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074124001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name ashcoil signet rare~
+ShD  Ashcoil, a signet~
+Desc Ashcoil, a signet lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -3 0 0 0
+Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 1 3 0 0
+ExDe ashcoil signet rare provenance~ Ashcoil, a signet, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074124000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name runecoil band rare~
+ShD  Runecoil, a band~
+Desc Runecoil, a band lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 312 -1 9 0 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 6 12 0 0
+ExDe runecoil band rare provenance~ Runecoil, a band, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074123003.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name oakband bracer rare~
+ShD  Oakband, a bracer~
+Desc Oakband, a bracer lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 317 -1 -3 0 0 0
+ExDe oakband bracer rare provenance~ Oakband, a bracer, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074123002.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name gloomband cuff rare~
+ShD  Gloomband, a cuff~
+Desc Gloomband, a cuff lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 324 -1 -1 0 0 0
+ExDe gloomband cuff rare provenance~ Gloomband, a cuff, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074123001.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name embercinch belt rare~
+ShD  Embercinch, a belt~
+Desc Embercinch, a belt lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 313 -1 9 0 0 0
+Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 2 12 0 0
+ExDe embercinch belt rare provenance~ Embercinch, a belt, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074123000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name bonemantle cloak rare~
+ShD  Bonemantle, a cloak~
+Desc Bonemantle, a cloak lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 324 -1 -1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 1 3 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 4 0 0
+ExDe bonemantle cloak rare provenance~ Bonemantle, a cloak, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074122003.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name nightbrace sleeves rare~
+ShD  Nightbrace sleeves~
+Desc Nightbrace sleeves lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 312 -1 9 0 0 0
+Affect -1 17 -1 -2 17 0 0
+Affect -1 17 -1 1 4 0 0
+ExDe nightbrace sleeves rare provenance~ Nightbrace sleeves, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074122002.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name irongrip gauntlets rare~
+ShD  Irongrip gauntlets~
+Desc Irongrip gauntlets lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 312 -1 9 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 11 12 0 0
+ExDe irongrip gauntlets rare provenance~ Irongrip gauntlets, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074122001.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name bonetread sandals rare~
+ShD  Bonetread sandals~
+Desc Bonetread sandals lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 313 -1 9 0 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 15 12 0 0
+ExDe bonetread sandals rare provenance~ Bonetread sandals, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074122000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name oakguard legguards rare~
+ShD  Oakguard legguards~
+Desc Oakguard legguards lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 -4 17 0 0
+ExDe oakguard legguards rare provenance~ Oakguard legguards, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074121003.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name bloodshroud hauberk rare~
+ShD  Bloodshroud, a hauberk~
+Desc Bloodshroud, a hauberk lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 312 -1 9 0 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 12 12 0 0
+ExDe bloodshroud hauberk rare provenance~ Bloodshroud, a hauberk, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074121002.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name runecrown hood rare~
+ShD  Runecrown, a hood~
+Desc Runecrown, a hood lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 313 -1 9 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 2 12 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 -2 24 0 0
+ExDe runecrown hood rare provenance~ Runecrown, a hood, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074121001.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name ashwall shield rare~
+ShD  Ashwall, a shield~
+Desc Ashwall, a shield lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 17 -1 -3 17 0 0
+ExDe ashwall shield rare provenance~ Ashwall, a shield, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074121000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stormfang dagger rare~
+ShD  Stormfang, a dagger~
+Desc Stormfang, a dagger lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  2 2 12 2 0
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 1 4 0 0
+ExDe stormfang dagger rare provenance~ Stormfang, a dagger, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074120001.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name ravenedge knife rare~
+ShD  Ravenedge, a knife~
+Desc Ravenedge, a knife lies here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 347072
+Cond 100
+Repd 0
+Val  2 2 12 2 0
+AffD 'socket' 312 -1 9 0 0 0
+ExDe ravenedge knife rare provenance~ Ravenedge, a knife, item level 17.
+Quality: rare; made for a necromancer.
+Made in the warden's hall, 2026-12-24; serial 1798074120000.
+~
+End
+
+#END

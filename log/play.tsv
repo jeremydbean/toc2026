@@ -49861,3 +49861,17 @@
 1798074959	cmd	DaBotTwo	17	30449	hyrule.are	fighting	74	0	fight	cast	'chill touch'	Your chilling touch scratches Manhandla.	-	-
 1798074962	cmd	DaBotTwo	17	30449	hyrule.are	fighting	69	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
 1798074965	cmd	DaBotTwo	17	30449	hyrule.are	fighting	72	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798074968	cmd	DaBotTwo	17	30449	hyrule.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch scratches Manhandla.	-	-
+1798074971	cmd	DaBotTwo	17	30449	hyrule.are	fighting	43	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798074971	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798074971	cmd	DaBotTwo	17	30449	hyrule.are	fighting	43	0	fight	load	obj 30695	You create four bombs.	-	-
+1798074974	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798074974	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798074975	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	cast	'chill touch'	Your chilling touch scratches Manhandla.	-	-
+1798074978	cmd	DaBotTwo	17	30449	hyrule.are	fighting	33	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
+1798074981	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	cast	'chill touch'	Your chilling touch scratches Manhandla.	-	-
+1798074984	cmd	DaBotTwo	17	30449	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798074985	death	DaBotTwo	17	30449	hyrule.are	mob 30305 Manhandla	killer_lvl=23 last=21 pound hp_before=8 from=30305 age=0s big=24 pound from=30305 age=3s max_hp=223 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=96 burst_secs=8 cause=(violence)
+1798074985	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	839	death
+1798074989	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798074990	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-

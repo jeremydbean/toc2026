@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798074963
+LogO 1798074985
 Vers 4
 Prom ~
 Race human~
@@ -19,7 +19,7 @@ FeatHint 1705
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b2c726910c863~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 473694
+Plyd 473716
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 49 6 17
 MeleeRatio 700 6
 Scro 22
-Room 30449
+Room 4216
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  162 223 1483 1504 228 228
+HMV  1 223 1427 1427 228 228
 NewGold 5051
 NewPlat 13797
 NewCopp 6294
@@ -99,7 +99,7 @@ PkRec 0
 PkGiv 0
 AchKills 5159
 AchQuests 0
-AchDeaths 37
+AchDeaths 38
 AchExplore 255
 AchMaps 32
 AchCompass 0
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798074963
+LastOut  1798074985
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,9 +246,8 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7180
-Exp  35013
+Exp  34950
 Act  65788
-AfBy 512
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -275,17 +274,16 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  5
 Prac 66
 Trai 21
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -12
 Alig  -870
-ACs 11 11 11 11
+ACs 100 100 100 100
 Attr 17 22 17 17 22 8
-AMod 4 2 9 0 0 0
+AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -368,455 +366,6 @@ Sk 78 'heroism'
 Gr 'rom basics'
 Gr 'necro basics'
 Gr 'necro default'
-AffD 'infravision'  17  32   0   0        512          0
-AffD 'armor'  15  10 -20  17          0          0
-AffD 'giant strength'  35   7   4   1          0          0
-AffD 'stone skin'  38   7 -40  17          0          0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name ravenedge knife rare~
-ShD  Ravenedge, a knife~
-Desc Ravenedge, a knife lies here.~
-ExtF 64
-Wear -1
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-Val  2 2 12 2 0
-AffD 'socket' 312 -1 9 0 0 0
-ExDe ravenedge knife rare provenance~ Ravenedge, a knife, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074120000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name stormfang dagger rare~
-ShD  Stormfang, a dagger~
-Desc Stormfang, a dagger lies here.~
-ExtF 64
-Wear 16
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-Val  2 2 12 2 0
-AffD 'socket' 324 -1 -1 0 0 0
-Affect -1 17 -1 1 4 0 0
-ExDe stormfang dagger rare provenance~ Stormfang, a dagger, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074120001.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name ashwall shield rare~
-ShD  Ashwall, a shield~
-Desc Ashwall, a shield lies here.~
-ExtF 64
-Wear 11
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 303 -1 1 0 0 0
-Affect -1 17 -1 -3 17 0 0
-ExDe ashwall shield rare provenance~ Ashwall, a shield, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074121000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name runecrown hood rare~
-ShD  Runecrown, a hood~
-Desc Runecrown, a hood lies here.~
-ExtF 64
-Wear 6
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 2 12 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 -2 24 0 0
-ExDe runecrown hood rare provenance~ Runecrown, a hood, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074121001.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name bloodshroud hauberk rare~
-ShD  Bloodshroud, a hauberk~
-Desc Bloodshroud, a hauberk lies here.~
-ExtF 64
-Wear 5
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 12 12 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 12 12 0 0
-ExDe bloodshroud hauberk rare provenance~ Bloodshroud, a hauberk, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074121002.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name oakguard legguards rare~
-ShD  Oakguard legguards~
-Desc Oakguard legguards lie here.~
-ExtF 64
-Wear 7
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 303 -1 1 0 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 -4 17 0 0
-ExDe oakguard legguards rare provenance~ Oakguard legguards, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074121003.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name bonetread sandals rare~
-ShD  Bonetread sandals~
-Desc Bonetread sandals lie here.~
-ExtF 64
-Wear 8
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 15 12 0 0
-ExDe bonetread sandals rare provenance~ Bonetread sandals, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074122000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name irongrip gauntlets rare~
-ShD  Irongrip gauntlets~
-Desc Irongrip gauntlets lie here.~
-ExtF 64
-Wear 9
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 11 12 0 0
-ExDe irongrip gauntlets rare provenance~ Irongrip gauntlets, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074122001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name nightbrace sleeves rare~
-ShD  Nightbrace sleeves~
-Desc Nightbrace sleeves lie here.~
-ExtF 64
-Wear 10
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 -2 17 0 0
-Affect -1 17 -1 1 4 0 0
-ExDe nightbrace sleeves rare provenance~ Nightbrace sleeves, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074122002.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name bonemantle cloak rare~
-ShD  Bonemantle, a cloak~
-Desc Bonemantle, a cloak lies here.~
-ExtF 64
-Wear 12
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 1 3 0 0
-Affect -1 17 -1 12 12 0 0
-Affect -1 17 -1 1 4 0 0
-ExDe bonemantle cloak rare provenance~ Bonemantle, a cloak, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074122003.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name embercinch belt rare~
-ShD  Embercinch, a belt~
-Desc Embercinch, a belt lies here.~
-ExtF 64
-Wear 13
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-Affect -1 17 -1 -4 17 0 0
-Affect -1 17 -1 2 12 0 0
-ExDe embercinch belt rare provenance~ Embercinch, a belt, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074123000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name gloomband cuff rare~
-ShD  Gloomband, a cuff~
-Desc Gloomband, a cuff lies here.~
-ExtF 64
-Wear 15
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-ExDe gloomband cuff rare provenance~ Gloomband, a cuff, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074123001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name oakband bracer rare~
-ShD  Oakband, a bracer~
-Desc Oakband, a bracer lies here.~
-ExtF 64
-Wear 14
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 317 -1 -3 0 0 0
-ExDe oakband bracer rare provenance~ Oakband, a bracer, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074123002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name runecoil band rare~
-ShD  Runecoil, a band~
-Desc Runecoil, a band lies here.~
-ExtF 64
-Wear 2
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 -2 24 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 6 12 0 0
-ExDe runecoil band rare provenance~ Runecoil, a band, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074123003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name ashcoil signet rare~
-ShD  Ashcoil, a signet~
-Desc Ashcoil, a signet lies here.~
-ExtF 64
-Wear 1
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 317 -1 -3 0 0 0
-Affect -1 17 -1 -4 17 0 0
-Affect -1 17 -1 1 3 0 0
-ExDe ashcoil signet rare provenance~ Ashcoil, a signet, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074124000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name grimcharm amulet rare~
-ShD  Grimcharm, an amulet~
-Desc Grimcharm, an amulet lies here.~
-ExtF 64
-Wear 4
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 5 12 0 0
-ExDe grimcharm amulet rare provenance~ Grimcharm, an amulet, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074124001.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name doomcharm torc rare~
-ShD  Doomcharm, a torc~
-Desc Doomcharm, a torc lies here.~
-ExtF 64
-Wear 3
-Lev  17
-Cost 347072
-Cond 100
-Repd 0
-AffD 'socket' 305 -1 1 0 0 0
-Affect -1 17 -1 -4 17 0 0
-ExDe doomcharm torc rare provenance~ Doomcharm, a torc, item level 17.
-Quality: rare; made for a necromancer.
-Made in the warden's hall, 2026-12-24; serial 1798074124002.
-~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30401
-Nest 0
-Wear -1
-Lev  8
-Cost 2000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear -1
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 95
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 99
-Repd 0
-End
-
-#O
-Vnum 30411
-Nest 0
-Wear -1
-Lev  16
-Cost 61250000
-Cond 100
-Repd 0
 End
 
 #STASH
