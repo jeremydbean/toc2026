@@ -33911,3 +33911,39 @@
 1798129990	cmd	DaBotTwo	48	40168	dungeon.are	fighting	59	0	fight	kick		Your kick wounds The Demi-Lich.	-	-
 1798129993	cmd	DaBotTwo	48	40168	dungeon.are	fighting	59	0	fight	kick		Your kick DISEMBOWELS The Demi-Lich!	-	-
 1798129996	cmd	DaBotTwo	48	40168	dungeon.are	fighting	59	0	fight	kick		Your kick DISEMBOWELS The Demi-Lich!	-	-
+1798129999	cmd	DaBotTwo	48	40168	dungeon.are	fighting	59	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798130003	coin	DaBotTwo	48	40168	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	14112455903
+1798130003	coin	DaBotTwo	48	40168	dungeon.are	+96	loot	kick	corpse of The Demi-Lich	14112455999
+1798130003	cmd	DaBotTwo	48	40168	dungeon.are	fighting	60	1	fight	kick		Your kick wounds The Demi-Lich. // The Demi-Lich is DEAD!! // You receive 116 experience points.	-	+
+1798130006	cmd	DaBotTwo	48	40168	dungeon.are	standing	60	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 48 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 748 experience, 0 quest points.	-	+
+1798130006	cmd	DaBotTwo	48	40169	dungeon.are	standing	60	0	-	east		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798130006	cmd	DaBotTwo	48	40169	dungeon.are	standing	60	0	-	east		Alas, you cannot go that way.	-	-
+1798130007	cmd	DaBotTwo	48	40169	dungeon.are	standing	60	0	-	kill	foe	Your slash maims the lost soul! // The lost soul parries your attack. // The lost soul dodges your attack.	-	+
+1798130010	cmd	DaBotTwo	48	40169	dungeon.are	fighting	60	0	fight	kick		Your kick grazes the lost soul.	-	-
+1798130013	cmd	DaBotTwo	48	40169	dungeon.are	fighting	60	0	fight	kick		Your kick maims the lost soul!	-	-
+1798130016	cmd	DaBotTwo	48	40169	dungeon.are	fighting	61	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798130019	cmd	DaBotTwo	48	40169	dungeon.are	fighting	61	0	fight	kick		Your kick wounds the lost soul.	-	-
+1798130022	cmd	DaBotTwo	48	40169	dungeon.are	fighting	61	0	fight	kick		Your kick DISEMBOWELS the lost soul!	-	-
+1798130024	got	DaBotTwo	48	40169	dungeon.are	39828	Plain vambraces	armor	48	734688	autoloot	corpse of the lost soul
+1798130024	coin	DaBotTwo	48	40169	dungeon.are	+1	loot	autoloot	corpse of the lost soul	14112456000
+1798130024	coin	DaBotTwo	48	40169	dungeon.are	+94	loot	(violence)	corpse of the lost soul	14112456094
+1798130025	cmd	DaBotTwo	48	40169	dungeon.are	standing	59	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 48 (8/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 848 experience, 0 quest points.	-	+
+1798130025	cmd	DaBotTwo	48	40174	dungeon.are	standing	59	0	-	north		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1798130027	got	DaBotTwo	48	40174	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798130027	cmd	DaBotTwo	48	40174	dungeon.are	standing	49	0	-	get	key	You get a tarnished vault key.	-	-
+1798130028	cmd	DaBotTwo	48	40174	dungeon.are	standing	49	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798130030	cmd	DaBotTwo	48	40174	dungeon.are	standing	86	0	-	unlock	north	*Click*	-	-
+1798130030	cmd	DaBotTwo	48	40174	dungeon.are	standing	86	0	-	open	north	Ok.	-	-
+1798130030	cmd	DaBotTwo	48	40175	dungeon.are	standing	86	0	-	north		A sealed burial vault //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.  An iron-bound chest sits in the	-	+
+1798130031	cmd	DaBotTwo	48	40175	dungeon.are	standing	86	0	-	unlock	chest	*Click*	-	-
+1798130032	cmd	DaBotTwo	48	40175	dungeon.are	standing	86	0	-	open	chest	Ok.	-	-
+1798130032	got	DaBotTwo	48	40175	dungeon.are	39945	a perfect sapphire	treasure	30	2755080	get	an iron-bound chest
+1798130032	got	DaBotTwo	48	40175	dungeon.are	39824	Bloodcrown, a coif	armor	48	2938752	get	an iron-bound chest
+1798130032	coin	DaBotTwo	48	40175	dungeon.are	+2200000	loot	get	an iron-bound chest	14114656094
+1798130032	cmd	DaBotTwo	48	40175	dungeon.are	standing	86	0	-	get	all chest	You get a perfect sapphire from an iron-bound chest. // You get Bloodcrown, a coif from an iron-bound chest. // Not an upgrade: -4% damage per round over Gloomcrown of Draga (+1 hidden).	-	+
+1798130033	cmd	DaBotTwo	48	40174	dungeon.are	standing	86	0	-	south		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1798130035	cmd	DaBotTwo	48	40169	dungeon.are	standing	86	0	-	south		A collapsed ossuary //   Names were carved over the niches once; the damp has taken most of them. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798130036	cmd	DaBotTwo	48	40176	dungeon.are	standing	86	0	-	south		A dripping catacomb //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798130037	cmd	DaBotTwo	48	40176	dungeon.are	standing	76	0	-	kill	foe	Your slash *** DEVASTATES *** A Death Knight! // Your slash devastates A Death Knight! // A Death Knight parries your attack.	-	-
+1798130040	cmd	DaBotTwo	48	40176	dungeon.are	fighting	76	0	fight	kick		Your kick grazes A Death Knight.	-	-
+1798130043	cmd	DaBotTwo	48	40176	dungeon.are	fighting	77	0	fight	kick		Your kick decimates A Death Knight!	-	-
