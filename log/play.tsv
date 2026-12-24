@@ -58778,3 +58778,13 @@
 1798084503	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
 1798084504	cmd	Alaric	37	16079	pirate.are	fighting	82	0	fight	cast		A warm feeling fills your body.	-	-
 1798084505	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798084506	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798084506	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798084506	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798084507	cmd	DaBotTwo	30	30491	hyrule.are	standing	100	0	-	kill	gibdo	A gibdo parries your attack. // Your slash misses a gibdo. // Your slash hits a gibdo.	-	+
+1798084507	laid	-	0	0	-	1973	herb	39	a chervil leaf	13032	lakes.are	scatter
+1798084507	laid	-	0	0	-	1974	herb	34	an amaranth plant	13063	lakes.are	scatter
+1798084510	cmd	DaBotTwo	30	30491	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798084512	cmd	DaBotTwo	30	30491	hyrule.are	fighting	96	0	fight	kick		Your kick misses a gibdo.	-	-
+1798084515	cmd	DaBotTwo	30	30491	hyrule.are	fighting	93	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798084519	cmd	DaBotTwo	30	30491	hyrule.are	fighting	90	0	fight	kick		Your kick scratches a gibdo.	-	-
