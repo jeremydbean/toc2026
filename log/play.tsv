@@ -53874,3 +53874,16 @@
 1798080702	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		dagger              73%  dodge               73%  hand to hand        73%   // kick                73%  ride                73%  recall              73%   // You have 21 practice sessions left.	-	-
 1798080702	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      fist wraps	-	-
 1798080702	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Warding band of Breas	-	+
+1798080708	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	22	goto
+1798080708	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798080710	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798080710	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798080711	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798080712	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798080713	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798080714	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798080715	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798080716	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1798080717	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798080719	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1798080720	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your punch hits a keese. // Your punch misses a keese.	-	-
