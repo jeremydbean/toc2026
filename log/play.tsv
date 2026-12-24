@@ -38628,3 +38628,31 @@
 1798139054	coin	DaBotTwo	52	40241	dungeon.are	+42180000	loot	get	an iron-bound chest	14520853680
 1798139054	cmd	DaBotTwo	52	40241	dungeon.are	standing	66	0	-	get	all chest	You get a Moth-eaten coif from an iron-bound chest. // Not an upgrade: -3% damage per round over Gloomcrown of Draga. // You get 4218 gold coins from an iron-bound chest.	-	-
 1798139055	cmd	DaBotTwo	52	40241	dungeon.are	standing	67	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798139063	cmd	DaBotTwo	52	40241	dungeon.are	standing	67	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798139063	cmd	DaBotTwo	52	40227	dungeon.are	standing	67	0	-	north		A sunken mushroom grove //   Every step raises a puff of drifting spores that glitter in the dark. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798139065	cmd	DaBotTwo	52	40228	dungeon.are	standing	67	0	-	west		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  This	-	+
+1798139066	cmd	DaBotTwo	52	40228	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
+1798139067	cmd	DaBotTwo	52	40228	dungeon.are	standing	67	0	-	unlock	south	*Click*	-	-
+1798139068	cmd	DaBotTwo	52	40228	dungeon.are	standing	67	0	-	open	south	Ok.	-	-
+1798139068	cmd	DaBotTwo	52	40242	dungeon.are	standing	67	0	-	south		A sealed spore cellar //   Something has been dragged through here, leaving a trail of crushed caps. // Every step raises a puff of drifting spores that glitter in the dark.  An	-	+
+1798139070	cmd	DaBotTwo	52	40242	dungeon.are	standing	67	0	-	unlock	chest	*Click*	-	-
+1798139070	cmd	DaBotTwo	52	40242	dungeon.are	standing	67	0	-	open	chest	Ok.	-	-
+1798139070	got	DaBotTwo	52	40242	dungeon.are	39830	a Grim cape of Branani	armor	52	28121808	get	an iron-bound chest
+1798139070	coin	DaBotTwo	52	40242	dungeon.are	+42180000	loot	get	an iron-bound chest	14563033680
+1798139070	cmd	DaBotTwo	52	40242	dungeon.are	standing	67	0	-	get	all chest	You get a Grim cape of Branani from an iron-bound chest. // Not an upgrade: +1% toughness over Oakmantle of Dresden. // You get 4218 gold coins from an iron-bound chest.	-	-
+1798139071	cmd	DaBotTwo	52	40228	dungeon.are	standing	67	0	-	north		A Healing Room //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  This	-	+
+1798139073	cmd	DaBotTwo	52	40229	dungeon.are	standing	67	0	-	west		A dripping fungal gallery //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798139074	cmd	DaBotTwo	52	40230	dungeon.are	standing	67	0	-	west		A forest of pale stalks //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798139075	cmd	DaBotTwo	52	40230	dungeon.are	standing	67	0	-	kill	foe	A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack. // Your slash grazes A Dwarven Miner.	-	-
+1798139078	cmd	DaBotTwo	52	40230	dungeon.are	fighting	68	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798139081	cmd	DaBotTwo	52	40230	dungeon.are	fighting	67	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798139083	cmd	DaBotTwo	52	40230	dungeon.are	fighting	67	0	fight	kick		Your kick MUTILATES A Dwarven Miner!	-	-
+1798139087	cmd	DaBotTwo	52	40230	dungeon.are	fighting	66	0	fight	kick		Your kick misses A Dwarven Miner.	-	-
+1798139090	cmd	DaBotTwo	52	40230	dungeon.are	fighting	66	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139093	cmd	DaBotTwo	52	40230	dungeon.are	fighting	66	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1798139096	cmd	DaBotTwo	52	40230	dungeon.are	fighting	67	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139099	cmd	DaBotTwo	52	40230	dungeon.are	fighting	66	0	fight	kick		Your kick mauls A Dwarven Miner.	-	-
+1798139100	got	DaBotTwo	52	40230	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1798139100	coin	DaBotTwo	52	40230	dungeon.are	+14060000	loot	autoloot	corpse of A Dwarven Miner	14577093680
+1798139100	coin	DaBotTwo	52	40230	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	14577093681
+1798139100	coin	DaBotTwo	52	40230	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	14577093781
