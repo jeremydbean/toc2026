@@ -2223,7 +2223,7 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   b.ap:line("bladestorm           73%  headsman's blow      73%  kick                 73%")
   b.ap:gmcp("Char.Target", { fighting = true })
   b.take()
-  b.tick(4)
+  b.tick(9)
   local sk_out = b.take()
   yes(not has(sk_out, "bladestorm") and not has(sk_out, "headsman"), "skips high-level warrior skills at level 6")
   yes(has(sk_out, "kick"), "uses level-appropriate kick at level 6")

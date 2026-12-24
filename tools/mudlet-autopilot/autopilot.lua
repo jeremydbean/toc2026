@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.8"
+AP.VERSION = "2026-12-22.9"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -4952,7 +4952,7 @@ function AP:hyrule_kit_step(now)
       self.hy_d_min_hp = 100
     end
     self.hy_death_rekit = false
-    self:wait(2.5)
+    self:wait(8)
     return
   end
 end
@@ -5026,10 +5026,11 @@ function AP:hyrule_engage_foe(now, kw, kind)
   if sp then
     self.last_cast = sp
     self:send("cast '" .. sp .. "' " .. kw)
+    self:wait(3.2)
   else
     self:send("kill " .. kw)
+    self:wait(2)
   end
-  self:wait(2)
 end
 
 function AP:hyrule_walk_to(now, goal)
@@ -5137,18 +5138,21 @@ function AP:decide_hyrule(now)
     if self:can_cast("infravision") and not (self.affects and self.affects["infravision"]) then
       self.last_cast = "infravision"
       self:send("cast 'infravision'")
+      self:wait(3.2)
     elseif self:can_cast("continual light") and not self.has_light then
       self.last_cast = "continual light"
       self:send("cast 'continual light'")
       self:send("get ball")
       self:send("wear ball")
+      self:wait(3.2)
     elseif self.light_item then
       self:send("wear " .. self.light_item)
+      self:wait(1.5)
     else
       self:send("load obj 30546")
       self:send("wear all")
+      self:wait(1.5)
     end
-    self:wait(1.5)
     return
   end
 
@@ -5167,34 +5171,40 @@ function AP:decide_hyrule(now)
       if self:can_cast("cure blindness") then
         self.last_cast = "cure blindness"
         self:send("cast 'cure blindness'")
+        self:wait(3.2)
       elseif self.blind_potion_word then
         self:send("quaff " .. self.blind_potion_word)
+        self:wait(1.5)
       else
         self:send("at 4208 heal blind")
+        self:wait(1.5)
       end
-      self:wait(1.5)
       return
     elseif self.affects and self.affects["poison"] then
       if self:can_cast("cure poison") then
         self.last_cast = "cure poison"
         self:send("cast 'cure poison'")
+        self:wait(3.2)
       elseif self.poison_potion_word then
         self:send("quaff " .. self.poison_potion_word)
+        self:wait(1.5)
       else
         self:send("at 4208 heal poison")
+        self:wait(1.5)
       end
-      self:wait(1.5)
       return
     elseif self.affects and self.affects["plague"] then
       if self:can_cast("cure disease") then
         self.last_cast = "cure disease"
         self:send("cast 'cure disease'")
+        self:wait(3.2)
       elseif self.poison_potion_word then
         self:send("quaff " .. self.poison_potion_word)
+        self:wait(1.5)
       else
         self:send("at 4208 heal disease")
+        self:wait(1.5)
       end
-      self:wait(1.5)
       return
     end
   end
@@ -5209,7 +5219,7 @@ function AP:decide_hyrule(now)
   if low and not self.fighting and not skip_rest_buff then
     if self:hp_pct() < self.cfg.rest_below_hp and self:heal_spell() then
       self:send("cast '" .. self:heal_spell() .. "'")
-      self:wait(1.5)
+      self:wait(3.2)
       return
     end
     if now >= (self.sleep_blocked_until or 0) then
@@ -5228,7 +5238,7 @@ function AP:decide_hyrule(now)
     if buff then
       self.buff_tried[buff] = now
       self:send("cast '" .. buff .. "'")
-      self:wait(1.5)
+      self:wait(3.2)
       return
     end
     local bsk = self:buff_skill(now)
