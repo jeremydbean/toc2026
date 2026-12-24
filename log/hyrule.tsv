@@ -5275,3 +5275,8 @@
 1798077902	got	DaBotTwo	38	2	Necro	30519	L6	obj=30378 obj_name=the_Heart_Guard_of_the_Dragon type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
 1798077902	got	DaBotTwo	38	2	Necro	30519	L6	obj=30587 obj_name=the_Gohma_eye-lance type=weapon obj_level=40 how=autoloot from=corpse_of_Gohma
 1798077902	got	DaBotTwo	38	2	Necro	30519	L6	obj=30596 obj_name=the_Dragon's_Heart_Container type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798077910	got	DaBotTwo	38	2	Necro	30524	L6	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=get from=the_Dragon's_treasure_chest
+1798077911	leave	DaBotTwo	38	2	Necro	30524	L6	to=over how=enter secs=923 hp=58
+1798077911	enter	DaBotTwo	38	2	Necro	30282	over	from=L6 how=enter hp=58
+1798077911	crumbled	DaBotTwo	38	2	Necro	30282	over	dungeon=6 maps=1 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=6
+1798077913	leave	DaBotTwo	38	2	Necro	30282	over	to=out how=goto secs=2 hp=58

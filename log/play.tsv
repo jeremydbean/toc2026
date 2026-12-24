@@ -52400,3 +52400,101 @@
 1798077902	coin	DaBotTwo	38	30519	hyrule.are	+86	loot	shoot	corpse of Gohma	13911403699
 1798077902	cmd	DaBotTwo	38	30519	hyrule.are	fighting	56	2	fight	shoot	gohma	You draw, aim at Gohma and let an arrow fly. // Your arrow hits Gohma. // Gohma is DEAD!!	-	+
 1798077905	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	remove	bow	You stop using a short bow.	-	-
+1798077905	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798077906	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	wear	upgrade	You wield Ashedge, a dagger. // You feel quite confident with Ashedge, a dagger.	-	-
+1798077906	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798077906	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	get	all corpse	I see no corpse here.	-	-
+1798077906	got	DaBotTwo	38	30519	hyrule.are	16	the guts of Gohma	food	0	0	get	the floor
+1798077906	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	get	all	You get the guts of Gohma.	-	-
+1798077907	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	get	key	I see no key here.	-	-
+1798077907	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798077907	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	get	all corpse	I see no corpse here.	-	-
+1798077907	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	get	key	I see no key here.	-	-
+1798077908	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798077908	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	open	north	Ok.	-	-
+1798077908	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	north		Level 6: Dragon's Glowing Sanctum //   Polished red stone glows with a soft golden light in this sanctum, warming // the dragon carvings along its walls, every one turned toward an iron-banded	-	+
+1798077908	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	get	all corpse	I see no corpse here.	-	-
+1798077909	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	get	key	I see no key here.	-	-
+1798077909	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	unlock	north	I see no door north here.	-	-
+1798077909	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	open	north	I see no door north here.	-	-
+1798077909	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	north		Alas, you cannot go that way.	-	-
+1798077910	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798077910	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	0	-	open	chest	Ok.	-	-
+1798077910	got	DaBotTwo	38	30524	hyrule.are	30405	the sixth Triforce shard	treasure	33	6000000	get	the Dragon's treasure chest
+1798077910	item	DaBotTwo	38	30524	hyrule.are	30635	the Dragon's key	type=key level=33 worn=1 nested=0 timer=0 cond=100 inside=0	get
+1798077910	cmd	DaBotTwo	38	30524	hyrule.are	standing	56	26	-	get	all chest	You get the sixth Triforce shard from the Dragon's treasure chest. // The Dragon's key crumbles away in your hand, its work done.	-	-
+1798077911	cmd	DaBotTwo	38	30282	hyrule.are	standing	58	0	-	enter	light	You enter the Dragon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Dragon's Gate	-	+
+1798077911	item	DaBotTwo	38	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798077911	item	DaBotTwo	38	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798077911	item	DaBotTwo	38	30282	hyrule.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798077911	cmd	DaBotTwo	38	30282	hyrule.are	standing	58	0	-	enter	portal	You do not see that here.	-	-
+1798077913	area	DaBotTwo	38	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	932	goto
+1798077913	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	58	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798077914	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	58	0	-	wake		You are already standing.	-	-
+1798077915	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Necro	2	77960	500	advance
+1798077915	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Necro	2	77960	0	advance
+1798077915	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Necro	2	77960	0	advance
+1798077915	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	58	51	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/545 hp, 84/3457 m, 8/404 end 4/155 prac.	-	+
+1798077915	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	31	0	-	remove	all	You stop using a Blue Candle. // You stop using Bonecharm, a pendant. // You stop using Ironcharm, an amulet.	-	+
+1798077915	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You drop the sixth Triforce shard. // You drop the guts of Gohma. // You drop the Dragon's Heart Container.	-	+
+1798077915	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1798077916	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You drop a short bow. // You drop a small boomerang. // You drop the first Triforce shard.	-	+
+1798077916	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1798077916	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	drop	all	You are not carrying anything.	-	-
+1798077916	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	purge		Room purged.	-	-
+1798077917	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798077917	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	30	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798077917	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	30	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798077917	got	DaBotTwo	70	2	limbo_xmas.are	39820	Mirefang of Dresden	weapon	43	3948948	dungeon	-
+1798077917	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic weapon necromancer	You make Mirefang of Dresden (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077918	got	DaBotTwo	70	2	limbo_xmas.are	39820	Nightreaver of Devota	weapon	43	3948948	dungeon	-
+1798077918	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic weapon necromancer	You make Nightreaver of Devota (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077918	got	DaBotTwo	70	2	limbo_xmas.are	39829	Nightward of Valhalla	armor	43	3948948	dungeon	-
+1798077918	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic shield necromancer	You make Nightward of Valhalla (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077918	got	DaBotTwo	70	2	limbo_xmas.are	39824	Mirecrown of Elestair	armor	43	3948948	dungeon	-
+1798077918	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic head necromancer	You make Mirecrown of Elestair (epic, level 43, for a necromancer, 2 sockets).	-	-
+1798077918	got	DaBotTwo	70	2	limbo_xmas.are	39823	Wrathhide of the Abyss	armor	43	3948948	dungeon	-
+1798077918	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic body necromancer	You make Wrathhide of the Abyss (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077919	got	DaBotTwo	70	2	limbo_xmas.are	39825	Wrathguard of Mahn-Tor	armor	43	3948948	dungeon	-
+1798077919	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic legs necromancer	You make Wrathguard of Mahn-Tor (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077919	got	DaBotTwo	70	2	limbo_xmas.are	39826	Thornstride of Devota	armor	43	3948948	dungeon	-
+1798077919	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic feet necromancer	You make Thornstride of Devota (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077919	got	DaBotTwo	70	2	limbo_xmas.are	39827	Wrathgrasp of Draga	armor	43	3948948	dungeon	-
+1798077919	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic hands necromancer	You make Wrathgrasp of Draga (epic, level 43, for a necromancer, 0 sockets).	-	-
+1798077919	got	DaBotTwo	70	2	limbo_xmas.are	39828	Thornbrace of Valhalla	armor	43	3948948	dungeon	-
+1798077919	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic arms necromancer	You make Thornbrace of Valhalla (epic, level 43, for a necromancer, 0 sockets).	-	-
+1798077920	got	DaBotTwo	70	2	limbo_xmas.are	39830	Runemantle of Draga	armor	43	3948948	dungeon	-
+1798077920	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic about necromancer	You make Runemantle of Draga (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077920	got	DaBotTwo	70	2	limbo_xmas.are	39831	Ravencinch of Devota	armor	43	3948948	dungeon	-
+1798077920	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic waist necromancer	You make Ravencinch of Devota (epic, level 43, for a necromancer, 1 socket).	-	-
+1798077920	got	DaBotTwo	70	2	limbo_xmas.are	39832	Mirecuff of Dresden	armor	43	3948948	dungeon	-
+1798077920	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	33	0	-	dungeon	loot 43 epic wrist necromancer	You make Mirecuff of Dresden (epic, level 43, for a necromancer, 0 sockets).	-	-
