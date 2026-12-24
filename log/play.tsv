@@ -45622,3 +45622,28 @@
 1798156710	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
 1798156711	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
 1798156712	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798156713	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798156715	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798156717	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798156718	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your slash hits a keese. // Your slash scratches a keese. // Your slash injures a keese.	-	+
+1798156721	cmd	DaBotTwo	24	30455	hyrule.are	fighting	99	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798156723	cmd	DaBotTwo	24	30455	hyrule.are	fighting	99	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798156727	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a keese.	-	-
+1798156730	coin	DaBotTwo	24	30455	hyrule.are	+5300	loot	autoloot	corpse of a keese	14471427946
+1798156730	coin	DaBotTwo	24	30455	hyrule.are	+243	loot	autoloot	corpse of a keese	14471428189
+1798156730	coin	DaBotTwo	24	30455	hyrule.are	+400000	loot	autoloot	corpse of a keese	14471828189
+1798156730	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	kick	corpse of a keese	14471828229
+1798156730	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	2	fight	kick		Your kick mauls a keese. // A keese is DEAD!! // You receive 60 experience points.	-	+
+1798156733	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798156733	got	DaBotTwo	24	30455	hyrule.are	13	the heart of a keese	food	0	0	get	the floor
+1798156733	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	get	all	You get a small key. // You get the heart of a keese.	-	-
+1798156733	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798156733	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798156734	cmd	DaBotTwo	24	30455	hyrule.are	standing	98	0	-	wear	all		-	-
+1798156734	cmd	DaBotTwo	24	30456	hyrule.are	standing	98	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798156734	cmd	DaBotTwo	24	30456	hyrule.are	standing	98	0	-	east		Alas, you cannot go that way.	-	-
+1798156735	cmd	DaBotTwo	24	30457	hyrule.are	standing	98	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798156736	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798156738	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	kill	keese	Your slash hits a keese. // Your slash scratches a keese. // Your slash hits a keese.	-	-
+1798156740	cmd	DaBotTwo	24	30460	hyrule.are	fighting	97	0	fight	kick		Your kick misses a keese.	-	-
+1798156743	cmd	DaBotTwo	24	30460	hyrule.are	fighting	97	0	fight	kick		Your kick misses a keese.	-	-
