@@ -32281,3 +32281,11 @@
 1798126872	cmd	DaBotTwo	45	40015	dungeon.are	standing	63	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798126874	cmd	DaBotTwo	45	40016	dungeon.are	standing	64	0	-	north		A chamber of cracked basalt //   The stink of sulphur hangs heavy here.  A broken anvil lies half sunk in // hardened slag.	-	+
 1798126875	cmd	DaBotTwo	45	40016	dungeon.are	standing	64	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798126883	cmd	DaBotTwo	45	40017	dungeon.are	standing	64	0	-	north		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1798126884	cmd	DaBotTwo	45	40017	dungeon.are	standing	64	0	-	kill	foe	An Efreet parries your attack. // Your slash maims an Efreet! // An Efreet dodges your attack.	-	-
+1798126887	cmd	DaBotTwo	45	40017	dungeon.are	fighting	63	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798126889	cmd	DaBotTwo	45	40017	dungeon.are	fighting	63	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798126892	cmd	DaBotTwo	45	40017	dungeon.are	fighting	63	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798126895	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=23 mobs_fought=15 secs=900
+1798126896	cmd	DaBotTwo	45	40017	dungeon.are	fighting	63	0	fight	kick		Your kick scratches an Efreet.	-	-
+1798126899	cmd	DaBotTwo	45	40017	dungeon.are	fighting	63	0	fight	kick		Your kick grazes an Efreet.	-	-
