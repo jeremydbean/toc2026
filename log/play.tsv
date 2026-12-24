@@ -34993,3 +34993,50 @@
 1798132321	cmd	Alaric	47	40072	dungeon.are	standing	94	0	-	south		The swashbuckler lunges into your path before you can get away! // The swashbuckler's slash grazes you. [-8] // Your Flaming Aura scratches The swashbuckler. [-4]	-	-
 1798132323	cmd	DaBotTwo	51	40162	dungeon.are	fighting	97	0	fight	kick		Your kick devastates A Scorched Giant!	-	-
 1798132326	cmd	DaBotTwo	51	40162	dungeon.are	fighting	98	0	fight	kick		Your kick devastates A Scorched Giant!	-	-
+1798132329	cmd	DaBotTwo	51	40162	dungeon.are	fighting	98	0	fight	kick		Your kick hits A Scorched Giant.	-	-
+1798132332	cmd	DaBotTwo	51	40162	dungeon.are	fighting	98	0	fight	kick		Your kick misses A Scorched Giant.	-	-
+1798132333	coin	Alaric	47	40072	dungeon.are	+1	loot	autogold	corpse of The swashbuckler	37518539875
+1798132333	got	DaBotTwo	51	40162	dungeon.are	39824	a Fine hood	armor	51	13790502	autoloot	corpse of A Scorched Giant
+1798132333	coin	DaBotTwo	51	40162	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	14135742670
+1798132333	coin	DaBotTwo	51	40162	dungeon.are	+100	loot	(violence)	corpse of A Scorched Giant	14135742770
+1798132335	cmd	DaBotTwo	51	40162	dungeon.are	standing	99	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 120 experience, 0 quest points.	-	+
+1798132335	cmd	DaBotTwo	51	40162	dungeon.are	standing	99	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798132335	cmd	Alaric	47	40072	dungeon.are	standing	89	0	-	look	i cor	Corpse of The swashbuckler contains: //      Nothing.	-	-
+1798132336	cmd	Alaric	47	40072	dungeon.are	standing	89	0	-	look		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798132337	cmd	Alaric	47	40075	dungeon.are	standing	89	0	-	south		A narrow smugglers' passage //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1798132337	cmd	DaBotTwo	51	40166	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. // A smoking fissure	-	+
+1798132338	cmd	DaBotTwo	51	40166	dungeon.are	standing	98	0	-	kill	foe	The hellhound dodges your attack. // The hellhound dodges your attack. // Your slash decimates the hellhound!	-	-
+1798132339	cmd	Alaric	47	40075	dungeon.are	standing	89	0	-	scan		The swashbuckler                   -to the East.	-	-
+1798132340	cmd	Alaric	47	40080	dungeon.are	standing	89	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798132341	cmd	DaBotTwo	51	40166	dungeon.are	fighting	98	0	fight	kick		Your kick injures the hellhound.	-	-
+1798132344	cmd	DaBotTwo	51	40166	dungeon.are	fighting	96	0	fight	kick		Your kick devastates the hellhound!	-	-
+1798132346	refused	Alaric	47	40080	dungeon.are	fighting	88	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132347	refused	Alaric	47	40080	dungeon.are	fighting	88	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132347	cmd	DaBotTwo	51	40166	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798132350	cmd	DaBotTwo	51	40166	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the hellhound.	-	-
+1798132353	cmd	DaBotTwo	51	40166	dungeon.are	fighting	97	0	fight	kick		Your kick mauls the hellhound.	-	-
+1798132356	cmd	DaBotTwo	51	40166	dungeon.are	fighting	94	0	fight	kick		Your kick injures the hellhound.	-	-
+1798132356	cmd	Alaric	47	40080	dungeon.are	fighting	84	0	fight	cast		A warm feeling fills your body.	-	-
+1798132357	got	DaBotTwo	51	40166	dungeon.are	39828	Fine sleeves	armor	51	13790502	autoloot	corpse of the hellhound
+1798132357	coin	DaBotTwo	51	40166	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14135742771
+1798132357	coin	DaBotTwo	51	40166	dungeon.are	+94	loot	(violence)	corpse of the hellhound	14135742865
+1798132359	cmd	DaBotTwo	51	40166	dungeon.are	standing	93	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (2/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 220 experience, 0 quest points.	-	+
+1798132359	cmd	DaBotTwo	51	40169	dungeon.are	standing	93	0	-	east		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  Black // glass crunches underfoot where the rock once ran like water.	-	+
+1798132360	cmd	DaBotTwo	51	40169	dungeon.are	standing	93	0	-	east		Alas, you cannot go that way.	-	-
+1798132361	cmd	DaBotTwo	51	40175	dungeon.are	standing	93	0	-	south		A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798132362	cmd	DaBotTwo	51	40175	dungeon.are	standing	93	0	-	kill	foe	Your slash mauls the Great Red Dragon. // Your slash === OBLITERATES === the Great Red Dragon! // The Great Red Dragon parries your attack.	-	+
+1798132365	cmd	DaBotTwo	51	40175	dungeon.are	fighting	94	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1798132366	coin	Alaric	47	40080	dungeon.are	+1	loot	autogold	corpse of The swashbuckler	37518539876
+1798132367	cmd	Alaric	47	40080	dungeon.are	standing	93	0	-	look	i cor	Corpse of The swashbuckler contains: //      Nothing.	-	-
+1798132368	cmd	DaBotTwo	51	40175	dungeon.are	fighting	94	0	fight	kick		Your kick grazes the Great Red Dragon.	-	-
+1798132368	cmd	Alaric	47	40075	dungeon.are	standing	93	0	-	west		A narrow smugglers' passage //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A crude map of the trade roads is pinned up, the ambush spots	-	+
+1798132369	cmd	Alaric	47	40079	dungeon.are	standing	93	0	-	west		A barracks of filthy cots //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798132370	cmd	Alaric	47	40082	dungeon.are	standing	93	0	-	north		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1798132370	cmd	DaBotTwo	51	40175	dungeon.are	fighting	94	0	fight	kick		Your kick MUTILATES the Great Red Dragon!	-	-
+1798132371	cmd	Alaric	47	40082	dungeon.are	standing	93	0	-	north		The sailor lunges into your path before you can get away! // You dodge The sailor's attack.	-	-
+1798132373	cmd	Alaric	47	40082	dungeon.are	fighting	93	0	fight	scan		Wendel the Silent                  -to the North.	-	-
+1798132373	cmd	DaBotTwo	51	40175	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the Great Red Dragon.	-	-
+1798132375	coin	DaBotTwo	51	40175	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	14135742866
+1798132375	coin	DaBotTwo	51	40175	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	14135742964
+1798132376	cmd	DaBotTwo	51	40175	dungeon.are	standing	95	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (3/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 320 experience, 0 quest points.	-	+
+1798132377	cmd	DaBotTwo	51	40175	dungeon.are	standing	95	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
