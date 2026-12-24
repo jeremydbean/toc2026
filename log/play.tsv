@@ -34879,3 +34879,21 @@
 1798132134	cmd	Alaric	46	40061	dungeon.are	standing	100	0	-	west		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.  This is a	-	+
 1798132134	cmd	Alaric	46	40064	dungeon.are	standing	100	0	-	west		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1798132135	cmd	Alaric	46	40067	dungeon.are	standing	100	0	-	south		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798132136	cmd	Alaric	46	40067	dungeon.are	standing	100	0	-	south		The Captain lunges into your path before you can get away! // The Captain's claw grazes you. [-7] // Your Flaming Aura scratches the Captain. [-4]	-	-
+1798132137	refused	Alaric	46	40067	dungeon.are	fighting	99	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798132147	coin	Alaric	46	40067	dungeon.are	+1	loot	autogold	corpse of the Captain	37516429868
+1798132155	cmd	Alaric	46	40067	dungeon.are	standing	97	0	-	look	i cor	Corpse of the Captain contains: //      Nothing.	-	-
+1798132156	cmd	Alaric	46	40067	dungeon.are	standing	97	0	-	look		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798132156	cmd	Alaric	46	40071	dungeon.are	standing	97	0	-	south		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798132158	cmd	Alaric	46	40071	dungeon.are	standing	97	0	-	south		The bucaneer lunges into your path before you can get away! // You dodge The bucaneer's attack.	-	-
+1798132171	coin	Alaric	46	40071	dungeon.are	+1	loot	autogold	corpse of The bucaneer	37516429869
+1798132182	cmd	Alaric	46	40071	dungeon.are	standing	91	0	-	look	i cor	Corpse of The bucaneer contains: //      Nothing.	-	-
+1798132184	cmd	Alaric	46	40074	dungeon.are	standing	91	0	-	south		A rough-cut stair landing //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798132185	cmd	Alaric	46	40074	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1798132186	cmd	Alaric	46	40077	dungeon.are	standing	91	0	-	west		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798132188	cmd	Alaric	46	40074	dungeon.are	standing	91	0	-	east		A rough-cut stair landing //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798132188	cmd	Alaric	46	40078	dungeon.are	standing	91	0	-	east		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798132191	cmd	Alaric	46	40078	dungeon.are	standing	91	0	-	open		It's locked.	-	-
+1798132193	cmd	Alaric	46	40078	dungeon.are	fighting	91	0	fight	unlock	north	You can't do that, you're fighting!	-	-
+1798132194	cmd	Alaric	46	40078	dungeon.are	fighting	91	0	fight	confuse		You lost your concentration.	-	-
+1798132197	cmd	Alaric	46	40078	dungeon.are	fighting	89	0	fight	cast		A warm feeling fills your body.	-	-
