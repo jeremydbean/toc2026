@@ -55728,3 +55728,29 @@
 1798082047	cmd	Alaric	22	29063	korzath1.are	standing	74	0	-	south		Corridor //   Security guards and the Heads of Security are keeping an eye out for // anyone looking suspicious.  You notice a hole in the west wall and inside	-	+
 1798082047	cmd	Alaric	22	29063	korzath1.are	standing	74	0	-	kill	gu	They aren't here.	-	-
 1798082048	cmd	DaBotTwo	17	30438	hyrule.are	fighting	64	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798082049	cmd	Alaric	22	29065	korzath1.are	standing	74	0	-	south		Service Hallway //   The service hallway leads east towards the main work centers of the // fortress.  You wonder what all the noises are that are coming from that	-	+
+1798082050	cmd	Alaric	22	29065	korzath1.are	standing	74	0	-	kill	gu	Your chop wounds a security guard. [-18] // Your chop *** DEMOLISHES *** a security guard! [-58] // Your chop *** DEVASTATES *** a security guard! [-65]	-	+
+1798082051	cmd	DaBotTwo	17	30438	hyrule.are	fighting	64	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082053	cmd	Alaric	22	29065	korzath1.are	fighting	72	0	fight	cast		You feel better!	-	-
+1798082054	cmd	DaBotTwo	17	30438	hyrule.are	fighting	61	0	fight	kick		Your kick misses a red darknut.	-	-
+1798082056	cmd	Alaric	22	29065	korzath1.are	fighting	75	0	fight	cast		You feel better!	-	-
+1798082058	cmd	DaBotTwo	17	30438	hyrule.are	fighting	61	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082060	cmd	Alaric	22	29065	korzath1.are	fighting	76	0	fight	cast		You feel better!	-	-
+1798082061	cmd	DaBotTwo	17	30438	hyrule.are	fighting	61	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082064	cmd	DaBotTwo	17	30438	hyrule.are	fighting	61	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082064	coin	DaBotTwo	17	30438	hyrule.are	+20000	loot	autoloot	corpse of a red darknut	13964514206
+1798082064	coin	DaBotTwo	17	30438	hyrule.are	+3000	loot	autoloot	corpse of a red darknut	13964517206
+1798082064	coin	DaBotTwo	17	30438	hyrule.are	+105	loot	autoloot	corpse of a red darknut	13964517311
+1798082064	coin	DaBotTwo	17	30438	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13964587311
+1798082064	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	(violence)	corpse of a red darknut	13964587349
+1798082066	cmd	Alaric	22	29065	korzath1.are	fighting	78	0	fight	cast		You feel better!	-	-
+1798082068	cmd	DaBotTwo	17	30438	hyrule.are	standing	65	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798082068	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	down		Level 3: Pitch-Scented Cellar //   Cramped and cool, this brick basement is laid out in narrow ledges over // dark gaps, and it smells of wet timber and pitch. Water drips somewhere	-	+
+1798082068	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	push	block	I see no block here.	-	-
+1798082069	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	down		Alas, you cannot go that way.	-	-
+1798082069	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	push	block	I see no block here.	-	-
+1798082069	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	down		Alas, you cannot go that way.	-	-
+1798082069	got	DaBotTwo	17	30454	hyrule.are	30411	the dungeon raft	boat	16	61250000	get	the floor
+1798082069	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	get	raft	You get the dungeon raft.	-	-
+1798082070	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	get	key	I see no key here.	-	-
+1798082070	cmd	DaBotTwo	17	30454	hyrule.are	standing	65	0	-	wear	all		-	-
