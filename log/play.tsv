@@ -52607,3 +52607,27 @@
 1798077932	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
 1798077932	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798077932	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798077935	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798077938	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798077939	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798077939	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		animate parts       91%  armor               91%  blindness           91%   // cancellation        91%  cause light         91%  cause serious       91%   // chill touch         91%  cone of cold        91%  create skeleton     91%  	-	+
+1798077939	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1798077939	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Grimloop of the Abyss	-	+
+1798077940	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	27	goto
+1798077940	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798077940	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798077940	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798077940	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	0	enter
+1798077940	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798077941	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798077948	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798077948	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798077949	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798077950	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798077950	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798077951	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798077952	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	cast	'icicle' rope	Your icicle does UNSPEAKABLE things to a rope!	-	-
+1798077955	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a rope!	-	-
+1798077958	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle >>> ANNIHILATES <<< a rope!	-	-
+1798077961	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798077964	cmd	DaBotTwo	43	30526	hyrule.are	fighting	92	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a rope!	-	-
