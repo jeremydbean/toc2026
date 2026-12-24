@@ -49040,3 +49040,39 @@
 1798073891	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Champion's ring	-	+
 1798073896	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	23	goto
 1798073896	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798073898	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798073898	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798073899	cmd	DaBotTwo	11	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798073900	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798073901	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798073902	cmd	DaBotTwo	11	30241	hyrule.are	standing	100	0	-	east		Flower Field //   A wide field of tall grass and bright flowers sways in the wind, humming // with bees. Overhead there is a strange whirring, and every so often a great	-	+
+1798073903	cmd	DaBotTwo	11	30242	hyrule.are	standing	100	0	-	east		Rolling Green Downs //   Gentle green hills roll away beneath a broad sky, broken only by a few low // rocks and scrubby bushes. The grass is pocked with small craters where	-	+
+1798073904	cmd	DaBotTwo	11	30243	hyrule.are	standing	100	0	-	east		Eastwood Glade //   A sunny glade sits in a ring of tall trees, the ground churned by heavy, // clawed feet. Broken spear shafts lie in the long grass beside a cold	-	+
+1798073905	cmd	DaBotTwo	11	30244	hyrule.are	standing	100	0	-	east		Pinewood Rise //   Tall pines climb a gentle slope, their needles thick and soft underfoot and // their sap sharp in the air. Muddy tracks of something large and dog-headed	-	+
+1798073906	cmd	DaBotTwo	11	30245	hyrule.are	standing	100	0	-	east		Moblin Hollow //   A shallow hollow among the trees is strewn with trampled grass, chewed // bones and the ashes of a cold campfire. Crude spears lean against a fallen	-	+
+1798073907	cmd	DaBotTwo	11	30261	hyrule.are	standing	100	0	-	north		Wooded Crossroads //   Four forest paths meet in a small trampled clearing ringed by stout trees. // Broken spearheads and torn bits of blue hide lie in the leaf litter. A	-	+
+1798073908	cmd	DaBotTwo	11	30260	hyrule.are	standing	100	0	-	west		The Eastern Dock //   A weathered wooden dock juts out from the grassy bank over open water, its // planks bleached grey and its posts green with weed. Water stretches away	-	+
+1798073909	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	north		The Moon Gate //   A stone entrance stands near the water's edge, its doorway crowned with a // carved crescent moon and its steps worn smooth by the lake's damp. Air	-	+
+1798073910	cmd	DaBotTwo	11	30418	hyrule.are	standing	100	0	-	down		Level 2: Crescent Gate //   Pale blue stone surrounds this entrance hall, its walls carved with // crescent moons worn soft by time and a pair of stone dragons crouched	-	+
+1798073912	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Level 2: Blue Antechamber //   Stone blocks stand in two short rows across this chamber, and the blue // walls sweat a faint chill. Shed scales gleam between the floor tiles like	-	+
+1798073913	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1798073914	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1798073915	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'chill touch' goriya	Your chilling touch grazes a red goriya.	-	-
+1798073918	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya.	-	-
+1798073921	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch injures a red goriya.	-	-
+1798073924	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798073927	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya.	-	-
+1798073930	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch MUTILATES a red goriya!	-	-
+1798073933	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch injures a red goriya.	-	-
+1798073936	cmd	DaBotTwo	11	30424	hyrule.are	fighting	98	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
+1798073939	coin	DaBotTwo	11	30424	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	13847255366
+1798073939	coin	DaBotTwo	11	30424	hyrule.are	+700	loot	autoloot	corpse of a red goriya	13847256066
+1798073939	coin	DaBotTwo	11	30424	hyrule.are	+3	loot	autoloot	corpse of a red goriya	13847256069
+1798073939	coin	DaBotTwo	11	30424	hyrule.are	+70000	loot	autoloot	corpse of a red goriya	13847326069
+1798073939	coin	DaBotTwo	11	30424	hyrule.are	+20	loot	cast	corpse of a red goriya	13847326089
+1798073939	cmd	DaBotTwo	11	30424	hyrule.are	fighting	98	1	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch hits a red goriya. // A red goriya is DEAD!!	-	+
+1798073943	cmd	DaBotTwo	11	30426	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue	-	+
+1798073943	cmd	DaBotTwo	11	30428	hyrule.are	standing	100	0	-	north		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
+1798073944	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	north		Level 2: Serpent Hall //   Coiled tracks and shed skins cover the floor of this long chamber, and the // air is warm and close with reptile musk. A double row of stone blocks runs	-	+
+1798073944	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	east		The door is closed.	-	-
+1798073944	cmd	DaBotTwo	11	30428	hyrule.are	standing	100	0	-	south		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+

@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798073887
+LogO 1798073942
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 472618
+Plyd 472673
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,10 +69,10 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 22 8 6
-MeleeRatio 1161 8
+SkillDamage 31 9 11
+MeleeRatio 1195 9
 Scro 22
-Room 2
+Room 30424
 Dungeon 0 0 20808 491 577
 DRenown 1673 1673 0 20808 300 20808 13 0 0 20808 2973 15 6 1 1 3 3 3 1 6 6 10 1 1 forge
 DMastery drowned 3
@@ -85,11 +85,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
-HMV  20 148 100 931 100 180
-NewGold 5000
+HMV  148 148 756 946 165 180
+NewGold 5008
 NewPlat 13797
-NewCopp 5666
-NewSilv 2397
+NewCopp 5689
+NewSilv 2404
 BankCP 0
 IntTime 1797993658
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 5148
+AchKills 5149
 AchQuests 0
 AchDeaths 37
 AchExplore 255
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798073887
+LastOut  1798073942
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -246,7 +246,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7180
-Exp  22000
+Exp  22141
 Act  65788
 AfBy 512
 Comm 24576
@@ -281,10 +281,11 @@ Trai 11
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
+Save  -1
 Alig  -877
-ACs 40 40 40 40
+ACs 10 10 10 10
 Attr 17 21 17 17 21 8
-AMod 4 0 0 0 0 0
+AMod 4 3 4 0 2 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -292,7 +293,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 148 931 180
-Cond 0 48 100
+Cond 0 -1 -1
 Alias / who~
 Sk 75 'animate parts'
 Sk 75 'armor'
@@ -367,10 +368,10 @@ Sk 75 'heroism'
 Gr 'rom basics'
 Gr 'necro basics'
 Gr 'necro default'
-AffD 'giant strength'  39  25   4   1          0          0
-AffD 'stone skin'  41  25 -40  17          0          0
-AffD 'armor'  36   1 -20  17          0          0
-AffD 'infravision'  20  15   0   0        512          0
+AffD 'giant strength'  39  24   4   1          0          0
+AffD 'stone skin'  41  24 -40  17          0          0
+AffD 'armor'  36   0 -20  17          0          0
+AffD 'infravision'  19  14   0   0        512          0
 End
 
 #O
@@ -400,7 +401,7 @@ Name dagger elestair magic~
 ShD  a dagger of Elestair~
 Desc A dagger of Elestair lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  11
 Cost 112288
 Cond 100
@@ -420,7 +421,7 @@ Name lucky shield magic~
 ShD  a Lucky shield~
 Desc A Lucky shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  11
 Cost 112288
 Cond 100
@@ -440,7 +441,7 @@ Name warding helm ox magic~
 ShD  a Warding helm of the Ox~
 Desc A Warding helm of the Ox lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  11
 Cost 112288
 Cond 100
@@ -461,7 +462,7 @@ Name champions jerkin magic~
 ShD  a Champion's jerkin~
 Desc A Champion's jerkin lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  11
 Cost 112288
 Cond 100
@@ -480,7 +481,7 @@ Name leggings sage magic~
 ShD  leggings of the Sage~
 Desc Leggings of the Sage lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  11
 Cost 112288
 Cond 100
@@ -500,7 +501,7 @@ Name sabatons devota magic~
 ShD  sabatons of Devota~
 Desc Sabatons of Devota lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  11
 Cost 112288
 Cond 100
@@ -520,7 +521,7 @@ Name gauntlets ox magic~
 ShD  gauntlets of the Ox~
 Desc Gauntlets of the Ox lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  11
 Cost 112288
 Cond 100
@@ -540,7 +541,7 @@ Name sleeves sage magic~
 ShD  sleeves of the Sage~
 Desc Sleeves of the Sage lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  11
 Cost 112288
 Cond 100
@@ -559,7 +560,7 @@ Name mantle devota magic~
 ShD  a mantle of Devota~
 Desc A mantle of Devota lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  11
 Cost 112288
 Cond 100
@@ -580,7 +581,7 @@ Name girdle devota magic~
 ShD  a girdle of Devota~
 Desc A girdle of Devota lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  11
 Cost 112288
 Cond 100
@@ -599,7 +600,7 @@ Name bracer sage magic~
 ShD  a bracer of the Sage~
 Desc A bracer of the Sage lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  11
 Cost 112288
 Cond 100
@@ -618,7 +619,7 @@ Name arcane armband magic~
 ShD  an Arcane armband~
 Desc An Arcane armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  11
 Cost 112288
 Cond 100
@@ -637,7 +638,7 @@ Name warding ring owl magic~
 ShD  a Warding ring of the Owl~
 Desc A Warding ring of the Owl lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  11
 Cost 112288
 Cond 100
@@ -657,7 +658,7 @@ Name champions ring magic~
 ShD  a Champion's ring~
 Desc A Champion's ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  11
 Cost 112288
 Cond 100
@@ -676,7 +677,7 @@ Name champions amulet magic~
 ShD  a Champion's amulet~
 Desc A Champion's amulet lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  11
 Cost 112288
 Cond 100
@@ -694,7 +695,7 @@ Name pendant magic~
 ShD  a pendant~
 Desc A pendant lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  11
 Cost 112288
 Cond 100
@@ -703,6 +704,70 @@ ExDe pendant magic provenance~ a pendant, item level 11.
 Quality: magic; made for a necromancer.
 Made in the warden's hall, 2026-12-24; serial 1798073882001.
 ~
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
 End
 
 #STASH
