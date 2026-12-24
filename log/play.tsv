@@ -43198,3 +43198,50 @@
 1798144605	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	45	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
 1798144606	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	35	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
 1798144606	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You wear Stormcharm of Dresden around your neck. // You wear Mirecharm of Mahn-Tor around your neck. // You wear Bloodloop of Elestair on your left finger.	-	+
+1798144607	got	DaBotTwo	43	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798144607	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798144607	got	DaBotTwo	43	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798144607	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798144607	got	DaBotTwo	43	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798144607	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30222	You create a short bow.	-	-
+1798144607	got	DaBotTwo	43	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798144607	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798144608	got	DaBotTwo	43	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798144608	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798144608	got	DaBotTwo	43	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798144608	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798144608	got	DaBotTwo	43	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798144608	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798144608	got	DaBotTwo	43	2	limbo_xmas.are	30403	the fourth Triforce shard	treasure	20	4000000	load	-
+1798144608	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30403	You create the fourth Triforce shard.	-	-
+1798144609	got	DaBotTwo	43	2	limbo_xmas.are	30412	the stepladder	armor	22	101250000	load	-
+1798144609	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30412	You create the stepladder.	-	-
+1798144609	got	DaBotTwo	43	2	limbo_xmas.are	30404	the fifth Triforce shard	treasure	27	5000000	load	-
+1798144609	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30404	You create the fifth Triforce shard.	-	-
+1798144609	got	DaBotTwo	43	2	limbo_xmas.are	30413	the Recorder	armor	30	145800000	load	-
+1798144609	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30413	You create the Recorder.	-	-
+1798144609	got	DaBotTwo	43	2	limbo_xmas.are	30405	the sixth Triforce shard	treasure	33	6000000	load	-
+1798144609	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30405	You create the sixth Triforce shard.	-	-
+1798144610	got	DaBotTwo	43	2	limbo_xmas.are	30245	a small wand	wand	38	25000000	load	-
+1798144610	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30245	You create a small wand.	-	-
+1798144610	got	DaBotTwo	43	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798144610	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30695	You create four bombs.	-	-
+1798144610	got	DaBotTwo	43	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798144610	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798144610	got	DaBotTwo	43	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798144610	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798144611	got	DaBotTwo	43	2	limbo_xmas.are	30548	enemy bait	food	8	1000000	load	-
+1798144611	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30548	You create enemy bait.	-	-
+1798144611	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
+1798144611	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798144611	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798144614	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798144617	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798144618	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798144618	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 91%   // dagger              91%  flail               91%  mace                91%   // polearm             91%  spear               91%  sword               91%  	-	+
+1798144618	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1798144618	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Bloodloop of Elestair	-	+
+1798144619	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	27	goto
+1798144619	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798144619	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798144619	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
