@@ -44106,3 +44106,41 @@
 1798145993	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	Your slash scratches a rope. // A rope parries your attack. // A rope parries your attack.	-	+
 1798145995	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
 1798145998	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798146001	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798146005	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a rope.	-	-
+1798146008	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick injures a rope.	-	-
+1798146011	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick hits a rope.	-	-
+1798146014	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a rope.	-	-
+1798146017	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a rope.	-	-
+1798146017	skill	DaBotTwo	43	30526	hyrule.are	sword	91	92	success	(violence)
+1798146021	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick misses a rope.	-	-
+1798146024	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	kick		Your kick mauls a rope.	-	-
+1798146027	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a rope.	-	-
+1798146030	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick mauls a rope.	-	-
+1798146033	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick hits a rope.	-	-
+1798146035	skill	DaBotTwo	43	30526	hyrule.are	enhanced damage	91	92	success	(violence)
+1798146036	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	time		It is 1 o'clock pm, Day of the Moon, 35th the Month of the Heat. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 21:00:36 2026	-	+
+1798146036	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a rope.	-	-
+1798146039	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick decimates a rope!	-	-
+1798146042	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick wounds a rope.	-	-
+1798146046	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a rope.	-	-
+1798146049	got	DaBotTwo	43	30526	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a rope
+1798146049	coin	DaBotTwo	43	30526	hyrule.are	+8100	loot	autoloot	corpse of a rope	14470373880
+1798146049	coin	DaBotTwo	43	30526	hyrule.are	+117	loot	autoloot	corpse of a rope	14470373997
+1798146049	coin	DaBotTwo	43	30526	hyrule.are	+440000	loot	autoloot	corpse of a rope	14470813997
+1798146049	coin	DaBotTwo	43	30526	hyrule.are	+84	loot	kick	corpse of a rope	14470814081
+1798146049	cmd	DaBotTwo	43	30526	hyrule.are	fighting	98	2	fight	kick		Your kick injures a rope. // A rope is DEAD!! // You receive 122 experience points.	-	+
+1798146053	cmd	DaBotTwo	43	30526	hyrule.are	standing	98	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798146053	cmd	DaBotTwo	43	30526	hyrule.are	standing	98	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798146054	got	DaBotTwo	43	30526	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798146054	cmd	DaBotTwo	43	30526	hyrule.are	standing	98	0	-	get	key	You get a small key.	-	-
+1798146054	cmd	DaBotTwo	43	30526	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798146054	cmd	DaBotTwo	43	30526	hyrule.are	standing	98	0	-	wear	all		-	-
+1798146055	cmd	DaBotTwo	43	30529	hyrule.are	standing	98	0	-	north		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798146056	cmd	DaBotTwo	43	30530	hyrule.are	standing	98	0	-	east		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798146057	cmd	DaBotTwo	43	30531	hyrule.are	standing	98	0	-	east		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1798146058	cmd	DaBotTwo	43	30532	hyrule.are	standing	98	0	-	east		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
+1798146060	cmd	DaBotTwo	43	30533	hyrule.are	standing	98	0	-	east		Level 7: Urchin's Hollow //   Coarse sand has drifted across the floor of this chamber, and great round // depressions are pressed into it as though a vast spiked ball had rolled	-	+
+1798146061	cmd	DaBotTwo	43	30534	hyrule.are	standing	98	0	-	east		Level 7: Bone-Strewn Alcove //   The far eastern end of the dungeon gathers into a cramped alcove littered // with skulls, ribs and rusted sword hilts. Some of the bones look disturbed,	-	+
+1798146062	cmd	DaBotTwo	43	30534	hyrule.are	standing	98	0	-	kill	stalfos	Your slash grazes a stalfos. // A stalfos dodges your attack. // Your slash mauls a stalfos.	-	+
+1798146064	cmd	DaBotTwo	43	30534	hyrule.are	fighting	99	0	fight	kick		Your kick wounds a stalfos.	-	-
