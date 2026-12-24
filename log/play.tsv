@@ -40844,3 +40844,29 @@
 1798141798	cmd	DaBotTwo	24	30465	hyrule.are	standing	45	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798141798	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798141799	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798141806	cmd	DaBotTwo	24	30467	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798141806	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798141807	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798141807	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798141807	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798141807	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798141808	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1798141808	cmd	DaBotTwo	24	30472	hyrule.are	standing	100	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798141808	cmd	DaBotTwo	24	30472	hyrule.are	standing	100	0	-	unlock	east	There is no door to the east, just open passage.	-	-
+1798141808	cmd	DaBotTwo	24	30472	hyrule.are	standing	100	0	-	open	east	There is no door to the east, just open passage.	-	-
+1798141809	cmd	DaBotTwo	24	30473	hyrule.are	standing	100	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798141809	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798141810	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	kill	vire	Your slash wounds a vire. // A vire dodges your attack. // Your slash wounds a vire.	-	-
+1798141813	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	kick		Your kick grazes a vire.	-	-
+1798141815	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a vire.	-	-
+1798141819	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	kick		Your kick grazes a vire.	-	-
+1798141822	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	kick		Your kick misses a vire.	-	-
+1798141825	cmd	DaBotTwo	24	30469	hyrule.are	fighting	99	0	fight	kick		Your kick grazes a vire.	-	-
+1798141828	cmd	DaBotTwo	24	30469	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a vire.	-	-
+1798141831	cmd	DaBotTwo	24	30469	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a vire.	-	-
+1798141835	cmd	DaBotTwo	24	30469	hyrule.are	fighting	96	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798141838	skill	DaBotTwo	24	30469	hyrule.are	parry	82	83	success	(violence)
+1798141838	cmd	DaBotTwo	24	30469	hyrule.are	fighting	94	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798141841	cmd	DaBotTwo	24	30469	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a vire.	-	-
+1798141844	cmd	DaBotTwo	24	30469	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a vire.	-	-
+1798141847	cmd	DaBotTwo	24	30469	hyrule.are	fighting	90	0	fight	kick		Your kick mauls a vire.	-	-
