@@ -32774,3 +32774,19 @@
 1798128241	cmd	DaBotTwo	45	40045	dungeon.are	standing	60	0	-	south		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  The stink of // sulphur hangs heavy here.	-	+
 1798128242	cmd	DaBotTwo	45	40045	dungeon.are	standing	60	0	-	kill	foe	Your pound wounds The flaming beast from hell. // Your pound DISMEMBERS The flaming beast from hell! // Your pound grazes The flaming beast from hell.	-	-
 1798128245	cmd	DaBotTwo	45	40045	dungeon.are	fighting	60	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1798128248	cmd	DaBotTwo	45	40045	dungeon.are	fighting	60	0	fight	kick		Your kick mauls The flaming beast from hell.	-	-
+1798128251	cmd	DaBotTwo	45	40045	dungeon.are	fighting	58	0	fight	kick		Your kick grazes The flaming beast from hell.	-	-
+1798128253	cmd	DaBotTwo	45	40045	dungeon.are	fighting	57	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1798128256	cmd	DaBotTwo	45	40045	dungeon.are	fighting	55	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1798128259	cmd	DaBotTwo	45	40045	dungeon.are	fighting	55	0	fight	kick		Your kick grazes The flaming beast from hell.	-	-
+1798128262	cmd	DaBotTwo	45	40045	dungeon.are	fighting	55	0	fight	kick		Your kick injures The flaming beast from hell.	-	-
+1798128265	cmd	DaBotTwo	45	40045	dungeon.are	fighting	53	0	fight	kick		Your kick grazes The flaming beast from hell.	-	-
+1798128268	cmd	DaBotTwo	45	40045	dungeon.are	fighting	53	0	fight	kick		Your kick scratches The flaming beast from hell.	-	-
+1798128270	level	DaBotTwo	46	40045	dungeon.are	45	46	Monk 	2	98948	1452	(violence)
+1798128270	coin	DaBotTwo	46	40045	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	14080336187
+1798128270	coin	DaBotTwo	46	40045	dungeon.are	+84	loot	(violence)	corpse of The flaming beast from hell	14080336271
+1798128271	cmd	DaBotTwo	46	40045	dungeon.are	standing	53	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 45 (11/21 cleared), 204 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3548 experience, 133 quest points.	-	+
+1798128271	cmd	DaBotTwo	46	40045	dungeon.are	standing	53	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798128272	cmd	DaBotTwo	46	40045	dungeon.are	standing	53	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798128272	cmd	DaBotTwo	46	40045	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798128273	cmd	DaBotTwo	46	40045	dungeon.are	standing	91	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
