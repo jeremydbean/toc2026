@@ -41949,3 +41949,9 @@
 1798143103	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	4	enter
 1798143103	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798143104	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798143110	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798143111	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798143112	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798143113	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	A red wizzrobe parries your attack. // Your slash maims a red wizzrobe! // A red wizzrobe parries your attack.	-	+
+1798143116	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798143119	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
