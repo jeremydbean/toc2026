@@ -59304,3 +59304,21 @@
 1798084809	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798084809	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
 1798084815	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798084819	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798084819	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798084820	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	11	enter
+1798084820	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798084821	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798084827	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798084827	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798084829	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798084830	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	Your slash injures a red wizzrobe. // Your slash injures a red wizzrobe. // A red wizzrobe parries your attack.	-	+
+1798084830	level	Alaric	39	16005	pirate.are	38	39	C	4	78691	195	(violence)
+1798084830	coin	Alaric	39	16005	pirate.are	+4000000	loot	autogold	corpse of The bucaneer	37441043591
+1798084830	coin	Alaric	39	16005	pirate.are	+1900	loot	autogold	corpse of The bucaneer	37441045491
+1798084830	coin	Alaric	39	16005	pirate.are	+25	loot	autogold	corpse of The bucaneer	37441045516
+1798084830	coin	Alaric	39	16005	pirate.are	+100000	loot	autogold	corpse of The bucaneer	37441145516
+1798084832	cmd	Alaric	39	16005	pirate.are	standing	84	0	-	look		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798084832	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798084834	cmd	Alaric	39	16021	pirate.are	standing	84	0	-	up		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798084835	cmd	DaBotTwo	37	30502	hyrule.are	fighting	97	0	fight	blinding		You cannot hold a weapon and do this.	-	-
