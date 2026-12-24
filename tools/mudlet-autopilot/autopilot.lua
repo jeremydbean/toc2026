@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-22.7"
+AP.VERSION = "2026-12-22.8"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1633,7 +1633,10 @@ function AP:line(text)
       return
     end
   end
-  if self:now() <= self.spells_until then
+  if self:now() <= self.spells_until or string.match(text, "^%s*Level%s+%d+:") then
+    if string.match(text, "^%s*Level%s+%d+:") then
+      self.spells_until = math.max(self.spells_until or 0, self:now() + 5)
+    end
     if self:spell_row(text) then return end
     if has(text, "[Hit Return to continue]") then self:send("") return end
   end
@@ -4862,7 +4865,7 @@ function AP:hyrule_kit_step(now)
       self:send(string.format("dungeon loot %d %s %s %s", d.target_lv, d.gear_quality, slot, c.cls))
     end
     self.hy_kit_stage = 2
-    self:wait(2.5)
+    self:wait(8)
     return
   elseif self.hy_kit_stage == 2 then
     -- Hold the Mud School Diploma (+10 INT/WIS/CON) and set base stats BEFORE demoting
@@ -4900,7 +4903,7 @@ function AP:hyrule_kit_step(now)
     self.skill_cd = {}
     self.skill_blocked = {}
     self.hy_kit_stage = 3
-    self:wait(2.5)
+    self:wait(5)
     return
   elseif self.hy_kit_stage == 3 then
     -- Re-create ONLY already-earned Triforce shards & Hyrule progression tools from completed
@@ -4926,8 +4929,8 @@ function AP:hyrule_kit_step(now)
       self:send("cast 'haste'")
       self:send("restore " .. who)
     end
-    self:read_spells(15)
-    self.reading_practice_until = now + 20
+    self:read_spells(30)
+    self.reading_practice_until = now + 30
     self.practice_req_at = now
     self:send("practice")
     self:send("inventory")
