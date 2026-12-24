@@ -34820,3 +34820,29 @@
 1798131973	cmd	Alaric	46	40048	dungeon.are	standing	89	0	-	north		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798131975	cmd	Alaric	46	40048	dungeon.are	standing	89	0	-	open		It's locked.	-	-
 1798131977	cmd	Alaric	46	40048	dungeon.are	standing	89	0	-	unlock	north	*Click*	-	-
+1798131988	coin	Alaric	46	40048	dungeon.are	+1	loot	autogold	corpse of the warrior-woman	37512209864
+1798131992	cmd	Alaric	46	40048	dungeon.are	standing	88	0	-	look	i cor	Corpse of the warrior-woman contains: //      Nothing.	-	-
+1798131993	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	north		A locked strongroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  An	-	+
+1798131995	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	open	ch	It's locked.	-	-
+1798131997	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	unlock	ch	*Click*	-	-
+1798131998	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	open	ch	Ok.	-	-
+1798131999	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	look	i ch	An iron-bound chest contains: //      (Magical) a Lucky sash of the Ox //      211 gold coins	-	-
+1798132001	got	Alaric	46	40049	dungeon.are	39831	a Lucky sash of the Ox	armor	46	1408152	get	an iron-bound chest
+1798132001	coin	Alaric	46	40049	dungeon.are	+2110000	loot	get	an iron-bound chest	37514319864
+1798132001	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	get	all ch	You get a Lucky sash of the Ox from an iron-bound chest. // About the same as a quick sheathe. // You get 211 gold coins from an iron-bound chest.	-	-
+1798132007	state	Alaric	46	40049	dungeon.are	lvl=46 hp=1322/1496 mana=984/3993 mv=782/1265 align=935 exp=92961 coin=2366412770 bank=35147907094 qp=5268 prac=213 train=113 stash=97/350 remorts=4
+1798132007	cmd	Alaric	46	40049	dungeon.are	standing	88	3	-	score		| Name:        Alaric | Level:           46 | Class:     Cleric | // | Played:   340 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798132009	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	wear	sash	You stop using a quick sheathe. // You wear a Lucky sash of the Ox about your waist.	-	-
+1798132011	state	Alaric	46	40049	dungeon.are	lvl=46 hp=1322/1496 mana=984/3993 mv=782/1265 align=935 exp=92961 coin=2366412770 bank=35147907094 qp=5268 prac=213 train=113 stash=97/350 remorts=4
+1798132011	cmd	Alaric	46	40049	dungeon.are	standing	88	3	-	score		| Name:        Alaric | Level:           46 | Class:     Cleric | // | Played:   340 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798132014	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	wear	uqick	You do not have that item.	-	-
+1798132017	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	wear	quick	You stop using a Lucky sash of the Ox. // You wear a quick sheathe about your waist.	-	-
+1798132017	cmd	Alaric	46	40049	dungeon.are	standing	88	0	-	look		A locked strongroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  An	-	+
+1798132017	cmd	Alaric	46	40048	dungeon.are	standing	88	0	-	south		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798132018	cmd	Alaric	46	40048	dungeon.are	standing	88	0	-	open		There is no door to the south, just open passage.	-	-
+1798132019	cmd	Alaric	46	40048	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1798132019	cmd	Alaric	46	40047	dungeon.are	standing	88	0	-	south		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798132020	cmd	Alaric	46	40046	dungeon.are	standing	88	0	-	east		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798132021	cmd	Alaric	46	40045	dungeon.are	standing	88	0	-	north		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798132023	cmd	Alaric	46	40044	dungeon.are	standing	88	0	-	north		A rigged corridor //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
+1798132024	cmd	Alaric	46	40043	dungeon.are	standing	88	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. [-9] // A cramped holding cell	-	+
