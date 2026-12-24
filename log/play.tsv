@@ -43417,3 +43417,23 @@
 1798144959	refused	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1798144960	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	kill	goriya	You do the best you can!	-	-
 1798144962	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798144965	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798144968	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798144971	got	DaBotTwo	43	30540	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a blue goriya
+1798144971	coin	DaBotTwo	43	30540	hyrule.are	+4700	loot	autoloot	corpse of a blue goriya	14472308607
+1798144971	coin	DaBotTwo	43	30540	hyrule.are	+388	loot	autoloot	corpse of a blue goriya	14472308995
+1798144971	coin	DaBotTwo	43	30540	hyrule.are	+170000	loot	autoloot	corpse of a blue goriya	14472478995
+1798144971	coin	DaBotTwo	43	30540	hyrule.are	+88	loot	kick	corpse of a blue goriya	14472479083
+1798144971	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	1	fight	kick		Your kick injures a blue goriya. // A blue goriya is DEAD!! // You receive 184 experience points.	-	+
+1798144975	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle	-	+
+1798144976	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798144976	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798144977	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798144977	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	east		Level 7: Hidden Cistern //   Behind a broken wall lies a small forgotten cistern, its floor sunk a step // lower than the rest of the dungeon and slick with standing water. Moss	-	+
+1798144978	got	DaBotTwo	43	30543	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798144978	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798144978	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798144978	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	wear	all		-	-
+1798144979	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
+1798144980	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798144983	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	kill	digdogger	A digdogger dodges your attack. // Your slash maims a digdogger! // Your slash maims a digdogger!	-	-
