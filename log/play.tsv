@@ -34740,3 +34740,8 @@
 1798131728	cmd	Alaric	45	4649	dresden_xmas.are	standing	78	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1798131728	area	Alaric	45	39800	dungeon.are	dresden_xmas.are	dungeon.are	32	east
 1798131728	cmd	Alaric	45	39800	dungeon.are	standing	78	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798131732	cmd	Alaric	45	39800	dungeon.are	standing	78	0	-	exits		Obvious exits: // North - The Sealed Stair // West  - Entrance to the Hall of Hero's.	-	-
+1798131736	cmd	Alaric	45	40000	dungeon.are	standing	78	18	-	dungeon	start	Found for you: Bonefang, a mace. // Not an upgrade: +7% toughness over a Silver star-hilted dagger (+1 hidden). // Found for you: a Fine cloak.	-	+
+1798131738	cmd	Alaric	45	40000	dungeon.are	standing	78	0	-	look		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.  The	-	+
+1798131739	cmd	Alaric	45	40001	dungeon.are	standing	78	0	-	west		A forgotten shrine //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.  A shrine of pale	-	+
+1798131741	cmd	Alaric	45	40001	dungeon.are	standing	78	0	-	kill	bu	Your stab ^^^ DESTROYS ^^^ The bucaneer! [-86] // Your stab misses The bucaneer. [-0] // Your stab maims The bucaneer! [-34]	-	+
