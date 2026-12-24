@@ -5447,3 +5447,19 @@
 1798081463	cleared	DaBotTwo	11	2	Monk 	30427	L2	foes=0
 1798081466	got	DaBotTwo	11	2	Monk 	30427	L2	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=get from=the_floor
 1798081539	cleared	DaBotTwo	11	2	Monk 	30430	L2	foes=0
+1798081638	cleared	DaBotTwo	11	2	Monk 	30432	L2	foes=0
+1798081638	got	DaBotTwo	11	2	Monk 	30432	L2	obj=30601 obj_name=a_recovery_heart type=potion obj_level=8 how=autoloot from=corpse_of_a_red_goriya
+1798081641	engage	DaBotTwo	11	2	Monk 	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=287 party=1 levels=11 classes=Monk  hps=100 buffs=-
+1798081650	guardian-down	DaBotTwo	11	2	Monk 	30435	L2	foe=30218 foe_name=The_Dodongo secs=8 foe_max=287 party=1 levels=11 classes=Monk  hps=78 buffs=-
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30631 obj_name=the_Moon's_key type=key obj_level=8 how=guardian-key from=-
+1798081650	cleared	DaBotTwo	11	2	Monk 	30435	L2	foes=0
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30711 obj_name=a_moonlit_cloak type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30658 obj_name=a_crescent-buckled_belt type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30710 obj_name=a_Dodongo-plate_shield type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798081650	got	DaBotTwo	11	2	Monk 	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798081658	got	DaBotTwo	11	2	Monk 	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798081659	leave	DaBotTwo	11	2	Monk 	30434	L2	to=over how=enter secs=389 hp=78
+1798081659	enter	DaBotTwo	11	2	Monk 	30276	over	from=L2 how=enter hp=78
+1798081661	leave	DaBotTwo	11	2	Monk 	30276	over	to=out how=goto secs=2 hp=78
