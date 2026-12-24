@@ -57402,3 +57402,41 @@
 1798083317	cmd	Alaric	30	4207	dresden_xmas.are	standing	29	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1798083318	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1798083319	cmd	DaBotTwo	24	30470	hyrule.are	fighting	69	0	fight	kick		Your kick misses Gleeok.	-	-
+1798083321	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	stash	get copper	There is nothing like that in your stash.  STASH GET takes a name or the number STASH shows, and // STASH GET ALL.<name> takes every one by that name.	-	-
+1798083321	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	stash	get copper	There is nothing like that in your stash.  STASH GET takes a name or the number STASH shows, and // STASH GET ALL.<name> takes every one by that name.	-	-
+1798083322	cmd	DaBotTwo	24	30470	hyrule.are	fighting	61	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798083324	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798083324	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	west		Alas, you cannot go that way.	-	-
+1798083324	cmd	DaBotTwo	24	30470	hyrule.are	fighting	52	0	fight	kick		Your kick misses Gleeok.	-	-
+1798083327	cmd	DaBotTwo	24	30470	hyrule.are	fighting	52	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798083328	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	stash	get copper	There is nothing like that in your stash.  STASH GET takes a name or the number STASH shows, and // STASH GET ALL.<name> takes every one by that name.	-	-
+1798083330	cmd	DaBotTwo	24	30470	hyrule.are	fighting	51	0	fight	time		It is 4 o'clock am, Day of the Sun, 27th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 03:35:30 2026	-	+
+1798083330	cmd	DaBotTwo	24	30470	hyrule.are	fighting	51	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798083333	cmd	DaBotTwo	24	30470	hyrule.are	fighting	42	0	fight	kick		Your kick misses Gleeok.	-	-
+1798083333	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	3	-	stash		Your stash holds 99 of 350 things. //     1) (Glowing) a carving knife //     2) (Glowing) a carving knife	-	+
+1798083335	skill	DaBotTwo	24	30470	hyrule.are	archery	85	86	success	(violence)
+1798083335	skill	DaBotTwo	24	30470	hyrule.are	parry	83	84	success	(violence)
+1798083336	cmd	DaBotTwo	24	30470	hyrule.are	fighting	42	0	fight	kick		Your kick hits Gleeok.	-	-
+1798083338	cmd	DaBotTwo	24	30470	hyrule.are	fighting	40	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798083339	cmd	DaBotTwo	24	30470	hyrule.are	fighting	40	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798083339	cmd	DaBotTwo	24	30470	hyrule.are	fighting	40	0	fight	kick		Your kick hits Gleeok.	-	-
+1798083342	cmd	DaBotTwo	24	30470	hyrule.are	fighting	33	0	fight	kick		Your kick grazes Gleeok.	-	-
+1798083344	cmd	DaBotTwo	24	30470	hyrule.are	fighting	25	0	fight	kick		Your kick grazes Gleeok.	-	-
+1798083347	cmd	DaBotTwo	24	30470	hyrule.are	fighting	19	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798083347	cmd	DaBotTwo	24	30470	hyrule.are	fighting	19	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798083348	cmd	DaBotTwo	24	30469	hyrule.are	fighting	19	0	fight	flee		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798083349	cmd	DaBotTwo	24	30469	hyrule.are	standing	19	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798083350	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798083356	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire. // Twin fans of soot spread from the north wall where two long dragon necks	-	+
+1798083357	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798083357	refused	DaBotTwo	24	30470	hyrule.are	fighting	97	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798083357	cmd	DaBotTwo	24	30470	hyrule.are	fighting	97	0	fight	kill	gleeok	You do the best you can!	-	-
+1798083357	got	Alaric	30	4208	dresden_xmas.are	1388	an onyx bracelet	armor	19	85000000	stash	-
+1798083357	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	7	-	stash	get onyx	You take an onyx bracelet out of your stash.	-	-
+1798083358	got	Alaric	30	4208	dresden_xmas.are	1388	an onyx bracelet	armor	17	85000000	stash	-
+1798083358	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	7	-	stash	get onyx	You take an onyx bracelet out of your stash.	-	-
+1798083359	cmd	DaBotTwo	24	30470	hyrule.are	fighting	97	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798083360	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) lucky clover // <worn on finger>    (Magical) an opal ring	-	+
+1798083361	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	remove	ench	You stop using an enchanted leather bracer.	-	-
+1798083361	cmd	Alaric	30	4208	dresden_xmas.are	standing	29	0	-	remove	ench	You stop using an enchanted leather bracer.	-	-
+1798083362	cmd	DaBotTwo	24	30470	hyrule.are	fighting	94	0	fight	kick		Your kick scratches Gleeok.	-	-
