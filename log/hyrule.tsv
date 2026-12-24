@@ -5693,3 +5693,25 @@
 1798086309	flee	DaBotTwo	38	2	Monk 	30519	L6	foe=30223 foe_name=Gohma guardian=1 foe_hp=43 secs=125 hp=17 foe_hit=964 foe_max=2207
 1798086312	leave	DaBotTwo	38	2	Monk 	30513	L6	to=out how=goto secs=673 hp=17
 1798086312	crumbled	DaBotTwo	38	2	Monk 	2	out	dungeon=6 maps=1 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=6
+1798086327	got	DaBotTwo	43	2	Monk 	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798086327	got	DaBotTwo	43	2	Monk 	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798086327	got	DaBotTwo	43	2	Monk 	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1798086328	got	DaBotTwo	43	2	Monk 	2	out	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1798086328	got	DaBotTwo	43	2	Monk 	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
+1798086328	got	DaBotTwo	43	2	Monk 	2	out	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=load from=-
+1798086328	got	DaBotTwo	43	2	Monk 	2	out	obj=30411 obj_name=the_dungeon_raft type=boat obj_level=16 how=load from=-
+1798086329	got	DaBotTwo	43	2	Monk 	2	out	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=load from=-
+1798086329	got	DaBotTwo	43	2	Monk 	2	out	obj=30412 obj_name=the_stepladder type=armor obj_level=22 how=load from=-
+1798086329	got	DaBotTwo	43	2	Monk 	2	out	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=load from=-
+1798086329	got	DaBotTwo	43	2	Monk 	2	out	obj=30413 obj_name=the_Recorder type=armor obj_level=30 how=load from=-
+1798086330	got	DaBotTwo	43	2	Monk 	2	out	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=load from=-
+1798086330	got	DaBotTwo	43	2	Monk 	2	out	obj=30245 obj_name=a_small_wand type=wand obj_level=38 how=load from=-
+1798086330	got	DaBotTwo	43	2	Monk 	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798086330	got	DaBotTwo	43	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798086331	got	DaBotTwo	43	2	Monk 	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798086331	got	DaBotTwo	43	2	Monk 	2	out	obj=30548 obj_name=enemy_bait type=food obj_level=8 how=load from=-
+1798086342	enter	DaBotTwo	43	2	Monk 	30200	over	from=out how=enter hp=100
+1798086350	seal	DaBotTwo	43	2	Monk 	30250	over	obj=30507 obj_name=a_still_pool dir=5 how=play
+1798086350	leave	DaBotTwo	43	2	Monk 	30250	over	to=L7 how=down secs=8 hp=100
+1798086350	enter	DaBotTwo	43	2	Monk 	30527	L7	from=over how=down hp=100
+1798086352	seal	DaBotTwo	43	2	Monk 	30530	L7	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
