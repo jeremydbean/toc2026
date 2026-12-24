@@ -36181,3 +36181,40 @@
 1798133940	cmd	DaBotTwo	51	40226	dungeon.are	standing	78	0	-	south		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.	-	+
 1798133941	cmd	DaBotTwo	51	40226	dungeon.are	standing	79	0	-	kill	foe	Your slash === OBLITERATES === the Great Red Dragon! // Your slash grazes the Great Red Dragon. // Your slash ^^^ DESTROYS ^^^ the Great Red Dragon!	-	+
 1798133944	cmd	DaBotTwo	51	40226	dungeon.are	fighting	80	0	fight	kick		Your kick maims the Great Red Dragon!	-	-
+1798133947	cmd	DaBotTwo	51	40226	dungeon.are	fighting	80	0	fight	kick		Your kick injures the Great Red Dragon.	-	-
+1798133950	cmd	DaBotTwo	51	40226	dungeon.are	fighting	80	0	fight	kick		Your kick MUTILATES the Great Red Dragon!	-	-
+1798133952	got	DaBotTwo	51	40226	dungeon.are	39831	a Sound sash	armor	51	13790502	autoloot	corpse of the Great Red Dragon
+1798133952	coin	DaBotTwo	51	40226	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	14206702193
+1798133952	coin	DaBotTwo	51	40226	dungeon.are	+98	loot	(violence)	corpse of the Great Red Dragon	14206702291
+1798133953	cmd	DaBotTwo	51	40226	dungeon.are	standing	80	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (5/17 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5420 experience, 38 quest points.	-	+
+1798133953	cmd	DaBotTwo	51	40240	dungeon.are	standing	80	0	-	east		A furnace-hot vault //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1798133955	cmd	DaBotTwo	51	40240	dungeon.are	standing	80	0	-	kill	foe	An Ember Drake dodges your attack. // Your slash ^^^ DESTROYS ^^^ An Ember Drake! // Your slash ^^^ DESTROYS ^^^ An Ember Drake!	-	-
+1798133957	cmd	DaBotTwo	51	40240	dungeon.are	fighting	81	0	fight	kick		Your kick wounds An Ember Drake.	-	-
+1798133960	cmd	DaBotTwo	51	40240	dungeon.are	fighting	82	0	fight	kick		Your kick wounds An Ember Drake.	-	-
+1798133961	coin	DaBotTwo	51	40240	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	14206702292
+1798133961	coin	DaBotTwo	51	40240	dungeon.are	+96	loot	(violence)	corpse of An Ember Drake	14206702388
+1798133963	cmd	DaBotTwo	51	40240	dungeon.are	standing	82	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (6/17 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5520 experience, 38 quest points.	-	+
+1798133963	got	DaBotTwo	51	40240	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798133963	cmd	DaBotTwo	51	40240	dungeon.are	standing	82	0	-	get	key	You get a tarnished vault key.	-	-
+1798133964	cmd	DaBotTwo	51	40226	dungeon.are	standing	82	0	-	west		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798133965	cmd	DaBotTwo	51	40227	dungeon.are	standing	82	0	-	south		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  The walls are streaked // with soot in the shape of reaching hands.	-	+
+1798133966	cmd	DaBotTwo	51	40228	dungeon.are	standing	82	0	-	south		A smoking fissure //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798133968	cmd	DaBotTwo	51	40228	dungeon.are	standing	82	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An Ember Drake! // Your slash DISMEMBERS An Ember Drake! // An Ember Drake dodges your attack.	-	-
+1798133971	cmd	DaBotTwo	51	40228	dungeon.are	fighting	83	0	fight	kick		Your kick wounds An Ember Drake.	-	-
+1798133973	cmd	DaBotTwo	51	40228	dungeon.are	fighting	83	0	fight	kick		Your kick grazes An Ember Drake.	-	-
+1798133976	cmd	DaBotTwo	51	40228	dungeon.are	fighting	83	0	fight	kick		Your kick scratches An Ember Drake.	-	-
+1798133979	cmd	DaBotTwo	51	40228	dungeon.are	fighting	83	0	fight	kick		Your kick injures An Ember Drake.	-	-
+1798133982	cmd	DaBotTwo	51	40228	dungeon.are	fighting	83	0	fight	kick		Your kick injures An Ember Drake.	-	-
+1798133985	got	DaBotTwo	51	40228	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of An Ember Drake
+1798133985	coin	DaBotTwo	51	40228	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	14206702389
+1798133985	coin	DaBotTwo	51	40228	dungeon.are	+96	loot	kick	corpse of An Ember Drake	14206702485
+1798133985	cmd	DaBotTwo	51	40228	dungeon.are	fighting	83	1	fight	kick		Your kick DISEMBOWELS An Ember Drake! // An Ember Drake is DEAD!! // You receive 100 experience points.	-	+
+1798133988	cmd	DaBotTwo	51	40228	dungeon.are	standing	83	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 51 (7/17 cleared), 212 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5620 experience, 38 quest points.	-	+
+1798133988	cmd	DaBotTwo	51	40229	dungeon.are	standing	83	0	-	south		A stair going down //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.  Steps of	-	+
+1798133988	cmd	DaBotTwo	51	40230	dungeon.are	standing	83	0	-	south		A smoking corridor //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.  Vents in the floor hiss with	-	+
+1798133990	cmd	DaBotTwo	51	40231	dungeon.are	standing	83	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A sulphur-choked passage	-	+
+1798133991	cmd	DaBotTwo	51	40231	dungeon.are	standing	83	0	-	kill	foe	Your slash maims a hellhound! // A hellhound dodges your attack. // Your slash *** DEVASTATES *** a hellhound!	-	-
+1798133994	cmd	DaBotTwo	51	40231	dungeon.are	fighting	84	0	fight	kick		Your kick scratches a hellhound.	-	-
+1798133997	cmd	DaBotTwo	51	40231	dungeon.are	fighting	84	0	fight	kick		Your kick grazes a hellhound.	-	-
+1798133999	cmd	DaBotTwo	51	40231	dungeon.are	fighting	84	0	fight	kick		Your kick decimates a hellhound!	-	-
+1798134003	cmd	DaBotTwo	51	40231	dungeon.are	fighting	83	0	fight	kick		Your kick hits a hellhound.	-	-
