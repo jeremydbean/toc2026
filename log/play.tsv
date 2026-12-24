@@ -56101,3 +56101,72 @@
 1798082273	area	DaBotTwo	17	15068	campus.are	limbo_xmas.are	campus.are	22	goto
 1798082273	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798082274	cmd	Alaric	24	2426	dresden_xmas.are	standing	100	0	-	open		Ok.	-	-
+1798082275	area	Alaric	24	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	39	run
+1798082275	area	Alaric	24	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798082275	area	Alaric	24	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798082275	cmd	Alaric	24	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798082275	area	DaBotTwo	17	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798082275	cmd	DaBotTwo	17	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798082276	cmd	DaBotTwo	17	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798082277	cmd	DaBotTwo	17	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798082278	cmd	Alaric	24	9781	newthalo.are	standing	100	0	-	run	n 8	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798082278	cmd	DaBotTwo	17	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798082279	cmd	Alaric	24	9782	newthalo.are	standing	100	0	-	north		On the Plains //   You stand on an open field of grass. The forest to the north is // closer but still a good distance away. To the south a small dirt	-	+
+1798082279	cmd	DaBotTwo	17	30220	hyrule.are	standing	100	0	-	west		The Herb-Gatherers' Wood //   Tall trees stand well apart here, and a worn trail winds between them to // the north, east and west. A cave mouth above the trail breathes a bitter	-	+
+1798082279	cmd	Alaric	24	9783	newthalo.are	standing	100	0	-	north		Edge of the forest //   You stand at the edge of a huge forest. The line of trees // continues as far as the eye can see to the east and west. A large	-	+
+1798082279	area	Alaric	24	64	connect.are	newthalo.are	connect.are	4	north
+1798082279	cmd	Alaric	24	64	connect.are	standing	100	0	-	north		Misty Clearing //   As you emerge from the forest, your head  slowly begins to  swim, and you // get  the  distinct  feeling  that you are very close to a highly powerful	-	+
+1798082279	laid	-	0	0	-	1521	component	66	a strand of hair	3833	ratslair.are	scatter
+1798082280	area	Alaric	24	29001	korzath1.are	connect.are	korzath1.are	1	north
+1798082280	cmd	Alaric	24	29001	korzath1.are	standing	100	0	-	north		Entrance to the Fortress //   You stand before the entrance to Korzath's mighty fortress.  The // fortress is built into the lower side of the mountain here.  The entrance	-	+
+1798082280	cmd	Alaric	24	29002	korzath1.are	standing	100	0	-	north		Inside Korzath's Private Fortress //   The paved path leading to the fortress stops at the entrance to the // hallway that you now stand in.  High above, you can see the stalagmites	-	+
+1798082280	cmd	DaBotTwo	17	30219	hyrule.are	standing	100	0	-	west		Bramble Wood //   Thorny brambles crowd between the trunks, snagging cloth and skin alike, // and the trail weaves a careful line through them. A bush beside the path	-	+
+1798082280	cmd	Alaric	24	29003	korzath1.are	standing	100	0	-	north		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1798082280	cmd	Alaric	24	29004	korzath1.are	standing	100	0	-	north		Center Tunnelway //   The ceiling in this tunnelway is non existent.  A constant rain  // falls through making puddles on the floor.  In front of you is a massive	-	+
+1798082281	cmd	DaBotTwo	17	30204	hyrule.are	standing	100	0	-	south		Path to the Manji //   A narrow trail winds east through the southern forest toward a ring of // trees that grow in a pattern too regular to be natural, set like spokes	-	+
+1798082282	cmd	Alaric	24	29003	korzath1.are	standing	100	0	-	south		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1798082282	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	east		Grove of the Manji //   A ring of tall trees encloses a hushed clearing, and at its center a squat // stone entrance is carved with a turning four-armed cross, the sign of the	-	+
+1798082283	cmd	Alaric	24	29003	korzath1.are	standing	100	0	-	enervate		Do what?	-	-
+1798082283	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	down		Level 3: Manji Gate //   Green-tinged stone closes around this entrance hall, its walls carved with // angular hooked patterns that turn in on themselves like the dungeon's own	-	+
+1798082284	cmd	Alaric	24	29060	korzath1.are	standing	100	0	-	ne		Corridor //   At the end of this stank corridor is a large steel door in the // eastern wall.	-	+
+1798082285	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	west		Level 3: Ooze Chamber //   Thick, glistening puddles of slime spread across this square chamber, and // the stone is stained a sickly green where they have dried. Some of the	-	+
+1798082286	cmd	Alaric	24	29060	korzath1.are	standing	100	0	-	kill	ch	Your chop maims Security Chief! [-36] // Your chop MUTILATES Security Chief! [-37] // Security Chief parries your attack.	-	+
+1798082286	cmd	DaBotTwo	17	30439	hyrule.are	standing	100	0	-	north		Level 3: Streaked Hall //   Long streaks of slime run down the walls of this hall, as if something // heavy had tried to climb them and slid back down. The air is damp and	-	+
+1798082287	cmd	DaBotTwo	17	30442	hyrule.are	standing	100	0	-	north		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1798082288	cmd	DaBotTwo	17	30441	hyrule.are	standing	100	0	-	west		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
+1798082289	cmd	DaBotTwo	17	30446	hyrule.are	standing	100	0	-	north		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
+1798082290	cmd	DaBotTwo	17	30445	hyrule.are	standing	100	0	-	west		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798082291	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798082292	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	kill	darknut	A red darknut parries your attack. // A red darknut dodges your attack.	-	-
+1798082292	coin	Alaric	24	29060	korzath1.are	+1000000	loot	autogold	corpse of Security Chief	37351831775
+1798082292	coin	Alaric	24	29060	korzath1.are	+500	loot	autogold	corpse of Security Chief	37351832275
+1798082292	coin	Alaric	24	29060	korzath1.are	+6	loot	autogold	corpse of Security Chief	37351832281
+1798082292	coin	Alaric	24	29060	korzath1.are	+20000	loot	autogold	corpse of Security Chief	37351852281
+1798082295	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798082296	cmd	Alaric	24	29060	korzath1.are	standing	99	0	-	ne		Alas, you cannot go that way.	-	-
+1798082297	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082297	cmd	Alaric	24	29060	korzath1.are	standing	99	0	-	look		Corridor //   At the end of this stank corridor is a large steel door in the // eastern wall.	-	+
+1798082298	cmd	Alaric	24	29061	korzath1.are	standing	99	0	-	east		Corridor //   The small corridor leads south.  You notice that the lights that // illuminate the corridor come from tubes over your head instead of torches	-	+
+1798082300	cmd	Alaric	24	29061	korzath1.are	standing	99	0	-	kill	gu	Your chop *** DEVASTATES *** a security guard! [-61] // Your chop ^^^ DESTROYS ^^^ a security guard! [-86] // Your chop *** DEVASTATES *** a security guard! [-78]	-	-
+1798082300	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red darknut.	-	-
+1798082303	cmd	DaBotTwo	17	30440	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082306	cmd	DaBotTwo	17	30440	hyrule.are	fighting	92	0	fight	kick		Your kick hits a red darknut.	-	-
+1798082309	cmd	DaBotTwo	17	30440	hyrule.are	fighting	92	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082311	cmd	Alaric	24	29061	korzath1.are	standing	98	0	-	kill	gu	A security guard dodges your attack. // Your chop MANGLES a security guard! [-55] // A security guard parries your attack.	-	-
+1798082312	cmd	DaBotTwo	17	30440	hyrule.are	fighting	92	0	fight	kick		Your kick misses a red darknut.	-	-
+1798082313	cmd	Alaric	24	29061	korzath1.are	fighting	98	0	fight	cast		You feel better!	-	-
+1798082315	cmd	DaBotTwo	17	30440	hyrule.are	fighting	92	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798082318	cmd	DaBotTwo	17	30440	hyrule.are	fighting	89	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082319	skill	Alaric	24	29061	korzath1.are	cure serious	78	80	mistake	cast
+1798082319	cmd	Alaric	24	29061	korzath1.are	fighting	100	0	fight	cast		You lost your concentration. // You learn from your mistakes, and your cure serious skill improves.	-	-
+1798082321	cmd	DaBotTwo	17	30440	hyrule.are	fighting	86	0	fight	kick		Your kick misses a red darknut.	-	-
+1798082324	cmd	DaBotTwo	17	30440	hyrule.are	fighting	86	0	fight	kick		Your kick misses a red darknut.	-	-
+1798082325	cmd	Alaric	24	29062	korzath1.are	standing	100	0	-	south		Corridor //   Security guards line this corridor wanting to check the identifications // of everyone who comes and goes.	-	+
+1798082325	cmd	Alaric	24	29062	korzath1.are	standing	100	0	-	kill	gu	A security guard dodges your attack. // A security guard parries your attack. // A security guard parries your attack.	-	+
+1798082327	cmd	DaBotTwo	17	30440	hyrule.are	fighting	83	0	fight	time		It is 12 o'clock pm, Day of the Great Gods, 26th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 03:18:47 2026	-	+
+1798082327	cmd	DaBotTwo	17	30440	hyrule.are	fighting	83	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082329	cmd	Alaric	24	29062	korzath1.are	standing	100	0	-	kill	gu	A security guard dodges your attack. // A security guard parries your attack. // Your chop decimates a security guard! [-25]	-	+
+1798082330	cmd	DaBotTwo	17	30440	hyrule.are	fighting	83	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798082331	laid	-	0	0	-	1528	component	66	a strand of hair	17230	highland.are	scatter
+1798082333	cmd	Alaric	24	29062	korzath1.are	standing	100	0	-	kill	gu	A security guard dodges your attack. // Your chop DISMEMBERS a security guard! [-48] // A security guard parries your attack.	-	-
+1798082333	cmd	DaBotTwo	17	30440	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a red darknut.	-	-
