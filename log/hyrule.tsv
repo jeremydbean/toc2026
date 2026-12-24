@@ -6072,3 +6072,5 @@
 1798143769	got	DaBotTwo	37	2	Monk 	30516	L6	obj=30485 obj_name=the_Dragon_dungeon_map type=map obj_level=33 how=get from=the_floor
 1798143788	got	DaBotTwo	37	2	Monk 	30516	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=load from=-
 1798143836	got	DaBotTwo	38	2	Monk 	30512	L6	obj=30615 obj_name=a_bottled_fairy type=potion obj_level=33 how=autoloot from=corpse_of_a_red_wizzrobe
+1798143908	death	DaBotTwo	38	2	Monk 	30512	L6	foe=31215 foe_name=a_blue_wizzrobe guardian=0 foe_hp=14 secs=65 how=mob foe_hit=88 foe_max=600
+1798143908	leave	DaBotTwo	38	2	Monk 	30512	L6	to=out how=death secs=473 hp=-3

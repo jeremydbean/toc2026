@@ -42526,3 +42526,25 @@
 1798143898	cmd	DaBotTwo	38	30512	hyrule.are	fighting	26	0	fight	trip		Your trip misses a blue wizzrobe.	-	-
 1798143902	cmd	DaBotTwo	38	30512	hyrule.are	fighting	20	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	+
 1798143904	skill	DaBotTwo	38	30512	hyrule.are	second attack	88	89	success	(violence)
+1798143908	cmd	DaBotTwo	38	30512	hyrule.are	fighting	0	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip grazes a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	+
+1798143908	death	DaBotTwo	38	30512	hyrule.are	mob 31215 a blue wizzrobe	killer_lvl=39 last=10 magic missile hp_before=-10 from=31215 age=0s big=125 acid blast from=31215 age=32s max_hp=648 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=138 burst_secs=4 cause=(mobile)
+1798143908	area	DaBotTwo	38	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	473	death
+1798143913	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798143914	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798143914	refused	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798143914	refused	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798143914	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798143915	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798143915	refused	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798143915	refused	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798143915	refused	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798143916	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798143916	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798143916	refused	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798143916	cmd	DaBotTwo	38	4216	dresden_xmas.are	resting	100	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798143917	cmd	DaBotTwo	38	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798143917	cmd	DaBotTwo	38	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798143917	area	DaBotTwo	38	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	9	goto
+1798143917	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798143917	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798143918	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
