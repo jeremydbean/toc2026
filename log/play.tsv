@@ -51448,3 +51448,22 @@
 1798076617	cmd	DaBotTwo	30	30498	hyrule.are	fighting	9	0	fight	flee		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
 1798076618	cmd	DaBotTwo	30	30498	hyrule.are	standing	9	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798076620	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798076626	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798076629	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798076629	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798076630	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798076630	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798076630	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798076630	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798076631	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798076631	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798076631	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798076631	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798076632	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798076632	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798076632	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	cast	'icicle' darknut	Your icicle scratches a blue darknut.	-	-
+1798076635	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue darknut!	-	-
+1798076638	cmd	DaBotTwo	30	30497	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue darknut!	-	-
+1798076640	cmd	DaBotTwo	30	30497	hyrule.are	fighting	95	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798076643	cmd	DaBotTwo	30	30497	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a blue darknut!	-	-
+1798076646	cmd	DaBotTwo	30	30497	hyrule.are	fighting	95	0	fight	cast	'icicle'	You lost your concentration.	-	-
