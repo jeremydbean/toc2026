@@ -52376,3 +52376,27 @@
 1798077870	cmd	DaBotTwo	38	30519	hyrule.are	incap	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798077871	cmd	DaBotTwo	38	30519	hyrule.are	standing	100	0	-	cast	'icicle' gohma	Your icicle scratches Gohma.	-	-
 1798077874	cmd	DaBotTwo	38	30519	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle DISMEMBERS Gohma!	-	-
+1798077877	cmd	DaBotTwo	38	30519	hyrule.are	fighting	89	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Gohma!	-	-
+1798077880	cmd	DaBotTwo	38	30519	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle scratches Gohma.	-	-
+1798077883	cmd	DaBotTwo	38	30519	hyrule.are	fighting	83	0	fight	cast	'icicle'	Your icicle wounds Gohma.	-	-
+1798077887	cmd	DaBotTwo	38	30519	hyrule.are	fighting	74	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798077890	cmd	DaBotTwo	38	30519	hyrule.are	fighting	71	0	fight	cast	'icicle'	Your icicle DISEMBOWELS Gohma!	-	-
+1798077893	cmd	DaBotTwo	38	30519	hyrule.are	fighting	66	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** Gohma!	-	-
+1798077896	cmd	DaBotTwo	38	30519	hyrule.are	fighting	66	0	fight	cast	'icicle'	Your icicle === OBLITERATES === Gohma!	-	-
+1798077899	cmd	DaBotTwo	38	30519	hyrule.are	fighting	61	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Gohma! // Gohma's armored eye closes; only an arrow from Hyrule's short bow can finish the blow.  WIELD SHORT BOW and SHOOT GOHMA.	-	-
+1798077902	cmd	DaBotTwo	38	30519	hyrule.are	fighting	56	0	fight	remove	weapon	You do not have that item.	-	-
+1798077902	cmd	DaBotTwo	38	30519	hyrule.are	fighting	56	0	fight	wield	'short bow'	You stop using Ashedge, a dagger. // You wield a short bow. // A short bow is a mystery to you. Better ask someone how to use it.	-	-
+1798077902	coin	DaBotTwo	38	30519	hyrule.are	-10000	spent	shoot	-	13910979544
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30635	the Dragon's key	key	33	0	guardian-key	-
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30740	an eye-clasped belt	armor	40	80000000	autoloot	corpse of Gohma
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30735	a carapace cuirass	armor	40	80000000	autoloot	corpse of Gohma
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30738	a pair of shell vambraces	armor	40	80000000	autoloot	corpse of Gohma
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30378	the Heart Guard of the Dragon	armor	40	80000000	autoloot	corpse of Gohma
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30587	the Gohma eye-lance	weapon	40	96000000	autoloot	corpse of Gohma
+1798077902	got	DaBotTwo	38	30519	hyrule.are	30596	the Dragon's Heart Container	armor	40	80000000	autoloot	corpse of Gohma
+1798077902	coin	DaBotTwo	38	30519	hyrule.are	+23900	loot	autoloot	corpse of Gohma	13911003444
+1798077902	coin	DaBotTwo	38	30519	hyrule.are	+169	loot	autoloot	corpse of Gohma	13911003613
+1798077902	coin	DaBotTwo	38	30519	hyrule.are	+400000	loot	autoloot	corpse of Gohma	13911403613
+1798077902	coin	DaBotTwo	38	30519	hyrule.are	+86	loot	shoot	corpse of Gohma	13911403699
+1798077902	cmd	DaBotTwo	38	30519	hyrule.are	fighting	56	2	fight	shoot	gohma	You draw, aim at Gohma and let an arrow fly. // Your arrow hits Gohma. // Gohma is DEAD!!	-	+
+1798077905	cmd	DaBotTwo	38	30519	hyrule.are	standing	56	0	-	remove	bow	You stop using a short bow.	-	-
