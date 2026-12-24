@@ -43059,3 +43059,142 @@
 1798144590	got	DaBotTwo	38	30516	hyrule.are	13	the heart of a like like	food	0	0	get	the floor
 1798144590	cmd	DaBotTwo	38	30516	hyrule.are	standing	33	1	-	get	all	You get the Dragon dungeon map. // You get the guts of a zol. // You get the heart of a like like.	-	+
 1798144590	cmd	DaBotTwo	38	30516	hyrule.are	standing	33	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798144592	area	DaBotTwo	38	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	644	goto
+1798144592	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798144592	item	DaBotTwo	38	2	limbo_xmas.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798144593	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798144594	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	81729	8	advance
+1798144594	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	81729	0	advance
+1798144594	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	81729	0	advance
+1798144594	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	51	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/688 hp, 35/2079 m, 8/410 end 3/151 prac.	-	+
+1798144594	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	57	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1798144594	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	drop	all	You drop the heart of a like like. // You drop the guts of a zol. // You drop a small wand.	-	+
+1798144594	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	purge		Room purged.	-	-
+1798144595	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	drop	all	You drop Ravencoil, a signet. // You drop Bonecuff, an armband. // You drop Ashband, a cuff.	-	+
+1798144595	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	purge		Room purged.	-	-
+1798144595	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	drop	all	You are not carrying anything.	-	-
+1798144595	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	purge		Room purged.	-	-
+1798144596	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798144596	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	30	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798144596	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	29	-	set	char DaBotTwo class monk	Your Class is now monk.	-	-
+1798144596	got	DaBotTwo	70	2	limbo_xmas.are	39822	Stormgrasp of the Abyss	armor	43	3948948	dungeon	-
+1798144596	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic fist monk	You make Stormgrasp of the Abyss (epic, level 43, for a monk, 1 socket).	-	-
+1798144597	got	DaBotTwo	70	2	limbo_xmas.are	39822	Hollowgrip of Draga	armor	43	3948948	dungeon	-
+1798144597	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic fist monk	You make Hollowgrip of Draga (epic, level 43, for a monk, 1 socket).	-	-
+1798144597	got	DaBotTwo	70	2	limbo_xmas.are	39824	Bonebrow of Mahn-Tor	armor	43	3948948	dungeon	-
+1798144597	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic head monk	You make Bonebrow of Mahn-Tor (epic, level 43, for a monk, 1 socket).	-	-
+1798144597	got	DaBotTwo	70	2	limbo_xmas.are	39823	Bloodshroud of Valhalla	armor	43	3948948	dungeon	-
+1798144597	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic body monk	You make Bloodshroud of Valhalla (epic, level 43, for a monk, 2 sockets).	-	-
+1798144597	got	DaBotTwo	70	2	limbo_xmas.are	39825	Doomguard of Mahn-Tor	armor	43	3948948	dungeon	-
+1798144597	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic legs monk	You make Doomguard of Mahn-Tor (epic, level 43, for a monk, 1 socket).	-	-
+1798144598	got	DaBotTwo	70	2	limbo_xmas.are	39826	Emberstride of Breas	armor	43	3948948	dungeon	-
+1798144598	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic feet monk	You make Emberstride of Breas (epic, level 43, for a monk, 1 socket).	-	-
+1798144598	got	DaBotTwo	70	2	limbo_xmas.are	39828	Ashguard of Elestair	armor	43	3948948	dungeon	-
+1798144598	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic arms monk	You make Ashguard of Elestair (epic, level 43, for a monk, 1 socket).	-	-
+1798144598	got	DaBotTwo	70	2	limbo_xmas.are	39830	Ravenmantle of Draga	armor	43	3948948	dungeon	-
+1798144598	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic about monk	You make Ravenmantle of Draga (epic, level 43, for a monk, 1 socket).	-	-
+1798144598	got	DaBotTwo	70	2	limbo_xmas.are	39831	Wrathbinding of Breas	armor	43	3948948	dungeon	-
+1798144598	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic waist monk	You make Wrathbinding of Breas (epic, level 43, for a monk, 1 socket).	-	-
+1798144599	got	DaBotTwo	70	2	limbo_xmas.are	39832	Stormband of Branani	armor	43	3948948	dungeon	-
+1798144599	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic wrist monk	You make Stormband of Branani (epic, level 43, for a monk, 1 socket).	-	-
+1798144599	got	DaBotTwo	70	2	limbo_xmas.are	39832	Oakband of Breas	armor	43	3948948	dungeon	-
+1798144599	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic wrist monk	You make Oakband of Breas (epic, level 43, for a monk, 1 socket).	-	-
+1798144599	got	DaBotTwo	70	2	limbo_xmas.are	39833	Ravencoil of Mahn-Tor	armor	43	3948948	dungeon	-
+1798144599	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic finger monk	You make Ravencoil of Mahn-Tor (epic, level 43, for a monk, 1 socket).	-	-
+1798144599	got	DaBotTwo	70	2	limbo_xmas.are	39833	Bloodloop of Elestair	armor	43	3948948	dungeon	-
+1798144599	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic finger monk	You make Bloodloop of Elestair (epic, level 43, for a monk, 1 socket).	-	-
+1798144600	got	DaBotTwo	70	2	limbo_xmas.are	39834	Mirecharm of Mahn-Tor	armor	43	3948948	dungeon	-
+1798144600	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic neck monk	You make Mirecharm of Mahn-Tor (epic, level 43, for a monk, 1 socket).	-	-
+1798144600	got	DaBotTwo	70	2	limbo_xmas.are	39834	Stormcharm of Dresden	armor	43	3948948	dungeon	-
+1798144600	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	dungeon	loot 43 epic neck monk	You make Stormcharm of Dresden (epic, level 43, for a monk, 1 socket).	-	-
+1798144601	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	30	-	set	char DaBotTwo str 20	Your Strength is now 20.	-	-
+1798144602	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	29	-	set	char DaBotTwo int 20	Your Inteligence is now 20.	-	-
+1798144602	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	29	-	set	char DaBotTwo wis 20	Your Wisdom is now 20.	-	-
+1798144602	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	33	-	set	char DaBotTwo dex 25	Your Dexterity is now 25.	-	-
+1798144602	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	31	-	set	char DaBotTwo con 25	Your Constitution is now 25.	-	-
+1798144603	got	DaBotTwo	70	2	limbo_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
+1798144603	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1798144603	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	hold	diploma	You hold a mud school diploma in your hands.	-	-
+1798144603	level	DaBotTwo	2	2	limbo_xmas.are	1	2	Monk 	2	2075	9	advance
+1798144603	level	DaBotTwo	3	2	limbo_xmas.are	2	3	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	4	2	limbo_xmas.are	3	4	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	5	2	limbo_xmas.are	4	5	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	6	2	limbo_xmas.are	5	6	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	7	2	limbo_xmas.are	6	7	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	8	2	limbo_xmas.are	7	8	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	9	2	limbo_xmas.are	8	9	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	10	2	limbo_xmas.are	9	10	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	11	2	limbo_xmas.are	10	11	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	12	2	limbo_xmas.are	11	12	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	13	2	limbo_xmas.are	12	13	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	14	2	limbo_xmas.are	13	14	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	15	2	limbo_xmas.are	14	15	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	16	2	limbo_xmas.are	15	16	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	17	2	limbo_xmas.are	16	17	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	2075	0	advance
+1798144603	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	2075	0	advance
+1798144603	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	62	49	-	advance	DaBotTwo 43	DaBotTwo is now level 43. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 12/32 hp, 52/152 m, 8/108 end 4/4 prac.	-	+
+1798144603	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	remove	diploma	You stop using a mud school diploma.	-	-
+1798144604	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	drop	diploma	You drop a mud school diploma.	-	-
+1798144604	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	purge		Room purged.	-	-
+1798144604	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (42 cleared).	-	-
+1798144604	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo class 91	DaBotTwo class skills set to 91 (40 skills).	-	-
+1798144605	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo sanctuary 95	Your sanctuary skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798144605	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo haste 95	Your haste skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798144605	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	34	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798144605	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	45	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798144606	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	35	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798144606	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You wear Stormcharm of Dresden around your neck. // You wear Mirecharm of Mahn-Tor around your neck. // You wear Bloodloop of Elestair on your left finger.	-	+
