@@ -5787,3 +5787,6 @@
 1798125879	leave	DaBotTwo	44	2	Monk 	30250	over	to=out how=recall secs=2261 hp=100
 1798139861	got	DaBotTwo	6	2	Monk 	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798139862	got	DaBotTwo	6	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798139871	enter	DaBotTwo	6	2	Monk 	30200	over	from=out how=enter hp=100
+1798139878	leave	DaBotTwo	6	2	Monk 	30271	over	to=L1 how=down secs=7 hp=100
+1798139878	enter	DaBotTwo	6	2	Monk 	30401	L1	from=over how=down hp=100
