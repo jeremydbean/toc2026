@@ -45601,3 +45601,24 @@
 1798156694	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30543	You create a quiver of arrows.	-	-
 1798156694	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
 1798156694	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798156694	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798156697	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798156700	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798156701	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798156701	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 82%   // dagger              82%  flail               82%  mace                82%   // spear               82%  sword               82%  whip                82%  	-	+
+1798156701	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798156701	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Nightcoil, a ring	-	+
+1798156702	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798156702	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798156702	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
+1798156708	anomaly	DaBotTwo	24	15068	campus.are	experience jump	13959 experience in one tick, 2150 a level
+1798156708	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	6	enter
+1798156708	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798156709	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798156709	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798156709	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798156709	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798156710	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798156710	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798156711	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798156712	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
