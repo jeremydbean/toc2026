@@ -33347,3 +33347,16 @@
 1798128997	got	DaBotTwo	46	40066	dungeon.are	39827	Moth-eaten gauntlets	armor	46	704076	autoloot	corpse of The flaming beast from hell
 1798128997	coin	DaBotTwo	46	40066	dungeon.are	+1	loot	autoloot	corpse of The flaming beast from hell	14091998520
 1798128997	coin	DaBotTwo	46	40066	dungeon.are	+86	loot	(violence)	corpse of The flaming beast from hell	14091998606
+1798128999	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	0	-	wake		You are already standing.	-	-
+1798129000	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798129000	cmd	DaBotTwo	46	40066	dungeon.are	standing	47	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 46 (7/17 cleared), 192 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 5312 experience, 280 quest points.	-	+
+1798129000	cmd	DaBotTwo	46	40065	dungeon.are	standing	47	0	-	east		A scorched tunnel //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.	-	+
+1798129000	cmd	DaBotTwo	46	40064	dungeon.are	standing	47	0	-	east		A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  The stink of // sulphur hangs heavy here.	-	+
+1798129001	cmd	DaBotTwo	46	40063	dungeon.are	standing	47	0	-	north		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.  Vents in the floor hiss with scalding	-	+
+1798129003	state	Alaric	45	4208	dresden_xmas.are	lvl=45 hp=1149/1480 mana=1283/3922 mv=625/1255 align=935 exp=91712 coin=2362932759 bank=35147907094 qp=5203 prac=212 train=112 stash=95/350 remorts=4
+1798129003	cmd	Alaric	45	4208	dresden_xmas.are	standing	77	3	-	score		| Name:        Alaric | Level:           45 | Class:     Cleric | // | Played:   340 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798129003	cmd	DaBotTwo	46	40062	dungeon.are	standing	47	0	-	north		You choke and gag on noxious fumes that fill the air. // A sulphur-choked passage //   Red light pulses dimly through cracks in the rock.  The air shimmers with	-	+
+1798129004	cmd	DaBotTwo	46	40061	dungeon.are	standing	47	0	-	north		A furnace-hot vault //   Old chains hang from the walls, their links fused together by heat.  The // stink of sulphur hangs heavy here.	-	+
+1798129006	cmd	DaBotTwo	46	40060	dungeon.are	standing	100	0	-	north		The foot of the cinder stair //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.  The stair you came down	-	+
+1798129007	cmd	DaBotTwo	46	40060	dungeon.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798129010	cmd	DaBotTwo	46	40060	dungeon.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
