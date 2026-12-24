@@ -56496,3 +56496,24 @@
 1798082662	cmd	Alaric	27	16004	pirate.are	standing	84	0	-	look		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
 1798082662	cmd	DaBotTwo	17	30449	hyrule.are	fighting	89	0	fight	kick		Your kick hits Manhandla.	-	-
 1798082663	cmd	Alaric	27	16004	pirate.are	standing	84	0	-	kill	sa	The sailor dodges your attack. // The sailor dodges your attack. // The sailor parries your attack.	-	+
+1798082665	cmd	DaBotTwo	17	30449	hyrule.are	fighting	83	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You graze Manhandla.	-	-
+1798082667	cmd	DaBotTwo	17	30449	hyrule.are	fighting	72	0	fight	kick		Your kick misses Manhandla.	-	-
+1798082670	cmd	DaBotTwo	17	30449	hyrule.are	fighting	72	0	fight	kick		Your kick misses Manhandla.	-	-
+1798082673	cmd	DaBotTwo	17	30449	hyrule.are	fighting	68	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You MUTILATE Manhandla!	-	-
+1798082674	got	Alaric	27	16004	pirate.are	29015	a carving knife	weapon	15	1000000	get	the floor
+1798082674	cmd	Alaric	27	16004	pirate.are	fighting	81	0	fight	get	carv	You get a carving knife.	-	-
+1798082674	cmd	Alaric	27	16004	pirate.are	fighting	81	0	fight	wear	carv	You wield a carving knife. // You are skilled with a carving knife.	-	-
+1798082676	cmd	DaBotTwo	17	30449	hyrule.are	fighting	55	0	fight	kick		Your kick misses Manhandla.	-	-
+1798082678	cmd	DaBotTwo	17	30449	hyrule.are	fighting	51	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082681	cmd	DaBotTwo	17	30449	hyrule.are	fighting	46	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You scratch Manhandla.	-	-
+1798082682	cmd	Alaric	27	16004	pirate.are	fighting	81	0	fight	cast		You lost your concentration.	-	-
+1798082684	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798082684	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798082685	cmd	DaBotTwo	17	30449	hyrule.are	fighting	37	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798082687	cmd	Alaric	27	16004	pirate.are	fighting	77	0	fight	cast		You feel better!	-	-
+1798082687	laid	-	0	0	-	1577	herb	48	an alfalfa sprout	29320	korzath2.are	scatter
+1798082687	laid	-	0	0	-	1578	component	71	a goblin's finger	25228	mushroom.are	scatter
+1798082688	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798082688	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798082688	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	load	obj 30695	You create four bombs.	-	-
+1798082690	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	kick		Your kick scratches Manhandla.	-	-
