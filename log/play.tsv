@@ -45295,3 +45295,29 @@
 1798156443	cmd	DaBotTwo	17	30446	hyrule.are	standing	79	0	-	east		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
 1798156444	cmd	DaBotTwo	17	30441	hyrule.are	standing	79	0	-	south		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
 1798156445	cmd	DaBotTwo	17	30442	hyrule.are	standing	79	0	-	east		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1798156446	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	north		Level 3: Hall of Three Locks //   Locked doors stand on three sides of this chamber, north, east and west, // each with a heavy keyhole set in iron, and only the southern arch stands	-	+
+1798156448	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1798156448	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	open	east	It's locked.	-	-
+1798156448	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	east		The door is closed.	-	-
+1798156448	got	DaBotTwo	17	30447	hyrule.are	30227	a small key	key	1	0	load	-
+1798156448	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	load	obj 30227	You create a small key.	-	-
+1798156449	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798156449	cmd	DaBotTwo	17	30447	hyrule.are	standing	79	0	-	open	east	Ok.	-	-
+1798156449	cmd	DaBotTwo	17	30448	hyrule.are	standing	79	0	-	east		Level 3: Room of Sliding Blades //   Four spiked traps rest in the corners of this chamber, and the floor // between them is cut with straight, polished grooves where they slam	-	+
+1798156450	cmd	DaBotTwo	17	30443	hyrule.are	standing	79	0	-	south		Level 3: Eastern Slime Hall //   Glistening sludge coats the floor of this chamber in thick, drying layers, // and the smell of damp moss hangs heavy. A row of blocks lines the far wall.	-	+
+1798156451	cmd	DaBotTwo	17	30443	hyrule.are	standing	79	0	-	kill	darknut	A red darknut dodges your attack. // Your slash grazes a red darknut. // Your slash scratches a red darknut.	-	-
+1798156454	cmd	DaBotTwo	17	30443	hyrule.are	fighting	79	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798156457	cmd	DaBotTwo	17	30443	hyrule.are	fighting	79	0	fight	kick		Your kick misses a red darknut.	-	-
+1798156460	cmd	DaBotTwo	17	30443	hyrule.are	fighting	79	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798156463	cmd	DaBotTwo	17	30443	hyrule.are	fighting	74	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798156465	skill	DaBotTwo	17	30443	hyrule.are	sword	78	79	success	(violence)
+1798156466	cmd	DaBotTwo	17	30443	hyrule.are	fighting	70	0	fight	kick		Your kick misses a red darknut.	-	-
+1798156469	cmd	DaBotTwo	17	30443	hyrule.are	fighting	70	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798156472	cmd	DaBotTwo	17	30443	hyrule.are	fighting	70	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798156476	cmd	DaBotTwo	17	30443	hyrule.are	fighting	67	0	fight	kick		Your kick misses a red darknut.	-	-
+1798156479	cmd	DaBotTwo	17	30443	hyrule.are	fighting	65	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798156482	cmd	DaBotTwo	17	30443	hyrule.are	fighting	60	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798156485	cmd	DaBotTwo	17	30443	hyrule.are	fighting	55	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798156489	cmd	DaBotTwo	17	30443	hyrule.are	fighting	56	0	fight	time		It is 9 o'clock pm, Day of the Moon, 7th the Month of the Battle. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 23:54:49 2026	-	+
+1798156489	cmd	DaBotTwo	17	30443	hyrule.are	fighting	56	0	fight	kick		Your kick hits a red darknut.	-	-
+1798156492	cmd	DaBotTwo	17	30443	hyrule.are	fighting	56	0	fight	kick		Your kick scratches a red darknut.	-	-
