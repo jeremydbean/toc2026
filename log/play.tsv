@@ -58473,3 +58473,40 @@
 1798084145	cmd	DaBotTwo	30	30497	hyrule.are	fighting	65	0	fight	kick		Your kick grazes a blue darknut.	-	-
 1798084145	cmd	Alaric	34	9531	newthalo.are	standing	89	0	-	east		Inside the Eastern Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazened with the crest of New Thalos, swings easily on	-	+
 1798084145	cmd	Alaric	34	9531	newthalo.are	standing	89	0	-	open	east	Ok.	-	-
+1798084145	cmd	Alaric	34	9668	newthalo.are	standing	89	0	-	east		Outside the Eastern Gate of New Thalos //   You stand outside the protective walls of the city. The massive iron gate // sits to the west and the unknown awaits you eastward.	-	+
+1798084146	cmd	Alaric	34	9790	newthalo.are	standing	89	0	-	east		On a road //   The people of New Thalos take great pride in the services their // city may provide. One of these services is the construction crews	-	+
+1798084146	cmd	Alaric	34	9791	newthalo.are	standing	89	0	-	east		On a road //   You walk along a well used road with beautiful scenery. To the north // tall pine trees form a wall that goes on for miles. Between the road	-	+
+1798084146	cmd	Alaric	34	9792	newthalo.are	standing	89	0	-	east		On a road //   The Dragon Sea can be seen to the east now spreading out to unknown // lands. The road continues east and west. To the south you hear the	-	+
+1798084146	cmd	Alaric	34	9793	newthalo.are	standing	89	0	-	east		On a road //   This is the main land route through the land. Merchants can bring their goods // to the coastline and have them ferried onto ships for export. Travel	-	+
+1798084147	cmd	Alaric	34	9794	newthalo.are	standing	89	0	-	east		Near the shore //   The road ends here turning into a small dirt path leading down the // beach and onto a dock. To the south you see the coastline	-	+
+1798084147	area	Alaric	34	41	connect.are	newthalo.are	connect.are	5	north
+1798084147	cmd	Alaric	34	41	connect.are	standing	89	0	-	north		The new pier //   The sharp scent of pine reaches your nose filling it with the longing to be // roming back in the forests of the west. You can all smell the smell of 	-	+
+1798084147	area	Alaric	34	16000	pirate.are	connect.are	pirate.are	0	north
+1798084147	cmd	Alaric	34	16000	pirate.are	standing	89	0	-	north		Beginning of the Pier //   You stand at the beginning of a pier where ships come in and out.  The smells // of fish being loaded on and off the ships here are overwhelming.  There is a	-	+
+1798084148	cmd	DaBotTwo	30	30497	hyrule.are	fighting	65	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1798084149	cmd	Alaric	34	16001	pirate.are	standing	89	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798084151	skill	Alaric	34	16001	pirate.are	second attack	76	77	success	kill
+1798084151	cmd	Alaric	34	16001	pirate.are	standing	89	0	-	kill	sa	The sailor dodges your attack. // Your stab ^^^ DESTROYS ^^^ The sailor! [-112] // Your stab ^^^ DESTROYS ^^^ The sailor! [-118]	-	+
+1798084151	cmd	DaBotTwo	30	30497	hyrule.are	fighting	65	0	fight	kick		Your kick misses a blue darknut.	-	-
+1798084154	cmd	DaBotTwo	30	30497	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1798084157	cmd	DaBotTwo	30	30497	hyrule.are	fighting	62	0	fight	kick		Your kick misses a blue darknut.	-	-
+1798084157	coin	Alaric	34	16001	pirate.are	+2000000	loot	autogold	corpse of The sailor	37411584816
+1798084157	coin	Alaric	34	16001	pirate.are	+1000	loot	autogold	corpse of The sailor	37411585816
+1798084157	coin	Alaric	34	16001	pirate.are	+13	loot	autogold	corpse of The sailor	37411585829
+1798084157	coin	Alaric	34	16001	pirate.are	+50000	loot	autogold	corpse of The sailor	37411635829
+1798084159	cmd	Alaric	34	16002	pirate.are	standing	88	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798084160	cmd	Alaric	34	16003	pirate.are	standing	88	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798084161	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	kick		Your kick misses a blue darknut.	-	-
+1798084161	skill	Alaric	34	16003	pirate.are	dagger	87	88	success	kill
+1798084161	cmd	Alaric	34	16003	pirate.are	standing	88	0	-	kill	sa	The sailor parries your attack. // The sailor dodges your attack. // You have become better at dagger!	-	+
+1798084164	cmd	DaBotTwo	30	30497	hyrule.are	fighting	57	0	fight	kick		Your kick injures a blue darknut.	-	-
+1798084167	cmd	DaBotTwo	30	30497	hyrule.are	fighting	52	0	fight	time		It is 5 o'clock pm, Day of the Sun, 27th the Month of the Sun. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Thu Dec 24 03:49:27 2026	-	+
+1798084167	cmd	DaBotTwo	30	30497	hyrule.are	fighting	52	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1798084170	laid	-	0	0	-	1939	component	88	a vial of green slime	335	plains.are	scatter
+1798084170	cmd	DaBotTwo	30	30497	hyrule.are	fighting	49	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1798084172	coin	Alaric	34	16003	pirate.are	+2000000	loot	autogold	corpse of The sailor	37413635829
+1798084172	coin	Alaric	34	16003	pirate.are	+1000	loot	autogold	corpse of The sailor	37413636829
+1798084172	coin	Alaric	34	16003	pirate.are	+13	loot	autogold	corpse of The sailor	37413636842
+1798084172	coin	Alaric	34	16003	pirate.are	+50000	loot	autogold	corpse of The sailor	37413686842
+1798084174	cmd	DaBotTwo	30	30497	hyrule.are	fighting	45	0	fight	kick		Your kick injures a blue darknut.	-	-
+1798084174	cmd	Alaric	34	16003	pirate.are	standing	85	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) lucky clover // <worn on finger>    (Invis) (Magical) a sapphire ring	-	+
