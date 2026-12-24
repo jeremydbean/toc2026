@@ -36974,3 +36974,16 @@
 1798135537	item	DaBotTwo	52	40041	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798135539	cmd	DaBotTwo	52	40041	dungeon.are	fighting	57	0	fight	kick		Your kick grazes a Whitish Troll.	-	-
 1798135543	cmd	DaBotTwo	52	40041	dungeon.are	fighting	57	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1798135546	cmd	DaBotTwo	52	40041	dungeon.are	fighting	57	0	fight	kick		Your kick hits a Whitish Troll.	-	-
+1798135549	cmd	DaBotTwo	52	40041	dungeon.are	fighting	57	0	fight	kick		Your kick hits a Whitish Troll.	-	-
+1798135552	cmd	DaBotTwo	52	40041	dungeon.are	fighting	58	0	fight	kick		Your kick mauls a Whitish Troll.	-	-
+1798135553	coin	DaBotTwo	52	40041	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	14264605780
+1798135553	coin	DaBotTwo	52	40041	dungeon.are	+96	loot	(violence)	corpse of a Whitish Troll	14264605876
+1798135555	cmd	DaBotTwo	52	40041	dungeon.are	standing	57	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 52 (8/28 cleared), 231 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798135555	cmd	DaBotTwo	52	40041	dungeon.are	standing	57	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798135556	cmd	DaBotTwo	52	40043	dungeon.are	standing	57	0	-	north		A narrow ice crevasse //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1798135558	cmd	DaBotTwo	52	40040	dungeon.are	standing	57	0	-	west		A frost-rimed landing //   Blue light seeps through the ice from somewhere far above.  The floor is // a sheet of black ice, treacherous underfoot.	-	+
+1798135559	cmd	DaBotTwo	52	40039	dungeon.are	standing	57	0	-	west		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1798135560	cmd	DaBotTwo	52	40039	dungeon.are	standing	57	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1798135562	cmd	DaBotTwo	52	40039	dungeon.are	standing	57	0	-	kill	foe	A Skeletal Warrior parries your attack. // Your slash wounds A Skeletal Warrior. // A Skeletal Warrior dodges your attack.	-	-
+1798135565	cmd	DaBotTwo	52	40039	dungeon.are	fighting	57	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
