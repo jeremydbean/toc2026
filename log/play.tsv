@@ -34352,3 +34352,23 @@
 1798130821	cmd	DaBotTwo	49	40220	dungeon.are	standing	57	0	-	west		The foot of the stair //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  The stair you came	-	+
 1798130822	cmd	DaBotTwo	49	40222	dungeon.are	standing	57	0	-	north		A bone-lined gallery //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1798130824	cmd	DaBotTwo	49	40225	dungeon.are	standing	57	0	-	north		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798130825	cmd	DaBotTwo	49	40225	dungeon.are	standing	57	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The Demi-Lich! // The Demi-Lich dodges your attack. // The Demi-Lich parries your attack.	-	-
+1798130828	cmd	DaBotTwo	49	40225	dungeon.are	fighting	57	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798130830	cmd	DaBotTwo	49	40225	dungeon.are	fighting	58	0	fight	kick		Your kick wounds The Demi-Lich.	-	-
+1798130834	cmd	DaBotTwo	49	40225	dungeon.are	fighting	58	0	fight	kick		Your kick DISEMBOWELS The Demi-Lich!	-	-
+1798130837	cmd	DaBotTwo	49	40225	dungeon.are	fighting	58	0	fight	kick		Your kick MUTILATES The Demi-Lich!	-	-
+1798130840	coin	DaBotTwo	49	40225	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	14120588359
+1798130840	coin	DaBotTwo	49	40225	dungeon.are	+94	loot	kick	corpse of The Demi-Lich	14120588453
+1798130840	cmd	DaBotTwo	49	40225	dungeon.are	fighting	59	1	fight	kick		Your kick injures The Demi-Lich. // The Demi-Lich is DEAD!! // You receive 100 experience points.	-	+
+1798130843	cmd	DaBotTwo	49	40225	dungeon.are	standing	59	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 49 (7/22 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3569 experience, 175 quest points.	-	+
+1798130843	cmd	DaBotTwo	49	40227	dungeon.are	standing	59	0	-	north		A hall of stone coffins //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.	-	+
+1798130843	cmd	DaBotTwo	49	40227	dungeon.are	standing	59	0	-	north		Alas, you cannot go that way.	-	-
+1798130844	cmd	DaBotTwo	49	40227	dungeon.are	standing	59	0	-	kill	foe	Your slash hits An ominous mummy. // Your slash mauls An ominous mummy. // Your slash scratches An ominous mummy.	-	-
+1798130847	cmd	DaBotTwo	49	40227	dungeon.are	fighting	57	0	fight	kick		Your kick wounds An ominous mummy.	-	-
+1798130850	cmd	DaBotTwo	49	40227	dungeon.are	fighting	56	0	fight	kick		Your kick wounds An ominous mummy.	-	-
+1798130853	cmd	DaBotTwo	49	40227	dungeon.are	fighting	56	0	fight	kick		Your kick devastates An ominous mummy!	-	-
+1798130856	cmd	DaBotTwo	49	40227	dungeon.are	fighting	57	0	fight	kick		Your kick grazes An ominous mummy.	-	-
+1798130859	got	DaBotTwo	49	40227	dungeon.are	39837	a draught of deep healing	potion	49	374997	autoloot	corpse of An ominous mummy
+1798130859	coin	DaBotTwo	49	40227	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	14120588454
+1798130859	coin	DaBotTwo	49	40227	dungeon.are	+98	loot	kick	corpse of An ominous mummy	14120588552
+1798130859	cmd	DaBotTwo	49	40227	dungeon.are	fighting	57	2	fight	kick		Your kick devastates An ominous mummy! // An ominous mummy is DEAD!! // You receive 105 experience points.	-	+
