@@ -35138,3 +35138,71 @@
 1798132498	cmd	Alaric	47	40111	dungeon.are	standing	85	0	-	south		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1798132500	cmd	Alaric	47	40110	dungeon.are	standing	85	0	-	north		A hall of dice tables //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
 1798132501	cmd	Alaric	47	40092	dungeon.are	standing	85	0	-	north		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  This	-	+
+1798132501	cmd	DaBotTwo	51	40184	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the hellhound.	-	-
+1798132502	cmd	Alaric	47	40093	dungeon.are	standing	85	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1798132503	cmd	Alaric	47	40094	dungeon.are	standing	85	0	-	east		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798132504	cmd	DaBotTwo	51	40184	dungeon.are	fighting	82	0	fight	kick		Your kick mauls the hellhound.	-	-
+1798132504	cmd	Alaric	47	40094	dungeon.are	standing	85	0	-	open		It's locked.	-	-
+1798132506	cmd	Alaric	47	40094	dungeon.are	standing	85	0	-	unlock	north	*Click*	-	-
+1798132506	cmd	Alaric	47	40094	dungeon.are	standing	85	0	-	open		Ok.	-	-
+1798132507	cmd	Alaric	47	40109	dungeon.are	standing	85	0	-	north		A locked strongroom //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.  An iron-bound chest	-	+
+1798132508	coin	DaBotTwo	51	40184	dungeon.are	+1	loot	autoloot	corpse of the hellhound	14137748336
+1798132508	coin	DaBotTwo	51	40184	dungeon.are	+94	loot	kick	corpse of the hellhound	14137748430
+1798132508	cmd	DaBotTwo	51	40184	dungeon.are	fighting	81	2	fight	kick		Your kick MASSACRES the hellhound! // The hellhound is DEAD!! // You receive 100 experience points.	-	+
+1798132509	cmd	Alaric	47	40109	dungeon.are	standing	85	0	-	unalias	ch	That alias is not defined.	-	-
+1798132511	cmd	DaBotTwo	51	40184	dungeon.are	standing	81	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 740 experience, 0 quest points.	-	+
+1798132511	cmd	DaBotTwo	51	40184	dungeon.are	standing	81	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798132512	cmd	Alaric	47	40109	dungeon.are	standing	85	0	-	open	chest	It's locked.	-	-
+1798132514	cmd	Alaric	47	40109	dungeon.are	standing	85	0	-	unlock	ch	*Click*	-	-
+1798132515	cmd	Alaric	47	40109	dungeon.are	standing	85	0	-	open	chest	Ok.	-	-
+1798132517	got	Alaric	47	40109	dungeon.are	39905	a perfect ruby	treasure	30	2755080	get	an iron-bound chest
+1798132517	got	Alaric	47	40109	dungeon.are	39834	a Sturdy amulet	armor	47	719382	get	an iron-bound chest
+1798132517	coin	Alaric	47	40109	dungeon.are	+2150000	loot	get	an iron-bound chest	37520689881
+1798132517	cmd	Alaric	47	40109	dungeon.are	standing	85	0	-	get	all chest	You get a perfect ruby from an iron-bound chest. // You get a Sturdy amulet from an iron-bound chest. // Not an upgrade: -1% damage per round over (Shining) A Precious Starjewel.	-	+
+1798132517	cmd	DaBotTwo	51	40179	dungeon.are	standing	81	0	-	north		A smoking corridor //   The stink of sulphur hangs heavy here.  The walls are streaked with soot // in the shape of reaching hands.  Vents in the floor hiss with scalding	-	+
+1798132518	cmd	Alaric	47	40094	dungeon.are	standing	85	0	-	south		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798132519	cmd	DaBotTwo	51	40175	dungeon.are	standing	81	0	-	east		You choke and gag on noxious fumes that fill the air. // A cavern of ash //   Ash drifts down from cracks in the ceiling like grey snow.  The walls are	-	+
+1798132519	cmd	Alaric	47	40095	dungeon.are	standing	85	0	-	east		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798132520	cmd	DaBotTwo	51	40169	dungeon.are	standing	81	0	-	north		A ruined forge //   The walls are streaked with soot in the shape of reaching hands.  Black // glass crunches underfoot where the rock once ran like water.	-	+
+1798132521	cmd	Alaric	47	40105	dungeon.are	standing	85	0	-	south		A barracks of filthy cots //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798132522	cmd	DaBotTwo	51	40166	dungeon.are	standing	81	0	-	west		A smoking fissure //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.	-	+
+1798132522	cmd	Alaric	47	40095	dungeon.are	standing	85	0	-	north		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798132522	cmd	Alaric	47	40096	dungeon.are	standing	85	0	-	east		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798132524	cmd	DaBotTwo	51	40162	dungeon.are	standing	81	0	-	west		A smoking corridor //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.  Vents in the floor hiss	-	+
+1798132524	cmd	Alaric	47	40102	dungeon.are	standing	85	0	-	north		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
+1798132525	cmd	Alaric	47	40102	dungeon.are	standing	85	0	-	west		The sleepy pirate lunges into your path before you can get away! // You dodge The sleepy pirate's attack.	-	-
+1798132525	cmd	DaBotTwo	51	40160	dungeon.are	standing	81	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. // The foot of the cinder stair	-	+
+1798132526	cmd	DaBotTwo	51	40164	dungeon.are	standing	81	0	-	north		A Healing Room //   Every so often the floor trembles, and dust sifts down.  The stone // underfoot is warm, and in places hot to the touch.  This is a healing	-	+
+1798132527	cmd	DaBotTwo	51	40164	dungeon.are	standing	81	0	-	fill	skin spring	Your container is full.	-	-
+1798132528	cmd	DaBotTwo	51	40168	dungeon.are	standing	81	0	-	north		A sulphur-choked passage //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1798132530	cmd	DaBotTwo	51	40168	dungeon.are	standing	81	0	-	kill	foe	An Ash Wraith dodges your attack. // Your slash MASSACRES An Ash Wraith! // An Ash Wraith dodges your attack.	-	-
+1798132532	cmd	DaBotTwo	51	40168	dungeon.are	fighting	81	0	fight	kick		Your kick hits An Ash Wraith.	-	-
+1798132533	cmd	Alaric	47	40102	dungeon.are	fighting	82	0	fight	quaff	heal	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798132535	coin	Alaric	47	40102	dungeon.are	+1	loot	autogold	corpse of The sleepy pirate	37520689882
+1798132535	cmd	DaBotTwo	51	40168	dungeon.are	fighting	81	0	fight	kick		Your kick hits An Ash Wraith.	-	-
+1798132537	cmd	Alaric	47	40102	dungeon.are	standing	100	0	-	look	i cor	Corpse of The sleepy pirate contains: //      Nothing.	-	-
+1798132538	cmd	DaBotTwo	51	40168	dungeon.are	fighting	81	0	fight	kick		Your kick grazes An Ash Wraith.	-	-
+1798132538	cmd	Alaric	47	40102	dungeon.are	standing	100	0	-	look		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
+1798132539	cmd	Alaric	47	40103	dungeon.are	standing	100	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison scratches you. [-1] // A drinking den	-	+
+1798132540	cmd	Alaric	47	40102	dungeon.are	standing	99	0	-	east		A rigged corridor //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.  Tripwires are	-	+
+1798132540	cmd	Alaric	47	40102	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798132541	cmd	DaBotTwo	51	40168	dungeon.are	fighting	81	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
+1798132543	cmd	Alaric	47	40096	dungeon.are	standing	99	0	-	south		You choke and gag on noxious fumes that fill the air. // A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and	-	+
+1798132543	cmd	Alaric	47	40097	dungeon.are	standing	99	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798132544	cmd	DaBotTwo	51	40168	dungeon.are	fighting	79	0	fight	kick		Your kick injures An Ash Wraith.	-	-
+1798132544	cmd	Alaric	47	40097	dungeon.are	standing	99	0	-	east		The warrior-woman lunges into your path before you can get away! // The warrior-woman's punch wounds you. [-19] // Your Flaming Aura hits the warrior-woman. [-11]	-	-
+1798132547	cmd	DaBotTwo	51	40168	dungeon.are	fighting	78	0	fight	kick		Your kick MUTILATES An Ash Wraith!	-	-
+1798132550	cmd	DaBotTwo	51	40168	dungeon.are	fighting	76	0	fight	kick		Your kick decimates An Ash Wraith!	-	-
+1798132553	cmd	DaBotTwo	51	40168	dungeon.are	fighting	76	0	fight	kick		Your kick wounds An Ash Wraith.	-	-
+1798132556	cmd	DaBotTwo	51	40168	dungeon.are	fighting	74	0	fight	kick		Your kick grazes An Ash Wraith.	-	-
+1798132559	coin	Alaric	47	40097	dungeon.are	+1	loot	autogold	corpse of the warrior-woman	37520689883
+1798132559	coin	DaBotTwo	51	40168	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	14137748431
+1798132559	coin	DaBotTwo	51	40168	dungeon.are	+100	loot	(violence)	corpse of An Ash Wraith	14137748531
+1798132559	cmd	DaBotTwo	51	40168	dungeon.are	standing	74	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 51 (8/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 860 experience, 0 quest points.	-	+
+1798132560	cmd	DaBotTwo	51	40173	dungeon.are	standing	74	0	-	west		A ruined forge //   The stink of sulphur hangs heavy here.  Ash drifts down from cracks in // the ceiling like grey snow.  A faint draught stirs along one wall.	-	+
+1798132561	cmd	Alaric	47	40097	dungeon.are	standing	93	0	-	look	i cor	Corpse of the warrior-woman contains: //      Battleworn gloves	-	-
+1798132561	cmd	DaBotTwo	51	40173	dungeon.are	standing	74	0	-	kill	foe	An Ash Wraith parries your attack. // Your slash ^^^ DESTROYS ^^^ An Ash Wraith! // Your slash *** DEVASTATES *** An Ash Wraith!	-	-
+1798132563	got	Alaric	47	40097	dungeon.are	39827	Battleworn gloves	armor	47	719382	get	corpse of the warrior-woman
+1798132563	cmd	Alaric	47	40097	dungeon.are	standing	93	0	-	get	all cor	You get Battleworn gloves from corpse of the warrior-woman. // Not an upgrade: +1% toughness over gauntlets of ogre power.	-	-
+1798132564	cmd	Alaric	47	40098	dungeon.are	standing	93	0	-	east		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798132564	cmd	DaBotTwo	51	40173	dungeon.are	fighting	73	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
