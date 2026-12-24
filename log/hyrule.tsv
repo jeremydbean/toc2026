@@ -5997,3 +5997,7 @@
 1798142507	seal	DaBotTwo	30	2	Monk 	30479	L5	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
 1798142748	cleared	DaBotTwo	30	2	Monk 	30497	L5	foes=0
 1798142769	got	DaBotTwo	30	2	Monk 	30499	L5	obj=30413 obj_name=the_Recorder type=armor obj_level=30 how=get from=the_floor
+1798142853	got	DaBotTwo	30	2	Monk 	30479	L5	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=(violence) from=-
+1798142853	cleared	DaBotTwo	30	2	Monk 	30479	L5	foes=0
+1798142855	leave	DaBotTwo	30	2	Monk 	30479	L5	to=out how=at secs=740 hp=65
+1798142855	enter	DaBotTwo	30	2	Monk 	30479	L5	from=out how=at hp=65
