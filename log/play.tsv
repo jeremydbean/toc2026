@@ -34401,3 +34401,18 @@
 1798130917	cmd	DaBotTwo	49	40235	dungeon.are	standing	51	0	-	kill	foe	A Death Knight parries your attack. // Your slash *** DEVASTATES *** A Death Knight! // Your slash *** DEVASTATES *** A Death Knight!	-	-
 1798130920	cmd	DaBotTwo	49	40235	dungeon.are	fighting	51	0	fight	kick		Your kick decimates A Death Knight!	-	-
 1798130923	cmd	DaBotTwo	49	40235	dungeon.are	fighting	51	0	fight	kick		Your kick scratches A Death Knight.	-	-
+1798130926	cmd	DaBotTwo	49	40235	dungeon.are	fighting	51	0	fight	kick		Your kick wounds A Death Knight.	-	-
+1798130929	cmd	DaBotTwo	49	40235	dungeon.are	fighting	51	0	fight	kick		Your kick decimates A Death Knight!	-	-
+1798130932	cmd	DaBotTwo	49	40235	dungeon.are	fighting	50	0	fight	kick		Your kick scratches A Death Knight.	-	-
+1798130935	cmd	DaBotTwo	49	40235	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798130938	skill	DaBotTwo	49	40235	dungeon.are	kick	98	99	success	kick
+1798130938	cmd	DaBotTwo	49	40235	dungeon.are	fighting	85	0	fight	kick		Your kick wounds A Death Knight. // You have become better at kick!	-	-
+1798130940	level	DaBotTwo	50	40235	dungeon.are	49	50	Monk 	2	107526	655	(violence)
+1798130940	coin	DaBotTwo	50	40235	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	14120588648
+1798130940	coin	DaBotTwo	50	40235	dungeon.are	+98	loot	(violence)	corpse of A Death Knight	14120588746
+1798130941	cmd	DaBotTwo	50	40235	dungeon.are	standing	83	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 49 (10/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3879 experience, 175 quest points.	-	+
+1798130942	cmd	DaBotTwo	50	40235	dungeon.are	standing	83	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798130942	cmd	DaBotTwo	50	40235	dungeon.are	standing	83	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798130942	cmd	DaBotTwo	50	40235	dungeon.are	standing	83	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798130943	cmd	DaBotTwo	50	40241	dungeon.are	standing	83	0	-	north		A forgotten shrine //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
+1798130945	cmd	DaBotTwo	50	40241	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
