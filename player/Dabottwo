@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798082771
+LogO 1798082774
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 481491
+Plyd 481494
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -86,7 +86,7 @@ DMastery jungle 5
 DMastery crypt 7
 DMastery void 5
 HMV  20 368 100 1319 100 285
-NewGold 5073
+NewGold 5000
 NewPlat 13915
 NewCopp 9465
 NewSilv 2956
@@ -234,7 +234,7 @@ AchSet rooms 1-2 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-2439 2441-244
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798082771
+LastOut  1798082774
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797837806
@@ -283,7 +283,7 @@ HeraldPamphlet 1
 Alig  -852
 ACs 100 100 100 100
 Attr 18 18 18 23 23 8
-AMod 0 10 10 0 10 0
+AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -291,48 +291,52 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 368 1319 285
-Cond 0 100 100
+Cond 0 48 100
 Alias / who~
-Sk 78 'axe'
-Sk 78 'dagger'
-Sk 78 'flail'
-Sk 78 'mace'
-Sk 78 'polearm'
-Sk 78 'spear'
-Sk 78 'sword'
-Sk 78 'whip'
-Sk 78 'archery'
-Sk 78 'bash'
-Sk 78 'dirt kicking'
-Sk 78 'disarm'
-Sk 78 'dodge'
-Sk 79 'enhanced damage'
-Sk 78 'hand to hand'
-Sk 78 'kick'
-Sk 78 'parry'
-Sk 78 'trip'
-Sk 78 'second attack'
-Sk 78 'blinding fists'
-Sk 78 'crane dance'
-Sk 78 'fists of fury'
-Sk 78 'herbal brewing'
-Sk 78 'iron skin'
-Sk 78 'levitate'
-Sk 78 'nerve damage'
-Sk 78 'steel fist'
-Sk 78 'stunning blow'
-Sk 78 'despair'
-Sk 78 'fast healing'
-Sk 78 'meditation'
-Sk 78 'ride'
-Sk 78 'shove'
-Sk 78 'recall'
-Sk 78 'provoke'
-Sk 78 'still mind'
-Sk 78 'feign death'
-Sk 78 'touch of karma'
-Sk 78 'seven-sided strike'
-Sk 78 'heroism'
+Sk 95 'haste'
+Sk 95 'sanctuary'
+Sk 82 'axe'
+Sk 82 'dagger'
+Sk 82 'flail'
+Sk 82 'mace'
+Sk 82 'polearm'
+Sk 82 'spear'
+Sk 82 'sword'
+Sk 82 'whip'
+Sk 82 'archery'
+Sk 82 'bash'
+Sk 82 'dirt kicking'
+Sk 82 'disarm'
+Sk 82 'dodge'
+Sk 82 'enhanced damage'
+Sk 82 'hand to hand'
+Sk 82 'kick'
+Sk 82 'parry'
+Sk 82 'trip'
+Sk 82 'second attack'
+Sk 82 'blinding fists'
+Sk 82 'crane dance'
+Sk 82 'fists of fury'
+Sk 82 'herbal brewing'
+Sk 82 'iron skin'
+Sk 82 'levitate'
+Sk 82 'nerve damage'
+Sk 82 'steel fist'
+Sk 82 'stunning blow'
+Sk 82 'despair'
+Sk 82 'fast healing'
+Sk 82 'meditation'
+Sk 82 'ride'
+Sk 82 'shove'
+Sk 82 'recall'
+Sk 82 'provoke'
+Sk 82 'still mind'
+Sk 82 'feign death'
+Sk 82 'touch of karma'
+Sk 82 'seven-sided strike'
+Sk 82 'heroism'
+Grant 'haste'
+Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
@@ -1029,15 +1033,6 @@ ExDe duskcharm pendant rare provenance~ Duskcharm, a pendant, item level 24.
 Quality: rare; made for a monk.
 Made in the warden's hall, 2026-12-24; serial 1798082768001.
 ~
-End
-
-#O
-Vnum 3715
-Nest 0
-Wear 17
-Cost 0
-Cond 100
-Repd 0
 End
 
 #STASH
