@@ -56517,3 +56517,188 @@
 1798082688	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
 1798082688	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	load	obj 30695	You create four bombs.	-	-
 1798082690	cmd	DaBotTwo	17	30449	hyrule.are	fighting	35	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798082693	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798082694	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798082694	cmd	Alaric	27	16004	pirate.are	standing	78	0	-	look		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798082695	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You graze Manhandla.	-	-
+1798082695	cmd	Alaric	27	16005	pirate.are	standing	78	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798082696	cmd	Alaric	27	16005	pirate.are	standing	78	0	-	kill	sa	Your chop MUTILATES The sailor! [-40] // The sailor parries your attack. // Your chop *** DEVASTATES *** The sailor! [-80]	-	-
+1798082698	cmd	DaBotTwo	17	30449	hyrule.are	fighting	26	0	fight	kick		Your kick misses Manhandla.	-	-
+1798082698	coin	Alaric	27	16005	pirate.are	+2000000	loot	autogold	corpse of The sailor	37367330799
+1798082698	coin	Alaric	27	16005	pirate.are	+1000	loot	autogold	corpse of The sailor	37367331799
+1798082698	coin	Alaric	27	16005	pirate.are	+13	loot	autogold	corpse of The sailor	37367331812
+1798082698	coin	Alaric	27	16005	pirate.are	+50000	loot	autogold	corpse of The sailor	37367381812
+1798082700	cmd	DaBotTwo	17	30444	hyrule.are	fighting	14	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798082702	cmd	DaBotTwo	17	30444	hyrule.are	standing	14	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798082703	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798082703	area	Alaric	27	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	131	recall
+1798082703	cmd	Alaric	27	4207	dresden_xmas.are	standing	78	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798082704	cmd	DaBotTwo	17	30449	hyrule.are	fighting	97	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You wound Manhandla.	-	-
+1798082705	cmd	Alaric	27	4208	dresden_xmas.are	standing	78	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798082707	cmd	DaBotTwo	17	30449	hyrule.are	fighting	97	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082707	cmd	Alaric	27	2427	dresden_xmas.are	standing	78	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798082708	cmd	Alaric	27	2404	dresden_xmas.are	standing	78	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798082708	rare-seen	Alaric	27	2401	dresden_xmas.are	hermie	98	1042	arrive
+1798082708	cmd	Alaric	27	2401	dresden_xmas.are	standing	78	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798082709	cmd	Alaric	27	2401	dresden_xmas.are	standing	78	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You are already blessed.	-	+
+1798082710	cmd	DaBotTwo	17	30449	hyrule.are	fighting	93	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082711	cmd	Alaric	27	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798082712	cmd	Alaric	27	2426	dresden_xmas.are	standing	100	0	-	open		It's already open.	-	-
+1798082713	cmd	DaBotTwo	17	30449	hyrule.are	fighting	90	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You injure Manhandla.	-	-
+1798082713	area	Alaric	27	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	10	run
+1798082713	area	Alaric	27	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798082713	area	Alaric	27	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798082713	cmd	Alaric	27	9790	newthalo.are	standing	100	0	-	run	e 27	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798082716	cmd	DaBotTwo	17	30449	hyrule.are	fighting	86	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798082718	cmd	Alaric	27	9789	newthalo.are	standing	100	0	-	run	e 7	On a road // [Exits: east west] // On a road	-	+
+1798082718	cmd	DaBotTwo	17	30449	hyrule.are	fighting	86	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082719	rare-passed	Alaric	27	9795	newthalo.are	hermie	98	1042	11	left
+1798082719	cmd	Alaric	27	9795	newthalo.are	resting	100	0	-	west		You stand up. // On a dock //   You stand on a simple wooden dock that acts as an extension of the road	-	+
+1798082719	cmd	Alaric	27	9794	newthalo.are	standing	100	0	-	west		Near the shore //   The road ends here turning into a small dirt path leading down the // beach and onto a dock. To the south you see the coastline	-	+
+1798082719	cmd	Alaric	27	9793	newthalo.are	standing	100	0	-	west		On a road //   This is the main land route through the land. Merchants can bring their goods // to the coastline and have them ferried onto ships for export. Travel	-	+
+1798082719	cmd	Alaric	27	9792	newthalo.are	standing	100	0	-	west		On a road //   The Dragon Sea can be seen to the east now spreading out to unknown // lands. The road continues east and west. To the south you hear the	-	+
+1798082720	cmd	Alaric	27	9791	newthalo.are	standing	100	0	-	west		On a road //   You walk along a well used road with beautiful scenery. To the north // tall pine trees form a wall that goes on for miles. Between the road	-	+
+1798082720	cmd	Alaric	27	9790	newthalo.are	standing	100	0	-	west		On a road //   The people of New Thalos take great pride in the services their // city may provide. One of these services is the construction crews	-	+
+1798082720	cmd	Alaric	27	9668	newthalo.are	standing	100	0	-	west		Outside the Eastern Gate of New Thalos //   You stand outside the protective walls of the city. The massive iron gate // sits to the west and the unknown awaits you eastward.	-	+
+1798082720	cmd	Alaric	27	9531	newthalo.are	standing	100	0	-	west		Inside the Eastern Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazened with the crest of New Thalos, swings easily on	-	+
+1798082721	cmd	Alaric	27	9530	newthalo.are	standing	100	0	-	west		East Main Street //   The Main street through eastern New Thalos begins here and heads westward // towards the marketplace. One of the main gates can be seen to the east, and	-	+
+1798082721	cmd	Alaric	27	9529	newthalo.are	standing	100	0	-	west		East Main Street //   As you walk by the mercenary guild a cold chill causes you to shiver // uncontrollably. You see some shady looking characters lurking about the	-	+
+1798082721	cmd	Alaric	27	9528	newthalo.are	standing	100	0	-	west		East Main Street //   You are on East Main Street.  To the North is the beginning of // Guildsman's Row.  To the South is a dark alley.  The road also	-	+
+1798082721	cmd	Alaric	27	9527	newthalo.are	standing	100	0	-	west		East Main Street //   Here on East Main, you smell the odor of freshly slaughtered meat and // hear the pounding of new metal from the armory.  The Square is to	-	+
+1798082721	cmd	DaBotTwo	17	30449	hyrule.are	fighting	81	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You wound Manhandla.	-	-
+1798082722	cmd	Alaric	27	9517	newthalo.are	standing	100	0	-	west		The Eastern Market Square //   You stand in the market of New Thalos, the gem of the desert. The // market is the hub of the city; all trade and commerce of any significance is	-	+
+1798082722	cmd	Alaric	27	9506	newthalo.are	standing	100	0	-	west		The Center of Market Square //   You are standing on the Center of Market Square, the famous square of // New Thalos. A large, peculiar looking statue is standing in the middle	-	+
+1798082722	cmd	Alaric	27	9509	newthalo.are	standing	100	0	-	west		The Western Market Square //   This area of the square seems a bit more subdued than the rest. You // notice that most of the outland adventurers mill around the southern	-	+
+1798082722	cmd	Alaric	27	9514	newthalo.are	standing	100	0	-	north		The Northwestern Market Square //   This corner of the market contains some of the most civilized folk in // New Thalos. To the north lies the humble store of the merchant Ahkeem, his	-	+
+1798082723	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	north		Ahkeem's Stuff //   You step into a shop swirling with smoke.  Ahkeem seems to have a liking for // things not of this world...very strange stuff indeed.  There is a large sign on	-	+
+1798082723	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798082723	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798082723	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798082724	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798082724	cmd	DaBotTwo	17	30449	hyrule.are	fighting	73	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082724	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798082725	cmd	Alaric	27	9614	newthalo.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798082726	cmd	Alaric	27	9514	newthalo.are	standing	100	0	-	south		The Northwestern Market Square //   This corner of the market contains some of the most civilized folk in // New Thalos. To the north lies the humble store of the merchant Ahkeem, his	-	+
+1798082726	cmd	Alaric	27	9515	newthalo.are	standing	100	0	-	east		The Northern Market Square //   You stand in one of the most heavily used parts of town. To the north lies // the Palace of New Thalos and the Casbah; east west and south of here the	-	+
+1798082727	cmd	Alaric	27	9518	newthalo.are	standing	100	0	-	north		Sultan's Walk //   This cobblestone road aides your journey through town. Traveling north will // take you by the palace and the Dancing Daemon Inn, and south will put you on	-	+
+1798082727	cmd	Alaric	27	9519	newthalo.are	standing	100	0	-	north		Sultan's Walk //   This part of the road travels between one of the sturdy walls of the // Palace and the Dancing Daemon. To the east you peer through a small	-	+
+1798082727	cmd	DaBotTwo	17	30449	hyrule.are	fighting	67	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082727	cmd	Alaric	27	9520	newthalo.are	standing	100	0	-	north		Sultan's Walk //   The road here between the palace and the Dancing Daemon Inn seems well // worn by the travel of horses, carts, and leather boots. From the west you	-	+
+1798082727	cmd	Alaric	27	9521	newthalo.are	standing	100	0	-	north		Sultan's Walk //   The main road north from the square continues here, surrounded by the walls // of the palace and the Daemon. To the north you see the heavily guarded gate	-	+
+1798082728	cmd	Alaric	27	9522	newthalo.are	standing	100	0	-	north		Inside the Northern Gate of New Thalos //   Two large stone towers rise up to greet you with a massive iron gate // swinging between on ornately crafted hinges and emblazened with the crest of	-	+
+1798082728	cmd	Alaric	27	9667	newthalo.are	standing	100	0	-	north		Outside the Northern Gate of New Thalos //   You stand outside the gate of New Thalos. The city lies to the south, and // wilderness to the north.  The Sands of Sorrow continues to the east	-	+
+1798082728	cmd	Alaric	27	9781	newthalo.are	standing	100	0	-	north		On the Plains //   You stand on an open expanse of grass extending in all directions. To // the south of you stand the might northern gates of New Thalos. East	-	+
+1798082728	cmd	Alaric	27	9782	newthalo.are	standing	100	0	-	north		On the Plains //   You stand on an open field of grass. The forest to the north is // closer but still a good distance away. To the south a small dirt	-	+
+1798082729	cmd	Alaric	27	9783	newthalo.are	standing	100	0	-	north		Edge of the forest //   You stand at the edge of a huge forest. The line of trees // continues as far as the eye can see to the east and west. A large	-	+
+1798082729	area	Alaric	27	64	connect.are	newthalo.are	connect.are	16	north
+1798082729	cmd	Alaric	27	64	connect.are	standing	100	0	-	north		Misty Clearing //   As you emerge from the forest, your head  slowly begins to  swim, and you // get  the  distinct  feeling  that you are very close to a highly powerful	-	+
+1798082729	area	Alaric	27	29001	korzath1.are	connect.are	korzath1.are	0	north
+1798082729	cmd	Alaric	27	29001	korzath1.are	standing	100	0	-	north		Entrance to the Fortress //   You stand before the entrance to Korzath's mighty fortress.  The // fortress is built into the lower side of the mountain here.  The entrance	-	+
+1798082730	cmd	Alaric	27	29002	korzath1.are	standing	100	0	-	north		Inside Korzath's Private Fortress //   The paved path leading to the fortress stops at the entrance to the // hallway that you now stand in.  High above, you can see the stalagmites	-	+
+1798082730	cmd	DaBotTwo	17	30449	hyrule.are	fighting	63	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798082730	cmd	Alaric	27	29003	korzath1.are	standing	100	0	-	north		Grand Foyer //   The Grand Foyer is made up of dark rock walls and three passages // leading deeper into the fortress.  A remarkable crystal statue stands in	-	+
+1798082730	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798082730	cmd	DaBotTwo	17	30449	hyrule.are	fighting	63	0	fight	load	obj 30695	You create four bombs.	-	-
+1798082731	cmd	Alaric	27	29060	korzath1.are	standing	100	0	-	ne		Corridor //   At the end of this stank corridor is a large steel door in the // eastern wall.	-	+
+1798082732	cmd	Alaric	27	29060	korzath1.are	standing	100	0	-	kill	ch	Security Chief parries your attack. // Your chop DISMEMBERS Security Chief! [-47] // Your chop ^^^ DESTROYS ^^^ Security Chief! [-83]	-	-
+1798082732	cmd	DaBotTwo	17	30449	hyrule.are	fighting	50	0	fight	kick		Your kick grazes Manhandla.	-	-
+1798082734	skill	DaBotTwo	17	30449	hyrule.are	enhanced damage	78	79	success	(violence)
+1798082735	cmd	DaBotTwo	17	30449	hyrule.are	fighting	45	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798082738	cmd	DaBotTwo	17	30449	hyrule.are	fighting	42	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You graze Manhandla.	-	-
+1798082740	coin	Alaric	27	29060	korzath1.are	+1000000	loot	autogold	corpse of Security Chief	37368381812
+1798082740	coin	Alaric	27	29060	korzath1.are	+500	loot	autogold	corpse of Security Chief	37368382312
+1798082740	coin	Alaric	27	29060	korzath1.are	+6	loot	autogold	corpse of Security Chief	37368382318
+1798082740	coin	Alaric	27	29060	korzath1.are	+20000	loot	autogold	corpse of Security Chief	37368402318
+1798082741	cmd	DaBotTwo	17	30449	hyrule.are	fighting	32	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798082741	cmd	DaBotTwo	17	30449	hyrule.are	fighting	32	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798082743	cmd	DaBotTwo	17	30449	hyrule.are	fighting	32	0	fight	kick		Your kick scratches Manhandla.	-	-
+1798082745	cmd	Alaric	27	29061	korzath1.are	standing	100	0	-	east		Corridor //   The small corridor leads south.  You notice that the lights that // illuminate the corridor come from tubes over your head instead of torches	-	+
+1798082746	cmd	Alaric	27	29061	korzath1.are	standing	100	0	-	kill	gu	Your chop MUTILATES a security guard! [-39] // A security guard parries your attack. // A security guard parries your attack.	-	+
+1798082746	cmd	DaBotTwo	17	30449	hyrule.are	fighting	25	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You injure Manhandla.	-	-
+1798082748	cmd	DaBotTwo	17	30449	hyrule.are	fighting	21	0	fight	kick		Your kick hits Manhandla.	-	-
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30719	a Manji-cross sash	armor	20	20000000	autoloot	corpse of Manhandla
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30660	a pair of thornvine greaves	armor	20	20000000	autoloot	corpse of Manhandla
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	autoloot	corpse of Manhandla
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798082749	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798082749	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	13965687565
+1798082749	coin	DaBotTwo	17	30449	hyrule.are	+7400	loot	autoloot	corpse of Manhandla	13965694965
+1798082749	coin	DaBotTwo	17	30449	hyrule.are	+56	loot	autoloot	corpse of Manhandla	13965695021
+1798082749	coin	DaBotTwo	17	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	13966035021
+1798082749	coin	DaBotTwo	17	30449	hyrule.are	+44	loot	(violence)	corpse of Manhandla	13966035065
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39822	Bloodgrasp fist wraps	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39822	Stormgrip fist wraps	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39824	Ironcrown, a circlet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39823	Doomhide, a jerkin	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39825	Ashguard greaves	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39826	Miretread sabatons	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39828	Ironguard armguards	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39830	Ravenmantle, a mantle	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39831	Stormbinding, a sash	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39832	Stormband, a cuff	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39832	Bloodcuff, an armband	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39833	Runeloop, a ring	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39833	Gloomloop, a signet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39834	Bonecharm, a pendant	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	39834	Hollowcharm, an amulet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	30543	a quiver of arrows	treasure	8	800000	own-corpse	corpse of DaBotTwo
+1798082753	got	DaBotTwo	17	30449	hyrule.are	30411	the dungeon raft	boat	16	61250000	own-corpse	corpse of DaBotTwo
+1798082753	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	get	all corpse	You get Bloodgrasp fist wraps from corpse of DaBotTwo. // About the same as Bonegrip fist wraps (+1 hidden). // You get Stormgrip fist wraps from corpse of DaBotTwo.	-	+
+1798082753	got	DaBotTwo	17	30449	hyrule.are	11	corpse of DaBotTwo	pc corpse	17	0	get	the floor
+1798082753	got	DaBotTwo	17	30449	hyrule.are	11	corpse of DaBotTwo	pc corpse	17	0	get	the floor
+1798082753	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	19	-	get	all	You get corpse of DaBotTwo. // You get corpse of DaBotTwo.	-	-
+1798082753	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	get	key	I see no key here.	-	-
+1798082753	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39820	Ravenedge, a knife	weapon	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39820	Stormfang, a dagger	weapon	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39829	Ashwall, a shield	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39824	Runecrown, a hood	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39823	Bloodshroud, a hauberk	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39825	Oakguard legguards	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39826	Bonetread sandals	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39827	Irongrip gauntlets	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39828	Nightbrace sleeves	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39830	Bonemantle, a cloak	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39831	Embercinch, a belt	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39832	Gloomband, a cuff	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39832	Oakband, a bracer	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39833	Runecoil, a band	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39833	Ashcoil, a signet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39834	Grimcharm, an amulet	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	39834	Doomcharm, a torc	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30543	a quiver of arrows	treasure	8	800000	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30411	the dungeon raft	boat	16	61250000	own-corpse	corpse of DaBotTwo
+1798082754	got	DaBotTwo	17	30449	hyrule.are	30695	three bombs	treasure	1	200000	own-corpse	corpse of DaBotTwo
+1798082754	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	get	all corpse	You get Ravenedge, a knife from corpse of DaBotTwo. // Upgrade: +26% damage per round over the Magical Boomerang (+1 hidden). // You get Stormfang, a dagger from corpse of DaBotTwo.	-	+
+1798082754	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	get	key	I see no key here.	-	-
+1798082754	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798082754	cmd	DaBotTwo	17	30449	hyrule.are	standing	21	0	-	open	north	Ok.	-	-
+1798082755	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1798082755	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'bonecharm pendant'	You stop using Thorncharm, a torc. // You wear Bonecharm, a pendant around your neck.	-	-
+1798082755	coin	Alaric	27	29061	korzath1.are	+1000000	loot	autogold	corpse of a security guard	37369402318
+1798082755	coin	Alaric	27	29061	korzath1.are	+700	loot	autogold	corpse of a security guard	37369403018
+1798082755	coin	Alaric	27	29061	korzath1.are	+10	loot	autogold	corpse of a security guard	37369403028
+1798082755	coin	Alaric	27	29061	korzath1.are	+40000	loot	autogold	corpse of a security guard	37369443028
+1798082755	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'hollowcharm amulet'	You stop using Bonecharm, a pendant. // You wear Hollowcharm, an amulet around your neck.	-	-
+1798082755	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'ravenedge knife'	You stop using the Magical Boomerang. // You wield Ravenedge, a knife. // You are skilled with Ravenedge, a knife.	-	-
+1798082756	cmd	Alaric	27	29061	korzath1.are	standing	97	0	-	kill	gu	A security guard parries your attack. // A security guard dodges your attack. // A security guard parries your attack.	-	+
+1798082756	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'stormfang dagger'	You stop using Ravenedge, a knife. // You wield Stormfang, a dagger. // You are skilled with Stormfang, a dagger.	-	-
+1798082756	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'embercinch belt'	You stop using Rimecinch, a girdle. // You wear Embercinch, a belt about your waist.	-	-
+1798082756	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'runecoil band'	You stop using Runecoil, a signet. // You wear Runecoil, a band on your left finger.	-	-
+1798082756	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'ashcoil signet'	You stop using Runecoil, a band. // You wear Ashcoil, a signet on your left finger.	-	-
+1798082757	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	wear	'doomcharm torc'	You stop using Hollowcharm, an amulet. // You wear Doomcharm, a torc around your neck.	-	-
+1798082757	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs. // You already hold the second Triforce shard; one is all the Triforce needs.	-	-
+1798082757	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	get	key	I see no key here.	-	-
+1798082757	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	unlock	north	I see no door north here.	-	-
+1798082758	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	open	north	I see no door north here.	-	-
+1798082758	cmd	DaBotTwo	17	30451	hyrule.are	standing	21	0	-	north		Alas, you cannot go that way.	-	-
