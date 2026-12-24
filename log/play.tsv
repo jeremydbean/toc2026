@@ -37815,3 +37815,62 @@
 1798137437	item	DaBotTwo	52	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=68 cond=100 inside=0	dungeon
 1798137437	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798137437	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798137442	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'superior belt hawk'	A) a Superior belt of the Hawk -- Magic, item level 52 // B) a Grim sash of Breas -- Magic, item level 51 (worn) //                        A            B	-	+
+1798137444	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 52 // B) Ironguard of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137445	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 52 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137447	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'cracked armband'	A) a Cracked armband -- Junk, item level 52 // B) Ironcuff of Valhalla -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137449	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'signet fox'	A) a signet of the Fox -- Magic, item level 52 // B) Nightloop of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137450	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 52 // B) Ravengrasp of the Wastes -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137452	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'rusted circlet'	A) a Rusted circlet -- Junk, item level 52 // B) Gloomcrown of Draga -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137454	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'grim tower shield hawk'	A) a Grim tower shield of the Hawk -- Magic, item level 52 // B) Rimewall, a tower shield -- Rare, item level 49 (worn) (+1 hidden) //                        A            B	-	+
+1798137456	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'rusted gauntlets'	A) Rusted gauntlets -- Junk, item level 52 // B) Ravengrasp of the Wastes -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137457	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'rusted vambraces'	A) Rusted vambraces -- Junk, item level 52 // B) Ironguard of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137459	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 52 // B) Ironcuff of Valhalla -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137461	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'cracked armguards'	A) Cracked armguards -- Junk, item level 52 // B) Ironguard of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137462	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 52 // B) Oakmantle of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137464	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'sandals valhalla'	A) sandals of Valhalla -- Magic, item level 52 // B) Ironstride of the Abyss -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137466	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'frayed robe'	A) a Frayed robe -- Junk, item level 52 // B) a suit of demon-scale plate, item level 46 (worn) //                        A            B	-	+
+1798137467	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 52 // B) Runemarch greaves -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798137469	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 51 // B) Ironstride of the Abyss -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798137471	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 51 // B) a suit of demon-scale plate, item level 46 (worn) //                        A            B	-	+
+1798137473	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39831	a Superior belt of the Hawk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39828	Frayed sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39826	Sound sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39824	a Fine coif	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39832	a Cracked armband	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39833	a signet of the Fox	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39827	Sound gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39824	a Rusted circlet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39829	a Grim tower shield of the Hawk	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39827	Moth-eaten gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39827	Rusted gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39828	Rusted vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39832	a Fine armband	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39828	Cracked armguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39830	a Fine cloak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39826	sandals of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39823	a Frayed robe	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39825	Sound legguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39831	a Sound belt	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39826	Sound sandals	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798137473	coin	DaBotTwo	52	39800	dungeon.are	+17219250	other	salvage	-	14309949406
+1798137473	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 21 pieces: 17p 21g 92s 50c.	-	-
+1798137473	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	remove	'gloomcrown draga'	You stop using Gloomcrown of Draga.	-	-
+1798137473	item	DaBotTwo	52	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798137473	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	socket	'flawless amethyst' 'gloomcrown draga'	Mirabel sets a flawless amethyst with a few quick turns of her pliers. // Gloomcrown of Draga has 2 sockets: //   1) a flawless amethyst	-	+
+1798137474	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	wear	'gloomcrown draga'	You wear Gloomcrown of Draga on your head.	-	-
+1798137475	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	remove	'gloomcrown draga'	You stop using Gloomcrown of Draga.	-	-
+1798137475	item	DaBotTwo	52	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798137475	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	socket	'flawless ruby' 'gloomcrown draga'	Mirabel sets a flawless ruby with a few quick turns of her pliers. // Gloomcrown of Draga has 2 sockets: //   1) a flawless amethyst	-	+
+1798137475	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	wear	'gloomcrown draga'	You wear Gloomcrown of Draga on your head.	-	-
+1798137477	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	remove	'ravengrasp wastes'	You stop using Ravengrasp of the Wastes.	-	-
+1798137477	item	DaBotTwo	52	39800	dungeon.are	39944	a flawless sapphire	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798137477	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	socket	'flawless sapphire' 'ravengrasp wastes'	Mirabel sets a flawless sapphire with a few quick turns of her pliers. // Ravengrasp of the Wastes has 1 socket: //   1) a flawless sapphire	-	-
+1798137477	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	wear	'ravengrasp wastes'	You wear Ravengrasp of the Wastes on your hands.	-	-
+1798137479	state	DaBotTwo	52	39800	dungeon.are	lvl=52 hp=775/1487 mana=2063/2802 mv=513/513 align=-852 exp=126437 coin=14309949406 bank=0 qp=3204 prac=197 train=1 stash=2/50 remorts=2
+1798137479	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	score		| Name:      DaBotTwo | Level:           52 | Class:      Monk | // | Played:   148 hours | Sex:           Male | Guild:      Monk | // | Age:       24 years | Race:         Human | Castle:     None |	-	+
+1798137479	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798137482	cmd	DaBotTwo	52	39800	dungeon.are	standing	52	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798137482	area	DaBotTwo	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2481	walkto
