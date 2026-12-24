@@ -50241,3 +50241,39 @@
 1798075282	cmd	Alaric	7	9406	mobfact.are	standing	61	0	-	kill	wo	Your pound grazes The factory worker. [-7] // Your pound scratches The factory worker. [-1]	-	-
 1798075283	level	Alaric	8	9406	mobfact.are	7	8	C	4	16016	-1	(violence)
 1798075285	cmd	DaBotTwo	17	30438	hyrule.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075288	cmd	DaBotTwo	17	30438	hyrule.are	fighting	80	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075289	area	Alaric	8	4207	dresden_xmas.are	mobfact.are	dresden_xmas.are	81	recall
+1798075289	cmd	Alaric	8	4207	dresden_xmas.are	standing	60	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798075291	cmd	DaBotTwo	17	30438	hyrule.are	fighting	74	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075293	cmd	Alaric	8	4207	dresden_xmas.are	standing	60	0	-	spells		Level  1: cure light           11 mana   // Level  2: cause light          13 mana   // Level  3: armor                14 mana  	-	+
+1798075293	cmd	Alaric	8	4207	dresden_xmas.are	standing	60	0	-	cast		You lost your concentration.	-	-
+1798075294	cmd	DaBotTwo	17	30438	hyrule.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075297	cmd	DaBotTwo	17	30438	hyrule.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075301	cmd	DaBotTwo	17	30438	hyrule.are	fighting	62	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798075302	cmd	Alaric	8	4207	dresden_xmas.are	standing	60	0	-	cast		You feel righteous.	-	-
+1798075304	cmd	DaBotTwo	17	30438	hyrule.are	fighting	55	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch mauls a red darknut.	-	-
+1798075307	area	Alaric	8	3700	school.are	dresden_xmas.are	school.are	18	up
+1798075307	cmd	Alaric	8	3700	school.are	standing	60	0	-	up		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798075307	cmd	DaBotTwo	17	30438	hyrule.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075307	cmd	Alaric	8	3757	school.are	standing	60	0	-	north		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1798075307	cmd	Alaric	8	3759	school.are	standing	60	0	-	east		Soulcrusher's Guild Room //   You are in a room filled with weapons, books, and many combat dummies, some // cut and stabbed many times, others burnt to a crisp.  The room is filled with	-	+
+1798075308	cmd	Alaric	8	3759	school.are	standing	60	0	-	practice	cure serious	You can't practice that.	-	-
+1798075310	cmd	DaBotTwo	17	30438	hyrule.are	fighting	50	0	fight	time		It is 7 o'clock pm, Day of the Moon, 21st the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 01:21:50 2026	-	+
+1798075310	cmd	DaBotTwo	17	30438	hyrule.are	fighting	50	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798075311	cmd	Alaric	8	3759	school.are	standing	60	0	-	practice		scrolls              1%  cure light           1%  cause light          1%   // bless               75%  refresh              1%  armor                1%   // staves               1%  recall             100%  mace                82%  	-	+
+1798075313	cmd	DaBotTwo	17	30438	hyrule.are	fighting	50	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075316	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075317	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075317	cmd	Alaric	8	3757	school.are	standing	60	0	-	west		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1798075317	cmd	Alaric	8	3758	school.are	standing	60	0	-	west		Eclipse's Training Room //   You are in Eclipse's Training Room.  Around you are all sorts of physical // and mental training tools.  The whole room is filled with magic, holiness, 	-	+
+1798075318	cmd	DaBotTwo	17	30438	hyrule.are	fighting	42	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798075319	cmd	Alaric	8	3758	school.are	standing	60	0	-	practice		armor                1%  bless               75%  cause light          1%   // cure light           1%  cure serious         1%  refresh              1%   // flail               20%  mace                82%  shadowmeld          50%  	-	+
+1798075319	cmd	Alaric	8	3757	school.are	standing	60	0	-	east		A Room in Mud School //   You are in a room in Mud School.  Paintings of the heroic graduates of mud // school adorn the walls. To the west is Eclipse's Training Room, and to the	-	+
+1798075319	cmd	Alaric	8	3700	school.are	standing	60	0	-	south		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798075320	area	Alaric	8	4207	dresden_xmas.are	school.are	dresden_xmas.are	13	down
+1798075320	cmd	Alaric	8	4207	dresden_xmas.are	standing	60	0	-	down		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798075321	cmd	Alaric	8	4208	dresden_xmas.are	standing	62	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798075321	cmd	DaBotTwo	17	30438	hyrule.are	fighting	46	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798075322	coin	Alaric	8	4208	dresden_xmas.are	-1300000	spent	heal	-	37326055211
+1798075322	cmd	Alaric	8	4208	dresden_xmas.are	standing	62	0	-	heal	ref	Santa Claus utters the words 'candusima'. // You feel fully refreshed! (13 castings, 130 gold.)	-	-
+1798075324	cmd	DaBotTwo	17	30438	hyrule.are	fighting	46	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
