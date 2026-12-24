@@ -5527,3 +5527,7 @@
 1798082754	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=own-corpse from=corpse_of_DaBotTwo
 1798082754	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30411 obj_name=the_dungeon_raft type=boat obj_level=16 how=own-corpse from=corpse_of_DaBotTwo
 1798082754	got	DaBotTwo	17	2	Monk 	30449	L3	obj=30695 obj_name=three_bombs type=treasure obj_level=1 how=own-corpse from=corpse_of_DaBotTwo
+1798082759	got	DaBotTwo	17	2	Monk 	30451	L3	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=get from=the_Manji's_treasure_chest
+1798082759	leave	DaBotTwo	17	2	Monk 	30451	L3	to=over how=enter secs=476 hp=21
+1798082759	enter	DaBotTwo	17	2	Monk 	30205	over	from=L3 how=enter hp=21
+1798082760	leave	DaBotTwo	17	2	Monk 	30205	over	to=out how=goto secs=1 hp=21
