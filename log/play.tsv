@@ -50179,3 +50179,53 @@
 1798075205	cmd	Alaric	7	2405	dresden_xmas.are	standing	69	0	-	east		Western Christmas Tree Square. //   This is the western side of Christmas Tree Square.  To the west you see // Temple Blvd which leads to the western gates of the city.	-	+
 1798075205	cmd	DaBotTwo	17	30440	hyrule.are	fighting	88	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
 1798075205	cmd	Alaric	7	2406	dresden_xmas.are	standing	69	0	-	north		Northwestern Christmas Tree Square. //   This is the northwestern corner of Christmas Tree Square. // Colored lights have been hung around the square for the holiday season.	-	+
+1798075205	cmd	Alaric	7	2402	dresden_xmas.are	standing	69	0	-	east		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798075206	cmd	Alaric	7	2415	dresden_xmas.are	standing	69	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798075206	cmd	Alaric	7	2496	dresden_xmas.are	standing	69	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798075206	cmd	Alaric	7	2416	dresden_xmas.are	standing	69	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798075206	cmd	Alaric	7	2479	dresden_xmas.are	standing	69	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798075207	cmd	Alaric	7	2480	dresden_xmas.are	standing	69	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798075207	cmd	Alaric	7	2481	dresden_xmas.are	standing	69	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798075207	cmd	Alaric	7	2514	dresden_xmas.are	standing	69	0	-	north		Dark Alley. //   When you enter the alleyway you are submerged in darkness until your eyes // adjust to the faint light that penetrates from behind and up above.  As you	-	+
+1798075207	cmd	Alaric	7	2505	dresden_xmas.are	standing	69	0	-	east		Dark Alley. //   Looking around the dark alleyway you see the locked back doors of some of the // buildings nearby.  The faint light that penetrates this far down the alleyway	-	+
+1798075208	area	Alaric	7	9400	mobfact.are	dresden_xmas.are	mobfact.are	9	east
+1798075208	cmd	Alaric	7	9400	mobfact.are	standing	69	0	-	east		Entrance to the Mob Factory //   You find that you have entered a strange factory. This factory doesn't // make cars or computers or something - it makes mobs! The sound of	-	+
+1798075208	cmd	DaBotTwo	17	30440	hyrule.are	fighting	83	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075209	cmd	Alaric	7	9401	mobfact.are	standing	69	0	-	north		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1798075210	cmd	Alaric	7	9401	mobfact.are	standing	69	0	-	kill	sl	Your pound grazes The toxic slime. [-5] // Your pound grazes The toxic slime. [-6]	-	-
+1798075212	coin	DaBotTwo	17	30440	hyrule.are	+3700	loot	autoloot	corpse of a red darknut	13847275394
+1798075212	coin	DaBotTwo	17	30440	hyrule.are	+7	loot	autoloot	corpse of a red darknut	13847275401
+1798075212	coin	DaBotTwo	17	30440	hyrule.are	+70000	loot	autoloot	corpse of a red darknut	13847345401
+1798075212	coin	DaBotTwo	17	30440	hyrule.are	+38	loot	cast	corpse of a red darknut	13847345439
+1798075212	cmd	DaBotTwo	17	30440	hyrule.are	fighting	77	2	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch wounds a red darknut. // A red darknut is DEAD!!	-	+
+1798075216	cmd	DaBotTwo	17	30438	hyrule.are	standing	77	0	-	south		The shutter opens now that the chamber is clear. // Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this	-	+
+1798075216	cmd	DaBotTwo	17	30438	hyrule.are	standing	77	0	-	south		Alas, you cannot go that way.	-	-
+1798075216	cmd	DaBotTwo	17	30438	hyrule.are	standing	77	0	-	south		Alas, you cannot go that way.	-	-
+1798075217	cmd	DaBotTwo	17	30438	hyrule.are	standing	77	0	-	cast	'chill touch' darknut	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798075220	cmd	DaBotTwo	17	30438	hyrule.are	fighting	77	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch mauls a red darknut.	-	-
+1798075223	cmd	DaBotTwo	17	30438	hyrule.are	fighting	71	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075224	cmd	Alaric	7	9401	mobfact.are	fighting	67	0	fight	help	dodge	Passive.  A chance to step aside from a blow so it misses entirely. // The chance is half your skill, plus a point for each level you have over // the attacker (less for each they have over you).  You cannot dodge while	-	+
+1798075226	cmd	DaBotTwo	17	30438	hyrule.are	fighting	63	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798075230	cmd	DaBotTwo	17	30438	hyrule.are	fighting	63	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075232	cmd	Alaric	7	9401	mobfact.are	fighting	64	0	fight	help	second attack	Passive.  A chance at an extra blow each round.  Even at 100% it does // not guarantee one.  The warriors' guild gives it free. // Minimum level by class (GAINLIST shows who sells it):	-	+
+1798075233	cmd	DaBotTwo	17	30438	hyrule.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075236	cmd	DaBotTwo	17	30438	hyrule.are	fighting	63	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798075240	cmd	DaBotTwo	17	30438	hyrule.are	fighting	56	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075241	cmd	Alaric	7	9401	mobfact.are	standing	64	0	-	look		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1798075242	cmd	Alaric	7	9406	mobfact.are	standing	64	0	-	east		Mob Factory Storage Area //   This is where the raw materials from which mobs are manufactured are // stored. You see sacks of sawdust, cans of pink paint, a large box	-	+
+1798075243	cmd	DaBotTwo	17	30438	hyrule.are	fighting	53	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
+1798075244	cmd	Alaric	7	9406	mobfact.are	standing	64	0	-	scan		The Cityguard head                 -to the East. // The mutant beastly fido            -to the East. // The factory worker                 -to the East.	-	-
+1798075246	cmd	Alaric	7	9411	mobfact.are	standing	64	0	-	east		Mob Factory Inspection Room //   You have entered the mob factory inspections room. This is where the // mobs manufactured on the assembly lines are inspected for defects. A	-	+
+1798075246	cmd	DaBotTwo	17	30438	hyrule.are	fighting	53	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798075247	cmd	Alaric	7	9411	mobfact.are	standing	64	0	-	kill	fi	The mutant beastly fido parries your attack. // Your pound scratches The mutant beastly fido. [-1]	-	-
+1798075249	cmd	DaBotTwo	17	30438	hyrule.are	fighting	46	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798075252	cmd	DaBotTwo	17	30438	hyrule.are	fighting	46	0	fight	time		It is 6 o'clock pm, Day of the Moon, 21st the Month of the Sun. // TOC started up at Wed Dec 23 05:24:14 2026 // The system time is Thu Dec 24 01:20:52 2026	-	+
+1798075252	cmd	DaBotTwo	17	30438	hyrule.are	fighting	46	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798075255	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075256	cmd	DaBotTwo	17	30438	hyrule.are	fighting	39	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075257	cmd	DaBotTwo	17	30438	hyrule.are	fighting	34	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch injures a red darknut.	-	-
+1798075260	cmd	DaBotTwo	17	30438	hyrule.are	fighting	29	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798075263	cmd	Alaric	7	9411	mobfact.are	standing	61	0	-	kill	work	Your pound injures The factory worker. [-13] // Your pound misses The factory worker. [-0]	-	-
+1798075264	cmd	DaBotTwo	17	30438	hyrule.are	fighting	29	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798075264	cmd	DaBotTwo	17	30438	hyrule.are	fighting	29	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798075265	cmd	DaBotTwo	17	30438	hyrule.are	fighting	32	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
