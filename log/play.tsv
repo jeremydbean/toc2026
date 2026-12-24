@@ -47166,3 +47166,9 @@
 1798071658	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
 1798071664	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
 1798071664	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798071666	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798071667	anomaly	DaBotTwo	37	30502	hyrule.are	experience jump	13112 experience in one tick, 2000 a level
+1798071667	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	cast	'acid blast' wizzrobe	Your acid blast ^^^ DESTROYS ^^^ a red wizzrobe!	-	-
+1798071670	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a red wizzrobe!	-	-
+1798071673	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** a red wizzrobe!	-	-
+1798071677	cmd	DaBotTwo	37	30502	hyrule.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe!	-	-
