@@ -41452,3 +41452,6 @@
 1798142510	cmd	DaBotTwo	30	30498	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
 1798142510	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	west		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
 1798142510	cmd	DaBotTwo	30	30497	hyrule.are	standing	100	0	-	kill	darknut	A blue darknut parries your attack. // A blue darknut dodges your attack. // Your slash grazes a blue darknut.	-	+
+1798142513	cmd	DaBotTwo	30	30497	hyrule.are	fighting	97	0	fight	bash		Your bash misses a blue darknut. // You fall flat on your face!	-	-
+1798142522	cmd	DaBotTwo	30	30497	hyrule.are	fighting	93	0	fight	trip		You trip a blue darknut and a blue darknut goes down! // Your trip scratches a blue darknut.	-	-
+1798142523	item	DaBotTwo	30	30497	hyrule.are	12	the head of a zol	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
