@@ -38714,3 +38714,49 @@
 1798139207	cmd	DaBotTwo	52	40233	dungeon.are	standing	62	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
 1798139214	cmd	DaBotTwo	52	40233	dungeon.are	standing	63	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
 1798139215	cmd	DaBotTwo	52	40234	dungeon.are	standing	63	0	-	east		A slime-slick passage //   Puffballs the size of barrels lean against each other, ready to burst. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798139216	cmd	DaBotTwo	52	40234	dungeon.are	standing	63	0	-	kill	foe	A Dwarven Miner dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner! // Your slash *** DEVASTATES *** A Dwarven Miner!	-	+
+1798139219	cmd	DaBotTwo	52	40234	dungeon.are	fighting	64	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798139221	cmd	DaBotTwo	52	40234	dungeon.are	fighting	64	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798139224	cmd	DaBotTwo	52	40234	dungeon.are	fighting	63	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798139228	cmd	DaBotTwo	52	40234	dungeon.are	fighting	64	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139229	got	DaBotTwo	52	40234	dungeon.are	39827	Battleworn gloves	armor	52	14060904	autoloot	corpse of A Dwarven Miner
+1798139229	coin	DaBotTwo	52	40234	dungeon.are	+14060000	loot	autoloot	corpse of A Dwarven Miner	14633334086
+1798139229	coin	DaBotTwo	52	40234	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	14633334087
+1798139229	coin	DaBotTwo	52	40234	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	14633334187
+1798139231	cmd	DaBotTwo	52	40234	dungeon.are	standing	62	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 52 (12/18 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5726 experience, 38 quest points.	-	+
+1798139231	cmd	DaBotTwo	52	40237	dungeon.are	standing	62	0	-	east		A bend of rotting timbers //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798139231	cmd	DaBotTwo	52	40238	dungeon.are	standing	62	0	-	east		A bend of rotting timbers //   Old mining timbers have rotted to sponge, bearded with grey mould. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798139232	cmd	DaBotTwo	52	40238	dungeon.are	standing	62	0	-	kill	foe	Your slash *** DEVASTATES *** A Dwarven Miner! // A Dwarven Miner parries your attack. // Your slash ^^^ DESTROYS ^^^ A Dwarven Miner!	-	+
+1798139235	cmd	DaBotTwo	52	40238	dungeon.are	fighting	61	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139238	cmd	DaBotTwo	52	40238	dungeon.are	fighting	61	0	fight	kick		Your kick decimates A Dwarven Miner!	-	-
+1798139241	cmd	DaBotTwo	52	40238	dungeon.are	fighting	61	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798139244	cmd	DaBotTwo	52	40238	dungeon.are	fighting	61	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798139247	cmd	DaBotTwo	52	40238	dungeon.are	fighting	60	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139247	got	DaBotTwo	52	40238	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Dwarven Miner
+1798139247	got	DaBotTwo	52	40238	dungeon.are	39830	a Sturdy cape	armor	52	14060904	autoloot	corpse of A Dwarven Miner
+1798139247	coin	DaBotTwo	52	40238	dungeon.are	+14060000	loot	autoloot	corpse of A Dwarven Miner	14647394187
+1798139247	coin	DaBotTwo	52	40238	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	14647394188
+1798139247	coin	DaBotTwo	52	40238	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Miner	14647394284
+1798139250	cmd	DaBotTwo	52	40238	dungeon.are	standing	60	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 52 (13/18 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5826 experience, 38 quest points.	-	+
+1798139250	item	DaBotTwo	52	40238	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798139250	cmd	DaBotTwo	52	40238	dungeon.are	standing	60	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 122 silver coins!	-	-
+1798139250	cmd	DaBotTwo	52	40238	dungeon.are	standing	60	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798139250	cmd	DaBotTwo	52	40238	dungeon.are	standing	60	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798139253	cmd	DaBotTwo	52	40239	dungeon.are	standing	60	0	-	south		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798139254	cmd	DaBotTwo	52	40239	dungeon.are	standing	60	0	-	kill	foe	Your slash DISEMBOWELS A Dwarven Miner! // Your slash *** DEVASTATES *** A Dwarven Miner! // Your slash DISEMBOWELS A Dwarven Miner!	-	+
+1798139257	cmd	DaBotTwo	52	40239	dungeon.are	fighting	58	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798139259	cmd	DaBotTwo	52	40239	dungeon.are	fighting	58	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139262	cmd	DaBotTwo	52	40239	dungeon.are	fighting	58	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139266	cmd	DaBotTwo	52	40239	dungeon.are	fighting	56	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1798139269	cmd	DaBotTwo	52	40239	dungeon.are	fighting	57	0	fight	kick		Your kick injures A Dwarven Miner.	-	-
+1798139272	cmd	DaBotTwo	52	40239	dungeon.are	fighting	57	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798139275	cmd	DaBotTwo	52	40239	dungeon.are	fighting	57	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798139279	got	DaBotTwo	52	40239	dungeon.are	39827	Sound gauntlets	armor	52	14060904	autoloot	corpse of A Dwarven Miner
+1798139279	coin	DaBotTwo	52	40239	dungeon.are	+14060000	loot	autoloot	corpse of A Dwarven Miner	14661466484
+1798139279	coin	DaBotTwo	52	40239	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	14661466485
+1798139279	coin	DaBotTwo	52	40239	dungeon.are	+102	loot	kick	corpse of A Dwarven Miner	14661466587
+1798139279	cmd	DaBotTwo	52	40239	dungeon.are	fighting	57	2	fight	kick		Your kick wounds A Dwarven Miner. // A Dwarven Miner is DEAD!! // You receive 134 experience points.	-	+
+1798139282	cmd	DaBotTwo	52	40239	dungeon.are	standing	57	0	-	dungeon		Caverns of the Pale Bloom, floor 3 of 4 at level 52 (14/18 cleared), 212 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5960 experience, 38 quest points.	-	+
+1798139282	cmd	DaBotTwo	52	40240	dungeon.are	standing	57	0	-	east		A spore-choked shaft going down //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
+1798139282	cmd	DaBotTwo	52	40240	dungeon.are	standing	57	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798139284	cmd	DaBotTwo	52	40240	dungeon.are	standing	57	0	-	kill	foe	Your slash wounds Lothar the Unbroken. // Lothar the Unbroken parries your attack. // Lothar the Unbroken dodges your attack.	-	+
