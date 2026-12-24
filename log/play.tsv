@@ -58007,3 +58007,40 @@
 1798083657	area	Alaric	31	16000	pirate.are	connect.are	pirate.are	1	north
 1798083657	cmd	Alaric	31	16000	pirate.are	standing	84	0	-	north		Beginning of the Pier //   You stand at the beginning of a pier where ships come in and out.  The smells // of fish being loaded on and off the ships here are overwhelming.  There is a	-	+
 1798083658	cmd	DaBotTwo	30	30483	hyrule.are	fighting	64	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798083660	cmd	Alaric	31	16001	pirate.are	standing	84	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798083661	cmd	Alaric	31	16001	pirate.are	standing	84	0	-	kill	sa	Your blast *** DEVASTATES *** The sailor! [-68] // The sailor parries your attack. // The sailor parries your attack.	-	+
+1798083662	cmd	DaBotTwo	30	30483	hyrule.are	fighting	64	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798083664	got	Alaric	31	16001	pirate.are	10042	a Sharp scalpel	weapon	23	13000000	get	the floor
+1798083664	cmd	Alaric	31	16001	pirate.are	fighting	83	0	fight	get	scal	You get a Sharp scalpel.	-	-
+1798083664	cmd	Alaric	31	16001	pirate.are	fighting	83	0	fight	wear	scal	You wield a Sharp scalpel. // You are skilled with a Sharp scalpel.	-	-
+1798083665	cmd	Alaric	31	16001	pirate.are	fighting	83	0	fight	cast		You lost your concentration.	-	-
+1798083665	coin	DaBotTwo	30	30483	hyrule.are	+17200	loot	autoloot	corpse of a dodongo	13969004345
+1798083665	coin	DaBotTwo	30	30483	hyrule.are	+373	loot	autoloot	corpse of a dodongo	13969004718
+1798083665	coin	DaBotTwo	30	30483	hyrule.are	+620000	loot	autoloot	corpse of a dodongo	13969624718
+1798083665	coin	DaBotTwo	30	30483	hyrule.are	+66	loot	bomb	corpse of a dodongo	13969624784
+1798083665	cmd	DaBotTwo	30	30483	hyrule.are	fighting	57	1	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo! // A dodongo is DEAD!!	-	+
+1798083667	skill	Alaric	31	16001	pirate.are	heal	75	78	mistake	cast
+1798083667	cmd	Alaric	31	16001	pirate.are	fighting	81	0	fight	cast		You lost your concentration. // You learn from your mistakes, and your heal skill improves.	-	-
+1798083669	cmd	DaBotTwo	30	30482	hyrule.are	standing	57	0	-	west		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1798083670	cmd	DaBotTwo	30	30482	hyrule.are	standing	57	0	-	west		Alas, you cannot go that way.	-	-
+1798083670	cmd	DaBotTwo	30	30482	hyrule.are	standing	57	0	-	west		Alas, you cannot go that way.	-	-
+1798083670	cmd	Alaric	31	16001	pirate.are	fighting	79	0	fight	cast		A warm feeling fills your body.	-	-
+1798083670	cmd	DaBotTwo	30	30482	hyrule.are	standing	57	0	-	kill	zol	A zol parries your attack. // A zol parries your attack. // A zol dodges your attack.	-	-
+1798083673	cmd	Alaric	31	16001	pirate.are	fighting	86	0	fight	cast		A warm feeling fills your body.	-	-
+1798083673	cmd	DaBotTwo	30	30482	hyrule.are	fighting	57	0	fight	bash		You SLAM into a zol, and send it flying! // Your bash scratches a zol.	-	-
+1798083676	cmd	Alaric	31	16001	pirate.are	fighting	94	0	fight	cast		A warm feeling fills your body.	-	-
+1798083678	cmd	Alaric	31	16001	pirate.are	fighting	100	0	fight	group		Alaric's group: // [31 C] Alaric           1248/1248 hp 2493/2823 mana  544/1161 mv 62925 xp	-	-
+1798083679	cmd	DaBotTwo	30	30482	hyrule.are	fighting	57	0	fight	trip		You trip a zol and a zol goes down! // Your trip scratches a zol.	-	-
+1798083680	skill	DaBotTwo	30	30482	hyrule.are	sword	86	87	success	(violence)
+1798083683	skill	Alaric	31	16001	pirate.are	dodge	76	77	success	(violence)
+1798083683	got	Alaric	31	16001	pirate.are	10042	a Sharp scalpel	weapon	23	13000000	get	the floor
+1798083683	cmd	Alaric	31	16001	pirate.are	fighting	98	0	fight	get	scal	You get a Sharp scalpel.	-	-
+1798083683	cmd	Alaric	31	16001	pirate.are	fighting	98	0	fight	wear	scal	You wield a Sharp scalpel. // You are skilled with a Sharp scalpel.	-	-
+1798083685	cmd	DaBotTwo	30	30482	hyrule.are	fighting	55	0	fight	bash		You SLAM into a zol, and send it flying! // Your bash scratches a zol.	-	-
+1798083686	coin	Alaric	31	16001	pirate.are	+2000000	loot	autogold	corpse of The sailor	37394136002
+1798083686	coin	Alaric	31	16001	pirate.are	+1000	loot	autogold	corpse of The sailor	37394137002
+1798083686	coin	Alaric	31	16001	pirate.are	+13	loot	autogold	corpse of The sailor	37394137015
+1798083686	coin	Alaric	31	16001	pirate.are	+50000	loot	autogold	corpse of The sailor	37394187015
+1798083690	cmd	DaBotTwo	30	30482	hyrule.are	fighting	55	0	fight	trip		Your trip misses a zol.	-	-
+1798083694	cmd	DaBotTwo	30	30482	hyrule.are	fighting	55	0	fight	bash		You SLAM into a zol, and send it flying! // Your bash scratches a zol.	-	-
+1798083695	census	-	0	0	-	herbs=80/150 components=38/100 eggs=0 coin_piles=10	herbs_held=1 components_held=8 players=2	laid=20 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=80 mobs_fought=29 secs=900
