@@ -32990,3 +32990,79 @@
 1798128724	got	Alaric	45	2401	dresden_xmas.are	56	a dragons claw	spell component	0	0	get	the floor
 1798128724	cmd	Alaric	45	2401	dresden_xmas.are	standing	100	0	-	get	all	You get a dragons claw.	-	-
 1798128727	cmd	DaBotTwo	46	40055	dungeon.are	fighting	72	0	fight	kick		Your kick hits Zaleth the Hollow-Eyed.	-	-
+1798128730	cmd	Alaric	45	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798128730	cmd	Alaric	45	2420	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798128730	cmd	DaBotTwo	46	40055	dungeon.are	fighting	72	0	fight	kick		Your kick scratches Zaleth the Hollow-Eyed.	-	-
+1798128731	cmd	Alaric	45	2421	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798128731	cmd	Alaric	45	2422	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798128731	cmd	Alaric	45	2423	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798128731	cmd	Alaric	45	2424	dresden_xmas.are	standing	100	0	-	east		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798128732	cmd	Alaric	45	2425	dresden_xmas.are	standing	100	0	-	east		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798128732	cmd	Alaric	45	2426	dresden_xmas.are	standing	100	0	-	east		Inside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798128732	cmd	Alaric	45	2426	dresden_xmas.are	standing	100	0	-	open	east	Ok.	-	-
+1798128732	cmd	Alaric	45	2440	dresden_xmas.are	standing	100	0	-	east		Outside the Eastern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798128732	got	DaBotTwo	46	40055	dungeon.are	39822	fist wraps of Draga	armor	46	1408152	autoloot	corpse of Zaleth the Hollow-Eyed
+1798128732	coin	DaBotTwo	46	40055	dungeon.are	+2	loot	autoloot	corpse of Zaleth the Hollow-Eyed	14080336963
+1798128732	coin	DaBotTwo	46	40055	dungeon.are	+90	loot	(violence)	corpse of Zaleth the Hollow-Eyed	14080337053
+1798128733	area	Alaric	45	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	15	east
+1798128733	cmd	Alaric	45	3503	midennir_xmas.are	standing	100	0	-	east		City Entrance //   You stand on the outskirts of Dresden, the capital. The road leads east // into the frosted forest, and to the west it becomes the main street of the	-	+
+1798128733	cmd	Alaric	45	3502	midennir_xmas.are	standing	100	0	-	east		The Cross Roads //   Here, the great eastern road intersects with an older road. A light snowfall // has blanketed the intersection; you can still make out the wheel ruts of	-	+
+1798128733	cmd	Alaric	45	3525	midennir_xmas.are	standing	100	0	-	east		Along the Eastern Road //   You are walking along a snow-dusted road between Dresden and the eastern // lands. A northern road crosses to the west, towards Dresden.  	-	+
+1798128733	cmd	Alaric	45	3526	midennir_xmas.are	standing	100	0	-	east		Along the Eastern Road //   You are travelling down the road toward the east. The road to Dresden // is west of you, and a heavily guarded checkpoint is east.  A very dim path	-	+
+1798128733	cmd	DaBotTwo	46	40055	dungeon.are	standing	72	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 45 (20/21 cleared), 197 min left. // The stair down is right here: go DOWN. // This run: +2.1 levels (cap 0), 4574 experience, 280 quest points.	-	+
+1798128734	cmd	Alaric	45	3527	midennir_xmas.are	standing	100	0	-	east		The Checkpoint //   You are met by a group of heavily armored knights stamping their feet // against the cold. They check you over for contraband and then allow you	-	+
+1798128734	cmd	Alaric	45	3528	midennir_xmas.are	standing	100	0	-	east		Along the Eastern Road //   You are walking along a well-travelled road, just east of a heavily  // guarded checkpoint. The snow that lies thick to the west begins to thin	-	+
+1798128734	cmd	DaBotTwo	46	40055	dungeon.are	standing	72	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798128734	cmd	Alaric	45	3529	midennir_xmas.are	standing	100	0	-	east		Along the Eastern Road //   The snow has all but disappeared here as the desert climate takes hold. // The temperature swings are brutal -- hot by day, bitterly cold by night.	-	+
+1798128734	cmd	Alaric	45	3530	midennir_xmas.are	standing	100	0	-	east		Near the Sands of Sorrow //   The eastern road is losing ground to the creeping desert here.  You stagger // in the growing heat, and wonder if you have enough water.  The endless waste	-	+
+1798128735	spotted	Alaric	45	3531	midennir_xmas.are	1569	herb	47	a sprig of saffron	46096	2	scatter	arrive
+1798128735	cmd	Alaric	45	3531	midennir_xmas.are	standing	100	0	-	east		Near the Sands of Sorrow //   The road is almost completely swallowed by the desert here.  The heat is // sucking the life from your body, you wonder if it will ever end.  To your	-	+
+1798128735	passed	Alaric	45	3532	midennir_xmas.are	1569	herb	47	a sprig of saffron	46096	0	2	scatter	3531	left
+1798128735	cmd	Alaric	45	3532	midennir_xmas.are	standing	100	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  Off to // the east, you see the mighty gates of New Thalos, one of the most prosperous	-	+
+1798128735	area	Alaric	45	42	connect.are	midennir_xmas.are	connect.are	2	east
+1798128735	cmd	Alaric	45	42	connect.are	standing	100	0	-	east		On the Outskirts of New Thalos //   The sun is hot enough to melt your armor, but salvation is at hand.  To the // east, you see the mighty gates of New Thalos, one of the most prosperous cities	-	+
+1798128735	area	Alaric	45	9669	newthalo.are	connect.are	newthalo.are	0	east
+1798128735	cmd	Alaric	45	9669	newthalo.are	standing	100	0	-	east		Outside the West Gate of New Thalos //   You stand outside the city walls, the iron gate to the east. The city lies // in that direction and the road to Dresden lies west.	-	+
+1798128736	cmd	Alaric	45	9523	newthalo.are	standing	100	0	-	east		Inside the West Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazoned with the crest of New Thalos, swings easily on	-	+
+1798128736	cmd	Alaric	45	9524	newthalo.are	standing	100	0	-	east		West Main Street //   This is the main road traveling though the city. To the south you hear // the hammering of the repair shop and to the north is the grassy field	-	+
+1798128736	cmd	Alaric	45	9525	newthalo.are	standing	100	0	-	east		West Main Street //   A foreman stands stand here watching over two construction workers // fixing a pothole. The road here branches off north and south into	-	+
+1798128736	cmd	DaBotTwo	46	40055	dungeon.are	standing	72	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798128736	cmd	Alaric	45	9526	newthalo.are	standing	100	0	-	east		West Main Street //   You are strolling on the street between the bank and general store. // To the west you hear a roadcrew at work and to the East, the sounds of	-	+
+1798128737	cmd	Alaric	45	9509	newthalo.are	standing	100	0	-	east		The Western Market Square //   This area of the square seems a bit more subdued than the rest. You // notice that most of the outland adventurers mill around the southern	-	+
+1798128737	cmd	Alaric	45	9506	newthalo.are	standing	100	0	-	east		The Center of Market Square //   You are standing on the Center of Market Square, the famous square of // New Thalos. A large, peculiar looking statue is standing in the middle	-	+
+1798128737	cmd	Alaric	45	9517	newthalo.are	standing	100	0	-	east		The Eastern Market Square //   You stand in the market of New Thalos, the gem of the desert. The // market is the hub of the city; all trade and commerce of any significance is	-	+
+1798128737	cmd	Alaric	45	9527	newthalo.are	standing	100	0	-	east		East Main Street //   Here on East Main, you smell the odor of freshly slaughtered meat and // hear the pounding of new metal from the armory.  The Square is to	-	+
+1798128738	cmd	Alaric	45	9528	newthalo.are	standing	100	0	-	east		East Main Street //   You are on East Main Street.  To the North is the beginning of // Guildsman's Row.  To the South is a dark alley.  The road also	-	+
+1798128738	cmd	Alaric	45	9529	newthalo.are	standing	100	0	-	east		East Main Street //   As you walk by the mercenary guild a cold chill causes you to shiver // uncontrollably. You see some shady looking characters lurking about the	-	+
+1798128738	cmd	Alaric	45	9530	newthalo.are	standing	100	0	-	east		East Main Street //   The Main street through eastern New Thalos begins here and heads westward // towards the marketplace. One of the main gates can be seen to the east, and	-	+
+1798128738	cmd	Alaric	45	9531	newthalo.are	standing	100	0	-	east		Inside the Eastern Gate of New Thalos //   Two large stone towers embedded in the wall loom over you. The massive // iron gate, emblazened with the crest of New Thalos, swings easily on	-	+
+1798128738	cmd	DaBotTwo	46	40060	dungeon.are	standing	72	0	-	down		Found for you: Keen fist wraps of Devota. // Not an upgrade: -5% damage per round over Ravengrasp of the Wastes. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you ou	-	+
+1798128739	cmd	Alaric	45	9531	newthalo.are	standing	100	0	-	open	east	Ok.	-	-
+1798128739	cmd	Alaric	45	9668	newthalo.are	standing	100	0	-	east		Outside the Eastern Gate of New Thalos //   You stand outside the protective walls of the city. The massive iron gate // sits to the west and the unknown awaits you eastward.	-	+
+1798128739	cmd	Alaric	45	9790	newthalo.are	standing	100	0	-	east		On a road //   The people of New Thalos take great pride in the services their // city may provide. One of these services is the construction crews	-	+
+1798128739	cmd	Alaric	45	9791	newthalo.are	standing	100	0	-	east		On a road //   You walk along a well used road with beautiful scenery. To the north // tall pine trees form a wall that goes on for miles. Between the road	-	+
+1798128740	cmd	Alaric	45	9792	newthalo.are	standing	100	0	-	east		On a road //   The Dragon Sea can be seen to the east now spreading out to unknown // lands. The road continues east and west. To the south you hear the	-	+
+1798128740	spotted	Alaric	45	9793	newthalo.are	1032	herb	40	a clove	48240	3	scatter	arrive
+1798128740	cmd	Alaric	45	9793	newthalo.are	standing	100	0	-	east		On a road //   This is the main land route through the land. Merchants can bring their goods // to the coastline and have them ferried onto ships for export. Travel	-	+
+1798128740	cmd	DaBotTwo	46	40060	dungeon.are	standing	72	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798128740	passed	Alaric	45	9794	newthalo.are	1032	herb	40	a clove	48240	0	3	scatter	9793	left
+1798128740	cmd	Alaric	45	9794	newthalo.are	standing	100	0	-	east		Near the shore //   The road ends here turning into a small dirt path leading down the // beach and onto a dock. To the south you see the coastline	-	+
+1798128740	area	Alaric	45	41	connect.are	newthalo.are	connect.are	5	north
+1798128740	cmd	Alaric	45	41	connect.are	standing	100	0	-	north		The new pier //   The sharp scent of pine reaches your nose filling it with the longing to be // roming back in the forests of the west. You can all smell the smell of 	-	+
+1798128741	area	Alaric	45	16000	pirate.are	connect.are	pirate.are	1	north
+1798128741	cmd	Alaric	45	16000	pirate.are	standing	100	0	-	north		Beginning of the Pier //   You stand at the beginning of a pier where ships come in and out.  The smells // of fish being loaded on and off the ships here are overwhelming.  There is a	-	+
+1798128742	cmd	DaBotTwo	46	40080	dungeon.are	standing	72	0	-	north		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.	-	+
+1798128742	cmd	Alaric	45	16001	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798128742	cmd	Alaric	45	16002	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798128742	cmd	Alaric	45	16003	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798128743	cmd	DaBotTwo	46	40080	dungeon.are	standing	72	0	-	kill	foe	Your pound MUTILATES an Efreet! // An Efreet dodges your attack. // Your pound wounds an Efreet.	-	+
+1798128743	cmd	Alaric	45	16004	pirate.are	standing	100	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798128744	cmd	Alaric	45	16005	pirate.are	standing	100	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798128746	cmd	Alaric	45	16005	pirate.are	standing	100	0	-	kill	bu	Your stab devastates The bucaneer! [-30] // Your stab *** DEVASTATES *** The bucaneer! [-74] // Your stab *** DEVASTATES *** The bucaneer! [-66]	-	+
+1798128746	cmd	DaBotTwo	46	40080	dungeon.are	fighting	72	0	fight	kick		Your kick hits an Efreet.	-	-
+1798128748	cmd	DaBotTwo	46	40080	dungeon.are	fighting	71	0	fight	kick		Your kick wounds an Efreet.	-	-
+1798128751	cmd	DaBotTwo	46	40080	dungeon.are	fighting	71	0	fight	kick		Your kick grazes an Efreet.	-	-
+1798128755	cmd	DaBotTwo	46	40080	dungeon.are	fighting	70	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798128755	cmd	Alaric	45	16005	pirate.are	fighting	98	0	fight	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana   // Level  3: armor                10 mana  	-	+
+1798128758	cmd	DaBotTwo	46	40080	dungeon.are	fighting	68	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798128758	cmd	Alaric	45	16005	pirate.are	fighting	98	0	fight	cast	tent	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle wounds The bucaneer. [-20]	-	+
