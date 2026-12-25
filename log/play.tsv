@@ -56716,3 +56716,18 @@
 1798168199	cmd	DaBotTwo	6	30413	hyrule.are	fighting	21	0	fight	dirt		She's already been blinded.	-	-
 1798168203	cmd	DaBotTwo	6	30413	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798168205	cmd	DaBotTwo	6	30411	hyrule.are	fighting	18	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798168206	cmd	DaBotTwo	6	30411	hyrule.are	standing	18	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798168208	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798168208	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798168208	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798168209	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	1	-	kill	aquamentus	Aquamentus is unaffected by your stab! // Aquamentus is unaffected by your stab!	-	-
+1798168211	cmd	DaBotTwo	6	30413	hyrule.are	fighting	96	0	fight	remove	weapon	You do not have that item.	-	-
+1798168214	cmd	DaBotTwo	6	30413	hyrule.are	fighting	92	0	fight	dirt		She's already been blinded.	-	-
+1798168226	cmd	DaBotTwo	6	30413	hyrule.are	fighting	81	0	fight	remove	weapon	You do not have that item.	-	-
+1798168229	census	-	0	0	-	herbs=115/150 components=68/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=26 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=10 secs=900
+1798168230	cmd	DaBotTwo	6	30413	hyrule.are	fighting	75	0	fight	dirt		She's already been blinded.	-	-
+1798168235	cmd	DaBotTwo	6	30413	hyrule.are	fighting	71	0	fight	remove	weapon	You do not have that item.	-	-
+1798168246	cmd	DaBotTwo	6	30413	hyrule.are	fighting	59	0	fight	remove	weapon	You do not have that item.	-	-
+1798168247	cmd	DaBotTwo	6	30413	hyrule.are	fighting	59	0	fight	dirt		She's already been blinded.	-	-
+1798168250	cmd	DaBotTwo	6	30413	hyrule.are	fighting	56	0	fight	remove	weapon	You do not have that item.	-	-
+1798168256	cmd	DaBotTwo	6	30413	hyrule.are	fighting	62	0	fight	remove	weapon	You do not have that item.	-	-
