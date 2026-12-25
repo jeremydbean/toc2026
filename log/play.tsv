@@ -34409,3 +34409,26 @@
 1798176840	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
 1798176841	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	cast	'chill touch' goriya	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
 1798176844	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798176847	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
+1798176850	skill	DaBotTwo	6	30410	hyrule.are	chill touch	79	80	success	cast
+1798176850	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch hits a red goriya. // You have become better at chill touch!	-	-
+1798176853	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch injures a red goriya.	-	-
+1798176857	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya.	-	-
+1798176860	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
+1798176863	coin	DaBotTwo	6	30410	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	15200148826
+1798176863	coin	DaBotTwo	6	30410	hyrule.are	+6	loot	autoloot	corpse of a red goriya	15200148832
+1798176863	coin	DaBotTwo	6	30410	hyrule.are	+8	loot	cast	corpse of a red goriya	15200148840
+1798176863	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	1	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch injures a red goriya. // A red goriya is DEAD!!	-	+
+1798176867	got	DaBotTwo	6	30410	hyrule.are	30232	a small boomerang	weapon	4	0	get	the floor
+1798176867	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	small	You get a small boomerang.	-	-
+1798176867	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176867	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	wear	all		-	-
+1798176868	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798176868	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798176868	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798176868	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798176869	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798176869	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	cast	'chill touch' aquamentus	Your chilling touch grazes Aquamentus.	-	-
+1798176873	cmd	DaBotTwo	6	30413	hyrule.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch scratches Aquamentus.	-	-
+1798176876	skill	DaBotTwo	6	30413	hyrule.are	chill touch	80	81	success	cast
+1798176876	cmd	DaBotTwo	6	30413	hyrule.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch scratches Aquamentus. // You have become better at chill touch!	-	-
