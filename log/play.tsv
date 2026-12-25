@@ -46171,3 +46171,53 @@
 1798157524	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	25	goto
 1798157524	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798157525	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798157531	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	7	enter
+1798157531	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798157532	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798157532	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798157532	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798157532	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798157533	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798157533	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798157534	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798157536	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798157537	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798157538	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798157540	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798157541	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your slash wounds a keese. // Your slash hits a keese. // Your slash hits a keese.	-	-
+1798157544	cmd	DaBotTwo	24	30455	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798157546	skill	DaBotTwo	24	30455	hyrule.are	sword	82	83	success	(violence)
+1798157547	cmd	DaBotTwo	24	30455	hyrule.are	fighting	99	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798157550	cmd	DaBotTwo	24	30455	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a keese.	-	-
+1798157552	coin	DaBotTwo	24	30455	hyrule.are	+5300	loot	autoloot	corpse of a keese	14471467656
+1798157552	coin	DaBotTwo	24	30455	hyrule.are	+243	loot	autoloot	corpse of a keese	14471467899
+1798157552	coin	DaBotTwo	24	30455	hyrule.are	+400000	loot	autoloot	corpse of a keese	14471867899
+1798157552	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	14471867939
+1798157553	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798157553	got	DaBotTwo	24	30455	hyrule.are	17	the brains of a keese	food	0	0	get	the floor
+1798157553	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	all	You get a small key. // You get the brains of a keese.	-	-
+1798157554	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798157554	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798157554	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	wear	all		-	-
+1798157555	cmd	DaBotTwo	24	30456	hyrule.are	standing	99	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798157556	cmd	DaBotTwo	24	30457	hyrule.are	standing	99	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798157557	cmd	DaBotTwo	24	30460	hyrule.are	standing	99	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798157558	cmd	DaBotTwo	24	30460	hyrule.are	standing	99	0	-	kill	keese	A keese parries your attack. // Your slash decimates a keese! // Your slash wounds a keese.	-	+
+1798157561	cmd	DaBotTwo	24	30460	hyrule.are	fighting	99	0	fight	kick		Your kick hits a keese.	-	-
+1798157564	cmd	DaBotTwo	24	30460	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a keese.	-	-
+1798157564	coin	DaBotTwo	24	30460	hyrule.are	+5300	loot	autoloot	corpse of a keese	14471873239
+1798157564	coin	DaBotTwo	24	30460	hyrule.are	+243	loot	autoloot	corpse of a keese	14471873482
+1798157564	coin	DaBotTwo	24	30460	hyrule.are	+400000	loot	autoloot	corpse of a keese	14472273482
+1798157564	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	14472273522
+1798157568	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798157568	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798157569	cmd	DaBotTwo	24	30460	hyrule.are	standing	98	0	-	wear	all		-	-
+1798157569	cmd	DaBotTwo	24	30459	hyrule.are	standing	98	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1798157569	cmd	DaBotTwo	24	30459	hyrule.are	standing	98	0	-	west		Alas, you cannot go that way.	-	-
+1798157569	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1798157571	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	kill	zol	A zol parries your attack. // Your slash mauls a zol. // A zol parries your attack.	-	+
+1798157573	cmd	DaBotTwo	24	30461	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a zol.	-	-
+1798157576	cmd	DaBotTwo	24	30461	hyrule.are	fighting	99	0	fight	kick		Your kick misses a zol.	-	-
+1798157579	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick misses a zol.	-	-
+1798157582	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick misses a zol.	-	-
+1798157585	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick scratches a zol.	-	-
