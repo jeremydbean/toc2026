@@ -58849,3 +58849,36 @@
 1798170969	cmd	DaBotTwo	30	30497	hyrule.are	fighting	71	0	fight	circle		A blue darknut is watching you; circle a foe busy with someone else.	-	-
 1798170972	cmd	DaBotTwo	30	30497	hyrule.are	fighting	67	0	fight	dirt		He's already been blinded.	-	-
 1798170975	cmd	DaBotTwo	30	30497	hyrule.are	fighting	64	0	fight	kick		Your kick grazes a blue darknut.	-	-
+1798170977	laid	-	0	0	-	2739	component	58	some pixie dust	711	camelot.are	scatter
+1798170978	cmd	DaBotTwo	30	30497	hyrule.are	fighting	67	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1798170981	cmd	DaBotTwo	30	30497	hyrule.are	fighting	68	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798170985	cmd	DaBotTwo	30	30497	hyrule.are	fighting	63	0	fight	circle		A blue darknut is watching you; circle a foe busy with someone else.	-	-
+1798170988	cmd	DaBotTwo	30	30497	hyrule.are	fighting	63	0	fight	dirt		A blue darknut is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue darknut.	-	-
+1798170994	cmd	DaBotTwo	30	30497	hyrule.are	fighting	65	0	fight	kick		Your kick misses a blue darknut.	-	-
+1798170996	coin	DaBotTwo	30	30497	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	14968722745
+1798170996	coin	DaBotTwo	30	30497	hyrule.are	+179	loot	autoloot	corpse of a blue darknut	14968722924
+1798170996	coin	DaBotTwo	30	30497	hyrule.are	+220000	loot	autoloot	corpse of a blue darknut	14968942924
+1798170996	coin	DaBotTwo	30	30497	hyrule.are	+66	loot	kick	corpse of a blue darknut	14968942990
+1798170996	cmd	DaBotTwo	30	30497	hyrule.are	fighting	66	2	fight	kick		Your kick injures a blue darknut. // A blue darknut is DEAD!! // You receive 232 experience points.	-	+
+1798171000	cmd	DaBotTwo	30	30497	hyrule.are	standing	66	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798171001	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	down		Level 5: Whistling Brick Cellar //   Dry air whistles faintly through this narrow brick basement, a thin note // like wind across a reed, from somewhere beneath the scraped block above.	-	+
+1798171001	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	push	block	I see no block here.	-	-
+1798171001	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	down		Alas, you cannot go that way.	-	-
+1798171001	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	push	block	I see no block here.	-	-
+1798171002	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	down		Alas, you cannot go that way.	-	-
+1798171002	got	DaBotTwo	30	30499	hyrule.are	30413	the Recorder	armor	30	145800000	get	the floor
+1798171002	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	get	recorder	You get the Recorder.	-	-
+1798171002	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	get	key	I see no key here.	-	-
+1798171002	cmd	DaBotTwo	30	30499	hyrule.are	standing	66	0	-	wear	all		-	-
+1798171003	cmd	DaBotTwo	30	30497	hyrule.are	standing	66	0	-	up		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798171003	cmd	DaBotTwo	30	30497	hyrule.are	standing	66	0	-	unlock	east	It's not closed.	-	-
+1798171004	cmd	DaBotTwo	30	30497	hyrule.are	standing	66	0	-	open	east	It's already open.	-	-
+1798171004	cmd	DaBotTwo	30	30498	hyrule.are	standing	66	0	-	east		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1798171004	cmd	DaBotTwo	30	30478	hyrule.are	standing	66	0	-	up		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1798171006	cmd	DaBotTwo	30	30479	hyrule.are	standing	66	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
+1798171007	cmd	DaBotTwo	30	30479	hyrule.are	standing	66	0	-	kill	gibdo	Your stab scratches a gibdo. // A gibdo dodges your attack. // Your stab decimates a gibdo!	-	+
+1798171010	cmd	DaBotTwo	30	30479	hyrule.are	fighting	65	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171012	cmd	DaBotTwo	30	30479	hyrule.are	fighting	64	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798171015	cmd	DaBotTwo	30	30479	hyrule.are	fighting	64	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt scratches a gibdo.	-	-
+1798171021	cmd	DaBotTwo	30	30479	hyrule.are	fighting	64	0	fight	kick		Your kick misses a gibdo.	-	-
+1798171024	cmd	DaBotTwo	30	30479	hyrule.are	fighting	65	0	fight	kick		Your kick hits a gibdo.	-	-
