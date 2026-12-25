@@ -49537,3 +49537,38 @@
 1798160902	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    (Magical) Oakcoil, a signet	-	+
 1798160907	area	DaBotTwo	17	15068	campus.are	limbo_xmas.are	campus.are	23	goto
 1798160907	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160908	area	DaBotTwo	17	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798160908	cmd	DaBotTwo	17	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798160910	cmd	DaBotTwo	17	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798160911	cmd	DaBotTwo	17	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798160912	cmd	DaBotTwo	17	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798160913	cmd	DaBotTwo	17	30220	hyrule.are	standing	100	0	-	west		The Herb-Gatherers' Wood //   Tall trees stand well apart here, and a worn trail winds between them to // the north, east and west. A cave mouth above the trail breathes a bitter	-	+
+1798160914	cmd	DaBotTwo	17	30219	hyrule.are	standing	100	0	-	west		Bramble Wood //   Thorny brambles crowd between the trunks, snagging cloth and skin alike, // and the trail weaves a careful line through them. A bush beside the path	-	+
+1798160915	cmd	DaBotTwo	17	30204	hyrule.are	standing	100	0	-	south		Path to the Manji //   A narrow trail winds east through the southern forest toward a ring of // trees that grow in a pattern too regular to be natural, set like spokes	-	+
+1798160916	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	east		Grove of the Manji //   A ring of tall trees encloses a hushed clearing, and at its center a squat // stone entrance is carved with a turning four-armed cross, the sign of the	-	+
+1798160917	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	down		Level 3: Manji Gate //   Green-tinged stone closes around this entrance hall, its walls carved with // angular hooked patterns that turn in on themselves like the dungeon's own	-	+
+1798160919	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	west		Level 3: Ooze Chamber //   Thick, glistening puddles of slime spread across this square chamber, and // the stone is stained a sickly green where they have dried. Some of the	-	+
+1798160920	cmd	DaBotTwo	17	30439	hyrule.are	standing	100	0	-	north		Level 3: Streaked Hall //   Long streaks of slime run down the walls of this hall, as if something // heavy had tried to climb them and slid back down. The air is damp and	-	+
+1798160921	cmd	DaBotTwo	17	30442	hyrule.are	standing	100	0	-	north		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1798160922	cmd	DaBotTwo	17	30441	hyrule.are	standing	100	0	-	west		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
+1798160923	cmd	DaBotTwo	17	30446	hyrule.are	standing	100	0	-	north		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
+1798160924	cmd	DaBotTwo	17	30445	hyrule.are	standing	100	0	-	west		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798160925	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798160926	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	Your chilling touch scratches a red darknut.	-	-
+1798160929	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch injures a red darknut.	-	-
+1798160932	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798160934	coin	DaBotTwo	17	30440	hyrule.are	+20000	loot	autoloot	corpse of a red darknut	14673046800
+1798160934	coin	DaBotTwo	17	30440	hyrule.are	+1000	loot	autoloot	corpse of a red darknut	14673047800
+1798160934	coin	DaBotTwo	17	30440	hyrule.are	+115	loot	autoloot	corpse of a red darknut	14673047915
+1798160934	coin	DaBotTwo	17	30440	hyrule.are	+60000	loot	autoloot	corpse of a red darknut	14673107915
+1798160934	coin	DaBotTwo	17	30440	hyrule.are	+38	loot	(violence)	corpse of a red darknut	14673107953
+1798160936	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		The shutter opens now that the chamber is clear. // Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this	-	+
+1798160936	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798160937	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	Your chilling touch grazes a red darknut.	-	-
+1798160940	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch wounds a red darknut.	-	-
+1798160943	coin	DaBotTwo	17	30438	hyrule.are	+100000	loot	autoloot	corpse of a red darknut	14673207953
+1798160943	coin	DaBotTwo	17	30438	hyrule.are	+1000	loot	autoloot	corpse of a red darknut	14673208953
+1798160943	coin	DaBotTwo	17	30438	hyrule.are	+115	loot	autoloot	corpse of a red darknut	14673209068
+1798160943	coin	DaBotTwo	17	30438	hyrule.are	+60000	loot	autoloot	corpse of a red darknut	14673269068
+1798160943	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	(violence)	corpse of a red darknut	14673269106
+1798160944	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	Your chilling touch scratches a red darknut.	-	-
