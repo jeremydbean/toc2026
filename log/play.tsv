@@ -43266,3 +43266,30 @@
 1798186998	coin	DaBotTwo	24	30464	hyrule.are	+184	loot	autoloot	corpse of a like like	15439198682
 1798186998	coin	DaBotTwo	24	30464	hyrule.are	+290000	loot	autoloot	corpse of a like like	15439488682
 1798186998	coin	DaBotTwo	24	30464	hyrule.are	+48	loot	(violence)	corpse of a like like	15439488730
+1798187000	cmd	DaBotTwo	24	30464	hyrule.are	standing	62	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798187000	cmd	DaBotTwo	24	30475	hyrule.are	standing	62	0	-	down		Level 4: Seeping Red-Brick Cellar //   Beneath the sunken block a ladder drops into a cramped basement of red // brick. Narrow ledges step across a dark floor where water gurgles in the	-	+
+1798187001	cmd	DaBotTwo	24	30475	hyrule.are	standing	62	0	-	push	block	I see no block here.	-	-
+1798187001	cmd	DaBotTwo	24	30475	hyrule.are	standing	62	0	-	down		Alas, you cannot go that way.	-	-
+1798187002	got	DaBotTwo	24	30475	hyrule.are	30412	the stepladder	armor	22	101250000	get	the floor
+1798187002	cmd	DaBotTwo	24	30475	hyrule.are	standing	62	0	-	get	stepladder	You get the stepladder.	-	-
+1798187002	cmd	DaBotTwo	24	30475	hyrule.are	standing	62	0	-	get	key	I see no key here.	-	-
+1798187002	cmd	DaBotTwo	24	30475	hyrule.are	standing	62	0	-	wear	all		-	-
+1798187003	cmd	DaBotTwo	24	30464	hyrule.are	standing	62	0	-	up		Level 4: Room of the Sunken Block //   A broad moat of black water rings the middle of this chamber, and on the // island it encloses one block sits a hair out of line with its fellows, a	-	+
+1798187004	cmd	DaBotTwo	24	30463	hyrule.are	standing	62	0	-	west		Level 4: Hall of Biting Serpents //   Wide flagstones stretch between walls carved with scaled serpents // swallowing their own tails. A heavy iron shutter fills the east doorway,	-	+
+1798187005	cmd	DaBotTwo	24	30463	hyrule.are	standing	62	0	-	unlock	west	It's not closed.	-	-
+1798187006	cmd	DaBotTwo	24	30463	hyrule.are	standing	62	0	-	open	west	It's already open.	-	-
+1798187006	cmd	DaBotTwo	24	30462	hyrule.are	standing	62	0	-	west		Level 4: Crackling Antechamber //   Faint blue sparks crackle and fade in the air of this chamber, leaving a // sharp tang like an oncoming storm, and a flaming skull's glow flickers in	-	+
+1798187007	cmd	DaBotTwo	24	30462	hyrule.are	standing	62	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798187007	cmd	DaBotTwo	24	30462	hyrule.are	standing	62	0	-	open	north	Ok.	-	-
+1798187007	cmd	DaBotTwo	24	30465	hyrule.are	standing	62	0	-	north		Level 4: Divided Hall //   Rows of blocks split this chamber into narrow lanes running north to south, // and the dark between them is deep enough to want a candle. A shutter of	-	+
+1798187008	cmd	DaBotTwo	24	30465	hyrule.are	standing	62	0	-	kill	vire	Your slash hits a vire. // A vire dodges your attack. // Your slash injures a vire.	-	+
+1798187010	cmd	DaBotTwo	24	30465	hyrule.are	fighting	62	0	fight	kick		Your kick scratches a vire.	-	-
+1798187013	cmd	DaBotTwo	24	30465	hyrule.are	fighting	62	0	fight	kick		Your kick injures a vire.	-	-
+1798187016	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick grazes a vire.	-	-
+1798187019	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick injures a vire.	-	-
+1798187023	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick scratches a vire.	-	-
+1798187026	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick scratches a vire.	-	-
+1798187029	cmd	DaBotTwo	24	30465	hyrule.are	fighting	63	0	fight	kick		Your kick scratches a vire.	-	-
+1798187031	laid	-	0	0	-	1829	herb	50	a head of cabbage	2451	dresden_xmas.are	scatter
+1798187032	cmd	DaBotTwo	24	30465	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a vire.	-	-
+1798187035	cmd	DaBotTwo	24	30465	hyrule.are	fighting	65	0	fight	kick		Your kick scratches a vire.	-	-
