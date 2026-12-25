@@ -54390,3 +54390,51 @@
 1798165321	coin	DaBotTwo	43	30550	hyrule.are	+80000	loot	autoloot	corpse of a red goriya	14905630260
 1798165321	coin	DaBotTwo	43	30550	hyrule.are	+84	loot	cast	corpse of a red goriya	14905630344
 1798165321	cmd	DaBotTwo	43	30550	hyrule.are	fighting	52	1	fight	cast	'flamestrike'	Your flamestrike does UNSPEAKABLE things to a red goriya! // A red goriya is DEAD!! // You receive 114 experience points.	-	+
+1798165325	cmd	DaBotTwo	43	30550	hyrule.are	standing	52	0	-	cast	'heal'	A warm feeling fills your body.	-	-
+1798165328	cmd	DaBotTwo	43	30550	hyrule.are	standing	72	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798165332	cmd	DaBotTwo	43	30550	hyrule.are	standing	72	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798165332	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	down		Level 7: Waxen Ledge Cellar //   Below the loose block a ladder descends into a narrow basement of rough red // brick. A single ledge runs the length of the cellar above a black,	-	+
+1798165332	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	push	block	I see no block here.	-	-
+1798165332	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	down		Alas, you cannot go that way.	-	-
+1798165333	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	push	block	I see no block here.	-	-
+1798165333	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	down		Alas, you cannot go that way.	-	-
+1798165333	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	push	block	I see no block here.	-	-
+1798165333	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	down		Alas, you cannot go that way.	-	-
+1798165334	got	DaBotTwo	43	30559	hyrule.are	30414	the Red Candle	light	42	120000000	get	the floor
+1798165334	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	get	red	You get the Red Candle.	-	-
+1798165334	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	get	key	I see no key here.	-	-
+1798165334	cmd	DaBotTwo	43	30559	hyrule.are	standing	72	0	-	wear	all		-	-
+1798165334	cmd	DaBotTwo	43	30550	hyrule.are	standing	72	0	-	up		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798165335	cmd	DaBotTwo	43	30549	hyrule.are	standing	72	0	-	west		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798165336	cmd	DaBotTwo	43	30549	hyrule.are	standing	72	0	-	cast	'flamestrike' goriya	Your flamestrike does UNSPEAKABLE things to a blue goriya!	-	-
+1798165339	cmd	DaBotTwo	43	30549	hyrule.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a blue goriya!	-	-
+1798165343	cmd	DaBotTwo	43	30549	hyrule.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a blue goriya!	-	-
+1798165346	cmd	DaBotTwo	43	30549	hyrule.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike does UNSPEAKABLE things to a blue goriya!	-	-
+1798165349	cmd	DaBotTwo	43	30549	hyrule.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike does UNSPEAKABLE things to a blue goriya!	-	-
+1798165352	coin	DaBotTwo	43	30549	hyrule.are	+9600	loot	autoloot	corpse of a blue goriya	14905639944
+1798165352	coin	DaBotTwo	43	30549	hyrule.are	+445	loot	autoloot	corpse of a blue goriya	14905640389
+1798165352	coin	DaBotTwo	43	30549	hyrule.are	+140000	loot	autoloot	corpse of a blue goriya	14905780389
+1798165352	coin	DaBotTwo	43	30549	hyrule.are	+88	loot	cast	corpse of a blue goriya	14905780477
+1798165352	cmd	DaBotTwo	43	30549	hyrule.are	fighting	53	1	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a blue goriya! // A blue goriya is DEAD!! // You receive 206 experience points.	-	+
+1798165356	cmd	DaBotTwo	43	30549	hyrule.are	standing	53	0	-	cast	'heal'	A warm feeling fills your body.	-	-
+1798165359	cmd	DaBotTwo	43	30554	hyrule.are	standing	73	0	-	north		The shutter opens now that the chamber is clear. // Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a	-	+
+1798165359	cmd	DaBotTwo	43	30554	hyrule.are	standing	73	0	-	north		Alas, you cannot go that way.	-	-
+1798165359	cmd	DaBotTwo	43	30554	hyrule.are	standing	73	0	-	north		Alas, you cannot go that way.	-	-
+1798165360	cmd	DaBotTwo	43	30554	hyrule.are	standing	73	0	-	cast	'flamestrike' goriya	Your flamestrike <<< ERADICATES >>> a blue goriya!	-	-
+1798165362	cmd	DaBotTwo	43	30554	hyrule.are	fighting	70	0	fight	wake		You are already fighting!	-	-
+1798165363	cmd	DaBotTwo	43	30554	hyrule.are	fighting	70	0	fight	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798165363	state	DaBotTwo	43	30554	hyrule.are	lvl=43 hp=481/685 mana=1928/3150 mv=364/436 align=-809 exp=87254 coin=14905780477 bank=0 qp=3300 prac=211 train=44 stash=2/50 remorts=2
+1798165363	cmd	DaBotTwo	43	30554	hyrule.are	fighting	70	0	fight	score		| Name:      DaBotTwo | Level:           43 | Class:     Cleric | // | Played:   156 hours | Sex:           Male | Guild:     Cleric | // | Age:       24 years | Race:         Human | Castle:      None |	-	+
+1798165363	cmd	DaBotTwo	43	30554	hyrule.are	fighting	70	0	fight	cast	'flamestrike'	Your flamestrike >>> ANNIHILATES <<< a blue goriya!	-	-
+1798165366	cmd	DaBotTwo	43	30554	hyrule.are	fighting	70	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a blue goriya!	-	-
+1798165369	cmd	DaBotTwo	43	30554	hyrule.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a blue goriya!	-	-
+1798165371	cmd	DaBotTwo	43	30554	hyrule.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798165374	cmd	DaBotTwo	43	30554	hyrule.are	fighting	66	0	fight	cast	'flamestrike'	Your flamestrike >>> ANNIHILATES <<< a blue goriya!	-	-
+1798165377	cmd	DaBotTwo	43	30554	hyrule.are	fighting	61	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a blue goriya!	-	-
+1798165380	cmd	DaBotTwo	43	30554	hyrule.are	fighting	56	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES a blue goriya!	-	-
+1798165383	coin	DaBotTwo	43	30554	hyrule.are	+600000	loot	autoloot	corpse of a blue goriya	14906380477
+1798165383	coin	DaBotTwo	43	30554	hyrule.are	+9600	loot	autoloot	corpse of a blue goriya	14906390077
+1798165383	coin	DaBotTwo	43	30554	hyrule.are	+445	loot	autoloot	corpse of a blue goriya	14906390522
+1798165383	coin	DaBotTwo	43	30554	hyrule.are	+140000	loot	autoloot	corpse of a blue goriya	14906530522
+1798165383	coin	DaBotTwo	43	30554	hyrule.are	+88	loot	cast	corpse of a blue goriya	14906530610
+1798165383	cmd	DaBotTwo	43	30554	hyrule.are	fighting	51	1	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a blue goriya! // A blue goriya is DEAD!! // You receive 223 experience points.	-	+
