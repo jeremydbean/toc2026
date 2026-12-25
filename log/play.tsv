@@ -50392,3 +50392,24 @@
 1798161478	cmd	DaBotTwo	30	30492	hyrule.are	fighting	49	0	fight	cast	'icicle'	You lost your concentration.	-	-
 1798161481	cmd	DaBotTwo	30	30492	hyrule.are	fighting	49	0	fight	cast	'icicle'	Your icicle DISMEMBERS a gibdo!	-	-
 1798161484	cmd	DaBotTwo	30	30492	hyrule.are	fighting	50	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798161487	cmd	DaBotTwo	30	30492	hyrule.are	fighting	48	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798161490	cmd	DaBotTwo	30	30492	hyrule.are	fighting	48	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798161493	skill	DaBotTwo	30	30492	hyrule.are	icicle	87	89	mistake	cast
+1798161493	cmd	DaBotTwo	30	30492	hyrule.are	fighting	45	0	fight	cast	'icicle'	You lost your concentration. // You learn from your mistakes, and your icicle skill improves.	-	-
+1798161495	coin	DaBotTwo	30	30492	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	14678893023
+1798161495	coin	DaBotTwo	30	30492	hyrule.are	+337	loot	autoloot	corpse of a gibdo	14678893360
+1798161495	coin	DaBotTwo	30	30492	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	14679633360
+1798161495	coin	DaBotTwo	30	30492	hyrule.are	+62	loot	(violence)	corpse of a gibdo	14679633422
+1798161497	cmd	DaBotTwo	30	30492	hyrule.are	standing	45	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798161498	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	cast	'icicle' keese	Your icicle *** DEVASTATES *** a keese!	-	-
+1798161501	laid	-	0	0	-	1313	component	81	a vial of squid ink	1539	gnome.are	scatter
+1798161501	cmd	DaBotTwo	30	30492	hyrule.are	fighting	98	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a keese!	-	-
+1798161504	coin	DaBotTwo	30	30492	hyrule.are	+7800	loot	autoloot	corpse of a keese	14679641222
+1798161504	coin	DaBotTwo	30	30492	hyrule.are	+236	loot	autoloot	corpse of a keese	14679641458
+1798161504	coin	DaBotTwo	30	30492	hyrule.are	+90000	loot	autoloot	corpse of a keese	14679731458
+1798161504	coin	DaBotTwo	30	30492	hyrule.are	+54	loot	(violence)	corpse of a keese	14679731512
+1798161505	got	DaBotTwo	30	30492	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798161505	cmd	DaBotTwo	30	30492	hyrule.are	standing	98	0	-	get	key	You get a small key.	-	-
+1798161506	cmd	DaBotTwo	30	30492	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798161506	cmd	DaBotTwo	30	30492	hyrule.are	standing	98	0	-	wear	all		-	-
+1798161507	cmd	DaBotTwo	30	30488	hyrule.are	standing	98	0	-	south		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
