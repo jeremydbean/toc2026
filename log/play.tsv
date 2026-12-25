@@ -32546,3 +32546,84 @@
 1798175102	coin	DaBotTwo	24	30470	hyrule.are	+750000	loot	autoloot	corpse of Gleeok	15089452717
 1798175102	coin	DaBotTwo	24	30470	hyrule.are	+60	loot	cast	corpse of Gleeok	15089452777
 1798175102	cmd	DaBotTwo	24	30470	hyrule.are	fighting	99	2	fight	cast	'flamestrike'	Your flamestrike wounds Gleeok. // Gleeok is DEAD!! // You receive 337 experience points.	-	+
+1798175107	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	get	all corpse	I see no corpse here.	-	-
+1798175107	got	DaBotTwo	24	30470	hyrule.are	16	the guts of Gleeok	food	0	0	get	the floor
+1798175107	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	get	all	You get the guts of Gleeok.	-	-
+1798175107	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798175107	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	wear	all	You must be level 27 to use the Snake's Heart Container. // You must be level 27 to use the Gleeok twin-fang glaive. // You must be level 27 to use the Heart Guard of the Snake.	-	+
+1798175108	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	get	all corpse	I see no corpse here.	-	-
+1798175108	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798175108	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798175108	cmd	DaBotTwo	24	30470	hyrule.are	standing	99	0	-	open	north	Ok.	-	-
+1798175109	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	north		Level 4: Sanctum of Bowed Serpents //   Pale stone glows here with a warm golden light that seems to rise from the // floor itself. The endless drip of the lake falls silent, and carved	-	+
+1798175109	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	get	all corpse	I see no corpse here.	-	-
+1798175109	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798175109	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	unlock	north	I see no door north here.	-	-
+1798175110	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	open	north	I see no door north here.	-	-
+1798175110	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	north		Alas, you cannot go that way.	-	-
+1798175110	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1798175111	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	0	-	open	chest	Ok.	-	-
+1798175111	got	DaBotTwo	24	30474	hyrule.are	30403	the fourth Triforce shard	treasure	20	4000000	get	the Snake's treasure chest
+1798175111	item	DaBotTwo	24	30474	hyrule.are	30633	the Snake's key	type=key level=20 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798175111	cmd	DaBotTwo	24	30474	hyrule.are	standing	99	9	-	get	all chest	You get the fourth Triforce shard from the Snake's treasure chest. // The Snake's key crumbles away in your hand, its work done.	-	-
+1798175113	cmd	DaBotTwo	24	30253	hyrule.are	standing	99	0	-	enter	light	You enter the Snake's returning light // Your stomach flip flops. Everything goes black for a moment. // Isle of the Snake	-	+
+1798175113	cmd	DaBotTwo	24	30253	hyrule.are	standing	99	0	-	enter	portal	You do not see that here.	-	-
+1798175115	area	DaBotTwo	24	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	436	goto
+1798175115	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	99	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798175116	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	99	0	-	wake		You are already standing.	-	-
+1798175117	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	49395	458	advance
+1798175117	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	49395	0	advance
+1798175117	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	49395	0	advance
+1798175117	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	49395	0	advance
+1798175117	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	49395	0	advance
+1798175117	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	49395	0	advance
+1798175117	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	49395	0	advance
+1798175117	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	49395	0	advance
+1798175117	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	49395	0	advance
+1798175117	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	49395	0	advance
+1798175117	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	49395	0	advance
+1798175117	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	49395	0	advance
+1798175117	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	49395	0	advance
+1798175117	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	49395	0	advance
+1798175117	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	49395	0	advance
+1798175117	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	49395	0	advance
+1798175117	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	49395	0	advance
+1798175117	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	49395	0	advance
+1798175117	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	49395	0	advance
+1798175117	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	49395	0	advance
+1798175117	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	49395	0	advance
+1798175117	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	49395	0	advance
+1798175117	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	49395	0	advance
+1798175117	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	49395	0	advance
+1798175117	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	49395	0	advance
+1798175117	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	49395	0	advance
+1798175117	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	49395	0	advance
+1798175117	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	49395	0	advance
+1798175117	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	49395	0	advance
+1798175117	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	49395	0	advance
+1798175117	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	49395	0	advance
+1798175117	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	49395	0	advance
+1798175117	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	49395	0	advance
+1798175117	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	49395	0	advance
+1798175117	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	49395	0	advance
+1798175117	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	49395	0	advance
+1798175117	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	49395	0	advance
+1798175117	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	49395	0	advance
+1798175117	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	49395	0	advance
+1798175117	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	49395	0	advance
+1798175117	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	49395	0	advance
+1798175117	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	49395	0	advance
+1798175117	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	49395	0	advance
+1798175117	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	49395	0	advance
+1798175117	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	49395	0	advance
+1798175117	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	49395	0	advance
+1798175117	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	99	56	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/407 hp, 43/1875 m, 8/292 end 5/125 prac.	-	+
+1798175117	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	37	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Gloomcharm, a pendant.	-	+
+1798175117	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	drop	all	You drop the fourth Triforce shard. // You drop the guts of Gleeok. // You drop the Snake's Heart Container.	-	+
+1798175117	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	purge		Room purged.	-	-
+1798175118	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	drop	all	You drop Thorncharm, a torc. // You drop Graveloop, a ring. // You drop Bloodcoil, a signet.	-	+
+1798175118	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	purge		Room purged.	-	-
+1798175118	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	drop	all	You are not carrying anything.	-	-
+1798175118	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	purge		Room purged.	-	-
+1798175119	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	35	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798175119	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	35	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-

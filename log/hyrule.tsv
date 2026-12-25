@@ -7859,3 +7859,7 @@
 1798175102	got	DaBotTwo	24	2	C	30470	L4	obj=30369 obj_name=the_Heart_Guard_of_the_Snake type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
 1798175102	got	DaBotTwo	24	2	C	30470	L4	obj=30585 obj_name=the_Gleeok_twin-fang_glaive type=weapon obj_level=27 how=autoloot from=corpse_of_Gleeok
 1798175102	got	DaBotTwo	24	2	C	30470	L4	obj=30594 obj_name=the_Snake's_Heart_Container type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798175111	got	DaBotTwo	24	2	C	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798175113	leave	DaBotTwo	24	2	C	30474	L4	to=over how=enter secs=428 hp=99
+1798175113	enter	DaBotTwo	24	2	C	30253	over	from=L4 how=enter hp=99
+1798175115	leave	DaBotTwo	24	2	C	30253	over	to=out how=goto secs=2 hp=99
