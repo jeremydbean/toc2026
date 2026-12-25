@@ -8935,3 +8935,16 @@
 1798188740	cleared	DaBotTwo	30	2	Monk 	30491	L5	foes=0
 1798188743	got	DaBotTwo	30	2	Monk 	30491	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798188752	engage	DaBotTwo	30	2	Monk 	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=1994 party=1 levels=30 classes=Monk  hps=89 buffs=SH
+1798188851	guardian-down	DaBotTwo	31	2	Monk 	30489	L5	foe=30309 foe_name=Digdogger secs=98 foe_max=1994 party=1 levels=31 classes=Monk  hps=73 buffs=SH
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30634 obj_name=the_Lizard's_key type=key obj_level=27 how=guardian-key from=-
+1798188851	cleared	DaBotTwo	31	2	Monk 	30489	L5	foes=0
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30729 obj_name=a_lizard-crest_helm type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30671 obj_name=a_pair_of_spined_gauntlets type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30672 obj_name=a_pair_of_lizard-hide_armguards type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30374 obj_name=the_Heart_Guard_of_the_Lizard type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30586 obj_name=the_Digdogger_urchin_flail type=weapon obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798188851	got	DaBotTwo	31	2	Monk 	30489	L5	obj=30595 obj_name=the_Lizard's_Heart_Container type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798188857	got	DaBotTwo	31	2	Monk 	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1798188859	leave	DaBotTwo	31	2	Monk 	30493	L5	to=over how=enter secs=832 hp=73
+1798188859	enter	DaBotTwo	31	2	Monk 	30323	over	from=L5 how=enter hp=73
+1798188859	crumbled	DaBotTwo	31	2	Monk 	30323	over	dungeon=5 maps=0 compasses=0 keys=4 guardian_keys=0 why=left how=(hyrule_crumble) of=-
