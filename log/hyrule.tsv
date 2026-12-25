@@ -8410,3 +8410,5 @@
 1798180793	got	DaBotTwo	6	2	Necro	30410	L1	obj=30600 obj_name=a_recovery_heart type=potion obj_level=2 how=autoloot from=corpse_of_a_red_goriya
 1798180796	got	DaBotTwo	6	2	Necro	30410	L1	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=get from=the_floor
 1798180800	engage	DaBotTwo	6	2	Necro	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=173 party=1 levels=6 classes=Necro hps=100 buffs=-
+1798180844	flee	DaBotTwo	6	2	Necro	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=65 secs=43 hp=13 foe_hit=114 foe_max=173
+1798180848	engage	DaBotTwo	6	2	Necro	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=65 foe_max=173 party=1 levels=6 classes=Necro hps=100 buffs=-
