@@ -56060,3 +56060,34 @@
 1798167144	coin	DaBotTwo	43	30542	hyrule.are	+600000	loot	autoloot	corpse of a digdogger	14962040761
 1798167144	coin	DaBotTwo	43	30542	hyrule.are	+92	loot	(violence)	corpse of a digdogger	14962040853
 1798167146	cmd	DaBotTwo	43	30541	hyrule.are	standing	66	0	-	west		The shutter opens now that the chamber is clear. // Level 7: Western Moat //   A broad moat cuts across this chamber, its dark water lapping softly	-	+
+1798167147	cmd	DaBotTwo	43	30541	hyrule.are	standing	66	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798167148	cmd	DaBotTwo	43	30541	hyrule.are	standing	66	0	-	open	north	Ok.	-	-
+1798167148	cmd	DaBotTwo	43	30544	hyrule.are	standing	66	0	-	north		Level 7: Hall of Grumbling //   Gnawed bones and an empty clay bowl lie before the north doorway, and a // deep, hungry grumble rises from the stones. GRUMBLE, GRUMBLE... is	-	+
+1798167148	cmd	DaBotTwo	43	30544	hyrule.are	standing	66	0	-	feed	goriya	Nobody here seems interested in your provisions.	-	-
+1798167149	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	north		Level 7: Teeming Moat Hall //   Dark water runs in a broad channel around the edges of this crowded hall, // leaving a broad central floor scattered with feathers, droppings and	-	+
+1798167150	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1798167150	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	open	east	It's locked.	-	-
+1798167150	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	east		The door is closed.	-	-
+1798167151	got	DaBotTwo	43	30548	hyrule.are	30227	a small key	key	1	0	load	-
+1798167151	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	load	obj 30227	You create a small key.	-	-
+1798167151	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798167151	cmd	DaBotTwo	43	30548	hyrule.are	standing	66	0	-	open	east	Ok.	-	-
+1798167151	cmd	DaBotTwo	43	30549	hyrule.are	standing	66	0	-	east		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798167152	cmd	DaBotTwo	43	30549	hyrule.are	standing	66	0	-	bomb	cracked	You find no cracked surface to bomb there.	-	-
+1798167153	cmd	DaBotTwo	43	30550	hyrule.are	standing	66	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798167153	cmd	DaBotTwo	43	30550	hyrule.are	standing	66	0	-	kill	goriya	A blue goriya parries your attack. // Your whip ^^^ DESTROYS ^^^ a blue goriya! // A blue goriya dodges your attack.	-	+
+1798167156	cmd	DaBotTwo	43	30550	hyrule.are	fighting	68	0	fight	jab		A blue goriya answers to Hyrule; no jab will silence it.	-	-
+1798167159	cmd	DaBotTwo	43	30550	hyrule.are	fighting	69	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798167162	cmd	DaBotTwo	43	30550	hyrule.are	fighting	70	0	fight	circle		A blue goriya is watching you; circle a foe busy with someone else.	-	-
+1798167165	cmd	DaBotTwo	43	30550	hyrule.are	fighting	70	0	fight	trip		Your trip misses a blue goriya.	-	-
+1798167169	cmd	DaBotTwo	43	30550	hyrule.are	fighting	67	0	fight	dirt		A blue goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue goriya.	-	-
+1798167171	got	DaBotTwo	43	30550	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798167171	coin	DaBotTwo	43	30550	hyrule.are	+9600	loot	autoloot	corpse of a blue goriya	14962050453
+1798167171	coin	DaBotTwo	43	30550	hyrule.are	+445	loot	autoloot	corpse of a blue goriya	14962050898
+1798167171	coin	DaBotTwo	43	30550	hyrule.are	+140000	loot	autoloot	corpse of a blue goriya	14962190898
+1798167171	coin	DaBotTwo	43	30550	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	14962190986
+1798167176	cmd	DaBotTwo	43	30550	hyrule.are	standing	68	0	-	kill	goriya	Your whip MASSACRES a red goriya! // A red goriya parries your attack. // A red goriya parries your attack.	-	+
+1798167179	cmd	DaBotTwo	43	30550	hyrule.are	fighting	69	0	fight	kill	goriya	You do the best you can!	-	-
+1798167179	cmd	DaBotTwo	43	30550	hyrule.are	fighting	69	0	fight	jab		A red goriya answers to Hyrule; no jab will silence it.	-	-
+1798167180	cmd	DaBotTwo	43	30550	hyrule.are	fighting	69	0	fight	hamstring		A red goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798167183	cmd	DaBotTwo	43	30550	hyrule.are	fighting	70	0	fight	circle		A red goriya is watching you; circle a foe busy with someone else.	-	-
