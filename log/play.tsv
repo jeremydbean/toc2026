@@ -34720,3 +34720,17 @@
 1798177082	cmd	DaBotTwo	11	30426	hyrule.are	standing	65	0	-	west		Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue // walls rising unbroken to a shadowed vault carved with the phases of the	-	+
 1798177083	cmd	DaBotTwo	11	30428	hyrule.are	standing	65	0	-	north		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
 1798177084	cmd	DaBotTwo	11	30430	hyrule.are	standing	65	0	-	north		Level 2: Serpent Hall //   Coiled tracks and shed skins cover the floor of this long chamber, and the // air is warm and close with reptile musk. A double row of stone blocks runs	-	+
+1798177085	cmd	DaBotTwo	11	30430	hyrule.are	standing	65	0	-	cast	'shocking grasp' rope	Your shocking grasp DISMEMBERS a rope!	-	-
+1798177089	cmd	DaBotTwo	11	30430	hyrule.are	fighting	65	0	fight	cast	'shocking grasp'	Your shocking grasp grazes a rope.	-	-
+1798177092	cmd	DaBotTwo	11	30430	hyrule.are	fighting	65	0	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS a rope!	-	-
+1798177095	got	DaBotTwo	11	30430	hyrule.are	30695	four bombs	treasure	1	0	cast	-
+1798177095	coin	DaBotTwo	11	30430	hyrule.are	+500	loot	autoloot	corpse of a rope	15200201584
+1798177095	coin	DaBotTwo	11	30430	hyrule.are	+23	loot	autoloot	corpse of a rope	15200201607
+1798177095	coin	DaBotTwo	11	30430	hyrule.are	+100000	loot	autoloot	corpse of a rope	15200301607
+1798177095	coin	DaBotTwo	11	30430	hyrule.are	+20	loot	cast	corpse of a rope	15200301627
+1798177095	cmd	DaBotTwo	11	30430	hyrule.are	fighting	63	2	fight	cast	'shocking grasp'	Your shocking grasp grazes a rope. // A rope is DEAD!! // You receive 137 experience points.	-	+
+1798177099	cmd	DaBotTwo	11	30432	hyrule.are	standing	63	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Smoke-Stained Antechamber //   Gouged walls and scattered stone chips mark this chamber below the	-	+
+1798177099	cmd	DaBotTwo	11	30432	hyrule.are	standing	63	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798177099	cmd	DaBotTwo	11	30432	hyrule.are	standing	63	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798177100	cmd	DaBotTwo	11	30432	hyrule.are	standing	63	0	-	cast	'shocking grasp' goriya	You lost your concentration. // A red goriya's pound scratches you.	-	-
+1798177103	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	cast	'shocking grasp'	Your shocking grasp decimates a red goriya!	-	-
