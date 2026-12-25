@@ -7685,3 +7685,18 @@
 1798173262	cleared	DaBotTwo	6	2	C	30410	L1	foes=0
 1798173265	got	DaBotTwo	6	2	C	30410	L1	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=get from=the_floor
 1798173268	engage	DaBotTwo	6	2	C	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=180 party=1 levels=6 classes=C hps=100 buffs=H
+1798173379	guardian-down	DaBotTwo	6	2	C	30413	L1	foe=30222 foe_name=Aquamentus secs=110 foe_max=180 party=1 levels=6 classes=C hps=33 buffs=H
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1798173379	cleared	DaBotTwo	6	2	C	30413	L1	foes=0
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30654 obj_name=a_green_scale_buckler type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30651 obj_name=a_horn-crested_helm type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30702 obj_name=a_pair_of_talon_boots type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798173379	got	DaBotTwo	6	2	C	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=own-corpse from=corpse_of_DaBotTwo
+1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=own-corpse from=corpse_of_DaBotTwo
+1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=own-corpse from=corpse_of_DaBotTwo
+1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30600 obj_name=a_recovery_heart type=potion obj_level=2 how=own-corpse from=corpse_of_DaBotTwo
+1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=own-corpse from=corpse_of_DaBotTwo
+1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=own-corpse from=corpse_of_DaBotTwo
