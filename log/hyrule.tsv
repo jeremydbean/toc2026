@@ -9033,3 +9033,5 @@
 1798190785	cleared	DaBotTwo	43	2	Monk 	30540	L7	foes=0
 1798190802	seal	DaBotTwo	43	2	Monk 	30542	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798190803	got	DaBotTwo	43	2	Monk 	30543	L7	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798190872	death	DaBotTwo	43	2	Monk 	30542	L7	foe=32096 foe_name=a_digdogger guardian=0 foe_hp=8 secs=63 how=mob foe_hit=216 foe_max=2471
+1798190872	leave	DaBotTwo	43	2	Monk 	30542	L7	to=out how=death secs=455 hp=-9

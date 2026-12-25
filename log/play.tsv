@@ -45800,3 +45800,52 @@
 1798190858	cmd	DaBotTwo	43	30542	hyrule.are	fighting	42	0	fight	bash		Your bash misses a digdogger. // You fall flat on your face!	-	-
 1798190866	skill	DaBotTwo	43	30542	hyrule.are	trip	91	93	mistake	trip
 1798190866	cmd	DaBotTwo	43	30542	hyrule.are	fighting	15	0	fight	trip		Your trip misses a digdogger. // You learn from your mistakes, and your trip skill improves.	-	-
+1798190870	cmd	DaBotTwo	43	30542	hyrule.are	fighting	5	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798190870	cmd	DaBotTwo	43	30542	hyrule.are	fighting	5	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798190871	cmd	DaBotTwo	43	30542	hyrule.are	fighting	5	0	fight	bash		Your bash misses a digdogger. // You fall flat on your face!	-	-
+1798190872	death	DaBotTwo	43	30542	hyrule.are	mob 32096 a digdogger	killer_lvl=46 last=106 crush hp_before=41 from=32096 age=0s big=109 crush from=32096 age=51s max_hp=746 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=106 burst_secs=0 cause=(violence)
+1798190872	area	DaBotTwo	43	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	463	death
+1798190879	refused	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798190880	refused	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798190880	cmd	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798190880	cmd	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798190880	refused	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798190881	refused	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798190881	cmd	DaBotTwo	43	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798190881	cmd	DaBotTwo	43	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798190881	cmd	DaBotTwo	43	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798190882	cmd	DaBotTwo	43	4216	dresden_xmas.are	standing	0	0	-	flee		You aren't fighting anyone.	-	-
+1798190882	cmd	DaBotTwo	43	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798190882	cmd	DaBotTwo	43	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798190882	area	DaBotTwo	43	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	10	goto
+1798190882	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798190883	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798190883	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798190883	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	92931	493	advance
+1798190883	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	92931	0	advance
+1798190883	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	92931	0	advance
+1798190883	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	62	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/690 hp, 38/2364 m, 9/450 end 3/172 prac.	-	+
