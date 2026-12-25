@@ -46892,3 +46892,16 @@
 1798226379	cmd	Alaric	48	4216	dresden_xmas.are	standing	1	1	-	get	all cor	You get a mud school diploma from corpse of Alaric. // You get a potion of flying from corpse of Alaric. // You get a potion of true sight from corpse of Alaric.	-	+
 1798226380	cmd	Alaric	48	4216	dresden_xmas.are	standing	1	0	-	wear	all	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger. // You wear guano on your head.	-	+
 1798226381	cmd	Alaric	48	4216	dresden_xmas.are	standing	1	0	-	look	i cor	Corpse of Alaric contains: // Nothing.	-	-
+1798226384	cmd	Alaric	48	4216	dresden_xmas.are	standing	1	0	-	equipment		You are using: // <used as light>     (Glowing) lucky clover // <worn on finger>    a pirate's ring	-	+
+1798226386	state	Alaric	48	4216	dresden_xmas.are	lvl=48 hp=1512/1512 mana=4123/4123 mv=343/1335 align=951 exp=96300 coin=2394356427 bank=35235776861 qp=5499 prac=215 train=115 stash=97/350 remorts=4
+1798226386	cmd	Alaric	48	4216	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           48 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798226387	cmd	Alaric	48	4216	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798226387	cmd	Alaric	48	4216	dresden_xmas.are	standing	100	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1798226391	cmd	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	down		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798226393	cmd	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798226398	coin	Alaric	48	4208	dresden_xmas.are	-1700000	spent	heal	-	37628433288
+1798226398	cmd	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	heal	ref	Santa Claus utters the words 'candusima'. // You feel fully refreshed! (17 castings, 170 gold.)	-	-
+1798226402	cmd	Alaric	48	2427	dresden_xmas.are	standing	100	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798226403	cmd	Alaric	48	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798226403	cmd	Alaric	48	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798226403	cmd	Alaric	48	2403	dresden_xmas.are	standing	100	0	-	east		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
