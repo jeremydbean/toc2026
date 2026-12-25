@@ -46656,3 +46656,25 @@
 1798216136	cmd	Alaric	47	16005	pirate.are	fighting	81	0	fight	who		[47 Human   C/C   ] Alaric, here to help. // Players found: 1	-	-
 1798216137	cmd	Alaric	47	16005	pirate.are	fighting	81	0	fight	cast		You lost your concentration.	-	-
 1798216144	cmd	Alaric	47	16005	pirate.are	fighting	78	0	fight	cast		You lost your concentration.	-	-
+1798216147	got	Alaric	47	16005	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798216147	cmd	Alaric	47	16005	pirate.are	fighting	71	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798216147	cmd	Alaric	47	16005	pirate.are	fighting	71	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798216148	cmd	Alaric	47	16005	pirate.are	fighting	66	0	fight	cast		A warm feeling fills your body.	-	-
+1798216157	cmd	Alaric	47	16005	pirate.are	fighting	70	0	fight	cast		A warm feeling fills your body.	-	-
+1798216159	cmd	Alaric	47	16005	pirate.are	fighting	80	0	fight	eat	guano	You do not have that item.	-	-
+1798216160	cmd	Alaric	47	16005	pirate.are	fighting	80	0	fight	cast		You lost your concentration.	-	-
+1798216166	cmd	Alaric	47	16005	pirate.are	fighting	63	0	fight	cast		A warm feeling fills your body.	-	-
+1798216170	cmd	Alaric	47	16005	pirate.are	fighting	69	0	fight	cast		A warm feeling fills your body.	-	-
+1798216176	cmd	Alaric	47	16005	pirate.are	fighting	74	0	fight	cast		A warm feeling fills your body.	-	-
+1798216181	cmd	Alaric	47	16005	pirate.are	fighting	84	0	fight	cast		A warm feeling fills your body.	-	-
+1798216188	cmd	Alaric	47	16005	pirate.are	fighting	77	0	fight	cast		A warm feeling fills your body.	-	-
+1798216193	level	Alaric	48	16005	pirate.are	47	48	C	4	96170	-1	(violence)
+1798216193	coin	Alaric	48	16005	pirate.are	+4000000	loot	autogold	corpse of The bucaneer	37625978038
+1798216193	coin	Alaric	48	16005	pirate.are	+1900	loot	autogold	corpse of The bucaneer	37625979938
+1798216193	coin	Alaric	48	16005	pirate.are	+25	loot	autogold	corpse of The bucaneer	37625979963
+1798216193	coin	Alaric	48	16005	pirate.are	+100000	loot	autogold	corpse of The bucaneer	37626079963
+1798216196	cmd	Alaric	48	16005	pirate.are	standing	81	0	-	wake		You are already standing.	-	-
+1798216197	cmd	Alaric	48	16005	pirate.are	standing	81	0	-	look		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798216197	area	Alaric	48	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	117	recall
+1798216197	cmd	Alaric	48	4207	dresden_xmas.are	standing	81	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798216198	cmd	Alaric	48	4208	dresden_xmas.are	standing	81	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
