@@ -57187,3 +57187,15 @@
 1798169123	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
 1798169129	census	-	0	0	-	herbs=128/150 components=76/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=3 secs=900
 1798169138	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
+1798169154	coin	DaBotTwo	6	30405	hyrule.are	+50000	loot	autoloot	corpse of a stalfos	14963184198
+1798169154	coin	DaBotTwo	6	30405	hyrule.are	+8	loot	autoloot	corpse of a stalfos	14963184206
+1798169154	coin	DaBotTwo	6	30405	hyrule.are	+8	loot	dirt	corpse of a stalfos	14963184214
+1798169154	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	1	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos. // A stalfos is DEAD!!	-	+
+1798169160	got	DaBotTwo	6	30405	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798169160	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798169160	area	DaBotTwo	6	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	224	goto
+1798169160	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798169160	item	DaBotTwo	6	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798169160	item	DaBotTwo	6	2	limbo_xmas.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798169160	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798169161	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
