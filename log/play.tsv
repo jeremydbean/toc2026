@@ -32774,3 +32774,40 @@
 1798175171	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
 1798175172	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
 1798175173	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798175176	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
+1798175177	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
+1798175177	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using Gravefang, a mace. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798175178	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	15086182777
+1798175178	coin	DaBotTwo	30	30477	hyrule.are	+50000	loot	autoloot	corpse of a pols voice	15086232777
+1798175178	coin	DaBotTwo	30	30477	hyrule.are	+11600	loot	autoloot	corpse of a pols voice	15086244377
+1798175178	coin	DaBotTwo	30	30477	hyrule.are	+130	loot	autoloot	corpse of a pols voice	15086244507
+1798175178	coin	DaBotTwo	30	30477	hyrule.are	+570000	loot	autoloot	corpse of a pols voice	15086814507
+1798175178	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	15086814569
+1798175178	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	2	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1798175181	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1798175181	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798175181	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You wield Gravefang, a mace. // You are skilled with Gravefang, a mace.	-	-
+1798175181	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands.	-	-
+1798175182	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798175182	got	DaBotTwo	30	30477	hyrule.are	17	the brains of a pols voice	food	0	0	get	the floor
+1798175182	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the brains of a pols voice.	-	-
+1798175182	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798175182	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798175182	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1798175183	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798175183	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798175183	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1798175184	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	cast	'flamestrike' gibdo	Your flamestrike >>> ANNIHILATES <<< a gibdo!	-	-
+1798175188	cmd	DaBotTwo	30	30480	hyrule.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a gibdo!	-	-
+1798175191	cmd	DaBotTwo	30	30480	hyrule.are	fighting	98	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a gibdo!	-	-
+1798175194	coin	DaBotTwo	30	30480	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	15086826569
+1798175194	coin	DaBotTwo	30	30480	hyrule.are	+337	loot	autoloot	corpse of a gibdo	15086826906
+1798175194	coin	DaBotTwo	30	30480	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	15087566906
+1798175194	coin	DaBotTwo	30	30480	hyrule.are	+62	loot	cast	corpse of a gibdo	15087566968
+1798175194	cmd	DaBotTwo	30	30480	hyrule.are	fighting	96	1	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a gibdo! // A gibdo is DEAD!! // You receive 190 experience points.	-	+
+1798175197	got	DaBotTwo	30	30480	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798175197	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	all	You get a small key.	-	-
+1798175197	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1798175197	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
+1798175198	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	wear	all		-	-
+1798175198	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
