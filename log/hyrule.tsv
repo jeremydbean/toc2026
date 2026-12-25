@@ -6387,3 +6387,6 @@
 1798157937	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30623 obj_name=a_clock-flask type=potion obj_level=20 how=own-corpse from=corpse_of_DaBotTwo
 1798157937	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30412 obj_name=the_stepladder type=armor obj_level=22 how=own-corpse from=corpse_of_DaBotTwo
 1798157942	got	DaBotTwo	24	2	Monk 	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798157943	leave	DaBotTwo	24	2	Monk 	30474	L4	to=over how=enter secs=405 hp=35
+1798157943	enter	DaBotTwo	24	2	Monk 	30253	over	from=L4 how=enter hp=35
+1798157945	leave	DaBotTwo	24	2	Monk 	30253	over	to=out how=goto secs=2 hp=35
