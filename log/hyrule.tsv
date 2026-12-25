@@ -7274,3 +7274,6 @@
 1798166932	enter	DaBotTwo	43	2	T	30401	L1	from=over how=down hp=100
 1798166934	leave	DaBotTwo	43	2	T	30401	L1	to=over how=up secs=2 hp=100
 1798166934	enter	DaBotTwo	43	2	T	30271	over	from=L1 how=up hp=100
+1798166948	leave	DaBotTwo	43	2	T	30250	over	to=L7 how=down secs=14 hp=100
+1798166948	enter	DaBotTwo	43	2	T	30527	L7	from=over how=down hp=100
+1798166953	seal	DaBotTwo	43	2	T	30530	L7	obj=30502 obj_name=a_cracked_north_wall dir=0 how=bomb
