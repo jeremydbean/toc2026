@@ -41466,3 +41466,21 @@
 1798184908	cmd	DaBotTwo	43	30550	hyrule.are	standing	57	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
 1798184908	cmd	DaBotTwo	43	30559	hyrule.are	standing	57	0	-	down		Level 7: Waxen Ledge Cellar //   Below the loose block a ladder descends into a narrow basement of rough red // brick. A single ledge runs the length of the cellar above a black,	-	+
 1798184908	cmd	DaBotTwo	43	30559	hyrule.are	standing	57	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798184912	got	DaBotTwo	43	30559	hyrule.are	30414	the Red Candle	light	42	120000000	get	the floor
+1798184912	cmd	DaBotTwo	43	30559	hyrule.are	standing	57	0	-	get	red	You get the Red Candle.	-	-
+1798184913	cmd	DaBotTwo	43	30559	hyrule.are	standing	57	0	-	get	key	I see no key here.	-	-
+1798184913	cmd	DaBotTwo	43	30559	hyrule.are	standing	57	0	-	wear	all		-	-
+1798184913	cmd	DaBotTwo	43	30550	hyrule.are	standing	57	0	-	up		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798184913	cmd	DaBotTwo	43	30550	hyrule.are	standing	57	0	-	up		Alas, you cannot go that way.	-	-
+1798184914	cmd	DaBotTwo	43	30549	hyrule.are	standing	57	0	-	west		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798184915	cmd	DaBotTwo	43	30549	hyrule.are	standing	57	0	-	cast	'icicle' goriya	You lost your concentration. // You dodge a blue goriya's attack.	-	-
+1798184918	cmd	DaBotTwo	43	30549	hyrule.are	fighting	52	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798184921	cmd	DaBotTwo	43	30549	hyrule.are	fighting	46	0	fight	cast	'icicle'	Your icicle MUTILATES a blue goriya!	-	-
+1798184925	cmd	DaBotTwo	43	30549	hyrule.are	fighting	46	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798184928	cmd	DaBotTwo	43	30549	hyrule.are	fighting	46	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a blue goriya!	-	-
+1798184931	cmd	DaBotTwo	43	30549	hyrule.are	fighting	46	0	fight	cast	'icicle'	Your icicle does UNSPEAKABLE things to a blue goriya!	-	-
+1798184934	cmd	DaBotTwo	43	30549	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798184935	cmd	DaBotTwo	43	30549	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // A warm feeling fills your body.	-	-
+1798184936	cmd	DaBotTwo	43	30549	hyrule.are	fighting	53	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798184939	cmd	DaBotTwo	43	30549	hyrule.are	fighting	48	0	fight	cast	'icicle'	Your icicle decimates a blue goriya!	-	-
+1798184942	cmd	DaBotTwo	43	30549	hyrule.are	fighting	43	0	fight	cast	'icicle'	Your icicle maims a blue goriya!	-	-
