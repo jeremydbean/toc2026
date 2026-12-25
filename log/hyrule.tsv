@@ -8873,3 +8873,16 @@
 1798187252	engage	DaBotTwo	24	2	Monk 	30470	L4	foe=30307 foe_name=Gleeok foe_hp=64 foe_max=1891 party=1 levels=24 classes=Monk  hps=100 buffs=SH
 1798187454	flee	DaBotTwo	24	2	Monk 	30470	L4	foe=30307 foe_name=Gleeok guardian=1 foe_hp=12 secs=303 hp=13 foe_hit=228 foe_max=1891
 1798187470	engage	DaBotTwo	24	2	Monk 	30470	L4	foe=30307 foe_name=Gleeok foe_hp=12 foe_max=1891 party=1 levels=24 classes=Monk  hps=100 buffs=SH
+1798187511	guardian-down	DaBotTwo	24	2	Monk 	30470	L4	foe=30307 foe_name=Gleeok secs=359 foe_max=1891 party=1 levels=24 classes=Monk  hps=69 buffs=SH
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30633 obj_name=the_Snake's_key type=key obj_level=20 how=guardian-key from=-
+1798187511	cleared	DaBotTwo	24	2	Monk 	30470	L4	foes=0
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30726 obj_name=a_venom-green_bracer type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30668 obj_name=a_twin-horned_helm type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30665 obj_name=a_twin-dragon_hauberk type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30369 obj_name=the_Heart_Guard_of_the_Snake type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30585 obj_name=the_Gleeok_twin-fang_glaive type=weapon obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798187511	got	DaBotTwo	24	2	Monk 	30470	L4	obj=30594 obj_name=the_Snake's_Heart_Container type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798187519	got	DaBotTwo	24	2	Monk 	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798187520	leave	DaBotTwo	24	2	Monk 	30474	L4	to=over how=enter secs=743 hp=69
+1798187520	enter	DaBotTwo	24	2	Monk 	30253	over	from=L4 how=enter hp=69
+1798187522	leave	DaBotTwo	24	2	Monk 	30253	over	to=out how=goto secs=2 hp=69
