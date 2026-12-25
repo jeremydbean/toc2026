@@ -40278,3 +40278,43 @@
 1798183638	laid	-	0	0	-	1341	component	64	a manticore's spine	18031	icekeep.are	scatter
 1798183640	cmd	DaBotTwo	30	30489	hyrule.are	fighting	74	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Digdogger!	-	-
 1798183643	cmd	DaBotTwo	30	30489	hyrule.are	fighting	65	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Digdogger!	-	-
+1798183646	cmd	DaBotTwo	30	30489	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798183646	cmd	DaBotTwo	30	30489	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798183648	cmd	DaBotTwo	30	30489	hyrule.are	fighting	38	0	fight	cast	'icicle'	Your icicle scratches Digdogger.	-	-
+1798183651	cmd	DaBotTwo	30	30489	hyrule.are	fighting	23	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798183654	cmd	DaBotTwo	30	30490	hyrule.are	fighting	8	0	fight	flee		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798183655	cmd	DaBotTwo	30	30490	hyrule.are	standing	8	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798183657	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798183663	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798183666	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798183667	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798183667	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798183667	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798183667	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798183668	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798183668	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	unlock	west	I see no door west here.	-	-
+1798183668	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	open	west	I see no door west here.	-	-
+1798183668	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798183669	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	cast	'icicle' digdogger	Your icicle ^^^ DESTROYS ^^^ Digdogger!	-	-
+1798183671	level	DaBotTwo	31	30489	hyrule.are	30	31	Necro	2	62259	727	cast
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30728	an urchin-spine ring	armor	33	54450000	autoloot	corpse of Digdogger
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30732	a sand-hide belt	armor	33	54450000	autoloot	corpse of Digdogger
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30673	a pair of sand-lizard boots	armor	33	54450000	autoloot	corpse of Digdogger
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798183671	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798183671	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	15329695187
+1798183671	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	15329701187
+1798183671	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	15329701283
+1798183671	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	15330001283
+1798183671	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	cast	corpse of Digdogger	15330001355
+1798183671	cmd	DaBotTwo	31	30489	hyrule.are	fighting	98	42	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Digdogger! // Digdogger is DEAD!! // You receive 464 experience points.	-	+
+1798183675	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	get	all corpse	I see no corpse here.	-	-
+1798183676	got	DaBotTwo	31	30489	hyrule.are	17	the brains of Digdogger	food	0	0	get	the floor
+1798183676	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	get	all	You get the brains of Digdogger.	-	-
+1798183676	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1798183676	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1798183676	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	get	all corpse	I see no corpse here.	-	-
+1798183677	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1798183677	cmd	DaBotTwo	31	30489	hyrule.are	standing	95	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
