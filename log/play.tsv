@@ -30754,3 +30754,144 @@
 1798173396	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	get	all corpse	I see nothing in the corpse.	-	-
 1798173397	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	get	key	I see no key here.	-	-
 1798173397	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	unlock	east	I see no door east here.	-	-
+1798173397	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	open	east	I see no door east here.	-	-
+1798173397	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	east		Alas, you cannot go that way.	-	-
+1798173398	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	get	all corpse	I see nothing in the corpse.	-	-
+1798173398	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	get	key	I see no key here.	-	-
+1798173398	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	unlock	east	I see no door east here.	-	-
+1798173398	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	open	east	I see no door east here.	-	-
+1798173399	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	east		Alas, you cannot go that way.	-	-
+1798173399	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'keen stiletto'	You stop using an Arcane mace of the Owl. // You wield a Keen stiletto. // You are skilled with a Keen stiletto.	-	-
+1798173399	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'keen dagger wastes'	You stop using a Keen stiletto. // You wield a Keen dagger of the Wastes. // You are skilled with a Keen dagger of the Wastes.	-	-
+1798173399	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'superior boots valhalla'	You stop using sandals of Breas. // You wear Superior boots of Valhalla on your feet.	-	-
+1798173400	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'armband bear'	You stop using a Keen cuff of Branani. // You wear an armband of the Bear around your left wrist.	-	-
+1798173400	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'band bear'	You stop using an Arcane ring of the Bear. // You wear a band of the Bear on your left finger.	-	-
+1798173400	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'band fox'	You stop using a band of the Bear. // You wear a band of the Fox on your left finger.	-	-
+1798173400	cmd	DaBotTwo	6	30414	hyrule.are	standing	52	0	-	wear	'amulet draga'	You stop using a Champion's amulet of Breas. // You wear an amulet of Draga around your neck.	-	-
+1798173401	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	get	all corpse	I see nothing in the corpse.	-	-
+1798173401	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	get	key	I see no key here.	-	-
+1798173401	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	unlock	east	I see no door east here.	-	-
+1798173401	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	open	east	I see no door east here.	-	-
+1798173402	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	east		Alas, you cannot go that way.	-	-
+1798173402	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	unlock	chest	*Click*	-	-
+1798173402	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	0	-	open	chest	Ok.	-	-
+1798173402	got	DaBotTwo	6	30414	hyrule.are	30400	the first Triforce shard	treasure	2	1000000	get	the Eagle's treasure chest
+1798173402	item	DaBotTwo	6	30414	hyrule.are	30630	the Eagle's key	type=key level=2 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798173402	cmd	DaBotTwo	6	30414	hyrule.are	standing	54	9	-	get	all chest	You get the first Triforce shard from the Eagle's treasure chest. // The Eagle's key crumbles away in your hand, its work done.	-	-
+1798173403	cmd	DaBotTwo	6	30271	hyrule.are	standing	54	0	-	enter	light	You enter the Eagle's returning light // Your stomach flip flops. Everything goes black for a moment. // The Eagle's Gate	-	+
+1798173403	item	DaBotTwo	6	30271	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798173403	item	DaBotTwo	6	30271	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 1
+1798173403	cmd	DaBotTwo	6	30271	hyrule.are	standing	54	0	-	enter	portal	You do not see that here.	-	-
+1798173403	area	DaBotTwo	6	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	363	goto
+1798173403	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	54	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798173403	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	54	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798173404	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	54	0	-	wake		You are already standing.	-	-
+1798173404	level	DaBotTwo	7	2	limbo_xmas.are	6	7	C	2	13531	386	advance
+1798173404	level	DaBotTwo	8	2	limbo_xmas.are	7	8	C	2	13531	0	advance
+1798173404	level	DaBotTwo	9	2	limbo_xmas.are	8	9	C	2	13531	0	advance
+1798173404	level	DaBotTwo	10	2	limbo_xmas.are	9	10	C	2	13531	0	advance
+1798173404	level	DaBotTwo	11	2	limbo_xmas.are	10	11	C	2	13531	0	advance
+1798173404	level	DaBotTwo	12	2	limbo_xmas.are	11	12	C	2	13531	0	advance
+1798173404	level	DaBotTwo	13	2	limbo_xmas.are	12	13	C	2	13531	0	advance
+1798173404	level	DaBotTwo	14	2	limbo_xmas.are	13	14	C	2	13531	0	advance
+1798173404	level	DaBotTwo	15	2	limbo_xmas.are	14	15	C	2	13531	0	advance
+1798173404	level	DaBotTwo	16	2	limbo_xmas.are	15	16	C	2	13531	0	advance
+1798173404	level	DaBotTwo	17	2	limbo_xmas.are	16	17	C	2	13531	0	advance
+1798173404	level	DaBotTwo	18	2	limbo_xmas.are	17	18	C	2	13531	0	advance
+1798173404	level	DaBotTwo	19	2	limbo_xmas.are	18	19	C	2	13531	0	advance
+1798173404	level	DaBotTwo	20	2	limbo_xmas.are	19	20	C	2	13531	0	advance
+1798173404	level	DaBotTwo	21	2	limbo_xmas.are	20	21	C	2	13531	0	advance
+1798173404	level	DaBotTwo	22	2	limbo_xmas.are	21	22	C	2	13531	0	advance
+1798173404	level	DaBotTwo	23	2	limbo_xmas.are	22	23	C	2	13531	0	advance
+1798173404	level	DaBotTwo	24	2	limbo_xmas.are	23	24	C	2	13531	0	advance
+1798173404	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	13531	0	advance
+1798173404	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	13531	0	advance
+1798173404	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	13531	0	advance
+1798173404	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	13531	0	advance
+1798173404	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	13531	0	advance
+1798173404	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	13531	0	advance
+1798173404	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	13531	0	advance
+1798173404	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	13531	0	advance
+1798173404	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	13531	0	advance
+1798173404	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	13531	0	advance
+1798173404	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	13531	0	advance
+1798173404	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	13531	0	advance
+1798173404	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	13531	0	advance
+1798173404	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	13531	0	advance
+1798173404	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	13531	0	advance
+1798173404	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	13531	0	advance
+1798173404	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	13531	0	advance
+1798173404	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	13531	0	advance
+1798173404	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	13531	0	advance
+1798173404	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	13531	0	advance
+1798173404	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	13531	0	advance
+1798173404	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	13531	0	advance
+1798173404	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	13531	0	advance
+1798173404	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	13531	0	advance
+1798173404	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	13531	0	advance
+1798173404	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	13531	0	advance
+1798173404	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	13531	0	advance
+1798173404	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	13531	0	advance
+1798173404	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	13531	0	advance
+1798173404	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	13531	0	advance
+1798173404	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	13531	0	advance
+1798173404	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	13531	0	advance
+1798173404	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	13531	0	advance
+1798173404	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	13531	0	advance
+1798173404	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	13531	0	advance
+1798173404	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	13531	0	advance
+1798173404	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	13531	0	advance
+1798173404	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	13531	0	advance
+1798173404	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	13531	0	advance
+1798173404	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	13531	0	advance
+1798173404	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	13531	0	advance
+1798173404	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	13531	0	advance
+1798173404	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	13531	0	advance
+1798173404	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	13531	0	advance
+1798173404	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	13531	0	advance
+1798173404	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	13531	0	advance
+1798173404	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	54	66	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/110 hp, 32/498 m, 8/148 end 3/28 prac.	-	+
+1798173404	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	remove	all	You stop using an amulet of Draga. // You stop using a band of the Fox. // You stop using an armband of the Bear.	-	+
+1798173404	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop the first Triforce shard. // You drop corpse of DaBotTwo. // You drop the head of Aquamentus.	-	+
+1798173405	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798173405	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop a Champion's jerkin of the Hawk. // You drop a hood. // You drop a tower shield.	-	+
+1798173405	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798173405	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	drop	all	You drop a Champion's amulet of Breas. // You drop a Stout amulet of Branani. // You drop an Arcane ring of the Bear.	-	+
+1798173406	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	purge		Room purged.	-	-
+1798173406	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	33	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798173406	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	32	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1798173406	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	32	-	set	char DaBotTwo class cleric	Your Class is now cleric.	-	-
+1798173407	got	DaBotTwo	70	2	limbo_xmas.are	39820	a cudgel of the Owl	weapon	11	112288	dungeon	-
+1798173407	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic weapon cleric	You make a cudgel of the Owl (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173407	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Stout morning star of the Oak	weapon	11	112288	dungeon	-
+1798173407	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic weapon cleric	You make a Stout morning star of the Oak (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173407	got	DaBotTwo	70	2	limbo_xmas.are	39829	a shield of Devota	armor	11	112288	dungeon	-
+1798173407	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic shield cleric	You make a shield of Devota (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173407	got	DaBotTwo	70	2	limbo_xmas.are	39824	an Arcane coif of the Oak	armor	11	112288	dungeon	-
+1798173407	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic head cleric	You make an Arcane coif of the Oak (magic, level 11, for a cleric, 1 socket).	-	-
+1798173408	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Grim robe of Branani	armor	11	112288	dungeon	-
+1798173408	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic body cleric	You make a Grim robe of Branani (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173408	got	DaBotTwo	70	2	limbo_xmas.are	39825	Superior leggings	armor	11	112288	dungeon	-
+1798173408	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic legs cleric	You make Superior leggings (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173408	got	DaBotTwo	70	2	limbo_xmas.are	39826	Warding sandals of Devota	armor	11	112288	dungeon	-
+1798173408	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic feet cleric	You make Warding sandals of Devota (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173408	got	DaBotTwo	70	2	limbo_xmas.are	39827	Lucky gauntlets of Devota	armor	11	112288	dungeon	-
+1798173408	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic hands cleric	You make Lucky gauntlets of Devota (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173409	got	DaBotTwo	70	2	limbo_xmas.are	39828	vambraces of Elestair	armor	11	112288	dungeon	-
+1798173409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic arms cleric	You make vambraces of Elestair (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173409	got	DaBotTwo	70	2	limbo_xmas.are	39830	an Arcane cloak of Devota	armor	11	112288	dungeon	-
+1798173409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic about cleric	You make an Arcane cloak of Devota (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173409	got	DaBotTwo	70	2	limbo_xmas.are	39831	a sash of Elestair	armor	11	112288	dungeon	-
+1798173409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic waist cleric	You make a sash of Elestair (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173409	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Keen armband of Draga	armor	11	112288	dungeon	-
+1798173409	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic wrist cleric	You make a Keen armband of Draga (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173410	got	DaBotTwo	70	2	limbo_xmas.are	39832	a cuff of the Owl	armor	11	112288	dungeon	-
+1798173410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic wrist cleric	You make a cuff of the Owl (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173410	got	DaBotTwo	70	2	limbo_xmas.are	39833	a signet of the Bear	armor	11	112288	dungeon	-
+1798173410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic finger cleric	You make a signet of the Bear (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173410	got	DaBotTwo	70	2	limbo_xmas.are	39833	a band	armor	11	112288	dungeon	-
+1798173410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic finger cleric	You make a band (magic, level 11, for a cleric, 1 socket).	-	-
+1798173410	got	DaBotTwo	70	2	limbo_xmas.are	39834	a pendant	armor	11	112288	dungeon	-
+1798173410	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic neck cleric	You make a pendant (magic, level 11, for a cleric, 0 sockets).	-	-
+1798173411	got	DaBotTwo	70	2	limbo_xmas.are	39834	a torc	armor	11	112288	dungeon	-
+1798173411	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	5	0	-	dungeon	loot 11 magic neck cleric	You make a torc (magic, level 11, for a cleric, 0 sockets).	-	-

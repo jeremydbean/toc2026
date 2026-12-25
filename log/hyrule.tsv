@@ -7700,3 +7700,8 @@
 1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30600 obj_name=a_recovery_heart type=potion obj_level=2 how=own-corpse from=corpse_of_DaBotTwo
 1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=own-corpse from=corpse_of_DaBotTwo
 1798173392	got	DaBotTwo	6	2	C	30413	L1	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=own-corpse from=corpse_of_DaBotTwo
+1798173402	got	DaBotTwo	6	2	C	30414	L1	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=get from=the_Eagle's_treasure_chest
+1798173403	leave	DaBotTwo	6	2	C	30414	L1	to=over how=enter secs=355 hp=54
+1798173403	enter	DaBotTwo	6	2	C	30271	over	from=L1 how=enter hp=54
+1798173403	crumbled	DaBotTwo	6	2	C	30271	over	dungeon=1 maps=0 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798173403	leave	DaBotTwo	6	2	C	30271	over	to=out how=goto secs=0 hp=54
