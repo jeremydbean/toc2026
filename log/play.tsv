@@ -49639,3 +49639,39 @@
 1798161002	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the	-	+
 1798161002	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The door has been Wizard Locked. You can not pass	-	-
 1798161003	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	cast	'chill touch' manhandla	Your chilling touch scratches Manhandla.	-	-
+1798161006	cmd	DaBotTwo	17	30449	hyrule.are	fighting	96	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You devastate Manhandla!	-	-
+1798161009	cmd	DaBotTwo	17	30449	hyrule.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch scratches Manhandla.	-	-
+1798161012	cmd	DaBotTwo	17	30449	hyrule.are	fighting	95	0	fight	cast	'chill touch'	Manhandla turns blue and shivers. // Your chilling touch wounds Manhandla.	-	-
+1798161015	cmd	DaBotTwo	17	30449	hyrule.are	fighting	90	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
+1798161018	cmd	DaBotTwo	17	30449	hyrule.are	fighting	90	0	fight	cast	'chill touch'	Your chilling touch hits Manhandla.	-	-
+1798161020	cmd	DaBotTwo	17	30449	hyrule.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch hits Manhandla.	-	-
+1798161023	cmd	DaBotTwo	17	30449	hyrule.are	fighting	80	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You MUTILATE Manhandla!	-	-
+1798161026	cmd	DaBotTwo	17	30449	hyrule.are	fighting	75	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798161029	census	-	0	0	-	herbs=17/150 components=10/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=27 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=66 mobs_fought=23 secs=900
+1798161029	cmd	DaBotTwo	17	30449	hyrule.are	fighting	72	0	fight	cast	'chill touch'	Your chilling touch grazes Manhandla.	-	-
+1798161030	level	DaBotTwo	18	30449	hyrule.are	17	18	Necro	2	36211	134	(violence)
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30662	a pair of four-bloom gauntlets	armor	20	20000000	autoloot	corpse of Manhandla
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	autoloot	corpse of Manhandla
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30663	a Manji-cross bracer	armor	20	20000000	autoloot	corpse of Manhandla
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798161030	got	DaBotTwo	18	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798161030	coin	DaBotTwo	18	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	14674683233
+1798161030	coin	DaBotTwo	18	30449	hyrule.are	+7400	loot	autoloot	corpse of Manhandla	14674690633
+1798161030	coin	DaBotTwo	18	30449	hyrule.are	+56	loot	autoloot	corpse of Manhandla	14674690689
+1798161030	coin	DaBotTwo	18	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	14675030689
+1798161030	coin	DaBotTwo	18	30449	hyrule.are	+44	loot	(violence)	corpse of Manhandla	14675030733
+1798161032	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798161032	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	practice		animate parts       78%  armor               78%  blindness           78%   // cause light         78%  cause serious       78%  chill touch         78%   // create skeleton     78%  butcher             78%  embalm              78%  	-	+
+1798161032	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	get	all corpse	I see no corpse here.	-	-
+1798161033	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	get	all	I see nothing here.	-	-
+1798161033	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	get	key	I see no key here.	-	-
+1798161033	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798161033	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	get	all corpse	I see no corpse here.	-	-
+1798161034	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	get	key	I see no key here.	-	-
+1798161034	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798161034	cmd	DaBotTwo	18	30449	hyrule.are	standing	66	0	-	open	north	Ok.	-	-
+1798161034	cmd	DaBotTwo	18	30451	hyrule.are	standing	66	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1798161035	cmd	DaBotTwo	18	30451	hyrule.are	standing	66	0	-	get	all corpse	I see no corpse here.	-	-
+1798161035	cmd	DaBotTwo	18	30451	hyrule.are	standing	66	0	-	get	key	I see no key here.	-	-
