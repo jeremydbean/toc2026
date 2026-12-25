@@ -59468,3 +59468,37 @@
 1798171677	cmd	DaBotTwo	38	30512	hyrule.are	standing	80	0	-	kill	wizzrobe	A red wizzrobe parries your attack. // A red wizzrobe parries your attack. // A red wizzrobe parries your attack.	-	-
 1798171680	cmd	DaBotTwo	38	30512	hyrule.are	fighting	81	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
 1798171683	cmd	DaBotTwo	38	30512	hyrule.are	fighting	81	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171686	cmd	DaBotTwo	38	30512	hyrule.are	fighting	82	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798171689	cmd	DaBotTwo	38	30512	hyrule.are	fighting	83	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
+1798171695	cmd	DaBotTwo	38	30512	hyrule.are	fighting	84	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798171697	cmd	DaBotTwo	38	30512	hyrule.are	fighting	84	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798171697	got	DaBotTwo	38	30512	hyrule.are	30615	a bottled fairy	potion	33	600000	autoloot	corpse of a red wizzrobe
+1798171697	coin	DaBotTwo	38	30512	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	15026216875
+1798171697	coin	DaBotTwo	38	30512	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	15026217160
+1798171697	coin	DaBotTwo	38	30512	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	15026787160
+1798171697	coin	DaBotTwo	38	30512	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	15026787236
+1798171699	cmd	DaBotTwo	38	30512	hyrule.are	standing	84	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your whip mauls a blue wizzrobe. // A blue wizzrobe parries your attack.	-	-
+1798171701	cmd	DaBotTwo	38	30512	hyrule.are	fighting	85	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171704	cmd	DaBotTwo	38	30512	hyrule.are	fighting	85	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798171707	cmd	DaBotTwo	38	30512	hyrule.are	fighting	85	0	fight	dirt		A blue wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue wizzrobe.	-	-
+1798171713	cmd	DaBotTwo	38	30512	hyrule.are	fighting	86	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798171714	cmd	DaBotTwo	38	30512	hyrule.are	fighting	86	0	fight	kick		Your kick scratches a blue wizzrobe.	-	-
+1798171717	cmd	DaBotTwo	38	30512	hyrule.are	fighting	86	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171718	skill	DaBotTwo	38	30512	hyrule.are	enhanced damage	89	90	success	(violence)
+1798171720	cmd	DaBotTwo	38	30512	hyrule.are	fighting	86	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798171721	coin	DaBotTwo	38	30512	hyrule.are	+12200	loot	autoloot	corpse of a blue wizzrobe	15026799436
+1798171721	coin	DaBotTwo	38	30512	hyrule.are	+185	loot	autoloot	corpse of a blue wizzrobe	15026799621
+1798171721	coin	DaBotTwo	38	30512	hyrule.are	+80000	loot	autoloot	corpse of a blue wizzrobe	15026879621
+1798171721	coin	DaBotTwo	38	30512	hyrule.are	+76	loot	(violence)	corpse of a blue wizzrobe	15026879697
+1798171723	got	DaBotTwo	38	30512	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798171723	cmd	DaBotTwo	38	30512	hyrule.are	standing	81	0	-	get	key	You get a small key.	-	-
+1798171723	cmd	DaBotTwo	38	30512	hyrule.are	standing	81	0	-	get	key	I see no key here.	-	-
+1798171723	cmd	DaBotTwo	38	30512	hyrule.are	standing	81	0	-	wear	all		-	-
+1798171724	cmd	DaBotTwo	38	30508	hyrule.are	standing	81	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner	-	+
+1798171725	cmd	DaBotTwo	38	30508	hyrule.are	standing	81	0	-	kill	vire	Your whip misses a vire. // A vire parries your attack. // A vire parries your attack.	-	-
+1798171728	cmd	DaBotTwo	38	30508	hyrule.are	fighting	82	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798171731	cmd	DaBotTwo	38	30508	hyrule.are	fighting	83	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798171734	cmd	DaBotTwo	38	30508	hyrule.are	fighting	84	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171737	cmd	DaBotTwo	38	30508	hyrule.are	fighting	85	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1798171740	laid	-	0	0	-	2839	component	85	a vial of crushed tarrasque scale	3603	dkforest.are	scatter
+1798171743	cmd	DaBotTwo	38	30508	hyrule.are	fighting	86	0	fight	kick		Your kick misses a vire.	-	-
