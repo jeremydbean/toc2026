@@ -44401,3 +44401,139 @@
 1798188859	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
 1798188859	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
 1798188859	cmd	DaBotTwo	31	30323	hyrule.are	standing	73	0	-	enter	portal	You do not see that here.	-	-
+1798188861	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	834	goto
+1798188861	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	73	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798188863	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	73	0	-	wake		You are already standing.	-	-
+1798188863	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Monk 	2	66985	12	advance
+1798188863	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	66985	0	advance
+1798188863	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	66985	0	advance
+1798188863	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	73	55	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/520 hp, 35/1744 m, 8/349 end 3/123 prac.	-	+
+1798188863	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1798188864	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	drop	all	You drop the fifth Triforce shard. // You drop the Lizard's Heart Container. // You drop the Digdogger urchin flail.	-	+
+1798188864	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	purge		Room purged.	-	-
+1798188864	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	drop	all	You drop a small boomerang. // You drop the first Triforce shard. // You drop Duskcharm, an amulet.	-	+
+1798188864	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	purge		Room purged.	-	-
+1798188865	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	drop	all	You are not carrying anything.	-	-
+1798188865	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	purge		Room purged.	-	-
+1798188865	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	34	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798188865	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	34	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798188866	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	33	-	set	char DaBotTwo class monk	Your Class is now monk.	-	-
+1798188866	got	DaBotTwo	70	2	limbo_xmas.are	39822	Gloomgrasp fist wraps	armor	37	2265288	dungeon	-
+1798188866	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare fist monk	You make Gloomgrasp fist wraps (rare, level 37, for a monk, 0 sockets).	-	-
+1798188866	got	DaBotTwo	70	2	limbo_xmas.are	39822	Wrathgrip fist wraps	armor	37	2265288	dungeon	-
+1798188866	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare fist monk	You make Wrathgrip fist wraps (rare, level 37, for a monk, 0 sockets).	-	-
+1798188866	got	DaBotTwo	70	2	limbo_xmas.are	39824	Ashcrown, a hood	armor	37	2265288	dungeon	-
+1798188866	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare head monk	You make Ashcrown, a hood (rare, level 37, for a monk, 1 socket).	-	-
+1798188867	got	DaBotTwo	70	2	limbo_xmas.are	39823	Thornmail, a hauberk	armor	37	2265288	dungeon	-
+1798188867	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare body monk	You make Thornmail, a hauberk (rare, level 37, for a monk, 1 socket).	-	-
+1798188867	got	DaBotTwo	70	2	limbo_xmas.are	39825	Hollowmarch greaves	armor	37	2265288	dungeon	-
+1798188867	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare legs monk	You make Hollowmarch greaves (rare, level 37, for a monk, 1 socket).	-	-
+1798188867	got	DaBotTwo	70	2	limbo_xmas.are	39826	Wrathtread boots	armor	37	2265288	dungeon	-
+1798188867	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare feet monk	You make Wrathtread boots (rare, level 37, for a monk, 1 socket).	-	-
+1798188867	got	DaBotTwo	70	2	limbo_xmas.are	39828	Emberbrace vambraces	armor	37	2265288	dungeon	-
+1798188867	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare arms monk	You make Emberbrace vambraces (rare, level 37, for a monk, 0 sockets).	-	-
+1798188868	got	DaBotTwo	70	2	limbo_xmas.are	39830	Nightmantle, a cape	armor	37	2265288	dungeon	-
+1798188868	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare about monk	You make Nightmantle, a cape (rare, level 37, for a monk, 0 sockets).	-	-
+1798188868	got	DaBotTwo	70	2	limbo_xmas.are	39831	Gloombinding, a girdle	armor	37	2265288	dungeon	-
+1798188868	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare waist monk	You make Gloombinding, a girdle (rare, level 37, for a monk, 1 socket).	-	-
+1798188868	got	DaBotTwo	70	2	limbo_xmas.are	39832	Oakcuff, a cuff	armor	37	2265288	dungeon	-
+1798188868	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare wrist monk	You make Oakcuff, a cuff (rare, level 37, for a monk, 1 socket).	-	-
+1798188868	got	DaBotTwo	70	2	limbo_xmas.are	39832	Doomcuff, a cuff	armor	37	2265288	dungeon	-
+1798188868	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare wrist monk	You make Doomcuff, a cuff (rare, level 37, for a monk, 1 socket).	-	-
+1798188869	got	DaBotTwo	70	2	limbo_xmas.are	39833	Embercoil, a ring	armor	37	2265288	dungeon	-
+1798188869	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare finger monk	You make Embercoil, a ring (rare, level 37, for a monk, 1 socket).	-	-
+1798188869	got	DaBotTwo	70	2	limbo_xmas.are	39833	Gloomcoil, a band	armor	37	2265288	dungeon	-
+1798188869	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare finger monk	You make Gloomcoil, a band (rare, level 37, for a monk, 1 socket).	-	-
+1798188869	got	DaBotTwo	70	2	limbo_xmas.are	39834	Grimcharm, a torc	armor	37	2265288	dungeon	-
+1798188869	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare neck monk	You make Grimcharm, a torc (rare, level 37, for a monk, 1 socket).	-	-
+1798188869	got	DaBotTwo	70	2	limbo_xmas.are	39834	Gloomcharm, an amulet	armor	37	2265288	dungeon	-
+1798188869	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	dungeon	loot 37 rare neck monk	You make Gloomcharm, an amulet (rare, level 37, for a monk, 1 socket).	-	-
+1798188871	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	33	-	set	char DaBotTwo str 19	Your Strength is now 19.	-	-
+1798188871	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	32	-	set	char DaBotTwo int 19	Your Inteligence is now 19.	-	-
+1798188871	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	33	-	set	char DaBotTwo wis 19	Your Wisdom is now 19.	-	-
+1798188872	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	32	-	set	char DaBotTwo dex 24	Your Dexterity is now 24.	-	-
+1798188872	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	32	-	set	char DaBotTwo con 24	Your Constitution is now 24.	-	-
+1798188872	got	DaBotTwo	70	2	limbo_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
+1798188872	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1798188872	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	0	-	hold	diploma	You hold a mud school diploma in your hands.	-	-
+1798188873	level	DaBotTwo	2	2	limbo_xmas.are	1	2	Monk 	2	2075	10	advance
+1798188873	level	DaBotTwo	3	2	limbo_xmas.are	2	3	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	4	2	limbo_xmas.are	3	4	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	5	2	limbo_xmas.are	4	5	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	6	2	limbo_xmas.are	5	6	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	7	2	limbo_xmas.are	6	7	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	8	2	limbo_xmas.are	7	8	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	9	2	limbo_xmas.are	8	9	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	10	2	limbo_xmas.are	9	10	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	11	2	limbo_xmas.are	10	11	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	12	2	limbo_xmas.are	11	12	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	13	2	limbo_xmas.are	12	13	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	14	2	limbo_xmas.are	13	14	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	15	2	limbo_xmas.are	14	15	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	16	2	limbo_xmas.are	15	16	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	17	2	limbo_xmas.are	16	17	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	18	2	limbo_xmas.are	17	18	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	19	2	limbo_xmas.are	18	19	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	20	2	limbo_xmas.are	19	20	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	21	2	limbo_xmas.are	20	21	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	22	2	limbo_xmas.are	21	22	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	23	2	limbo_xmas.are	22	23	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	24	2	limbo_xmas.are	23	24	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	25	2	limbo_xmas.are	24	25	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	26	2	limbo_xmas.are	25	26	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	27	2	limbo_xmas.are	26	27	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	28	2	limbo_xmas.are	27	28	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	29	2	limbo_xmas.are	28	29	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	30	2	limbo_xmas.are	29	30	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	31	2	limbo_xmas.are	30	31	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Monk 	2	2075	0	advance
+1798188873	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Monk 	2	2075	0	advance
+1798188873	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	35	53	-	advance	DaBotTwo 37	DaBotTwo is now level 37. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 13/33 hp, 53/153 m, 8/108 end 4/4 prac.	-	+
+1798188873	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	remove	diploma	You stop using a mud school diploma.	-	-
+1798188873	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	drop	diploma	You drop a mud school diploma.	-	-
+1798188873	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	purge		Room purged.	-	-
+1798188874	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (42 cleared).	-	-
+1798188874	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo class 88	DaBotTwo class skills set to 88 (40 skills).	-	-
+1798188874	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo sanctuary 95	Your sanctuary skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798188875	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	set	skill DaBotTwo haste 95	Your haste skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798188875	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	35	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
