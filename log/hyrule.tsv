@@ -7033,3 +7033,17 @@
 1798164582	cleared	DaBotTwo	31	2	C	30491	L5	foes=0
 1798164586	got	DaBotTwo	31	2	C	30491	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798164590	engage	DaBotTwo	31	2	C	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=2011 party=1 levels=31 classes=C hps=61 buffs=SH
+1798164622	guardian-down	DaBotTwo	31	2	C	30489	L5	foe=30309 foe_name=Digdogger secs=32 foe_max=2011 party=1 levels=31 classes=C hps=65 buffs=SH
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30634 obj_name=the_Lizard's_key type=key obj_level=27 how=guardian-key from=-
+1798164622	cleared	DaBotTwo	31	2	C	30489	L5	foes=0
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30728 obj_name=an_urchin-spine_ring type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30732 obj_name=a_sand-hide_belt type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30670 obj_name=a_coat_of_urchin-spine_mail type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30374 obj_name=the_Heart_Guard_of_the_Lizard type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30586 obj_name=the_Digdogger_urchin_flail type=weapon obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798164622	got	DaBotTwo	31	2	C	30489	L5	obj=30595 obj_name=the_Lizard's_Heart_Container type=armor obj_level=33 how=autoloot from=corpse_of_Digdogger
+1798164627	got	DaBotTwo	31	2	C	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1798164629	leave	DaBotTwo	31	2	C	30493	L5	to=over how=enter secs=291 hp=65
+1798164629	enter	DaBotTwo	31	2	C	30323	over	from=L5 how=enter hp=65
+1798164629	crumbled	DaBotTwo	31	2	C	30323	over	dungeon=5 maps=0 compasses=0 keys=3 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798164631	leave	DaBotTwo	31	2	C	30323	over	to=out how=goto secs=2 hp=65
