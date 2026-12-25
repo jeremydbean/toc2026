@@ -47213,3 +47213,20 @@
 1798227311	cmd	Alaric	48	16003	pirate.are	fighting	86	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
 1798227313	cmd	Alaric	48	16003	pirate.are	fighting	87	0	fight	cast		A warm feeling fills your body.	-	-
 1798227320	cmd	Alaric	48	16003	pirate.are	fighting	72	0	fight	cast		A warm feeling fills your body.	-	-
+1798227323	cmd	Alaric	48	16003	pirate.are	fighting	73	0	fight	cast		A warm feeling fills your body.	-	-
+1798227327	cmd	Alaric	48	16003	pirate.are	fighting	79	0	fight	cast		You lost your concentration.	-	-
+1798227330	cmd	Alaric	48	16003	pirate.are	fighting	74	0	fight	cast		A warm feeling fills your body.	-	-
+1798227332	got	Alaric	48	16003	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798227332	cmd	Alaric	48	16003	pirate.are	fighting	80	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798227333	cmd	Alaric	48	16003	pirate.are	fighting	80	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798227335	cmd	Alaric	48	16003	pirate.are	fighting	80	0	fight	cast		A warm feeling fills your body.	-	-
+1798227342	cmd	Alaric	48	16003	pirate.are	fighting	74	0	fight	cast		A warm feeling fills your body.	-	-
+1798227348	cmd	Alaric	48	16003	pirate.are	fighting	80	0	fight	cast		A warm feeling fills your body.	-	-
+1798227350	coin	Alaric	48	16003	pirate.are	+4000000	loot	autogold	corpse of The bucaneer	37635325313
+1798227350	coin	Alaric	48	16003	pirate.are	+1900	loot	autogold	corpse of The bucaneer	37635327213
+1798227350	coin	Alaric	48	16003	pirate.are	+25	loot	autogold	corpse of The bucaneer	37635327238
+1798227350	coin	Alaric	48	16003	pirate.are	+100000	loot	autogold	corpse of The bucaneer	37635427238
+1798227356	cmd	Alaric	48	16003	pirate.are	standing	89	0	-	wake		You are already standing.	-	-
+1798227356	cmd	Alaric	48	16003	pirate.are	standing	89	0	-	look		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798227358	cmd	Alaric	48	16004	pirate.are	standing	89	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798227360	cmd	Alaric	48	16004	pirate.are	standing	89	0	-	kill	dr	The drunk pirate parries your attack. // The drunk pirate dodges your attack. // Your stab injures The drunk pirate. [-16]	-	+
