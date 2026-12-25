@@ -59350,3 +59350,25 @@
 1798171493	cmd	DaBotTwo	37	30516	hyrule.are	fighting	59	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
 1798171494	laid	-	0	0	-	2813	component	66	a strand of hair	1152	shire.are	scatter
 1798171499	cmd	DaBotTwo	37	30516	hyrule.are	fighting	62	0	fight	kick		Your kick scratches a zol.	-	-
+1798171501	cmd	DaBotTwo	37	30516	hyrule.are	fighting	63	0	fight	jab		A zol answers to Hyrule; no jab will silence it.	-	-
+1798171502	cmd	DaBotTwo	37	30516	hyrule.are	fighting	63	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171502	skill	DaBotTwo	37	30516	hyrule.are	whip	89	90	success	(violence)
+1798171505	cmd	DaBotTwo	37	30516	hyrule.are	fighting	61	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798171509	cmd	DaBotTwo	37	30516	hyrule.are	fighting	65	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798171514	got	DaBotTwo	37	30516	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a zol
+1798171514	coin	DaBotTwo	37	30516	hyrule.are	+10000	loot	autoloot	corpse of a zol	15023044270
+1798171514	coin	DaBotTwo	37	30516	hyrule.are	+104	loot	autoloot	corpse of a zol	15023044374
+1798171514	coin	DaBotTwo	37	30516	hyrule.are	+960000	loot	autoloot	corpse of a zol	15024004374
+1798171514	coin	DaBotTwo	37	30516	hyrule.are	+70	loot	(violence)	corpse of a zol	15024004444
+1798171514	cmd	DaBotTwo	37	30516	hyrule.are	standing	65	0	-	kick		You aren't fighting anyone.	-	-
+1798171515	item	DaBotTwo	37	30516	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798171515	got	DaBotTwo	37	30516	hyrule.are	29933	a cup of hot spiced cider	food	0	250000	open	-
+1798171515	cmd	DaBotTwo	37	30516	hyrule.are	standing	65	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a cup of hot spiced cider!	-	-
+1798171517	cmd	DaBotTwo	37	30516	hyrule.are	standing	65	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798171524	cmd	DaBotTwo	37	30516	hyrule.are	standing	65	0	-	kill	like	A like like dodges your attack. // A like like parries your attack. // A like like parries your attack.	-	-
+1798171527	cmd	DaBotTwo	37	30516	hyrule.are	fighting	66	0	fight	kill	like	You do the best you can!	-	-
+1798171527	cmd	DaBotTwo	37	30516	hyrule.are	fighting	66	0	fight	kill	like	You do the best you can!	-	-
+1798171528	cmd	DaBotTwo	37	30516	hyrule.are	fighting	66	0	fight	jab		A like like answers to Hyrule; no jab will silence it.	-	-
+1798171530	cmd	DaBotTwo	37	30516	hyrule.are	fighting	66	0	fight	hamstring		A like like stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171532	skill	DaBotTwo	37	30516	hyrule.are	enhanced damage	88	89	success	(violence)
+1798171533	cmd	DaBotTwo	37	30516	hyrule.are	fighting	66	0	fight	circle		A like like is watching you; circle a foe busy with someone else.	-	-
