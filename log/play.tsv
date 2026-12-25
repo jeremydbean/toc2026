@@ -47918,3 +47918,18 @@
 1798159683	cmd	DaBotTwo	37	30507	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798159683	cmd	DaBotTwo	37	30507	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798159684	cmd	DaBotTwo	37	30507	hyrule.are	fighting	42	0	fight	kick		Your kick hits a blue wizzrobe. // A blue wizzrobe's Flaming Aura grazes you.	-	-
+1798159687	cmd	DaBotTwo	37	30507	hyrule.are	fighting	37	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1798159690	cmd	DaBotTwo	37	30507	hyrule.are	fighting	26	0	fight	kick		Your kick hits a blue wizzrobe. // A blue wizzrobe's Flaming Aura grazes you.	-	-
+1798159694	cmd	DaBotTwo	37	30507	hyrule.are	fighting	22	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798159694	cmd	DaBotTwo	37	30507	hyrule.are	fighting	17	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798159695	cmd	DaBotTwo	37	30507	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159697	cmd	DaBotTwo	37	30507	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159699	cmd	DaBotTwo	37	30507	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159701	cmd	DaBotTwo	37	30507	hyrule.are	fighting	11	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159703	cmd	DaBotTwo	37	30507	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159705	cmd	DaBotTwo	37	30507	hyrule.are	fighting	4	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159708	cmd	DaBotTwo	37	30507	hyrule.are	fighting	0	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798159708	death	DaBotTwo	37	30507	hyrule.are	mob 31215 a blue wizzrobe	killer_lvl=39 last=35 fireball hp_before=1 from=31215 age=0s big=35 fireball from=31215 age=0s max_hp=591 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=64 burst_secs=5 cause=(mobile)
+1798159708	area	DaBotTwo	37	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	86	death
+1798159711	cmd	DaBotTwo	37	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798159712	cmd	DaBotTwo	37	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-

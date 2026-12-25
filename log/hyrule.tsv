@@ -6499,3 +6499,5 @@
 1798159622	enter	DaBotTwo	37	2	Monk 	30502	L6	from=out how=at hp=60
 1798159655	cleared	DaBotTwo	37	2	Monk 	30505	L6	foes=0
 1798159655	got	DaBotTwo	37	2	Monk 	30505	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798159708	death	DaBotTwo	37	2	Monk 	30507	L6	foe=31215 foe_name=a_blue_wizzrobe guardian=0 foe_hp=0 secs=45 how=mob foe_hit=1 foe_max=583
+1798159708	leave	DaBotTwo	37	2	Monk 	30507	L6	to=out how=death secs=86 hp=-5
