@@ -59532,3 +59532,46 @@
 1798171802	cmd	DaBotTwo	38	30514	hyrule.are	fighting	87	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
 1798171803	skill	DaBotTwo	38	30514	hyrule.are	shield block	88	89	success	(violence)
 1798171803	skill	DaBotTwo	38	30514	hyrule.are	parry	88	89	success	(violence)
+1798171806	cmd	DaBotTwo	38	30514	hyrule.are	fighting	88	0	fight	dirt		He's already been blinded.	-	-
+1798171809	cmd	DaBotTwo	38	30514	hyrule.are	fighting	89	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798171812	cmd	DaBotTwo	38	30514	hyrule.are	fighting	89	0	fight	kick		Your kick injures a vire.	-	-
+1798171815	cmd	DaBotTwo	38	30514	hyrule.are	fighting	89	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171818	coin	DaBotTwo	38	30514	hyrule.are	+16200	loot	autoloot	corpse of a vire	15027692405
+1798171818	coin	DaBotTwo	38	30514	hyrule.are	+234	loot	autoloot	corpse of a vire	15027692639
+1798171818	coin	DaBotTwo	38	30514	hyrule.are	+700000	loot	autoloot	corpse of a vire	15028392639
+1798171818	coin	DaBotTwo	38	30514	hyrule.are	+74	loot	(violence)	corpse of a vire	15028392713
+1798171818	got	DaBotTwo	38	30514	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798171818	got	DaBotTwo	38	30514	hyrule.are	12	the head of a vire	trash	0	0	get	the floor
+1798171818	cmd	DaBotTwo	38	30514	hyrule.are	standing	90	0	-	get	all	You get a small key. // You get the head of a vire.	-	-
+1798171819	cmd	DaBotTwo	38	30514	hyrule.are	standing	90	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798171825	cmd	DaBotTwo	38	30514	hyrule.are	standing	90	0	-	get	key	I see no key here.	-	-
+1798171826	cmd	DaBotTwo	38	30514	hyrule.are	standing	90	0	-	get	key	I see no key here.	-	-
+1798171826	cmd	DaBotTwo	38	30514	hyrule.are	standing	90	0	-	wear	all		-	-
+1798171826	cmd	DaBotTwo	38	30520	hyrule.are	standing	90	0	-	north		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1798171826	cmd	DaBotTwo	38	30520	hyrule.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
+1798171827	cmd	DaBotTwo	38	30520	hyrule.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
+1798171828	cmd	DaBotTwo	38	30509	hyrule.are	standing	90	0	-	up		Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its // center, laid down by blue-robed spellcasters who pass through walls. In the	-	+
+1798171829	census	-	0	0	-	herbs=150/150 components=93/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=6 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=33 mobs_fought=22 secs=900
+1798171829	cmd	DaBotTwo	38	30509	hyrule.are	standing	90	0	-	kill	wizzrobe	Your whip hits a blue wizzrobe. // Your whip MASSACRES a blue wizzrobe! // A blue wizzrobe parries your attack.	-	-
+1798171832	cmd	DaBotTwo	38	30509	hyrule.are	fighting	90	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798171834	cmd	DaBotTwo	38	30509	hyrule.are	fighting	91	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171837	cmd	DaBotTwo	38	30509	hyrule.are	fighting	90	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798171839	skill	DaBotTwo	38	30509	hyrule.are	enhanced damage	90	91	success	(violence)
+1798171841	cmd	DaBotTwo	38	30509	hyrule.are	fighting	89	0	fight	dirt		A blue wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue wizzrobe.	-	-
+1798171845	coin	DaBotTwo	38	30509	hyrule.are	+12200	loot	autoloot	corpse of a blue wizzrobe	15028404913
+1798171845	coin	DaBotTwo	38	30509	hyrule.are	+185	loot	autoloot	corpse of a blue wizzrobe	15028405098
+1798171845	coin	DaBotTwo	38	30509	hyrule.are	+80000	loot	autoloot	corpse of a blue wizzrobe	15028485098
+1798171845	coin	DaBotTwo	38	30509	hyrule.are	+76	loot	(violence)	corpse of a blue wizzrobe	15028485174
+1798171846	cmd	DaBotTwo	38	30509	hyrule.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
+1798171847	cmd	DaBotTwo	38	30508	hyrule.are	standing	89	0	-	west		Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner // chamber, and torn blue wing membrane hangs from a crack in the ceiling	-	+
+1798171847	cmd	DaBotTwo	38	30512	hyrule.are	standing	89	0	-	north		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798171848	cmd	DaBotTwo	38	30512	hyrule.are	standing	89	0	-	unlock	north	It's not closed.	-	-
+1798171849	cmd	DaBotTwo	38	30512	hyrule.are	standing	89	0	-	open	north	It's already open.	-	-
+1798171849	cmd	DaBotTwo	38	30516	hyrule.are	standing	89	0	-	north		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798171850	cmd	DaBotTwo	38	30517	hyrule.are	standing	89	0	-	east		Level 6: Ember Hall //   Glowing embers lie scattered in the cracks of this hall as though fire had // rained from nowhere, flung by sorcerers who vanish and reappear between one	-	+
+1798171851	cmd	DaBotTwo	38	30517	hyrule.are	standing	89	0	-	kill	wizzrobe	Your whip injures a red wizzrobe. // Your whip mauls a red wizzrobe. // Your whip decimates a red wizzrobe!	-	-
+1798171853	cmd	DaBotTwo	38	30517	hyrule.are	fighting	90	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798171856	cmd	DaBotTwo	38	30517	hyrule.are	fighting	80	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171857	skill	DaBotTwo	38	30517	hyrule.are	whip	91	92	success	(violence)
+1798171857	laid	-	0	0	-	2850	component	67	a beholder's eye	5335	mirror.are	scatter
+1798171859	cmd	DaBotTwo	38	30517	hyrule.are	fighting	81	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
