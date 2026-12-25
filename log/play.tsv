@@ -34346,3 +34346,26 @@
 1798176752	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a stalfos.	-	-
 1798176756	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a stalfos.	-	-
 1798176759	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798176762	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798176765	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a stalfos.	-	-
+1798176768	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	time		It is 3 o'clock am, Day of the Bull, 22nd the Month of the Battle. // TOC started up at Fri Dec 25 00:55:28 2026 // The system time is Fri Dec 25 05:32:48 2026	-	+
+1798176768	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch grazes a stalfos.	-	-
+1798176771	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798176775	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	autoloot	corpse of a stalfos	15200128804
+1798176775	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	cast	corpse of a stalfos	15200128812
+1798176775	skill	DaBotTwo	6	30412	hyrule.are	chill touch	77	78	success	cast
+1798176775	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	1	fight	cast	'chill touch'	Your chilling touch scratches a stalfos. // A stalfos is DEAD!! // You receive 120 experience points.	-	+
+1798176778	got	DaBotTwo	6	30412	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798176778	got	DaBotTwo	6	30412	hyrule.are	16	the guts of a stalfos	food	0	0	get	the floor
+1798176778	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a stalfos.	-	-
+1798176778	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176778	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176778	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	wear	all		-	-
+1798176779	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798176779	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798176779	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	north		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798176779	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	north	I see no door north here.	-	-
+1798176780	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	north	I see no door north here.	-	-
+1798176780	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798176780	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	cast	'chill touch' goriya	Your chilling touch scratches a red goriya.	-	-
+1798176784	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
