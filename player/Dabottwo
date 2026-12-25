@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798158521
+LogO 1798158582
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 557222
+Plyd 557283
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -69,8 +69,8 @@ LegacyPct 2 25 'still mind'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 754 5 30
-MeleeRatio 1055 5
+SkillDamage 633 6 30
+MeleeRatio 1033 6
 Scro 22
 Room 30492
 Dungeon 0 1798138802 20811 259 577
@@ -85,11 +85,11 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  102 539 1532 1634 336 336
-NewGold 325
-NewPlat 14470
-NewCopp 765
-NewSilv 552
+HMV  539 539 1595 1634 336 336
+NewGold 41
+NewPlat 14468
+NewCopp 537
+NewSilv 112
 BankCP 0
 IntTime 1798080058
 IntTotal 0
@@ -97,7 +97,7 @@ Dcount 1
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 5724
+AchKills 5725
 AchQuests 0
 AchDeaths 44
 AchExplore 255
@@ -236,7 +236,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798158521
+LastOut  1798158582
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -248,9 +248,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3269
-Exp  65632
+Exp  65720
 Act  65788
-AfBy 18878592
+AfBy 18874496
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -286,9 +286,9 @@ HeraldPamphlet 1
 Alig  -830
 Hit   19
 Dam   12
-ACs 46 46 46 46
+ACs 25 25 25 25
 Attr 19 19 19 23 23 8
-AMod -2 0 0 5 0 0
+AMod 0 0 0 5 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -345,10 +345,11 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'poison'  31  29  -2   1       4096          0
-AffD 'sanctuary'  30   2   0   0        128          0
-AffD 'weaken'  30  10  -6   1   16777216          0
-AffD 'haste'  29   3   3   2    2097152          0
+AffD 'iron skin'  29   0  32  25          0          0
+AffD 'iron skin'  30   0 -21  17          0          0
+AffD 'sanctuary'  30   1   0   0        128          0
+AffD 'weaken'  30   9  -6   1   16777216          0
+AffD 'haste'  28   2   3   2    2097152          0
 End
 
 #O
@@ -838,18 +839,6 @@ Repd 0
 End
 
 #O
-Vnum 16
-Nest 0
-ShD  the guts of a zol~
-Desc A steaming pile of a zol's entrails is lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
 Vnum 30227
 Nest 0
 Wear -1
@@ -857,6 +846,18 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 30614
+Nest 0
+Wear -1
+Lev  27
+Cost 500000
+Cond 100
+Repd 0
+Spell 1 'heal'
+Spell 2 'cure critical'
 End
 
 #STASH
