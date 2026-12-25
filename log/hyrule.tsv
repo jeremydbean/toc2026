@@ -6673,3 +6673,12 @@
 1798161057	got	DaBotTwo	24	2	Necro	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798161057	got	DaBotTwo	24	2	Necro	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798161057	got	DaBotTwo	24	2	Necro	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798161066	enter	DaBotTwo	24	2	Necro	30200	over	from=out how=enter hp=100
+1798161072	leave	DaBotTwo	24	2	Necro	30253	over	to=L4 how=enter secs=6 hp=100
+1798161072	enter	DaBotTwo	24	2	Necro	30456	L4	from=over how=enter hp=100
+1798161078	cleared	DaBotTwo	24	2	Necro	30455	L4	foes=0
+1798161078	got	DaBotTwo	24	2	Necro	30455	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798161087	cleared	DaBotTwo	24	2	Necro	30460	L4	foes=0
+1798161087	got	DaBotTwo	24	2	Necro	30460	L4	obj=30613 obj_name=a_bottled_fairy type=potion obj_level=20 how=autoloot from=corpse_of_a_keese
+1798161091	got	DaBotTwo	24	2	Necro	30460	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798161103	got	DaBotTwo	24	2	Necro	30461	L4	obj=30603 obj_name=a_recovery_heart type=potion obj_level=20 how=autoloot from=corpse_of_a_zol
