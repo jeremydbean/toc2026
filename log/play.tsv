@@ -46134,3 +46134,40 @@
 1798157511	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (42 cleared).	-	-
 1798157512	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	set	skill DaBotTwo class 82	DaBotTwo class skills set to 82 (40 skills).	-	-
 1798157512	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	set	skill DaBotTwo sanctuary 95	Your sanctuary skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798157512	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	set	skill DaBotTwo haste 95	Your haste skill is now 95. // Granted: you can use it now, whatever your class.	-	-
+1798157512	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	38	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798157513	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	32	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798157513	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	31	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798157513	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You wear Ashcharm, a torc around your neck. // You wear Nightcharm, a torc around your neck. // You wear Runeloop, a ring on your left finger.	-	+
+1798157514	got	DaBotTwo	24	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798157514	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798157514	got	DaBotTwo	24	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798157514	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798157514	got	DaBotTwo	24	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798157514	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30222	You create a short bow.	-	-
+1798157515	got	DaBotTwo	24	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798157515	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798157515	got	DaBotTwo	24	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798157515	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798157515	got	DaBotTwo	24	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798157515	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798157515	got	DaBotTwo	24	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798157515	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798157516	got	DaBotTwo	24	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798157516	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30695	You create four bombs.	-	-
+1798157516	got	DaBotTwo	24	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798157516	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798157516	got	DaBotTwo	24	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798157516	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798157516	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
+1798157517	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798157517	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798157520	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798157523	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798157523	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798157524	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 82%   // dagger              82%  flail               82%  mace                82%   // spear               82%  sword               82%  whip                82%  	-	+
+1798157524	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798157524	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Runeloop, a ring	-	+
+1798157524	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	25	goto
+1798157524	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798157525	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
