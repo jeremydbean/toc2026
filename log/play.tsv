@@ -38775,3 +38775,17 @@
 1798181639	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	south		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
 1798181640	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
 1798181644	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798181647	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798181650	cmd	DaBotTwo	17	30438	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181653	got	DaBotTwo	17	30438	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red darknut
+1798181653	coin	DaBotTwo	17	30438	hyrule.are	+1700	loot	autoloot	corpse of a red darknut	15317507873
+1798181653	coin	DaBotTwo	17	30438	hyrule.are	+118	loot	autoloot	corpse of a red darknut	15317507991
+1798181653	coin	DaBotTwo	17	30438	hyrule.are	+170000	loot	autoloot	corpse of a red darknut	15317677991
+1798181653	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	cast	corpse of a red darknut	15317678029
+1798181653	cmd	DaBotTwo	17	30438	hyrule.are	fighting	94	1	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut. // A red darknut is DEAD!!	-	+
+1798181657	item	DaBotTwo	17	30438	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798181657	cmd	DaBotTwo	17	30438	hyrule.are	standing	94	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1798181657	cmd	DaBotTwo	17	30438	hyrule.are	standing	99	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798181658	cmd	DaBotTwo	17	30438	hyrule.are	standing	99	0	-	cast	'chill touch' darknut	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798181660	cmd	DaBotTwo	17	30438	hyrule.are	fighting	96	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181663	cmd	DaBotTwo	17	30438	hyrule.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
