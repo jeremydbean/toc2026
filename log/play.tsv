@@ -47503,3 +47503,15 @@
 1798228639	cmd	Alaric	48	16082	pirate.are	fighting	89	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle devastates The bucaneer! [-32]	-	+
 1798228642	cmd	Alaric	48	16082	pirate.are	fighting	89	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle grazes The bucaneer. [-6]	-	+
 1798228645	cmd	Alaric	48	16082	pirate.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle hits The bucaneer. [-12]	-	+
+1798228648	coin	Alaric	48	16082	pirate.are	+4000000	loot	autogold	corpse of The bucaneer	37647651989
+1798228648	coin	Alaric	48	16082	pirate.are	+1900	loot	autogold	corpse of The bucaneer	37647653889
+1798228648	coin	Alaric	48	16082	pirate.are	+25	loot	autogold	corpse of The bucaneer	37647653914
+1798228648	coin	Alaric	48	16082	pirate.are	+100000	loot	autogold	corpse of The bucaneer	37647753914
+1798228648	cmd	Alaric	48	16082	pirate.are	fighting	83	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The bucaneer. // Your tentacle scratches The bucaneer. [-2]	-	+
+1798228653	area	Alaric	48	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	339	recall
+1798228653	cmd	Alaric	48	4207	dresden_xmas.are	standing	83	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798228654	cmd	Alaric	48	4205	dresden_xmas.are	standing	83	0	-	south		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798228654	cmd	Alaric	48	4209	dresden_xmas.are	standing	83	0	-	south		Private Prayer Room. //   There are a number of pews for kneeling and a rack of candles in this room. // You feel at ease here as if Devota herself was here to protect you.  You	-	+
+1798228655	cmd	Alaric	48	4209	dresden_xmas.are	standing	83	0	-	sleep		You go to sleep.	-	-
+1798228656	state	Alaric	48	4209	dresden_xmas.are	lvl=48 hp=1288/1540 mana=313/4123 mv=467/1335 align=998 exp=97285 coin=2411977053 bank=35235776861 qp=5499 prac=206 train=106 stash=97/350 remorts=4
+1798228656	cmd	Alaric	48	4209	dresden_xmas.are	sleeping	83	3	-	score		| Name:        Alaric | Level:           48 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
