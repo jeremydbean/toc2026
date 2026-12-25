@@ -53008,3 +53008,97 @@
 1798164237	cmd	DaBotTwo	24	30469	hyrule.are	fighting	14	0	fight	flee		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
 1798164239	cmd	DaBotTwo	24	30469	hyrule.are	standing	14	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798164240	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798164246	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire. // Twin fans of soot spread from the north wall where two long dragon necks	-	+
+1798164247	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798164247	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798164253	cmd	DaBotTwo	24	30470	hyrule.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike maims Gleeok!	-	-
+1798164261	cmd	DaBotTwo	24	30470	hyrule.are	fighting	83	0	fight	cast	'flamestrike'	Your flamestrike decimates Gleeok!	-	-
+1798164264	cmd	DaBotTwo	24	30470	hyrule.are	fighting	81	0	fight	cast	'flamestrike'	Your flamestrike wounds Gleeok.	-	-
+1798164267	cmd	DaBotTwo	24	30470	hyrule.are	fighting	78	0	fight	cast	'flamestrike'	Your flamestrike devastates Gleeok!	-	-
+1798164270	cmd	DaBotTwo	24	30470	hyrule.are	fighting	75	0	fight	cast	'flamestrike'	Your flamestrike decimates Gleeok!	-	-
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30633	the Snake's key	key	20	0	guardian-key	-
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30725	a scaled serpent girdle	armor	27	36450000	autoloot	corpse of Gleeok
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30667	a pair of fang vambraces	armor	27	36450000	autoloot	corpse of Gleeok
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30668	a twin-horned helm	armor	27	36450000	autoloot	corpse of Gleeok
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30369	the Heart Guard of the Snake	armor	27	36450000	autoloot	corpse of Gleeok
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30585	the Gleeok twin-fang glaive	weapon	27	43740000	autoloot	corpse of Gleeok
+1798164272	got	DaBotTwo	24	30470	hyrule.are	30594	the Snake's Heart Container	armor	27	36450000	autoloot	corpse of Gleeok
+1798164272	coin	DaBotTwo	24	30470	hyrule.are	+2000000	loot	autoloot	corpse of Gleeok	14795787810
+1798164272	coin	DaBotTwo	24	30470	hyrule.are	+5000	loot	autoloot	corpse of Gleeok	14795792810
+1798164272	coin	DaBotTwo	24	30470	hyrule.are	+80	loot	autoloot	corpse of Gleeok	14795792890
+1798164272	coin	DaBotTwo	24	30470	hyrule.are	+750000	loot	autoloot	corpse of Gleeok	14796542890
+1798164272	coin	DaBotTwo	24	30470	hyrule.are	+60	loot	cast	corpse of Gleeok	14796542950
+1798164272	cmd	DaBotTwo	24	30470	hyrule.are	fighting	73	2	fight	cast	'flamestrike'	Your flamestrike devastates Gleeok! // Gleeok is DEAD!! // You receive 383 experience points.	-	+
+1798164275	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1798164276	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	cast	'flamestrike'	Cast the spell on whom?	-	-
+1798164276	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	get	all corpse	I see no corpse here.	-	-
+1798164276	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	get	all	I see nothing here.	-	-
+1798164276	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	get	key	I see no key here.	-	-
+1798164277	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	wear	all	You must be level 27 to use the Snake's Heart Container. // You must be level 27 to use the Gleeok twin-fang glaive. // You must be level 27 to use the Heart Guard of the Snake.	-	+
+1798164277	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	get	all corpse	I see no corpse here.	-	-
+1798164277	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	get	key	I see no key here.	-	-
+1798164277	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798164278	cmd	DaBotTwo	24	30470	hyrule.are	standing	73	0	-	open	north	Ok.	-	-
+1798164278	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	north		Level 4: Sanctum of Bowed Serpents //   Pale stone glows here with a warm golden light that seems to rise from the // floor itself. The endless drip of the lake falls silent, and carved	-	+
+1798164278	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	get	all corpse	I see no corpse here.	-	-
+1798164278	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	get	key	I see no key here.	-	-
+1798164279	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	unlock	north	I see no door north here.	-	-
+1798164279	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	open	north	I see no door north here.	-	-
+1798164279	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	north		Alas, you cannot go that way.	-	-
+1798164280	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	unlock	chest	*Click*	-	-
+1798164280	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	0	-	open	chest	Ok.	-	-
+1798164280	got	DaBotTwo	24	30474	hyrule.are	30403	the fourth Triforce shard	treasure	20	4000000	get	the Snake's treasure chest
+1798164280	item	DaBotTwo	24	30474	hyrule.are	30633	the Snake's key	type=key level=20 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798164280	cmd	DaBotTwo	24	30474	hyrule.are	standing	73	30	-	get	all chest	You get the fourth Triforce shard from the Snake's treasure chest. // The Snake's key crumbles away in your hand, its work done.	-	-
+1798164282	cmd	DaBotTwo	24	30253	hyrule.are	standing	73	0	-	enter	light	You enter the Snake's returning light // Your stomach flip flops. Everything goes black for a moment. // Isle of the Snake	-	+
+1798164282	cmd	DaBotTwo	24	30253	hyrule.are	standing	73	0	-	enter	portal	You do not see that here.	-	-
+1798164284	area	DaBotTwo	24	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	429	goto
+1798164284	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	73	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798164286	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	73	0	-	wake		You are already standing.	-	-
+1798164286	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	49383	445	advance
+1798164286	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	49383	0	advance
+1798164286	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	49383	0	advance
+1798164286	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	49383	0	advance
+1798164286	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	49383	0	advance
+1798164286	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	49383	0	advance
+1798164286	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	49383	0	advance
+1798164286	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	49383	0	advance
+1798164286	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	49383	0	advance
+1798164286	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	49383	0	advance
+1798164286	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	49383	0	advance
+1798164286	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	49383	0	advance
+1798164286	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	49383	0	advance
+1798164286	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	49383	0	advance
+1798164286	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	49383	0	advance
+1798164286	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	49383	0	advance
+1798164286	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	49383	0	advance
+1798164286	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	49383	0	advance
+1798164286	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	49383	0	advance
+1798164286	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	49383	0	advance
+1798164286	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	49383	0	advance
+1798164286	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	49383	0	advance
+1798164286	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	49383	0	advance
+1798164286	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	49383	0	advance
+1798164286	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	49383	0	advance
+1798164286	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	49383	0	advance
+1798164286	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	49383	0	advance
+1798164286	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	49383	0	advance
+1798164286	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	49383	0	advance
+1798164286	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	49383	0	advance
+1798164286	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	49383	0	advance
+1798164286	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	49383	0	advance
+1798164286	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	49383	0	advance
+1798164286	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	49383	0	advance
+1798164286	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	49383	0	advance
+1798164286	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	49383	0	advance
+1798164286	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	49383	0	advance
+1798164286	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	49383	0	advance
+1798164286	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	49383	0	advance
+1798164286	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	49383	0	advance
+1798164286	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	49383	0	advance
+1798164286	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	49383	0	advance
+1798164286	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	49383	0	advance
+1798164286	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	49383	0	advance
+1798164286	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	49383	0	advance
+1798164286	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	49383	0	advance
+1798164286	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	73	57	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/418 hp, 47/1866 m, 8/292 end 5/122 prac.	-	+

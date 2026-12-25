@@ -6981,3 +6981,17 @@
 1798164032	cleared	DaBotTwo	24	2	C	30469	L4	foes=0
 1798164037	engage	DaBotTwo	24	2	C	30470	L4	foe=30307 foe_name=Gleeok foe_hp=100 foe_max=1885 party=1 levels=24 classes=C hps=56 buffs=SH
 1798164237	flee	DaBotTwo	24	2	C	30470	L4	foe=30307 foe_name=Gleeok guardian=1 foe_hp=14 secs=200 hp=14 foe_hit=266 foe_max=1885
+1798164247	engage	DaBotTwo	24	2	C	30470	L4	foe=30307 foe_name=Gleeok foe_hp=14 foe_max=1885 party=1 levels=24 classes=C hps=100 buffs=SH
+1798164272	guardian-down	DaBotTwo	24	2	C	30470	L4	foe=30307 foe_name=Gleeok secs=235 foe_max=1885 party=1 levels=24 classes=C hps=73 buffs=SH
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30633 obj_name=the_Snake's_key type=key obj_level=20 how=guardian-key from=-
+1798164272	cleared	DaBotTwo	24	2	C	30470	L4	foes=0
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30725 obj_name=a_scaled_serpent_girdle type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30667 obj_name=a_pair_of_fang_vambraces type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30668 obj_name=a_twin-horned_helm type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30369 obj_name=the_Heart_Guard_of_the_Snake type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30585 obj_name=the_Gleeok_twin-fang_glaive type=weapon obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798164272	got	DaBotTwo	24	2	C	30470	L4	obj=30594 obj_name=the_Snake's_Heart_Container type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798164280	got	DaBotTwo	24	2	C	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798164282	leave	DaBotTwo	24	2	C	30474	L4	to=over how=enter secs=421 hp=73
+1798164282	enter	DaBotTwo	24	2	C	30253	over	from=L4 how=enter hp=73
+1798164284	leave	DaBotTwo	24	2	C	30253	over	to=out how=goto secs=2 hp=73
