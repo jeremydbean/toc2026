@@ -49004,3 +49004,19 @@
 1798160639	cmd	DaBotTwo	38	30508	hyrule.are	standing	87	0	-	west		Alas, you cannot go that way.	-	-
 1798160639	cmd	DaBotTwo	38	30508	hyrule.are	standing	87	0	-	west		Alas, you cannot go that way.	-	-
 1798160639	cmd	DaBotTwo	38	30508	hyrule.are	standing	87	0	-	west		Alas, you cannot go that way.	-	-
+1798160640	cmd	DaBotTwo	38	30512	hyrule.are	standing	87	0	-	north		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798160641	cmd	DaBotTwo	38	30512	hyrule.are	standing	87	0	-	unlock	north	It's not closed.	-	-
+1798160641	cmd	DaBotTwo	38	30512	hyrule.are	standing	87	0	-	open	north	It's already open.	-	-
+1798160641	cmd	DaBotTwo	38	30516	hyrule.are	standing	87	0	-	north		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798160642	cmd	DaBotTwo	38	30516	hyrule.are	standing	87	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798160644	cmd	DaBotTwo	38	30516	hyrule.are	standing	87	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798160645	cmd	DaBotTwo	38	30517	hyrule.are	standing	87	0	-	east		Level 6: Ember Hall //   Glowing embers lie scattered in the cracks of this hall as though fire had // rained from nowhere, flung by sorcerers who vanish and reappear between one	-	+
+1798160647	cmd	DaBotTwo	38	30517	hyrule.are	standing	87	0	-	kill	wizzrobe	Your slash devastates a red wizzrobe! // Your slash decimates a red wizzrobe! // Your slash DISMEMBERS a red wizzrobe!	-	+
+1798160649	cmd	DaBotTwo	38	30517	hyrule.are	fighting	85	0	fight	bash		You SLAM into a red wizzrobe, and send it flying! // Your bash scratches a red wizzrobe.	-	-
+1798160655	cmd	DaBotTwo	38	30517	hyrule.are	fighting	83	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
+1798160661	cmd	DaBotTwo	38	30517	hyrule.are	fighting	83	0	fight	bash		Your bash misses a red wizzrobe. // You fall flat on your face!	-	-
+1798160663	level	DaBotTwo	39	30517	hyrule.are	38	39	Monk 	2	84113	285	(violence)
+1798160663	coin	DaBotTwo	39	30517	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	14623099437
+1798160663	coin	DaBotTwo	39	30517	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	14623099722
+1798160663	coin	DaBotTwo	39	30517	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	14623669722
+1798160663	coin	DaBotTwo	39	30517	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	14623669798
