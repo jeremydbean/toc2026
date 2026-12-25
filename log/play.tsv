@@ -45565,3 +45565,28 @@
 1798190398	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
 1798190398	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798190399	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798190402	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798190405	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798190405	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798190405	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 91%   // dagger              91%  flail               91%  mace                91%   // polearm             91%  spear               91%  sword               91%  	-	+
+1798190405	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1798190406	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Runeloop of Draga	-	+
+1798190406	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	27	goto
+1798190406	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798190406	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798190406	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798190407	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798190409	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	3	enter
+1798190409	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798190410	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798190417	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798190417	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798190418	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798190419	anomaly	DaBotTwo	43	30530	hyrule.are	experience jump	8693 experience in one tick, 2150 a level
+1798190419	laid	-	0	0	-	2125	herb	40	a clove	5336	mirror.are	scatter
+1798190419	laid	-	0	0	-	2126	herb	41	a sprig of mistletoe	5380	mirror.are	scatter
+1798190419	laid	-	0	0	-	2127	component	71	a goblin's finger	4410	dresden_xmas.are	scatter
+1798190420	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798190420	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798190421	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798190422	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	Your slash grazes a rope. // Your slash injures a rope. // Your slash wounds a rope.	-	-
