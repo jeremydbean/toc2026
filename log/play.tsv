@@ -58935,3 +58935,42 @@
 1798171130	cmd	DaBotTwo	30	30491	hyrule.are	fighting	91	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798171134	cmd	DaBotTwo	30	30491	hyrule.are	fighting	84	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
 1798171137	cmd	DaBotTwo	30	30491	hyrule.are	fighting	84	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt grazes a gibdo.	-	-
+1798171143	cmd	DaBotTwo	30	30491	hyrule.are	fighting	81	0	fight	kick		Your kick hits a gibdo.	-	-
+1798171145	cmd	DaBotTwo	30	30491	hyrule.are	fighting	81	0	fight	kick		Your kick injures a gibdo.	-	-
+1798171148	cmd	DaBotTwo	30	30491	hyrule.are	fighting	81	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171150	cmd	DaBotTwo	30	30491	hyrule.are	fighting	81	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798171153	cmd	DaBotTwo	30	30491	hyrule.are	fighting	81	0	fight	dirt		He's already been blinded.	-	-
+1798171154	got	DaBotTwo	30	30491	hyrule.are	30624	a clock-flask	potion	27	400000	autoloot	corpse of a gibdo
+1798171154	coin	DaBotTwo	30	30491	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	14969707389
+1798171154	coin	DaBotTwo	30	30491	hyrule.are	+337	loot	autoloot	corpse of a gibdo	14969707726
+1798171154	coin	DaBotTwo	30	30491	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	14970447726
+1798171154	coin	DaBotTwo	30	30491	hyrule.are	+62	loot	(violence)	corpse of a gibdo	14970447788
+1798171154	got	DaBotTwo	30	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798171154	got	DaBotTwo	30	30491	hyrule.are	16	the guts of a gibdo	food	0	0	get	the floor
+1798171154	cmd	DaBotTwo	30	30491	hyrule.are	standing	81	0	-	get	all	You get a small key. // You get the guts of a gibdo.	-	-
+1798171155	cmd	DaBotTwo	30	30491	hyrule.are	standing	81	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798171161	cmd	DaBotTwo	30	30491	hyrule.are	standing	81	0	-	get	key	I see no key here.	-	-
+1798171162	cmd	DaBotTwo	30	30491	hyrule.are	standing	81	0	-	get	key	I see no key here.	-	-
+1798171162	cmd	DaBotTwo	30	30491	hyrule.are	standing	81	0	-	wear	all		-	-
+1798171162	cmd	DaBotTwo	30	30490	hyrule.are	standing	81	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798171162	cmd	DaBotTwo	30	30490	hyrule.are	standing	81	0	-	west		The door is closed.	-	-
+1798171163	cmd	DaBotTwo	30	30490	hyrule.are	standing	81	0	-	west		The door is closed.	-	-
+1798171164	cmd	DaBotTwo	30	30490	hyrule.are	standing	81	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798171164	cmd	DaBotTwo	30	30490	hyrule.are	standing	81	0	-	open	west	Ok.	-	-
+1798171164	cmd	DaBotTwo	30	30489	hyrule.are	standing	81	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798171165	cmd	DaBotTwo	30	30489	hyrule.are	standing	81	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798171165	cmd	DaBotTwo	30	30489	hyrule.are	standing	81	0	-	kill	digdogger	Your stab MUTILATES Digdogger! // Digdogger dodges your attack. // Digdogger parries your attack.	-	+
+1798171168	cmd	DaBotTwo	30	30489	hyrule.are	fighting	80	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171169	skill	DaBotTwo	30	30489	hyrule.are	dagger	90	91	success	(violence)
+1798171171	cmd	DaBotTwo	30	30489	hyrule.are	fighting	78	0	fight	circle		Digdogger is watching you; circle a foe busy with someone else.	-	-
+1798171174	cmd	DaBotTwo	30	30489	hyrule.are	fighting	77	0	fight	dirt		Your kicked dirt misses Digdogger.	-	-
+1798171180	cmd	DaBotTwo	30	30489	hyrule.are	fighting	75	0	fight	kick		Your kick misses Digdogger.	-	-
+1798171182	skill	DaBotTwo	30	30489	hyrule.are	kick	86	87	success	kick
+1798171182	cmd	DaBotTwo	30	30489	hyrule.are	fighting	72	0	fight	kick		Your kick scratches Digdogger. // You have become better at kick!	-	-
+1798171185	cmd	DaBotTwo	30	30489	hyrule.are	fighting	69	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171187	cmd	DaBotTwo	30	30489	hyrule.are	fighting	69	0	fight	circle		Digdogger is watching you; circle a foe busy with someone else.	-	-
+1798171190	cmd	DaBotTwo	30	30489	hyrule.are	fighting	68	0	fight	dirt		Digdogger is blinded by the dirt in its eyes! // Your kicked dirt scratches Digdogger.	-	-
+1798171195	cmd	DaBotTwo	30	30489	hyrule.are	fighting	63	0	fight	kick		Your kick misses Digdogger.	-	-
+1798171198	cmd	DaBotTwo	30	30489	hyrule.are	fighting	60	0	fight	kick		Your kick scratches Digdogger.	-	-
+1798171201	cmd	DaBotTwo	30	30489	hyrule.are	fighting	60	0	fight	hamstring		Digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798171203	cmd	DaBotTwo	30	30489	hyrule.are	fighting	58	0	fight	circle		Digdogger is watching you; circle a foe busy with someone else.	-	-
