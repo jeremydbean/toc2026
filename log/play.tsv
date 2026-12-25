@@ -56607,3 +56607,12 @@
 1798167914	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	remove	weapon	You do not have that item.	-	-
 1798167916	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798167916	cmd	DaBotTwo	6	30413	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798167922	skill	DaBotTwo	6	30413	hyrule.are	dagger	73	74	success	(violence)
+1798167923	cmd	DaBotTwo	6	30413	hyrule.are	fighting	19	0	fight	remove	weapon	You do not have that item.	-	-
+1798167923	cmd	DaBotTwo	6	30411	hyrule.are	fighting	19	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798167924	cmd	DaBotTwo	6	30411	hyrule.are	standing	19	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798167926	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798167926	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798167926	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798167927	cmd	DaBotTwo	6	30413	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses Aquamentus.	-	-
+1798167933	cmd	DaBotTwo	6	30413	hyrule.are	fighting	94	0	fight	remove	weapon	You do not have that item.	-	-
