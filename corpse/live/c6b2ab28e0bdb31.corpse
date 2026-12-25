@@ -5,9 +5,9 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 30572
 Level 50
-Timer 6762
+Timer 6750
 Died 1797960334
-Saved 1798160128
+Saved 1798160749
 Snapshot -
 State live
 Why -
@@ -33,7 +33,7 @@ ShD  corpse of DaBotTwo~
 Desc The corpse of DaBotTwo is lying here.~
 Wear -1
 Lev  50
-Time 6669
+Time 6657
 Cost 0
 Cond 25
 Repd 0
@@ -279,10 +279,10 @@ Lev  49
 Cost 4499964
 Cond 94
 Repd 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 19 0 0
 Affect -1 49 -1 2 18 0 0
+Affect -1 49 -1 3 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe bonecharm draga amulet epic provenance~ Bonecharm of Draga, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951850000.
@@ -301,9 +301,9 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe runecharm valhalla torc epic provenance~ Runecharm of Valhalla, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951849003.
@@ -323,9 +323,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 4 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe ashloop mahn-tor signet epic provenance~ Ashloop of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951849002.
@@ -345,9 +345,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 4 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe ashcoil elestair ring epic provenance~ Ashcoil of Elestair, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951849001.
@@ -367,9 +367,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 305 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 305 -1 2 0 0 0
 ExDe bloodband valhalla bracer epic provenance~ Bloodband of Valhalla, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951849000.
@@ -389,9 +389,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe grimband branani armband epic provenance~ Grimband of Branani, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951848003.
@@ -410,12 +410,12 @@ Lev  49
 Cost 4499964
 Cond 95
 Repd 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 2 5 0 0
-Affect -1 49 -1 -11 17 0 0
-Affect -1 49 -1 34 13 0 0
 Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 34 13 0 0
+Affect -1 49 -1 -11 17 0 0
+Affect -1 49 -1 2 5 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 4 0 0 0
 ExDe wrathbinding mahn-tor belt epic provenance~ Wrathbinding of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951848002.
@@ -435,10 +435,10 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 1 18 0 0
 Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 4 0 0 0
 ExDe ironmantle draga cape epic provenance~ Ironmantle of Draga, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951848001.
@@ -457,9 +457,9 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe gloomguard devota armguards epic provenance~ Gloomguard of Devota, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951848000.
@@ -478,13 +478,13 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 2 5 0 0
-Affect -1 49 -1 2 1 0 0
-Affect -1 49 -1 5 19 0 0
-Affect -1 49 -1 -11 17 0 0
 Affect -1 49 -1 2 13 0 0
+Affect -1 49 -1 -11 17 0 0
+Affect -1 49 -1 5 19 0 0
+Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 2 5 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe duskgrip mahn-tor gauntlets epic provenance~ Duskgrip of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951847003.
@@ -504,10 +504,10 @@ Cost 4499964
 Cond 93
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 313 -1 35 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 18 0 0
 Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 35 0 0 0
 ExDe grimtread mahn-tor sabatons epic provenance~ Grimtread of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951847002.
@@ -527,9 +527,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe wrathmarch draga legguards epic provenance~ Wrathmarch of Draga, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951847001.
@@ -549,13 +549,13 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 324 -1 -4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 -5 24 0 0
-Affect -1 49 -1 -11 17 0 0
-Affect -1 49 -1 34 13 0 0
 Affect -1 49 -1 5 19 0 0
+Affect -1 49 -1 34 13 0 0
+Affect -1 49 -1 -11 17 0 0
+Affect -1 49 -1 -5 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -4 0 0 0
 ExDe thornshroud breas robe epic provenance~ Thornshroud of Breas, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951847000.
@@ -574,11 +574,11 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -12 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 19 0 0
 Affect -1 49 -1 1 19 0 0
+Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 317 -1 -12 0 0 0
 ExDe wrathbrow devota coif epic provenance~ Wrathbrow of Devota, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951846002.
@@ -598,9 +598,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe ashwall dresden kite shield epic provenance~ Ashwall of Dresden, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951846001.
@@ -620,9 +620,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  5 5 11 3 4
-AffD 'socket' 313 -1 35 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 35 0 0 0
 ExDe gloomreaver devota war axe epic provenance~ Gloomreaver of Devota, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797951846000.
@@ -827,10 +827,10 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 18 0 0
 Affect -1 49 -1 2 18 0 0
+Affect -1 49 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe ironcharm branani torc epic provenance~ Ironcharm of Branani, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954886002.
@@ -849,10 +849,10 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -12 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 2 18 0 0
 Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 317 -1 -12 0 0 0
 ExDe gravecharm abyss amulet epic provenance~ Gravecharm of the Abyss, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954886001.
@@ -872,9 +872,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 313 -1 35 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 4 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 35 0 0 0
 ExDe wrathcoil wastes signet epic provenance~ Wrathcoil of the Wastes, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954886000.
@@ -894,10 +894,10 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 1 18 0 0
 Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 4 0 0 0
 ExDe oakcoil abyss ring epic provenance~ Oakcoil of the Abyss, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954885003.
@@ -917,10 +917,10 @@ Cost 4499964
 Cond 97
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 324 -1 -4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 2 18 0 0
 Affect -1 49 -1 3 18 0 0
+Affect -1 49 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -4 0 0 0
 ExDe graveband devota cuff epic provenance~ Graveband of Devota, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954885002.
@@ -940,10 +940,10 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 18 0 0
 Affect -1 49 -1 2 19 0 0
+Affect -1 49 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 4 0 0 0
 ExDe grimband mahn-tor bracer epic provenance~ Grimband of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954885001.
@@ -963,9 +963,9 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 324 -1 -4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 49 -1 5 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -4 0 0 0
 ExDe gloombinding branani girdle epic provenance~ Gloombinding of Branani, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954885000.
@@ -984,10 +984,10 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 1 18 0 0
 Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe wrathmantle valhalla mantle epic provenance~ Wrathmantle of Valhalla, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954884003.
@@ -1007,8 +1007,8 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 301 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe doomguard branani vambraces epic provenance~ Doomguard of Branani, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954884002.
@@ -1027,11 +1027,11 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -12 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 3 19 0 0
+Affect -1 49 -1 3 19 0 0
 Affect -1 49 -1 3 18 0 0
-Affect -1 49 -1 3 19 0 0
-Affect -1 49 -1 3 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 317 -1 -12 0 0 0
 ExDe doomgrasp mahn-tor gloves epic provenance~ Doomgrasp of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954884001.
@@ -1051,10 +1051,10 @@ Cost 4499964
 Cond 96
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 313 -1 35 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 3 19 0 0
 Affect -1 49 -1 3 18 0 0
+Affect -1 49 -1 3 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 35 0 0 0
 ExDe bloodtread valhalla sandals epic provenance~ Bloodtread of Valhalla, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954884000.
@@ -1073,10 +1073,10 @@ Lev  49
 Cost 4499964
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 19 0 0
 Affect -1 49 -1 -4 17 0 0
+Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 4 0 0 0
 ExDe duskmarch branani greaves epic provenance~ Duskmarch of Branani, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954883003.
@@ -1095,13 +1095,13 @@ Lev  49
 Cost 4499964
 Cond 96
 Repd 0
-AffD 'socket' 319 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 -11 17 0 0
 Affect -1 49 -1 5 19 0 0
 Affect -1 49 -1 -5 24 0 0
 Affect -1 49 -1 5 19 0 0
+Affect -1 49 -1 -11 17 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 4 0 0 0
 ExDe oakhide devota jerkin epic provenance~ Oakhide of Devota, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954883002.
@@ -1120,12 +1120,12 @@ Lev  49
 Cost 4499964
 Cond 91
 Repd 0
-AffD 'socket' 301 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 5 19 0 0
-Affect -1 49 -1 -3 24 0 0
 Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 -3 24 0 0
+Affect -1 49 -1 5 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 301 -1 2 0 0 0
 ExDe gloombrow mahn-tor circlet epic provenance~ Gloombrow of Mahn-Tor, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954883001.
@@ -1144,11 +1144,11 @@ Lev  49
 Cost 4499964
 Cond 96
 Repd 0
-AffD 'socket' 305 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 49 -1 -5 24 0 0
-Affect -1 49 -1 2 2 0 0
 Affect -1 49 -1 5 18 0 0
+Affect -1 49 -1 2 2 0 0
+Affect -1 49 -1 -5 24 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 305 -1 2 0 0 0
 ExDe grimward abyss shield epic provenance~ Grimward of the Abyss, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954883000.
@@ -1168,13 +1168,13 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  5 5 10 3 0
-AffD 'socket' 318 -1 4 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 2 1 0 0
 Affect -1 49 -1 2 5 0 0
 Affect -1 49 -1 2 2 0 0
 Affect -1 49 -1 2 5 0 0
-Affect -1 49 -1 2 1 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
 ExDe duskreaver devota war axe epic provenance~ Duskreaver of Devota, item level 49.
 Quality: epic; made for a warrior.
 Made in the warden's hall, 2026-12-22; serial 1797954882000.
