@@ -46828,3 +46828,7 @@
 1798226338	got	Alaric	48	16021	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
 1798226338	cmd	Alaric	48	16021	pirate.are	fighting	47	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
 1798226338	cmd	Alaric	48	16021	pirate.are	fighting	47	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798226359	skill	Alaric	48	16021	pirate.are	second attack	81	82	success	(violence)
+1798226362	death	Alaric	48	16021	pirate.are	mob 16009 The swashbuckler	killer_lvl=48 last=65 slash hp_before=32 from=16009 age=0s big=75 slash from=16009 age=3s max_hp=1512 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=128 burst_secs=0 cause=(violence)
+1798226362	achieved	Alaric	48	16021	pirate.are	ten-deaths	15	2670	(violence)
+1798226362	area	Alaric	48	4216	dresden_xmas.are	pirate.are	dresden_xmas.are	166	death
