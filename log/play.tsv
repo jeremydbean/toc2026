@@ -33979,3 +33979,28 @@
 1798176300	cmd	DaBotTwo	43	30555	hyrule.are	standing	58	0	-	get	key	I see no key here.	-	-
 1798176300	cmd	DaBotTwo	43	30555	hyrule.are	standing	58	0	-	wear	all		-	-
 1798176301	cmd	DaBotTwo	43	30554	hyrule.are	standing	58	0	-	west		Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a // raised stone floor where scraps of goriya armour lie rusting beside red and	-	+
+1798176302	cmd	DaBotTwo	43	30549	hyrule.are	standing	58	0	-	south		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798176303	cmd	DaBotTwo	43	30550	hyrule.are	standing	58	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798176305	cmd	DaBotTwo	43	30550	hyrule.are	standing	58	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798176305	cmd	DaBotTwo	43	30550	hyrule.are	standing	58	0	-	east		Alas, you cannot go that way.	-	-
+1798176306	cmd	DaBotTwo	43	30550	hyrule.are	standing	58	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798176306	cmd	DaBotTwo	43	30551	hyrule.are	standing	58	0	-	east		Level 7: Hall of Keyholes //   Two stout doors banded with iron face this chamber from the north and east, // each with a dark keyhole at its heart. Between them the floor is laid in a	-	+
+1798176307	cmd	DaBotTwo	43	30551	hyrule.are	standing	58	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798176307	cmd	DaBotTwo	43	30551	hyrule.are	standing	58	0	-	open	east	Ok.	-	-
+1798176307	cmd	DaBotTwo	43	30552	hyrule.are	standing	58	0	-	east		Level 7: Spined Sand Pit //   Fine sand has been heaped into ridges across this chamber, ploughed into // furrows by something round, spiked and heavy. Snapped spines jut from the	-	+
+1798176308	cmd	DaBotTwo	43	30552	hyrule.are	standing	58	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798176311	cmd	DaBotTwo	43	30552	hyrule.are	standing	58	0	-	kill	digdogger	A digdogger parries your attack. // A digdogger parries your attack. // Your pound hits a digdogger.	-	-
+1798176314	cmd	DaBotTwo	43	30552	hyrule.are	fighting	58	0	fight	cast	'flamestrike' digdogger	Your flamestrike ^^^ DESTROYS ^^^ a digdogger!	-	-
+1798176316	cmd	DaBotTwo	43	30552	hyrule.are	fighting	58	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a digdogger!	-	-
+1798176319	cmd	DaBotTwo	43	30552	hyrule.are	fighting	54	0	fight	cast	'flamestrike'	Your flamestrike hits a digdogger.	-	-
+1798176322	cmd	DaBotTwo	43	30552	hyrule.are	fighting	51	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a digdogger!	-	-
+1798176325	cmd	DaBotTwo	43	30552	hyrule.are	fighting	51	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1798176327	cmd	DaBotTwo	43	30552	hyrule.are	fighting	47	0	fight	cast	'heal'	A warm feeling fills your body.	-	-
+1798176329	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=61 mobs_fought=28 secs=900
+1798176330	cmd	DaBotTwo	43	30552	hyrule.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a digdogger!	-	-
+1798176331	level	DaBotTwo	44	30552	hyrule.are	43	44	C	2	88005	313	(violence)
+1798176331	got	DaBotTwo	44	30552	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a digdogger
+1798176331	coin	DaBotTwo	44	30552	hyrule.are	+3000	loot	autoloot	corpse of a digdogger	15199328089
+1798176331	coin	DaBotTwo	44	30552	hyrule.are	+285	loot	autoloot	corpse of a digdogger	15199328374
+1798176331	coin	DaBotTwo	44	30552	hyrule.are	+600000	loot	autoloot	corpse of a digdogger	15199928374
+1798176331	coin	DaBotTwo	44	30552	hyrule.are	+92	loot	(violence)	corpse of a digdogger	15199928466
