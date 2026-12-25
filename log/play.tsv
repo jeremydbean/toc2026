@@ -38263,3 +38263,49 @@
 1798180999	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	13	33	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
 1798180999	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	13	33	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
 1798180999	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	13	0	-	wear	all	You wear a pendant around your neck. // You wear an amulet around your neck. // You wear a Stout ring of the Sage on your left finger.	-	+
+1798181001	got	DaBotTwo	11	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798181001	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798181001	got	DaBotTwo	11	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798181001	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798181001	got	DaBotTwo	11	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798181001	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30222	You create a short bow.	-	-
+1798181001	got	DaBotTwo	11	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798181001	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30695	You create four bombs.	-	-
+1798181002	got	DaBotTwo	11	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798181002	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798181002	got	DaBotTwo	11	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798181002	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798181002	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798181002	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	12	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798181003	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798181003	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		animate parts       75%  armor               75%  cause light         75%   // chill touch         75%  butcher             75%  embalm              75%   // infravision         75%  dagger              75%  whip                75%  	-	+
+1798181003	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Humming) a short bow	-	+
+1798181003	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Stout ring of the Sage	-	+
+1798181009	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798181009	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798181010	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798181010	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798181011	cmd	DaBotTwo	11	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798181013	cmd	DaBotTwo	11	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798181014	cmd	DaBotTwo	11	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798181015	cmd	DaBotTwo	11	30241	hyrule.are	standing	100	0	-	east		Flower Field //   A wide field of tall grass and bright flowers sways in the wind, humming // with bees. Overhead there is a strange whirring, and every so often a great	-	+
+1798181016	cmd	DaBotTwo	11	30242	hyrule.are	standing	100	0	-	east		Rolling Green Downs //   Gentle green hills roll away beneath a broad sky, broken only by a few low // rocks and scrubby bushes. The grass is pocked with small craters where	-	+
+1798181017	cmd	DaBotTwo	11	30243	hyrule.are	standing	100	0	-	east		Eastwood Glade //   A sunny glade sits in a ring of tall trees, the ground churned by heavy, // clawed feet. Broken spear shafts lie in the long grass beside a cold	-	+
+1798181018	cmd	DaBotTwo	11	30244	hyrule.are	standing	100	0	-	east		Pinewood Rise //   Tall pines climb a gentle slope, their needles thick and soft underfoot and // their sap sharp in the air. Muddy tracks of something large and dog-headed	-	+
+1798181019	cmd	DaBotTwo	11	30245	hyrule.are	standing	100	0	-	east		Moblin Hollow //   A shallow hollow among the trees is strewn with trampled grass, chewed // bones and the ashes of a cold campfire. Crude spears lean against a fallen	-	+
+1798181020	cmd	DaBotTwo	11	30261	hyrule.are	standing	100	0	-	north		Wooded Crossroads //   Four forest paths meet in a small trampled clearing ringed by stout trees. // Broken spearheads and torn bits of blue hide lie in the leaf litter. A	-	+
+1798181021	cmd	DaBotTwo	11	30260	hyrule.are	standing	100	0	-	west		The Eastern Dock //   A weathered wooden dock juts out from the grassy bank over open water, its // planks bleached grey and its posts green with weed. Water stretches away	-	+
+1798181023	cmd	DaBotTwo	11	30276	hyrule.are	standing	100	0	-	north		The Moon Gate //   A stone entrance stands near the water's edge, its doorway crowned with a // carved crescent moon and its steps worn smooth by the lake's damp. Air	-	+
+1798181024	cmd	DaBotTwo	11	30418	hyrule.are	standing	100	0	-	down		Level 2: Crescent Gate //   Pale blue stone surrounds this entrance hall, its walls carved with // crescent moons worn soft by time and a pair of stone dragons crouched	-	+
+1798181026	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Level 2: Blue Antechamber //   Stone blocks stand in two short rows across this chamber, and the blue // walls sweat a faint chill. Shed scales gleam between the floor tiles like	-	+
+1798181027	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1798181028	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1798181030	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	cast	'chill touch' goriya	You lost your concentration. // You dodge a red goriya's attack.	-	-
+1798181033	cmd	DaBotTwo	11	30424	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181036	cmd	DaBotTwo	11	30424	hyrule.are	fighting	95	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181039	cmd	DaBotTwo	11	30424	hyrule.are	fighting	90	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya.	-	-
+1798181042	cmd	DaBotTwo	11	30424	hyrule.are	fighting	90	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch injures a red goriya.	-	-
+1798181043	anomaly	DaBotTwo	11	30424	hyrule.are	experience jump	8588 experience in one tick, 2000 a level
+1798181043	laid	-	0	0	-	1033	herb	47	a sprig of saffron	1583	gnome.are	scatter
+1798181043	laid	-	0	0	-	1034	herb	34	an amaranth plant	1538	gnome.are	scatter
+1798181045	cmd	DaBotTwo	11	30424	hyrule.are	fighting	90	0	fight	cast	'chill touch'	Your chilling touch hits a red goriya.	-	-

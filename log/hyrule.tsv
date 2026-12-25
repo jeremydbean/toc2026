@@ -8428,3 +8428,12 @@
 1798180983	enter	DaBotTwo	6	2	Necro	30271	over	from=L1 how=enter hp=60
 1798180983	crumbled	DaBotTwo	6	2	Necro	30271	over	dungeon=1 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
 1798180986	leave	DaBotTwo	6	2	Necro	30271	over	to=out how=goto secs=3 hp=72
+1798181001	got	DaBotTwo	11	2	Necro	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798181001	got	DaBotTwo	11	2	Necro	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798181001	got	DaBotTwo	11	2	Necro	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1798181001	got	DaBotTwo	11	2	Necro	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798181002	got	DaBotTwo	11	2	Necro	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798181002	got	DaBotTwo	11	2	Necro	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798181010	enter	DaBotTwo	11	2	Necro	30200	over	from=out how=enter hp=100
+1798181024	leave	DaBotTwo	11	2	Necro	30276	over	to=L2 how=down secs=14 hp=100
+1798181024	enter	DaBotTwo	11	2	Necro	30418	L2	from=over how=down hp=100
