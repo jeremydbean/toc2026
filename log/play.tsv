@@ -34377,3 +34377,35 @@
 1798176803	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch grazes a red goriya.	-	-
 1798176807	skill	DaBotTwo	6	30416	hyrule.are	chill touch	78	79	success	cast
 1798176807	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya. // You have become better at chill touch!	-	-
+1798176810	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch hits a red goriya.	-	-
+1798176827	coin	DaBotTwo	6	30416	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	15200138812
+1798176827	coin	DaBotTwo	6	30416	hyrule.are	+6	loot	autoloot	corpse of a red goriya	15200138818
+1798176827	coin	DaBotTwo	6	30416	hyrule.are	+8	loot	(violence)	corpse of a red goriya	15200138826
+1798176827	got	DaBotTwo	6	30416	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798176827	cmd	DaBotTwo	6	30416	hyrule.are	standing	97	0	-	get	all	You get a small key.	-	-
+1798176828	cmd	DaBotTwo	6	30416	hyrule.are	standing	97	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798176830	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176830	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176830	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	wear	all		-	-
+1798176831	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798176832	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798176832	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	west		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1798176832	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798176833	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	down		Level 1: Undercroft of Brick Ledges //   A narrow ladder drops into a long basement of brick ledges and black gaps, // the kind of place one crosses sideways, a ledge at a time. The air smells	-	+
+1798176834	got	DaBotTwo	6	30417	hyrule.are	30222	a short bow	weapon	6	25000000	get	the floor
+1798176834	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	short	You get a short bow.	-	-
+1798176834	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176834	cmd	DaBotTwo	6	30417	hyrule.are	standing	100	0	-	wear	all		-	-
+1798176835	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	up		Level 1: Chamber of Blade Traps //   Deep grooves run across the floor of this chamber from its corners, // polished smooth by spiked blades that rest against the walls and shoot	-	+
+1798176836	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1798176837	cmd	DaBotTwo	6	30415	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1798176837	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	east		Level 1: Northern Guardroom //   Curved scuff marks and dents pock the walls of this high northern chamber, // and the floor is littered with chips of broken stone and the splinters of a	-	+
+1798176838	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	unlock	south	It's not closed.	-	-
+1798176838	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	open	south	It's already open.	-	-
+1798176838	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	south		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
+1798176839	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	south		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
+1798176840	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	unlock	east	It's not closed.	-	-
+1798176840	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	open	east	It's already open.	-	-
+1798176840	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	east		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798176841	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	cast	'chill touch' goriya	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
+1798176844	cmd	DaBotTwo	6	30410	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
