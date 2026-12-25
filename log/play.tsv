@@ -47393,3 +47393,24 @@
 1798228314	area	Alaric	48	16000	pirate.are	connect.are	pirate.are	0	north
 1798228314	cmd	Alaric	48	16000	pirate.are	standing	96	0	-	north		Beginning of the Pier //   You stand at the beginning of a pier where ships come in and out.  The smells // of fish being loaded on and off the ships here are overwhelming.  There is a	-	+
 1798228316	cmd	Alaric	48	16001	pirate.are	standing	96	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798228317	cmd	Alaric	48	16002	pirate.are	standing	96	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798228317	cmd	Alaric	48	16003	pirate.are	standing	96	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798228318	cmd	Alaric	48	16004	pirate.are	standing	96	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798228319	cmd	Alaric	48	16005	pirate.are	standing	96	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798228320	cmd	Alaric	48	16021	pirate.are	standing	96	0	-	up		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798228321	cmd	Alaric	48	16016	pirate.are	standing	96	0	-	south		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798228322	cmd	Alaric	48	16016	pirate.are	standing	96	0	-	south		Alas, you cannot go that way.	-	-
+1798228322	cmd	Alaric	48	16021	pirate.are	standing	96	0	-	north		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798228323	cmd	Alaric	48	16016	pirate.are	standing	96	0	-	south		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798228324	cmd	Alaric	48	16016	pirate.are	standing	96	0	-	kill	pi	Your stab *** DEMOLISHES *** The pirate! [-58] // Your stab hits The pirate. [-11] // You find an opening and bring your second weapon in!	-	+
+1798228337	state	Alaric	48	16016	pirate.are	lvl=48 hp=1363/1540 mana=2642/4123 mv=703/1335 align=971 exp=96606 coin=2401701683 bank=35235776861 qp=5499 prac=206 train=106 stash=97/350 remorts=4
+1798228337	cmd	Alaric	48	16016	pirate.are	fighting	88	3	fight	score		| Name:        Alaric | Level:           48 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798228347	cmd	Alaric	48	16016	pirate.are	fighting	80	0	fight	wake		You are already fighting!	-	-
+1798228348	cmd	Alaric	48	16016	pirate.are	fighting	80	0	fight	look		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798228368	cmd	Alaric	48	16016	pirate.are	fighting	78	0	fight	eat	guano	You eat guano. // You can't combine this with a globe spell. // Your feet rise off the ground.	-	+
+1798228370	cmd	Alaric	48	16016	pirate.are	fighting	75	0	fight	cast		A warm feeling fills your body.	-	-
+1798228373	cmd	Alaric	48	16016	pirate.are	standing	85	0	-	cast		A warm feeling fills your body.	-	-
+1798228376	cmd	Alaric	48	16011	pirate.are	standing	94	0	-	up		Aft Deck - Port Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798228377	cmd	Alaric	48	16011	pirate.are	standing	94	0	-	kill	pi	Your stab decimates The pirate! [-28] // The pirate dodges your attack.	-	-
+1798228381	cmd	Alaric	48	16016	pirate.are	standing	94	0	-	down		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798228381	cmd	Alaric	48	16016	pirate.are	standing	94	0	-	kill	pi	Your stab MANGLES The pirate! [-53] // The pirate dodges your attack.	-	-
