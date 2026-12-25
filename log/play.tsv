@@ -58649,3 +58649,44 @@
 1798170613	skill	DaBotTwo	30	30480	hyrule.are	dagger	85	86	success	(violence)
 1798170616	cmd	DaBotTwo	30	30480	hyrule.are	fighting	81	0	fight	kick		Your kick injures a gibdo.	-	-
 1798170619	cmd	DaBotTwo	30	30480	hyrule.are	fighting	72	0	fight	hamstring		A gibdo stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798170622	cmd	DaBotTwo	30	30480	hyrule.are	fighting	70	0	fight	circle		A gibdo is watching you; circle a foe busy with someone else.	-	-
+1798170626	cmd	DaBotTwo	30	30480	hyrule.are	fighting	71	0	fight	dirt		A gibdo is blinded by the dirt in its eyes! // Your kicked dirt scratches a gibdo.	-	-
+1798170631	cmd	DaBotTwo	30	30480	hyrule.are	fighting	72	0	fight	kick		Your kick hits a gibdo.	-	-
+1798170634	cmd	DaBotTwo	30	30480	hyrule.are	fighting	72	0	fight	kick		Your kick scratches a gibdo.	-	-
+1798170634	coin	DaBotTwo	30	30480	hyrule.are	+50000	loot	autoloot	corpse of a gibdo	14966814701
+1798170634	coin	DaBotTwo	30	30480	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	14966826701
+1798170634	coin	DaBotTwo	30	30480	hyrule.are	+337	loot	autoloot	corpse of a gibdo	14966827038
+1798170634	coin	DaBotTwo	30	30480	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	14967567038
+1798170634	coin	DaBotTwo	30	30480	hyrule.are	+62	loot	(violence)	corpse of a gibdo	14967567100
+1798170637	got	DaBotTwo	30	30480	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798170637	cmd	DaBotTwo	30	30480	hyrule.are	standing	69	0	-	get	all	You get a small key.	-	-
+1798170637	area	DaBotTwo	30	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	99	at
+1798170637	coin	DaBotTwo	30	4208	dresden_xmas.are	-750000	spent	at	-	14966817100
+1798170637	area	DaBotTwo	30	30480	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798170637	cmd	DaBotTwo	30	30480	hyrule.are	standing	69	0	-	at	4208 heal poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798170641	area	DaBotTwo	30	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	4	at
+1798170641	coin	DaBotTwo	30	4208	dresden_xmas.are	-750000	spent	at	-	14966067100
+1798170641	area	DaBotTwo	30	30480	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798170641	cmd	DaBotTwo	30	30480	hyrule.are	standing	69	0	-	at	4208 heal poison	Santa Claus utters the words 'judicandus sausabru'.	-	-
+1798170644	cmd	DaBotTwo	30	30480	hyrule.are	standing	69	0	-	get	key	I see no key here.	-	-
+1798170644	cmd	DaBotTwo	30	30480	hyrule.are	standing	69	0	-	get	key	I see no key here.	-	-
+1798170644	cmd	DaBotTwo	30	30480	hyrule.are	standing	69	0	-	wear	all		-	-
+1798170644	cmd	DaBotTwo	30	30483	hyrule.are	standing	69	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1798170645	cmd	DaBotTwo	30	30483	hyrule.are	standing	69	0	-	north		The door is closed.	-	-
+1798170645	cmd	DaBotTwo	30	30483	hyrule.are	standing	69	0	-	north		The door is closed.	-	-
+1798170645	cmd	DaBotTwo	30	30483	hyrule.are	standing	69	0	-	north		The door is closed.	-	-
+1798170645	cmd	DaBotTwo	30	30483	hyrule.are	standing	69	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798170648	cmd	DaBotTwo	30	30483	hyrule.are	fighting	70	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798170651	cmd	DaBotTwo	30	30483	hyrule.are	fighting	68	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798170654	coin	DaBotTwo	30	30483	hyrule.are	+50000	loot	autoloot	corpse of a dodongo	14966117100
+1798170654	coin	DaBotTwo	30	30483	hyrule.are	+12500	loot	autoloot	corpse of a dodongo	14966129600
+1798170654	coin	DaBotTwo	30	30483	hyrule.are	+289	loot	autoloot	corpse of a dodongo	14966129889
+1798170654	coin	DaBotTwo	30	30483	hyrule.are	+600000	loot	autoloot	corpse of a dodongo	14966729889
+1798170654	coin	DaBotTwo	30	30483	hyrule.are	+66	loot	bomb	corpse of a dodongo	14966729955
+1798170654	cmd	DaBotTwo	30	30483	hyrule.are	fighting	65	2	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo! // A dodongo is DEAD!!	-	+
+1798170659	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	west		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1798170659	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
+1798170659	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	west		Alas, you cannot go that way.	-	-
+1798170659	cmd	DaBotTwo	30	30482	hyrule.are	standing	65	0	-	kill	zol	A zol dodges your attack. // A zol dodges your attack. // Your stab wounds a zol.	-	-
+1798170662	cmd	DaBotTwo	30	30482	hyrule.are	fighting	65	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798170664	cmd	DaBotTwo	30	30482	hyrule.are	fighting	67	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
