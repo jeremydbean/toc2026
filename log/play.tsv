@@ -44676,3 +44676,46 @@
 1798189065	cmd	DaBotTwo	37	30507	hyrule.are	fighting	55	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash grazes a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	-
 1798189071	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	trip		Your trip misses a blue wizzrobe.	-	-
 1798189075	cmd	DaBotTwo	37	30507	hyrule.are	fighting	43	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash grazes a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	-
+1798189080	cmd	DaBotTwo	37	30507	hyrule.are	fighting	32	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip grazes a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	-
+1798189086	cmd	DaBotTwo	37	30507	hyrule.are	fighting	29	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
+1798189092	cmd	DaBotTwo	37	30507	hyrule.are	fighting	28	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798189092	cmd	DaBotTwo	37	30507	hyrule.are	fighting	28	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798189092	cmd	DaBotTwo	37	30507	hyrule.are	fighting	28	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip grazes a blue wizzrobe. // A blue wizzrobe's Flaming Aura scratches you.	-	-
+1798189098	skill	DaBotTwo	37	30507	hyrule.are	bash	88	91	mistake	bash
+1798189098	cmd	DaBotTwo	37	30507	hyrule.are	fighting	21	0	fight	bash		Your bash misses a blue wizzrobe. // You fall flat on your face! // You learn from your mistakes, and your bash skill improves.	-	-
+1798189100	got	DaBotTwo	37	30507	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a blue wizzrobe
+1798189100	coin	DaBotTwo	37	30507	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	15494296441
+1798189100	coin	DaBotTwo	37	30507	hyrule.are	+368	loot	autoloot	corpse of a blue wizzrobe	15494296809
+1798189100	coin	DaBotTwo	37	30507	hyrule.are	+540000	loot	autoloot	corpse of a blue wizzrobe	15494836809
+1798189100	coin	DaBotTwo	37	30507	hyrule.are	+76	loot	(violence)	corpse of a blue wizzrobe	15494836885
+1798189107	cmd	DaBotTwo	37	30507	hyrule.are	standing	18	0	-	trip		But you aren't fighting anyone!	-	-
+1798189107	cmd	DaBotTwo	37	30507	hyrule.are	standing	18	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798189108	cmd	DaBotTwo	37	30507	hyrule.are	standing	18	0	-	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798189108	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	bash		But you aren't fighting anyone!	-	-
+1798189108	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	trip		But you aren't fighting anyone!	-	-
+1798189108	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798189109	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798189109	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	bash		But you aren't fighting anyone!	-	-
+1798189109	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	trip		But you aren't fighting anyone!	-	-
+1798189109	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	bash		But you aren't fighting anyone!	-	-
+1798189110	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798189110	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798189110	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	trip		But you aren't fighting anyone!	-	-
+1798189110	cmd	DaBotTwo	37	30507	hyrule.are	standing	23	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798189111	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798189111	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798189111	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798189111	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798189112	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798189112	cmd	DaBotTwo	37	30507	hyrule.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798189114	cmd	DaBotTwo	37	30511	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces	-	+
+1798189115	cmd	DaBotTwo	37	30511	hyrule.are	standing	100	0	-	kill	wizzrobe	A red wizzrobe dodges your attack. // Your slash decimates a red wizzrobe! // A red wizzrobe parries your attack.	-	+
+1798189118	cmd	DaBotTwo	37	30511	hyrule.are	fighting	100	0	fight	bash		You SLAM into a red wizzrobe, and send it flying! // Your bash grazes a red wizzrobe.	-	-
+1798189119	skill	DaBotTwo	37	30511	hyrule.are	enhanced damage	88	89	success	(violence)
+1798189123	cmd	DaBotTwo	37	30511	hyrule.are	fighting	98	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
+1798189129	cmd	DaBotTwo	37	30511	hyrule.are	fighting	98	0	fight	bash		You SLAM into a red wizzrobe, and send it flying! // Your bash scratches a red wizzrobe.	-	-
+1798189135	cmd	DaBotTwo	37	30511	hyrule.are	fighting	97	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
+1798189141	cmd	DaBotTwo	37	30511	hyrule.are	fighting	97	0	fight	bash		You SLAM into a red wizzrobe, and send it flying! // Your bash grazes a red wizzrobe.	-	-
+1798189143	laid	-	0	0	-	2006	herb	39	a chervil leaf	7878	valley.are	scatter
+1798189143	laid	-	0	0	-	2007	herb	48	an alfalfa sprout	7818	valley.are	scatter
+1798189143	laid	-	0	0	-	2008	component	72	a minotaur's ear	5724	mid_ruin.are	scatter
