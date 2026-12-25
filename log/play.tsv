@@ -56452,3 +56452,31 @@
 1798167601	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
 1798167602	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
 1798167603	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your stab misses a stalfos. // Your stab hits a stalfos. // Your stab injures a stalfos.	-	-
+1798167609	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1798167619	got	DaBotTwo	6	30402	hyrule.are	30600	a recovery heart	potion	2	20000	autoloot	corpse of a stalfos
+1798167619	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	autoloot	corpse of a stalfos	14963133878
+1798167619	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	(violence)	corpse of a stalfos	14963133886
+1798167619	got	DaBotTwo	6	30402	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798167619	got	DaBotTwo	6	30402	hyrule.are	16	the guts of a stalfos	food	0	0	get	the floor
+1798167619	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a stalfos.	-	-
+1798167620	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798167620	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798167621	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	wear	all	You hold a recovery heart in your hands.	-	-
+1798167621	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798167623	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798167623	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798167623	cmd	DaBotTwo	6	30403	hyrule.are	standing	100	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798167624	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798167625	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	kill	stalfos	Your stab grazes a stalfos. // Your stab misses a stalfos. // Your stab scratches a stalfos.	-	-
+1798167628	cmd	DaBotTwo	6	30405	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1798167640	laid	-	0	0	-	2396	herb	46	a juniper berry	6023	haon.are	scatter
+1798167643	coin	DaBotTwo	6	30405	hyrule.are	+8	loot	autoloot	corpse of a stalfos	14963133894
+1798167643	coin	DaBotTwo	6	30405	hyrule.are	+8	loot	(violence)	corpse of a stalfos	14963133902
+1798167643	got	DaBotTwo	6	30405	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798167643	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798167644	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798167645	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798167645	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	wear	all		-	-
+1798167646	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	east		Level 1: Keese-Fouled Gallery //   The vaulted ceiling of this gallery vanishes into darkness, and the stale // air is thick with the musk of roosting bats. Droppings crust the floor	-	+
+1798167647	cmd	DaBotTwo	6	30406	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked north wall and dive aside. The blast opens a passage!	-	-
+1798167647	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	north		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
