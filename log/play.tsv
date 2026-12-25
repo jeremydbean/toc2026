@@ -37756,3 +37756,24 @@
 1798180167	laid	-	0	0	-	934	component	84	a vial of froghemoth saliva	24307	chess.are	scatter
 1798180169	cmd	DaBotTwo	6	30402	hyrule.are	fighting	75	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
 1798180216	laid	-	0	0	-	935	herb	53	a huckleberry	1436	htower.are	scatter
+1798180235	coin	DaBotTwo	6	30402	hyrule.are	+4	loot	autoloot	corpse of a stalfos	15317134553
+1798180235	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	(violence)	corpse of a stalfos	15317134561
+1798180235	got	DaBotTwo	6	30402	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798180235	got	DaBotTwo	6	30402	hyrule.are	12	the head of a stalfos	trash	0	0	get	the floor
+1798180235	cmd	DaBotTwo	6	30402	hyrule.are	standing	70	0	-	get	all	You get a small key. // You get the head of a stalfos.	-	-
+1798180236	cmd	DaBotTwo	6	30402	hyrule.are	standing	70	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798180238	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798180238	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798180239	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	wear	all		-	-
+1798180240	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798180241	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798180241	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798180241	cmd	DaBotTwo	6	30403	hyrule.are	standing	100	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798180242	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798180243	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	cast	'cause light' stalfos	You lost your concentration. // A stalfos's slash misses you.	-	-
+1798180247	cmd	DaBotTwo	6	30405	hyrule.are	fighting	93	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798180250	cmd	DaBotTwo	6	30405	hyrule.are	fighting	90	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798180253	cmd	DaBotTwo	6	30405	hyrule.are	fighting	90	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798180256	cmd	DaBotTwo	6	30405	hyrule.are	fighting	84	0	fight	cast	'cause light'	Your spell grazes a stalfos.	-	-
+1798180259	cmd	DaBotTwo	6	30405	hyrule.are	fighting	84	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
+1798180262	cmd	DaBotTwo	6	30405	hyrule.are	fighting	84	0	fight	cast	'cause light'	Your spell scratches a stalfos.	-	-
