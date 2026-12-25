@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1798232718
+LogO 1798232753
 Vers 4
 Desc You see something very special about him.
 ~
@@ -28,12 +28,13 @@ AbilRel 30
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6780234
+Plyd 6780269
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
 StashMax 500
 HyruleSecrets 8192
+ReportsSeen 0 0 1
 Scro 0
 Room 30401
 HMV  100150 100150 100100 100100 100000 100000
@@ -41,9 +42,9 @@ NewGold 77
 NewPlat 1005
 NewCopp 31
 NewSilv 86
-BankCP 18701383907399
-IntTime 1797447058
-IntTotal 3642761305547
+BankCP 19028658125775
+IntTime 1798224658
+IntTotal 3970035523923
 Dcount 0
 SavedOnce 1
 PkRec 0
@@ -125,7 +126,7 @@ AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
 AchSet bestiary-slain 10000 ~
 AchSet bestiary-seen 10000 ~
-LastOut  1798232718
+LastOut  1798232753
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1797472191
@@ -252,6 +253,7 @@ Sk 100 'dispel good'
 Sk 100 'dispel magic'
 Sk 100 'divine protection'
 Sk 100 'dust devil'
+Sk 100 'earthquake'
 Sk 100 'earth travel'
 Sk 100 'embalm'
 Sk 100 'enchant armor'
@@ -270,6 +272,7 @@ Sk 100 'frost shield'
 Sk 100 'gate'
 Sk 100 'giant strength'
 Sk 100 'geyser'
+Sk 100 'harm'
 Sk 100 'haste'
 Sk 100 'haven'
 Sk 100 'heat metal'
@@ -283,6 +286,7 @@ Sk 100 'know alignment'
 Sk 100 'lightning bolt'
 Sk 100 'locate object'
 Sk 100 'magic missile'
+Sk 100 'major globe'
 Sk 100 'mana convert'
 Sk 100 'mass healing'
 Sk 100 'mass invis'
@@ -291,6 +295,7 @@ Sk 100 'maze'
 Sk 100 'meteor swarm'
 Sk 100 'moonbeam'
 Sk 100 'pass door'
+Sk 100 'plague'
 Sk 100 'poison'
 Sk 100 'portal'
 Sk 100 'power gloves'
@@ -323,6 +328,7 @@ Sk 100 'trap the soul'
 Sk 100 'vampiric touch'
 Sk 100 'vengence'
 Sk 100 'death ray'
+Sk 100 'vortex'
 Sk 100 'ventriloquate'
 Sk 100 'waterfall'
 Sk 100 'weaken'
