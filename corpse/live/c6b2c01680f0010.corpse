@@ -5,9 +5,9 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 30440
 Level 17
-Timer 7856
+Timer 7846
 Died 1798046056
-Saved 1798179966
+Saved 1798180578
 Snapshot -
 State live
 Why -
@@ -112,8 +112,8 @@ Cost 347072
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 317 -1 -3 0 0 0
 Affect -1 17 -1 1 4 0 0
+AffD 'socket' 317 -1 -3 0 0 0
 ExDe gloomcharm torc rare provenance~ Gloomcharm, a torc, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044612000.
@@ -132,10 +132,10 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -3 0 0 0
-Affect -1 17 -1 -1 24 0 0
-Affect -1 17 -1 1 19 0 0
 Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 19 0 0
+Affect -1 17 -1 -1 24 0 0
+AffD 'socket' 317 -1 -3 0 0 0
 ExDe grimcharm pendant rare provenance~ Grimcharm, a pendant, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044611003.
@@ -155,8 +155,8 @@ Cost 347072
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 318 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe ironloop ring rare provenance~ Ironloop, a ring, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044611002.
@@ -175,9 +175,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 9 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 17 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 312 -1 9 0 0 0
 ExDe rimecoil band rare provenance~ Rimecoil, a band, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044611001.
@@ -234,9 +234,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 4 0 0
+AffD 'socket' 304 -1 1 0 0 0
 ExDe bonebinding girdle rare provenance~ Bonebinding, a girdle, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044610002.
@@ -256,12 +256,12 @@ Cost 347072
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 313 -1 9 0 0 0
-Affect -1 17 -1 16 12 0 0
-Affect -1 17 -1 2 19 0 0
-Affect -1 17 -1 1 19 0 0
-Affect -1 17 -1 1 18 0 0
 Affect -1 17 -1 2 18 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 19 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 16 12 0 0
+AffD 'socket' 313 -1 9 0 0 0
 ExDe ironmantle cape rare provenance~ Ironmantle, a cape, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044610001.
@@ -280,8 +280,8 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 1 0 0 0
 Affect -1 17 -1 -4 17 0 0
+AffD 'socket' 319 -1 1 0 0 0
 ExDe doombrace sleeves rare provenance~ Doombrace sleeves, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044610000.
@@ -300,11 +300,11 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-Affect -1 17 -1 11 12 0 0
-Affect -1 17 -1 1 4 0 0
-Affect -1 17 -1 -2 24 0 0
 Affect -1 17 -1 2 18 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 11 12 0 0
+AffD 'socket' 304 -1 1 0 0 0
 ExDe ashgrasp gloves rare provenance~ Ashgrasp gloves, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044609003.
@@ -323,12 +323,12 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 1 19 0 0
-Affect -1 17 -1 1 18 0 0
-Affect -1 17 -1 12 12 0 0
 Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 18 0 0
+Affect -1 17 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -1 0 0 0
 ExDe irontread sabatons rare provenance~ Irontread sabatons, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044609002.
@@ -347,9 +347,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 9 0 0 0
-Affect -1 17 -1 16 13 0 0
 Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 16 13 0 0
+AffD 'socket' 313 -1 9 0 0 0
 ExDe ironguard legguards rare provenance~ Ironguard legguards, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044609001.
@@ -369,11 +369,11 @@ Cost 347072
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 312 -1 9 0 0 0
-Affect -1 17 -1 1 1 0 0
-Affect -1 17 -1 2 19 0 0
-Affect -1 17 -1 12 12 0 0
 Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 1 1 0 0
+AffD 'socket' 312 -1 9 0 0 0
 ExDe mirehide breastplate rare provenance~ Mirehide, a breastplate, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044609000.
@@ -392,11 +392,11 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -3 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 17 -1 1 19 0 0
 Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 1 19 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 317 -1 -3 0 0 0
 ExDe ironcrown helm rare provenance~ Ironcrown, a helm, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044608003.
@@ -415,9 +415,9 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 1 0 0 0
-Affect -1 17 -1 1 4 0 0
 Affect -1 17 -1 -1 24 0 0
+Affect -1 17 -1 1 4 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe duskwall buckler rare provenance~ Duskwall, a buckler, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044608002.
@@ -437,8 +437,8 @@ Cost 347072
 Cond 100
 Repd 0
 Val  4 2 8 7 0
-AffD 'socket' 318 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe bloodedge mace rare provenance~ Bloodedge, a mace, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044608001.
@@ -458,9 +458,9 @@ Cost 347072
 Cond 100
 Repd 0
 Val  4 2 4 7 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 304 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe hollowbite mace rare provenance~ Hollowbite, a mace, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-23; serial 1798044608000.
