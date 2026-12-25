@@ -47828,3 +47828,19 @@
 1798159530	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	49	goto
 1798159530	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798159530	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798159537	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798159538	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798159538	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798159538	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798159538	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798159538	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798159539	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798159545	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798159545	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798159546	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798159547	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	A red wizzrobe parries your attack. // Your slash decimates a red wizzrobe! // A red wizzrobe dodges your attack.	-	-
+1798159550	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798159553	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798159556	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798159559	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798159562	cmd	DaBotTwo	37	30502	hyrule.are	fighting	81	0	fight	kick		Your kick misses a red wizzrobe.	-	-
