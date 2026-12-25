@@ -6871,3 +6871,7 @@
 1798163008	seal	DaBotTwo	43	2	Necro	30550	L7	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
 1798163010	seal	DaBotTwo	43	2	Necro	30550	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
 1798163067	cleared	DaBotTwo	44	2	Necro	30552	L7	foes=0
+1798163074	seal	DaBotTwo	44	2	Necro	30557	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
+1798163076	got	DaBotTwo	44	2	Necro	30545	L7	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798163077	seal	DaBotTwo	44	2	Necro	30545	L7	obj=30503 obj_name=a_cracked_east_wall dir=1 how=bomb
+1798163078	engage	DaBotTwo	44	2	Necro	30546	L7	foe=30314 foe_name=ancient_Aquamentus foe_hp=100 foe_max=2436 party=1 levels=44 classes=Necro hps=100 buffs=SH
