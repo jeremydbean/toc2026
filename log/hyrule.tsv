@@ -6809,3 +6809,17 @@
 1798162208	engage	DaBotTwo	39	2	Necro	30519	L6	foe=30223 foe_name=Gohma foe_hp=70 foe_max=2199 party=1 levels=39 classes=Necro hps=100 buffs=SH
 1798162285	flee	DaBotTwo	39	2	Necro	30519	L6	foe=30223 foe_name=Gohma guardian=1 foe_hp=32 secs=131 hp=19 foe_hit=714 foe_max=2199
 1798162288	engage	DaBotTwo	39	2	Necro	30519	L6	foe=30223 foe_name=Gohma foe_hp=32 foe_max=2199 party=1 levels=39 classes=Necro hps=100 buffs=SH
+1798162321	guardian-down	DaBotTwo	39	2	Necro	30519	L6	foe=30223 foe_name=Gohma secs=167 foe_max=2199 party=1 levels=39 classes=Necro hps=75 buffs=SH
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30635 obj_name=the_Dragon's_key type=key obj_level=33 how=guardian-key from=-
+1798162321	cleared	DaBotTwo	39	2	Necro	30519	L6	foes=0
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30735 obj_name=a_carapace_cuirass type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30738 obj_name=a_pair_of_shell_vambraces type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30740 obj_name=an_eye-clasped_belt type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30378 obj_name=the_Heart_Guard_of_the_Dragon type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30587 obj_name=the_Gohma_eye-lance type=weapon obj_level=40 how=autoloot from=corpse_of_Gohma
+1798162321	got	DaBotTwo	39	2	Necro	30519	L6	obj=30596 obj_name=the_Dragon's_Heart_Container type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798162329	got	DaBotTwo	39	2	Necro	30524	L6	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=get from=the_Dragon's_treasure_chest
+1798162330	leave	DaBotTwo	39	2	Necro	30524	L6	to=over how=enter secs=630 hp=71
+1798162330	enter	DaBotTwo	39	2	Necro	30282	over	from=L6 how=enter hp=71
+1798162330	crumbled	DaBotTwo	39	2	Necro	30282	over	dungeon=6 maps=1 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=6
+1798162332	leave	DaBotTwo	39	2	Necro	30282	over	to=out how=goto secs=2 hp=71
