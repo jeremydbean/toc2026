@@ -7721,3 +7721,11 @@
 1798173607	cleared	DaBotTwo	11	2	C	30430	L2	foes=0
 1798173650	cleared	DaBotTwo	11	2	C	30432	L2	foes=0
 1798173654	engage	DaBotTwo	11	2	C	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=300 party=1 levels=11 classes=C hps=79 buffs=-
+1798173677	death	DaBotTwo	11	2	C	30435	L2	foe=30218 foe_name=The_Dodongo guardian=1 foe_hp=19 secs=22 how=mob foe_hit=57 foe_max=300
+1798173677	leave	DaBotTwo	11	2	C	30435	L2	to=out how=death secs=235 hp=-6
+1798173702	got	DaBotTwo	11	2	C	2	out	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=load from=-
+1798173702	got	DaBotTwo	11	2	C	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
+1798173703	got	DaBotTwo	11	2	C	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
+1798173703	got	DaBotTwo	11	2	C	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798173703	got	DaBotTwo	11	2	C	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798173703	got	DaBotTwo	11	2	C	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
