@@ -30350,3 +30350,91 @@
 1798173000	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	practice		haste               95%  infravision         91%  sanctuary           95%   // ventriloquate       91%  axe                 91%  dagger              91%   // flail               91%  mace                91%  polearm             91%  	-	+
 1798173000	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	get	all corpse	I see no corpse here.	-	-
 1798173000	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	get	all	I see nothing here.	-	-
+1798173000	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	get	key	I see no key here.	-	-
+1798173001	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	wear	all	You must be level 46 to use the Demon's Heart Container. // You must be level 46 to use the Demon's dragonbone sword. // You must be level 46 to use the Heart Guard of the Demon.	-	+
+1798173001	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	get	all corpse	I see no corpse here.	-	-
+1798173001	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	get	key	I see no key here.	-	-
+1798173001	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1798173002	cmd	DaBotTwo	44	30546	hyrule.are	standing	46	0	-	open	east	Ok.	-	-
+1798173002	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	east		Level 7: Demon's Stepped Sanctum //   A hush fills this small, high chamber, broken only by a faint golden hum // from the stones themselves. The floor rises in shallow steps to a dais	-	+
+1798173002	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	get	all corpse	I see no corpse here.	-	-
+1798173002	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	get	key	I see no key here.	-	-
+1798173003	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	unlock	east	I see no door east here.	-	-
+1798173003	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	open	east	I see no door east here.	-	-
+1798173003	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	east		Alas, you cannot go that way.	-	-
+1798173003	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	unlock	chest	*Click*	-	-
+1798173004	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	0	-	open	chest	Ok.	-	-
+1798173004	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
+1798173004	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798173004	cmd	DaBotTwo	44	30547	hyrule.are	standing	46	9	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1798173004	cmd	DaBotTwo	44	30250	hyrule.are	standing	46	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1798173004	item	DaBotTwo	44	30250	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 7
+1798173005	cmd	DaBotTwo	44	30250	hyrule.are	standing	46	0	-	enter	portal	You do not see that here.	-	-
+1798173007	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	936	goto
+1798173007	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	46	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798173008	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	46	0	-	wake		You are already standing.	-	-
+1798173009	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	88447	14	advance
+1798173009	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	88447	0	advance
+1798173009	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	88447	0	advance
+1798173009	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	88447	0	advance
+1798173009	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	88447	0	advance
+1798173009	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	88447	0	advance
+1798173009	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	88447	0	advance
+1798173009	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	88447	0	advance
+1798173009	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	88447	0	advance
+1798173009	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	88447	0	advance
+1798173009	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	88447	0	advance
+1798173009	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	88447	0	advance
+1798173009	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	88447	0	advance
+1798173009	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	88447	0	advance
+1798173009	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	88447	0	advance
+1798173009	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	88447	0	advance
+1798173009	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	88447	0	advance
+1798173009	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	88447	0	advance
+1798173009	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	88447	0	advance
+1798173009	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	88447	0	advance
+1798173009	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	88447	0	advance
+1798173009	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	88447	0	advance
+1798173009	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	88447	0	advance
+1798173009	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	88447	0	advance
+1798173009	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	88447	0	advance
+1798173009	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	88447	0	advance
+1798173009	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	46	49	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 16/744 hp, 29/1758 m, 8/458 end 3/179 prac.	-	+
+1798173009	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Rimecharm of Valhalla.	-	+
+1798173009	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	drop	all	You drop the seventh Triforce shard. // You drop the Demon's Heart Container. // You drop the Demon's dragonbone sword.	-	+
+1798173009	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	purge		Room purged.	-	-
+1798173010	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	drop	all	You drop the third Triforce shard. // You drop the Magical Boomerang. // You drop the second Triforce shard.	-	+
+1798173010	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	purge		Room purged.	-	-
+1798173010	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	drop	all	You drop Rimewall of the Wastes. // You drop Emberreaver of Branani. // You drop Bloodreaver of Elestair.	-	-
+1798173010	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	purge		Room purged.	-	-
+1798173011	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798173011	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	30	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1798173011	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	32	-	set	char DaBotTwo class cleric	Your Class is now cleric.	-	-
+1798173011	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Grim mace	weapon	6	1224	dungeon	-
+1798173011	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic weapon cleric	You make a Grim mace (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173012	got	DaBotTwo	70	2	limbo_xmas.are	39820	an Arcane mace of the Owl	weapon	6	1224	dungeon	-
+1798173012	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic weapon cleric	You make an Arcane mace of the Owl (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173012	got	DaBotTwo	70	2	limbo_xmas.are	39829	a shield of Branani	armor	6	1224	dungeon	-
+1798173012	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic shield cleric	You make a shield of Branani (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173012	got	DaBotTwo	70	2	limbo_xmas.are	39824	a Champion's helm of Draga	armor	6	1224	dungeon	-
+1798173012	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic head cleric	You make a Champion's helm of Draga (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173012	got	DaBotTwo	70	2	limbo_xmas.are	39823	an Arcane hauberk of the Bear	armor	6	1224	dungeon	-
+1798173012	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic body cleric	You make an Arcane hauberk of the Bear (magic, level 6, for a cleric, 1 socket).	-	-
+1798173013	got	DaBotTwo	70	2	limbo_xmas.are	39825	Superior greaves of Elestair	armor	6	1224	dungeon	-
+1798173013	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic legs cleric	You make Superior greaves of Elestair (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173013	got	DaBotTwo	70	2	limbo_xmas.are	39826	sandals of Breas	armor	6	1224	dungeon	-
+1798173013	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic feet cleric	You make sandals of Breas (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173013	got	DaBotTwo	70	2	limbo_xmas.are	39827	gloves of the Boar	armor	6	1224	dungeon	-
+1798173013	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic hands cleric	You make gloves of the Boar (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173013	got	DaBotTwo	70	2	limbo_xmas.are	39828	Superior sleeves of the Hawk	armor	6	1224	dungeon	-
+1798173013	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic arms cleric	You make Superior sleeves of the Hawk (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173014	got	DaBotTwo	70	2	limbo_xmas.are	39830	a cloak of the Owl	armor	6	1224	dungeon	-
+1798173014	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic about cleric	You make a cloak of the Owl (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173014	got	DaBotTwo	70	2	limbo_xmas.are	39831	a girdle of the Bear	armor	6	1224	dungeon	-
+1798173014	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic waist cleric	You make a girdle of the Bear (magic, level 6, for a cleric, 1 socket).	-	-
+1798173014	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Keen bracer of Elestair	armor	6	1224	dungeon	-
+1798173014	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic wrist cleric	You make a Keen bracer of Elestair (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173014	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Keen cuff of Branani	armor	6	1224	dungeon	-
+1798173014	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic wrist cleric	You make a Keen cuff of Branani (magic, level 6, for a cleric, 0 sockets).	-	-
+1798173015	got	DaBotTwo	70	2	limbo_xmas.are	39833	a ring	armor	6	1224	dungeon	-
+1798173015	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	29	0	-	dungeon	loot 6 magic finger cleric	You make a ring (magic, level 6, for a cleric, 0 sockets).	-	-
