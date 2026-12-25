@@ -56967,3 +56967,20 @@
 1798168875	cmd	DaBotTwo	6	30413	hyrule.are	fighting	23	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798168875	cmd	DaBotTwo	6	30413	hyrule.are	fighting	23	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798168876	laid	-	0	0	-	2454	herb	47	a sprig of saffron	7443	sewer.are	scatter
+1798168883	cmd	DaBotTwo	6	30413	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168885	cmd	DaBotTwo	6	30413	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168887	cmd	DaBotTwo	6	30413	hyrule.are	fighting	14	0	fight	remove	weapon	You do not have that item.	-	-
+1798168887	cmd	DaBotTwo	6	30413	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168889	cmd	DaBotTwo	6	30413	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168895	cmd	DaBotTwo	6	30413	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168895	cmd	DaBotTwo	6	30413	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168896	cmd	DaBotTwo	6	30413	hyrule.are	fighting	5	0	fight	remove	weapon	You do not have that item.	-	-
+1798168896	cmd	DaBotTwo	6	30413	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168898	cmd	DaBotTwo	6	30413	hyrule.are	fighting	5	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168904	death	DaBotTwo	6	30413	hyrule.are	mob 30222 Aquamentus	killer_lvl=10 last=9 pound hp_before=-6 from=30222 age=0s big=9 pound from=30222 age=0s max_hp=99 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=23 burst_secs=10 cause=(violence)
+1798168904	area	DaBotTwo	6	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	1326	death
+1798168906	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	1	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798168906	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798168906	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798168908	cmd	DaBotTwo	6	4216	dresden_xmas.are	resting	100	0	-	stand		You stand up.	-	-
+1798168909	cmd	DaBotTwo	6	4216	dresden_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
