@@ -49395,3 +49395,83 @@
 1798160874	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
 1798160874	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
 1798160874	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798160880	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798160881	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798160882	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798160883	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798160883	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798160883	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798160883	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798160884	state	DaBotTwo	43	30529	hyrule.are	lvl=43 hp=753/753 mana=2328/2360 mv=439/442 align=-823 exp=92450 coin=14673026800 bank=0 qp=3269 prac=171 train=43 stash=2/50 remorts=2
+1798160884	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           43 | Class:      Monk | // | Played:   155 hours | Sex:           Male | Guild:      Monk | // | Age:       24 years | Race:         Human | Castle:     None |	-	+
+1798160884	area	DaBotTwo	43	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	11	goto
+1798160884	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798160886	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798160886	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	92450	36	advance
+1798160886	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	92450	0	advance
+1798160886	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	92450	0	advance
+1798160886	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	47	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 15/768 hp, 53/2413 m, 8/450 end 4/175 prac.	-	+
+1798160886	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	62	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1798160887	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	drop	all	You drop enemy bait. // You drop a quiver of arrows. // You drop a Blue Candle.	-	+
+1798160887	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	purge		Room purged.	-	-
+1798160887	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	drop	all	You drop Ravencoil of Elestair. // You drop Rimeband of the Abyss. // You drop Wrathband of Breas.	-	+
+1798160887	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	purge		Room purged.	-	-
+1798160888	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	drop	all	You are not carrying anything.	-	-
+1798160888	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	purge		Room purged.	-	-
+1798160888	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	30	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798160888	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	29	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798160889	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	29	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798160889	got	DaBotTwo	70	2	limbo_xmas.are	39820	Rimefang, a dagger	weapon	17	347072	dungeon	-
+1798160889	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare weapon necromancer	You make Rimefang, a dagger (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160889	got	DaBotTwo	70	2	limbo_xmas.are	39820	Grimbite, a dagger	weapon	17	347072	dungeon	-
+1798160889	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare weapon necromancer	You make Grimbite, a dagger (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160889	got	DaBotTwo	70	2	limbo_xmas.are	39829	Duskwall, a buckler	armor	17	347072	dungeon	-
+1798160889	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare shield necromancer	You make Duskwall, a buckler (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160890	got	DaBotTwo	70	2	limbo_xmas.are	39824	Gloombrow, a hood	armor	17	347072	dungeon	-
+1798160890	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare head necromancer	You make Gloombrow, a hood (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160890	got	DaBotTwo	70	2	limbo_xmas.are	39823	Grimshroud, a jerkin	armor	17	347072	dungeon	-
+1798160890	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare body necromancer	You make Grimshroud, a jerkin (rare, level 17, for a necromancer, 2 sockets).	-	-
+1798160890	got	DaBotTwo	70	2	limbo_xmas.are	39825	Doomguard legguards	armor	17	347072	dungeon	-
+1798160890	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare legs necromancer	You make Doomguard legguards (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160890	got	DaBotTwo	70	2	limbo_xmas.are	39826	Miretread boots	armor	17	347072	dungeon	-
+1798160890	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare feet necromancer	You make Miretread boots (rare, level 17, for a necromancer, 1 socket).	-	-
+1798160891	got	DaBotTwo	70	2	limbo_xmas.are	39827	Runegrip gloves	armor	17	347072	dungeon	-
+1798160891	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare hands necromancer	You make Runegrip gloves (rare, level 17, for a necromancer, 1 socket).	-	-
+1798160891	got	DaBotTwo	70	2	limbo_xmas.are	39828	Ashguard armguards	armor	17	347072	dungeon	-
+1798160891	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare arms necromancer	You make Ashguard armguards (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160891	got	DaBotTwo	70	2	limbo_xmas.are	39830	Grimmantle, a mantle	armor	17	347072	dungeon	-
+1798160891	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare about necromancer	You make Grimmantle, a mantle (rare, level 17, for a necromancer, 1 socket).	-	-
+1798160891	got	DaBotTwo	70	2	limbo_xmas.are	39831	Stormbinding, a belt	armor	17	347072	dungeon	-
+1798160891	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare waist necromancer	You make Stormbinding, a belt (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160892	got	DaBotTwo	70	2	limbo_xmas.are	39832	Doomcuff, a cuff	armor	17	347072	dungeon	-
+1798160892	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare wrist necromancer	You make Doomcuff, a cuff (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160892	got	DaBotTwo	70	2	limbo_xmas.are	39832	Doomband, a bracer	armor	17	347072	dungeon	-
+1798160892	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare wrist necromancer	You make Doomband, a bracer (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160892	got	DaBotTwo	70	2	limbo_xmas.are	39833	Grimloop, a band	armor	17	347072	dungeon	-
+1798160892	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare finger necromancer	You make Grimloop, a band (rare, level 17, for a necromancer, 0 sockets).	-	-
+1798160892	got	DaBotTwo	70	2	limbo_xmas.are	39833	Oakcoil, a signet	armor	17	347072	dungeon	-
+1798160892	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	66	0	-	dungeon	loot 17 rare finger necromancer	You make Oakcoil, a signet (rare, level 17, for a necromancer, 0 sockets).	-	-
