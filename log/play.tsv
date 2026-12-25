@@ -55246,3 +55246,21 @@
 1798166139	cmd	DaBotTwo	37	30505	hyrule.are	fighting	73	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798166142	cmd	DaBotTwo	37	30505	hyrule.are	fighting	73	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
 1798166146	cmd	DaBotTwo	37	30505	hyrule.are	fighting	73	0	fight	trip		Its feet aren't on the ground.	-	-
+1798166149	cmd	DaBotTwo	37	30505	hyrule.are	fighting	73	0	fight	dirt		A keese is blinded by the dirt in its eyes! // Your kicked dirt scratches a keese.	-	-
+1798166150	got	DaBotTwo	37	30505	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a keese
+1798166150	coin	DaBotTwo	37	30505	hyrule.are	+80000	loot	autoloot	corpse of a keese	14902904219
+1798166150	coin	DaBotTwo	37	30505	hyrule.are	+11000	loot	autoloot	corpse of a keese	14902915219
+1798166150	coin	DaBotTwo	37	30505	hyrule.are	+390	loot	autoloot	corpse of a keese	14902915609
+1798166150	coin	DaBotTwo	37	30505	hyrule.are	+930000	loot	autoloot	corpse of a keese	14903845609
+1798166150	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	14903845675
+1798166155	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798166155	cmd	DaBotTwo	37	30505	hyrule.are	standing	73	0	-	get	all	You get a small key.	-	-
+1798166155	item	DaBotTwo	37	30505	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798166155	cmd	DaBotTwo	37	30505	hyrule.are	standing	73	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel fully refreshed!	-	+
+1798166155	cmd	DaBotTwo	37	30505	hyrule.are	standing	76	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798166156	cmd	DaBotTwo	37	30506	hyrule.are	standing	76	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798166156	cmd	DaBotTwo	37	30506	hyrule.are	standing	76	0	-	open	gift	I see no gift here.	-	-
+1798166156	cmd	DaBotTwo	37	30507	hyrule.are	standing	76	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798166158	cmd	DaBotTwo	37	30507	hyrule.are	standing	76	0	-	kill	wizzrobe	Your stab MUTILATES a blue wizzrobe! // A blue wizzrobe dodges your attack. // A blue wizzrobe dodges your attack.	-	-
+1798166161	cmd	DaBotTwo	37	30507	hyrule.are	fighting	76	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798166163	cmd	DaBotTwo	37	30507	hyrule.are	fighting	73	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
