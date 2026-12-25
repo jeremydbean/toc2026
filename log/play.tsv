@@ -50489,3 +50489,108 @@
 1798161605	laid	-	0	0	-	1327	herb	42	a marjoram plant	10063	glitter.are	scatter
 1798161605	laid	-	0	0	-	1328	herb	51	a piece of kelp	10163	glitter.are	scatter
 1798161605	laid	-	0	0	-	1329	component	65	a dragon's scale	1614	wyvern.are	scatter
+1798161606	cmd	DaBotTwo	31	30482	hyrule.are	standing	65	0	-	north		Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that // pools around the blocks set in its corners, and some of the pools are thick	-	+
+1798161606	cmd	DaBotTwo	31	30482	hyrule.are	standing	65	0	-	north		Alas, you cannot go that way.	-	-
+1798161607	cmd	DaBotTwo	31	30483	hyrule.are	standing	65	0	-	east		Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air // carries a faint smell of smoke and scorched hide where bombs have been fed	-	+
+1798161608	cmd	DaBotTwo	31	30484	hyrule.are	standing	65	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1798161609	cmd	DaBotTwo	31	30486	hyrule.are	standing	65	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798161611	cmd	DaBotTwo	31	30488	hyrule.are	standing	65	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798161612	cmd	DaBotTwo	31	30492	hyrule.are	standing	65	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798161613	cmd	DaBotTwo	31	30492	hyrule.are	standing	65	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798161613	cmd	DaBotTwo	31	30492	hyrule.are	standing	65	0	-	open	west	Ok.	-	-
+1798161613	cmd	DaBotTwo	31	30491	hyrule.are	standing	65	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798161614	cmd	DaBotTwo	31	30491	hyrule.are	standing	65	0	-	cast	'icicle' gibdo	Your icicle === OBLITERATES === a gibdo!	-	-
+1798161615	skill	DaBotTwo	31	30491	hyrule.are	dagger	87	88	success	(violence)
+1798161617	cmd	DaBotTwo	31	30491	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798161620	cmd	DaBotTwo	31	30491	hyrule.are	fighting	62	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798161623	cmd	DaBotTwo	31	30491	hyrule.are	fighting	58	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a gibdo!	-	-
+1798161627	coin	DaBotTwo	31	30491	hyrule.are	+50000	loot	autoloot	corpse of a gibdo	14680984401
+1798161627	coin	DaBotTwo	31	30491	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	14680996401
+1798161627	coin	DaBotTwo	31	30491	hyrule.are	+337	loot	autoloot	corpse of a gibdo	14680996738
+1798161627	coin	DaBotTwo	31	30491	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	14681736738
+1798161627	coin	DaBotTwo	31	30491	hyrule.are	+62	loot	cast	corpse of a gibdo	14681736800
+1798161627	cmd	DaBotTwo	31	30491	hyrule.are	fighting	54	1	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo! // A gibdo is DEAD!! // You receive 183 experience points.	-	+
+1798161630	got	DaBotTwo	31	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798161630	got	DaBotTwo	31	30491	hyrule.are	12	the head of a gibdo	trash	0	0	get	the floor
+1798161630	cmd	DaBotTwo	31	30491	hyrule.are	standing	54	0	-	get	all	You get a small key. // You get the head of a gibdo.	-	-
+1798161630	cmd	DaBotTwo	31	30491	hyrule.are	standing	54	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798161630	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798161631	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798161631	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	wear	all		-	-
+1798161632	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798161633	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798161633	cmd	DaBotTwo	31	30490	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798161634	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798161634	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798161635	cmd	DaBotTwo	31	30489	hyrule.are	standing	100	0	-	kill	digdogger	Digdogger parries your attack. // Your stab maims Digdogger! // Your stab DISMEMBERS Digdogger!	-	-
+1798161637	cmd	DaBotTwo	31	30489	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ Digdogger!	-	-
+1798161640	cmd	DaBotTwo	31	30489	hyrule.are	fighting	91	0	fight	cast	'icicle'	Your icicle grazes Digdogger.	-	-
+1798161643	cmd	DaBotTwo	31	30489	hyrule.are	fighting	85	0	fight	cast	'icicle'	Your icicle injures Digdogger.	-	-
+1798161646	cmd	DaBotTwo	31	30489	hyrule.are	fighting	85	0	fight	cast	'icicle'	Your icicle decimates Digdogger!	-	-
+1798161650	cmd	DaBotTwo	31	30489	hyrule.are	fighting	82	0	fight	cast	'icicle'	Your icicle MANGLES Digdogger!	-	-
+1798161653	cmd	DaBotTwo	31	30489	hyrule.are	fighting	80	0	fight	cast	'icicle'	Your icicle MASSACRES Digdogger!	-	-
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30673	a pair of sand-lizard boots	armor	33	54450000	autoloot	corpse of Digdogger
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30672	a pair of lizard-hide armguards	armor	33	54450000	autoloot	corpse of Digdogger
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30729	a lizard-crest helm	armor	33	54450000	autoloot	corpse of Digdogger
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798161654	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798161654	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	14684736800
+1798161654	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	14684742800
+1798161654	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	14684742896
+1798161654	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	14685042896
+1798161654	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	14685042968
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39822	Runegrip fist wraps	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39822	Grimgrasp fist wraps	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39824	Duskcrown, a coif	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39823	Wrathmail, a robe	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39825	Ironguard leggings	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39826	Doomstride sandals	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39828	Nightguard sleeves	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39830	Embermantle, a cape	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39831	Nightbinding, a belt	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39832	Grimband, a cuff	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39832	Bloodcuff, an armband	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39833	Rimeloop, a signet	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39833	Ironcoil, a ring	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39834	Duskcharm, a pendant	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	39834	Ironcharm, a pendant	armor	30	1836720	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30411	the dungeon raft	boat	16	61250000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30412	the stepladder	armor	22	101250000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30543	a quiver of arrows	treasure	8	800000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30227	a small key	key	1	0	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30227	a small key	key	1	0	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30227	a small key	key	1	0	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30413	the Recorder	armor	30	145800000	own-corpse	corpse of DaBotTwo
+1798161657	got	DaBotTwo	31	30489	hyrule.are	30695	a bomb	treasure	1	0	own-corpse	corpse of DaBotTwo
+1798161657	cmd	DaBotTwo	31	30489	hyrule.are	standing	78	2	-	get	all corpse	You get Runegrip fist wraps from corpse of DaBotTwo. // About the same as Duskgrip gloves (+1 hidden). // You get Grimgrasp fist wraps from corpse of DaBotTwo.	-	+
+1798161657	got	DaBotTwo	31	30489	hyrule.are	13	the heart of Digdogger	food	0	0	get	the floor
+1798161657	got	DaBotTwo	31	30489	hyrule.are	11	corpse of DaBotTwo	pc corpse	31	0	get	the floor
+1798161657	cmd	DaBotTwo	31	30489	hyrule.are	standing	78	9	-	get	all	You get the heart of Digdogger. // You get corpse of DaBotTwo.	-	-
+1798161657	cmd	DaBotTwo	31	30489	hyrule.are	standing	78	0	-	get	key	I see no key here.	-	-
+1798161658	cmd	DaBotTwo	31	30489	hyrule.are	standing	78	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1798161658	cmd	DaBotTwo	31	30489	hyrule.are	standing	78	0	-	wear	'grimgrasp fist wraps'	You stop using Duskgrip gloves. // You wear Grimgrasp fist wraps on your hands.	-	-
+1798161658	cmd	DaBotTwo	31	30489	hyrule.are	standing	75	0	-	wear	'wrathmail robe'	You stop using Bloodmail, a breastplate. // You wear Wrathmail, a robe on your body.	-	-
+1798161658	cmd	DaBotTwo	31	30489	hyrule.are	standing	72	0	-	wear	'embermantle cape'	You stop using Miremantle, a mantle. // You wear Embermantle, a cape about your body.	-	-
+1798161659	cmd	DaBotTwo	31	30489	hyrule.are	standing	69	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs. // You already hold the second Triforce shard; one is all the Triforce needs. // You already hold the third Triforce shard; one is all the Triforce needs.	-	+
+1798161659	cmd	DaBotTwo	31	30489	hyrule.are	standing	69	0	-	get	key	I see no key here.	-	-
+1798161659	cmd	DaBotTwo	31	30489	hyrule.are	standing	69	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798161659	cmd	DaBotTwo	31	30489	hyrule.are	standing	69	0	-	open	north	Ok.	-	-
+1798161659	laid	-	0	0	-	1338	herb	42	a marjoram plant	5366	mirror.are	scatter
+1798161659	laid	-	0	0	-	1339	component	86	an inert gelatinous cube	19168	rome.are	scatter
+1798161660	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	north		Level 5: Sanctum of Turning Lizards //   Lizards carved in pale grey stone line this quiet sanctum above the // battered den, every one turning its head toward an iron-banded chest locked	-	+
+1798161660	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs. // You already hold the second Triforce shard; one is all the Triforce needs. // You already hold the third Triforce shard; one is all the Triforce needs.	-	+
+1798161660	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	get	key	I see no key here.	-	-
+1798161660	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	unlock	north	I see no door north here.	-	-
+1798161661	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	open	north	I see no door north here.	-	-
+1798161661	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	north		Alas, you cannot go that way.	-	-
+1798161662	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798161662	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	0	-	open	chest	Ok.	-	-
+1798161662	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
+1798161662	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798161662	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	10	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
