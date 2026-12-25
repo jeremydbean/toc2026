@@ -42668,3 +42668,37 @@
 1798186263	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30543	You create a quiver of arrows.	-	-
 1798186263	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
 1798186263	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798186263	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1798186264	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	practice		axe                 78%  dagger              78%  flail               78%   // mace                78%  spear               78%  sword               78%   // whip                78%  bash                78%  disarm              78%  	-	+
+1798186264	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Glowing) the second Triforce shard	-	+
+1798186264	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Bloodcoil, a signet	-	+
+1798186266	census	-	0	0	-	herbs=80/150 components=55/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=24 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=51 mobs_fought=13 secs=900
+1798186269	area	DaBotTwo	17	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798186269	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798186271	area	DaBotTwo	17	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798186271	cmd	DaBotTwo	17	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798186272	cmd	DaBotTwo	17	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798186273	cmd	DaBotTwo	17	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798186274	cmd	DaBotTwo	17	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798186276	cmd	DaBotTwo	17	30220	hyrule.are	standing	100	0	-	west		The Herb-Gatherers' Wood //   Tall trees stand well apart here, and a worn trail winds between them to // the north, east and west. A cave mouth above the trail breathes a bitter	-	+
+1798186277	cmd	DaBotTwo	17	30219	hyrule.are	standing	100	0	-	west		Bramble Wood //   Thorny brambles crowd between the trunks, snagging cloth and skin alike, // and the trail weaves a careful line through them. A bush beside the path	-	+
+1798186278	cmd	DaBotTwo	17	30204	hyrule.are	standing	100	0	-	south		Path to the Manji //   A narrow trail winds east through the southern forest toward a ring of // trees that grow in a pattern too regular to be natural, set like spokes	-	+
+1798186279	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	east		Grove of the Manji //   A ring of tall trees encloses a hushed clearing, and at its center a squat // stone entrance is carved with a turning four-armed cross, the sign of the	-	+
+1798186281	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	down		Level 3: Manji Gate //   Green-tinged stone closes around this entrance hall, its walls carved with // angular hooked patterns that turn in on themselves like the dungeon's own	-	+
+1798186283	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	west		Level 3: Ooze Chamber //   Thick, glistening puddles of slime spread across this square chamber, and // the stone is stained a sickly green where they have dried. Some of the	-	+
+1798186284	cmd	DaBotTwo	17	30439	hyrule.are	standing	100	0	-	north		Level 3: Streaked Hall //   Long streaks of slime run down the walls of this hall, as if something // heavy had tried to climb them and slid back down. The air is damp and	-	+
+1798186285	cmd	DaBotTwo	17	30442	hyrule.are	standing	100	0	-	north		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1798186286	cmd	DaBotTwo	17	30441	hyrule.are	standing	100	0	-	west		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
+1798186287	cmd	DaBotTwo	17	30446	hyrule.are	standing	100	0	-	north		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
+1798186288	cmd	DaBotTwo	17	30445	hyrule.are	standing	100	0	-	west		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798186289	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798186291	skill	DaBotTwo	17	30440	hyrule.are	second attack	78	79	success	kill
+1798186291	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	kill	darknut	A red darknut parries your attack. // A red darknut parries your attack. // Your slash scratches a red darknut.	-	+
+1798186293	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798186296	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick hits a red darknut.	-	-
+1798186299	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick grazes a red darknut.	-	-
+1798186302	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798186306	cmd	DaBotTwo	17	30440	hyrule.are	fighting	100	0	fight	kick		Your kick misses a red darknut.	-	-
+1798186307	laid	-	0	0	-	1743	component	85	a vial of crushed tarrasque scale	13050	lakes.are	scatter
+1798186309	cmd	DaBotTwo	17	30440	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a red darknut.	-	-
+1798186312	cmd	DaBotTwo	17	30440	hyrule.are	fighting	98	0	fight	kick		Your kick hits a red darknut.	-	-
