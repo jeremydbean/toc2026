@@ -48662,3 +48662,29 @@
 1798160197	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
 1798160197	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798160197	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798160200	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798160203	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798160204	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798160204	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 88%   // dagger              88%  flail               88%  mace                88%   // polearm             88%  spear               88%  sword               88%  	-	+
+1798160204	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1798160204	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Embercoil, a band	-	+
+1798160205	area	DaBotTwo	37	2401	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	26	at
+1798160205	area	DaBotTwo	37	2	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	0	at
+1798160205	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	at	hermie look hermie	Hermie is the reason Herbie is always running late.  Where he tears around // the world patching people up one emergency at a time, she picked a spot, // put her feet down, and started keeping a list.	-	+
+1798160205	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	0	goto
+1798160205	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160205	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160205	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798160206	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798160207	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798160207	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798160208	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798160212	area	DaBotTwo	37	2401	dresden_xmas.are	hyrule.are	dresden_xmas.are	5	at
+1798160212	area	DaBotTwo	37	30282	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798160212	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	at	hermie heal all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1798160212	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798160214	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798160215	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	1	-	kill	wizzrobe	Your slash misses a red wizzrobe. // Your slash MANGLES a red wizzrobe! // Your slash MASSACRES a red wizzrobe!	-	+
+1798160218	cmd	DaBotTwo	37	30502	hyrule.are	fighting	97	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798160220	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798160223	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	nerve		You cannot hold a weapon and do this.	-	-
