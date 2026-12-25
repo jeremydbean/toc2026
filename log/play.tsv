@@ -41356,3 +41356,21 @@
 1798184746	achieved	Darzog	1	3700	school.are	visit-mud-school	5	5	login
 1798184748	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue goriya!	-	-
 1798184751	cmd	DaBotTwo	43	30540	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle does UNSPEAKABLE things to a blue goriya!	-	-
+1798184754	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798184755	cmd	Darzog	1	3700	school.are	standing	100	0	-	look		Entrance to Mud School //   This is the entrance to the Merc Mud School.  Go north to go through mud // school.  If you have been here before and want to go directly to the arena,	-	+
+1798184757	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue goriya!	-	-
+1798184758	cmd	Darzog	1	3700	school.are	standing	100	0	-	inventory		You are carrying: //      Nothing.	-	-
+1798184760	state	Darzog	1	3700	school.are	lvl=1 hp=20/20 mana=100/100 mv=100/100 align=750 exp=0 coin=0 bank=0 qp=0 prac=5 train=3 stash=0/50 remorts=0
+1798184760	cmd	Darzog	1	3700	school.are	standing	100	0	-	score		| Name:       Darzog | Level:          1 | Class:     Warrior | // | Played:    0 hours | Sex:         Male | Guild:        None | // | Age:      17 years | Race:     Saurian | Castle:       None |	-	+
+1798184760	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798184761	skill	DaBotTwo	43	30540	hyrule.are	dagger	91	92	success	(violence)
+1798184764	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798184764	cmd	Darzog	1	3700	school.are	standing	100	0	-	who		[ 1 Saurian W     ] Darzog the Swordpupil // [43 Human   Necro ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 2	-	-
+1798184767	cmd	DaBotTwo	43	30540	hyrule.are	fighting	94	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798184770	got	DaBotTwo	43	30540	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a blue goriya
+1798184770	coin	DaBotTwo	43	30540	hyrule.are	+21400	loot	autoloot	corpse of a blue goriya	15434706676
+1798184770	coin	DaBotTwo	43	30540	hyrule.are	+161	loot	autoloot	corpse of a blue goriya	15434706837
+1798184770	coin	DaBotTwo	43	30540	hyrule.are	+1120000	loot	autoloot	corpse of a blue goriya	15435826837
+1798184770	coin	DaBotTwo	43	30540	hyrule.are	+88	loot	cast	corpse of a blue goriya	15435826925
+1798184770	skill	DaBotTwo	43	30540	hyrule.are	icicle	91	92	success	cast
+1798184770	cmd	DaBotTwo	43	30540	hyrule.are	fighting	89	2	fight	cast	'icicle'	Your icicle does UNSPEAKABLE things to a blue goriya! // A blue goriya is DEAD!! // You receive 184 experience points.	-	+
