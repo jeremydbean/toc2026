@@ -47110,3 +47110,11 @@
 1798226893	cmd	Alaric	48	16003	pirate.are	standing	100	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
 1798226894	cmd	Alaric	48	16004	pirate.are	standing	100	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
 1798226896	cmd	Alaric	48	16004	pirate.are	standing	100	0	-	look	bu	He looks like the quiet type.  But don't let looks deceive you, he could // be very deadly in combat. // The bucaneer has been battered quite a bit.	-	+
+1798226905	cmd	Alaric	48	16004	pirate.are	standing	100	0	-	cast		You lost your concentration.	-	-
+1798226910	skill	Alaric	48	16004	pirate.are	bless	75	76	success	cast
+1798226910	cmd	Alaric	48	16004	pirate.are	standing	100	0	-	cast		You feel righteous. // You have become better at bless!	-	-
+1798226915	cmd	Alaric	48	16004	pirate.are	standing	100	0	-	kill	dr	Your stab grazes The drunk pirate. [-6] // The drunk pirate dodges your attack. // You find an opening and bring your second weapon in!	-	+
+1798226941	coin	Alaric	48	16004	pirate.are	+1000000	loot	autogold	corpse of The drunk pirate	37632504807
+1798226941	coin	Alaric	48	16004	pirate.are	+500	loot	autogold	corpse of The drunk pirate	37632505307
+1798226941	coin	Alaric	48	16004	pirate.are	+6	loot	autogold	corpse of The drunk pirate	37632505313
+1798226941	coin	Alaric	48	16004	pirate.are	+20000	loot	autogold	corpse of The drunk pirate	37632525313
