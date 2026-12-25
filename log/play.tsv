@@ -55207,3 +55207,36 @@
 1798166084	cmd	DaBotTwo	37	30502	hyrule.are	fighting	78	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
 1798166090	cmd	DaBotTwo	37	30502	hyrule.are	fighting	78	0	fight	dirt		Your kicked dirt misses a red wizzrobe.	-	-
 1798166090	laid	-	0	0	-	2138	component	66	a strand of hair	17736	landoz.are	scatter
+1798166096	cmd	DaBotTwo	37	30502	hyrule.are	fighting	79	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798166096	cmd	DaBotTwo	37	30502	hyrule.are	fighting	79	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166097	cmd	DaBotTwo	37	30502	hyrule.are	fighting	79	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798166100	cmd	DaBotTwo	37	30502	hyrule.are	fighting	79	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
+1798166106	cmd	DaBotTwo	37	30502	hyrule.are	fighting	77	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
+1798166111	cmd	DaBotTwo	37	30502	hyrule.are	fighting	75	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798166111	got	DaBotTwo	37	30502	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red wizzrobe
+1798166111	got	DaBotTwo	37	30502	hyrule.are	30615	a bottled fairy	potion	33	600000	autoloot	corpse of a red wizzrobe
+1798166111	coin	DaBotTwo	37	30502	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	14902253858
+1798166111	coin	DaBotTwo	37	30502	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	14902254143
+1798166111	coin	DaBotTwo	37	30502	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	14902824143
+1798166111	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	14902824219
+1798166112	cmd	DaBotTwo	37	30502	hyrule.are	standing	75	0	-	hamstring		Hamstring whom?	-	-
+1798166112	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798166112	got	DaBotTwo	37	30502	hyrule.are	15	the leg of a red wizzrobe	food	0	0	get	the floor
+1798166112	cmd	DaBotTwo	37	30502	hyrule.are	standing	75	0	-	get	all	You get a small key. // You get the leg of a red wizzrobe.	-	-
+1798166113	item	DaBotTwo	37	30502	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798166113	cmd	DaBotTwo	37	30502	hyrule.are	standing	75	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 17 quest points!	-	-
+1798166114	cmd	DaBotTwo	37	30502	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1798166114	cmd	DaBotTwo	37	30502	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1798166114	cmd	DaBotTwo	37	30502	hyrule.are	standing	75	0	-	wear	all		-	-
+1798166115	cmd	DaBotTwo	37	30501	hyrule.are	standing	75	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798166116	cmd	DaBotTwo	37	30501	hyrule.are	standing	75	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798166116	cmd	DaBotTwo	37	30501	hyrule.are	standing	75	0	-	open	west	Ok.	-	-
+1798166116	cmd	DaBotTwo	37	30500	hyrule.are	standing	75	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798166117	cmd	DaBotTwo	37	30503	hyrule.are	standing	75	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798166118	cmd	DaBotTwo	37	30505	hyrule.are	standing	75	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798166119	cmd	DaBotTwo	37	30505	hyrule.are	standing	75	0	-	kill	keese	A keese dodges your attack. // Your stab mauls a keese. // Your stab injures a keese.	-	-
+1798166122	cmd	DaBotTwo	37	30505	hyrule.are	fighting	76	0	fight	jab		A keese answers to Hyrule; no jab will silence it.	-	-
+1798166124	cmd	DaBotTwo	37	30505	hyrule.are	fighting	75	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166127	cmd	DaBotTwo	37	30505	hyrule.are	fighting	75	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
+1798166130	cmd	DaBotTwo	37	30505	hyrule.are	fighting	73	0	fight	trip		Its feet aren't on the ground.	-	-
+1798166133	cmd	DaBotTwo	37	30505	hyrule.are	fighting	71	0	fight	dirt		A keese is blinded by the dirt in its eyes! // Your kicked dirt scratches a keese.	-	-
