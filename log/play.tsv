@@ -46570,3 +46570,21 @@
 1798216023	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	look		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1798216024	state	Alaric	47	2401	dresden_xmas.are	lvl=47 hp=1495/1511 mana=3903/4051 mv=190/1275 align=939 exp=95998 coin=2386201177 bank=35147907094 qp=5499 prac=214 train=114 stash=97/350 remorts=4
 1798216024	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	3	-	score		| Name:        Alaric | Level:           47 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798216026	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	who		[47 Human   C/C   ] Alaric, here to help. // Players found: 1	-	-
+1798216028	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	look		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798216031	cmd	Alaric	47	4649	dresden_xmas.are	standing	98	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798216032	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798216032	cmd	Alaric	47	2410	dresden_xmas.are	standing	98	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798216032	cmd	Alaric	47	2411	dresden_xmas.are	standing	98	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1798216032	cmd	Alaric	47	2414	dresden_xmas.are	standing	98	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1798216033	cmd	Alaric	47	2497	dresden_xmas.are	standing	98	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798216033	cmd	Alaric	47	2497	dresden_xmas.are	standing	98	0	-	up		Alas, you cannot go that way.	-	-
+1798216033	cmd	Alaric	47	2497	dresden_xmas.are	standing	98	0	-	aquest		.-[ AQUEST Commands ]-----------------------------------------. // |  INFO      View quest status or summary // |  POINTS    Check your quest point balance	-	+
+1798216037	cmd	Alaric	47	2497	dresden_xmas.are	standing	98	0	-	aquest	list	You ask Questor Thews for a list of quest items. // .-[ Quest Shop ]-----------------------------------------------. // |  Item                               Cost	-	+
+1798216055	cmd	Alaric	47	2497	dresden_xmas.are	standing	98	0	-	wake		You are already standing.	-	-
+1798216056	cmd	Alaric	47	2497	dresden_xmas.are	standing	98	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798216058	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	enter	do	You enter The Rescue Portal // Your stomach flip flops. Everything goes black for a moment. // Center of Christmas Tree Square.	-	+
+1798216059	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	affect		You are not affected by any spells.	-	-
+1798216060	cmd	Alaric	47	2401	dresden_xmas.are	standing	98	0	-	cast		You lost your concentration.	-	-
+1798216063	coin	Alaric	47	2401	dresden_xmas.are	+87869767	bank	interest	bank	37621978038
+1798216064	cmd	Alaric	47	2401	dresden_xmas.are	standing	100	0	-	cast		You feel righteous.	-	-
