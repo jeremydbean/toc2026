@@ -40263,3 +40263,11 @@
 1798183607	cmd	DaBotTwo	30	30489	hyrule.are	fighting	25	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798183608	cmd	DaBotTwo	30	30489	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798183611	cmd	DaBotTwo	30	30489	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798183613	cmd	DaBotTwo	30	30490	hyrule.are	fighting	15	0	fight	flee		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798183614	cmd	DaBotTwo	30	30490	hyrule.are	standing	15	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798183616	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798183616	cmd	DaBotTwo	30	30490	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798183616	cmd	DaBotTwo	30	30489	hyrule.are	standing	100	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798183617	cmd	DaBotTwo	30	30489	hyrule.are	fighting	99	0	fight	cast	'icicle'	Your icicle maims Digdogger!	-	-
+1798183620	cmd	DaBotTwo	30	30489	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle MUTILATES Digdogger!	-	-
+1798183624	cmd	DaBotTwo	30	30489	hyrule.are	fighting	95	0	fight	cast	'icicle'	Your icicle DISMEMBERS Digdogger!	-	-
