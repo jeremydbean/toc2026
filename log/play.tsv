@@ -44589,3 +44589,36 @@
 1798188896	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
 1798188896	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
 1798188897	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798188903	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798188903	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798188905	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798188906	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	kill	wizzrobe	A red wizzrobe parries your attack. // Your slash misses a red wizzrobe. // Your slash injures a red wizzrobe.	-	+
+1798188909	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798188911	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798188914	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798188917	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	kick		Your kick misses a red wizzrobe.	-	-
+1798188920	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798188924	cmd	DaBotTwo	37	30502	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798188927	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick injures a red wizzrobe.	-	-
+1798188930	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick hits a red wizzrobe.	-	-
+1798188933	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798188937	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798188940	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	2	fight	kick		Your kick scratches a red wizzrobe.	-	-
+1798188943	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a red wizzrobe.	-	-
+1798188946	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick wounds a red wizzrobe.	-	-
+1798188949	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	time		It is 2 o'clock pm, Day of Deception, 30th the Month of the Battle. // TOC started up at Fri Dec 25 06:26:06 2026 // The system time is Fri Dec 25 08:55:49 2026	-	+
+1798188950	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	kick		Your kick misses a red wizzrobe.	-	-
+1798188952	cmd	DaBotTwo	37	30502	hyrule.are	fighting	94	0	fight	kick		Your kick injures a red wizzrobe.	-	-
+1798188953	coin	DaBotTwo	37	30502	hyrule.are	+20400	loot	autoloot	corpse of a red wizzrobe	15493085445
+1798188953	coin	DaBotTwo	37	30502	hyrule.are	+401	loot	autoloot	corpse of a red wizzrobe	15493085846
+1798188953	coin	DaBotTwo	37	30502	hyrule.are	+640000	loot	autoloot	corpse of a red wizzrobe	15493725846
+1798188953	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	15493725922
+1798188955	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798188955	cmd	DaBotTwo	37	30502	hyrule.are	standing	87	0	-	get	all	You get a small key.	-	-
+1798188956	cmd	DaBotTwo	37	30502	hyrule.are	standing	87	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798188956	cmd	DaBotTwo	37	30502	hyrule.are	standing	87	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798188958	cmd	DaBotTwo	37	30502	hyrule.are	standing	87	0	-	get	key	I see no key here.	-	-
+1798188959	cmd	DaBotTwo	37	30502	hyrule.are	standing	87	0	-	get	key	I see no key here.	-	-
+1798188959	cmd	DaBotTwo	37	30502	hyrule.are	standing	87	0	-	wear	all		-	-
+1798188959	cmd	DaBotTwo	37	30501	hyrule.are	standing	87	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798188961	cmd	DaBotTwo	37	30501	hyrule.are	standing	88	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
