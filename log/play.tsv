@@ -31687,3 +31687,15 @@
 1798174166	cmd	DaBotTwo	17	30449	hyrule.are	fighting	30	0	fight	cast	'cure critical'	You lost your concentration.	-	-
 1798174170	cmd	DaBotTwo	17	30449	hyrule.are	fighting	23	0	fight	cast	'cure critical'	You feel better!	-	-
 1798174173	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	cast	'cure critical'	You lost your concentration.	-	-
+1798174176	cmd	DaBotTwo	17	30444	hyrule.are	fighting	16	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798174177	cmd	DaBotTwo	17	30444	hyrule.are	standing	16	0	-	cast	'cure critical'	You feel better!	-	-
+1798174183	cmd	DaBotTwo	17	30444	hyrule.are	standing	23	0	-	cast	'cure critical'	You feel better!	-	-
+1798174187	cmd	DaBotTwo	17	30444	hyrule.are	standing	32	0	-	cast	'cure critical'	You feel better!	-	-
+1798174190	cmd	DaBotTwo	17	30444	hyrule.are	standing	44	0	-	cast	'cure critical'	You feel better!	-	-
+1798174193	cmd	DaBotTwo	17	30444	hyrule.are	standing	53	0	-	cast	'cure critical'	You feel better!	-	-
+1798174196	cmd	DaBotTwo	17	30444	hyrule.are	standing	63	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798174196	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798174197	refused	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798174198	cmd	DaBotTwo	17	30449	hyrule.are	fighting	94	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You MUTILATE Manhandla!	-	-
+1798174200	cmd	DaBotTwo	17	30449	hyrule.are	fighting	89	0	fight	cast	'icicle'	Your icicle scratches Manhandla.	-	-
+1798174203	cmd	DaBotTwo	17	30449	hyrule.are	fighting	79	0	fight	cast	'icicle'	Your icicle decimates Manhandla!	-	-
