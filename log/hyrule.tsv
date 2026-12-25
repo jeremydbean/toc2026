@@ -7269,3 +7269,8 @@
 1798166912	got	DaBotTwo	43	2	T	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798166912	got	DaBotTwo	43	2	T	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1798166913	got	DaBotTwo	43	2	T	2	out	obj=30548 obj_name=enemy_bait type=food obj_level=8 how=load from=-
+1798166922	enter	DaBotTwo	43	2	T	30200	over	from=out how=enter hp=100
+1798166932	leave	DaBotTwo	43	2	T	30271	over	to=L1 how=down secs=10 hp=100
+1798166932	enter	DaBotTwo	43	2	T	30401	L1	from=over how=down hp=100
+1798166934	leave	DaBotTwo	43	2	T	30401	L1	to=over how=up secs=2 hp=100
+1798166934	enter	DaBotTwo	43	2	T	30271	over	from=L1 how=up hp=100
