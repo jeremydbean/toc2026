@@ -1,429 +1,0 @@
-#CORPSE
-Id c6b2df3ed062056
-Owner DaBotTwo
-Uid P6b249d2c030bb547
-Owned 1
-Room 30435
-Level 11
-Timer 10080
-Died 1798173677
-Saved 1798173677
-Snapshot -
-State live
-Why -
-Objects 24
-Vers 4
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear -1
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear -1
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear -1
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  two bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  2 0 0 0 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name torc magic~
-ShD  a torc~
-Desc A torc lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-ExDe torc magic provenance~ a torc, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173411000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name pendant magic~
-ShD  a pendant~
-Desc A pendant lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-ExDe pendant magic provenance~ a pendant, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173410003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name band magic~
-ShD  a band~
-Desc A band lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe band magic provenance~ a band, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173410002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name signet bear magic~
-ShD  a signet of the Bear~
-Desc A signet of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 11 -1 1 1 0 0
-ExDe signet bear magic provenance~ a signet of the Bear, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173410001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cuff owl magic~
-ShD  a cuff of the Owl~
-Desc A cuff of the Owl lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 1 4 0 0
-ExDe cuff owl magic provenance~ a cuff of the Owl, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173410000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen armband draga magic~
-ShD  a Keen armband of Draga~
-Desc A Keen armband of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 1 18 0 0
-Affect -1 11 -1 1 19 0 0
-ExDe keen armband draga magic provenance~ a Keen armband of Draga, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173409003.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sash elestair magic~
-ShD  a sash of Elestair~
-Desc A sash of Elestair lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 2 12 0 0
-ExDe sash elestair magic provenance~ a sash of Elestair, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173409002.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name arcane cloak devota magic~
-ShD  an Arcane cloak of Devota~
-Desc An Arcane cloak of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 9 12 0 0
-Affect -1 11 -1 1 4 0 0
-ExDe arcane cloak devota magic provenance~ an Arcane cloak of Devota, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173409001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name vambraces elestair magic~
-ShD  vambraces of Elestair~
-Desc Vambraces of Elestair lie here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 4 12 0 0
-ExDe vambraces elestair magic provenance~ vambraces of Elestair, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173409000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name lucky gauntlets devota magic~
-ShD  Lucky gauntlets of Devota~
-Desc Lucky gauntlets of Devota lie here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 -1 24 0 0
-Affect -1 11 -1 3 12 0 0
-Affect -1 11 -1 1 4 0 0
-ExDe lucky gauntlets devota magic provenance~ Lucky gauntlets of Devota, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173408003.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name warding sandals devota magic~
-ShD  Warding sandals of Devota~
-Desc Warding sandals of Devota lie here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 -1 17 0 0
-Affect -1 11 -1 1 4 0 0
-ExDe warding sandals devota magic provenance~ Warding sandals of Devota, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173408002.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name superior leggings magic~
-ShD  Superior leggings~
-Desc Superior leggings lie here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe superior leggings magic provenance~ Superior leggings, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173408001.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name grim robe branani magic~
-ShD  a Grim robe of Branani~
-Desc A Grim robe of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 11 -1 -1 24 0 0
-Affect -1 11 -1 1 19 0 0
-ExDe grim robe branani magic provenance~ a Grim robe of Branani, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173408000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name arcane coif oak magic~
-ShD  an Arcane coif of the Oak~
-Desc An Arcane coif of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 9 12 0 0
-Affect -1 11 -1 7 13 0 0
-ExDe arcane coif oak magic provenance~ an Arcane coif of the Oak, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173407003.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield devota magic~
-ShD  a shield of Devota~
-Desc A shield of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Affect -1 11 -1 1 4 0 0
-ExDe shield devota magic provenance~ a shield of Devota, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173407002.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name stout morning star oak magic~
-ShD  a Stout morning star of the Oak~
-Desc A Stout morning star of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  4 1 21 7 0
-Affect -1 11 -1 9 13 0 0
-Affect -1 11 -1 9 13 0 0
-ExDe stout morning star oak magic provenance~ a Stout morning star of the Oak, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173407001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cudgel owl magic~
-ShD  a cudgel of the Owl~
-Desc A cudgel of the Owl lies here.~
-ExtF 64
-Wear -1
-Lev  11
-Cost 112288
-Cond 100
-Repd 0
-Val  4 1 20 7 0
-Affect -1 11 -1 1 4 0 0
-ExDe cudgel owl magic provenance~ a cudgel of the Owl, item level 11.
-Quality: magic; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798173407000.
-~
-End
-
-#END

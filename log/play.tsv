@@ -31257,3 +31257,76 @@
 1798173747	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1798173747	cmd	DaBotTwo	11	30421	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1798173748	cmd	DaBotTwo	11	30422	hyrule.are	standing	100	0	-	east		Level 2: Moonstone Crossroads //   Wide and echoing, this chamber sits where several halls meet, its tiles // worn into shallow paths by the passage of countless scaled bellies. A	-	+
+1798173749	cmd	DaBotTwo	11	30424	hyrule.are	standing	100	0	-	north		Level 2: Gouged Hall //   Curving gouges mark the walls of this chamber, and the floor is littered // with chips of blue stone knocked loose by boomerangs hurled hard and often	-	+
+1798173750	cmd	DaBotTwo	11	30426	hyrule.are	standing	100	0	-	north		Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue // walls rising unbroken to a shadowed vault carved with the phases of the	-	+
+1798173751	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	east		Level 2: Eastern Hall of Cuts //   Deep, curving cuts score the walls of this room, sharper and longer than // any wooden boomerang could make, and a scatter of broken masonry lies near	-	+
+1798173752	got	DaBotTwo	11	30427	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	get	the floor
+1798173752	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	get	magical	You get the Magical Boomerang.	-	-
+1798173753	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798173753	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	wear	all	You must be level 12 to use the Magical Boomerang.	-	-
+1798173754	cmd	DaBotTwo	11	30426	hyrule.are	standing	100	0	-	west		Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue // walls rising unbroken to a shadowed vault carved with the phases of the	-	+
+1798173755	cmd	DaBotTwo	11	30428	hyrule.are	standing	100	0	-	north		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
+1798173756	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	north		Level 2: Serpent Hall //   Coiled tracks and shed skins cover the floor of this long chamber, and the // air is warm and close with reptile musk. A double row of stone blocks runs	-	+
+1798173757	cmd	DaBotTwo	11	30432	hyrule.are	standing	100	0	-	north		Level 2: Smoke-Stained Antechamber //   Gouged walls and scattered stone chips mark this chamber below the // dungeon's northern end. A low rumble comes from beyond the north wall, and	-	+
+1798173759	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	north		Level 2: Dodongo's Lair //   A broad, low chamber that stinks of smoke and scorched rock, its floor // pitted with blast craters and pressed by huge three-toed footprints of a	-	+
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30631	the Moon's key	key	8	0	guardian-key	-
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30656	a pair of pebbled-hide leggings	armor	14	9800000	autoloot	corpse of The Dodongo
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30711	a moonlit cloak	armor	14	9800000	autoloot	corpse of The Dodongo
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30658	a crescent-buckled belt	armor	14	9800000	autoloot	corpse of The Dodongo
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30349	the Heart Guard of the Moon	armor	14	9800000	autoloot	corpse of The Dodongo
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30583	a Dodongo tail-club	weapon	14	11760000	autoloot	corpse of The Dodongo
+1798173760	got	DaBotTwo	11	30435	hyrule.are	30592	the Moon's Heart Container	armor	14	9800000	autoloot	corpse of The Dodongo
+1798173760	coin	DaBotTwo	11	30435	hyrule.are	+1400	loot	autoloot	corpse of The Dodongo	15083131129
+1798173760	coin	DaBotTwo	11	30435	hyrule.are	+62	loot	autoloot	corpse of The Dodongo	15083131191
+1798173760	coin	DaBotTwo	11	30435	hyrule.are	+60000	loot	autoloot	corpse of The Dodongo	15083191191
+1798173760	coin	DaBotTwo	11	30435	hyrule.are	+32	loot	bomb	corpse of The Dodongo	15083191223
+1798173760	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	2	-	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo! // The Dodongo is DEAD!!	-	+
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39820	a cudgel of the Owl	weapon	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39820	a Stout morning star of the Oak	weapon	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39829	a shield of Devota	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39824	an Arcane coif of the Oak	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39823	a Grim robe of Branani	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39825	Superior leggings	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39826	Warding sandals of Devota	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39827	Lucky gauntlets of Devota	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39828	vambraces of Elestair	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39830	an Arcane cloak of Devota	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39831	a sash of Elestair	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39832	a Keen armband of Draga	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39832	a cuff of the Owl	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39833	a signet of the Bear	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39833	a band	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39834	a pendant	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	39834	a torc	armor	11	112288	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	30695	two bombs	treasure	1	200000	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	30543	a quiver of arrows	treasure	8	800000	own-corpse	corpse of DaBotTwo
+1798173765	got	DaBotTwo	11	30435	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	own-corpse	corpse of DaBotTwo
+1798173765	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	get	all corpse	You get a cudgel of the Owl from corpse of DaBotTwo. // Upgrade: +5% damage per round over an Arcane flail of the Owl. // You get a Stout morning star of the Oak from corpse of DaBotTwo.	-	+
+1798173765	got	DaBotTwo	11	30435	hyrule.are	11	corpse of DaBotTwo	pc corpse	11	0	get	the floor
+1798173765	got	DaBotTwo	11	30435	hyrule.are	17	the brains of DaBotTwo	food	0	0	get	the floor
+1798173765	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	9	-	get	all	You get corpse of DaBotTwo. // You get the brains of DaBotTwo.	-	-
+1798173766	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798173766	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	wear	all	You must be level 12 to use the Magical Boomerang. // You must be level 14 to use the Moon's Heart Container. // You must be level 14 to use a Dodongo tail-club.	-	+
+1798173766	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs.	-	-
+1798173766	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798173767	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	unlock	west	There is a flash of light as you unlock the door.	-	-
+1798173767	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798173767	cmd	DaBotTwo	11	30434	hyrule.are	standing	100	0	-	west		Level 2: Crescent Moon Sanctum //   Quiet blue stone walls this sanctum in the dungeon's far northwest, a // crescent moon carved above a triangle of gold leaf. A gentle golden light	-	+
+1798173767	cmd	DaBotTwo	11	30434	hyrule.are	standing	100	0	-	wear	'cudgel owl'	You stop using an Arcane flail of the Owl. // You wield a cudgel of the Owl. // You are skilled with a cudgel of the Owl.	-	-
+1798173768	cmd	DaBotTwo	11	30434	hyrule.are	standing	100	0	-	wear	'stout morning star oak'	You stop using a cudgel of the Owl. // You wield a Stout morning star of the Oak. // You are skilled with a Stout morning star of the Oak.	-	-
+1798173768	cmd	DaBotTwo	11	30434	hyrule.are	standing	91	0	-	wear	'grim robe branani'	You stop using an Arcane robe of Valhalla. // You wear a Grim robe of Branani on your body.	-	-
+1798173768	cmd	DaBotTwo	11	30434	hyrule.are	standing	91	0	-	wear	'keen armband draga'	You stop using a Lucky cuff of Draga. // You wear a Keen armband of Draga around your left wrist.	-	-
+1798173768	cmd	DaBotTwo	11	30434	hyrule.are	standing	91	0	-	wear	'signet bear'	You stop using a signet of the Oak. // You wear a signet of the Bear on your left finger.	-	-
+1798173769	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs.	-	-
+1798173769	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1798173769	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	unlock	west	I see no door west here.	-	-
+1798173769	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	open	west	I see no door west here.	-	-
+1798173770	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	west		Alas, you cannot go that way.	-	-
+1798173770	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1798173770	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	0	-	open	chest	Ok.	-	-
+1798173770	got	DaBotTwo	11	30434	hyrule.are	30401	the second Triforce shard	treasure	8	2000000	get	the Moon's treasure chest
+1798173770	item	DaBotTwo	11	30434	hyrule.are	30631	the Moon's key	type=key level=8 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798173770	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	30	-	get	all chest	You get the second Triforce shard from the Moon's treasure chest. // The Moon's key crumbles away in your hand, its work done.	-	-
