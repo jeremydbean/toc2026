@@ -5,9 +5,9 @@ Uid P6b249d2c030bb547
 Owned 1
 Room 30511
 Level 37
-Timer 7493
+Timer 7483
 Died 1798024351
-Saved 1798179966
+Saved 1798180602
 Snapshot -
 State live
 Why -
@@ -195,9 +195,9 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 324 -1 -2 0 0 0
-Affect -1 37 -1 2 18 0 0
 Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 2 18 0 0
+AffD 'socket' 324 -1 -2 0 0 0
 ExDe bonecharm pendant rare provenance~ Bonecharm, a pendant, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023205000.
@@ -217,10 +217,10 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 3 18 0 0
 Affect -1 37 -1 1 18 0 0
+Affect -1 37 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 2 0 0 0
 ExDe doomcharm torc rare provenance~ Doomcharm, a torc, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023204003.
@@ -240,8 +240,8 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 302 -1 1 0 0 0
 Affect -1 37 -1 2 18 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe ironcoil band rare provenance~ Ironcoil, a band, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023204002.
@@ -261,9 +261,9 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe wrathcoil ring rare provenance~ Wrathcoil, a ring, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023204001.
@@ -283,9 +283,9 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 1 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 2 0 0 0
 ExDe bloodcuff armband rare provenance~ Bloodcuff, an armband, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023204000.
@@ -305,9 +305,9 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 1 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 319 -1 2 0 0 0
 ExDe mirecuff cuff rare provenance~ Mirecuff, a cuff, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023203003.
@@ -327,8 +327,8 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 318 -1 2 0 0 0
 Affect -1 37 -1 1 18 0 0
+AffD 'socket' 318 -1 2 0 0 0
 ExDe duskcinch sash rare provenance~ Duskcinch, a sash, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023203002.
@@ -348,10 +348,10 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
 Affect -1 37 -1 2 19 0 0
 Affect -1 37 -1 2 18 0 0
 Affect -1 37 -1 2 19 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe doommantle cape rare provenance~ Doommantle, a cape, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023203001.
@@ -370,8 +370,8 @@ Lev  37
 Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 18 0 0 0
 Affect -1 37 -1 3 18 0 0
+AffD 'socket' 313 -1 18 0 0 0
 ExDe thornbrace armguards rare provenance~ Thornbrace armguards, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023203000.
@@ -391,9 +391,9 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 2 0 0 0
-Affect -1 37 -1 1 18 0 0
 Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 1 18 0 0
+AffD 'socket' 318 -1 2 0 0 0
 ExDe hollowgrip gauntlets rare provenance~ Hollowgrip gauntlets, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023202003.
@@ -412,9 +412,9 @@ Lev  37
 Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-Affect -1 37 -1 2 2 0 0
 Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 2 2 0 0
+AffD 'socket' 318 -1 2 0 0 0
 ExDe bonestride sabatons rare provenance~ Bonestride sabatons, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023202002.
@@ -433,9 +433,9 @@ Lev  37
 Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 302 -1 1 0 0 0
-Affect -1 37 -1 2 18 0 0
 Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 2 18 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe nightmarch greaves rare provenance~ Nightmarch greaves, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023202001.
@@ -455,13 +455,13 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 313 -1 18 0 0 0
-Affect -1 37 -1 2 19 0 0
-Affect -1 37 -1 2 18 0 0
-Affect -1 37 -1 -8 17 0 0
-Affect -1 37 -1 23 13 0 0
-Affect -1 37 -1 2 18 0 0
 Affect -1 37 -1 1 2 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 23 13 0 0
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 2 19 0 0
+AffD 'socket' 313 -1 18 0 0 0
 ExDe boneshroud robe rare provenance~ Boneshroud, a robe, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023202000.
@@ -480,12 +480,12 @@ Lev  37
 Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 18 0 0 0
-Affect -1 37 -1 -1 17 0 0
-Affect -1 37 -1 2 19 0 0
-Affect -1 37 -1 2 18 0 0
-Affect -1 37 -1 2 18 0 0
 Affect -1 37 -1 1 2 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 -1 17 0 0
+AffD 'socket' 313 -1 18 0 0 0
 ExDe rimecrown coif rare provenance~ Rimecrown, a coif, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023201003.
@@ -504,12 +504,12 @@ Lev  37
 Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 1 2 0 0
-Affect -1 37 -1 -8 17 0 0
-Affect -1 37 -1 18 13 0 0
 Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 18 13 0 0
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 1 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 318 -1 2 0 0 0
 ExDe oakward kite shield rare provenance~ Oakward, a kite shield, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023201002.
@@ -529,10 +529,10 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  2 4 7 2 6
-AffD 'socket' 302 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 3 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 302 -1 1 0 0 0
 ExDe ravenreaver dagger rare provenance~ Ravenreaver, a dagger, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023201001.
@@ -552,11 +552,11 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  2 4 8 2 0
-AffD 'socket' 324 -1 -2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 2 18 0 0
 Affect -1 37 -1 2 19 0 0
 Affect -1 37 -1 2 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 324 -1 -2 0 0 0
 ExDe ravenbite knife rare provenance~ Ravenbite, a knife, item level 37.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-23; serial 1798023201000.
