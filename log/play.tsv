@@ -34734,3 +34734,52 @@
 1798177099	cmd	DaBotTwo	11	30432	hyrule.are	standing	63	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
 1798177100	cmd	DaBotTwo	11	30432	hyrule.are	standing	63	0	-	cast	'shocking grasp' goriya	You lost your concentration. // A red goriya's pound scratches you.	-	-
 1798177103	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	cast	'shocking grasp'	Your shocking grasp decimates a red goriya!	-	-
+1798177106	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	cast	'shocking grasp'	You lost your concentration.	-	-
+1798177109	cmd	DaBotTwo	11	30432	hyrule.are	fighting	65	0	fight	cast	'shocking grasp'	Your shocking grasp MUTILATES a red goriya!	-	-
+1798177112	cmd	DaBotTwo	11	30432	hyrule.are	fighting	57	0	fight	cast	'shocking grasp'	Your shocking grasp scratches a red goriya.	-	-
+1798177116	cmd	DaBotTwo	11	30432	hyrule.are	fighting	53	0	fight	cast	'shocking grasp'	Your shocking grasp DISEMBOWELS a red goriya!	-	-
+1798177119	coin	DaBotTwo	11	30432	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	15200311627
+1798177119	coin	DaBotTwo	11	30432	hyrule.are	+200	loot	autoloot	corpse of a red goriya	15200311827
+1798177119	coin	DaBotTwo	11	30432	hyrule.are	+19	loot	autoloot	corpse of a red goriya	15200311846
+1798177119	coin	DaBotTwo	11	30432	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	15200321846
+1798177119	coin	DaBotTwo	11	30432	hyrule.are	+20	loot	cast	corpse of a red goriya	15200321866
+1798177119	cmd	DaBotTwo	11	30432	hyrule.are	fighting	51	1	fight	cast	'shocking grasp'	Your shocking grasp *** DEVASTATES *** a red goriya! // A red goriya is DEAD!! // You receive 112 experience points.	-	+
+1798177123	cmd	DaBotTwo	11	30432	hyrule.are	standing	51	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798177123	cmd	DaBotTwo	11	30432	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798177124	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Dodongo's Lair //   A broad, low chamber that stinks of smoke and scorched rock, its floor	-	+
+1798177125	cmd	DaBotTwo	11	30435	hyrule.are	standing	100	0	-	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798177128	cmd	DaBotTwo	11	30435	hyrule.are	fighting	95	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798177131	cmd	DaBotTwo	11	30435	hyrule.are	fighting	84	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30631	the Moon's key	key	8	0	guardian-key	-
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30659	a smoke-grey moonstone ring	armor	14	9800000	autoloot	corpse of The Dodongo
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30712	a silver crescent bracelet	armor	14	9800000	autoloot	corpse of The Dodongo
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30710	a Dodongo-plate shield	armor	14	9800000	autoloot	corpse of The Dodongo
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30349	the Heart Guard of the Moon	armor	14	9800000	autoloot	corpse of The Dodongo
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30583	a Dodongo tail-club	weapon	14	11760000	autoloot	corpse of The Dodongo
+1798177134	got	DaBotTwo	11	30435	hyrule.are	30592	the Moon's Heart Container	armor	14	9800000	autoloot	corpse of The Dodongo
+1798177134	coin	DaBotTwo	11	30435	hyrule.are	+1400	loot	autoloot	corpse of The Dodongo	15200323266
+1798177134	coin	DaBotTwo	11	30435	hyrule.are	+62	loot	autoloot	corpse of The Dodongo	15200323328
+1798177134	coin	DaBotTwo	11	30435	hyrule.are	+60000	loot	autoloot	corpse of The Dodongo	15200383328
+1798177134	coin	DaBotTwo	11	30435	hyrule.are	+32	loot	bomb	corpse of The Dodongo	15200383360
+1798177134	cmd	DaBotTwo	11	30435	hyrule.are	fighting	74	2	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo! // The Dodongo is DEAD!!	-	+
+1798177138	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	get	all corpse	I see no corpse here.	-	-
+1798177138	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	get	all	I see nothing here.	-	-
+1798177139	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	get	key	I see no key here.	-	-
+1798177139	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	wear	all	You must be level 14 to use the Moon's Heart Container. // You must be level 14 to use a Dodongo tail-club. // You must be level 14 to use the Heart Guard of the Moon.	-	+
+1798177139	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	get	all corpse	I see no corpse here.	-	-
+1798177139	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	get	key	I see no key here.	-	-
+1798177140	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	unlock	west	There is a flash of light as you unlock the door.	-	-
+1798177140	cmd	DaBotTwo	11	30435	hyrule.are	standing	74	0	-	open	west	Ok.	-	-
+1798177140	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	west		Level 2: Crescent Moon Sanctum //   Quiet blue stone walls this sanctum in the dungeon's far northwest, a // crescent moon carved above a triangle of gold leaf. A gentle golden light	-	+
+1798177140	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	get	all corpse	I see no corpse here.	-	-
+1798177141	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	get	key	I see no key here.	-	-
+1798177141	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	unlock	west	I see no door west here.	-	-
+1798177141	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	open	west	I see no door west here.	-	-
+1798177141	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	west		Alas, you cannot go that way.	-	-
+1798177142	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	unlock	chest	*Click*	-	-
+1798177142	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	0	-	open	chest	Ok.	-	-
+1798177142	got	DaBotTwo	11	30434	hyrule.are	30401	the second Triforce shard	treasure	8	2000000	get	the Moon's treasure chest
+1798177142	item	DaBotTwo	11	30434	hyrule.are	30631	the Moon's key	type=key level=8 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798177142	cmd	DaBotTwo	11	30434	hyrule.are	standing	74	9	-	get	all chest	You get the second Triforce shard from the Moon's treasure chest. // The Moon's key crumbles away in your hand, its work done.	-	-
+1798177144	cmd	DaBotTwo	11	30276	hyrule.are	standing	74	0	-	enter	light	You enter the Moon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Moon Gate	-	+
+1798177144	cmd	DaBotTwo	11	30276	hyrule.are	standing	74	0	-	enter	portal	You do not see that here.	-	-
