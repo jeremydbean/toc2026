@@ -7490,3 +7490,7 @@
 1798170529	got	DaBotTwo	30	2	T	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798170529	got	DaBotTwo	30	2	T	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1798170538	enter	DaBotTwo	30	2	T	30200	over	from=out how=enter hp=100
+1798170559	leave	DaBotTwo	30	2	T	30323	over	to=L5 how=down secs=21 hp=100
+1798170559	enter	DaBotTwo	30	2	T	30476	L5	from=over how=down hp=100
+1798170563	cleared	DaBotTwo	30	2	T	30477	L5	foes=0
+1798170567	got	DaBotTwo	30	2	T	30477	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
