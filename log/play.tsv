@@ -31863,3 +31863,30 @@
 1798174299	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	set	skill DaBotTwo reset	All DaBotTwo skills reset to 0 (116 cleared).	-	-
 1798174300	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	set	skill DaBotTwo class 78	DaBotTwo class skills set to 78 (116 skills).	-	-
 1798174300	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	33	-	set	char DaBotTwo gold 5000	You now have 5000 Gold.	-	-
+1798174300	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	86	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
+1798174300	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	33	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
+1798174301	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	wear	all	You wear Ashcharm, an amulet around your neck. // You wear Stormcharm, a torc around your neck. // You wear Grimloop, a ring on your left finger.	-	+
+1798174302	got	DaBotTwo	17	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798174302	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798174302	got	DaBotTwo	17	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798174302	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798174302	got	DaBotTwo	17	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798174302	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30222	You create a short bow.	-	-
+1798174302	got	DaBotTwo	17	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798174302	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798174303	got	DaBotTwo	17	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798174303	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798174303	got	DaBotTwo	17	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798174303	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30695	You create four bombs.	-	-
+1798174303	got	DaBotTwo	17	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798174303	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798174303	got	DaBotTwo	17	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798174303	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798174304	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798174304	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798174304	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana  detect magic          5 mana   // Level  3: armor                10 mana  create water          6 mana  	-	+
+1798174304	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	practice		aid                 78%  armor               78%  bless               78%   // blindness           78%  cancellation        78%  cause critical      78%   // cause light         78%  cause serious       78%  continual light     78%  	-	+
+1798174305	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Magical Boomerang	-	+
+1798174305	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Grimloop, a ring	-	+
+1798174310	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798174312	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-

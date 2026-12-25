@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798174300
+LogO 1798174315
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 572990
+Plyd 573005
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  20 256 100 1222 100 228
-NewGold 5033
+HMV  288 288 1268 1268 228 228
+NewGold 5000
 NewPlat 15033
 NewCopp 6656
 NewSilv 1310
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798174300
+LastOut  1798174315
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -284,10 +284,13 @@ Trai 16
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
+Save  -3
 Alig  -777
-ACs 100 100 100 100
+Hit   9
+Dam   11
+ACs 52 52 52 52
 Attr 17 17 22 17 22 8
-AMod 0 0 0 0 0 0
+AMod 1 0 9 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -295,7 +298,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 256 1222 228
-Cond 0 100 100
+Cond 0 -1 -1
 Alias / who~
 Sk 78 'aid'
 Sk 78 'armor'
@@ -416,6 +419,7 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'cleric basics'
 Gr 'cleric default'
+AffD 'armor'  17  23 -20  17          0          0
 End
 
 #O
@@ -446,7 +450,7 @@ Name runereaver cudgel rare~
 ShD  Runereaver, a cudgel~
 Desc Runereaver, a cudgel lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  17
 Cost 347072
 Cond 100
@@ -468,7 +472,7 @@ Name wrathwall tower shield rare~
 ShD  Wrathwall, a tower shield~
 Desc Wrathwall, a tower shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  17
 Cost 347072
 Cond 100
@@ -489,7 +493,7 @@ Name emberbrow helm rare~
 ShD  Emberbrow, a helm~
 Desc Emberbrow, a helm lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  17
 Cost 347072
 Cond 100
@@ -512,7 +516,7 @@ Name doomshroud robe rare~
 ShD  Doomshroud, a robe~
 Desc Doomshroud, a robe lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  17
 Cost 347072
 Cond 100
@@ -537,7 +541,7 @@ Name mireguard legguards rare~
 ShD  Mireguard legguards~
 Desc Mireguard legguards lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  17
 Cost 347072
 Cond 100
@@ -559,7 +563,7 @@ Name wrathtread boots rare~
 ShD  Wrathtread boots~
 Desc Wrathtread boots lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  17
 Cost 347072
 Cond 100
@@ -582,7 +586,7 @@ Name irongrasp gloves rare~
 ShD  Irongrasp gloves~
 Desc Irongrasp gloves lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  17
 Cost 347072
 Cond 100
@@ -606,7 +610,7 @@ Name rimebrace sleeves rare~
 ShD  Rimebrace sleeves~
 Desc Rimebrace sleeves lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  17
 Cost 347072
 Cond 100
@@ -627,7 +631,7 @@ Name ravenmantle mantle rare~
 ShD  Ravenmantle, a mantle~
 Desc Ravenmantle, a mantle lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  17
 Cost 347072
 Cond 100
@@ -652,7 +656,7 @@ Name mirecinch sash rare~
 ShD  Mirecinch, a sash~
 Desc Mirecinch, a sash lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  17
 Cost 347072
 Cond 100
@@ -675,7 +679,7 @@ Name graveband bracer rare~
 ShD  Graveband, a bracer~
 Desc Graveband, a bracer lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  17
 Cost 347072
 Cond 100
@@ -694,7 +698,7 @@ Name ravencuff armband rare~
 ShD  Ravencuff, an armband~
 Desc Ravencuff, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  17
 Cost 347072
 Cond 100
@@ -713,7 +717,7 @@ Name oakloop ring rare~
 ShD  Oakloop, a ring~
 Desc Oakloop, a ring lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  17
 Cost 347072
 Cond 100
@@ -735,7 +739,7 @@ Name grimloop ring rare~
 ShD  Grimloop, a ring~
 Desc Grimloop, a ring lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  17
 Cost 347072
 Cond 100
@@ -756,7 +760,7 @@ Name stormcharm torc rare~
 ShD  Stormcharm, a torc~
 Desc Stormcharm, a torc lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  17
 Cost 347072
 Cond 100
@@ -776,7 +780,7 @@ Name ashcharm amulet rare~
 ShD  Ashcharm, an amulet~
 Desc Ashcharm, an amulet lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  17
 Cost 347072
 Cond 100
@@ -788,6 +792,90 @@ ExDe ashcharm amulet rare provenance~ Ashcharm, an amulet, item level 17.
 Quality: rare; made for a cleric.
 Made in the warden's hall, 2026-12-25; serial 1798174295003.
 ~
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30401
+Nest 0
+Wear -1
+Lev  8
+Cost 2000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30410
+Nest 0
+Wear -1
+Lev  12
+Cost 36450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
 End
 
 #STASH
