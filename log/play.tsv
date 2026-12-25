@@ -32811,3 +32811,20 @@
 1798175197	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	get	key	I see no key here.	-	-
 1798175198	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	wear	all		-	-
 1798175198	cmd	DaBotTwo	30	30480	hyrule.are	standing	97	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798175203	cmd	DaBotTwo	30	30483	hyrule.are	standing	97	0	-	north		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1798175203	cmd	DaBotTwo	30	30483	hyrule.are	standing	97	0	-	north		The door is closed.	-	-
+1798175204	cmd	DaBotTwo	30	30483	hyrule.are	standing	97	0	-	north		The door is closed.	-	-
+1798175204	cmd	DaBotTwo	30	30483	hyrule.are	standing	97	0	-	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798175207	cmd	DaBotTwo	30	30483	hyrule.are	fighting	95	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798175209	cmd	DaBotTwo	30	30483	hyrule.are	fighting	95	0	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo!	-	-
+1798175213	coin	DaBotTwo	30	30483	hyrule.are	+12500	loot	autoloot	corpse of a dodongo	15087579468
+1798175213	coin	DaBotTwo	30	30483	hyrule.are	+289	loot	autoloot	corpse of a dodongo	15087579757
+1798175213	coin	DaBotTwo	30	30483	hyrule.are	+600000	loot	autoloot	corpse of a dodongo	15088179757
+1798175213	coin	DaBotTwo	30	30483	hyrule.are	+66	loot	bomb	corpse of a dodongo	15088179823
+1798175213	cmd	DaBotTwo	30	30483	hyrule.are	fighting	91	1	fight	bomb	dodongo	You roll a bomb beneath a dodongo. It swallows it -- and the blast tears through its hide! // You do UNSPEAKABLE things to a dodongo! // A dodongo is DEAD!!	-	+
+1798175217	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	west		The shutter opens now that the chamber is clear. // Level 5: Slime-Glazed Vault //   The floor of this chamber gleams with a thin glaze of green slime that	-	+
+1798175217	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	west		Alas, you cannot go that way.	-	-
+1798175217	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	west		Alas, you cannot go that way.	-	-
+1798175218	cmd	DaBotTwo	30	30482	hyrule.are	standing	91	0	-	cast	'flamestrike' zol	Your flamestrike *** DEVASTATES *** a zol!	-	-
+1798175221	cmd	DaBotTwo	30	30482	hyrule.are	fighting	91	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1798175225	cmd	DaBotTwo	30	30482	hyrule.are	fighting	88	0	fight	cast	'flamestrike'	Your flamestrike mauls a zol.	-	-
