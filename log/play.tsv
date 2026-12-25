@@ -52783,3 +52783,30 @@
 1798163854	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	25	goto
 1798163854	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
 1798163854	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798163855	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798163855	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798163856	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798163857	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798163858	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798163859	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798163860	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798163861	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798163863	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798163864	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	cast	'flamestrike' keese	Your flamestrike === OBLITERATES === a keese!	-	-
+1798163865	coin	DaBotTwo	24	30455	hyrule.are	+500	loot	autoloot	corpse of a keese	14791152262
+1798163865	coin	DaBotTwo	24	30455	hyrule.are	+210	loot	autoloot	corpse of a keese	14791152472
+1798163865	coin	DaBotTwo	24	30455	hyrule.are	+390000	loot	autoloot	corpse of a keese	14791542472
+1798163865	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	14791542512
+1798163867	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798163867	got	DaBotTwo	24	30455	hyrule.are	17	the brains of a keese	food	0	0	get	the floor
+1798163867	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	all	You get a small key. // You get the brains of a keese.	-	-
+1798163867	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798163868	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	get	key	I see no key here.	-	-
+1798163868	cmd	DaBotTwo	24	30455	hyrule.are	standing	99	0	-	wear	all		-	-
+1798163868	cmd	DaBotTwo	24	30456	hyrule.are	standing	99	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798163868	cmd	DaBotTwo	24	30457	hyrule.are	standing	99	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798163869	laid	-	0	0	-	1765	herb	37	a sprig of catnip	25284	mushroom.are	scatter
+1798163869	laid	-	0	0	-	1766	herb	50	a head of cabbage	25232	mushroom.are	scatter
+1798163869	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798163870	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	cast	'flamestrike' keese	Your flamestrike mauls a keese.	-	-
+1798163874	cmd	DaBotTwo	24	30460	hyrule.are	fighting	100	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
