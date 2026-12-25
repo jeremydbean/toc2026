@@ -6602,3 +6602,8 @@
 1798160813	got	DaBotTwo	39	2	Monk 	30519	L6	obj=30378 obj_name=the_Heart_Guard_of_the_Dragon type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
 1798160813	got	DaBotTwo	39	2	Monk 	30519	L6	obj=30587 obj_name=the_Gohma_eye-lance type=weapon obj_level=40 how=autoloot from=corpse_of_Gohma
 1798160813	got	DaBotTwo	39	2	Monk 	30519	L6	obj=30596 obj_name=the_Dragon's_Heart_Container type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798160838	got	DaBotTwo	39	2	Monk 	30524	L6	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=get from=the_Dragon's_treasure_chest
+1798160838	leave	DaBotTwo	39	2	Monk 	30524	L6	to=over how=enter secs=626 hp=30
+1798160838	enter	DaBotTwo	39	2	Monk 	30282	over	from=L6 how=enter hp=30
+1798160838	crumbled	DaBotTwo	39	2	Monk 	30282	over	dungeon=6 maps=1 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=6
+1798160838	leave	DaBotTwo	39	2	Monk 	30282	over	to=out how=goto secs=0 hp=30
