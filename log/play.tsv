@@ -39082,3 +39082,33 @@
 1798182240	laid	-	0	0	-	1147	component	66	a strand of hair	4029	moria.are	scatter
 1798182241	cmd	DaBotTwo	17	30449	hyrule.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch grazes Manhandla.	-	-
 1798182244	cmd	DaBotTwo	17	30449	hyrule.are	fighting	55	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You graze Manhandla.	-	-
+1798182247	cmd	DaBotTwo	17	30449	hyrule.are	fighting	50	0	fight	cast	'chill touch'	Your chilling touch scratches Manhandla.	-	-
+1798182250	cmd	DaBotTwo	17	30449	hyrule.are	fighting	50	0	fight	cast	'chill touch'	Your chilling touch grazes Manhandla.	-	-
+1798182253	skill	DaBotTwo	17	30449	hyrule.are	dagger	80	81	success	(violence)
+1798182253	cmd	DaBotTwo	17	30449	hyrule.are	fighting	44	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798182254	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798182254	cmd	DaBotTwo	17	30449	hyrule.are	fighting	44	0	fight	load	obj 30695	You create four bombs.	-	-
+1798182256	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798182257	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798182258	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	cast	'chill touch'	Your chilling touch hits Manhandla.	-	-
+1798182261	cmd	DaBotTwo	17	30449	hyrule.are	fighting	19	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798182264	cmd	DaBotTwo	17	30444	hyrule.are	fighting	7	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798182265	cmd	DaBotTwo	17	30444	hyrule.are	standing	7	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798182266	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798182268	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	cast	'chill touch' manhandla	Manhandla turns blue and shivers. // Your chilling touch scratches Manhandla.	-	-
+1798182271	cmd	DaBotTwo	17	30449	hyrule.are	fighting	88	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You injure Manhandla.	-	-
+1798182274	cmd	DaBotTwo	17	30449	hyrule.are	fighting	81	0	fight	cast	'chill touch'	Manhandla turns blue and shivers. // Your chilling touch scratches Manhandla.	-	-
+1798182276	cmd	DaBotTwo	17	30449	hyrule.are	fighting	75	0	fight	cast	'chill touch'	Manhandla turns blue and shivers. // Your chilling touch decimates Manhandla!	-	-
+1798182280	cmd	DaBotTwo	17	30449	hyrule.are	fighting	65	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You wound Manhandla.	-	-
+1798182282	cmd	DaBotTwo	17	30449	hyrule.are	fighting	51	0	fight	cast	'chill touch'	Your chilling touch hits Manhandla.	-	-
+1798182285	cmd	DaBotTwo	17	30449	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798182286	cmd	DaBotTwo	17	30449	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798182287	cmd	DaBotTwo	17	30449	hyrule.are	fighting	33	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You hit Manhandla.	-	-
+1798182290	cmd	DaBotTwo	17	30449	hyrule.are	fighting	28	0	fight	cast	'chill touch'	Your chilling touch grazes Manhandla.	-	-
+1798182293	cmd	DaBotTwo	17	30449	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798182295	cmd	DaBotTwo	17	30449	hyrule.are	fighting	6	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798182296	laid	-	0	0	-	1148	component	82	a vial of purple worm stinger poison	13001	lakes.are	scatter
+1798182297	cmd	DaBotTwo	17	30444	hyrule.are	fighting	9	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798182298	cmd	DaBotTwo	17	30444	hyrule.are	standing	9	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798182300	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798182301	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	cast	'chill touch' manhandla	Your chilling touch grazes Manhandla.	-	-
