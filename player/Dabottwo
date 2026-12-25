@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798176871
+LogO 1798176946
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 575561
+Plyd 575636
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  85 87 328 536 116 140
+HMV  75 87 452 536 140 140
 NewGold 5002
 NewPlat 15150
 NewCopp 5540
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798176871
+LastOut  1798176946
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -250,9 +250,8 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3350
-Exp  12905
+Exp  12897
 Act  65788
-AfBy 2097152
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -289,9 +288,9 @@ Save  -9
 Alig  -770
 Hit   5
 Dam   2
-ACs 15 15 15 15
+ACs 55 55 55 55
 Attr 16 20 16 16 20 8
-AMod 0 2 3 4 0 0
+AMod 0 2 3 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -311,7 +310,7 @@ Sk 73 'call lightning'
 Sk 73 'cancellation'
 Sk 73 'chain lightning'
 Sk 73 'charm person'
-Sk 80 'chill touch'
+Sk 81 'chill touch'
 Sk 73 'colour spray'
 Sk 73 'cone of cold'
 Sk 73 'control weather'
@@ -413,11 +412,9 @@ Sk 73 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'haste'  40   0   4   2    2097152          0
-AffD 'armor'  33   6 -20  17          0          0
-AffD 'bless'  34  26  -4  24          0          0
-AffD 'bless'  33  26   4  18          0          0
-AffD 'stone skin'  26   0 -40  17          0          0
+AffD 'armor'  33   5 -20  17          0          0
+AffD 'bless'  34  25  -4  24          0          0
+AffD 'bless'  33  25   4  18          0          0
 End
 
 #O
@@ -824,7 +821,7 @@ Nest 0
 ShD  the guts of a stalfos~
 Desc A steaming pile of a stalfos's entrails is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
