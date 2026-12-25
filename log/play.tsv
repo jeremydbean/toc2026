@@ -58027,3 +58027,76 @@
 1798169870	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	34	-	set	char DaBotTwo hunger 48	Your Hunger value is now 48.	-	-
 1798169871	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	35	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
 1798169871	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You wear Gravecharm, an amulet around your neck. // You wear Rimecharm, a pendant around your neck. // You wear Doomloop, a signet on your left finger.	-	+
+1798169871	got	DaBotTwo	24	2	limbo_xmas.are	30400	the first Triforce shard	treasure	2	1000000	load	-
+1798169871	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30400	You create the first Triforce shard.	-	-
+1798169872	got	DaBotTwo	24	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
+1798169872	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798169872	got	DaBotTwo	24	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798169872	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30222	You create a short bow.	-	-
+1798169872	got	DaBotTwo	24	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798169872	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798169872	got	DaBotTwo	24	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798169872	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798169873	got	DaBotTwo	24	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798169873	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798169873	got	DaBotTwo	24	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798169873	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798169873	got	DaBotTwo	24	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798169873	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30695	You create four bombs.	-	-
+1798169873	got	DaBotTwo	24	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798169873	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798169874	got	DaBotTwo	24	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798169874	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798169874	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798169874	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798169874	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798169877	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798169880	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798169881	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798169881	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  infravision         82%  sanctuary           95%   // ventriloquate       82%  axe                 82%  dagger              82%   // flail               82%  mace                82%  shield block        82%  	-	+
+1798169881	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798169881	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Doomloop, a signet	-	+
+1798169882	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798169882	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798169882	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798169883	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798169883	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798169884	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798169885	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798169886	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798169888	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798169889	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798169890	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798169892	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798169893	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your stab injures a keese. // Your stab hits a keese. // Your stab devastates a keese!	-	+
+1798169895	coin	DaBotTwo	24	30455	hyrule.are	+30000	loot	autoloot	corpse of a keese	14964181721
+1798169895	coin	DaBotTwo	24	30455	hyrule.are	+500	loot	autoloot	corpse of a keese	14964182221
+1798169895	coin	DaBotTwo	24	30455	hyrule.are	+210	loot	autoloot	corpse of a keese	14964182431
+1798169895	coin	DaBotTwo	24	30455	hyrule.are	+390000	loot	autoloot	corpse of a keese	14964572431
+1798169895	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	14964572471
+1798169896	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	hamstring		Hamstring whom?	-	-
+1798169896	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798169896	got	DaBotTwo	24	30455	hyrule.are	16	the guts of a keese	food	0	0	get	the floor
+1798169896	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a keese.	-	-
+1798169897	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798169897	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798169897	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	wear	all		-	-
+1798169898	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798169899	cmd	DaBotTwo	24	30457	hyrule.are	standing	100	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798169900	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798169901	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	kill	keese	Your stab misses a keese. // Your stab grazes a keese. // Your stab hits a keese.	-	-
+1798169904	cmd	DaBotTwo	24	30460	hyrule.are	fighting	100	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
+1798169907	cmd	DaBotTwo	24	30460	hyrule.are	fighting	98	0	fight	dirt		A keese is blinded by the dirt in its eyes! // Your kicked dirt scratches a keese.	-	-
+1798169909	anomaly	DaBotTwo	24	30460	hyrule.are	experience jump	12598 experience in one tick, 2000 a level
+1798169910	got	DaBotTwo	24	30460	hyrule.are	30603	a recovery heart	potion	20	80000	autoloot	corpse of a keese
+1798169910	coin	DaBotTwo	24	30460	hyrule.are	+500	loot	autoloot	corpse of a keese	14964572971
+1798169910	coin	DaBotTwo	24	30460	hyrule.are	+210	loot	autoloot	corpse of a keese	14964573181
+1798169910	coin	DaBotTwo	24	30460	hyrule.are	+390000	loot	autoloot	corpse of a keese	14964963181
+1798169910	coin	DaBotTwo	24	30460	hyrule.are	+40	loot	(violence)	corpse of a keese	14964963221
+1798169913	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	hamstring		Hamstring whom?	-	-
+1798169913	got	DaBotTwo	24	30460	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798169913	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798169913	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798169913	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all		-	-
+1798169914	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
+1798169915	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
