@@ -35530,3 +35530,52 @@
 1798177795	skill	DaBotTwo	24	30470	hyrule.are	lightning bolt	87	88	success	cast
 1798177795	cmd	DaBotTwo	24	30470	hyrule.are	fighting	54	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEMOLISHES *** Gleeok! // You have become better at lightning bolt!	-	-
 1798177798	cmd	DaBotTwo	24	30470	hyrule.are	fighting	50	0	fight	cast	'lightning bolt'	Your lightning bolt *** DEMOLISHES *** Gleeok!	-	-
+1798177806	cmd	DaBotTwo	24	30470	hyrule.are	fighting	45	0	fight	cast	'lightning bolt'	Your lightning bolt grazes Gleeok.	-	-
+1798177812	cmd	DaBotTwo	24	30470	hyrule.are	fighting	40	0	fight	time		It is 8 o'clock pm, Day of the Bull, 22nd the Month of the Battle. // TOC started up at Fri Dec 25 00:55:28 2026 // The system time is Fri Dec 25 05:50:12 2026	-	+
+1798177812	cmd	DaBotTwo	24	30470	hyrule.are	fighting	40	0	fight	cast	'lightning bolt'	Your lightning bolt wounds Gleeok.	-	-
+1798177815	cmd	DaBotTwo	24	30470	hyrule.are	fighting	37	0	fight	cast	'lightning bolt'	Your lightning bolt maims Gleeok!	-	-
+1798177817	cmd	DaBotTwo	24	30470	hyrule.are	fighting	37	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798177818	cmd	DaBotTwo	24	30470	hyrule.are	fighting	37	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798177818	cmd	DaBotTwo	24	30470	hyrule.are	fighting	37	0	fight	cast	'lightning bolt'	Your lightning bolt DISMEMBERS Gleeok!	-	-
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30633	the Snake's key	key	20	0	guardian-key	-
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30724	a twin-headed mantle	armor	27	36450000	autoloot	corpse of Gleeok
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30723	a pair of fang-grip gloves	armor	27	36450000	autoloot	corpse of Gleeok
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30666	a coiled-snake shield	armor	27	36450000	autoloot	corpse of Gleeok
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30369	the Heart Guard of the Snake	armor	27	36450000	autoloot	corpse of Gleeok
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30585	the Gleeok twin-fang glaive	weapon	27	43740000	autoloot	corpse of Gleeok
+1798177821	got	DaBotTwo	24	30470	hyrule.are	30594	the Snake's Heart Container	armor	27	36450000	autoloot	corpse of Gleeok
+1798177821	coin	DaBotTwo	24	30470	hyrule.are	+2000000	loot	autoloot	corpse of Gleeok	15205663341
+1798177821	coin	DaBotTwo	24	30470	hyrule.are	+5000	loot	autoloot	corpse of Gleeok	15205668341
+1798177821	coin	DaBotTwo	24	30470	hyrule.are	+80	loot	autoloot	corpse of Gleeok	15205668421
+1798177821	coin	DaBotTwo	24	30470	hyrule.are	+750000	loot	autoloot	corpse of Gleeok	15206418421
+1798177821	coin	DaBotTwo	24	30470	hyrule.are	+60	loot	cast	corpse of Gleeok	15206418481
+1798177821	cmd	DaBotTwo	24	30470	hyrule.are	fighting	36	2	fight	cast	'lightning bolt'	Your lightning bolt *** DEVASTATES *** Gleeok! // Gleeok is DEAD!! // You receive 385 experience points.	-	+
+1798177824	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1798177824	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798177824	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798177824	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	cast	'lightning bolt'	Cast the spell on whom?	-	-
+1798177825	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	get	all corpse	I see no corpse here.	-	-
+1798177825	got	DaBotTwo	24	30470	hyrule.are	13	the heart of Gleeok	food	0	0	get	the floor
+1798177825	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	get	all	You get the heart of Gleeok.	-	-
+1798177825	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	get	key	I see no key here.	-	-
+1798177825	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	wear	all	You must be level 27 to use the Snake's Heart Container. // You must be level 27 to use the Gleeok twin-fang glaive. // You must be level 27 to use the Heart Guard of the Snake.	-	+
+1798177826	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	get	all corpse	I see no corpse here.	-	-
+1798177826	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	get	key	I see no key here.	-	-
+1798177826	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798177826	cmd	DaBotTwo	24	30470	hyrule.are	standing	36	0	-	open	north	Ok.	-	-
+1798177827	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	north		Level 4: Sanctum of Bowed Serpents //   Pale stone glows here with a warm golden light that seems to rise from the // floor itself. The endless drip of the lake falls silent, and carved	-	+
+1798177827	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	get	all corpse	I see no corpse here.	-	-
+1798177827	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	get	key	I see no key here.	-	-
+1798177827	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	unlock	north	I see no door north here.	-	-
+1798177828	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	open	north	I see no door north here.	-	-
+1798177828	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	north		Alas, you cannot go that way.	-	-
+1798177828	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	unlock	chest	*Click*	-	-
+1798177828	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	0	-	open	chest	Ok.	-	-
+1798177829	got	DaBotTwo	24	30474	hyrule.are	30403	the fourth Triforce shard	treasure	20	4000000	get	the Snake's treasure chest
+1798177829	item	DaBotTwo	24	30474	hyrule.are	30633	the Snake's key	type=key level=20 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798177829	cmd	DaBotTwo	24	30474	hyrule.are	standing	36	9	-	get	all chest	You get the fourth Triforce shard from the Snake's treasure chest. // The Snake's key crumbles away in your hand, its work done.	-	-
+1798177830	cmd	DaBotTwo	24	30253	hyrule.are	standing	36	0	-	enter	light	You enter the Snake's returning light // Your stomach flip flops. Everything goes black for a moment. // Isle of the Snake	-	+
+1798177830	cmd	DaBotTwo	24	30253	hyrule.are	standing	36	0	-	enter	portal	You do not see that here.	-	-
+1798177832	area	DaBotTwo	24	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	380	goto
+1798177832	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	36	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798177834	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	36	0	-	wake		You are already standing.	-	-
