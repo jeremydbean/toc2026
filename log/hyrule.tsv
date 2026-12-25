@@ -6760,3 +6760,7 @@
 1798161657	got	DaBotTwo	31	2	Necro	30489	L5	obj=30413 obj_name=the_Recorder type=armor obj_level=30 how=own-corpse from=corpse_of_DaBotTwo
 1798161657	got	DaBotTwo	31	2	Necro	30489	L5	obj=30695 obj_name=a_bomb type=treasure obj_level=1 how=own-corpse from=corpse_of_DaBotTwo
 1798161662	got	DaBotTwo	31	2	Necro	30493	L5	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=get from=the_Lizard's_treasure_chest
+1798161664	leave	DaBotTwo	31	2	Necro	30493	L5	to=over how=enter secs=313 hp=71
+1798161664	enter	DaBotTwo	31	2	Necro	30323	over	from=L5 how=enter hp=71
+1798161664	crumbled	DaBotTwo	31	2	Necro	30323	over	dungeon=5 maps=0 compasses=0 keys=6 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798161666	leave	DaBotTwo	31	2	Necro	30323	over	to=out how=goto secs=2 hp=71

@@ -50594,3 +50594,105 @@
 1798161662	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
 1798161662	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
 1798161662	cmd	DaBotTwo	31	30493	hyrule.are	standing	71	10	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
+1798161664	cmd	DaBotTwo	31	30323	hyrule.are	standing	71	0	-	enter	light	You enter the Lizard's returning light // Your stomach flip flops. Everything goes black for a moment. // The Lizard's Gate	-	+
+1798161664	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798161664	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798161664	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798161664	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798161664	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798161664	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798161664	cmd	DaBotTwo	31	30323	hyrule.are	standing	71	0	-	enter	portal	You do not see that here.	-	-
+1798161666	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	332	goto
+1798161666	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	71	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798161668	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	71	0	-	wake		You are already standing.	-	-
+1798161668	level	DaBotTwo	32	2	limbo_xmas.are	31	32	Necro	2	63738	122	advance
+1798161668	level	DaBotTwo	33	2	limbo_xmas.are	32	33	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	34	2	limbo_xmas.are	33	34	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	35	2	limbo_xmas.are	34	35	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	36	2	limbo_xmas.are	35	36	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	37	2	limbo_xmas.are	36	37	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Necro	2	63738	0	advance
+1798161668	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Necro	2	63738	0	advance
+1798161668	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	71	54	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/515 hp, 83/2719 m, 8/348 end 4/128 prac.	-	+
+1798161668	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	34	0	-	remove	all	You stop using Embermantle, a cape. // You stop using Wrathmail, a robe. // You stop using Grimgrasp fist wraps.	-	+
+1798161668	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	3	-	drop	all	You drop the fifth Triforce shard. // You drop corpse of DaBotTwo. // You drop the heart of Digdogger.	-	+
+1798161669	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	purge		Room purged.	-	-
+1798161669	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	drop	all	You drop Nightguard sleeves. // You drop Doomstride sandals. // You drop Ironguard leggings.	-	+
+1798161669	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	purge		Room purged.	-	-
+1798161669	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	drop	all	You drop the stepladder. // You drop the fourth Triforce shard. // You drop the dungeon raft.	-	+
+1798161670	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	purge		Room purged.	-	-
+1798161670	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798161670	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	31	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798161670	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	31	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798161671	got	DaBotTwo	70	2	limbo_xmas.are	39820	Gloombite, a dirk	weapon	37	2265288	dungeon	-
+1798161671	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare weapon necromancer	You make Gloombite, a dirk (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161671	got	DaBotTwo	70	2	limbo_xmas.are	39820	Oakreaver, a knife	weapon	37	2265288	dungeon	-
+1798161671	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare weapon necromancer	You make Oakreaver, a knife (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161671	got	DaBotTwo	70	2	limbo_xmas.are	39829	Bloodwall, a tower shield	armor	37	2265288	dungeon	-
+1798161671	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare shield necromancer	You make Bloodwall, a tower shield (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161671	got	DaBotTwo	70	2	limbo_xmas.are	39824	Rimecrown, a circlet	armor	37	2265288	dungeon	-
+1798161671	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare head necromancer	You make Rimecrown, a circlet (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161672	got	DaBotTwo	70	2	limbo_xmas.are	39823	Gloomshroud, a robe	armor	37	2265288	dungeon	-
+1798161672	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare body necromancer	You make Gloomshroud, a robe (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161672	got	DaBotTwo	70	2	limbo_xmas.are	39825	Nightmarch greaves	armor	37	2265288	dungeon	-
+1798161672	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare legs necromancer	You make Nightmarch greaves (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161672	got	DaBotTwo	70	2	limbo_xmas.are	39826	Doomstride sandals	armor	37	2265288	dungeon	-
+1798161672	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare feet necromancer	You make Doomstride sandals (rare, level 37, for a necromancer, 0 sockets).	-	-
+1798161672	got	DaBotTwo	70	2	limbo_xmas.are	39827	Irongrasp gloves	armor	37	2265288	dungeon	-
+1798161672	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare hands necromancer	You make Irongrasp gloves (rare, level 37, for a necromancer, 0 sockets).	-	-
+1798161673	got	DaBotTwo	70	2	limbo_xmas.are	39828	Bloodbrace armguards	armor	37	2265288	dungeon	-
+1798161673	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare arms necromancer	You make Bloodbrace armguards (rare, level 37, for a necromancer, 0 sockets).	-	-
+1798161673	got	DaBotTwo	70	2	limbo_xmas.are	39830	Stormmantle, a cape	armor	37	2265288	dungeon	-
+1798161673	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare about necromancer	You make Stormmantle, a cape (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161673	got	DaBotTwo	70	2	limbo_xmas.are	39831	Hollowbinding, a sash	armor	37	2265288	dungeon	-
+1798161673	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare waist necromancer	You make Hollowbinding, a sash (rare, level 37, for a necromancer, 0 sockets).	-	-
+1798161673	got	DaBotTwo	70	2	limbo_xmas.are	39832	Rimecuff, an armband	armor	37	2265288	dungeon	-
+1798161673	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare wrist necromancer	You make Rimecuff, an armband (rare, level 37, for a necromancer, 0 sockets).	-	-
+1798161674	got	DaBotTwo	70	2	limbo_xmas.are	39832	Embercuff, a cuff	armor	37	2265288	dungeon	-
+1798161674	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare wrist necromancer	You make Embercuff, a cuff (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161674	got	DaBotTwo	70	2	limbo_xmas.are	39833	Thorncoil, a signet	armor	37	2265288	dungeon	-
+1798161674	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare finger necromancer	You make Thorncoil, a signet (rare, level 37, for a necromancer, 0 sockets).	-	-
+1798161674	got	DaBotTwo	70	2	limbo_xmas.are	39833	Ravenloop, a ring	armor	37	2265288	dungeon	-
+1798161674	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare finger necromancer	You make Ravenloop, a ring (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161674	got	DaBotTwo	70	2	limbo_xmas.are	39834	Grimcharm, an amulet	armor	37	2265288	dungeon	-
+1798161674	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare neck necromancer	You make Grimcharm, an amulet (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161675	got	DaBotTwo	70	2	limbo_xmas.are	39834	Doomcharm, a pendant	armor	37	2265288	dungeon	-
+1798161675	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	dungeon	loot 37 rare neck necromancer	You make Doomcharm, a pendant (rare, level 37, for a necromancer, 1 socket).	-	-
+1798161676	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	35	-	set	char DaBotTwo str 19	Your Strength is now 19.	-	-
+1798161676	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	35	-	set	char DaBotTwo int 24	Your Inteligence is now 24.	-	-
+1798161676	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	35	-	set	char DaBotTwo wis 19	Your Wisdom is now 19.	-	-
+1798161677	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	35	-	set	char DaBotTwo dex 19	Your Dexterity is now 19.	-	-
+1798161677	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	34	-	set	char DaBotTwo con 24	Your Constitution is now 24.	-	-
+1798161677	got	DaBotTwo	70	2	limbo_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
+1798161677	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	38	0	-	load	obj 3715	You create a mud school diploma.	-	-
