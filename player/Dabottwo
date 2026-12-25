@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798177142
+LogO 1798177159
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 11
+Levl 17
 Tru  70
-Plyd 575832
+Plyd 575849
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 172 12 11
 MeleeRatio 894 12
 Scro 22
-Room 30434
+Room 2
 Dungeon 0 1798138802 20811 259 577
 DRenown 1828 1828 0 20811 95 20811 15 0 0 20811 2973 11 7 4 4 2 25 25 8 1 0 10 1 1 forge
 DMastery drowned 3
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  141 190 945 945 172 180
-NewGold 5025
+HMV  20 224 100 1434 100 228
+NewGold 5000
 NewPlat 15150
 NewCopp 5860
 NewSilv 1275
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798177142
+LastOut  1798177159
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -250,7 +250,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3350
-Exp  22885
+Exp  34000
 Act  65788
 AfBy 512
 Comm 24576
@@ -280,135 +280,135 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 42
-Trai 11
+Prac 64
+Trai 20
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -6
+Save  -4
 Alig  -759
-Hit   6
-ACs 61 61 61 61
-Attr 17 21 17 17 21 8
-AMod 1 0 3 0 1 0
+Hit   4
+ACs 80 80 80 80
+Attr 17 22 17 17 22 8
+AMod 1 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 149 928 180
-Cond 0 100 100
+HMVP 224 1434 228
+Cond 0 48 100
 Alias / who~
-Sk 75 'acid blast'
-Sk 75 'armor'
-Sk 75 'blindness'
-Sk 75 'blizzard'
-Sk 75 'burning hands'
-Sk 75 'water burst'
-Sk 75 'call lightning'
-Sk 75 'cancellation'
-Sk 75 'chain lightning'
-Sk 75 'charm person'
-Sk 75 'chill touch'
-Sk 75 'colour spray'
-Sk 75 'cone of cold'
-Sk 75 'control weather'
-Sk 75 'curse'
-Sk 75 'detect evil'
-Sk 75 'detect good'
-Sk 75 'detect hidden'
-Sk 75 'detect invis'
-Sk 75 'detect magic'
-Sk 75 'detect poison'
-Sk 75 'detect traps'
-Sk 75 'dispel magic'
-Sk 75 'dust devil'
-Sk 75 'earthquake'
-Sk 75 'enchant armor'
-Sk 75 'enchant weapon'
-Sk 75 'energy drain'
-Sk 75 'faerie fire'
-Sk 75 'faerie fog'
-Sk 75 'fireball'
-Sk 75 'fire shield'
-Sk 75 'fly'
-Sk 75 'force sword'
-Sk 75 'frost shield'
-Sk 75 'gate'
-Sk 75 'giant strength'
-Sk 75 'geyser'
-Sk 75 'harm'
-Sk 75 'haste'
-Sk 75 'haven'
-Sk 75 'heat metal'
-Sk 75 'icicle'
-Sk 75 'identify'
-Sk 75 'infravision'
-Sk 75 'invis'
-Sk 75 'know alignment'
-Sk 75 'lightning bolt'
-Sk 75 'locate object'
-Sk 75 'magic missile'
-Sk 75 'major globe'
-Sk 75 'mana convert'
-Sk 75 'mass invis'
-Sk 75 'maze'
-Sk 75 'meteor swarm'
-Sk 75 'pass door'
-Sk 75 'plague'
-Sk 75 'poison'
-Sk 75 'portal'
-Sk 75 'power gloves'
-Sk 75 'protection evil'
-Sk 75 'refresh'
-Sk 75 'rope trick'
-Sk 75 'sanctuary'
-Sk 75 'shield'
-Sk 76 'shocking grasp'
-Sk 75 'sleep'
-Sk 75 'slow'
-Sk 75 'stone skin'
-Sk 75 'summon'
-Sk 75 'sunray'
-Sk 75 'teleport'
-Sk 75 'vortex'
-Sk 75 'ventriloquate'
-Sk 75 'weaken'
-Sk 75 'acid breath'
-Sk 75 'fire breath'
-Sk 75 'frost breath'
-Sk 75 'gas breath'
-Sk 75 'lightning breath'
-Sk 75 'axe'
-Sk 75 'dagger'
-Sk 75 'flail'
-Sk 75 'mace'
-Sk 75 'polearm'
-Sk 75 'spear'
-Sk 75 'sword'
-Sk 75 'whip'
-Sk 75 'archery'
-Sk 75 'dodge'
-Sk 75 'second attack'
-Sk 75 'concoct'
-Sk 75 'despair'
-Sk 75 'meditation'
-Sk 75 'ride'
-Sk 75 'scribe'
-Sk 75 'shove'
-Sk 75 'scrolls'
-Sk 75 'staves'
-Sk 75 'wands'
-Sk 75 'recall'
-Sk 75 'enchant item'
-Sk 75 'mana ward'
-Sk 75 'frozen tomb'
-Sk 75 'spellsurge'
-Sk 75 'heroism'
-Sk 75 'lure'
-Sk 75 'disguise'
-Sk 75 'smoke cloud'
+Sk 78 'acid blast'
+Sk 78 'armor'
+Sk 78 'blindness'
+Sk 78 'blizzard'
+Sk 78 'burning hands'
+Sk 78 'water burst'
+Sk 78 'call lightning'
+Sk 78 'cancellation'
+Sk 78 'chain lightning'
+Sk 78 'charm person'
+Sk 78 'chill touch'
+Sk 78 'colour spray'
+Sk 78 'cone of cold'
+Sk 78 'control weather'
+Sk 78 'curse'
+Sk 78 'detect evil'
+Sk 78 'detect good'
+Sk 78 'detect hidden'
+Sk 78 'detect invis'
+Sk 78 'detect magic'
+Sk 78 'detect poison'
+Sk 78 'detect traps'
+Sk 78 'dispel magic'
+Sk 78 'dust devil'
+Sk 78 'earthquake'
+Sk 78 'enchant armor'
+Sk 78 'enchant weapon'
+Sk 78 'energy drain'
+Sk 78 'faerie fire'
+Sk 78 'faerie fog'
+Sk 78 'fireball'
+Sk 78 'fire shield'
+Sk 78 'fly'
+Sk 78 'force sword'
+Sk 78 'frost shield'
+Sk 78 'gate'
+Sk 78 'giant strength'
+Sk 78 'geyser'
+Sk 78 'harm'
+Sk 78 'haste'
+Sk 78 'haven'
+Sk 78 'heat metal'
+Sk 78 'icicle'
+Sk 78 'identify'
+Sk 78 'infravision'
+Sk 78 'invis'
+Sk 78 'know alignment'
+Sk 78 'lightning bolt'
+Sk 78 'locate object'
+Sk 78 'magic missile'
+Sk 78 'major globe'
+Sk 78 'mana convert'
+Sk 78 'mass invis'
+Sk 78 'maze'
+Sk 78 'meteor swarm'
+Sk 78 'pass door'
+Sk 78 'plague'
+Sk 78 'poison'
+Sk 78 'portal'
+Sk 78 'power gloves'
+Sk 78 'protection evil'
+Sk 78 'refresh'
+Sk 78 'rope trick'
+Sk 78 'sanctuary'
+Sk 78 'shield'
+Sk 78 'shocking grasp'
+Sk 78 'sleep'
+Sk 78 'slow'
+Sk 78 'stone skin'
+Sk 78 'summon'
+Sk 78 'sunray'
+Sk 78 'teleport'
+Sk 78 'vortex'
+Sk 78 'ventriloquate'
+Sk 78 'weaken'
+Sk 78 'acid breath'
+Sk 78 'fire breath'
+Sk 78 'frost breath'
+Sk 78 'gas breath'
+Sk 78 'lightning breath'
+Sk 78 'axe'
+Sk 78 'dagger'
+Sk 78 'flail'
+Sk 78 'mace'
+Sk 78 'polearm'
+Sk 78 'spear'
+Sk 78 'sword'
+Sk 78 'whip'
+Sk 78 'archery'
+Sk 78 'dodge'
+Sk 78 'second attack'
+Sk 78 'concoct'
+Sk 78 'despair'
+Sk 78 'meditation'
+Sk 78 'ride'
+Sk 78 'scribe'
+Sk 78 'shove'
+Sk 78 'scrolls'
+Sk 78 'staves'
+Sk 78 'wands'
+Sk 78 'recall'
+Sk 78 'enchant item'
+Sk 78 'mana ward'
+Sk 78 'frozen tomb'
+Sk 78 'spellsurge'
+Sk 78 'heroism'
+Sk 78 'lure'
+Sk 78 'disguise'
+Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
@@ -422,487 +422,365 @@ End
 #O
 Vnum 39820
 Nest 0
-Name arcane stiletto magic~
-ShD  an Arcane stiletto~
-Desc An Arcane stiletto lies here.~
+Name gravebite stiletto rare~
+ShD  Gravebite, a stiletto~
+Desc Gravebite, a stiletto lies here.~
 ExtF 64
 Wear -1
-Lev  11
-Cost 112288
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  2 1 22 2 0
-Affect -1 11 -1 5 12 0 0
-ExDe arcane stiletto magic provenance~ an Arcane stiletto, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176995000.
+Val  2 2 12 2 0
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 17 -1 2 12 0 0
+ExDe gravebite stiletto rare provenance~ Gravebite, a stiletto, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177150000.
 ~
 End
 
 #O
 Vnum 39820
 Nest 0
-Name champions dirk magic~
-ShD  a Champion's dirk~
-Desc A Champion's dirk lies here.~
+Name duskreaver dagger rare~
+ShD  Duskreaver, a dagger~
+Desc Duskreaver, a dagger lies here.~
 ExtF 64
-Wear 16
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  2 1 23 2 0
-ExDe champions dirk magic provenance~ a Champion's dirk, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176996000.
+Val  2 2 12 2 0
+AffD 'socket' 324 -1 -1 0 0 0
+ExDe duskreaver dagger rare provenance~ Duskreaver, a dagger, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177151000.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name shield devota magic~
-ShD  a shield of Devota~
-Desc A shield of Devota lies here.~
+Name duskward kite shield rare~
+ShD  Duskward, a kite shield~
+Desc Duskward, a kite shield lies here.~
 ExtF 64
-Wear 11
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 3 12 0 0
-Affect -1 11 -1 1 4 0 0
-ExDe shield devota magic provenance~ a shield of Devota, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176996001.
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 17 -1 -3 17 0 0
+ExDe duskward kite shield rare provenance~ Duskward, a kite shield, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177151001.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name keen helm magic~
-ShD  a Keen helm~
-Desc A Keen helm lies here.~
+Name nightcrown helm rare~
+ShD  Nightcrown, a helm~
+Desc Nightcrown, a helm lies here.~
 ExtF 64
-Wear 6
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  2 2 2 2 0
+AffD 'socket' 313 -1 9 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 1 18 0 0
-ExDe keen helm magic provenance~ a Keen helm, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176996002.
+Affect -1 17 -1 -4 17 0 0
+Affect -1 17 -1 -3 17 0 0
+ExDe nightcrown helm rare provenance~ Nightcrown, a helm, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177151002.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name stout breastplate owl magic~
-ShD  a Stout breastplate of the Owl~
-Desc A Stout breastplate of the Owl lies here.~
+Name embershroud jerkin rare~
+ShD  Embershroud, a jerkin~
+Desc Embershroud, a jerkin lies here.~
 ExtF 64
-Wear 5
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 11 -1 9 13 0 0
-Affect -1 11 -1 1 4 0 0
-ExDe stout breastplate owl magic provenance~ a Stout breastplate of the Owl, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176996003.
+Val  3 3 3 3 0
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 1 3 0 0
+Affect -1 17 -1 2 19 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 4 0 0
+ExDe embershroud jerkin rare provenance~ Embershroud, a jerkin, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177151003.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name keen legguards breas magic~
-ShD  Keen legguards of Breas~
-Desc Keen legguards of Breas lie here.~
+Name embermarch legguards rare~
+ShD  Embermarch legguards~
+Desc Embermarch legguards lie here.~
 ExtF 64
-Wear 7
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 -2 17 0 0
-Affect -1 11 -1 7 13 0 0
-Affect -1 11 -1 1 18 0 0
-ExDe keen legguards breas magic provenance~ Keen legguards of Breas, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176997000.
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 6 13 0 0
+ExDe embermarch legguards rare provenance~ Embermarch legguards, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177152000.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name sandals breas magic~
-ShD  sandals of Breas~
-Desc Sandals of Breas lie here.~
+Name hollowtread sabatons rare~
+ShD  Hollowtread sabatons~
+Desc Hollowtread sabatons lie here.~
 ExtF 64
-Wear 8
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 -2 17 0 0
-Affect -1 11 -1 7 13 0 0
-ExDe sandals breas magic provenance~ sandals of Breas, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176997001.
+AffD 'socket' 313 -1 9 0 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 12 12 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 2 12 0 0
+ExDe hollowtread sabatons rare provenance~ Hollowtread sabatons, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177152001.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name stout gauntlets magic~
-ShD  Stout gauntlets~
-Desc Stout gauntlets lie here.~
+Name gloomgrasp gloves rare~
+ShD  Gloomgrasp gloves~
+Desc Gloomgrasp gloves lie here.~
 ExtF 64
-Wear 9
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-Affect -1 11 -1 9 13 0 0
-ExDe stout gauntlets magic provenance~ Stout gauntlets, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176997002.
+AffD 'socket' 317 -1 -3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 17 -1 8 12 0 0
+Affect -1 17 -1 -2 24 0 0
+ExDe gloomgrasp gloves rare provenance~ Gloomgrasp gloves, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177152002.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name armguards devota magic~
-ShD  armguards of Devota~
-Desc Armguards of Devota lie here.~
+Name stormbrace armguards rare~
+ShD  Stormbrace armguards~
+Desc Stormbrace armguards lie here.~
 ExtF 64
-Wear 10
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 1 4 0 0
-Affect -1 11 -1 2 12 0 0
-ExDe armguards devota magic provenance~ armguards of Devota, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176997003.
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 -1 17 0 0
+Affect -1 17 -1 1 3 0 0
+ExDe stormbrace armguards rare provenance~ Stormbrace armguards, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177152003.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name arcane cape magic~
-ShD  an Arcane cape~
-Desc An Arcane cape lies here.~
+Name runemantle cape rare~
+ShD  Runemantle, a cape~
+Desc Runemantle, a cape lies here.~
 ExtF 64
-Wear 12
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 9 12 0 0
-ExDe arcane cape magic provenance~ an Arcane cape, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176998000.
+Val  4 4 4 4 0
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 1 2 0 0
+Affect -1 17 -1 16 13 0 0
+Affect -1 17 -1 -2 24 0 0
+Affect -1 17 -1 -6 17 0 0
+ExDe runemantle cape rare provenance~ Runemantle, a cape, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177153000.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name lucky girdle ox magic~
-ShD  a Lucky girdle of the Ox~
-Desc A Lucky girdle of the Ox lies here.~
+Name grimcinch girdle rare~
+ShD  Grimcinch, a girdle~
+Desc Grimcinch, a girdle lies here.~
 ExtF 64
-Wear 13
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 -1 24 0 0
-Affect -1 11 -1 1 5 0 0
-ExDe lucky girdle ox magic provenance~ a Lucky girdle of the Ox, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176998001.
+AffD 'socket' 303 -1 1 0 0 0
+Affect -1 17 -1 1 3 0 0
+Affect -1 17 -1 -3 17 0 0
+ExDe grimcinch girdle rare provenance~ Grimcinch, a girdle, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177153001.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name arcane cuff magic~
-ShD  an Arcane cuff~
-Desc An Arcane cuff lies here.~
+Name rimecuff bracer rare~
+ShD  Rimecuff, a bracer~
+Desc Rimecuff, a bracer lies here.~
 ExtF 64
-Wear 15
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 3 12 0 0
-ExDe arcane cuff magic provenance~ an Arcane cuff, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176998002.
+AffD 'socket' 324 -1 -1 0 0 0
+ExDe rimecuff bracer rare provenance~ Rimecuff, a bracer, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177153002.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name bracer oak magic~
-ShD  a bracer of the Oak~
-Desc A bracer of the Oak lies here.~
+Name nightband armband rare~
+ShD  Nightband, an armband~
+Desc Nightband, an armband lies here.~
 ExtF 64
-Wear 14
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 9 13 0 0
-ExDe bracer oak magic provenance~ a bracer of the Oak, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176998003.
+AffD 'socket' 312 -1 9 0 0 0
+ExDe nightband armband rare provenance~ Nightband, an armband, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177153003.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name warding ring breas magic~
-ShD  a Warding ring of Breas~
-Desc A Warding ring of Breas lies here.~
+Name ravenloop band rare~
+ShD  Ravenloop, a band~
+Desc Ravenloop, a band lies here.~
 ExtF 64
-Wear 2
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Affect -1 11 -1 -1 17 0 0
-Affect -1 11 -1 -3 17 0 0
-ExDe warding ring breas magic provenance~ a Warding ring of Breas, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176999000.
+AffD 'socket' 312 -1 9 0 0 0
+Affect -1 17 -1 8 12 0 0
+Affect -1 17 -1 1 3 0 0
+ExDe ravenloop band rare provenance~ Ravenloop, a band, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177154000.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name ring branani magic~
-ShD  a ring of Branani~
-Desc A ring of Branani lies here.~
+Name thorncoil signet rare~
+ShD  Thorncoil, a signet~
+Desc Thorncoil, a signet lies here.~
 ExtF 64
-Wear 1
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-Val  3 3 3 3 0
-Affect -1 11 -1 -1 24 0 0
-ExDe ring branani magic provenance~ a ring of Branani, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176999001.
+AffD 'socket' 324 -1 -1 0 0 0
+Affect -1 17 -1 -6 17 0 0
+Affect -1 17 -1 2 19 0 0
+ExDe thorncoil signet rare provenance~ Thorncoil, a signet, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177154001.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name champions pendant magic~
-ShD  a Champion's pendant~
-Desc A Champion's pendant lies here.~
+Name ashcharm torc rare~
+ShD  Ashcharm, a torc~
+Desc Ashcharm, a torc lies here.~
 ExtF 64
-Wear 4
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-ExDe champions pendant magic provenance~ a Champion's pendant, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176999002.
+AffD 'socket' 312 -1 9 0 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 4 12 0 0
+ExDe ashcharm torc rare provenance~ Ashcharm, a torc, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177154002.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name superior torc magic~
-ShD  a Superior torc~
-Desc A Superior torc lies here.~
+Name rimecharm torc rare~
+ShD  Rimecharm, a torc~
+Desc Rimecharm, a torc lies here.~
 ExtF 64
-Wear 3
-Lev  11
-Cost 112288
+Wear -1
+Lev  17
+Cost 347072
 Cond 100
 Repd 0
-ExDe superior torc magic provenance~ a Superior torc, item level 11.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176999003.
+AffD 'socket' 312 -1 9 0 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 1 12 0 0
+Affect -1 17 -1 1 4 0 0
+Affect -1 17 -1 -2 24 0 0
+ExDe rimecharm torc rare provenance~ Rimecharm, a torc, item level 17.
+Quality: rare; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798177154003.
 ~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  a bomb~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  1 0 0 0 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear -1
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30659
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-Affect -1 14 -1 -7 14 0 0
-End
-
-#O
-Vnum 30712
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-Affect -1 14 -1 1 3 0 0
-End
-
-#O
-Vnum 30710
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30349
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30583
-Nest 0
-Wear -1
-Lev  14
-Cost 11760000
-Cond 100
-Repd 0
-Affect -1 14 -1 1 3 0 0
-End
-
-#O
-Vnum 30592
-Nest 0
-Wear -1
-Lev  14
-Cost 9800000
-Cond 100
-Repd 0
-Affect -1 14 -1 -2 22 0 0
-End
-
-#O
-Vnum 30401
-Nest 0
-Wear -1
-Lev  8
-Cost 2000000
-Cond 100
-Repd 0
 End
 
 #STASH
