@@ -7799,3 +7799,20 @@
 1798174565	got	DaBotTwo	17	2	C	30444	L3	obj=30602 obj_name=a_recovery_heart type=potion obj_level=14 how=autoloot from=corpse_of_a_keese
 1798174569	engage	DaBotTwo	17	2	C	30449	L3	foe=30305 foe_name=Manhandla foe_hp=45 foe_max=499 party=1 levels=17 classes=C hps=72 buffs=-
 1798174606	flee	DaBotTwo	17	2	C	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=12 secs=37 hp=19 foe_hit=64 foe_max=499
+1798174631	engage	DaBotTwo	17	2	C	30449	L3	foe=30305 foe_name=Manhandla foe_hp=12 foe_max=499 party=1 levels=17 classes=C hps=100 buffs=-
+1798174635	guardian-down	DaBotTwo	17	2	C	30449	L3	foe=30305 foe_name=Manhandla secs=65 foe_max=499 party=1 levels=17 classes=C hps=80 buffs=-
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30632 obj_name=the_Manji's_key type=key obj_level=14 how=guardian-key from=-
+1798174635	cleared	DaBotTwo	17	2	C	30449	L3	foes=0
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30718 obj_name=a_four-petal_shield type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30719 obj_name=a_Manji-cross_sash type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30717 obj_name=a_pair_of_vine-wrapped_sleeves type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30359 obj_name=the_Heart_Guard_of_the_Manji type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30584 obj_name=the_Manhandla_bloom-whip type=weapon obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798174635	got	DaBotTwo	17	2	C	30449	L3	obj=30593 obj_name=the_Manji's_Heart_Container type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=own-corpse from=corpse_of_DaBotTwo
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=own-corpse from=corpse_of_DaBotTwo
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=own-corpse from=corpse_of_DaBotTwo
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=own-corpse from=corpse_of_DaBotTwo
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=own-corpse from=corpse_of_DaBotTwo
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30411 obj_name=the_dungeon_raft type=boat obj_level=16 how=own-corpse from=corpse_of_DaBotTwo
+1798174639	got	DaBotTwo	17	2	C	30449	L3	obj=30602 obj_name=a_recovery_heart type=potion obj_level=14 how=own-corpse from=corpse_of_DaBotTwo

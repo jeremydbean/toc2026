@@ -32056,3 +32056,55 @@
 1798174617	cmd	DaBotTwo	17	30444	hyrule.are	standing	34	0	-	cast	'cure critical'	You feel better!	-	-
 1798174621	cmd	DaBotTwo	17	30444	hyrule.are	standing	42	0	-	cast	'cure critical'	You lost your concentration.	-	-
 1798174624	cmd	DaBotTwo	17	30444	hyrule.are	standing	42	0	-	cast	'cure critical'	You feel better!	-	-
+1798174627	cmd	DaBotTwo	17	30444	hyrule.are	standing	48	0	-	cast	'cure critical'	You feel better!	-	-
+1798174631	cmd	DaBotTwo	17	30444	hyrule.are	standing	56	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798174631	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798174631	refused	DaBotTwo	17	30449	hyrule.are	fighting	94	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798174632	cmd	DaBotTwo	17	30449	hyrule.are	fighting	94	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You maim Manhandla!	-	-
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30718	a four-petal shield	armor	20	20000000	autoloot	corpse of Manhandla
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30719	a Manji-cross sash	armor	20	20000000	autoloot	corpse of Manhandla
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30717	a pair of vine-wrapped sleeves	armor	20	20000000	autoloot	corpse of Manhandla
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798174635	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798174635	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	15084474089
+1798174635	coin	DaBotTwo	17	30449	hyrule.are	+7400	loot	autoloot	corpse of Manhandla	15084481489
+1798174635	coin	DaBotTwo	17	30449	hyrule.are	+56	loot	autoloot	corpse of Manhandla	15084481545
+1798174635	coin	DaBotTwo	17	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	15084821545
+1798174635	coin	DaBotTwo	17	30449	hyrule.are	+44	loot	cast	corpse of Manhandla	15084821589
+1798174635	cmd	DaBotTwo	17	30449	hyrule.are	fighting	80	2	fight	cast	'icicle'	Your icicle DISEMBOWELS Manhandla! // Manhandla is DEAD!! // You receive 405 experience points.	-	+
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39820	Bonebite, a cudgel	weapon	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39820	Doombite, a chain flail	weapon	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39829	Ironward, a buckler	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39824	Ravenbrow, a helm	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39823	Ironhide, a robe	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39825	Bloodmarch greaves	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39826	Wrathtread sabatons	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39827	Gravegrasp gloves	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39828	Boneguard vambraces	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39830	Ravenmantle, a mantle	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39831	Bloodbinding, a sash	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39832	Ravencuff, an armband	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39832	Grimcuff, a bracer	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39833	Gloomloop, a ring	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39833	Gloomcoil, a band	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39834	Rimecharm, a torc	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	39834	Thorncharm, a pendant	armor	17	347072	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30232	a small boomerang	weapon	4	0	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30222	a short bow	weapon	6	25000000	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30546	a Blue Candle	light	5	600000	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30543	a quiver of arrows	treasure	8	800000	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30411	the dungeon raft	boat	16	61250000	own-corpse	corpse of DaBotTwo
+1798174639	got	DaBotTwo	17	30449	hyrule.are	30602	a recovery heart	potion	14	60000	own-corpse	corpse of DaBotTwo
+1798174639	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	1	-	get	all corpse	You get Bonebite, a cudgel from corpse of DaBotTwo. // Not an upgrade: -4% damage per round over Runereaver, a cudgel (+1 hidden). // You get Doombite, a chain flail from corpse of DaBotTwo.	-	+
+1798174639	got	DaBotTwo	17	30449	hyrule.are	11	corpse of DaBotTwo	pc corpse	17	0	get	the floor
+1798174639	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	11	-	get	all	You get corpse of DaBotTwo.	-	-
+1798174639	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	0	-	get	key	I see no key here.	-	-
+1798174640	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798174640	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	0	-	get	all corpse	You already hold the first Triforce shard; one is all the Triforce needs. // You already hold the second Triforce shard; one is all the Triforce needs.	-	-
+1798174640	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	0	-	get	key	I see no key here.	-	-
+1798174640	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798174641	cmd	DaBotTwo	17	30449	hyrule.are	standing	85	0	-	open	north	Ok.	-	-
+1798174641	cmd	DaBotTwo	17	30451	hyrule.are	standing	85	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
