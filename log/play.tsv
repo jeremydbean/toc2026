@@ -31229,3 +31229,13 @@
 1798173704	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		armor               75%  bless               75%  blindness           75%   // cause light         75%  cause serious       75%  continual light     75%   // create food         75%  create water        75%  cure blindness      75%  	-	+
 1798173705	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Humming) a short bow	-	+
 1798173705	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a signet of the Oak	-	+
+1798173707	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798173709	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798173715	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'bless'	You feel righteous.	-	-
+1798173719	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798173723	area	DaBotTwo	11	15068	campus.are	limbo_xmas.are	campus.are	39	goto
+1798173723	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798173724	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798173724	cmd	DaBotTwo	11	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798173724	area	DaBotTwo	11	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798173724	cmd	DaBotTwo	11	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
