@@ -45283,3 +45283,17 @@
 1798190188	coin	DaBotTwo	38	30517	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	15503771552
 1798190189	cmd	DaBotTwo	38	30517	hyrule.are	standing	53	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798190191	cmd	DaBotTwo	38	30517	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798190198	cmd	DaBotTwo	38	30517	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798190198	cmd	DaBotTwo	38	30517	hyrule.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798190199	got	DaBotTwo	38	30517	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798190199	cmd	DaBotTwo	38	30517	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798190199	cmd	DaBotTwo	38	30517	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798190199	cmd	DaBotTwo	38	30517	hyrule.are	standing	100	0	-	wear	all		-	-
+1798190199	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	west		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798190200	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	west		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798190200	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	unlock	south	It's not closed.	-	-
+1798190200	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	open	south	It's already open.	-	-
+1798190200	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	south		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798190201	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	kill	wizzrobe	Your slash wounds a red wizzrobe. // A red wizzrobe parries your attack. // Your slash scratches a red wizzrobe.	-	-
+1798190203	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	kick		Your kick injures a red wizzrobe.	-	-
+1798190206	cmd	DaBotTwo	38	30512	hyrule.are	fighting	98	0	fight	kick		Your kick scratches a red wizzrobe.	-	-
