@@ -57624,3 +57624,34 @@
 1798169463	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30401	You create the second Triforce shard.	-	-
 1798169464	got	DaBotTwo	17	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
 1798169464	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798169464	got	DaBotTwo	17	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798169464	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30695	You create four bombs.	-	-
+1798169464	got	DaBotTwo	17	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798169464	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798169464	got	DaBotTwo	17	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798169464	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798169465	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798169465	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	6	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798169465	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
+1798169465	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	practice		infravision         78%  ventriloquate       78%  axe                 78%   // dagger              78%  flail               78%  mace                78%   // shield block        78%  spear               78%  sword               78%  	-	+
+1798169466	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Magical Boomerang	-	+
+1798169466	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Emberloop, a band	-	+
+1798169471	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
+1798169478	area	DaBotTwo	17	15068	campus.are	limbo_xmas.are	campus.are	30	goto
+1798169478	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798169479	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798169479	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798169479	area	DaBotTwo	17	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798169479	cmd	DaBotTwo	17	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798169481	cmd	DaBotTwo	17	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798169482	cmd	DaBotTwo	17	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798169483	cmd	DaBotTwo	17	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798169484	cmd	DaBotTwo	17	30220	hyrule.are	standing	100	0	-	west		The Herb-Gatherers' Wood //   Tall trees stand well apart here, and a worn trail winds between them to // the north, east and west. A cave mouth above the trail breathes a bitter	-	+
+1798169485	cmd	DaBotTwo	17	30219	hyrule.are	standing	100	0	-	west		Bramble Wood //   Thorny brambles crowd between the trunks, snagging cloth and skin alike, // and the trail weaves a careful line through them. A bush beside the path	-	+
+1798169486	laid	-	0	0	-	2571	herb	45	a sarsaparilla vine	6332	arac.are	scatter
+1798169486	laid	-	0	0	-	2572	herb	47	a sprig of saffron	6368	arac.are	scatter
+1798169486	laid	-	0	0	-	2573	component	71	a goblin's finger	18067	icekeep.are	scatter
+1798169486	cmd	DaBotTwo	17	30204	hyrule.are	standing	100	0	-	south		Path to the Manji //   A narrow trail winds east through the southern forest toward a ring of // trees that grow in a pattern too regular to be natural, set like spokes	-	+
+1798169488	cmd	DaBotTwo	17	30205	hyrule.are	standing	100	0	-	east		Grove of the Manji //   A ring of tall trees encloses a hushed clearing, and at its center a squat // stone entrance is carved with a turning four-armed cross, the sign of the	-	+
+1798169489	cmd	DaBotTwo	17	30437	hyrule.are	standing	100	0	-	down		Level 3: Manji Gate //   Green-tinged stone closes around this entrance hall, its walls carved with // angular hooked patterns that turn in on themselves like the dungeon's own	-	+
+1798169491	cmd	DaBotTwo	17	30436	hyrule.are	standing	100	0	-	west		Level 3: Ooze Chamber //   Thick, glistening puddles of slime spread across this square chamber, and // the stone is stained a sickly green where they have dried. Some of the	-	+
