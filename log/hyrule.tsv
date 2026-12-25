@@ -6950,3 +6950,7 @@
 1798163818	got	DaBotTwo	17	2	C	30449	L3	obj=30359 obj_name=the_Heart_Guard_of_the_Manji type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
 1798163818	got	DaBotTwo	17	2	C	30449	L3	obj=30584 obj_name=the_Manhandla_bloom-whip type=weapon obj_level=20 how=autoloot from=corpse_of_Manhandla
 1798163818	got	DaBotTwo	17	2	C	30449	L3	obj=30593 obj_name=the_Manji's_Heart_Container type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798163827	got	DaBotTwo	17	2	C	30451	L3	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=get from=the_Manji's_treasure_chest
+1798163827	leave	DaBotTwo	17	2	C	30451	L3	to=over how=enter secs=322 hp=88
+1798163827	enter	DaBotTwo	17	2	C	30205	over	from=L3 how=enter hp=88
+1798163829	leave	DaBotTwo	17	2	C	30205	over	to=out how=goto secs=2 hp=88
