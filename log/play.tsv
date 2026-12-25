@@ -59650,3 +59650,62 @@
 1798171998	laid	-	0	0	-	2854	component	64	a manticore's spine	2433	dresden_xmas.are	scatter
 1798172000	cmd	DaBotTwo	39	30519	hyrule.are	fighting	47	0	fight	kick		Your kick wounds Gohma.	-	-
 1798172003	cmd	DaBotTwo	39	30519	hyrule.are	fighting	47	0	fight	jab		Gohma answers to Hyrule; no jab will silence it.	-	-
+1798172006	cmd	DaBotTwo	39	30519	hyrule.are	fighting	44	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798172007	cmd	DaBotTwo	39	30519	hyrule.are	fighting	44	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798172008	cmd	DaBotTwo	39	30519	hyrule.are	fighting	42	0	fight	hamstring		Gohma stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798172011	cmd	DaBotTwo	39	30519	hyrule.are	fighting	40	0	fight	circle		Gohma is watching you; circle a foe busy with someone else.	-	-
+1798172015	cmd	DaBotTwo	39	30519	hyrule.are	fighting	41	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798172015	cmd	DaBotTwo	39	30519	hyrule.are	fighting	41	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798172016	cmd	DaBotTwo	39	30519	hyrule.are	fighting	41	0	fight	dirt		Gohma is blinded by the dirt in its eyes! // Your kicked dirt scratches Gohma.	-	-
+1798172022	cmd	DaBotTwo	39	30519	hyrule.are	fighting	38	0	fight	jab		Gohma answers to Hyrule; no jab will silence it.	-	-
+1798172023	cmd	DaBotTwo	39	30519	hyrule.are	fighting	38	0	fight	circle		Gohma is watching you; circle a foe busy with someone else.	-	-
+1798172026	cmd	DaBotTwo	39	30519	hyrule.are	fighting	37	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798172026	cmd	DaBotTwo	39	30519	hyrule.are	fighting	37	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798172028	cmd	DaBotTwo	39	30519	hyrule.are	fighting	37	0	fight	hamstring		Gohma stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798172031	cmd	DaBotTwo	39	30519	hyrule.are	fighting	34	0	fight	remove	weapon	You do not have that item.	-	-
+1798172031	cmd	DaBotTwo	39	30519	hyrule.are	fighting	34	0	fight	wield	'short bow'	You stop using Ravenedge, a whip. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1798172031	coin	DaBotTwo	39	30519	hyrule.are	-10000	spent	shoot	-	15029050235
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30635	the Dragon's key	key	33	0	guardian-key	-
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30738	a pair of shell vambraces	armor	40	80000000	autoloot	corpse of Gohma
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30740	an eye-clasped belt	armor	40	80000000	autoloot	corpse of Gohma
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30736	a pair of crab-leg greaves	armor	40	80000000	autoloot	corpse of Gohma
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30378	the Heart Guard of the Dragon	armor	40	80000000	autoloot	corpse of Gohma
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30587	the Gohma eye-lance	weapon	40	96000000	autoloot	corpse of Gohma
+1798172031	got	DaBotTwo	39	30519	hyrule.are	30596	the Dragon's Heart Container	armor	40	80000000	autoloot	corpse of Gohma
+1798172031	coin	DaBotTwo	39	30519	hyrule.are	+16600	loot	autoloot	corpse of Gohma	15029066835
+1798172031	coin	DaBotTwo	39	30519	hyrule.are	+316	loot	autoloot	corpse of Gohma	15029067151
+1798172031	coin	DaBotTwo	39	30519	hyrule.are	+1250000	loot	autoloot	corpse of Gohma	15030317151
+1798172031	coin	DaBotTwo	39	30519	hyrule.are	+86	loot	shoot	corpse of Gohma	15030317237
+1798172031	cmd	DaBotTwo	39	30519	hyrule.are	fighting	33	2	fight	shoot	gohma	You draw, aim at Gohma and let an arrow fly. // Your arrow decimates Gohma! // Gohma is DEAD!!	-	+
+1798172034	cmd	DaBotTwo	39	30519	hyrule.are	standing	33	0	-	remove	bow	You stop using a short bow.	-	-
+1798172034	cmd	DaBotTwo	39	30519	hyrule.are	standing	33	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798172035	cmd	DaBotTwo	39	30519	hyrule.are	standing	33	0	-	wear	upgrade	You wield Ravenedge, a whip. // You feel quite confident with Ravenedge, a whip.	-	-
+1798172035	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798172035	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	get	all corpse	I see no corpse here.	-	-
+1798172035	got	DaBotTwo	39	30519	hyrule.are	12	the head of Gohma	trash	0	0	get	the floor
+1798172035	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	get	all	You get the head of Gohma.	-	-
+1798172036	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	get	key	I see no key here.	-	-
+1798172036	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798172036	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	get	all corpse	I see no corpse here.	-	-
+1798172036	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	get	key	I see no key here.	-	-
+1798172037	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798172037	cmd	DaBotTwo	39	30519	hyrule.are	standing	31	0	-	open	north	Ok.	-	-
+1798172037	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	north		Level 6: Dragon's Glowing Sanctum //   Polished red stone glows with a soft golden light in this sanctum, warming // the dragon carvings along its walls, every one turned toward an iron-banded	-	+
+1798172037	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	get	all corpse	I see no corpse here.	-	-
+1798172038	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	get	key	I see no key here.	-	-
+1798172038	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	unlock	north	I see no door north here.	-	-
+1798172038	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	open	north	I see no door north here.	-	-
+1798172038	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	north		Alas, you cannot go that way.	-	-
+1798172039	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	unlock	chest	*Click*	-	-
+1798172039	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	0	-	open	chest	Ok.	-	-
+1798172039	got	DaBotTwo	39	30524	hyrule.are	30405	the sixth Triforce shard	treasure	33	6000000	get	the Dragon's treasure chest
+1798172039	item	DaBotTwo	39	30524	hyrule.are	30635	the Dragon's key	type=key level=33 worn=1 nested=0 timer=0 cond=100 inside=0	get
+1798172039	cmd	DaBotTwo	39	30524	hyrule.are	standing	31	10	-	get	all chest	You get the sixth Triforce shard from the Dragon's treasure chest. // The Dragon's key crumbles away in your hand, its work done.	-	-
+1798172041	cmd	DaBotTwo	39	30282	hyrule.are	standing	31	0	-	enter	light	You enter the Dragon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Dragon's Gate	-	+
+1798172041	item	DaBotTwo	39	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798172041	item	DaBotTwo	39	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798172041	item	DaBotTwo	39	30282	hyrule.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798172041	cmd	DaBotTwo	39	30282	hyrule.are	standing	31	0	-	enter	portal	You do not see that here.	-	-
+1798172043	area	DaBotTwo	39	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	795	goto
+1798172043	cmd	DaBotTwo	39	2	limbo_xmas.are	standing	31	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798172044	cmd	DaBotTwo	39	2	limbo_xmas.are	standing	31	0	-	wake		You are already standing.	-	-

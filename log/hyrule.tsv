@@ -7580,3 +7580,17 @@
 1798171869	got	DaBotTwo	39	2	T	30517	L6	obj=30605 obj_name=a_recovery_heart type=potion obj_level=33 how=autoloot from=corpse_of_a_red_wizzrobe
 1798171872	got	DaBotTwo	39	2	T	30517	L6	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798171887	engage	DaBotTwo	39	2	T	30519	L6	foe=30223 foe_name=Gohma foe_hp=100 foe_max=2222 party=1 levels=39 classes=T hps=77 buffs=SH
+1798172031	guardian-down	DaBotTwo	39	2	T	30519	L6	foe=30223 foe_name=Gohma secs=143 foe_max=2222 party=1 levels=39 classes=T hps=33 buffs=SH
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30635 obj_name=the_Dragon's_key type=key obj_level=33 how=guardian-key from=-
+1798172031	cleared	DaBotTwo	39	2	T	30519	L6	foes=0
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30738 obj_name=a_pair_of_shell_vambraces type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30740 obj_name=an_eye-clasped_belt type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30736 obj_name=a_pair_of_crab-leg_greaves type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30378 obj_name=the_Heart_Guard_of_the_Dragon type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30587 obj_name=the_Gohma_eye-lance type=weapon obj_level=40 how=autoloot from=corpse_of_Gohma
+1798172031	got	DaBotTwo	39	2	T	30519	L6	obj=30596 obj_name=the_Dragon's_Heart_Container type=armor obj_level=40 how=autoloot from=corpse_of_Gohma
+1798172039	got	DaBotTwo	39	2	T	30524	L6	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=get from=the_Dragon's_treasure_chest
+1798172041	leave	DaBotTwo	39	2	T	30524	L6	to=over how=enter secs=786 hp=31
+1798172041	enter	DaBotTwo	39	2	T	30282	over	from=L6 how=enter hp=31
+1798172041	crumbled	DaBotTwo	39	2	T	30282	over	dungeon=6 maps=1 compasses=0 keys=2 guardian_keys=0 why=left how=(hyrule_crumble) of=6
+1798172043	leave	DaBotTwo	39	2	T	30282	over	to=out how=goto secs=2 hp=31
