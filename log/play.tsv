@@ -33013,3 +33013,40 @@
 1798175484	cmd	DaBotTwo	30	30489	hyrule.are	fighting	47	0	fight	cast	'heal'	A warm feeling fills your body.	-	-
 1798175487	cmd	DaBotTwo	30	30489	hyrule.are	fighting	63	0	fight	cast	'flamestrike'	Your flamestrike mauls Digdogger.	-	-
 1798175490	cmd	DaBotTwo	30	30489	hyrule.are	fighting	50	0	fight	cast	'flamestrike'	Your flamestrike MASSACRES Digdogger!	-	-
+1798175493	level	DaBotTwo	31	30489	hyrule.are	30	31	C	2	62398	367	(violence)
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30634	the Lizard's key	key	27	0	guardian-key	-
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30729	a lizard-crest helm	armor	33	54450000	autoloot	corpse of Digdogger
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30673	a pair of sand-lizard boots	armor	33	54450000	autoloot	corpse of Digdogger
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30732	a sand-hide belt	armor	33	54450000	autoloot	corpse of Digdogger
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30374	the Heart Guard of the Lizard	armor	33	54450000	autoloot	corpse of Digdogger
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30586	the Digdogger urchin flail	weapon	33	65340000	autoloot	corpse of Digdogger
+1798175493	got	DaBotTwo	31	30489	hyrule.are	30595	the Lizard's Heart Container	armor	33	54450000	autoloot	corpse of Digdogger
+1798175493	coin	DaBotTwo	31	30489	hyrule.are	+3000000	loot	autoloot	corpse of Digdogger	15095447656
+1798175493	coin	DaBotTwo	31	30489	hyrule.are	+6000	loot	autoloot	corpse of Digdogger	15095453656
+1798175493	coin	DaBotTwo	31	30489	hyrule.are	+96	loot	autoloot	corpse of Digdogger	15095453752
+1798175493	coin	DaBotTwo	31	30489	hyrule.are	+300000	loot	autoloot	corpse of Digdogger	15095753752
+1798175493	coin	DaBotTwo	31	30489	hyrule.are	+72	loot	(violence)	corpse of Digdogger	15095753824
+1798175494	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana  detect magic          5 mana   // Level  3: armor                10 mana  create water          6 mana  	-	+
+1798175494	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	practice		aid                 85%  armor               85%  bless               85%   // blindness           85%  water burst         85%  call lightning      85%   // calm                85%  cancellation        85%  cause critical      85%  	-	+
+1798175495	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	get	all corpse	I see no corpse here.	-	-
+1798175495	got	DaBotTwo	31	30489	hyrule.are	16	the guts of Digdogger	food	0	0	get	the floor
+1798175495	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	get	all	You get the guts of Digdogger.	-	-
+1798175495	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	get	key	I see no key here.	-	-
+1798175496	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	wear	all	You must be level 33 to use the Lizard's Heart Container. // You must be level 33 to use the Digdogger urchin flail. // You must be level 33 to use the Heart Guard of the Lizard.	-	+
+1798175497	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	get	all corpse	I see no corpse here.	-	-
+1798175497	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	get	key	I see no key here.	-	-
+1798175497	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798175497	cmd	DaBotTwo	31	30489	hyrule.are	standing	33	0	-	open	north	Ok.	-	-
+1798175498	cmd	DaBotTwo	31	30493	hyrule.are	standing	33	0	-	north		Level 5: Sanctum of Turning Lizards //   Lizards carved in pale grey stone line this quiet sanctum above the // battered den, every one turning its head toward an iron-banded chest locked	-	+
+1798175499	cmd	DaBotTwo	31	30493	hyrule.are	standing	33	0	-	unlock	chest	*Click*	-	-
+1798175499	cmd	DaBotTwo	31	30493	hyrule.are	standing	33	0	-	open	chest	Ok.	-	-
+1798175500	got	DaBotTwo	31	30493	hyrule.are	30404	the fifth Triforce shard	treasure	27	5000000	get	the Lizard's treasure chest
+1798175500	item	DaBotTwo	31	30493	hyrule.are	30634	the Lizard's key	type=key level=27 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798175500	cmd	DaBotTwo	31	30493	hyrule.are	standing	33	9	-	get	all chest	You get the fifth Triforce shard from the Lizard's treasure chest. // The Lizard's key crumbles away in your hand, its work done.	-	-
+1798175501	cmd	DaBotTwo	31	30323	hyrule.are	standing	33	0	-	enter	light	You enter the Lizard's returning light // Your stomach flip flops. Everything goes black for a moment. // The Lizard's Gate	-	+
+1798175501	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798175501	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798175501	item	DaBotTwo	31	30323	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 5
+1798175502	cmd	DaBotTwo	31	30323	hyrule.are	standing	33	0	-	enter	portal	You do not see that here.	-	-
+1798175504	area	DaBotTwo	31	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	355	goto
+1798175504	cmd	DaBotTwo	31	2	limbo_xmas.are	standing	33	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
