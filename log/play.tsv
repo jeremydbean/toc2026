@@ -55953,3 +55953,30 @@
 1798166954	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
 1798166955	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	kill	rope	A rope dodges your attack. // A rope parries your attack. // Your whip maims a rope!	-	-
 1798166958	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	jab		A rope answers to Hyrule; no jab will silence it.	-	-
+1798166961	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166964	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	circle		A rope is watching you; circle a foe busy with someone else.	-	-
+1798166967	cmd	DaBotTwo	43	30526	hyrule.are	fighting	97	0	fight	trip		You trip a rope and a rope goes down! // Your trip scratches a rope.	-	-
+1798166973	cmd	DaBotTwo	43	30526	hyrule.are	fighting	93	0	fight	dirt		A rope is blinded by the dirt in its eyes! // Your kicked dirt scratches a rope.	-	-
+1798166979	cmd	DaBotTwo	43	30526	hyrule.are	fighting	94	0	fight	jab		A rope answers to Hyrule; no jab will silence it.	-	-
+1798166979	cmd	DaBotTwo	43	30526	hyrule.are	fighting	94	0	fight	hamstring		A rope stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166980	cmd	DaBotTwo	43	30526	hyrule.are	fighting	89	0	fight	circle		A rope is watching you; circle a foe busy with someone else.	-	-
+1798166982	got	DaBotTwo	43	30526	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a rope
+1798166982	coin	DaBotTwo	43	30526	hyrule.are	+15200	loot	autoloot	corpse of a rope	14959039908
+1798166982	coin	DaBotTwo	43	30526	hyrule.are	+69	loot	autoloot	corpse of a rope	14959039977
+1798166982	coin	DaBotTwo	43	30526	hyrule.are	+880000	loot	autoloot	corpse of a rope	14959919977
+1798166982	coin	DaBotTwo	43	30526	hyrule.are	+84	loot	(violence)	corpse of a rope	14959920061
+1798166983	cmd	DaBotTwo	43	30526	hyrule.are	standing	89	0	-	get	key	I see no key here.	-	-
+1798166984	cmd	DaBotTwo	43	30526	hyrule.are	standing	89	0	-	get	key	I see no key here.	-	-
+1798166984	cmd	DaBotTwo	43	30526	hyrule.are	standing	89	0	-	wear	all		-	-
+1798166985	cmd	DaBotTwo	43	30529	hyrule.are	standing	89	0	-	north		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798166986	cmd	DaBotTwo	43	30530	hyrule.are	standing	89	0	-	east		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798166987	cmd	DaBotTwo	43	30531	hyrule.are	standing	89	0	-	east		Level 7: Guano-Streaked Crossing //   White streaks of guano stain the walls of this chamber from ceiling to // floor, and the air is sour with it. The shadowed rafters overhead are	-	+
+1798166988	cmd	DaBotTwo	43	30532	hyrule.are	standing	89	0	-	east		Level 7: Shuttered Gallery //   Two rows of squat stone blocks march down the middle of this long gallery, // leaving narrow lanes between them. Boomerang notches are chipped into the	-	+
+1798166989	cmd	DaBotTwo	43	30533	hyrule.are	standing	89	0	-	east		Level 7: Urchin's Hollow //   Coarse sand has drifted across the floor of this chamber, and great round // depressions are pressed into it as though a vast spiked ball had rolled	-	+
+1798166990	cmd	DaBotTwo	43	30534	hyrule.are	standing	89	0	-	east		Level 7: Bone-Strewn Alcove //   The far eastern end of the dungeon gathers into a cramped alcove littered // with skulls, ribs and rusted sword hilts. Some of the bones look disturbed,	-	+
+1798166991	cmd	DaBotTwo	43	30534	hyrule.are	standing	89	0	-	kill	stalfos	Your whip maims a stalfos! // Your whip MANGLES a stalfos! // Your whip misses a stalfos.	-	-
+1798166994	cmd	DaBotTwo	43	30534	hyrule.are	fighting	90	0	fight	jab		A stalfos answers to Hyrule; no jab will silence it.	-	-
+1798166997	cmd	DaBotTwo	43	30534	hyrule.are	fighting	90	0	fight	hamstring		A stalfos stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798167000	cmd	DaBotTwo	43	30534	hyrule.are	fighting	90	0	fight	circle		A stalfos is watching you; circle a foe busy with someone else.	-	-
+1798167003	cmd	DaBotTwo	43	30534	hyrule.are	fighting	91	0	fight	trip		Your trip misses a stalfos.	-	-
+1798167003	skill	DaBotTwo	43	30534	hyrule.are	whip	91	92	success	(violence)
