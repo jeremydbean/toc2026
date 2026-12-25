@@ -55572,3 +55572,10 @@
 1798166723	cmd	DaBotTwo	38	30517	hyrule.are	fighting	62	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798166726	cmd	DaBotTwo	38	30517	hyrule.are	fighting	62	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
 1798166729	cmd	DaBotTwo	38	30517	hyrule.are	fighting	62	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
+1798166735	cmd	DaBotTwo	38	30517	hyrule.are	fighting	61	0	fight	dirt		A red wizzrobe is blinded by the dirt in its eyes! // Your kicked dirt scratches a red wizzrobe.	-	-
+1798166736	item	DaBotTwo	38	30517	hyrule.are	12	the head of a like like	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1798166736	laid	-	0	0	-	2189	component	77	a vial of medusa eye fluid	20547	emerald.are	scatter
+1798166741	cmd	DaBotTwo	38	30517	hyrule.are	fighting	61	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798166741	cmd	DaBotTwo	38	30517	hyrule.are	fighting	61	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166742	cmd	DaBotTwo	38	30517	hyrule.are	fighting	59	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798166745	cmd	DaBotTwo	38	30517	hyrule.are	fighting	50	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
