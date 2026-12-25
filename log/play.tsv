@@ -47460,3 +47460,8 @@
 1798228502	cmd	Alaric	48	16033	pirate.are	standing	90	0	-	north		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
 1798228503	cmd	Alaric	48	16078	pirate.are	standing	90	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
 1798228504	cmd	Alaric	48	16078	pirate.are	standing	90	0	-	scan		The swashbuckler                   -to the East. // The midshipman                     -right below you.	-	-
+1798228506	cmd	Alaric	48	16079	pirate.are	standing	90	0	-	east		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798228507	cmd	Alaric	48	16079	pirate.are	standing	90	0	-	kill	sw	The swashbuckler blocks your attack with his shield. // Your stab misses The swashbuckler. [-0] // The swashbuckler parries your attack.	-	+
+1798228533	got	Alaric	48	16079	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798228533	cmd	Alaric	48	16079	pirate.are	fighting	81	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798228534	cmd	Alaric	48	16079	pirate.are	fighting	81	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
