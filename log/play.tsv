@@ -30219,3 +30219,42 @@
 1798172756	cmd	DaBotTwo	43	30555	hyrule.are	fighting	89	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798172757	laid	-	0	0	-	2933	component	87	a vial of grey ooze	11040	ancala.are	scatter
 1798172759	cmd	DaBotTwo	43	30555	hyrule.are	fighting	91	0	fight	circle		A blue goriya is watching you; circle a foe busy with someone else.	-	-
+1798172762	cmd	DaBotTwo	43	30555	hyrule.are	fighting	85	0	fight	kick		Your kick injures a blue goriya.	-	-
+1798172765	cmd	DaBotTwo	43	30555	hyrule.are	fighting	85	0	fight	dirt		Your kicked dirt misses a blue goriya.	-	-
+1798172771	cmd	DaBotTwo	43	30555	hyrule.are	fighting	86	0	fight	jab		A blue goriya answers to Hyrule; no jab will silence it.	-	-
+1798172772	cmd	DaBotTwo	43	30555	hyrule.are	fighting	86	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798172775	cmd	DaBotTwo	43	30555	hyrule.are	fighting	86	0	fight	circle		A blue goriya is watching you; circle a foe busy with someone else.	-	-
+1798172778	cmd	DaBotTwo	43	30555	hyrule.are	fighting	82	0	fight	kick		Your kick grazes a blue goriya.	-	-
+1798172781	cmd	DaBotTwo	43	30555	hyrule.are	fighting	79	0	fight	dirt		A blue goriya is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue goriya.	-	-
+1798172787	cmd	DaBotTwo	43	30555	hyrule.are	fighting	79	0	fight	jab		A blue goriya answers to Hyrule; no jab will silence it.	-	-
+1798172788	cmd	DaBotTwo	43	30555	hyrule.are	fighting	79	0	fight	hamstring		A blue goriya stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798172788	got	DaBotTwo	43	30555	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a blue goriya
+1798172788	coin	DaBotTwo	43	30555	hyrule.are	+9600	loot	autoloot	corpse of a blue goriya	15082302419
+1798172788	coin	DaBotTwo	43	30555	hyrule.are	+445	loot	autoloot	corpse of a blue goriya	15082302864
+1798172788	coin	DaBotTwo	43	30555	hyrule.are	+140000	loot	autoloot	corpse of a blue goriya	15082442864
+1798172788	coin	DaBotTwo	43	30555	hyrule.are	+88	loot	(violence)	corpse of a blue goriya	15082442952
+1798172789	got	DaBotTwo	43	30555	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798172789	cmd	DaBotTwo	43	30555	hyrule.are	standing	75	0	-	get	key	You get a small key.	-	-
+1798172789	cmd	DaBotTwo	43	30555	hyrule.are	standing	75	0	-	get	key	I see no key here.	-	-
+1798172789	cmd	DaBotTwo	43	30555	hyrule.are	standing	75	0	-	wear	all		-	-
+1798172790	cmd	DaBotTwo	43	30554	hyrule.are	standing	75	0	-	west		Level 7: Northern Moat Room //   A moat of black water bends around three sides of this chamber, leaving a // raised stone floor where scraps of goriya armour lie rusting beside red and	-	+
+1798172792	cmd	DaBotTwo	43	30549	hyrule.are	standing	75	0	-	south		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798172793	cmd	DaBotTwo	43	30550	hyrule.are	standing	75	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798172794	cmd	DaBotTwo	43	30550	hyrule.are	standing	75	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798172794	cmd	DaBotTwo	43	30550	hyrule.are	standing	75	0	-	east		Alas, you cannot go that way.	-	-
+1798172795	cmd	DaBotTwo	43	30550	hyrule.are	standing	75	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798172795	cmd	DaBotTwo	43	30551	hyrule.are	standing	75	0	-	east		Level 7: Hall of Keyholes //   Two stout doors banded with iron face this chamber from the north and east, // each with a dark keyhole at its heart. Between them the floor is laid in a	-	+
+1798172796	cmd	DaBotTwo	43	30551	hyrule.are	standing	75	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798172797	cmd	DaBotTwo	43	30551	hyrule.are	standing	75	0	-	open	east	Ok.	-	-
+1798172797	cmd	DaBotTwo	43	30552	hyrule.are	standing	75	0	-	east		Level 7: Spined Sand Pit //   Fine sand has been heaped into ridges across this chamber, ploughed into // furrows by something round, spiked and heavy. Snapped spines jut from the	-	+
+1798172797	cmd	DaBotTwo	43	30552	hyrule.are	standing	75	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798172800	cmd	DaBotTwo	43	30552	hyrule.are	standing	75	0	-	kill	digdogger	Your slash devastates a digdogger! // A digdogger dodges your attack. // A digdogger parries your attack.	-	+
+1798172803	cmd	DaBotTwo	43	30552	hyrule.are	fighting	75	0	fight	kill	digdogger	You do the best you can!	-	-
+1798172803	cmd	DaBotTwo	43	30552	hyrule.are	fighting	75	0	fight	jab		A digdogger answers to Hyrule; no jab will silence it.	-	-
+1798172806	cmd	DaBotTwo	43	30552	hyrule.are	fighting	76	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798172809	cmd	DaBotTwo	43	30552	hyrule.are	fighting	76	0	fight	circle		A digdogger is watching you; circle a foe busy with someone else.	-	-
+1798172812	cmd	DaBotTwo	43	30552	hyrule.are	fighting	76	0	fight	dirt		Your kicked dirt misses a digdogger.	-	-
+1798172817	laid	-	0	0	-	2936	component	54	eye of newt	4027	moria.are	scatter
+1798172818	cmd	DaBotTwo	43	30552	hyrule.are	fighting	78	0	fight	kick		Your kick misses a digdogger.	-	-
+1798172821	cmd	DaBotTwo	43	30552	hyrule.are	fighting	78	0	fight	jab		A digdogger answers to Hyrule; no jab will silence it.	-	-
+1798172821	cmd	DaBotTwo	43	30552	hyrule.are	fighting	78	0	fight	hamstring		A digdogger stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
