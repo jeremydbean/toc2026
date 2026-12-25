@@ -57120,3 +57120,41 @@
 1798168925	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	19	32	-	set	char DaBotTwo thirst 48	Your Thirst value is now 48.	-	-
 1798168925	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	19	0	-	wear	all	You wear a Superior pendant of the Fox around your neck. // You wear a pendant of Valhalla around your neck. // You wear a Superior signet on your left finger.	-	+
 1798168925	laid	-	0	0	-	2460	component	79	a glass container of cobwebs	7574	astral.are	scatter
+1798168927	got	DaBotTwo	6	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798168927	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	31	0	-	load	obj 30695	You create four bombs.	-	-
+1798168927	got	DaBotTwo	6	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798168927	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	31	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798168927	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	31	0	-	wear	all	You light a Blue Candle and hold it.	-	-
+1798168927	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	31	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798168928	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	spells		Level  2: ventriloquate        16 mana   // Level  8: lure                n/a       // Level 12: disguise            n/a      	-	+
+1798168928	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		ventriloquate       73%  dagger              73%  whip                73%   // backstab            73%  dirt kicking        73%  dodge               73%   // hide                73%  ride                73%  sneak               73%  	-	+
+1798168928	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a Champion's longsword	-	-
+1798168928	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Superior signet	-	+
+1798168935	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1798168935	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798168936	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798168936	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798168938	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798168939	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798168940	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798168941	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798168942	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798168943	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1798168945	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798168947	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1798168948	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your stab hits a keese. // Your stab scratches a keese.	-	-
+1798168950	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a keese.	-	-
+1798168952	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	14963134178
+1798168952	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	14963134182
+1798168956	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798168956	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798168957	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798168957	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798168957	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all		-	-
+1798168957	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798168958	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1798168958	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798168958	skill	DaBotTwo	6	30402	hyrule.are	dagger	73	74	success	kill
+1798168958	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	You have become better at dagger! // Your stab scratches a stalfos. // Your stab misses a stalfos.	-	-
+1798168965	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1798168980	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
