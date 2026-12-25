@@ -31604,3 +31604,32 @@
 1798174024	coin	DaBotTwo	17	30438	hyrule.are	+115	loot	autoloot	corpse of a red darknut	15083335797
 1798174024	coin	DaBotTwo	17	30438	hyrule.are	+60000	loot	autoloot	corpse of a red darknut	15083395797
 1798174024	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	(violence)	corpse of a red darknut	15083395835
+1798174026	cmd	DaBotTwo	17	30438	hyrule.are	standing	52	0	-	cast	'cure critical'	You feel better!	-	-
+1798174032	cmd	DaBotTwo	17	30438	hyrule.are	standing	63	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798174032	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	down		Level 3: Pitch-Scented Cellar //   Cramped and cool, this brick basement is laid out in narrow ledges over // dark gaps, and it smells of wet timber and pitch. Water drips somewhere	-	+
+1798174032	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	push	block	I see no block here.	-	-
+1798174033	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	down		Alas, you cannot go that way.	-	-
+1798174033	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	push	block	I see no block here.	-	-
+1798174033	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	down		Alas, you cannot go that way.	-	-
+1798174033	got	DaBotTwo	17	30454	hyrule.are	30411	the dungeon raft	boat	16	61250000	get	the floor
+1798174033	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	get	raft	You get the dungeon raft.	-	-
+1798174034	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	get	key	I see no key here.	-	-
+1798174034	cmd	DaBotTwo	17	30454	hyrule.are	standing	63	0	-	wear	all		-	-
+1798174035	cmd	DaBotTwo	17	30438	hyrule.are	standing	63	0	-	up		Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this // far western chamber, and dents in the walls show where shields turned blows	-	+
+1798174036	cmd	DaBotTwo	17	30440	hyrule.are	standing	63	0	-	north		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798174037	cmd	DaBotTwo	17	30445	hyrule.are	standing	63	0	-	north		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798174039	cmd	DaBotTwo	17	30446	hyrule.are	standing	63	0	-	east		Level 3: Bat Gallery //   The ceiling of this chamber is pocked with crevices where bats roost, and // the floor beneath is stained with their droppings. Two blocks stand near	-	+
+1798174040	cmd	DaBotTwo	17	30441	hyrule.are	standing	63	0	-	south		Level 3: Hall of Blades //   Smooth grooves cut along the walls of this chamber, worn deep by spiked // traps that rest in all four corners and slam toward anything crossing their	-	+
+1798174041	cmd	DaBotTwo	17	30442	hyrule.are	standing	63	0	-	east		Level 3: Manji Crossing //   This is the heart of the dungeon's crooked cross, a broad chamber where // halls meet from every side and the hooked carvings on the walls all point	-	+
+1798174042	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	north		Level 3: Hall of Three Locks //   Locked doors stand on three sides of this chamber, north, east and west, // each with a heavy keyhole set in iron, and only the southern arch stands	-	+
+1798174043	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1798174043	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	open	east	It's locked.	-	-
+1798174044	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	east		The door is closed.	-	-
+1798174044	got	DaBotTwo	17	30447	hyrule.are	30227	a small key	key	1	0	load	-
+1798174044	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	load	obj 30227	You create a small key.	-	-
+1798174044	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798174045	cmd	DaBotTwo	17	30447	hyrule.are	standing	63	0	-	open	east	Ok.	-	-
+1798174045	cmd	DaBotTwo	17	30448	hyrule.are	standing	63	0	-	east		Level 3: Room of Sliding Blades //   Four spiked traps rest in the corners of this chamber, and the floor // between them is cut with straight, polished grooves where they slam	-	+
+1798174046	cmd	DaBotTwo	17	30443	hyrule.are	standing	63	0	-	south		Level 3: Eastern Slime Hall //   Glistening sludge coats the floor of this chamber in thick, drying layers, // and the smell of damp moss hangs heavy. A row of blocks lines the far wall.	-	+
+1798174047	cmd	DaBotTwo	17	30443	hyrule.are	standing	63	0	-	cast	'icicle' darknut	Your icicle hits a red darknut.	-	-
+1798174050	cmd	DaBotTwo	17	30443	hyrule.are	fighting	62	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a red darknut!	-	-
