@@ -33855,3 +33855,37 @@
 1798176117	cmd	DaBotTwo	43	30543	hyrule.are	standing	88	0	-	get	key	You get a small key.	-	-
 1798176117	cmd	DaBotTwo	43	30543	hyrule.are	standing	88	0	-	get	key	I see no key here.	-	-
 1798176117	cmd	DaBotTwo	43	30543	hyrule.are	standing	88	0	-	wear	all		-	-
+1798176118	cmd	DaBotTwo	43	30542	hyrule.are	standing	88	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
+1798176119	cmd	DaBotTwo	43	30542	hyrule.are	standing	88	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798176122	cmd	DaBotTwo	43	30542	hyrule.are	standing	88	0	-	kill	digdogger	A digdogger parries your attack. // Your pound wounds a digdogger. // A digdogger parries your attack.	-	-
+1798176125	cmd	DaBotTwo	43	30542	hyrule.are	fighting	89	0	fight	cast	'flamestrike' digdogger	You lost your concentration.	-	-
+1798176128	cmd	DaBotTwo	43	30542	hyrule.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike DISMEMBERS a digdogger!	-	-
+1798176131	cmd	DaBotTwo	43	30542	hyrule.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike MANGLES a digdogger!	-	-
+1798176133	cmd	DaBotTwo	43	30542	hyrule.are	fighting	85	0	fight	cast	'flamestrike'	Your flamestrike maims a digdogger!	-	-
+1798176136	cmd	DaBotTwo	43	30542	hyrule.are	fighting	85	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a digdogger!	-	-
+1798176139	cmd	DaBotTwo	43	30542	hyrule.are	fighting	85	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1798176142	cmd	DaBotTwo	43	30542	hyrule.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a digdogger!	-	-
+1798176145	cmd	DaBotTwo	43	30542	hyrule.are	fighting	79	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a digdogger!	-	-
+1798176148	cmd	DaBotTwo	43	30542	hyrule.are	fighting	75	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a digdogger!	-	-
+1798176148	coin	DaBotTwo	43	30542	hyrule.are	+120000	loot	autoloot	corpse of a digdogger	15197952142
+1798176148	coin	DaBotTwo	43	30542	hyrule.are	+3000	loot	autoloot	corpse of a digdogger	15197955142
+1798176148	coin	DaBotTwo	43	30542	hyrule.are	+285	loot	autoloot	corpse of a digdogger	15197955427
+1798176148	coin	DaBotTwo	43	30542	hyrule.are	+600000	loot	autoloot	corpse of a digdogger	15198555427
+1798176148	coin	DaBotTwo	43	30542	hyrule.are	+92	loot	(violence)	corpse of a digdogger	15198555519
+1798176152	cmd	DaBotTwo	43	30541	hyrule.are	standing	75	0	-	west		The shutter opens now that the chamber is clear. // Level 7: Western Moat //   A broad moat cuts across this chamber, its dark water lapping softly	-	+
+1798176152	cmd	DaBotTwo	43	30541	hyrule.are	standing	75	0	-	west		Alas, you cannot go that way.	-	-
+1798176152	cmd	DaBotTwo	43	30541	hyrule.are	standing	75	0	-	west		Alas, you cannot go that way.	-	-
+1798176153	cmd	DaBotTwo	43	30541	hyrule.are	standing	75	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798176153	cmd	DaBotTwo	43	30541	hyrule.are	standing	75	0	-	open	north	Ok.	-	-
+1798176153	cmd	DaBotTwo	43	30544	hyrule.are	standing	75	0	-	north		Level 7: Hall of Grumbling //   Gnawed bones and an empty clay bowl lie before the north doorway, and a // deep, hungry grumble rises from the stones. GRUMBLE, GRUMBLE... is	-	+
+1798176154	cmd	DaBotTwo	43	30544	hyrule.are	standing	75	0	-	feed	goriya	You offer enemy bait. The hungry guardian devours it and steps aside.	-	-
+1798176154	cmd	DaBotTwo	43	30548	hyrule.are	standing	75	0	-	north		Level 7: Teeming Moat Hall //   Dark water runs in a broad channel around the edges of this crowded hall, // leaving a broad central floor scattered with feathers, droppings and	-	+
+1798176155	cmd	DaBotTwo	43	30548	hyrule.are	standing	75	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798176156	cmd	DaBotTwo	43	30548	hyrule.are	standing	75	0	-	open	east	Ok.	-	-
+1798176156	cmd	DaBotTwo	43	30549	hyrule.are	standing	75	0	-	east		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798176156	cmd	DaBotTwo	43	30549	hyrule.are	standing	75	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798176157	cmd	DaBotTwo	43	30550	hyrule.are	standing	75	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798176157	cmd	DaBotTwo	43	30550	hyrule.are	standing	75	0	-	cast	'flamestrike' goriya	You lost your concentration. // A blue goriya's pound mauls you.	-	-
+1798176161	cmd	DaBotTwo	43	30550	hyrule.are	fighting	72	0	fight	cast	'flamestrike'	Your flamestrike does UNSPEAKABLE things to a blue goriya!	-	-
+1798176164	cmd	DaBotTwo	43	30550	hyrule.are	fighting	68	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798176167	cmd	DaBotTwo	43	30550	hyrule.are	fighting	68	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a blue goriya!	-	-
