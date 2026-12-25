@@ -36282,3 +36282,34 @@
 1798178314	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
 1798178315	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	cast	'acid blast' wizzrobe	You lost your concentration. // You dodge a red wizzrobe's attack.	-	-
 1798178318	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	cast	'acid blast'	Your acid blast MANGLES a red wizzrobe!	-	-
+1798178322	cmd	DaBotTwo	37	30502	hyrule.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe!	-	-
+1798178325	coin	DaBotTwo	37	30502	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	15256134228
+1798178325	coin	DaBotTwo	37	30502	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	15256134513
+1798178325	coin	DaBotTwo	37	30502	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	15256704513
+1798178325	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	cast	corpse of a red wizzrobe	15256704589
+1798178325	cmd	DaBotTwo	37	30502	hyrule.are	fighting	95	2	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 296 experience points.	-	+
+1798178328	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798178328	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	get	all	You get a small key.	-	-
+1798178328	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1798178328	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	get	key	I see no key here.	-	-
+1798178328	cmd	DaBotTwo	37	30502	hyrule.are	standing	95	0	-	wear	all		-	-
+1798178329	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798178329	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	west		The door is closed.	-	-
+1798178330	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798178330	cmd	DaBotTwo	37	30501	hyrule.are	standing	95	0	-	open	west	Ok.	-	-
+1798178330	cmd	DaBotTwo	37	30500	hyrule.are	standing	95	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798178331	cmd	DaBotTwo	37	30503	hyrule.are	standing	95	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798178332	cmd	DaBotTwo	37	30505	hyrule.are	standing	95	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798178333	cmd	DaBotTwo	37	30505	hyrule.are	standing	95	0	-	cast	'acid blast' keese	Your acid blast *** DEVASTATES *** a keese!	-	-
+1798178336	cmd	DaBotTwo	37	30505	hyrule.are	fighting	95	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a keese!	-	-
+1798178339	got	DaBotTwo	37	30505	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a keese
+1798178339	coin	DaBotTwo	37	30505	hyrule.are	+11000	loot	autoloot	corpse of a keese	15256715589
+1798178339	coin	DaBotTwo	37	30505	hyrule.are	+390	loot	autoloot	corpse of a keese	15256715979
+1798178339	coin	DaBotTwo	37	30505	hyrule.are	+930000	loot	autoloot	corpse of a keese	15257645979
+1798178339	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	cast	corpse of a keese	15257646045
+1798178339	cmd	DaBotTwo	37	30505	hyrule.are	fighting	91	1	fight	cast	'acid blast'	Your acid blast >>> ANNIHILATES <<< a keese! // A keese is DEAD!! // You receive 58 experience points.	-	+
+1798178342	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798178342	cmd	DaBotTwo	37	30505	hyrule.are	standing	91	0	-	get	all	You get a small key.	-	-
+1798178343	cmd	DaBotTwo	37	30506	hyrule.are	standing	91	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798178343	cmd	DaBotTwo	37	30507	hyrule.are	standing	91	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798178343	cmd	DaBotTwo	37	30507	hyrule.are	standing	91	0	-	cast	'acid blast' wizzrobe	You lost your concentration. // You dodge a blue wizzrobe's attack.	-	-
