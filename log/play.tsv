@@ -53277,3 +53277,16 @@
 1798164347	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
 1798164348	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
 1798164349	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	cast	'flamestrike' gibdo	Your flamestrike ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798164352	cmd	DaBotTwo	30	30480	hyrule.are	fighting	97	0	fight	cast	'flamestrike'	Your flamestrike >>> ANNIHILATES <<< a gibdo!	-	-
+1798164354	laid	-	0	0	-	1840	component	64	a manticore's spine	5609	tarin.are	scatter
+1798164355	cmd	DaBotTwo	30	30480	hyrule.are	fighting	95	0	fight	cast	'flamestrike'	Your flamestrike DISEMBOWELS a gibdo!	-	-
+1798164358	cmd	DaBotTwo	30	30480	hyrule.are	fighting	93	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a gibdo!	-	-
+1798164362	got	DaBotTwo	30	30480	hyrule.are	30695	four bombs	treasure	1	0	cast	-
+1798164362	coin	DaBotTwo	30	30480	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	14793776742
+1798164362	coin	DaBotTwo	30	30480	hyrule.are	+337	loot	autoloot	corpse of a gibdo	14793777079
+1798164362	coin	DaBotTwo	30	30480	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	14794517079
+1798164362	coin	DaBotTwo	30	30480	hyrule.are	+62	loot	cast	corpse of a gibdo	14794517141
+1798164362	cmd	DaBotTwo	30	30480	hyrule.are	fighting	93	1	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a gibdo! // A gibdo is DEAD!! // You receive 187 experience points.	-	+
+1798164365	got	DaBotTwo	30	30480	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798164365	cmd	DaBotTwo	30	30480	hyrule.are	standing	93	0	-	get	all	You get a small key.	-	-
+1798164365	cmd	DaBotTwo	30	30480	hyrule.are	standing	93	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
