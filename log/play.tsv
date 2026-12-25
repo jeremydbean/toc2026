@@ -40781,3 +40781,36 @@
 1798184115	cmd	DaBotTwo	38	30512	hyrule.are	standing	64	0	-	kill	wizzrobe	A blue wizzrobe parries your attack. // A blue wizzrobe dodges your attack.	-	-
 1798184118	cmd	DaBotTwo	38	30512	hyrule.are	fighting	64	0	fight	cast	'haste'	You feel yourself moving more quickly.	-	-
 1798184121	cmd	DaBotTwo	38	30512	hyrule.are	fighting	56	0	fight	cast	'icicle'	Your icicle grazes a blue wizzrobe.	-	-
+1798184124	cmd	DaBotTwo	38	30512	hyrule.are	fighting	56	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue wizzrobe!	-	-
+1798184126	cmd	DaBotTwo	38	30512	hyrule.are	fighting	51	0	fight	cast	'icicle'	Your icicle mauls a blue wizzrobe.	-	-
+1798184129	cmd	DaBotTwo	38	30512	hyrule.are	fighting	51	0	fight	cast	'icicle'	Your icicle injures a blue wizzrobe.	-	-
+1798184132	cmd	DaBotTwo	38	30512	hyrule.are	fighting	45	0	fight	cast	'icicle'	Your icicle DISMEMBERS a blue wizzrobe!	-	-
+1798184135	cmd	DaBotTwo	38	30512	hyrule.are	fighting	45	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a blue wizzrobe!	-	-
+1798184138	cmd	DaBotTwo	38	30512	hyrule.are	fighting	38	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798184138	cmd	DaBotTwo	38	30512	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798184140	cmd	DaBotTwo	38	30512	hyrule.are	fighting	38	0	fight	cast	'icicle'	Your icicle scratches a blue wizzrobe.	-	-
+1798184143	cmd	DaBotTwo	38	30516	hyrule.are	fighting	14	0	fight	flee		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798184144	cmd	DaBotTwo	38	30516	hyrule.are	standing	14	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798184146	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798184152	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	unlock	south	It's not closed.	-	-
+1798184152	cmd	DaBotTwo	38	30516	hyrule.are	standing	100	0	-	open	south	It's already open.	-	-
+1798184152	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	south		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798184152	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	unlock	south	You can't do that, you're fighting!	-	-
+1798184153	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	open	south	The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798184153	refused	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798184153	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	unlock	south	You can't do that, you're fighting!	-	-
+1798184153	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	open	south	The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798184154	refused	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798184154	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798184157	coin	DaBotTwo	38	30512	hyrule.are	+3700	loot	autoloot	corpse of a blue wizzrobe	15379534853
+1798184157	coin	DaBotTwo	38	30512	hyrule.are	+368	loot	autoloot	corpse of a blue wizzrobe	15379535221
+1798184157	coin	DaBotTwo	38	30512	hyrule.are	+540000	loot	autoloot	corpse of a blue wizzrobe	15380075221
+1798184157	coin	DaBotTwo	38	30512	hyrule.are	+76	loot	cast	corpse of a blue wizzrobe	15380075297
+1798184157	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	1	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue wizzrobe! // A blue wizzrobe is DEAD!! // You receive 259 experience points.	-	+
+1798184161	got	DaBotTwo	38	30512	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798184161	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798184161	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798184161	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	wear	all		-	-
+1798184162	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner	-	+
+1798184162	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798184162	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	cast	'icicle' vire	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
