@@ -39467,3 +39467,27 @@
 1798182537	cmd	DaBotTwo	24	30465	hyrule.are	fighting	56	0	fight	cast	'icicle'	Your icicle grazes a vire.	-	-
 1798182540	cmd	DaBotTwo	24	30465	hyrule.are	fighting	55	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
 1798182543	cmd	DaBotTwo	24	30465	hyrule.are	fighting	51	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a vire!	-	-
+1798182546	cmd	DaBotTwo	24	30465	hyrule.are	fighting	48	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a vire!	-	-
+1798182549	cmd	DaBotTwo	24	30465	hyrule.are	fighting	47	0	fight	cast	'icicle'	Your icicle hits a vire.	-	-
+1798182552	cmd	DaBotTwo	24	30465	hyrule.are	fighting	45	0	fight	cast	'icicle'	Your icicle maims a vire!	-	-
+1798182555	cmd	DaBotTwo	24	30465	hyrule.are	fighting	43	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798182556	cmd	DaBotTwo	24	30465	hyrule.are	fighting	43	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // You feel better!	-	-
+1798182557	coin	DaBotTwo	24	30465	hyrule.are	+3700	loot	autoloot	corpse of a vire	15319379281
+1798182557	coin	DaBotTwo	24	30465	hyrule.are	+384	loot	autoloot	corpse of a vire	15319379665
+1798182557	coin	DaBotTwo	24	30465	hyrule.are	+310000	loot	autoloot	corpse of a vire	15319689665
+1798182557	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	cast	corpse of a vire	15319689713
+1798182557	cmd	DaBotTwo	24	30465	hyrule.are	fighting	48	1	fight	cast	'icicle'	Your icicle injures a vire. // A vire is DEAD!! // You receive 168 experience points.	-	+
+1798182561	cmd	DaBotTwo	24	30465	hyrule.are	standing	48	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798182561	cmd	DaBotTwo	24	30465	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798182562	cmd	DaBotTwo	24	30467	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798182563	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798182564	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798182564	cmd	DaBotTwo	24	30471	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1798182564	cmd	DaBotTwo	24	30472	hyrule.are	standing	100	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798182565	cmd	DaBotTwo	24	30473	hyrule.are	standing	100	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798182566	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798182567	laid	-	0	0	-	1216	herb	41	a sprig of mistletoe	17113	highland.are	scatter
+1798182567	laid	-	0	0	-	1217	herb	53	a huckleberry	17161	highland.are	scatter
+1798182567	laid	-	0	0	-	1218	component	56	a dragons claw	7577	astral.are	scatter
+1798182567	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	cast	'icicle' vire	Your icicle hits a vire.	-	-
+1798182571	cmd	DaBotTwo	24	30469	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
