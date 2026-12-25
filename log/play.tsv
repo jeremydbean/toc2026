@@ -34928,3 +34928,29 @@
 1798177161	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30400	You create the first Triforce shard.	-	-
 1798177161	got	DaBotTwo	17	2	limbo_xmas.are	30232	a small boomerang	weapon	4	0	load	-
 1798177161	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30232	You create a small boomerang.	-	-
+1798177161	got	DaBotTwo	17	2	limbo_xmas.are	30222	a short bow	weapon	6	25000000	load	-
+1798177161	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30222	You create a short bow.	-	-
+1798177162	got	DaBotTwo	17	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
+1798177162	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798177162	got	DaBotTwo	17	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798177162	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798177162	got	DaBotTwo	17	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798177162	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30695	You create four bombs.	-	-
+1798177162	got	DaBotTwo	17	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798177162	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798177163	got	DaBotTwo	17	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798177163	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798177163	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798177163	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	7	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798177163	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1798177164	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	practice		armor               78%  blindness           78%  burning hands       78%   // chill touch         78%  colour spray        78%  detect evil         78%   // detect good         78%  detect hidden       78%  detect invis        78%  	-	+
+1798177164	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Magical Boomerang	-	+
+1798177164	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Thorncoil, a signet	-	+
+1798177169	area	DaBotTwo	17	15068	campus.are	limbo_xmas.are	campus.are	23	goto
+1798177169	cmd	DaBotTwo	17	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798177171	area	DaBotTwo	17	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798177171	cmd	DaBotTwo	17	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798177172	cmd	DaBotTwo	17	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798177173	cmd	DaBotTwo	17	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798177174	cmd	DaBotTwo	17	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798177175	cmd	DaBotTwo	17	30220	hyrule.are	standing	100	0	-	west		The Herb-Gatherers' Wood //   Tall trees stand well apart here, and a worn trail winds between them to // the north, east and west. A cave mouth above the trail breathes a bitter	-	+

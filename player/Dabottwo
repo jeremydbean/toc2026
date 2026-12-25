@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798177159
+LogO 1798177166
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 575849
+Plyd 575856
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,7 +85,7 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  20 224 100 1434 100 228
+HMV  262 262 1481 1481 228 228
 NewGold 5000
 NewPlat 15150
 NewCopp 5860
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798177159
+LastOut  1798177166
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -285,12 +285,13 @@ Trai 20
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
+Save  -14
 Alig  -759
 Hit   4
-ACs 80 80 80 80
+Dam   4
+ACs 37 37 37 37
 Attr 17 22 17 17 22 8
-AMod 1 0 0 0 0 0
+AMod 1 4 5 1 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -298,7 +299,7 @@ Pnts 5080
 TSex 1
 LLev 0
 HMVP 224 1434 228
-Cond 0 48 100
+Cond 0 -1 -1
 Alias / who~
 Sk 78 'acid blast'
 Sk 78 'armor'
@@ -412,11 +413,11 @@ Sk 78 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'infravision'  11  20   0   0        512          0
-AffD 'giant strength'  11   9   1   1          0          0
-AffD 'armor'  32   2 -20  17          0          0
-AffD 'bless'  34  22  -4  24          0          0
-AffD 'bless'  31  22   4  18          0          0
+AffD 'infravision'  11  19   0   0        512          0
+AffD 'giant strength'  11   8   1   1          0          0
+AffD 'armor'  32   1 -20  17          0          0
+AffD 'bless'  34  21  -4  24          0          0
+AffD 'bless'  31  21   4  18          0          0
 End
 
 #O
@@ -447,7 +448,7 @@ Name duskreaver dagger rare~
 ShD  Duskreaver, a dagger~
 Desc Duskreaver, a dagger lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  17
 Cost 347072
 Cond 100
@@ -467,7 +468,7 @@ Name duskward kite shield rare~
 ShD  Duskward, a kite shield~
 Desc Duskward, a kite shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  17
 Cost 347072
 Cond 100
@@ -487,7 +488,7 @@ Name nightcrown helm rare~
 ShD  Nightcrown, a helm~
 Desc Nightcrown, a helm lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  17
 Cost 347072
 Cond 100
@@ -509,7 +510,7 @@ Name embershroud jerkin rare~
 ShD  Embershroud, a jerkin~
 Desc Embershroud, a jerkin lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  17
 Cost 347072
 Cond 100
@@ -533,7 +534,7 @@ Name embermarch legguards rare~
 ShD  Embermarch legguards~
 Desc Embermarch legguards lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  17
 Cost 347072
 Cond 100
@@ -555,7 +556,7 @@ Name hollowtread sabatons rare~
 ShD  Hollowtread sabatons~
 Desc Hollowtread sabatons lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  17
 Cost 347072
 Cond 100
@@ -578,7 +579,7 @@ Name gloomgrasp gloves rare~
 ShD  Gloomgrasp gloves~
 Desc Gloomgrasp gloves lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  17
 Cost 347072
 Cond 100
@@ -600,7 +601,7 @@ Name stormbrace armguards rare~
 ShD  Stormbrace armguards~
 Desc Stormbrace armguards lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  17
 Cost 347072
 Cond 100
@@ -621,7 +622,7 @@ Name runemantle cape rare~
 ShD  Runemantle, a cape~
 Desc Runemantle, a cape lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  17
 Cost 347072
 Cond 100
@@ -645,7 +646,7 @@ Name grimcinch girdle rare~
 ShD  Grimcinch, a girdle~
 Desc Grimcinch, a girdle lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  17
 Cost 347072
 Cond 100
@@ -666,7 +667,7 @@ Name rimecuff bracer rare~
 ShD  Rimecuff, a bracer~
 Desc Rimecuff, a bracer lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  17
 Cost 347072
 Cond 100
@@ -685,7 +686,7 @@ Name nightband armband rare~
 ShD  Nightband, an armband~
 Desc Nightband, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  17
 Cost 347072
 Cond 100
@@ -704,7 +705,7 @@ Name ravenloop band rare~
 ShD  Ravenloop, a band~
 Desc Ravenloop, a band lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  17
 Cost 347072
 Cond 100
@@ -725,7 +726,7 @@ Name thorncoil signet rare~
 ShD  Thorncoil, a signet~
 Desc Thorncoil, a signet lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  17
 Cost 347072
 Cond 100
@@ -746,7 +747,7 @@ Name ashcharm torc rare~
 ShD  Ashcharm, a torc~
 Desc Ashcharm, a torc lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  17
 Cost 347072
 Cond 100
@@ -767,7 +768,7 @@ Name rimecharm torc rare~
 ShD  Rimecharm, a torc~
 Desc Rimecharm, a torc lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  17
 Cost 347072
 Cond 100
@@ -781,6 +782,90 @@ ExDe rimecharm torc rare provenance~ Rimecharm, a torc, item level 17.
 Quality: rare; made for a mage.
 Made in the warden's hall, 2026-12-25; serial 1798177154003.
 ~
+End
+
+#O
+Vnum 30400
+Nest 0
+Wear -1
+Lev  2
+Cost 1000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30232
+Nest 0
+Wear -1
+Lev  4
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30222
+Nest 0
+Wear -1
+Lev  6
+Cost 25000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30401
+Nest 0
+Wear -1
+Lev  8
+Cost 2000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30410
+Nest 0
+Wear -1
+Lev  12
+Cost 36450000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30695
+Nest 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
+End
+
+#O
+Vnum 30543
+Nest 0
+ExtF 0
+Wear 17
+Lev  8
+Cost 800000
+Cond 100
+Repd 0
 End
 
 #STASH
