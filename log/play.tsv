@@ -58100,3 +58100,18 @@
 1798169913	cmd	DaBotTwo	24	30460	hyrule.are	standing	100	0	-	wear	all		-	-
 1798169914	cmd	DaBotTwo	24	30459	hyrule.are	standing	100	0	-	west		Level 4: Lane of Blocks //   Two rows of squat stone blocks march down the length of this dark chamber, // leaving a narrow lane between them. The vaulted ceiling is cracked and	-	+
 1798169915	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	north		Level 4: Still Corridor //   A long, hushed hall lies quiet but for the sound of water moving behind its // walls. Carved snake heads jut from each corner, their stone tongues worn	-	+
+1798169916	cmd	DaBotTwo	24	30461	hyrule.are	standing	100	0	-	kill	zol	A zol parries your attack. // A zol dodges your attack. // Your stab injures a zol.	-	-
+1798169919	cmd	DaBotTwo	24	30461	hyrule.are	fighting	99	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798169921	cmd	DaBotTwo	24	30461	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a zol.	-	-
+1798169924	cmd	DaBotTwo	24	30461	hyrule.are	fighting	99	0	fight	dirt		A zol is blinded by the dirt in its eyes! // Your kicked dirt scratches a zol.	-	-
+1798169930	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798169931	cmd	DaBotTwo	24	30461	hyrule.are	fighting	100	0	fight	circle		A zol is watching you; circle a foe busy with someone else.	-	-
+1798169934	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a zol.	-	-
+1798169937	cmd	DaBotTwo	24	30461	hyrule.are	fighting	97	0	fight	kick		Your kick mauls a zol.	-	-
+1798169940	cmd	DaBotTwo	24	30461	hyrule.are	fighting	98	0	fight	dirt		He's already been blinded.	-	-
+1798169940	coin	DaBotTwo	24	30461	hyrule.are	+600	loot	autoloot	corpse of a zol	14964963821
+1798169940	coin	DaBotTwo	24	30461	hyrule.are	+185	loot	autoloot	corpse of a zol	14964964006
+1798169940	coin	DaBotTwo	24	30461	hyrule.are	+240000	loot	autoloot	corpse of a zol	14965204006
+1798169940	coin	DaBotTwo	24	30461	hyrule.are	+44	loot	(violence)	corpse of a zol	14965204050
+1798169942	cmd	DaBotTwo	24	30461	hyrule.are	standing	98	0	-	kill	zol	A zol parries your attack. // Your stab hits a zol. // Your stab decimates a zol!	-	-
+1798169944	cmd	DaBotTwo	24	30461	hyrule.are	fighting	98	0	fight	hamstring		A zol stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
