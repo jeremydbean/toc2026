@@ -44205,3 +44205,40 @@
 1798188540	cmd	DaBotTwo	30	30482	hyrule.are	standing	84	0	-	kill	zol	A zol parries your attack. // A zol parries your attack. // A zol parries your attack.	-	-
 1798188542	cmd	DaBotTwo	30	30482	hyrule.are	fighting	84	0	fight	kick		Your kick hits a zol.	-	-
 1798188545	cmd	DaBotTwo	30	30482	hyrule.are	fighting	85	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798188548	cmd	DaBotTwo	30	30482	hyrule.are	fighting	83	0	fight	kick		Your kick misses a zol.	-	-
+1798188551	cmd	DaBotTwo	30	30482	hyrule.are	fighting	83	0	fight	kick		Your kick grazes a zol.	-	-
+1798188555	cmd	DaBotTwo	30	30482	hyrule.are	fighting	83	0	fight	kick		Your kick hits a zol.	-	-
+1798188557	skill	DaBotTwo	30	30482	hyrule.are	enhanced damage	87	88	success	(violence)
+1798188558	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	kick		Your kick grazes a zol.	-	-
+1798188561	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	kick		Your kick scratches a zol.	-	-
+1798188564	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	kick		Your kick grazes a zol.	-	-
+1798188567	cmd	DaBotTwo	30	30482	hyrule.are	fighting	79	0	fight	kick		Your kick wounds a zol.	-	-
+1798188571	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	kick		Your kick grazes a zol.	-	-
+1798188574	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	kick		Your kick injures a zol.	-	-
+1798188575	skill	DaBotTwo	30	30482	hyrule.are	enhanced damage	88	89	success	(violence)
+1798188577	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	kick		Your kick scratches a zol.	-	-
+1798188580	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	time		It is 8 o'clock am, Day of Deception, 30th the Month of the Battle. // TOC started up at Fri Dec 25 06:26:06 2026 // The system time is Fri Dec 25 08:49:40 2026	-	+
+1798188580	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	kick		Your kick scratches a zol.	-	-
+1798188583	cmd	DaBotTwo	30	30482	hyrule.are	fighting	77	0	fight	kick		Your kick hits a zol.	-	-
+1798188586	cmd	DaBotTwo	30	30482	hyrule.are	fighting	74	0	fight	kick		Your kick wounds a zol.	-	-
+1798188589	coin	DaBotTwo	30	30482	hyrule.are	+10300	loot	autoloot	corpse of a zol	15443536068
+1798188589	coin	DaBotTwo	30	30482	hyrule.are	+183	loot	autoloot	corpse of a zol	15443536251
+1798188589	coin	DaBotTwo	30	30482	hyrule.are	+30000	loot	autoloot	corpse of a zol	15443566251
+1798188589	coin	DaBotTwo	30	30482	hyrule.are	+58	loot	kick	corpse of a zol	15443566309
+1798188589	cmd	DaBotTwo	30	30482	hyrule.are	fighting	74	1	fight	kick		Your kick grazes a zol. // A zol is DEAD!! // You receive 119 experience points.	-	+
+1798188592	got	DaBotTwo	30	30482	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798188592	cmd	DaBotTwo	30	30482	hyrule.are	standing	74	0	-	get	all	You get a small key.	-	-
+1798188593	cmd	DaBotTwo	30	30482	hyrule.are	standing	74	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798188599	cmd	DaBotTwo	30	30482	hyrule.are	standing	74	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798188599	cmd	DaBotTwo	30	30483	hyrule.are	standing	74	0	-	east		The shutter opens now that the chamber is clear. // Level 5: Hall of Heavy Tracks //   Deep three-toed tracks crush the dust of this broad hall, and the air	-	+
+1798188599	cmd	DaBotTwo	30	30484	hyrule.are	standing	74	0	-	east		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
+1798188599	cmd	DaBotTwo	30	30484	hyrule.are	standing	74	0	-	east		Alas, you cannot go that way.	-	-
+1798188600	cmd	DaBotTwo	30	30484	hyrule.are	standing	74	0	-	east		Alas, you cannot go that way.	-	-
+1798188600	cmd	DaBotTwo	30	30484	hyrule.are	standing	74	0	-	east		Alas, you cannot go that way.	-	-
+1798188600	cmd	DaBotTwo	30	30486	hyrule.are	standing	74	0	-	north		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798188601	cmd	DaBotTwo	30	30488	hyrule.are	standing	74	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798188603	cmd	DaBotTwo	30	30492	hyrule.are	standing	74	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798188604	cmd	DaBotTwo	30	30492	hyrule.are	standing	74	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798188604	cmd	DaBotTwo	30	30492	hyrule.are	standing	74	0	-	open	west	Ok.	-	-
+1798188604	cmd	DaBotTwo	30	30491	hyrule.are	standing	74	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798188605	cmd	DaBotTwo	30	30491	hyrule.are	standing	74	0	-	kill	gibdo	A gibdo parries your attack. // A gibdo dodges your attack. // A gibdo dodges your attack.	-	-
