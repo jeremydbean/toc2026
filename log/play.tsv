@@ -30490,3 +30490,14 @@
 1798173045	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
 1798173046	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
 1798173047	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1798173048	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798173050	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1798173052	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	cast	'cause light' keese	Your spell grazes a keese.	-	-
+1798173055	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a keese.	-	-
+1798173058	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'cause light'	Your spell scratches a keese.	-	-
+1798173061	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	15083126395
+1798173061	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	15083126399
+1798173061	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798173061	got	DaBotTwo	6	30400	hyrule.are	16	the guts of a keese	food	0	0	get	the floor
+1798173061	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a keese.	-	-
+1798173062	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
