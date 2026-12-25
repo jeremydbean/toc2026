@@ -55522,3 +55522,27 @@
 1798166636	cmd	DaBotTwo	38	30514	hyrule.are	fighting	62	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
 1798166639	cmd	DaBotTwo	38	30514	hyrule.are	fighting	63	0	fight	trip		Its feet aren't on the ground.	-	-
 1798166643	cmd	DaBotTwo	38	30514	hyrule.are	fighting	61	0	fight	dirt		A vire is blinded by the dirt in its eyes! // Your kicked dirt scratches a vire.	-	-
+1798166649	cmd	DaBotTwo	38	30514	hyrule.are	fighting	61	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798166649	cmd	DaBotTwo	38	30514	hyrule.are	fighting	62	0	fight	hamstring		A vire stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166653	cmd	DaBotTwo	38	30514	hyrule.are	fighting	60	0	fight	circle		A vire is watching you; circle a foe busy with someone else.	-	-
+1798166656	cmd	DaBotTwo	38	30514	hyrule.are	fighting	60	0	fight	trip		Its feet aren't on the ground.	-	-
+1798166658	skill	DaBotTwo	38	30514	hyrule.are	dagger	90	91	success	(violence)
+1798166659	cmd	DaBotTwo	38	30514	hyrule.are	fighting	60	0	fight	dirt		She's already been blinded.	-	-
+1798166662	cmd	DaBotTwo	38	30514	hyrule.are	fighting	60	0	fight	jab		A vire answers to Hyrule; no jab will silence it.	-	-
+1798166664	coin	DaBotTwo	38	30514	hyrule.are	+16200	loot	autoloot	corpse of a vire	14907749876
+1798166664	coin	DaBotTwo	38	30514	hyrule.are	+234	loot	autoloot	corpse of a vire	14907750110
+1798166664	coin	DaBotTwo	38	30514	hyrule.are	+700000	loot	autoloot	corpse of a vire	14908450110
+1798166664	coin	DaBotTwo	38	30514	hyrule.are	+74	loot	(violence)	corpse of a vire	14908450184
+1798166664	got	DaBotTwo	38	30514	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798166664	cmd	DaBotTwo	38	30514	hyrule.are	standing	61	0	-	get	all	You get a small key.	-	-
+1798166665	cmd	DaBotTwo	38	30514	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798166666	cmd	DaBotTwo	38	30514	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798166666	cmd	DaBotTwo	38	30514	hyrule.are	standing	61	0	-	wear	all		-	-
+1798166667	cmd	DaBotTwo	38	30520	hyrule.are	standing	61	0	-	north		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1798166668	cmd	DaBotTwo	38	30509	hyrule.are	standing	61	0	-	up		Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its // center, laid down by blue-robed spellcasters who pass through walls. In the	-	+
+1798166670	cmd	DaBotTwo	38	30509	hyrule.are	standing	61	0	-	kill	wizzrobe	A blue wizzrobe dodges your attack. // Your stab injures a blue wizzrobe. // Your stab MUTILATES a blue wizzrobe!	-	+
+1798166672	cmd	DaBotTwo	38	30509	hyrule.are	fighting	61	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166675	cmd	DaBotTwo	38	30509	hyrule.are	fighting	61	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798166679	cmd	DaBotTwo	38	30509	hyrule.are	fighting	61	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798166680	laid	-	0	0	-	2185	component	62	a nightmare's hoof clipping	7029	sewer.are	scatter
+1798166682	cmd	DaBotTwo	38	30509	hyrule.are	fighting	62	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
