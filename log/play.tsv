@@ -31644,3 +31644,29 @@
 1798174079	cmd	DaBotTwo	17	30443	hyrule.are	fighting	55	0	fight	cast	'icicle'	Your icicle injures a red darknut.	-	-
 1798174082	cmd	DaBotTwo	17	30443	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle wounds a red darknut.	-	-
 1798174085	cmd	DaBotTwo	17	30443	hyrule.are	fighting	46	0	fight	cast	'cure critical'	You feel better!	-	-
+1798174088	cmd	DaBotTwo	17	30443	hyrule.are	fighting	49	0	fight	cast	'cure critical'	You lost your concentration.	-	-
+1798174091	cmd	DaBotTwo	17	30443	hyrule.are	fighting	45	0	fight	cast	'cure critical'	You feel better!	-	-
+1798174095	cmd	DaBotTwo	17	30443	hyrule.are	fighting	49	0	fight	cast	'cure critical'	You feel better!	-	-
+1798174098	cmd	DaBotTwo	17	30443	hyrule.are	fighting	56	0	fight	cast	'icicle'	Your icicle wounds a red darknut.	-	-
+1798174101	cmd	DaBotTwo	17	30443	hyrule.are	fighting	52	0	fight	cast	'icicle'	Your icicle grazes a red darknut.	-	-
+1798174104	skill	DaBotTwo	17	30443	hyrule.are	cure critical	78	79	success	cast
+1798174104	cmd	DaBotTwo	17	30443	hyrule.are	fighting	48	0	fight	cast	'cure critical'	You feel better! // You have become better at cure critical!	-	-
+1798174107	cmd	DaBotTwo	17	30443	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle grazes a red darknut.	-	-
+1798174111	cmd	DaBotTwo	17	30443	hyrule.are	fighting	47	0	fight	cast	'cure critical'	You lost your concentration.	-	-
+1798174111	got	DaBotTwo	17	30443	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798174111	got	DaBotTwo	17	30443	hyrule.are	30602	a recovery heart	potion	14	60000	autoloot	corpse of a red darknut
+1798174111	coin	DaBotTwo	17	30443	hyrule.are	+1000	loot	autoloot	corpse of a red darknut	15083396835
+1798174111	coin	DaBotTwo	17	30443	hyrule.are	+115	loot	autoloot	corpse of a red darknut	15083396950
+1798174111	coin	DaBotTwo	17	30443	hyrule.are	+60000	loot	autoloot	corpse of a red darknut	15083456950
+1798174111	coin	DaBotTwo	17	30443	hyrule.are	+38	loot	(violence)	corpse of a red darknut	15083456988
+1798174115	cmd	DaBotTwo	17	30443	hyrule.are	standing	43	0	-	cast	'cure light'	You feel better!	-	-
+1798174119	cmd	DaBotTwo	17	30443	hyrule.are	standing	48	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798174119	cmd	DaBotTwo	17	30443	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798174120	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	east		The shutter opens now that the chamber is clear. // Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance	-	+
+1798174121	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	cast	'icicle' keese	You lost your concentration. // You dodge a keese's attack. // A keese's bite grazes you.	-	-
+1798174125	cmd	DaBotTwo	17	30444	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle MUTILATES a keese!	-	-
+1798174128	coin	DaBotTwo	17	30444	hyrule.are	+600	loot	autoloot	corpse of a keese	15083457588
+1798174128	coin	DaBotTwo	17	30444	hyrule.are	+40	loot	autoloot	corpse of a keese	15083457628
+1798174128	coin	DaBotTwo	17	30444	hyrule.are	+10000	loot	autoloot	corpse of a keese	15083467628
+1798174128	coin	DaBotTwo	17	30444	hyrule.are	+28	loot	cast	corpse of a keese	15083467656
+1798174128	cmd	DaBotTwo	17	30444	hyrule.are	fighting	98	1	fight	cast	'icicle'	Your icicle decimates a keese! // A keese is DEAD!! // You receive 71 experience points.	-	+
