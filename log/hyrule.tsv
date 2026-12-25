@@ -8352,3 +8352,8 @@
 1798179168	enter	DaBotTwo	44	2	M	30250	over	from=L7 how=enter hp=35
 1798179168	crumbled	DaBotTwo	44	2	M	30250	over	dungeon=7 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
 1798179170	leave	DaBotTwo	44	2	M	30250	over	to=out how=goto secs=2 hp=35
+1798179185	got	DaBotTwo	6	2	Necro	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798179185	got	DaBotTwo	6	2	Necro	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798179195	enter	DaBotTwo	6	2	Necro	30200	over	from=out how=enter hp=100
+1798179203	leave	DaBotTwo	6	2	Necro	30271	over	to=L1 how=down secs=8 hp=100
+1798179203	enter	DaBotTwo	6	2	Necro	30401	L1	from=over how=down hp=100
