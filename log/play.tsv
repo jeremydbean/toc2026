@@ -35734,3 +35734,26 @@
 1798177848	anomaly	DaBotTwo	30	2	limbo_xmas.are	experience jump	10896 experience in one tick, 2000 a level
 1798177849	got	DaBotTwo	30	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
 1798177849	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798177849	got	DaBotTwo	30	2	limbo_xmas.are	30403	the fourth Triforce shard	treasure	20	4000000	load	-
+1798177849	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	load	obj 30403	You create the fourth Triforce shard.	-	-
+1798177849	got	DaBotTwo	30	2	limbo_xmas.are	30412	the stepladder	armor	22	101250000	load	-
+1798177849	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	load	obj 30412	You create the stepladder.	-	-
+1798177849	got	DaBotTwo	30	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798177849	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	load	obj 30695	You create four bombs.	-	-
+1798177850	got	DaBotTwo	30	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798177850	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798177850	got	DaBotTwo	30	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798177850	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798177850	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798177850	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	6	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798177851	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798177854	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798177857	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798177857	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          5 mana   // Level  3: armor                10 mana  	-	+
+1798177857	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	practice		acid blast          85%  armor               85%  blindness           85%   // burning hands       85%  water burst         85%  call lightning      85%   // cancellation        85%  charm person        85%  chill touch         85%  	-	+
+1798177857	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the stepladder	-	+
+1798177858	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Grimcoil, a signet	-	+
+1798177858	area	DaBotTwo	30	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798177858	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798177858	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798177858	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
