@@ -35089,3 +35089,45 @@
 1798177378	cmd	DaBotTwo	17	30449	hyrule.are	fighting	77	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You wound Manhandla.	-	-
 1798177381	cmd	DaBotTwo	17	30449	hyrule.are	fighting	66	0	fight	cast	'lightning bolt'	Your lightning bolt ^^^ DESTROYS ^^^ Manhandla!	-	-
 1798177385	cmd	DaBotTwo	17	30449	hyrule.are	fighting	56	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You scratch Manhandla.	-	-
+1798177387	cmd	DaBotTwo	17	30449	hyrule.are	fighting	56	0	fight	cast	'lightning bolt'	You lost your concentration.	-	-
+1798177390	cmd	DaBotTwo	17	30449	hyrule.are	fighting	47	0	fight	cast	'lightning bolt'	Your lightning bolt scratches Manhandla.	-	-
+1798177393	cmd	DaBotTwo	17	30449	hyrule.are	fighting	38	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You decimate Manhandla!	-	-
+1798177396	cmd	DaBotTwo	17	30449	hyrule.are	fighting	24	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798177396	cmd	DaBotTwo	17	30449	hyrule.are	fighting	24	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798177398	cmd	DaBotTwo	17	30444	hyrule.are	fighting	19	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798177399	cmd	DaBotTwo	17	30444	hyrule.are	standing	19	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798177401	cmd	DaBotTwo	17	30444	hyrule.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798177407	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798177407	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1798177408	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The door is closed.	-	-
+1798177408	cmd	DaBotTwo	17	30449	hyrule.are	fighting	100	0	fight	cast	'lightning bolt' manhandla	You lost your concentration.	-	-
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30718	a four-petal shield	armor	20	20000000	autoloot	corpse of Manhandla
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30663	a Manji-cross bracer	armor	20	20000000	autoloot	corpse of Manhandla
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	autoloot	corpse of Manhandla
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798177410	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798177410	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	15201449793
+1798177410	coin	DaBotTwo	17	30449	hyrule.are	+7400	loot	autoloot	corpse of Manhandla	15201457193
+1798177410	coin	DaBotTwo	17	30449	hyrule.are	+56	loot	autoloot	corpse of Manhandla	15201457249
+1798177410	coin	DaBotTwo	17	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	15201797249
+1798177410	coin	DaBotTwo	17	30449	hyrule.are	+44	loot	(violence)	corpse of Manhandla	15201797293
+1798177412	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	get	all corpse	I see no corpse here.	-	-
+1798177412	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	get	all	I see nothing here.	-	-
+1798177413	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	get	key	I see no key here.	-	-
+1798177413	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798177413	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	get	all corpse	I see no corpse here.	-	-
+1798177413	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	get	key	I see no key here.	-	-
+1798177414	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798177414	cmd	DaBotTwo	17	30449	hyrule.are	standing	93	0	-	open	north	Ok.	-	-
+1798177414	cmd	DaBotTwo	17	30451	hyrule.are	standing	93	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1798177415	cmd	DaBotTwo	17	30451	hyrule.are	standing	93	0	-	unlock	chest	*Click*	-	-
+1798177415	cmd	DaBotTwo	17	30451	hyrule.are	standing	93	0	-	open	chest	Ok.	-	-
+1798177415	got	DaBotTwo	17	30451	hyrule.are	30402	the third Triforce shard	treasure	14	3000000	get	the Manji's treasure chest
+1798177415	item	DaBotTwo	17	30451	hyrule.are	30632	the Manji's key	type=key level=14 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798177415	cmd	DaBotTwo	17	30451	hyrule.are	standing	93	9	-	get	all chest	You get the third Triforce shard from the Manji's treasure chest. // The Manji's key crumbles away in your hand, its work done.	-	-
+1798177417	cmd	DaBotTwo	17	30205	hyrule.are	standing	98	0	-	enter	light	You enter the Manji's returning light // Your stomach flip flops. Everything goes black for a moment. // Grove of the Manji	-	+
+1798177417	cmd	DaBotTwo	17	30205	hyrule.are	standing	98	0	-	enter	portal	You do not see that here.	-	-
+1798177419	area	DaBotTwo	17	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	248	goto
+1798177419	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	98	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
