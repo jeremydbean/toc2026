@@ -58819,3 +58819,9 @@
 1798170896	cmd	DaBotTwo	30	30497	hyrule.are	fighting	86	0	fight	kick		Your kick grazes a blue darknut.	-	-
 1798170899	cmd	DaBotTwo	30	30497	hyrule.are	fighting	86	0	fight	kick		Your kick hits a blue darknut.	-	-
 1798170902	cmd	DaBotTwo	30	30497	hyrule.are	fighting	81	0	fight	hamstring		A blue darknut stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798170906	cmd	DaBotTwo	30	30497	hyrule.are	fighting	81	0	fight	circle		A blue darknut is watching you; circle a foe busy with someone else.	-	-
+1798170906	item	DaBotTwo	30	30497	hyrule.are	12	the head of a pols voice	type=trash level=0 worn=0 nested=0 timer=0 cond=25 inside=0	obj_update
+1798170906	laid	-	0	0	-	2737	component	71	a goblin's finger	8018	mega1.are	scatter
+1798170909	cmd	DaBotTwo	30	30497	hyrule.are	fighting	83	0	fight	dirt		A blue darknut is blinded by the dirt in its eyes! // Your kicked dirt scratches a blue darknut.	-	-
+1798170915	cmd	DaBotTwo	30	30497	hyrule.are	fighting	83	0	fight	kick		Your kick scratches a blue darknut.	-	-
+1798170917	cmd	DaBotTwo	30	30497	hyrule.are	fighting	83	0	fight	kick		Your kick misses a blue darknut.	-	-
