@@ -56874,3 +56874,27 @@
 1798168636	laid	-	0	0	-	2447	component	55	a unicorn horn	8011	mega1.are	scatter
 1798168637	cmd	DaBotTwo	6	30413	hyrule.are	fighting	48	0	fight	remove	weapon	You do not have that item.	-	-
 1798168640	cmd	DaBotTwo	6	30413	hyrule.are	fighting	45	0	fight	remove	weapon	You do not have that item.	-	-
+1798168643	skill	DaBotTwo	6	30413	hyrule.are	dagger	75	76	success	(violence)
+1798168643	cmd	DaBotTwo	6	30413	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798168644	cmd	DaBotTwo	6	30413	hyrule.are	fighting	39	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798168645	cmd	DaBotTwo	6	30413	hyrule.are	fighting	39	0	fight	dirt		Aquamentus is blinded by the dirt in its eyes! // Your kicked dirt scratches Aquamentus.	-	-
+1798168651	cmd	DaBotTwo	6	30413	hyrule.are	fighting	32	0	fight	remove	weapon	You do not have that item.	-	-
+1798168652	cmd	DaBotTwo	6	30413	hyrule.are	fighting	32	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798168652	cmd	DaBotTwo	6	30413	hyrule.are	fighting	32	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798168653	cmd	DaBotTwo	6	30413	hyrule.are	fighting	32	0	fight	remove	weapon	You do not have that item.	-	-
+1798168658	cmd	DaBotTwo	6	30413	hyrule.are	fighting	25	0	fight	remove	weapon	You do not have that item.	-	-
+1798168660	cmd	DaBotTwo	6	30413	hyrule.are	fighting	25	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798168661	cmd	DaBotTwo	6	30413	hyrule.are	fighting	25	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798168662	cmd	DaBotTwo	6	30413	hyrule.are	fighting	25	0	fight	dirt		She's already been blinded.	-	-
+1798168666	cmd	DaBotTwo	6	30413	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168667	cmd	DaBotTwo	6	30413	hyrule.are	fighting	17	0	fight	remove	weapon	You do not have that item.	-	-
+1798168668	cmd	DaBotTwo	6	30413	hyrule.are	fighting	17	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168671	cmd	DaBotTwo	6	30413	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168673	cmd	DaBotTwo	6	30413	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168673	cmd	DaBotTwo	6	30413	hyrule.are	fighting	13	0	fight	remove	weapon	You do not have that item.	-	-
+1798168675	cmd	DaBotTwo	6	30413	hyrule.are	fighting	8	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798168682	refused	DaBotTwo	6	30413	hyrule.are	mortal	-10	0	-	flee		You are hurt far too bad for that.	refusal:position	-
+1798168682	cmd	DaBotTwo	6	30413	hyrule.are	mortal	-10	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798168682	cmd	DaBotTwo	6	30413	hyrule.are	fighting	96	0	fight	restore	dabottwo	DaBotTwo restored.	-	-
+1798168683	cmd	DaBotTwo	6	30413	hyrule.are	fighting	100	0	fight	remove	weapon	You do not have that item.	-	-
+1798168683	cmd	DaBotTwo	6	30413	hyrule.are	fighting	100	0	fight	dirt		She's already been blinded.	-	-
