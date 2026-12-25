@@ -34369,3 +34369,11 @@
 1798176780	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
 1798176780	cmd	DaBotTwo	6	30416	hyrule.are	standing	100	0	-	cast	'chill touch' goriya	Your chilling touch scratches a red goriya.	-	-
 1798176784	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
+1798176787	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798176790	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch scratches a red goriya.	-	-
+1798176793	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798176796	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya.	-	-
+1798176800	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A red goriya turns blue and shivers. // Your chilling touch hits a red goriya.	-	-
+1798176803	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch grazes a red goriya.	-	-
+1798176807	skill	DaBotTwo	6	30416	hyrule.are	chill touch	78	79	success	cast
+1798176807	cmd	DaBotTwo	6	30416	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a red goriya. // You have become better at chill touch!	-	-
