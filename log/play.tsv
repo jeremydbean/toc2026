@@ -33496,3 +33496,13 @@
 1798175883	cmd	DaBotTwo	38	30512	hyrule.are	standing	57	0	-	open	north	It's already open.	-	-
 1798175884	cmd	DaBotTwo	38	30516	hyrule.are	standing	57	0	-	north		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
 1798175884	cmd	DaBotTwo	38	30517	hyrule.are	standing	57	0	-	east		Level 6: Ember Hall //   Glowing embers lie scattered in the cracks of this hall as though fire had // rained from nowhere, flung by sorcerers who vanish and reappear between one	-	+
+1798175885	cmd	DaBotTwo	38	30517	hyrule.are	standing	57	0	-	cast	'flamestrike' wizzrobe	You lost your concentration. // You dodge a red wizzrobe's attack.	-	-
+1798175889	cmd	DaBotTwo	38	30517	hyrule.are	fighting	54	0	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a red wizzrobe!	-	-
+1798175892	cmd	DaBotTwo	38	30517	hyrule.are	fighting	54	0	fight	cast	'flamestrike'	Your flamestrike mauls a red wizzrobe.	-	-
+1798175895	cmd	DaBotTwo	38	30517	hyrule.are	fighting	54	0	fight	cast	'flamestrike'	Your flamestrike >>> ANNIHILATES <<< a red wizzrobe! // A red wizzrobe's Flaming Aura === OBLITERATES === you!	-	-
+1798175899	cmd	DaBotTwo	38	30517	hyrule.are	fighting	32	0	fight	cast	'heal'	A warm feeling fills your body.	-	-
+1798175902	coin	DaBotTwo	38	30517	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	15145502011
+1798175902	coin	DaBotTwo	38	30517	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	15145502296
+1798175902	coin	DaBotTwo	38	30517	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	15146072296
+1798175902	coin	DaBotTwo	38	30517	hyrule.are	+76	loot	cast	corpse of a red wizzrobe	15146072372
+1798175902	cmd	DaBotTwo	38	30517	hyrule.are	fighting	52	1	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a red wizzrobe! // A red wizzrobe is DEAD!! // A red wizzrobe's Flaming Aura *** DEVASTATES *** you!	-	+
