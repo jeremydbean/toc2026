@@ -49618,3 +49618,24 @@
 1798160983	cmd	DaBotTwo	17	30443	hyrule.are	standing	100	0	-	south		Level 3: Eastern Slime Hall //   Glistening sludge coats the floor of this chamber in thick, drying layers, // and the smell of damp moss hangs heavy. A row of blocks lines the far wall.	-	+
 1798160984	cmd	DaBotTwo	17	30443	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
 1798160987	cmd	DaBotTwo	17	30443	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798160990	cmd	DaBotTwo	17	30443	hyrule.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798160993	cmd	DaBotTwo	17	30443	hyrule.are	fighting	99	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798160994	got	DaBotTwo	17	30443	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798160994	coin	DaBotTwo	17	30443	hyrule.are	+20000	loot	autoloot	corpse of a red darknut	14673511412
+1798160994	coin	DaBotTwo	17	30443	hyrule.are	+1000	loot	autoloot	corpse of a red darknut	14673512412
+1798160994	coin	DaBotTwo	17	30443	hyrule.are	+115	loot	autoloot	corpse of a red darknut	14673512527
+1798160994	coin	DaBotTwo	17	30443	hyrule.are	+60000	loot	autoloot	corpse of a red darknut	14673572527
+1798160994	coin	DaBotTwo	17	30443	hyrule.are	+38	loot	(violence)	corpse of a red darknut	14673572565
+1798160997	cmd	DaBotTwo	17	30444	hyrule.are	standing	99	0	-	east		The shutter opens now that the chamber is clear. // Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance	-	+
+1798160998	cmd	DaBotTwo	17	30444	hyrule.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798160998	cmd	DaBotTwo	17	30444	hyrule.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798160998	cmd	DaBotTwo	17	30444	hyrule.are	standing	99	0	-	cast	'chill touch' keese	A keese turns blue and shivers. // Your chilling touch hits a keese.	-	-
+1798161000	got	DaBotTwo	17	30444	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798161000	coin	DaBotTwo	17	30444	hyrule.are	+100000	loot	autoloot	corpse of a keese	14673672565
+1798161000	coin	DaBotTwo	17	30444	hyrule.are	+600	loot	autoloot	corpse of a keese	14673673165
+1798161000	coin	DaBotTwo	17	30444	hyrule.are	+40	loot	autoloot	corpse of a keese	14673673205
+1798161000	coin	DaBotTwo	17	30444	hyrule.are	+10000	loot	autoloot	corpse of a keese	14673683205
+1798161000	coin	DaBotTwo	17	30444	hyrule.are	+28	loot	(violence)	corpse of a keese	14673683233
+1798161002	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the	-	+
+1798161002	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		The door has been Wizard Locked. You can not pass	-	-
+1798161003	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	cast	'chill touch' manhandla	Your chilling touch scratches Manhandla.	-	-
