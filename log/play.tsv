@@ -48477,3 +48477,69 @@
 1798160163	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798160163	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
 1798160166	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798160169	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798160169	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798160169	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 88%   // dagger              88%  flail               88%  mace                88%   // polearm             88%  spear               88%  sword               88%  	-	+
+1798160170	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the Recorder	-	+
+1798160170	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Nightcoil, a band	-	+
+1798160170	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798160170	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160170	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160171	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // Slashing blows cannot hurt you while it lasts.	-	-
+1798160177	laid	-	0	0	-	917	herb	52	an asparagus shoot	10203	tritia.are	scatter
+1798160177	laid	-	0	0	-	918	herb	41	a sprig of mistletoe	10210	tritia.are	scatter
+1798160177	laid	-	0	0	-	919	component	77	a vial of medusa eye fluid	5968	mid_ruin.are	scatter
+1798160178	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798160178	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798160178	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798160178	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798160178	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798160179	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798160179	state	DaBotTwo	37	30200	hyrule.are	lvl=37 hp=633/633 mana=2001/2038 mv=393/393 align=-830 exp=79550 coin=14616001250 bank=0 qp=3269 prac=144 train=40 stash=2/50 remorts=2
+1798160179	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           37 | Class:      Monk | // | Played:   155 hours | Sex:           Male | Guild:      Monk | // | Age:       24 years | Race:         Human | Castle:     None |	-	+
+1798160179	area	DaBotTwo	37	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	1	goto
+1798160179	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798160179	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798160180	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798160181	level	DaBotTwo	38	2	limbo_xmas.are	37	38	Monk 	2	79550	26	advance
+1798160181	level	DaBotTwo	39	2	limbo_xmas.are	38	39	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	40	2	limbo_xmas.are	39	40	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	41	2	limbo_xmas.are	40	41	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	42	2	limbo_xmas.are	41	42	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	43	2	limbo_xmas.are	42	43	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	44	2	limbo_xmas.are	43	44	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	45	2	limbo_xmas.are	44	45	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	46	2	limbo_xmas.are	45	46	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	47	2	limbo_xmas.are	46	47	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	48	2	limbo_xmas.are	47	48	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	49	2	limbo_xmas.are	48	49	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	50	2	limbo_xmas.are	49	50	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	51	2	limbo_xmas.are	50	51	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	52	2	limbo_xmas.are	51	52	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	53	2	limbo_xmas.are	52	53	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	54	2	limbo_xmas.are	53	54	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	55	2	limbo_xmas.are	54	55	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	56	2	limbo_xmas.are	55	56	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	57	2	limbo_xmas.are	56	57	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	58	2	limbo_xmas.are	57	58	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	59	2	limbo_xmas.are	58	59	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	60	2	limbo_xmas.are	59	60	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	61	2	limbo_xmas.are	60	61	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	62	2	limbo_xmas.are	61	62	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	63	2	limbo_xmas.are	62	63	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	64	2	limbo_xmas.are	63	64	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	65	2	limbo_xmas.are	64	65	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	66	2	limbo_xmas.are	65	66	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	67	2	limbo_xmas.are	66	67	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	68	2	limbo_xmas.are	67	68	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	69	2	limbo_xmas.are	68	69	Monk 	2	79550	0	advance
+1798160181	level	DaBotTwo	70	2	limbo_xmas.are	69	70	Monk 	2	79550	0	advance
+1798160181	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	100	49	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 19/652 hp, 35/2073 m, 8/401 end 3/147 prac.	-	+
+1798160181	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	56	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using the Magical Boomerang.	-	+
+1798160181	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	0	-	drop	all	You drop a quiver of arrows. // You drop a Blue Candle. // You drop four bombs.	-	+
+1798160181	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	0	-	purge		Room purged.	-	-
+1798160182	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	0	-	drop	all	You drop Ravencinch, a belt. // You drop Wrathmantle, a cloak. // You drop Ashbrace armguards.	-	+
+1798160182	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	0	-	purge		Room purged.	-	-
+1798160182	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	0	-	drop	all	You are not carrying anything.	-	-
+1798160182	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	0	-	purge		Room purged.	-	-
+1798160183	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	59	34	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
