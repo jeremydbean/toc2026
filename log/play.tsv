@@ -35895,3 +35895,19 @@
 1798178024	cmd	DaBotTwo	30	30492	hyrule.are	fighting	39	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798178025	cmd	DaBotTwo	30	30492	hyrule.are	fighting	39	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798178026	cmd	DaBotTwo	30	30492	hyrule.are	fighting	37	0	fight	cast	'acid blast'	You lost your concentration.	-	-
+1798178030	cmd	DaBotTwo	30	30492	hyrule.are	fighting	36	0	fight	cast	'acid blast'	Your acid blast injures a gibdo.	-	-
+1798178033	cmd	DaBotTwo	30	30492	hyrule.are	fighting	31	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798178033	cmd	DaBotTwo	30	30492	hyrule.are	fighting	31	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798178035	coin	DaBotTwo	30	30492	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	15206349583
+1798178035	coin	DaBotTwo	30	30492	hyrule.are	+337	loot	autoloot	corpse of a gibdo	15206349920
+1798178035	coin	DaBotTwo	30	30492	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	15207089920
+1798178035	coin	DaBotTwo	30	30492	hyrule.are	+62	loot	cast	corpse of a gibdo	15207089982
+1798178035	cmd	DaBotTwo	30	30492	hyrule.are	fighting	26	1	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a gibdo! // A gibdo is DEAD!! // You receive 144 experience points.	-	+
+1798178039	cmd	DaBotTwo	30	30492	hyrule.are	standing	26	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798178039	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798178040	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	cast	'acid blast' keese	Your acid blast === OBLITERATES === a keese!	-	-
+1798178043	coin	DaBotTwo	30	30492	hyrule.are	+7800	loot	autoloot	corpse of a keese	15207097782
+1798178043	coin	DaBotTwo	30	30492	hyrule.are	+236	loot	autoloot	corpse of a keese	15207098018
+1798178043	coin	DaBotTwo	30	30492	hyrule.are	+90000	loot	autoloot	corpse of a keese	15207188018
+1798178043	coin	DaBotTwo	30	30492	hyrule.are	+54	loot	cast	corpse of a keese	15207188072
+1798178043	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	1	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a keese! // A keese is DEAD!! // You receive 85 experience points.	-	+
