@@ -7108,3 +7108,21 @@
 1798165117	got	DaBotTwo	43	2	C	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
 1798165117	got	DaBotTwo	43	2	C	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
 1798165117	got	DaBotTwo	43	2	C	2	out	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1798165117	got	DaBotTwo	43	2	C	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
+1798165118	got	DaBotTwo	43	2	C	2	out	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=load from=-
+1798165118	got	DaBotTwo	43	2	C	2	out	obj=30411 obj_name=the_dungeon_raft type=boat obj_level=16 how=load from=-
+1798165118	got	DaBotTwo	43	2	C	2	out	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=load from=-
+1798165118	got	DaBotTwo	43	2	C	2	out	obj=30412 obj_name=the_stepladder type=armor obj_level=22 how=load from=-
+1798165119	got	DaBotTwo	43	2	C	2	out	obj=30404 obj_name=the_fifth_Triforce_shard type=treasure obj_level=27 how=load from=-
+1798165119	got	DaBotTwo	43	2	C	2	out	obj=30413 obj_name=the_Recorder type=armor obj_level=30 how=load from=-
+1798165119	got	DaBotTwo	43	2	C	2	out	obj=30405 obj_name=the_sixth_Triforce_shard type=treasure obj_level=33 how=load from=-
+1798165119	got	DaBotTwo	43	2	C	2	out	obj=30245 obj_name=a_small_wand type=wand obj_level=38 how=load from=-
+1798165120	got	DaBotTwo	43	2	C	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798165120	got	DaBotTwo	43	2	C	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798165120	got	DaBotTwo	43	2	C	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798165120	got	DaBotTwo	43	2	C	2	out	obj=30548 obj_name=enemy_bait type=food obj_level=8 how=load from=-
+1798165135	enter	DaBotTwo	43	2	C	30200	over	from=out how=enter hp=100
+1798165142	seal	DaBotTwo	43	2	C	30250	over	obj=30507 obj_name=a_still_pool dir=5 how=play
+1798165142	leave	DaBotTwo	43	2	C	30250	over	to=L7 how=down secs=7 hp=100
+1798165142	enter	DaBotTwo	43	2	C	30527	L7	from=over how=down hp=100
+1798165144	seal	DaBotTwo	43	2	C	30530	L7	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
