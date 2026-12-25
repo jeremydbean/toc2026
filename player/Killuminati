@@ -2,7 +2,7 @@
 Name Killuminati~
 Id   30948
 Serial 15065367
-LogO 1798236693
+LogO 1798236772
 Vers 4
 Desc You see something very special about him.
 ~
@@ -28,7 +28,7 @@ AbilRel 30
 Cast Valh
 Levl 70
 Tru  70
-Plyd 6784208
+Plyd 6784287
 ListRemorts ~
 NumRemorts 0
 Note 1794571056
@@ -126,7 +126,7 @@ AchSet psi-disciplines 3 ~
 AchSet map-areas 1807702998 ~
 AchSet bestiary-slain 10000 ~
 AchSet bestiary-seen 10000 ~
-LastOut  1798236693
+LastOut  1798236772
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798232718
@@ -1693,6 +1693,26 @@ Nest 0
 Wear -1
 Lev  2
 Cost 11000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30480
+Nest 0
+Wear -1
+Lev  2
+Cost 11000000
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 30481
+Nest 0
+Wear -1
+Lev  8
+Cost 12000000
 Cond 100
 Repd 0
 End
