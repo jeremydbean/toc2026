@@ -6690,3 +6690,16 @@
 1798161165	cleared	DaBotTwo	24	2	Necro	30465	L4	foes=0
 1798161200	cleared	DaBotTwo	24	2	Necro	30469	L4	foes=0
 1798161205	engage	DaBotTwo	24	2	Necro	30470	L4	foe=30307 foe_name=Gleeok foe_hp=100 foe_max=1876 party=1 levels=24 classes=Necro hps=80 buffs=ESH
+1798161297	guardian-down	DaBotTwo	25	2	Necro	30470	L4	foe=30307 foe_name=Gleeok secs=92 foe_max=1876 party=1 levels=25 classes=Necro hps=27 buffs=ESH
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30633 obj_name=the_Snake's_key type=key obj_level=20 how=guardian-key from=-
+1798161297	cleared	DaBotTwo	25	2	Necro	30470	L4	foes=0
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30665 obj_name=a_twin-dragon_hauberk type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30725 obj_name=a_scaled_serpent_girdle type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30666 obj_name=a_coiled-snake_shield type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30369 obj_name=the_Heart_Guard_of_the_Snake type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30585 obj_name=the_Gleeok_twin-fang_glaive type=weapon obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798161297	got	DaBotTwo	25	2	Necro	30470	L4	obj=30594 obj_name=the_Snake's_Heart_Container type=armor obj_level=27 how=autoloot from=corpse_of_Gleeok
+1798161305	got	DaBotTwo	25	2	Necro	30474	L4	obj=30403 obj_name=the_fourth_Triforce_shard type=treasure obj_level=20 how=get from=the_Snake's_treasure_chest
+1798161306	leave	DaBotTwo	25	2	Necro	30474	L4	to=over how=enter secs=234 hp=27
+1798161306	enter	DaBotTwo	25	2	Necro	30253	over	from=L4 how=enter hp=27
+1798161308	leave	DaBotTwo	25	2	Necro	30253	over	to=out how=goto secs=2 hp=27

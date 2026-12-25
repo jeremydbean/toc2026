@@ -50042,3 +50042,45 @@
 1798161285	cmd	DaBotTwo	24	30470	hyrule.are	fighting	33	0	fight	cast	'icicle'	Your icicle hits Gleeok.	-	-
 1798161291	cmd	DaBotTwo	24	30470	hyrule.are	fighting	31	0	fight	cast	'icicle'	Your icicle devastates Gleeok!	-	-
 1798161294	cmd	DaBotTwo	24	30470	hyrule.are	fighting	32	0	fight	cast	'icicle'	Your icicle maims Gleeok!	-	-
+1798161297	cmd	DaBotTwo	24	30470	hyrule.are	fighting	28	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798161297	cmd	DaBotTwo	24	30470	hyrule.are	fighting	28	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798161297	level	DaBotTwo	25	30470	hyrule.are	24	25	Necro	2	50152	245	cast
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30633	the Snake's key	key	20	0	guardian-key	-
+1798161297	got	DaBotTwo	25	30470	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Gleeok
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30665	a twin-dragon hauberk	armor	27	36450000	autoloot	corpse of Gleeok
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30725	a scaled serpent girdle	armor	27	36450000	autoloot	corpse of Gleeok
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30666	a coiled-snake shield	armor	27	36450000	autoloot	corpse of Gleeok
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30369	the Heart Guard of the Snake	armor	27	36450000	autoloot	corpse of Gleeok
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30585	the Gleeok twin-fang glaive	weapon	27	43740000	autoloot	corpse of Gleeok
+1798161297	got	DaBotTwo	25	30470	hyrule.are	30594	the Snake's Heart Container	armor	27	36450000	autoloot	corpse of Gleeok
+1798161297	coin	DaBotTwo	25	30470	hyrule.are	+2000000	loot	autoloot	corpse of Gleeok	14678556781
+1798161297	coin	DaBotTwo	25	30470	hyrule.are	+5000	loot	autoloot	corpse of Gleeok	14678561781
+1798161297	coin	DaBotTwo	25	30470	hyrule.are	+80	loot	autoloot	corpse of Gleeok	14678561861
+1798161297	coin	DaBotTwo	25	30470	hyrule.are	+750000	loot	autoloot	corpse of Gleeok	14679311861
+1798161297	coin	DaBotTwo	25	30470	hyrule.are	+60	loot	cast	corpse of Gleeok	14679311921
+1798161297	cmd	DaBotTwo	25	30470	hyrule.are	fighting	28	41	fight	cast	'icicle'	Your icicle wounds Gleeok. // Gleeok is DEAD!! // You receive 432 experience points.	-	+
+1798161300	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	cast	'icicle'	Cast the spell on whom?	-	-
+1798161300	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798161301	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	practice		animate parts       82%  armor               82%  blindness           82%   // cancellation        82%  cause light         82%  cause serious       82%   // chill touch         82%  create skeleton     82%  butcher             82%  	-	+
+1798161301	item	DaBotTwo	25	30470	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798161301	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 31 quest points!	-	-
+1798161301	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798161301	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	get	all corpse	I see no corpse here.	-	-
+1798161302	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	get	all	I see nothing here.	-	-
+1798161302	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	get	key	I see no key here.	-	-
+1798161302	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	wear	all	You must be level 27 to use the Snake's Heart Container. // You must be level 27 to use the Gleeok twin-fang glaive. // You must be level 27 to use the Heart Guard of the Snake.	-	+
+1798161302	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	get	all corpse	I see no corpse here.	-	-
+1798161303	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	get	key	I see no key here.	-	-
+1798161303	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798161303	cmd	DaBotTwo	25	30470	hyrule.are	standing	27	0	-	open	north	Ok.	-	-
+1798161303	cmd	DaBotTwo	25	30474	hyrule.are	standing	27	0	-	north		Level 4: Sanctum of Bowed Serpents //   Pale stone glows here with a warm golden light that seems to rise from the // floor itself. The endless drip of the lake falls silent, and carved	-	+
+1798161304	cmd	DaBotTwo	25	30474	hyrule.are	standing	27	0	-	unlock	chest	*Click*	-	-
+1798161304	cmd	DaBotTwo	25	30474	hyrule.are	standing	27	0	-	open	chest	Ok.	-	-
+1798161305	got	DaBotTwo	25	30474	hyrule.are	30403	the fourth Triforce shard	treasure	20	4000000	get	the Snake's treasure chest
+1798161305	item	DaBotTwo	25	30474	hyrule.are	30633	the Snake's key	type=key level=20 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798161305	cmd	DaBotTwo	25	30474	hyrule.are	standing	27	9	-	get	all chest	You get the fourth Triforce shard from the Snake's treasure chest. // The Snake's key crumbles away in your hand, its work done.	-	-
+1798161306	cmd	DaBotTwo	25	30253	hyrule.are	standing	27	0	-	enter	light	You enter the Snake's returning light // Your stomach flip flops. Everything goes black for a moment. // Isle of the Snake	-	+
+1798161306	cmd	DaBotTwo	25	30253	hyrule.are	standing	27	0	-	enter	portal	You do not see that here.	-	-
+1798161308	area	DaBotTwo	25	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	242	goto
+1798161308	cmd	DaBotTwo	25	2	limbo_xmas.are	standing	27	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798161310	cmd	DaBotTwo	25	2	limbo_xmas.are	standing	27	0	-	wake		You are already standing.	-	-
