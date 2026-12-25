@@ -41404,3 +41404,27 @@
 1798184821	cmd	DaBotTwo	43	30542	hyrule.are	fighting	47	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a digdogger!	-	-
 1798184824	cmd	DaBotTwo	43	30542	hyrule.are	fighting	35	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798184825	cmd	DaBotTwo	43	30542	hyrule.are	fighting	35	0	fight	quaff	'recovery heart'	You quaff a recovery heart. // A warm feeling fills your body.	-	-
+1798184826	got	DaBotTwo	43	30542	hyrule.are	30695	four bombs	treasure	1	0	cast	-
+1798184826	got	DaBotTwo	43	30542	hyrule.are	30606	a recovery heart	potion	40	140000	autoloot	corpse of a digdogger
+1798184826	coin	DaBotTwo	43	30542	hyrule.are	+20500	loot	autoloot	corpse of a digdogger	15435847425
+1798184826	coin	DaBotTwo	43	30542	hyrule.are	+384	loot	autoloot	corpse of a digdogger	15435847809
+1798184826	coin	DaBotTwo	43	30542	hyrule.are	+270000	loot	autoloot	corpse of a digdogger	15436117809
+1798184826	coin	DaBotTwo	43	30542	hyrule.are	+92	loot	cast	corpse of a digdogger	15436117901
+1798184826	cmd	DaBotTwo	43	30542	hyrule.are	fighting	50	2	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a digdogger! // A digdogger is DEAD!! // You receive 233 experience points.	-	+
+1798184830	cmd	DaBotTwo	43	30542	hyrule.are	standing	50	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798184830	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798184831	cmd	DaBotTwo	43	30541	hyrule.are	standing	100	0	-	west		The shutter opens now that the chamber is clear. // Level 7: Western Moat //   A broad moat cuts across this chamber, its dark water lapping softly	-	+
+1798184831	laid	-	0	0	-	1526	herb	38	a foxglove flower	1819	haven.are	scatter
+1798184831	laid	-	0	0	-	1527	herb	35	a sprig of angelica	1817	haven.are	scatter
+1798184831	laid	-	0	0	-	1528	component	63	a phoenix feather	17118	highland.are	scatter
+1798184832	cmd	DaBotTwo	43	30541	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798184832	cmd	DaBotTwo	43	30541	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798184833	cmd	DaBotTwo	43	30544	hyrule.are	standing	100	0	-	north		Level 7: Hall of Grumbling //   Gnawed bones and an empty clay bowl lie before the north doorway, and a // deep, hungry grumble rises from the stones. GRUMBLE, GRUMBLE... is	-	+
+1798184833	cmd	DaBotTwo	43	30544	hyrule.are	standing	100	0	-	feed	goriya	You offer enemy bait. The hungry guardian devours it and steps aside.	-	-
+1798184833	cmd	DaBotTwo	43	30548	hyrule.are	standing	100	0	-	north		Level 7: Teeming Moat Hall //   Dark water runs in a broad channel around the edges of this crowded hall, // leaving a broad central floor scattered with feathers, droppings and	-	+
+1798184834	cmd	DaBotTwo	43	30548	hyrule.are	standing	100	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798184834	cmd	DaBotTwo	43	30548	hyrule.are	standing	100	0	-	open	east	Ok.	-	-
+1798184835	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	east		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798184835	cmd	DaBotTwo	43	30549	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked east wall and dive aside. The blast opens a passage!	-	-
+1798184836	cmd	DaBotTwo	43	30550	hyrule.are	standing	100	0	-	east		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798184836	cmd	DaBotTwo	43	30550	hyrule.are	standing	100	0	-	cast	'icicle' goriya	Your icicle MUTILATES a blue goriya!	-	-
