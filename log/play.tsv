@@ -49370,3 +49370,28 @@
 1798160857	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30543	You create a quiver of arrows.	-	-
 1798160857	got	DaBotTwo	43	2	limbo_xmas.are	30548	enemy bait	food	8	1000000	load	-
 1798160857	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	load	obj 30548	You create enemy bait.	-	-
+1798160857	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
+1798160857	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	2	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798160858	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798160861	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798160864	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798160864	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798160864	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 91%   // dagger              91%  flail               91%  mace                91%   // polearm             91%  spear               91%  sword               91%  	-	+
+1798160864	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1798160865	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    (Magical) Bonecoil of Branani	-	+
+1798160865	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	27	goto
+1798160865	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160865	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160865	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798160866	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798160873	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798160873	anomaly	DaBotTwo	43	15068	campus.are	experience jump	7667 experience in one tick, 2150 a level
+1798160873	laid	-	0	0	-	1069	herb	48	an alfalfa sprout	3903	dresden_xmas.are	scatter
+1798160873	laid	-	0	0	-	1070	component	55	a unicorn horn	1048	uargo.are	scatter
+1798160873	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798160873	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798160873	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798160874	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798160874	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798160874	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798160874	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
