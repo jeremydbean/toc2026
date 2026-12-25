@@ -31330,3 +31330,137 @@
 1798173770	got	DaBotTwo	11	30434	hyrule.are	30401	the second Triforce shard	treasure	8	2000000	get	the Moon's treasure chest
 1798173770	item	DaBotTwo	11	30434	hyrule.are	30631	the Moon's key	type=key level=8 worn=0 nested=0 timer=0 cond=100 inside=0	get
 1798173770	cmd	DaBotTwo	11	30434	hyrule.are	standing	95	30	-	get	all chest	You get the second Triforce shard from the Moon's treasure chest. // The Moon's key crumbles away in your hand, its work done.	-	-
+1798173771	cmd	DaBotTwo	11	30276	hyrule.are	standing	95	0	-	enter	light	You enter the Moon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Moon Gate	-	+
+1798173771	cmd	DaBotTwo	11	30276	hyrule.are	standing	95	0	-	enter	portal	You do not see that here.	-	-
+1798173773	area	DaBotTwo	11	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	49	goto
+1798173773	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798173775	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	95	0	-	wake		You are already standing.	-	-
+1798173775	level	DaBotTwo	12	2	limbo_xmas.are	11	12	C	2	22404	75	advance
+1798173775	level	DaBotTwo	13	2	limbo_xmas.are	12	13	C	2	22404	0	advance
+1798173775	level	DaBotTwo	14	2	limbo_xmas.are	13	14	C	2	22404	0	advance
+1798173775	level	DaBotTwo	15	2	limbo_xmas.are	14	15	C	2	22404	0	advance
+1798173775	level	DaBotTwo	16	2	limbo_xmas.are	15	16	C	2	22404	0	advance
+1798173775	level	DaBotTwo	17	2	limbo_xmas.are	16	17	C	2	22404	0	advance
+1798173775	level	DaBotTwo	18	2	limbo_xmas.are	17	18	C	2	22404	0	advance
+1798173775	level	DaBotTwo	19	2	limbo_xmas.are	18	19	C	2	22404	0	advance
+1798173775	level	DaBotTwo	20	2	limbo_xmas.are	19	20	C	2	22404	0	advance
+1798173775	level	DaBotTwo	21	2	limbo_xmas.are	20	21	C	2	22404	0	advance
+1798173775	level	DaBotTwo	22	2	limbo_xmas.are	21	22	C	2	22404	0	advance
+1798173775	level	DaBotTwo	23	2	limbo_xmas.are	22	23	C	2	22404	0	advance
+1798173775	level	DaBotTwo	24	2	limbo_xmas.are	23	24	C	2	22404	0	advance
+1798173775	level	DaBotTwo	25	2	limbo_xmas.are	24	25	C	2	22404	0	advance
+1798173775	level	DaBotTwo	26	2	limbo_xmas.are	25	26	C	2	22404	0	advance
+1798173775	level	DaBotTwo	27	2	limbo_xmas.are	26	27	C	2	22404	0	advance
+1798173775	level	DaBotTwo	28	2	limbo_xmas.are	27	28	C	2	22404	0	advance
+1798173775	level	DaBotTwo	29	2	limbo_xmas.are	28	29	C	2	22404	0	advance
+1798173775	level	DaBotTwo	30	2	limbo_xmas.are	29	30	C	2	22404	0	advance
+1798173775	level	DaBotTwo	31	2	limbo_xmas.are	30	31	C	2	22404	0	advance
+1798173775	level	DaBotTwo	32	2	limbo_xmas.are	31	32	C	2	22404	0	advance
+1798173775	level	DaBotTwo	33	2	limbo_xmas.are	32	33	C	2	22404	0	advance
+1798173775	level	DaBotTwo	34	2	limbo_xmas.are	33	34	C	2	22404	0	advance
+1798173775	level	DaBotTwo	35	2	limbo_xmas.are	34	35	C	2	22404	0	advance
+1798173775	level	DaBotTwo	36	2	limbo_xmas.are	35	36	C	2	22404	0	advance
+1798173775	level	DaBotTwo	37	2	limbo_xmas.are	36	37	C	2	22404	0	advance
+1798173775	level	DaBotTwo	38	2	limbo_xmas.are	37	38	C	2	22404	0	advance
+1798173775	level	DaBotTwo	39	2	limbo_xmas.are	38	39	C	2	22404	0	advance
+1798173775	level	DaBotTwo	40	2	limbo_xmas.are	39	40	C	2	22404	0	advance
+1798173775	level	DaBotTwo	41	2	limbo_xmas.are	40	41	C	2	22404	0	advance
+1798173775	level	DaBotTwo	42	2	limbo_xmas.are	41	42	C	2	22404	0	advance
+1798173775	level	DaBotTwo	43	2	limbo_xmas.are	42	43	C	2	22404	0	advance
+1798173775	level	DaBotTwo	44	2	limbo_xmas.are	43	44	C	2	22404	0	advance
+1798173775	level	DaBotTwo	45	2	limbo_xmas.are	44	45	C	2	22404	0	advance
+1798173775	level	DaBotTwo	46	2	limbo_xmas.are	45	46	C	2	22404	0	advance
+1798173775	level	DaBotTwo	47	2	limbo_xmas.are	46	47	C	2	22404	0	advance
+1798173775	level	DaBotTwo	48	2	limbo_xmas.are	47	48	C	2	22404	0	advance
+1798173775	level	DaBotTwo	49	2	limbo_xmas.are	48	49	C	2	22404	0	advance
+1798173775	level	DaBotTwo	50	2	limbo_xmas.are	49	50	C	2	22404	0	advance
+1798173775	level	DaBotTwo	51	2	limbo_xmas.are	50	51	C	2	22404	0	advance
+1798173775	level	DaBotTwo	52	2	limbo_xmas.are	51	52	C	2	22404	0	advance
+1798173775	level	DaBotTwo	53	2	limbo_xmas.are	52	53	C	2	22404	0	advance
+1798173775	level	DaBotTwo	54	2	limbo_xmas.are	53	54	C	2	22404	0	advance
+1798173775	level	DaBotTwo	55	2	limbo_xmas.are	54	55	C	2	22404	0	advance
+1798173775	level	DaBotTwo	56	2	limbo_xmas.are	55	56	C	2	22404	0	advance
+1798173775	level	DaBotTwo	57	2	limbo_xmas.are	56	57	C	2	22404	0	advance
+1798173775	level	DaBotTwo	58	2	limbo_xmas.are	57	58	C	2	22404	0	advance
+1798173775	level	DaBotTwo	59	2	limbo_xmas.are	58	59	C	2	22404	0	advance
+1798173775	level	DaBotTwo	60	2	limbo_xmas.are	59	60	C	2	22404	0	advance
+1798173775	level	DaBotTwo	61	2	limbo_xmas.are	60	61	C	2	22404	0	advance
+1798173775	level	DaBotTwo	62	2	limbo_xmas.are	61	62	C	2	22404	0	advance
+1798173775	level	DaBotTwo	63	2	limbo_xmas.are	62	63	C	2	22404	0	advance
+1798173775	level	DaBotTwo	64	2	limbo_xmas.are	63	64	C	2	22404	0	advance
+1798173775	level	DaBotTwo	65	2	limbo_xmas.are	64	65	C	2	22404	0	advance
+1798173775	level	DaBotTwo	66	2	limbo_xmas.are	65	66	C	2	22404	0	advance
+1798173775	level	DaBotTwo	67	2	limbo_xmas.are	66	67	C	2	22404	0	advance
+1798173775	level	DaBotTwo	68	2	limbo_xmas.are	67	68	C	2	22404	0	advance
+1798173775	level	DaBotTwo	69	2	limbo_xmas.are	68	69	C	2	22404	0	advance
+1798173775	level	DaBotTwo	70	2	limbo_xmas.are	69	70	C	2	22404	0	advance
+1798173775	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	95	64	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/208 hp, 40/867 m, 8/188 end 4/55 prac.	-	+
+1798173775	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	remove	all	You stop using a signet of the Bear. // You stop using a Keen armband of Draga. // You stop using a Grim robe of Branani.	-	+
+1798173776	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	3	-	drop	all	You drop the second Triforce shard. // You drop the brains of DaBotTwo. // You drop corpse of DaBotTwo.	-	+
+1798173776	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	purge		Room purged.	-	-
+1798173776	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	drop	all	You drop Superior leggings. // You drop a Grim robe of Branani. // You drop an Arcane coif of the Oak.	-	+
+1798173776	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	purge		Room purged.	-	-
+1798173777	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	drop	all	You drop a Champion's amulet. // You drop a signet of the Oak. // You drop a signet of Devota.	-	+
+1798173777	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	purge		Room purged.	-	-
+1798173777	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	34	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798173777	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	33	-	set	char DaBotTwo guild cleric	Your Guild is now cleric.	-	-
+1798173778	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	33	-	set	char DaBotTwo class cleric	Your Class is now cleric.	-	-
+1798173778	got	DaBotTwo	70	2	limbo_xmas.are	39820	Bonebite, a cudgel	weapon	17	347072	dungeon	-
+1798173778	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare weapon cleric	You make Bonebite, a cudgel (rare, level 17, for a cleric, 2 sockets).	-	-
+1798173778	got	DaBotTwo	70	2	limbo_xmas.are	39820	Doombite, a chain flail	weapon	17	347072	dungeon	-
+1798173778	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare weapon cleric	You make Doombite, a chain flail (rare, level 17, for a cleric, 2 sockets).	-	-
+1798173778	got	DaBotTwo	70	2	limbo_xmas.are	39829	Ironward, a buckler	armor	17	347072	dungeon	-
+1798173778	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare shield cleric	You make Ironward, a buckler (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173779	got	DaBotTwo	70	2	limbo_xmas.are	39824	Ravenbrow, a helm	armor	17	347072	dungeon	-
+1798173779	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare head cleric	You make Ravenbrow, a helm (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173779	got	DaBotTwo	70	2	limbo_xmas.are	39823	Ironhide, a robe	armor	17	347072	dungeon	-
+1798173779	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare body cleric	You make Ironhide, a robe (rare, level 17, for a cleric, 2 sockets).	-	-
+1798173779	got	DaBotTwo	70	2	limbo_xmas.are	39825	Bloodmarch greaves	armor	17	347072	dungeon	-
+1798173779	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare legs cleric	You make Bloodmarch greaves (rare, level 17, for a cleric, 1 socket).	-	-
+1798173779	got	DaBotTwo	70	2	limbo_xmas.are	39826	Wrathtread sabatons	armor	17	347072	dungeon	-
+1798173779	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare feet cleric	You make Wrathtread sabatons (rare, level 17, for a cleric, 1 socket).	-	-
+1798173780	got	DaBotTwo	70	2	limbo_xmas.are	39827	Gravegrasp gloves	armor	17	347072	dungeon	-
+1798173780	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare hands cleric	You make Gravegrasp gloves (rare, level 17, for a cleric, 1 socket).	-	-
+1798173780	got	DaBotTwo	70	2	limbo_xmas.are	39828	Boneguard vambraces	armor	17	347072	dungeon	-
+1798173780	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare arms cleric	You make Boneguard vambraces (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173780	got	DaBotTwo	70	2	limbo_xmas.are	39830	Ravenmantle, a mantle	armor	17	347072	dungeon	-
+1798173780	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare about cleric	You make Ravenmantle, a mantle (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173780	got	DaBotTwo	70	2	limbo_xmas.are	39831	Bloodbinding, a sash	armor	17	347072	dungeon	-
+1798173780	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare waist cleric	You make Bloodbinding, a sash (rare, level 17, for a cleric, 1 socket).	-	-
+1798173781	got	DaBotTwo	70	2	limbo_xmas.are	39832	Ravencuff, an armband	armor	17	347072	dungeon	-
+1798173781	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare wrist cleric	You make Ravencuff, an armband (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173781	got	DaBotTwo	70	2	limbo_xmas.are	39832	Grimcuff, a bracer	armor	17	347072	dungeon	-
+1798173781	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare wrist cleric	You make Grimcuff, a bracer (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173781	got	DaBotTwo	70	2	limbo_xmas.are	39833	Gloomloop, a ring	armor	17	347072	dungeon	-
+1798173781	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare finger cleric	You make Gloomloop, a ring (rare, level 17, for a cleric, 1 socket).	-	-
+1798173781	got	DaBotTwo	70	2	limbo_xmas.are	39833	Gloomcoil, a band	armor	17	347072	dungeon	-
+1798173781	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare finger cleric	You make Gloomcoil, a band (rare, level 17, for a cleric, 1 socket).	-	-
+1798173782	got	DaBotTwo	70	2	limbo_xmas.are	39834	Rimecharm, a torc	armor	17	347072	dungeon	-
+1798173782	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare neck cleric	You make Rimecharm, a torc (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173782	got	DaBotTwo	70	2	limbo_xmas.are	39834	Thorncharm, a pendant	armor	17	347072	dungeon	-
+1798173782	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	dungeon	loot 17 rare neck cleric	You make Thorncharm, a pendant (rare, level 17, for a cleric, 0 sockets).	-	-
+1798173783	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	35	-	set	char DaBotTwo str 17	Your Strength is now 17.	-	-
+1798173783	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	35	-	set	char DaBotTwo int 17	Your Inteligence is now 17.	-	-
+1798173784	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	33	-	set	char DaBotTwo wis 22	Your Wisdom is now 22.	-	-
+1798173784	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	37	-	set	char DaBotTwo dex 17	Your Dexterity is now 17.	-	-
+1798173784	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	33	-	set	char DaBotTwo con 22	Your Constitution is now 22.	-	-
+1798173784	got	DaBotTwo	70	2	limbo_xmas.are	3715	a mud school diploma	treasure	0	0	load	-
+1798173784	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1798173785	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	19	0	-	hold	diploma	You hold a mud school diploma in your hands.	-	-
+1798173785	level	DaBotTwo	2	2	limbo_xmas.are	1	2	C	2	2000	10	advance
+1798173785	level	DaBotTwo	3	2	limbo_xmas.are	2	3	C	2	2000	0	advance
+1798173785	level	DaBotTwo	4	2	limbo_xmas.are	3	4	C	2	2000	0	advance
+1798173785	level	DaBotTwo	5	2	limbo_xmas.are	4	5	C	2	2000	0	advance
+1798173785	level	DaBotTwo	6	2	limbo_xmas.are	5	6	C	2	2000	0	advance
+1798173785	level	DaBotTwo	7	2	limbo_xmas.are	6	7	C	2	2000	0	advance
+1798173785	level	DaBotTwo	8	2	limbo_xmas.are	7	8	C	2	2000	0	advance
+1798173785	level	DaBotTwo	9	2	limbo_xmas.are	8	9	C	2	2000	0	advance
+1798173785	level	DaBotTwo	10	2	limbo_xmas.are	9	10	C	2	2000	0	advance
+1798173785	level	DaBotTwo	11	2	limbo_xmas.are	10	11	C	2	2000	0	advance
+1798173785	level	DaBotTwo	12	2	limbo_xmas.are	11	12	C	2	2000	0	advance
+1798173785	level	DaBotTwo	13	2	limbo_xmas.are	12	13	C	2	2000	0	advance
+1798173785	level	DaBotTwo	14	2	limbo_xmas.are	13	14	C	2	2000	0	advance
+1798173785	level	DaBotTwo	15	2	limbo_xmas.are	14	15	C	2	2000	0	advance
+1798173785	level	DaBotTwo	16	2	limbo_xmas.are	15	16	C	2	2000	0	advance
+1798173785	level	DaBotTwo	17	2	limbo_xmas.are	16	17	C	2	2000	0	advance
+1798173785	cmd	DaBotTwo	17	2	limbo_xmas.are	standing	19	44	-	advance	DaBotTwo 17	DaBotTwo is now level 17. // **** OOOOHHHHHHHHHH  NNNNOOOO **** // You raise a level!!  Your gain is: 14/34 hp, 70/170 m, 8/108 end 5/5 prac.	-	+

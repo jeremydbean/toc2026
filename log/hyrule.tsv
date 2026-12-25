@@ -7750,3 +7750,6 @@
 1798173765	got	DaBotTwo	11	2	C	30435	L2	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=own-corpse from=corpse_of_DaBotTwo
 1798173765	got	DaBotTwo	11	2	C	30435	L2	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=own-corpse from=corpse_of_DaBotTwo
 1798173770	got	DaBotTwo	11	2	C	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798173771	leave	DaBotTwo	11	2	C	30434	L2	to=over how=enter secs=33 hp=95
+1798173771	enter	DaBotTwo	11	2	C	30276	over	from=L2 how=enter hp=95
+1798173773	leave	DaBotTwo	11	2	C	30276	over	to=out how=goto secs=2 hp=95
