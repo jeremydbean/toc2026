@@ -55597,3 +55597,16 @@
 1798166758	cmd	DaBotTwo	38	30509	hyrule.are	standing	100	0	-	east		Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its // center, laid down by blue-robed spellcasters who pass through walls. In the	-	+
 1798166759	cmd	DaBotTwo	38	30520	hyrule.are	standing	100	0	-	down		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
 1798166760	cmd	DaBotTwo	38	30514	hyrule.are	standing	100	0	-	south		Level 6: Eastern Bend //   This chamber at the eastern edge of the labyrinth smells of storm and // singed fur. Sparks wink and vanish in the corners, and talon marks score	-	+
+1798166761	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	west		Level 6: Threshold of the Nest //   Grooves cut by sliding blades scar the floor, and blue scorch marks stain // the walls of this hall. From behind the locked door in the north wall comes	-	+
+1798166762	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798166763	cmd	DaBotTwo	38	30513	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798166763	cmd	DaBotTwo	38	30519	hyrule.are	standing	100	0	-	north		Level 6: Gohma's Nest //   Shed carapace fragments and deep scuttle marks crisscross the floor of this // lair, and the walls are gouged by great pincers. Broken arrows lie thick	-	+
+1798166764	cmd	DaBotTwo	38	30519	hyrule.are	standing	100	0	-	kill	gohma	Gohma dodges your attack. // Gohma dodges your attack. // Your stab MUTILATES Gohma!	-	-
+1798166766	cmd	DaBotTwo	38	30519	hyrule.are	fighting	98	0	fight	jab		Gohma answers to Hyrule; no jab will silence it.	-	-
+1798166769	cmd	DaBotTwo	38	30519	hyrule.are	fighting	97	0	fight	hamstring		Gohma stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798166772	cmd	DaBotTwo	38	30519	hyrule.are	fighting	96	0	fight	circle		Gohma is watching you; circle a foe busy with someone else.	-	-
+1798166775	cmd	DaBotTwo	38	30519	hyrule.are	fighting	88	0	fight	trip		Its feet aren't on the ground.	-	-
+1798166777	laid	-	0	0	-	2192	herb	36	a belladonna plant	1627	wyvern.are	scatter
+1798166777	laid	-	0	0	-	2193	herb	41	a sprig of mistletoe	1625	wyvern.are	scatter
+1798166777	laid	-	0	0	-	2194	component	62	a nightmare's hoof clipping	21	connect.are	scatter
+1798166779	cmd	DaBotTwo	38	30519	hyrule.are	fighting	80	0	fight	dirt		Your kicked dirt misses Gohma.	-	-
