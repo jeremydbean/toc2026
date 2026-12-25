@@ -307,10 +307,10 @@ ENEMY_TYPES: dict[str, EnemyType] = {
     # over before the spells win it.
     "red_wizzrobe": EnemyType(
         110, "human", "wizzrobe red wizard", "a red wizzrobe",
-        0.7, 0.65, 0.8, 19, special="spec_cast_mage"),
+        0.65, 0.45, 0.68, 19, special="spec_cast_mage"),
     "blue_wizzrobe": EnemyType(
         21, "human", "wizzrobe blue wizard", "a blue wizzrobe",
-        0.9, 0.6, 0.9, 19, special="spec_cast_mage"),
+        0.75, 0.45, 0.72, 19, special="spec_cast_mage"),
     "red_lanmola": EnemyType(
         117, "centipede", "lanmola red centipede", "a red lanmola",
         0.8, 1.3, 1.1, 10, off="H", size="L"),
