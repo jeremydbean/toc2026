@@ -51388,3 +51388,50 @@
 1798162348	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30402	You create the third Triforce shard.	-	-
 1798162349	got	DaBotTwo	43	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
 1798162349	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798162349	got	DaBotTwo	43	2	limbo_xmas.are	30403	the fourth Triforce shard	treasure	20	4000000	load	-
+1798162349	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30403	You create the fourth Triforce shard.	-	-
+1798162349	got	DaBotTwo	43	2	limbo_xmas.are	30412	the stepladder	armor	22	101250000	load	-
+1798162349	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30412	You create the stepladder.	-	-
+1798162349	got	DaBotTwo	43	2	limbo_xmas.are	30404	the fifth Triforce shard	treasure	27	5000000	load	-
+1798162349	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30404	You create the fifth Triforce shard.	-	-
+1798162350	got	DaBotTwo	43	2	limbo_xmas.are	30413	the Recorder	armor	30	145800000	load	-
+1798162350	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30413	You create the Recorder.	-	-
+1798162350	got	DaBotTwo	43	2	limbo_xmas.are	30405	the sixth Triforce shard	treasure	33	6000000	load	-
+1798162350	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30405	You create the sixth Triforce shard.	-	-
+1798162350	got	DaBotTwo	43	2	limbo_xmas.are	30245	a small wand	wand	38	25000000	load	-
+1798162350	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30245	You create a small wand.	-	-
+1798162350	got	DaBotTwo	43	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798162350	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30695	You create four bombs.	-	-
+1798162351	got	DaBotTwo	43	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798162351	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798162351	got	DaBotTwo	43	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798162351	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798162351	got	DaBotTwo	43	2	limbo_xmas.are	30548	enemy bait	food	8	1000000	load	-
+1798162351	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	load	obj 30548	You create enemy bait.	-	-
+1798162351	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798162352	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	3	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798162352	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798162355	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798162358	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798162358	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798162358	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	practice		animate parts       91%  armor               91%  blindness           91%   // cancellation        91%  cause light         91%  cause serious       91%   // chill touch         91%  cone of cold        91%  create skeleton     91%  	-	+
+1798162359	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      enemy bait //      four bombs	-	+
+1798162359	cmd	DaBotTwo	43	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Wrathcoil of Dresden	-	+
+1798162359	area	DaBotTwo	43	15068	campus.are	limbo_xmas.are	campus.are	27	goto
+1798162359	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798162359	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798162360	cmd	DaBotTwo	43	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798162360	area	DaBotTwo	43	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798162360	cmd	DaBotTwo	43	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798162362	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder 7	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Still Pond	-	+
+1798162368	cmd	DaBotTwo	43	30250	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room.	-	-
+1798162368	cmd	DaBotTwo	43	30527	hyrule.are	standing	100	0	-	down		Level 7: Demon's Gate //   Damp stone steps come down from the drained pond above into a vestibule of // green-black brick carved with a horned, grinning face. Water still beads on	-	+
+1798162370	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	north		Level 7: Moat Crossroads //   A channel of black water rings a raised island of flagstones at the heart // of this room, its surface still and cold, and boomerang splinters float on	-	+
+1798162371	cmd	DaBotTwo	43	30530	hyrule.are	standing	100	0	-	bomb	cracked	You set a bomb beside a cracked west wall and dive aside. The blast opens a passage!	-	-
+1798162371	cmd	DaBotTwo	43	30529	hyrule.are	standing	100	0	-	west		Level 7: Blade Trap Corridor //   Deep grooves are worn into the floor between the corners, where blocks of // spiked iron sit in shallow recesses, polished bright by endless sliding at	-	+
+1798162372	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	south		Level 7: Hall of Shed Skins //   Pale, papery snakeskins lie curled in the corners of this low chamber, and // thin sinuous tracks wind through the grit, snapping into straight furrows	-	+
+1798162373	cmd	DaBotTwo	43	30526	hyrule.are	standing	100	0	-	cast	'icicle' rope	Your icicle *** DEVASTATES *** a rope!	-	-
+1798162377	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle mauls a rope.	-	-
+1798162380	cmd	DaBotTwo	43	30526	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a rope!	-	-
+1798162383	cmd	DaBotTwo	43	30526	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle >>> ANNIHILATES <<< a rope!	-	-
+1798162385	anomaly	DaBotTwo	43	30526	hyrule.are	experience jump	8018 experience in one tick, 2000 a level
