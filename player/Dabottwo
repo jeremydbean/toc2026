@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798175501
+LogO 1798175518
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 31
+Levl 37
 Tru  70
-Plyd 574191
+Plyd 574208
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 1109 10 30
 MeleeRatio 803 10
 Scro 22
-Room 30323
+Room 2
 Dungeon 0 1798138802 20811 259 577
 DRenown 1828 1828 0 20811 95 20811 15 0 0 20811 2973 11 7 4 4 2 25 25 8 1 0 10 1 1 forge
 DMastery drowned 3
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  166 497 672 2306 215 340
-NewGold 663
+HMV  20 536 100 2623 100 388
+NewGold 5000
 NewPlat 15089
 NewCopp 3824
 NewSilv 1200
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798175501
+LastOut  1798175518
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -250,7 +250,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3350
-Exp  62398
+Exp  74000
 Act  65788
 AfBy 2097664
 Comm 24576
@@ -280,144 +280,143 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 151
-Trai 33
+Prac 180
+Trai 39
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -21
+Save  -2
 Alig  -777
-Hit   13
-Dam   13
-ACs -15 -15 -15 -15
-Attr 19 19 23 19 23 8
-AMod 8 0 14 4 0 0
+Hit   2
+ACs 20 20 20 20
+Attr 19 19 24 19 24 8
+AMod 0 0 0 3 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 453 2183 340
+HMVP 536 2623 388
 Cond 0 -1 -1
 Alias / who~
-Sk 85 'aid'
-Sk 85 'armor'
-Sk 85 'bless'
-Sk 85 'blindness'
-Sk 85 'water burst'
-Sk 85 'call lightning'
-Sk 85 'calm'
-Sk 85 'cancellation'
-Sk 85 'cause critical'
-Sk 85 'cause light'
-Sk 85 'cause serious'
-Sk 85 'cone of cold'
-Sk 85 'continual light'
-Sk 85 'control weather'
-Sk 85 'create food'
-Sk 85 'create spring'
-Sk 85 'create water'
-Sk 85 'cure blindness'
-Sk 85 'cure critical'
-Sk 85 'cure disease'
-Sk 85 'cure light'
-Sk 85 'cure nightmare'
-Sk 85 'cure poison'
-Sk 85 'cure serious'
-Sk 85 'curse'
-Sk 85 'demonfire'
-Sk 85 'detect evil'
-Sk 85 'detect good'
-Sk 85 'detect hidden'
-Sk 85 'detect invis'
-Sk 85 'detect magic'
-Sk 85 'detect poison'
-Sk 85 'detect traps'
-Sk 85 'dispel evil'
-Sk 85 'dispel good'
-Sk 85 'dispel magic'
-Sk 85 'dust devil'
-Sk 85 'earthquake'
-Sk 85 'energy drain'
-Sk 85 'faerie fire'
-Sk 85 'faerie fog'
-Sk 85 'fire shield'
-Sk 86 'flamestrike'
-Sk 85 'fly'
-Sk 85 'frenzy'
-Sk 85 'frost shield'
-Sk 85 'gate'
-Sk 85 'geyser'
-Sk 85 'harm'
+Sk 88 'aid'
+Sk 88 'armor'
+Sk 88 'bless'
+Sk 88 'blindness'
+Sk 88 'water burst'
+Sk 88 'call lightning'
+Sk 88 'calm'
+Sk 88 'cancellation'
+Sk 88 'cause critical'
+Sk 88 'cause light'
+Sk 88 'cause serious'
+Sk 88 'cone of cold'
+Sk 88 'continual light'
+Sk 88 'control weather'
+Sk 88 'create food'
+Sk 88 'create spring'
+Sk 88 'create water'
+Sk 88 'cure blindness'
+Sk 88 'cure critical'
+Sk 88 'cure disease'
+Sk 88 'cure light'
+Sk 88 'cure nightmare'
+Sk 88 'cure poison'
+Sk 88 'cure serious'
+Sk 88 'curse'
+Sk 88 'demonfire'
+Sk 88 'detect evil'
+Sk 88 'detect good'
+Sk 88 'detect hidden'
+Sk 88 'detect invis'
+Sk 88 'detect magic'
+Sk 88 'detect poison'
+Sk 88 'detect traps'
+Sk 88 'dispel evil'
+Sk 88 'dispel good'
+Sk 88 'dispel magic'
+Sk 88 'dust devil'
+Sk 88 'earthquake'
+Sk 88 'energy drain'
+Sk 88 'faerie fire'
+Sk 88 'faerie fog'
+Sk 88 'fire shield'
+Sk 88 'flamestrike'
+Sk 88 'fly'
+Sk 88 'frenzy'
+Sk 88 'frost shield'
+Sk 88 'gate'
+Sk 88 'geyser'
+Sk 88 'harm'
 Sk 95 'haste'
-Sk 85 'haven'
-Sk 85 'heat metal'
-Sk 85 'heal'
-Sk 85 'holy word'
-Sk 85 'icicle'
-Sk 85 'identify'
-Sk 85 'infravision'
-Sk 85 'know alignment'
-Sk 85 'lightning bolt'
-Sk 85 'locate object'
-Sk 85 'major globe'
-Sk 85 'mana convert'
-Sk 85 'mass healing'
-Sk 85 'mass sanctuary'
-Sk 85 'maze'
-Sk 85 'pass door'
-Sk 85 'plague'
-Sk 85 'poison'
-Sk 85 'portal'
-Sk 85 'protection evil'
-Sk 85 'raise dead'
-Sk 85 'resurrection'
-Sk 85 'divine intervention'
-Sk 85 'refresh'
-Sk 85 'remove curse'
-Sk 85 'rope trick'
+Sk 88 'haven'
+Sk 88 'heat metal'
+Sk 88 'heal'
+Sk 88 'holy word'
+Sk 88 'icicle'
+Sk 88 'identify'
+Sk 88 'infravision'
+Sk 88 'know alignment'
+Sk 88 'lightning bolt'
+Sk 88 'locate object'
+Sk 88 'major globe'
+Sk 88 'mana convert'
+Sk 88 'mass healing'
+Sk 88 'mass sanctuary'
+Sk 88 'maze'
+Sk 88 'pass door'
+Sk 88 'plague'
+Sk 88 'poison'
+Sk 88 'portal'
+Sk 88 'protection evil'
+Sk 88 'raise dead'
+Sk 88 'resurrection'
+Sk 88 'divine intervention'
+Sk 88 'refresh'
+Sk 88 'remove curse'
+Sk 88 'rope trick'
 Sk 95 'sanctuary'
-Sk 85 'shield'
-Sk 85 'spiritual hammer'
-Sk 85 'stone skin'
-Sk 85 'summon'
-Sk 85 'sunray'
-Sk 85 'teleport'
-Sk 85 'vortex'
-Sk 85 'ventriloquate'
-Sk 85 'weaken'
-Sk 85 'word of recall'
-Sk 85 'axe'
-Sk 85 'dagger'
-Sk 85 'flail'
-Sk 86 'mace'
-Sk 85 'polearm'
-Sk 85 'spear'
-Sk 85 'sword'
-Sk 85 'whip'
-Sk 85 'archery'
-Sk 85 'dodge'
-Sk 85 'second attack'
-Sk 85 'concoct'
-Sk 85 'despair'
-Sk 85 'meditation'
-Sk 85 'ride'
-Sk 85 'scribe'
-Sk 85 'shove'
-Sk 85 'scrolls'
-Sk 85 'staves'
-Sk 85 'wands'
-Sk 85 'recall'
-Sk 85 'renewal'
-Sk 85 'aegis'
-Sk 85 'guardian angel'
-Sk 85 'divine refuge'
-Sk 85 'hymn of renewal'
-Sk 85 'heroism'
-Sk 85 'lure'
-Sk 85 'disguise'
-Sk 85 'smoke cloud'
+Sk 88 'shield'
+Sk 88 'spiritual hammer'
+Sk 88 'stone skin'
+Sk 88 'summon'
+Sk 88 'sunray'
+Sk 88 'teleport'
+Sk 88 'vortex'
+Sk 88 'ventriloquate'
+Sk 88 'weaken'
+Sk 88 'word of recall'
+Sk 88 'axe'
+Sk 88 'dagger'
+Sk 88 'flail'
+Sk 88 'mace'
+Sk 88 'polearm'
+Sk 88 'spear'
+Sk 88 'sword'
+Sk 88 'whip'
+Sk 88 'archery'
+Sk 88 'dodge'
+Sk 88 'second attack'
+Sk 88 'concoct'
+Sk 88 'despair'
+Sk 88 'meditation'
+Sk 88 'ride'
+Sk 88 'scribe'
+Sk 88 'shove'
+Sk 88 'scrolls'
+Sk 88 'staves'
+Sk 88 'wands'
+Sk 88 'recall'
+Sk 88 'renewal'
+Sk 88 'aegis'
+Sk 88 'guardian angel'
+Sk 88 'divine refuge'
+Sk 88 'hymn of renewal'
+Sk 88 'heroism'
+Sk 88 'lure'
+Sk 88 'disguise'
+Sk 88 'smoke cloud'
 Grant 'haste'
 Grant 'sanctuary'
 Gr 'rom basics'
@@ -435,628 +434,389 @@ End
 #O
 Vnum 39820
 Nest 0
-Name rimebite chain flail rare~
-ShD  Rimebite, a chain flail~
-Desc Rimebite, a chain flail lies here.~
+Name nightfang flail rare~
+ShD  Nightfang, a flail~
+Desc Nightfang, a flail lies here.~
 ExtF 64
 Wear -1
-Lev  30
-Cost 1836720
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-Val  6 3 12 8 0
-AffD 'socket' 313 -1 15 0 0 0
+Val  6 4 7 8 0
+AffD 'socket' 304 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 4 0 0
-ExDe rimebite chain flail rare provenance~ Rimebite, a chain flail, item level 30.
+Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 6 12 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe nightfang flail rare provenance~ Nightfang, a flail, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175119000.
+Made in the warden's hall, 2026-12-25; serial 1798175509000.
 ~
 End
 
 #O
 Vnum 39820
 Nest 0
-Name gravefang mace rare~
-ShD  Gravefang, a mace~
-Desc Gravefang, a mace lies here.~
+Name mireedge morning star rare~
+ShD  Mireedge, a morning star~
+Desc Mireedge, a morning star lies here.~
 ExtF 64
-Wear 16
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-Val  4 3 13 7 0
-AffD 'socket' 324 -1 -2 0 0 0
-Affect -1 30 -1 -3 24 0 0
-Affect -1 30 -1 1 12 0 0
-Affect -1 30 -1 -3 24 0 0
-ExDe gravefang mace rare provenance~ Gravefang, a mace, item level 30.
+Val  4 4 4 7 0
+AffD 'socket' 313 -1 18 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 4 0 0
+Affect -1 37 -1 2 4 0 0
+ExDe mireedge morning star rare provenance~ Mireedge, a morning star, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175120000.
+Made in the warden's hall, 2026-12-25; serial 1798175509001.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name emberward buckler rare~
-ShD  Emberward, a buckler~
-Desc Emberward, a buckler lies here.~
+Name nightwall tower shield rare~
+ShD  Nightwall, a tower shield~
+Desc Nightwall, a tower shield lies here.~
 ExtF 64
-Wear 11
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 15 0 0 0
+AffD 'socket' 304 -1 1 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 3 12 0 0
-Affect -1 30 -1 3 19 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 2 18 0 0
-ExDe emberward buckler rare provenance~ Emberward, a buckler, item level 30.
+Affect -1 37 -1 2 4 0 0
+Affect -1 37 -1 11 12 0 0
+Affect -1 37 -1 -3 24 0 0
+ExDe nightwall tower shield rare provenance~ Nightwall, a tower shield, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175120001.
+Made in the warden's hall, 2026-12-25; serial 1798175509002.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name gravecrown helm rare~
-ShD  Gravecrown, a helm~
-Desc Gravecrown, a helm lies here.~
+Name embercrown circlet rare~
+ShD  Embercrown, a circlet~
+Desc Embercrown, a circlet lies here.~
 ExtF 64
-Wear 6
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 15 0 0 0
-Affect -1 30 -1 1 4 0 0
-Affect -1 30 -1 3 12 0 0
-Affect -1 30 -1 -7 17 0 0
-Affect -1 30 -1 20 12 0 0
-ExDe gravecrown helm rare provenance~ Gravecrown, a helm, item level 30.
+AffD 'socket' 317 -1 -6 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 4 0 0
+Affect -1 37 -1 3 18 0 0
+Affect -1 37 -1 -4 17 0 0
+ExDe embercrown circlet rare provenance~ Embercrown, a circlet, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175120002.
+Made in the warden's hall, 2026-12-25; serial 1798175509003.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name wrathshroud jerkin rare~
-ShD  Wrathshroud, a jerkin~
-Desc Wrathshroud, a jerkin lies here.~
+Name grimshroud jerkin rare~
+ShD  Grimshroud, a jerkin~
+Desc Grimshroud, a jerkin lies here.~
 ExtF 64
-Wear 5
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 317 -1 -5 0 0 0
+Val  9 9 9 9 0
+AffD 'socket' 324 -1 -2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 18 0 0
-Affect -1 30 -1 1 2 0 0
-Affect -1 30 -1 -3 24 0 0
-ExDe wrathshroud jerkin rare provenance~ Wrathshroud, a jerkin, item level 30.
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 1 2 0 0
+Affect -1 37 -1 31 13 0 0
+Affect -1 37 -1 2 5 0 0
+ExDe grimshroud jerkin rare provenance~ Grimshroud, a jerkin, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175120003.
+Made in the warden's hall, 2026-12-25; serial 1798175510000.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name thornguard leggings rare~
-ShD  Thornguard leggings~
-Desc Thornguard leggings lie here.~
+Name doomguard leggings rare~
+ShD  Doomguard leggings~
+Desc Doomguard leggings lie here.~
 ExtF 64
-Wear 7
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 1 0 0
-Affect -1 30 -1 15 12 0 0
-Affect -1 30 -1 1 4 0 0
-Affect -1 30 -1 -3 24 0 0
-ExDe thornguard leggings rare provenance~ Thornguard leggings, item level 30.
+AffD 'socket' 304 -1 1 0 0 0
+Affect -1 37 -1 19 12 0 0
+Affect -1 37 -1 1 4 0 0
+Affect -1 37 -1 -11 17 0 0
+Affect -1 37 -1 -3 24 0 0
+ExDe doomguard leggings rare provenance~ Doomguard leggings, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175121000.
+Made in the warden's hall, 2026-12-25; serial 1798175510001.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name raventread sabatons rare~
-ShD  Raventread sabatons~
-Desc Raventread sabatons lie here.~
+Name duskstride boots rare~
+ShD  Duskstride boots~
+Desc Duskstride boots lie here.~
 ExtF 64
-Wear 8
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 15 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 1 4 0 0
-Affect -1 30 -1 12 12 0 0
-ExDe raventread sabatons rare provenance~ Raventread sabatons, item level 30.
+AffD 'socket' 312 -1 18 0 0 0
+Affect -1 37 -1 2 19 0 0
+Affect -1 37 -1 3 18 0 0
+ExDe duskstride boots rare provenance~ Duskstride boots, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175121001.
+Made in the warden's hall, 2026-12-25; serial 1798175510002.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name stormgrip gauntlets rare~
-ShD  Stormgrip gauntlets~
-Desc Stormgrip gauntlets lie here.~
+Name thorngrasp gauntlets rare~
+ShD  Thorngrasp gauntlets~
+Desc Thorngrasp gauntlets lie here.~
 ExtF 64
-Wear 9
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 15 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 4 0 0
-Affect -1 30 -1 -1 24 0 0
-Affect -1 30 -1 2 1 0 0
-ExDe stormgrip gauntlets rare provenance~ Stormgrip gauntlets, item level 30.
+Val  4 4 4 4 0
+AffD 'socket' 313 -1 18 0 0 0
+Affect -1 37 -1 -3 24 0 0
+Affect -1 37 -1 2 5 0 0
+Affect -1 37 -1 2 1 0 0
+ExDe thorngrasp gauntlets rare provenance~ Thorngrasp gauntlets, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175121002.
+Made in the warden's hall, 2026-12-25; serial 1798175510003.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name wrathguard armguards rare~
-ShD  Wrathguard armguards~
-Desc Wrathguard armguards lie here.~
+Name bloodbrace sleeves rare~
+ShD  Bloodbrace sleeves~
+Desc Bloodbrace sleeves lie here.~
 ExtF 64
-Wear 10
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
 AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 1 19 0 0
-Affect -1 30 -1 2 4 0 0
-ExDe wrathguard armguards rare provenance~ Wrathguard armguards, item level 30.
+Affect -1 37 -1 22 12 0 0
+Affect -1 37 -1 -3 24 0 0
+ExDe bloodbrace sleeves rare provenance~ Bloodbrace sleeves, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175121003.
+Made in the warden's hall, 2026-12-25; serial 1798175511000.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name ashmantle cape rare~
-ShD  Ashmantle, a cape~
-Desc Ashmantle, a cape lies here.~
+Name runemantle cloak rare~
+ShD  Runemantle, a cloak~
+Desc Runemantle, a cloak lies here.~
 ExtF 64
-Wear 12
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
-Affect -1 30 -1 2 4 0 0
-Affect -1 30 -1 24 12 0 0
-Affect -1 30 -1 3 18 0 0
-ExDe ashmantle cape rare provenance~ Ashmantle, a cape, item level 30.
+AffD 'socket' 313 -1 18 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 1 0 0
+Affect -1 37 -1 27 12 0 0
+ExDe runemantle cloak rare provenance~ Runemantle, a cloak, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175122000.
+Made in the warden's hall, 2026-12-25; serial 1798175511001.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name rimebinding belt rare~
-ShD  Rimebinding, a belt~
-Desc Rimebinding, a belt lies here.~
+Name runecinch belt rare~
+ShD  Runecinch, a belt~
+Desc Runecinch, a belt lies here.~
 ExtF 64
-Wear 13
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 319 -1 2 0 0 0
-Affect -1 30 -1 2 1 0 0
-Affect -1 30 -1 2 4 0 0
-ExDe rimebinding belt rare provenance~ Rimebinding, a belt, item level 30.
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 37 -1 2 18 0 0
+Affect -1 37 -1 19 13 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe runecinch belt rare provenance~ Runecinch, a belt, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175122001.
+Made in the warden's hall, 2026-12-25; serial 1798175511002.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name rimeband armband rare~
-ShD  Rimeband, an armband~
-Desc Rimeband, an armband lies here.~
+Name gravecuff bracer rare~
+ShD  Gravecuff, a bracer~
+Desc Gravecuff, a bracer lies here.~
 ExtF 64
-Wear 15
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 15 0 0 0
+AffD 'socket' 324 -1 -2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 2 1 0 0
-ExDe rimeband armband rare provenance~ Rimeband, an armband, item level 30.
+Affect -1 37 -1 3 19 0 0
+Affect -1 37 -1 3 19 0 0
+ExDe gravecuff bracer rare provenance~ Gravecuff, a bracer, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175122002.
+Made in the warden's hall, 2026-12-25; serial 1798175511003.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name gloomband bracer rare~
-ShD  Gloomband, a bracer~
-Desc Gloomband, a bracer lies here.~
+Name runeband cuff rare~
+ShD  Runeband, a cuff~
+Desc Runeband, a cuff lies here.~
 ExtF 64
-Wear 14
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 2 18 0 0
-ExDe gloomband bracer rare provenance~ Gloomband, a bracer, item level 30.
+AffD 'socket' 312 -1 18 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 -3 24 0 0
+Affect -1 37 -1 13 12 0 0
+ExDe runeband cuff rare provenance~ Runeband, a cuff, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175122003.
+Made in the warden's hall, 2026-12-25; serial 1798175512000.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name ravenloop ring rare~
-ShD  Ravenloop, a ring~
-Desc Ravenloop, a ring lies here.~
+Name graveloop band rare~
+ShD  Graveloop, a band~
+Desc Graveloop, a band lies here.~
 ExtF 64
-Wear 2
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 15 0 0 0
-Affect -1 30 -1 26 13 0 0
-Affect -1 30 -1 11 13 0 0
-Affect -1 30 -1 20 12 0 0
-Affect -1 30 -1 1 4 0 0
-ExDe ravenloop ring rare provenance~ Ravenloop, a ring, item level 30.
+AffD 'socket' 324 -1 -2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 3 12 0 0
+Affect -1 37 -1 2 4 0 0
+ExDe graveloop band rare provenance~ Graveloop, a band, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175123000.
+Made in the warden's hall, 2026-12-25; serial 1798175512001.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name rimecoil ring rare~
-ShD  Rimecoil, a ring~
-Desc Rimecoil, a ring lies here.~
+Name nightloop band rare~
+ShD  Nightloop, a band~
+Desc Nightloop, a band lies here.~
 ExtF 64
-Wear 1
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 15 0 0 0
-Affect -1 30 -1 20 12 0 0
-Affect -1 30 -1 1 4 0 0
-Affect -1 30 -1 3 12 0 0
-Affect -1 30 -1 -3 24 0 0
-ExDe rimecoil ring rare provenance~ Rimecoil, a ring, item level 30.
+Val  1 1 1 1 0
+AffD 'socket' 317 -1 -6 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 1 4 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe nightloop band rare provenance~ Nightloop, a band, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175123001.
+Made in the warden's hall, 2026-12-25; serial 1798175512002.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name stormcharm amulet rare~
-ShD  Stormcharm, an amulet~
-Desc Stormcharm, an amulet lies here.~
+Name ironcharm torc rare~
+ShD  Ironcharm, a torc~
+Desc Ironcharm, a torc lies here.~
 ExtF 64
-Wear 4
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -5 0 0 0
+AffD 'socket' 312 -1 18 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 1 4 0 0
-Affect -1 30 -1 3 19 0 0
-Affect -1 30 -1 2 12 0 0
-ExDe stormcharm amulet rare provenance~ Stormcharm, an amulet, item level 30.
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 20 12 0 0
+ExDe ironcharm torc rare provenance~ Ironcharm, a torc, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175123002.
+Made in the warden's hall, 2026-12-25; serial 1798175512003.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name doomcharm pendant rare~
-ShD  Doomcharm, a pendant~
-Desc Doomcharm, a pendant lies here.~
+Name mirecharm pendant rare~
+ShD  Mirecharm, a pendant~
+Desc Mirecharm, a pendant lies here.~
 ExtF 64
-Wear 3
-Lev  30
-Cost 1836720
+Wear -1
+Lev  37
+Cost 2265288
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 15 0 0 0
+AffD 'socket' 313 -1 18 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 30 -1 -3 24 0 0
-Affect -1 30 -1 7 13 0 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 2 18 0 0
-ExDe doomcharm pendant rare provenance~ Doomcharm, a pendant, item level 30.
+Affect -1 37 -1 -8 17 0 0
+Affect -1 37 -1 8 13 0 0
+Affect -1 37 -1 2 4 0 0
+Affect -1 37 -1 -3 24 0 0
+Affect -1 37 -1 2 1 0 0
+ExDe mirecharm pendant rare provenance~ Mirecharm, a pendant, item level 37.
 Quality: rare; made for a cleric.
-Made in the warden's hall, 2026-12-25; serial 1798175123003.
+Made in the warden's hall, 2026-12-25; serial 1798175513000.
 ~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30401
-Nest 0
-Wear -1
-Lev  8
-Cost 2000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear -1
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30402
-Nest 0
-Wear -1
-Lev  14
-Cost 3000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30411
-Nest 0
-Wear -1
-Lev  16
-Cost 61250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30403
-Nest 0
-Wear -1
-Lev  20
-Cost 4000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30412
-Nest 0
-Wear -1
-Lev  22
-Cost 101250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear 17
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 17
-Nest 0
-ShD  the brains of a zol~
-Desc The splattered brains of a zol are lying here.~
-Wear -1
-Time 2
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 30604
-Nest 0
-Wear -1
-Lev  27
-Cost 100000
-Cond 100
-Repd 0
-Spell 1 'cure critical'
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  three bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  3 0 0 0 0
-End
-
-#O
-Vnum 30413
-Nest 0
-Wear -1
-Lev  30
-Cost 145800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30729
-Nest 0
-Wear -1
-Lev  33
-Cost 54450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30673
-Nest 0
-Wear -1
-Lev  33
-Cost 54450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30732
-Nest 0
-Wear -1
-Lev  33
-Cost 54450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30374
-Nest 0
-Wear -1
-Lev  33
-Cost 54450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30586
-Nest 0
-Wear -1
-Lev  33
-Cost 65340000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30595
-Nest 0
-Wear -1
-Lev  33
-Cost 54450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 16
-Nest 0
-ShD  the guts of Digdogger~
-Desc A steaming pile of Digdogger's entrails is lying here.~
-Wear -1
-Time 4
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 30404
-Nest 0
-Wear -1
-Lev  27
-Cost 5000000
-Cond 100
-Repd 0
 End
 
 #STASH
