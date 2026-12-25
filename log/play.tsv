@@ -41864,3 +41864,30 @@
 1798185448	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a signet	-	+
 1798185454	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	23	goto
 1798185454	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798185456	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798185456	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798185458	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798185459	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798185460	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798185461	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798185462	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798185463	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1798185464	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798185467	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1798185468	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	kill	keese	Your punch scratches a keese. // Your punch hits a keese. // Your punch grazes a keese.	-	-
+1798185471	coin	DaBotTwo	6	30400	hyrule.are	+1	loot	autoloot	corpse of a keese	15437221406
+1798185471	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	kick	corpse of a keese	15437221410
+1798185471	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	1	fight	kick		Your kick grazes a keese. // A keese is DEAD!! // You receive 71 experience points.	-	+
+1798185474	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798185474	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798185474	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798185474	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798185474	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all		-	-
+1798185475	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798185475	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1798185476	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	kill	stalfos	Your punch grazes a stalfos. // Your punch scratches a stalfos. // Your punch misses a stalfos.	-	-
+1798185479	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1798185479	laid	-	0	0	-	1631	herb	35	a sprig of angelica	9958	valhalla.are	scatter
+1798185479	laid	-	0	0	-	1632	component	87	a vial of grey ooze	18032	icekeep.are	scatter
+1798185481	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick misses a stalfos.	-	-
+1798185484	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a stalfos.	-	-
