@@ -7384,3 +7384,18 @@
 1798169337	got	DaBotTwo	11	2	T	30427	L2	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=get from=the_floor
 1798169370	cleared	DaBotTwo	11	2	T	30430	L2	foes=0
 1798169370	got	DaBotTwo	11	2	T	30430	L2	obj=30611 obj_name=a_bottled_fairy type=potion obj_level=8 how=autoloot from=corpse_of_a_rope
+1798169424	cleared	DaBotTwo	11	2	T	30432	L2	foes=0
+1798169426	engage	DaBotTwo	11	2	T	30435	L2	foe=30218 foe_name=The_Dodongo foe_hp=100 foe_max=291 party=1 levels=11 classes=T hps=87 buffs=-
+1798169436	guardian-down	DaBotTwo	11	2	T	30435	L2	foe=30218 foe_name=The_Dodongo secs=9 foe_max=291 party=1 levels=11 classes=T hps=66 buffs=-
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30631 obj_name=the_Moon's_key type=key obj_level=8 how=guardian-key from=-
+1798169436	cleared	DaBotTwo	11	2	T	30435	L2	foes=0
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30707 obj_name=a_Dodongo_skull_cap type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30656 obj_name=a_pair_of_pebbled-hide_leggings type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30710 obj_name=a_Dodongo-plate_shield type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30349 obj_name=the_Heart_Guard_of_the_Moon type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30583 obj_name=a_Dodongo_tail-club type=weapon obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798169436	got	DaBotTwo	11	2	T	30435	L2	obj=30592 obj_name=the_Moon's_Heart_Container type=armor obj_level=14 how=autoloot from=corpse_of_The_Dodongo
+1798169444	got	DaBotTwo	11	2	T	30434	L2	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=get from=the_Moon's_treasure_chest
+1798169445	leave	DaBotTwo	11	2	T	30434	L2	to=over how=enter secs=247 hp=74
+1798169445	enter	DaBotTwo	11	2	T	30276	over	from=L2 how=enter hp=74
+1798169448	leave	DaBotTwo	11	2	T	30276	over	to=out how=goto secs=3 hp=74
