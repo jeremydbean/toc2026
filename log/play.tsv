@@ -33235,3 +33235,44 @@
 1798175530	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	0	enter
 1798175530	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
 1798175532	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798175538	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798175538	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798175540	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798175541	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	cast	'flamestrike' wizzrobe	Your flamestrike <<< ERADICATES >>> a red wizzrobe!	-	-
+1798175544	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a red wizzrobe!	-	-
+1798175548	coin	DaBotTwo	37	30502	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	15139128524
+1798175548	coin	DaBotTwo	37	30502	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	15139128809
+1798175548	coin	DaBotTwo	37	30502	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	15139698809
+1798175548	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	cast	corpse of a red wizzrobe	15139698885
+1798175548	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	1	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 308 experience points.	-	+
+1798175551	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798175551	cmd	DaBotTwo	37	30502	hyrule.are	standing	98	0	-	get	all	You get a small key.	-	-
+1798175551	cmd	DaBotTwo	37	30502	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798175551	cmd	DaBotTwo	37	30502	hyrule.are	standing	98	0	-	get	key	I see no key here.	-	-
+1798175551	cmd	DaBotTwo	37	30502	hyrule.are	standing	98	0	-	wear	all		-	-
+1798175552	cmd	DaBotTwo	37	30501	hyrule.are	standing	98	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798175552	cmd	DaBotTwo	37	30501	hyrule.are	standing	98	0	-	west		The door is closed.	-	-
+1798175553	cmd	DaBotTwo	37	30501	hyrule.are	standing	98	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798175553	cmd	DaBotTwo	37	30501	hyrule.are	standing	98	0	-	open	west	Ok.	-	-
+1798175553	cmd	DaBotTwo	37	30500	hyrule.are	standing	98	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798175554	cmd	DaBotTwo	37	30503	hyrule.are	standing	98	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798175555	cmd	DaBotTwo	37	30505	hyrule.are	standing	98	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798175556	cmd	DaBotTwo	37	30505	hyrule.are	standing	98	0	-	cast	'flamestrike' keese	Your flamestrike DISEMBOWELS a keese!	-	-
+1798175559	cmd	DaBotTwo	37	30505	hyrule.are	fighting	96	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1798175562	cmd	DaBotTwo	37	30505	hyrule.are	fighting	94	0	fight	cast	'flamestrike'	Your flamestrike <<< ERADICATES >>> a keese!	-	-
+1798175566	coin	DaBotTwo	37	30505	hyrule.are	+80000	loot	autoloot	corpse of a keese	15139778885
+1798175566	coin	DaBotTwo	37	30505	hyrule.are	+11000	loot	autoloot	corpse of a keese	15139789885
+1798175566	coin	DaBotTwo	37	30505	hyrule.are	+390	loot	autoloot	corpse of a keese	15139790275
+1798175566	coin	DaBotTwo	37	30505	hyrule.are	+930000	loot	autoloot	corpse of a keese	15140720275
+1798175566	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	cast	corpse of a keese	15140720341
+1798175566	cmd	DaBotTwo	37	30505	hyrule.are	fighting	91	1	fight	cast	'flamestrike'	Your flamestrike ^^^ DESTROYS ^^^ a keese! // A keese is DEAD!! // You receive 80 experience points.	-	+
+1798175569	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798175569	cmd	DaBotTwo	37	30505	hyrule.are	standing	91	0	-	get	all	You get a small key.	-	-
+1798175569	cmd	DaBotTwo	37	30506	hyrule.are	standing	91	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798175569	cmd	DaBotTwo	37	30507	hyrule.are	standing	91	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798175570	cmd	DaBotTwo	37	30507	hyrule.are	standing	91	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798175571	cmd	DaBotTwo	37	30507	hyrule.are	standing	91	0	-	cast	'flamestrike' wizzrobe	Your flamestrike *** DEVASTATES *** a blue wizzrobe!	-	-
+1798175572	skill	DaBotTwo	37	30507	hyrule.are	mace	88	89	success	(violence)
+1798175574	cmd	DaBotTwo	37	30507	hyrule.are	fighting	90	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a blue wizzrobe!	-	-
+1798175575	skill	DaBotTwo	37	30507	hyrule.are	mace	89	90	success	(violence)
+1798175577	cmd	DaBotTwo	37	30507	hyrule.are	fighting	89	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a blue wizzrobe!	-	-
