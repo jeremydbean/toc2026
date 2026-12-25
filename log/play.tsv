@@ -37119,3 +37119,88 @@
 1798179164	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	get	all corpse	I see no corpse here.	-	-
 1798179164	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	get	key	I see no key here.	-	-
 1798179164	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	unlock	east	I see no door east here.	-	-
+1798179164	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	open	east	I see no door east here.	-	-
+1798179165	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	east		Alas, you cannot go that way.	-	-
+1798179165	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	unlock	chest	*Click*	-	-
+1798179166	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	0	-	open	chest	Ok.	-	-
+1798179166	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
+1798179166	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798179166	cmd	DaBotTwo	44	30547	hyrule.are	standing	35	8	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1798179168	cmd	DaBotTwo	44	30250	hyrule.are	standing	35	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1798179168	item	DaBotTwo	44	30250	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 7
+1798179168	cmd	DaBotTwo	44	30250	hyrule.are	standing	35	0	-	enter	portal	You do not see that here.	-	-
+1798179170	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	410	goto
+1798179170	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	35	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798179171	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	35	0	-	wake		You are already standing.	-	-
+1798179172	level	DaBotTwo	45	2	limbo_xmas.are	44	45	M	2	88429	14	advance
+1798179172	level	DaBotTwo	46	2	limbo_xmas.are	45	46	M	2	88429	0	advance
+1798179172	level	DaBotTwo	47	2	limbo_xmas.are	46	47	M	2	88429	0	advance
+1798179172	level	DaBotTwo	48	2	limbo_xmas.are	47	48	M	2	88429	0	advance
+1798179172	level	DaBotTwo	49	2	limbo_xmas.are	48	49	M	2	88429	0	advance
+1798179172	level	DaBotTwo	50	2	limbo_xmas.are	49	50	M	2	88429	0	advance
+1798179172	level	DaBotTwo	51	2	limbo_xmas.are	50	51	M	2	88429	0	advance
+1798179172	level	DaBotTwo	52	2	limbo_xmas.are	51	52	M	2	88429	0	advance
+1798179172	level	DaBotTwo	53	2	limbo_xmas.are	52	53	M	2	88429	0	advance
+1798179172	level	DaBotTwo	54	2	limbo_xmas.are	53	54	M	2	88429	0	advance
+1798179172	level	DaBotTwo	55	2	limbo_xmas.are	54	55	M	2	88429	0	advance
+1798179172	level	DaBotTwo	56	2	limbo_xmas.are	55	56	M	2	88429	0	advance
+1798179172	level	DaBotTwo	57	2	limbo_xmas.are	56	57	M	2	88429	0	advance
+1798179172	level	DaBotTwo	58	2	limbo_xmas.are	57	58	M	2	88429	0	advance
+1798179172	level	DaBotTwo	59	2	limbo_xmas.are	58	59	M	2	88429	0	advance
+1798179172	level	DaBotTwo	60	2	limbo_xmas.are	59	60	M	2	88429	0	advance
+1798179172	level	DaBotTwo	61	2	limbo_xmas.are	60	61	M	2	88429	0	advance
+1798179172	level	DaBotTwo	62	2	limbo_xmas.are	61	62	M	2	88429	0	advance
+1798179172	level	DaBotTwo	63	2	limbo_xmas.are	62	63	M	2	88429	0	advance
+1798179172	level	DaBotTwo	64	2	limbo_xmas.are	63	64	M	2	88429	0	advance
+1798179172	level	DaBotTwo	65	2	limbo_xmas.are	64	65	M	2	88429	0	advance
+1798179172	level	DaBotTwo	66	2	limbo_xmas.are	65	66	M	2	88429	0	advance
+1798179172	level	DaBotTwo	67	2	limbo_xmas.are	66	67	M	2	88429	0	advance
+1798179172	level	DaBotTwo	68	2	limbo_xmas.are	67	68	M	2	88429	0	advance
+1798179172	level	DaBotTwo	69	2	limbo_xmas.are	68	69	M	2	88429	0	advance
+1798179172	level	DaBotTwo	70	2	limbo_xmas.are	69	70	M	2	88429	0	advance
+1798179172	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	35	49	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 11/693 hp, 84/3790 m, 8/452 end 4/179 prac.	-	+
+1798179172	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	23	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Stormcharm of Branani.	-	+
+1798179172	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	drop	all	You drop the seventh Triforce shard. // You drop the Demon's Heart Container. // You drop the Demon's dragonbone sword.	-	+
+1798179172	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	purge		Room purged.	-	-
+1798179173	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	drop	all	You drop the second Triforce shard. // You drop a short bow. // You drop a small boomerang.	-	+
+1798179173	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	purge		Room purged.	-	-
+1798179173	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	drop	all	You drop Nightedge of the Wastes.	-	-
+1798179173	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	purge		Room purged.	-	-
+1798179174	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	32	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798179174	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	33	-	set	char DaBotTwo guild none	Your Guild is now none.	-	-
+1798179174	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	33	-	set	char DaBotTwo class necromancer	Your Class is now necromancer.	-	-
+1798179174	got	DaBotTwo	70	2	limbo_xmas.are	39820	a stiletto of Elestair	weapon	6	1224	dungeon	-
+1798179174	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic weapon necromancer	You make a stiletto of Elestair (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179175	got	DaBotTwo	70	2	limbo_xmas.are	39820	a dirk of the Ox	weapon	6	1224	dungeon	-
+1798179175	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic weapon necromancer	You make a dirk of the Ox (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179175	got	DaBotTwo	70	2	limbo_xmas.are	39829	an Arcane shield	armor	6	1224	dungeon	-
+1798179175	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic shield necromancer	You make an Arcane shield (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179175	got	DaBotTwo	70	2	limbo_xmas.are	39824	a Stout coif	armor	6	1224	dungeon	-
+1798179175	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic head necromancer	You make a Stout coif (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179175	got	DaBotTwo	70	2	limbo_xmas.are	39823	a hauberk of Devota	armor	6	1224	dungeon	-
+1798179175	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic body necromancer	You make a hauberk of Devota (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179176	got	DaBotTwo	70	2	limbo_xmas.are	39825	Arcane leggings of the Sage	armor	6	1224	dungeon	-
+1798179176	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic legs necromancer	You make Arcane leggings of the Sage (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179176	got	DaBotTwo	70	2	limbo_xmas.are	39826	Arcane sandals of Branani	armor	6	1224	dungeon	-
+1798179176	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic feet necromancer	You make Arcane sandals of Branani (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179176	got	DaBotTwo	70	2	limbo_xmas.are	39827	Warding gauntlets of the Oak	armor	6	1224	dungeon	-
+1798179176	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic hands necromancer	You make Warding gauntlets of the Oak (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179176	got	DaBotTwo	70	2	limbo_xmas.are	39828	Arcane vambraces	armor	6	1224	dungeon	-
+1798179176	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic arms necromancer	You make Arcane vambraces (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179177	got	DaBotTwo	70	2	limbo_xmas.are	39830	a Warding mantle of Branani	armor	6	1224	dungeon	-
+1798179177	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic about necromancer	You make a Warding mantle of Branani (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179177	got	DaBotTwo	70	2	limbo_xmas.are	39831	a Warding sash of Elestair	armor	6	1224	dungeon	-
+1798179177	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic waist necromancer	You make a Warding sash of Elestair (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179177	got	DaBotTwo	70	2	limbo_xmas.are	39832	a Champion's cuff of the Oak	armor	6	1224	dungeon	-
+1798179177	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic wrist necromancer	You make a Champion's cuff of the Oak (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179177	got	DaBotTwo	70	2	limbo_xmas.are	39832	an armband of Devota	armor	6	1224	dungeon	-
+1798179177	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic wrist necromancer	You make an armband of Devota (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179178	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Warding signet	armor	6	1224	dungeon	-
+1798179178	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic finger necromancer	You make a Warding signet (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179178	got	DaBotTwo	70	2	limbo_xmas.are	39833	a Stout ring of Branani	armor	6	1224	dungeon	-
+1798179178	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic finger necromancer	You make a Stout ring of Branani (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179178	got	DaBotTwo	70	2	limbo_xmas.are	39834	a Lucky amulet of Branani	armor	6	1224	dungeon	-
+1798179178	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic neck necromancer	You make a Lucky amulet of Branani (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179178	got	DaBotTwo	70	2	limbo_xmas.are	39834	an Arcane pendant of Elestair	armor	6	1224	dungeon	-
+1798179178	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	0	-	dungeon	loot 6 magic neck necromancer	You make an Arcane pendant of Elestair (magic, level 6, for a necromancer, 0 sockets).	-	-
+1798179180	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	26	34	-	set	char DaBotTwo str 16	Your Strength is now 16.	-	-
