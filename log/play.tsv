@@ -46980,3 +46980,6 @@
 1798226732	cmd	Alaric	48	16004	pirate.are	standing	94	0	-	kill	bu	The bucaneer parries your attack. // The bucaneer dodges your attack. // The bucaneer dodges your attack.	-	+
 1798226766	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=1 components_held=9 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=41 mobs_fought=5 secs=900
 1798226779	skill	Alaric	48	16004	pirate.are	dagger	97	98	success	(violence)
+1798226806	death	Alaric	48	16004	pirate.are	mob 16010 The bucaneer	killer_lvl=46 last=45 slice hp_before=22 from=16010 age=0s big=73 slice from=16010 age=51s max_hp=1512 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=167 burst_secs=6 cause=(violence)
+1798226806	area	Alaric	48	4216	dresden_xmas.are	pirate.are	dresden_xmas.are	374	death
+1798226832	cmd	Alaric	48	4216	dresden_xmas.are	resting	0	0	-	wake		You stand up.	-	-

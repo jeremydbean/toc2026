@@ -4219,3 +4219,8 @@
 4219	1798226362	request	committed	P6adc9d850001b1ba	Alaric	death:c6b2ec1ba02cfe7	death	-	their save reached the disk	7c084788
 4220	1798226374	corpse	archived	P6adc9d850001b1ba	Alaric	c6b2ec1ba02cfe7	carried	Alaric: tk	ended (carried): picked up by Alaric; 53 objects left in it	e71cabd6
 4221	1798226378	corpse	created	P6adc9d850001b1ba	Alaric	c6b2ec1ca03259a	dropped	Alaric: drop	put down in room 4216 and kept again	1041858b
+4222	1798226806	snapshot	committed	P6adc9d850001b1ba	Alaric	-	prepenalty	-	Alaric.20261225_192646.prepenalty fnv 6d57dd54 45862 bytes	11a65374
+4223	1798226806	snapshot	committed	P6adc9d850001b1ba	Alaric	-	death	-	Alaric.20261225_192646.death fnv b306c574 45862 bytes	8eddf5d0
+4224	1798226806	request	pending	P6adc9d850001b1ba	Alaric	death:c6b2ec376046c70	death	(violence_update)	corpse c6b2ec376046c70 in room 16004	e6334e69
+4225	1798226806	corpse	created	P6adc9d850001b1ba	Alaric	c6b2ec376046c70	death	-	made in room 16004 holding 52 objects; death snapshot Alaric.20261225_192646.death	6cc6e815
+4226	1798226806	request	committed	P6adc9d850001b1ba	Alaric	death:c6b2ec376046c70	death	-	their save reached the disk	8f2ed2aa
