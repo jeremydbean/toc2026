@@ -7422,3 +7422,15 @@
 1798169818	flee	DaBotTwo	17	2	T	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=30 secs=66 hp=18 foe_hit=152 foe_max=495
 1798169822	engage	DaBotTwo	17	2	T	30449	L3	foe=30305 foe_name=Manhandla foe_hp=30 foe_max=495 party=1 levels=17 classes=T hps=100 buffs=-
 1798169825	got	DaBotTwo	17	2	T	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798169844	guardian-down	DaBotTwo	17	2	T	30449	L3	foe=30305 foe_name=Manhandla secs=93 foe_max=495 party=1 levels=17 classes=T hps=59 buffs=-
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30632 obj_name=the_Manji's_key type=key obj_level=14 how=guardian-key from=-
+1798169844	cleared	DaBotTwo	17	2	T	30449	L3	foes=0
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30715 obj_name=a_bloom-plated_breastplate type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30663 obj_name=a_Manji-cross_bracer type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30717 obj_name=a_pair_of_vine-wrapped_sleeves type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30359 obj_name=the_Heart_Guard_of_the_Manji type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30584 obj_name=the_Manhandla_bloom-whip type=weapon obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798169844	got	DaBotTwo	17	2	T	30449	L3	obj=30593 obj_name=the_Manji's_Heart_Container type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798169852	got	DaBotTwo	17	2	T	30451	L3	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=get from=the_Manji's_treasure_chest
+1798169854	leave	DaBotTwo	17	2	T	30451	L3	to=over how=enter secs=365 hp=63
+1798169854	enter	DaBotTwo	17	2	T	30205	over	from=L3 how=enter hp=63
