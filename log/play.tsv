@@ -43390,3 +43390,26 @@
 1798187220	cmd	DaBotTwo	24	30470	hyrule.are	fighting	30	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798187220	cmd	DaBotTwo	24	30470	hyrule.are	fighting	30	0	fight	kick		Your kick scratches Gleeok.	-	-
 1798187223	cmd	DaBotTwo	24	30470	hyrule.are	fighting	30	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798187225	cmd	DaBotTwo	24	30470	hyrule.are	fighting	29	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798187226	cmd	DaBotTwo	24	30470	hyrule.are	fighting	29	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798187232	cmd	DaBotTwo	24	30470	hyrule.are	fighting	22	0	fight	kick		Your kick hits Gleeok.	-	-
+1798187235	cmd	DaBotTwo	24	30470	hyrule.are	fighting	19	0	fight	kick		Your kick misses Gleeok.	-	-
+1798187241	cmd	DaBotTwo	24	30470	hyrule.are	fighting	16	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798187242	cmd	DaBotTwo	24	30470	hyrule.are	fighting	14	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798187242	cmd	DaBotTwo	24	30469	hyrule.are	fighting	14	0	fight	flee		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798187242	cmd	DaBotTwo	24	30469	hyrule.are	standing	14	0	-	flee		You aren't fighting anyone.	-	-
+1798187243	cmd	DaBotTwo	24	30469	hyrule.are	standing	14	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798187245	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Blunt blows cannot hurt you while it lasts.	-	-
+1798187252	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire. // Twin fans of soot spread from the north wall where two long dragon necks	-	+
+1798187253	refused	DaBotTwo	24	30470	hyrule.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798187253	refused	DaBotTwo	24	30470	hyrule.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798187253	refused	DaBotTwo	24	30470	hyrule.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798187253	refused	DaBotTwo	24	30470	hyrule.are	fighting	100	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798187254	cmd	DaBotTwo	24	30470	hyrule.are	fighting	100	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798187256	skill	DaBotTwo	24	30470	hyrule.are	kick	82	83	success	kick
+1798187256	cmd	DaBotTwo	24	30470	hyrule.are	fighting	98	0	fight	kick		Your kick grazes Gleeok. // You have become better at kick!	-	-
+1798187259	cmd	DaBotTwo	24	30470	hyrule.are	fighting	99	0	fight	kick		Your kick hits Gleeok.	-	-
+1798187263	cmd	DaBotTwo	24	30470	hyrule.are	fighting	97	0	fight	kick		Your kick hits Gleeok.	-	-
+1798187266	cmd	DaBotTwo	24	30470	hyrule.are	fighting	96	0	fight	kick		Your kick scratches Gleeok.	-	-
+1798187269	cmd	DaBotTwo	24	30470	hyrule.are	fighting	96	0	fight	kick		Your kick grazes Gleeok.	-	-
+1798187272	cmd	DaBotTwo	24	30470	hyrule.are	fighting	95	0	fight	kick		Your kick scratches Gleeok.	-	-
