@@ -41024,3 +41024,49 @@
 1798184558	laid	-	0	0	-	1458	herb	52	an asparagus shoot	9176	dylan.are	scatter
 1798184559	cmd	DaBotTwo	38	30519	hyrule.are	fighting	56	0	fight	cast	'icicle'	You lost your concentration.	-	-
 1798184562	cmd	DaBotTwo	38	30519	hyrule.are	fighting	50	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** Gohma! // Gohma's armored eye closes; only an arrow from Hyrule's short bow can finish the blow.  WIELD SHORT BOW and SHOOT GOHMA.	-	-
+1798184565	cmd	DaBotTwo	38	30519	hyrule.are	fighting	44	0	fight	remove	weapon	You do not have that item.	-	-
+1798184565	cmd	DaBotTwo	38	30519	hyrule.are	fighting	43	0	fight	wield	'short bow'	You stop using Hollowfang, a dirk. // You wield a short bow. // A short bow is a mystery to you. Better ask someone how to use it.	-	-
+1798184565	coin	DaBotTwo	38	30519	hyrule.are	-10000	spent	shoot	-	15383476022
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30635	the Dragon's key	key	33	0	guardian-key	-
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30735	a carapace cuirass	armor	40	80000000	autoloot	corpse of Gohma
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30736	a pair of crab-leg greaves	armor	40	80000000	autoloot	corpse of Gohma
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30678	an unblinking eye ring	armor	40	80000000	autoloot	corpse of Gohma
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30378	the Heart Guard of the Dragon	armor	40	80000000	autoloot	corpse of Gohma
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30587	the Gohma eye-lance	weapon	40	96000000	autoloot	corpse of Gohma
+1798184565	got	DaBotTwo	38	30519	hyrule.are	30596	the Dragon's Heart Container	armor	40	80000000	autoloot	corpse of Gohma
+1798184565	coin	DaBotTwo	38	30519	hyrule.are	+11900	loot	autoloot	corpse of Gohma	15383487922
+1798184565	coin	DaBotTwo	38	30519	hyrule.are	+443	loot	autoloot	corpse of Gohma	15383488365
+1798184565	coin	DaBotTwo	38	30519	hyrule.are	+700000	loot	autoloot	corpse of Gohma	15384188365
+1798184565	coin	DaBotTwo	38	30519	hyrule.are	+86	loot	shoot	corpse of Gohma	15384188451
+1798184565	cmd	DaBotTwo	38	30519	hyrule.are	fighting	45	2	fight	shoot	gohma	You draw, aim at Gohma and let an arrow fly. // Your arrow grazes Gohma. // Gohma is DEAD!!	-	+
+1798184568	cmd	DaBotTwo	38	30519	hyrule.are	standing	45	0	-	remove	bow	You stop using a short bow.	-	-
+1798184568	cmd	DaBotTwo	38	30519	hyrule.are	standing	45	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798184569	cmd	DaBotTwo	38	30519	hyrule.are	standing	45	0	-	wear	upgrade	You wield Hollowfang, a dirk. // You feel quite confident with Hollowfang, a dirk.	-	-
+1798184569	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798184569	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	get	all corpse	I see no corpse here.	-	-
+1798184569	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	get	all	I see nothing here.	-	-
+1798184570	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	get	key	I see no key here.	-	-
+1798184570	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798184570	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	get	all corpse	I see no corpse here.	-	-
+1798184570	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	get	key	I see no key here.	-	-
+1798184571	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798184571	cmd	DaBotTwo	38	30519	hyrule.are	standing	43	0	-	open	north	Ok.	-	-
+1798184571	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	north		Level 6: Dragon's Glowing Sanctum //   Polished red stone glows with a soft golden light in this sanctum, warming // the dragon carvings along its walls, every one turned toward an iron-banded	-	+
+1798184571	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	get	all corpse	I see no corpse here.	-	-
+1798184572	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	get	key	I see no key here.	-	-
+1798184572	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	unlock	north	I see no door north here.	-	-
+1798184572	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	open	north	I see no door north here.	-	-
+1798184572	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	north		Alas, you cannot go that way.	-	-
+1798184573	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	unlock	chest	*Click*	-	-
+1798184573	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	0	-	open	chest	Ok.	-	-
+1798184573	got	DaBotTwo	38	30524	hyrule.are	30405	the sixth Triforce shard	treasure	33	6000000	get	the Dragon's treasure chest
+1798184573	item	DaBotTwo	38	30524	hyrule.are	30635	the Dragon's key	type=key level=33 worn=1 nested=0 timer=0 cond=100 inside=0	get
+1798184573	cmd	DaBotTwo	38	30524	hyrule.are	standing	43	28	-	get	all chest	You get the sixth Triforce shard from the Dragon's treasure chest. // The Dragon's key crumbles away in your hand, its work done.	-	-
+1798184574	cmd	DaBotTwo	38	30282	hyrule.are	standing	43	0	-	enter	light	You enter the Dragon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Dragon's Gate	-	+
+1798184574	item	DaBotTwo	38	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798184574	item	DaBotTwo	38	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798184574	item	DaBotTwo	38	30282	hyrule.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798184575	cmd	DaBotTwo	38	30282	hyrule.are	standing	43	0	-	enter	portal	You do not see that here.	-	-
+1798184577	area	DaBotTwo	38	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	867	goto
+1798184577	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	43	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798184579	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	43	0	-	wake		You are already standing.	-	-
