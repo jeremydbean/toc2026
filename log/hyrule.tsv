@@ -8383,3 +8383,6 @@
 1798179924	flee	DaBotTwo	6	2	Necro	30413	L1	foe=30222 foe_name=Aquamentus guardian=1 foe_hp=23 secs=186 hp=15 foe_hit=42 foe_max=180
 1798179927	engage	DaBotTwo	6	2	Necro	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=23 foe_max=180 party=1 levels=6 classes=Necro hps=100 buffs=-
 1798179966	leave	DaBotTwo	6	2	Necro	30413	L1	to=out how=shutdown secs=763 hp=30
+1798179978	enter	DaBotTwo	6	2	Necro	30413	L1	from=out how=login hp=100
+1798179982	leave	DaBotTwo	6	2	Necro	30413	L1	to=out how=goto secs=4 hp=100
+1798179982	crumbled	DaBotTwo	6	2	Necro	2	out	dungeon=1 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
