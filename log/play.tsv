@@ -38039,3 +38039,30 @@
 1798180851	laid	-	0	0	-	978	herb	47	a sprig of saffron	13473	hell.are	scatter
 1798180851	laid	-	0	0	-	979	component	63	a phoenix feather	29405	world.are	scatter
 1798180854	cmd	DaBotTwo	6	30413	hyrule.are	fighting	95	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798180858	cmd	DaBotTwo	6	30413	hyrule.are	fighting	80	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798180861	skill	DaBotTwo	6	30413	hyrule.are	cause light	75	76	success	cast
+1798180861	cmd	DaBotTwo	6	30413	hyrule.are	fighting	75	0	fight	cast	'cause light'	Your spell scratches Aquamentus. // You have become better at cause light!	-	-
+1798180864	cmd	DaBotTwo	6	30413	hyrule.are	fighting	67	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798180866	census	-	0	0	-	herbs=15/150 components=7/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=22 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=26 mobs_fought=8 secs=900
+1798180867	cmd	DaBotTwo	6	30413	hyrule.are	fighting	60	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798180870	cmd	DaBotTwo	6	30413	hyrule.are	fighting	55	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798180874	cmd	DaBotTwo	6	30413	hyrule.are	fighting	45	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798180877	cmd	DaBotTwo	6	30413	hyrule.are	fighting	36	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798180877	cmd	DaBotTwo	6	30413	hyrule.are	fighting	36	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798180879	cmd	DaBotTwo	6	30413	hyrule.are	fighting	30	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798180882	cmd	DaBotTwo	6	30413	hyrule.are	fighting	25	0	fight	cast	'cause light'	Your spell hits Aquamentus.	-	-
+1798180885	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798180886	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798180887	cmd	DaBotTwo	6	30413	hyrule.are	fighting	22	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798180890	cmd	DaBotTwo	6	30413	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798180892	cmd	DaBotTwo	6	30413	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798180895	cmd	DaBotTwo	6	30413	hyrule.are	fighting	7	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798180897	cmd	DaBotTwo	6	30411	hyrule.are	fighting	3	0	fight	flee		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
+1798180898	cmd	DaBotTwo	6	30411	hyrule.are	standing	3	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798180900	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	unlock	north	It's not closed.	-	-
+1798180900	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	open	north	It's already open.	-	-
+1798180900	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	north		Level 1: Hall of Threefold Scorches //   Scorch marks blacken the floor of this long chamber, every blast fanning // out in three paths from a raised ledge of stone at the eastern end, its lip	-	+
+1798180901	cmd	DaBotTwo	6	30413	hyrule.are	standing	100	0	-	cast	'cause light' aquamentus	You lost your concentration. // You dodge Aquamentus's attack.	-	-
+1798180907	cmd	DaBotTwo	6	30413	hyrule.are	fighting	77	0	fight	cast	'cause light'	Your spell scratches Aquamentus.	-	-
+1798180910	cmd	DaBotTwo	6	30413	hyrule.are	fighting	80	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
+1798180913	cmd	DaBotTwo	6	30413	hyrule.are	fighting	76	0	fight	cast	'cause light'	Your spell grazes Aquamentus.	-	-
