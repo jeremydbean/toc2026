@@ -38666,3 +38666,31 @@
 1798181400	cmd	DaBotTwo	17	30440	hyrule.are	fighting	27	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798181401	cmd	DaBotTwo	17	30440	hyrule.are	fighting	27	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798181405	cmd	DaBotTwo	17	30440	hyrule.are	fighting	21	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798181408	cmd	DaBotTwo	17	30440	hyrule.are	fighting	18	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798181410	cmd	DaBotTwo	17	30440	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798181412	cmd	DaBotTwo	17	30445	hyrule.are	fighting	13	0	fight	flee		Level 3: Haunted West Room //   A dim chamber at the dungeon's western reach, where eerie flickers of light // wink in the corners and vanish when looked at directly, and bats chitter in	-	+
+1798181413	cmd	DaBotTwo	17	30445	hyrule.are	standing	13	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798181415	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	south		Level 3: Armored Hall //   Deep blade scratches line the walls of this western hall, and the floor is // scuffed by heavy armoured steps that pace back and forth, always turning to	-	+
+1798181416	cmd	DaBotTwo	17	30440	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	You lost your concentration. // You dodge a red darknut's attack.	-	-
+1798181419	cmd	DaBotTwo	17	30440	hyrule.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch hits a red darknut.	-	-
+1798181421	coin	DaBotTwo	17	30440	hyrule.are	+20000	loot	autoloot	corpse of a red darknut	15317162461
+1798181421	coin	DaBotTwo	17	30440	hyrule.are	+1700	loot	autoloot	corpse of a red darknut	15317164161
+1798181421	coin	DaBotTwo	17	30440	hyrule.are	+118	loot	autoloot	corpse of a red darknut	15317164279
+1798181421	coin	DaBotTwo	17	30440	hyrule.are	+170000	loot	autoloot	corpse of a red darknut	15317334279
+1798181421	coin	DaBotTwo	17	30440	hyrule.are	+38	loot	(violence)	corpse of a red darknut	15317334317
+1798181424	cmd	DaBotTwo	17	30438	hyrule.are	standing	95	0	-	south		The shutter opens now that the chamber is clear. // Level 3: Knight's Dead End //   Heavy boot prints and the long scrape of armoured feet mar the dust in this	-	+
+1798181424	skill	DaBotTwo	17	30438	hyrule.are	chill touch	79	80	success	cast
+1798181424	cmd	DaBotTwo	17	30438	hyrule.are	standing	95	0	-	cast	'chill touch' darknut	Your chilling touch scratches a red darknut. // You have become better at chill touch!	-	-
+1798181427	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181430	cmd	DaBotTwo	17	30438	hyrule.are	fighting	85	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181434	cmd	DaBotTwo	17	30438	hyrule.are	fighting	82	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch devastates a red darknut!	-	-
+1798181437	cmd	DaBotTwo	17	30438	hyrule.are	fighting	82	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch injures a red darknut.	-	-
+1798181440	cmd	DaBotTwo	17	30438	hyrule.are	fighting	76	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch injures a red darknut.	-	-
+1798181443	cmd	DaBotTwo	17	30438	hyrule.are	fighting	76	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798181446	cmd	DaBotTwo	17	30438	hyrule.are	fighting	70	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798181449	cmd	DaBotTwo	17	30438	hyrule.are	fighting	66	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
+1798181453	cmd	DaBotTwo	17	30438	hyrule.are	fighting	66	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798181454	laid	-	0	0	-	1112	component	61	a mummy's wrapping	2570	limbo_xmas.are	scatter
+1798181456	cmd	DaBotTwo	17	30438	hyrule.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798181459	cmd	DaBotTwo	17	30438	hyrule.are	fighting	64	0	fight	time		It is 9 o'clock am, Day of Freedom, 25th the Month of the Battle. // TOC started up at Fri Dec 25 06:26:06 2026 // The system time is Fri Dec 25 06:50:59 2026	-	+
+1798181459	cmd	DaBotTwo	17	30438	hyrule.are	fighting	64	0	fight	cast	'chill touch'	Your chilling touch grazes a red darknut.	-	-
