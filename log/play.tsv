@@ -36964,3 +36964,11 @@
 1798178944	cmd	DaBotTwo	43	30559	hyrule.are	standing	79	0	-	get	red	You get the Red Candle.	-	-
 1798178945	cmd	DaBotTwo	43	30559	hyrule.are	standing	79	0	-	get	key	I see no key here.	-	-
 1798178945	cmd	DaBotTwo	43	30559	hyrule.are	standing	79	0	-	wear	all		-	-
+1798178945	cmd	DaBotTwo	43	30550	hyrule.are	standing	79	0	-	up		Level 7: Hall of the Loose Block //   Blocks of carved stone stand in neat rows across this chamber, all but one // set firmly into the floor. That one sits a finger's width out of line, with	-	+
+1798178946	cmd	DaBotTwo	43	30549	hyrule.are	standing	79	0	-	west		Level 7: Twin Pillar Hall //   Two massive square pillars of green stone rise from the floor of this hall, // their bases worn smooth where countless hands have steadied themselves and	-	+
+1798178948	cmd	DaBotTwo	43	30549	hyrule.are	standing	79	0	-	cast	'acid blast' goriya	Your acid blast does UNSPEAKABLE things to a blue goriya!	-	-
+1798178951	skill	DaBotTwo	43	30549	hyrule.are	acid blast	92	95	mistake	cast
+1798178951	cmd	DaBotTwo	43	30549	hyrule.are	fighting	74	0	fight	cast	'acid blast'	You lost your concentration. // You learn from your mistakes, and your acid blast skill improves.	-	-
+1798178954	cmd	DaBotTwo	43	30549	hyrule.are	fighting	75	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798178957	cmd	DaBotTwo	43	30549	hyrule.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ a blue goriya!	-	-
+1798178960	cmd	DaBotTwo	43	30549	hyrule.are	fighting	62	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a blue goriya!	-	-
