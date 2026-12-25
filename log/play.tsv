@@ -52565,3 +52565,35 @@
 1798163800	cmd	DaBotTwo	17	30449	hyrule.are	fighting	41	0	fight	cast	'cure serious'	You feel better!	-	-
 1798163803	cmd	DaBotTwo	17	30449	hyrule.are	fighting	38	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798163803	cmd	DaBotTwo	17	30449	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798163805	cmd	DaBotTwo	17	30449	hyrule.are	fighting	38	0	fight	bomb	manhandla	You have no bombs. The arrow shops sell four for 20 gold.	-	-
+1798163805	got	DaBotTwo	17	30449	hyrule.are	30695	four bombs	treasure	1	200000	load	-
+1798163805	cmd	DaBotTwo	17	30449	hyrule.are	fighting	26	0	fight	load	obj 30695	You create four bombs.	-	-
+1798163809	cmd	DaBotTwo	17	30449	hyrule.are	fighting	12	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798163812	cmd	DaBotTwo	17	30444	hyrule.are	fighting	7	0	fight	flee		Level 3: Chamber of Cold Flickers //   A creeping chill hangs in this small chamber, and pale blue flickers dance // at the edge of sight before winking out, like a flaming skull bouncing from	-	+
+1798163813	cmd	DaBotTwo	17	30444	hyrule.are	standing	7	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798163815	cmd	DaBotTwo	17	30449	hyrule.are	standing	100	0	-	north		Level 3: Manhandla's Lair //   Thick vines and torn, fleshy petals carpet this chamber, heavy with the // sweetness of a monstrous four-headed bloom. Whip-marks and scorch spots	-	+
+1798163816	cmd	DaBotTwo	17	30449	hyrule.are	fighting	95	0	fight	bomb	manhandla	You light a bomb and toss it at Manhandla. It goes off with a roar! // You graze Manhandla.	-	-
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30632	the Manji's key	key	14	0	guardian-key	-
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30660	a pair of thornvine greaves	armor	20	20000000	autoloot	corpse of Manhandla
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30714	a ring of braided thorn	armor	20	20000000	autoloot	corpse of Manhandla
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30661	a mantle of Manhandla's petals	armor	20	20000000	autoloot	corpse of Manhandla
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30359	the Heart Guard of the Manji	armor	20	20000000	autoloot	corpse of Manhandla
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30584	the Manhandla bloom-whip	weapon	20	24000000	autoloot	corpse of Manhandla
+1798163818	got	DaBotTwo	17	30449	hyrule.are	30593	the Manji's Heart Container	armor	20	20000000	autoloot	corpse of Manhandla
+1798163818	coin	DaBotTwo	17	30449	hyrule.are	+1000000	loot	autoloot	corpse of Manhandla	14791474262
+1798163818	coin	DaBotTwo	17	30449	hyrule.are	+7400	loot	autoloot	corpse of Manhandla	14791481662
+1798163818	coin	DaBotTwo	17	30449	hyrule.are	+56	loot	autoloot	corpse of Manhandla	14791481718
+1798163818	coin	DaBotTwo	17	30449	hyrule.are	+340000	loot	autoloot	corpse of Manhandla	14791821718
+1798163818	coin	DaBotTwo	17	30449	hyrule.are	+44	loot	cast	corpse of Manhandla	14791821762
+1798163818	cmd	DaBotTwo	17	30449	hyrule.are	fighting	88	2	fight	cast	'icicle'	Your icicle devastates Manhandla! // Manhandla is DEAD!! // You receive 419 experience points.	-	+
+1798163823	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	get	all corpse	I see no corpse here.	-	-
+1798163823	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	get	all	I see nothing here.	-	-
+1798163823	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	get	key	I see no key here.	-	-
+1798163823	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	wear	all	You must be level 20 to use the Manji's Heart Container. // You must be level 20 to use the Manhandla bloom-whip. // You must be level 20 to use the Heart Guard of the Manji.	-	+
+1798163824	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	get	all corpse	I see no corpse here.	-	-
+1798163824	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	get	key	I see no key here.	-	-
+1798163824	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798163824	cmd	DaBotTwo	17	30449	hyrule.are	standing	88	0	-	open	north	Ok.	-	-
+1798163825	cmd	DaBotTwo	17	30451	hyrule.are	standing	88	0	-	north		Level 3: Sanctum of the Golden Cross //   A turning cross inlaid in gold marks the centre of this quiet chamber above // the lair, and warm golden light hangs in the air around it. The green stone	-	+
+1798163825	cmd	DaBotTwo	17	30451	hyrule.are	standing	88	0	-	get	all corpse	I see no corpse here.	-	-
+1798163825	cmd	DaBotTwo	17	30451	hyrule.are	standing	88	0	-	get	key	I see no key here.	-	-
