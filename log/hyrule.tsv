@@ -9000,3 +9000,6 @@
 1798190293	got	DaBotTwo	38	2	Monk 	30512	L6	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=(violence) from=-
 1798190293	cleared	DaBotTwo	38	2	Monk 	30512	L6	foes=0
 1798190305	engage	DaBotTwo	38	2	Monk 	30519	L6	foe=30223 foe_name=Gohma foe_hp=100 foe_max=2190 party=1 levels=38 classes=Monk  hps=69 buffs=SH
+1798190368	flee	DaBotTwo	38	2	Monk 	30519	L6	foe=30223 foe_name=Gohma guardian=1 foe_hp=81 secs=62 hp=17 foe_hit=1775 foe_max=2190
+1798190379	leave	DaBotTwo	38	2	Monk 	30513	L6	to=out how=goto secs=633 hp=100
+1798190379	crumbled	DaBotTwo	38	2	Monk 	2	out	dungeon=6 maps=1 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=6
