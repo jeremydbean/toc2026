@@ -43753,3 +43753,26 @@
 1798187579	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	east		Level 5: Echoing Chamber //   Sound behaves strangely here: footsteps return from the walls doubled and // distorted, and even a whisper hums back, and the long-eared things that hop	-	+
 1798187581	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	weapon	You do not have that item.	-	-
 1798187581	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wield	'short bow'	You stop using the Magical Boomerang. // You wield a short bow. // You are skilled with a short bow.	-	-
+1798187581	coin	DaBotTwo	30	30477	hyrule.are	-10000	spent	shoot	-	15440296266
+1798187581	got	DaBotTwo	30	30477	hyrule.are	30695	four bombs	treasure	1	0	shoot	-
+1798187581	coin	DaBotTwo	30	30477	hyrule.are	+10100	loot	autoloot	corpse of a pols voice	15440306366
+1798187581	coin	DaBotTwo	30	30477	hyrule.are	+324	loot	autoloot	corpse of a pols voice	15440306690
+1798187581	coin	DaBotTwo	30	30477	hyrule.are	+650000	loot	autoloot	corpse of a pols voice	15440956690
+1798187581	coin	DaBotTwo	30	30477	hyrule.are	+62	loot	shoot	corpse of a pols voice	15440956752
+1798187581	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	1	-	shoot	voice	You draw, aim at a pols voice and let an arrow fly. // A pols voice shrieks at the arrow's whistle and bursts like a bubble! // Your arrow does UNSPEAKABLE things to a pols voice!	-	+
+1798187584	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	bow	You stop using a short bow.	-	-
+1798187584	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798187585	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798187585	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all	You hold a quiver of arrows in your hands. // You wield the Magical Boomerang. // You are skilled with the Magical Boomerang.	-	-
+1798187585	got	DaBotTwo	30	30477	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798187585	got	DaBotTwo	30	30477	hyrule.are	14	the arm of a pols voice	food	0	0	get	the floor
+1798187585	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the arm of a pols voice.	-	-
+1798187585	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798187586	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798187586	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798187586	cmd	DaBotTwo	30	30477	hyrule.are	standing	100	0	-	wear	all		-	-
+1798187586	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	west		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+
+1798187587	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	north		Level 5: Embalmers' Hall //   Long stone tables stained dark with old oils stand in the middle of this // cross-shaped hall. Strips of grave cloth trail from them across the floor	-	+
+1798187588	cmd	DaBotTwo	30	30480	hyrule.are	standing	100	0	-	kill	gibdo	Your slash injures a gibdo. // A gibdo dodges your attack. // A gibdo dodges your attack.	-	+
+1798187591	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798187593	cmd	DaBotTwo	30	30480	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
