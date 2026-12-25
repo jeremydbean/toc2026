@@ -47450,3 +47450,18 @@
 1798159435	skill	DaBotTwo	31	30489	hyrule.are	trip	85	86	mistake	trip
 1798159435	cmd	DaBotTwo	31	30489	hyrule.are	fighting	35	0	fight	trip		Your trip misses Digdogger. // You learn from your mistakes, and your trip skill improves.	-	-
 1798159439	cmd	DaBotTwo	31	30489	hyrule.are	fighting	34	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798159448	cmd	DaBotTwo	31	30489	hyrule.are	fighting	19	0	fight	trip		You trip Digdogger and Digdogger goes down! // Your trip scratches Digdogger.	-	-
+1798159453	cmd	DaBotTwo	31	30489	hyrule.are	fighting	18	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798159462	cmd	DaBotTwo	31	30489	hyrule.are	fighting	7	0	fight	trip		Your trip misses Digdogger.	-	-
+1798159466	cmd	DaBotTwo	31	30489	hyrule.are	fighting	3	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798159471	death	DaBotTwo	31	30489	hyrule.are	mob 30309 Digdogger	killer_lvl=36 last=21 pound hp_before=0 from=30309 age=0s big=21 pound from=30309 age=0s max_hp=556 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=26 burst_secs=0 cause=(violence)
+1798159471	area	DaBotTwo	31	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	329	death
+1798159475	refused	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798159475	cmd	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798159475	cmd	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798159475	refused	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798159476	refused	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-
+1798159476	cmd	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798159476	cmd	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	quaff	'recovery heart'	You do not have that potion.	-	-
+1798159476	refused	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	bash		Nah... You feel too relaxed...	refusal:position	-
+1798159477	refused	DaBotTwo	31	4216	dresden_xmas.are	resting	0	0	-	trip		Nah... You feel too relaxed...	refusal:position	-

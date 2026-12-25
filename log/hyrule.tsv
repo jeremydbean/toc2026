@@ -6460,3 +6460,5 @@
 1798159366	cleared	DaBotTwo	31	2	Monk 	30491	L5	foes=0
 1798159368	got	DaBotTwo	31	2	Monk 	30491	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
 1798159372	engage	DaBotTwo	31	2	Monk 	30489	L5	foe=30309 foe_name=Digdogger foe_hp=33 foe_max=1995 party=1 levels=31 classes=Monk  hps=90 buffs=SH
+1798159471	death	DaBotTwo	31	2	Monk 	30489	L5	foe=30309 foe_name=Digdogger guardian=1 foe_hp=12 secs=99 how=mob foe_hit=247 foe_max=1995
+1798159471	leave	DaBotTwo	31	2	Monk 	30489	L5	to=out how=death secs=329 hp=-4
