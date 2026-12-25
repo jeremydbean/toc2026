@@ -6427,3 +6427,6 @@
 1798158305	flee	DaBotTwo	30	2	Monk 	30486	L5	foe=31194 foe_name=a_gibdo guardian=0 foe_hp=25 secs=89 hp=19 foe_hit=171 foe_max=679
 1798158358	cleared	DaBotTwo	30	2	Monk 	30486	L5	foes=0
 1798158361	got	DaBotTwo	30	2	Monk 	30486	L5	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
+1798158513	got	DaBotTwo	30	2	Monk 	30492	L5	obj=30604 obj_name=a_recovery_heart type=potion obj_level=27 how=autoloot from=corpse_of_a_gibdo
+1798158526	leave	DaBotTwo	30	2	Monk 	30492	L5	to=out how=at secs=385 hp=18
+1798158526	enter	DaBotTwo	30	2	Monk 	30492	L5	from=out how=at hp=18
