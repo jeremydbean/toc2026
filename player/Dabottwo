@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798176993
+LogO 1798177004
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 70
+Levl 11
 Tru  70
-Plyd 575683
+Plyd 575694
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  28 838 190 4442 136 652
-NewGold 5003
+HMV  32 149 115 928 125 180
+NewGold 5000
 NewPlat 15150
 NewCopp 5586
 NewSilv 1242
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798176993
+LastOut  1798177004
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -250,7 +250,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3350
-Exp  1147000
+Exp  22000
 Act  65788
 Comm 24576
 Mounted 0
@@ -279,1073 +279,477 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 212
-Trai 69
+Prac 42
+Trai 11
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -9
+Save  -4
 Alig  -766
-Hit   5
-Dam   2
-ACs 55 55 55 55
-Attr 16 20 16 16 20 8
-AMod 0 2 3 0 0 0
+Hit   4
+ACs 80 80 80 80
+Attr 17 21 17 17 21 8
+AMod 0 0 0 0 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 838 4424 652
-Cond 0 -1 -1
+HMVP 149 928 180
+Cond 0 48 -1
 Alias / who~
-Sk 100 'aid'
-Sk 100 'acid blast'
-Sk 100 'animate parts'
-Sk 100 'armor'
-Sk 100 'bless'
-Sk 100 'blindness'
-Sk 100 'blizzard'
-Sk 100 'burning hands'
-Sk 100 'water burst'
-Sk 100 'call lightning'
-Sk 100 'calm'
-Sk 100 'cancellation'
-Sk 100 'cause critical'
-Sk 100 'cause light'
-Sk 100 'cause serious'
-Sk 100 'chain lightning'
-Sk 100 'change sex'
-Sk 100 'charm person'
-Sk 100 'chill touch'
-Sk 100 'colour spray'
-Sk 100 'cone of cold'
-Sk 100 'continual light'
-Sk 100 'control weather'
-Sk 100 'create food'
-Sk 100 'create spring'
-Sk 100 'create water'
-Sk 100 'create skeleton'
-Sk 100 'create wraith'
-Sk 100 'create vampire'
-Sk 100 'butcher'
-Sk 100 'bewitch weapon'
-Sk 100 'cure blindness'
-Sk 100 'cure critical'
-Sk 100 'cure disease'
-Sk 100 'cure light'
-Sk 100 'cure nightmare'
-Sk 100 'cure poison'
-Sk 100 'cure serious'
-Sk 100 'curse'
-Sk 100 'death shroud'
-Sk 100 'demonfire'
-Sk 100 'detect evil'
-Sk 100 'detect good'
-Sk 100 'detect hidden'
-Sk 100 'detect invis'
-Sk 100 'detect magic'
-Sk 100 'detect poison'
-Sk 100 'detect traps'
-Sk 100 'dispel evil'
-Sk 100 'dispel good'
-Sk 100 'dispel magic'
-Sk 100 'divine protection'
-Sk 100 'dust devil'
-Sk 100 'earthquake'
-Sk 100 'earth travel'
-Sk 100 'embalm'
-Sk 100 'enchant armor'
-Sk 100 'enchant weapon'
-Sk 100 'energy drain'
-Sk 100 'evil eye'
-Sk 100 'faerie fire'
-Sk 100 'faerie fog'
-Sk 100 'fireball'
-Sk 100 'fire shield'
-Sk 100 'flamestrike'
-Sk 100 'fly'
-Sk 100 'force sword'
-Sk 100 'frenzy'
-Sk 100 'frost shield'
-Sk 100 'gate'
-Sk 100 'giant strength'
-Sk 100 'geyser'
-Sk 100 'harm'
-Sk 100 'haste'
-Sk 100 'haven'
-Sk 100 'heat metal'
-Sk 100 'heal'
-Sk 100 'holy word'
-Sk 100 'icicle'
-Sk 100 'identify'
-Sk 100 'infravision'
-Sk 100 'invis'
-Sk 100 'know alignment'
-Sk 100 'lightning bolt'
-Sk 100 'locate object'
-Sk 100 'magic missile'
-Sk 100 'major globe'
-Sk 100 'mana convert'
-Sk 100 'mass healing'
-Sk 100 'mass invis'
-Sk 100 'mass sanctuary'
-Sk 100 'maze'
-Sk 100 'meteor swarm'
-Sk 100 'moonbeam'
-Sk 100 'pass door'
-Sk 100 'plague'
-Sk 100 'poison'
-Sk 100 'portal'
-Sk 100 'power gloves'
-Sk 100 'protection evil'
-Sk 100 'raise dead'
-Sk 100 'resurrection'
-Sk 100 'divine intervention'
-Sk 100 'refresh'
-Sk 100 'remove align'
-Sk 100 'remove curse'
-Sk 100 'restore mana'
-Sk 100 'rope trick'
-Sk 100 'sanctuary'
-Sk 100 'shield'
-Sk 100 'shroud'
-Sk 100 'ghostly presence'
-Sk 100 'shock sphere'
-Sk 100 'shocking grasp'
-Sk 100 'skeletal hands'
-Sk 100 'sleep'
-Sk 100 'slow'
-Sk 100 'spiritual hammer'
-Sk 100 'stinking cloud'
-Sk 100 'stone skin'
-Sk 100 'summon'
-Sk 100 'sunray'
-Sk 100 'teleport'
-Sk 100 'tentacles'
-Sk 100 'trap the soul'
-Sk 100 'vampiric touch'
-Sk 100 'vengence'
-Sk 100 'death ray'
-Sk 100 'vortex'
-Sk 100 'ventriloquate'
-Sk 100 'waterfall'
-Sk 100 'weaken'
-Sk 100 'word of recall'
-Sk 100 'acid breath'
-Sk 100 'dispel breath'
-Sk 100 'neutrality field'
-Sk 100 'fire breath'
-Sk 100 'frost breath'
-Sk 100 'gas breath'
-Sk 100 'lightning breath'
-Sk 100 'general purpose'
-Sk 100 'high explosive'
-Sk 100 'cause madness'
-Sk 100 'astral walk'
-Sk 100 'clairvoyance'
-Sk 100 'confuse'
-Sk 100 'ego whip'
-Sk 100 'mindbar'
-Sk 100 'mindblast'
-Sk 100 'mind leech'
-Sk 100 'nightmare'
-Sk 100 'project'
-Sk 100 'psionic armor'
-Sk 100 'psychic shield'
-Sk 100 'pyrotechnics'
-Sk 100 'enervate'
-Sk 100 'shift'
-Sk 100 'telekinesis'
-Sk 100 'torment'
-Sk 100 'transfusion'
-Sk 100 'axe'
-Sk 100 'dagger'
-Sk 100 'flail'
-Sk 100 'mace'
-Sk 100 'polearm'
-Sk 100 'shield block'
-Sk 100 'spear'
-Sk 100 'sword'
-Sk 100 'whip'
-Sk 100 'aggrostab'
-Sk 100 'archery'
-Sk 100 'backstab'
-Sk 100 'bash'
-Sk 100 'berserk'
-Sk 100 'danger sense'
-Sk 100 'destruction'
-Sk 100 'dirt kicking'
-Sk 100 'disarm'
-Sk 100 'heroic grip'
-Sk 100 'dodge'
-Sk 100 'dual wield'
-Sk 100 'enhanced damage'
-Sk 100 'fatality'
-Sk 100 'hand to hand'
-Sk 100 'kick'
-Sk 100 'parry'
-Sk 100 'rescue'
-Sk 100 'trip'
-Sk 100 'second attack'
-Sk 100 'third attack'
-Sk 100 'blinding fists'
-Sk 100 'crane dance'
-Sk 100 'fists of fury'
-Sk 100 'herbal brewing'
-Sk 100 'iron skin'
-Sk 100 'dshield'
-Sk 100 'baura'
-Sk 100 'levitate'
-Sk 100 'nerve damage'
-Sk 100 'steel fist'
-Sk 100 'stunning blow'
-Sk 100 'concoct'
-Sk 100 'despair'
-Sk 100 'fast healing'
-Sk 100 'haggle'
-Sk 100 'hide'
-Sk 100 'lore'
-Sk 100 'listen at door'
-Sk 100 'meditation'
-Sk 100 'peek'
-Sk 100 'phase'
-Sk 100 'pick lock'
-Sk 100 'door bash'
-Sk 100 'ride'
-Sk 100 'scribe'
-Sk 100 'shove'
-Sk 100 'sneak'
-Sk 100 'search'
-Sk 100 'sleight of hand'
-Sk 100 'steal'
-Sk 100 'shadowmeld'
-Sk 100 'stealth'
-Sk 100 'scrolls'
-Sk 100 'staves'
-Sk 100 'track'
-Sk 100 'wands'
-Sk 100 'recall'
-Sk 100 'enchant item'
-Sk 100 'smite'
-Sk 100 'empower'
-Sk 100 'titanic'
-Sk 100 'luck'
-Sk 100 'provoke'
-Sk 100 'hamstring'
-Sk 100 'sweeping strike'
-Sk 100 'bulwark'
-Sk 100 'headsman's blow'
-Sk 100 'war cry'
-Sk 100 'circle'
-Sk 100 'throat jab'
-Sk 100 'tumble'
-Sk 100 'renewal'
-Sk 100 'aegis'
-Sk 100 'guardian angel'
-Sk 100 'still mind'
-Sk 100 'mana ward'
-Sk 100 'corpse burst'
-Sk 100 'silence'
-Sk 100 'frozen tomb'
-Sk 100 'vanish'
-Sk 100 'divine refuge'
-Sk 100 'feign death'
-Sk 100 'soul exchange'
-Sk 100 'intimidating roar'
-Sk 100 'last stand'
-Sk 100 'spellsurge'
-Sk 100 'hymn of renewal'
-Sk 100 'shadow dance'
-Sk 100 'bladestorm'
-Sk 100 'touch of karma'
-Sk 100 'seven-sided strike'
-Sk 100 'army of the dead'
-Sk 100 'heroism'
-Sk 100 'escape grace'
-Sk 100 'cowering'
-Sk 100 'heroism spent'
-Sk 100 'lure'
-Sk 100 'disguise'
-Sk 100 'smoke cloud'
-Sk 100 'sneezing'
-Sk 100 'pranks'
-Sk 100 'psychic scream'
-Sk 100 'dominate mind'
-Sk 100 'psionic storm'
-Sk 100 'ascendance'
-KitSk 0 'aid'
-KitSk 73 'acid blast'
-KitSk 0 'animate parts'
-KitSk 73 'armor'
-KitSk 0 'bless'
-KitSk 73 'blindness'
-KitSk 73 'blizzard'
-KitSk 73 'burning hands'
-KitSk 73 'water burst'
-KitSk 73 'call lightning'
-KitSk 0 'calm'
-KitSk 73 'cancellation'
-KitSk 0 'cause critical'
-KitSk 0 'cause light'
-KitSk 0 'cause serious'
-KitSk 73 'chain lightning'
-KitSk 0 'change sex'
-KitSk 73 'charm person'
-KitSk 81 'chill touch'
-KitSk 73 'colour spray'
-KitSk 73 'cone of cold'
-KitSk 0 'continual light'
-KitSk 73 'control weather'
-KitSk 0 'create food'
-KitSk 0 'create spring'
-KitSk 0 'create water'
-KitSk 0 'create skeleton'
-KitSk 0 'create wraith'
-KitSk 0 'create vampire'
-KitSk 0 'butcher'
-KitSk 0 'bewitch weapon'
-KitSk 0 'cure blindness'
-KitSk 0 'cure critical'
-KitSk 0 'cure disease'
-KitSk 0 'cure light'
-KitSk 0 'cure nightmare'
-KitSk 0 'cure poison'
-KitSk 0 'cure serious'
-KitSk 73 'curse'
-KitSk 0 'death shroud'
-KitSk 0 'demonfire'
-KitSk 73 'detect evil'
-KitSk 73 'detect good'
-KitSk 73 'detect hidden'
-KitSk 73 'detect invis'
-KitSk 73 'detect magic'
-KitSk 73 'detect poison'
-KitSk 73 'detect traps'
-KitSk 0 'dispel evil'
-KitSk 0 'dispel good'
-KitSk 73 'dispel magic'
-KitSk 0 'divine protection'
-KitSk 73 'dust devil'
-KitSk 73 'earthquake'
-KitSk 0 'earth travel'
-KitSk 0 'embalm'
-KitSk 73 'enchant armor'
-KitSk 73 'enchant weapon'
-KitSk 73 'energy drain'
-KitSk 0 'evil eye'
-KitSk 73 'faerie fire'
-KitSk 73 'faerie fog'
-KitSk 73 'fireball'
-KitSk 73 'fire shield'
-KitSk 0 'flamestrike'
-KitSk 73 'fly'
-KitSk 73 'force sword'
-KitSk 0 'frenzy'
-KitSk 73 'frost shield'
-KitSk 73 'gate'
-KitSk 73 'giant strength'
-KitSk 73 'geyser'
-KitSk 73 'harm'
-KitSk 73 'haste'
-KitSk 73 'haven'
-KitSk 73 'heat metal'
-KitSk 0 'heal'
-KitSk 0 'holy word'
-KitSk 73 'icicle'
-KitSk 73 'identify'
-KitSk 73 'infravision'
-KitSk 73 'invis'
-KitSk 73 'know alignment'
-KitSk 73 'lightning bolt'
-KitSk 73 'locate object'
-KitSk 73 'magic missile'
-KitSk 73 'major globe'
-KitSk 73 'mana convert'
-KitSk 0 'mass healing'
-KitSk 73 'mass invis'
-KitSk 0 'mass sanctuary'
-KitSk 73 'maze'
-KitSk 73 'meteor swarm'
-KitSk 0 'moonbeam'
-KitSk 73 'pass door'
-KitSk 73 'plague'
-KitSk 73 'poison'
-KitSk 73 'portal'
-KitSk 73 'power gloves'
-KitSk 73 'protection evil'
-KitSk 0 'raise dead'
-KitSk 0 'resurrection'
-KitSk 0 'divine intervention'
-KitSk 73 'refresh'
-KitSk 0 'remove align'
-KitSk 0 'remove curse'
-KitSk 0 'restore mana'
-KitSk 73 'rope trick'
-KitSk 73 'sanctuary'
-KitSk 73 'shield'
-KitSk 0 'shroud'
-KitSk 0 'ghostly presence'
-KitSk 0 'shock sphere'
-KitSk 73 'shocking grasp'
-KitSk 0 'skeletal hands'
-KitSk 73 'sleep'
-KitSk 73 'slow'
-KitSk 0 'spiritual hammer'
-KitSk 0 'stinking cloud'
-KitSk 73 'stone skin'
-KitSk 73 'summon'
-KitSk 73 'sunray'
-KitSk 73 'teleport'
-KitSk 0 'tentacles'
-KitSk 0 'trap the soul'
-KitSk 0 'vampiric touch'
-KitSk 0 'vengence'
-KitSk 0 'death ray'
-KitSk 73 'vortex'
-KitSk 73 'ventriloquate'
-KitSk 0 'waterfall'
-KitSk 73 'weaken'
-KitSk 0 'word of recall'
-KitSk 73 'acid breath'
-KitSk 0 'dispel breath'
-KitSk 0 'neutrality field'
-KitSk 73 'fire breath'
-KitSk 73 'frost breath'
-KitSk 73 'gas breath'
-KitSk 73 'lightning breath'
-KitSk 0 'general purpose'
-KitSk 0 'high explosive'
-KitSk 0 'cause madness'
-KitSk 0 'astral walk'
-KitSk 0 'clairvoyance'
-KitSk 0 'confuse'
-KitSk 0 'ego whip'
-KitSk 0 'mindbar'
-KitSk 0 'mindblast'
-KitSk 0 'mind leech'
-KitSk 0 'nightmare'
-KitSk 0 'project'
-KitSk 0 'psionic armor'
-KitSk 0 'psychic shield'
-KitSk 0 'pyrotechnics'
-KitSk 0 'enervate'
-KitSk 0 'shift'
-KitSk 0 'telekinesis'
-KitSk 0 'torment'
-KitSk 0 'transfusion'
-KitSk 73 'axe'
-KitSk 73 'dagger'
-KitSk 73 'flail'
-KitSk 73 'mace'
-KitSk 73 'polearm'
-KitSk 0 'shield block'
-KitSk 73 'spear'
-KitSk 73 'sword'
-KitSk 73 'whip'
-KitSk 0 'aggrostab'
-KitSk 73 'archery'
-KitSk 0 'backstab'
-KitSk 0 'bash'
-KitSk 0 'berserk'
-KitSk 0 'danger sense'
-KitSk 0 'destruction'
-KitSk 0 'dirt kicking'
-KitSk 0 'disarm'
-KitSk 0 'heroic grip'
-KitSk 73 'dodge'
-KitSk 0 'dual wield'
-KitSk 0 'enhanced damage'
-KitSk 0 'fatality'
-KitSk 0 'hand to hand'
-KitSk 0 'kick'
-KitSk 0 'parry'
-KitSk 0 'rescue'
-KitSk 0 'trip'
-KitSk 73 'second attack'
-KitSk 0 'third attack'
-KitSk 0 'blinding fists'
-KitSk 0 'crane dance'
-KitSk 0 'fists of fury'
-KitSk 0 'herbal brewing'
-KitSk 0 'iron skin'
-KitSk 0 'dshield'
-KitSk 0 'baura'
-KitSk 0 'levitate'
-KitSk 0 'nerve damage'
-KitSk 0 'steel fist'
-KitSk 0 'stunning blow'
-KitSk 73 'concoct'
-KitSk 73 'despair'
-KitSk 0 'fast healing'
-KitSk 0 'haggle'
-KitSk 0 'hide'
-KitSk 0 'lore'
-KitSk 0 'listen at door'
-KitSk 73 'meditation'
-KitSk 0 'peek'
-KitSk 0 'phase'
-KitSk 0 'pick lock'
-KitSk 0 'door bash'
-KitSk 73 'ride'
-KitSk 73 'scribe'
-KitSk 73 'shove'
-KitSk 0 'sneak'
-KitSk 0 'search'
-KitSk 0 'sleight of hand'
-KitSk 0 'steal'
-KitSk 0 'shadowmeld'
-KitSk 0 'stealth'
-KitSk 73 'scrolls'
-KitSk 73 'staves'
-KitSk 0 'track'
-KitSk 73 'wands'
-KitSk 73 'recall'
-KitSk 73 'enchant item'
-KitSk 0 'smite'
-KitSk 0 'empower'
-KitSk 0 'titanic'
-KitSk 0 'luck'
-KitSk 0 'provoke'
-KitSk 0 'hamstring'
-KitSk 0 'sweeping strike'
-KitSk 0 'bulwark'
-KitSk 0 'headsman's blow'
-KitSk 0 'war cry'
-KitSk 0 'circle'
-KitSk 0 'throat jab'
-KitSk 0 'tumble'
-KitSk 0 'renewal'
-KitSk 0 'aegis'
-KitSk 0 'guardian angel'
-KitSk 0 'still mind'
-KitSk 73 'mana ward'
-KitSk 0 'corpse burst'
-KitSk 0 'silence'
-KitSk 73 'frozen tomb'
-KitSk 0 'vanish'
-KitSk 0 'divine refuge'
-KitSk 0 'feign death'
-KitSk 0 'soul exchange'
-KitSk 0 'intimidating roar'
-KitSk 0 'last stand'
-KitSk 73 'spellsurge'
-KitSk 0 'hymn of renewal'
-KitSk 0 'shadow dance'
-KitSk 0 'bladestorm'
-KitSk 0 'touch of karma'
-KitSk 0 'seven-sided strike'
-KitSk 0 'army of the dead'
-KitSk 73 'heroism'
-KitSk 0 'escape grace'
-KitSk 0 'cowering'
-KitSk 0 'heroism spent'
-KitSk 73 'lure'
-KitSk 73 'disguise'
-KitSk 73 'smoke cloud'
-KitSk 0 'sneezing'
-KitSk 0 'pranks'
-KitSk 0 'psychic scream'
-KitSk 0 'dominate mind'
-KitSk 0 'psionic storm'
-KitSk 0 'ascendance'
+Sk 75 'acid blast'
+Sk 75 'armor'
+Sk 75 'blindness'
+Sk 75 'blizzard'
+Sk 75 'burning hands'
+Sk 75 'water burst'
+Sk 75 'call lightning'
+Sk 75 'cancellation'
+Sk 75 'chain lightning'
+Sk 75 'charm person'
+Sk 75 'chill touch'
+Sk 75 'colour spray'
+Sk 75 'cone of cold'
+Sk 75 'control weather'
+Sk 75 'curse'
+Sk 75 'detect evil'
+Sk 75 'detect good'
+Sk 75 'detect hidden'
+Sk 75 'detect invis'
+Sk 75 'detect magic'
+Sk 75 'detect poison'
+Sk 75 'detect traps'
+Sk 75 'dispel magic'
+Sk 75 'dust devil'
+Sk 75 'earthquake'
+Sk 75 'enchant armor'
+Sk 75 'enchant weapon'
+Sk 75 'energy drain'
+Sk 75 'faerie fire'
+Sk 75 'faerie fog'
+Sk 75 'fireball'
+Sk 75 'fire shield'
+Sk 75 'fly'
+Sk 75 'force sword'
+Sk 75 'frost shield'
+Sk 75 'gate'
+Sk 75 'giant strength'
+Sk 75 'geyser'
+Sk 75 'harm'
+Sk 75 'haste'
+Sk 75 'haven'
+Sk 75 'heat metal'
+Sk 75 'icicle'
+Sk 75 'identify'
+Sk 75 'infravision'
+Sk 75 'invis'
+Sk 75 'know alignment'
+Sk 75 'lightning bolt'
+Sk 75 'locate object'
+Sk 75 'magic missile'
+Sk 75 'major globe'
+Sk 75 'mana convert'
+Sk 75 'mass invis'
+Sk 75 'maze'
+Sk 75 'meteor swarm'
+Sk 75 'pass door'
+Sk 75 'plague'
+Sk 75 'poison'
+Sk 75 'portal'
+Sk 75 'power gloves'
+Sk 75 'protection evil'
+Sk 75 'refresh'
+Sk 75 'rope trick'
+Sk 75 'sanctuary'
+Sk 75 'shield'
+Sk 75 'shocking grasp'
+Sk 75 'sleep'
+Sk 75 'slow'
+Sk 75 'stone skin'
+Sk 75 'summon'
+Sk 75 'sunray'
+Sk 75 'teleport'
+Sk 75 'vortex'
+Sk 75 'ventriloquate'
+Sk 75 'weaken'
+Sk 75 'acid breath'
+Sk 75 'fire breath'
+Sk 75 'frost breath'
+Sk 75 'gas breath'
+Sk 75 'lightning breath'
+Sk 75 'axe'
+Sk 75 'dagger'
+Sk 75 'flail'
+Sk 75 'mace'
+Sk 75 'polearm'
+Sk 75 'spear'
+Sk 75 'sword'
+Sk 75 'whip'
+Sk 75 'archery'
+Sk 75 'dodge'
+Sk 75 'second attack'
+Sk 75 'concoct'
+Sk 75 'despair'
+Sk 75 'meditation'
+Sk 75 'ride'
+Sk 75 'scribe'
+Sk 75 'shove'
+Sk 75 'scrolls'
+Sk 75 'staves'
+Sk 75 'wands'
+Sk 75 'recall'
+Sk 75 'enchant item'
+Sk 75 'mana ward'
+Sk 75 'frozen tomb'
+Sk 75 'spellsurge'
+Sk 75 'heroism'
+Sk 75 'lure'
+Sk 75 'disguise'
+Sk 75 'smoke cloud'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'armor'  33   5 -20  17          0          0
-AffD 'bless'  34  25  -4  24          0          0
-AffD 'bless'  33  25   4  18          0          0
+AffD 'armor'  32   4 -20  17          0          0
+AffD 'bless'  34  24  -4  24          0          0
+AffD 'bless'  33  24   4  18          0          0
 End
 
 #O
 Vnum 39820
 Nest 0
-Name superior dagger devota magic~
-ShD  a Superior dagger of Devota~
-Desc A Superior dagger of Devota lies here.~
+Name arcane stiletto magic~
+ShD  an Arcane stiletto~
+Desc An Arcane stiletto lies here.~
 ExtF 64
 Wear -1
-Lev  6
-Cost 1224
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 1 11 2 0
-Affect -1 6 -1 2 12 0 0
-Affect -1 6 -1 1 4 0 0
-ExDe superior dagger devota magic provenance~ a Superior dagger of Devota, item level 6.
+Val  2 1 22 2 0
+Affect -1 11 -1 5 12 0 0
+ExDe arcane stiletto magic provenance~ an Arcane stiletto, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176482000.
+Made in the warden's hall, 2026-12-25; serial 1798176995000.
 ~
 End
 
 #O
 Vnum 39820
 Nest 0
-Name lucky knife magic~
-ShD  a Lucky knife~
-Desc A Lucky knife lies here.~
+Name champions dirk magic~
+ShD  a Champion's dirk~
+Desc A Champion's dirk lies here.~
 ExtF 64
-Wear 16
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 1 9 2 0
-Affect -1 6 -1 -1 24 0 0
-ExDe lucky knife magic provenance~ a Lucky knife, item level 6.
+Val  2 1 23 2 0
+ExDe champions dirk magic provenance~ a Champion's dirk, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176482001.
+Made in the warden's hall, 2026-12-25; serial 1798176996000.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name warding tower shield magic~
-ShD  a Warding tower shield~
-Desc A Warding tower shield lies here.~
+Name shield devota magic~
+ShD  a shield of Devota~
+Desc A shield of Devota lies here.~
 ExtF 64
-Wear 11
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Affect -1 6 -1 -2 17 0 0
-ExDe warding tower shield magic provenance~ a Warding tower shield, item level 6.
+Affect -1 11 -1 3 12 0 0
+Affect -1 11 -1 1 4 0 0
+ExDe shield devota magic provenance~ a shield of Devota, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176483000.
+Made in the warden's hall, 2026-12-25; serial 1798176996001.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name hood sage magic~
-ShD  a hood of the Sage~
-Desc A hood of the Sage lies here.~
+Name keen helm magic~
+ShD  a Keen helm~
+Desc A Keen helm lies here.~
 ExtF 64
-Wear 6
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-Affect -1 6 -1 1 3 0 0
-ExDe hood sage magic provenance~ a hood of the Sage, item level 6.
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 11 -1 1 18 0 0
+ExDe keen helm magic provenance~ a Keen helm, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176483001.
+Made in the warden's hall, 2026-12-25; serial 1798176996002.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name grim jerkin elestair magic~
-ShD  a Grim jerkin of Elestair~
-Desc A Grim jerkin of Elestair lies here.~
+Name stout breastplate owl magic~
+ShD  a Stout breastplate of the Owl~
+Desc A Stout breastplate of the Owl lies here.~
 ExtF 64
-Wear 5
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
+Val  1 1 1 1 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 6 12 0 0
-Affect -1 6 -1 1 19 0 0
-ExDe grim jerkin elestair magic provenance~ a Grim jerkin of Elestair, item level 6.
+Affect -1 11 -1 9 13 0 0
+Affect -1 11 -1 1 4 0 0
+ExDe stout breastplate owl magic provenance~ a Stout breastplate of the Owl, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176483002.
+Made in the warden's hall, 2026-12-25; serial 1798176996003.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name champions legguards sage magic~
-ShD  Champion's legguards of the Sage~
-Desc Champion's legguards of the Sage lie here.~
+Name keen legguards breas magic~
+ShD  Keen legguards of Breas~
+Desc Keen legguards of Breas lie here.~
 ExtF 64
-Wear 7
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-Affect -1 6 -1 1 3 0 0
-ExDe champions legguards sage magic provenance~ Champion's legguards of the Sage, item level 6.
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 7 13 0 0
+Affect -1 11 -1 1 18 0 0
+ExDe keen legguards breas magic provenance~ Keen legguards of Breas, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176483003.
+Made in the warden's hall, 2026-12-25; serial 1798176997000.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name arcane sandals magic~
-ShD  Arcane sandals~
-Desc Arcane sandals lie here.~
+Name sandals breas magic~
+ShD  sandals of Breas~
+Desc Sandals of Breas lie here.~
 ExtF 64
-Wear 8
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Affect -1 6 -1 4 12 0 0
-ExDe arcane sandals magic provenance~ Arcane sandals, item level 6.
+Affect -1 11 -1 -2 17 0 0
+Affect -1 11 -1 7 13 0 0
+ExDe sandals breas magic provenance~ sandals of Breas, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176484000.
+Made in the warden's hall, 2026-12-25; serial 1798176997001.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name gloves devota magic~
-ShD  gloves of Devota~
-Desc Gloves of Devota lie here.~
+Name stout gauntlets magic~
+ShD  Stout gauntlets~
+Desc Stout gauntlets lie here.~
 ExtF 64
-Wear 9
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Affect -1 6 -1 1 4 0 0
-Affect -1 6 -1 2 12 0 0
-ExDe gloves devota magic provenance~ gloves of Devota, item level 6.
+Val  1 1 1 1 0
+Affect -1 11 -1 9 13 0 0
+ExDe stout gauntlets magic provenance~ Stout gauntlets, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176484001.
+Made in the warden's hall, 2026-12-25; serial 1798176997002.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name keen armguards draga magic~
-ShD  Keen armguards of Draga~
-Desc Keen armguards of Draga lie here.~
+Name armguards devota magic~
+ShD  armguards of Devota~
+Desc Armguards of Devota lie here.~
 ExtF 64
-Wear 10
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-Affect -1 6 -1 1 19 0 0
-Affect -1 6 -1 1 18 0 0
-ExDe keen armguards draga magic provenance~ Keen armguards of Draga, item level 6.
+Affect -1 11 -1 1 4 0 0
+Affect -1 11 -1 2 12 0 0
+ExDe armguards devota magic provenance~ armguards of Devota, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176484002.
+Made in the warden's hall, 2026-12-25; serial 1798176997003.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name mantle branani magic~
-ShD  a mantle of Branani~
-Desc A mantle of Branani lies here.~
+Name arcane cape magic~
+ShD  an Arcane cape~
+Desc An Arcane cape lies here.~
 ExtF 64
-Wear 12
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  1 1 1 1 0
-Affect -1 6 -1 -1 24 0 0
-ExDe mantle branani magic provenance~ a mantle of Branani, item level 6.
+Affect -1 11 -1 9 12 0 0
+ExDe arcane cape magic provenance~ an Arcane cape, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176484003.
+Made in the warden's hall, 2026-12-25; serial 1798176998000.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name lucky belt owl magic~
-ShD  a Lucky belt of the Owl~
-Desc A Lucky belt of the Owl lies here.~
+Name lucky girdle ox magic~
+ShD  a Lucky girdle of the Ox~
+Desc A Lucky girdle of the Ox lies here.~
 ExtF 64
-Wear 13
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 -1 24 0 0
+Affect -1 11 -1 1 5 0 0
+ExDe lucky girdle ox magic provenance~ a Lucky girdle of the Ox, item level 11.
+Quality: magic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798176998001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name arcane cuff magic~
+ShD  an Arcane cuff~
+Desc An Arcane cuff lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 3 12 0 0
+ExDe arcane cuff magic provenance~ an Arcane cuff, item level 11.
+Quality: magic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798176998002.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bracer oak magic~
+ShD  a bracer of the Oak~
+Desc A bracer of the Oak lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 9 13 0 0
+ExDe bracer oak magic provenance~ a bracer of the Oak, item level 11.
+Quality: magic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798176998003.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name warding ring breas magic~
+ShD  a Warding ring of Breas~
+Desc A Warding ring of Breas lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
+Cond 100
+Repd 0
+Affect -1 11 -1 -1 17 0 0
+Affect -1 11 -1 -3 17 0 0
+ExDe warding ring breas magic provenance~ a Warding ring of Breas, item level 11.
+Quality: magic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798176999000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name ring branani magic~
+ShD  a ring of Branani~
+Desc A ring of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 6 -1 -1 24 0 0
-Affect -1 6 -1 1 4 0 0
-ExDe lucky belt owl magic provenance~ a Lucky belt of the Owl, item level 6.
+Affect -1 11 -1 -1 24 0 0
+ExDe ring branani magic provenance~ a ring of Branani, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176485000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name lucky cuff elestair magic~
-ShD  a Lucky cuff of Elestair~
-Desc A Lucky cuff of Elestair lies here.~
-ExtF 64
-Wear 15
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -1 24 0 0
-Affect -1 6 -1 2 12 0 0
-ExDe lucky cuff elestair magic provenance~ a Lucky cuff of Elestair, item level 6.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176485001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name arcane armband magic~
-ShD  an Arcane armband~
-Desc An Arcane armband lies here.~
-ExtF 64
-Wear 14
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 3 12 0 0
-ExDe arcane armband magic provenance~ an Arcane armband, item level 6.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176485002.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name champions signet devota magic~
-ShD  a Champion's signet of Devota~
-Desc A Champion's signet of Devota lies here.~
-ExtF 64
-Wear 2
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 1 12 0 0
-Affect -1 6 -1 1 4 0 0
-ExDe champions signet devota magic provenance~ a Champion's signet of Devota, item level 6.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176485003.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name champions signet magic~
-ShD  a Champion's signet~
-Desc A Champion's signet lies here.~
-ExtF 64
-Wear 1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe champions signet magic provenance~ a Champion's signet, item level 6.
-Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176486000.
+Made in the warden's hall, 2026-12-25; serial 1798176999001.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name lucky amulet magic~
-ShD  a Lucky amulet~
-Desc A Lucky amulet lies here.~
+Name champions pendant magic~
+ShD  a Champion's pendant~
+Desc A Champion's pendant lies here.~
 ExtF 64
-Wear 4
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  4 4 4 4 0
-Affect -1 6 -1 -1 24 0 0
-ExDe lucky amulet magic provenance~ a Lucky amulet, item level 6.
+ExDe champions pendant magic provenance~ a Champion's pendant, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176486001.
+Made in the warden's hall, 2026-12-25; serial 1798176999002.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name warding pendant magic~
-ShD  a Warding pendant~
-Desc A Warding pendant lies here.~
+Name superior torc magic~
+ShD  a Superior torc~
+Desc A Superior torc lies here.~
 ExtF 64
-Wear 3
-Lev  6
-Cost 1224
+Wear -1
+Lev  11
+Cost 112288
 Cond 100
 Repd 0
-Val  4 4 4 4 0
-Affect -1 6 -1 -2 17 0 0
-ExDe warding pendant magic provenance~ a Warding pendant, item level 6.
+ExDe superior torc magic provenance~ a Superior torc, item level 11.
 Quality: magic; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798176486002.
+Made in the warden's hall, 2026-12-25; serial 1798176999003.
 ~
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  four bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30610
-Nest 0
-Wear 17
-Lev  2
-Cost 100000
-Cond 100
-Repd 0
-Spell 1 'cure serious'
-Spell 2 'cure serious'
-End
-
-#O
-Vnum 30620
-Nest 0
-Wear -1
-Lev  2
-Cost 80000
-Cond 100
-Repd 0
-Spell 1 'haste'
-End
-
-#O
-Vnum 16
-Nest 0
-ShD  the guts of a stalfos~
-Desc A steaming pile of a stalfos's entrails is lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30704
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30653
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30654
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30339
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30582
-Nest 0
-Wear -1
-Lev  8
-Cost 3840000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30591
-Nest 0
-Wear -1
-Lev  8
-Cost 3200000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
 End
 
 #STASH
