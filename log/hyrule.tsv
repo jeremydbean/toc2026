@@ -9055,3 +9055,5 @@
 1798190917	enter	DaBotTwo	43	2	Monk 	30200	over	from=out how=enter hp=100
 1798190927	leave	DaBotTwo	43	2	Monk 	30271	over	to=L1 how=down secs=10 hp=100
 1798190927	enter	DaBotTwo	43	2	Monk 	30401	L1	from=over how=down hp=100
+1798190930	leave	DaBotTwo	43	2	Monk 	30401	L1	to=over how=up secs=3 hp=100
+1798190930	enter	DaBotTwo	43	2	Monk 	30271	over	from=L1 how=up hp=100
