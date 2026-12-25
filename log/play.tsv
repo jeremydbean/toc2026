@@ -32293,3 +32293,22 @@
 1798174665	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	5	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
 1798174665	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
 1798174668	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798174671	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798174671	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana  detect magic          5 mana   // Level  3: armor                10 mana  create water          6 mana  	-	+
+1798174671	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		aid                 82%  armor               82%  bless               82%   // blindness           82%  water burst         82%  calm                82%   // cancellation        82%  cause critical      82%  cause light         82%  	-	+
+1798174672	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798174672	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Graveloop, a ring	-	+
+1798174672	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	25	goto
+1798174672	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798174672	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798174677	anomaly	DaBotTwo	24	15068	campus.are	experience jump	12579 experience in one tick, 2000 a level
+1798174679	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	7	enter
+1798174679	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798174680	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798174680	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798174680	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798174680	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798174681	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798174682	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798174683	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798174684	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
