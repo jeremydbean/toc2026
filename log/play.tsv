@@ -54623,3 +54623,56 @@
 1798165425	cmd	DaBotTwo	37	30502	hyrule.are	fighting	100	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
 1798165428	cmd	DaBotTwo	37	30502	hyrule.are	fighting	91	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
 1798165431	cmd	DaBotTwo	37	30502	hyrule.are	fighting	90	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798165434	cmd	DaBotTwo	37	30502	hyrule.are	fighting	91	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip grazes a red wizzrobe.	-	-
+1798165440	cmd	DaBotTwo	37	30502	hyrule.are	fighting	92	0	fight	dirt		Your kicked dirt misses a red wizzrobe.	-	-
+1798165445	cmd	DaBotTwo	37	30502	hyrule.are	fighting	93	0	fight	jab		A red wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798165446	cmd	DaBotTwo	37	30502	hyrule.are	fighting	93	0	fight	hamstring		A red wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798165446	cmd	DaBotTwo	37	30502	hyrule.are	fighting	93	0	fight	circle		A red wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798165449	cmd	DaBotTwo	37	30502	hyrule.are	fighting	93	0	fight	trip		You trip a red wizzrobe and a red wizzrobe goes down! // Your trip scratches a red wizzrobe.	-	-
+1798165451	got	DaBotTwo	37	30502	hyrule.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a red wizzrobe
+1798165451	got	DaBotTwo	37	30502	hyrule.are	30605	a recovery heart	potion	33	120000	autoloot	corpse of a red wizzrobe
+1798165451	coin	DaBotTwo	37	30502	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	14902105310
+1798165451	coin	DaBotTwo	37	30502	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	14902105595
+1798165451	coin	DaBotTwo	37	30502	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	14902675595
+1798165451	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	(violence)	corpse of a red wizzrobe	14902675671
+1798165455	got	DaBotTwo	37	30502	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798165455	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	get	all	You get a small key.	-	-
+1798165455	item	DaBotTwo	37	30502	hyrule.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798165455	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 33 quest points!	-	-
+1798165455	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798165456	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1798165456	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	get	key	I see no key here.	-	-
+1798165456	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	wear	all		-	-
+1798165456	cmd	DaBotTwo	37	30502	hyrule.are	standing	92	0	-	open	gift	I see no gift here.	-	-
+1798165457	cmd	DaBotTwo	37	30501	hyrule.are	standing	92	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798165457	cmd	DaBotTwo	37	30501	hyrule.are	standing	92	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798165457	cmd	DaBotTwo	37	30501	hyrule.are	standing	92	0	-	open	west	Ok.	-	-
+1798165458	cmd	DaBotTwo	37	30500	hyrule.are	standing	92	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798165458	cmd	DaBotTwo	37	30503	hyrule.are	standing	92	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798165459	cmd	DaBotTwo	37	30505	hyrule.are	standing	92	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798165460	cmd	DaBotTwo	37	30505	hyrule.are	standing	92	0	-	kill	keese	A keese parries your attack. // Your stab scratches a keese. // Your stab scratches a keese.	-	-
+1798165463	cmd	DaBotTwo	37	30505	hyrule.are	fighting	92	0	fight	jab		A keese answers to Hyrule; no jab will silence it.	-	-
+1798165465	cmd	DaBotTwo	37	30505	hyrule.are	fighting	92	0	fight	hamstring		A keese stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798165468	cmd	DaBotTwo	37	30505	hyrule.are	fighting	92	0	fight	circle		A keese is watching you; circle a foe busy with someone else.	-	-
+1798165471	cmd	DaBotTwo	37	30505	hyrule.are	fighting	91	0	fight	trip		Its feet aren't on the ground.	-	-
+1798165474	cmd	DaBotTwo	37	30505	hyrule.are	fighting	90	0	fight	dirt		A keese is blinded by the dirt in its eyes! // Your kicked dirt scratches a keese.	-	-
+1798165478	coin	DaBotTwo	37	30505	hyrule.are	+11000	loot	autoloot	corpse of a keese	14902686671
+1798165478	coin	DaBotTwo	37	30505	hyrule.are	+390	loot	autoloot	corpse of a keese	14902687061
+1798165478	coin	DaBotTwo	37	30505	hyrule.are	+930000	loot	autoloot	corpse of a keese	14903617061
+1798165478	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	14903617127
+1798165480	cmd	DaBotTwo	37	30505	hyrule.are	standing	88	0	-	jab		Jab whom?	-	-
+1798165480	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798165480	got	DaBotTwo	37	30505	hyrule.are	13	the heart of a keese	food	0	0	get	the floor
+1798165480	cmd	DaBotTwo	37	30505	hyrule.are	standing	88	0	-	get	all	You get a small key. // You get the heart of a keese.	-	-
+1798165481	cmd	DaBotTwo	37	30506	hyrule.are	standing	88	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798165481	cmd	DaBotTwo	37	30507	hyrule.are	standing	88	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798165481	cmd	DaBotTwo	37	30507	hyrule.are	standing	88	0	-	north		The shutter is sealed fast, and will not open while enemies remain here.	-	-
+1798165482	cmd	DaBotTwo	37	30507	hyrule.are	standing	88	0	-	kill	wizzrobe	Your stab decimates a blue wizzrobe! // A blue wizzrobe dodges your attack. // A blue wizzrobe dodges your attack.	-	+
+1798165485	cmd	DaBotTwo	37	30507	hyrule.are	fighting	86	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798165487	cmd	DaBotTwo	37	30507	hyrule.are	fighting	86	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
+1798165490	cmd	DaBotTwo	37	30507	hyrule.are	fighting	86	0	fight	trip		You trip a blue wizzrobe and a blue wizzrobe goes down! // Your trip scratches a blue wizzrobe.	-	-
+1798165496	cmd	DaBotTwo	37	30507	hyrule.are	fighting	86	0	fight	jab		A blue wizzrobe answers to Hyrule; no jab will silence it.	-	-
+1798165496	cmd	DaBotTwo	37	30507	hyrule.are	fighting	87	0	fight	trip		Your trip misses a blue wizzrobe.	-	-
+1798165497	laid	-	0	0	-	2088	component	70	a dragon tooth	5384	mirror.are	scatter
+1798165500	cmd	DaBotTwo	37	30507	hyrule.are	fighting	88	0	fight	hamstring		A blue wizzrobe stands on Hyrule's own ground; your blade finds no tendon to cut.	-	-
+1798165502	cmd	DaBotTwo	37	30507	hyrule.are	fighting	88	0	fight	circle		A blue wizzrobe is watching you; circle a foe busy with someone else.	-	-
