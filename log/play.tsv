@@ -34223,3 +34223,36 @@
 1798176494	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	practice		armor               73%  chill touch         73%  detect magic        73%   // faerie fire         73%  invis               73%  magic missile       73%   // refresh             73%  ventriloquate       73%  dagger              73%  	-	+
 1798176494	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      a Superior dagger of Devota	-	-
 1798176495	cmd	DaBotTwo	6	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a Champion's signet	-	+
+1798176501	area	DaBotTwo	6	15068	campus.are	limbo_xmas.are	campus.are	24	goto
+1798176501	cmd	DaBotTwo	6	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798176503	area	DaBotTwo	6	30200	hyrule.are	campus.are	hyrule.are	2	enter
+1798176503	cmd	DaBotTwo	6	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798176504	cmd	DaBotTwo	6	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798176505	cmd	DaBotTwo	6	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798176507	cmd	DaBotTwo	6	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798176508	cmd	DaBotTwo	6	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798176509	cmd	DaBotTwo	6	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798176510	cmd	DaBotTwo	6	30271	hyrule.are	standing	100	0	-	west		The Eagle's Gate //   On a spit of green land cut off by the river, a stone entrance stands in a // rocky outcrop, its lintel carved with the spread wings of an eagle and	-	+
+1798176512	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	down		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798176514	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	west		Level 1: West Guardroom //   A plain square chamber of teal flagstones, its corners furred with dust and // spattered with bat droppings. Something leathery has left fine scratches	-	+
+1798176515	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	cast	'chill touch' keese	You lost your concentration. // A keese's bite misses you. // You dodge a keese's attack.	-	-
+1798176518	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A keese turns blue and shivers. // Your chilling touch scratches a keese.	-	-
+1798176521	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A keese turns blue and shivers. // Your chilling touch hits a keese.	-	-
+1798176524	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a keese.	-	-
+1798176527	cmd	DaBotTwo	6	30400	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A keese turns blue and shivers. // Your chilling touch grazes a keese.	-	-
+1798176530	got	DaBotTwo	6	30400	hyrule.are	30610	a bottled fairy	potion	2	100000	autoloot	corpse of a keese
+1798176530	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	autoloot	corpse of a keese	15200128532
+1798176530	coin	DaBotTwo	6	30400	hyrule.are	+4	loot	(violence)	corpse of a keese	15200128536
+1798176530	got	DaBotTwo	6	30400	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798176530	got	DaBotTwo	6	30400	hyrule.are	16	the guts of a keese	food	0	0	get	the floor
+1798176530	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	all	You get a small key. // You get the guts of a keese.	-	-
+1798176531	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176531	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798176532	cmd	DaBotTwo	6	30400	hyrule.are	standing	100	0	-	wear	all	You hold a bottled fairy in your hands.	-	-
+1798176533	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	east		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798176534	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	east		Level 1: East Bone Room //   Bleached bone fragments lie scattered across the tiled floor of this // chamber, and the air carries the dry, chalky smell of old marrow. Two squat	-	+
+1798176535	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	cast	'chill touch' stalfos	A stalfos turns blue and shivers. // Your chilling touch hits a stalfos.	-	-
+1798176538	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798176542	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	A stalfos turns blue and shivers. // Your chilling touch scratches a stalfos.	-	-
+1798176545	skill	DaBotTwo	6	30402	hyrule.are	chill touch	73	74	success	cast
+1798176545	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch scratches a stalfos. // You have become better at chill touch!	-	-

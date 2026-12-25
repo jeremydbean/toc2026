@@ -8032,3 +8032,9 @@
 1798176477	leave	DaBotTwo	44	2	C	30250	over	to=out how=goto secs=0 hp=93
 1798176493	got	DaBotTwo	6	2	M	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798176493	got	DaBotTwo	6	2	M	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798176503	enter	DaBotTwo	6	2	M	30200	over	from=out how=enter hp=100
+1798176512	leave	DaBotTwo	6	2	M	30271	over	to=L1 how=down secs=9 hp=100
+1798176512	enter	DaBotTwo	6	2	M	30401	L1	from=over how=down hp=100
+1798176530	cleared	DaBotTwo	6	2	M	30400	L1	foes=0
+1798176530	got	DaBotTwo	6	2	M	30400	L1	obj=30610 obj_name=a_bottled_fairy type=potion obj_level=2 how=autoloot from=corpse_of_a_keese
+1798176530	got	DaBotTwo	6	2	M	30400	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
