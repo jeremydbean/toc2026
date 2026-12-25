@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798178729
+LogO 1798178746
 Vers 4
 Prom ~
 Race human~
@@ -25,9 +25,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 38
+Levl 43
 Tru  70
-Plyd 577419
+Plyd 577436
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -72,7 +72,7 @@ NoteSeq 79
 SkillDamage 1273 16 38
 MeleeRatio 1054 16
 Scro 22
-Room 30282
+Room 2
 Dungeon 0 1798138802 20811 259 577
 DRenown 1828 1828 0 20811 95 20811 15 0 0 20811 2973 11 7 4 4 2 25 25 8 1 0 10 1 1 forge
 DMastery drowned 3
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  328 483 3176 3361 388 396
-NewGold 163
+HMV  20 549 100 3587 100 436
+NewGold 5000
 NewPlat 15263
 NewCopp 478
 NewSilv 246
@@ -238,7 +238,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31006 31010-31012 31024 31026-31027 31031-31032 31034-31036 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32216 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798178729
+LastOut  1798178746
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -250,7 +250,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3372
-Exp  77784
+Exp  86000
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -280,788 +280,534 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 150
-Trai 40
+Prac 171
+Trai 44
 Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
-Save  -21
 Alig  -752
-Hit   3
-ACs -28 -28 -28 -28
-Attr 19 24 19 19 24 8
-AMod 3 16 7 4 0 0
+ACs 20 20 20 20
+Attr 20 25 20 20 25 8
+AMod 3 0 0 4 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 483 3168 396
-Cond 0 100 100
+HMVP 549 3587 436
+Cond 0 48 100
 Alias / who~
-Sk 90 'acid blast'
-Sk 88 'armor'
-Sk 88 'blindness'
-Sk 88 'blizzard'
-Sk 88 'burning hands'
-Sk 88 'water burst'
-Sk 88 'call lightning'
-Sk 88 'cancellation'
-Sk 88 'chain lightning'
-Sk 88 'charm person'
-Sk 88 'chill touch'
-Sk 88 'colour spray'
-Sk 88 'cone of cold'
-Sk 88 'control weather'
-Sk 88 'curse'
-Sk 88 'detect evil'
-Sk 88 'detect good'
-Sk 88 'detect hidden'
-Sk 88 'detect invis'
-Sk 88 'detect magic'
-Sk 88 'detect poison'
-Sk 88 'detect traps'
-Sk 88 'dispel magic'
-Sk 88 'dust devil'
-Sk 88 'earthquake'
-Sk 88 'enchant armor'
-Sk 88 'enchant weapon'
-Sk 88 'energy drain'
-Sk 88 'faerie fire'
-Sk 88 'faerie fog'
-Sk 88 'fireball'
-Sk 88 'fire shield'
-Sk 88 'fly'
-Sk 88 'force sword'
-Sk 88 'frost shield'
-Sk 88 'gate'
-Sk 88 'giant strength'
-Sk 88 'geyser'
-Sk 88 'harm'
+Sk 91 'acid blast'
+Sk 91 'armor'
+Sk 91 'blindness'
+Sk 91 'blizzard'
+Sk 91 'burning hands'
+Sk 91 'water burst'
+Sk 91 'call lightning'
+Sk 91 'cancellation'
+Sk 91 'chain lightning'
+Sk 91 'charm person'
+Sk 91 'chill touch'
+Sk 91 'colour spray'
+Sk 91 'cone of cold'
+Sk 91 'control weather'
+Sk 91 'curse'
+Sk 91 'detect evil'
+Sk 91 'detect good'
+Sk 91 'detect hidden'
+Sk 91 'detect invis'
+Sk 91 'detect magic'
+Sk 91 'detect poison'
+Sk 91 'detect traps'
+Sk 91 'dispel magic'
+Sk 91 'dust devil'
+Sk 91 'earthquake'
+Sk 91 'enchant armor'
+Sk 91 'enchant weapon'
+Sk 91 'energy drain'
+Sk 91 'faerie fire'
+Sk 91 'faerie fog'
+Sk 91 'fireball'
+Sk 91 'fire shield'
+Sk 91 'fly'
+Sk 91 'force sword'
+Sk 91 'frost shield'
+Sk 91 'gate'
+Sk 91 'giant strength'
+Sk 91 'geyser'
+Sk 91 'harm'
 Sk 95 'haste'
-Sk 88 'haven'
-Sk 88 'heat metal'
-Sk 88 'icicle'
-Sk 88 'identify'
-Sk 88 'infravision'
-Sk 88 'invis'
-Sk 88 'know alignment'
-Sk 88 'lightning bolt'
-Sk 88 'locate object'
-Sk 88 'magic missile'
-Sk 88 'major globe'
-Sk 88 'mana convert'
-Sk 88 'mass invis'
-Sk 88 'maze'
-Sk 88 'meteor swarm'
-Sk 88 'pass door'
-Sk 88 'plague'
-Sk 88 'poison'
-Sk 88 'portal'
-Sk 88 'power gloves'
-Sk 88 'protection evil'
-Sk 88 'refresh'
-Sk 88 'rope trick'
+Sk 91 'haven'
+Sk 91 'heat metal'
+Sk 91 'icicle'
+Sk 91 'identify'
+Sk 91 'infravision'
+Sk 91 'invis'
+Sk 91 'know alignment'
+Sk 91 'lightning bolt'
+Sk 91 'locate object'
+Sk 91 'magic missile'
+Sk 91 'major globe'
+Sk 91 'mana convert'
+Sk 91 'mass invis'
+Sk 91 'maze'
+Sk 91 'meteor swarm'
+Sk 91 'pass door'
+Sk 91 'plague'
+Sk 91 'poison'
+Sk 91 'portal'
+Sk 91 'power gloves'
+Sk 91 'protection evil'
+Sk 91 'refresh'
+Sk 91 'rope trick'
 Sk 95 'sanctuary'
-Sk 88 'shield'
-Sk 88 'shocking grasp'
-Sk 88 'sleep'
-Sk 88 'slow'
-Sk 88 'stone skin'
-Sk 88 'summon'
-Sk 88 'sunray'
-Sk 88 'teleport'
-Sk 88 'vortex'
-Sk 88 'ventriloquate'
-Sk 88 'weaken'
-Sk 88 'acid breath'
-Sk 88 'fire breath'
-Sk 88 'frost breath'
-Sk 88 'gas breath'
-Sk 88 'lightning breath'
-Sk 88 'axe'
-Sk 88 'dagger'
-Sk 88 'flail'
-Sk 88 'mace'
-Sk 88 'polearm'
-Sk 88 'spear'
-Sk 88 'sword'
-Sk 88 'whip'
-Sk 88 'archery'
-Sk 88 'dodge'
-Sk 88 'second attack'
-Sk 88 'concoct'
-Sk 88 'despair'
-Sk 88 'meditation'
-Sk 88 'ride'
-Sk 88 'scribe'
-Sk 88 'shove'
-Sk 88 'scrolls'
-Sk 88 'staves'
-Sk 88 'wands'
-Sk 88 'recall'
-Sk 88 'enchant item'
-Sk 88 'mana ward'
-Sk 88 'frozen tomb'
-Sk 88 'spellsurge'
-Sk 88 'heroism'
-Sk 88 'lure'
-Sk 88 'disguise'
-Sk 88 'smoke cloud'
+Sk 91 'shield'
+Sk 91 'shocking grasp'
+Sk 91 'sleep'
+Sk 91 'slow'
+Sk 91 'stone skin'
+Sk 91 'summon'
+Sk 91 'sunray'
+Sk 91 'teleport'
+Sk 91 'vortex'
+Sk 91 'ventriloquate'
+Sk 91 'weaken'
+Sk 91 'acid breath'
+Sk 91 'fire breath'
+Sk 91 'frost breath'
+Sk 91 'gas breath'
+Sk 91 'lightning breath'
+Sk 91 'axe'
+Sk 91 'dagger'
+Sk 91 'flail'
+Sk 91 'mace'
+Sk 91 'polearm'
+Sk 91 'spear'
+Sk 91 'sword'
+Sk 91 'whip'
+Sk 91 'archery'
+Sk 91 'dodge'
+Sk 91 'second attack'
+Sk 91 'concoct'
+Sk 91 'despair'
+Sk 91 'meditation'
+Sk 91 'ride'
+Sk 91 'scribe'
+Sk 91 'shove'
+Sk 91 'scrolls'
+Sk 91 'staves'
+Sk 91 'wands'
+Sk 91 'recall'
+Sk 91 'enchant item'
+Sk 91 'mana ward'
+Sk 91 'frozen tomb'
+Sk 91 'spellsurge'
+Sk 91 'heroism'
+Sk 91 'lure'
+Sk 91 'disguise'
+Sk 91 'smoke cloud'
 Grant 'haste'
 Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'mage basics'
 Gr 'mage default'
-AffD 'haste'  38  10   4   2    2097152          0
-AffD 'change sex'  36  73  -1   6          0          0
-AffD 'infravision'  36  68   0   0        512          0
-AffD 'sanctuary'  35   3   0   0        128          0
-AffD 'giant strength'  26  15   3   1          0          0
-AffD 'stone skin'  27  15 -40  17          0          0
-AffD 'shield'  19  10 -20  17          0          0
-AffD 'armor'   9   1 -20  17          0          0
+AffD 'haste'  38   9   4   2    2097152          0
+AffD 'change sex'  36  72  -1   6          0          0
+AffD 'infravision'  36  67   0   0        512          0
+AffD 'sanctuary'  35   2   0   0        128          0
+AffD 'giant strength'  26  14   3   1          0          0
+AffD 'stone skin'  27  14 -40  17          0          0
+AffD 'shield'  19   9 -20  17          0          0
+AffD 'armor'   9   0 -20  17          0          0
 End
 
 #O
 Vnum 39820
 Nest 0
-Name duskedge knife rare~
-ShD  Duskedge, a knife~
-Desc Duskedge, a knife lies here.~
+Name nightedge wastes knife epic~
+ShD  Nightedge of the Wastes~
+Desc Nightedge of the Wastes lies here.~
 ExtF 64
-Wear 16
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-Val  2 4 9 2 0
-AffD 'socket' 303 -1 1 0 0 0
-Affect -1 37 -1 -3 24 0 0
-Affect -1 37 -1 11 12 0 0
-Affect -1 37 -1 2 3 0 0
-ExDe duskedge knife rare provenance~ Duskedge, a knife, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178283000.
+Val  2 4 5 2 0
+AffD 'socket' 304 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 -3 24 0 0
+Affect -1 43 -1 2 4 0 0
+ExDe nightedge wastes knife epic provenance~ Nightedge of the Wastes, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178736000.
 ~
 End
 
 #O
 Vnum 39820
 Nest 0
-Name nightfang knife rare~
-ShD  Nightfang, a knife~
-Desc Nightfang, a knife lies here.~
+Name grimedge draga stiletto epic~
+ShD  Grimedge of Draga~
+Desc Grimedge of Draga lies here.~
 ExtF 64
 Wear -1
-Lev  37
-Cost 2265288
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-Val  2 4 4 2 0
-AffD 'socket' 303 -1 1 0 0 0
+Val  2 4 5 2 0
+AffD 'socket' 312 -1 31 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 2 3 0 0
-Affect -1 37 -1 1 12 0 0
-Affect -1 37 -1 -3 24 0 0
-ExDe nightfang knife rare provenance~ Nightfang, a knife, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178283001.
+Affect -1 43 -1 2 3 0 0
+Affect -1 43 -1 2 12 0 0
+ExDe grimedge draga stiletto epic provenance~ Grimedge of Draga, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178736001.
 ~
 End
 
 #O
 Vnum 39829
 Nest 0
-Name bonewall kite shield rare~
-ShD  Bonewall, a kite shield~
-Desc Bonewall, a kite shield lies here.~
+Name ashward elestair tower shield epic~
+ShD  Ashward of Elestair~
+Desc Ashward of Elestair lies here.~
 ExtF 64
-Wear 11
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
+AffD 'socket' 303 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 20 12 0 0
-Affect -1 37 -1 1 4 0 0
-ExDe bonewall kite shield rare provenance~ Bonewall, a kite shield, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178283002.
+Affect -1 43 -1 -5 17 0 0
+Affect -1 43 -1 2 4 0 0
+ExDe ashward elestair tower shield epic provenance~ Ashward of Elestair, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178737000.
 ~
 End
 
 #O
 Vnum 39824
 Nest 0
-Name embercrown coif rare~
-ShD  Embercrown, a coif~
-Desc Embercrown, a coif lies here.~
+Name grimbrow mahn-tor circlet epic~
+ShD  Grimbrow of Mahn-Tor~
+Desc Grimbrow of Mahn-Tor lies here.~
 ExtF 64
-Wear 6
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 18 0 0 0
+Val  5 5 5 5 0
+AffD 'socket' 303 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 -8 17 0 0
-Affect -1 37 -1 1 12 0 0
-Affect -1 37 -1 1 4 0 0
-ExDe embercrown coif rare provenance~ Embercrown, a coif, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178283003.
+Affect -1 43 -1 2 3 0 0
+Affect -1 43 -1 -4 24 0 0
+Affect -1 43 -1 -14 17 0 0
+Affect -1 43 -1 40 13 0 0
+ExDe grimbrow mahn-tor circlet epic provenance~ Grimbrow of Mahn-Tor, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178737001.
 ~
 End
 
 #O
 Vnum 39823
 Nest 0
-Name thornhide jerkin rare~
-ShD  Thornhide, a jerkin~
-Desc Thornhide, a jerkin lies here.~
+Name ravenhide breas jerkin epic~
+ShD  Ravenhide of Breas~
+Desc Ravenhide of Breas lies here.~
 ExtF 64
-Wear 5
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 312 -1 18 0 0 0
+Val  10 10 10 10 0
+AffD 'socket' 303 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 2 3 0 0
-Affect -1 37 -1 -3 24 0 0
-Affect -1 37 -1 31 12 0 0
-ExDe thornhide jerkin rare provenance~ Thornhide, a jerkin, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178284000.
+Affect -1 43 -1 4 18 0 0
+Affect -1 43 -1 40 13 0 0
+Affect -1 43 -1 -4 24 0 0
+ExDe ravenhide breas jerkin epic provenance~ Ravenhide of Breas, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178737002.
 ~
 End
 
 #O
 Vnum 39825
 Nest 0
-Name emberguard leggings rare~
-ShD  Emberguard leggings~
-Desc Emberguard leggings lie here.~
+Name hollowmarch breas legguards epic~
+ShD  Hollowmarch of Breas~
+Desc Hollowmarch of Breas lie here.~
 ExtF 64
-Wear 7
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
+AffD 'socket' 313 -1 31 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 23 12 0 0
-Affect -1 37 -1 1 4 0 0
-Affect -1 37 -1 6 12 0 0
-Affect -1 37 -1 2 3 0 0
-ExDe emberguard leggings rare provenance~ Emberguard leggings, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178284001.
+Affect -1 43 -1 -4 24 0 0
+Affect -1 43 -1 9 12 0 0
+Affect -1 43 -1 2 4 0 0
+ExDe hollowmarch breas legguards epic provenance~ Hollowmarch of Breas, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178737003.
 ~
 End
 
 #O
 Vnum 39826
 Nest 0
-Name irontread boots rare~
-ShD  Irontread boots~
-Desc Irontread boots lie here.~
+Name grimtread devota sandals epic~
+ShD  Grimtread of Devota~
+Desc Grimtread of Devota lie here.~
 ExtF 64
-Wear 8
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 303 -1 1 0 0 0
-Affect -1 37 -1 7 12 0 0
-Affect -1 37 -1 2 3 0 0
-ExDe irontread boots rare provenance~ Irontread boots, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178284002.
+AffD 'socket' 317 -1 -11 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 2 4 0 0
+Affect -1 43 -1 -10 17 0 0
+Affect -1 43 -1 2 12 0 0
+ExDe grimtread devota sandals epic provenance~ Grimtread of Devota, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178738000.
 ~
 End
 
 #O
 Vnum 39827
 Nest 0
-Name runegrip gauntlets rare~
-ShD  Runegrip gauntlets~
-Desc Runegrip gauntlets lie here.~
+Name miregrasp abyss gauntlets epic~
+ShD  Miregrasp of the Abyss~
+Desc Miregrasp of the Abyss lie here.~
 ExtF 64
-Wear 9
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
-Affect -1 37 -1 -3 17 0 0
-Affect -1 37 -1 2 3 0 0
-ExDe runegrip gauntlets rare provenance~ Runegrip gauntlets, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178284003.
+AffD 'socket' 324 -1 -3 0 0 0
+Affect -1 43 -1 -4 24 0 0
+Affect -1 43 -1 2 4 0 0
+Affect -1 43 -1 8 12 0 0
+ExDe miregrasp abyss gauntlets epic provenance~ Miregrasp of the Abyss, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178738001.
 ~
 End
 
 #O
 Vnum 39828
 Nest 0
-Name ironbrace vambraces rare~
-ShD  Ironbrace vambraces~
-Desc Ironbrace vambraces lie here.~
+Name ashbrace abyss vambraces epic~
+ShD  Ashbrace of the Abyss~
+Desc Ashbrace of the Abyss lie here.~
 ExtF 64
-Wear 10
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 5 12 0 0
-Affect -1 37 -1 -3 24 0 0
-ExDe ironbrace vambraces rare provenance~ Ironbrace vambraces, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178285000.
+AffD 'socket' 312 -1 31 0 0 0
+Affect -1 43 -1 -9 17 0 0
+ExDe ashbrace abyss vambraces epic provenance~ Ashbrace of the Abyss, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178738002.
 ~
 End
 
 #O
 Vnum 39830
 Nest 0
-Name gravemantle cloak rare~
-ShD  Gravemantle, a cloak~
-Desc Gravemantle, a cloak lies here.~
+Name ravenmantle devota mantle epic~
+ShD  Ravenmantle of Devota~
+Desc Ravenmantle of Devota lies here.~
 ExtF 64
-Wear 12
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 312 -1 18 0 0 0
-Affect -1 37 -1 31 12 0 0
-Affect -1 37 -1 5 12 0 0
-Affect -1 37 -1 1 4 0 0
-ExDe gravemantle cloak rare provenance~ Gravemantle, a cloak, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178285001.
+AffD 'socket' 312 -1 31 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 16 12 0 0
+Affect -1 43 -1 2 4 0 0
+Affect -1 43 -1 -14 17 0 0
+ExDe ravenmantle devota mantle epic provenance~ Ravenmantle of Devota, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178738003.
 ~
 End
 
 #O
 Vnum 39831
 Nest 0
-Name thornbinding belt rare~
-ShD  Thornbinding, a belt~
-Desc Thornbinding, a belt lies here.~
+Name rimecinch valhalla girdle epic~
+ShD  Rimecinch of Valhalla~
+Desc Rimecinch of Valhalla lies here.~
 ExtF 64
-Wear 13
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -6 0 0 0
-Affect -1 37 -1 -6 17 0 0
-Affect -1 37 -1 2 3 0 0
-ExDe thornbinding belt rare provenance~ Thornbinding, a belt, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178285002.
+AffD 'socket' 303 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 1 4 0 0
+Affect -1 43 -1 2 3 0 0
+ExDe rimecinch valhalla girdle epic provenance~ Rimecinch of Valhalla, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178739000.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name mireband bracer rare~
-ShD  Mireband, a bracer~
-Desc Mireband, a bracer lies here.~
+Name duskcuff breas cuff epic~
+ShD  Duskcuff of Breas~
+Desc Duskcuff of Breas lies here.~
 ExtF 64
-Wear 15
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 312 -1 18 0 0 0
-Affect -1 37 -1 3 18 0 0
-Affect -1 37 -1 23 12 0 0
-Affect -1 37 -1 1 4 0 0
-ExDe mireband bracer rare provenance~ Mireband, a bracer, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178285003.
+AffD 'socket' 312 -1 31 0 0 0
+Affect -1 43 -1 -9 17 0 0
+ExDe duskcuff breas cuff epic provenance~ Duskcuff of Breas, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178739001.
 ~
 End
 
 #O
 Vnum 39832
 Nest 0
-Name runecuff bracer rare~
-ShD  Runecuff, a bracer~
-Desc Runecuff, a bracer lies here.~
+Name emberband valhalla bracer epic~
+ShD  Emberband of Valhalla~
+Desc Emberband of Valhalla lies here.~
 ExtF 64
-Wear 14
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
-Affect -1 37 -1 2 4 0 0
-Affect -1 37 -1 -3 24 0 0
-Affect -1 37 -1 15 12 0 0
-Affect -1 37 -1 -3 24 0 0
-ExDe runecuff bracer rare provenance~ Runecuff, a bracer, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178286000.
+AffD 'socket' 317 -1 -11 0 0 0
+Affect -1 43 -1 -9 17 0 0
+ExDe emberband valhalla bracer epic provenance~ Emberband of Valhalla, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178739002.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name ravencoil ring rare~
-ShD  Ravencoil, a ring~
-Desc Ravencoil, a ring lies here.~
+Name embercoil dresden band epic~
+ShD  Embercoil of Dresden~
+Desc Embercoil of Dresden lies here.~
 ExtF 64
-Wear 2
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 303 -1 1 0 0 0
+Val  1 1 1 1 0
+AffD 'socket' 303 -1 2 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 -6 17 0 0
-ExDe ravencoil ring rare provenance~ Ravencoil, a ring, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178286001.
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 2 5 0 0
+Affect -1 43 -1 4 19 0 0
+Affect -1 43 -1 2 3 0 0
+ExDe embercoil dresden band epic provenance~ Embercoil of Dresden, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178739003.
 ~
 End
 
 #O
 Vnum 39833
 Nest 0
-Name ravenloop ring rare~
-ShD  Ravenloop, a ring~
-Desc Ravenloop, a ring lies here.~
+Name wrathloop abyss signet epic~
+ShD  Wrathloop of the Abyss~
+Desc Wrathloop of the Abyss lies here.~
 ExtF 64
-Wear 1
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
+AffD 'socket' 317 -1 -11 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 1 12 0 0
-Affect -1 37 -1 2 3 0 0
-Affect -1 37 -1 -3 24 0 0
-ExDe ravenloop ring rare provenance~ Ravenloop, a ring, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178286002.
+Affect -1 43 -1 2 3 0 0
+Affect -1 43 -1 2 4 0 0
+Affect -1 43 -1 -1 24 0 0
+ExDe wrathloop abyss signet epic provenance~ Wrathloop of the Abyss, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178740000.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name duskcharm torc rare~
-ShD  Duskcharm, a torc~
-Desc Duskcharm, a torc lies here.~
+Name grimcharm wastes amulet epic~
+ShD  Grimcharm of the Wastes~
+Desc Grimcharm of the Wastes lies here.~
 ExtF 64
-Wear 4
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 304 -1 1 0 0 0
+Val  13 13 13 13 0
+AffD 'socket' 312 -1 31 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 -3 24 0 0
-Affect -1 37 -1 14 12 0 0
-ExDe duskcharm torc rare provenance~ Duskcharm, a torc, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178286003.
+Affect -1 43 -1 -4 24 0 0
+Affect -1 43 -1 2 5 0 0
+Affect -1 43 -1 -4 24 0 0
+ExDe grimcharm wastes amulet epic provenance~ Grimcharm of the Wastes, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178740001.
 ~
 End
 
 #O
 Vnum 39834
 Nest 0
-Name bonecharm pendant rare~
-ShD  Bonecharm, a pendant~
-Desc Bonecharm, a pendant lies here.~
+Name stormcharm branani pendant epic~
+ShD  Stormcharm of Branani~
+Desc Stormcharm of Branani lies here.~
 ExtF 64
-Wear 3
-Lev  37
-Cost 2265288
+Wear -1
+Lev  43
+Cost 3948948
 Cond 100
 Repd 0
-AffD 'socket' 324 -1 -2 0 0 0
+Val  5 5 5 5 0
+AffD 'socket' 312 -1 31 0 0 0
 AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 -8 17 0 0
-Affect -1 37 -1 2 3 0 0
-ExDe bonecharm pendant rare provenance~ Bonecharm, a pendant, item level 37.
-Quality: rare; made for a mage.
-Made in the warden's hall, 2026-12-25; serial 1798178287000.
+Affect -1 43 -1 -4 24 0 0
+Affect -1 43 -1 2 3 0 0
+Affect -1 43 -1 4 19 0 0
+Affect -1 43 -1 40 13 0 0
+ExDe stormcharm branani pendant epic provenance~ Stormcharm of Branani, item level 43.
+Quality: epic; made for a mage.
+Made in the warden's hall, 2026-12-25; serial 1798178740002.
 ~
-End
-
-#O
-Vnum 30400
-Nest 0
-Wear -1
-Lev  2
-Cost 1000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30232
-Nest 0
-Wear -1
-Lev  4
-Cost 0
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30222
-Nest 0
-Wear -1
-Lev  6
-Cost 25000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30401
-Nest 0
-Wear -1
-Lev  8
-Cost 2000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30410
-Nest 0
-Wear -1
-Lev  12
-Cost 36450000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30402
-Nest 0
-Wear -1
-Lev  14
-Cost 3000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30411
-Nest 0
-Wear -1
-Lev  16
-Cost 61250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30403
-Nest 0
-Wear -1
-Lev  20
-Cost 4000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30412
-Nest 0
-Wear -1
-Lev  22
-Cost 101250000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30404
-Nest 0
-Wear -1
-Lev  27
-Cost 5000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30413
-Nest 0
-Wear -1
-Lev  30
-Cost 145800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30695
-Nest 0
-ShD  6 bombs~
-ExtF 0
-Wear -1
-Lev  1
-Cost 200000
-Cond 100
-Repd 0
-Val  6 0 0 0 0
-End
-
-#O
-Vnum 30546
-Nest 0
-ExtF 0
-Wear 0
-Lev  5
-Cost 600000
-Cond 100
-Repd 0
-Val  0 0 -1 0 0
-End
-
-#O
-Vnum 30543
-Nest 0
-ExtF 0
-Wear -1
-Lev  8
-Cost 800000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30245
-Nest 0
-Wear -1
-Lev  38
-Cost 0
-Cond 100
-Repd 0
-Spell 3 'acid blast'
-End
-
-#O
-Vnum 16
-Nest 0
-ShD  the guts of a zol~
-Desc A steaming pile of a zol's entrails is lying here.~
-Wear -1
-Time 2
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 30737
-Nest 0
-Wear -1
-Lev  40
-Cost 80000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30735
-Nest 0
-Wear -1
-Lev  40
-Cost 80000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30677
-Nest 0
-Wear -1
-Lev  40
-Cost 80000000
-Cond 100
-Repd 0
-Affect -1 40 -1 4 17 0 0
-Affect -1 40 -1 -1 20 0 0
-Affect -1 40 -1 -1 4 0 0
-End
-
-#O
-Vnum 30378
-Nest 0
-Wear -1
-Lev  40
-Cost 80000000
-Cond 100
-Repd 0
-Affect -1 40 -1 3 24 0 0
-Affect -1 40 -1 -2 24 0 0
-End
-
-#O
-Vnum 30587
-Nest 0
-Wear -1
-Lev  40
-Cost 96000000
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 30596
-Nest 0
-Wear -1
-Lev  40
-Cost 80000000
-Cond 100
-Repd 0
-Affect -1 40 -1 1 24 0 0
-Affect -1 40 -1 2 20 0 0
-End
-
-#O
-Vnum 12
-Nest 0
-ShD  the head of Gohma~
-Desc The severed head of Gohma is lying here.~
-Wear -1
-Time 4
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
-Vnum 30405
-Nest 0
-Wear -1
-Lev  33
-Cost 6000000
-Cond 100
-Repd 0
 End
 
 #STASH
