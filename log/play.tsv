@@ -32525,3 +32525,24 @@
 1798175081	cmd	DaBotTwo	24	30469	hyrule.are	fighting	7	0	fight	flee		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
 1798175082	cmd	DaBotTwo	24	30469	hyrule.are	standing	7	0	-	flee		You aren't fighting anyone.	-	-
 1798175083	cmd	DaBotTwo	24	30469	hyrule.are	standing	8	0	-	cast	'cure serious'	You feel better!	-	-
+1798175089	cmd	DaBotTwo	24	30469	hyrule.are	standing	14	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798175089	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798175089	cmd	DaBotTwo	24	30469	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798175095	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Level 4: Hall of the Twin Necks //   A vast hall of scorched stone opens beneath a ceiling blackened by fire. // Twin fans of soot spread from the north wall where two long dragon necks	-	+
+1798175095	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798175096	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798175096	cmd	DaBotTwo	24	30470	hyrule.are	standing	100	0	-	cast	'flamestrike' gleeok	Your flamestrike DISEMBOWELS Gleeok!	-	-
+1798175099	cmd	DaBotTwo	24	30470	hyrule.are	fighting	99	0	fight	cast	'flamestrike'	Your flamestrike grazes Gleeok.	-	-
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30633	the Snake's key	key	20	0	guardian-key	-
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30666	a coiled-snake shield	armor	27	36450000	autoloot	corpse of Gleeok
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30668	a twin-horned helm	armor	27	36450000	autoloot	corpse of Gleeok
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30721	a coiled-serpent ring	armor	27	36450000	autoloot	corpse of Gleeok
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30369	the Heart Guard of the Snake	armor	27	36450000	autoloot	corpse of Gleeok
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30585	the Gleeok twin-fang glaive	weapon	27	43740000	autoloot	corpse of Gleeok
+1798175102	got	DaBotTwo	24	30470	hyrule.are	30594	the Snake's Heart Container	armor	27	36450000	autoloot	corpse of Gleeok
+1798175102	coin	DaBotTwo	24	30470	hyrule.are	+2000000	loot	autoloot	corpse of Gleeok	15088697637
+1798175102	coin	DaBotTwo	24	30470	hyrule.are	+5000	loot	autoloot	corpse of Gleeok	15088702637
+1798175102	coin	DaBotTwo	24	30470	hyrule.are	+80	loot	autoloot	corpse of Gleeok	15088702717
+1798175102	coin	DaBotTwo	24	30470	hyrule.are	+750000	loot	autoloot	corpse of Gleeok	15089452717
+1798175102	coin	DaBotTwo	24	30470	hyrule.are	+60	loot	cast	corpse of Gleeok	15089452777
+1798175102	cmd	DaBotTwo	24	30470	hyrule.are	fighting	99	2	fight	cast	'flamestrike'	Your flamestrike wounds Gleeok. // Gleeok is DEAD!! // You receive 337 experience points.	-	+
