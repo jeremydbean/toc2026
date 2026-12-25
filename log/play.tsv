@@ -31720,3 +31720,14 @@
 1798174259	cmd	DaBotTwo	17	30449	hyrule.are	fighting	31	0	fight	cast	'cure critical'	You lost your concentration.	-	-
 1798174262	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	time		It is 10 o'clock am, Day of the Sun, 20th the Month of the Battle. // TOC started up at Fri Dec 25 00:55:28 2026 // The system time is Fri Dec 25 04:51:02 2026	-	+
 1798174263	cmd	DaBotTwo	17	30449	hyrule.are	fighting	20	0	fight	cast	'cure critical'	You feel better!	-	-
+1798174266	cmd	DaBotTwo	17	30449	hyrule.are	fighting	24	0	fight	cast	'cure critical'	You feel better!	-	-
+1798174269	cmd	DaBotTwo	17	30449	hyrule.are	fighting	27	0	fight	cast	'cure critical'	You lost your concentration.	-	-
+1798174272	cmd	DaBotTwo	17	30449	hyrule.are	fighting	19	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798174274	cmd	DaBotTwo	17	30449	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798174276	cmd	DaBotTwo	17	30449	hyrule.are	fighting	13	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798174278	cmd	DaBotTwo	17	30449	hyrule.are	fighting	1	0	fight	flee		PANIC! You couldn't escape!	-	-
+1798174280	death	DaBotTwo	17	30449	hyrule.are	mob 30305 Manhandla	killer_lvl=22 last=15 pound hp_before=4 from=30305 age=0s big=15 pound from=30305 age=0s max_hp=273 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=86 burst_secs=10 cause=(violence)
+1798174280	achieved	DaBotTwo	17	30449	hyrule.are	fifty-deaths	30	2012	(violence)
+1798174280	area	DaBotTwo	17	4216	dresden_xmas.are	hyrule.are	dresden_xmas.are	481	death
+1798174283	cmd	DaBotTwo	17	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798174284	cmd	DaBotTwo	17	4216	dresden_xmas.are	standing	0	0	-	restore	dabottwo	DaBotTwo restored.	-	-
