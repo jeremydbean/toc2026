@@ -8758,3 +8758,17 @@
 1798185710	got	DaBotTwo	6	2	Monk 	30410	L1	obj=30600 obj_name=a_recovery_heart type=potion obj_level=2 how=autoloot from=corpse_of_a_red_goriya
 1798185713	got	DaBotTwo	6	2	Monk 	30410	L1	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=get from=the_floor
 1798185715	engage	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus foe_hp=100 foe_max=173 party=1 levels=6 classes=Monk  hps=100 buffs=SH
+1798185876	guardian-down	DaBotTwo	6	2	Monk 	30413	L1	foe=30222 foe_name=Aquamentus secs=161 foe_max=173 party=1 levels=6 classes=Monk  hps=37 buffs=S
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30630 obj_name=the_Eagle's_key type=key obj_level=2 how=guardian-key from=-
+1798185876	cleared	DaBotTwo	6	2	Monk 	30413	L1	foes=0
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30651 obj_name=a_horn-crested_helm type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30703 obj_name=a_pair_of_horn-guard_sleeves type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30653 obj_name=an_Eagle-feather_cloak type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30339 obj_name=the_Heart_Guard_of_the_Eagle type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30582 obj_name=an_Aquamentus_horn-spear type=weapon obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798185876	got	DaBotTwo	6	2	Monk 	30413	L1	obj=30591 obj_name=the_Eagle's_Heart_Container type=armor obj_level=8 how=autoloot from=corpse_of_Aquamentus
+1798185885	got	DaBotTwo	6	2	Monk 	30414	L1	obj=30400 obj_name=the_first_Triforce_shard type=treasure obj_level=2 how=get from=the_Eagle's_treasure_chest
+1798185886	leave	DaBotTwo	6	2	Monk 	30414	L1	to=over how=enter secs=422 hp=37
+1798185886	enter	DaBotTwo	6	2	Monk 	30271	over	from=L1 how=enter hp=37
+1798185886	crumbled	DaBotTwo	6	2	Monk 	30271	over	dungeon=1 maps=0 compasses=0 keys=1 guardian_keys=0 why=left how=(hyrule_crumble) of=-
+1798185888	leave	DaBotTwo	6	2	Monk 	30271	over	to=out how=goto secs=2 hp=37
