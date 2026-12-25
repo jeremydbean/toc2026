@@ -6910,3 +6910,7 @@
 1798163398	got	DaBotTwo	6	2	Monk 	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798163398	got	DaBotTwo	6	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798163407	enter	DaBotTwo	6	2	Monk 	30200	over	from=out how=enter hp=100
+1798163414	leave	DaBotTwo	6	2	Monk 	30271	over	to=L1 how=down secs=7 hp=100
+1798163414	enter	DaBotTwo	6	2	Monk 	30401	L1	from=over how=down hp=100
+1798163423	cleared	DaBotTwo	6	2	Monk 	30400	L1	foes=0
+1798163426	got	DaBotTwo	6	2	Monk 	30400	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
