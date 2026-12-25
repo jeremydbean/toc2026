@@ -47402,3 +47402,41 @@
 1798159341	cmd	DaBotTwo	31	30492	hyrule.are	fighting	15	0	fight	flee		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
 1798159342	cmd	DaBotTwo	31	30492	hyrule.are	standing	15	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798159344	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798159351	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798159351	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	unlock	west	It's not closed.	-	-
+1798159351	cmd	DaBotTwo	31	30492	hyrule.are	standing	100	0	-	open	west	It's already open.	-	-
+1798159352	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	west		Level 5: Ossuary //   Bones are stacked in neat niches from floor to ceiling, and a trodden path // of linen scraps crosses between them where the wrapped dead walk their	-	+
+1798159352	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	unlock	west	There is no door to the west, just open passage.	-	-
+1798159352	cmd	DaBotTwo	31	30491	hyrule.are	standing	100	0	-	open	west	There is no door to the west, just open passage.	-	-
+1798159352	refused	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798159353	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798159353	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	open	west	There is no door to the west, just open passage.	-	-
+1798159353	refused	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798159353	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798159354	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	open	west	There is no door to the west, just open passage.	-	-
+1798159354	refused	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798159354	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	unlock	west	You can't do that, you're fighting!	-	-
+1798159354	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	open	west	There is no door to the west, just open passage.	-	-
+1798159355	refused	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798159355	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	kick		Your kick misses a gibdo.	-	-
+1798159358	cmd	DaBotTwo	31	30491	hyrule.are	fighting	96	0	fight	bash		You SLAM into a gibdo, and send it flying! // Your bash grazes a gibdo.	-	-
+1798159364	cmd	DaBotTwo	31	30491	hyrule.are	fighting	90	0	fight	trip		Your trip misses a gibdo.	-	-
+1798159366	coin	DaBotTwo	31	30491	hyrule.are	+14800	loot	autoloot	corpse of a gibdo	14469303375
+1798159366	coin	DaBotTwo	31	30491	hyrule.are	+38	loot	autoloot	corpse of a gibdo	14469303413
+1798159366	coin	DaBotTwo	31	30491	hyrule.are	+710000	loot	autoloot	corpse of a gibdo	14470013413
+1798159366	coin	DaBotTwo	31	30491	hyrule.are	+62	loot	(violence)	corpse of a gibdo	14470013475
+1798159367	cmd	DaBotTwo	31	30491	hyrule.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798159368	cmd	DaBotTwo	31	30491	hyrule.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798159368	got	DaBotTwo	31	30491	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798159368	cmd	DaBotTwo	31	30491	hyrule.are	standing	90	0	-	get	all	You get a small key.	-	-
+1798159368	cmd	DaBotTwo	31	30491	hyrule.are	standing	90	0	-	get	key	I see no key here.	-	-
+1798159368	cmd	DaBotTwo	31	30491	hyrule.are	standing	90	0	-	get	key	I see no key here.	-	-
+1798159369	cmd	DaBotTwo	31	30491	hyrule.are	standing	90	0	-	wear	all		-	-
+1798159369	cmd	DaBotTwo	31	30490	hyrule.are	standing	90	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
+1798159370	cmd	DaBotTwo	31	30490	hyrule.are	standing	90	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798159371	cmd	DaBotTwo	31	30490	hyrule.are	standing	90	0	-	open	west	Ok.	-	-
+1798159371	cmd	DaBotTwo	31	30489	hyrule.are	standing	90	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798159371	cmd	DaBotTwo	31	30489	hyrule.are	standing	90	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798159372	cmd	DaBotTwo	31	30489	hyrule.are	standing	90	0	-	kill	digdogger	Your slash misses Digdogger. // Your slash hits Digdogger. // Digdogger parries your attack.	-	+
+1798159374	cmd	DaBotTwo	31	30489	hyrule.are	fighting	90	0	fight	bash		Your bash misses Digdogger. // You fall flat on your face!	-	-
+1798159383	cmd	DaBotTwo	31	30489	hyrule.are	fighting	81	0	fight	trip		You trip Digdogger and Digdogger goes down! // Your trip grazes Digdogger.	-	-
