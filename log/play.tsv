@@ -45784,3 +45784,11 @@
 1798190804	cmd	DaBotTwo	43	30543	hyrule.are	standing	100	0	-	wear	all		-	-
 1798190805	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	west		Level 7: Island Chamber //   A ring of still water surrounds a square island of flagstones in the middle // of this room, and the reflections of the walls ripple whenever a drop falls	-	+
 1798190806	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // A digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798190809	laid	-	0	0	-	2144	herb	47	a sprig of saffron	15074	campus.are	scatter
+1798190809	laid	-	0	0	-	2145	herb	53	a huckleberry	15229	campus.are	scatter
+1798190809	cmd	DaBotTwo	43	30542	hyrule.are	standing	100	0	-	kill	digdogger	A digdogger dodges your attack. // Your slash scratches a digdogger. // Your slash decimates a digdogger!	-	-
+1798190812	cmd	DaBotTwo	43	30542	hyrule.are	fighting	100	0	fight	kill	digdogger	You do the best you can!	-	-
+1798190812	cmd	DaBotTwo	43	30542	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798190814	cmd	DaBotTwo	43	30542	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798190817	cmd	DaBotTwo	43	30542	hyrule.are	fighting	89	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798190820	cmd	DaBotTwo	43	30542	hyrule.are	fighting	78	0	fight	bash		Your bash misses a digdogger. // You fall flat on your face!	-	-
