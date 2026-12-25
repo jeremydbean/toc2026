@@ -46983,3 +46983,65 @@
 1798226806	death	Alaric	48	16004	pirate.are	mob 16010 The bucaneer	killer_lvl=46 last=45 slice hp_before=22 from=16010 age=0s big=73 slice from=16010 age=51s max_hp=1512 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=167 burst_secs=6 cause=(violence)
 1798226806	area	Alaric	48	4216	dresden_xmas.are	pirate.are	dresden_xmas.are	374	death
 1798226832	cmd	Alaric	48	4216	dresden_xmas.are	resting	0	0	-	wake		You stand up.	-	-
+1798226832	cmd	Alaric	48	4216	dresden_xmas.are	standing	0	0	-	look		Death room. //   Hrm, since you're reading this, guess you died! // Please insert coin(s) to continue.	-	+
+1798226833	cmd	Alaric	48	4208	dresden_xmas.are	standing	0	0	-	down		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798226835	got	Alaric	48	4208	dresden_xmas.are	11	corpse of Alaric	pc corpse	48	0	tk	-
+1798226835	cmd	Alaric	48	4208	dresden_xmas.are	standing	0	10	-	tk	corpse	You concentrate and corpse of Alaric flies to your hand.	-	-
+1798226839	cmd	Alaric	48	4208	dresden_xmas.are	standing	0	4	-	drop	cor	You drop corpse of Alaric.	-	-
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3715	a mud school diploma	treasure	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3091	a potion of flying	potion	0	20000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3092	a potion of true sight	potion	0	31000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3092	a potion of true sight	potion	0	31000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3092	a potion of true sight	potion	0	31000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3092	a potion of true sight	potion	0	31000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3092	a potion of true sight	potion	0	31000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	6519	a box of birth control pills	pill	1	5100	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	64	a manticore's spine	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	80	a glass encased wing of a fairy	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	40	a clove	herb	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	20308	Hermione's beaded handbag	container	1	100000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39805	a pamphlet about the dungeons	trash	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	6519	a box of birth control pills	pill	1	5100	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	83	a vial of thessalhydra venom	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	56	a dragons claw	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	67	a beholder's eye	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	59	a patch of lycanthrope fur	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	55	a unicorn horn	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	58	some pixie dust	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3716	a war banner	light	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	3700	a sub issue mace	weapon	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	25106	a commoner's piwafwi	armor	17	10000000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	9943	lucky clover	light	5	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	9213	some platinum arm bands	armor	22	55660000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	4619	a great war helmet	armor	25	250000000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	7623	horseshoes	armor	25	1500000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	10059	(Shining) A Precious Starjewel	armor	33	40000000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	10059	(Shining) A Precious Starjewel	armor	33	40000000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	10048	some Black velvet robes	armor	32	22000000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	10047	(Chanted) Prayers to the Creator	weapon	31	20000000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16013	a pegleg	armor	41	14980000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16006	a pirate's ring	armor	43	22600000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16006	a pirate's ring	armor	43	22600000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	56	a dragons claw	spell component	0	0	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	717	a white bracer	armor	40	4500000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	717	a white bracer	armor	40	4500000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39837	a draught of deep healing	potion	46	352038	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	29901	a small wrapped gift	treasure	0	10000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39905	a perfect ruby	treasure	30	2755080	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39924	a flawless amethyst	treasure	24	1224960	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39933	a clear topaz	treasure	18	367488	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39933	a clear topaz	treasure	18	367488	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39934	a flawless topaz	treasure	24	1224960	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	39945	a perfect sapphire	treasure	30	2755080	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	725	Gauntlets of Bravery	armor	46	9500000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16022	a gold dagger	weapon	41	18910000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	721	Arthur's scabbard	armor	48	9500000	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16046	guano	pill	9	5400	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16046	guano	pill	9	5400	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	16046	guano	pill	9	5400	own-corpse	corpse of Alaric
+1798226840	got	Alaric	48	4208	dresden_xmas.are	10049	a Silver star-hilted dagger	weapon	32	23000000	own-corpse	corpse of Alaric
+1798226840	cmd	Alaric	48	4208	dresden_xmas.are	standing	0	1	-	get	all cor	You get a mud school diploma from corpse of Alaric. // You get a potion of flying from corpse of Alaric. // You get a potion of true sight from corpse of Alaric.	-	+
+1798226843	refused	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	(unknown)		Huh? Did you mean WEAR?	refusal:unknown-command	-
+1798226844	cmd	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	wear	all	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger. // You wear guano on your head.	-	+
+1798226845	cmd	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: // guano // guano	-	+
+1798226846	cmd	Alaric	48	4208	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) lucky clover // <worn on finger>    a pirate's ring	-	+
