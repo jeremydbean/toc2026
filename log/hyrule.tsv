@@ -8513,3 +8513,6 @@
 1798182341	got	DaBotTwo	24	2	Necro	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798182342	got	DaBotTwo	24	2	Necro	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798182342	got	DaBotTwo	24	2	Necro	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798182357	enter	DaBotTwo	24	2	Necro	30200	over	from=out how=enter hp=100
+1798182363	leave	DaBotTwo	24	2	Necro	30253	over	to=L4 how=enter secs=6 hp=100
+1798182363	enter	DaBotTwo	24	2	Necro	30456	L4	from=over how=enter hp=100
