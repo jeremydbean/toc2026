@@ -36584,3 +36584,54 @@
 1798178696	cmd	DaBotTwo	38	30519	hyrule.are	fighting	94	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Gohma!	-	-
 1798178700	cmd	DaBotTwo	38	30519	hyrule.are	fighting	91	0	fight	cast	'acid blast'	Your acid blast maims Gohma!	-	-
 1798178703	cmd	DaBotTwo	38	30519	hyrule.are	fighting	90	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Gohma!	-	-
+1798178706	cmd	DaBotTwo	38	30519	hyrule.are	fighting	84	0	fight	cast	'acid blast'	Your acid blast decimates Gohma!	-	-
+1798178709	cmd	DaBotTwo	38	30519	hyrule.are	fighting	78	0	fight	cast	'acid blast'	Your acid blast ^^^ DESTROYS ^^^ Gohma!	-	-
+1798178713	cmd	DaBotTwo	38	30519	hyrule.are	fighting	72	0	fight	cast	'acid blast'	Your acid blast *** DEMOLISHES *** Gohma!	-	-
+1798178716	cmd	DaBotTwo	38	30519	hyrule.are	fighting	71	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> Gohma! // Gohma's armored eye closes; only an arrow from Hyrule's short bow can finish the blow.  WIELD SHORT BOW and SHOOT GOHMA.	-	-
+1798178719	cmd	DaBotTwo	38	30519	hyrule.are	fighting	70	0	fight	remove	weapon	You do not have that item.	-	-
+1798178719	cmd	DaBotTwo	38	30519	hyrule.are	fighting	67	0	fight	wield	'short bow'	You stop using Nightfang, a knife. // You wield a short bow. // You feel quite confident with a short bow.	-	-
+1798178719	coin	DaBotTwo	38	30519	hyrule.are	-10000	spent	shoot	-	15263388076
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30635	the Dragon's key	key	33	0	guardian-key	-
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30737	a pair of pincer gauntlets	armor	40	80000000	autoloot	corpse of Gohma
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30735	a carapace cuirass	armor	40	80000000	autoloot	corpse of Gohma
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30677	a dragon-crested helm	armor	40	80000000	autoloot	corpse of Gohma
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30378	the Heart Guard of the Dragon	armor	40	80000000	autoloot	corpse of Gohma
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30587	the Gohma eye-lance	weapon	40	96000000	autoloot	corpse of Gohma
+1798178719	got	DaBotTwo	38	30519	hyrule.are	30596	the Dragon's Heart Container	armor	40	80000000	autoloot	corpse of Gohma
+1798178719	coin	DaBotTwo	38	30519	hyrule.are	+16600	loot	autoloot	corpse of Gohma	15263404676
+1798178719	coin	DaBotTwo	38	30519	hyrule.are	+316	loot	autoloot	corpse of Gohma	15263404992
+1798178719	coin	DaBotTwo	38	30519	hyrule.are	+1250000	loot	autoloot	corpse of Gohma	15264654992
+1798178719	coin	DaBotTwo	38	30519	hyrule.are	+86	loot	shoot	corpse of Gohma	15264655078
+1798178719	cmd	DaBotTwo	38	30519	hyrule.are	fighting	67	2	fight	shoot	gohma	You draw, aim at Gohma and let an arrow fly. // Your arrow grazes Gohma. // Gohma is DEAD!!	-	+
+1798178722	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	remove	bow	You stop using a short bow.	-	-
+1798178723	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	remove	arrow	You stop using a quiver of arrows.	-	-
+1798178723	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	wear	upgrade	You wield Duskedge, a knife. // You feel quite confident with Duskedge, a knife.	-	-
+1798178723	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798178723	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	get	all corpse	I see no corpse here.	-	-
+1798178724	got	DaBotTwo	38	30519	hyrule.are	12	the head of Gohma	trash	0	0	get	the floor
+1798178724	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	get	all	You get the head of Gohma.	-	-
+1798178724	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	get	key	I see no key here.	-	-
+1798178724	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	wear	all	You must be level 40 to use the Dragon's Heart Container. // You must be level 40 to use the Gohma eye-lance. // You must be level 40 to use the Heart Guard of the Dragon.	-	+
+1798178724	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	get	all corpse	I see no corpse here.	-	-
+1798178725	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	get	key	I see no key here.	-	-
+1798178725	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798178725	cmd	DaBotTwo	38	30519	hyrule.are	standing	67	0	-	open	north	Ok.	-	-
+1798178725	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	north		Level 6: Dragon's Glowing Sanctum //   Polished red stone glows with a soft golden light in this sanctum, warming // the dragon carvings along its walls, every one turned toward an iron-banded	-	+
+1798178726	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	get	all corpse	I see no corpse here.	-	-
+1798178726	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	get	key	I see no key here.	-	-
+1798178726	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	unlock	north	I see no door north here.	-	-
+1798178726	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	open	north	I see no door north here.	-	-
+1798178727	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	north		Alas, you cannot go that way.	-	-
+1798178727	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	unlock	chest	*Click*	-	-
+1798178727	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	0	-	open	chest	Ok.	-	-
+1798178728	got	DaBotTwo	38	30524	hyrule.are	30405	the sixth Triforce shard	treasure	33	6000000	get	the Dragon's treasure chest
+1798178728	item	DaBotTwo	38	30524	hyrule.are	30635	the Dragon's key	type=key level=33 worn=1 nested=0 timer=0 cond=100 inside=0	get
+1798178728	cmd	DaBotTwo	38	30524	hyrule.are	standing	67	9	-	get	all chest	You get the sixth Triforce shard from the Dragon's treasure chest. // The Dragon's key crumbles away in your hand, its work done.	-	-
+1798178729	cmd	DaBotTwo	38	30282	hyrule.are	standing	67	0	-	enter	light	You enter the Dragon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Dragon's Gate	-	+
+1798178729	item	DaBotTwo	38	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798178729	item	DaBotTwo	38	30282	hyrule.are	30227	a small key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798178729	item	DaBotTwo	38	30282	hyrule.are	30485	the Dragon dungeon map	type=map level=33 worn=0 nested=0 timer=0 cond=100 inside=0	crumbled leaving Level 6
+1798178730	cmd	DaBotTwo	38	30282	hyrule.are	standing	67	0	-	enter	portal	You do not see that here.	-	-
+1798178732	area	DaBotTwo	38	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	427	goto
+1798178732	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	67	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798178733	cmd	DaBotTwo	38	2	limbo_xmas.are	standing	67	0	-	wake		You are already standing.	-	-
