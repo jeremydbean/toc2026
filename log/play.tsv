@@ -57160,3 +57160,19 @@
 1798168980	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
 1798168996	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
 1798169002	laid	-	0	0	-	2465	component	64	a manticore's spine	29540	lud.are	scatter
+1798169012	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a stalfos.	-	-
+1798169027	cmd	DaBotTwo	6	30402	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1798169036	got	DaBotTwo	6	30402	hyrule.are	30600	a recovery heart	potion	2	20000	autoloot	corpse of a stalfos
+1798169036	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	autoloot	corpse of a stalfos	14963134190
+1798169036	coin	DaBotTwo	6	30402	hyrule.are	+8	loot	(violence)	corpse of a stalfos	14963134198
+1798169037	got	DaBotTwo	6	30402	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798169037	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
+1798169038	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798169038	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798169038	cmd	DaBotTwo	6	30402	hyrule.are	standing	100	0	-	wear	all	You hold a recovery heart in your hands.	-	-
+1798169039	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	west		Level 1: Eagle Gate //   Cold teal stone rises on every side of this first chamber, the walls carved // with rows of grim, staring faces and a great eagle spreading its wings	-	+
+1798169040	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	unlock	north	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798169041	cmd	DaBotTwo	6	30401	hyrule.are	standing	100	0	-	open	north	Ok.	-	-
+1798169041	cmd	DaBotTwo	6	30403	hyrule.are	standing	100	0	-	north		Level 1: Rattling Passage //   A row of squat stone blocks runs across the middle of this chamber, // dividing it into two narrow lanes. Bones have been kicked into the corners	-	+
+1798169042	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	north		Level 1: Diamond-Tiled Crossing //   Four ways meet in this broad chamber, its floor laid in worn diamond- // patterned tiles around a square of raised blocks. Bones and a broken shield	-	+
+1798169043	cmd	DaBotTwo	6	30405	hyrule.are	standing	100	0	-	kill	stalfos	Your stab scratches a stalfos. // Your stab misses a stalfos.	-	-
