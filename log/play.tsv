@@ -31029,3 +31029,41 @@
 1798173588	cmd	DaBotTwo	11	30430	hyrule.are	fighting	55	0	fight	cast	'cause serious'	Your spell scratches a rope.	-	-
 1798173592	cmd	DaBotTwo	11	30430	hyrule.are	fighting	55	0	fight	time		It is 12 o'clock am, Day of the Sun, 20th the Month of the Battle. // TOC started up at Fri Dec 25 00:55:28 2026 // The system time is Fri Dec 25 04:39:52 2026	-	+
 1798173592	cmd	DaBotTwo	11	30430	hyrule.are	fighting	55	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798173595	cmd	DaBotTwo	11	30430	hyrule.are	fighting	53	0	fight	cast	'cause serious'	Your spell scratches a rope.	-	-
+1798173598	cmd	DaBotTwo	11	30430	hyrule.are	fighting	50	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798173601	cmd	DaBotTwo	11	30430	hyrule.are	fighting	50	0	fight	cast	'cause serious'	Your spell grazes a rope.	-	-
+1798173604	cmd	DaBotTwo	11	30430	hyrule.are	fighting	47	0	fight	cast	'cure serious'	You feel better!	-	-
+1798173607	coin	DaBotTwo	11	30430	hyrule.are	+500	loot	autoloot	corpse of a rope	15083199447
+1798173607	coin	DaBotTwo	11	30430	hyrule.are	+23	loot	autoloot	corpse of a rope	15083199470
+1798173607	coin	DaBotTwo	11	30430	hyrule.are	+100000	loot	autoloot	corpse of a rope	15083299470
+1798173607	coin	DaBotTwo	11	30430	hyrule.are	+20	loot	cast	corpse of a rope	15083299490
+1798173607	cmd	DaBotTwo	11	30430	hyrule.are	fighting	55	1	fight	cast	'cause serious'	Your spell scratches a rope. // A rope is DEAD!! // You receive 130 experience points.	-	+
+1798173611	cmd	DaBotTwo	11	30430	hyrule.are	standing	55	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798173612	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798173612	cmd	DaBotTwo	11	30432	hyrule.are	standing	100	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Smoke-Stained Antechamber //   Gouged walls and scattered stone chips mark this chamber below the	-	+
+1798173614	cmd	DaBotTwo	11	30432	hyrule.are	standing	100	0	-	cast	'cause serious' goriya	Your spell wounds a red goriya.	-	-
+1798173616	skill	DaBotTwo	11	30432	hyrule.are	mace	76	77	success	(violence)
+1798173617	cmd	DaBotTwo	11	30432	hyrule.are	fighting	100	0	fight	cast	'cause serious'	Your spell scratches a red goriya.	-	-
+1798173621	cmd	DaBotTwo	11	30432	hyrule.are	fighting	97	0	fight	cast	'cause serious'	Your spell mauls a red goriya.	-	-
+1798173624	cmd	DaBotTwo	11	30432	hyrule.are	fighting	97	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798173627	cmd	DaBotTwo	11	30432	hyrule.are	fighting	92	0	fight	cast	'cause serious'	Your spell scratches a red goriya.	-	-
+1798173629	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=2 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=54 mobs_fought=14 secs=900
+1798173630	cmd	DaBotTwo	11	30432	hyrule.are	fighting	92	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798173633	cmd	DaBotTwo	11	30432	hyrule.are	fighting	88	0	fight	cast	'cause serious'	Your spell grazes a red goriya.	-	-
+1798173636	cmd	DaBotTwo	11	30432	hyrule.are	fighting	84	0	fight	cast	'cause serious'	Your spell scratches a red goriya.	-	-
+1798173640	cmd	DaBotTwo	11	30432	hyrule.are	fighting	84	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798173643	cmd	DaBotTwo	11	30432	hyrule.are	fighting	79	0	fight	cast	'cause serious'	Your spell grazes a red goriya.	-	-
+1798173646	cmd	DaBotTwo	11	30432	hyrule.are	fighting	79	0	fight	cast	'cause serious'	Your spell injures a red goriya.	-	-
+1798173649	cmd	DaBotTwo	11	30432	hyrule.are	fighting	79	0	fight	time		It is 12 o'clock am, Day of the Sun, 20th the Month of the Battle. // TOC started up at Fri Dec 25 00:55:28 2026 // The system time is Fri Dec 25 04:40:49 2026	-	+
+1798173650	coin	DaBotTwo	11	30432	hyrule.are	+200	loot	autoloot	corpse of a red goriya	15083299690
+1798173650	coin	DaBotTwo	11	30432	hyrule.are	+19	loot	autoloot	corpse of a red goriya	15083299709
+1798173650	coin	DaBotTwo	11	30432	hyrule.are	+10000	loot	autoloot	corpse of a red goriya	15083309709
+1798173650	coin	DaBotTwo	11	30432	hyrule.are	+20	loot	cast	corpse of a red goriya	15083309729
+1798173650	cmd	DaBotTwo	11	30432	hyrule.are	fighting	79	1	fight	cast	'cause serious'	Your spell wounds a red goriya. // A red goriya is DEAD!! // You receive 100 experience points.	-	+
+1798173654	cmd	DaBotTwo	11	30435	hyrule.are	standing	79	0	-	north		The shutter opens now that the chamber is clear. // Level 2: Dodongo's Lair //   A broad, low chamber that stinks of smoke and scorched rock, its floor	-	+
+1798173654	cmd	DaBotTwo	11	30435	hyrule.are	standing	79	0	-	north		Alas, you cannot go that way.	-	-
+1798173654	cmd	DaBotTwo	11	30435	hyrule.are	standing	79	0	-	north		Alas, you cannot go that way.	-	-
+1798173654	cmd	DaBotTwo	11	30435	hyrule.are	standing	79	0	-	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798173657	cmd	DaBotTwo	11	30435	hyrule.are	fighting	60	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798173660	cmd	DaBotTwo	11	30435	hyrule.are	fighting	55	0	fight	bomb	dodongo	You roll a bomb beneath The Dodongo. It swallows it -- and the blast tears through its hide! // You *** DEVASTATE *** The Dodongo!	-	-
+1798173663	cmd	DaBotTwo	11	30435	hyrule.are	fighting	39	0	fight	cast	'cure serious'	You feel better!	-	-
