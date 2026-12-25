@@ -8981,3 +8981,7 @@
 1798189582	got	DaBotTwo	37	2	Monk 	30516	L6	obj=30605 obj_name=a_recovery_heart type=potion obj_level=33 how=autoloot from=corpse_of_a_like_like
 1798189680	cleared	DaBotTwo	38	2	Monk 	30516	L6	foes=0
 1798189681	got	DaBotTwo	38	2	Monk 	30516	L6	obj=30485 obj_name=the_Dragon_dungeon_map type=map obj_level=33 how=get from=the_floor
+1798189740	got	DaBotTwo	38	2	Monk 	30507	L6	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=(violence) from=-
+1798189740	cleared	DaBotTwo	38	2	Monk 	30507	L6	foes=0
+1798189743	leave	DaBotTwo	38	2	Monk 	30507	L6	to=out how=at secs=840 hp=68
+1798189743	enter	DaBotTwo	38	2	Monk 	30507	L6	from=out how=at hp=68
