@@ -32735,3 +32735,42 @@
 1798175132	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30546	You create a Blue Candle.	-	-
 1798175133	got	DaBotTwo	30	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
 1798175133	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798175133	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798175133	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	4	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798175133	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are already in sanctuary.	-	-
+1798175136	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You can't move any faster!	-	-
+1798175139	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798175140	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: cure light            9 mana   // Level  2: cause light          13 mana  detect magic          5 mana   // Level  3: armor                10 mana  create water          6 mana  	-	+
+1798175140	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	practice		aid                 85%  armor               85%  bless               85%   // blindness           85%  water burst         85%  call lightning      85%   // calm                85%  cancellation        85%  cause critical      85%  	-	+
+1798175140	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the stepladder	-	+
+1798175140	cmd	DaBotTwo	30	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Rimecoil, a ring	-	+
+1798175141	area	DaBotTwo	30	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798175141	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798175141	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798175141	cmd	DaBotTwo	30	15068	campus.are	standing	100	0	-	cast	'stone skin'	Your skin turns to stone.	-	-
+1798175149	area	DaBotTwo	30	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798175149	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798175149	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798175150	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798175150	cmd	DaBotTwo	30	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798175150	cmd	DaBotTwo	30	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798175151	cmd	DaBotTwo	30	30224	hyrule.are	standing	100	0	-	east		Bush Row //   A tidy line of thick green bushes borders a sunny field, almost like a // hedge someone once planted and forgot. One of them stands out from its	-	+
+1798175152	cmd	DaBotTwo	30	30240	hyrule.are	standing	100	0	-	north		Crossroads South of the Lake //   Two worn dirt roads cross in the middle of open green country, rutted by // cart wheels and dotted with spat stones. To the north the ground slopes	-	+
+1798175153	cmd	DaBotTwo	30	30256	hyrule.are	standing	100	0	-	north		Lake Hylia Sand Bar //   A pale sand bar runs along the lake's edge, the sand rippled and pocked // with burrow holes from which a red spinning thing sometimes bores up. The	-	+
+1798175154	stall	-	0	0	-	6810ms	slowest corpse_registry_update 6806ms	command - 0ms	1 players	0 more since
+1798175160	cmd	DaBotTwo	30	30272	hyrule.are	standing	100	0	-	north		The River Landing //   The river widens here, and a sturdy wooden dock juts out from the bank into // the current. Across the water to the west a green shore with a carved stone	-	+
+1798175161	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		The Withered Thicket //   Open grassland is broken here by clusters of dry, scrubby bushes. One bush // stands alone, its branches brittle and dead, and it looks as if a single	-	+
+1798175161	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798175161	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798175161	cmd	DaBotTwo	30	30288	hyrule.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798175162	cmd	DaBotTwo	30	30289	hyrule.are	standing	100	0	-	east		The Sandy Flats //   The grass gives way to a stretch of pale, shifting sand, warm underfoot and // strangely restless. Small mounds rise and sink across it, and every so	-	+
+1798175162	cmd	DaBotTwo	30	30290	hyrule.are	standing	100	0	-	east		The Dune Strip //   A long strip of dunes runs between the green fields and the mountains, the // sand rippled into fine waves by the wind. Spiral burrow marks appear and	-	+
+1798175163	cmd	DaBotTwo	30	30291	hyrule.are	standing	100	0	-	east		Sands Below the Hills //   Sand and scrub mingle at the foot of the rolling hills to the north, but a // wall of brown rock rises between them with no way up. The ground is soft	-	+
+1798175165	cmd	DaBotTwo	30	30292	hyrule.are	standing	100	0	-	east		Lake Hylia, North Cliffs //   Brown cliffs rise from the northern edge of Lake Hylia, and the blue water // glints below. The rock is dented by paired springing marks, and one part of	-	+
+1798175166	cmd	DaBotTwo	30	30308	hyrule.are	standing	100	0	-	north		Lone Armos Ridge //   A single weathered stone soldier stands guard on this narrow ridge, its // carved face worn smooth by the wind and its spear chipped at the point.	-	+
+1798175167	cmd	DaBotTwo	30	30307	hyrule.are	standing	100	0	-	west		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798175168	cmd	DaBotTwo	30	30753	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798175170	cmd	DaBotTwo	30	30754	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798175171	cmd	DaBotTwo	30	30755	hyrule.are	standing	100	0	-	north		The Lost Hills //   Brown hills rise and fall in every direction here, each fold of ground so // like the last that the eye loses its place among them. The wind moans	-	+
+1798175172	cmd	DaBotTwo	30	30323	hyrule.are	standing	100	0	-	north		The Lizard's Gate //   Beyond the confusing folds of the Lost Hills to the south the ground levels // into a hidden basin of reddish sand. At its heart a squat entrance is cut	-	+
+1798175173	cmd	DaBotTwo	30	30476	hyrule.are	standing	100	0	-	down		Level 5: Lizard's Gate //   The entry hall of the Lizard lies deep beneath the Lost Hills, its grey // stone pillars carved with long-tailed lizards climbing toward the ceiling.	-	+

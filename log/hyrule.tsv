@@ -7875,3 +7875,6 @@
 1798175132	got	DaBotTwo	30	2	C	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
 1798175132	got	DaBotTwo	30	2	C	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
 1798175133	got	DaBotTwo	30	2	C	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798175149	enter	DaBotTwo	30	2	C	30200	over	from=out how=enter hp=100
+1798175173	leave	DaBotTwo	30	2	C	30323	over	to=L5 how=down secs=24 hp=100
+1798175173	enter	DaBotTwo	30	2	C	30476	L5	from=over how=down hp=100
