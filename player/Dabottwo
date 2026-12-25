@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798163394
+LogO 1798163402
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 562084
+Plyd 562092
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,8 +85,8 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 8
 DMastery void 5
-HMV  20 94 100 365 100 140
-NewGold 5456
+HMV  108 108 365 365 140 140
+NewGold 5000
 NewPlat 14740
 NewCopp 5905
 NewSilv 1319
@@ -237,7 +237,7 @@ AchSet rooms 1-2 61 300 315 2401-2406 2410-2411 2414-2416 2420-2421 2427 2433-24
 AchSet bestiary-slain 30218 30222-30223 30305 30307 30309 30314 31110 31112-31115 31117 31120 31126 31133-31135 31140-31141 31146 31153 31155 31184 31194 31197 31202 31207 31215 32010 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 ~
 AchSet bestiary-seen 2430 2432-2435 4300 4444-4446 4448-4449 4451 4456 4458-4459 4468 4600 4610 4613 4618-4619 4625-4626 4801 7500-7501 7504-7506 7508 15005-15007 15011-15016 15018 15020-15021 15029 15045 30218 30222-30223 30305 30307 30309 30314 30316 31000-31004 31010-31012 31024 31026-31027 31031-31032 31034-31035 31051 31060 31064 31068 31074 31110 31112-31117 31120 31126 31132-31135 31140-31141 31146 31153 31155 31184 31186 31194 31197 31202 31204 31207 31215 31264 31268 32000 32010 32016 32021 32026 32063 32065 32084 32087 32096 32105 32121 32126 32154 32157 32210 32212-32213 32222 32224 32275 32350 32353-32354 32358 32361 32364 ~
 AchSet bestiary-holiday-seen 202433-202435 204444-204446 204448-204449 204451 204456 204458-204459 204468 ~
-LastOut  1798163394
+LastOut  1798163402
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798151707
@@ -285,9 +285,10 @@ Tutorial 1 1075834879
 TutSchool 1
 HeraldPamphlet 1
 Alig  -816
-ACs 60 60 60 60
+Dam   1
+ACs 29 29 29 29
 Attr 16 16 16 20 20 8
-AMod 0 10 10 4 10 0
+AMod 0 0 2 5 0 0
 Pass $6$f6cUJQ9mWUvqiPSn$w5THk3pkxMTfHtNCRtV.XBcI3ycpV.flWXqXOTbjMHG7v/L4Q7TqEXH8cTE9Qzu/3shEe678ZK0RmcIyd8I21.~
 Titl  is now da' Hyrule testing bot. [*AFK*]~
 TitleSet 1
@@ -297,91 +298,54 @@ LLev 0
 HMVP 94 365 140
 Cond 0 -1 -1
 Alias / who~
-Sk 91 'animate parts'
-Sk 91 'armor'
-Sk 91 'blindness'
-Sk 91 'cancellation'
-Sk 91 'cause light'
-Sk 91 'cause serious'
-Sk 91 'chill touch'
-Sk 91 'cone of cold'
-Sk 91 'create skeleton'
-Sk 91 'create wraith'
-Sk 91 'create vampire'
-Sk 91 'butcher'
-Sk 91 'bewitch weapon'
-Sk 91 'curse'
-Sk 91 'death shroud'
-Sk 91 'dust devil'
-Sk 91 'earth travel'
-Sk 91 'embalm'
-Sk 91 'energy drain'
-Sk 91 'evil eye'
-Sk 91 'fly'
-Sk 91 'force sword'
-Sk 95 'haste'
-Sk 91 'haven'
-Sk 95 'icicle'
-Sk 91 'infravision'
-Sk 91 'major globe'
-Sk 91 'mana convert'
-Sk 91 'maze'
-Sk 91 'moonbeam'
-Sk 91 'pass door'
-Sk 91 'plague'
-Sk 91 'poison'
-Sk 91 'raise dead'
-Sk 91 'remove curse'
-Sk 91 'rope trick'
-Sk 95 'sanctuary'
-Sk 91 'shield'
-Sk 91 'shroud'
-Sk 91 'ghostly presence'
-Sk 91 'shock sphere'
-Sk 91 'skeletal hands'
-Sk 91 'tentacles'
-Sk 91 'trap the soul'
-Sk 91 'vampiric touch'
-Sk 91 'vortex'
-Sk 91 'weaken'
-Sk 91 'neutrality field'
-Sk 91 'axe'
-Sk 91 'dagger'
-Sk 91 'flail'
-Sk 91 'mace'
-Sk 91 'polearm'
-Sk 91 'spear'
-Sk 91 'sword'
-Sk 91 'whip'
-Sk 91 'dodge'
-Sk 1 'hand to hand'
-Sk 1 'kick'
-Sk 1 'trip'
-Sk 1 'nerve damage'
-Sk 91 'concoct'
-Sk 91 'despair'
-Sk 91 'meditation'
-Sk 91 'ride'
-Sk 91 'scribe'
-Sk 91 'shove'
-Sk 91 'scrolls'
-Sk 91 'staves'
-Sk 91 'wands'
-Sk 91 'recall'
-Sk 91 'corpse burst'
-Sk 91 'soul exchange'
-Sk 91 'army of the dead'
-Sk 91 'heroism'
-Grant 'haste'
-Grant 'sanctuary'
+Sk 73 'axe'
+Sk 73 'dagger'
+Sk 73 'flail'
+Sk 73 'mace'
+Sk 73 'polearm'
+Sk 73 'spear'
+Sk 73 'sword'
+Sk 73 'whip'
+Sk 73 'archery'
+Sk 73 'bash'
+Sk 73 'dirt kicking'
+Sk 73 'disarm'
+Sk 73 'dodge'
+Sk 73 'enhanced damage'
+Sk 73 'hand to hand'
+Sk 73 'kick'
+Sk 73 'parry'
+Sk 73 'trip'
+Sk 73 'second attack'
+Sk 73 'blinding fists'
+Sk 73 'crane dance'
+Sk 73 'fists of fury'
+Sk 73 'herbal brewing'
+Sk 73 'iron skin'
+Sk 73 'levitate'
+Sk 73 'nerve damage'
+Sk 73 'steel fist'
+Sk 73 'stunning blow'
+Sk 73 'despair'
+Sk 73 'fast healing'
+Sk 73 'meditation'
+Sk 73 'ride'
+Sk 73 'shove'
+Sk 73 'recall'
+Sk 73 'provoke'
+Sk 73 'still mind'
+Sk 73 'feign death'
+Sk 73 'touch of karma'
+Sk 73 'seven-sided strike'
+Sk 73 'heroism'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'sanctuary'  43   7   0   0        128          0
-AffD 'haste'  42   4   4   2    2097152          0
-AffD 'infravision'  33  53   0   0        512          0
-AffD 'shield'  32  23 -20  17          0          0
-AffD 'armor'  34   1 -20  17          0          0
+AffD 'sanctuary'  43   6   0   0        128          0
+AffD 'haste'  42   3   4   2    2097152          0
+AffD 'infravision'  33  52   0   0        512          0
+AffD 'shield'  32  22 -20  17          0          0
+AffD 'armor'  34   0 -20  17          0          0
 End
 
 #O
@@ -617,7 +581,7 @@ Name superior fist wraps magic~
 ShD  Superior fist wraps~
 Desc Superior fist wraps lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  6
 Cost 1224
 Cond 100
@@ -636,7 +600,7 @@ Name hood breas magic~
 ShD  a hood of Breas~
 Desc A hood of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  6
 Cost 1224
 Cond 100
@@ -656,7 +620,7 @@ Name breastplate owl magic~
 ShD  a breastplate of the Owl~
 Desc A breastplate of the Owl lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  6
 Cost 1224
 Cond 100
@@ -676,7 +640,7 @@ Name greaves magic~
 ShD  greaves~
 Desc Greaves lie here.~
 ExtF 64
-Wear -1
+Wear 7
 Lev  6
 Cost 1224
 Cond 100
@@ -696,7 +660,7 @@ Name boots owl magic~
 ShD  boots of the Owl~
 Desc Boots of the Owl lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  6
 Cost 1224
 Cond 100
@@ -716,7 +680,7 @@ Name armguards magic~
 ShD  armguards~
 Desc Armguards lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  6
 Cost 1224
 Cond 100
@@ -735,7 +699,7 @@ Name cloak magic~
 ShD  a cloak~
 Desc A cloak lies here.~
 ExtF 64
-Wear -1
+Wear 12
 Lev  6
 Cost 1224
 Cond 100
@@ -754,7 +718,7 @@ Name girdle fox magic~
 ShD  a girdle of the Fox~
 Desc A girdle of the Fox lies here.~
 ExtF 64
-Wear -1
+Wear 13
 Lev  6
 Cost 1224
 Cond 100
@@ -774,7 +738,7 @@ Name armband oak magic~
 ShD  an armband of the Oak~
 Desc An armband of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 15
 Lev  6
 Cost 1224
 Cond 100
@@ -793,7 +757,7 @@ Name bracer magic~
 ShD  a bracer~
 Desc A bracer lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  6
 Cost 1224
 Cond 100
@@ -812,7 +776,7 @@ Name grim signet magic~
 ShD  a Grim signet~
 Desc A Grim signet lies here.~
 ExtF 64
-Wear -1
+Wear 2
 Lev  6
 Cost 1224
 Cond 100
@@ -831,7 +795,7 @@ Name band magic~
 ShD  a band~
 Desc A band lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -851,7 +815,7 @@ Name champions pendant magic~
 ShD  a Champion's pendant~
 Desc A Champion's pendant lies here.~
 ExtF 64
-Wear -1
+Wear 4
 Lev  6
 Cost 1224
 Cond 100
@@ -870,7 +834,7 @@ Name amulet breas magic~
 ShD  an amulet of Breas~
 Desc An amulet of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  6
 Cost 1224
 Cond 100
@@ -886,12 +850,26 @@ ExDe amulet breas magic provenance~ an amulet of Breas, item level 6.
 End
 
 #O
-Vnum 3715
+Vnum 30695
 Nest 0
-Wear 17
-Cost 0
+ExtF 0
+Wear -1
+Lev  1
+Cost 200000
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 30546
+Nest 0
+ExtF 0
+Wear 0
+Lev  5
+Cost 600000
+Cond 100
+Repd 0
+Val  0 0 -1 0 0
 End
 
 #STASH
