@@ -56303,3 +56303,75 @@
 1798167544	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	spells		Level  2: ventriloquate        15 mana   // Level  8: lure                 10 mana   // Level 12: disguise             20 mana  	-	+
 1798167545	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	practice		haste               95%  infravision         91%  sanctuary           95%   // ventriloquate       91%  axe                 91%  dagger              91%   // flail               91%  mace                91%  polearm             91%  	-	+
 1798167545	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	get	all corpse	I see no corpse here.	-	-
+1798167545	got	DaBotTwo	44	30546	hyrule.are	16	the guts of ancient Aquamentus	food	0	0	get	the floor
+1798167545	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	get	all	You get the guts of ancient Aquamentus.	-	-
+1798167546	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	get	key	I see no key here.	-	-
+1798167546	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	wear	all	You must be level 46 to use the Demon's Heart Container. // You must be level 46 to use the Demon's dragonbone sword. // You must be level 46 to use the Heart Guard of the Demon.	-	+
+1798167547	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	get	all corpse	I see no corpse here.	-	-
+1798167547	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	get	key	I see no key here.	-	-
+1798167547	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	unlock	east	There is a flash of light as you unlock the door.	-	-
+1798167548	cmd	DaBotTwo	44	30546	hyrule.are	standing	79	0	-	open	east	Ok.	-	-
+1798167548	cmd	DaBotTwo	44	30547	hyrule.are	standing	79	0	-	east		Level 7: Demon's Stepped Sanctum //   A hush fills this small, high chamber, broken only by a faint golden hum // from the stones themselves. The floor rises in shallow steps to a dais	-	+
+1798167549	cmd	DaBotTwo	44	30547	hyrule.are	standing	79	0	-	unlock	chest	*Click*	-	-
+1798167549	cmd	DaBotTwo	44	30547	hyrule.are	standing	79	0	-	open	chest	Ok.	-	-
+1798167550	got	DaBotTwo	44	30547	hyrule.are	30406	the seventh Triforce shard	treasure	40	7000000	get	the Demon's treasure chest
+1798167550	item	DaBotTwo	44	30547	hyrule.are	30636	the Demon's key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	get
+1798167550	cmd	DaBotTwo	44	30547	hyrule.are	standing	79	9	-	get	all chest	You get the seventh Triforce shard from the Demon's treasure chest. // The Demon's key crumbles away in your hand, its work done.	-	-
+1798167551	cmd	DaBotTwo	44	30250	hyrule.are	standing	79	0	-	enter	light	You enter the Demon's returning light // Your stomach flip flops. Everything goes black for a moment. // The Still Pond	-	+
+1798167551	cmd	DaBotTwo	44	30250	hyrule.are	standing	79	0	-	enter	portal	You do not see that here.	-	-
+1798167553	area	DaBotTwo	44	2	limbo_xmas.are	hyrule.are	limbo_xmas.are	631	goto
+1798167553	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	79	0	-	goto	2	Limbo //   You are floating in a formless void, detached from all sensation of physical // matter, surrounded by swirling glowing light, which fades into the relative	-	+
+1798167555	cmd	DaBotTwo	44	2	limbo_xmas.are	standing	79	0	-	wake		You are already standing.	-	-
+1798167555	level	DaBotTwo	45	2	limbo_xmas.are	44	45	T	2	88236	11	advance
+1798167555	level	DaBotTwo	46	2	limbo_xmas.are	45	46	T	2	88236	0	advance
+1798167555	level	DaBotTwo	47	2	limbo_xmas.are	46	47	T	2	88236	0	advance
+1798167555	level	DaBotTwo	48	2	limbo_xmas.are	47	48	T	2	88236	0	advance
+1798167555	level	DaBotTwo	49	2	limbo_xmas.are	48	49	T	2	88236	0	advance
+1798167555	level	DaBotTwo	50	2	limbo_xmas.are	49	50	T	2	88236	0	advance
+1798167555	level	DaBotTwo	51	2	limbo_xmas.are	50	51	T	2	88236	0	advance
+1798167555	level	DaBotTwo	52	2	limbo_xmas.are	51	52	T	2	88236	0	advance
+1798167555	level	DaBotTwo	53	2	limbo_xmas.are	52	53	T	2	88236	0	advance
+1798167555	level	DaBotTwo	54	2	limbo_xmas.are	53	54	T	2	88236	0	advance
+1798167555	level	DaBotTwo	55	2	limbo_xmas.are	54	55	T	2	88236	0	advance
+1798167555	level	DaBotTwo	56	2	limbo_xmas.are	55	56	T	2	88236	0	advance
+1798167555	level	DaBotTwo	57	2	limbo_xmas.are	56	57	T	2	88236	0	advance
+1798167555	level	DaBotTwo	58	2	limbo_xmas.are	57	58	T	2	88236	0	advance
+1798167555	level	DaBotTwo	59	2	limbo_xmas.are	58	59	T	2	88236	0	advance
+1798167555	level	DaBotTwo	60	2	limbo_xmas.are	59	60	T	2	88236	0	advance
+1798167555	level	DaBotTwo	61	2	limbo_xmas.are	60	61	T	2	88236	0	advance
+1798167555	level	DaBotTwo	62	2	limbo_xmas.are	61	62	T	2	88236	0	advance
+1798167555	level	DaBotTwo	63	2	limbo_xmas.are	62	63	T	2	88236	0	advance
+1798167555	level	DaBotTwo	64	2	limbo_xmas.are	63	64	T	2	88236	0	advance
+1798167555	level	DaBotTwo	65	2	limbo_xmas.are	64	65	T	2	88236	0	advance
+1798167555	level	DaBotTwo	66	2	limbo_xmas.are	65	66	T	2	88236	0	advance
+1798167555	level	DaBotTwo	67	2	limbo_xmas.are	66	67	T	2	88236	0	advance
+1798167555	level	DaBotTwo	68	2	limbo_xmas.are	67	68	T	2	88236	0	advance
+1798167555	level	DaBotTwo	69	2	limbo_xmas.are	68	69	T	2	88236	0	advance
+1798167555	level	DaBotTwo	70	2	limbo_xmas.are	69	70	T	2	88236	0	advance
+1798167555	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	79	45	-	advance	DaBotTwo 70	DaBotTwo is now level 70. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 13/686 hp, 28/1752 m, 8/457 end 3/176 prac.	-	+
+1798167556	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	remove	all	You stop using a quiver of arrows. // You stop using a Blue Candle. // You stop using Mirecharm of Draga.	-	+
+1798167556	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	drop	all	You drop the seventh Triforce shard. // You drop the guts of ancient Aquamentus. // You drop the Demon's Heart Container.	-	+
+1798167556	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	purge		Room purged.	-	-
+1798167556	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	drop	all	You drop the third Triforce shard. // You drop the Magical Boomerang. // You drop the second Triforce shard.	-	+
+1798167557	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	purge		Room purged.	-	-
+1798167557	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	drop	all	You drop Doomwall of Mahn-Tor. // You drop Oakfang of Draga. // You drop Emberreaver of Devota.	-	+
+1798167557	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	purge		Room purged.	-	-
+1798167557	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	31	-	set	char DaBotTwo class warrior	Your Class is now warrior.	-	-
+1798167558	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	31	-	set	char DaBotTwo guild warrior	Your Guild is now warrior.	-	-
+1798167558	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	37	-	set	char DaBotTwo class thief	Your Class is now thief.	-	-
+1798167558	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Keen stiletto	weapon	6	1224	dungeon	-
+1798167558	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic weapon thief	You make a Keen stiletto (magic, level 6, for a thief, 0 sockets).	-	-
+1798167558	got	DaBotTwo	70	2	limbo_xmas.are	39820	a Keen dagger of the Wastes	weapon	6	1224	dungeon	-
+1798167558	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic weapon thief	You make a Keen dagger of the Wastes (magic, level 6, for a thief, 0 sockets).	-	-
+1798167559	got	DaBotTwo	70	2	limbo_xmas.are	39829	a tower shield	armor	6	1224	dungeon	-
+1798167559	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic shield thief	You make a tower shield (magic, level 6, for a thief, 0 sockets).	-	-
+1798167559	got	DaBotTwo	70	2	limbo_xmas.are	39824	a hood	armor	6	1224	dungeon	-
+1798167559	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic head thief	You make a hood (magic, level 6, for a thief, 1 socket).	-	-
+1798167559	got	DaBotTwo	70	2	limbo_xmas.are	39823	a Champion's jerkin of the Hawk	armor	6	1224	dungeon	-
+1798167559	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic body thief	You make a Champion's jerkin of the Hawk (magic, level 6, for a thief, 1 socket).	-	-
+1798167559	got	DaBotTwo	70	2	limbo_xmas.are	39825	greaves of the Ox	armor	6	1224	dungeon	-
+1798167559	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic legs thief	You make greaves of the Ox (magic, level 6, for a thief, 1 socket).	-	-
+1798167560	got	DaBotTwo	70	2	limbo_xmas.are	39826	Superior boots of Valhalla	armor	6	1224	dungeon	-
+1798167560	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic feet thief	You make Superior boots of Valhalla (magic, level 6, for a thief, 0 sockets).	-	-
+1798167560	got	DaBotTwo	70	2	limbo_xmas.are	39827	Superior gauntlets of the Bear	armor	6	1224	dungeon	-
+1798167560	cmd	DaBotTwo	70	2	limbo_xmas.are	standing	49	0	-	dungeon	loot 6 magic hands thief	You make Superior gauntlets of the Bear (magic, level 6, for a thief, 0 sockets).	-	-
