@@ -33480,3 +33480,19 @@
 1798175862	cmd	DaBotTwo	38	30514	hyrule.are	standing	66	0	-	wear	all		-	-
 1798175863	cmd	DaBotTwo	38	30520	hyrule.are	standing	66	0	-	north		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
 1798175864	cmd	DaBotTwo	38	30509	hyrule.are	standing	66	0	-	up		Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its // center, laid down by blue-robed spellcasters who pass through walls. In the	-	+
+1798175865	cmd	DaBotTwo	38	30509	hyrule.are	standing	66	0	-	cast	'flamestrike' wizzrobe	Your flamestrike decimates a blue wizzrobe!	-	-
+1798175868	cmd	DaBotTwo	38	30509	hyrule.are	fighting	65	0	fight	cast	'flamestrike'	Your flamestrike devastates a blue wizzrobe!	-	-
+1798175871	cmd	DaBotTwo	38	30509	hyrule.are	fighting	62	0	fight	cast	'flamestrike'	Your flamestrike *** DEVASTATES *** a blue wizzrobe!	-	-
+1798175874	cmd	DaBotTwo	38	30509	hyrule.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a blue wizzrobe!	-	-
+1798175877	cmd	DaBotTwo	38	30509	hyrule.are	fighting	60	0	fight	cast	'flamestrike'	Your flamestrike === OBLITERATES === a blue wizzrobe!	-	-
+1798175878	coin	DaBotTwo	38	30509	hyrule.are	+12200	loot	autoloot	corpse of a blue wizzrobe	15145417050
+1798175878	coin	DaBotTwo	38	30509	hyrule.are	+185	loot	autoloot	corpse of a blue wizzrobe	15145417235
+1798175878	coin	DaBotTwo	38	30509	hyrule.are	+80000	loot	autoloot	corpse of a blue wizzrobe	15145497235
+1798175878	coin	DaBotTwo	38	30509	hyrule.are	+76	loot	(violence)	corpse of a blue wizzrobe	15145497311
+1798175881	cmd	DaBotTwo	38	30508	hyrule.are	standing	57	0	-	west		Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner // chamber, and torn blue wing membrane hangs from a crack in the ceiling	-	+
+1798175882	cmd	DaBotTwo	38	30508	hyrule.are	standing	57	0	-	west		Alas, you cannot go that way.	-	-
+1798175882	cmd	DaBotTwo	38	30512	hyrule.are	standing	57	0	-	north		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798175883	cmd	DaBotTwo	38	30512	hyrule.are	standing	57	0	-	unlock	north	It's not closed.	-	-
+1798175883	cmd	DaBotTwo	38	30512	hyrule.are	standing	57	0	-	open	north	It's already open.	-	-
+1798175884	cmd	DaBotTwo	38	30516	hyrule.are	standing	57	0	-	north		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798175884	cmd	DaBotTwo	38	30517	hyrule.are	standing	57	0	-	east		Level 6: Ember Hall //   Glowing embers lie scattered in the cracks of this hall as though fire had // rained from nowhere, flung by sorcerers who vanish and reappear between one	-	+
