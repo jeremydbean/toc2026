@@ -46687,3 +46687,19 @@
 1798216217	cmd	Alaric	48	4208	dresden_xmas.are	standing	81	3	-	stash		Your stash holds 97 of 350 things. //     1) (Upgrade) some platinum leg bands //     2) (Humming) gauntlets of ogre power	-	+
 1798216226	got	Alaric	48	4208	dresden_xmas.are	721	Arthur's scabbard	armor	48	9500000	stash	-
 1798216226	cmd	Alaric	48	4208	dresden_xmas.are	standing	83	8	-	stash	get scab	You take Arthur's scabbard out of your stash.	-	-
+1798216229	cmd	Alaric	48	4208	dresden_xmas.are	standing	83	0	-	wear	sc	You stop using a quick sheathe. // You wear Arthur's scabbard about your waist.	-	-
+1798216231	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	7	-	stash	put quick	You put a quick sheathe away for safe keeping.	-	-
+1798216232	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	3	-	stash		Your stash holds 97 of 350 things. //     1) a quick sheathe //     2) (Upgrade) some platinum leg bands	-	+
+1798216240	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	0	-	who		[48 Human   C/C   ] Alaric, here to help. // Players found: 1	-	-
+1798216243	state	Alaric	48	4208	dresden_xmas.are	lvl=48 hp=1271/1512 mana=3197/4123 mv=134/1335 align=945 exp=96170 coin=2390303102 bank=35235776861 qp=5499 prac=215 train=115 stash=97/350 remorts=4
+1798216243	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	3	-	score		| Name:        Alaric | Level:           48 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798216243	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798216245	cmd	Alaric	48	4207	dresden_xmas.are	standing	84	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798216245	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798216246	cmd	Alaric	48	4208	dresden_xmas.are	standing	84	0	-	look	i pit	The donation pit contains: // Nothing.	-	-
+1798216247	cmd	Alaric	48	4207	dresden_xmas.are	standing	84	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798216251	cmd	Alaric	48	4207	dresden_xmas.are	standing	84	0	-	who		[48 Human   C/C   ] Alaric, here to help. // Players found: 1	-	-
+1798216258	state	Alaric	48	4207	dresden_xmas.are	lvl=48 hp=1271/1512 mana=3197/4123 mv=131/1335 align=945 exp=96170 coin=2390303102 bank=35235776861 qp=5499 prac=215 train=115 stash=97/350 remorts=4
+1798216258	cmd	Alaric	48	4207	dresden_xmas.are	standing	84	3	-	score		| Name:        Alaric | Level:           48 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798216265	cmd	Alaric	48	4207	dresden_xmas.are	standing	85	0	-	wake		You are already standing.	-	-
+1798216265	cmd	Alaric	48	4207	dresden_xmas.are	standing	85	0	-	look		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
