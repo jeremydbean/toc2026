@@ -8305,3 +8305,10 @@
 1798178751	got	DaBotTwo	43	2	M	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
 1798178751	got	DaBotTwo	43	2	M	2	out	obj=30548 obj_name=enemy_bait type=food obj_level=8 how=load from=-
 1798178760	enter	DaBotTwo	43	2	M	30200	over	from=out how=enter hp=100
+1798178768	seal	DaBotTwo	43	2	M	30250	over	obj=30507 obj_name=a_still_pool dir=5 how=play
+1798178768	leave	DaBotTwo	43	2	M	30250	over	to=L7 how=down secs=8 hp=100
+1798178768	enter	DaBotTwo	43	2	M	30527	L7	from=over how=down hp=100
+1798178770	seal	DaBotTwo	43	2	M	30530	L7	obj=30505 obj_name=a_cracked_west_wall dir=3 how=bomb
+1798178796	got	DaBotTwo	43	2	M	30526	L7	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=cast from=-
+1798178796	cleared	DaBotTwo	43	2	M	30526	L7	foes=0
+1798178800	got	DaBotTwo	43	2	M	30526	L7	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
