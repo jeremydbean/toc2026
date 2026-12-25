@@ -51054,3 +51054,47 @@
 1798162082	cmd	DaBotTwo	38	30514	hyrule.are	fighting	87	0	fight	time		It is 1 o'clock am, Day of the Great Gods, 12th the Month of the Battle. // TOC started up at Fri Dec 25 00:55:28 2026 // The system time is Fri Dec 25 01:28:02 2026	-	+
 1798162082	cmd	DaBotTwo	38	30514	hyrule.are	fighting	87	0	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a vire!	-	-
 1798162085	cmd	DaBotTwo	38	30514	hyrule.are	fighting	85	0	fight	cast	'icicle'	Your icicle MUTILATES a vire!	-	-
+1798162088	cmd	DaBotTwo	38	30514	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle DISMEMBERS a vire!	-	-
+1798162092	cmd	DaBotTwo	38	30514	hyrule.are	fighting	84	0	fight	cast	'icicle'	Your icicle MANGLES a vire!	-	-
+1798162095	cmd	DaBotTwo	38	30514	hyrule.are	fighting	82	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a vire!	-	-
+1798162098	coin	DaBotTwo	38	30514	hyrule.are	+16200	loot	autoloot	corpse of a vire	14735103686
+1798162098	coin	DaBotTwo	38	30514	hyrule.are	+234	loot	autoloot	corpse of a vire	14735103920
+1798162098	coin	DaBotTwo	38	30514	hyrule.are	+700000	loot	autoloot	corpse of a vire	14735803920
+1798162098	coin	DaBotTwo	38	30514	hyrule.are	+74	loot	cast	corpse of a vire	14735803994
+1798162098	cmd	DaBotTwo	38	30514	hyrule.are	fighting	80	1	fight	cast	'icicle'	Your icicle *** DEVASTATES *** a vire! // A vire is DEAD!! // You receive 155 experience points.	-	+
+1798162101	got	DaBotTwo	38	30514	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798162101	got	DaBotTwo	38	30514	hyrule.are	16	the guts of a vire	food	0	0	get	the floor
+1798162101	cmd	DaBotTwo	38	30514	hyrule.are	standing	80	0	-	get	all	You get a small key. // You get the guts of a vire.	-	-
+1798162101	cmd	DaBotTwo	38	30514	hyrule.are	standing	80	0	-	get	key	I see no key here.	-	-
+1798162102	cmd	DaBotTwo	38	30514	hyrule.are	standing	80	0	-	get	key	I see no key here.	-	-
+1798162102	cmd	DaBotTwo	38	30514	hyrule.are	standing	80	0	-	wear	all		-	-
+1798162102	cmd	DaBotTwo	38	30520	hyrule.are	standing	80	0	-	north		Level 6: Eastern Stairwell //   A narrow stair sinks into the floor in one corner of this chamber, leading // back toward the western halls. A sticky, glistening film coats the stones	-	+
+1798162102	cmd	DaBotTwo	38	30509	hyrule.are	standing	80	0	-	up		Level 6: Sorcerer's Stair //   A spiral of scorch marks curls across the floor of this chamber toward its // center, laid down by blue-robed spellcasters who pass through walls. In the	-	+
+1798162104	cmd	DaBotTwo	38	30509	hyrule.are	standing	80	0	-	cast	'icicle' wizzrobe	Your icicle *** DEVASTATES *** a blue wizzrobe!	-	-
+1798162107	cmd	DaBotTwo	38	30509	hyrule.are	fighting	77	0	fight	cast	'icicle'	Your icicle wounds a blue wizzrobe.	-	-
+1798162110	cmd	DaBotTwo	38	30509	hyrule.are	fighting	77	0	fight	cast	'icicle'	Your icicle mauls a blue wizzrobe.	-	-
+1798162114	cmd	DaBotTwo	38	30509	hyrule.are	fighting	77	0	fight	cast	'icicle'	Your icicle scratches a blue wizzrobe.	-	-
+1798162117	cmd	DaBotTwo	38	30509	hyrule.are	fighting	74	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue wizzrobe!	-	-
+1798162120	coin	DaBotTwo	38	30509	hyrule.are	+12200	loot	autoloot	corpse of a blue wizzrobe	14735816194
+1798162120	coin	DaBotTwo	38	30509	hyrule.are	+185	loot	autoloot	corpse of a blue wizzrobe	14735816379
+1798162120	coin	DaBotTwo	38	30509	hyrule.are	+80000	loot	autoloot	corpse of a blue wizzrobe	14735896379
+1798162120	coin	DaBotTwo	38	30509	hyrule.are	+76	loot	cast	corpse of a blue wizzrobe	14735896455
+1798162120	cmd	DaBotTwo	38	30509	hyrule.are	fighting	74	1	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a blue wizzrobe! // A blue wizzrobe is DEAD!! // You receive 178 experience points.	-	+
+1798162124	cmd	DaBotTwo	38	30508	hyrule.are	standing	74	0	-	west		Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner // chamber, and torn blue wing membrane hangs from a crack in the ceiling	-	+
+1798162124	cmd	DaBotTwo	38	30508	hyrule.are	standing	74	0	-	west		Alas, you cannot go that way.	-	-
+1798162125	cmd	DaBotTwo	38	30508	hyrule.are	standing	74	0	-	west		Alas, you cannot go that way.	-	-
+1798162125	cmd	DaBotTwo	38	30512	hyrule.are	standing	74	0	-	north		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798162126	cmd	DaBotTwo	38	30512	hyrule.are	standing	74	0	-	unlock	north	It's not closed.	-	-
+1798162126	cmd	DaBotTwo	38	30512	hyrule.are	standing	74	0	-	open	north	It's already open.	-	-
+1798162127	cmd	DaBotTwo	38	30516	hyrule.are	standing	74	0	-	north		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798162127	cmd	DaBotTwo	38	30517	hyrule.are	standing	74	0	-	east		Level 6: Ember Hall //   Glowing embers lie scattered in the cracks of this hall as though fire had // rained from nowhere, flung by sorcerers who vanish and reappear between one	-	+
+1798162129	cmd	DaBotTwo	38	30517	hyrule.are	standing	74	0	-	cast	'icicle' wizzrobe	Your icicle <<< ERADICATES >>> a red wizzrobe!	-	-
+1798162132	cmd	DaBotTwo	38	30517	hyrule.are	fighting	72	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a red wizzrobe!	-	-
+1798162135	cmd	DaBotTwo	38	30517	hyrule.are	fighting	73	0	fight	cast	'icicle'	Your icicle grazes a red wizzrobe.	-	-
+1798162138	level	DaBotTwo	39	30517	hyrule.are	38	39	Necro	2	78002	300	cast
+1798162138	coin	DaBotTwo	39	30517	hyrule.are	+80000	loot	autoloot	corpse of a red wizzrobe	14735976455
+1798162138	coin	DaBotTwo	39	30517	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	14735981155
+1798162138	coin	DaBotTwo	39	30517	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	14735981440
+1798162138	coin	DaBotTwo	39	30517	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	14736551440
+1798162138	coin	DaBotTwo	39	30517	hyrule.are	+76	loot	cast	corpse of a red wizzrobe	14736551516
+1798162138	cmd	DaBotTwo	39	30517	hyrule.are	fighting	72	43	fight	cast	'icicle'	Your icicle === OBLITERATES === a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 254 experience points.	-	+
