@@ -43961,3 +43961,22 @@
 1798188022	cmd	DaBotTwo	30	30492	hyrule.are	fighting	25	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798188023	cmd	DaBotTwo	30	30492	hyrule.are	fighting	19	0	fight	flee		PANIC! You couldn't escape!	-	-
 1798188025	cmd	DaBotTwo	30	30488	hyrule.are	fighting	19	0	fight	flee		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798188027	area	DaBotTwo	30	4208	dresden_xmas.are	hyrule.are	dresden_xmas.are	335	at
+1798188027	coin	DaBotTwo	30	4208	dresden_xmas.are	-750000	spent	at	-	15440450522
+1798188027	area	DaBotTwo	30	30488	hyrule.are	dresden_xmas.are	hyrule.are	0	at
+1798188027	cmd	DaBotTwo	30	30488	hyrule.are	standing	19	0	-	at	4208 heal poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798188031	cmd	DaBotTwo	30	30488	hyrule.are	standing	19	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798188032	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798188032	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798188038	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798188042	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	iron		You lost your concentration.	-	-
+1798188042	cmd	DaBotTwo	30	30488	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798188042	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798188043	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a gibdo.	-	-
+1798188046	coin	DaBotTwo	30	30492	hyrule.are	+12200	loot	autoloot	corpse of a gibdo	15440462722
+1798188046	coin	DaBotTwo	30	30492	hyrule.are	+306	loot	autoloot	corpse of a gibdo	15440463028
+1798188046	coin	DaBotTwo	30	30492	hyrule.are	+640000	loot	autoloot	corpse of a gibdo	15441103028
+1798188046	coin	DaBotTwo	30	30492	hyrule.are	+62	loot	(violence)	corpse of a gibdo	15441103090
+1798188051	cmd	DaBotTwo	30	30492	hyrule.are	standing	90	0	-	kill	keese	A keese dodges your attack. // Your slash mauls a keese. // A keese dodges your attack.	-	+
+1798188053	cmd	DaBotTwo	30	30492	hyrule.are	fighting	90	0	fight	kill	keese	You do the best you can!	-	-
+1798188059	cmd	DaBotTwo	30	30492	hyrule.are	fighting	88	0	fight	dirt		Your kicked dirt misses a keese.	-	-
