@@ -40033,3 +40033,19 @@
 1798183199	cmd	DaBotTwo	30	30492	hyrule.are	standing	49	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798183199	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
 1798183199	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798183205	cmd	DaBotTwo	30	30492	hyrule.are	standing	100	0	-	cast	'icicle' keese	Your icicle wounds a keese.	-	-
+1798183208	cmd	DaBotTwo	30	30492	hyrule.are	fighting	100	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a keese!	-	-
+1798183211	cmd	DaBotTwo	30	30492	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle scratches a keese.	-	-
+1798183213	laid	-	0	0	-	1317	herb	38	a foxglove flower	9543	newthalo.are	scatter
+1798183214	coin	DaBotTwo	30	30492	hyrule.are	+4700	loot	autoloot	corpse of a keese	15323574641
+1798183214	coin	DaBotTwo	30	30492	hyrule.are	+382	loot	autoloot	corpse of a keese	15323575023
+1798183214	coin	DaBotTwo	30	30492	hyrule.are	+480000	loot	autoloot	corpse of a keese	15324055023
+1798183214	coin	DaBotTwo	30	30492	hyrule.are	+54	loot	cast	corpse of a keese	15324055077
+1798183214	cmd	DaBotTwo	30	30492	hyrule.are	fighting	94	1	fight	cast	'icicle'	Your icicle === OBLITERATES === a keese! // A keese is DEAD!! // You receive 81 experience points.	-	+
+1798183218	got	DaBotTwo	30	30492	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798183218	cmd	DaBotTwo	30	30492	hyrule.are	standing	94	0	-	get	key	You get a small key.	-	-
+1798183218	cmd	DaBotTwo	30	30492	hyrule.are	standing	94	0	-	get	key	I see no key here.	-	-
+1798183218	cmd	DaBotTwo	30	30492	hyrule.are	standing	94	0	-	wear	all		-	-
+1798183219	cmd	DaBotTwo	30	30488	hyrule.are	standing	94	0	-	south		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798183219	cmd	DaBotTwo	30	30486	hyrule.are	standing	94	0	-	south		Level 5: Shuffling Passage //   A long vaulted passage runs between rows of blocks, with scraps of linen // caught on their corners like flags, and the floor is worn into a groove by	-	+
+1798183219	cmd	DaBotTwo	30	30484	hyrule.are	standing	94	0	-	south		Level 5: Gray Junction //   Mineral water drips from a fissure in the ceiling and spreads across the // floor in long, shining trails that mingle with slime. A row of weathered	-	+
