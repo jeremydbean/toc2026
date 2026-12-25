@@ -8489,3 +8489,17 @@
 1798182268	engage	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla foe_hp=31 foe_max=511 party=1 levels=17 classes=Necro hps=100 buffs=-
 1798182297	flee	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla guardian=1 foe_hp=11 secs=164 hp=9 foe_hit=57 foe_max=511
 1798182301	engage	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla foe_hp=11 foe_max=511 party=1 levels=17 classes=Necro hps=100 buffs=-
+1798182311	got	DaBotTwo	17	2	Necro	30449	L3	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798182313	guardian-down	DaBotTwo	17	2	Necro	30449	L3	foe=30305 foe_name=Manhandla secs=180 foe_max=511 party=1 levels=17 classes=Necro hps=55 buffs=-
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30632 obj_name=the_Manji's_key type=key obj_level=14 how=guardian-key from=-
+1798182313	cleared	DaBotTwo	17	2	Necro	30449	L3	foes=0
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30718 obj_name=a_four-petal_shield type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30660 obj_name=a_pair_of_thornvine_greaves type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30716 obj_name=a_pair_of_rootstep_boots type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30359 obj_name=the_Heart_Guard_of_the_Manji type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30584 obj_name=the_Manhandla_bloom-whip type=weapon obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798182313	got	DaBotTwo	17	2	Necro	30449	L3	obj=30593 obj_name=the_Manji's_Heart_Container type=armor obj_level=20 how=autoloot from=corpse_of_Manhandla
+1798182321	got	DaBotTwo	17	2	Necro	30451	L3	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=get from=the_Manji's_treasure_chest
+1798182323	leave	DaBotTwo	17	2	Necro	30451	L3	to=over how=enter secs=1015 hp=55
+1798182323	enter	DaBotTwo	17	2	Necro	30205	over	from=L3 how=enter hp=55
+1798182325	leave	DaBotTwo	17	2	Necro	30205	over	to=out how=goto secs=2 hp=55
