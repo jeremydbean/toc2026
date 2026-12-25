@@ -56483,3 +56483,26 @@
 1798167648	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	east		Level 1: Hall of Grasping Walls //   The walls of this chamber seem to press closer than they should, and dark // handprints smudge the stone high up near the ceiling, as if great hands	-	+
 1798167649	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	kill	wallmaster	Your stab hits a wallmaster. // Your stab misses a wallmaster. // Your stab scratches a wallmaster.	-	-
 1798167652	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	dirt		A wallmaster is blinded by the dirt in its eyes! // Your kicked dirt scratches a wallmaster.	-	-
+1798167667	cmd	DaBotTwo	6	30411	hyrule.are	fighting	100	0	fight	dirt		She's already been blinded.	-	-
+1798167673	got	DaBotTwo	6	30411	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798167673	coin	DaBotTwo	6	30411	hyrule.are	+200	loot	autoloot	corpse of a wallmaster	14963134102
+1798167673	coin	DaBotTwo	6	30411	hyrule.are	+18	loot	autoloot	corpse of a wallmaster	14963134120
+1798167673	coin	DaBotTwo	6	30411	hyrule.are	+10	loot	(violence)	corpse of a wallmaster	14963134130
+1798167675	got	DaBotTwo	6	30411	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798167675	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	get	key	You get a small key.	-	-
+1798167675	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798167675	cmd	DaBotTwo	6	30411	hyrule.are	standing	100	0	-	wear	all		-	-
+1798167676	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	west		Level 1: Scarred Hall //   Curved gouges and scuff marks score the walls at shoulder height, as if // something has been flung against them again and again and caught on the way	-	+
+1798167677	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798167677	cmd	DaBotTwo	6	30410	hyrule.are	standing	100	0	-	open	west	Ok.	-	-
+1798167678	cmd	DaBotTwo	6	30409	hyrule.are	standing	100	0	-	west		Level 1: Chamber of Pillars //   Square stone blocks march across this large chamber in a rigid grid, // leaving narrow lanes between them, and gelatinous smears gleam on the tiles	-	+
+1798167678	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	north		Level 1: Ossuary Hall //   Old bones lie heaped in drifts against the walls of this dim chamber, and a // pair of stone blocks squats near its center beside a rusted sword stuck	-	+
+1798167679	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	kill	stalfos	Your stab misses a stalfos. // Your stab misses a stalfos. // Your stab scratches a stalfos.	-	-
+1798167683	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	dirt		Your kicked dirt misses a stalfos.	-	-
+1798167698	cmd	DaBotTwo	6	30412	hyrule.are	fighting	100	0	fight	dirt		A stalfos is blinded by the dirt in its eyes! // Your kicked dirt scratches a stalfos.	-	-
+1798167698	laid	-	0	0	-	2409	herb	49	a pomegranate	6551	dwarves.are	scatter
+1798167698	laid	-	0	0	-	2410	component	80	a glass encased wing of a fairy	789	camelot.are	scatter
+1798167703	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	autoloot	corpse of a stalfos	14963134138
+1798167703	coin	DaBotTwo	6	30412	hyrule.are	+8	loot	(violence)	corpse of a stalfos	14963134146
+1798167704	got	DaBotTwo	6	30412	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798167704	cmd	DaBotTwo	6	30412	hyrule.are	standing	100	0	-	get	all	You get a small key.	-	-
