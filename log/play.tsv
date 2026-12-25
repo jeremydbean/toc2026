@@ -34658,3 +34658,13 @@
 1798177007	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	16	0	-	load	obj 30695	You create four bombs.	-	-
 1798177007	got	DaBotTwo	11	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
 1798177007	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	16	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798177007	got	DaBotTwo	11	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798177007	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	16	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798177007	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	16	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it.	-	-
+1798177008	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	16	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798177008	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	spells		Level  1: magic missile        13 mana  ventriloquate        15 mana   // Level  2: detect magic          9 mana   // Level  3: armor                10 mana  	-	+
+1798177008	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	practice		armor               75%  blindness           75%  burning hands       75%   // chill touch         75%  detect evil         75%  detect good         75%   // detect hidden       75%  detect invis        75%  detect magic        75%  	-	+
+1798177008	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Humming) a short bow	-	+
+1798177009	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    a ring of Branani	-	+
+1798177014	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'giant strength'	Your muscles surge with heightened power!	-	-
+1798177020	cmd	DaBotTwo	11	2	limbo_xmas.are	standing	100	0	-	cast	'infravision'	Your eyes glow red.	-	-
