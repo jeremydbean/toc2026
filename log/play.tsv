@@ -47263,3 +47263,14 @@
 1798227472	coin	Alaric	48	4208	dresden_xmas.are	+96	loot	sacrifice	-	37637478448
 1798227472	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	11	-	sacrifice	cor	The Gods give you 96 copper coins for your sacrifice.	-	-
 1798227477	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	0	-	tk	alaric	You reach for it and lose your concentration.	-	-
+1798227479	got	Alaric	48	4208	dresden_xmas.are	11	corpse of Alaric	pc corpse	48	0	tk	-
+1798227479	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	10	-	tk	alaric	You concentrate and corpse of Alaric flies to your hand.	-	-
+1798227482	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	0	-	drop	cor	You drop corpse of Alaric.	-	-
+1798227482	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	0	-	look	i cor	Corpse of Alaric contains: // Nothing.	-	-
+1798227484	coin	Alaric	48	4208	dresden_xmas.are	+96	loot	sacrifice	-	37637478544
+1798227484	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	0	-	sacrifice	cor	The Gods give you 96 copper coins for your sacrifice.	-	-
+1798227485	state	Alaric	48	4208	dresden_xmas.are	lvl=48 hp=1421/1512 mana=2751/4123 mv=710/1335 align=971 exp=96606 coin=2401701683 bank=35235776861 qp=5499 prac=215 train=115 stash=97/350 remorts=4
+1798227485	cmd	Alaric	48	4208	dresden_xmas.are	standing	93	3	-	score		| Name:        Alaric | Level:           48 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798227487	sightings	Alaric	48	4208	dresden_xmas.are	mob	4202:1/0/0 4201:1/0/0 2435:2/0/0 2434:2/0/0 2431:1/0/0 4445:1/0/0 4457:1/0/0 9543:2/0/0 9562:4/0/0 9542:2/0/0 9592:6/0/0 9519:1/0/0 9520:2/0/0 9537:1/0/0 9533:2/0/0 9568:5/0/0 9544:3/0/0 16012:1/0/0 16010:1/1/1 16008:1/1/0 16009:1/1/0
+1798227487	sightings	Alaric	48	4208	dresden_xmas.are	item	10049:2/2 14:1/0
+1798227487	session	Alaric	48	4208	dresden_xmas.are	quit	245s	+0 levels	+325 exp	+6153231 copper	3 kills	0 deaths	0 quests	107 commands	0 refused	coin: loot 6p 15g 32s 31c, spent 1p 20g	spent on: heal 1p 20g	exp: kills +325
