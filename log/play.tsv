@@ -50379,3 +50379,16 @@
 1798161464	got	DaBotTwo	30	30486	hyrule.are	30227	a small key	key	1	0	get	the floor
 1798161464	got	DaBotTwo	30	30486	hyrule.are	16	the guts of a gibdo	food	0	0	get	the floor
 1798161464	cmd	DaBotTwo	30	30486	hyrule.are	standing	61	0	-	get	all	You get a small key. // You get the guts of a gibdo.	-	-
+1798161464	cmd	DaBotTwo	30	30486	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798161464	cmd	DaBotTwo	30	30486	hyrule.are	standing	61	0	-	get	key	I see no key here.	-	-
+1798161464	cmd	DaBotTwo	30	30486	hyrule.are	standing	61	0	-	wear	all		-	-
+1798161465	cmd	DaBotTwo	30	30488	hyrule.are	standing	61	0	-	north		Level 5: Lizard Shrine //   A carved lizard of green stone coils on a pedestal against the east wall of // this small shrine, its eyes worn blank by time and its snout pointing	-	+
+1798161465	cmd	DaBotTwo	30	30492	hyrule.are	standing	61	0	-	north		Level 5: Bat-Haunted Tomb //   Coffins of carved stone stand in two rows across this tomb, their lids // spattered with bat droppings. The rustle of wings echoes from the shadowed	-	+
+1798161465	cmd	DaBotTwo	30	30492	hyrule.are	standing	61	0	-	cast	'icicle' gibdo	Your icicle injures a gibdo.	-	-
+1798161469	cmd	DaBotTwo	30	30492	hyrule.are	fighting	58	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798161471	skill	DaBotTwo	30	30492	hyrule.are	dagger	85	86	success	(violence)
+1798161472	cmd	DaBotTwo	30	30492	hyrule.are	fighting	58	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798161475	cmd	DaBotTwo	30	30492	hyrule.are	fighting	54	0	fight	cast	'icicle'	Your icicle *** DEMOLISHES *** a gibdo!	-	-
+1798161478	cmd	DaBotTwo	30	30492	hyrule.are	fighting	49	0	fight	cast	'icicle'	You lost your concentration.	-	-
+1798161481	cmd	DaBotTwo	30	30492	hyrule.are	fighting	49	0	fight	cast	'icicle'	Your icicle DISMEMBERS a gibdo!	-	-
+1798161484	cmd	DaBotTwo	30	30492	hyrule.are	fighting	50	0	fight	cast	'icicle'	You lost your concentration.	-	-
