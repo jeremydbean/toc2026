@@ -8357,3 +8357,6 @@
 1798179195	enter	DaBotTwo	6	2	Necro	30200	over	from=out how=enter hp=100
 1798179203	leave	DaBotTwo	6	2	Necro	30271	over	to=L1 how=down secs=8 hp=100
 1798179203	enter	DaBotTwo	6	2	Necro	30401	L1	from=over how=down hp=100
+1798179235	cleared	DaBotTwo	6	2	Necro	30400	L1	foes=0
+1798179235	got	DaBotTwo	6	2	Necro	30400	L1	obj=30600 obj_name=a_recovery_heart type=potion obj_level=2 how=autoloot from=corpse_of_a_keese
+1798179236	got	DaBotTwo	6	2	Necro	30400	L1	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
