@@ -46340,3 +46340,33 @@
 1798157773	cmd	DaBotTwo	24	30465	hyrule.are	fighting	84	0	fight	kick		Your kick misses a vire.	-	-
 1798157776	cmd	DaBotTwo	24	30465	hyrule.are	fighting	84	0	fight	kick		Your kick wounds a vire.	-	-
 1798157779	cmd	DaBotTwo	24	30465	hyrule.are	fighting	83	0	fight	kick		Your kick scratches a vire.	-	-
+1798157782	cmd	DaBotTwo	24	30465	hyrule.are	fighting	83	0	fight	kick		Your kick scratches a vire.	-	-
+1798157786	cmd	DaBotTwo	24	30465	hyrule.are	fighting	83	0	fight	kick		Your kick grazes a vire.	-	-
+1798157789	cmd	DaBotTwo	24	30465	hyrule.are	fighting	82	0	fight	kick		Your kick grazes a vire.	-	-
+1798157792	cmd	DaBotTwo	24	30465	hyrule.are	fighting	82	0	fight	kick		Your kick scratches a vire.	-	-
+1798157795	cmd	DaBotTwo	24	30465	hyrule.are	fighting	82	0	fight	kick		Your kick misses a vire.	-	-
+1798157798	cmd	DaBotTwo	24	30465	hyrule.are	fighting	81	0	fight	kick		Your kick misses a vire.	-	-
+1798157802	cmd	DaBotTwo	24	30465	hyrule.are	fighting	78	0	fight	kick		Your kick scratches a vire.	-	-
+1798157805	cmd	DaBotTwo	24	30465	hyrule.are	fighting	77	0	fight	time		It is 7 o'clock pm, Day of the Bull, 8th the Month of the Battle. // TOC started up at Thu Dec 24 02:11:34 2026 // The system time is Fri Dec 25 00:16:45 2026	-	+
+1798157805	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	0	fight	kick		Your kick injures a vire.	-	-
+1798157808	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	0	fight	kick		Your kick grazes a vire.	-	-
+1798157811	coin	DaBotTwo	24	30465	hyrule.are	+3100	loot	autoloot	corpse of a vire	14473184639
+1798157811	coin	DaBotTwo	24	30465	hyrule.are	+361	loot	autoloot	corpse of a vire	14473185000
+1798157811	coin	DaBotTwo	24	30465	hyrule.are	+460000	loot	autoloot	corpse of a vire	14473645000
+1798157811	coin	DaBotTwo	24	30465	hyrule.are	+48	loot	kick	corpse of a vire	14473645048
+1798157811	cmd	DaBotTwo	24	30465	hyrule.are	fighting	75	1	fight	kick		Your kick injures a vire. // A vire is DEAD!! // You receive 120 experience points.	-	+
+1798157815	cmd	DaBotTwo	24	30467	hyrule.are	standing	75	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Cold Crossing //   This bare chamber is hushed and cold, its floor broken only by a lone	-	+
+1798157815	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	north		The shutter opens now that the chamber is clear. // Level 4: Serpent Hearth Cell //   Lake damp follows you even here, glazing the walls and dripping from a	-	+
+1798157816	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
+1798157816	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	unlock	east	You lack the key: it takes a small key to unlock it.	-	-
+1798157816	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	open	east	It's locked.	-	-
+1798157816	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	east		The door is closed.	-	-
+1798157817	got	DaBotTwo	24	30471	hyrule.are	30227	a small key	key	1	0	load	-
+1798157817	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	load	obj 30227	You create a small key.	-	-
+1798157817	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	unlock	east	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798157817	cmd	DaBotTwo	24	30471	hyrule.are	standing	75	0	-	open	east	Ok.	-	-
+1798157818	cmd	DaBotTwo	24	30472	hyrule.are	standing	75	0	-	east		Level 4: Rafter Roost //   Rotting timber rafters cross the low ceiling of this narrow room, and // droppings crust the floor beneath them where bats crowd in the dark. The	-	+
+1798157818	cmd	DaBotTwo	24	30473	hyrule.are	standing	75	0	-	east		Level 4: Gauntlet of Blades //   Square recesses sit in the corners of this chamber, and deep grooves run // from them along the walls and across the floor where spiked blades slide at	-	+
+1798157819	cmd	DaBotTwo	24	30469	hyrule.are	standing	75	0	-	south		Level 4: Knight's Approach //   Polished floor tiles are scored with long scrapes where armoured feet drag // across them on patrol, and a dented blue shield leans against one wall. A	-	+
+1798157820	cmd	DaBotTwo	24	30469	hyrule.are	standing	75	0	-	kill	vire	Your slash scratches a vire. // A vire parries your attack. // A vire parries your attack.	-	+
+1798157823	cmd	DaBotTwo	24	30469	hyrule.are	fighting	74	0	fight	kick		Your kick grazes a vire.	-	-
