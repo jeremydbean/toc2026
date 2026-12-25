@@ -47878,3 +47878,35 @@
 1798159622	cmd	DaBotTwo	37	30502	hyrule.are	standing	60	0	-	at	4208 heal disease	Santa Claus utters the words 'judicandus eugzagz'.	-	-
 1798159625	cmd	DaBotTwo	37	30502	hyrule.are	standing	60	0	-	steel		You cannot hold a weapon and do this.	-	-
 1798159625	cmd	DaBotTwo	37	30502	hyrule.are	standing	60	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798159625	cmd	DaBotTwo	37	30502	hyrule.are	standing	60	0	-	get	key	I see no key here.	-	-
+1798159626	cmd	DaBotTwo	37	30502	hyrule.are	standing	60	0	-	get	key	I see no key here.	-	-
+1798159626	cmd	DaBotTwo	37	30502	hyrule.are	standing	60	0	-	wear	all		-	-
+1798159626	cmd	DaBotTwo	37	30501	hyrule.are	standing	60	0	-	west		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798159626	cmd	DaBotTwo	37	30501	hyrule.are	standing	60	0	-	west		The door is closed.	-	-
+1798159627	cmd	DaBotTwo	37	30501	hyrule.are	standing	60	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798159628	cmd	DaBotTwo	37	30501	hyrule.are	standing	60	0	-	open	west	Ok.	-	-
+1798159628	cmd	DaBotTwo	37	30500	hyrule.are	standing	60	0	-	west		Level 6: Scorched Antechamber //   Black scorch marks splash the walls of this chamber in starbursts, as if // bolts of magic struck them from every side at once, and the dust shows the	-	+
+1798159629	cmd	DaBotTwo	37	30503	hyrule.are	standing	60	0	-	north		Level 6: Slime Cistern //   Puddles of green slime pool in the low places of this sunken floor, and // trails of it streak the walls up to knee height, where large blobs have	-	+
+1798159630	cmd	DaBotTwo	37	30505	hyrule.are	standing	60	0	-	north		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798159631	cmd	DaBotTwo	37	30505	hyrule.are	standing	60	0	-	kill	keese	A keese parries your attack. // Your slash wounds a keese. // Your slash misses a keese.	-	-
+1798159634	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	kick		Your kick devastates a keese!	-	-
+1798159637	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	kick		Your kick misses a keese.	-	-
+1798159637	skill	DaBotTwo	37	30505	hyrule.are	sword	88	89	success	(violence)
+1798159640	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	kick		Your kick grazes a keese.	-	-
+1798159643	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	kick		Your kick grazes a keese.	-	-
+1798159646	cmd	DaBotTwo	37	30505	hyrule.are	fighting	60	0	fight	kick		Your kick misses a keese.	-	-
+1798159649	cmd	DaBotTwo	37	30505	hyrule.are	fighting	61	0	fight	kick		Your kick scratches a keese.	-	-
+1798159652	cmd	DaBotTwo	37	30505	hyrule.are	fighting	61	0	fight	kick		Your kick hits a keese.	-	-
+1798159655	coin	DaBotTwo	37	30505	hyrule.are	+19200	loot	autoloot	corpse of a keese	14516812972
+1798159655	coin	DaBotTwo	37	30505	hyrule.are	+363	loot	autoloot	corpse of a keese	14516813335
+1798159655	coin	DaBotTwo	37	30505	hyrule.are	+360000	loot	autoloot	corpse of a keese	14517173335
+1798159655	coin	DaBotTwo	37	30505	hyrule.are	+66	loot	(violence)	corpse of a keese	14517173401
+1798159655	got	DaBotTwo	37	30505	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798159655	got	DaBotTwo	37	30505	hyrule.are	16	the guts of a keese	food	0	0	get	the floor
+1798159655	cmd	DaBotTwo	37	30505	hyrule.are	standing	61	0	-	get	all	You get a small key. // You get the guts of a keese.	-	-
+1798159656	cmd	DaBotTwo	37	30505	hyrule.are	standing	61	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798159658	cmd	DaBotTwo	37	30505	hyrule.are	standing	61	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798159660	cmd	DaBotTwo	37	30506	hyrule.are	standing	61	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of	-	+
+1798159661	cmd	DaBotTwo	37	30507	hyrule.are	standing	61	0	-	north		The shutter opens now that the chamber is clear. // Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are	-	+
+1798159662	cmd	DaBotTwo	37	30507	hyrule.are	standing	63	0	-	kill	wizzrobe	Your slash grazes a blue wizzrobe. // Your slash scratches a blue wizzrobe. // Your slash misses a blue wizzrobe.	-	-
+1798159665	cmd	DaBotTwo	37	30507	hyrule.are	fighting	61	0	fight	kick		Your kick hits a blue wizzrobe.	-	-
