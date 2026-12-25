@@ -53468,3 +53468,15 @@
 1798164587	cmd	DaBotTwo	31	30491	hyrule.are	standing	61	0	-	wear	all		-	-
 1798164587	cmd	DaBotTwo	31	30490	hyrule.are	standing	61	0	-	west		Level 5: Whispering Gallery //   Curved walls of polished stone carry every sound around this gallery and // back again, until a single footstep becomes a chorus, and tufts of pale fur	-	+
 1798164587	cmd	DaBotTwo	31	30490	hyrule.are	standing	61	0	-	west		The door is closed.	-	-
+1798164588	cmd	DaBotTwo	31	30490	hyrule.are	standing	61	0	-	unlock	west	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798164588	cmd	DaBotTwo	31	30490	hyrule.are	standing	61	0	-	open	west	Ok.	-	-
+1798164589	cmd	DaBotTwo	31	30489	hyrule.are	standing	61	0	-	west		Level 5: Digdogger's Den //   The floor of this chamber is churned and dented as if a great spiked ball // had bounced across it a thousand times, and broken spines lie scattered	-	+
+1798164589	cmd	DaBotTwo	31	30489	hyrule.are	standing	61	0	-	play	recorder	You play the Recorder, and an ancient melody fills the room. // Digdogger shudders at the melody and shrinks to a third of its size -- now a blade can bite!	-	-
+1798164590	cmd	DaBotTwo	31	30489	hyrule.are	standing	61	0	-	kill	digdogger	Digdogger dodges your attack. // Digdogger parries your attack. // Your crush scratches Digdogger.	-	+
+1798164592	cmd	DaBotTwo	31	30489	hyrule.are	fighting	56	0	fight	cast	'flamestrike'	You lost your concentration.	-	-
+1798164595	cmd	DaBotTwo	31	30489	hyrule.are	fighting	52	0	fight	cast	'flamestrike'	Your flamestrike MANGLES Digdogger!	-	-
+1798164598	cmd	DaBotTwo	31	30489	hyrule.are	fighting	49	0	fight	cast	'heal'	A warm feeling fills your body.	-	-
+1798164601	cmd	DaBotTwo	31	30489	hyrule.are	fighting	71	0	fight	cast	'flamestrike'	Your flamestrike *** DEMOLISHES *** Digdogger!	-	-
+1798164602	laid	-	0	0	-	1871	herb	37	a sprig of catnip	3759	school.are	scatter
+1798164602	laid	-	0	0	-	1872	herb	34	an amaranth plant	3793	school.are	scatter
+1798164604	cmd	DaBotTwo	31	30489	hyrule.are	fighting	69	0	fight	cast	'flamestrike'	Your flamestrike maims Digdogger!	-	-
