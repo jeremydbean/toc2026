@@ -43093,3 +43093,62 @@
 1798186753	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30222	You create a short bow.	-	-
 1798186754	got	DaBotTwo	24	2	limbo_xmas.are	30401	the second Triforce shard	treasure	8	2000000	load	-
 1798186754	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30401	You create the second Triforce shard.	-	-
+1798186754	got	DaBotTwo	24	2	limbo_xmas.are	30410	the Magical Boomerang	weapon	12	36450000	load	-
+1798186754	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30410	You create the Magical Boomerang.	-	-
+1798186754	got	DaBotTwo	24	2	limbo_xmas.are	30402	the third Triforce shard	treasure	14	3000000	load	-
+1798186754	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30402	You create the third Triforce shard.	-	-
+1798186754	got	DaBotTwo	24	2	limbo_xmas.are	30411	the dungeon raft	boat	16	61250000	load	-
+1798186754	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30411	You create the dungeon raft.	-	-
+1798186755	got	DaBotTwo	24	2	limbo_xmas.are	30695	four bombs	treasure	1	200000	load	-
+1798186755	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30695	You create four bombs.	-	-
+1798186755	got	DaBotTwo	24	2	limbo_xmas.are	30546	a Blue Candle	light	5	600000	load	-
+1798186755	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30546	You create a Blue Candle.	-	-
+1798186755	got	DaBotTwo	24	2	limbo_xmas.are	30543	a quiver of arrows	treasure	8	800000	load	-
+1798186755	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	load	obj 30543	You create a quiver of arrows.	-	-
+1798186755	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	wear	all	You hold a quiver of arrows in your hands. // You light a Blue Candle and hold it. // You wield the Magical Boomerang.	-	+
+1798186756	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	4	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798186756	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'sanctuary'	You are surrounded by a white aura.	-	-
+1798186759	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	cast	'haste'	You feel yourself moving more quickly.	-	-
+1798186762	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	restore	DaBotTwo	DaBotTwo restored.	-	-
+1798186762	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798186762	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  axe                 82%   // dagger              82%  flail               82%  mace                82%   // spear               82%  sword               82%  whip                82%  	-	+
+1798186763	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      the dungeon raft	-	+
+1798186763	cmd	DaBotTwo	24	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Grimloop, a band	-	+
+1798186763	area	DaBotTwo	24	15068	campus.are	limbo_xmas.are	campus.are	25	goto
+1798186763	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798186763	cmd	DaBotTwo	24	15068	campus.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798186771	area	DaBotTwo	24	30200	hyrule.are	campus.are	hyrule.are	8	enter
+1798186771	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798186771	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798186771	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798186771	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798186772	cmd	DaBotTwo	24	30200	hyrule.are	standing	100	0	-	enter	cabinet	You do not see that here.	-	-
+1798186772	cmd	DaBotTwo	24	30223	hyrule.are	standing	100	0	-	north		Rock Wall Above the Start //   A wall of brown rock rises along the north side of a grassy field, its face // scarred and cracked. One section looks weaker than the rest, a hollow knock	-	+
+1798186772	cmd	DaBotTwo	24	30222	hyrule.are	standing	100	0	-	west		Candle Shop Knoll //   A grassy knoll rises above the surrounding fields, crowned by a weathered // outcrop of brown rock. A cave mouth in its side flickers with a soft yellow	-	+
+1798186773	cmd	DaBotTwo	24	30221	hyrule.are	standing	100	0	-	west		Forest Stream //   A narrow stream threads through the trees, chattering over pebbles and // pooling in quiet, fern-hung basins. Mossy stepping stones make for an easy	-	+
+1798186774	cmd	DaBotTwo	24	30237	hyrule.are	standing	100	0	-	north		Shore Below the Snake //   The forest gives way to the western waters of Lake Hylia, glittering under // an open sky. A small island rises a short distance to the north, and a dark	-	+
+1798186776	cmd	DaBotTwo	24	30253	hyrule.are	standing	100	0	-	north		Isle of the Snake //   A small green island rises out of the lake, ringed on every side by cold, // lapping water. At its heart a dark stone entrance is carved in the coiled	-	+
+1798186777	cmd	DaBotTwo	24	30456	hyrule.are	standing	100	0	-	enter	raft	You enter a waiting dungeon raft // Your stomach flip flops. Everything goes black for a moment. // Level 4: Mouth of the Snake	-	+
+1798186779	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	west		Level 4: Dripping Roost //   A cramped chamber of damp blue stone opens off the entry hall to the east. // It is dark here, the kind of dark a candle is made for, and bat droppings	-	+
+1798186780	cmd	DaBotTwo	24	30455	hyrule.are	standing	100	0	-	kill	keese	Your slash grazes a keese. // Your slash mauls a keese. // Your slash injures a keese.	-	+
+1798186783	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798186785	cmd	DaBotTwo	24	30455	hyrule.are	fighting	98	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798186789	cmd	DaBotTwo	24	30455	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a keese.	-	-
+1798186791	got	DaBotTwo	24	30455	hyrule.are	30613	a bottled fairy	potion	20	400000	autoloot	corpse of a keese
+1798186791	coin	DaBotTwo	24	30455	hyrule.are	+8000	loot	autoloot	corpse of a keese	15438256196
+1798186791	coin	DaBotTwo	24	30455	hyrule.are	+241	loot	autoloot	corpse of a keese	15438256437
+1798186791	coin	DaBotTwo	24	30455	hyrule.are	+100000	loot	autoloot	corpse of a keese	15438356437
+1798186791	coin	DaBotTwo	24	30455	hyrule.are	+40	loot	(violence)	corpse of a keese	15438356477
+1798186792	got	DaBotTwo	24	30455	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798186792	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	get	all	You get a small key.	-	-
+1798186792	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798186793	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798186793	cmd	DaBotTwo	24	30455	hyrule.are	standing	96	0	-	wear	all		-	-
+1798186794	cmd	DaBotTwo	24	30456	hyrule.are	standing	96	0	-	east		Level 4: Mouth of the Snake //   The entry hall of the Snake lies beneath its lake island, walls of // glistening blue-green brick carved with coiling serpents whose tails wind	-	+
+1798186795	cmd	DaBotTwo	24	30457	hyrule.are	standing	96	0	-	north		Level 4: Moat Crossing //   A channel of dark, still water cuts across this hall, crossed by a raised // strip of flagstones. Long gouges near the doorways show where something	-	+
+1798186796	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	north		Level 4: Seeping Gallery //   Water oozes from the mortar in long green stains and gathers in shallow // hollows across the floor, black in the unlit gloom. Fluttering echoes and a	-	+
+1798186797	cmd	DaBotTwo	24	30460	hyrule.are	standing	96	0	-	kill	keese	Your slash mauls a keese. // Your slash hits a keese. // Your slash hits a keese.	-	-
+1798186799	laid	-	0	0	-	1809	herb	47	a sprig of saffron	7438	sewer.are	scatter
+1798186799	laid	-	0	0	-	1810	component	63	a phoenix feather	25261	mushroom.are	scatter
+1798186800	cmd	DaBotTwo	24	30460	hyrule.are	fighting	96	0	fight	kick		Your kick grazes a keese.	-	-
+1798186802	cmd	DaBotTwo	24	30460	hyrule.are	fighting	94	0	fight	kick		Your kick scratches a keese.	-	-

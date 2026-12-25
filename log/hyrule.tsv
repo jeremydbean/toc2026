@@ -8845,3 +8845,15 @@
 1798186753	got	DaBotTwo	24	2	Monk 	2	out	obj=30232 obj_name=a_small_boomerang type=weapon obj_level=4 how=load from=-
 1798186753	got	DaBotTwo	24	2	Monk 	2	out	obj=30222 obj_name=a_short_bow type=weapon obj_level=6 how=load from=-
 1798186754	got	DaBotTwo	24	2	Monk 	2	out	obj=30401 obj_name=the_second_Triforce_shard type=treasure obj_level=8 how=load from=-
+1798186754	got	DaBotTwo	24	2	Monk 	2	out	obj=30410 obj_name=the_Magical_Boomerang type=weapon obj_level=12 how=load from=-
+1798186754	got	DaBotTwo	24	2	Monk 	2	out	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=load from=-
+1798186754	got	DaBotTwo	24	2	Monk 	2	out	obj=30411 obj_name=the_dungeon_raft type=boat obj_level=16 how=load from=-
+1798186755	got	DaBotTwo	24	2	Monk 	2	out	obj=30695 obj_name=four_bombs type=treasure obj_level=1 how=load from=-
+1798186755	got	DaBotTwo	24	2	Monk 	2	out	obj=30546 obj_name=a_Blue_Candle type=light obj_level=5 how=load from=-
+1798186755	got	DaBotTwo	24	2	Monk 	2	out	obj=30543 obj_name=a_quiver_of_arrows type=treasure obj_level=8 how=load from=-
+1798186771	enter	DaBotTwo	24	2	Monk 	30200	over	from=out how=enter hp=100
+1798186777	leave	DaBotTwo	24	2	Monk 	30253	over	to=L4 how=enter secs=6 hp=100
+1798186777	enter	DaBotTwo	24	2	Monk 	30456	L4	from=over how=enter hp=100
+1798186791	cleared	DaBotTwo	24	2	Monk 	30455	L4	foes=0
+1798186791	got	DaBotTwo	24	2	Monk 	30455	L4	obj=30613 obj_name=a_bottled_fairy type=potion obj_level=20 how=autoloot from=corpse_of_a_keese
+1798186792	got	DaBotTwo	24	2	Monk 	30455	L4	obj=30227 obj_name=a_small_key type=key obj_level=1 how=get from=the_floor
