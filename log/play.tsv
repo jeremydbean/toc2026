@@ -36428,3 +36428,24 @@
 1798178491	cmd	DaBotTwo	38	30515	hyrule.are	standing	58	0	-	west		Alas, you cannot go that way.	-	-
 1798178492	cmd	DaBotTwo	38	30511	hyrule.are	standing	58	0	-	south		Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces // blistered and cracked by stray spells, and the floor before them is pocked	-	+
 1798178493	cmd	DaBotTwo	38	30507	hyrule.are	standing	58	0	-	south		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1798178494	cmd	DaBotTwo	38	30506	hyrule.are	standing	58	0	-	south		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
+1798178495	cmd	DaBotTwo	38	30505	hyrule.are	standing	58	0	-	south		Level 6: Smoky Roost //   A tall, narrow chamber whose ceiling vanishes into soot-black shadow, alive // with the rustle of leathery wings that dart down and flutter up again.	-	+
+1798178496	cmd	DaBotTwo	38	30505	hyrule.are	standing	58	0	-	get	key	I see no key here.	-	-
+1798178496	cmd	DaBotTwo	38	30505	hyrule.are	standing	58	0	-	get	key	I see no key here.	-	-
+1798178497	cmd	DaBotTwo	38	30505	hyrule.are	standing	58	0	-	wear	all		-	-
+1798178497	cmd	DaBotTwo	38	30506	hyrule.are	standing	58	0	-	north		Level 6: Crossed Grooves of the Dragon //   Grooves cut deep into the floor run from the corners toward the middle of // this chamber, and the stone along them is nicked bright where spiked blades	-	+
+1798178498	cmd	DaBotTwo	38	30507	hyrule.are	standing	58	0	-	north		Level 6: Flickering Hall //   The air here crackles with stray sparks, and patches of the walls are // scorched into strange silhouettes by spells cast from robed figures that	-	+
+1798178500	cmd	DaBotTwo	38	30511	hyrule.are	standing	58	0	-	north		Level 6: Statue Gallery //   A line of dragon statues stands along the west wall, their stone faces // blistered and cracked by stray spells, and the floor before them is pocked	-	+
+1798178501	cmd	DaBotTwo	38	30515	hyrule.are	standing	58	0	-	north		Level 6: Hushed Red Vault //   Bare red stone and a ring of squat blocks are all this chamber holds, and // the hush is so complete that every footfall rings off the walls and comes	-	+
+1798178502	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	east		Level 6: Hall of Many Doors //   Four doorways meet in this crowded hall: locked doors to the north and // south, a shutter to the west and an open way east. The floor is smeared	-	+
+1798178503	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	unlock	south	You lack the key: it takes a small key to unlock it.	-	-
+1798178504	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	open	south	It's locked.	-	-
+1798178504	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	south		The door is closed.	-	-
+1798178504	got	DaBotTwo	38	30516	hyrule.are	30227	a small key	key	1	0	load	-
+1798178504	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	load	obj 30227	You create a small key.	-	-
+1798178504	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	unlock	south	*Click* // The small key vanishes into the dungeon lock.	-	-
+1798178505	cmd	DaBotTwo	38	30516	hyrule.are	standing	58	0	-	open	south	Ok.	-	-
+1798178505	cmd	DaBotTwo	38	30512	hyrule.are	standing	58	0	-	south		Level 6: Ash Chamber //   A drift of fine grey ash covers the floor, swirled into patterns by // draughts that seem to come from nowhere and by robes that sweep through the	-	+
+1798178506	cmd	DaBotTwo	38	30512	hyrule.are	standing	58	0	-	cast	'acid blast' wizzrobe	Your acid blast DISEMBOWELS a red wizzrobe!	-	-
+1798178509	cmd	DaBotTwo	38	30512	hyrule.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe!	-	-
+1798178512	cmd	DaBotTwo	38	30512	hyrule.are	fighting	58	0	fight	cast	'acid blast'	Your acid blast <<< ERADICATES >>> a red wizzrobe!	-	-
