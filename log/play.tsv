@@ -38356,3 +38356,20 @@
 1798181143	laid	-	0	0	-	1040	herb	52	an asparagus shoot	1367	htower.are	scatter
 1798181146	cmd	DaBotTwo	11	30427	hyrule.are	fighting	55	0	fight	time		It is 4 o'clock am, Day of Freedom, 25th the Month of the Battle. // TOC started up at Fri Dec 25 06:26:06 2026 // The system time is Fri Dec 25 06:45:46 2026	-	+
 1798181146	cmd	DaBotTwo	11	30427	hyrule.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch grazes a blue goriya.	-	-
+1798181149	cmd	DaBotTwo	11	30427	hyrule.are	fighting	53	0	fight	cast	'chill touch'	A blue goriya turns blue and shivers. // Your chilling touch scratches a blue goriya.	-	-
+1798181153	coin	DaBotTwo	11	30427	hyrule.are	+1600	loot	autoloot	corpse of a blue goriya	15317208475
+1798181153	coin	DaBotTwo	11	30427	hyrule.are	+87	loot	autoloot	corpse of a blue goriya	15317208562
+1798181153	coin	DaBotTwo	11	30427	hyrule.are	+30000	loot	autoloot	corpse of a blue goriya	15317238562
+1798181153	coin	DaBotTwo	11	30427	hyrule.are	+24	loot	cast	corpse of a blue goriya	15317238586
+1798181153	cmd	DaBotTwo	11	30427	hyrule.are	fighting	48	1	fight	cast	'chill touch'	Your chilling touch scratches a blue goriya. // A blue goriya is DEAD!! // You receive 162 experience points.	-	+
+1798181156	got	DaBotTwo	11	30427	hyrule.are	30410	the Magical Boomerang	weapon	12	36450000	get	the floor
+1798181156	cmd	DaBotTwo	11	30427	hyrule.are	standing	48	0	-	get	all	You get the Magical Boomerang.	-	-
+1798181156	cmd	DaBotTwo	11	30427	hyrule.are	standing	48	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798181156	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798181157	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	get	magical	You already carry the Magical Boomerang; this one is for somebody else.	-	-
+1798181158	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	get	key	I see no key here.	-	-
+1798181158	cmd	DaBotTwo	11	30427	hyrule.are	standing	100	0	-	wear	all	You must be level 12 to use the Magical Boomerang.	-	-
+1798181159	cmd	DaBotTwo	11	30426	hyrule.are	standing	100	0	-	west		Level 2: Long Hall of the Moon //   This chamber is part of the long north-south spine of the dungeon, its blue // walls rising unbroken to a shadowed vault carved with the phases of the	-	+
+1798181160	cmd	DaBotTwo	11	30428	hyrule.are	standing	100	0	-	north		Level 2: Silent Chamber //   An empty, silent chamber of pale blue stone, its floor swept bare and its // corners deep in shadow. No track marks the dust here, and every footstep	-	+
+1798181161	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	north		Level 2: Serpent Hall //   Coiled tracks and shed skins cover the floor of this long chamber, and the // air is warm and close with reptile musk. A double row of stone blocks runs	-	+
+1798181162	cmd	DaBotTwo	11	30430	hyrule.are	standing	100	0	-	cast	'chill touch' rope	A rope turns blue and shivers. // Your chilling touch wounds a rope.	-	-
