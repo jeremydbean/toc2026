@@ -50781,3 +50781,27 @@
 1798161691	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
 1798161691	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	practice		animate parts       88%  armor               88%  blindness           88%   // cancellation        88%  cause light         88%  cause serious       88%   // chill touch         88%  cone of cold        88%  create skeleton     88%  	-	+
 1798161692	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: //      four bombs //      (Magical) the Recorder	-	+
+1798161692	cmd	DaBotTwo	37	2	limbo_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    (Magical) Ravenloop, a ring	-	+
+1798161692	area	DaBotTwo	37	15068	campus.are	limbo_xmas.are	campus.are	26	goto
+1798161692	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798161692	cmd	DaBotTwo	37	15068	campus.are	standing	100	0	-	goto	15068	The Games Room //   Rows of unplugged arcade games crowd this room. In one corner, a girl plays // the Addams Family Pinball Game, while a lone cabinet against the far wall	-	+
+1798161693	area	DaBotTwo	37	30200	hyrule.are	campus.are	hyrule.are	1	enter
+1798161693	cmd	DaBotTwo	37	30200	hyrule.are	standing	100	0	-	enter	cabinet	You enter a flickering arcade cabinet // Your stomach flip flops. Everything goes black for a moment. // The First Quest Begins	-	+
+1798161694	cmd	DaBotTwo	37	30282	hyrule.are	standing	100	0	-	play	recorder 6	You play the Recorder, and an ancient melody fills the room. // A whirlwind spins down out of a clear sky and snatches you up! // The Dragon's Gate	-	+
+1798161700	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Level 6: Dragon's Gate //   Dragon statues of dark red stone flank the entry hall of this labyrinth, // their jaws carved wide as if to breathe fire. Heat radiates from the walls	-	+
+1798161701	cmd	DaBotTwo	37	30501	hyrule.are	standing	100	0	-	down		Alas, you cannot go that way.	-	-
+1798161702	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	east		Level 6: Rune-Scored Hall //   Arcane sigils are scratched across the flagstones here, and a few still // glow faintly before fading, the marks where robed sorcerers blink in and	-	+
+1798161703	cmd	DaBotTwo	37	30502	hyrule.are	standing	100	0	-	cast	'icicle' wizzrobe	Your icicle DISMEMBERS a red wizzrobe!	-	-
+1798161707	cmd	DaBotTwo	37	30502	hyrule.are	fighting	99	0	fight	cast	'icicle'	Your icicle MANGLES a red wizzrobe!	-	-
+1798161710	cmd	DaBotTwo	37	30502	hyrule.are	fighting	98	0	fight	cast	'icicle'	Your icicle wounds a red wizzrobe.	-	-
+1798161713	cmd	DaBotTwo	37	30502	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a red wizzrobe!	-	-
+1798161716	cmd	DaBotTwo	37	30502	hyrule.are	fighting	97	0	fight	cast	'icicle'	Your icicle scratches a red wizzrobe.	-	-
+1798161718	anomaly	DaBotTwo	37	30502	hyrule.are	experience jump	10262 experience in one tick, 2000 a level
+1798161718	laid	-	0	0	-	1410	component	62	a nightmare's hoof clipping	5312	mirror.are	scatter
+1798161720	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	0	fight	cast	'icicle'	Your icicle grazes a red wizzrobe.	-	-
+1798161723	coin	DaBotTwo	37	30502	hyrule.are	+80000	loot	autoloot	corpse of a red wizzrobe	14729202968
+1798161723	coin	DaBotTwo	37	30502	hyrule.are	+4700	loot	autoloot	corpse of a red wizzrobe	14729207668
+1798161723	coin	DaBotTwo	37	30502	hyrule.are	+285	loot	autoloot	corpse of a red wizzrobe	14729207953
+1798161723	coin	DaBotTwo	37	30502	hyrule.are	+570000	loot	autoloot	corpse of a red wizzrobe	14729777953
+1798161723	coin	DaBotTwo	37	30502	hyrule.are	+76	loot	cast	corpse of a red wizzrobe	14729778029
+1798161723	cmd	DaBotTwo	37	30502	hyrule.are	fighting	96	1	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a red wizzrobe! // A red wizzrobe is DEAD!! // You receive 251 experience points.	-	+
