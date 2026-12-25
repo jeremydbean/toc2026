@@ -48924,3 +48924,35 @@
 1798160521	laid	-	0	0	-	990	herb	45	a sarsaparilla vine	24227	crypt.are	scatter
 1798160521	laid	-	0	0	-	991	component	86	an inert gelatinous cube	5954	mid_ruin.are	scatter
 1798160523	cmd	DaBotTwo	38	30512	hyrule.are	standing	100	0	-	kill	wizzrobe	A blue wizzrobe parries your attack. // Your slash grazes a blue wizzrobe. // A blue wizzrobe dodges your attack.	-	-
+1798160526	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798160528	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798160531	cmd	DaBotTwo	38	30512	hyrule.are	fighting	100	0	fight	nerve		You cannot hold a weapon and do this.	-	-
+1798160534	cmd	DaBotTwo	38	30512	hyrule.are	fighting	97	0	fight	bash		You SLAM into a blue wizzrobe, and send it flying! // Your bash scratches a blue wizzrobe.	-	-
+1798160540	cmd	DaBotTwo	38	30512	hyrule.are	fighting	97	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1798160543	cmd	DaBotTwo	38	30512	hyrule.are	fighting	96	0	fight	kick		Your kick misses a blue wizzrobe.	-	-
+1798160543	coin	DaBotTwo	38	30512	hyrule.are	+400000	loot	autoloot	corpse of a blue wizzrobe	14621396799
+1798160543	coin	DaBotTwo	38	30512	hyrule.are	+12200	loot	autoloot	corpse of a blue wizzrobe	14621408999
+1798160543	coin	DaBotTwo	38	30512	hyrule.are	+185	loot	autoloot	corpse of a blue wizzrobe	14621409184
+1798160543	coin	DaBotTwo	38	30512	hyrule.are	+80000	loot	autoloot	corpse of a blue wizzrobe	14621489184
+1798160543	coin	DaBotTwo	38	30512	hyrule.are	+76	loot	(violence)	corpse of a blue wizzrobe	14621489260
+1798160547	got	DaBotTwo	38	30512	hyrule.are	30227	a small key	key	1	0	get	the floor
+1798160547	cmd	DaBotTwo	38	30512	hyrule.are	standing	96	0	-	get	key	You get a small key.	-	-
+1798160547	cmd	DaBotTwo	38	30512	hyrule.are	standing	96	0	-	get	key	I see no key here.	-	-
+1798160547	cmd	DaBotTwo	38	30512	hyrule.are	standing	96	0	-	wear	all		-	-
+1798160548	cmd	DaBotTwo	38	30508	hyrule.are	standing	96	0	-	south		The shutter opens now that the chamber is clear. // Level 6: Taloned Corner //   Deep talon gouges mark the tops of the blocks set around this corner	-	+
+1798160548	cmd	DaBotTwo	38	30508	hyrule.are	standing	96	0	-	south		Alas, you cannot go that way.	-	-
+1798160548	cmd	DaBotTwo	38	30508	hyrule.are	standing	96	0	-	kill	vire	Your slash ^^^ DESTROYS ^^^ a vire! // A vire parries your attack. // A vire parries your attack.	-	-
+1798160551	cmd	DaBotTwo	38	30508	hyrule.are	fighting	97	0	fight	kick		Your kick grazes a vire.	-	-
+1798160554	cmd	DaBotTwo	38	30508	hyrule.are	fighting	98	0	fight	kick		Your kick mauls a vire.	-	-
+1798160556	cmd	DaBotTwo	38	30508	hyrule.are	fighting	99	0	fight	kick		Your kick hits a vire.	-	-
+1798160559	cmd	DaBotTwo	38	30508	hyrule.are	fighting	99	0	fight	kick		Your kick scratches a vire.	-	-
+1798160563	cmd	DaBotTwo	38	30508	hyrule.are	fighting	100	0	fight	kick		Your kick scratches a vire.	-	-
+1798160566	cmd	DaBotTwo	38	30508	hyrule.are	fighting	100	0	fight	kick		Your kick maims a vire!	-	-
+1798160567	coin	DaBotTwo	38	30508	hyrule.are	+16200	loot	autoloot	corpse of a vire	14621505460
+1798160567	coin	DaBotTwo	38	30508	hyrule.are	+234	loot	autoloot	corpse of a vire	14621505694
+1798160567	coin	DaBotTwo	38	30508	hyrule.are	+700000	loot	autoloot	corpse of a vire	14622205694
+1798160567	coin	DaBotTwo	38	30508	hyrule.are	+74	loot	(violence)	corpse of a vire	14622205768
+1798160568	laid	-	0	0	-	997	herb	35	a sprig of angelica	4404	dresden_xmas.are	scatter
+1798160568	laid	-	0	0	-	998	component	72	a minotaur's ear	13291	solace.are	scatter
+1798160570	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798160570	cmd	DaBotTwo	38	30508	hyrule.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
