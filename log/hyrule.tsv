@@ -6525,3 +6525,11 @@
 1798159892	cleared	DaBotTwo	37	2	Monk 	30507	L6	foes=0
 1798159892	got	DaBotTwo	37	2	Monk 	30507	L6	obj=30605 obj_name=a_recovery_heart type=potion obj_level=33 how=autoloot from=corpse_of_a_blue_wizzrobe
 1798159956	flee	DaBotTwo	37	2	Monk 	30511	L6	foe=32105 foe_name=a_red_wizzrobe guardian=0 foe_hp=20 secs=61 hp=0 foe_hit=128 foe_max=618
+1798160075	cleared	DaBotTwo	37	2	Monk 	30511	L6	foes=0
+1798160079	leave	DaBotTwo	37	2	Monk 	30511	L6	to=out how=at secs=325 hp=49
+1798160079	enter	DaBotTwo	37	2	Monk 	30511	L6	from=out how=at hp=49
+1798160082	leave	DaBotTwo	37	2	Monk 	30511	L6	to=out how=at secs=3 hp=49
+1798160082	enter	DaBotTwo	37	2	Monk 	30511	L6	from=out how=at hp=49
+1798160128	leave	DaBotTwo	37	2	Monk 	30521	L6	to=out how=shutdown secs=46 hp=87
+1798160140	enter	DaBotTwo	37	2	Monk 	30521	L6	from=out how=login hp=87
+1798160144	leave	DaBotTwo	37	2	Monk 	30521	L6	to=out how=goto secs=4 hp=87
