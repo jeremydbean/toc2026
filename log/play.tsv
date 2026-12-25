@@ -38715,3 +38715,16 @@
 1798181504	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798181504	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798181506	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch hits a red darknut.	-	-
+1798181509	cmd	DaBotTwo	17	30438	hyrule.are	fighting	38	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch grazes a red darknut.	-	-
+1798181512	cmd	DaBotTwo	17	30438	hyrule.are	fighting	33	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798181512	cmd	DaBotTwo	17	30438	hyrule.are	fighting	33	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798181514	cmd	DaBotTwo	17	30438	hyrule.are	fighting	33	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798181517	coin	DaBotTwo	17	30438	hyrule.are	+1700	loot	autoloot	corpse of a red darknut	15317336017
+1798181517	coin	DaBotTwo	17	30438	hyrule.are	+118	loot	autoloot	corpse of a red darknut	15317336135
+1798181517	coin	DaBotTwo	17	30438	hyrule.are	+170000	loot	autoloot	corpse of a red darknut	15317506135
+1798181517	coin	DaBotTwo	17	30438	hyrule.are	+38	loot	cast	corpse of a red darknut	15317506173
+1798181517	cmd	DaBotTwo	17	30438	hyrule.are	fighting	33	1	fight	cast	'chill touch'	Your chilling touch grazes a red darknut. // A red darknut is DEAD!! // You receive 163 experience points.	-	+
+1798181521	cmd	DaBotTwo	17	30438	hyrule.are	standing	33	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798181521	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798181522	cmd	DaBotTwo	17	30438	hyrule.are	standing	100	0	-	cast	'chill touch' darknut	Your chilling touch scratches a red darknut.	-	-
+1798181525	cmd	DaBotTwo	17	30438	hyrule.are	fighting	94	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut.	-	-
