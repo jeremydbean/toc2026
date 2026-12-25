@@ -7434,3 +7434,4 @@
 1798169852	got	DaBotTwo	17	2	T	30451	L3	obj=30402 obj_name=the_third_Triforce_shard type=treasure obj_level=14 how=get from=the_Manji's_treasure_chest
 1798169854	leave	DaBotTwo	17	2	T	30451	L3	to=over how=enter secs=365 hp=63
 1798169854	enter	DaBotTwo	17	2	T	30205	over	from=L3 how=enter hp=63
+1798169856	leave	DaBotTwo	17	2	T	30205	over	to=out how=goto secs=2 hp=63
