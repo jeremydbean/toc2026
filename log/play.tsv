@@ -50450,3 +50450,42 @@
 1798161555	laid	-	0	0	-	1323	herb	36	a belladonna plant	930	olympus.are	scatter
 1798161556	cmd	DaBotTwo	31	30497	hyrule.are	fighting	68	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a blue darknut!	-	-
 1798161559	cmd	DaBotTwo	31	30497	hyrule.are	fighting	68	0	fight	cast	'icicle'	Your icicle MASSACRES a blue darknut!	-	-
+1798161562	cmd	DaBotTwo	31	30497	hyrule.are	fighting	68	0	fight	cast	'icicle'	Your icicle maims a blue darknut!	-	-
+1798161566	cmd	DaBotTwo	31	30497	hyrule.are	fighting	67	0	fight	cast	'icicle'	Your icicle === OBLITERATES === a blue darknut!	-	-
+1798161569	cmd	DaBotTwo	31	30497	hyrule.are	fighting	67	0	fight	cast	'icicle'	Your icicle decimates a blue darknut!	-	-
+1798161572	cmd	DaBotTwo	31	30497	hyrule.are	fighting	67	0	fight	cast	'icicle'	Your icicle maims a blue darknut!	-	-
+1798161573	coin	DaBotTwo	31	30497	hyrule.are	+5000	loot	autoloot	corpse of a blue darknut	14679961757
+1798161573	coin	DaBotTwo	31	30497	hyrule.are	+179	loot	autoloot	corpse of a blue darknut	14679961936
+1798161573	coin	DaBotTwo	31	30497	hyrule.are	+220000	loot	autoloot	corpse of a blue darknut	14680181936
+1798161573	coin	DaBotTwo	31	30497	hyrule.are	+66	loot	(violence)	corpse of a blue darknut	14680182002
+1798161576	cmd	DaBotTwo	31	30497	hyrule.are	standing	68	0	-	push	block	You push a movable stone block. // A previously hidden door mysteriously opens. // You hear a strange noise off in the distance.	-	-
+1798161576	cmd	DaBotTwo	31	30499	hyrule.are	standing	68	0	-	down		Level 5: Whistling Brick Cellar //   Dry air whistles faintly through this narrow brick basement, a thin note // like wind across a reed, from somewhere beneath the scraped block above.	-	+
+1798161576	cmd	DaBotTwo	31	30499	hyrule.are	standing	68	0	-	push	block	I see no block here.	-	-
+1798161577	cmd	DaBotTwo	31	30499	hyrule.are	standing	68	0	-	down		Alas, you cannot go that way.	-	-
+1798161577	got	DaBotTwo	31	30499	hyrule.are	30413	the Recorder	armor	30	145800000	get	the floor
+1798161577	cmd	DaBotTwo	31	30499	hyrule.are	standing	68	0	-	get	recorder	You get the Recorder.	-	-
+1798161577	cmd	DaBotTwo	31	30499	hyrule.are	standing	68	0	-	get	key	I see no key here.	-	-
+1798161577	cmd	DaBotTwo	31	30499	hyrule.are	standing	68	0	-	wear	all		-	-
+1798161578	cmd	DaBotTwo	31	30497	hyrule.are	standing	68	0	-	up		Level 5: Room of the Scraped Block //   A grid of stone blocks fills this cramped northwestern chamber, and one // block near the middle shows fresh scrape marks at its base where it has	-	+
+1798161579	cmd	DaBotTwo	31	30497	hyrule.are	standing	68	0	-	unlock	east	It's not closed.	-	-
+1798161579	cmd	DaBotTwo	31	30497	hyrule.are	standing	68	0	-	open	east	It's already open.	-	-
+1798161580	cmd	DaBotTwo	31	30498	hyrule.are	standing	68	0	-	east		Level 5: Stair Landing //   A bare stone landing where a narrow stair drops into the floor, running far // to the southwest beneath the halls. Locked doors stand in the south and	-	+
+1798161580	cmd	DaBotTwo	31	30478	hyrule.are	standing	68	0	-	up		Level 5: Western Stairwell //   A dim, close room at the western edge of the labyrinth, its floor glazed // with dried trails of slime that split and wander. In one corner a narrow	-	+
+1798161581	cmd	DaBotTwo	31	30479	hyrule.are	standing	68	0	-	east		Level 5: Hall of Linen Biers //   Stone biers line the walls of this chamber, every one empty, and scraps of // yellowed linen lie trampled across the floor in slow, shuffling paths. The	-	+
+1798161583	cmd	DaBotTwo	31	30479	hyrule.are	standing	68	0	-	cast	'icicle' gibdo	Your icicle wounds a gibdo.	-	-
+1798161586	cmd	DaBotTwo	31	30479	hyrule.are	fighting	64	0	fight	cast	'icicle'	Your icicle mauls a gibdo.	-	-
+1798161589	cmd	DaBotTwo	31	30479	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798161592	skill	DaBotTwo	31	30479	hyrule.are	icicle	90	91	success	cast
+1798161592	cmd	DaBotTwo	31	30479	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo! // You have become better at icicle!	-	-
+1798161595	cmd	DaBotTwo	31	30479	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle ^^^ DESTROYS ^^^ a gibdo!	-	-
+1798161599	cmd	DaBotTwo	31	30479	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle <<< ERADICATES >>> a gibdo!	-	-
+1798161602	skill	DaBotTwo	31	30479	hyrule.are	icicle	91	92	success	cast
+1798161602	cmd	DaBotTwo	31	30479	hyrule.are	fighting	63	0	fight	cast	'icicle'	Your icicle DISEMBOWELS a gibdo! // You have become better at icicle!	-	-
+1798161603	got	DaBotTwo	31	30479	hyrule.are	30695	four bombs	treasure	1	0	(violence)	-
+1798161603	coin	DaBotTwo	31	30479	hyrule.are	+12000	loot	autoloot	corpse of a gibdo	14680194002
+1798161603	coin	DaBotTwo	31	30479	hyrule.are	+337	loot	autoloot	corpse of a gibdo	14680194339
+1798161603	coin	DaBotTwo	31	30479	hyrule.are	+740000	loot	autoloot	corpse of a gibdo	14680934339
+1798161603	coin	DaBotTwo	31	30479	hyrule.are	+62	loot	(violence)	corpse of a gibdo	14680934401
+1798161605	laid	-	0	0	-	1327	herb	42	a marjoram plant	10063	glitter.are	scatter
+1798161605	laid	-	0	0	-	1328	herb	51	a piece of kelp	10163	glitter.are	scatter
+1798161605	laid	-	0	0	-	1329	component	65	a dragon's scale	1614	wyvern.are	scatter
