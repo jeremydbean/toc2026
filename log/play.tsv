@@ -38976,3 +38976,17 @@
 1798182033	cmd	DaBotTwo	17	30443	hyrule.are	fighting	42	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
 1798182033	cmd	DaBotTwo	17	30443	hyrule.are	fighting	42	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
 1798182034	cmd	DaBotTwo	17	30443	hyrule.are	fighting	36	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798182038	cmd	DaBotTwo	17	30443	hyrule.are	fighting	34	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798182041	cmd	DaBotTwo	17	30443	hyrule.are	fighting	29	0	fight	quaff	'bottled fairy'	You do not have that potion.	-	-
+1798182041	cmd	DaBotTwo	17	30443	hyrule.are	fighting	29	0	fight	quaff	'recovery heart'	You do not have that potion.	-	-
+1798182042	cmd	DaBotTwo	17	30443	hyrule.are	fighting	29	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
+1798182046	cmd	DaBotTwo	17	30443	hyrule.are	fighting	24	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch mauls a red darknut.	-	-
+1798182049	cmd	DaBotTwo	17	30443	hyrule.are	fighting	24	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798182049	skill	DaBotTwo	17	30443	hyrule.are	dagger	79	80	success	(violence)
+1798182052	cmd	DaBotTwo	17	30448	hyrule.are	fighting	18	0	fight	flee		Level 3: Room of Sliding Blades //   Four spiked traps rest in the corners of this chamber, and the floor // between them is cut with straight, polished grooves where they slam	-	+
+1798182053	cmd	DaBotTwo	17	30448	hyrule.are	standing	18	0	-	restore	dabottwo	DaBotTwo restored.	-	-
+1798182055	cmd	DaBotTwo	17	30443	hyrule.are	standing	100	0	-	south		Level 3: Eastern Slime Hall //   Glistening sludge coats the floor of this chamber in thick, drying layers, // and the smell of damp moss hangs heavy. A row of blocks lines the far wall.	-	+
+1798182056	cmd	DaBotTwo	17	30443	hyrule.are	fighting	94	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch injures a red darknut.	-	-
+1798182059	skill	DaBotTwo	17	30443	hyrule.are	chill touch	84	85	success	cast
+1798182059	cmd	DaBotTwo	17	30443	hyrule.are	fighting	94	0	fight	cast	'chill touch'	A red darknut turns blue and shivers. // Your chilling touch scratches a red darknut. // You have become better at chill touch!	-	-
+1798182063	cmd	DaBotTwo	17	30443	hyrule.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch scratches a red darknut.	-	-
