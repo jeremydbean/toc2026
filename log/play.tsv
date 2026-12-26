@@ -47756,3 +47756,14 @@
 1798310464	cmd	Alaric	48	41	connect.are	standing	89	0	-	north		The new pier //   The sharp scent of pine reaches your nose filling it with the longing to be // roming back in the forests of the west. You can all smell the smell of 	-	+
 1798310464	area	Alaric	48	16000	pirate.are	connect.are	pirate.are	0	north
 1798310464	cmd	Alaric	48	16000	pirate.are	standing	89	0	-	north		Beginning of the Pier //   You stand at the beginning of a pier where ships come in and out.  The smells // of fish being loaded on and off the ships here are overwhelming.  There is a	-	+
+1798310466	cmd	Alaric	48	16001	pirate.are	standing	89	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798310466	cmd	Alaric	48	16002	pirate.are	standing	89	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798310467	cmd	Alaric	48	16003	pirate.are	standing	89	0	-	north		Along the Pier //   You are walking along the pier leading to the plank of the Royal Eagle.  The // pier runs north and south from here.	-	+
+1798310467	cmd	Alaric	48	16004	pirate.are	standing	89	0	-	north		A Turn at the Pier //   You are walking along the pier.  There is a turn to the east here.  You may // go east onto the plank or south to leave.	-	+
+1798310468	cmd	Alaric	48	16005	pirate.are	standing	89	0	-	east		Plankway to the Royal Eagle //   You are on the walkway to the Royal Eagle.  Men are bustling about running // errands for the Admiral Amos and his Highness.  These men looked like	-	+
+1798310470	cmd	Alaric	48	16021	pirate.are	standing	89	0	-	up		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798310471	cmd	Alaric	48	16021	pirate.are	standing	89	0	-	kill	sw	The swashbuckler dodges your attack. // The swashbuckler blocks your attack with his shield.	-	-
+1798310479	coin	Alaric	48	16021	pirate.are	+88089442	bank	interest	bank	37579149597
+1798310479	laid	-	0	0	-	932	herb	46	a juniper berry	9121	dylan.are	scatter
+1798310479	laid	-	0	0	-	933	herb	37	a sprig of catnip	9184	dylan.are	scatter
+1798310485	cmd	Alaric	48	16021	pirate.are	fighting	74	0	fight	cast		A warm feeling fills your body.	-	-
