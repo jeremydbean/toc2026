@@ -106,7 +106,7 @@ loot.draught      restore 30
 tier.mini         junk 20 common 37 magic 33 rare 8 epic 1.7 legendary 0.3 gem 15
 tier.vault        same_as mini gem 25
 tier.boss         junk 0 common 20 magic 45 rare 26 epic 5 legendary 4 hard_epic 7 hard_legendary 6 gem 100
-loot.hard         drop 1.8 rare 2 epic 3 legendary 3 top 0.4 extra 30 tier_drop 0.1 tier_top 0.05 tier_extra 5
+loot.hard         drop 1.8 rare 2 epic 3 legendary 3 top 0.4 extra 30 tier_drop 0.15 tier_top 0.05 tier_extra 7 tier_ceil 1.5
 ceiling           junk 30 55 common 55 72 magic 70 82 rare 82 90 epic 90 96 legendary 96 104
 gem.allowance     6
 sockets           weapon 0 1 1 2 2 3  body 0 1 1 2 2 3  other 0 1 1 1 1 2  jewel 0 0 1 1 1 1
@@ -170,7 +170,7 @@ renown.shop       pouch 40 pouch_gems 3 token 150 scroll 30 cache 250 cache_epic
 renown.reforge    marks 40 step 20 most 0 kills 2 floor_pct 50
 renown.bounty     marks 30 weekly 120 gems 1 weekly_gems 3 qp 10 weekly_qp 40 fast_minutes 50
 nightmare         max 10 hp 0.15 dmg 0.08 levels 1 cap_hp 2.5 cap_dmg 2 cap_levels 6 limit 130 limit_step 3 limit_min 90
-nightmare.loot    rare 0.12 epic 0.15 legendary 0.15 cap 2
+nightmare.loot    rare 0.18 epic 0.25 legendary 0.25 cap 3
 event.floor       champion 35 elite 15 patrol 40 runner 8 merchant 12 challenge 15 lore 40 chest 35
 event.room        ambush 10 trap 10 ambush_max 2 ambush_near 3 trap_max 2 chest_mimic 35 chest_cursed 30 trap_damage 10 trap_floor 30 trap_spot 50
 event.size        champion 3 5 champion_first 2 3 elite 2 4 patrol 2 3 ambush 2 4 ambush_solo 1 2 solo 1 2 wave 3 4 challenge 5 5 alarm 2 2 merchant 3 4

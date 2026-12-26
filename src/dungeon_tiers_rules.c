@@ -61,10 +61,10 @@ void dtier_builtin( DTIER_TUNING *tu )
     tu->limit = 130;
     tu->limit_step = 3;
     tu->limit_min = 90;
-    tu->q_rare = 0.12;
-    tu->q_epic = 0.15;
-    tu->q_legendary = 0.15;
-    tu->q_cap = 2.0;
+    tu->q_rare = 0.18;
+    tu->q_epic = 0.25;
+    tu->q_legendary = 0.25;
+    tu->q_cap = 3.0;
 }
 
 static void dtier_store( DTIER_TUNING *tu, const DTIER_FIELD *f, double v )

@@ -88,6 +88,7 @@ void  dloot_socket_set       ( OBJ_DATA *obj, int index, int id );
 double dloot_score           ( const OBJ_DATA *obj, int cls );
 double dloot_ceiling_for     ( const OBJ_DATA *obj, int cls );
 double dloot_top_share       ( int quality );
+double dloot_top_share_for   ( const OBJ_DATA *obj, int quality );
 
 /* A piece's history (LOOK <piece>, act_move.c) as `ch` may read it:
    staff whole; anyone else without the run number and the serial. */

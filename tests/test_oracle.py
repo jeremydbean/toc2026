@@ -787,6 +787,11 @@ class OracleUpdateGuideTests(unittest.TestCase):
          ["Dungeon item sets: set pieces, set bonuses and where they drop"]),
         ("how does dungeon mastery work?",
          ["Dungeon mastery of each kind: MASTERY, levels and titles"]),
+        # Nightmare dungeon equipment vs world gear (Dec 23, 2026 transcript gap).
+        ("With the Dungeons that players can participate in, can the equipment rewarded from Nightmare difficulty surpass the gear that players get in other areas of the game?",
+         ["Nightmare loot: dungeon equipment, odds, and whether Nightmare gear surpasses world gear"]),
+        ("can nightmare dungeon gear beat world gear?",
+         ["Nightmare loot: dungeon equipment, odds, and whether Nightmare gear surpasses world gear"]),
     ]
 
     # The gaps the transcript showed -- routes, formulas, costs, where to
