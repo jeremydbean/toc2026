@@ -47812,3 +47812,13 @@
 1798310635	cmd	Alaric	48	16079	pirate.are	standing	89	0	-	east		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
 1798310638	cmd	Alaric	48	16079	pirate.are	standing	89	0	-	sleep		You go to sleep.	-	-
 1798310639	cmd	Alaric	48	16079	pirate.are	sleeping	89	0	-	group		Alaric's group: // [48 C] Alaric           1380/1540 hp 3797/4123 mana  662/1335 mv 97868 xp	-	-
+1798310661	cmd	Alaric	48	16079	pirate.are	sleeping	89	0	-	wake		You wake and stand up.	-	-
+1798310662	cmd	Alaric	48	16079	pirate.are	standing	89	0	-	kill	sw	The swashbuckler parries your attack. // Your stab grazes The swashbuckler. [-7]	-	-
+1798310665	got	Alaric	48	16079	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798310665	cmd	Alaric	48	16079	pirate.are	fighting	89	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798310665	cmd	Alaric	48	16079	pirate.are	fighting	89	0	fight	wear	star	You wield a Silver star-hilted dagger. // You feel quite confident with a Silver star-hilted dagger.	-	-
+1798310668	cmd	Alaric	48	16079	pirate.are	fighting	89	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle MANGLES The swashbuckler! [-55]	-	+
+1798310671	cmd	Alaric	48	16079	pirate.are	fighting	87	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle maims The swashbuckler! [-36]	-	+
+1798310675	laid	-	0	0	-	950	herb	51	a piece of kelp	5706	mid_ruin.are	scatter
+1798310675	laid	-	0	0	-	951	component	63	a phoenix feather	10153	glitter.are	scatter
+1798310677	cmd	Alaric	48	16079	pirate.are	fighting	84	0	fight	cast	sanc	You can't concentrate enough.	-	-
