@@ -81,10 +81,10 @@ class LiveOddsTests(unittest.TestCase):
                 h_drop, h_q, h_power, h_extra = self.odds(staff, "hard")
                 t_drop, t_q, t_power, t_extra = self.odds(staff, "nightmare 10")
                 info = str([(n_drop, n_q, n_power), (h_drop, h_q, h_power), (t_drop, t_q, t_power)])
-                # 25% of kills Normal, 45% Hard, 70% Nightmare 10 (8000 rolls).
+                # 25% of kills Normal, 45% Hard, 82.5% Nightmare 10 (8000 rolls).
                 self.assertTrue(21 <= n_drop <= 29, n_drop)
                 self.assertTrue(40 <= h_drop <= 50, h_drop)
-                self.assertTrue(65 <= t_drop <= 75, t_drop)
+                self.assertTrue(77 <= t_drop <= 88, t_drop)
                 # Rare and up: about 3.4% of Normal's drops, 7% of Hard's --
                 # with the drop rate, about 3.7x as many a kill (2x floor: a
                 # Normal count of ~70 swings by a quarter between runs).
@@ -92,10 +92,10 @@ class LiveOddsTests(unittest.TestCase):
                 h_rare = sum(h_q[3:]) / max(1, sum(h_q))
                 self.assertGreater(h_rare, n_rare, info)
                 self.assertGreater(sum(h_q[3:]), 2 * sum(n_q[3:]), info)
-                # Power: a rare rolls higher in Hard, higher still at tier 10.
+                # Power: a rare rolls higher in Hard, higher still at tier 10 (+15% ceiling).
                 self.assertGreater(h_power, n_power + 1.0, info)
-                self.assertGreater(t_power, n_power + 2.0, info)
-                self.assertEqual((n_extra, h_extra, t_extra), (0, 30, 80))
+                self.assertGreater(t_power, n_power + 15.0, info)
+                self.assertEqual((n_extra, h_extra, t_extra), (0, 30, 100))
 
 
 if __name__ == "__main__":
