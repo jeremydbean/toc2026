@@ -47838,3 +47838,13 @@
 1798310710	cmd	Alaric	49	16079	pirate.are	standing	70	0	-	look		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
 1798310712	cmd	Alaric	49	16079	pirate.are	standing	70	0	-	cast		A warm feeling fills your body.	-	-
 1798310717	cmd	Alaric	49	16079	pirate.are	standing	79	0	-	cast	sanc	You lost your concentration.	-	-
+1798310721	cmd	Alaric	49	16078	pirate.are	standing	79	0	-	west		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798310721	cmd	Alaric	49	16078	pirate.are	standing	79	0	-	scan		You don't see anything near you.	-	-
+1798310722	laid	-	0	0	-	954	herb	49	a pomegranate	9181	dylan.are	scatter
+1798310722	laid	-	0	0	-	955	herb	39	a chervil leaf	9168	dylan.are	scatter
+1798310722	cmd	Alaric	49	16081	pirate.are	standing	81	0	-	up		The Mast //   You are climbing the mast of the Royal Eagle.  It is very windy up // here so hang on tight!  You see all the little men scrambling around	-	+
+1798310723	cmd	Alaric	49	16081	pirate.are	standing	81	0	-	scan		The swashbuckler                   -to the West. // The Lookout                        -right above you. // The bucaneer                       -right below you.	-	-
+1798310725	cmd	Alaric	49	16080	pirate.are	standing	81	0	-	west		Out on the Mast //   You are hanging out on the mast of the Royal Eagle.  Literally!  The // only way to climb around the mast is by using all the ropes dangling	-	+
+1798310726	cmd	Alaric	49	16080	pirate.are	standing	81	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle decimates The swashbuckler! [-28]	-	+
+1798310729	cmd	Alaric	49	16080	pirate.are	fighting	76	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle DISMEMBERS The swashbuckler! [-46]	-	+
+1798310732	cmd	Alaric	49	16080	pirate.are	fighting	73	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle DISMEMBERS The swashbuckler! [-48]	-	+
