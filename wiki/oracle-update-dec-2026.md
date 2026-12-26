@@ -699,15 +699,22 @@ opens nothing new.
 In a party every member must have the tier open, at START and at JOIN; each
 member who is there when the boss falls beats it for themselves.
 
-## Nightmare loot: better odds of rare, epic and legendary finds
+## Nightmare loot: dungeon equipment, odds, and whether Nightmare gear surpasses world gear
 
-Each Nightmare tier makes rare finds 12% more likely and epic and legendary
-finds 15% more likely, from every drop (creatures, guardians, vaults and the
-boss), at most twice as likely. Only the odds change: a piece found at tier
-10 is no stronger than the same quality found anywhere else, held under the
-same ceiling. Each tier also pays 25% more Dungeon Marks (MARKS) and 3% more
-experience. At level 50 and above, guardians and the boss pay a total of
-293 quest points at tier 1 and 394 at tier 10 before the daily limit.
+Yes: dungeon equipment from Nightmare difficulty can meaningfully surpass the
+best world gear from other areas of the game. In Normal and Hard dungeons, a
+Legendary piece rolls 96-104% of the best world gear for your slot and level
+(with a class power from level 20), while Junk through Epic sit at 30-96%.
+Each Nightmare difficulty tier adds +1.5% to the stat ceiling (up to +15% at
+Nightmare tier 10), pushing a Nightmare 10 Legendary to 111-119% of the best
+world gear (and even Nightmare 10 Epics up to 105-111%). Each Nightmare tier
+also boosts drop rates and rarity: +18% rare odds and +25% epic and legendary
+odds per tier (up to 3x as likely), higher trash drop rates (+15% per tier),
+and a higher chance of a second drop from guardians, vaults and the boss (+7%
+per tier, reaching 100% at tier 10). Each tier also pays 25% more Dungeon Marks
+(MARKS) and 3% more experience. At level 50 and above, guardians and the boss
+pay a total of 293 quest points at tier 1 and 394 at tier 10 before the daily
+limit.
 
 ## Dungeon leaderboards: DUNGEON TOP
 

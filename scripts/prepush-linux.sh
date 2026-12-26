@@ -249,7 +249,7 @@ echo "prepush: FAILED: ${failed[*]}"
 exit 1
 INNER
 
-dirty=$(git status --porcelain | head -1)
+dirty=$(git status --porcelain | awk 'NR==1{print}')
 echo "prepush: testing $(git rev-parse --short HEAD)${dirty:+ plus uncommitted changes}"
 echo "prepush: logs in $out"
 begin=$(date +%s)

@@ -1428,6 +1428,7 @@ static const DTUNE_LOOT_FIELD dtune_loot_fields[] =
     { "loot.hard", "tier_drop", 1, 'd', 0, 1 },
     { "loot.hard", "tier_top", 1, 'd', 0, 0.5 },
     { "loot.hard", "tier_extra", 1, 'd', 0, 50 },
+    { "loot.hard", "tier_ceil", 1, 'd', 0, 5 },
     DT_QUALITIES( "ceiling", 2, 'd', 0, 110 ),
     { "gem.allowance", NULL, 1, 'd', 0, 100 },
     { "sockets", "weapon", 6, 'i', 0, DTUNE_SOCKETS_MAX },

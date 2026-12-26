@@ -182,15 +182,17 @@ int main( int argc, char **argv )
             if ( w[5] / total + 1e-12 < base[5] / 104.0 )
                 good = 0;
         }
-        /* At the cap a Hard boss's legendary share stays well short of
-           doubling the whole roll: 6 of 104 -> 12 of 143. */
+        /* At the cap (3x) a Hard boss's rare/epic/legendary weights reach
+           3x their base (26->78, 7->21, 6->18). */
         {
             double w[6];
 
             memcpy( w, base, sizeof(w) );
             dtier_quality_weights( &tu, DTIER_MAX_CAP, w );
             snprintf( why, sizeof(why), "rare %g epic %g legendary %g", w[3], w[4], w[5] );
-            if ( fabs( w[5] - 12.0 ) > 1e-9 || fabs( w[4] - 14.0 ) > 1e-9 || fabs( w[3] - 52.0 ) > 1e-9 )
+            if ( fabs( w[5] - base[5] * tu.q_cap ) > 1e-9
+            ||   fabs( w[4] - base[4] * tu.q_cap ) > 1e-9
+            ||   fabs( w[3] - base[3] * tu.q_cap ) > 1e-9 )
                 good = 0;
         }
         check( good, "quality odds shift upward a tier, rare/epic/legendary only, capped", why );

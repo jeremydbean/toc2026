@@ -980,6 +980,40 @@ double dloot_top_share( int quality )
     return hi;
 }
 
+static int dl_provenance_nightmare_tier( const OBJ_DATA *obj )
+{
+    const EXTRA_DESCR_DATA *ed;
+    const char *p;
+    int tier = 0;
+
+    if ( obj == NULL )
+        return 0;
+    for ( ed = obj->extra_descr; ed != NULL; ed = ed->next )
+    {
+        if ( ed->keyword == NULL || ed->description == NULL )
+            continue;
+        if ( !is_name( "provenance", ed->keyword ) )
+            continue;
+        p = strstr( ed->description, "(Nightmare " );
+        if ( p != NULL && sscanf( p + 11, "%d", &tier ) == 1 && tier > 0 )
+            return tier;
+    }
+    return 0;
+}
+
+static double dl_nightmare_ceil_bonus( int tier )
+{
+    if ( tier <= 0 )
+        return 0.0;
+    return URANGE( 0.0, tier * dl_field( "loot.hard", "tier_ceil", 0, 1.5 ), 15.0 );
+}
+
+double dloot_top_share_for( const OBJ_DATA *obj, int quality )
+{
+    return dloot_top_share( quality )
+         + dl_nightmare_ceil_bonus( dl_provenance_nightmare_tier( obj ) );
+}
+
 /* ---------------------------------------------------------------- gems */
 
 static int dl_gem_place( int slot, bool fist )
@@ -1380,7 +1414,7 @@ bool dloot_socket_fits( OBJ_DATA *obj, int index, int id, const CHAR_DATA *ch, d
     *pct = ceiling > 0.0 ? 100.0 * score / ceiling : 0.0;
     /* Item sets: a set piece's share for its set's bonuses counts too. */
     *pct += dungeon_set_reserve_pct( obj );
-    return *pct <= dloot_top_share( quality ) + 1e-6;
+    return *pct <= dloot_top_share_for( obj, quality ) + 1e-6;
 }
 
 long dloot_unsocket_fee( const OBJ_DATA *obj )
@@ -1533,10 +1567,10 @@ static double dl_hard_value( const char *field, double def, double tier_def, dou
          + tier * dl_field( "loot.hard", tier_field, 0, tier_def );
 }
 
-/* An ordinary creature's chance of gear: x1.8 in Hard, +0.1 a tier. */
+/* An ordinary creature's chance of gear: x1.8 in Hard, +0.15 a tier. */
 static double dl_hard_drop( void )
 {
-    return UMAX( 1.0, dl_hard_value( "drop", 1.8, 0.1, 1.0 ) );
+    return UMAX( 1.0, dl_hard_value( "drop", 1.8, 0.15, 1.0 ) );
 }
 
 /* How far up its quality's band a piece's power starts: Hard's pieces
@@ -1547,10 +1581,17 @@ static double dl_hard_top( void )
 }
 
 /* The chance, in a hundred, of a second piece from a guardian, vault or
-   boss: 30 in Hard, 5 more a tier. */
+   boss: 30 in Hard, 7 more a tier. */
 static int dl_hard_extra( void )
 {
-    return URANGE( 0, (int) dl_hard_value( "extra", 30.0, 5.0, 0.0 ), 100 );
+    return URANGE( 0, (int) dl_hard_value( "extra", 30.0, 7.0, 0.0 ), 100 );
+}
+
+/* Extra share of the world-gear ceiling in Nightmare tiers (+1.5% a tier,
+   capped at +15%): Normal and Hard stay at 0. */
+static double dl_hard_ceil( void )
+{
+    return dl_nightmare_ceil_bonus( dl_hard_tier() );
 }
 
 /* A quality for a source: tuning's loot.trash and tier.* rows. */
@@ -2045,10 +2086,20 @@ static void dl_history_write( OBJ_DATA *obj, const char *finder, int cls,
         dl_serial_n = serial;
     }
     if ( dl_ctx_run > 0 && finder != NULL )
-        snprintf( line, sizeof(line), "Found by %s on floor %d of %s (run %d), %s; "
-                  "serial %lld.\n\r", finder, dl_ctx_floor,
-                  dl_ctx_where[0] != '\0' ? dl_ctx_where : "a dungeon", dl_ctx_run, when,
-                  dl_serial_n );
+    {
+        int ntier = dl_hard_tier();
+
+        if ( ntier > 0 )
+            snprintf( line, sizeof(line), "Found by %s on floor %d of %s (Nightmare %d, run %d), %s; "
+                      "serial %lld.\n\r", finder, dl_ctx_floor,
+                      dl_ctx_where[0] != '\0' ? dl_ctx_where : "a dungeon", ntier, dl_ctx_run, when,
+                      dl_serial_n );
+        else
+            snprintf( line, sizeof(line), "Found by %s on floor %d of %s (run %d), %s; "
+                      "serial %lld.\n\r", finder, dl_ctx_floor,
+                      dl_ctx_where[0] != '\0' ? dl_ctx_where : "a dungeon", dl_ctx_run, when,
+                      dl_serial_n );
+    }
     else
         snprintf( line, sizeof(line), "Made in the warden's hall, %s; serial %lld.\n\r", when,
                   dl_serial_n );
@@ -2097,6 +2148,12 @@ static OBJ_DATA *dl_make( int cls, int level, int quality, int slot, bool fist,
     c = dl_ceiling( cls, slot, level );
     r = dl_reserve( cls, place, level );
     dl_share( quality, &lo, &hi );
+    {
+        double cbonus = dl_hard_ceil();
+
+        lo += cbonus;
+        hi += cbonus;
+    }
     {
         static const char *const kinds[4] = { "weapon", "body", "other", "jewel" };
         int kind = fist ? SK_WEAPON : dl_slot[slot].sockets;

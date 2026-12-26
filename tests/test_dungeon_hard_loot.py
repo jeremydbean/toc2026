@@ -34,10 +34,10 @@ class SourceTests(unittest.TestCase):
     def test_the_row_ships_and_is_checked(self) -> None:
         tuning = read("area/dungeon/tuning.dat")
         self.assertRegex(tuning, r"(?m)^loot\.hard\s+drop 1\.8 rare 2 epic 3 legendary 3 "
-                                 r"top 0\.4 extra 30 tier_drop 0\.1 tier_top 0\.05 tier_extra 5$")
+                                 r"top 0\.4 extra 30 tier_drop 0\.15 tier_top 0\.05 tier_extra 7 tier_ceil 1\.5$")
         rules = read("src/dungeon_rules.c")
         for field in ("drop", "rare", "epic", "legendary", "top", "extra", "tier_drop",
-                      "tier_top", "tier_extra"):
+                      "tier_top", "tier_extra", "tier_ceil"):
             self.assertIn('{ "loot.hard", "%s",' % field, rules)
 
     def test_it_is_used_where_loot_is_rolled(self) -> None:
@@ -46,9 +46,10 @@ class SourceTests(unittest.TestCase):
         self.assertIn("base_lo += ( base_hi - base_lo ) * dl_hard_top();", loot)
         self.assertIn("number_percent() <= dl_hard_extra() ? 2 : 1", loot)
         # Normal is untouched: outside Hard and a tier every helper is a no-op.
-        self.assertIn('dl_hard_value( "drop", 1.8, 0.1, 1.0 )', loot)
+        self.assertIn('dl_hard_value( "drop", 1.8, 0.15, 1.0 )', loot)
         self.assertIn('dl_hard_value( "top", 0.4, 0.05, 0.0 )', loot)
-        self.assertIn('dl_hard_value( "extra", 30.0, 5.0, 0.0 )', loot)
+        self.assertIn('dl_hard_value( "extra", 30.0, 7.0, 0.0 )', loot)
+        self.assertIn("dl_hard_ceil()", loot)
 
     def test_the_auto_balancer_and_report_count_normal_only(self) -> None:
         report = read("tools/dungeon_report.py")

@@ -199,7 +199,7 @@ class SourceTests(unittest.TestCase):
         self.assertIn("HELP NIGHTMARE TIERS", (ROOT / "area" / "skills.are").read_text(encoding="latin-1"))
         guide = (ROOT / "wiki" / "oracle-update-dec-2026.md").read_text(encoding="utf-8")
         for title in ("## Nightmare tiers: how to unlock them, how hard they are, and the timer",
-                      "## Nightmare loot: better odds of rare, epic and legendary finds",
+                      "## Nightmare loot: dungeon equipment, odds, and whether Nightmare gear surpasses world gear",
                       "## Dungeon leaderboards: DUNGEON TOP"):
             self.assertIn(title, guide)
             section = guide[guide.index(title):]
