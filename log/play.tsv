@@ -47784,3 +47784,15 @@
 1798310526	cmd	Alaric	48	16018	pirate.are	standing	95	0	-	south		Main Deck of the Royal Eagle //   You are aboard the Royal Eagle - the flag ship of the Krondorian fleet.  She // seems to have been out to sea many times on many voyages.  Crewmen are	-	+
 1798310527	cmd	Alaric	48	16018	pirate.are	standing	95	0	-	kill	sw	Your stab *** DEVASTATES *** The swashbuckler! [-64] // The swashbuckler dodges your attack. // Your stab *** DEVASTATES *** The swashbuckler! [-76]	-	-
 1798310529	laid	-	0	0	-	938	herb	36	a belladonna plant	6131	haon.are	scatter
+1798310565	coin	Alaric	48	16018	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37581180205
+1798310565	coin	Alaric	48	16018	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37581180805
+1798310565	coin	Alaric	48	16018	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37581180813
+1798310565	coin	Alaric	48	16018	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37581210813
+1798310567	cmd	Alaric	48	16018	pirate.are	standing	82	0	-	look		Main Deck of the Royal Eagle //   You are aboard the Royal Eagle - the flag ship of the Krondorian fleet.  She // seems to have been out to sea many times on many voyages.  Crewmen are	-	+
+1798310568	cmd	Alaric	48	16018	pirate.are	standing	82	0	-	scan		The drunk pirate                   -to the North. // The midshipman                     -to the East.	-	-
+1798310569	cmd	Alaric	48	16023	pirate.are	standing	82	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798310569	cmd	Alaric	48	16028	pirate.are	standing	82	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798310571	cmd	Alaric	48	16028	pirate.are	standing	82	0	-	scan		The midshipman                     -to the North. // The swashbuckler                   -to the North. // The drunk pirate                   -to the South.	-	-
+1798310572	cmd	Alaric	48	16033	pirate.are	standing	82	0	-	north		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798310573	cmd	Alaric	48	16033	pirate.are	standing	82	0	-	kill	sw	Your stab *** DEVASTATES *** The swashbuckler! [-61] // Your stab hits The swashbuckler. [-10] // The swashbuckler blocks your attack with his shield.	-	+
+1798310581	cmd	Alaric	48	16033	pirate.are	fighting	82	0	fight	cast		A warm feeling fills your body.	-	-
