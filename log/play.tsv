@@ -47796,3 +47796,7 @@
 1798310572	cmd	Alaric	48	16033	pirate.are	standing	82	0	-	north		Base of the Mast //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
 1798310573	cmd	Alaric	48	16033	pirate.are	standing	82	0	-	kill	sw	Your stab *** DEVASTATES *** The swashbuckler! [-61] // Your stab hits The swashbuckler. [-10] // The swashbuckler blocks your attack with his shield.	-	+
 1798310581	cmd	Alaric	48	16033	pirate.are	fighting	82	0	fight	cast		A warm feeling fills your body.	-	-
+1798310587	census	-	0	0	-	herbs=4/150 components=0/100 eggs=0 coin_piles=10	herbs_held=1 components_held=9 players=1	laid=3 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=42 mobs_fought=3 secs=900
+1798310600	laid	-	0	0	-	943	herb	36	a belladonna plant	29253	korzath2.are	scatter
+1798310600	laid	-	0	0	-	944	herb	52	an asparagus shoot	29219	korzath2.are	scatter
+1798310601	cmd	Alaric	48	16033	pirate.are	fighting	83	0	fight	cast		A warm feeling fills your body.	-	-
