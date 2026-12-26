@@ -47767,3 +47767,17 @@
 1798310479	laid	-	0	0	-	932	herb	46	a juniper berry	9121	dylan.are	scatter
 1798310479	laid	-	0	0	-	933	herb	37	a sprig of catnip	9184	dylan.are	scatter
 1798310485	cmd	Alaric	48	16021	pirate.are	fighting	74	0	fight	cast		A warm feeling fills your body.	-	-
+1798310490	cmd	Alaric	48	16021	pirate.are	fighting	79	0	fight	cast		A warm feeling fills your body.	-	-
+1798310494	cmd	Alaric	48	16021	pirate.are	fighting	85	0	fight	cast		A warm feeling fills your body.	-	-
+1798310496	skill	Alaric	48	16021	pirate.are	dagger	98	99	success	(violence)
+1798310504	cmd	Alaric	48	16021	pirate.are	fighting	93	0	fight	affect		You are affected by: // Spell: 'bless' modifies hit roll by 6 for 38 hours. // Spell: 'bless' modifies save vs spell by -6 for 38 hours.	-	+
+1798310514	cmd	Alaric	48	16021	pirate.are	fighting	86	0	fight	cast		A warm feeling fills your body.	-	-
+1798310520	coin	Alaric	48	16021	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37580149597
+1798310520	coin	Alaric	48	16021	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37580150197
+1798310520	coin	Alaric	48	16021	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37580150205
+1798310520	coin	Alaric	48	16021	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37580180205
+1798310521	refused	Alaric	48	16021	pirate.are	standing	95	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1798310523	cmd	Alaric	48	16021	pirate.are	standing	95	0	-	look		Entrance to the Royal Eagle - Main Deck //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798310524	cmd	Alaric	48	16022	pirate.are	standing	95	0	-	east		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798310524	cmd	Alaric	48	16023	pirate.are	standing	95	0	-	east		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
+1798310525	cmd	Alaric	48	16023	pirate.are	standing	95	0	-	scan		The pirate                         -to the North. // The swashbuckler                   -to the South. // The sailor                         -to the West.	-	-
