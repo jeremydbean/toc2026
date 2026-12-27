@@ -48052,3 +48052,28 @@
 1798331499	got	DaBotTwo	43	2493	dresden_xmas.are	3138	a buffalo water skin	drink container	0	48	buy	the grocer
 1798331499	cmd	DaBotTwo	43	2493	dresden_xmas.are	standing	100	0	-	buy	skin	You buy a buffalo water skin.	-	-
 1798331500	cmd	DaBotTwo	43	2486	dresden_xmas.are	standing	100	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798331501	cmd	DaBotTwo	43	2485	dresden_xmas.are	standing	100	0	-	west		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798331503	cmd	DaBotTwo	43	2415	dresden_xmas.are	standing	100	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798331504	cmd	DaBotTwo	43	2402	dresden_xmas.are	standing	100	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798331505	cmd	DaBotTwo	43	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798331506	cmd	DaBotTwo	43	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798331508	area	DaBotTwo	43	39800	dungeon.are	dresden_xmas.are	dungeon.are	18	east
+1798331508	cmd	DaBotTwo	43	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798331510	area	DaBotTwo	43	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798331510	cmd	DaBotTwo	43	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798331511	cmd	DaBotTwo	43	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798331512	cmd	DaBotTwo	43	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798331514	cmd	DaBotTwo	43	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798331515	cmd	DaBotTwo	43	2470	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798331516	cmd	DaBotTwo	43	2471	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798331517	cmd	DaBotTwo	43	2472	dresden_xmas.are	standing	100	0	-	west		Corner of Wizards Way and Magic Street. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798331519	cmd	DaBotTwo	43	2473	dresden_xmas.are	standing	100	0	-	north		Magic Street. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1798331520	cmd	DaBotTwo	43	2474	dresden_xmas.are	standing	100	0	-	west		Bidom's Magic Shop. //   You enter what seems to be a small shop from the outside and are amazed to see // how large it really is.  Every wall has shelving to the ceiling filled with	-	+
+1798331521	coin	DaBotTwo	43	2474	dresden_xmas.are	-10500	spent	buy	the wizard	15553798893
+1798331521	got	DaBotTwo	43	2474	dresden_xmas.are	3042	a scroll of recall	scroll	0	10000	buy	the wizard
+1798331521	cmd	DaBotTwo	43	2474	dresden_xmas.are	standing	100	0	-	buy	recall	You buy a scroll of recall.	-	-
+1798331522	coin	DaBotTwo	43	2474	dresden_xmas.are	-10500	spent	buy	the wizard	15553788393
+1798331522	got	DaBotTwo	43	2474	dresden_xmas.are	3042	a scroll of recall	scroll	0	10000	buy	the wizard
+1798331522	cmd	DaBotTwo	43	2474	dresden_xmas.are	standing	100	0	-	buy	recall	You buy a scroll of recall.	-	-
+1798331523	cmd	DaBotTwo	43	2473	dresden_xmas.are	standing	100	0	-	east		Magic Street. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1798331525	cmd	DaBotTwo	43	2472	dresden_xmas.are	standing	100	0	-	south		Corner of Wizards Way and Magic Street. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
