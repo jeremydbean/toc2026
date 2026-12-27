@@ -49766,3 +49766,16 @@
 1798343030	cmd	Alaric	52	4207	dresden_xmas.are	standing	34	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1798343031	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
 1798343032	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	3	-	stash		Your stash holds 97 of 350 things. //     1) (Magical) (Glowing) a Silver star-hilted dagger //     2) (Magical) (Shining) A Precious Starjewel	-	+
+1798343048	got	Alaric	52	4208	dresden_xmas.are	16033	An assassin's ring	armor	52	24090000	stash	-
+1798343048	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	16	-	stash	get assassin	You take An assassin's ring out of your stash.	-	-
+1798343049	got	Alaric	52	4208	dresden_xmas.are	16033	An assassin's ring	armor	52	24090000	stash	-
+1798343049	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	7	-	stash	get assassin	You take An assassin's ring out of your stash.	-	-
+1798343050	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	0	-	equipment		You are using: // <used as light>     (Magical) (Glowing) lucky clover // <worn on finger>    a pirate's ring	-	+
+1798343053	state	Alaric	52	4208	dresden_xmas.are	lvl=52 hp=565/1619 mana=30/4351 mv=669/1340 align=1000 exp=113806 coin=2354813350 bank=35412175968 qp=499 prac=222 train=110 stash=95/350 remorts=4
+1798343053	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	3	-	score		| Name:        Alaric | Level:          52 | Class:     Cleric | // | Played:   342 hours | Sex:          Male | Guild:     Cleric | // | Age:       34 years | Race:        Human | Castle:      None |	-	+
+1798343054	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	0	-	remove	pir	You stop using a pirate's ring.	-	-
+1798343054	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	0	-	remove	pir	You stop using a pirate's ring.	-	-
+1798343056	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	0	-	wear	ass	You wear An assassin's ring on your left finger.	-	-
+1798343056	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	0	-	wear	ass	You wear An assassin's ring on your right finger.	-	-
+1798343057	state	Alaric	52	4208	dresden_xmas.are	lvl=52 hp=565/1619 mana=30/4351 mv=669/1340 align=1000 exp=113806 coin=2354813350 bank=35412175968 qp=499 prac=222 train=110 stash=95/350 remorts=4
+1798343057	cmd	Alaric	52	4208	dresden_xmas.are	standing	34	3	-	score		| Name:        Alaric | Level:          52 | Class:     Cleric | // | Played:   342 hours | Sex:          Male | Guild:     Cleric | // | Age:       34 years | Race:        Human | Castle:      None |	-	+
