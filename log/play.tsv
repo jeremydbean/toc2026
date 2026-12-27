@@ -50311,3 +50311,15 @@
 1798344124	cmd	Alaric	53	29207	korzath2.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
 1798344124	cmd	Alaric	53	29208	korzath2.are	standing	100	0	-	west		Twist the Maze //   The source of the stench is visible now.  Glancing down the hall you // see slow moving creatures that have been brought back to life in one form	-	+
 1798344125	cmd	Alaric	53	29209	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The dark and dreary maze turns north here.  The foul stench of // decay becomes even more prominent.	-	+
+1798344128	cmd	Alaric	53	29209	korzath2.are	standing	100	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an Animated Skeleton. // Your tentacle devastates an Animated Skeleton! [-32]	-	+
+1798344147	cmd	Alaric	53	29209	korzath2.are	fighting	92	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an Animated Skeleton. // Your tentacle decimates an Animated Skeleton! [-25]	-	+
+1798344150	cmd	Alaric	53	29209	korzath2.are	fighting	92	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an Animated Skeleton. // Your tentacle MANGLES an Animated Skeleton! [-56]	-	+
+1798344155	cmd	Alaric	53	29210	korzath2.are	standing	92	0	-	north		Twist in the Maze //   The halls here just seem to lead you on to rooms that are deeper // in the mountain side that this fortress is built on.  There don't seem	-	+
+1798344155	coin	Alaric	53	29210	korzath2.are	+4000000	loot	autogold	corpse of an Animated Skeleton	37940407458
+1798344155	coin	Alaric	53	29210	korzath2.are	+2000	loot	autogold	corpse of an Animated Skeleton	37940409458
+1798344155	coin	Alaric	53	29210	korzath2.are	+27	loot	autogold	corpse of an Animated Skeleton	37940409485
+1798344155	coin	Alaric	53	29210	korzath2.are	+110000	loot	autogold	corpse of an Animated Skeleton	37940519485
+1798344155	cmd	Alaric	53	29210	korzath2.are	standing	92	1	-	kill	sk	Your stab ^^^ DESTROYS ^^^ an Animated Skeleton! [-85] // An Animated Skeleton is DEAD!! // You receive 318 experience points.	-	+
+1798344157	laid	-	0	0	-	1388	herb	34	an amaranth plant	5739	mid_ruin.are	scatter
+1798344157	laid	-	0	0	-	1389	herb	38	a foxglove flower	5934	mid_ruin.are	scatter
+1798344161	cmd	Alaric	53	29210	korzath2.are	standing	92	0	-	kill	ma	A deranged madman parries your attack. // A deranged madman parries your attack. // Your stab ^^^ DESTROYS ^^^ a deranged madman! [-112]	-	+
