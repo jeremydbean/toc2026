@@ -48706,3 +48706,20 @@
 1798334853	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	compare	'keen robe elestair'	A) a Keen robe of Elestair -- Magic, item level 44 // B) Ravenhide of Devota -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798334855	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	compare	'cape hawk'	A) a cape of the Hawk -- Magic, item level 44 // B) Ravenmantle of Branani -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798334856	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	remove	boom	You stop using the Magical Boomerang.	-	-
+1798334856	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	compare	'stout gauntlets'	A) Stout gauntlets -- Magic, item level 44 // B) Thorngrip of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798334858	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	compare	'cracked torc'	A) a Cracked torc -- Junk, item level 44 // B) Thorncharm of Branani -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798334859	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798334859	item	DaBotTwo	44	39800	dungeon.are	39823	a Keen robe of Elestair	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798334859	got	DaBotTwo	44	39800	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	salvage	-
+1798334859	item	DaBotTwo	44	39800	dungeon.are	39830	a cape of the Hawk	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798334859	item	DaBotTwo	44	39800	dungeon.are	39827	Stout gauntlets	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798334859	item	DaBotTwo	44	39800	dungeon.are	39834	a Cracked torc	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798334859	coin	DaBotTwo	44	39800	dungeon.are	+4714248	other	salvage	-	14627432730
+1798334859	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // A daily bounty complete: Salvage 4 dungeon pieces at Mirabel's bench. // You earn 30 Dungeon Marks (a bounty).	-	+
+1798334860	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	dungeon	return	You step back through your portal. // A cold embalming room //   Something has gnawed the edges of the burial shelves.  Bones are stacked	-	+
+1798334862	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798334864	got	DaBotTwo	44	40033	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798334864	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	get	key	You get a tarnished vault key.	-	-
+1798334865	got	DaBotTwo	44	40033	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798334865	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	get	all	You get a tattered dungeon map.	-	-
+1798334866	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
