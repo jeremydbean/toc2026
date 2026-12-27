@@ -49131,3 +49131,10 @@
 1798335531	cmd	DaBotTwo	46	4807	dresden_xmas.are	standing	84	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 2 training sessions and 180 practices (GAIN CONVERT: 10 practices for one 	-	+
 1798335532	cmd	DaBotTwo	46	4807	dresden_xmas.are	standing	84	0	-	practice		blinding fists      92%  crane dance         91%  fists of fury       91%   // herbal brewing      91%  iron skin           91%  levitate            91%   // disarm              91%  meditation          91%  second attack       92%  	-	+
 1798335535	cmd	DaBotTwo	46	4807	dresden_xmas.are	standing	84	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 42 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798335549	spotted	DaBotTwo	46	3902	dresden_xmas.are	1038	herb	36	a belladonna plant	428	1	scatter	arrive
+1798335549	passed	DaBotTwo	46	3903	dresden_xmas.are	1038	herb	36	a belladonna plant	428	0	1	scatter	3902	left
+1798335551	laid	-	0	0	-	1081	herb	38	a foxglove flower	29318	korzath2.are	scatter
+1798335551	laid	-	0	0	-	1082	herb	52	an asparagus shoot	29202	korzath2.are	scatter
+1798335551	area	DaBotTwo	46	300	plains.are	dresden_xmas.are	plains.are	52	walkto
+1798335552	area	DaBotTwo	46	61	connect.are	plains.are	connect.are	1	walkto
+1798335553	area	DaBotTwo	46	7500	astral.are	connect.are	astral.are	1	walkto
