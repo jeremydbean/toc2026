@@ -48263,3 +48263,21 @@
 1798333908	cmd	DaBotTwo	44	2433	dresden_xmas.are	standing	77	0	-	title	is da' dungeon testing bot.	Ok.	-	-
 1798333917	laid	-	0	0	-	897	herb	47	a sprig of saffron	15079	campus.are	scatter
 1798333917	laid	-	0	0	-	898	herb	41	a sprig of mistletoe	15225	campus.are	scatter
+1798333928	cmd	DaBotTwo	44	2433	dresden_xmas.are	standing	78	0	-	restore	self	DaBotTwo restored.	-	-
+1798333928	cmd	DaBotTwo	44	2433	dresden_xmas.are	standing	100	0	-	restore	self	DaBotTwo restored.	-	-
+1798333931	area	DaBotTwo	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	26	goto
+1798333931	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	1	-	goto	dungeon	The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798333932	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	walkto	silent master	You set off for Silent Master (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798333932	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1	walkto
+1798333950	cmd	DaBotTwo	44	4806	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 174 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798333951	cmd	DaBotTwo	44	4806	dresden_xmas.are	standing	100	0	-	practice		nerve damage        91%  steel fist          91%  stunning blow       91%   // fast healing        91%  hand to hand        91%  kick                97%   // dodge               91%  parry               92%  dirt kicking        91%  	-	+
+1798333953	cmd	DaBotTwo	44	4806	dresden_xmas.are	standing	100	0	-	walkto	master movement	You set off for Master of Movement (Palm of the Creator), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798333955	cmd	DaBotTwo	44	4807	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 174 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798333956	cmd	DaBotTwo	44	4807	dresden_xmas.are	standing	100	0	-	practice		blinding fists      91%  crane dance         91%  fists of fury       91%   // herbal brewing      91%  iron skin           91%  levitate            91%   // disarm              91%  meditation          91%  second attack       92%  	-	+
+1798333958	cmd	DaBotTwo	44	4807	dresden_xmas.are	standing	100	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 42 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798333974	area	DaBotTwo	44	300	plains.are	dresden_xmas.are	plains.are	42	walkto
+1798333975	laid	-	0	0	-	906	herb	52	an asparagus shoot	7804	valley.are	scatter
+1798333975	laid	-	0	0	-	907	herb	41	a sprig of mistletoe	7881	valley.are	scatter
+1798333975	laid	-	0	0	-	908	component	64	a manticore's spine	4311	dresden_xmas.are	scatter
+1798333976	area	DaBotTwo	44	61	connect.are	plains.are	connect.are	2	walkto
+1798333976	area	DaBotTwo	44	7500	astral.are	connect.are	astral.are	0	walkto
