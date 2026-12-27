@@ -440409,3 +440409,7 @@ Sun Dec 27 02:28:41 2026 :: Connection guard: 35.210.255.198 paused for 6 hours 
 Sun Dec 27 02:28:41 2026 :: Connection guard: refused 1 connection from 35.210.255.198 (paused; 1 refused in all, pause 1 in 30 days, 360 minutes left).
 Sun Dec 27 02:28:41 2026 :: Sock.sinaddr:  35.210.255.198 (direct)
 Sun Dec 27 02:28:41 2026 :: Connection guard: 35.210.255.198 closed before a password prompt (strike 1 of 6 in 6 hours).
+Sun Dec 27 02:29:40 2026 :: Sock.sinaddr:  209.99.187.112 (tls)
+Sun Dec 27 02:29:40 2026 :: EOF encountered on read.
+Sun Dec 27 02:29:40 2026 :: Connection guard: 209.99.187.112 closed before a password prompt (strike 1 of 6 in 6 hours).
+Sun Dec 27 02:29:41 2026 :: Connection guard: refused 31 connections from 35.210.255.198 (since the last line; 32 refused in all, pause 1 in 30 days, 359 minutes left).
