@@ -50923,3 +50923,25 @@
 1798345381	cmd	Alaric	54	4208	dresden_xmas.are	standing	100	8	-	stash	put pr	You put a small wrapped gift away for safe keeping.	-	-
 1798345385	cmd	Alaric	54	4208	dresden_xmas.are	standing	100	9	-	stash	put helm	You put a great war helmet away for safe keeping.	-	-
 1798345396	cmd	Alaric	54	4208	dresden_xmas.are	standing	100	7	-	stash	put pray	You put (Chanted) Prayers to the Creator away for safe keeping.	-	-
+1798345403	item	Alaric	54	4208	dresden_xmas.are	29003	a diamond key	type=key level=40 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798345403	laid	-	0	0	-	1524	herb	50	a head of cabbage	6144	haon.are	scatter
+1798345403	laid	-	0	0	-	1525	component	79	a glass container of cobwebs	1399	htower.are	scatter
+1798345404	cmd	Alaric	54	4208	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798345404	cmd	Alaric	54	4208	dresden_xmas.are	standing	100	0	-	look		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798345406	cmd	Alaric	54	4208	dresden_xmas.are	standing	100	0	-	affect		You are affected by: // Spell: 'empower' modifies experience by 50 for 8 hours. // Spell: 'empower' modifies armor class by -100 for 8 hours.	-	+
+1798345407	cmd	Alaric	54	2427	dresden_xmas.are	standing	100	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798345408	cmd	Alaric	54	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798345408	cmd	Alaric	54	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798345409	cmd	Alaric	54	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798345411	area	Alaric	54	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	34	run
+1798345411	area	Alaric	54	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798345411	area	Alaric	54	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798345411	cmd	Alaric	54	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798345411	area	Alaric	54	64	connect.are	newthalo.are	connect.are	0	run
+1798345411	area	Alaric	54	29001	korzath1.are	connect.are	korzath1.are	0	run
+1798345411	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798345412	cmd	Alaric	54	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1798345413	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	unlock	north	You lack the key: it takes a diamond key to unlock it.	-	-
+1798345414	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	open		It's locked.	-	-
+1798345415	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	look		Center Tunnelway //   The ceiling in this tunnelway is non existent.  A constant rain  // falls through making puddles on the floor.  In front of you is a massive	-	+
+1798345416	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	kill	gu	Your stab *** DEVASTATES *** Guardian Knight! [-74] // Your stab *** DEVASTATES *** Guardian Knight! [-63] // Guardian Knight dodges your attack.	-	-
