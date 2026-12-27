@@ -48808,3 +48808,38 @@
 1798334999	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
 1798334999	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
 1798334999	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798335005	cmd	DaBotTwo	45	40060	dungeon.are	standing	65	0	-	down		Found for you: a Plain cape. // Not an upgrade: -3% damage per round over Ravenmantle of Branani. // Found for you: a Sturdy kite shield.	-	+
+1798335006	cmd	DaBotTwo	45	40060	dungeon.are	standing	65	0	-	down		Alas, you cannot go that way.	-	-
+1798335007	cmd	DaBotTwo	45	40060	dungeon.are	standing	65	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798335008	cmd	DaBotTwo	45	40061	dungeon.are	standing	65	0	-	east		A sunken mourning chapel //   A lid lies broken beside an open coffin, and the coffin is empty.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798335009	cmd	DaBotTwo	45	40061	dungeon.are	standing	65	0	-	kill	foe	Your punch *** DEVASTATES *** a damned soul! // A damned soul dodges your attack. // Your punch ^^^ DESTROYS ^^^ a damned soul!	-	+
+1798335012	cmd	DaBotTwo	45	40061	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a damned soul.	-	-
+1798335015	cmd	DaBotTwo	45	40061	dungeon.are	fighting	66	0	fight	kick		Your kick injures a damned soul.	-	-
+1798335017	coin	DaBotTwo	45	40061	dungeon.are	+2	loot	autoloot	corpse of a damned soul	14627433245
+1798335017	coin	DaBotTwo	45	40061	dungeon.are	+84	loot	(violence)	corpse of a damned soul	14627433329
+1798335018	cmd	DaBotTwo	45	40061	dungeon.are	standing	66	0	-	kick		You aren't fighting anyone.	-	-
+1798335018	cmd	DaBotTwo	45	40061	dungeon.are	standing	66	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (1/21 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2281 experience, 133 quest points.	-	+
+1798335019	cmd	DaBotTwo	45	40062	dungeon.are	standing	66	0	-	east		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798335020	cmd	DaBotTwo	45	40063	dungeon.are	standing	66	0	-	east		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798335021	cmd	DaBotTwo	45	40063	dungeon.are	standing	66	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1798335023	cmd	DaBotTwo	45	40063	dungeon.are	standing	66	0	-	kill	foe	Your punch MANGLES the lost soul! // Your punch decimates the lost soul! // The lost soul dodges your attack.	-	-
+1798335026	cmd	DaBotTwo	45	40063	dungeon.are	fighting	67	0	fight	kick		Your kick decimates the lost soul!	-	-
+1798335028	cmd	DaBotTwo	45	40063	dungeon.are	fighting	68	0	fight	kick		Your kick injures the lost soul.	-	-
+1798335029	got	DaBotTwo	45	40063	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the lost soul
+1798335029	coin	DaBotTwo	45	40063	dungeon.are	+2	loot	autoloot	corpse of the lost soul	14627433331
+1798335029	coin	DaBotTwo	45	40063	dungeon.are	+90	loot	(violence)	corpse of the lost soul	14627433421
+1798335031	cmd	DaBotTwo	45	40063	dungeon.are	fighting	66	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury MASSACRES a lacedon! // Your frost-wreathed fists of fury mauls a lacedon.	-	+
+1798335037	skill	DaBotTwo	45	40063	dungeon.are	blinding fists	91	92	success	blinding
+1798335037	cmd	DaBotTwo	45	40063	dungeon.are	fighting	66	0	fight	blinding		You become a blur of motion. // Your blinding fists maims a lacedon! // You have become better at blinding fists!	-	+
+1798335038	coin	DaBotTwo	45	40063	dungeon.are	+2	loot	autoloot	corpse of a lacedon	14627433423
+1798335038	coin	DaBotTwo	45	40063	dungeon.are	+88	loot	(violence)	corpse of a lacedon	14627433511
+1798335043	cmd	DaBotTwo	45	40063	dungeon.are	standing	67	0	-	kick		You aren't fighting anyone.	-	-
+1798335043	cmd	DaBotTwo	45	40063	dungeon.are	standing	67	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (3/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2491 experience, 133 quest points.	-	+
+1798335043	item	DaBotTwo	45	40063	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798335043	cmd	DaBotTwo	45	40063	dungeon.are	standing	67	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 147 silver coins!	-	-
+1798335044	cmd	DaBotTwo	45	40063	dungeon.are	standing	67	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798335044	cmd	DaBotTwo	45	40064	dungeon.are	standing	67	0	-	east		A row of empty niches //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798335044	cmd	DaBotTwo	45	40064	dungeon.are	standing	67	0	-	east		The wraith lunges into your path before you can get away! // You parry the wraith's attack.	-	-
+1798335044	laid	-	0	0	-	1019	herb	50	a head of cabbage	17002	ag.are	scatter
+1798335044	laid	-	0	0	-	1020	herb	47	a sprig of saffron	17007	ag.are	scatter
+1798335045	cmd	DaBotTwo	45	40064	dungeon.are	fighting	66	0	fight	fists		You attack in an all consuming fury! // Your crackling fists of fury scratches the wraith. // Your frost-wreathed fists of fury scratches the wraith.	-	+
