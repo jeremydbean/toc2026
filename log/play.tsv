@@ -49589,3 +49589,22 @@
 1798342721	laid	-	0	0	-	1246	herb	38	a foxglove flower	1005	uargo.are	scatter
 1798342721	laid	-	0	0	-	1247	herb	36	a belladonna plant	1047	uargo.are	scatter
 1798342723	cmd	Alaric	51	29004	korzath1.are	fighting	100	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle wounds Guardian Knight. [-18]	-	+
+1798342726	cmd	Alaric	51	29004	korzath1.are	fighting	100	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle decimates Guardian Knight! [-25]	-	+
+1798342729	cmd	Alaric	51	29004	korzath1.are	fighting	98	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle decimates Guardian Knight! [-28]	-	+
+1798342732	cmd	Alaric	51	29004	korzath1.are	fighting	98	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle hits Guardian Knight. [-10]	-	+
+1798342734	coin	Alaric	51	29004	korzath1.are	+3000000	loot	autogold	corpse of Guardian Knight	37691351115
+1798342734	coin	Alaric	51	29004	korzath1.are	+3400	loot	autogold	corpse of Guardian Knight	37691354515
+1798342734	coin	Alaric	51	29004	korzath1.are	+40	loot	autogold	corpse of Guardian Knight	37691354555
+1798342734	coin	Alaric	51	29004	korzath1.are	+670000	loot	autogold	corpse of Guardian Knight	37692024555
+1798342734	cmd	Alaric	51	29004	korzath1.are	fighting	98	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle DISMEMBERS Guardian Knight! [-45]	-	+
+1798342741	got	Alaric	51	29004	korzath1.are	29003	a diamond key	key	40	1000000	get	corpse of Guardian Knight
+1798342741	cmd	Alaric	51	29004	korzath1.are	standing	98	0	-	get	key cor	You get a diamond key from corpse of Guardian Knight.	-	-
+1798342741	cmd	Alaric	51	29004	korzath1.are	standing	98	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798342742	cmd	Alaric	51	29004	korzath1.are	standing	98	0	-	open		Ok.	-	-
+1798342742	area	Alaric	51	29201	korzath2.are	korzath1.are	korzath2.are	24	north
+1798342742	cmd	Alaric	51	29201	korzath2.are	standing	98	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1798342744	spotted	Alaric	51	29202	korzath2.are	1082	herb	52	an asparagus shoot	7193	1	scatter	arrive
+1798342744	cmd	Alaric	51	29202	korzath2.are	standing	98	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798342744	passed	Alaric	51	29203	korzath2.are	1082	herb	52	an asparagus shoot	7193	0	1	scatter	29202	left
+1798342744	cmd	Alaric	51	29203	korzath2.are	standing	98	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798342745	cmd	Alaric	51	29204	korzath2.are	standing	98	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
