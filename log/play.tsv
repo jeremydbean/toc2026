@@ -51319,3 +51319,34 @@
 1798345984	passed	Alaric	54	29203	korzath2.are	1082	herb	52	an asparagus shoot	10433	0	2	scatter	29202	left
 1798345984	cmd	Alaric	54	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
 1798345985	cmd	Alaric	54	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798345986	cmd	Alaric	54	29205	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798345987	cmd	Alaric	54	29206	korzath2.are	standing	100	0	-	east		Twist in the Maze //   The smell becomes stronger here.  Scanning the floor you notice // faint blood stains on the cobblestone.  You smell something fishy...well	-	+
+1798345988	cmd	Alaric	54	29207	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The stink of rotted flesh is overwhelming at this point.  Is it // possible to travel deeper into this maze without passing out?	-	+
+1798345988	cmd	Alaric	54	29207	korzath2.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798345990	cmd	Alaric	54	29208	korzath2.are	standing	100	0	-	west		Twist the Maze //   The source of the stench is visible now.  Glancing down the hall you // see slow moving creatures that have been brought back to life in one form	-	+
+1798345990	cmd	Alaric	54	29209	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The dark and dreary maze turns north here.  The foul stench of // decay becomes even more prominent.	-	+
+1798345991	cmd	Alaric	54	29210	korzath2.are	standing	100	0	-	north		Twist in the Maze //   The halls here just seem to lead you on to rooms that are deeper // in the mountain side that this fortress is built on.  There don't seem	-	+
+1798345991	cmd	Alaric	54	29211	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The dark halls of the maze twist further north.  The creatures // you run into moan with the sadness of life.  Korzath has simply left	-	+
+1798345992	cmd	Alaric	54	29212	korzath2.are	standing	100	0	-	north		Twist in the Maze //   The maze passage opens into a four direction junction here.  You // can travel back the way you came or head north or west.  A closed	-	+
+1798345995	cmd	Alaric	54	29212	korzath2.are	fighting	93	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle MUTILATES a Shadowman! [-38]	-	+
+1798345998	cmd	Alaric	54	29212	korzath2.are	fighting	91	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle mauls a Shadowman. [-23]	-	+
+1798346000	cmd	Alaric	54	29212	korzath2.are	fighting	87	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle injures a Shadowman. [-16]	-	+
+1798346003	cmd	Alaric	54	29212	korzath2.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle injures a Shadowman. [-16]	-	+
+1798346007	cmd	Alaric	54	29212	korzath2.are	fighting	73	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle scratches a Shadowman. [-4]	-	+
+1798346010	cmd	Alaric	54	29212	korzath2.are	fighting	71	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle hits a Shadowman. [-11]	-	+
+1798346013	cmd	Alaric	54	29212	korzath2.are	fighting	68	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle DISMEMBERS a Shadowman! [-47]	-	+
+1798346016	coin	Alaric	54	29212	korzath2.are	+6000000	loot	autogold	corpse of a Shadowman	38279111798
+1798346016	coin	Alaric	54	29212	korzath2.are	+3000	loot	autogold	corpse of a Shadowman	38279114798
+1798346016	coin	Alaric	54	29212	korzath2.are	+41	loot	autogold	corpse of a Shadowman	38279114839
+1798346016	coin	Alaric	54	29212	korzath2.are	+170000	loot	autogold	corpse of a Shadowman	38279284839
+1798346016	cmd	Alaric	54	29212	korzath2.are	fighting	66	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle *** DEMOLISHES *** a Shadowman! [-60]	-	+
+1798346021	cmd	Alaric	54	29212	korzath2.are	fighting	63	0	fight	who		[54 Human   Kngt  ] Alaric, here to help. // Players found: 1	-	-
+1798346022	cmd	Alaric	54	29212	korzath2.are	fighting	63	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle hits a deranged madman. [-11]	-	+
+1798346025	cmd	Alaric	54	29212	korzath2.are	fighting	60	0	fight	cast		A warm feeling fills your body.	-	-
+1798346026	coin	Alaric	54	29212	korzath2.are	+5000000	loot	autogold	corpse of a deranged madman	38284284839
+1798346026	coin	Alaric	54	29212	korzath2.are	+2300	loot	autogold	corpse of a deranged madman	38284287139
+1798346026	coin	Alaric	54	29212	korzath2.are	+31	loot	autogold	corpse of a deranged madman	38284287170
+1798346026	coin	Alaric	54	29212	korzath2.are	+130000	loot	autogold	corpse of a deranged madman	38284417170
+1798346028	laid	-	0	0	-	1616	herb	35	a sprig of angelica	7697	ultima.are	scatter
+1798346028	cmd	Alaric	54	29212	korzath2.are	standing	69	0	-	cast		A warm feeling fills your body.	-	-
+1798346032	cmd	Alaric	54	29212	korzath2.are	standing	79	0	-	cast		A warm feeling fills your body.	-	-
