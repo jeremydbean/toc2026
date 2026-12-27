@@ -49101,3 +49101,23 @@
 1798335488	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	compare	'hauberk fox'	A) a hauberk of the Fox -- Magic, item level 45 // B) Ravenhide of Devota -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798335489	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	compare	'gravecharm pendant'	A) Gravecharm, a pendant -- Rare, item level 44 (+1 hidden) // B) Thorncharm of Branani -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
 1798335491	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	compare	'ironbrow elestair'	A) Ironbrow of Elestair -- Epic, item level 43 (+1 hidden) // B) a Warding circlet -- Magic, item level 46 (worn) //                        A            B	-	+
+1798335492	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	wear	upgrade	You stop using an amulet of Draga. // You wear Gravecharm, a pendant around your neck. // You stop using Gravecharm, a pendant.	-	+
+1798335493	item	DaBotTwo	46	39800	dungeon.are	39834	a Stout torc of the Hawk	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798335493	item	DaBotTwo	46	39800	dungeon.are	39822	Frayed fist wraps	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798335493	item	DaBotTwo	46	39800	dungeon.are	39825	legguards of the Hawk	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798335493	item	DaBotTwo	46	39800	dungeon.are	39823	a hauberk of the Fox	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798335493	coin	DaBotTwo	46	39800	dungeon.are	+4821390	other	salvage	-	14632271197
+1798335493	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 4p 82g 13s 90c.	-	-
+1798335493	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	remove	'warding circlet'	You stop using a Warding circlet.	-	-
+1798335493	item	DaBotTwo	46	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798335493	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	socket	'perfect amethyst' 'warding circlet'	Mirabel sets a perfect amethyst with a few quick turns of her pliers. // A Warding circlet has 1 socket: //   1) a perfect amethyst	-	-
+1798335493	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	wear	'warding circlet'	You wear a Warding circlet on your head.	-	-
+1798335494	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	remove	'thorncharm branani'	You stop using Thorncharm of Branani.	-	-
+1798335495	item	DaBotTwo	46	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798335495	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	socket	'clear amethyst' 'thorncharm branani'	Mirabel sets a clear amethyst with a few quick turns of her pliers. // Thorncharm of Branani has 1 socket: //   1) a clear amethyst	-	-
+1798335495	cmd	DaBotTwo	46	39800	dungeon.are	standing	83	0	-	wear	'thorncharm branani'	You wear Thorncharm of Branani around your neck.	-	-
+1798335496	state	DaBotTwo	46	39800	dungeon.are	lvl=46 hp=1156/1369 mana=1696/2437 mv=168/468 align=-723 exp=99926 coin=14632271197 bank=0 qp=3733 prac=180 train=2 stash=2/50 remorts=2
+1798335496	cmd	DaBotTwo	46	39800	dungeon.are	standing	84	0	-	score		| Name:      DaBotTwo | Level:           46 | Class:      Monk | // | Played:   170 hours | Sex:           Male | Guild:      Monk | // | Age:       25 years | Race:         Human | Castle:     None |	-	+
+1798335497	cmd	DaBotTwo	46	39800	dungeon.are	standing	84	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798335499	cmd	DaBotTwo	46	39800	dungeon.are	standing	84	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798335499	area	DaBotTwo	46	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1162	walkto
