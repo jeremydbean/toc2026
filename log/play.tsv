@@ -51115,3 +51115,24 @@
 1798345682	cmd	Alaric	54	29214	korzath2.are	fighting	80	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle *** DEMOLISHES *** a deranged madman! [-57]	-	+
 1798345685	cmd	Alaric	54	29214	korzath2.are	fighting	79	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle *** DEVASTATES *** a deranged madman! [-72]	-	+
 1798345688	cmd	Alaric	54	29214	korzath2.are	fighting	79	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle DISMEMBERS a deranged madman! [-45]	-	+
+1798345693	coin	Alaric	54	29214	korzath2.are	+5000000	loot	autogold	corpse of a deranged madman	38193923083
+1798345693	coin	Alaric	54	29214	korzath2.are	+2300	loot	autogold	corpse of a deranged madman	38193925383
+1798345693	coin	Alaric	54	29214	korzath2.are	+31	loot	autogold	corpse of a deranged madman	38193925414
+1798345693	coin	Alaric	54	29214	korzath2.are	+130000	loot	autogold	corpse of a deranged madman	38194055414
+1798345695	area	Alaric	54	4207	dresden_xmas.are	korzath2.are	dresden_xmas.are	257	recall
+1798345695	cmd	Alaric	54	4207	dresden_xmas.are	standing	76	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798345695	cmd	Alaric	54	2427	dresden_xmas.are	standing	76	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1798345696	cmd	Alaric	54	2404	dresden_xmas.are	standing	76	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798345696	cmd	Alaric	54	2401	dresden_xmas.are	standing	76	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798345697	cmd	Alaric	54	2401	dresden_xmas.are	standing	76	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You can't combine this with a globe spell. // You are already blessed.	-	+
+1798345699	cmd	Alaric	54	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798345700	area	Alaric	54	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	5	run
+1798345700	area	Alaric	54	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798345700	area	Alaric	54	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798345700	cmd	Alaric	54	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798345701	area	Alaric	54	64	connect.are	newthalo.are	connect.are	1	run
+1798345701	area	Alaric	54	29001	korzath1.are	connect.are	korzath1.are	0	run
+1798345701	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798345701	laid	-	0	0	-	1570	component	87	a vial of grey ooze	4057	moria.are	scatter
+1798345701	cmd	Alaric	54	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1798345703	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
