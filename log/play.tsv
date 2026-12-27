@@ -49220,3 +49220,26 @@
 1798336100	got	DaBotTwo	46	40163	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
 1798336100	cmd	DaBotTwo	46	40163	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
 1798336100	cmd	DaBotTwo	46	40163	dungeon.are	standing	99	1	-	crane		You flow into action, striking at all your opponents. // Your attack was clumsy grasshopper. Go practice some more.	-	-
+1798336107	cmd	DaBotTwo	46	40164	dungeon.are	standing	99	0	-	east		A cavern of ripe puffballs //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.  The	-	+
+1798336108	cmd	DaBotTwo	46	40164	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798336109	cmd	DaBotTwo	46	40164	dungeon.are	standing	99	0	-	kill	foe	Your punch === OBLITERATES === a giant spider! // Your punch *** DEVASTATES *** a giant spider! // Your punch mauls a giant spider.	-	+
+1798336112	cmd	DaBotTwo	46	40164	dungeon.are	fighting	100	0	fight	kick		Your kick devastates a giant spider!	-	-
+1798336114	cmd	DaBotTwo	46	40164	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798336116	coin	DaBotTwo	46	40164	dungeon.are	+2	loot	autoloot	corpse of a giant spider	14632271383
+1798336116	coin	DaBotTwo	46	40164	dungeon.are	+88	loot	(violence)	corpse of a giant spider	14632271471
+1798336117	cmd	DaBotTwo	46	40164	dungeon.are	standing	98	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 46 (3/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 323 experience, 0 quest points.	-	+
+1798336118	cmd	DaBotTwo	46	40165	dungeon.are	standing	98	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A dripping fungal gallery	-	+
+1798336118	cmd	DaBotTwo	46	40165	dungeon.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1798336119	cmd	DaBotTwo	46	40165	dungeon.are	standing	98	0	-	kill	foe	The nasty, old troll dodges your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	-
+1798336122	cmd	DaBotTwo	46	40165	dungeon.are	fighting	98	0	fight	kick		Your kick hits The nasty, old troll.	-	-
+1798336124	cmd	DaBotTwo	46	40165	dungeon.are	fighting	97	0	fight	kick		Your kick hits The nasty, old troll.	-	-
+1798336127	cmd	DaBotTwo	46	40165	dungeon.are	fighting	97	0	fight	kick		Your kick injures The nasty, old troll.	-	-
+1798336128	skill	DaBotTwo	46	40165	dungeon.are	enhanced damage	94	95	success	(violence)
+1798336130	cmd	DaBotTwo	46	40165	dungeon.are	fighting	97	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798336133	cmd	DaBotTwo	46	40165	dungeon.are	fighting	96	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1798336136	cmd	DaBotTwo	46	40165	dungeon.are	fighting	96	0	fight	kick		Your kick grazes The nasty, old troll.	-	-
+1798336137	got	DaBotTwo	46	40165	dungeon.are	39824	a Fine coif	armor	46	704076	autoloot	corpse of The nasty, old troll
+1798336137	coin	DaBotTwo	46	40165	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	14632271473
+1798336137	coin	DaBotTwo	46	40165	dungeon.are	+90	loot	(violence)	corpse of The nasty, old troll	14632271563
+1798336139	cmd	DaBotTwo	46	40165	dungeon.are	standing	96	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 46 (4/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 428 experience, 0 quest points.	-	+
+1798336140	cmd	DaBotTwo	46	40165	dungeon.are	standing	96	1	-	crane		You flow into action, striking at all your opponents. // Your attack was clumsy grasshopper. Go practice some more.	-	-
