@@ -50154,3 +50154,20 @@
 1798343865	cmd	Alaric	53	2401	dresden_xmas.are	standing	32	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You can't combine this with a globe spell. // You are already blessed.	-	+
 1798343868	cmd	Alaric	53	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
 1798343869	cmd	Alaric	53	2426	dresden_xmas.are	standing	100	0	-	open		Ok.	-	-
+1798343870	area	Alaric	53	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	97	run
+1798343870	area	Alaric	53	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798343870	area	Alaric	53	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798343870	cmd	Alaric	53	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798343870	area	Alaric	53	64	connect.are	newthalo.are	connect.are	0	run
+1798343870	area	Alaric	53	29001	korzath1.are	connect.are	korzath1.are	0	run
+1798343870	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798343871	cmd	Alaric	53	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1798343872	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798343873	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	open		Ok.	-	-
+1798343873	area	Alaric	53	29201	korzath2.are	korzath1.are	korzath2.are	3	north
+1798343873	cmd	Alaric	53	29201	korzath2.are	standing	100	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1798343873	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798343873	cmd	Alaric	53	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798343874	cmd	Alaric	53	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798343878	cmd	Alaric	53	29204	korzath2.are	standing	100	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MASSACRES a killer clown! [-49]	-	+
+1798343881	cmd	Alaric	53	29204	korzath2.are	fighting	98	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle DISMEMBERS a killer clown! [-48]	-	+
