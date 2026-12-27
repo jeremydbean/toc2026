@@ -48319,3 +48319,14 @@
 1798334024	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	wear	'nightmarch leggings'	You do not have that item.	-	-
 1798334026	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798334028	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798334036	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798334036	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798334036	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  This is a healing	-	+
+1798334038	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798334038	got	DaBotTwo	44	40001	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798334038	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798334038	got	DaBotTwo	44	40001	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798334038	cmd	DaBotTwo	44	40001	dungeon.are	standing	100	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798334039	cmd	DaBotTwo	44	40002	dungeon.are	standing	100	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798334040	cmd	DaBotTwo	44	40002	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes the Death Knight. // Your slash grazes the Death Knight. // The Death Knight dodges your attack.	-	-
+1798334043	cmd	DaBotTwo	44	40002	dungeon.are	fighting	100	0	fight	kick		Your kick grazes the Death Knight.	-	-
