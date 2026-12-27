@@ -49194,3 +49194,10 @@
 1798336049	cmd	DaBotTwo	46	40162	dungeon.are	standing	100	0	-	north		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
 1798336051	cmd	DaBotTwo	46	40162	dungeon.are	standing	100	0	-	kill	foe	A giant spider parries your attack. // A giant spider dodges your attack. // A giant spider parries your attack.	-	-
 1798336054	cmd	DaBotTwo	46	40162	dungeon.are	fighting	100	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury decimates a giant spider! // Your crackling fists of fury wounds a giant spider.	-	+
+1798336059	cmd	DaBotTwo	46	40162	dungeon.are	fighting	98	0	fight	blinding		You become a blur of motion. // Your blinding fists mauls a giant spider. // Your blinding fists DISMEMBERS a giant spider!	-	+
+1798336065	cmd	DaBotTwo	46	40162	dungeon.are	fighting	98	0	fight	kick		Your kick hits a giant spider.	-	-
+1798336065	coin	DaBotTwo	46	40162	dungeon.are	+2	loot	autoloot	corpse of a giant spider	14632271199
+1798336065	coin	DaBotTwo	46	40162	dungeon.are	+92	loot	(violence)	corpse of a giant spider	14632271291
+1798336068	cmd	DaBotTwo	46	40162	dungeon.are	standing	99	0	-	kick		You aren't fighting anyone.	-	-
+1798336068	cmd	DaBotTwo	46	40162	dungeon.are	standing	99	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 46 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 123 experience, 0 quest points.	-	+
+1798336069	cmd	DaBotTwo	46	40162	dungeon.are	standing	99	1	-	crane		You flow into action, striking at all your opponents. // Your attack was clumsy grasshopper. Go practice some more.	-	-
