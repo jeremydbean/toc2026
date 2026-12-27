@@ -48238,3 +48238,28 @@
 1798331851	sightings	DaBotTwo	44	40018	dungeon.are	mob	32126:1/0/0 31146:1/0/0 4202:1/0/0 2411:1/0/0 39801:1/0/0 39800:1/0/0 4468:1/0/0 53:1/0/0 4801:1/0/0 4804:1/0/0 4802:1/0/0 4803:1/0/0 2435:2/0/0 4456:1/0/0 7500:1/0/0 7504:2/0/0 7505:1/0/0 7501:1/0/0 10:1/0/0 4458:1/0/0 4449:1/0/0 40:1/0/0 58:1/0/0 2434:1/0/0 4446:1/0/0 2423:1/0/0 2433:1/0/0 2421:1/0/0 39810:7/7/0 39870:1/0/0
 1798331851	sightings	DaBotTwo	44	40018	dungeon.are	item	4446:2/0 4445:1/0 4444:2/0
 1798331851	session	DaBotTwo	44	40018	dungeon.are	shutdown	645s	+1 levels	+643 exp	-933020568 copper	6 kills	0 deaths	0 quests	273 commands	1 refused	coin: loot 5s 4c, spent 933p 2g 10s 72c	spent on: buy 2g 10s 72c, stolen 933p	exp: skilluse +10, dungeon +633
+1798333892	area	DaBotTwo	44	39800	dungeon.are	-	dungeon.are	-1	login
+1798333893	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	look		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798333896	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	wake		You are already standing.	-	-
+1798333896	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798333896	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798333897	state	DaBotTwo	44	39800	dungeon.are	lvl=44 hp=1026/1324 mana=2217/2360 mv=187/452 align=-723 exp=94792 coin=14620788897 bank=0 qp=3412 prac=174 train=1 stash=2/50 remorts=2
+1798333897	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	score		| Name:      DaBotTwo | Level:           44 | Class:      Monk | // | Played:   170 hours | Sex:           Male | Guild:      Monk | // | Age:       25 years | Race:         Human | Castle:     None |	-	+
+1798333897	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798333897	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 3412/5000 quest points (68%). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798333897	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	who		[44 Human   Monk  ] DaBotTwo is now da' Hyrule testing bot. [*AFK*] // Players found: 1	-	-
+1798333898	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 43 // B) Ravenhide of Devota -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798333900	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	compare	'grimstride sabatons'	A) Grimstride sabatons -- Rare, item level 43 (+1 hidden) // B) Oakstride of Dresden -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798333901	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	compare	'oakcharm elestair'	A) Oakcharm of Elestair -- Epic, item level 43 (+1 hidden) // B) Thorncharm of Branani -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798333903	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	compare	'ashgrip elestair'	A) Ashgrip of Elestair -- Epic, item level 43 (+1 hidden) // B) Thorngrip of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798333904	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798333904	item	DaBotTwo	44	39800	dungeon.are	39823	a Sound hauberk	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798333904	coin	DaBotTwo	44	39800	dungeon.are	+658158	other	salvage	-	14621447055
+1798333904	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	salvage	magic all	Mirabel breaks a Sound hauberk down at her bench. // 1 piece: 65g 81s 58c.	-	-
+1798333905	cmd	DaBotTwo	44	39800	dungeon.are	standing	77	0	-	walkto	grand monk	You set off for Grand Monk (Palm of the Creator), about 21 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798333905	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	13	walkto
+1798333906	rare-seen	DaBotTwo	44	2401	dresden_xmas.are	hermie	98	892	arrive
+1798333907	rare-passed	DaBotTwo	44	2405	dresden_xmas.are	hermie	98	892	1	left
+1798333908	cmd	DaBotTwo	44	2433	dresden_xmas.are	standing	77	0	-	title	is da' dungeon testing bot.	Ok.	-	-
+1798333917	laid	-	0	0	-	897	herb	47	a sprig of saffron	15079	campus.are	scatter
+1798333917	laid	-	0	0	-	898	herb	41	a sprig of mistletoe	15225	campus.are	scatter
