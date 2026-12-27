@@ -48587,3 +48587,32 @@
 1798334583	cmd	DaBotTwo	44	40010	dungeon.are	fighting	60	0	fight	time		It is 5 o'clock pm, Day of the Great Gods, 26th the Month of the Long Shadows. // TOC started up at Sun Dec 27 00:37:31 2026 // The system time is Sun Dec 27 01:23:03 2026	-	+
 1798334584	cmd	DaBotTwo	44	40010	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Selvane the Ironbound.	-	-
 1798334585	laid	-	0	0	-	956	herb	48	an alfalfa sprout	20147	prison.are	scatter
+1798334587	cmd	DaBotTwo	44	40010	dungeon.are	fighting	60	0	fight	kick		Your kick hits Selvane the Ironbound.	-	-
+1798334590	cmd	DaBotTwo	44	40010	dungeon.are	fighting	60	0	fight	kick		Your kick scratches Selvane the Ironbound.	-	-
+1798334593	cmd	DaBotTwo	44	40010	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Selvane the Ironbound.	-	-
+1798334596	cmd	DaBotTwo	44	40010	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Selvane the Ironbound.	-	-
+1798334600	cmd	DaBotTwo	44	40010	dungeon.are	fighting	58	0	fight	kick		Your kick hits Selvane the Ironbound.	-	-
+1798334603	cmd	DaBotTwo	44	40010	dungeon.are	fighting	59	0	fight	kick		Your kick MUTILATES Selvane the Ironbound!	-	-
+1798334606	cmd	DaBotTwo	44	40010	dungeon.are	fighting	59	0	fight	kick		Your kick MUTILATES Selvane the Ironbound!	-	-
+1798334609	cmd	DaBotTwo	44	40010	dungeon.are	fighting	57	0	fight	kick		Your kick misses Selvane the Ironbound.	-	-
+1798334612	cmd	DaBotTwo	44	40010	dungeon.are	fighting	54	0	fight	kick		Your kick scratches Selvane the Ironbound.	-	-
+1798334615	cmd	DaBotTwo	44	40010	dungeon.are	fighting	54	0	fight	time		It is 6 o'clock pm, Day of the Great Gods, 26th the Month of the Long Shadows. // TOC started up at Sun Dec 27 00:37:31 2026 // The system time is Sun Dec 27 01:23:35 2026	-	+
+1798334615	cmd	DaBotTwo	44	40010	dungeon.are	fighting	54	0	fight	kick		Your kick scratches Selvane the Ironbound.	-	-
+1798334619	got	DaBotTwo	44	40010	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Selvane the Ironbound
+1798334619	got	DaBotTwo	44	40010	dungeon.are	39834	a Cracked torc	armor	44	673464	autoloot	corpse of Selvane the Ironbound
+1798334619	coin	DaBotTwo	44	40010	dungeon.are	+1	loot	autoloot	corpse of Selvane the Ironbound	14622718130
+1798334619	coin	DaBotTwo	44	40010	dungeon.are	+88	loot	kick	corpse of Selvane the Ironbound	14622718218
+1798334619	cmd	DaBotTwo	44	40010	dungeon.are	fighting	54	2	fight	kick		Your kick maims Selvane the Ironbound! // Selvane the Ironbound is DEAD!! // You receive 264 experience points.	-	+
+1798334623	cmd	DaBotTwo	44	40010	dungeon.are	standing	54	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 44 (9/21 cleared), 230 min left. // The stair down is right here: go DOWN. // This run: +0.5 levels (cap 0), 1084 experience, 66 quest points.	-	+
+1798334623	cmd	DaBotTwo	44	40009	dungeon.are	standing	54	0	-	south		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798334624	cmd	DaBotTwo	44	40008	dungeon.are	standing	54	0	-	south		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.  Old	-	+
+1798334626	cmd	DaBotTwo	44	40008	dungeon.are	standing	54	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798334629	cmd	DaBotTwo	44	40007	dungeon.are	standing	54	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A low vaulted crypt	-	+
+1798334631	cmd	DaBotTwo	44	40006	dungeon.are	standing	54	0	-	west		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.	-	+
+1798334632	cmd	DaBotTwo	44	40005	dungeon.are	standing	54	0	-	west		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798334633	cmd	DaBotTwo	44	40004	dungeon.are	standing	54	0	-	west		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798334635	cmd	DaBotTwo	44	40003	dungeon.are	standing	54	0	-	west		A cramped burial cell //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.	-	+
+1798334636	cmd	DaBotTwo	44	40002	dungeon.are	standing	54	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798334638	cmd	DaBotTwo	44	40001	dungeon.are	standing	54	0	-	west		A Healing Room //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  This is a healing	-	+
+1798334639	cmd	DaBotTwo	44	40001	dungeon.are	standing	54	0	-	fill	skin spring	Your container is full.	-	-
+1798334640	cmd	DaBotTwo	44	40001	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
