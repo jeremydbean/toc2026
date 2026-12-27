@@ -47923,3 +47923,10 @@
 1798331316	cmd	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
 1798331317	cmd	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	walkto	oak tree square	You can find no way to Oak Tree Square from here that you can walk.	-	-
 1798331318	refused	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1798331323	cmd	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	alias		(withheld)	-	-
+1798331324	area	DaBotTwo	43	4207	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	8	recall
+1798331324	skill	DaBotTwo	43	4207	dresden_xmas.are	recall	91	92	success	recall
+1798331324	cmd	DaBotTwo	43	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798331331	laid	-	0	0	-	989	herb	38	a foxglove flower	13418	hell.are	scatter
+1798331331	laid	-	0	0	-	990	component	57	a trolls fingernail	29094	korzath1.are	scatter
+1798331333	cmd	DaBotTwo	43	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
