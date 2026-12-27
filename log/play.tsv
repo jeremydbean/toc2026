@@ -49540,3 +49540,11 @@
 1798342637	cmd	Alaric	51	2497	dresden_xmas.are	standing	67	27	-	aquest	buy hero	You raise a level!  Your gain is: 18/1603 hp, 71/4339 m, 10/1365 end 5/217 prac. // [INFO] Alaric is now a hero! // (Tip: Type AREAS <level> (e.g. AREAS 10 or AREAS 10 TO 20) to find hunting zones for your level.  [HINTS OFF to silence tip	-	+
 1798342639	state	Alaric	51	2497	dresden_xmas.are	lvl=51 hp=1071/1603 mana=3335/4339 mv=658/1365 align=1000 exp=102000 coin=2276175147 bank=35412175968 qp=499 prac=217 train=109 stash=97/350 remorts=4
 1798342639	cmd	Alaric	51	2497	dresden_xmas.are	standing	66	3	-	score		| Name:        Alaric | Level:           51 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798342642	cmd	Alaric	51	2497	dresden_xmas.are	standing	66	0	-	wake		You are already standing.	-	-
+1798342642	cmd	Alaric	51	2497	dresden_xmas.are	standing	66	0	-	look		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798342643	cmd	Alaric	51	4207	dresden_xmas.are	standing	66	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798342643	cmd	Alaric	51	4208	dresden_xmas.are	standing	66	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798342645	cmd	Alaric	51	4208	dresden_xmas.are	standing	66	3	-	stash		Your stash holds 97 of 350 things. //     1) a quick sheathe //     2) some platinum leg bands	-	+
+1798342652	got	Alaric	51	4208	dresden_xmas.are	28114	Divine Breast Plate	armor	51	5000000	stash	-
+1798342652	cmd	Alaric	51	4208	dresden_xmas.are	standing	67	7	-	stash	get div	You take Divine Breast Plate out of your stash.	-	-
+1798342652	census	-	0	0	-	herbs=61/150 components=28/100 eggs=0 coin_piles=10	herbs_held=1 components_held=9 players=1	laid=5 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=57 mobs_fought=11 secs=900
