@@ -49206,3 +49206,17 @@
 1798336076	cmd	DaBotTwo	46	40163	dungeon.are	standing	99	0	-	kill	foe	A giant spider dodges your attack. // Your punch *** DEVASTATES *** a giant spider! // A giant spider dodges your attack.	-	-
 1798336079	cmd	DaBotTwo	46	40163	dungeon.are	fighting	99	0	fight	kick		Your kick grazes a giant spider.	-	-
 1798336082	cmd	DaBotTwo	46	40163	dungeon.are	fighting	98	0	fight	kick		Your kick hits a giant spider.	-	-
+1798336084	cmd	DaBotTwo	46	40163	dungeon.are	fighting	98	0	fight	kick		Your kick decimates a giant spider!	-	-
+1798336087	cmd	DaBotTwo	46	40163	dungeon.are	fighting	98	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798336091	cmd	DaBotTwo	46	40163	dungeon.are	fighting	98	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798336094	cmd	DaBotTwo	46	40163	dungeon.are	fighting	99	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798336097	coin	DaBotTwo	46	40163	dungeon.are	+2	loot	autoloot	corpse of a giant spider	14632271293
+1798336097	coin	DaBotTwo	46	40163	dungeon.are	+88	loot	kick	corpse of a giant spider	14632271381
+1798336097	cmd	DaBotTwo	46	40163	dungeon.are	fighting	99	2	fight	kick		Your kick wounds a giant spider. // A giant spider is DEAD!! // You receive 100 experience points.	-	+
+1798336100	cmd	DaBotTwo	46	40163	dungeon.are	standing	99	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 46 (2/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 223 experience, 0 quest points.	-	+
+1798336100	laid	-	0	0	-	1118	herb	53	a huckleberry	15107	campus.are	scatter
+1798336100	laid	-	0	0	-	1119	herb	51	a piece of kelp	15003	campus.are	scatter
+1798336100	laid	-	0	0	-	1120	component	62	a nightmare's hoof clipping	4805	dresden_xmas.are	scatter
+1798336100	got	DaBotTwo	46	40163	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798336100	cmd	DaBotTwo	46	40163	dungeon.are	standing	99	0	-	get	key	You get a tarnished vault key.	-	-
+1798336100	cmd	DaBotTwo	46	40163	dungeon.are	standing	99	1	-	crane		You flow into action, striking at all your opponents. // Your attack was clumsy grasshopper. Go practice some more.	-	-
