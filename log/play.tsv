@@ -49517,3 +49517,26 @@
 1798342614	cmd	Alaric	49	16023	pirate.are	standing	73	0	-	north		Main Deck //   You are aboard the Royal Eagle.  She is preparing to take off on the next // high tide.  The crew is busy disguising her for a pirate's raid planned on	-	+
 1798342615	cmd	Alaric	49	16023	pirate.are	standing	73	0	-	kill	sw	The swashbuckler parries your attack. // Your stab grazes The swashbuckler. [-7] // Your stab ^^^ DESTROYS ^^^ The swashbuckler! [-82]	-	-
 1798342625	cmd	Alaric	49	16023	pirate.are	fighting	69	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The swashbuckler. // Your tentacle *** DEVASTATES *** The swashbuckler! [-74]	-	+
+1798342625	level	Alaric	50	16023	pirate.are	49	50	C	4	100447	-1	(violence)
+1798342625	coin	Alaric	50	16023	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37688320507
+1798342625	coin	Alaric	50	16023	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37688321107
+1798342625	coin	Alaric	50	16023	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37688321115
+1798342625	coin	Alaric	50	16023	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37688351115
+1798342629	area	Alaric	50	4207	dresden_xmas.are	pirate.are	dresden_xmas.are	360	recall
+1798342629	cmd	Alaric	50	4207	dresden_xmas.are	fighting	67	0	fight	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798342631	cmd	Alaric	50	4202	dresden_xmas.are	standing	67	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798342631	cmd	Alaric	50	4201	dresden_xmas.are	standing	67	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798342631	cmd	Alaric	50	2427	dresden_xmas.are	standing	67	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798342632	cmd	Alaric	50	2404	dresden_xmas.are	standing	67	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798342632	cmd	Alaric	50	2401	dresden_xmas.are	standing	67	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798342632	cmd	Alaric	50	2402	dresden_xmas.are	standing	67	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798342633	cmd	Alaric	50	2401	dresden_xmas.are	standing	67	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798342633	cmd	Alaric	50	2410	dresden_xmas.are	standing	67	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798342634	cmd	Alaric	50	2411	dresden_xmas.are	standing	67	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1798342634	cmd	Alaric	50	2414	dresden_xmas.are	standing	67	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1798342634	cmd	Alaric	50	2497	dresden_xmas.are	standing	67	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798342634	cmd	Alaric	50	2497	dresden_xmas.are	standing	67	0	-	up		Alas, you cannot go that way.	-	-
+1798342637	level	Alaric	51	2497	dresden_xmas.are	50	51	C	4	102000	12	aquest
+1798342637	cmd	Alaric	51	2497	dresden_xmas.are	standing	67	27	-	aquest	buy hero	You raise a level!  Your gain is: 18/1603 hp, 71/4339 m, 10/1365 end 5/217 prac. // [INFO] Alaric is now a hero! // (Tip: Type AREAS <level> (e.g. AREAS 10 or AREAS 10 TO 20) to find hunting zones for your level.  [HINTS OFF to silence tip	-	+
+1798342639	state	Alaric	51	2497	dresden_xmas.are	lvl=51 hp=1071/1603 mana=3335/4339 mv=658/1365 align=1000 exp=102000 coin=2276175147 bank=35412175968 qp=499 prac=217 train=109 stash=97/350 remorts=4
+1798342639	cmd	Alaric	51	2497	dresden_xmas.are	standing	66	3	-	score		| Name:        Alaric | Level:           51 | Class:     Cleric | // | Played:   341 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
