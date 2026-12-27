@@ -47958,3 +47958,43 @@
 1798331393	passed	DaBotTwo	43	3904	dresden_xmas.are	984	herb	52	an asparagus shoot	159	0	1	scatter	3903	left
 1798331394	area	DaBotTwo	43	300	plains.are	dresden_xmas.are	plains.are	48	walkto
 1798331396	area	DaBotTwo	43	61	connect.are	plains.are	connect.are	2	walkto
+1798331396	area	DaBotTwo	43	7500	astral.are	connect.are	astral.are	0	walkto
+1798331405	area	DaBotTwo	43	4207	dresden_xmas.are	astral.are	dresden_xmas.are	9	recall
+1798331405	cmd	DaBotTwo	43	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798331409	cmd	DaBotTwo	43	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798331411	cmd	DaBotTwo	43	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798331412	cmd	DaBotTwo	43	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798331413	cmd	DaBotTwo	43	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798331415	cmd	DaBotTwo	43	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798331416	cmd	DaBotTwo	43	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798331417	area	DaBotTwo	43	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
+1798331417	cmd	DaBotTwo	43	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798331418	cmd	DaBotTwo	43	39800	dungeon.are	standing	100	0	-	compare	'ashgrip elestair'	A) Ashgrip of Elestair -- Epic, item level 43 (+1 hidden) // B) Thorngrip of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798331421	area	DaBotTwo	43	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	4	west
+1798331421	cmd	DaBotTwo	43	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798331422	cmd	DaBotTwo	43	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798331424	cmd	DaBotTwo	43	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798331425	cmd	DaBotTwo	43	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798331427	cmd	DaBotTwo	43	2470	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798331428	cmd	DaBotTwo	43	2471	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798331430	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1798331431	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1798331432	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1798331433	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	con	Your constitution is already at maximum.	-	-
+1798331434	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	str	Your strength is already at maximum.	-	-
+1798331435	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331436	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331437	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1798331438	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331439	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331440	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331441	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331442	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331443	laid	-	0	0	-	1012	component	62	a nightmare's hoof clipping	5208	oldthalo.are	scatter
+1798331443	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331444	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331445	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	time		It is 8 o'clock pm, Day of Thunder, 24th the Month of the Long Shadows. // TOC started up at Sat Dec 26 02:28:06 2026 // The system time is Sun Dec 27 00:30:45 2026	-	+
+1798331446	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331446	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798331447	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	(Tip: TRAIN <stat> <number> trains several at once.) // Your durability increases!	-	-
+1798331448	cmd	DaBotTwo	43	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
