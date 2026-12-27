@@ -48723,3 +48723,13 @@
 1798334865	got	DaBotTwo	44	40033	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
 1798334865	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	get	all	You get a tattered dungeon map.	-	-
 1798334866	cmd	DaBotTwo	44	40033	dungeon.are	standing	59	0	-	steel		You concentrate, and the molecules in your hands become more dense.	-	-
+1798334871	cmd	DaBotTwo	44	40034	dungeon.are	standing	59	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Something has gnawed the edges of the burial shelves.	-	+
+1798334872	cmd	DaBotTwo	44	40034	dungeon.are	standing	59	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ the Death knight! // Your punch *** DEVASTATES *** the Death knight! // Your punch *** DEMOLISHES *** the Death knight!	-	-
+1798334875	cmd	DaBotTwo	44	40034	dungeon.are	fighting	60	0	fight	kick		Your kick injures the Death knight.	-	-
+1798334876	coin	DaBotTwo	44	40034	dungeon.are	+2	loot	autoloot	corpse of the Death knight	14627432732
+1798334876	coin	DaBotTwo	44	40034	dungeon.are	+82	loot	(violence)	corpse of the Death knight	14627432814
+1798334878	cmd	DaBotTwo	44	40034	dungeon.are	standing	60	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 44 (4/19 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1512 experience, 66 quest points.	-	+
+1798334878	cmd	DaBotTwo	44	40035	dungeon.are	standing	60	0	-	south		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798334878	cmd	DaBotTwo	44	40035	dungeon.are	standing	60	0	-	kill	foe	A lacedon parries your attack. // A lacedon dodges your attack. // Your punch misses a lacedon.	-	+
+1798334881	cmd	DaBotTwo	44	40035	dungeon.are	fighting	61	0	fight	kick		Your kick injures a lacedon.	-	-
+1798334884	cmd	DaBotTwo	44	40035	dungeon.are	fighting	61	0	fight	kick		Your kick wounds a lacedon.	-	-
