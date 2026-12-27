@@ -48504,3 +48504,24 @@
 1798334396	laid	-	0	0	-	947	herb	41	a sprig of mistletoe	13065	lakes.are	scatter
 1798334396	laid	-	0	0	-	948	component	81	a vial of squid ink	9599	newthalo.are	scatter
 1798334398	cmd	DaBotTwo	44	40008	dungeon.are	fighting	58	0	fight	kick		Your kick injures the wight.	-	-
+1798334401	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick wounds the wight.	-	-
+1798334404	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	time		It is 2 o'clock pm, Day of the Great Gods, 26th the Month of the Long Shadows. // TOC started up at Sun Dec 27 00:37:31 2026 // The system time is Sun Dec 27 01:20:04 2026	-	+
+1798334405	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick wounds the wight.	-	-
+1798334407	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick hits the wight.	-	-
+1798334410	cmd	DaBotTwo	44	40008	dungeon.are	fighting	56	0	fight	kick		Your kick wounds the wight.	-	-
+1798334410	coin	DaBotTwo	44	40008	dungeon.are	+2	loot	autoloot	corpse of the wight	14622717965
+1798334410	coin	DaBotTwo	44	40008	dungeon.are	+80	loot	(violence)	corpse of the wight	14622718045
+1798334413	cmd	DaBotTwo	44	40008	dungeon.are	standing	55	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 44 (7/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 720 experience, 0 quest points.	-	+
+1798334414	got	DaBotTwo	44	40008	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798334414	cmd	DaBotTwo	44	40008	dungeon.are	standing	55	0	-	get	all	You get a tattered dungeon map.	-	-
+1798334414	cmd	DaBotTwo	44	40008	dungeon.are	standing	55	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798334421	cmd	DaBotTwo	44	40008	dungeon.are	standing	55	0	-	steel		You cannot hold a weapon and do this.	-	-
+1798334421	cmd	DaBotTwo	44	40008	dungeon.are	standing	55	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798334421	cmd	DaBotTwo	44	40009	dungeon.are	standing	55	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A low vaulted crypt	-	+
+1798334422	cmd	DaBotTwo	44	40009	dungeon.are	standing	55	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798334425	cmd	DaBotTwo	44	40009	dungeon.are	standing	55	0	-	kill	foe	Your slash injures a damned soul. // Your slash MUTILATES a damned soul! // Your slash wounds a damned soul.	-	-
+1798334428	cmd	DaBotTwo	44	40009	dungeon.are	fighting	56	0	fight	fists		You cannot hold a weapon and do this.	-	-
+1798334430	cmd	DaBotTwo	44	40009	dungeon.are	fighting	54	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798334433	cmd	DaBotTwo	44	40009	dungeon.are	fighting	54	0	fight	kick		Your kick wounds a damned soul.	-	-
+1798334436	cmd	DaBotTwo	44	40009	dungeon.are	fighting	55	0	fight	kick		Your kick mauls a damned soul.	-	-
+1798334439	cmd	DaBotTwo	44	40009	dungeon.are	fighting	55	0	fight	kick		Your kick grazes a damned soul.	-	-
