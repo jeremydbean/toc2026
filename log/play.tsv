@@ -48857,3 +48857,52 @@
 1798335062	cmd	DaBotTwo	45	40066	dungeon.are	standing	66	0	-	east		A crooked stair landing //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
 1798335062	cmd	DaBotTwo	45	40066	dungeon.are	standing	66	0	-	east		The lich-queen lunges into your path before you can get away! // The lich-queen's magic mauls you.	-	-
 1798335063	cmd	DaBotTwo	45	40066	dungeon.are	fighting	64	0	fight	fists		You attack in an all consuming fury! // Your acid-slick fists of fury hits The lich-queen. // Your crackling fists of fury *** DEVASTATES *** The lich-queen!	-	+
+1798335069	cmd	DaBotTwo	45	40066	dungeon.are	fighting	65	0	fight	kick		Your kick injures The lich-queen.	-	-
+1798335071	got	DaBotTwo	45	40066	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of The lich-queen
+1798335071	coin	DaBotTwo	45	40066	dungeon.are	+2	loot	autoloot	corpse of The lich-queen	14627448393
+1798335071	coin	DaBotTwo	45	40066	dungeon.are	+86	loot	(violence)	corpse of The lich-queen	14627448479
+1798335071	cmd	DaBotTwo	45	40066	dungeon.are	standing	65	0	-	kick		You aren't fighting anyone.	-	-
+1798335072	cmd	DaBotTwo	45	40066	dungeon.are	standing	65	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (6/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2791 experience, 133 quest points.	-	+
+1798335072	cmd	DaBotTwo	45	40067	dungeon.are	standing	65	0	-	east		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798335074	cmd	DaBotTwo	45	40067	dungeon.are	standing	65	0	-	kill	foe	Your punch <<< ERADICATES >>> An ominous mummy! // An ominous mummy parries your attack. // Your punch *** DEVASTATES *** An ominous mummy!	-	-
+1798335074	skill	DaBotTwo	45	40067	dungeon.are	dodge	91	92	success	(violence)
+1798335076	got	DaBotTwo	45	40067	dungeon.are	39825	legguards of the Hawk	armor	45	1377540	autoloot	corpse of An ominous mummy
+1798335076	coin	DaBotTwo	45	40067	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	14627448481
+1798335076	coin	DaBotTwo	45	40067	dungeon.are	+84	loot	fists	corpse of An ominous mummy	14627448565
+1798335076	cmd	DaBotTwo	45	40067	dungeon.are	fighting	66	2	fight	fists		You attack in an all consuming fury! // Your blazing fists of fury *** DEVASTATES *** An ominous mummy! // Your knife-edged fists of fury maims An ominous mummy!	-	+
+1798335082	cmd	DaBotTwo	45	40067	dungeon.are	standing	66	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (7/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2891 experience, 133 quest points.	-	+
+1798335083	cmd	DaBotTwo	45	40068	dungeon.are	standing	66	0	-	east		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.  A faint	-	+
+1798335083	cmd	DaBotTwo	45	40068	dungeon.are	standing	66	0	-	east		Alas, you cannot go that way.	-	-
+1798335084	cmd	DaBotTwo	45	40068	dungeon.are	standing	66	0	-	kill	foe	Your punch === OBLITERATES === An ominous mummy! // An ominous mummy dodges your attack. // Your punch *** DEVASTATES *** An ominous mummy!	-	-
+1798335087	cmd	DaBotTwo	45	40068	dungeon.are	fighting	66	0	fight	blinding		You become a blur of motion. // Your blinding fists MANGLES An ominous mummy! // Your blinding fists injures An ominous mummy.	-	+
+1798335089	coin	DaBotTwo	45	40068	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	14627448567
+1798335089	coin	DaBotTwo	45	40068	dungeon.are	+90	loot	(violence)	corpse of An ominous mummy	14627448657
+1798335092	cmd	DaBotTwo	45	40068	dungeon.are	standing	64	0	-	fists		Who do you want to attack?	-	-
+1798335093	cmd	DaBotTwo	45	40068	dungeon.are	standing	64	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (8/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3001 experience, 133 quest points.	-	+
+1798335093	cmd	DaBotTwo	45	40067	dungeon.are	standing	64	0	-	west		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798335093	cmd	DaBotTwo	45	40066	dungeon.are	standing	64	0	-	west		A crooked stair landing //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798335094	cmd	DaBotTwo	45	40072	dungeon.are	standing	64	0	-	north		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.  A faint	-	+
+1798335095	cmd	DaBotTwo	45	40072	dungeon.are	standing	64	0	-	kill	foe	Your punch ^^^ DESTROYS ^^^ a lacedon! // A lacedon parries your attack. // Your punch === OBLITERATES === a lacedon!	-	+
+1798335098	cmd	DaBotTwo	45	40072	dungeon.are	fighting	65	0	fight	nerve		You jab a lacedon with wedged fingers, paralyzing a nerve. // Your nerve pinch *** DEVASTATES *** a lacedon!	-	-
+1798335101	cmd	DaBotTwo	45	40072	dungeon.are	fighting	64	0	fight	kick		Your kick DISEMBOWELS a lacedon!	-	-
+1798335101	got	DaBotTwo	45	40072	dungeon.are	39822	Frayed fist wraps	armor	45	688770	autoloot	corpse of a lacedon
+1798335101	got	DaBotTwo	45	40072	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of a lacedon
+1798335101	coin	DaBotTwo	45	40072	dungeon.are	+2	loot	autoloot	corpse of a lacedon	14627448659
+1798335101	coin	DaBotTwo	45	40072	dungeon.are	+88	loot	(violence)	corpse of a lacedon	14627448747
+1798335104	cmd	DaBotTwo	45	40072	dungeon.are	standing	62	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (9/21 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3101 experience, 133 quest points.	-	+
+1798335104	cmd	DaBotTwo	45	40073	dungeon.are	standing	62	0	-	north		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798335104	cmd	DaBotTwo	45	40073	dungeon.are	standing	62	0	-	north		Alas, you cannot go that way.	-	-
+1798335105	cmd	DaBotTwo	45	40072	dungeon.are	standing	62	0	-	south		A low vaulted crypt //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.  A faint	-	+
+1798335107	cmd	DaBotTwo	45	40066	dungeon.are	standing	62	0	-	south		A crooked stair landing //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.	-	+
+1798335108	cmd	DaBotTwo	45	40067	dungeon.are	standing	62	0	-	east		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798335109	cmd	DaBotTwo	45	40082	dungeon.are	standing	62	0	-	south		A cramped burial cell //   Rusted iron rings are set into the walls at shoulder height.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798335111	cmd	DaBotTwo	45	40082	dungeon.are	standing	62	0	-	kill	foe	A Death Knight dodges your attack. // A Death Knight dodges your attack. // A Death Knight parries your attack.	-	-
+1798335114	coin	DaBotTwo	45	40082	dungeon.are	+2	loot	autoloot	corpse of A Death Knight	14627448749
+1798335114	coin	DaBotTwo	45	40082	dungeon.are	+86	loot	fists	corpse of A Death Knight	14627448835
+1798335114	cmd	DaBotTwo	45	40082	dungeon.are	fighting	63	1	fight	fists		You attack in an all consuming fury! // Your frost-wreathed fists of fury hits A Death Knight. // Your blazing fists of fury *** DEVASTATES *** A Death Knight!	-	+
+1798335120	cmd	DaBotTwo	45	40082	dungeon.are	standing	63	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 45 (10/21 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3201 experience, 133 quest points.	-	+
+1798335120	cmd	DaBotTwo	45	40083	dungeon.are	standing	63	0	-	south		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.  Old	-	+
+1798335120	cmd	DaBotTwo	45	40083	dungeon.are	standing	63	0	-	kill	foe	A Death Knight parries your attack. // A Death Knight dodges your attack. // Your punch ^^^ DESTROYS ^^^ A Death Knight!	-	-
+1798335121	laid	-	0	0	-	1038	herb	36	a belladonna plant	3902	dresden_xmas.are	scatter
+1798335121	laid	-	0	0	-	1039	herb	36	a belladonna plant	4346	dresden_xmas.are	scatter
+1798335123	cmd	DaBotTwo	45	40083	dungeon.are	fighting	63	0	fight	blinding		You become a blur of motion. // Your blinding fists wounds A Death Knight. // Your blinding fists DISMEMBERS A Death Knight!	-	+
