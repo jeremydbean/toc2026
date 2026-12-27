@@ -49282,3 +49282,30 @@
 1798336200	cmd	DaBotTwo	46	40170	dungeon.are	standing	98	0	-	west		A Black Troll lunges into your path before you can get away! // You parry a Black Troll's attack.	-	-
 1798336201	cmd	DaBotTwo	46	40170	dungeon.are	fighting	98	0	fight	kick		Your kick hits a Black Troll.	-	-
 1798336204	cmd	DaBotTwo	46	40170	dungeon.are	fighting	98	0	fight	kick		Your kick maims a Black Troll!	-	-
+1798336206	got	DaBotTwo	46	40170	dungeon.are	39828	Oakbrace sleeves	armor	46	2816304	autoloot	corpse of a Black Troll
+1798336206	coin	DaBotTwo	46	40170	dungeon.are	+2	loot	autoloot	corpse of a Black Troll	14632271929
+1798336206	coin	DaBotTwo	46	40170	dungeon.are	+84	loot	(violence)	corpse of a Black Troll	14632272013
+1798336207	cmd	DaBotTwo	46	40170	dungeon.are	standing	99	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 46 (9/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 956 experience, 0 quest points.	-	+
+1798336208	cmd	DaBotTwo	46	40170	dungeon.are	standing	99	0	-	unlock	south	*Click*	-	-
+1798336208	cmd	DaBotTwo	46	40170	dungeon.are	standing	99	0	-	open	south	Ok.	-	-
+1798336208	cmd	DaBotTwo	46	40183	dungeon.are	standing	99	0	-	south		A sealed spore cellar //   Every step raises a puff of drifting spores that glitter in the dark.  The // air is warm and wet, thick with a sweet, rotten smell.  An iron-bound	-	+
+1798336210	cmd	DaBotTwo	46	40183	dungeon.are	standing	99	0	-	unlock	chest	*Click*	-	-
+1798336210	cmd	DaBotTwo	46	40183	dungeon.are	standing	99	0	-	open	chest	Ok.	-	-
+1798336210	got	DaBotTwo	46	40183	dungeon.are	39828	Warding sleeves	armor	46	1408152	get	an iron-bound chest
+1798336210	coin	DaBotTwo	46	40183	dungeon.are	+2110000	loot	get	an iron-bound chest	14634382013
+1798336210	cmd	DaBotTwo	46	40183	dungeon.are	standing	99	0	-	get	all chest	You get Warding sleeves from an iron-bound chest. // Not an upgrade: -1% damage per round over Duskbrace of Dresden. // You get 211 gold coins from an iron-bound chest.	-	-
+1798336211	cmd	DaBotTwo	46	40170	dungeon.are	standing	99	0	-	north		A grotto of giant toadstools //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1798336213	cmd	DaBotTwo	46	40171	dungeon.are	standing	99	0	-	west		A narrow root-choked crawl //   The floor is soft and gives underfoot, like walking on a wet sponge. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798336214	cmd	DaBotTwo	46	40171	dungeon.are	standing	99	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
+1798336217	cmd	DaBotTwo	46	40171	dungeon.are	fighting	99	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798336219	cmd	DaBotTwo	46	40171	dungeon.are	fighting	100	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1798336221	got	DaBotTwo	46	40171	dungeon.are	39953	a clear gloomstone	treasure	18	367488	autoloot	corpse of The nasty, old troll
+1798336221	coin	DaBotTwo	46	40171	dungeon.are	+2	loot	autoloot	corpse of The nasty, old troll	14634382015
+1798336221	coin	DaBotTwo	46	40171	dungeon.are	+88	loot	(violence)	corpse of The nasty, old troll	14634382103
+1798336222	cmd	DaBotTwo	46	40171	dungeon.are	standing	100	0	-	dungeon		Gardens of Rot, floor 1 of 4 at level 46 (10/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1056 experience, 0 quest points.	-	+
+1798336223	cmd	DaBotTwo	46	40171	dungeon.are	standing	100	0	-	crane		You do not have the stamina.	-	-
+1798336225	cmd	DaBotTwo	46	40172	dungeon.are	standing	100	0	-	west		A bend of rotting timbers //   Pale threads of fungus web the walls and creak softly when touched.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798336226	cmd	DaBotTwo	46	40172	dungeon.are	standing	100	0	-	kill	foe	A Black Troll dodges your attack. // A Black Troll dodges your attack. // Your punch ^^^ DESTROYS ^^^ a Black Troll!	-	-
+1798336229	laid	-	0	0	-	1146	herb	49	a pomegranate	5241	oldthalo.are	scatter
+1798336229	laid	-	0	0	-	1147	herb	34	an amaranth plant	5205	oldthalo.are	scatter
+1798336229	laid	-	0	0	-	1148	component	68	a gorgon's horn	3722	school.are	scatter
