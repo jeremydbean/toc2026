@@ -48794,3 +48794,17 @@
 1798334977	laid	-	0	0	-	998	herb	46	a juniper berry	20112	prison.are	scatter
 1798334977	laid	-	0	0	-	999	herb	50	a head of cabbage	20109	prison.are	scatter
 1798334980	cmd	DaBotTwo	44	40049	dungeon.are	fighting	67	0	fight	kick		Your kick decimates Ysolde the Unbending!	-	-
+1798334983	cmd	DaBotTwo	44	40049	dungeon.are	fighting	68	0	fight	kick		Your kick scratches Ysolde the Unbending.	-	-
+1798334986	cmd	DaBotTwo	44	40049	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Ysolde the Unbending.	-	-
+1798334989	cmd	DaBotTwo	44	40049	dungeon.are	fighting	67	0	fight	kick		Your kick mauls Ysolde the Unbending.	-	-
+1798334992	cmd	DaBotTwo	44	40049	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Ysolde the Unbending.	-	-
+1798334995	level	DaBotTwo	45	40049	dungeon.are	44	45	Monk 	2	96993	-1	kick
+1798334995	got	DaBotTwo	45	40049	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ysolde the Unbending
+1798334995	got	DaBotTwo	45	40049	dungeon.are	39823	a hauberk of the Fox	armor	45	1377540	autoloot	corpse of Ysolde the Unbending
+1798334995	coin	DaBotTwo	45	40049	dungeon.are	+1	loot	autoloot	corpse of Ysolde the Unbending	14627433155
+1798334995	coin	DaBotTwo	45	40049	dungeon.are	+88	loot	kick	corpse of Ysolde the Unbending	14627433243
+1798334995	cmd	DaBotTwo	45	40049	dungeon.are	fighting	66	56	fight	kick		Your kick scratches Ysolde the Unbending. // Ysolde the Unbending is DEAD!! // You receive 264 experience points.	-	+
+1798334998	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 44 (9/19 cleared), 224 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 2181 experience, 133 quest points.	-	+
+1798334999	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798334999	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798334999	cmd	DaBotTwo	45	40049	dungeon.are	standing	65	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
