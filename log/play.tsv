@@ -48369,3 +48369,19 @@
 1798334122	cmd	DaBotTwo	44	40004	dungeon.are	standing	84	0	-	kill	foe	Your slash hits the wight. // Your slash MUTILATES the wight! // Your slash injures the wight.	-	+
 1798334124	cmd	DaBotTwo	44	40004	dungeon.are	fighting	84	0	fight	fists		You cannot hold a weapon and do this.	-	-
 1798334126	cmd	DaBotTwo	44	40004	dungeon.are	fighting	84	0	fight	blinding		You cannot hold a weapon and do this.	-	-
+1798334129	cmd	DaBotTwo	44	40004	dungeon.are	fighting	83	0	fight	kick		Your kick scratches the wight.	-	-
+1798334132	cmd	DaBotTwo	44	40004	dungeon.are	fighting	82	0	fight	kick		Your kick hits the wight.	-	-
+1798334135	cmd	DaBotTwo	44	40004	dungeon.are	fighting	80	0	fight	kick		Your kick injures the wight.	-	-
+1798334138	skill	DaBotTwo	44	40004	dungeon.are	kick	97	98	success	kick
+1798334138	cmd	DaBotTwo	44	40004	dungeon.are	fighting	80	0	fight	kick		Your kick scratches the wight. // You have become better at kick!	-	-
+1798334141	cmd	DaBotTwo	44	40004	dungeon.are	fighting	81	0	fight	kick		Your kick hits the wight.	-	-
+1798334144	cmd	DaBotTwo	44	40004	dungeon.are	fighting	81	0	fight	kick		Your kick hits the wight.	-	-
+1798334147	cmd	DaBotTwo	44	40004	dungeon.are	fighting	81	0	fight	kick		Your kick hits the wight.	-	-
+1798334150	cmd	DaBotTwo	44	40004	dungeon.are	fighting	81	0	fight	kick		Your kick hits the wight.	-	-
+1798334153	cmd	DaBotTwo	44	40004	dungeon.are	fighting	81	0	fight	kick		Your kick grazes the wight.	-	-
+1798334155	got	DaBotTwo	44	40004	dungeon.are	39822	fist wraps of the Hawk	armor	44	1346928	autoloot	corpse of the wight
+1798334155	coin	DaBotTwo	44	40004	dungeon.are	+2	loot	autoloot	corpse of the wight	14621447231
+1798334155	coin	DaBotTwo	44	40004	dungeon.are	+82	loot	(violence)	corpse of the wight	14621447313
+1798334156	cmd	DaBotTwo	44	40004	dungeon.are	standing	81	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 44 (3/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 310 experience, 0 quest points.	-	+
+1798334157	cmd	DaBotTwo	44	40004	dungeon.are	standing	81	0	-	iron		Your skin hardens. // Piercing blows cannot hurt you while it lasts.	-	-
+1798334164	cmd	DaBotTwo	44	40005	dungeon.are	standing	81	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
