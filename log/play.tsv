@@ -50265,3 +50265,49 @@
 1798344086	laid	-	0	0	-	1379	herb	34	an amaranth plant	9245	canyon.are	scatter
 1798344087	cmd	Alaric	53	29208	korzath2.are	fighting	75	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle DISEMBOWELS a killer clown! [-41]	-	+
 1798344090	cmd	Alaric	53	29208	korzath2.are	fighting	69	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle scratches a killer clown. [-4]	-	+
+1798344092	cmd	Alaric	53	29208	korzath2.are	fighting	63	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle DISEMBOWELS a killer clown! [-44]	-	+
+1798344095	coin	Alaric	53	29208	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37926010465
+1798344095	coin	Alaric	53	29208	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37926012765
+1798344095	coin	Alaric	53	29208	korzath2.are	+31	loot	autogold	corpse of a killer clown	37926012796
+1798344095	coin	Alaric	53	29208	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37926142796
+1798344095	cmd	Alaric	53	29208	korzath2.are	standing	56	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MANGLES a killer clown! [-55]	-	+
+1798344098	cmd	Alaric	53	29208	korzath2.are	fighting	56	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-14]	-	+
+1798344101	coin	Alaric	53	29208	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37931142796
+1798344101	coin	Alaric	53	29208	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37931145096
+1798344101	coin	Alaric	53	29208	korzath2.are	+31	loot	autogold	corpse of a killer clown	37931145127
+1798344101	coin	Alaric	53	29208	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37931275127
+1798344101	coin	Alaric	53	29208	korzath2.are	+5000000	loot	autogold	corpse of a deranged madman	37936275127
+1798344101	coin	Alaric	53	29208	korzath2.are	+2300	loot	autogold	corpse of a deranged madman	37936277427
+1798344101	coin	Alaric	53	29208	korzath2.are	+31	loot	autogold	corpse of a deranged madman	37936277458
+1798344101	coin	Alaric	53	29208	korzath2.are	+130000	loot	autogold	corpse of a deranged madman	37936407458
+1798344101	cmd	Alaric	53	29208	korzath2.are	fighting	54	2	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MANGLES a killer clown! [-54]	-	+
+1798344107	cmd	Alaric	53	29208	korzath2.are	standing	54	0	-	look		Twist the Maze //   The source of the stench is visible now.  Glancing down the hall you // see slow moving creatures that have been brought back to life in one form	-	+
+1798344109	area	Alaric	53	4207	dresden_xmas.are	korzath2.are	dresden_xmas.are	236	recall
+1798344109	cmd	Alaric	53	4207	dresden_xmas.are	standing	54	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798344110	cmd	Alaric	53	2427	dresden_xmas.are	standing	54	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1798344110	cmd	Alaric	53	2404	dresden_xmas.are	standing	54	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798344111	cmd	Alaric	53	2401	dresden_xmas.are	standing	54	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798344112	cmd	Alaric	53	2401	dresden_xmas.are	standing	54	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You can't combine this with a globe spell. // You are already blessed.	-	+
+1798344114	cmd	Alaric	53	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798344115	area	Alaric	53	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	6	run
+1798344115	area	Alaric	53	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798344115	area	Alaric	53	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798344115	cmd	Alaric	53	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798344116	area	Alaric	53	64	connect.are	newthalo.are	connect.are	1	run
+1798344116	area	Alaric	53	29001	korzath1.are	connect.are	korzath1.are	0	run
+1798344116	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798344116	cmd	Alaric	53	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1798344118	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	unlock	onrth	I see no onrth here.	-	-
+1798344120	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798344120	cmd	Alaric	53	29004	korzath1.are	standing	100	0	-	open		Ok.	-	-
+1798344120	area	Alaric	53	29201	korzath2.are	korzath1.are	korzath2.are	4	north
+1798344120	cmd	Alaric	53	29201	korzath2.are	standing	100	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1798344121	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798344121	cmd	Alaric	53	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798344121	cmd	Alaric	53	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798344122	cmd	Alaric	53	29205	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798344123	cmd	Alaric	53	29206	korzath2.are	standing	100	0	-	east		Twist in the Maze //   The smell becomes stronger here.  Scanning the floor you notice // faint blood stains on the cobblestone.  You smell something fishy...well	-	+
+1798344123	cmd	Alaric	53	29207	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The stink of rotted flesh is overwhelming at this point.  Is it // possible to travel deeper into this maze without passing out?	-	+
+1798344124	cmd	Alaric	53	29207	korzath2.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798344124	cmd	Alaric	53	29208	korzath2.are	standing	100	0	-	west		Twist the Maze //   The source of the stench is visible now.  Glancing down the hall you // see slow moving creatures that have been brought back to life in one form	-	+
+1798344125	cmd	Alaric	53	29209	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The dark and dreary maze turns north here.  The foul stench of // decay becomes even more prominent.	-	+
