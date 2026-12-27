@@ -50387,3 +50387,32 @@
 1798344296	coin	Alaric	53	29212	korzath2.are	+31	loot	autogold	corpse of a deranged madman	37969142863
 1798344296	coin	Alaric	53	29212	korzath2.are	+130000	loot	autogold	corpse of a deranged madman	37969272863
 1798344304	cmd	Alaric	53	29212	korzath2.are	standing	58	0	-	cast		A warm feeling fills your body.	-	-
+1798344308	cmd	Alaric	53	29212	korzath2.are	standing	68	0	-	cast		A warm feeling fills your body.	-	-
+1798344311	cmd	Alaric	53	29212	korzath2.are	standing	77	0	-	cast		You lost your concentration.	-	-
+1798344315	cmd	Alaric	53	29212	korzath2.are	standing	77	0	-	cast		A warm feeling fills your body.	-	-
+1798344320	cmd	Alaric	53	29214	korzath2.are	standing	87	0	-	west		Twist in the Maze //   A closed door is to the south.  A rank raw smell emanates from that //  direction.	-	+
+1798344321	cmd	Alaric	53	29214	korzath2.are	standing	87	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle devastates a Shadowman! [-31]	-	+
+1798344324	cmd	Alaric	53	29214	korzath2.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle grazes a Shadowman. [-7]	-	+
+1798344326	cmd	Alaric	53	29214	korzath2.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle wounds a Shadowman. [-18]	-	+
+1798344329	cmd	Alaric	53	29214	korzath2.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle injures a Shadowman. [-16]	-	+
+1798344332	cmd	Alaric	53	29214	korzath2.are	fighting	80	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle MUTILATES a Shadowman! [-40]	-	+
+1798344332	skill	Alaric	53	29214	korzath2.are	second attack	84	85	success	(violence)
+1798344335	cmd	Alaric	53	29214	korzath2.are	fighting	77	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle wounds a Shadowman. [-18]	-	+
+1798344337	cmd	Alaric	53	29214	korzath2.are	fighting	74	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle mauls a Shadowman. [-22]	-	+
+1798344340	cmd	Alaric	53	29214	korzath2.are	fighting	67	0	fight	cast		A warm feeling fills your body.	-	-
+1798344341	coin	Alaric	53	29214	korzath2.are	+6000000	loot	autogold	corpse of a Shadowman	37975272863
+1798344341	coin	Alaric	53	29214	korzath2.are	+3000	loot	autogold	corpse of a Shadowman	37975275863
+1798344341	coin	Alaric	53	29214	korzath2.are	+41	loot	autogold	corpse of a Shadowman	37975275904
+1798344341	coin	Alaric	53	29214	korzath2.are	+170000	loot	autogold	corpse of a Shadowman	37975445904
+1798344346	cmd	Alaric	53	29214	korzath2.are	fighting	73	0	fight	cast		A warm feeling fills your body.	-	-
+1798344348	cmd	Alaric	53	29214	korzath2.are	fighting	82	0	fight	cast		A warm feeling fills your body.	-	-
+1798344351	cmd	Alaric	53	29214	korzath2.are	fighting	90	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle MANGLES a deranged madman! [-55]	-	+
+1798344354	cmd	Alaric	53	29214	korzath2.are	fighting	88	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle injures a deranged madman. [-14]	-	+
+1798344360	coin	Alaric	53	29214	korzath2.are	+5000000	loot	autogold	corpse of a deranged madman	37980445904
+1798344360	coin	Alaric	53	29214	korzath2.are	+2300	loot	autogold	corpse of a deranged madman	37980448204
+1798344360	coin	Alaric	53	29214	korzath2.are	+31	loot	autogold	corpse of a deranged madman	37980448235
+1798344360	coin	Alaric	53	29214	korzath2.are	+130000	loot	autogold	corpse of a deranged madman	37980578235
+1798344360	cmd	Alaric	53	29214	korzath2.are	fighting	85	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle mauls a deranged madman. [-24]	-	+
+1798344365	area	Alaric	53	4207	dresden_xmas.are	korzath2.are	dresden_xmas.are	245	recall
+1798344365	cmd	Alaric	53	4207	dresden_xmas.are	standing	85	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798344365	cmd	Alaric	53	2427	dresden_xmas.are	standing	85	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
