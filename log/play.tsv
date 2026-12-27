@@ -49608,3 +49608,50 @@
 1798342744	passed	Alaric	51	29203	korzath2.are	1082	herb	52	an asparagus shoot	7193	0	1	scatter	29202	left
 1798342744	cmd	Alaric	51	29203	korzath2.are	standing	98	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
 1798342745	cmd	Alaric	51	29204	korzath2.are	standing	98	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798342747	cmd	Alaric	51	29205	korzath2.are	standing	98	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798342747	cmd	Alaric	51	29206	korzath2.are	standing	98	0	-	east		Twist in the Maze //   The smell becomes stronger here.  Scanning the floor you notice // faint blood stains on the cobblestone.  You smell something fishy...well	-	+
+1798342749	cmd	Alaric	51	29206	korzath2.are	standing	98	0	-	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-15]	-	+
+1798342752	cmd	Alaric	51	29206	korzath2.are	fighting	92	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-15]	-	+
+1798342755	cmd	Alaric	51	29206	korzath2.are	fighting	89	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle scratches a killer clown. [-4]	-	+
+1798342758	cmd	Alaric	51	29206	korzath2.are	fighting	85	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MASSACRES a killer clown! [-50]	-	+
+1798342760	cmd	Alaric	51	29206	korzath2.are	fighting	85	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle *** DEMOLISHES *** a killer clown! [-59]	-	+
+1798342763	cmd	Alaric	51	29206	korzath2.are	fighting	80	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle hits a killer clown. [-11]	-	+
+1798342766	cmd	Alaric	51	29206	korzath2.are	fighting	75	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle wounds a killer clown. [-20]	-	+
+1798342769	coin	Alaric	51	29206	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37697024555
+1798342769	coin	Alaric	51	29206	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37697026855
+1798342769	coin	Alaric	51	29206	korzath2.are	+31	loot	autogold	corpse of a killer clown	37697026886
+1798342769	coin	Alaric	51	29206	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37697156886
+1798342769	cmd	Alaric	51	29206	korzath2.are	fighting	70	1	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle scratches a killer clown. [-1]	-	+
+1798342772	cmd	Alaric	51	29206	korzath2.are	fighting	65	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle grazes a killer clown. [-6]	-	+
+1798342774	coin	Alaric	51	29206	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37702156886
+1798342774	coin	Alaric	51	29206	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37702159186
+1798342774	coin	Alaric	51	29206	korzath2.are	+31	loot	autogold	corpse of a killer clown	37702159217
+1798342774	coin	Alaric	51	29206	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37702289217
+1798342774	coin	Alaric	51	29206	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37707289217
+1798342774	coin	Alaric	51	29206	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37707291517
+1798342774	coin	Alaric	51	29206	korzath2.are	+31	loot	autogold	corpse of a killer clown	37707291548
+1798342774	coin	Alaric	51	29206	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37707421548
+1798342774	cmd	Alaric	51	29206	korzath2.are	fighting	62	2	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle wounds a killer clown. [-17]	-	+
+1798342779	cmd	Alaric	51	29206	korzath2.are	standing	62	0	-	east		Alas, you cannot go that way.	-	-
+1798342780	cmd	Alaric	51	29207	korzath2.are	standing	62	0	-	south		Twist in the Maze //   The stink of rotted flesh is overwhelming at this point.  Is it // possible to travel deeper into this maze without passing out?	-	+
+1798342782	cmd	Alaric	51	29207	korzath2.are	standing	62	0	-	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MUTILATES a killer clown! [-40]	-	+
+1798342785	cmd	Alaric	51	29207	korzath2.are	fighting	60	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle decimates a killer clown! [-28]	-	+
+1798342788	cmd	Alaric	51	29207	korzath2.are	fighting	58	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-24]	-	+
+1798342791	cmd	Alaric	51	29207	korzath2.are	fighting	55	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-24]	-	+
+1798342793	cmd	Alaric	51	29207	korzath2.are	fighting	55	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle *** DEMOLISHES *** a killer clown! [-60]	-	+
+1798342796	cmd	Alaric	51	29207	korzath2.are	fighting	53	1	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle *** DEVASTATES *** a killer clown! [-66]	-	+
+1798342799	cmd	Alaric	51	29207	korzath2.are	fighting	52	0	fight	who		[51 Human   Hero  ] Alaric, here to help. // Players found: 1	-	-
+1798342799	cmd	Alaric	51	29207	korzath2.are	fighting	52	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-14]	-	+
+1798342800	laid	-	0	0	-	1261	herb	38	a foxglove flower	25123	underdrk.are	scatter
+1798342800	laid	-	0	0	-	1262	herb	50	a head of cabbage	25150	underdrk.are	scatter
+1798342800	laid	-	0	0	-	1263	component	77	a vial of medusa eye fluid	13468	hell.are	scatter
+1798342802	cmd	Alaric	51	29207	korzath2.are	fighting	51	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle maims a killer clown! [-35]	-	+
+1798342802	coin	Alaric	51	29207	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37712421548
+1798342802	coin	Alaric	51	29207	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37712423848
+1798342802	coin	Alaric	51	29207	korzath2.are	+31	loot	autogold	corpse of a killer clown	37712423879
+1798342802	coin	Alaric	51	29207	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37712553879
+1798342805	coin	Alaric	51	29207	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37717553879
+1798342805	coin	Alaric	51	29207	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37717556179
+1798342805	coin	Alaric	51	29207	korzath2.are	+31	loot	autogold	corpse of a killer clown	37717556210
+1798342805	coin	Alaric	51	29207	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37717686210
+1798342805	cmd	Alaric	51	29207	korzath2.are	fighting	49	1	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle devastates a killer clown! [-32]	-	+
