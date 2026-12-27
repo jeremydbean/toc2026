@@ -49995,3 +49995,22 @@
 1798343453	cmd	Alaric	52	29211	korzath2.are	fighting	82	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an Animated Skeleton. // Your tentacle MASSACRES an Animated Skeleton! [-51]	-	+
 1798343462	cmd	Alaric	52	29210	korzath2.are	standing	75	0	-	east		Twist in the Maze //   The halls here just seem to lead you on to rooms that are deeper // in the mountain side that this fortress is built on.  There don't seem	-	+
 1798343463	cmd	Alaric	52	29210	korzath2.are	standing	75	0	-	kill	sk	Your stab === OBLITERATES === an Animated Skeleton! [-138] // Your stab decimates an Animated Skeleton! [-25] // Your stab *** DEVASTATES *** an Animated Skeleton! [-74]	-	+
+1798343467	cmd	Alaric	52	29211	korzath2.are	standing	75	0	-	west		Twist in the Maze //   The dark halls of the maze twist further north.  The creatures // you run into moan with the sadness of life.  Korzath has simply left	-	+
+1798343468	coin	Alaric	52	29211	korzath2.are	+4000000	loot	autogold	corpse of an Animated Skeleton	37831556986
+1798343468	coin	Alaric	52	29211	korzath2.are	+2000	loot	autogold	corpse of an Animated Skeleton	37831558986
+1798343468	coin	Alaric	52	29211	korzath2.are	+27	loot	autogold	corpse of an Animated Skeleton	37831559013
+1798343468	coin	Alaric	52	29211	korzath2.are	+110000	loot	autogold	corpse of an Animated Skeleton	37831669013
+1798343468	cmd	Alaric	52	29211	korzath2.are	standing	75	1	-	kill	sk	Your stab decimates an Animated Skeleton! [-28] // Your stab === OBLITERATES === an Animated Skeleton! [-134] // An Animated Skeleton is DEAD!!	-	+
+1798343471	laid	-	0	0	-	1330	herb	41	a sprig of mistletoe	9663	newthalo.are	scatter
+1798343472	area	Alaric	52	4207	dresden_xmas.are	korzath2.are	dresden_xmas.are	285	recall
+1798343472	cmd	Alaric	52	4207	dresden_xmas.are	standing	75	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798343473	cmd	Alaric	52	2427	dresden_xmas.are	standing	75	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1798343473	cmd	Alaric	52	2404	dresden_xmas.are	standing	75	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798343473	cmd	Alaric	52	2401	dresden_xmas.are	standing	75	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798343473	cmd	Alaric	52	2401	dresden_xmas.are	standing	75	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You can't combine this with a globe spell. // You are already blessed.	-	+
+1798343477	cmd	Alaric	52	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798343478	cmd	Alaric	52	2426	dresden_xmas.are	standing	100	0	-	open		Ok.	-	-
+1798343479	area	Alaric	52	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	7	run
+1798343479	area	Alaric	52	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798343479	area	Alaric	52	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798343479	cmd	Alaric	52	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
