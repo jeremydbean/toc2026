@@ -49428,3 +49428,20 @@
 1798342324	cmd	Alaric	49	16021	pirate.are	standing	84	0	-	kill	sw	Your stab ^^^ DESTROYS ^^^ The swashbuckler! [-114] // Your stab ^^^ DESTROYS ^^^ The swashbuckler! [-120] // The swashbuckler parries your attack.	-	+
 1798342332	cmd	Alaric	49	16021	pirate.are	fighting	82	0	fight	cast		A warm feeling fills your body.	-	-
 1798342343	laid	-	0	0	-	1212	herb	51	a piece of kelp	686	ofcol.are	scatter
+1798342349	coin	Alaric	49	16021	pirate.are	+1000000	loot	autogold	corpse of The swashbuckler	37676014227
+1798342349	coin	Alaric	49	16021	pirate.are	+600	loot	autogold	corpse of The swashbuckler	37676014827
+1798342349	coin	Alaric	49	16021	pirate.are	+8	loot	autogold	corpse of The swashbuckler	37676014835
+1798342349	coin	Alaric	49	16021	pirate.are	+30000	loot	autogold	corpse of The swashbuckler	37676044835
+1798342350	cmd	Alaric	49	16021	pirate.are	standing	88	0	-	scan		The sailor                         -to the East. // The sailor                         -to the South. // The pirate                         -to the South.	-	-
+1798342352	cmd	Alaric	49	16016	pirate.are	standing	88	0	-	south		Main Deck of the Royal Eagle - Port //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798342353	cmd	Alaric	49	16016	pirate.are	standing	88	0	-	kill	pi	Your stab misses The pirate. [-0] // Your stab ^^^ DESTROYS ^^^ The pirate! [-98] // The pirate parries your attack.	-	+
+1798342370	cmd	Alaric	49	16016	pirate.are	fighting	82	0	fight	cast		You lost your concentration.	-	-
+1798342372	skill	Alaric	49	16016	pirate.are	heal	85	86	success	cast
+1798342372	cmd	Alaric	49	16016	pirate.are	fighting	82	0	fight	cast		A warm feeling fills your body. // You have become better at heal!	-	-
+1798342376	coin	Alaric	49	16016	pirate.are	+2000000	loot	autogold	corpse of The pirate	37678044835
+1798342376	coin	Alaric	49	16016	pirate.are	+1200	loot	autogold	corpse of The pirate	37678046035
+1798342376	coin	Alaric	49	16016	pirate.are	+17	loot	autogold	corpse of The pirate	37678046052
+1798342376	coin	Alaric	49	16016	pirate.are	+70000	loot	autogold	corpse of The pirate	37678116052
+1798342379	cmd	Alaric	49	16011	pirate.are	standing	90	0	-	up		Aft Deck - Port Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798342380	cmd	Alaric	49	16006	pirate.are	standing	90	0	-	south		Southwest Corner of Aft Deck //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798342382	cmd	Alaric	49	16006	pirate.are	standing	90	0	-	kill	pi	The angry pirate dodges your attack. // Your stab grazes The angry pirate. [-6] // Your stab hits The angry pirate. [-12]	-	-
