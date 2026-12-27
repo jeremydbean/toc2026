@@ -48627,3 +48627,16 @@
 1798334702	cmd	DaBotTwo	44	40004	dungeon.are	standing	70	0	-	east		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
 1798334703	cmd	DaBotTwo	44	40005	dungeon.are	standing	70	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1798334704	cmd	DaBotTwo	44	40006	dungeon.are	standing	70	0	-	east		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.	-	+
+1798334706	cmd	DaBotTwo	44	40007	dungeon.are	standing	70	0	-	east		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1798334706	laid	-	0	0	-	961	herb	41	a sprig of mistletoe	25034	mountain.are	scatter
+1798334706	laid	-	0	0	-	962	herb	41	a sprig of mistletoe	25060	mountain.are	scatter
+1798334707	cmd	DaBotTwo	44	40008	dungeon.are	standing	71	0	-	east		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.  Old	-	+
+1798334708	cmd	DaBotTwo	44	40009	dungeon.are	standing	70	0	-	north		You choke and gag on noxious fumes that fill the air. // A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in.	-	+
+1798334710	cmd	DaBotTwo	44	40010	dungeon.are	standing	70	0	-	north		A stair going down //   The air is cold and smells of wet stone and old incense.  Rusted iron // rings are set into the walls at shoulder height.  A narrow stair winds	-	+
+1798334711	cmd	DaBotTwo	44	40030	dungeon.are	standing	70	0	-	down		Found for you: a Grim bracer of the Bear. // Upgrade: +6% damage per round over Stormcuff of the Abyss. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the 	-	+
+1798334711	cmd	DaBotTwo	44	40030	dungeon.are	standing	70	0	-	wear	'grim bracer bear'	You do not have that item.	-	-
+1798334713	cmd	DaBotTwo	44	40030	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798334714	cmd	DaBotTwo	44	40031	dungeon.are	standing	70	0	-	north		A Healing Room //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.  This is a healing	-	+
+1798334715	cmd	DaBotTwo	44	40031	dungeon.are	standing	70	0	-	fill	skin spring	Your container is full.	-	-
+1798334717	cmd	DaBotTwo	44	40032	dungeon.are	standing	70	0	-	north		A cold embalming room //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.	-	+
+1798334718	cmd	DaBotTwo	44	40032	dungeon.are	standing	70	0	-	shove	foe south	Aggresive monsters can't be shoved around.	-	-
