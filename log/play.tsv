@@ -48281,3 +48281,41 @@
 1798333975	laid	-	0	0	-	908	component	64	a manticore's spine	4311	dresden_xmas.are	scatter
 1798333976	area	DaBotTwo	44	61	connect.are	plains.are	connect.are	2	walkto
 1798333976	area	DaBotTwo	44	7500	astral.are	connect.are	astral.are	0	walkto
+1798333985	area	DaBotTwo	44	4207	dresden_xmas.are	astral.are	dresden_xmas.are	9	recall
+1798333985	cmd	DaBotTwo	44	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798333989	cmd	DaBotTwo	44	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798333990	cmd	DaBotTwo	44	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798333992	cmd	DaBotTwo	44	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798333993	cmd	DaBotTwo	44	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798333994	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798333996	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798333997	area	DaBotTwo	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
+1798333997	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798333999	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798333999	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798334000	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	west
+1798334000	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798334001	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798334002	cmd	DaBotTwo	44	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798334004	cmd	DaBotTwo	44	2415	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798334005	cmd	DaBotTwo	44	2470	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798334006	cmd	DaBotTwo	44	2471	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798334007	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1798334009	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1798334010	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	wis	Your wisdom is already at maximum.	-	-
+1798334011	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	con	Your constitution is already at maximum.	-	-
+1798334012	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	str	Your strength is already at maximum.	-	-
+1798334013	cmd	DaBotTwo	44	4319	dresden_xmas.are	standing	100	0	-	train	hp	Your durability increases!	-	-
+1798334014	cmd	DaBotTwo	44	2471	dresden_xmas.are	standing	100	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798334015	cmd	DaBotTwo	44	2470	dresden_xmas.are	standing	100	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798334016	cmd	DaBotTwo	44	2415	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798334017	cmd	DaBotTwo	44	2402	dresden_xmas.are	standing	100	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798334019	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798334020	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798334021	area	DaBotTwo	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798334021	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798334022	cmd	DaBotTwo	44	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 3412/5000 quest points (68%). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798334023	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	36	-	dungeon	start	Found for you: a Sturdy buckler. // Not an upgrade: -1% damage per round over an empty slot. // {0RSomething rare walks this floor: Sexton Mordaunt.	-	+
+1798334024	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	wear	'nightmarch leggings'	You do not have that item.	-	-
+1798334026	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798334028	cmd	DaBotTwo	44	40000	dungeon.are	standing	100	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
