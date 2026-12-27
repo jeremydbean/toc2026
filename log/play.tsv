@@ -51484,3 +51484,36 @@
 1798387919	rare-passed	Alaric	54	29004	korzath1.are	hermie	98	1638	16	left
 1798387919	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	look		Center Tunnelway //   The ceiling in this tunnelway is non existent.  A constant rain  // falls through making puddles on the floor.  In front of you is a massive	-	+
 1798387920	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	kill	gu	Guardian Knight parries your attack. // Your stab *** DEVASTATES *** Guardian Knight! [-75] // Your stab grazes Guardian Knight. [-5]	-	+
+1798387923	cmd	Alaric	54	29004	korzath1.are	fighting	100	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle injures Guardian Knight. [-13]	-	+
+1798387926	cmd	Alaric	54	29004	korzath1.are	fighting	100	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle scratches Guardian Knight. [-2]	-	+
+1798387930	cmd	Alaric	54	29004	korzath1.are	fighting	100	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle mauls Guardian Knight. [-23]	-	+
+1798387933	cmd	Alaric	54	29004	korzath1.are	fighting	100	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Guardian Knight. // Your tentacle scratches Guardian Knight. [-3]	-	+
+1798387941	coin	Alaric	54	29004	korzath1.are	+3000000	loot	autogold	corpse of Guardian Knight	38353178589
+1798387941	coin	Alaric	54	29004	korzath1.are	+3400	loot	autogold	corpse of Guardian Knight	38353181989
+1798387941	coin	Alaric	54	29004	korzath1.are	+40	loot	autogold	corpse of Guardian Knight	38353182029
+1798387941	coin	Alaric	54	29004	korzath1.are	+670000	loot	autogold	corpse of Guardian Knight	38353852029
+1798387942	got	Alaric	54	29004	korzath1.are	29003	a diamond key	key	40	1000000	get	corpse of Guardian Knight
+1798387942	cmd	Alaric	54	29004	korzath1.are	standing	99	0	-	get	key cor	You get a diamond key from corpse of Guardian Knight.	-	-
+1798387942	cmd	Alaric	54	29004	korzath1.are	standing	99	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798387942	refused	Alaric	54	29004	korzath1.are	standing	99	0	-	(unknown)		Huh?	refusal:unknown-command	-
+1798387943	area	Alaric	54	29201	korzath2.are	korzath1.are	korzath2.are	29	north
+1798387943	cmd	Alaric	54	29201	korzath2.are	standing	99	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1798387943	spotted	Alaric	54	29202	korzath2.are	1082	herb	52	an asparagus shoot	52392	3	scatter	arrive
+1798387943	cmd	Alaric	54	29202	korzath2.are	standing	99	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798387944	passed	Alaric	54	29203	korzath2.are	1082	herb	52	an asparagus shoot	52393	1	3	scatter	29202	left
+1798387944	cmd	Alaric	54	29203	korzath2.are	standing	99	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798387944	cmd	Alaric	54	29204	korzath2.are	standing	99	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798387945	cmd	Alaric	54	29205	korzath2.are	standing	99	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798387946	cmd	Alaric	54	29205	korzath2.are	standing	99	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MANGLES a killer clown! [-53]	-	+
+1798387949	cmd	Alaric	54	29205	korzath2.are	fighting	93	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-21]	-	+
+1798387952	cmd	Alaric	54	29205	korzath2.are	fighting	91	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-22]	-	+
+1798387955	cmd	Alaric	54	29205	korzath2.are	fighting	90	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-24]	-	+
+1798387957	cmd	Alaric	54	29205	korzath2.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MUTILATES a killer clown! [-38]	-	+
+1798387971	skill	Alaric	54	29205	korzath2.are	dodge	87	88	success	(violence)
+1798387980	cmd	Alaric	54	29205	korzath2.are	fighting	57	0	fight	look		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798387982	coin	Alaric	54	29205	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	38358852029
+1798387982	coin	Alaric	54	29205	korzath2.are	+2300	loot	autogold	corpse of a killer clown	38358854329
+1798387982	coin	Alaric	54	29205	korzath2.are	+31	loot	autogold	corpse of a killer clown	38358854360
+1798387982	coin	Alaric	54	29205	korzath2.are	+130000	loot	autogold	corpse of a killer clown	38358984360
+1798387982	cmd	Alaric	54	29205	korzath2.are	fighting	57	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MASSACRES a killer clown! [-50]	-	+
+1798387984	cmd	Alaric	54	29205	korzath2.are	fighting	57	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle maims a killer clown! [-34]	-	+
