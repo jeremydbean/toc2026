@@ -49734,3 +49734,17 @@
 1798342954	cmd	Alaric	51	29210	korzath2.are	standing	73	0	-	cast		A warm feeling fills your body.	-	-
 1798342957	cmd	Alaric	51	29211	korzath2.are	standing	83	0	-	west		Twist in the Maze //   The dark halls of the maze twist further north.  The creatures // you run into moan with the sadness of life.  Korzath has simply left	-	+
 1798342958	cmd	Alaric	51	29212	korzath2.are	standing	83	0	-	north		Twist in the Maze //   The maze passage opens into a four direction junction here.  You // can travel back the way you came or head north or west.  A closed	-	+
+1798342960	cmd	Alaric	51	29212	korzath2.are	fighting	79	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle devastates a Shadowman! [-29]	-	+
+1798342963	cmd	Alaric	51	29212	korzath2.are	fighting	73	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle *** DEVASTATES *** a Shadowman! [-67]	-	+
+1798342966	cmd	Alaric	51	29212	korzath2.are	fighting	69	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle DISEMBOWELS a Shadowman! [-41]	-	+
+1798342968	cmd	Alaric	51	29212	korzath2.are	fighting	67	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle decimates a Shadowman! [-26]	-	+
+1798342971	cmd	Alaric	51	29212	korzath2.are	fighting	60	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle grazes a Shadowman. [-7]	-	+
+1798342974	cmd	Alaric	51	29212	korzath2.are	fighting	57	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle DISEMBOWELS a Shadowman! [-41]	-	+
+1798342977	cmd	Alaric	51	29212	korzath2.are	fighting	57	0	fight	cast	ten	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a Shadowman. // Your tentacle mauls a Shadowman. [-22]	-	+
+1798342980	level	Alaric	52	29212	korzath2.are	51	52	C	4	112537	343	(violence)
+1798342980	coin	Alaric	52	29212	korzath2.are	+6000000	loot	autogold	corpse of a Shadowman	37756551615
+1798342980	coin	Alaric	52	29212	korzath2.are	+3000	loot	autogold	corpse of a Shadowman	37756554615
+1798342980	coin	Alaric	52	29212	korzath2.are	+41	loot	autogold	corpse of a Shadowman	37756554656
+1798342980	coin	Alaric	52	29212	korzath2.are	+170000	loot	autogold	corpse of a Shadowman	37756724656
+1798342982	cmd	Alaric	52	29212	korzath2.are	fighting	49	0	fight	look		Twist in the Maze //   The maze passage opens into a four direction junction here.  You // can travel back the way you came or head north or west.  A closed	-	+
+1798342983	skill	Alaric	52	29212	korzath2.are	second attack	82	83	success	(violence)
