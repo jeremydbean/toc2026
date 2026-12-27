@@ -50049,3 +50049,20 @@
 1798343626	coin	Alaric	52	29210	korzath2.are	+110000	loot	autogold	corpse of an Animated Skeleton	37835781040
 1798343628	cmd	Alaric	52	29211	korzath2.are	standing	86	0	-	west		Twist in the Maze //   The dark halls of the maze twist further north.  The creatures // you run into moan with the sadness of life.  Korzath has simply left	-	+
 1798343636	cmd	Alaric	52	29211	korzath2.are	fighting	79	0	fight	cast		A warm feeling fills your body.	-	-
+1798343665	skill	Alaric	52	29211	korzath2.are	heal	87	88	success	cast
+1798343665	cmd	Alaric	52	29211	korzath2.are	fighting	71	0	fight	cast		A warm feeling fills your body. // You have become better at heal!	-	-
+1798343669	cmd	Alaric	52	29211	korzath2.are	fighting	75	0	fight	cast		A warm feeling fills your body.	-	-
+1798343680	skill	Alaric	52	29211	korzath2.are	second attack	83	84	success	(violence)
+1798343682	cmd	Alaric	52	29211	korzath2.are	fighting	81	0	fight	cast		A warm feeling fills your body.	-	-
+1798343686	coin	Alaric	52	29211	korzath2.are	+6000000	loot	autogold	corpse of a Shadowman	37841781040
+1798343686	coin	Alaric	52	29211	korzath2.are	+3000	loot	autogold	corpse of a Shadowman	37841784040
+1798343686	coin	Alaric	52	29211	korzath2.are	+41	loot	autogold	corpse of a Shadowman	37841784081
+1798343686	coin	Alaric	52	29211	korzath2.are	+170000	loot	autogold	corpse of a Shadowman	37841954081
+1798343689	cmd	Alaric	52	29212	korzath2.are	standing	88	0	-	north		Twist in the Maze //   The maze passage opens into a four direction junction here.  You // can travel back the way you came or head north or west.  A closed	-	+
+1798343692	cmd	Alaric	52	29214	korzath2.are	standing	88	0	-	west		Twist in the Maze //   A closed door is to the south.  A rank raw smell emanates from that //  direction.	-	+
+1798343693	cmd	Alaric	52	29214	korzath2.are	standing	88	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle MASSACRES a deranged madman! [-50]	-	+
+1798343696	cmd	Alaric	52	29214	korzath2.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle maims a deranged madman! [-33]	-	+
+1798343697	laid	-	0	0	-	1341	herb	37	a sprig of catnip	1371	htower.are	scatter
+1798343697	laid	-	0	0	-	1342	herb	37	a sprig of catnip	1356	htower.are	scatter
+1798343699	cmd	Alaric	52	29214	korzath2.are	fighting	83	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle scratches a deranged madman. [-3]	-	+
+1798343701	cmd	Alaric	52	29214	korzath2.are	fighting	83	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle maims a deranged madman! [-35]	-	+
