@@ -49482,3 +49482,32 @@
 1798342550	cmd	Alaric	49	16015	pirate.are	standing	89	0	-	east		Aft Deck - Starboard Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
 1798342552	cmd	Alaric	49	16015	pirate.are	fighting	86	0	fight	kill	pi	You do the best you can!	-	-
 1798342553	cmd	Alaric	49	16015	pirate.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle devastates The angry pirate! [-32]	-	+
+1798342556	cmd	Alaric	49	16015	pirate.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle wounds The angry pirate. [-17]	-	+
+1798342559	cmd	Alaric	49	16015	pirate.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle mauls The angry pirate. [-23]	-	+
+1798342561	cmd	Alaric	49	16015	pirate.are	fighting	79	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle hits The angry pirate. [-9]	-	+
+1798342564	got	Alaric	49	16015	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798342564	cmd	Alaric	49	16015	pirate.are	fighting	78	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798342564	cmd	Alaric	49	16015	pirate.are	fighting	78	0	fight	wear	star	You wield a Silver star-hilted dagger. // A Silver star-hilted dagger feels like a part of you!	-	-
+1798342565	cmd	Alaric	49	16015	pirate.are	fighting	78	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle devastates The angry pirate! [-30]	-	+
+1798342568	cmd	Alaric	49	16015	pirate.are	fighting	77	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle injures The angry pirate. [-13]	-	+
+1798342571	got	Alaric	49	16015	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798342571	cmd	Alaric	49	16015	pirate.are	fighting	77	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798342571	cmd	Alaric	49	16015	pirate.are	fighting	77	0	fight	wear	star	You wield a Silver star-hilted dagger. // A Silver star-hilted dagger feels like a part of you!	-	-
+1798342571	coin	Alaric	49	16015	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	37686279495
+1798342571	coin	Alaric	49	16015	pirate.are	+500	loot	autogold	corpse of The angry pirate	37686279995
+1798342571	coin	Alaric	49	16015	pirate.are	+6	loot	autogold	corpse of The angry pirate	37686280001
+1798342571	coin	Alaric	49	16015	pirate.are	+20000	loot	autogold	corpse of The angry pirate	37686300001
+1798342571	cmd	Alaric	49	16015	pirate.are	fighting	77	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The angry pirate. // Your tentacle DISMEMBERS The angry pirate! [-47]	-	+
+1798342577	got	Alaric	49	16015	pirate.are	10049	a Silver star-hilted dagger	weapon	32	23000000	get	the floor
+1798342577	cmd	Alaric	49	16015	pirate.are	fighting	74	0	fight	get	star	You get a Silver star-hilted dagger.	-	-
+1798342578	cmd	Alaric	49	16015	pirate.are	fighting	74	0	fight	wear	star	You wield a Silver star-hilted dagger. // A Silver star-hilted dagger feels like a part of you!	-	-
+1798342586	coin	Alaric	49	16015	pirate.are	+1000000	loot	autogold	corpse of The angry pirate	37687300001
+1798342586	coin	Alaric	49	16015	pirate.are	+500	loot	autogold	corpse of The angry pirate	37687300501
+1798342586	coin	Alaric	49	16015	pirate.are	+6	loot	autogold	corpse of The angry pirate	37687300507
+1798342586	coin	Alaric	49	16015	pirate.are	+20000	loot	autogold	corpse of The angry pirate	37687320507
+1798342599	cmd	Alaric	49	16015	pirate.are	standing	73	2	-	wake		You are already standing.	-	-
+1798342599	cmd	Alaric	49	16015	pirate.are	standing	73	0	-	look		Aft Deck - Starboard Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798342601	cmd	Alaric	49	16010	pirate.are	standing	75	0	-	south		Southeast Corner of Aft Deck //   You are standing on the aft deck of the ship.  From here, you could see // all the people ashore selling their fresh catch.  The ship rocks slowly	-	+
+1798342601	cmd	Alaric	49	16015	pirate.are	standing	75	0	-	north		Aft Deck - Starboard Side //   You are standing on the aft deck of the ship.  The ship sways back and // forth slowly, causing you to feel seasick.  Pirates walk around up here	-	+
+1798342602	cmd	Alaric	49	16020	pirate.are	standing	75	0	-	down		Main Deck of the Royal Eagle - Starboard //   You are aboard the Royal Eagle - the flagship of the Krondorian fleet.  She // has been out to sea many times on many voyages, some of which are not	-	+
+1798342603	cmd	Alaric	49	16020	pirate.are	standing	75	0	-	cast	aid	You lost your concentration.	-	-
