@@ -50676,3 +50676,11 @@
 1798344648	area	Alaric	53	4207	dresden_xmas.are	korzath2.are	dresden_xmas.are	8	recall
 1798344648	cmd	Alaric	53	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
 1798344649	cmd	Alaric	53	4208	dresden_xmas.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798344653	cmd	Alaric	53	4208	dresden_xmas.are	standing	100	3	-	stash		Your stash holds 96 of 350 things. //     1) (Magical) (Glowing) lucky clover //     2) (Magical) a Blue rimmed, white cloak	-	+
+1798344673	got	Alaric	53	4208	dresden_xmas.are	29227	some corduroys	armor	53	50000000	stash	-
+1798344673	cmd	Alaric	53	4208	dresden_xmas.are	standing	100	8	-	stash	get cord	You take some corduroys out of your stash.	-	-
+1798344674	state	Alaric	53	4208	dresden_xmas.are	lvl=53 hp=1603/1603 mana=4436/4436 mv=660/1350 align=1000 exp=146428 coin=2627990645 bank=35412175968 qp=499 prac=227 train=111 stash=95/350 remorts=4
+1798344674	cmd	Alaric	53	4208	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           53 | Class:     Cleric | // | Played:   342 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
+1798344676	cmd	Alaric	53	4208	dresden_xmas.are	standing	100	0	-	wear	cord	You stop using a pegleg. // You wear some corduroys on your legs.	-	-
+1798344677	state	Alaric	53	4208	dresden_xmas.are	lvl=53 hp=1603/1603 mana=4436/4436 mv=660/1350 align=1000 exp=146428 coin=2627990645 bank=35412175968 qp=499 prac=227 train=111 stash=95/350 remorts=4
+1798344677	cmd	Alaric	53	4208	dresden_xmas.are	standing	100	3	-	score		| Name:        Alaric | Level:           53 | Class:     Cleric | // | Played:   342 hours | Sex:           Male | Guild:     Cleric | // | Age:       34 years | Race:         Human | Castle:      None |	-	+
