@@ -50536,3 +50536,22 @@
 1798344538	cmd	Alaric	53	29227	korzath2.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle scratches an animated vampire. [-3]	-	+
 1798344540	cmd	Alaric	53	29227	korzath2.are	fighting	86	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle maims an animated vampire! [-36]	-	+
 1798344544	cmd	Alaric	53	29227	korzath2.are	fighting	85	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle MUTILATES an animated vampire! [-38]	-	+
+1798344549	cmd	Alaric	53	29227	korzath2.are	fighting	85	0	fight	wake		You are already fighting!	-	-
+1798344549	cmd	Alaric	53	29227	korzath2.are	fighting	85	0	fight	look		You can't see a thing!	-	-
+1798344550	cmd	Alaric	53	29227	korzath2.are	fighting	85	0	fight	cast		Spell failed.	-	-
+1798344553	cmd	Alaric	53	29227	korzath2.are	fighting	84	0	fight	cast		Spell failed.	-	-
+1798344556	cmd	Alaric	53	29227	korzath2.are	fighting	81	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing someone. // Your tentacle MUTILATES someone! [-38]	-	+
+1798344561	cmd	Alaric	53	29227	korzath2.are	standing	81	0	-	cast		Spell failed.	-	-
+1798344565	cmd	Alaric	53	29227	korzath2.are	standing	81	0	-	nosummon		You are no longer immune to summon.	-	-
+1798344566	cmd	Alaric	53	29227	korzath2.are	standing	81	0	-	cast		You can see again. // Your vision returns!	-	-
+1798344570	cmd	Alaric	53	29227	korzath2.are	standing	81	0	-	nosummon		You are now immune to summoning.	-	-
+1798344571	cmd	Alaric	53	29227	korzath2.are	standing	81	0	-	cast		A warm feeling fills your body.	-	-
+1798344575	cmd	Alaric	53	29228	korzath2.are	standing	91	0	-	east		Twist in the Maze //   The stone passage leads east and back to the west.  The stones of // the wall and floor have almost turned completely red due to the blood	-	+
+1798344575	cmd	Alaric	53	29229	korzath2.are	standing	91	0	-	east		Twist in the Maze //   The hall leads further east.  You can feel a soft breeze of cold // mountain air flowing east to west.  On the breeze is the smell of more	-	+
+1798344577	cmd	Alaric	53	29232	korzath2.are	standing	91	0	-	south		Dead End //   Yet another dead end. // [Exits: (north)]	-	-
+1798344577	cmd	Alaric	53	29229	korzath2.are	standing	91	0	-	north		Twist in the Maze //   The hall leads further east.  You can feel a soft breeze of cold // mountain air flowing east to west.  On the breeze is the smell of more	-	+
+1798344578	cmd	Alaric	53	29230	korzath2.are	standing	91	0	-	east		Twist in the Maze //   The passage turns here towards the southeast.  You've grown so used // to the rancid smells of the halls that you barely recognize the remnants	-	+
+1798344579	laid	-	0	0	-	1428	herb	34	an amaranth plant	6371	arac.are	scatter
+1798344579	laid	-	0	0	-	1429	component	70	a dragon tooth	18056	icekeep.are	scatter
+1798344580	cmd	Alaric	53	29230	korzath2.are	standing	92	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle hits an animated vampire. [-9]	-	+
+1798344582	cmd	Alaric	53	29230	korzath2.are	fighting	92	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing an animated vampire. // Your tentacle decimates an animated vampire! [-27]	-	+
