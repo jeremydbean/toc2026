@@ -40,6 +40,7 @@
 #include <netdb.h>
 #include "merc.h"
 #include "dungeon.h"
+#include "holiday_rules.h"
 #include "interp.h"
 #include "magic.h"
 #include "dnsasync.h"
@@ -8474,8 +8475,8 @@ void do_lastlog( CHAR_DATA *ch, char *argument )
 
     snprintf( buf, sizeof(buf),
               "Recent logins, newest first:\n\r"
-              "%-20s %-14s %-10s %-10s %s\n\r",
-              "Date/Time", "Character", "Event", "Played", "Host" );
+              "%-24s %-14s %-10s %-10s %s\n\r",
+              "Date/Time (Eastern)", "Character", "Event", "Played", "Host" );
 
     shown = 0;
     for ( index = count - 1; index >= 0 && shown < limit; index-- )
@@ -8502,18 +8503,26 @@ void do_lastlog( CHAR_DATA *ch, char *argument )
             continue;
 
         when = (time_t)atol( fields[0] );
-        when_tm = localtime( &when );
-        if ( when_tm == NULL
-          || strftime( stamp, sizeof(stamp), "%a %b %d %H:%M:%S",
-                       when_tm ) == 0 )
-            toc_strlcpy( stamp, "(bad timestamp)", sizeof(stamp) );
+        {
+            long offset = holiday_new_york_offset( (long long)when );
+            time_t eastern = when + (time_t)offset;
+
+            when_tm = gmtime( &eastern );
+            if ( when_tm == NULL
+              || strftime( stamp, sizeof(stamp), "%a %b %d %H:%M:%S",
+                           when_tm ) == 0 )
+                toc_strlcpy( stamp, "(bad timestamp)", sizeof(stamp) );
+            else
+                toc_strlcat( stamp, offset == -4L * 3600 ? " EDT" : " EST",
+                             sizeof(stamp) );
+        }
 
         lastlog_played( played, sizeof(played),
                         field_count >= 5 ? fields[4] : NULL );
 
         length = strlen( buf );
         snprintf( buf + length, sizeof(buf) - length,
-                  "%-20s %-14s %-10s %-10s %s\n\r",
+                  "%-24s %-14s %-10s %-10s %s\n\r",
                   stamp, fields[1], fields[3], played, fields[2] );
         shown++;
     }

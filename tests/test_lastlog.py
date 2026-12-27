@@ -116,6 +116,12 @@ class LoginJournalTests(unittest.TestCase):
             r"quit\s+\d+[hms]",
             f"finished session has no duration:\n{output}",
         )
+        # Timestamps are shown in US Eastern time (EST/EDT) regardless of host TZ.
+        self.assertRegex(
+            output,
+            r"\d\d:\d\d:\d\d E[SD]T",
+            f"timestamp missing Eastern timezone label:\n{output}",
+        )
 
     def test_journal_survives_a_restart(self) -> None:
         """The point of the file: history outlives the process."""

@@ -5,6 +5,10 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261226lastlogest 2026-12-26 staff
+LASTLOG now displays login timestamps in US Eastern time (EST/EDT) instead
+of the host server's UTC clock.
+
 @ 20261225nightmareloot 2026-12-25
 Upgraded Nightmare dungeon loot scaling: each Nightmare tier now raises the
 gear stat ceiling by +1.5% (up to +15% at Nightmare 10, allowing Nightmare 10
