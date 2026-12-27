@@ -2,7 +2,7 @@
 Name DaBotTwo~
 Id   4403
 Serial 2036681
-LogO 1798337212
+LogO 1798339295
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 616473
+Plyd 618556
 ListRemorts 2  2  4 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -85,13 +85,13 @@ DMastery forge 7
 DMastery jungle 5
 DMastery crypt 9
 DMastery void 5
-HMV  1402 1402 1936 2475 476 476
+HMV  1402 1402 2287 2475 476 476
 NewGold 238
 NewPlat 14632
 NewCopp 1091
 NewSilv 11
 BankCP 0
-IntTime 1798252858
+IntTime 1798339258
 IntTotal 0
 Dcount 1
 SavedOnce 1
@@ -354,8 +354,8 @@ Grant 'sanctuary'
 Gr 'rom basics'
 Gr 'monk basics'
 Gr 'monk default'
-AffD 'haste'  30  39   4   2    2097152          0
-AffD 'sanctuary'  30  39   0   0        128          0
+AffD 'haste'  24   4   4   2    2097152          0
+AffD 'sanctuary'  23   4   0   0        128          0
 End
 
 #O
