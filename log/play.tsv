@@ -51281,3 +51281,41 @@
 1798345950	laid	-	0	0	-	1607	component	68	a gorgon's horn	2312	mahntor.are	scatter
 1798345951	cmd	Alaric	54	29211	korzath2.are	fighting	64	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle wounds a deranged madman. [-20]	-	+
 1798345953	cmd	Alaric	54	29211	korzath2.are	fighting	63	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle DISMEMBERS a deranged madman! [-46]	-	+
+1798345956	cmd	Alaric	54	29211	korzath2.are	fighting	61	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle MUTILATES a deranged madman! [-39]	-	+
+1798345959	cmd	Alaric	54	29211	korzath2.are	fighting	59	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle grazes a deranged madman. [-7]	-	+
+1798345962	cmd	Alaric	54	29211	korzath2.are	fighting	56	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a deranged madman. // Your tentacle decimates a deranged madman! [-28]	-	+
+1798345963	coin	Alaric	54	29211	korzath2.are	+5000000	loot	autogold	corpse of a deranged madman	38268867440
+1798345963	coin	Alaric	54	29211	korzath2.are	+2300	loot	autogold	corpse of a deranged madman	38268869740
+1798345963	coin	Alaric	54	29211	korzath2.are	+31	loot	autogold	corpse of a deranged madman	38268869771
+1798345963	coin	Alaric	54	29211	korzath2.are	+130000	loot	autogold	corpse of a deranged madman	38268999771
+1798345966	cmd	Alaric	54	29210	korzath2.are	standing	56	0	-	east		Twist in the Maze //   The halls here just seem to lead you on to rooms that are deeper // in the mountain side that this fortress is built on.  There don't seem	-	+
+1798345967	cmd	Alaric	54	29210	korzath2.are	standing	56	0	-	kill	sk	An Animated Skeleton parries your attack. // An Animated Skeleton parries your attack. // An Animated Skeleton parries your attack.	-	-
+1798345969	cmd	Alaric	54	29210	korzath2.are	fighting	56	0	fight	cast	te	You don't have enough mana.	-	-
+1798345972	coin	Alaric	54	29210	korzath2.are	+4000000	loot	autogold	corpse of an Animated Skeleton	38272999771
+1798345972	coin	Alaric	54	29210	korzath2.are	+2000	loot	autogold	corpse of an Animated Skeleton	38273001771
+1798345972	coin	Alaric	54	29210	korzath2.are	+27	loot	autogold	corpse of an Animated Skeleton	38273001798
+1798345972	coin	Alaric	54	29210	korzath2.are	+110000	loot	autogold	corpse of an Animated Skeleton	38273111798
+1798345974	area	Alaric	54	4207	dresden_xmas.are	korzath2.are	dresden_xmas.are	270	recall
+1798345974	cmd	Alaric	54	4207	dresden_xmas.are	standing	55	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798345975	cmd	Alaric	54	2427	dresden_xmas.are	standing	55	0	-	run	e 3	Halls of Healing. // [Exits: north east south west] // Entrance to the Temple of Devota.	-	+
+1798345976	cmd	Alaric	54	2404	dresden_xmas.are	standing	55	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798345976	cmd	Alaric	54	2401	dresden_xmas.are	standing	55	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798345977	cmd	Alaric	54	2401	dresden_xmas.are	standing	55	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You can't combine this with a globe spell. // You are already blessed.	-	+
+1798345979	cmd	Alaric	54	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798345980	area	Alaric	54	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	6	run
+1798345980	area	Alaric	54	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798345980	area	Alaric	54	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798345980	cmd	Alaric	54	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798345981	area	Alaric	54	64	connect.are	newthalo.are	connect.are	1	run
+1798345981	area	Alaric	54	29001	korzath1.are	connect.are	korzath1.are	0	run
+1798345981	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798345981	cmd	Alaric	54	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1798345983	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798345983	cmd	Alaric	54	29004	korzath1.are	standing	100	0	-	open		Ok.	-	-
+1798345983	area	Alaric	54	29201	korzath2.are	korzath1.are	korzath2.are	2	north
+1798345983	cmd	Alaric	54	29201	korzath2.are	standing	100	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1798345984	spotted	Alaric	54	29202	korzath2.are	1082	herb	52	an asparagus shoot	10433	2	scatter	arrive
+1798345984	cmd	Alaric	54	29202	korzath2.are	standing	100	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798345984	passed	Alaric	54	29203	korzath2.are	1082	herb	52	an asparagus shoot	10433	0	2	scatter	29202	left
+1798345984	cmd	Alaric	54	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798345985	cmd	Alaric	54	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
