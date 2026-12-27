@@ -48618,3 +48618,12 @@
 1798334640	cmd	DaBotTwo	44	40001	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
 1798334651	laid	-	0	0	-	959	herb	42	a marjoram plant	4430	dresden_xmas.are	scatter
 1798334651	laid	-	0	0	-	960	herb	51	a piece of kelp	4462	dresden_xmas.are	scatter
+1798334687	cmd	DaBotTwo	44	40001	dungeon.are	sleeping	70	0	-	wake		You wake and stand up.	-	-
+1798334688	cmd	DaBotTwo	44	40001	dungeon.are	standing	70	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798334691	cmd	DaBotTwo	44	40001	dungeon.are	standing	70	0	-	iron		Your skin hardens. // This time it turns no kind of blow aside; it only thickens your armour.	-	-
+1798334699	cmd	DaBotTwo	44	40001	dungeon.are	standing	70	0	-	crane		This is an open handed attack. You can't wield a weapon.	-	-
+1798334699	cmd	DaBotTwo	44	40002	dungeon.are	standing	70	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798334700	cmd	DaBotTwo	44	40003	dungeon.are	standing	70	0	-	east		A cramped burial cell //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.	-	+
+1798334702	cmd	DaBotTwo	44	40004	dungeon.are	standing	70	0	-	east		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798334703	cmd	DaBotTwo	44	40005	dungeon.are	standing	70	0	-	east		A bone-lined gallery //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798334704	cmd	DaBotTwo	44	40006	dungeon.are	standing	70	0	-	east		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.	-	+
