@@ -49835,3 +49835,43 @@
 1798343160	cmd	Alaric	52	4208	dresden_xmas.are	standing	36	0	-	stash	get battle	There is nothing like that in your stash.  STASH GET takes a name or the number STASH shows, and // STASH GET ALL.<name> takes every one by that name.	-	-
 1798343161	cmd	Alaric	52	4208	dresden_xmas.are	standing	36	0	-	wear	bat	You stop using a great war helmet. // You wear battle helmet on your head.	-	-
 1798343167	cmd	Alaric	52	4208	dresden_xmas.are	standing	36	7	-	stash	put helm	You put battle helmet away for safe keeping.	-	-
+1798343169	cmd	Alaric	52	4208	dresden_xmas.are	standing	36	0	-	wear	battle	You must be level 53 to use battle boots.	-	-
+1798343173	cmd	Alaric	52	4208	dresden_xmas.are	standing	36	0	-	wear	2.battle	You must be level 53 to use battle gloves.	-	-
+1798343177	cmd	Alaric	52	4208	dresden_xmas.are	standing	36	0	-	wear	3.battle	You do not have that item.	-	-
+1798343179	cmd	Alaric	52	4208	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798343180	cmd	Alaric	52	2427	dresden_xmas.are	standing	100	0	-	run	e 4	Before the Altar. // [Exits: north east south west up] // Halls of Healing.	-	+
+1798343180	cmd	Alaric	52	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798343181	cmd	Alaric	52	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798343183	cmd	Alaric	52	2426	dresden_xmas.are	standing	100	0	-	run	e 8	Eastern Christmas Tree Square. // [Exits: north east south west] // Battle Road	-	+
+1798343183	cmd	Alaric	52	2426	dresden_xmas.are	standing	100	0	-	open		Ok.	-	-
+1798343184	area	Alaric	52	3503	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	154	run
+1798343184	area	Alaric	52	42	connect.are	midennir_xmas.are	connect.are	0	run
+1798343184	area	Alaric	52	9669	newthalo.are	connect.are	newthalo.are	0	run
+1798343184	cmd	Alaric	52	9506	newthalo.are	standing	100	0	-	run	e 19	Outside the Eastern Gates of Dresden. // [Exits: north east west] // City Entrance	-	+
+1798343184	area	Alaric	52	64	connect.are	newthalo.are	connect.are	0	run
+1798343184	area	Alaric	52	29001	korzath1.are	connect.are	korzath1.are	0	run
+1798343184	cmd	Alaric	52	29004	korzath1.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
+1798343185	cmd	Alaric	52	29004	korzath1.are	resting	100	0	-	wake		You stand up.	-	-
+1798343187	cmd	Alaric	52	29004	korzath1.are	standing	100	0	-	unlock	north	There is a flash of light as you unlock the door.	-	-
+1798343187	cmd	Alaric	52	29004	korzath1.are	standing	100	0	-	open		Ok.	-	-
+1798343187	area	Alaric	52	29201	korzath2.are	korzath1.are	korzath2.are	3	north
+1798343187	cmd	Alaric	52	29201	korzath2.are	standing	100	0	-	north		Heroes Hall //   Gold plated walls line this hall of heroes.  Statues of heroes from // the days of old stand along the passage to the north.  A large crystal	-	+
+1798343188	cmd	Alaric	52	29202	korzath2.are	standing	100	0	-	north		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798343188	cmd	Alaric	52	29202	korzath2.are	standing	100	0	-	north		The door has been Wizard Locked. You can not pass	-	-
+1798343188	cmd	Alaric	52	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798343189	cmd	Alaric	52	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798343190	cmd	Alaric	52	29204	korzath2.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798343191	cmd	Alaric	52	29205	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798343192	cmd	Alaric	52	29205	korzath2.are	standing	100	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle DISEMBOWELS a killer clown! [-42]	-	+
+1798343195	cmd	Alaric	52	29205	korzath2.are	fighting	98	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-13]	-	+
+1798343197	cmd	Alaric	52	29205	korzath2.are	fighting	95	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-22]	-	+
+1798343200	cmd	Alaric	52	29205	korzath2.are	fighting	92	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-14]	-	+
+1798343203	cmd	Alaric	52	29205	korzath2.are	fighting	89	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle scratches a killer clown. [-3]	-	+
+1798343206	cmd	Alaric	52	29205	korzath2.are	fighting	88	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle MANGLES a killer clown! [-54]	-	+
+1798343208	cmd	Alaric	52	29205	korzath2.are	fighting	84	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle maims a killer clown! [-34]	-	+
+1798343211	coin	Alaric	52	29205	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37771989318
+1798343211	coin	Alaric	52	29205	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37771991618
+1798343211	coin	Alaric	52	29205	korzath2.are	+31	loot	autogold	corpse of a killer clown	37771991649
+1798343211	coin	Alaric	52	29205	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37772121649
+1798343211	cmd	Alaric	52	29205	korzath2.are	fighting	78	1	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle mauls a killer clown. [-21]	-	+
+1798343217	cmd	Alaric	52	29205	korzath2.are	fighting	75	0	fight	cast		A warm feeling fills your body.	-	-
