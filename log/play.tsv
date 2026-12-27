@@ -48688,3 +48688,21 @@
 1798334818	cmd	DaBotTwo	44	40033	dungeon.are	standing	61	0	-	kill	foe	The lost soul parries your attack. // Your slash hits the lost soul. // Your slash devastates the lost soul!	-	-
 1798334821	cmd	DaBotTwo	44	40033	dungeon.are	fighting	61	0	fight	kick		Your kick injures the lost soul.	-	-
 1798334824	cmd	DaBotTwo	44	40033	dungeon.are	fighting	61	0	fight	kick		Your kick grazes the lost soul.	-	-
+1798334826	cmd	DaBotTwo	44	40033	dungeon.are	fighting	61	0	fight	kick		Your kick DISEMBOWELS the lost soul!	-	-
+1798334829	cmd	DaBotTwo	44	40033	dungeon.are	fighting	59	0	fight	kick		Your kick wounds the lost soul.	-	-
+1798334833	cmd	DaBotTwo	44	40033	dungeon.are	fighting	60	0	fight	kick		Your kick devastates the lost soul!	-	-
+1798334836	cmd	DaBotTwo	44	40033	dungeon.are	fighting	60	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798334839	cmd	DaBotTwo	44	40033	dungeon.are	fighting	60	0	fight	kick		Your kick decimates the lost soul!	-	-
+1798334842	cmd	DaBotTwo	44	40033	dungeon.are	fighting	58	0	fight	kick		Your kick hits the lost soul.	-	-
+1798334845	cmd	DaBotTwo	44	40033	dungeon.are	fighting	58	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798334848	cmd	DaBotTwo	44	40033	dungeon.are	fighting	58	0	fight	kick		Your kick devastates the lost soul!	-	-
+1798334849	got	DaBotTwo	44	40033	dungeon.are	39823	a Keen robe of Elestair	armor	44	1346928	autoloot	corpse of the lost soul
+1798334849	coin	DaBotTwo	44	40033	dungeon.are	+2	loot	autoloot	corpse of the lost soul	14622718394
+1798334849	coin	DaBotTwo	44	40033	dungeon.are	+88	loot	(violence)	corpse of the lost soul	14622718482
+1798334851	cmd	DaBotTwo	44	40033	dungeon.are	standing	58	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 44 (3/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1412 experience, 66 quest points.	-	+
+1798334851	cmd	DaBotTwo	44	39800	dungeon.are	standing	58	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1798334851	cmd	DaBotTwo	44	39800	dungeon.are	standing	58	0	-	equipment		You are using: // <used as light>     a Blue Candle // <worn on finger>    Mirecoil of the Abyss	-	+
+1798334852	laid	-	0	0	-	982	component	65	a dragon's scale	4454	dresden_xmas.are	scatter
+1798334853	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	compare	'keen robe elestair'	A) a Keen robe of Elestair -- Magic, item level 44 // B) Ravenhide of Devota -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798334855	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	compare	'cape hawk'	A) a cape of the Hawk -- Magic, item level 44 // B) Ravenmantle of Branani -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798334856	cmd	DaBotTwo	44	39800	dungeon.are	standing	59	0	-	remove	boom	You stop using the Magical Boomerang.	-	-
