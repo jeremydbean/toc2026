@@ -50706,3 +50706,16 @@
 1798344723	area	Alaric	53	29201	korzath2.are	korzath1.are	korzath2.are	0	run
 1798344723	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	run	n	The Northern Market Square // [Exits: north east south west] // Sultan's Walk	-	+
 1798344723	cmd	Alaric	53	29202	korzath2.are	resting	100	0	-	wake		You stand up.	-	-
+1798344725	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	unlock	north	You lack the key: it takes a (Translucent) key to unlock it.	-	-
+1798344726	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	open		It's locked.	-	-
+1798344726	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	north		The door has been Wizard Locked. You can not pass	-	-
+1798344726	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	north		The door has been Wizard Locked. You can not pass	-	-
+1798344728	cmd	Alaric	53	29202	korzath2.are	standing	100	0	-	look		Hall of Past Heroes //   The gold plated hall opens to the east and west here.  To the north // stands a tall and powerful looking crystalline door.  A door like that	-	+
+1798344730	cmd	Alaric	53	29203	korzath2.are	standing	100	0	-	west		Passage to the Maze //   From this room you can see that the maze before you has been constructed // with large stone walls that stretch from the floor to ceiling.  A slight	-	+
+1798344731	cmd	Alaric	53	29204	korzath2.are	standing	100	0	-	west		Twist in the Maze //   The maze twists to the south here.  Unholy moans echo from every // direction.  The stone walls carry sound every which way making it	-	+
+1798344732	cmd	Alaric	53	29205	korzath2.are	standing	100	0	-	south		Twist in the Maze //   The maze continues on to the east.  You catch a whiff of smells that // churn the acids of your stomach.  Blood?  No.  You've smelled plenty of	-	+
+1798344733	cmd	Alaric	53	29205	korzath2.are	standing	100	0	-	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle scratches a killer clown. [-1]	-	+
+1798344736	cmd	Alaric	53	29205	korzath2.are	fighting	97	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle injures a killer clown. [-16]	-	+
+1798344736	laid	-	0	0	-	1466	herb	35	a sprig of angelica	9795	newthalo.are	scatter
+1798344736	laid	-	0	0	-	1467	herb	35	a sprig of angelica	9695	newthalo.are	scatter
+1798344739	cmd	Alaric	53	29205	korzath2.are	fighting	98	0	fight	cast	te	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a killer clown. // Your tentacle DISEMBOWELS a killer clown! [-44]	-	+
