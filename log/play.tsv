@@ -48442,3 +48442,43 @@
 1798334279	cmd	DaBotTwo	44	40007	dungeon.are	fighting	70	0	fight	kick		Your kick hits An ominous mummy.	-	-
 1798334282	cmd	DaBotTwo	44	40007	dungeon.are	fighting	70	0	fight	kick		Your kick mauls An ominous mummy.	-	-
 1798334285	cmd	DaBotTwo	44	40007	dungeon.are	fighting	68	0	fight	kick		Your kick scratches An ominous mummy.	-	-
+1798334288	cmd	DaBotTwo	44	40007	dungeon.are	fighting	68	0	fight	kick		Your kick grazes An ominous mummy.	-	-
+1798334291	cmd	DaBotTwo	44	40007	dungeon.are	fighting	67	0	fight	kick		Your kick grazes An ominous mummy.	-	-
+1798334294	cmd	DaBotTwo	44	40007	dungeon.are	fighting	67	0	fight	kick		Your kick MUTILATES An ominous mummy!	-	-
+1798334297	cmd	DaBotTwo	44	40007	dungeon.are	fighting	65	0	fight	time		It is 12 o'clock pm, Day of the Great Gods, 26th the Month of the Long Shadows. // TOC started up at Sun Dec 27 00:37:31 2026 // The system time is Sun Dec 27 01:18:17 2026	-	+
+1798334297	cmd	DaBotTwo	44	40007	dungeon.are	fighting	65	0	fight	kick		Your kick scratches An ominous mummy.	-	-
+1798334300	cmd	DaBotTwo	44	40007	dungeon.are	fighting	65	0	fight	kick		Your kick hits An ominous mummy.	-	-
+1798334303	cmd	DaBotTwo	44	40007	dungeon.are	fighting	65	0	fight	kick		Your kick hits An ominous mummy.	-	-
+1798334306	got	DaBotTwo	44	40007	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An ominous mummy
+1798334306	got	DaBotTwo	44	40007	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of An ominous mummy
+1798334306	coin	DaBotTwo	44	40007	dungeon.are	+2	loot	autoloot	corpse of An ominous mummy	14621447483
+1798334306	coin	DaBotTwo	44	40007	dungeon.are	+88	loot	kick	corpse of An ominous mummy	14621447571
+1798334306	cmd	DaBotTwo	44	40007	dungeon.are	fighting	65	1	fight	kick		Your kick mauls An ominous mummy. // An ominous mummy is DEAD!! // You receive 110 experience points.	-	+
+1798334309	cmd	DaBotTwo	44	40007	dungeon.are	standing	65	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 44 (6/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 620 experience, 0 quest points.	-	+
+1798334309	cmd	DaBotTwo	44	40008	dungeon.are	standing	65	0	-	east		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.  Old	-	+
+1798334309	cmd	DaBotTwo	44	40008	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1798334310	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798334313	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	compare	'fist wraps hawk'	A) fist wraps of the Hawk -- Magic, item level 44 // B) Thorngrip of Elestair -- Epic, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798334315	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	compare	'sound tower shield'	A) a Sound tower shield -- Common, item level 44 // B) nothing -- the slot is empty //                        A            B	-	+
+1798334316	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798334317	item	DaBotTwo	44	39800	dungeon.are	39822	fist wraps of the Hawk	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798334317	item	DaBotTwo	44	39800	dungeon.are	39829	a Sound tower shield	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798334317	coin	DaBotTwo	44	39800	dungeon.are	+2020392	other	salvage	-	14623467963
+1798334317	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 2p 2g 3s 92c.	-	-
+1798334317	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798334317	area	DaBotTwo	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	296	walkto
+1798334324	coin	DaBotTwo	44	4208	dresden_xmas.are	-750000	spent	heal	-	14622717963
+1798334324	cmd	DaBotTwo	44	4208	dresden_xmas.are	standing	65	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798334328	cmd	DaBotTwo	44	4207	dresden_xmas.are	standing	65	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798334329	cmd	DaBotTwo	44	4202	dresden_xmas.are	standing	65	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798334330	cmd	DaBotTwo	44	4201	dresden_xmas.are	standing	65	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798334332	cmd	DaBotTwo	44	2427	dresden_xmas.are	standing	65	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798334333	cmd	DaBotTwo	44	2404	dresden_xmas.are	standing	65	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798334334	cmd	DaBotTwo	44	2401	dresden_xmas.are	standing	65	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798334335	cmd	DaBotTwo	44	4649	dresden_xmas.are	standing	65	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798334337	area	DaBotTwo	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798334337	cmd	DaBotTwo	44	39800	dungeon.are	standing	65	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798334338	cmd	DaBotTwo	44	40008	dungeon.are	standing	65	0	-	dungeon	return	You step back through your portal. // A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  A draught	-	+
+1798334341	cmd	DaBotTwo	44	40008	dungeon.are	standing	65	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798334343	cmd	DaBotTwo	44	40008	dungeon.are	standing	65	0	-	kill	foe	The wight dodges your attack. // Your slash scratches the wight. // The wight dodges your attack.	-	+
+1798334343	laid	-	0	0	-	946	component	65	a dragon's scale	5717	mid_ruin.are	scatter
