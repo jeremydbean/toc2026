@@ -47911,3 +47911,15 @@
 1798331286	laid	-	0	0	-	987	herb	51	a piece of kelp	9624	newthalo.are	scatter
 1798331286	laid	-	0	0	-	988	component	72	a minotaur's ear	29410	world.are	scatter
 1798331288	census	-	0	0	-	herbs=23/150 components=12/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=21 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=0 secs=900
+1798331311	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	wake		You are already standing.	-	-
+1798331311	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798331311	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	spells		Level 21: haste                30 mana  sanctuary            70 mana  	-	-
+1798331311	state	DaBotTwo	43	30545	hyrule.are	lvl=43 hp=860/860 mana=2322/2322 mv=444/444 align=-723 exp=94149 coin=15553809465 bank=0 qp=3412 prac=171 train=45 stash=2/50 remorts=2
+1798331311	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	score		| Name:      DaBotTwo | Level:           43 | Class:      Monk | // | Played:   170 hours | Sex:           Male | Guild:      Monk | // | Age:       25 years | Race:         Human | Castle:     None |	-	+
+1798331312	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	practice		haste               95%  sanctuary           95%  confuse              1%   // mindbar              1%  telekinesis          1%  torment              1%   // axe                 91%  dagger              91%  flail               91%  	-	+
+1798331312	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 3412/5000 quest points (68%). // Best Normal clear: 10 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798331313	cmd	DaBotTwo	43	30545	hyrule.are	standing	100	0	-	recall		The Gods have forsaken you.  (This place blocks recall -- you will have to walk out.)	-	-
+1798331316	area	DaBotTwo	43	1	limbo_xmas.are	hyrule.are	limbo_xmas.are	110	goto
+1798331316	cmd	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	goto	1	The Void //   You are floating in nothing. // [Exits: none]	-	-
+1798331317	cmd	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	walkto	oak tree square	You can find no way to Oak Tree Square from here that you can walk.	-	-
+1798331318	refused	DaBotTwo	43	1	limbo_xmas.are	standing	100	0	-	(unknown)		Huh?	refusal:unknown-command	-
