@@ -49904,3 +49904,13 @@
 1798343265	cmd	Alaric	52	29206	korzath2.are	fighting	56	0	fight	look		Twist in the Maze //   The smell becomes stronger here.  Scanning the floor you notice // faint blood stains on the cobblestone.  You smell something fishy...well	-	+
 1798343265	cmd	Alaric	52	29206	korzath2.are	fighting	56	0	fight	cast		A warm feeling fills your body.	-	-
 1798343268	cmd	Alaric	52	29206	korzath2.are	fighting	63	0	fight	cast		A warm feeling fills your body.	-	-
+1798343270	skill	Alaric	52	29206	korzath2.are	heal	86	87	success	cast
+1798343270	cmd	Alaric	52	29206	korzath2.are	fighting	72	0	fight	cast		A warm feeling fills your body. // You have become better at heal!	-	-
+1798343271	coin	Alaric	52	29206	korzath2.are	+5000000	loot	autogold	corpse of a killer clown	37792518642
+1798343271	coin	Alaric	52	29206	korzath2.are	+2300	loot	autogold	corpse of a killer clown	37792520942
+1798343271	coin	Alaric	52	29206	korzath2.are	+31	loot	autogold	corpse of a killer clown	37792520973
+1798343271	coin	Alaric	52	29206	korzath2.are	+130000	loot	autogold	corpse of a killer clown	37792650973
+1798343273	cmd	Alaric	52	29206	korzath2.are	standing	80	0	-	cast		A warm feeling fills your body.	-	-
+1798343275	laid	-	0	0	-	1307	herb	51	a piece of kelp	17251	highland.are	scatter
+1798343275	laid	-	0	0	-	1308	component	78	a vial of demons blood	10210	tritia.are	scatter
+1798343285	cmd	Alaric	52	29206	korzath2.are	standing	90	0	-	look		Twist in the Maze //   The smell becomes stronger here.  Scanning the floor you notice // faint blood stains on the cobblestone.  You smell something fishy...well	-	+
