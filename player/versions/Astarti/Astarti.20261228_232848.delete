@@ -2,7 +2,7 @@
 Name Astarti~
 Id   55051
 Serial 12528432
-LogO 1798500511
+LogO 1798500528
 Vers 4
 Prom ~
 Race human~
@@ -23,19 +23,19 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  69
-Plyd 56897
+Plyd 56914
 ListRemorts ~
 NumRemorts 0
 Note 0
 Scro 22
-Room 29206
-HMV  592 592 696 696 424 424
+Room 4207
+HMV  592 592 696 696 267 424
 NewGold 208
 NewPlat 80
 NewCopp 496
 NewSilv 368
 BankCP 0
-IntTime 0
+IntTime 1798500520
 IntTotal 0
 Dcount 0
 SavedOnce 1
@@ -69,10 +69,10 @@ Achv weapons-1 1798500511
 Achv weapons-3 1798500511
 Achv weapons-5 1798500511
 Achv relic-clover-large 1798500511
-AchSet areas 246530360 ~
-AchSet rooms 29206 ~
+AchSet areas 246530360 1674073230 ~
+AchSet rooms 4207 29206 ~
 AchSet bestiary-seen 29232 ~
-LastOut  1798500511
+LastOut  1798500528
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -125,7 +125,7 @@ Pnts 40
 TSex 1
 LLev 3
 HMVP 592 696 424
-Cond 0 100 100
+Cond 0 24 24
 Sk 100 'reserved'
 Sk 100 'acid blast'
 Sk 100 'armor'
