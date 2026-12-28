@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798501748
+LogO 1798501814
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 1204
+Plyd 1270
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -38,7 +38,7 @@ Room 39800
 Dungeon 0 1798501952 0 0 814
 DRenown 63 63 0 20815 33 20815 1 0 0 20815 2974 2 9 5 2 2 25 25 1 6 2 2 150 50 -
 DMastery ember 1
-HMV  110 110 223 254 114 136
+HMV  110 110 226 254 126 136
 NewGold 28
 NewPlat 4
 NewCopp 82
@@ -85,7 +85,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2434-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434-202435 204449 204451 204458 204468 ~
-LastOut  1798501748
+LastOut  1798501814
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -143,7 +143,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 100 254 136
-Cond 0 28 28
+Cond 0 27 27
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -171,10 +171,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  26  54   3   2    2097152          0
-AffD 'sanctuary'  24  54   0   0        128          0
-AffD 'bless'  14  17   1  18          0          0
-AffD 'bless'  14  17  -1  24          0          0
+AffD 'haste'  26  53   3   2    2097152          0
+AffD 'sanctuary'  24  53   0   0        128          0
+AffD 'bless'  14  16   1  18          0          0
+AffD 'bless'  13  16  -1  24          0          0
 End
 
 #O
@@ -184,7 +184,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 180 0 0
+Val  0 0 179 0 0
 End
 
 #O
