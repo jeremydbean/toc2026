@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798500820
+LogO 1798500887
 Vers 4
 Prom ~
 Race dwarf~
@@ -13,7 +13,7 @@ Psionic  0
 PsiGrant 0
 PsiSpec ~
 PsiKnown ~
-FeatUsed 82
+FeatUsed 114
 FeatHint 32
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 287
+Plyd 354
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 2 5
-MeleeRatio 1356 2
+SkillDamage 0 4 5
+MeleeRatio 1410 4
 Scro 22
-Room 39800
+Room 4207
 Dungeon 201 1798501952 0 0 0
-DRenown 0 0 0 20815 0 0 0 0 0 20815 2974 0 9 5 0 2 25 9 1 6 0 2 150 9 -
-HMV  64 74 203 203 99 124
+DRenown 0 0 0 20815 0 0 0 0 0 20815 2974 0 9 5 0 2 25 12 1 6 0 2 150 12 -
+HMV  64 74 203 203 55 124
 NewGold 0
 NewPlat 0
-NewCopp 66
-NewSilv 0
+NewCopp 6
+NewSilv 6
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 9
+AchKills 12
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -62,10 +62,10 @@ Achv visit-mud-school 1798500551
 Achv wings-of-mercy 1798500638
 Achv loot-magic 1798500795
 AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207 4319 4649 ~
+AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798500820
+LastOut  1798500887
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -76,7 +76,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  11555
+Exp  11881
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -106,7 +106,7 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Tutorial 1 1705791
+Tutorial 1 1771327
 TutSchool 1
 HeraldPamphlet 1
 Save  -1
@@ -122,7 +122,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 74 203 124
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -146,10 +146,11 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'   5   9   1  19          0          0
-AffD 'bless'   5   9   2  18          0          0
-AffD 'sanctuary'  29  59   0   0        128          0
-AffD 'haste'  29  59   3   2    2097152          0
+AffD 'poison'   4   1   0   0          0          0
+AffD 'bless'   5   8   1  19          0          0
+AffD 'bless'   5   8   2  18          0          0
+AffD 'sanctuary'  28  58   0   0        128          0
+AffD 'haste'  29  58   3   2    2097152          0
 End
 
 #O
@@ -159,7 +160,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 195 0 0
+Val  0 0 194 0 0
 End
 
 #O
@@ -252,24 +253,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name frayed circlet junk~
-ShD  a Frayed circlet~
-Desc A Frayed circlet lies here.~
-Wear 6
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed circlet junk provenance~ a Frayed circlet, item level 5.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of The Ember Deep (run 201), 2026-12-28; serial 1798500780000.
-~
-End
-
-#O
 Vnum 39830
 Nest 0
 Name sturdy cape common~
@@ -303,6 +286,39 @@ ExDe vambraces magic provenance~ vambraces, item level 5.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 1 of The Ember Deep (run 201), 2026-12-28; serial 1798500795000.
 ~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name sound hood common~
+ShD  a Sound hood~
+Desc A Sound hood lies here.~
+Wear 6
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound hood common provenance~ a Sound hood, item level 5.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of The Ember Deep (run 201), 2026-12-28; serial 1798500825000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END
