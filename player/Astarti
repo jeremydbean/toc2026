@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798500640
+LogO 1798500692
 Vers 4
 Prom ~
 Race dwarf~
@@ -13,6 +13,7 @@ Psionic  0
 PsiGrant 0
 PsiSpec ~
 PsiKnown ~
+FeatUsed 82
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 1
@@ -24,13 +25,14 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 107
+Plyd 159
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
 Scro 22
-Room 3700
+Room 2405
+DRenown 0 0 0 20815 0 0 0 0 0 20815 2974 0 9 5 0 2 25 0 1 6 0 2 150 0 -
 HMV  74 74 203 203 124 124
 NewGold 0
 NewPlat 0
@@ -53,9 +55,11 @@ AchTriforce 0
 Achv level-5 1798500618
 Achv visit-mud-school 1798500551
 Achv wings-of-mercy 1798500638
-AchSet areas 1103516333 ~
-AchSet rooms 3700 ~
-LastOut  1798500640
+AchSet areas 1103516333 1674073230 ~
+AchSet rooms 2401 2404-2405 2427 3700 4201-4202 4207 4649 ~
+AchSet bestiary-seen 2434 4468 ~
+AchSet bestiary-holiday-seen 202434 204468 ~
+LastOut  1798500692
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -97,8 +101,8 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 21
-Trai 7
-Tutorial 1 1574171
+Trai 5
+Tutorial 1 1705759
 TutSchool 1
 Save  -1
 Alig  0
@@ -113,7 +117,8 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 74 203 124
-Cond 0 46 46
+Cond 0 45 45
+Alias / who~
 Sk 30 'axe'
 Sk 30 'dagger'
 Sk 25 'flail'
@@ -128,6 +133,8 @@ Sk 1 'disarm'
 Sk 1 'kick'
 Sk 1 'parry'
 Sk 1 'rescue'
+Sk 1 'despair'
+Sk 1 'shove'
 Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
@@ -141,7 +148,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 198 0 0
+Val  0 0 197 0 0
 End
 
 #O
