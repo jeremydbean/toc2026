@@ -3356,6 +3356,12 @@ bool dungeon_creature( const CHAR_DATA *ch )
     return ch != NULL && IS_NPC(ch) && ch->dungeon_tag != 0;
 }
 
+bool dungeon_trash_mob( const CHAR_DATA *ch )
+{
+    return dungeon_creature( ch ) && ch->pIndexData != NULL
+        && ch->pIndexData->vnum == MOB_VNUM_DUNGEON_TRASH;
+}
+
 /* True, and said to ch (msg, or the default), when ch may not take victim
    out of its run by anything but a kill. */
 bool dungeon_creature_kept( CHAR_DATA *ch, CHAR_DATA *victim, const char *msg )

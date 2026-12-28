@@ -99,6 +99,7 @@ void  dungeon_login          ( CHAR_DATA *ch );
 /* Mob protection (Dec 2, 2026): a run's creatures leave it only by dying.
    Each refusal is said to ch and is true; staff are never refused. */
 bool  dungeon_creature       ( const CHAR_DATA *ch );   /* tagged by a run */
+bool  dungeon_trash_mob      ( const CHAR_DATA *ch );   /* regular dungeon trash (not boss/guardian/unique) */
 /* trap the soul, charm person, dominate mind (msg NULL: the default). */
 bool  dungeon_creature_kept  ( CHAR_DATA *ch, CHAR_DATA *victim, const char *msg );
 /* Farslay at one from outside its run (spell_vengence, do_recite). */

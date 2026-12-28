@@ -281,22 +281,25 @@ void spell_ventriloquate( int sn, int level, CHAR_DATA *ch, void *vo )
 /* Lure                                                                */
 /* ------------------------------------------------------------------ */
 
-/* Who pays a lure no heed whatever: Hyrule's own -- its guardians and
-   bosses among them -- and the treasure goblin. */
+/* Who pays a lure no heed whatever: Hyrule's bosses/guardians and named
+   NPCs, dungeon bosses/guardians/uniques/runners, and the treasure goblin. */
 static bool lure_scorned( CHAR_DATA *rch )
 {
-    return hyrule_native( rch ) || is_treasure_goblin( rch ) || dungeon_event_runner( rch );
+    return hyrule_named_or_boss( rch )
+        || ( dungeon_creature( rch ) && !dungeon_trash_mob( rch ) )
+        || is_treasure_goblin( rch )
+        || dungeon_event_runner( rch );
 }
 
 /* A room no mobile is lured into (review, stage 3b: lure moved a mobile
    by char_from_room/char_to_room, past every rule walking keeps): NO_MOB,
-   safe, private or solitary, staff-only, newbies-only, a jail, Hyrule, the
+   safe, private or solitary, staff-only, newbies-only, a jail, the
    Temple and altar, any class's guild room. */
 static bool lure_room_closed( ROOM_INDEX_DATA *here )
 {
     int iClass, iGuild;
 
-    if ( here == NULL || IS_HYRULE_ROOM_VNUM( here->vnum ) || jail_room( here )
+    if ( here == NULL || jail_room( here )
     ||   here->vnum == ROOM_VNUM_TEMPLE || here->vnum == ROOM_VNUM_ALTAR
     ||   IS_SET(here->room_flags, ROOM_NO_MOB | ROOM_SAFE | ROOM_PRIVATE
                                   | ROOM_SOLITARY | ROOM_IMP_ONLY | ROOM_GODS_ONLY
@@ -323,13 +326,17 @@ static bool lure_endangers( CHAR_DATA *ch, CHAR_DATA *rch, ROOM_INDEX_DATA *here
     return false;
 }
 
-/* A mobile that can move and would come: not a sentinel, a shopkeeper,
-   trainer or other protected mobile, a pet or charmie, somebody's body,
-   ridden, fighting or lying down; never out of its own area. */
+/* A mobile that can move and would come: not a world sentinel (regular
+   dungeon trash and non-boss Hyrule foes may still be lured to split rooms),
+   not a shopkeeper, trainer or other protected mobile, a pet or charmie,
+   somebody's body, ridden, fighting or lying down; never out of its own area. */
 static bool lure_may_come( CHAR_DATA *rch, ROOM_INDEX_DATA *here )
 {
+    bool can_move = !IS_SET(rch->act, ACT_SENTINEL)
+                 || dungeon_trash_mob( rch )
+                 || ( hyrule_foe( rch ) && !is_hyrule_guardian( rch ) );
     return IS_NPC(rch) && rch->desc == NULL
-        && !IS_SET(rch->act, ACT_SENTINEL) && !IS_SET(rch->act, ACT_PET)
+        && can_move && !IS_SET(rch->act, ACT_PET)
         && !is_protected_npc( rch ) && !IS_AFFECTED(rch, AFF_CHARM)
         && rch->master == NULL && rch->fighting == NULL && !rch->ridden
         && rch->position == POS_STANDING
@@ -349,8 +356,11 @@ static CHAR_DATA *lure_pick( CHAR_DATA *ch, int door )
 
     if ( here == NULL || door < 0 || door > DIR_SOUTHWEST )
         return NULL;
-    if ( prank_place_refuses( ch ) )
+    if ( jail_room( here ) || is_jailed( ch ) )
+    {
+        send_to_char( "Not in a jail.\n\r", ch );
         return NULL;
+    }
     if ( lure_room_closed( here ) )
     {
         send_to_char( "Nothing would follow a noise into a room like this one.\n\r", ch );
@@ -465,7 +475,12 @@ bool lure_whistle_zap( CHAR_DATA *ch, OBJ_DATA *wand, char *argument )
         send_to_char( "Blow it toward which way?  ZAP <direction>\n\r", ch );
         return true;
     }
-    if ( prank_place_refuses( ch ) || cooldown_refuses( ch, gsn_lure ) )
+    if ( jail_room( ch->in_room ) || is_jailed( ch ) )
+    {
+        send_to_char( "Not in a jail.\n\r", ch );
+        return true;
+    }
+    if ( cooldown_refuses( ch, gsn_lure ) )
         return true;
     if ( wand->value[2] <= 0 )
     {

@@ -6998,13 +6998,11 @@ void do_shoot( CHAR_DATA *ch, char *argument )
 	return;
     }
 
-    /* Hyrule's creatures are faced in their own rooms: a shot through a
-       doorway wounded a guardian from outside the chamber its tool gate
-       keeps, and broke the fight off so it never answered (audit,
-       2026-11-10). Said before the lag. */
-    if ( hyrule_native( victim ) && !IS_IMMORTAL(ch) )
+    /* Hyrule's bosses, guardians and named NPCs must be faced in their own
+       rooms; regular Hyrule foes may be shot from an adjacent room. */
+    if ( hyrule_named_or_boss( victim ) && !IS_IMMORTAL(ch) )
     {
-	act( "$N is beyond a clear shot; in Hyrule you must face it in its own room.",
+	act( "$N is beyond a clear shot; you must face it in its own room.",
 	     ch, NULL, victim, TO_CHAR );
 	return;
     }
@@ -7073,9 +7071,13 @@ void do_shoot( CHAR_DATA *ch, char *argument )
           stop_fighting( victim, false );
 
       /* A sentinel holds its post: a shot used to pull guild guards, and
-	 the training dummy, out of where they stand. */
+	 the training dummy, out of where they stand. Regular dungeon trash
+	 and non-boss Hyrule foes may still be pulled out of crowded rooms. */
       if(IS_NPC(victim) && number_percent () < 50
-      && !IS_SET(victim->act, ACT_SENTINEL) && !is_training_dummy(victim))
+      && (!IS_SET(victim->act, ACT_SENTINEL)
+          || dungeon_trash_mob(victim)
+          || (hyrule_foe(victim) && !is_hyrule_guardian(victim)))
+      && !is_training_dummy(victim))
       {
 	victim->position = POS_STANDING;
 	move_char(victim,door2,false);

@@ -5,6 +5,12 @@
 # staff can use gets ' staff' after the date ('@ <id> <date> staff'):
 # only staff are shown it.
 
+@ 20261228dungeonsplits 2026-12-28
+SHOVE, SHOOT, and LURE (and the lure whistle) now work on regular monsters
+in both random dungeons and Hyrule so players can split crowded rooms;
+bosses, dungeon guardians/uniques, and Hyrule bosses and named characters
+remain immune.
+
 @ 20261226lastlogest 2026-12-26 staff
 LASTLOG now displays login timestamps in US Eastern time (EST/EDT) instead
 of the host server's UTC clock.

@@ -158,7 +158,8 @@ class SourceTests(unittest.TestCase):
         self.assertIn("staff_body( speaker )", vent)
         self.assertIn("IS_SET(ch->comm, COMM_MUTE)", vent)
         self.assertIn("lure_scorned( rch )", body(text, "static bool lure_may_come("))
-        self.assertIn("hyrule_native( rch ) || is_treasure_goblin( rch )", body(text, "static bool lure_scorned("))
+        self.assertIn("hyrule_named_or_boss( rch )", body(text, "static bool lure_scorned("))
+        self.assertIn("is_treasure_goblin( rch )", body(text, "static bool lure_scorned("))
         self.assertIn("!IS_SET(rch->act, ACT_SENTINEL)", body(text, "static bool lure_may_come("))
         seen = body(text, "const char *disguise_seen(")
         self.assertIn("staff_body( looker )", seen)
@@ -246,7 +247,7 @@ class ReviewFixTests(unittest.TestCase):
         closed = body(text, "static bool lure_room_closed(")
         for flag in ("ROOM_NO_MOB", "ROOM_SAFE", "ROOM_PRIVATE", "ROOM_SOLITARY", "ROOM_IMP_ONLY",
                      "ROOM_GODS_ONLY", "ROOM_NEWBIES_ONLY", "ROOM_VNUM_TEMPLE", "ROOM_VNUM_ALTAR",
-                     "IS_HYRULE_ROOM_VNUM", "jail_room( here )", "class_table[iClass].guild[iGuild]"):
+                     "jail_room( here )", "class_table[iClass].guild[iGuild]"):
             self.assertIn(flag, closed, flag)
         come = body(text, "static bool lure_may_come(")
         self.assertIn("rch->in_room->area == here->area", come)
@@ -255,7 +256,7 @@ class ReviewFixTests(unittest.TestCase):
         self.assertIn("ACT_AGGRESSIVE", danger)
         self.assertIn("!is_same_group( ch, vch )", danger)
         pick = body(text, "static CHAR_DATA *lure_pick(")
-        self.assertLess(pick.index("prank_place_refuses( ch )"), pick.index("there->people"))
+        self.assertLess(pick.index("jail_room( here )"), pick.index("there->people"))
         self.assertLess(pick.index("lure_room_closed( here )"), pick.index("there->people"))
         self.assertIn("lure_endangers( ch, rch, here )", pick)
 
@@ -457,10 +458,10 @@ class TrickeryTests(unittest.TestCase):
                 st.sync(f"goto {FLOOR}")
                 st.sync("purge")
                 st.sync(f"goto {GALLERY}")
-                # Hyrule's own and the goblin pay it no heed, before the mana
+                # Hyrule's bosses and the goblin pay it no heed, before the mana
                 # (the refused lure above started no cooldown).
                 st.sync(f"goto {FLOOR}")
-                st.must(f"load mob {MOBLIN}", "You create")
+                st.must("load mob 30222", "You create")
                 st.sync(f"goto {GALLERY}")
                 before = mana(st, "zvtmage")
                 self.assertIn("answers to Hyrule and pays your noise no heed", m.sync("cast lure south"))

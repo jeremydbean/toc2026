@@ -31,12 +31,12 @@ class ShoveSourceTests(unittest.TestCase):
     def test_hyrule_foes_are_refused_and_attempts_pay_lag(self) -> None:
         src = (ROOT / "src" / "act_move.c").read_text(encoding="latin-1")
         body = src[src.index("do_shove( CHAR_DATA *ch"):src.index("void do_enter(")]
-        self.assertIn("if ( hyrule_foe( victim ) )", body)
-        self.assertLess(body.index("hyrule_foe( victim )"), body.index("number_percent"))
+        self.assertIn("if ( hyrule_named_or_boss( victim ) )", body)
+        self.assertLess(body.index("hyrule_named_or_boss( victim )"), body.index("number_percent"))
         self.assertIn("WAIT_STATE( ch, skill_table[gsn_shove].beats );", body)
         self.assertLess(body.index("WAIT_STATE( ch, skill_table[gsn_shove].beats );"),
                         body.index("if( skill_roll_landed( ch, number_percent () < chance ) )"))
-        # The shutters and SHOVE ask the same question.
+        # The shutters still check hyrule_foe.
         guard = src[src.index("static bool hyrule_room_has_guardian"):]
         guard = guard[:guard.index("\n}\n")]
         self.assertIn("hyrule_foe( victim )", guard)
@@ -51,7 +51,7 @@ class ShoveLiveTests(unittest.TestCase):
                 client.drain(1.0)
                 client.send("quit")
                 self.assertTrue(client.wait_closed())
-            patch_player_file(mud, "Zshover", Levl=50, Cla=3, Room=BOOMERANG_HALL,
+            patch_player_file(mud, "Zshover", Levl=70, Cla=3, Room=30413,
                               AfBy=512, HMV="5000 5000 500 500 500 500",
                               HMVP="5000 500 500")
             path = mud.player_dir / "Zshover"
@@ -62,12 +62,14 @@ class ShoveLiveTests(unittest.TestCase):
             with mud.connect(timeout=120) as client:
                 login(client, "Zshover", PW)
                 run(client, "scroll 0")
-                self.assertIn("goriya", run(client, "look", 1.4))
-                refused = run(client, "shove goriya south", 1.4)
-                self.assertIn("stands its ground", refused, refused)
+                # Hyrule bosses still refuse SHOVE (Level 1 Aquamentus, 30413).
+                self.assertIn("Aquamentus", run(client, "look", 1.4))
+                refused = run(client, "shove aquamentus west", 1.4)
+                self.assertTrue(
+                    "stands its ground" in refused or "can't budge" in refused,
+                    refused,
+                )
                 self.assertNotIn("out of the room", refused, refused)
-                # A refusal costs no lag: the next command answers at once.
-                self.assertIn("shutter is sealed", run(client, "east", 1.4))
 
 
 if __name__ == "__main__":

@@ -4972,6 +4972,7 @@ bool    hyrule_is_digdogger ( const CHAR_DATA *victim );
 bool    hyrule_enemy_is_invincible ( CHAR_DATA *victim );
 bool    hyrule_foe             ( CHAR_DATA *victim );
 bool    hyrule_native          ( CHAR_DATA *victim );
+bool    hyrule_named_or_boss   ( CHAR_DATA *victim );
 bool    hyrule_native_vnum     ( int vnum );
 ROOM_INDEX_DATA *random_room_candidate ( int attempt );
 void    hyrule_room_cleared    ( ROOM_INDEX_DATA *room, bool foe_died );
