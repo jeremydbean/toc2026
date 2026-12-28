@@ -52547,3 +52547,27 @@
 1798502059	cmd	Astarti	7	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798502059	cmd	Astarti	7	40000	dungeon.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Grim band of the Oak	-	+
 1798502060	cmd	Astarti	7	40001	dungeon.are	standing	100	0	-	north		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.  The	-	+
+1798502061	cmd	Astarti	7	40001	dungeon.are	standing	100	0	-	inventory		You are carrying: // ( 2) a scroll of recall // ( 4) a pale mana draught	-	+
+1798502062	cmd	Astarti	7	40001	dungeon.are	standing	100	1	-	kill	foe	Your slash grazes An imprisoned githzerai. // Your slash grazes An imprisoned githzerai. // Your slash misses An imprisoned githzerai.	-	-
+1798502063	got	Astarti	7	40001	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of An imprisoned githzerai
+1798502063	coin	Astarti	7	40001	dungeon.are	+2	loot	autoloot	corpse of An imprisoned githzerai	4260584
+1798502063	coin	Astarti	7	40001	dungeon.are	+6	loot	(violence)	corpse of An imprisoned githzerai	4260590
+1798502064	cmd	Astarti	7	40001	dungeon.are	standing	100	0	-	bash		But you aren't fighting anyone!	-	-
+1798502065	cmd	Astarti	7	40001	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798502065	cmd	Astarti	7	40002	dungeon.are	standing	100	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A Healing Room	-	+
+1798502065	cmd	Astarti	7	40002	dungeon.are	standing	99	0	-	compare	embercrown	A) Embercrown of Draga -- Epic, item level 6 (+1 hidden) // B) a Stout circlet of Breas -- Magic, item level 5 (worn) //                        A            B	-	+
+1798502065	cmd	Astarti	7	40003	dungeon.are	standing	99	0	-	north		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798502066	cmd	Astarti	7	40003	dungeon.are	standing	99	0	-	kill	foe	Your slash grazes A githyanki warrior. // Your slash grazes A githyanki warrior. // Your slash grazes A githyanki warrior.	-	-
+1798502069	got	Astarti	7	40003	dungeon.are	39830	a Sturdy cape	armor	7	714	autoloot	corpse of A githyanki warrior
+1798502069	got	Astarti	7	40003	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of A githyanki warrior
+1798502069	coin	Astarti	7	40003	dungeon.are	+2	loot	autoloot	corpse of A githyanki warrior	4260592
+1798502069	coin	Astarti	7	40003	dungeon.are	+14	loot	(violence)	corpse of A githyanki warrior	4260606
+1798502069	cmd	Astarti	7	40003	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (2/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 222 experience, 0 quest points.	-	+
+1798502070	laid	-	0	0	-	918	herb	38	a foxglove flower	5258	oldthalo.are	scatter
+1798502070	laid	-	0	0	-	919	component	86	an inert gelatinous cube	15042	campus.are	scatter
+1798502070	cmd	Astarti	7	40004	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798502072	cmd	Astarti	7	40004	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes An evil gish. // Your slash scratches An evil gish. // Your slash scratches An evil gish.	-	-
+1798502074	cmd	Astarti	7	40004	dungeon.are	fighting	100	0	fight	bash		Your bash misses An evil gish. // You fall flat on your face!	-	-
+1798502075	got	Astarti	7	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An evil gish
+1798502075	coin	Astarti	7	40004	dungeon.are	+2	loot	autoloot	corpse of An evil gish	4260608
+1798502075	coin	Astarti	7	40004	dungeon.are	+12	loot	(violence)	corpse of An evil gish	4260620
