@@ -560,6 +560,21 @@ bool hyrule_native( CHAR_DATA *victim )
         || is_hyrule_bystander( victim );
 }
 
+/* Hyrule bosses/guardians, named NPCs/bystanders, and invincible hazards
+   cannot be shoved, shot from outside, or lured; regular Hyrule foes can. */
+bool hyrule_named_or_boss( CHAR_DATA *victim )
+{
+    int vnum;
+
+    if ( !hyrule_native( victim ) )
+        return false;
+    vnum = victim->pIndexData->vnum;
+    return is_hyrule_guardian( victim )
+        || is_hyrule_bystander( victim )
+        || hyrule_enemy_is_invincible( victim )
+        || ( vnum >= HYRULE_NPC_FIRST && vnum <= HYRULE_NPC_LAST );
+}
+
 static bool hyrule_room_has_guardian( ROOM_INDEX_DATA *room )
 {
     CHAR_DATA *victim;
@@ -4489,20 +4504,21 @@ do_shove( CHAR_DATA *ch, char *argument )
 
     /* Mobile flags, asked of mobiles: on a player ACT_AGGRESSIVE is
        PLR_AUTOSAC and ACT_NOSHOVE PLR_INVULN_ABSORB, so everybody with
-       AUTOSAC on was an aggressive monster nobody could shove. */
-    if( IS_NPC(victim) && IS_SET(victim->act, ACT_AGGRESSIVE) )
+       AUTOSAC on was an aggressive monster nobody could shove. Regular
+       dungeon trash may be shoved to split rooms; bosses, guardians and
+       named uniques remain unshoveable. */
+    if( IS_NPC(victim) && IS_SET(victim->act, ACT_AGGRESSIVE)
+    &&  !dungeon_trash_mob( victim ) )
     {
       send_to_char("Aggresive monsters can't be shoved around.\n\r",ch);
       return;
     }
 
-    /* Hyrule's foes are beaten, not pushed aside. Until 2026-10 every one
-       was aggressive and the test above refused them; once they were
-       calmed, a shove out of a shuttered room opened its shutter with
-       nothing fought (Trentlin, Level 7, 2026-10-25). */
-    if ( hyrule_foe( victim ) )
+    /* Hyrule's bosses, guardians and named characters stand their ground;
+       regular Hyrule monsters may be shoved to split packs. */
+    if ( hyrule_named_or_boss( victim ) )
     {
-      act( "$N stands its ground. Hyrule's foes have to be beaten, not pushed aside.",
+      act( "$N stands its ground and cannot be pushed aside.",
            ch, NULL, victim, TO_CHAR );
       return;
     }
@@ -4598,7 +4614,8 @@ do_shove( CHAR_DATA *ch, char *argument )
 /* this part could be taken out, giving palyers another means of getting
    a group into a private room.
 */
-    if ( room_is_private( to_room ) )
+    if ( room_is_private( to_room )
+    ||   ( IS_NPC(victim) && IS_SET(to_room->room_flags, ROOM_NO_MOB | ROOM_SAFE) ) )
     {
 	send_to_char( "You can't shove anything into that room.\n\r", ch );
 	return;

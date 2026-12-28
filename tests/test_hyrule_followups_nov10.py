@@ -38,7 +38,7 @@ class FollowupSourceTests(unittest.TestCase):
     def test_no_shot_through_a_doorway_at_a_hyrule_creature(self) -> None:
         fight = source("fight.c")
         shoot = fight.split("void do_shoot(", 1)[1].split("\nvoid ", 1)[0]
-        refuse = shoot.index("hyrule_native( victim )")
+        refuse = shoot.index("hyrule_named_or_boss( victim )")
         self.assertLess(shoot.index("You cannot shoot at players from another room"), refuse)
         self.assertLess(refuse, shoot.index("is_safe( ch, victim )"))
 
