@@ -52124,3 +52124,45 @@
 1798501078	cmd	Astarti	5	40030	dungeon.are	standing	68	0	-	wear	'pendant oak'	You do not have that item.	-	-
 1798501079	cmd	Astarti	5	40030	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798501081	cmd	Astarti	5	40031	dungeon.are	standing	68	0	-	north		A forgotten fire shrine //   Ash drifts down from cracks in the ceiling like grey snow.  Every so // often the floor trembles, and dust sifts down.  A shrine of pale stone	-	+
+1798501082	cmd	Astarti	5	40031	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798501084	cmd	Astarti	5	40031	dungeon.are	standing	68	0	-	kill	foe	Your slash scratches a fire newt mother. // Your slash scratches a fire newt mother. // Your slash scratches a fire newt mother.	-	-
+1798501091	got	Astarti	5	40031	dungeon.are	39824	a Stout circlet of Breas	armor	5	1020	autoloot	corpse of a fire newt mother
+1798501091	got	Astarti	5	40031	dungeon.are	39837	a pale mana draught	potion	5	255	autoloot	corpse of a fire newt mother
+1798501091	coin	Astarti	5	40031	dungeon.are	+500	loot	autoloot	corpse of a fire newt mother	4252177
+1798501091	coin	Astarti	5	40031	dungeon.are	+2	loot	autoloot	corpse of a fire newt mother	4252179
+1798501091	coin	Astarti	5	40031	dungeon.are	+10	loot	(violence)	corpse of a fire newt mother	4252189
+1798501092	cmd	Astarti	5	40031	dungeon.are	standing	64	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 5 (1/18 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2220 experience, 171 quest points.	-	+
+1798501092	cmd	Astarti	5	40031	dungeon.are	standing	64	0	-	wear	'stout circlet breas'	You stop using a Sound hood. // You wear a Stout circlet of Breas on your head.	-	-
+1798501093	cmd	Astarti	5	40032	dungeon.are	standing	60	0	-	east		A ruined forge //   Embers drift past on a hot wind from somewhere deeper.  The air shimmers // with heat, and every breath burns.	-	+
+1798501094	cmd	Astarti	5	40032	dungeon.are	standing	60	0	-	kill	foe	Your slash grazes the red bat. // Your slash misses the red bat. // Your slash scratches the red bat.	-	-
+1798501097	got	Astarti	5	40032	dungeon.are	39830	a cloak	armor	5	1020	autoloot	corpse of the red bat
+1798501097	coin	Astarti	5	40032	dungeon.are	+500	loot	autoloot	corpse of the red bat	4252689
+1798501097	coin	Astarti	5	40032	dungeon.are	+2	loot	autoloot	corpse of the red bat	4252691
+1798501097	coin	Astarti	5	40032	dungeon.are	+8	loot	(violence)	corpse of the red bat	4252699
+1798501098	cmd	Astarti	5	40032	dungeon.are	standing	59	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 5 (2/18 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2336 experience, 171 quest points.	-	+
+1798501098	cmd	Astarti	5	40032	dungeon.are	standing	59	0	-	wear	cloak	You stop using a Sturdy cape. // You wear a cloak about your body.	-	-
+1798501099	cmd	Astarti	5	40033	dungeon.are	standing	59	0	-	north		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1798501100	coin	Astarti	5	40033	dungeon.are	+500	loot	autoloot	corpse of a fire newt worker	4253199
+1798501100	coin	Astarti	5	40033	dungeon.are	+2	loot	autoloot	corpse of a fire newt worker	4253201
+1798501100	coin	Astarti	5	40033	dungeon.are	+4	loot	kill	corpse of a fire newt worker	4253205
+1798501100	cmd	Astarti	5	40033	dungeon.are	standing	59	1	-	kill	foe	Your slash grazes a fire newt worker. // Your slash scratches a fire newt worker. // Your slash grazes a fire newt worker.	-	+
+1798501104	cmd	Astarti	5	40034	dungeon.are	standing	59	0	-	west		A Healing Room //   Embers drift past on a hot wind from somewhere deeper.  A broken anvil // lies half sunk in hardened slag.  This is a healing room.  Nothing is	-	+
+1798501106	cmd	Astarti	5	40034	dungeon.are	standing	59	0	-	fill	skin spring	Your container is full.	-	-
+1798501107	cmd	Astarti	5	40035	dungeon.are	standing	59	0	-	north		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
+1798501108	got	Astarti	5	40035	dungeon.are	39826	Sound boots	armor	5	510	autoloot	corpse of a fire newt priest
+1798501108	coin	Astarti	5	40035	dungeon.are	+500	loot	autoloot	corpse of a fire newt priest	4253705
+1798501108	coin	Astarti	5	40035	dungeon.are	+2	loot	autoloot	corpse of a fire newt priest	4253707
+1798501108	coin	Astarti	5	40035	dungeon.are	+6	loot	kill	corpse of a fire newt priest	4253713
+1798501108	cmd	Astarti	5	40035	dungeon.are	standing	59	2	-	kill	foe	Your slash grazes a fire newt priest. // Your slash grazes a fire newt priest. // Your slash grazes a fire newt priest.	-	+
+1798501111	cmd	Astarti	5	40035	dungeon.are	standing	59	0	-	wear	'sound boots'	You wear Sound boots on your feet.	-	-
+1798501111	cmd	Astarti	5	40036	dungeon.are	standing	59	0	-	west		A cooling lava tube //   The walls are streaked with soot in the shape of reaching hands.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1798501112	cmd	Astarti	5	40036	dungeon.are	standing	59	0	-	kill	foe	Your slash scratches a fire newt leader. // Your slash scratches a fire newt leader. // Your slash scratches a fire newt leader.	-	-
+1798501117	cmd	Astarti	5	40036	dungeon.are	fighting	59	0	fight	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn around neck>  a Warding pendant of the Bear	-	+
+1798501118	laid	-	0	0	-	2142	component	65	a dragon's scale	29221	korzath2.are	scatter
+1798501122	got	Astarti	5	40036	dungeon.are	39828	Battleworn vambraces	armor	5	510	autoloot	corpse of a fire newt leader
+1798501122	got	Astarti	5	40036	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of a fire newt leader
+1798501122	coin	Astarti	5	40036	dungeon.are	+500	loot	autoloot	corpse of a fire newt leader	4254213
+1798501122	coin	Astarti	5	40036	dungeon.are	+2	loot	autoloot	corpse of a fire newt leader	4254215
+1798501122	coin	Astarti	5	40036	dungeon.are	+8	loot	(violence)	corpse of a fire newt leader	4254223
+1798501122	cmd	Astarti	5	40036	dungeon.are	standing	62	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 5 (5/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2652 experience, 171 quest points.	-	+
+1798501123	cmd	Astarti	5	40040	dungeon.are	standing	62	0	-	north		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // air shimmers with heat, and every breath burns.	-	+
