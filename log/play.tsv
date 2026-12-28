@@ -52571,3 +52571,23 @@
 1798502075	got	Astarti	7	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An evil gish
 1798502075	coin	Astarti	7	40004	dungeon.are	+2	loot	autoloot	corpse of An evil gish	4260608
 1798502075	coin	Astarti	7	40004	dungeon.are	+12	loot	(violence)	corpse of An evil gish	4260620
+1798502083	cmd	Astarti	7	40004	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (3/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 326 experience, 0 quest points.	-	+
+1798502084	cmd	Astarti	7	40005	dungeon.are	standing	98	0	-	south		A narrow bridge over nothing //   Light bends around the corners of the room and pools on the ceiling.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798502084	cmd	Astarti	7	40005	dungeon.are	standing	98	0	-	south		An evil gish lunges into your path before you can get away! // An evil gish's magic misses you.	-	-
+1798502084	refused	Astarti	7	40005	dungeon.are	fighting	98	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798502085	cmd	Astarti	7	40005	dungeon.are	fighting	98	0	fight	bash		You SLAM into An evil gish, and send it flying! // Your bash scratches An evil gish.	-	-
+1798502087	got	Astarti	7	40005	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of An evil gish
+1798502087	coin	Astarti	7	40005	dungeon.are	+2	loot	autoloot	corpse of An evil gish	4260622
+1798502087	coin	Astarti	7	40005	dungeon.are	+8	loot	(violence)	corpse of An evil gish	4260630
+1798502091	cmd	Astarti	7	40005	dungeon.are	standing	98	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (4/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 426 experience, 0 quest points.	-	+
+1798502091	cmd	Astarti	7	40006	dungeon.are	standing	98	0	-	south		A gallery of frozen light //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798502091	cmd	Astarti	7	40007	dungeon.are	standing	98	0	-	south		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798502092	cmd	Astarti	7	40007	dungeon.are	standing	98	0	-	kill	foe	An evil gish parries your attack. // Your slash scratches An evil gish. // Your slash grazes An evil gish.	-	-
+1798502095	cmd	Astarti	7	40007	dungeon.are	fighting	98	0	fight	bash		You SLAM into An evil gish, and send it flying! // Your bash grazes An evil gish.	-	-
+1798502099	got	Astarti	7	40007	dungeon.are	39901	a flawed ruby	treasure	6	1224	autoloot	corpse of An evil gish
+1798502099	coin	Astarti	7	40007	dungeon.are	+2	loot	autoloot	corpse of An evil gish	4260632
+1798502099	coin	Astarti	7	40007	dungeon.are	+14	loot	(violence)	corpse of An evil gish	4260646
+1798502101	cmd	Astarti	7	40007	dungeon.are	standing	96	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (5/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 548 experience, 0 quest points.	-	+
+1798502101	cmd	Astarti	7	40008	dungeon.are	standing	96	0	-	south		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798502102	cmd	Astarti	7	40009	dungeon.are	standing	96	0	-	south		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798502103	cmd	Astarti	7	40009	dungeon.are	standing	96	0	-	kill	foe	Your slash scratches the mindflayer. // Your slash scratches the mindflayer. // Your slash scratches the mindflayer.	-	-
