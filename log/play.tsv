@@ -51844,3 +51844,10 @@
 1798500640	laid	-	0	0	-	2059	herb	36	a belladonna plant	2324	mahntor.are	scatter
 1798500640	laid	-	0	0	-	2060	herb	50	a head of cabbage	2370	mahntor.are	scatter
 1798500640	laid	-	0	0	-	2061	component	85	a vial of crushed tarrasque scale	800	club.are	scatter
+1798500664	cmd	Astarti	5	3700	school.are	standing	100	0	-	wake		You are already standing.	-	-
+1798500664	cmd	Astarti	5	3700	school.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798500664	cmd	Astarti	5	3700	school.are	standing	100	0	-	spells		You know no spells.	-	-
+1798500664	state	Astarti	5	3700	school.are	lvl=5 hp=74/74 mana=203/203 mv=124/124 align=0 exp=10625 coin=0 bank=0 qp=0 prac=21 train=7 stash=0/50 remorts=0
+1798500664	cmd	Astarti	5	3700	school.are	standing	100	0	-	score		| Name:      Astarti | Level:          5 | Class:     Warrior | // | Played:    0 hours | Sex:         Male | Guild:        None | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798500665	cmd	Astarti	5	3700	school.are	standing	100	0	-	practice		axe                 30%  dagger              30%  flail               25%   // mace                25%  polearm             35%  shield block         1%   // spear               30%  sword               80%  whip                30%  	-	+
+1798500665	cmd	Astarti	5	3700	school.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hard mode opens to you after your first Normal clear. // Dungeon Marks: 0 (0 of the 300 a day allows earned today).  Bounties: 0 of 3 done today, 	-	+
