@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502168
+LogO 1798502245
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  70
-Plyd 1624
+Plyd 1701
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 5 39 8
-MeleeRatio 1114 39
+SkillDamage 9 44 8
+MeleeRatio 1055 44
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 63 63 0 20815 33 20815 1 0 0 20815 2974 2 9 5 3 2 25 25 1 6 2 2 150 60 -
+DRenown 63 63 0 20815 33 20815 1 0 0 20815 2974 2 9 5 3 2 25 25 1 6 2 2 150 65 -
 DMastery ember 1
-HMV  92 124 243 281 128 142
+HMV  80 124 244 281 135 142
 NewGold 26
 NewPlat 4
-NewCopp 220
+NewCopp 290
 NewSilv 5
 BankCP 0
 IntTime 1798500574
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 61
+AchKills 66
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -85,7 +85,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502168
+LastOut  1798502245
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -97,7 +97,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 546
-Exp  18252
+Exp  18760
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -145,7 +145,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 114 281 142
-Cond 0 20 20
+Cond 0 19 19
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -173,10 +173,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  23  57   3   2    2097152          0
-AffD 'sanctuary'  23  57   0   0        128          0
-AffD 'bless'  11   9   1  18          0          0
-AffD 'bless'  11   9  -1  24          0          0
+AffD 'haste'  23  56   3   2    2097152          0
+AffD 'sanctuary'  23  56   0   0        128          0
+AffD 'bless'  10   8   1  18          0          0
+AffD 'bless'  11   8  -1  24          0          0
 End
 
 #O
@@ -186,7 +186,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 172 0 0
+Val  0 0 171 0 0
 End
 
 #O
@@ -671,6 +671,87 @@ Val  4 1 4 7 0
 ExDe battleworn mace junk provenance~ a Battleworn mace, item level 8.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 1 of The Hollow Between (run 202), 2026-12-28; serial 1798502138000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name rusted broadsword junk~
+ShD  a Rusted broadsword~
+Desc A Rusted broadsword lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  1 1 5 3 0
+ExDe rusted broadsword junk provenance~ a Rusted broadsword, item level 8.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of The Hollow Between (run 202), 2026-12-28; serial 1798502177000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name frayed sandals junk~
+ShD  Frayed sandals~
+Desc Frayed sandals lie here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe frayed sandals junk provenance~ Frayed sandals, item level 8.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of The Hollow Between (run 202), 2026-12-28; serial 1798502222000.
 ~
 End
 
