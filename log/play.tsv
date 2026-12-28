@@ -52711,3 +52711,37 @@
 1798502308	cmd	Astarti	8	40040	dungeon.are	standing	84	0	-	west		A hall of upside-down pillars //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1798502308	cmd	Astarti	8	40032	dungeon.are	standing	84	0	-	west		A Healing Room //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.  This is a healing room.	-	+
 1798502309	cmd	Astarti	8	40033	dungeon.are	standing	84	0	-	south		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798502310	cmd	Astarti	8	40033	dungeon.are	standing	84	0	-	kill	foe	Your slash grazes A poor soulless being. // Your slash scratches A poor soulless being. // Your slash grazes A poor soulless being.	-	-
+1798502312	coin	Astarti	8	40033	dungeon.are	+2	loot	autoloot	corpse of A poor soulless being	4260852
+1798502312	coin	Astarti	8	40033	dungeon.are	+8	loot	(violence)	corpse of A poor soulless being	4260860
+1798502313	cmd	Astarti	8	40033	dungeon.are	standing	83	0	-	bash		But you aren't fighting anyone!	-	-
+1798502313	cmd	Astarti	8	40033	dungeon.are	standing	83	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 8 (4/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2273 experience, 152 quest points.	-	+
+1798502314	cmd	Astarti	8	40042	dungeon.are	standing	83	0	-	east		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798502315	cmd	Astarti	8	40042	dungeon.are	standing	83	0	-	kill	foe	Your slash hits a shadow. // Your slash scratches a shadow. // Your slash scratches a shadow.	-	-
+1798502315	got	Astarti	8	40042	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of a shadow
+1798502315	coin	Astarti	8	40042	dungeon.are	+2	loot	autoloot	corpse of a shadow	4260862
+1798502315	coin	Astarti	8	40042	dungeon.are	+12	loot	(violence)	corpse of a shadow	4260874
+1798502318	cmd	Astarti	8	40042	dungeon.are	standing	83	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 8 (5/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2373 experience, 152 quest points.	-	+
+1798502318	cmd	Astarti	8	40049	dungeon.are	standing	83	0	-	south		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  Something vast // moves in the black beyond the edge, and is gone.  The stones here crumble	-	+
+1798502318	cmd	Astarti	8	40049	dungeon.are	standing	83	0	-	south		Alas, you cannot go that way.	-	-
+1798502319	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1798502322	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 8 // B) Sturdy greaves -- Common, item level 5 (worn) //                        A            B	-	+
+1798502324	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	compare	'stormbrace vambraces'	A) Stormbrace vambraces -- Rare, item level 8 (+1 hidden) // B) Gloombrace armguards -- Rare, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798502325	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	compare	'frayed sandals'	A) Frayed sandals -- Junk, item level 8 // B) Sound boots -- Common, item level 5 (worn) //                        A            B	-	+
+1798502327	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	compare	'rusted broadsword'	A) a Rusted broadsword -- Junk, item level 8 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1798502328	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	compare	'battleworn mace'	A) a Battleworn mace -- Junk, item level 8 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1798502330	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	compare	'sturdy cape'	A) a Sturdy cape -- Common, item level 7 // B) a cloak -- Magic, item level 5 (worn) //                        A            B	-	+
+1798502331	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798502332	item	Astarti	8	39800	dungeon.are	39825	Sound legguards	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798502332	item	Astarti	8	39800	dungeon.are	39826	Frayed sandals	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798502332	item	Astarti	8	39800	dungeon.are	39820	a Rusted broadsword	type=weapon level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798502332	item	Astarti	8	39800	dungeon.are	39820	a Battleworn mace	type=weapon level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798502332	item	Astarti	8	39800	dungeon.are	39830	a Sturdy cape	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798502332	coin	Astarti	8	39800	dungeon.are	+3978	other	salvage	-	4264852
+1798502332	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 5 pieces: 39s 78c.	-	-
+1798502332	cmd	Astarti	8	39800	dungeon.are	standing	83	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798502332	area	Astarti	8	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	279	walkto
+1798502339	coin	Astarti	8	4208	dresden_xmas.are	-750000	spent	heal	-	3514852
+1798502339	cmd	Astarti	8	4208	dresden_xmas.are	standing	83	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798502343	cmd	Astarti	8	4207	dresden_xmas.are	standing	83	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798502344	cmd	Astarti	8	4202	dresden_xmas.are	standing	83	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
