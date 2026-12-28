@@ -52591,3 +52591,20 @@
 1798502101	cmd	Astarti	7	40008	dungeon.are	standing	96	0	-	south		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
 1798502102	cmd	Astarti	7	40009	dungeon.are	standing	96	0	-	south		A chamber of silent bells //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
 1798502103	cmd	Astarti	7	40009	dungeon.are	standing	96	0	-	kill	foe	Your slash scratches the mindflayer. // Your slash scratches the mindflayer. // Your slash scratches the mindflayer.	-	-
+1798502106	cmd	Astarti	7	40009	dungeon.are	fighting	96	0	fight	bash		You SLAM into the mindflayer, and send it flying! // Your bash scratches the mindflayer.	-	-
+1798502111	cmd	Astarti	7	40009	dungeon.are	fighting	94	0	fight	bash		You SLAM into the mindflayer, and send it flying! // Your bash grazes the mindflayer.	-	-
+1798502114	got	Astarti	7	40009	dungeon.are	39837	a pale mana draught	potion	7	357	autoloot	corpse of the mindflayer
+1798502114	coin	Astarti	7	40009	dungeon.are	+2	loot	autoloot	corpse of the mindflayer	4260648
+1798502114	coin	Astarti	7	40009	dungeon.are	+14	loot	(violence)	corpse of the mindflayer	4260662
+1798502117	cmd	Astarti	7	40009	dungeon.are	standing	94	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (6/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 670 experience, 0 quest points.	-	+
+1798502118	cmd	Astarti	7	40010	dungeon.are	standing	94	0	-	south		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798502118	cmd	Astarti	7	40011	dungeon.are	standing	94	0	-	south		A spiral of hanging stones //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.  A faint	-	+
+1798502119	cmd	Astarti	7	40011	dungeon.are	standing	94	0	-	kill	foe	Your slash grazes the shadow. // Your slash grazes the shadow. // Your slash grazes the shadow.	-	-
+1798502120	coin	Astarti	7	40011	dungeon.are	+2	loot	autoloot	corpse of the shadow	4260664
+1798502120	coin	Astarti	7	40011	dungeon.are	+8	loot	(violence)	corpse of the shadow	4260672
+1798502122	cmd	Astarti	7	40011	dungeon.are	standing	92	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 7 (7/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 770 experience, 0 quest points.	-	+
+1798502122	cmd	Astarti	7	40012	dungeon.are	standing	92	0	-	west		A floating causeway of black stone //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.  A faint	-	+
+1798502122	cmd	Astarti	7	40012	dungeon.are	standing	92	0	-	west		A champion poor soulless being lunges into your path before you can get away! // A champion poor soulless being scratches you.	-	-
+1798502123	cmd	Astarti	7	40012	dungeon.are	fighting	90	0	fight	bash		You SLAM into a champion poor soulless being, and send it flying! // Your bash scratches a champion poor soulless being.	-	-
+1798502126	laid	-	0	0	-	937	herb	42	a marjoram plant	9555	newthalo.are	scatter
+1798502129	cmd	Astarti	7	40012	dungeon.are	fighting	91	0	fight	bash		You SLAM into a champion poor soulless being, and send it flying! // Your bash scratches a champion poor soulless being.	-	-
