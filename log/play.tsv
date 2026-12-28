@@ -52319,3 +52319,17 @@
 1798501339	cmd	Astarti	6	40078	dungeon.are	standing	83	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 6 (9/17 cleared), 231 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798501339	cmd	Astarti	6	40079	dungeon.are	standing	83	0	-	west		A stair going down //   A broken anvil lies half sunk in hardened slag.  The stone underfoot is // warm, and in places hot to the touch.  Steps of black glass lead down	-	+
 1798501340	cmd	Astarti	6	40079	dungeon.are	standing	83	0	-	kill	foe	Your slash grazes Sorrel Shield of the Deep. // Your slash misses Sorrel Shield of the Deep. // Your slash grazes Sorrel Shield of the Deep.	-	-
+1798501392	got	Astarti	6	40079	dungeon.are	39824	Embercrown of Draga	armor	6	3672	autoloot	corpse of Sorrel Shield of the Deep
+1798501392	achieved	Astarti	6	40079	dungeon.are	loot-epic	20	115	autoloot
+1798501392	coin	Astarti	6	40079	dungeon.are	+600	loot	autoloot	corpse of Sorrel Shield of the Deep	4267290
+1798501392	coin	Astarti	6	40079	dungeon.are	+1	loot	autoloot	corpse of Sorrel Shield of the Deep	4267291
+1798501392	coin	Astarti	6	40079	dungeon.are	+12	loot	(violence)	corpse of Sorrel Shield of the Deep	4267303
+1798501392	cmd	Astarti	6	40079	dungeon.are	standing	68	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 6 (10/17 cleared), 230 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1798501393	cmd	Astarti	6	40090	dungeon.are	standing	68	0	-	down		Found for you: Moth-eaten gloves. // About the same as an empty slot. // Found for you: Plain gauntlets.	-	+
+1798501394	cmd	Astarti	6	40090	dungeon.are	standing	68	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798501396	cmd	Astarti	6	40091	dungeon.are	standing	68	0	-	east		A Healing Room //   A broken anvil lies half sunk in hardened slag.  Ash drifts down from // cracks in the ceiling like grey snow.  This is a healing room.  Nothing	-	+
+1798501397	cmd	Astarti	6	40091	dungeon.are	standing	68	0	-	fill	skin spring	Your container is full.	-	-
+1798501398	cmd	Astarti	6	40092	dungeon.are	standing	68	0	-	east		A chamber of cracked basalt //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1798501399	cmd	Astarti	6	40092	dungeon.are	standing	68	0	-	kill	foe	Your slash misses a fire newt worker. // Your slash scratches a fire newt worker. // Your slash grazes a fire newt worker.	-	-
+1798501404	laid	-	0	0	-	2216	herb	37	a sprig of catnip	318	plains.are	scatter
+1798501404	laid	-	0	0	-	2217	herb	43	a sprig of hyssop	314	plains.are	scatter

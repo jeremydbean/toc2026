@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798501332
+LogO 1798501404
 Vers 4
 Prom ~
 Race dwarf~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 FeatUsed 114
-FeatHint 32
+FeatHint 544
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 1
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 799
+Plyd 871
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 23 6
-MeleeRatio 1044 23
+SkillDamage 0 24 6
+MeleeRatio 1022 24
 Scro 22
 Room 39800
 Dungeon 201 1798501952 0 0 0
-DRenown 38 38 0 20815 8 0 1 0 0 20815 2974 2 9 5 2 2 25 25 1 6 2 2 150 40 -
-HMV  83 96 211 228 107 130
+DRenown 38 38 0 20815 8 0 1 0 0 20815 2974 2 9 5 2 2 25 25 1 6 2 2 150 42 -
+HMV  70 97 212 228 114 130
 NewGold 25
 NewPlat 4
-NewCopp 284
-NewSilv 146
+NewCopp 303
+NewSilv 170
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 41
+AchKills 43
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -64,17 +64,19 @@ Achv four-denominations 1798500906
 Achv wings-of-mercy 1798500638
 Achv loot-magic 1798500795
 Achv loot-rare 1798501308
+Achv loot-epic 1798501392
 Achv gem-first 1798501131
 Achv bounty-first 1798501131
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount dungeon-floors 2
+AchCount dungeon-epics 1
 AchCount dungeon-bounties 1
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 29304 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798501332
+LastOut  1798501404
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -85,8 +87,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 319
-Exp  15300
+QuestPnts 425
+Exp  15676
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -123,7 +125,7 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   4
+Hit   2
 Dam   3
 ACs 78 78 78 82
 Attr 17 13 12 12 15 9
@@ -134,7 +136,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 87 228 130
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -158,11 +160,9 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'luck'   6   3   2  26          0          0
-AffD 'bless'   5   0   1  19          0          0
-AffD 'bless'   3   0   2  18          0          0
-AffD 'sanctuary'  27  58   0   0        128          0
-AffD 'haste'  28  58   3   2    2097152          0
+AffD 'luck'   6   2   2  26          0          0
+AffD 'sanctuary'  27  59   0   0        128          0
+AffD 'haste'  27  59   3   2    2097152          0
 End
 
 #O
@@ -172,7 +172,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 186 0 0
+Val  0 0 185 0 0
 End
 
 #O
@@ -632,7 +632,7 @@ Name grim band oak magic~
 ShD  a Grim band of the Oak~
 Desc A Grim band of the Oak lies here.~
 ExtF 64
-Wear -1
+Wear 1
 Lev  6
 Cost 1224
 Cond 100
@@ -642,6 +642,45 @@ Affect -1 6 -1 1 13 0 0
 ExDe grim band oak magic provenance~ a Grim band of the Oak, item level 6.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501332000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cape magic~
+ShD  a cape~
+Desc A cape lies here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+ExDe cape magic provenance~ a cape, item level 6.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501338000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name embercrown draga helm epic~
+ShD  Embercrown of Draga~
+Desc Embercrown of Draga lies here.~
+ExtF 192
+Wear -1
+Lev  6
+Cost 3672
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 324 -1 -1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe embercrown draga helm epic provenance~ Embercrown of Draga, item level 6.
+Quality: epic; made for a warrior.
+Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501392000.
 ~
 End
 
