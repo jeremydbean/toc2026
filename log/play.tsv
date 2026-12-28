@@ -52194,3 +52194,22 @@
 1798501142	cmd	Astarti	6	40042	dungeon.are	standing	51	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798501144	cmd	Astarti	6	40043	dungeon.are	standing	89	0	-	east		A cinder-strewn gallery //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
 1798501145	cmd	Astarti	6	40043	dungeon.are	standing	89	0	-	kill	foe	Your slash scratches the red bat. // Your slash scratches the red bat. // Your slash misses the red bat.	-	-
+1798501152	got	Astarti	6	40043	dungeon.are	39820	a Frayed chain flail	weapon	6	612	autoloot	corpse of the red bat
+1798501152	coin	Astarti	6	40043	dungeon.are	+500	loot	autoloot	corpse of the red bat	4256251
+1798501152	coin	Astarti	6	40043	dungeon.are	+2	loot	autoloot	corpse of the red bat	4256253
+1798501152	coin	Astarti	6	40043	dungeon.are	+10	loot	(violence)	corpse of the red bat	4256263
+1798501152	cmd	Astarti	6	40043	dungeon.are	standing	84	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 5 (9/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3120 experience, 171 quest points.	-	+
+1798501153	cmd	Astarti	6	40044	dungeon.are	standing	84	0	-	east		A hall of black glass //   A channel of molten rock glows sullen red along one wall.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1798501154	cmd	Astarti	6	40045	dungeon.are	standing	84	0	-	south		A smoking fissure //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798501155	got	Astarti	6	40045	dungeon.are	39837	a pale mana draught	potion	6	306	autoloot	corpse of a fire newt general
+1798501155	coin	Astarti	6	40045	dungeon.are	+500	loot	autoloot	corpse of a fire newt general	4256763
+1798501155	coin	Astarti	6	40045	dungeon.are	+2	loot	autoloot	corpse of a fire newt general	4256765
+1798501155	coin	Astarti	6	40045	dungeon.are	+2	loot	kill	corpse of a fire newt general	4256767
+1798501155	cmd	Astarti	6	40045	dungeon.are	standing	84	2	-	kill	foe	Your slash scratches a fire newt general. // Your slash scratches a fire newt general. // Your slash grazes a fire newt general.	-	+
+1798501160	cmd	Astarti	6	40046	dungeon.are	standing	84	0	-	east		A smoking corridor //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.  Vents in the	-	+
+1798501161	cmd	Astarti	6	40046	dungeon.are	standing	84	0	-	kill	foe	Your slash grazes a fire newt worker. // Your slash scratches a fire newt worker. // Your slash misses a fire newt worker.	-	-
+1798501164	coin	Astarti	6	40046	dungeon.are	+500	loot	autoloot	corpse of a fire newt worker	4257267
+1798501164	coin	Astarti	6	40046	dungeon.are	+2	loot	autoloot	corpse of a fire newt worker	4257269
+1798501164	coin	Astarti	6	40046	dungeon.are	+6	loot	(violence)	corpse of a fire newt worker	4257275
+1798501165	laid	-	0	0	-	2162	herb	51	a piece of kelp	29470	world.are	scatter
+1798501165	laid	-	0	0	-	2163	herb	51	a piece of kelp	29446	world.are	scatter

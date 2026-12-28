@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798501140
+LogO 1798501165
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 607
+Plyd 632
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 15 5
-MeleeRatio 1112 15
+SkillDamage 0 16 6
+MeleeRatio 1127 16
 Scro 22
 Room 39800
 Dungeon 201 1798501952 0 0 0
-DRenown 34 34 0 20815 4 0 1 0 0 20815 2974 2 9 5 1 2 25 25 1 6 1 2 150 25 -
-HMV  47 92 203 228 75 130
+DRenown 34 34 0 20815 4 0 1 0 0 20815 2974 2 9 5 1 2 25 25 1 6 1 2 150 29 -
+HMV  78 92 204 228 83 130
 NewGold 25
 NewPlat 4
-NewCopp 139
-NewSilv 51
+NewCopp 175
+NewSilv 71
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 26
+AchKills 30
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -72,7 +72,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 29304 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798501140
+LastOut  1798501165
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -84,7 +84,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 181
-Exp  13629
+Exp  13945
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -132,7 +132,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 87 228 130
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -156,10 +156,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'   5   4   1  19          0          0
-AffD 'bless'   4   4   2  18          0          0
-AffD 'sanctuary'  27  59   0   0        128          0
-AffD 'haste'  29  59   3   2    2097152          0
+AffD 'bless'   5   3   1  19          0          0
+AffD 'bless'   4   3   2  18          0          0
+AffD 'sanctuary'  27  58   0   0        128          0
+AffD 'haste'  29  58   3   2    2097152          0
 End
 
 #O
@@ -169,7 +169,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 190 0 0
+Val  0 0 189 0 0
 End
 
 #O
@@ -479,21 +479,6 @@ ExDe battleworn vambraces junk provenance~ Battleworn vambraces, item level 5.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39901
 Nest 0
 Wear -1
@@ -501,6 +486,39 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed chain flail junk~
+ShD  a Frayed chain flail~
+Desc A Frayed chain flail lies here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  6 1 6 8 0
+ExDe frayed chain flail junk provenance~ a Frayed chain flail, item level 6.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of The Ember Deep (run 201), 2026-12-28; serial 1798501152000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
