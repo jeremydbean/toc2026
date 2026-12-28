@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798501118
+LogO 1798501140
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,24 +24,24 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 5
+Levl 6
 Tru  70
-Plyd 585
+Plyd 607
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 13 5
-MeleeRatio 1122 13
+SkillDamage 0 15 5
+MeleeRatio 1112 15
 Scro 22
 Room 39800
 Dungeon 201 1798501952 0 0 0
-DRenown 4 4 0 20815 4 0 0 0 0 20815 2974 0 9 5 1 2 25 22 1 6 1 2 150 22 -
-HMV  50 79 203 203 78 124
+DRenown 34 34 0 20815 4 0 1 0 0 20815 2974 2 9 5 1 2 25 25 1 6 1 2 150 25 -
+HMV  47 92 203 228 75 130
 NewGold 25
 NewPlat 4
-NewCopp 113
-NewSilv 36
+NewCopp 139
+NewSilv 51
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 23
+AchKills 26
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -63,13 +63,16 @@ Achv carry-one-platinum 1798500906
 Achv four-denominations 1798500906
 Achv wings-of-mercy 1798500638
 Achv loot-magic 1798500795
+Achv gem-first 1798501131
+Achv bounty-first 1798501131
 Achv rare-elite 1798501016
 AchCount dungeon-floors 1
+AchCount dungeon-bounties 1
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 29304 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798501118
+LastOut  1798501140
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -80,8 +83,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 171
-Exp  13161
+QuestPnts 181
+Exp  13629
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -111,6 +114,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
+Prac 4
+Trai 2
 Tutorial 1 1771327
 TutSchool 1
 HeraldPamphlet 1
@@ -122,11 +127,11 @@ ACs 83 83 83 87
 Attr 17 13 12 12 15 9
 AMod 1 10 10 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Soldier~
+Titl  the Warrior~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 74 203 124
+HMVP 87 228 130
 Cond 0 38 38
 Alias / who~
 Alias ] recall~
@@ -453,6 +458,49 @@ ExDe sound boots common provenance~ Sound boots, item level 5.
 Quality: common; made for a warrior.
 Found by Astarti on floor 2 of The Ember Deep (run 201), 2026-12-28; serial 1798501108000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name battleworn vambraces junk~
+ShD  Battleworn vambraces~
+Desc Battleworn vambraces lie here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe battleworn vambraces junk provenance~ Battleworn vambraces, item level 5.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of The Ember Deep (run 201), 2026-12-28; serial 1798501122000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
