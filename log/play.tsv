@@ -52272,3 +52272,26 @@
 1798501290	coin	Astarti	6	40071	dungeon.are	+8	loot	(violence)	corpse of a fire newt guard	4262446
 1798501290	cmd	Astarti	6	40071	dungeon.are	standing	86	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 6 (4/17 cleared), 232 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798501291	cmd	Astarti	6	40072	dungeon.are	standing	86	0	-	north		A smoking fissure //   The stink of sulphur hangs heavy here.  Embers drift past on a hot wind // from somewhere deeper.	-	+
+1798501292	cmd	Astarti	6	40072	dungeon.are	standing	86	0	-	kill	foe	A champion fire newt leader parries your attack. // Your slash misses a champion fire newt leader. // Your slash scratches a champion fire newt leader.	-	-
+1798501308	achieved	Astarti	6	40072	dungeon.are	champion-pack	10	85	(violence)
+1798501308	coin	Astarti	6	40072	dungeon.are	+600	loot	autoloot	corpse of a champion fire newt leader	4263046
+1798501308	got	Astarti	6	40072	dungeon.are	39828	Gloombrace armguards	armor	6	2448	autoloot	corpse of a champion fire newt leader
+1798501308	achieved	Astarti	6	40072	dungeon.are	loot-rare	10	95	autoloot
+1798501308	got	Astarti	6	40072	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of a champion fire newt leader
+1798501308	coin	Astarti	6	40072	dungeon.are	+2	loot	autoloot	corpse of a champion fire newt leader	4263048
+1798501308	coin	Astarti	6	40072	dungeon.are	+12	loot	(violence)	corpse of a champion fire newt leader	4263060
+1798501308	cmd	Astarti	6	40072	dungeon.are	fighting	84	0	fight	wear	'gloombrace armguards'	You stop using vambraces. // You wear Gloombrace armguards on your arms.	-	-
+1798501308	cmd	Astarti	6	40072	dungeon.are	fighting	84	0	fight	wear	'gloombrace armguards'	You do not have that item.	-	-
+1798501320	got	Astarti	6	40072	dungeon.are	39834	a Warding pendant of Breas	armor	6	1224	autoloot	corpse of a fire newt guard
+1798501320	coin	Astarti	6	40072	dungeon.are	+600	loot	autoloot	corpse of a fire newt guard	4263660
+1798501320	coin	Astarti	6	40072	dungeon.are	+2	loot	autoloot	corpse of a fire newt guard	4263662
+1798501320	coin	Astarti	6	40072	dungeon.are	+8	loot	(violence)	corpse of a fire newt guard	4263670
+1798501320	cmd	Astarti	6	40072	dungeon.are	standing	84	0	-	dungeon		The Ember Deep, floor 3 of 4 at level 6 (6/17 cleared), 231 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798501320	cmd	Astarti	6	40072	dungeon.are	standing	84	0	-	wear	'warding pendant breas'	You wear a Warding pendant of Breas around your neck.	-	-
+1798501321	cmd	Astarti	6	40073	dungeon.are	standing	81	0	-	east		A ledge above glowing rock //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1798501322	cmd	Astarti	6	40076	dungeon.are	standing	81	0	-	east		A ruined forge //   Red light pulses dimly through cracks in the rock.  Ash drifts down from // cracks in the ceiling like grey snow.	-	+
+1798501324	got	Astarti	6	40076	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of the fire bat
+1798501324	coin	Astarti	6	40076	dungeon.are	+600	loot	autoloot	corpse of the fire bat	4264270
+1798501324	coin	Astarti	6	40076	dungeon.are	+2	loot	autoloot	corpse of the fire bat	4264272
+1798501324	coin	Astarti	6	40076	dungeon.are	+4	loot	kill	corpse of the fire bat	4264276
+1798501324	cmd	Astarti	6	40076	dungeon.are	standing	81	2	-	kill	foe	Your slash scratches the fire bat. // Your slash grazes the fire bat. // Your slash grazes the fire bat.	-	+
