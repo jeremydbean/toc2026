@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502020
+LogO 1798502056
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 1476
+Plyd 1512
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,14 +35,14 @@ SkillDamage 0 31 7
 MeleeRatio 1131 31
 Scro 22
 Room 39800
-Dungeon 0 1798501952 0 0 814
+Dungeon 202 1798503256 0 0 814
 DRenown 63 63 0 20815 33 20815 1 0 0 20815 2974 2 9 5 2 2 25 25 1 6 2 2 150 50 -
 DMastery ember 1
-HMV  110 110 238 254 136 136
-NewGold 28
+HMV  110 110 238 254 106 136
+NewGold 26
 NewPlat 4
 NewCopp 82
-NewSilv 15
+NewSilv 5
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -82,10 +82,10 @@ AchCount dungeon-bosses 1
 AchCount dungeon-epics 1
 AchCount dungeon-bounties 1
 AchSet areas 246530360 1103516333 1674073230 ~
-AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
-AchSet bestiary-seen 2434-2435 4400 4449 4451 4458 4468 ~
-AchSet bestiary-holiday-seen 202434-202435 204449 204451 204458 204468 ~
-LastOut  1798502020
+AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
+AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
+AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
+LastOut  1798502056
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -545,6 +545,26 @@ Cond 100
 Repd 0
 Val  7 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 3042
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 0
+Spell 1 'word of recall'
+End
+
+#O
+Vnum 3042
+Nest 0
+Wear -1
+Cost 10000
+Cond 100
+Repd 0
+Spell 1 'word of recall'
 End
 
 #END
