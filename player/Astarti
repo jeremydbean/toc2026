@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798500692
+LogO 1798500700
 Vers 4
 Prom ~
 Race dwarf~
@@ -25,7 +25,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 159
+Plyd 167
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -59,7 +59,7 @@ AchSet areas 1103516333 1674073230 ~
 AchSet rooms 2401 2404-2405 2427 3700 4201-4202 4207 4649 ~
 AchSet bestiary-seen 2434 4468 ~
 AchSet bestiary-holiday-seen 202434 204468 ~
-LastOut  1798500692
+LastOut  1798500700
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -100,8 +100,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 21
-Trai 5
+Prac 6
+Trai 3
 Tutorial 1 1705759
 TutSchool 1
 Save  -1
@@ -119,15 +119,17 @@ LLev 0
 HMVP 74 203 124
 Cond 0 45 45
 Alias / who~
+Alias ] recall~
 Sk 30 'axe'
-Sk 30 'dagger'
-Sk 25 'flail'
-Sk 25 'mace'
+Sk 75 'dagger'
+Sk 75 'flail'
+Sk 75 'mace'
 Sk 35 'polearm'
 Sk 1 'shield block'
 Sk 30 'spear'
 Sk 80 'sword'
-Sk 30 'whip'
+Sk 75 'whip'
+Sk 1 'archery'
 Sk 1 'bash'
 Sk 1 'disarm'
 Sk 1 'kick'

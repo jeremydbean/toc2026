@@ -51881,3 +51881,20 @@
 1798500694	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice		axe                 30%  dagger              30%  flail               25%   // mace                25%  polearm             35%  spear               30%   // sword               80%  whip                30%  	-	+
 1798500696	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	mace max	You are now learned at mace.	-	-
 1798500697	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	flail max	You are now learned at flail.	-	-
+1798500698	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	whip max	You are now learned at whip.	-	-
+1798500700	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	dagger max	You are now learned at dagger.	-	-
+1798500700	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	11	-	set	char self guild warrior	Your Guild is now warrior.	-	-
+1798500701	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	who		[ 5 Dwarf   W/W   ] Astarti the Soldier // Players found: 1	-	-
+1798500701	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	spear max	You are now learned at spear.	-	-
+1798500702	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	axe max	You practice axe 3 times, to 66%.	-	-
+1798500703	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice	polearm max	You have no practice sessions left.	-	-
+1798500705	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1798500705	cmd	Astarti	5	2405	dresden_xmas.are	standing	100	0	-	practice		axe                 66%  dagger              75%  flail               75%   // mace                75%  polearm             35%  spear               75%   // sword               80%  whip                75%  	-	+
+1798500706	cmd	Astarti	5	2401	dresden_xmas.are	standing	100	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798500707	cmd	Astarti	5	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798500708	area	Astarti	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798500708	cmd	Astarti	5	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798500710	area	Astarti	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798500710	cmd	Astarti	5	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798500712	cmd	Astarti	5	2401	dresden_xmas.are	standing	100	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798500713	cmd	Astarti	5	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
