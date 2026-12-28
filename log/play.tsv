@@ -52068,3 +52068,19 @@
 1798500906	achieved	Astarti	5	29304	korzath2.are	four-denominations	10	50	at
 1798500906	area	Astarti	5	4649	dresden_xmas.are	korzath2.are	dresden_xmas.are	0	at
 1798500906	cmd	Astarti	5	4649	dresden_xmas.are	standing	86	1	-	at	healer heal poison	                    ACHIEVEMENT EARNED // Walking Wallet  +5 points // Carry coins worth at least 1 platinum.	-	+
+1798500928	cmd	Astarti	5	4649	dresden_xmas.are	standing	86	0	-	look		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798500928	area	Astarti	5	39800	dungeon.are	dresden_xmas.are	dungeon.are	22	east
+1798500928	cmd	Astarti	5	39800	dungeon.are	standing	86	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798500929	cmd	Astarti	5	40016	dungeon.are	standing	86	0	-	dungeon	return	You step back through your portal. // A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  The walls are	-	+
+1798500932	cmd	Astarti	5	40016	dungeon.are	standing	86	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798500944	coin	Astarti	5	40016	dungeon.are	+2	loot	autoloot	corpse of a fire newt guard	4250608
+1798500944	coin	Astarti	5	40016	dungeon.are	+8	loot	(violence)	corpse of a fire newt guard	4250616
+1798500945	cmd	Astarti	5	40016	dungeon.are	standing	82	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 5 (13/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1360 experience, 0 quest points.	-	+
+1798500946	got	Astarti	5	40016	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798500946	cmd	Astarti	5	40016	dungeon.are	standing	82	0	-	get	all	You get a tattered dungeon map.	-	-
+1798500947	cmd	Astarti	5	40017	dungeon.are	standing	82	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A ledge above glowing rock	-	+
+1798500947	anomaly	Astarti	5	40017	dungeon.are	coin jump	4250010 copper in one tick, 510 a kill
+1798500947	laid	-	0	0	-	2109	herb	47	a sprig of saffron	1545	gnome.are	scatter
+1798500947	laid	-	0	0	-	2110	herb	44	a sprig of aconite	1526	gnome.are	scatter
+1798500947	laid	-	0	0	-	2111	component	71	a goblin's finger	4451	dresden_xmas.are	scatter
+1798500948	cmd	Astarti	5	40017	dungeon.are	standing	89	0	-	kill	foe	Your slash scratches the red bat. // Your slash scratches the red bat. // Your slash scratches the red bat.	-	-

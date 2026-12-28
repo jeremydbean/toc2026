@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798500901
+LogO 1798500947
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,21 +26,21 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 368
+Plyd 414
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 4 5
-MeleeRatio 1410 4
+SkillDamage 0 5 5
+MeleeRatio 1270 5
 Scro 22
-Room 4649
+Room 39800
 Dungeon 201 1798501952 0 0 0
-DRenown 0 0 0 20815 0 0 0 0 0 20815 2974 0 9 5 0 2 25 12 1 6 0 2 150 12 -
-HMV  64 74 203 203 42 124
-NewGold 0
-NewPlat 0
-NewCopp 6
+DRenown 0 0 0 20815 0 0 0 0 0 20815 2974 0 9 5 0 2 25 13 1 6 0 2 150 13 -
+HMV  66 74 203 203 52 124
+NewGold 25
+NewPlat 4
+NewCopp 16
 NewSilv 6
 BankCP 0
 IntTime 1798500574
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 12
+AchKills 13
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -59,13 +59,15 @@ AchTriforce 0
 Achv level-5 1798500618
 Achv first-kill 1798500764
 Achv visit-mud-school 1798500551
+Achv carry-one-platinum 1798500906
+Achv four-denominations 1798500906
 Achv wings-of-mercy 1798500638
 Achv loot-magic 1798500795
-AchSet areas 1103516333 1674073230 ~
-AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 ~
+AchSet areas 246530360 1103516333 1674073230 ~
+AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 29304 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798500901
+LastOut  1798500947
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -76,7 +78,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  11881
+Exp  11985
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -122,7 +124,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 74 203 124
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -146,11 +148,11 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'   4   1   0   0          0          0
-AffD 'bless'   5   8   1  19          0          0
-AffD 'bless'   5   8   2  18          0          0
-AffD 'sanctuary'  28  58   0   0        128          0
-AffD 'haste'  29  58   3   2    2097152          0
+AffD 'poison'   5   1   0   0          0          0
+AffD 'bless'   5   7   1  19          0          0
+AffD 'bless'   4   7   2  18          0          0
+AffD 'sanctuary'  28  57   0   0        128          0
+AffD 'haste'  29  57   3   2    2097152          0
 End
 
 #O
@@ -160,7 +162,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 194 0 0
+Val  0 0 193 0 0
 End
 
 #O
