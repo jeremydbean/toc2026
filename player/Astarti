@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798500618
+LogO 1798500640
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,14 +24,14 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 85
+Plyd 107
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
 Scro 22
 Room 3700
-HMV  20 74 100 203 100 124
+HMV  74 74 203 203 124 124
 NewGold 0
 NewPlat 0
 NewCopp 0
@@ -52,9 +52,10 @@ AchCompass 0
 AchTriforce 0
 Achv level-5 1798500618
 Achv visit-mud-school 1798500551
+Achv wings-of-mercy 1798500638
 AchSet areas 1103516333 ~
 AchSet rooms 3700 ~
-LastOut  1798500618
+LastOut  1798500640
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -97,9 +98,8 @@ Color 18 12
 Pos  8
 Prac 21
 Trai 7
-Tutorial 1 1048587
+Tutorial 1 1574171
 TutSchool 1
-TutPending 525584
 Save  -1
 Alig  0
 Hit   2
@@ -113,7 +113,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 74 203 124
-Cond 0 47 47
+Cond 0 46 46
 Sk 30 'axe'
 Sk 30 'dagger'
 Sk 25 'flail'
@@ -141,7 +141,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 199 0 0
+Val  0 0 198 0 0
 End
 
 #O
