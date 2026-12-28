@@ -51829,3 +51829,13 @@
 1798500594	cmd	Astarti	1	3700	school.are	standing	100	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on body>      a sub issue vest	-	+
 1798500598	cmd	Astarti	1	3700	school.are	standing	100	2	-	vnum	mud school dip	No mobiles by that name. // No objects by that name.	-	-
 1798500603	cmd	Astarti	1	3700	school.are	standing	100	2	-	vnum	diploma	No mobiles by that name. // [ 3715] a mud school diploma	-	-
+1798500609	got	Astarti	1	3700	school.are	3715	a mud school diploma	treasure	0	0	load	-
+1798500609	cmd	Astarti	1	3700	school.are	standing	100	0	-	load	obj 3715	You create a mud school diploma.	-	-
+1798500612	cmd	Astarti	1	3700	school.are	standing	100	0	-	wear	mud	You do not have that item.	-	-
+1798500615	cmd	Astarti	1	3700	school.are	standing	100	0	-	wear	dip	You hold a mud school diploma in your hands.	-	-
+1798500618	level	Astarti	2	3700	school.are	1	2	W	0	0	-1	advance
+1798500618	level	Astarti	3	3700	school.are	2	3	W	0	0	0	advance
+1798500618	level	Astarti	4	3700	school.are	3	4	W	0	0	0	advance
+1798500618	achieved	Astarti	5	3700	school.are	level-5	5	10	advance
+1798500618	level	Astarti	5	3700	school.are	4	5	W	0	0	0	advance
+1798500618	cmd	Astarti	5	3700	school.are	standing	100	23	-	advance	self 5	Astarti is now level 5. // **** OOOOHHHHHHHHHH  YYYYEEEESSS **** // You raise a level!!  Your gain is: 14/34 hp, 25/125 m, 6/106 end 4/9 prac.	-	+
