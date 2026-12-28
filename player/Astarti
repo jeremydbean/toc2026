@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798501002
+LogO 1798501076
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 469
+Plyd 543
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 7 5
-MeleeRatio 1266 7
+SkillDamage 0 11 5
+MeleeRatio 1067 11
 Scro 22
 Room 39800
 Dungeon 201 1798501952 0 0 0
-DRenown 0 0 0 20815 0 0 0 0 0 20815 2974 0 9 5 0 2 25 15 1 6 0 2 150 15 -
-HMV  44 74 203 203 62 124
+DRenown 4 4 0 20815 4 0 0 0 0 20815 2974 0 9 5 1 2 25 18 1 6 1 2 150 18 -
+HMV  51 74 203 203 73 124
 NewGold 25
 NewPlat 4
-NewCopp 38
-NewSilv 6
+NewCopp 77
+NewSilv 16
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 15
+AchKills 19
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -63,11 +63,13 @@ Achv carry-one-platinum 1798500906
 Achv four-denominations 1798500906
 Achv wings-of-mercy 1798500638
 Achv loot-magic 1798500795
+Achv rare-elite 1798501016
+AchCount dungeon-floors 1
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 29304 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798501002
+LastOut  1798501076
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -78,7 +80,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-Exp  12211
+QuestPnts 171
+Exp  12709
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -115,7 +118,7 @@ Save  -1
 Alig  0
 Hit   4
 Dam   3
-ACs 87 87 87 91
+ACs 83 83 83 87
 Attr 17 13 12 12 15 9
 AMod 1 10 10 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -124,7 +127,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 74 203 124
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -148,11 +151,10 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'poison'   4   0   0   0          0          0
-AffD 'bless'   5   6   1  19          0          0
-AffD 'bless'   4   6   2  18          0          0
-AffD 'sanctuary'  28  56   0   0        128          0
-AffD 'haste'  29  56   3   2    2097152          0
+AffD 'bless'   5   5   1  19          0          0
+AffD 'bless'   4   5   2  18          0          0
+AffD 'sanctuary'  27  55   0   0        128          0
+AffD 'haste'  29  55   3   2    2097152          0
 End
 
 #O
@@ -162,7 +164,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 192 0 0
+Val  0 0 191 0 0
 End
 
 #O
@@ -170,7 +172,7 @@ Vnum 3703
 Nest 0
 Wear 5
 Cost 0
-Cond 100
+Cond 99
 Repd 0
 End
 
@@ -309,21 +311,6 @@ ExDe sound hood common provenance~ a Sound hood, item level 5.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  5
-Cost 255
-Cond 100
-Repd 0
-Val  5 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name warding pendant bear magic~
@@ -358,6 +345,42 @@ Cond 100
 Repd 0
 Val  5 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name sturdy greaves common~
+ShD  Sturdy greaves~
+Desc Sturdy greaves lie here.~
+Wear 7
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy greaves common provenance~ Sturdy greaves, item level 5.
+Quality: common; made for a mage.
+Found by Astarti on floor 1 of The Ember Deep (run 201), 2026-12-28; serial 1798501016000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name moth-eaten pendant junk~
+ShD  a Moth-eaten pendant~
+Desc A Moth-eaten pendant lies here.~
+Wear -1
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 5.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of The Ember Deep (run 201), 2026-12-28; serial 1798501076000.
+~
 End
 
 #END
