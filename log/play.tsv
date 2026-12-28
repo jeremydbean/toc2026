@@ -52392,3 +52392,108 @@
 1798501524	laid	-	0	0	-	2236	herb	52	an asparagus shoot	7735	ultima.are	scatter
 1798501524	laid	-	0	0	-	2237	herb	43	a sprig of hyssop	7754	ultima.are	scatter
 1798501524	laid	-	0	0	-	2238	component	62	a nightmare's hoof clipping	5132	drow1.are	scatter
+1798501566	achieved	Astarti	7	40103	dungeon.are	dungeon-first	5	120	(violence)
+1798501566	achieved	Astarti	7	40103	dungeon.are	boss-first	5	125	(violence)
+1798501566	achieved	Astarti	7	40103	dungeon.are	theme-ember	10	135	(violence)
+1798501566	achieved	Astarti	7	40103	dungeon.are	deathless	15	150	(violence)
+1798501566	achieved	Astarti	7	40103	dungeon.are	solo	20	170	(violence)
+1798501566	achieved	Astarti	7	40103	dungeon.are	fast-normal	20	190	(violence)
+1798501566	got	Astarti	7	40103	dungeon.are	39828	vambraces	armor	7	1428	autoloot	corpse of Pyrrha the Undying Flame
+1798501566	got	Astarti	7	40103	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of Pyrrha the Undying Flame
+1798501566	coin	Astarti	7	40103	dungeon.are	+600	loot	autoloot	corpse of Pyrrha the Undying Flame	4272184
+1798501566	coin	Astarti	7	40103	dungeon.are	+2	loot	autoloot	corpse of Pyrrha the Undying Flame	4272186
+1798501566	coin	Astarti	7	40103	dungeon.are	+12	loot	(violence)	corpse of Pyrrha the Undying Flame	4272198
+1798501566	cmd	Astarti	7	40103	dungeon.are	standing	85	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 6 (7/20 cleared), 227 min left. // This run: +2.9 levels (cap 0), 6527 experience, 536 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798501567	item	Astarti	7	40103	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798501567	item	Astarti	7	40103	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798501567	item	Astarti	7	40103	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798501567	item	Astarti	7	40103	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	dungeon
+1798501567	item	Astarti	7	40103	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798501567	cmd	Astarti	7	39800	dungeon.are	standing	85	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798501567	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798501572	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	compare	vambraces	A) vambraces -- Magic, item level 7 // B) Gloombrace armguards -- Rare, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798501573	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	compare	'sturdy hatchet'	A) a Sturdy hatchet -- Common, item level 7 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1798501575	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 7 // B) Sound boots -- Common, item level 5 (worn) //                        A            B	-	+
+1798501576	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	compare	'embercrown draga'	A) Embercrown of Draga -- Epic, item level 6 (+1 hidden) // B) a Stout circlet of Breas -- Magic, item level 5 (worn) //                        A            B	-	+
+1798501578	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	compare	cape	A) a cape -- Magic, item level 6 // B) a cloak -- Magic, item level 5 (worn) //                        A            B	-	+
+1798501579	cmd	Astarti	7	39800	dungeon.are	standing	85	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 6 // B) Sound boots -- Common, item level 5 (worn) //                        A            B	-	+
+1798501579	laid	-	0	0	-	2242	herb	43	a sprig of hyssop	25138	underdrk.are	scatter
+1798501579	laid	-	0	0	-	2243	herb	34	an amaranth plant	25188	underdrk.are	scatter
+1798501579	laid	-	0	0	-	2244	component	83	a vial of thessalhydra venom	104	smurf.are	scatter
+1798501581	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	compare	'frayed chain flail'	A) a Frayed chain flail -- Junk, item level 6 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1798501582	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	compare	'battleworn vambraces'	A) Battleworn vambraces -- Junk, item level 5 // B) Gloombrace armguards -- Rare, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798501584	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	compare	'moth-eaten pendant'	A) a Moth-eaten pendant -- Junk, item level 5 // B) a Champion's pendant of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1798501585	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	compare	'warding pendant bear'	A) a Warding pendant of the Bear -- Magic, item level 5 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798501587	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	compare	'sound hood'	A) a Sound hood -- Common, item level 5 // B) a Stout circlet of Breas -- Magic, item level 5 (worn) //                        A            B	-	+
+1798501588	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	compare	'sturdy cape'	A) a Sturdy cape -- Common, item level 5 // B) a cloak -- Magic, item level 5 (worn) //                        A            B	-	+
+1798501590	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	wear	upgrade	You stop using a Champion's pendant of the Boar. // You wear a Warding pendant of the Bear around your neck. // You stop using a Warding pendant of the Bear.	-	+
+1798501590	item	Astarti	7	39800	dungeon.are	39828	vambraces	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39820	a Sturdy hatchet	type=weapon level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39826	Sound sabatons	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39830	a cape	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39826	Sound sandals	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39820	a Frayed chain flail	type=weapon level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39828	Battleworn vambraces	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39834	a Moth-eaten pendant	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39834	a Warding pendant of the Bear	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39824	a Sound hood	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39828	vambraces	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	item	Astarti	7	39800	dungeon.are	39830	a Sturdy cape	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798501590	coin	Astarti	7	39800	dungeon.are	+9384	other	salvage	-	4281582
+1798501590	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 93s 84c.	-	-
+1798501590	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	remove	'champions pendant boar'	You stop using a Champion's pendant of the Boar.	-	-
+1798501591	item	Astarti	7	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798501591	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	socket	'flawed ruby' 'champions pendant boar'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // A Champion's pendant of the Boar has 1 socket: //   1) a flawed ruby	-	-
+1798501591	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	wear	'champions pendant boar'	You wear a Champion's pendant of the Boar around your neck.	-	-
+1798501592	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	remove	'gloombrace armguards'	You stop using Gloombrace armguards.	-	-
+1798501592	item	Astarti	7	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798501592	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	socket	'chipped ruby' 'gloombrace armguards'	Mirabel sets a chipped ruby with a few quick turns of her pliers. // Gloombrace armguards has 1 socket: //   1) a chipped ruby	-	-
+1798501592	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	wear	'gloombrace armguards'	You wear Gloombrace armguards on your arms.	-	-
+1798501594	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	remove	'stout circlet breas'	You stop using a Stout circlet of Breas.	-	-
+1798501594	item	Astarti	7	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798501594	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	socket	'chipped ruby' 'stout circlet breas'	Mirabel sets a chipped ruby with a few quick turns of her pliers. // A Stout circlet of Breas has 1 socket: //   1) a chipped ruby	-	-
+1798501594	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	wear	'stout circlet breas'	You wear a Stout circlet of Breas on your head.	-	-
+1798501596	state	Astarti	7	39800	dungeon.are	lvl=7 hp=100/110 mana=217/254 mv=136/136 align=0 exp=17152 coin=4281582 bank=0 qp=546 prac=8 train=3 stash=0/50 remorts=0
+1798501596	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	score		| Name:      Astarti | Level:          7 | Class:     Warrior | // | Played:    0 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798501596	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	practice		axe                 66%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block         1%   // spear               75%  sword               80%  whip                75%  	-	+
+1798501598	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798501598	area	Astarti	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	670	walkto
+1798501608	cmd	Astarti	7	4411	dresden_xmas.are	standing	90	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // berserk            4     dirt kicking       4     dodge              4     	-	+
+1798501609	cmd	Astarti	7	4411	dresden_xmas.are	standing	90	0	-	practice		bash                 1%  shield block         1%   // You have 8 practice sessions left.	-	-
+1798501611	cmd	Astarti	7	4411	dresden_xmas.are	standing	90	0	-	practice	bash max	You are now learned at bash.	-	-
+1798501612	cmd	Astarti	7	4411	dresden_xmas.are	standing	90	0	-	practice	shield block max	You practice shield block.	-	-
+1798501614	cmd	Astarti	7	4411	dresden_xmas.are	standing	90	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798501616	cmd	Astarti	7	4412	dresden_xmas.are	standing	90	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              4     enhanced damage    3     	-	+
+1798501617	cmd	Astarti	7	4412	dresden_xmas.are	standing	90	0	-	gain	enhanced damage	Dolonar the blacksmith trains you in the art of enhanced damage.	-	-
+1798501619	cmd	Astarti	7	4412	dresden_xmas.are	standing	90	0	-	spells		You know no spells.	-	-
+1798501619	cmd	Astarti	7	4412	dresden_xmas.are	standing	90	0	-	practice		rescue               1%   // You have 0 practice sessions left.	-	-
+1798501619	cmd	Astarti	7	4409	dresden_xmas.are	standing	90	0	-	east		Western Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798501621	cmd	Astarti	7	4410	dresden_xmas.are	standing	90	0	-	south		Southwestern Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798501622	cmd	Astarti	7	4403	dresden_xmas.are	standing	90	0	-	east		Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798501624	cmd	Astarti	7	4402	dresden_xmas.are	standing	90	0	-	south		Tunnel to courtyard. //   You are in a 30 foot long tunnel that leads to the courtyard of the citadel. // As you pass under the porticulis and look up you see small openings in the	-	+
+1798501625	cmd	Astarti	7	4401	dresden_xmas.are	standing	90	0	-	south		Before Gates to the Citadel of War. //   Before you are the enormous gates of the citadel.  They are over 10 feet tall // and made of solid oak banded with iron.  The gates are part of a tall granite	-	+
+1798501626	cmd	Astarti	7	2425	dresden_xmas.are	standing	90	0	-	south		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798501627	cmd	Astarti	7	2424	dresden_xmas.are	standing	90	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798501629	cmd	Astarti	7	2423	dresden_xmas.are	standing	90	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798501630	cmd	Astarti	7	2422	dresden_xmas.are	standing	90	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798501631	cmd	Astarti	7	2421	dresden_xmas.are	standing	90	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798501632	cmd	Astarti	7	2420	dresden_xmas.are	standing	90	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798501634	cmd	Astarti	7	2403	dresden_xmas.are	standing	90	0	-	west		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798501635	cmd	Astarti	7	2401	dresden_xmas.are	standing	90	0	-	west		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798501636	cmd	Astarti	7	4649	dresden_xmas.are	standing	90	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798501637	area	Astarti	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	39	east
+1798501637	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798501639	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	dungeon		You are not in a dungeon.  You may start another in 6 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 63 (33 of the 300 a day allows earned today).  Bounties: 1 of 3 done today, the 	-	+
+1798501640	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
+1798501657	sightings	Astarti	7	39800	dungeon.are	mob	4202:1/0/0 58:1/0/0 4468:1/0/0 29931:1/0/0 39801:1/0/0 39800:1/0/0 2434:4/0/0 10:1/0/0 4449:1/0/0 4458:1/0/0 2411:1/0/0 4451:1/0/0 54:1/0/0 40:1/0/0 2423:1/0/0 39810:46/46/6 4201:1/0/0 39811:4/4/0 39870:1/0/0 39812:1/1/0 2435:2/0/0 4400:1/0/0 11:1/0/0 13:1/0/0
+1798501657	sightings	Astarti	7	39800	dungeon.are	item	39804:1/1 39800:3/3
+1798501657	session	Astarti	7	39800	dungeon.are	shutdown	1106s	+7 levels	+17152 exp	+4281582 copper	51 kills	0 deaths	0 quests	376 commands	0 refused	coin: loot 2g 16s 88c, other 98s 94c, spent 75g	spent on: at 75g	exp: dungeon +6527
+1798501668	area	Astarti	7	39800	dungeon.are	-	dungeon.are	-1	login
+1798501671	cmd	Astarti	7	39800	dungeon.are	sleeping	90	0	-	wake		You wake and stand up.	-	-
+1798501671	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798501671	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	spells		You know no spells.	-	-
+1798501672	state	Astarti	7	39800	dungeon.are	lvl=7 hp=100/110 mana=217/254 mv=90/136 align=0 exp=17152 coin=4281582 bank=0 qp=546 prac=0 train=0 stash=0/50 remorts=0
+1798501672	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	score		| Name:      Astarti | Level:          7 | Class:     Warrior | // | Played:    0 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798501672	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	practice		axe                 66%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        25%   // spear               75%  sword               80%  whip                75%  	-	+
+1798501672	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	dungeon		You are not in a dungeon.  You may start another in 5 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 63 (33 of the 300 a day allows earned today).  Bounties: 1 of 3 done today, the 	-	+
+1798501676	cmd	Astarti	7	39800	dungeon.are	standing	90	0	-	recall		You stumble over the words of your prayer, and nothing happens.	-	-
