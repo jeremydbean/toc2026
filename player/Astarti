@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798501165
+LogO 1798501233
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 632
+Plyd 700
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 0 16 6
-MeleeRatio 1127 16
+SkillDamage 0 17 6
+MeleeRatio 1070 17
 Scro 22
 Room 39800
 Dungeon 201 1798501952 0 0 0
-DRenown 34 34 0 20815 4 0 1 0 0 20815 2974 2 9 5 1 2 25 25 1 6 1 2 150 29 -
-HMV  78 92 204 228 83 130
+DRenown 34 34 0 20815 4 0 1 0 0 20815 2974 2 9 5 1 2 25 25 1 6 1 2 150 31 -
+HMV  63 92 205 228 93 130
 NewGold 25
 NewPlat 4
-NewCopp 175
-NewSilv 71
+NewCopp 191
+NewSilv 81
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -49,7 +49,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 30
+AchKills 32
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -72,7 +72,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2402 2404-2405 2415 2427 2470-2471 2485-2486 2493 3700 4201-4202 4207-4208 4319 4649 29304 ~
 AchSet bestiary-seen 2434 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202434 204449 204451 204458 204468 ~
-LastOut  1798501165
+LastOut  1798501233
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -84,7 +84,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 181
-Exp  13945
+Exp  14145
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -125,14 +125,14 @@ Hit   4
 Dam   3
 ACs 83 83 83 87
 Attr 17 13 12 12 15 9
-AMod 1 10 10 3 10 0
+AMod 1 10 10 3 10 2
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Warrior~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 87 228 130
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -156,10 +156,11 @@ Sk 50 'recall'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
-AffD 'bless'   5   3   1  19          0          0
-AffD 'bless'   4   3   2  18          0          0
-AffD 'sanctuary'  27  58   0   0        128          0
-AffD 'haste'  29  58   3   2    2097152          0
+AffD 'luck'   6   5   2  26          0          0
+AffD 'bless'   5   2   1  19          0          0
+AffD 'bless'   4   2   2  18          0          0
+AffD 'sanctuary'  27  57   0   0        128          0
+AffD 'haste'  29  57   3   2    2097152          0
 End
 
 #O
@@ -169,7 +170,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 189 0 0
+Val  0 0 188 0 0
 End
 
 #O
@@ -519,6 +520,21 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END
