@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-23.1"
+AP.VERSION = "2026-12-28.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -70,6 +70,7 @@ AP.defaults = {
   auto_hero = true,         -- at level 50 with enough QP, walk to Questmaster & buy Hero
   auto_remort = true,       -- automatically progress through unused classes at level cap
   remort_cmd = nil,         -- optional explicit override via AP REMORT <pw> <class> <guild> <race>
+  keep_diploma = true,      -- keep Mud School Diploma held for max stat gains on every level-up (< 59)
   town_errands = true,      -- train stats, practice skills, buy food/water/recalls, sell when full
 }
 
@@ -353,6 +354,14 @@ function AP.new(io)
   self.relogin_pw = (self.io.load_relogin and self.io.load_relogin()) or nil
   self.remort_pw = nil
   self.remort_used = {}
+  self.remort_plan = nil
+  if self.io.load_remort_plan then
+    local saved = self.io.load_remort_plan()
+    if saved and saved ~= "" then
+      local parsed = self:parse_remort_plan(saved)
+      if parsed and #parsed > 0 then self.remort_plan = parsed end
+    end
+  end
   self.relogin_state = nil
   self.relogin_at = nil
   self.relogin_should_resume = false
@@ -942,6 +951,13 @@ function AP:gmcp(name, data)
         -- Remorted back to level 3: record previous class & reset climb ladder, skills, and hero state.
         if prev_cls then self.remort_used[prev_cls] = true end
         self.cfg.remort_cmd = nil
+        if self.remort_plan and #self.remort_plan > 0 then
+          table.remove(self.remort_plan, 1)
+          self:save_remort_plan()
+          if #self.remort_plan == 0 then
+            self.cfg.auto_remort = false
+          end
+        end
         self.climb_idx = 1
         self.best_beaten = 1
         self.holding_at_best = false
@@ -970,7 +986,10 @@ function AP:gmcp(name, data)
         self:send("score")
         self:send("practice")
         self.last_said = nil
-        self:say("remorted to level " .. lv .. " (next remort at level " .. self.remort_at_level .. ").")
+        local note = (self.remort_plan and #self.remort_plan == 0)
+          and "reached final planned life; auto-remort complete."
+          or ("next remort at level " .. self.remort_at_level .. ".")
+        self:say("remorted to level " .. lv .. " (" .. note .. ")")
       end
       if self.running and self.started_at then
         if lv >= 50 and not self.milestone_50 then
@@ -1028,6 +1047,7 @@ function AP:gmcp(name, data)
       local food_count, recall_scrolls = 0, 0
       local vendor_junk = {}
       local inv_weapons = {}
+      local diploma_in_inv = false
       for _, it in ipairs(data.inventory) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
@@ -1125,6 +1145,9 @@ function AP:gmcp(name, data)
               or string.find(low, "lamp", 1, true)) then
             is_keep = true
             if not light_item then light_item = item_target(it.name) end
+          elseif string.find(low, "diploma", 1, true) then
+            is_keep = true
+            diploma_in_inv = true
           elseif string.find(low, "key", 1, true) or string.find(low, "bag", 1, true)
               or string.find(low, "backpack", 1, true) or string.find(low, "pouch", 1, true)
               or string.find(low, "token", 1, true) or string.find(low, "scroll", 1, true)
@@ -1160,17 +1183,20 @@ function AP:gmcp(name, data)
       self.infra_potion_word = infra_pot
       self.light_item = light_item
       self.inv_weapons = inv_weapons
+      self.diploma_in_inv = diploma_in_inv
     end
     if type(data.equipment) == "table" then
       local bow = false
       local has_light = false
       local wielded_name = nil
+      local diploma_held = false
       local hidden_eq, sockets_list = {}, {}
       for _, it in ipairs(data.equipment) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
           if tonumber(it.slot) == 0 then has_light = true end
           if tonumber(it.slot) == 16 then wielded_name = it.name end
+          if string.find(low, "diploma", 1, true) then diploma_held = true end
           if string.find(low, "%f[%a]bow%f[%A]")
               or string.find(low, "shortbow", 1, true)
               or string.find(low, "longbow", 1, true)
@@ -1198,6 +1224,7 @@ function AP:gmcp(name, data)
       self.wielding_bow = bow
       self.has_light = has_light
       self.wielded_weapon_name = wielded_name
+      self.diploma_held = diploma_held
       self.hidden_eq = hidden_eq
       local eq_set = {}
       for _, n in ipairs(hidden_eq) do eq_set[n] = true end
@@ -3685,6 +3712,80 @@ local REMORT_LADDER = {
   { cls = "necromancer", guild = "none",    race = "human" },
 }
 
+local REMORT_CLASS_SHORT = {
+  w = "warrior", war = "warrior", warrior = "warrior",
+  t = "thief",   thi = "thief",   thief = "thief",
+  c = "cleric",  cle = "cleric",  cleric = "cleric",
+  m = "mage",    mag = "mage",    mage = "mage",
+  monk = "monk",
+  necro = "necromancer", necromancer = "necromancer",
+}
+
+function AP:parse_remort_plan(spec)
+  if type(spec) ~= "string" then return nil end
+  local out = {}
+  for tok in spec:gmatch("%S+") do
+    local t = tok:lower():gsub("[,;]+$", "")
+    if t ~= "" then
+      local parts = {}
+      for p in t:gmatch("[^/]+") do parts[#parts + 1] = p end
+      local cls = REMORT_CLASS_SHORT[parts[1]]
+      if not cls then return nil, "unknown class '" .. tok .. "'" end
+      local guild, race
+      if cls == "monk" or cls == "necromancer" then
+        guild = "none"
+        race = parts[2] and (parts[2] == "none" and parts[3] or parts[2]) or "human"
+      else
+        local g_raw = parts[2]
+        if not g_raw then return nil, "missing guild in '" .. tok .. "' (e.g. w/c, t/t)" end
+        guild = REMORT_CLASS_SHORT[g_raw]
+        if not guild or guild == "monk" or guild == "necromancer" then
+          return nil, "invalid guild '" .. g_raw .. "' in '" .. tok .. "'"
+        end
+        race = parts[3] or "human"
+      end
+      out[#out + 1] = { cls = cls, guild = guild, race = race }
+    end
+  end
+  return out
+end
+
+function AP:format_remort_plan(plan)
+  plan = plan or self.remort_plan
+  if not plan or #plan == 0 then return "(none)" end
+  local parts = {}
+  for _, e in ipairs(plan) do
+    parts[#parts + 1] = e.cls .. "/" .. e.guild .. "/" .. (e.race or "human")
+  end
+  return table.concat(parts, " -> ")
+end
+
+function AP:save_remort_plan()
+  if not self.io.save_remort_plan then return end
+  if not self.remort_plan or #self.remort_plan == 0 then
+    self.io.save_remort_plan("")
+    return
+  end
+  local parts = {}
+  for _, e in ipairs(self.remort_plan) do
+    parts[#parts + 1] = e.cls .. "/" .. e.guild .. "/" .. (e.race or "human")
+  end
+  self.io.save_remort_plan(table.concat(parts, " "))
+end
+
+function AP:ensure_diploma(now)
+  if not self.cfg.keep_diploma or self.hyrule_mode then return false end
+  if self.level and self.level >= 59 then return false end
+  if not self.diploma_in_inv or self.diploma_held then return false end
+  if self.fighting or self.sleeping then return false end
+  if now - (self.diploma_tried_at or 0) < 8 then return false end
+  self.diploma_tried_at = now
+  self:say("re-equipping Mud School Diploma for level-up stat gains.")
+  self:send("hold diploma")
+  self:wait(1.0)
+  return true
+end
+
 function AP:next_remort_cmd()
   if self.cfg.remort_cmd then
     return self.cfg.remort_cmd, nil
@@ -3692,6 +3793,12 @@ function AP:next_remort_cmd()
   if not self.cfg.auto_remort then return nil, nil end
   local pw = self.remort_pw or self.relogin_pw
   if not pw or pw == "" then return nil, nil end
+  if self.remort_plan then
+    local entry = self.remort_plan[1]
+    if not entry then return nil, nil end
+    return "remort " .. pw .. " " .. entry.cls .. " " .. entry.guild .. " " .. (entry.race or "human"),
+           entry.cls .. "/" .. entry.guild .. "/" .. (entry.race or "human")
+  end
   local used = {}
   for k, v in pairs(self.remort_used or {}) do if v then used[k] = true end end
   if self.class then used[self.class] = true end
@@ -3922,6 +4029,9 @@ function AP:decide_outside(now)
     end
   end
 
+  -- Keep Mud School Diploma held for max stat gains on every level-up (< 59).
+  if self:ensure_diploma(now) then return end
+
   -- Town errands: bag-full clearing/return, training stats, practicing skills, buying supplies.
   if cfg.town_errands and not self.sleeping and self:tend_errands(now) then
     return
@@ -4002,6 +4112,9 @@ function AP:decide_dungeon(now)
     self:wait(1.5)
     return
   end
+
+  -- Keep Mud School Diploma held after upgrades so every dungeon level-up gets +10 INT/WIS/CON.
+  if self:ensure_diploma(now) then return end
 
   -- Blinded: cure it or wait for dirt/blindness to wear off before exploring,
   -- otherwise Room.Chars is empty and we'd walk straight past mobs.
@@ -5442,9 +5555,50 @@ function AP:command(arg)
     elseif w == "on" or w == "" then self.cfg.split = true end
     self.last_said = nil
     self:say("crowd splitting (lure/bow/shove): " .. (self.cfg.split and "on" or "off"))
+  elseif verb == "diploma" then
+    local w = rest:lower()
+    if w == "off" or w == "false" then
+      self.cfg.keep_diploma = false
+      self.last_said = nil
+      self:say("keep Mud School Diploma held: off.")
+    elseif w == "on" or w == "true" then
+      self.cfg.keep_diploma = true
+      self.last_said = nil
+      self:say("keep Mud School Diploma held: on (below level 59).")
+    else
+      self.last_said = nil
+      self:say("keep Mud School Diploma held: " .. (self.cfg.keep_diploma and "on" or "off")
+               .. (self.diploma_held and " (currently held)" or (self.diploma_in_inv and " (in inventory)" or "")))
+    end
   elseif verb == "remort" then
     local w = rest:lower()
-    if w == "off" or w == "none" then
+    local plan_rest = rest:match("^[Pp][Ll][Aa][Nn]%s*(.-)%s*$")
+    if plan_rest ~= nil then
+      local pl = plan_rest:lower()
+      if pl == "" then
+        self.last_said = nil
+        self:say("remort plan: " .. self:format_remort_plan() .. ".")
+      elseif pl == "clear" or pl == "off" or pl == "none" then
+        self.remort_plan = nil
+        self:save_remort_plan()
+        self.last_said = nil
+        self:say("remort plan cleared (back to default class ladder).")
+      else
+        local parsed, err = self:parse_remort_plan(plan_rest)
+        if not parsed or #parsed == 0 then
+          self.last_said = nil
+          self:say("invalid remort plan: " .. tostring(err or "empty")
+                   .. " (example: AP REMORT PLAN t/t w/m necro monk w/c)")
+        else
+          self.remort_plan = parsed
+          self.cfg.auto_remort = true
+          self.cfg.remort_cmd = nil
+          self:save_remort_plan()
+          self.last_said = nil
+          self:say("remort plan set (" .. #parsed .. " remort(s)): " .. self:format_remort_plan() .. ".")
+        end
+      end
+    elseif w == "off" or w == "none" then
       self.cfg.auto_remort = false
       self.cfg.remort_cmd = nil
       self.last_said = nil

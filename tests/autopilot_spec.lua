@@ -2366,5 +2366,56 @@ test("hyrule campaign: kits mortal band gear, navigates L1->chest->L2, and handl
   eq(b.ap.hy_level, 1, "resets to L1 for next class/guild combo")
 end)
 
+test("ordered remort plan and Mud School Diploma protection", function()
+  local saved_plan = nil
+  local b = bot()
+  b.ap.io.load_remort_plan = function() return saved_plan end
+  b.ap.io.save_remort_plan = function(s) saved_plan = s end
+  b.ap.remort_pw = "secret"
+  b.ap:command("remort plan t/t w/m necro monk w/c")
+  eq(#b.ap.remort_plan, 5, "parses all 5 planned remorts")
+  yes(saved_plan and saved_plan:find("thief/thief/human", 1, true), "persists remort plan")
+
+  local expected = {
+    "remort secret thief thief human",
+    "remort secret warrior mage human",
+    "remort secret necromancer none human",
+    "remort secret monk none human",
+    "remort secret warrior cleric human",
+  }
+  for i, want in ipairs(expected) do
+    local cmd = b.ap:next_remort_cmd()
+    eq(cmd, want, "remort step " .. i)
+    -- Simulate completing that remort (level drops from 54+ to 3).
+    b.ap:gmcp("Char.Status", { level = 53 + i, class = "warrior" })
+    b.ap:gmcp("Char.Status", { level = 3, class = "thief" })
+  end
+  eq(b.ap:next_remort_cmd(), nil, "stops remorting after final planned life (W/C)")
+  eq(b.ap.cfg.auto_remort, false, "disables auto-remort on final planned life")
+  eq(saved_plan, "", "clears saved plan after final remort")
+
+  -- Mud School Diploma: never vendor junk, auto-held below level 59, not forced at 59.
+  b.ap:gmcp("Char.Status", { level = 10, class = "warrior" })
+  b.ap:gmcp("Char.Items", {
+    inventory = { { name = "a mud school diploma", type = "armor" } },
+    equipment = {},
+  })
+  eq(#b.ap.vendor_junk, 0, "diploma is never treated as vendor junk")
+  b.ap.running = true
+  b.room(39800)
+  b.take()
+  b.tick(10)
+  yes(has(b.take(), "hold diploma"), "re-equips Mud School Diploma when below level 59")
+
+  b.ap:gmcp("Char.Status", { level = 59, class = "warrior" })
+  b.ap:gmcp("Char.Items", {
+    inventory = { { name = "a mud school diploma", type = "armor" } },
+    equipment = {},
+  })
+  b.take()
+  b.tick(10)
+  yes(not has(b.take(), "hold diploma"), "does not force diploma at level 59")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

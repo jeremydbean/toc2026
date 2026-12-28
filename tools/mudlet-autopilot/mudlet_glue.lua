@@ -45,6 +45,36 @@ local function save_relogin_pw(pw)
   end
 end
 
+local function remort_plan_path()
+  if type(getMudletHomeDir) ~= "function" then return nil end
+  return getMudletHomeDir() .. "/toc_autopilot_remort_plan.txt"
+end
+
+local function load_remort_plan()
+  local p = remort_plan_path()
+  if not p then return nil end
+  local f = io.open(p, "r")
+  if not f then return nil end
+  local line = f:read("*l")
+  f:close()
+  if type(line) == "string" and line ~= "" then return line end
+  return nil
+end
+
+local function save_remort_plan(text)
+  local p = remort_plan_path()
+  if not p then return end
+  if not text or text == "" then
+    pcall(os.remove, p)
+    return
+  end
+  local f = io.open(p, "w")
+  if f then
+    f:write(text .. "\n")
+    f:close()
+  end
+end
+
 local function pkg_path_file()
   if type(getMudletHomeDir) ~= "function" then return nil end
   return getMudletHomeDir() .. "/toc_autopilot_pkg.txt"
@@ -103,6 +133,8 @@ M.brain = AP.new({
   on_login = function() subscribe_dungeon() end,
   load_relogin = load_relogin_pw,
   save_relogin = save_relogin_pw,
+  load_remort_plan = load_remort_plan,
+  save_remort_plan = save_remort_plan,
 })
 
 local PACKAGES = { "Char.Status", "Char.Affects", "Char.Vitals", "Char.Target", "Char.Items",
