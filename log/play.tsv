@@ -43483,3 +43483,20 @@
 1798541718	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798541718	area	Astarti	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
 1798541729	cmd	Astarti	7	4504	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 5 training sessions and 23 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798541731	cmd	Astarti	7	4504	dresden_xmas.are	standing	55	0	-	practice		search               1%   // You have 23 practice sessions left.	-	-
+1798541733	cmd	Astarti	7	4504	dresden_xmas.are	standing	55	0	-	practice	search max	You are now learned at search.	-	-
+1798541735	cmd	Astarti	7	4504	dresden_xmas.are	standing	55	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798541738	cmd	Astarti	7	4507	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dirt kicking       4     	-	+
+1798541739	cmd	Astarti	7	4507	dresden_xmas.are	standing	55	0	-	gain	dirt kicking	Ni Hi the ninja master trains you in the art of dirt kicking.	-	-
+1798541741	cmd	Astarti	7	4507	dresden_xmas.are	standing	55	0	-	practice		dirt kicking         1%  trip                78%  backstab            77%   // You have 21 practice sessions left.	-	-
+1798541743	cmd	Astarti	7	4507	dresden_xmas.are	standing	55	0	-	practice	dirt kicking max	You are now learned at dirt kicking.	-	-
+1798541745	cmd	Astarti	7	4507	dresden_xmas.are	standing	55	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798541747	cmd	Astarti	7	4509	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // haggle             3     	-	+
+1798541749	cmd	Astarti	7	4509	dresden_xmas.are	standing	55	0	-	practice		sleight of hand      1%  dodge                1%   // You have 16 practice sessions left.	-	-
+1798541751	cmd	Astarti	7	4509	dresden_xmas.are	standing	55	0	-	practice	sleight of hand max	You are now learned at sleight of hand.	-	-
+1798541752	cmd	Astarti	7	4509	dresden_xmas.are	standing	55	0	-	practice	dodge max	You are now learned at dodge.	-	-
+1798541754	cmd	Astarti	7	4509	dresden_xmas.are	standing	55	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798541758	cmd	Astarti	7	4505	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 10 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798541760	cmd	Astarti	7	4505	dresden_xmas.are	standing	55	0	-	practice		pick lock            1%   // You have 10 practice sessions left.	-	-
+1798541762	cmd	Astarti	7	4505	dresden_xmas.are	standing	55	0	-	practice	pick lock max	You are now learned at pick lock.	-	-
+1798541764	cmd	Astarti	7	4505	dresden_xmas.are	standing	55	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
