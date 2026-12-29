@@ -51415,3 +51415,23 @@
 1798561077	cmd	Astarti	41	40225	dungeon.are	standing	82	0	-	south		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
 1798561078	cmd	Astarti	41	40225	dungeon.are	standing	82	0	-	kill	foe	Your stab *** DEVASTATES *** The sleepy pirate! // Your stab injures The sleepy pirate. // Your stab DISEMBOWELS The sleepy pirate!	-	-
 1798561081	cmd	Astarti	41	40225	dungeon.are	fighting	82	0	fight	trip		You trip The sleepy pirate and The sleepy pirate goes down! // Your trip scratches The sleepy pirate.	-	-
+1798561087	cmd	Astarti	41	40225	dungeon.are	fighting	79	0	fight	dirt		The sleepy pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches The sleepy pirate.	-	-
+1798561092	cmd	Astarti	41	40225	dungeon.are	fighting	79	0	fight	trip		Your trip misses The sleepy pirate.	-	-
+1798561096	cmd	Astarti	41	40225	dungeon.are	fighting	79	0	fight	trip		You trip The sleepy pirate and The sleepy pirate goes down! // Your trip scratches The sleepy pirate.	-	-
+1798561102	skill	Astarti	41	40225	dungeon.are	trip	91	92	success	trip
+1798561102	cmd	Astarti	41	40225	dungeon.are	fighting	75	0	fight	trip		You trip The sleepy pirate and The sleepy pirate goes down! // You have become better at trip! // Your trip scratches The sleepy pirate.	-	-
+1798561108	cmd	Astarti	41	40225	dungeon.are	fighting	72	0	fight	dirt		He's already been blinded.	-	-
+1798561108	cmd	Astarti	41	40225	dungeon.are	fighting	72	0	fight	trip		You trip The sleepy pirate and The sleepy pirate goes down! // Your trip scratches The sleepy pirate.	-	-
+1798561114	skill	Astarti	41	40225	dungeon.are	trip	92	93	mistake	trip
+1798561114	cmd	Astarti	41	40225	dungeon.are	fighting	69	0	fight	trip		Your trip misses The sleepy pirate. // You learn from your mistakes, and your trip skill improves.	-	-
+1798561117	cmd	Astarti	41	40225	dungeon.are	fighting	67	0	fight	trip		You trip The sleepy pirate and The sleepy pirate goes down! // Your trip scratches The sleepy pirate.	-	-
+1798561119	coin	Astarti	41	40225	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	1238769622
+1798561119	coin	Astarti	41	40225	dungeon.are	+80	loot	(violence)	corpse of The sleepy pirate	1238769702
+1798561123	cmd	Astarti	41	40225	dungeon.are	standing	65	0	-	dirt		But you aren't in combat!	-	-
+1798561124	cmd	Astarti	41	40225	dungeon.are	standing	65	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (12/19 cleared), 195 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3945 experience, 179 quest points.	-	+
+1798561124	cmd	Astarti	41	40226	dungeon.are	standing	65	0	-	east		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798561124	cmd	Astarti	41	40226	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1798561125	cmd	Astarti	41	40226	dungeon.are	standing	65	0	-	kill	foe	The sailor dodges your attack. // Your stab maims The sailor! // The sailor parries your attack.	-	-
+1798561128	cmd	Astarti	41	40226	dungeon.are	fighting	65	0	fight	trip		You trip The sailor and The sailor goes down! // Your trip scratches The sailor.	-	-
+1798561134	cmd	Astarti	41	40226	dungeon.are	fighting	65	0	fight	trip		You trip The sailor and The sailor goes down! // Your trip scratches The sailor.	-	-
+1798561139	cmd	Astarti	41	40226	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses The sailor.	-	-
