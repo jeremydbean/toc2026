@@ -58138,3 +58138,12 @@
 1798582277	cmd	Astarti	53	40263	dungeon.are	fighting	21	0	fight	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (17/18 cleared), 175 min left. // This run: +0.4 levels (cap 0), 8334 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
 1798582277	cmd	Astarti	53	40263	dungeon.are	fighting	21	0	fight	dungeon	leave	Not while you are fighting.	-	-
 1798582278	cmd	Astarti	53	40263	dungeon.are	fighting	21	0	fight	trip		You trip a morkoth and a morkoth goes down! // Your trip scratches a morkoth.	-	-
+1798582284	cmd	Astarti	53	40270	dungeon.are	fighting	17	0	fight	flee		A flooded antechamber //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.  A great carved arch	-	+
+1798582284	cmd	Astarti	53	40270	dungeon.are	standing	17	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (17/18 cleared), 175 min left. // This run: +0.4 levels (cap 0), 8334 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798582284	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798582284	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	dungeon
+1798582284	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=48 cond=100 inside=0	dungeon
+1798582284	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=21 cond=100 inside=0	dungeon
+1798582284	cmd	Astarti	53	39800	dungeon.are	standing	17	11	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798582289	cmd	Astarti	53	39800	dungeon.are	standing	17	0	-	compare	'sound band'	A) a Sound band -- Common, item level 53 // B) a Lucky band of Draga -- Magic, item level 14 (worn) //                        A            B	-	+
+1798582291	cmd	Astarti	53	39800	dungeon.are	standing	17	0	-	compare	'battleworn cape'	A) a Battleworn cape -- Junk, item level 53 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
