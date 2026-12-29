@@ -56575,3 +56575,15 @@
 1798576721	cmd	Astarti	52	40037	dungeon.are	standing	91	0	-	west		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1798576722	skill	Astarti	52	40037	dungeon.are	backstab	91	92	success	backstab
 1798576722	cmd	Astarti	52	40037	dungeon.are	standing	91	0	-	backstab	foe	You have become better at backstab! // Your backstab <<< ERADICATES >>> a giant spider! // Your backstab === OBLITERATES === a giant spider!	-	+
+1798576728	cmd	Astarti	52	40037	dungeon.are	fighting	91	0	fight	trip		Your trip misses a giant spider.	-	-
+1798576730	skill	Astarti	52	40037	dungeon.are	second attack	89	90	success	(violence)
+1798576731	cmd	Astarti	52	40037	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798576736	got	Astarti	52	40037	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a giant spider
+1798576736	coin	Astarti	52	40037	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1769001042
+1798576736	coin	Astarti	52	40037	dungeon.are	+100	loot	(violence)	corpse of a giant spider	1769001142
+1798576737	cmd	Astarti	52	40037	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798576737	cmd	Astarti	52	40037	dungeon.are	standing	90	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 52 (10/18 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3602 experience, 16 quest points.	-	+
+1798576738	cmd	Astarti	52	40041	dungeon.are	standing	90	0	-	south		A damp, spore-filled cavern //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798576738	cmd	Astarti	52	40041	dungeon.are	standing	90	0	-	south		Alas, you cannot go that way.	-	-
+1798576739	cmd	Astarti	52	40041	dungeon.are	standing	90	0	-	kill	foe	A giant spider parries your attack. // Your stab MUTILATES a giant spider! // A giant spider dodges your attack.	-	-
+1798576742	cmd	Astarti	52	40041	dungeon.are	fighting	89	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
