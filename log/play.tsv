@@ -45440,3 +45440,72 @@
 1798546232	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 13 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
 1798546234	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'plain belt'	A) a Plain belt -- Common, item level 13 // B) a Plain sash -- Common, item level 5 (worn) //                        A            B	-	+
 1798546236	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'frayed kite shield'	A) a Frayed kite shield -- Junk, item level 13 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798546238	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'moth-eaten jerkin'	A) a Moth-eaten jerkin -- Junk, item level 13 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798546239	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'rusted signet'	A) a Rusted signet -- Junk, item level 8 // B) a Warding signet -- Magic, item level 11 (worn) //                        A            B	-	+
+1798546241	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'grim boots'	A) Grim boots of the Hawk -- Magic, item level 14 // B) Grim sabatons of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1798546243	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	cape	A) a cape -- Magic, item level 5 // B) a Sound cape -- Common, item level 15 (worn) //                        A            B	-	+
+1798546245	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798546245	item	Astarti	16	39800	dungeon.are	39834	a Sound pendant	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39831	a Moth-eaten girdle	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39832	a Plain armband	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39833	a Warding signet	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39823	a Cracked jerkin	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39832	a Moth-eaten cuff	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39828	Plain armguards	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39825	Rusted leggings	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39826	Grim boots of the Hawk	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39833	a Sound signet	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39825	Keen greaves	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39827	Fine gauntlets	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39826	Sturdy sabatons	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39827	Rusted gloves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39827	Fine gauntlets	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39827	Stout gloves of the Ox	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39825	Sound leggings	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39831	a Plain belt	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39829	a Frayed kite shield	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39823	a Moth-eaten jerkin	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	got	Astarti	16	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1798546245	item	Astarti	16	39800	dungeon.are	39827	gloves of the Hawk	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	got	Astarti	16	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1798546245	item	Astarti	16	39800	dungeon.are	39820	a Grim dagger of Draga	type=weapon level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39833	a Rusted signet	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39826	Grim boots	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39830	a cape	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	item	Astarti	16	39800	dungeon.are	39832	a Plain bracer	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798546245	coin	Astarti	16	39800	dungeon.are	+2029556	other	salvage	-	1178492466
+1798546245	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed ruby, a flawed emerald. // 27 pieces: 2p 2g 95s 56c.	-	-
+1798546245	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	remove	'grim sabatons bear'	You stop using Grim sabatons of the Bear.	-	-
+1798546245	item	Astarti	16	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798546245	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	socket	'flawed emerald' 'grim sabatons bear'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Grim sabatons of the Bear has 1 socket: //   1) a flawed emerald	-	-
+1798546246	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	wear	'grim sabatons bear'	You wear Grim sabatons of the Bear on your feet.	-	-
+1798546247	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	remove	'sound cape'	You stop using a Sound cape.	-	-
+1798546247	item	Astarti	16	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798546247	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	socket	'flawed ruby' 'sound cape'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // A Sound cape has 1 socket: //   1) a flawed ruby	-	-
+1798546248	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	wear	'sound cape'	You wear a Sound cape about your body.	-	-
+1798546249	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	remove	'wrathfang dagger'	You stop using Wrathfang, a dagger.	-	-
+1798546249	item	Astarti	16	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798546249	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	socket	'flawed emerald' 'wrathfang dagger'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // Wrathfang, a dagger has 1 socket: //   1) a flawed emerald	-	-
+1798546250	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	wear	'wrathfang dagger'	You wield Wrathfang, a dagger. // You feel quite confident with Wrathfang, a dagger.	-	-
+1798546251	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	remove	'gauntlets iron choir'	You stop using Gauntlets of the Iron Choir.	-	-
+1798546252	item	Astarti	16	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798546252	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	socket	'flawed ruby' 'gauntlets iron choir'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Gauntlets of the Iron Choir has 1 socket: //   1) a flawed ruby	-	-
+1798546252	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	wear	'gauntlets iron choir'	You wear Gauntlets of the Iron Choir on your hands.	-	-
+1798546254	state	Astarti	16	39800	dungeon.are	lvl=16 hp=368/403 mana=443/686 mv=290/291 align=0 exp=32736 coin=1178492466 bank=0 qp=3173 prac=12 train=3 stash=1/50 remorts=1
+1798546254	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	score		| Name:      Astarti | Level:         16 | Class:      Thief | // | Played:   12 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Human | Castle:      None |	-	+
+1798546254	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear                5%  sword               15%   // whip                20%  aggrostab            1%  backstab            81%  	-	+
+1798546257	area	Astarti	16	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	781	west
+1798546257	cmd	Astarti	16	4649	dresden_xmas.are	standing	91	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798546258	cmd	Astarti	16	2401	dresden_xmas.are	standing	91	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798546259	cmd	Astarti	16	2402	dresden_xmas.are	standing	91	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798546261	cmd	Astarti	16	2415	dresden_xmas.are	standing	91	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798546262	cmd	Astarti	16	2485	dresden_xmas.are	standing	91	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798546264	cmd	Astarti	16	2494	dresden_xmas.are	standing	91	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798546265	coin	Astarti	16	2494	dresden_xmas.are	-10	spent	repair	-	1178492456
+1798546265	outcome	Astarti	16	2494	dresden_xmas.are	repair	success	-	-	vnum=39834 cond=99 ac=4/4/4/4 -> cond=100 ac=4/4/4/4 cost=10
+1798546265	coin	Astarti	16	2494	dresden_xmas.are	-10	spent	repair	-	1178492446
+1798546265	outcome	Astarti	16	2494	dresden_xmas.are	repair	success	-	-	vnum=3716 cond=96 ac=0/0/107/0 -> cond=100 ac=0/0/107/0 cost=10
+1798546265	coin	Astarti	16	2494	dresden_xmas.are	-10	spent	repair	-	1178492436
+1798546265	outcome	Astarti	16	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798546265	cmd	Astarti	16	2494	dresden_xmas.are	standing	91	0	-	repair	all	The weaponsmith repairs your a Sturdy torc. // It cost you 10c to repair a Sturdy torc.  It's been repaired 1 times now. // The weaponsmith repairs your a war banner.	success:-	+
