@@ -33732,3 +33732,27 @@
 1798520834	cmd	Astarti	43	40194	dungeon.are	fighting	93	0	fight	kick		Your kick wounds the kraken.	-	-
 1798520837	cmd	Astarti	43	40194	dungeon.are	fighting	93	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
 1798520840	cmd	Astarti	43	40194	dungeon.are	fighting	100	0	fight	kick		Your kick mauls the kraken.	-	-
+1798520842	cmd	Astarti	43	40194	dungeon.are	fighting	100	0	fight	kick		Your kick grazes the kraken.	-	-
+1798520844	coin	Astarti	43	40194	dungeon.are	+1	loot	autoloot	corpse of the kraken	94165167
+1798520844	coin	Astarti	43	40194	dungeon.are	+82	loot	(violence)	corpse of the kraken	94165249
+1798520845	cmd	Astarti	43	40194	dungeon.are	standing	95	0	-	dirt		But you aren't in combat!	-	-
+1798520845	cmd	Astarti	43	40194	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 43 (6/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2127 experience, 124 quest points.	-	+
+1798520846	got	Astarti	43	40194	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798520846	cmd	Astarti	43	40194	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
+1798520846	cmd	Astarti	43	40195	dungeon.are	standing	95	0	-	east		A narrow water tunnel //   The water here is very still and very black.  A broken statue lies on its // side, half sunk in silt.	-	+
+1798520848	cmd	Astarti	43	40195	dungeon.are	standing	95	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the kraken! // The kraken parries your attack. // The kraken dodges your attack.	-	-
+1798520850	cmd	Astarti	43	40195	dungeon.are	fighting	95	0	fight	kick		Your kick grazes the kraken.	-	-
+1798520853	cmd	Astarti	43	40195	dungeon.are	fighting	95	0	fight	kick		Your kick misses the kraken.	-	-
+1798520856	cmd	Astarti	43	40195	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the kraken.	-	-
+1798520859	cmd	Astarti	43	40195	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798520865	coin	Astarti	43	40195	dungeon.are	+1	loot	autoloot	corpse of the kraken	94165250
+1798520865	coin	Astarti	43	40195	dungeon.are	+84	loot	(violence)	corpse of the kraken	94165334
+1798520865	cmd	Astarti	43	40195	dungeon.are	standing	95	0	-	kick		You aren't fighting anyone.	-	-
+1798520865	cmd	Astarti	43	40195	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 43 (7/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2243 experience, 124 quest points.	-	+
+1798520866	cmd	Astarti	43	40196	dungeon.are	standing	95	0	-	east		A collapsed sea cave //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
+1798520868	cmd	Astarti	43	40197	dungeon.are	standing	95	0	-	east		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798520869	cmd	Astarti	43	40197	dungeon.are	standing	95	0	-	kill	foe	Your slash misses a morkoth. // Your slash ^^^ DESTROYS ^^^ a morkoth! // A morkoth dodges your attack.	-	-
+1798520872	cmd	Astarti	43	40197	dungeon.are	fighting	92	0	fight	kick		Your kick misses a morkoth.	-	-
+1798520874	cmd	Astarti	43	40197	dungeon.are	fighting	92	0	fight	kick		Your kick scratches a morkoth.	-	-
+1798520877	cmd	Astarti	43	40197	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses a morkoth.	-	-
+1798520883	cmd	Astarti	43	40197	dungeon.are	fighting	92	0	fight	kick		Your kick injures a morkoth.	-	-
