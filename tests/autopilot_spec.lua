@@ -1527,6 +1527,7 @@ test("town errands: trains stats at Dawn the Wand Maker when holding trains", fu
   b.ap:start()
   b.ap:gmcp("Char.Status", { level = 5, class = "warrior" })
   b.ap.gains_visited_lv = 5
+  b.ap.all_gains_done = true
   b.ap:line("| To Level: 1200  | Trains: 2  | Recvd Pks: 0 |")
   b.room(39800)
   b.take()
@@ -1564,8 +1565,8 @@ test("town errands: practices skills at class guildmasters via walkto", function
   b.tick(2)
   b.take()
   b.tick(2)
-  yes(has(b.take(), "walkto quickfingers"), "walks to first thief guildmaster")
-  b.ap:gmcp("Room.Info", { num = 4504, exits = {} })
+  yes(has(b.take(), "walkto tia"), "walks to first thief trainer (stationary Tia)")
+  b.ap:gmcp("Room.Info", { num = 2442, exits = {} })
   b.tick(2)
   yes(has(b.take(), "practice"), "checks what guildmaster teaches")
   b.ap:line("backstab           25%")
@@ -1576,7 +1577,7 @@ test("town errands: practices skills at class guildmasters via walkto", function
   b.tick(2)
   b.take()
   b.tick(2)
-  yes(has(b.take(), "walkto nihi"), "advances to next guildmaster")
+  yes(has(b.take(), "walkto quickfingers"), "advances to next guildmaster")
 end)
 
 test("town errands: buys recall scrolls at Bidom's when level 5+ with gold, backs off if broke", function()
@@ -2466,6 +2467,40 @@ test("2-slot equipment upgrades remove the weaker slot 2 item before wearing", f
   b.ap:line("Upgrade: +15% toughness over a mud school diploma.")
   local s5 = b.take()
   eq(#s5, 0, "skips replacing Mud School Diploma while below level 59")
+end)
+
+test("skills_first holds trains for skills/abilities and includes stationary class trainers", function()
+  local b = bot()
+  b.ap.running = true
+  b.ap:gmcp("Char.Status", { level = 15, class = "warrior" })
+  b.ap.guild = "warrior"
+  b.ap.trains = 3
+  b.ap.practices = 0
+  b.ap.town_checked_lv = 15
+  b.room(39800)
+  b.take()
+  -- Step 4 starts practice errand and includes Kalak (2490) even for same-guild W/W!
+  b.ap:tend_errands(b.ap:now())
+  yes(b.ap.errand and b.ap.errand.kind == "practice", "starts practice/gain errand")
+  eq(b.ap.errand.gms[1][2], "kalak", "visits stationary trainer Kalak first for same-guild W/W")
+
+  -- After visiting guildmasters below Hero (lv 15), leftover trains are NOT dumped at Dawn!
+  b.ap.errand = nil
+  b.ap.gains_visited_lv = 15
+  b.ap.pracs_visited_lv = 15
+  b.ap.all_gains_done = false
+  local started = b.ap:tend_errands(b.ap:now())
+  yes(not started or (b.ap.errand and b.ap.errand.kind ~= "train"),
+      "holds leftover trains for future skills/abilities instead of training stats at Dawn")
+
+  -- Once Hero (51+) and all gains are exhausted, leftover trains may go to Dawn.
+  b.ap:gmcp("Char.Status", { level = 54, class = "warrior" })
+  b.ap.town_checked_lv = 54
+  b.ap.gains_visited_lv = 54
+  b.ap.pracs_visited_lv = 54
+  b.ap.all_gains_done = true
+  b.ap:tend_errands(b.ap:now())
+  yes(b.ap.errand and b.ap.errand.kind == "train", "trains stats at Dawn once all Hero gains are done")
 end)
 
 print(string.format("%d tests, %d failures", count, failures))

@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-28.2"
+AP.VERSION = "2026-12-29.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -71,6 +71,7 @@ AP.defaults = {
   auto_remort = true,       -- automatically progress through unused classes at level cap
   remort_cmd = nil,         -- optional explicit override via AP REMORT <pw> <class> <guild> <race>
   keep_diploma = true,      -- keep Mud School Diploma held for max stat gains on every level-up (< 59)
+  skills_first = true,      -- hold trains for skills/spells/Hero abilities before training stats at Dawn
   town_errands = true,      -- train stats, practice skills, buy food/water/recalls, sell when full
 }
 
@@ -947,6 +948,9 @@ function AP:gmcp(name, data)
       local prev_lv = self.level
       local lv = tonumber(data.level)
       self.level = lv
+      if prev_lv and lv and lv ~= prev_lv then
+        self.all_gains_done = false
+      end
       if prev_lv and prev_lv >= 50 and lv < 10 then
         -- Remorted back to level 3: record previous class & reset climb ladder, skills, and hero state.
         if prev_cls then self.remort_used[prev_cls] = true end
@@ -3273,6 +3277,11 @@ function AP:run_errand(now)
   if e.kind == "practice" then
     local gm = e.gms and e.gms[e.gm_idx]
     if not gm or ((self.practices or 0) <= 0 and (self.trains or 0) <= 0) then
+      if not gm and not e.saw_unbought_gain and (self.level or 0) >= 51 then
+        self.all_gains_done = true
+      elseif e.saw_unbought_gain then
+        self.all_gains_done = false
+      end
       self.pracs_visited_lv = self.level or 0
       self.gains_visited_lv = self.level or 0
       self.errand = nil
@@ -3342,13 +3351,15 @@ function AP:run_errand(now)
         self:send("gain " .. entry.name)
         self:wait(1.2)
         return true
-      elseif (self.practices or 0) >= (self:has_unlearned_skill() and 25 or 15) then
+      elseif (self.practices or 0) >= (self.cfg.skills_first and 15 or (self:has_unlearned_skill() and 25 or 15)) then
         self.practices = (self.practices or 0) - 10
         self.trains = (self.trains or 0) + 1
         self:say("converting 10 practices into 1 train to gain " .. entry.name .. ".")
         self:send("gain convert")
         self:wait(1.2)
         return true
+      else
+        e.saw_unbought_gain = true
       end
     end
     -- Phase 2: read PRACTICE at this guildmaster and practice lowest < 75% to adept.
@@ -3601,23 +3612,23 @@ function AP:tend_errands(now)
   end
   local cross_guild = gld ~= "" and gld ~= cls and CLASS_GUILDMASTERS[gld] ~= nil
   local is_hero = (self.level or 0) >= 51
-  if cross_guild or has_psi or is_hero then
+  local base_gms = CLASS_GUILDMASTERS[cls]
+  if base_gms or cross_guild or has_psi or is_hero then
     gms = {}
     local seen = {}
     local function add_gm(entry)
       if entry and not seen[entry[1]] then seen[entry[1]] = true; gms[#gms + 1] = entry end
     end
+    -- Always include the class's stationary trainer (Kalak/Tia/David/Gioli) so
+    -- even same-guild characters learn the Dec 2026 class abilities!
+    add_gm(NONGUILD_TRAINER[cls])
     if cross_guild then
-      -- Visit stationary non-guild class trainer (Kalak/Tia/David/Gioli) + actual guild trainers.
-      add_gm(NONGUILD_TRAINER[cls])
       for _, entry in ipairs(CLASS_GUILDMASTERS[gld]) do add_gm(entry) end
     else
-      for _, entry in ipairs(CLASS_GUILDMASTERS[cls] or {}) do add_gm(entry) end
+      for _, entry in ipairs(base_gms or {}) do add_gm(entry) end
     end
     if is_hero then add_gm(HERO_TRAINER) end
     if has_psi then add_gm(PSI_TRAINER) end
-  else
-    gms = CLASS_GUILDMASTERS[cls]
   end
   local want_gain = gms and ((self.trains or 0) > 0 or (self.practices or 0) >= 15)
       and self.gains_visited_lv ~= (self.level or 0)
@@ -3632,7 +3643,10 @@ function AP:tend_errands(now)
   end
 
   -- 5. Train leftover stats / HP at Dawn the Wand Maker (4319) after checking guildmasters.
-  if (self.trains or 0) > 0 and now >= (self.train_blocked_until or 0) then
+  -- When skills_first is on, save all trains for skills/spells/Hero abilities until Hero (51+)
+  -- with every guildmaster & Freddy having nothing left to gain.
+  if (self.trains or 0) > 0 and now >= (self.train_blocked_until or 0)
+      and (not self.cfg.skills_first or self.all_gains_done) then
     local p = ERRAND_PATHS.dawn
     self:say("have " .. self.trains .. " train(s): walking to Dawn the Wand Maker.")
     self:start_errand("train", { room = p.room, steps = p.steps })
