@@ -59967,3 +59967,19 @@
 1798585760	cmd	Astarti	54	40008	dungeon.are	standing	70	0	-	kill	foe	A Giant dodges your attack. // Your stab === OBLITERATES === a Giant! // A Giant parries your attack.	-	+
 1798585763	cmd	Astarti	54	40008	dungeon.are	fighting	70	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
 1798585769	cmd	Astarti	54	40008	dungeon.are	fighting	66	0	fight	dirt		A Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Giant.	-	-
+1798585774	cmd	Astarti	54	40008	dungeon.are	fighting	66	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798585780	cmd	Astarti	54	40008	dungeon.are	fighting	64	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798585780	coin	Astarti	54	40008	dungeon.are	+1	loot	autoloot	corpse of a Giant	2575652662
+1798585780	coin	Astarti	54	40008	dungeon.are	+104	loot	(violence)	corpse of a Giant	2575652766
+1798585786	cmd	Astarti	54	40008	dungeon.are	standing	64	0	-	dirt		But you aren't in combat!	-	-
+1798585786	cmd	Astarti	54	40008	dungeon.are	standing	64	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 54 (12/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1370 experience, 0 quest points.	-	+
+1798585786	cmd	Astarti	54	40004	dungeon.are	standing	64	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A narrow ice crevasse	-	+
+1798585787	cmd	Astarti	54	40004	dungeon.are	standing	63	0	-	east		Alas, you cannot go that way.	-	-
+1798585788	cmd	Astarti	54	40001	dungeon.are	standing	63	0	-	south		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798585789	cmd	Astarti	54	40000	dungeon.are	standing	63	0	-	south		The foot of the ice stair //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.  The ice stair you came	-	+
+1798585790	cmd	Astarti	54	40002	dungeon.are	standing	63	0	-	south		A Healing Room //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.  This is a healing room.  Nothing is	-	+
+1798585791	cmd	Astarti	54	40002	dungeon.are	standing	63	0	-	fill	skin spring	Your container is full.	-	-
+1798585793	cmd	Astarti	54	40005	dungeon.are	standing	63	0	-	south		A wind-scoured passage //   Blue light seeps through the ice from somewhere far above.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798585794	cmd	Astarti	54	40005	dungeon.are	standing	63	0	-	shove	foe north	You shove A Blizzard Demon out of the room!	-	-
+1798585803	refused	Astarti	54	40005	dungeon.are	fighting	63	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798585804	cmd	Astarti	54	40005	dungeon.are	fighting	63	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
