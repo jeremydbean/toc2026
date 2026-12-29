@@ -47730,3 +47730,34 @@
 1798551579	cmd	Astarti	27	40229	dungeon.are	fighting	65	0	fight	trip		Your trip misses an Orgeem Imp.	-	-
 1798551583	cmd	Astarti	27	40229	dungeon.are	fighting	64	0	fight	dirt		An Orgeem Imp is blinded by the dirt in its eyes! // Your kicked dirt scratches an Orgeem Imp.	-	-
 1798551588	cmd	Astarti	27	40229	dungeon.are	fighting	64	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798551593	got	Astarti	27	40229	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of an Orgeem Imp
+1798551593	got	Astarti	27	40229	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of an Orgeem Imp
+1798551593	coin	Astarti	27	40229	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1186771417
+1798551593	coin	Astarti	27	40229	dungeon.are	+52	loot	(violence)	corpse of an Orgeem Imp	1186771469
+1798551594	cmd	Astarti	27	40229	dungeon.are	standing	61	0	-	trip		But you aren't fighting anyone!	-	-
+1798551594	cmd	Astarti	27	40229	dungeon.are	standing	61	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (6/26 cleared), 223 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551595	item	Astarti	27	40229	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798551595	cmd	Astarti	27	40229	dungeon.are	standing	61	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 43 quest points!	-	-
+1798551595	cmd	Astarti	27	40229	dungeon.are	standing	61	0	-	unlock	east	*Click*	-	-
+1798551595	cmd	Astarti	27	40229	dungeon.are	standing	61	0	-	open	east	Ok.	-	-
+1798551596	cmd	Astarti	27	40245	dungeon.are	standing	61	0	-	east		A sealed starvault //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.  An	-	+
+1798551597	cmd	Astarti	27	40245	dungeon.are	standing	61	0	-	unlock	chest	*Click*	-	-
+1798551597	cmd	Astarti	27	40245	dungeon.are	standing	61	0	-	open	chest	Ok.	-	-
+1798551597	got	Astarti	27	40245	dungeon.are	39913	a clear emerald	treasure	18	367488	get	an iron-bound chest
+1798551597	got	Astarti	27	40245	dungeon.are	39824	a helm of Breas	armor	26	530816	get	an iron-bound chest
+1798551597	coin	Astarti	27	40245	dungeon.are	+796200	loot	get	an iron-bound chest	1187567669
+1798551597	cmd	Astarti	27	40245	dungeon.are	standing	61	0	-	get	all chest	You get a clear emerald from an iron-bound chest. // You get a helm of Breas from an iron-bound chest. // Not an upgrade: +3% toughness over Embercrown of Draga.	-	+
+1798551598	cmd	Astarti	27	40229	dungeon.are	standing	61	0	-	west		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1798551600	cmd	Astarti	27	40230	dungeon.are	standing	61	0	-	west		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798551601	got	Astarti	27	40230	dungeon.are	39833	a Stout signet of Breas	armor	27	551232	autoloot	corpse of a shadow
+1798551601	coin	Astarti	27	40230	dungeon.are	+1	loot	autoloot	corpse of a shadow	1187567670
+1798551601	coin	Astarti	27	40230	dungeon.are	+44	loot	backstab	corpse of a shadow	1187567714
+1798551601	cmd	Astarti	27	40230	dungeon.are	standing	61	2	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a shadow! // Your backstab *** DEVASTATES *** a shadow! // Your backstab *** DEVASTATES *** a shadow!	-	+
+1798551602	cmd	Astarti	27	40230	dungeon.are	standing	61	0	-	remove	'warding signet'	You stop using a Warding signet.	-	-
+1798551603	cmd	Astarti	27	40230	dungeon.are	standing	61	0	-	wear	'stout signet breas'	You wear a Stout signet of Breas on your right finger.	-	-
+1798551603	cmd	Astarti	27	40231	dungeon.are	standing	60	0	-	south		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798551604	cmd	Astarti	27	40231	dungeon.are	standing	60	0	-	shove	foe north	A champion glabrezu resists your efforts to move it.	-	-
+1798551609	refused	Astarti	27	40231	dungeon.are	fighting	60	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798551609	refused	Astarti	27	40231	dungeon.are	fighting	60	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798551610	cmd	Astarti	27	40231	dungeon.are	fighting	60	0	fight	trip		You trip a Lost Soul and a Lost Soul goes down! // Your trip grazes a Lost Soul.	-	-
+1798551610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=57 mobs_fought=25 secs=900
