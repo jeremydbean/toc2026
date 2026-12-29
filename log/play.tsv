@@ -35666,3 +35666,16 @@
 1798525015	cmd	Astarti	49	40203	dungeon.are	standing	78	0	-	kill	foe	Your slash MUTILATES a giant spider! // Your slash *** DEMOLISHES *** a giant spider! // A giant spider dodges your attack.	-	-
 1798525017	cmd	Astarti	49	40203	dungeon.are	fighting	78	0	fight	kick		Your kick wounds a giant spider.	-	-
 1798525020	cmd	Astarti	49	40203	dungeon.are	fighting	73	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798525026	cmd	Astarti	49	40203	dungeon.are	fighting	73	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798525029	cmd	Astarti	49	40203	dungeon.are	fighting	73	0	fight	kick		Your kick misses a giant spider.	-	-
+1798525031	cmd	Astarti	49	40203	dungeon.are	fighting	74	0	fight	kick		Your kick hits a giant spider.	-	-
+1798525034	got	Astarti	49	40203	dungeon.are	39834	a Grim pendant	armor	49	1499988	autoloot	corpse of a giant spider
+1798525034	coin	Astarti	49	40203	dungeon.are	+1	loot	autoloot	corpse of a giant spider	147774451
+1798525034	coin	Astarti	49	40203	dungeon.are	+94	loot	kick	corpse of a giant spider	147774545
+1798525034	cmd	Astarti	49	40203	dungeon.are	fighting	74	2	fight	kick		Your kick injures a giant spider. // A giant spider is DEAD!! // You receive 100 experience points.	-	+
+1798525037	cmd	Astarti	49	40203	dungeon.are	standing	74	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (2/22 cleared), 235 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525037	cmd	Astarti	49	40203	dungeon.are	standing	74	0	-	remove	'warding pendant breas'	You stop using a Warding pendant of Breas.	-	-
+1798525038	cmd	Astarti	49	40203	dungeon.are	standing	74	0	-	wear	'grim pendant'	You wear a Grim pendant around your neck.	-	-
+1798525038	cmd	Astarti	49	40202	dungeon.are	standing	74	0	-	south		A forest of pale stalks //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798525038	cmd	Astarti	49	40194	dungeon.are	standing	74	0	-	south		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  Shelf fungus // juts from the rock in tiers like the steps of a stair.  This is a healing	-	+
+1798525039	cmd	Astarti	49	40194	dungeon.are	standing	74	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Black Troll! // Your slash *** DEVASTATES *** a Black Troll! // Your slash ^^^ DESTROYS ^^^ a Black Troll!	-	-

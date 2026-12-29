@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798524974
+LogO 1798525031
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 49
 Tru  70
-Plyd 24419
+Plyd 24476
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 57 651 49
-MeleeRatio 1965 651
+SkillDamage 56 653 49
+MeleeRatio 1980 653
 Scro 22
 Room 39800
 Dungeon 216 1798525931 0 0 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  637 769 1315 1354 205 388
+HMV  573 769 1318 1354 225 388
 NewGold 77
 NewPlat 147
-NewCopp 560
+NewCopp 750
 NewSilv 37
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 738
+AchKills 740
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -127,7 +127,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798524974
+LastOut  1798525031
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -138,8 +138,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7565
-Exp  111679
+QuestPnts 7631
+Exp  112055
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -186,7 +186,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 702 1352 388
-Cond 0 21 21
+Cond 0 20 20
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -224,14 +224,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  49   3  90  17         64          0
-AffD 'berserk'  49   3   9  19         64          0
-AffD 'berserk'  48   3   9  18         64          0
-AffD 'bless'  42  26  -6  24          0          0
-AffD 'bless'  42  26   6  18          0          0
-AffD 'haste'  17  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'berserk'  49   2  90  17         64          0
+AffD 'berserk'  49   2   9  19         64          0
+AffD 'berserk'  48   2   9  18         64          0
+AffD 'bless'  42  25  -6  24          0          0
+AffD 'bless'  42  25   6  18          0          0
+AffD 'haste'  17  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2409,6 +2409,39 @@ ExDe sturdy sash common provenance~ a Sturdy sash, item level 49.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of The Gloamcap Hollows (run 216), 2026-12-29; serial 1798524865000.
 ~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name cracked sabatons junk~
+ShD  Cracked sabatons~
+Desc Cracked sabatons lie here.~
+Wear -1
+Lev  49
+Cost 749994
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe cracked sabatons junk provenance~ Cracked sabatons, item level 49.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of The Gloamcap Hollows (run 216), 2026-12-29; serial 1798524988000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  49
+Cost 374997
+Cond 100
+Repd 0
+Val  49 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
