@@ -43589,3 +43589,34 @@
 1798542169	cmd	Astarti	7	2404	dresden_xmas.are	standing	98	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1798542171	cmd	Astarti	7	2401	dresden_xmas.are	standing	98	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1798542172	cmd	Astarti	7	4649	dresden_xmas.are	standing	98	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798542174	area	Astarti	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798542174	cmd	Astarti	7	39800	dungeon.are	standing	98	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798542175	cmd	Astarti	7	40164	dungeon.are	standing	98	0	-	dungeon	return	You step back through your portal. // A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798542178	cmd	Astarti	7	40164	dungeon.are	standing	98	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798542180	cmd	Astarti	7	40164	dungeon.are	fighting	97	0	fight	trip		You trip the vicious warg and the vicious warg goes down! // Your trip scratches the vicious warg.	-	-
+1798542186	cmd	Astarti	7	40164	dungeon.are	fighting	95	0	fight	dirt		The vicious warg is blinded by the dirt in its eyes! // Your kicked dirt scratches the vicious warg.	-	-
+1798542191	cmd	Astarti	7	40164	dungeon.are	fighting	95	0	fight	trip		Your trip misses the vicious warg.	-	-
+1798542195	cmd	Astarti	7	40164	dungeon.are	fighting	95	0	fight	trip		Your trip misses the vicious warg.	-	-
+1798542199	cmd	Astarti	7	40164	dungeon.are	fighting	95	0	fight	dirt		He's already been blinded.	-	-
+1798542202	cmd	Astarti	7	40164	dungeon.are	fighting	95	0	fight	trip		Your trip misses the vicious warg.	-	-
+1798542205	coin	Astarti	7	40164	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	1173998009
+1798542205	coin	Astarti	7	40164	dungeon.are	+14	loot	(violence)	corpse of the vicious warg	1173998023
+1798542206	cmd	Astarti	7	40164	dungeon.are	standing	95	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (4/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 403 experience, 0 quest points.	-	+
+1798542207	cmd	Astarti	7	40165	dungeon.are	standing	95	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A watch post	-	+
+1798542208	cmd	Astarti	7	40165	dungeon.are	standing	95	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798542211	cmd	Astarti	7	40165	dungeon.are	standing	95	0	-	backstab	foe	Your backstab grazes the Warrior. // Your backstab hits the Warrior. // Your backstab grazes the Warrior.	-	-
+1798542214	got	Astarti	7	40165	dungeon.are	39820	a Moth-eaten dirk	weapon	7	714	autoloot	corpse of the Warrior
+1798542214	coin	Astarti	7	40165	dungeon.are	+1	loot	autoloot	corpse of the Warrior	1173998024
+1798542214	coin	Astarti	7	40165	dungeon.are	+8	loot	(violence)	corpse of the Warrior	1173998032
+1798542217	cmd	Astarti	7	40165	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798542217	cmd	Astarti	7	40165	dungeon.are	standing	95	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (5/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 503 experience, 0 quest points.	-	+
+1798542218	cmd	Astarti	7	40166	dungeon.are	standing	95	0	-	west		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542218	cmd	Astarti	7	40167	dungeon.are	standing	95	0	-	west		A cramped holding cell //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798542219	cmd	Astarti	7	40168	dungeon.are	standing	95	0	-	west		A storeroom of plunder //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  A faint	-	+
+1798542220	cmd	Astarti	7	40168	dungeon.are	standing	95	0	-	backstab	foe	Your backstab grazes A tomb thief. // Your backstab hits A tomb thief. // Your backstab scratches A tomb thief.	-	-
+1798542226	cmd	Astarti	7	40168	dungeon.are	fighting	95	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
+1798542232	cmd	Astarti	7	40168	dungeon.are	fighting	95	0	fight	dirt		A tomb thief is blinded by the dirt in its eyes! // Your kicked dirt scratches A tomb thief.	-	-
+1798542232	coin	Astarti	7	40168	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	1173998033
+1798542232	coin	Astarti	7	40168	dungeon.are	+14	loot	(violence)	corpse of A tomb thief	1173998047
+1798542238	cmd	Astarti	7	40168	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798542238	cmd	Astarti	7	40168	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (6/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 606 experience, 0 quest points.	-	+

@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798542167
+LogO 1798542233
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 41612
+Plyd 41678
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,10 +62,10 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 17 38 7
-MeleeRatio 746 38
+SkillDamage 19 40 7
+MeleeRatio 766 40
 Scro 22
-Room 4201
+Room 39800
 Dungeon 224 1798543289 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  264 269 281 355 211 228
+HMV  263 269 284 355 211 228
 NewGold 99
 NewPlat 1173
-NewCopp 8
+NewCopp 47
 NewSilv 80
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1200
+AchKills 1203
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798542167
+LastOut  1798542233
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1967
-Exp  14591
+Exp  14897
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -259,8 +259,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   3  58   1   2    2097152          0
-AffD 'sanctuary'  24  58   0   0        128          0
+AffD 'poison'   7   1   0   0          0          0
+AffD 'haste'   3  57   1   2    2097152          0
+AffD 'sanctuary'  24  57   0   0        128          0
 End
 
 #O
@@ -593,7 +594,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 174 0 0
+Val  0 0 173 0 0
 End
 
 #O
@@ -1259,6 +1260,24 @@ AffD 'socket' 31 -1 -2 17 0 0
 ExDe fine greaves common provenance~ Fine greaves, item level 7.
 Quality: common; made for a monk.
 Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542136000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name moth-eaten dirk junk~
+ShD  a Moth-eaten dirk~
+Desc A Moth-eaten dirk lies here.~
+Wear -1
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+Val  2 1 7 2 0
+ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 7.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542214000.
 ~
 End
 
