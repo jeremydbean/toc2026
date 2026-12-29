@@ -55170,3 +55170,40 @@
 1798572345	cmd	Astarti	52	4519	dresden_xmas.are	standing	40	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 5 training sessions and 48 practices (GAIN CONVERT: 10 practices for one s	-	+
 1798572346	cmd	Astarti	52	4519	dresden_xmas.are	standing	40	0	-	practice		hide                75%  sneak               75%  listen at door      75%   // You have 48 practice sessions left.	-	-
 1798572348	cmd	Astarti	52	4519	dresden_xmas.are	standing	40	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798572361	cmd	Astarti	52	2405	dresden_xmas.are	standing	41	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798572362	cmd	Astarti	52	2405	dresden_xmas.are	standing	41	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798572366	cmd	Astarti	52	4652	dresden_xmas.are	standing	41	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 5 training sessions and 48 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798572367	cmd	Astarti	52	4652	dresden_xmas.are	standing	41	0	-	practice		heroism              1%   // You have 48 practice sessions left.	-	-
+1798572369	cmd	Astarti	52	4652	dresden_xmas.are	standing	41	0	-	practice	heroism max	You are now learned at heroism.	-	-
+1798572371	cmd	Astarti	52	4652	dresden_xmas.are	standing	41	0	-	spells		You know no spells.	-	-
+1798572371	cmd	Astarti	52	4652	dresden_xmas.are	standing	41	0	-	practice		heroism             75%   // You have 45 practice sessions left.	-	-
+1798572371	cmd	Astarti	52	4650	dresden_xmas.are	standing	41	0	-	west		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1798572372	cmd	Astarti	52	4649	dresden_xmas.are	standing	41	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798572374	area	Astarti	52	39800	dungeon.are	dresden_xmas.are	dungeon.are	85	east
+1798572374	cmd	Astarti	52	39800	dungeon.are	standing	41	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798572376	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798572376	cmd	Astarti	52	4649	dresden_xmas.are	standing	41	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798572378	cmd	Astarti	52	2401	dresden_xmas.are	standing	41	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798572379	cmd	Astarti	52	2402	dresden_xmas.are	standing	41	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798572380	cmd	Astarti	52	2415	dresden_xmas.are	standing	41	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798572382	cmd	Astarti	52	2470	dresden_xmas.are	standing	41	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798572383	cmd	Astarti	52	2471	dresden_xmas.are	standing	41	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798572384	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1798572385	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	train	dex	Your dexterity increases!	-	-
+1798572386	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	train	dex	Your dexterity increases!	-	-
+1798572387	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	train	dex	(Tip: TRAIN <stat> <number> trains several at once.) // Your dexterity increases!	-	-
+1798572388	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	train	dex	Your dexterity increases!	-	-
+1798572389	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	train	dex	Your dexterity is already at maximum.	-	-
+1798572390	cmd	Astarti	52	4319	dresden_xmas.are	standing	41	0	-	train	str	Your strength increases!	-	-
+1798572391	cmd	Astarti	52	2471	dresden_xmas.are	standing	41	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798572393	cmd	Astarti	52	2470	dresden_xmas.are	standing	41	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798572394	cmd	Astarti	52	2415	dresden_xmas.are	standing	41	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798572395	cmd	Astarti	52	2402	dresden_xmas.are	standing	41	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798572396	cmd	Astarti	52	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798572398	cmd	Astarti	52	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798572399	area	Astarti	52	39800	dungeon.are	dresden_xmas.are	dungeon.are	23	east
+1798572399	cmd	Astarti	52	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798572400	cmd	Astarti	52	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798572401	cmd	Astarti	52	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: Fine legguards. // Not an upgrade: -4% damage per round over Gravemarch leggings. // Found for you: Keen gloves.	-	+
+1798572404	cmd	Astarti	52	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798572406	cmd	Astarti	52	40164	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
