@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798526077
+LogO 1798526132
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 25522
+Plyd 25577
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -46,7 +46,7 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  431 777 1249 1380 273 394
+HMV  20 777 1252 1380 296 394
 NewGold 77
 NewPlat 147
 NewCopp 4800
@@ -87,6 +87,7 @@ Achv mastered-1 1798516901
 Achv weapons-1 1798516901
 Achv repairs-1 1798504717
 Achv wings-of-mercy 1798500638
+Achv close-call-flee 1798526131
 Achv funny-sleepwalk 1798510407
 Achv funny-flee-nothing 1798515440
 Achv dungeon-first 1798501566
@@ -129,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798526077
+LastOut  1798526132
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -189,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 714 1378 394
-Cond 0 2 2
+Cond 0 1 1
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -209,7 +210,7 @@ Sk 75 'destruction'
 Sk 90 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
-Sk 82 'dodge'
+Sk 83 'dodge'
 Sk 100 'enhanced damage'
 Sk 75 'hand to hand'
 Sk 100 'kick'
@@ -227,10 +228,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  50   5 -60  17          0          0
-AffD 'haste'  14  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'stone skin'  50   4 -60  17          0          0
+AffD 'haste'  14  54   2   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
