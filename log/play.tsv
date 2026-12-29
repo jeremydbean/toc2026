@@ -55434,3 +55434,20 @@
 1798507381	cmd	Astarti	19	40256	dungeon.are	standing	74	0	-	kill	foe	Your slash mauls a fire newt leader. // Your slash hits a fire newt leader. // Your slash mauls a fire newt leader.	-	-
 1798507383	skill	Astarti	19	40256	dungeon.are	sword	84	85	success	(violence)
 1798507384	cmd	Astarti	19	40256	dungeon.are	fighting	73	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash grazes a fire newt leader.	-	-
+1798507386	laid	-	0	0	-	1239	herb	37	a sprig of catnip	7205	sewer.are	scatter
+1798507386	laid	-	0	0	-	1240	herb	51	a piece of kelp	7221	sewer.are	scatter
+1798507390	cmd	Astarti	19	40256	dungeon.are	fighting	71	4	fight	dirt		A fire newt leader is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt leader.	-	-
+1798507392	coin	Astarti	19	40256	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	9221860
+1798507392	coin	Astarti	19	40256	dungeon.are	+38	loot	(violence)	corpse of a fire newt leader	9221898
+1798507396	cmd	Astarti	19	40256	dungeon.are	standing	71	0	-	bash		But you aren't fighting anyone!	-	-
+1798507396	cmd	Astarti	19	40256	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 19 (7/18 cleared), 227 min left. // Below waits Smeltgrim Lord of the Slag. // This run: +1.7 levels (cap 0), 3865 experience, 248 quest points.	-	+
+1798507396	cmd	Astarti	19	40256	dungeon.are	standing	71	0	-	unlock	south	*Click*	-	-
+1798507396	cmd	Astarti	19	40256	dungeon.are	standing	71	0	-	open	south	Ok.	-	-
+1798507397	cmd	Astarti	19	40270	dungeon.are	standing	71	0	-	south		A sealed ember vault //   The walls are streaked with soot in the shape of reaching hands.  Embers // drift past on a hot wind from somewhere deeper.  An iron-bound chest sits	-	+
+1798507398	cmd	Astarti	19	40270	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798507398	cmd	Astarti	19	40270	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1798507398	got	Astarti	19	40270	dungeon.are	39824	Ironcrown, a circlet	armor	19	387904	get	an iron-bound chest
+1798507398	coin	Astarti	19	40270	dungeon.are	+290900	loot	get	an iron-bound chest	9512798
+1798507398	cmd	Astarti	19	40270	dungeon.are	standing	71	0	-	get	all chest	You get Ironcrown, a circlet from an iron-bound chest. // Upgrade: +4% damage per round over Embercrown of Draga (+1 hidden). // You get 2909 silver coins from an iron-bound chest.	-	-
+1798507399	cmd	Astarti	19	40270	dungeon.are	standing	71	0	-	wear	'ironcrown circlet'	You stop using Embercrown of Draga. // You wear Ironcrown, a circlet on your head.	-	-
+1798507399	cmd	Astarti	19	40256	dungeon.are	standing	71	0	-	north		A sulphur-choked passage //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
