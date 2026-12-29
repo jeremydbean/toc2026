@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798515641
+LogO 1798515699
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,26 +26,26 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 15086
+Plyd 15144
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 37 416 36
-MeleeRatio 1429 416
+SkillDamage 36 417 36
+MeleeRatio 1468 417
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
-DRenown 416 416 0 20816 139 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 420 420 0 20816 143 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  256 511 913 1015 86 310
+HMV  209 511 915 1015 103 310
 NewGold 85
 NewPlat 54
-NewCopp 412
+NewCopp 483
 NewSilv 22
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 502
+AchKills 503
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -103,7 +103,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 10
 AchCount dungeon-runs 9
-AchCount dungeon-floors 14
+AchCount dungeon-floors 15
 AchCount dungeon-bosses 9
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -113,7 +113,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798515641
+LastOut  1798515699
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -124,8 +124,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5178
-Exp  81298
+QuestPnts 5387
+Exp  81549
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -173,7 +173,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 502 1015 310
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -192,8 +192,8 @@ Sk 75 'danger sense'
 Sk 79 'dirt kicking'
 Sk 75 'disarm'
 Sk 1 'heroic grip'
-Sk 77 'dodge'
-Sk 88 'enhanced damage'
+Sk 78 'dodge'
+Sk 89 'enhanced damage'
 Sk 86 'kick'
 Sk 84 'parry'
 Sk 75 'rescue'
@@ -208,15 +208,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  36   2  70  17         64          0
-AffD 'berserk'  36   2   7  19         64          0
-AffD 'berserk'  36   2   7  18         64          0
-AffD 'bless'  33  34  -4  24          0          0
-AffD 'bless'  35  34   4  18          0          0
-AffD 'haste'   6  46   4   2    2097152          0
-AffD 'sanctuary'   0  46   0   0        128          0
-AffD 'haste'   0  46   1   2    2097152          0
-AffD 'sanctuary'   0  46   0   0        128          0
+AffD 'berserk'  36   1  70  17         64          0
+AffD 'berserk'  35   1   7  19         64          0
+AffD 'berserk'  35   1   7  18         64          0
+AffD 'bless'  33  33  -4  24          0          0
+AffD 'bless'  34  33   4  18          0          0
+AffD 'haste'   6  45   4   2    2097152          0
+AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'haste'   0  45   1   2    2097152          0
+AffD 'sanctuary'   0  45   0   0        128          0
 End
 
 #O
@@ -1863,18 +1863,31 @@ ExDe sound gauntlets common provenance~ Sound gauntlets, item level 36.
 End
 
 #O
-Vnum 39837
+Vnum 39826
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name sound sabatons common~
+ShD  Sound sabatons~
+Desc Sound sabatons lie here.~
 Wear -1
 Lev  36
-Cost 275508
+Cost 551016
 Cond 100
 Repd 0
-Val  36 33 -1 -1 1
-Spell 1 'cure critical'
+Val  8 8 8 8 0
+ExDe sound sabatons common provenance~ Sound sabatons, item level 36.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Fort Ransom (run 211), 2026-12-29; serial 1798515649000.
+~
+End
+
+#O
+Vnum 39965
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #END
