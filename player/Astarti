@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798553073
+LogO 1798553138
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 52518
+Plyd 52583
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 278 328 30
-MeleeRatio 1245 328
+SkillDamage 252 329 30
+MeleeRatio 1268 329
 Scro 22
 Room 39800
 Dungeon 231 1798553743 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  456 655 964 1198 390 390
+HMV  354 655 966 1198 390 390
 NewGold 231
 NewPlat 1196
-NewCopp 1285
+NewCopp 1399
 NewSilv 125
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1592
+AchKills 1594
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798553073
+LastOut  1798553138
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4988
-Exp  61449
+QuestPnts 5085
+Exp  61800
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -249,7 +249,7 @@ Sk 79 'dodge'
 Sk 75 'dual wield'
 Sk 77 'parry'
 Sk 87 'trip'
-Sk 78 'second attack'
+Sk 79 'second attack'
 Sk 1 'despair'
 Sk 75 'haggle'
 Sk 75 'hide'
@@ -268,8 +268,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   9  54   2   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   8  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2572,6 +2572,24 @@ Val  3 3 3 3 0
 ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 30.
 Quality: junk; made for a thief.
 Found by Astarti on floor 2 of Rimevault of Mahn-Tor (run 231), 2026-12-29; serial 1798552992000.
+~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name cracked belt junk~
+ShD  a Cracked belt~
+Desc A Cracked belt lies here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe cracked belt junk provenance~ a Cracked belt, item level 30.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Rimevault of Mahn-Tor (run 231), 2026-12-29; serial 1798553112000.
 ~
 End
 
