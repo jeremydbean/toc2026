@@ -46751,3 +46751,47 @@
 1798549501	cmd	Astarti	22	40038	dungeon.are	standing	71	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1586 experience, 57 quest points.	-	+
 1798549502	cmd	Astarti	22	40039	dungeon.are	standing	71	0	-	south		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.	-	+
 1798549503	cmd	Astarti	22	40039	dungeon.are	standing	72	0	-	kill	foe	Your stab devastates the troll! // Your stab misses the troll. // The troll dodges your attack.	-	+
+1798549506	cmd	Astarti	22	40039	dungeon.are	fighting	70	0	fight	trip		You trip the troll and the troll goes down! // Your trip scratches the troll.	-	-
+1798549511	got	Astarti	22	40039	dungeon.are	39820	a Moth-eaten knife	weapon	22	224576	autoloot	corpse of the troll
+1798549511	coin	Astarti	22	40039	dungeon.are	+1	loot	autoloot	corpse of the troll	1181202804
+1798549511	coin	Astarti	22	40039	dungeon.are	+42	loot	dirt	corpse of the troll	1181202846
+1798549511	cmd	Astarti	22	40039	dungeon.are	fighting	69	2	fight	dirt		The troll is blinded by the dirt in its eyes! // Your kicked dirt scratches the troll. // The troll is DEAD!!	-	+
+1798549517	cmd	Astarti	22	40039	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798549518	cmd	Astarti	22	40039	dungeon.are	standing	69	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (8/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1686 experience, 57 quest points.	-	+
+1798549518	cmd	Astarti	22	40040	dungeon.are	standing	69	0	-	south		A treacherous passage //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.  The ledge here is undercut	-	+
+1798549518	cmd	Astarti	22	40040	dungeon.are	standing	69	0	-	south		Alas, you cannot go that way.	-	-
+1798549519	cmd	Astarti	22	40040	dungeon.are	standing	69	0	-	backstab	foe	Your backstab misses the deadly asp. // Your backstab *** DEVASTATES *** the deadly asp! // Your backstab MUTILATES the deadly asp!	-	-
+1798549524	got	Astarti	22	40040	dungeon.are	39837	a draught of second wind	potion	22	112288	autoloot	corpse of the deadly asp
+1798549524	coin	Astarti	22	40040	dungeon.are	+1	loot	autoloot	corpse of the deadly asp	1181202847
+1798549524	coin	Astarti	22	40040	dungeon.are	+44	loot	(violence)	corpse of the deadly asp	1181202891
+1798549525	cmd	Astarti	22	40040	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798549525	cmd	Astarti	22	40040	dungeon.are	standing	69	0	-	dirt		But you aren't in combat!	-	-
+1798549525	cmd	Astarti	22	40040	dungeon.are	standing	69	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (9/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1794 experience, 57 quest points.	-	+
+1798549526	cmd	Astarti	22	40041	dungeon.are	standing	69	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. // A muddy stream bank	-	+
+1798549527	cmd	Astarti	22	40041	dungeon.are	standing	68	0	-	kill	foe	Your stab wounds the troll. // Your stab wounds the troll. // Your stab scratches the troll.	-	-
+1798549530	cmd	Astarti	22	40041	dungeon.are	fighting	68	0	fight	trip		Your trip misses the troll.	-	-
+1798549535	cmd	Astarti	22	40041	dungeon.are	fighting	66	0	fight	trip		You trip the troll and the troll goes down! // Your trip scratches the troll.	-	-
+1798549536	got	Astarti	22	40041	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the troll
+1798549536	coin	Astarti	22	40041	dungeon.are	+1	loot	autoloot	corpse of the troll	1181202892
+1798549536	coin	Astarti	22	40041	dungeon.are	+42	loot	(violence)	corpse of the troll	1181202934
+1798549541	cmd	Astarti	22	40041	dungeon.are	standing	66	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (10/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1894 experience, 57 quest points.	-	+
+1798549541	item	Astarti	22	40041	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798549541	cmd	Astarti	22	40041	dungeon.are	standing	66	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 42 quest points!	-	-
+1798549542	cmd	Astarti	22	40041	dungeon.are	standing	66	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798549542	cmd	Astarti	22	40042	dungeon.are	standing	66	0	-	east		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1798549542	cmd	Astarti	22	40043	dungeon.are	standing	66	0	-	east		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798549543	cmd	Astarti	22	40043	dungeon.are	standing	66	0	-	backstab	foe	Your backstab *** DEVASTATES *** The coral snake! // Your backstab *** DEMOLISHES *** The coral snake! // Your backstab MASSACRES The coral snake!	-	-
+1798549545	coin	Astarti	22	40043	dungeon.are	+1	loot	autoloot	corpse of The coral snake	1181202935
+1798549545	coin	Astarti	22	40043	dungeon.are	+40	loot	(violence)	corpse of The coral snake	1181202975
+1798549549	cmd	Astarti	22	40043	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798549549	cmd	Astarti	22	40043	dungeon.are	standing	65	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (11/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1994 experience, 57 quest points.	-	+
+1798549549	got	Astarti	22	40043	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798549549	cmd	Astarti	22	40043	dungeon.are	standing	65	0	-	get	key	You get a tarnished vault key.	-	-
+1798549550	cmd	Astarti	22	40044	dungeon.are	standing	65	0	-	east		A wide grotto //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798549550	cmd	Astarti	22	40044	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1798549551	cmd	Astarti	22	40045	dungeon.are	standing	65	0	-	north		A low winding tunnel //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.	-	+
+1798549553	cmd	Astarti	22	40045	dungeon.are	standing	65	0	-	kill	foe	Your stab wounds the troll. // Your stab devastates the troll! // The troll parries your attack.	-	+
+1798549555	cmd	Astarti	22	40045	dungeon.are	fighting	65	0	fight	trip		You trip the troll and the troll goes down! // Your trip scratches the troll.	-	-
+1798549561	cmd	Astarti	22	40045	dungeon.are	fighting	63	0	fight	dirt		The troll is blinded by the dirt in its eyes! // Your kicked dirt scratches the troll.	-	-
+1798549563	coin	Astarti	22	40045	dungeon.are	+1	loot	autoloot	corpse of the troll	1181202976
+1798549563	coin	Astarti	22	40045	dungeon.are	+42	loot	(violence)	corpse of the troll	1181203018
