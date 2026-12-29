@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798565062
+LogO 1798565072
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 46
 Tru  70
-Plyd 64507
+Plyd 64517
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,11 +78,11 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  686 902 1754 1791 489 502
-NewGold 57
+HMV  695 929 1759 1787 502 502
+NewGold 263
 NewPlat 1254
-NewCopp 1006
-NewSilv 36
+NewCopp 1095
+NewSilv 210
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1842
+AchKills 1843
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798565062
+LastOut  1798565072
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -219,11 +219,11 @@ Trai 7
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -18
+Save  -17
 Alig  0
-Hit   47
-Dam   68
-ACs -33 -33 -33 -33
+Hit   46
+Dam   67
+ACs -63 -63 -63 -63
 Attr 13 13 13 17 13 9
 AMod 26 25 25 29 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -272,47 +272,47 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'empower'  45  27  50  16          0          0
-AffD 'empower'  45  27 -100  17          0          0
-AffD 'empower'  43  27  20  19          0          0
-AffD 'empower'  45  27  20  18          0          0
-AffD 'empower'  45  27  15   5          0          0
-AffD 'empower'  45  27  11   2          0          0
-AffD 'empower'  44  27  15   4          0          0
-AffD 'empower'  44  27  15   3          0          0
-AffD 'giant strength'  45  27  15   1          0          0
-AffD 'divine protection'  44  27   0   0          0       4096
-AffD 'fire shield'  44  27   0   0          0          8
-AffD 'protection evil'  43  27   0   0       8192          0
-AffD 'pass door'  45  27   0   0    1048576          0
-AffD 'fly'  45  27   0   0     524288          0
-AffD 'haste'  43  59   4   2    2097152          0
-AffD 'sanctuary'  45  59   0   0        128          0
-AffD 'empower'  45  27   0   0          0          0
-AffD 'shroud'  70  27 -35  17          0          0
-AffD 'power gloves'  70  27  14  19          0          0
-AffD 'detect evil'  70  27   0   0          4          0
-AffD 'detect good'  70  27   0   0          0          2
-AffD 'detect magic'  69  27   0   0         16          0
-AffD 'detect hidden'  69  27   0   0         32          0
-AffD 'detect invis'  69  27   0   0          8          0
-AffD 'infravision'  70  27   0   0        512          0
-AffD 'frenzy'  69  27 110  17          0          0
-AffD 'frenzy'  69  27  11  19          0          0
-AffD 'frenzy'  70  27  11  18          0          0
-AffD 'giant strength'  69  27   4   1          0          0
-AffD 'divine protection'  70  27   0   0          0       4096
-AffD 'fire shield'  70  27   0   0          0          8
-AffD 'protection evil'  70  27   0   0       8192          0
-AffD 'pass door'  70  27   0   0    1048576          0
-AffD 'fly'  70  27   0   0     524288          0
-AffD 'stone skin'  68  27 -40  17          0          0
-AffD 'shield'  70  27 -20  17          0          0
-AffD 'bless'  69  27  -8  24          0          0
-AffD 'bless'  70  27   8  18          0          0
-AffD 'armor'  70  27 -20  17          0          0
-AffD 'haste'  32  59   4   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'empower'  45  26  50  16          0          0
+AffD 'empower'  44  26 -100  17          0          0
+AffD 'empower'  43  26  20  19          0          0
+AffD 'empower'  45  26  20  18          0          0
+AffD 'empower'  45  26  15   5          0          0
+AffD 'empower'  44  26  11   2          0          0
+AffD 'empower'  44  26  15   4          0          0
+AffD 'empower'  44  26  15   3          0          0
+AffD 'giant strength'  45  26  15   1          0          0
+AffD 'divine protection'  44  26   0   0          0       4096
+AffD 'fire shield'  43  26   0   0          0          8
+AffD 'protection evil'  43  26   0   0       8192          0
+AffD 'pass door'  45  26   0   0    1048576          0
+AffD 'fly'  44  26   0   0     524288          0
+AffD 'haste'  43  58   4   2    2097152          0
+AffD 'sanctuary'  45  58   0   0        128          0
+AffD 'empower'  45  26   0   0          0          0
+AffD 'shroud'  69  26 -35  17          0          0
+AffD 'power gloves'  69  26  14  19          0          0
+AffD 'detect evil'  70  26   0   0          4          0
+AffD 'detect good'  69  26   0   0          0          2
+AffD 'detect magic'  69  26   0   0         16          0
+AffD 'detect hidden'  69  26   0   0         32          0
+AffD 'detect invis'  68  26   0   0          8          0
+AffD 'infravision'  69  26   0   0        512          0
+AffD 'frenzy'  68  26 110  17          0          0
+AffD 'frenzy'  68  26  11  19          0          0
+AffD 'frenzy'  70  26  11  18          0          0
+AffD 'giant strength'  68  26   4   1          0          0
+AffD 'divine protection'  70  26   0   0          0       4096
+AffD 'fire shield'  70  26   0   0          0          8
+AffD 'protection evil'  70  26   0   0       8192          0
+AffD 'pass door'  70  26   0   0    1048576          0
+AffD 'fly'  70  26   0   0     524288          0
+AffD 'stone skin'  68  26 -40  17          0          0
+AffD 'shield'  70  26 -20  17          0          0
+AffD 'bless'  69  26  -8  24          0          0
+AffD 'bless'  69  26   8  18          0          0
+AffD 'armor'  70  26 -20  17          0          0
+AffD 'haste'  32  58   4   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -784,7 +784,7 @@ Name deepdelvers harness set epic~
 ShD  the Deepdelver's harness~
 Desc The Deepdelver's harness lies here.~
 ExtF 192
-Wear 5
+Wear -1
 Lev  4
 Cost 24
 Cond 92
@@ -2713,6 +2713,52 @@ Cond 100
 Repd 0
 Val  45 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  46
+Cost 352038
+Cond 100
+Repd 0
+Val  46 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name robe oak magic~
+ShD  a robe of the Oak~
+Desc A robe of the Oak lies here.~
+ExtF 64
+Wear 5
+Lev  45
+Cost 1377540
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 45 -1 28 13 0 0
+ExDe robe oak magic provenance~ a robe of the Oak, item level 45.
+Quality: magic; made for a thief.
+Found by Astarti on floor 4 of Vault of the Jade Serpent (run 235), 2026-12-29; serial 1798564998000.
+~
 End
 
 #STASH
