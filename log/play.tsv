@@ -55373,3 +55373,12 @@
 1798572784	cmd	Astarti	52	40204	dungeon.are	fighting	81	0	fight	dirt		He's already been blinded.	-	-
 1798572784	cmd	Astarti	52	40204	dungeon.are	fighting	81	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
 1798572790	cmd	Astarti	52	40204	dungeon.are	fighting	79	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798572795	coin	Astarti	52	40204	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	1328151752
+1798572795	coin	Astarti	52	40204	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	1328151854
+1798572796	cmd	Astarti	52	40204	dungeon.are	standing	74	0	-	dirt		But you aren't in combat!	-	-
+1798572796	cmd	Astarti	52	40204	dungeon.are	standing	74	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 52 (4/20 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1677 experience, 16 quest points.	-	+
+1798572797	cmd	Astarti	52	40206	dungeon.are	standing	75	0	-	west		A cooling lava tube //   A channel of molten rock glows sullen red along one wall.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1798572798	cmd	Astarti	52	40212	dungeon.are	standing	75	0	-	north		A scorched tunnel //   Embers drift past on a hot wind from somewhere deeper.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798572799	cmd	Astarti	52	40212	dungeon.are	standing	75	0	-	shove	foe south	Brannoch the Venomous resists your efforts to move it.	-	-
+1798572808	refused	Astarti	52	40212	dungeon.are	fighting	75	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798572809	cmd	Astarti	52	40212	dungeon.are	fighting	75	0	fight	trip		You trip An Ember Drake and An Ember Drake goes down! // Your trip scratches An Ember Drake.	-	-
