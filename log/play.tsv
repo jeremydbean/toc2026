@@ -56276,3 +56276,36 @@
 1798576035	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798576038	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	compare	'fine leggings'	A) Fine leggings -- Common, item level 52 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
 1798576040	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	compare	'plain hood'	A) a Plain hood -- Common, item level 52 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
+1798576042	cmd	Astarti	52	39800	dungeon.are	standing	79	2	-	wear	upgrade	You stop using Thorncharm, a pendant. // You wear Runecharm of Dresden around your neck. // You stop using Runecharm of Dresden.	-	+
+1798576042	item	Astarti	52	39800	dungeon.are	39825	Fine leggings	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798576042	item	Astarti	52	39800	dungeon.are	39825	Sound greaves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798576042	item	Astarti	52	39800	dungeon.are	39824	a Plain hood	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798576042	coin	Astarti	52	39800	dungeon.are	+2066310	other	salvage	-	1769748809
+1798576042	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 2p 6g 63s 10c.	-	-
+1798576043	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798576043	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3644	walkto
+1798576049	coin	Astarti	52	4208	dresden_xmas.are	-750000	spent	heal	-	1768998809
+1798576049	cmd	Astarti	52	4208	dresden_xmas.are	standing	79	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798576053	cmd	Astarti	52	4207	dresden_xmas.are	standing	79	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798576054	cmd	Astarti	52	4202	dresden_xmas.are	standing	79	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798576056	cmd	Astarti	52	4201	dresden_xmas.are	standing	79	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798576057	cmd	Astarti	52	2427	dresden_xmas.are	standing	79	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798576058	cmd	Astarti	52	2404	dresden_xmas.are	standing	79	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798576059	cmd	Astarti	52	2401	dresden_xmas.are	standing	79	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798576061	cmd	Astarti	52	4649	dresden_xmas.are	standing	79	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798576062	area	Astarti	52	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798576062	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798576063	cmd	Astarti	52	40007	dungeon.are	standing	79	0	-	dungeon	return	You step back through your portal. // A tunnel furred with mould //   Every step raises a puff of drifting spores that glitter in the dark.  Old	-	+
+1798576066	cmd	Astarti	52	40007	dungeon.are	standing	79	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798576068	cmd	Astarti	52	40010	dungeon.are	standing	79	0	-	south		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798576069	cmd	Astarti	52	40010	dungeon.are	standing	79	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab <<< ERADICATES >>> A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1798576072	got	Astarti	52	40010	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Dwarven Miner
+1798576072	coin	Astarti	52	40010	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1768998810
+1798576072	coin	Astarti	52	40010	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	1768998908
+1798576075	cmd	Astarti	52	40010	dungeon.are	standing	77	0	-	trip		But you aren't fighting anyone!	-	-
+1798576075	cmd	Astarti	52	40010	dungeon.are	standing	77	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 52 (6/21 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 632 experience, 0 quest points.	-	+
+1798576075	cmd	Astarti	52	40015	dungeon.are	standing	77	0	-	east		A dripping fungal gallery //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798576076	cmd	Astarti	52	40015	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
+1798576077	skill	Astarti	52	40015	dungeon.are	backstab	88	91	mistake	backstab
+1798576077	cmd	Astarti	52	40015	dungeon.are	standing	77	0	-	backstab	foe	You learn from your mistakes, and your backstab skill improves. // Your backstab misses The nasty, old troll.	-	-
+1798576082	cmd	Astarti	52	40015	dungeon.are	fighting	74	0	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll.	-	-
