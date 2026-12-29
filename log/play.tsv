@@ -30564,3 +30564,22 @@
 1798514246	laid	-	0	0	-	2104	component	70	a dragon tooth	15105	campus.are	scatter
 1798514247	cmd	Astarti	33	40014	dungeon.are	standing	75	0	-	kill	foe	Your slash *** DEVASTATES *** The midshipman! // The midshipman dodges your attack. // Your slash misses The midshipman.	-	-
 1798514250	cmd	Astarti	33	40014	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses The midshipman.	-	-
+1798514255	cmd	Astarti	33	40014	dungeon.are	fighting	71	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798514258	cmd	Astarti	33	40014	dungeon.are	fighting	71	0	fight	kick		Your kick misses The midshipman.	-	-
+1798514261	cmd	Astarti	33	40014	dungeon.are	fighting	68	0	fight	kick		Your kick grazes The midshipman.	-	-
+1798514264	cmd	Astarti	33	40014	dungeon.are	fighting	68	0	fight	kick		Your kick grazes The midshipman.	-	-
+1798514266	cmd	Astarti	33	40014	dungeon.are	fighting	68	0	fight	dirt		The midshipman is blinded by the dirt in its eyes! // Your kicked dirt grazes The midshipman.	-	-
+1798514270	got	Astarti	33	40014	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The midshipman
+1798514270	got	Astarti	33	40014	dungeon.are	39825	Fine leggings	armor	33	505098	autoloot	corpse of The midshipman
+1798514270	got	Astarti	33	40014	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of The midshipman
+1798514270	coin	Astarti	33	40014	dungeon.are	+1	loot	autoloot	corpse of The midshipman	46966490
+1798514270	coin	Astarti	33	40014	dungeon.are	+60	loot	(violence)	corpse of The midshipman	46966550
+1798514272	cmd	Astarti	33	40014	dungeon.are	standing	65	0	-	kick		You aren't fighting anyone.	-	-
+1798514272	cmd	Astarti	33	40014	dungeon.are	standing	65	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (11/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1130 experience, 0 quest points.	-	+
+1798514273	item	Astarti	33	40014	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798514273	cmd	Astarti	33	40014	dungeon.are	standing	65	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1798514273	cmd	Astarti	33	40015	dungeon.are	standing	65	0	-	east		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Stolen crates are stacked to the ceiling, their markings scraped	-	+
+1798514274	cmd	Astarti	33	40015	dungeon.are	standing	65	0	-	kill	foe	The midshipman dodges your attack. // The midshipman dodges your attack. // Your slash MUTILATES The midshipman!	-	+
+1798514277	cmd	Astarti	33	40015	dungeon.are	fighting	65	0	fight	kick		Your kick misses The midshipman.	-	-
+1798514280	cmd	Astarti	33	40015	dungeon.are	fighting	65	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798514283	cmd	Astarti	33	40015	dungeon.are	fighting	65	0	fight	dirt		The midshipman is blinded by the dirt in its eyes! // Your kicked dirt scratches The midshipman.	-	-
