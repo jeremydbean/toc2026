@@ -45609,3 +45609,28 @@
 1798546731	cmd	Astarti	16	40000	dungeon.are	standing	100	0	-	wear	'champions hood fox'	You do not have that item.	-	-
 1798546734	cmd	Astarti	16	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798546736	cmd	Astarti	16	40001	dungeon.are	standing	100	0	-	east		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798546737	cmd	Astarti	16	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab DISMEMBERS the cryohydra! // Your backstab *** DEMOLISHES *** the cryohydra! // Your backstab grazes the cryohydra.	-	-
+1798546737	coin	Astarti	16	40001	dungeon.are	+1	loot	autoloot	corpse of the cryohydra	1178442437
+1798546737	coin	Astarti	16	40001	dungeon.are	+32	loot	(violence)	corpse of the cryohydra	1178442469
+1798546745	cmd	Astarti	16	40002	dungeon.are	standing	98	0	-	east		A narrow ice crevasse //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
+1798546755	refused	Astarti	16	40002	dungeon.are	fighting	88	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798546756	cmd	Astarti	16	40002	dungeon.are	fighting	86	0	fight	trip		Your trip misses the giant.	-	-
+1798546758	got	Astarti	16	40002	dungeon.are	39950	a chipped gloomstone	treasure	1	1	autoloot	corpse of the giant
+1798546758	coin	Astarti	16	40002	dungeon.are	+1	loot	autoloot	corpse of the giant	1178442470
+1798546758	coin	Astarti	16	40002	dungeon.are	+30	loot	(violence)	corpse of the giant	1178442500
+1798546759	cmd	Astarti	16	40002	dungeon.are	standing	84	0	-	dirt		But you aren't in combat!	-	-
+1798546760	cmd	Astarti	16	40002	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
+1798546760	cmd	Astarti	16	40002	dungeon.are	standing	84	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 16 (2/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 254 experience, 0 quest points.	-	+
+1798546760	cmd	Astarti	16	40003	dungeon.are	standing	84	0	-	east		A cold vaulted hall //   Snow has drifted in through cracks above and lies knee deep.  Icicles as // long as spears hang from the ceiling.	-	+
+1798546760	cmd	Astarti	16	40003	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
+1798546762	cmd	Astarti	16	40003	dungeon.are	standing	84	0	-	backstab	foe	Your backstab misses the giant troll.	-	-
+1798546768	cmd	Astarti	16	40003	dungeon.are	fighting	83	0	fight	trip		You trip the giant troll and the giant troll goes down! // Your trip scratches the giant troll.	-	-
+1798546773	cmd	Astarti	16	40003	dungeon.are	fighting	82	0	fight	dirt		The giant troll is blinded by the dirt in its eyes! // Your kicked dirt grazes the giant troll.	-	-
+1798546776	got	Astarti	16	40003	dungeon.are	39833	a Cracked band	armor	16	81664	autoloot	corpse of the giant troll
+1798546776	coin	Astarti	16	40003	dungeon.are	+1	loot	autoloot	corpse of the giant troll	1178442501
+1798546776	coin	Astarti	16	40003	dungeon.are	+28	loot	(violence)	corpse of the giant troll	1178442529
+1798546779	cmd	Astarti	16	40003	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798546779	cmd	Astarti	16	40003	dungeon.are	standing	83	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 16 (3/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 354 experience, 0 quest points.	-	+
+1798546780	cmd	Astarti	16	40004	dungeon.are	standing	83	0	-	south		The shore of a frozen lake //   Snow has drifted in through cracks above and lies knee deep.  A low wind // moans through the passages, bitterly cold.	-	+
+1798546780	cmd	Astarti	16	40004	dungeon.are	standing	83	0	-	south		An undead giant lunges into your path before you can get away! // An undead giant's crush scratches you.	-	-
+1798546781	cmd	Astarti	16	40004	dungeon.are	fighting	82	0	fight	trip		Your trip misses an undead giant.	-	-

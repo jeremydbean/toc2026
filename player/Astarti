@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798546731
+LogO 1798546777
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 46176
+Plyd 46222
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 102 152 16
-MeleeRatio 926 152
+SkillDamage 103 154 16
+MeleeRatio 869 154
 Scro 22
 Room 39800
 Dungeon 227 1798547931 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  403 403 515 686 291 291
+HMV  338 403 518 686 291 291
 NewGold 44
 NewPlat 1178
-NewCopp 36
+NewCopp 129
 NewSilv 24
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1348
+AchKills 1351
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798546731
+LastOut  1798546777
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3173
-Exp  32736
+Exp  33090
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -264,8 +264,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  49   1   2    2097152          0
-AffD 'sanctuary'  13  49   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'  13  59   0   0        128          0
 End
 
 #O
@@ -578,7 +578,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 99 0 0
+Val  0 0 98 0 0
 End
 
 #O
@@ -1770,6 +1770,34 @@ Affect -1 16 -1 1 19 0 0
 ExDe grim sabatons bear magic provenance~ Grim sabatons of the Bear, item level 16.
 Quality: magic; made for a thief.
 Found by Astarti on floor 4 of Sunken Crypt (run 226), 2026-12-29; serial 1798546206000.
+~
+End
+
+#O
+Vnum 39950
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39833
+Nest 0
+Name cracked band junk~
+ShD  a Cracked band~
+Desc A Cracked band lies here.~
+Wear -1
+Lev  16
+Cost 81664
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe cracked band junk provenance~ a Cracked band, item level 16.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798546776000.
 ~
 End
 
