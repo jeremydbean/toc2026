@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798535409
+LogO 1798535452
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 34854
+Plyd 34897
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 72 894 53
 MeleeRatio 1763 894
 Scro 22
-Room 4466
+Room 4319
 Dungeon 0 1798533702 20816 291 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -47,7 +47,7 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  597 850 1401 1454 231 412
+HMV  629 870 1406 1454 211 412
 NewGold 78
 NewPlat 637
 NewCopp 59
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798535409
+LastOut  1798535452
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -175,8 +175,7 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 27
-Trai 1
+Prac 17
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -192,7 +191,7 @@ Titl  the Knight of the Castle~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 785 1454 412
+HMVP 805 1454 412
 Cond 0 24 24
 Alias / who~
 Alias ] recall~
@@ -232,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   3 100  17         64          0
-AffD 'berserk'  52   3  10  19         64          0
-AffD 'berserk'  52   3  10  18         64          0
-AffD 'haste'  37  41   3   2    2097152          0
-AffD 'sanctuary'   0  41   0   0        128          0
-AffD 'sanctuary'   0  41   0   0        128          0
+AffD 'berserk'  51   2 100  17         64          0
+AffD 'berserk'  51   2  10  19         64          0
+AffD 'berserk'  52   2  10  18         64          0
+AffD 'haste'  37  40   3   2    2097152          0
+AffD 'sanctuary'   0  40   0   0        128          0
+AffD 'sanctuary'   0  40   0   0        128          0
 End
 
 #O
