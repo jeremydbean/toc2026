@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798521292
+LogO 1798521365
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 20737
+Plyd 20810
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 51 569 44
-MeleeRatio 1744 569
+SkillDamage 53 571 44
+MeleeRatio 1775 571
 Scro 22
 Room 39800
 Dungeon 214 1798521407 0 0 459
@@ -45,11 +45,11 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  409 685 1053 1225 78 358
-NewGold 420
-NewPlat 94
-NewCopp 2861
-NewSilv 39
+HMV  414 685 1056 1225 76 358
+NewGold 25
+NewPlat 107
+NewCopp 169
+NewSilv 26
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 656
+AchKills 658
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798521292
+LastOut  1798521365
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -136,7 +136,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6733
-Exp  100808
+Exp  101008
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -177,14 +177,14 @@ Hit   25
 Dam   48
 ACs 146 146 146 146
 Attr 22 13 12 14 19 9
-AMod 3 10 10 3 12 0
+AMod 4 10 10 3 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 618 1223 358
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -221,15 +221,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  44   1   0   0          0          0
-AffD 'berserk'  44   1  80  17         64          0
-AffD 'berserk'  43   1   8  19         64          0
-AffD 'berserk'  43   1   8  18         64          0
-AffD 'bless'  42   1   3  19          0          0
-AffD 'bless'  41   1   6  18          0          0
-AffD 'haste'  30  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'berserk'  44   0  80  17         64          0
+AffD 'berserk'  43   0   8  19         64          0
+AffD 'berserk'  42   0   8  18         64          0
+AffD 'bless'  42   0   3  19          0          0
+AffD 'bless'  41   0   6  18          0          0
+AffD 'haste'  30  54   2   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -1779,26 +1778,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name cuff oak magic~
-ShD  a cuff of the Oak~
-Desc A cuff of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-AffD 'socket' 24 -1 1 2 0 0
-Affect -1 37 -1 23 13 0 0
-ExDe cuff oak magic provenance~ a cuff of the Oak, item level 37.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516805000.
-~
-End
-
-#O
 Vnum 39953
 Nest 0
 Wear -1
@@ -2058,16 +2037,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39905
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39903
 Nest 0
 Wear -1
@@ -2090,85 +2059,6 @@ Cond 100
 Repd 0
 Val  42 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39821
-Nest 0
-Name cracked poleaxe junk~
-ShD  a Cracked poleaxe~
-Desc A Cracked poleaxe lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  8 4 7 3 32
-ExDe cracked poleaxe junk provenance~ a Cracked poleaxe, item level 43.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520399000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn helm junk~
-ShD  a Battleworn helm~
-Desc A Battleworn helm lies here.~
-Wear -1
-Lev  43
-Cost 658158
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn helm junk provenance~ a Battleworn helm, item level 43.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520432000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen armband bear magic~
-ShD  a Keen armband of the Bear~
-Desc A Keen armband of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  43
-Cost 1316316
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 3 18 0 0
-Affect -1 43 -1 1 1 0 0
-ExDe keen armband bear magic provenance~ a Keen armband of the Bear, item level 43.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520483000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name grim sash magic~
-ShD  a Grim sash~
-Desc A Grim sash lies here.~
-ExtF 64
-Wear -1
-Lev  43
-Cost 1316316
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 43 -1 1 19 0 0
-ExDe grim sash magic provenance~ a Grim sash, item level 43.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520612000.
-~
 End
 
 #O
@@ -2222,103 +2112,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 44.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520895000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 44.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520931000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn coif junk~
-ShD  a Battleworn coif~
-Desc A Battleworn coif lies here.~
-Wear -1
-Lev  44
-Cost 673464
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn coif junk provenance~ a Battleworn coif, item level 44.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521042000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards hawk magic~
-ShD  armguards of the Hawk~
-Desc Armguards of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 44 -1 1 18 0 0
-ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 44.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521114000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name stout mantle valhalla magic~
-ShD  a Stout mantle of Valhalla~
-Desc A Stout mantle of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  44
-Cost 1346928
-Cond 100
-Repd 0
-Affect -1 44 -1 2 19 0 0
-Affect -1 44 -1 2 18 0 0
-Affect -1 44 -1 27 13 0 0
-ExDe stout mantle valhalla magic provenance~ a Stout mantle of Valhalla, item level 44.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521045001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2345,14 +2138,39 @@ Lev  44
 Cost 2693856
 Cond 100
 Repd 0
+AffD 'socket' 15 -1 1 1 0 0
 AffD 'socket' 318 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 44 -1 2 19 0 0
 Affect -1 44 -1 4 18 0 0
 ExDe grimband armband rare provenance~ Grimband, an armband, item level 44.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521045000.
 ~
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
