@@ -55245,3 +55245,23 @@
 1798507021	cmd	Astarti	18	40205	dungeon.are	standing	71	0	-	kill	foe	They aren't here.	-	-
 1798507022	cmd	Astarti	18	40209	dungeon.are	standing	71	0	-	east		A stair going down //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.  Steps of black glass lead down	-	+
 1798507024	cmd	Astarti	18	40209	dungeon.are	standing	71	0	-	kill	foe	Rurik the Chained parries your attack. // Your slash scratches Rurik the Chained. // Rurik the Chained dodges your attack.	-	-
+1798507026	cmd	Astarti	18	40209	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses Rurik the Chained.	-	-
+1798507027	skill	Astarti	18	40209	dungeon.are	axe	77	78	success	(violence)
+1798507032	cmd	Astarti	18	40209	dungeon.are	fighting	71	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash scratches Rurik the Chained.	-	-
+1798507038	cmd	Astarti	18	40209	dungeon.are	fighting	69	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash grazes Rurik the Chained.	-	-
+1798507044	cmd	Astarti	18	40209	dungeon.are	fighting	69	0	fight	dirt		Rurik the Chained is blinded by the dirt in its eyes! // Your kicked dirt scratches Rurik the Chained.	-	-
+1798507049	cmd	Astarti	18	40209	dungeon.are	fighting	68	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash scratches Rurik the Chained.	-	-
+1798507055	cmd	Astarti	18	40209	dungeon.are	fighting	68	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash scratches Rurik the Chained.	-	-
+1798507061	cmd	Astarti	18	40209	dungeon.are	fighting	68	0	fight	dirt		He's already been blinded.	-	-
+1798507061	cmd	Astarti	18	40209	dungeon.are	fighting	68	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash scratches Rurik the Chained.	-	-
+1798507067	cmd	Astarti	18	40209	dungeon.are	fighting	68	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash hits Rurik the Chained.	-	-
+1798507073	cmd	Astarti	18	40209	dungeon.are	fighting	66	0	fight	dirt		He's already been blinded.	-	-
+1798507073	cmd	Astarti	18	40209	dungeon.are	fighting	66	0	fight	bash		You SLAM into Rurik the Chained, and send it flying! // Your bash scratches Rurik the Chained.	-	-
+1798507078	got	Astarti	18	40209	dungeon.are	39834	a Plain pendant	armor	18	91872	autoloot	corpse of Rurik the Chained
+1798507078	coin	Astarti	18	40209	dungeon.are	+1	loot	autoloot	corpse of Rurik the Chained	9129455
+1798507078	coin	Astarti	18	40209	dungeon.are	+36	loot	(violence)	corpse of Rurik the Chained	9129491
+1798507079	cmd	Astarti	18	40209	dungeon.are	standing	65	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 18 (6/17 cleared), 232 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // The stair down is right here: go DOWN.	-	+
+1798507080	cmd	Astarti	18	40209	dungeon.are	standing	65	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798507082	cmd	Astarti	18	40220	dungeon.are	standing	65	0	-	down		Found for you: a Rusted ring. // Not an upgrade: -4% damage per round over a Grim band of the Oak. // Found for you: a Fine girdle.	-	+
+1798507083	cmd	Astarti	18	40220	dungeon.are	standing	65	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798507085	cmd	Astarti	18	40221	dungeon.are	standing	65	0	-	east		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  The // air shimmers with heat, and every breath burns.	-	+
