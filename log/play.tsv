@@ -44951,3 +44951,50 @@
 1798545560	cmd	Astarti	13	40170	dungeon.are	standing	52	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (7/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 704 experience, 0 quest points.	-	+
 1798545560	cmd	Astarti	13	40170	dungeon.are	standing	52	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798545561	cmd	Astarti	13	40170	dungeon.are	standing	85	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798545561	cmd	Astarti	13	40170	dungeon.are	standing	100	0	-	quaff	healing	You quaff a pale healing draught. // You feel better!	-	-
+1798545561	cmd	Astarti	13	40171	dungeon.are	standing	100	0	-	west		A row of empty niches //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.	-	+
+1798545563	cmd	Astarti	13	40171	dungeon.are	standing	100	0	-	backstab	foe	Your backstab injures a wraith. // Your backstab hits a wraith. // Your backstab scratches a wraith.	-	-
+1798545566	got	Astarti	13	40171	dungeon.are	39825	Sound leggings	armor	13	66352	autoloot	corpse of a wraith
+1798545566	coin	Astarti	13	40171	dungeon.are	+1	loot	autoloot	corpse of a wraith	1173386194
+1798545566	coin	Astarti	13	40171	dungeon.are	+26	loot	(violence)	corpse of a wraith	1173386220
+1798545568	cmd	Astarti	13	40171	dungeon.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
+1798545569	cmd	Astarti	13	40171	dungeon.are	standing	98	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (8/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 825 experience, 0 quest points.	-	+
+1798545569	cmd	Astarti	13	40171	dungeon.are	standing	98	0	-	unlock	north	*Click*	-	-
+1798545569	cmd	Astarti	13	40171	dungeon.are	standing	98	0	-	open	north	Ok.	-	-
+1798545569	cmd	Astarti	13	40182	dungeon.are	standing	98	0	-	north		A sealed burial vault //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.  An	-	+
+1798545570	cmd	Astarti	13	40182	dungeon.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1798545571	cmd	Astarti	13	40182	dungeon.are	standing	98	0	-	unlock	chest	*Click*	-	-
+1798545571	cmd	Astarti	13	40182	dungeon.are	standing	98	0	-	open	chest	Ok.	-	-
+1798545571	got	Astarti	13	40182	dungeon.are	39827	Stout gloves of the Ox	armor	13	132704	get	an iron-bound chest
+1798545571	coin	Astarti	13	40182	dungeon.are	+199000	loot	get	an iron-bound chest	1173585220
+1798545571	cmd	Astarti	13	40182	dungeon.are	standing	98	0	-	get	all chest	You get Stout gloves of the Ox from an iron-bound chest. // Not an upgrade: -9% damage per round over gloves of the Hawk. // You get 1990 silver coins from an iron-bound chest.	-	-
+1798545573	cmd	Astarti	13	40171	dungeon.are	standing	98	0	-	south		A row of empty niches //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.	-	+
+1798545574	cmd	Astarti	13	40172	dungeon.are	standing	98	0	-	west		A collapsed ossuary //   Candle stubs line a ledge, every one burned to the stone.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798545575	cmd	Astarti	13	40172	dungeon.are	standing	98	0	-	kill	foe	Your stab grazes a wraith. // Your stab scratches a wraith. // Your stab scratches a wraith.	-	-
+1798545578	cmd	Astarti	13	40172	dungeon.are	fighting	98	0	fight	trip		You trip a wraith and a wraith goes down! // Your trip scratches a wraith.	-	-
+1798545581	coin	Astarti	13	40172	dungeon.are	+1	loot	autoloot	corpse of a wraith	1173585221
+1798545581	coin	Astarti	13	40172	dungeon.are	+20	loot	(violence)	corpse of a wraith	1173585241
+1798545584	cmd	Astarti	13	40172	dungeon.are	standing	96	0	-	dirt		But you aren't in combat!	-	-
+1798545584	cmd	Astarti	13	40172	dungeon.are	standing	96	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (9/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 925 experience, 0 quest points.	-	+
+1798545584	cmd	Astarti	13	40172	dungeon.are	standing	96	0	-	unlock	north	*Click*	-	-
+1798545585	cmd	Astarti	13	40172	dungeon.are	standing	96	0	-	open	north	Ok.	-	-
+1798545585	cmd	Astarti	13	40183	dungeon.are	standing	96	0	-	north		A sealed burial vault //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.  An iron-bound chest	-	+
+1798545585	cmd	Astarti	13	40183	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1798545586	cmd	Astarti	13	40183	dungeon.are	standing	96	0	-	unlock	chest	*Click*	-	-
+1798545586	cmd	Astarti	13	40183	dungeon.are	standing	96	0	-	open	chest	Ok.	-	-
+1798545587	got	Astarti	13	40183	dungeon.are	39827	Fine gauntlets	armor	13	66352	get	an iron-bound chest
+1798545587	coin	Astarti	13	40183	dungeon.are	+199000	loot	get	an iron-bound chest	1173784241
+1798545587	cmd	Astarti	13	40183	dungeon.are	standing	96	0	-	get	all chest	You get Fine gauntlets from an iron-bound chest. // Not an upgrade: -9% damage per round over gloves of the Hawk. // You get 1990 silver coins from an iron-bound chest.	-	-
+1798545588	cmd	Astarti	13	40172	dungeon.are	standing	96	0	-	south		A collapsed ossuary //   Candle stubs line a ledge, every one burned to the stone.  The floor // slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798545589	cmd	Astarti	13	40173	dungeon.are	standing	96	0	-	south		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798545590	skill	Astarti	13	40173	dungeon.are	dagger	89	90	success	backstab
+1798545590	cmd	Astarti	13	40173	dungeon.are	standing	96	0	-	backstab	foe	You have become better at dagger! // Your backstab scratches the carrion crawler. // Your backstab hits the carrion crawler.	-	+
+1798545596	cmd	Astarti	13	40173	dungeon.are	fighting	96	0	fight	trip		You trip the carrion crawler and the carrion crawler goes down! // Your trip scratches the carrion crawler.	-	-
+1798545596	got	Astarti	13	40173	dungeon.are	39837	a pale healing draught	potion	13	33176	autoloot	corpse of the carrion crawler
+1798545596	coin	Astarti	13	40173	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	1173784242
+1798545596	coin	Astarti	13	40173	dungeon.are	+24	loot	(violence)	corpse of the carrion crawler	1173784266
+1798545602	cmd	Astarti	13	40173	dungeon.are	standing	96	0	-	dirt		But you aren't in combat!	-	-
+1798545602	cmd	Astarti	13	40173	dungeon.are	standing	96	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (10/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1029 experience, 0 quest points.	-	+
+1798545602	cmd	Astarti	13	40174	dungeon.are	standing	96	0	-	east		A sunken mourning chapel //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798545602	cmd	Astarti	13	40175	dungeon.are	standing	96	0	-	east		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798545604	cmd	Astarti	13	40175	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses the ghoul.	-	-
