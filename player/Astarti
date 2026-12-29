@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798518230
+LogO 1798518309
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 17675
+Plyd 17754
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 51 481 39
-MeleeRatio 1920 481
+SkillDamage 53 485 40
+MeleeRatio 2169 485
 Scro 22
 Room 39800
 Dungeon 213 1798519204 0 0 459
@@ -44,10 +44,10 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  564 613 977 1120 87 334
+HMV  394 613 980 1120 101 334
 NewGold 193
 NewPlat 83
-NewCopp 933
+NewCopp 1247
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 567
+AchKills 571
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798518230
+LastOut  1798518309
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -132,8 +132,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5866
-Exp  90088
+QuestPnts 6008
+Exp  90633
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -170,7 +170,7 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   17
+Hit   18
 Dam   44
 ACs 136 136 136 136
 Attr 22 13 12 14 19 9
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 559 1118 334
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -217,14 +217,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  39   3  70  17         64          0
-AffD 'berserk'  39   3   7  19         64          0
-AffD 'berserk'  39   3   7  18         64          0
-AffD 'haste'  38   6   2   2    2097152          0
-AffD 'bless'  37   0   3  19          0          0
-AffD 'bless'  37   0   5  18          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  40   9   3  19          0          0
+AffD 'bless'  40   9   6  18          0          0
+AffD 'berserk'  39   2  70  17         64          0
+AffD 'berserk'  39   2   7  19         64          0
+AffD 'berserk'  39   2   7  18         64          0
+AffD 'haste'  38  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2139,6 +2139,68 @@ ExDe fine cloak common provenance~ a Fine cloak, item level 40.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518217000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cloak common~
+ShD  a Fine cloak~
+Desc A Fine cloak lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine cloak common provenance~ a Fine cloak, item level 40.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518244000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sash common provenance~ a Fine sash, item level 40.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518289000.
+~
+End
+
+#O
+Vnum 39924
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
