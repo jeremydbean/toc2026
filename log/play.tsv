@@ -48434,3 +48434,13 @@
 1798552773	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	open	gift	I see no gift here.	-	-
 1798552774	cmd	Astarti	30	40030	dungeon.are	standing	75	0	-	down		Found for you: a Moth-eaten jerkin. // Not an upgrade: -2% damage per round over a hauberk of Valhalla. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the 	-	+
 1798552775	cmd	Astarti	30	40030	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798552776	cmd	Astarti	30	40033	dungeon.are	standing	75	0	-	east		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.	-	+
+1798552778	coin	Astarti	30	40033	dungeon.are	+1	loot	autoloot	corpse of an ice viper	1196953151
+1798552778	coin	Astarti	30	40033	dungeon.are	+54	loot	backstab	corpse of an ice viper	1196953205
+1798552778	cmd	Astarti	30	40033	dungeon.are	standing	75	2	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ an ice viper! // Your backstab ^^^ DESTROYS ^^^ an ice viper! // Your backstab ^^^ DESTROYS ^^^ an ice viper!	-	+
+1798552780	cmd	Astarti	30	40037	dungeon.are	standing	75	0	-	east		The shore of a frozen lake //   The floor is a sheet of black ice, treacherous underfoot.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1798552781	cmd	Astarti	30	40037	dungeon.are	standing	75	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Great White Dragon! // Your backstab === OBLITERATES === the Great White Dragon! // Your backstab ^^^ DESTROYS ^^^ the Great White Dragon!	-	-
+1798552787	cmd	Astarti	30	40037	dungeon.are	fighting	75	0	fight	trip		You trip the Great White Dragon and the Great White Dragon goes down! // Your trip scratches the Great White Dragon.	-	-
+1798552793	cmd	Astarti	30	40037	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses the Great White Dragon.	-	-
+1798552798	cmd	Astarti	30	40037	dungeon.are	fighting	75	0	fight	trip		You trip the Great White Dragon and the Great White Dragon goes down! // Your trip scratches the Great White Dragon.	-	-
+1798552804	cmd	Astarti	30	40037	dungeon.are	fighting	74	0	fight	trip		Your trip misses the Great White Dragon.	-	-
