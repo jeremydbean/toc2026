@@ -44349,3 +44349,21 @@
 1798543732	cmd	Astarti	10	40005	dungeon.are	standing	80	0	-	backstab	foe	Your backstab injures A drow guard. // Your backstab misses A drow guard. // Your backstab scratches A drow guard.	-	-
 1798543738	cmd	Astarti	10	40005	dungeon.are	fighting	79	0	fight	trip		You trip A drow guard and A drow guard goes down! // Your trip scratches A drow guard.	-	-
 1798543744	cmd	Astarti	10	40005	dungeon.are	fighting	79	0	fight	dirt		Your kicked dirt misses A drow guard.	-	-
+1798543750	coin	Astarti	10	40005	dungeon.are	+1	loot	autoloot	corpse of A drow guard	1173332087
+1798543750	coin	Astarti	10	40005	dungeon.are	+18	loot	trip	corpse of A drow guard	1173332105
+1798543750	cmd	Astarti	10	40005	dungeon.are	fighting	79	1	fight	trip		You trip A drow guard and A drow guard goes down! // Your trip scratches A drow guard. // A drow guard is DEAD!!	-	+
+1798543756	cmd	Astarti	10	40005	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798543756	cmd	Astarti	10	40005	dungeon.are	standing	79	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 10 (4/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 404 experience, 0 quest points.	-	+
+1798543756	cmd	Astarti	10	40006	dungeon.are	standing	79	0	-	east		A narrow root-choked crawl //   Something has been dragged through here, leaving a trail of crushed caps. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798543756	cmd	Astarti	10	40007	dungeon.are	standing	79	0	-	east		A narrow root-choked crawl //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1798543758	cmd	Astarti	10	40007	dungeon.are	standing	79	0	-	backstab	foe	Your backstab mauls the vicious spider. // Your backstab misses the vicious spider. // Your backstab scratches the vicious spider.	-	-
+1798543763	cmd	Astarti	10	40007	dungeon.are	fighting	79	0	fight	trip		You trip the vicious spider and the vicious spider goes down! // Your trip scratches the vicious spider.	-	-
+1798543764	got	Astarti	10	40007	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the vicious spider
+1798543764	coin	Astarti	10	40007	dungeon.are	+1	loot	autoloot	corpse of the vicious spider	1173332106
+1798543764	coin	Astarti	10	40007	dungeon.are	+12	loot	(violence)	corpse of the vicious spider	1173332118
+1798543769	cmd	Astarti	10	40007	dungeon.are	standing	79	0	-	dirt		But you aren't in combat!	-	-
+1798543769	cmd	Astarti	10	40007	dungeon.are	standing	79	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 10 (5/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 504 experience, 0 quest points.	-	+
+1798543770	cmd	Astarti	10	40008	dungeon.are	standing	79	0	-	east		A forest of pale stalks //   Pale threads of fungus web the walls and creak softly when touched.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1798543770	cmd	Astarti	10	40008	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
+1798543771	cmd	Astarti	10	40008	dungeon.are	standing	79	0	-	backstab	foe	Your backstab injures the putrid zombie. // Your backstab scratches the putrid zombie. // Your backstab scratches the putrid zombie.	-	-
+1798543777	cmd	Astarti	10	40008	dungeon.are	fighting	79	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip scratches the putrid zombie.	-	-
