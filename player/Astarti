@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798578889
+LogO 1798578929
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 78334
+Plyd 78374
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 380 827 53
-MeleeRatio 1664 827
+SkillDamage 343 828 53
+MeleeRatio 1657 828
 Scro 22
 Room 39800
 Dungeon 240 1798579539 20816 873 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  810 1054 2056 2056 551 551
+HMV  688 1054 2056 2056 551 551
 NewGold 40
 NewPlat 1829
-NewCopp 1589
+NewCopp 1696
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2131
+AchKills 2132
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798578889
+LastOut  1798578929
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2570
-Exp  133430
+Exp  133569
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -274,12 +274,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'luck'  53   5   2  26          0          0
-AffD 'bless'  53   8   4  19          0          0
-AffD 'bless'  53   8   7  18          0          0
-AffD 'haste'  17  51   4   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'luck'  53   4   2  26          0          0
+AffD 'bless'  52   7   4  19          0          0
+AffD 'bless'  53   7   7  18          0          0
+AffD 'haste'  17  50   4   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -3758,6 +3758,24 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine mantle common provenance~ a Fine mantle, item level 53.
 Quality: common; made for a thief.
 Found by Astarti on floor 1 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798578874000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name frayed cloak junk~
+ShD  a Frayed cloak~
+Desc A Frayed cloak lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe frayed cloak junk provenance~ a Frayed cloak, item level 53.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798578904000.
 ~
 End
 
