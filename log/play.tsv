@@ -56168,3 +56168,50 @@
 1798575252	cmd	Astarti	52	39800	dungeon.are	standing	30	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798575252	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798575252	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798575257	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'sturdy breastplate'	A) a Sturdy breastplate -- Common, item level 52 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798575259	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'armguards valhalla'	A) armguards of Valhalla -- Magic, item level 52 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798575260	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'fine legguards'	A) Fine legguards -- Common, item level 52 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798575262	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'fine breastplate'	A) a Fine breastplate -- Common, item level 52 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798575263	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'battleworn cuff'	A) a Battleworn cuff -- Junk, item level 52 // B) Wrathcuff, an armband -- Rare, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798575265	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'stormcoil band'	A) Stormcoil, a band -- Rare, item level 52 (+1 hidden) // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798575266	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'champions knife'	A) a Champion's knife -- Magic, item level 52 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798575268	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'keen legguards'	A) Keen legguards -- Magic, item level 52 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798575270	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'rusted dirk'	A) a Rusted dirk -- Junk, item level 52 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798575272	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'keen vambraces valhalla'	A) Keen vambraces of Valhalla -- Magic, item level 52 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798575273	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'gloomcoil band'	A) Gloomcoil, a band -- Rare, item level 52 (+1 hidden) // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798575275	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'fine vambraces'	A) Fine vambraces -- Common, item level 52 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798575277	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'superior legguards sage'	A) Superior legguards of the Sage -- Magic, item level 52 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798575279	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'battleworn circlet'	A) a Battleworn circlet -- Junk, item level 52 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
+1798575280	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'stout sash'	A) a Stout sash -- Magic, item level 39 // B) a Warding belt of Valhalla -- Magic, item level 52 (worn) //                        A            B	-	+
+1798575282	cmd	Astarti	52	39800	dungeon.are	standing	30	0	-	compare	'ravencuff bracer'	A) Ravencuff, a bracer -- Rare, item level 19 // B) Wrathcuff, an armband -- Rare, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798575284	cmd	Astarti	52	39800	dungeon.are	standing	31	3	-	wear	upgrade	You stop using Thorncharm, a pendant. // You wear Runecharm of Dresden around your neck. // You stop using Runecharm of Dresden.	-	+
+1798575284	item	Astarti	52	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39828	armguards of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39825	Fine legguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39823	a Fine breastplate	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39832	a Battleworn cuff	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39820	a Champion's knife	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39825	Keen legguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39820	a Rusted dirk	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39828	Keen vambraces of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39825	Fine legguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39831	a Moth-eaten girdle	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39828	Fine vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39834	a Sturdy torc	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39826	Rusted boots	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39823	a Sturdy robe	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39825	Superior legguards of the Sage	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39824	a Battleworn circlet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	got	Astarti	52	39800	dungeon.are	39935	a perfect topaz	treasure	30	2755080	salvage	-
+1798575284	item	Astarti	52	39800	dungeon.are	39829	a shield of Devota	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	item	Astarti	52	39800	dungeon.are	39831	a Stout sash	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798575284	coin	Astarti	52	39800	dungeon.are	+17724348	other	salvage	-	1767681998
+1798575284	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect topaz. // 19 pieces: 17p 72g 43s 48c.	-	-
+1798575284	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	remove	'warding belt valhalla'	You stop using a Warding belt of Valhalla.	-	-
+1798575284	item	Astarti	52	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798575284	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	socket	'perfect emerald' 'warding belt valhalla'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A Warding belt of Valhalla has 1 socket: //   1) a perfect emerald	-	-
+1798575285	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	wear	'warding belt valhalla'	You wear a Warding belt of Valhalla about your waist.	-	-
+1798575286	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	remove	'graveward kite shield'	You stop using Graveward, a kite shield.	-	-
+1798575286	item	Astarti	52	39800	dungeon.are	39935	a perfect topaz	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798575286	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	socket	'perfect topaz' 'graveward kite shield'	Mirabel sets a perfect topaz with a few quick turns of her pliers. // Graveward, a kite shield has 1 socket: //   1) a perfect topaz	-	-
+1798575286	cmd	Astarti	52	39800	dungeon.are	standing	31	0	-	wear	'graveward kite shield'	You wear Graveward, a kite shield as a shield.	-	-
