@@ -56919,3 +56919,14 @@
 1798577462	cmd	Astarti	53	40095	dungeon.are	standing	82	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 53 (1/20 cleared), 204 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Lichenmaw Eater of the F	-	+
 1798577462	cmd	Astarti	53	40096	dungeon.are	standing	82	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A hall of shelf fungus	-	+
 1798577463	cmd	Astarti	53	39800	dungeon.are	standing	81	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
+1798577467	cmd	Astarti	53	39800	dungeon.are	standing	81	0	-	compare	'superior mantle fox'	A) a Superior mantle of the Fox -- Magic, item level 53 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798577468	cmd	Astarti	53	39800	dungeon.are	standing	82	0	-	compare	'circlet hawk'	A) a circlet of the Hawk -- Magic, item level 53 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
+1798577470	cmd	Astarti	53	39800	dungeon.are	standing	82	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798577470	item	Astarti	53	39800	dungeon.are	39830	a Superior mantle of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577470	item	Astarti	53	39800	dungeon.are	39824	a circlet of the Hawk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577470	coin	Astarti	53	39800	dungeon.are	+2755080	other	salvage	-	1777534934
+1798577470	cmd	Astarti	53	39800	dungeon.are	standing	82	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 2p 75g 50s 80c.	-	-
+1798577471	cmd	Astarti	53	39800	dungeon.are	standing	82	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798577471	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	221	walkto
+1798577477	coin	Astarti	53	4208	dresden_xmas.are	-750000	spent	heal	-	1776784934
+1798577477	cmd	Astarti	53	4208	dresden_xmas.are	standing	82	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
