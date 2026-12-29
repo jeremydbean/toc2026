@@ -30665,3 +30665,21 @@
 1798514433	cmd	Astarti	34	40024	dungeon.are	fighting	51	0	fight	kick		Your kick scratches Ysolde the Unbroken.	-	-
 1798514433	laid	-	0	0	-	2124	herb	35	a sprig of angelica	29443	world.are	scatter
 1798514433	laid	-	0	0	-	2125	component	65	a dragon's scale	2221	draconia.are	scatter
+1798514436	cmd	Astarti	34	40024	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798514439	cmd	Astarti	34	40024	dungeon.are	fighting	75	0	fight	kick		Your kick mauls Ysolde the Unbroken.	-	-
+1798514443	cmd	Astarti	34	40024	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses Ysolde the Unbroken.	-	-
+1798514448	cmd	Astarti	34	40024	dungeon.are	fighting	66	0	fight	kick		Your kick misses Ysolde the Unbroken.	-	-
+1798514451	skill	Astarti	34	40024	dungeon.are	kick	81	82	success	kick
+1798514451	cmd	Astarti	34	40024	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Ysolde the Unbroken. // You have become better at kick!	-	-
+1798514454	cmd	Astarti	34	40024	dungeon.are	fighting	66	0	fight	kick		Your kick grazes Ysolde the Unbroken.	-	-
+1798514457	cmd	Astarti	34	40024	dungeon.are	fighting	66	0	fight	kick		Your kick misses Ysolde the Unbroken.	-	-
+1798514457	got	Astarti	34	40024	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ysolde the Unbroken
+1798514457	got	Astarti	34	40024	dungeon.are	39832	a Sound armband	armor	34	520404	autoloot	corpse of Ysolde the Unbroken
+1798514457	got	Astarti	34	40024	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Ysolde the Unbroken
+1798514457	coin	Astarti	34	40024	dungeon.are	+1	loot	autoloot	corpse of Ysolde the Unbroken	46966941
+1798514457	coin	Astarti	34	40024	dungeon.are	+66	loot	(violence)	corpse of Ysolde the Unbroken	46967007
+1798514460	cmd	Astarti	34	40024	dungeon.are	standing	60	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (18/20 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 2037 experience, 167 quest points.	-	+
+1798514460	cmd	Astarti	34	40030	dungeon.are	standing	60	0	-	down		Found for you: Mirewake, the Drowned Fang. // Not an upgrade: -6% damage per round over a Superior sabre of Mahn-Tor (+1 hidden). // Found for you: a Frayed chain flail.	-	+
+1798514461	cmd	Astarti	34	40030	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798514463	cmd	Astarti	34	40031	dungeon.are	standing	60	0	-	north		A forgotten shrine //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.  A	-	+
+1798514464	cmd	Astarti	34	40031	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
