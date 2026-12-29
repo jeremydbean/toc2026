@@ -31901,3 +31901,38 @@
 1798517102	cmd	Astarti	37	40241	dungeon.are	standing	72	0	-	south		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
 1798517103	cmd	Astarti	37	40240	dungeon.are	standing	74	0	-	west		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
 1798517105	cmd	Astarti	37	40239	dungeon.are	standing	74	0	-	north		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798517106	cmd	Astarti	37	40239	dungeon.are	standing	74	0	-	kill	foe	A polar bear parries your attack. // A polar bear parries your attack. // Your slash *** DEVASTATES *** a polar bear!	-	-
+1798517109	cmd	Astarti	37	40239	dungeon.are	fighting	74	0	fight	dirt		A polar bear is blinded by the dirt in its eyes! // Your kicked dirt scratches a polar bear.	-	-
+1798517115	cmd	Astarti	37	40239	dungeon.are	fighting	74	0	fight	kick		Your kick scratches a polar bear.	-	-
+1798517117	cmd	Astarti	37	40239	dungeon.are	fighting	74	0	fight	kick		Your kick grazes a polar bear.	-	-
+1798517117	coin	Astarti	37	40239	dungeon.are	+1	loot	autoloot	corpse of a polar bear	61800318
+1798517117	coin	Astarti	37	40239	dungeon.are	+68	loot	(violence)	corpse of a polar bear	61800386
+1798517120	cmd	Astarti	37	40239	dungeon.are	standing	74	0	-	kick		You aren't fighting anyone.	-	-
+1798517121	cmd	Astarti	37	40239	dungeon.are	standing	74	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (4/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3130 experience, 215 quest points.	-	+
+1798517121	cmd	Astarti	37	40238	dungeon.are	standing	74	0	-	west		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Blue light seeps // through the ice from somewhere far above.	-	+
+1798517121	cmd	Astarti	37	40245	dungeon.are	standing	74	0	-	west		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.  A faint draught stirs	-	+
+1798517122	cmd	Astarti	37	40245	dungeon.are	standing	74	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the white dragon! // The white dragon parries your attack. // Your slash MASSACRES the white dragon!	-	+
+1798517125	cmd	Astarti	37	40245	dungeon.are	fighting	74	0	fight	dirt		Your kicked dirt misses the white dragon.	-	-
+1798517131	cmd	Astarti	37	40245	dungeon.are	fighting	70	0	fight	kick		Your kick misses the white dragon.	-	-
+1798517133	coin	Astarti	37	40245	dungeon.are	+1	loot	autoloot	corpse of the white dragon	61800387
+1798517133	coin	Astarti	37	40245	dungeon.are	+68	loot	kick	corpse of the white dragon	61800455
+1798517133	cmd	Astarti	37	40245	dungeon.are	fighting	70	1	fight	kick		Your kick hits the white dragon. // The white dragon is DEAD!! // You receive 100 experience points.	-	+
+1798517136	cmd	Astarti	37	40245	dungeon.are	standing	70	0	-	kick		You aren't fighting anyone.	-	-
+1798517137	cmd	Astarti	37	40245	dungeon.are	standing	70	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (5/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3230 experience, 215 quest points.	-	+
+1798517137	cmd	Astarti	37	40238	dungeon.are	standing	70	0	-	east		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Blue light seeps // through the ice from somewhere far above.	-	+
+1798517137	cmd	Astarti	37	40239	dungeon.are	standing	70	0	-	east		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798517138	cmd	Astarti	37	40240	dungeon.are	standing	70	0	-	south		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1798517140	cmd	Astarti	37	40237	dungeon.are	standing	70	0	-	west		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1798517141	cmd	Astarti	37	40237	dungeon.are	standing	70	0	-	kill	foe	Your slash *** DEVASTATES *** the white dragon! // The white dragon dodges your attack. // Your slash DISMEMBERS the white dragon!	-	-
+1798517144	cmd	Astarti	37	40237	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses the white dragon.	-	-
+1798517150	cmd	Astarti	37	40237	dungeon.are	fighting	66	0	fight	kick		Your kick scratches the white dragon.	-	-
+1798517150	level	Astarti	38	40237	dungeon.are	37	38	W	0	85569	435	(violence)
+1798517150	coin	Astarti	38	40237	dungeon.are	+1	loot	autoloot	corpse of the white dragon	61800456
+1798517150	coin	Astarti	38	40237	dungeon.are	+74	loot	(violence)	corpse of the white dragon	61800530
+1798517152	cmd	Astarti	38	40237	dungeon.are	standing	61	0	-	kick		You aren't fighting anyone.	-	-
+1798517153	cmd	Astarti	38	40237	dungeon.are	standing	61	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (6/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3345 experience, 215 quest points.	-	+
+1798517153	cmd	Astarti	38	40237	dungeon.are	standing	61	0	-	spells		You know no spells.	-	-
+1798517153	cmd	Astarti	38	40237	dungeon.are	standing	61	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        76%   // spear               75%  sword              100%  whip                75%  	-	+
+1798517153	cmd	Astarti	38	40236	dungeon.are	standing	61	0	-	south		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798517154	cmd	Astarti	38	40236	dungeon.are	standing	61	0	-	south		Alas, you cannot go that way.	-	-
+1798517155	cmd	Astarti	38	40236	dungeon.are	standing	61	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a polar bear! // Your slash MANGLES a polar bear! // Your slash ^^^ DESTROYS ^^^ a polar bear!	-	-
