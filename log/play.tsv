@@ -32209,3 +32209,36 @@
 1798517762	cmd	Astarti	39	40273	dungeon.are	standing	55	0	-	south		A hall of icicles //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
 1798517763	cmd	Astarti	39	40266	dungeon.are	standing	55	0	-	east		A Healing Room //   A low wind moans through the passages, bitterly cold.  Blue light seeps // through the ice from somewhere far above.  This is a healing room.	-	+
 1798517765	cmd	Astarti	39	40265	dungeon.are	standing	59	0	-	south		A frost-rimed landing //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of // black ice, treacherous underfoot.	-	+
+1798517766	cmd	Astarti	39	40268	dungeon.are	standing	59	0	-	south		A cave of packed snow //   Somewhere ice cracks with a sound like a breaking bone.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1798517768	cmd	Astarti	39	40268	dungeon.are	standing	59	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! // A Whitish Troll dodges your attack. // A Whitish Troll dodges your attack.	-	+
+1798517770	cmd	Astarti	39	40268	dungeon.are	fighting	59	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1798517772	got	Astarti	39	40268	dungeon.are	39826	Moth-eaten sabatons	armor	39	596934	autoloot	corpse of a Whitish Troll
+1798517772	coin	Astarti	39	40268	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	65282028
+1798517772	coin	Astarti	39	40268	dungeon.are	+68	loot	(violence)	corpse of a Whitish Troll	65282096
+1798517773	cmd	Astarti	39	40268	dungeon.are	standing	59	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 38 (20/21 cleared), 217 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +2.5 levels (cap 0), 5682 experience, 295 quest points.	-	+
+1798517774	cmd	Astarti	39	40265	dungeon.are	standing	59	0	-	north		A frost-rimed landing //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of // black ice, treacherous underfoot.	-	+
+1798517775	cmd	Astarti	39	40264	dungeon.are	standing	59	0	-	east		A wind-scoured passage //   The floor is a sheet of black ice, treacherous underfoot.  Blue light // seeps through the ice from somewhere far above.	-	+
+1798517776	cmd	Astarti	39	40263	dungeon.are	standing	59	0	-	east		A tunnel of blue ice //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1798517778	cmd	Astarti	39	40262	dungeon.are	standing	59	0	-	east		A hall of icicles //   Snow has drifted in through cracks above and lies knee deep.  Icicles as // long as spears hang from the ceiling.	-	+
+1798517779	cmd	Astarti	39	40261	dungeon.are	standing	59	0	-	east		A wind-scoured passage //   A low wind moans through the passages, bitterly cold.  Blue light seeps // through the ice from somewhere far above.	-	+
+1798517781	cmd	Astarti	39	40260	dungeon.are	standing	59	0	-	north		A cave of packed snow //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1798517782	cmd	Astarti	39	40272	dungeon.are	standing	59	0	-	west		An antechamber of black ice //   Frost feathers every surface in delicate white ferns.  Old furs lie // frozen stiff in a corner, their owner long gone.  A great arch of ice	-	+
+1798517784	cmd	Astarti	39	40272	dungeon.are	standing	59	0	-	kill	foe	Your slash === OBLITERATES === Ambrose the Old Sentinel! // Ambrose the Old Sentinel parries your attack. // Your slash *** DEVASTATES *** Ambrose the Old Sentinel!	-	-
+1798517786	cmd	Astarti	39	40272	dungeon.are	fighting	54	0	fight	dirt		Your kicked dirt misses Ambrose the Old Sentinel.	-	-
+1798517792	cmd	Astarti	39	40272	dungeon.are	fighting	54	0	fight	kick		Your kick grazes Ambrose the Old Sentinel.	-	-
+1798517795	cmd	Astarti	39	40272	dungeon.are	fighting	50	0	fight	kick		Your kick misses Ambrose the Old Sentinel.	-	-
+1798517798	cmd	Astarti	39	40272	dungeon.are	fighting	46	0	fight	kick		Your kick injures Ambrose the Old Sentinel.	-	-
+1798517800	cmd	Astarti	39	40272	dungeon.are	fighting	42	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798517801	cmd	Astarti	39	40272	dungeon.are	fighting	77	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798517804	cmd	Astarti	39	40272	dungeon.are	fighting	90	0	fight	dirt		Ambrose the Old Sentinel is blinded by the dirt in its eyes! // Your kicked dirt scratches Ambrose the Old Sentinel.	-	-
+1798517810	cmd	Astarti	39	40272	dungeon.are	fighting	90	0	fight	kick		Your kick grazes Ambrose the Old Sentinel.	-	-
+1798517813	cmd	Astarti	39	40272	dungeon.are	fighting	85	0	fight	kick		Your kick grazes Ambrose the Old Sentinel.	-	-
+1798517816	cmd	Astarti	39	40272	dungeon.are	fighting	85	0	fight	kick		Your kick misses Ambrose the Old Sentinel.	-	-
+1798517817	got	Astarti	39	40272	dungeon.are	39826	Keen sandals of Valhalla	armor	39	1193868	autoloot	corpse of Ambrose the Old Sentinel
+1798517817	coin	Astarti	39	40272	dungeon.are	+1	loot	autoloot	corpse of Ambrose the Old Sentinel	65282097
+1798517817	coin	Astarti	39	40272	dungeon.are	+76	loot	(violence)	corpse of Ambrose the Old Sentinel	65282173
+1798517818	cmd	Astarti	39	40272	dungeon.are	standing	80	0	-	kick		You aren't fighting anyone.	-	-
+1798517819	cmd	Astarti	39	40272	dungeon.are	standing	80	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 38 (21/21 cleared), 217 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +2.6 levels (cap 0), 5919 experience, 479 quest points.	-	+
+1798517819	cmd	Astarti	39	40274	dungeon.are	standing	80	0	-	west		The hall of the frozen throne //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.  A throne	-	+
+1798517820	cmd	Astarti	39	40274	dungeon.are	standing	80	0	-	kill	kaldr	Your slash *** DEMOLISHES *** Kaldr Lord of Rime! // Kaldr Lord of Rime parries your attack. // Your slash *** DEVASTATES *** Kaldr Lord of Rime!	-	-
+1798517823	cmd	Astarti	39	40274	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses Kaldr Lord of Rime.	-	-
