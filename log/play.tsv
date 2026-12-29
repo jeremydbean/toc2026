@@ -34494,3 +34494,11 @@
 1798522200	cmd	Astarti	46	40013	dungeon.are	standing	86	0	-	west		A narrow ore chute //   The air is hot and dry and tastes of iron and old coal smoke.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
 1798522201	cmd	Astarti	46	40012	dungeon.are	standing	86	0	-	south		A soot-blackened gallery //   Somewhere far off a hammer rings, slow and steady, though no one is // there.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
 1798522203	cmd	Astarti	46	40012	dungeon.are	standing	86	0	-	kill	foe	The Tidy Dwarf parries your attack. // Your slash *** DEVASTATES *** The Tidy Dwarf! // Your slash mauls The Tidy Dwarf.	-	-
+1798522205	cmd	Astarti	46	40012	dungeon.are	fighting	86	0	fight	kick		Your kick wounds The Tidy Dwarf.	-	-
+1798522208	cmd	Astarti	46	40012	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses The Tidy Dwarf.	-	-
+1798522214	cmd	Astarti	46	40012	dungeon.are	fighting	82	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1798522217	cmd	Astarti	46	40012	dungeon.are	fighting	82	0	fight	kick		Your kick injures The Tidy Dwarf.	-	-
+1798522219	coin	Astarti	46	40012	dungeon.are	+1	loot	autoloot	corpse of The Tidy Dwarf	116202225
+1798522219	coin	Astarti	46	40012	dungeon.are	+88	loot	(violence)	corpse of The Tidy Dwarf	116202313
+1798522219	cmd	Astarti	46	40012	dungeon.are	standing	82	0	-	kick		You aren't fighting anyone.	-	-
+1798522220	cmd	Astarti	46	40012	dungeon.are	standing	82	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 46 (6/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 630 experience, 0 quest points.	-	+
