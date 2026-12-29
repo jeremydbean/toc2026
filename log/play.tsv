@@ -48319,3 +48319,26 @@
 1798552561	cmd	Astarti	29	40002	dungeon.are	standing	67	0	-	east		A Healing Room //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.  This is a healing room.  Nothing	-	+
 1798552562	cmd	Astarti	29	40003	dungeon.are	standing	67	0	-	east		A cracked ice corridor //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.  The ice underfoot is cracked and	-	+
 1798552563	cmd	Astarti	29	40003	dungeon.are	standing	66	0	-	backstab	foe	Your backstab wounds a polar bear. // Your backstab mauls a polar bear. // Your backstab *** DEVASTATES *** a polar bear!	-	-
+1798552569	cmd	Astarti	29	40003	dungeon.are	fighting	65	0	fight	trip		You trip a polar bear and a polar bear goes down! // Your trip scratches a polar bear.	-	-
+1798552574	cmd	Astarti	29	40003	dungeon.are	fighting	65	0	fight	dirt		A polar bear is blinded by the dirt in its eyes! // Your kicked dirt scratches a polar bear.	-	-
+1798552575	coin	Astarti	29	40003	dungeon.are	+1	loot	autoloot	corpse of a polar bear	1196946109
+1798552575	coin	Astarti	29	40003	dungeon.are	+52	loot	(violence)	corpse of a polar bear	1196946161
+1798552580	cmd	Astarti	29	40003	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798552580	cmd	Astarti	29	40003	dungeon.are	standing	65	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 29 (2/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798552581	cmd	Astarti	29	40004	dungeon.are	standing	65	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of icicles	-	+
+1798552581	cmd	Astarti	29	40004	dungeon.are	standing	64	0	-	east		An ice viper lunges into your path before you can get away! // An ice viper's freezing bite hits you.	-	-
+1798552582	cmd	Astarti	29	40004	dungeon.are	fighting	60	0	fight	trip		You trip an ice viper and an ice viper goes down! // Your trip grazes an ice viper.	-	-
+1798552587	skill	Astarti	29	40004	dungeon.are	sleight of hand	84	85	success	autoloot
+1798552587	coin	Astarti	29	40004	dungeon.are	+1	loot	autoloot	corpse of an ice viper	1196946162
+1798552587	coin	Astarti	29	40004	dungeon.are	+50	loot	(violence)	corpse of an ice viper	1196946212
+1798552588	cmd	Astarti	29	40004	dungeon.are	standing	60	0	-	dirt		But you aren't in combat!	-	-
+1798552588	cmd	Astarti	29	40004	dungeon.are	standing	60	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 29 (3/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798552588	cmd	Astarti	29	40005	dungeon.are	standing	60	0	-	east		A chamber of frozen pillars //   Snow has drifted in through cracks above and lies knee deep.  Every sound // is muffled, as if the cold swallows it.	-	+
+1798552589	cmd	Astarti	29	40006	dungeon.are	standing	60	0	-	east		A frozen gallery //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1798552591	cmd	Astarti	29	40006	dungeon.are	standing	60	0	-	shove	foe west	A polar bear resists your efforts to move it.	-	-
+1798552595	refused	Astarti	29	40006	dungeon.are	fighting	60	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798552595	refused	Astarti	29	40006	dungeon.are	fighting	60	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798552595	cmd	Astarti	29	40006	dungeon.are	fighting	60	0	fight	trip		You trip a polar bear and a polar bear goes down! // Your trip scratches a polar bear.	-	-
+1798552601	cmd	Astarti	29	40006	dungeon.are	fighting	58	0	fight	dirt		A polar bear is blinded by the dirt in its eyes! // Your kicked dirt scratches a polar bear.	-	-
+1798552607	cmd	Astarti	29	40006	dungeon.are	fighting	58	0	fight	trip		You trip a polar bear and a polar bear goes down! // Your trip scratches a polar bear.	-	-
+1798552613	cmd	Astarti	29	40006	dungeon.are	fighting	57	0	fight	trip		You trip a polar bear and a polar bear goes down! // Your trip scratches a polar bear.	-	-
