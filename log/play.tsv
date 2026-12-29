@@ -47842,3 +47842,49 @@
 1798551717	cmd	Astarti	27	40239	dungeon.are	standing	91	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cavern lit by dead stars	-	+
 1798551717	cmd	Astarti	27	40239	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
 1798551718	cmd	Astarti	27	40239	dungeon.are	standing	91	0	-	backstab	foe	Your backstab decimates A pitch-black nightmare! // Your backstab decimates A pitch-black nightmare! // Your backstab misses A pitch-black nightmare.	-	-
+1798551724	cmd	Astarti	27	40239	dungeon.are	fighting	89	0	fight	trip		You trip A pitch-black nightmare and A pitch-black nightmare goes down! // Your trip scratches A pitch-black nightmare.	-	-
+1798551725	got	Astarti	27	40239	dungeon.are	39826	Moth-eaten boots	armor	27	275616	autoloot	corpse of A pitch-black nightmare
+1798551725	coin	Astarti	27	40239	dungeon.are	+1	loot	autoloot	corpse of A pitch-black nightmare	1187568254
+1798551725	coin	Astarti	27	40239	dungeon.are	+48	loot	(violence)	corpse of A pitch-black nightmare	1187568302
+1798551730	cmd	Astarti	27	40239	dungeon.are	standing	89	0	-	dirt		But you aren't in combat!	-	-
+1798551730	cmd	Astarti	27	40239	dungeon.are	standing	89	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (19/26 cleared), 221 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551730	cmd	Astarti	27	40240	dungeon.are	standing	89	0	-	east		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798551730	cmd	Astarti	27	40241	dungeon.are	standing	89	0	-	east		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1798551731	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
+1798551735	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'moth-eaten boots'	A) Moth-eaten boots -- Junk, item level 27 // B) Grim sabatons of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1798551736	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'sound coif'	A) a Sound coif -- Common, item level 27 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798551738	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'battleworn gloves'	A) Battleworn gloves -- Junk, item level 27 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798551740	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'helm breas'	A) a helm of Breas -- Magic, item level 26 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798551741	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'champions gauntlets valhalla'	A) Champion's gauntlets of Valhalla -- Magic, item level 26 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798551743	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'runecuff cuff'	A) Runecuff, a cuff -- Rare, item level 26 (+1 hidden) // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798551745	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'fine kite shield'	A) a Fine kite shield -- Common, item level 26 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798551746	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'fine sleeves'	A) Fine sleeves -- Common, item level 26 // B) vambraces -- Magic, item level 8 (worn) //                        A            B	-	+
+1798551748	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'battleworn shield'	A) a Battleworn shield -- Junk, item level 26 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798551750	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	compare	'warding signet'	A) a Warding signet -- Magic, item level 11 // B) a Stout signet of Breas -- Magic, item level 27 (worn) //                        A            B	-	+
+1798551751	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798551752	item	Astarti	27	39800	dungeon.are	39826	Moth-eaten boots	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39824	a Sound coif	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39827	Battleworn gloves	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39824	a helm of Breas	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39827	Battleworn gloves	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39827	Champion's gauntlets of Valhalla	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39829	a Fine kite shield	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39828	Fine sleeves	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39829	a Battleworn shield	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	item	Astarti	27	39800	dungeon.are	39833	a Warding signet	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551752	coin	Astarti	27	39800	dungeon.are	+3062400	other	salvage	-	1190630702
+1798551752	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 3p 6g 24s.	-	-
+1798551753	cmd	Astarti	27	39800	dungeon.are	standing	88	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551753	area	Astarti	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	444	walkto
+1798551759	coin	Astarti	27	4208	dresden_xmas.are	-750000	spent	heal	-	1189880702
+1798551759	cmd	Astarti	27	4208	dresden_xmas.are	standing	88	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798551764	cmd	Astarti	27	4207	dresden_xmas.are	standing	88	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798551765	cmd	Astarti	27	4202	dresden_xmas.are	standing	88	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798551766	cmd	Astarti	27	4201	dresden_xmas.are	standing	88	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798551767	cmd	Astarti	27	2427	dresden_xmas.are	standing	88	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798551769	cmd	Astarti	27	2404	dresden_xmas.are	standing	88	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798551770	cmd	Astarti	27	2401	dresden_xmas.are	standing	89	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798551771	cmd	Astarti	27	4649	dresden_xmas.are	standing	89	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798551772	area	Astarti	27	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798551772	cmd	Astarti	27	39800	dungeon.are	standing	89	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798551774	cmd	Astarti	27	40241	dungeon.are	standing	89	0	-	dungeon	return	You step back through your portal. // A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling.	-	+
