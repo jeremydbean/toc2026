@@ -40256,3 +40256,24 @@
 1798535469	cmd	Astarti	53	40162	dungeon.are	standing	72	0	-	north		A Healing Room //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1798535470	cmd	Astarti	53	40162	dungeon.are	standing	72	0	-	fill	skin spring	Your container is full.	-	-
 1798535471	cmd	Astarti	53	40165	dungeon.are	standing	72	0	-	north		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1798535473	cmd	Astarti	53	40165	dungeon.are	standing	72	0	-	kill	foe	A Black Guardian parries your attack. // A Black Guardian dodges your attack. // A Black Guardian parries your attack.	-	+
+1798535475	cmd	Astarti	53	40165	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses A Black Guardian.	-	-
+1798535481	cmd	Astarti	53	40165	dungeon.are	fighting	72	0	fight	kick		Your kick decimates A Black Guardian!	-	-
+1798535484	cmd	Astarti	53	40165	dungeon.are	fighting	72	0	fight	kick		Your kick devastates A Black Guardian!	-	-
+1798535487	cmd	Astarti	53	40165	dungeon.are	fighting	68	0	fight	kick		Your kick grazes A Black Guardian.	-	-
+1798535490	cmd	Astarti	53	40165	dungeon.are	fighting	64	0	fight	kick		Your kick decimates A Black Guardian!	-	-
+1798535492	cmd	Astarti	53	40165	dungeon.are	fighting	64	0	fight	dirt		Your kicked dirt misses A Black Guardian.	-	-
+1798535498	cmd	Astarti	53	40165	dungeon.are	fighting	64	0	fight	kick		Your kick injures A Black Guardian.	-	-
+1798535501	cmd	Astarti	53	40165	dungeon.are	fighting	64	0	fight	kick		Your kick injures A Black Guardian.	-	-
+1798535504	cmd	Astarti	53	40165	dungeon.are	fighting	64	0	fight	kick		Your kick injures A Black Guardian.	-	-
+1798535506	cmd	Astarti	53	40165	dungeon.are	fighting	64	0	fight	kick		Your kick scratches A Black Guardian.	-	-
+1798535507	coin	Astarti	53	40165	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	637787660
+1798535507	coin	Astarti	53	40165	dungeon.are	+106	loot	(violence)	corpse of A Black Guardian	637787766
+1798535509	cmd	Astarti	53	40165	dungeon.are	standing	64	0	-	dirt		But you aren't in combat!	-	-
+1798535509	cmd	Astarti	53	40165	dungeon.are	standing	64	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 53 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 166 experience, 0 quest points.	-	+
+1798535510	cmd	Astarti	53	40168	dungeon.are	standing	64	0	-	west		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798535510	cmd	Astarti	53	40173	dungeon.are	standing	64	0	-	west		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1798535511	cmd	Astarti	53	40173	dungeon.are	standing	64	0	-	kill	foe	The Demi-Lich dodges your attack. // The Demi-Lich parries your attack. // The Demi-Lich parries your attack.	-	+
+1798535514	cmd	Astarti	53	40173	dungeon.are	fighting	64	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798535516	cmd	Astarti	53	40173	dungeon.are	fighting	65	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798535519	cmd	Astarti	53	40173	dungeon.are	fighting	65	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
