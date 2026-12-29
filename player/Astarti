@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798549675
+LogO 1798549718
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 49120
+Plyd 49163
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 156 221 22
-MeleeRatio 1228 221
+SkillDamage 220 224 23
+MeleeRatio 1287 224
 Scro 22
 Room 39800
 Dungeon 229 1798550506 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  319 541 798 941 333 340
+HMV  527 541 800 941 340 340
 NewGold 52
 NewPlat 1180
-NewCopp 1019
+NewCopp 1240
 NewSilv 6822
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1454
+AchKills 1459
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -161,7 +161,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 28
 AchCount dungeon-runs 27
-AchCount dungeon-floors 48
+AchCount dungeon-floors 49
 AchCount dungeon-bosses 27
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 3
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798549675
+LastOut  1798549718
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3917
-Exp  46011
+QuestPnts 4047
+Exp  46415
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -235,7 +235,7 @@ Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
 Sk 29 'axe'
-Sk 91 'dagger'
+Sk 92 'dagger'
 Sk 75 'flail'
 Sk 10 'mace'
 Sk 3 'polearm'
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  22   6   2   2    2097152          0
-AffD 'sanctuary'   3  56   0   0        128          0
+AffD 'haste'  22  59   2   2    2097152          0
+AffD 'sanctuary'   2  59   0   0        128          0
 End
 
 #O
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 50 0 0
+Val  0 0 49 0 0
 End
 
 #O
@@ -2072,21 +2072,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  21
-Cost 107184
-Cond 100
-Repd 0
-Val  21 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name grimcharm torc rare~
@@ -2306,6 +2291,77 @@ Cond 100
 Repd 0
 Val  22 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name battleworn leggings junk~
+ShD  Battleworn leggings~
+Desc Battleworn leggings lie here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 23.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549675000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name moth-eaten sandals junk~
+ShD  Moth-eaten sandals~
+Desc Moth-eaten sandals lie here.~
+Wear -1
+Lev  23
+Cost 234784
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 23.
+Quality: junk; made for a thief.
+Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549693000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name grim boots breas magic~
+ShD  Grim boots of Breas~
+Desc Grim boots of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  23
+Cost 469568
+Cond 100
+Repd 0
+Affect -1 23 -1 -2 17 0 0
+Affect -1 23 -1 2 19 0 0
+ExDe grim boots breas magic provenance~ Grim boots of Breas, item level 23.
+Quality: magic; made for a thief.
+Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549714000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  23
+Cost 117392
+Cond 100
+Repd 0
+Val  23 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH

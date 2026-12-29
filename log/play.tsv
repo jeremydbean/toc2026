@@ -46854,3 +46854,35 @@
 1798549676	cmd	Astarti	23	40060	dungeon.are	standing	58	0	-	down		Found for you: a Sound band. // About the same as a Warding signet. // Found for you: a Champion's amulet of the Fox.	-	+
 1798549678	cmd	Astarti	23	40060	dungeon.are	standing	58	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798549679	cmd	Astarti	23	40062	dungeon.are	standing	58	0	-	east		A glittering crystal pocket //   A crude fire pit holds ashes that are not quite cold.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798549681	cmd	Astarti	23	40062	dungeon.are	standing	58	0	-	backstab	foe	Your backstab *** DEVASTATES *** the giant troll! // Your backstab DISMEMBERS the giant troll! // Your backstab MUTILATES the giant troll!	-	-
+1798549684	coin	Astarti	23	40062	dungeon.are	+1	loot	autoloot	corpse of the giant troll	1181203265
+1798549684	coin	Astarti	23	40062	dungeon.are	+40	loot	(violence)	corpse of the giant troll	1181203305
+1798549687	cmd	Astarti	23	40062	dungeon.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1798549687	cmd	Astarti	23	40062	dungeon.are	standing	58	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 23 (1/22 cleared), 234 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798549687	cmd	Astarti	23	40065	dungeon.are	standing	58	0	-	east		A bat-haunted gallery //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798549687	cmd	Astarti	23	40065	dungeon.are	standing	58	0	-	backstab	foe	Your backstab mauls the troll. // Your backstab ^^^ DESTROYS ^^^ the troll! // Your backstab MUTILATES the troll!	-	-
+1798549693	skill	Astarti	23	40065	dungeon.are	dagger	91	92	success	(violence)
+1798549693	got	Astarti	23	40065	dungeon.are	39826	Moth-eaten sandals	armor	23	234784	autoloot	corpse of the troll
+1798549693	got	Astarti	23	40065	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of the troll
+1798549693	coin	Astarti	23	40065	dungeon.are	+1	loot	autoloot	corpse of the troll	1181203306
+1798549693	coin	Astarti	23	40065	dungeon.are	+44	loot	(violence)	corpse of the troll	1181203350
+1798549693	cmd	Astarti	23	40065	dungeon.are	standing	56	0	-	trip		But you aren't fighting anyone!	-	-
+1798549693	cmd	Astarti	23	40065	dungeon.are	standing	56	0	-	dirt		But you aren't in combat!	-	-
+1798549694	cmd	Astarti	23	40065	dungeon.are	standing	56	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 23 (2/22 cleared), 234 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798549694	cmd	Astarti	23	40068	dungeon.are	standing	56	0	-	north		A chamber of fallen rock //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798549695	cmd	Astarti	23	40068	dungeon.are	standing	56	0	-	backstab	foe	Your backstab DISEMBOWELS the deadly asp! // Your backstab decimates the deadly asp! // Your backstab decimates the deadly asp!	-	-
+1798549699	coin	Astarti	23	40068	dungeon.are	+1	loot	autoloot	corpse of the deadly asp	1181203351
+1798549699	coin	Astarti	23	40068	dungeon.are	+42	loot	(violence)	corpse of the deadly asp	1181203393
+1798549701	cmd	Astarti	23	40068	dungeon.are	fighting	52	0	fight	trip		You trip the rock wolf and the rock wolf goes down! // Your trip grazes the rock wolf.	-	-
+1798549707	cmd	Astarti	23	40068	dungeon.are	fighting	49	0	fight	trip		Your trip misses the rock wolf.	-	-
+1798549711	cmd	Astarti	23	40068	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798549711	cmd	Astarti	23	40068	dungeon.are	fighting	78	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798549713	cmd	Astarti	23	40068	dungeon.are	fighting	100	0	fight	trip		Your trip misses the rock wolf.	-	-
+1798549714	got	Astarti	23	40068	dungeon.are	39826	Grim boots of Breas	armor	23	469568	autoloot	corpse of the rock wolf
+1798549714	got	Astarti	23	40068	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of the rock wolf
+1798549714	coin	Astarti	23	40068	dungeon.are	+1	loot	autoloot	corpse of the rock wolf	1181203394
+1798549714	coin	Astarti	23	40068	dungeon.are	+46	loot	(violence)	corpse of the rock wolf	1181203440
+1798549717	cmd	Astarti	23	40068	dungeon.are	standing	98	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 23 (4/23 cleared), 234 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798549718	cmd	Astarti	23	40071	dungeon.are	standing	98	0	-	north		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  A cold wind // breathes out of a crack too narrow to follow.  The ledge here is undercut	-	+
+1798549718	cmd	Astarti	23	40071	dungeon.are	standing	98	0	-	north		The troll lunges into your path before you can get away! // The troll's crush grazes you. // You dodge the troll's attack.	-	-
+1798549719	cmd	Astarti	23	40071	dungeon.are	fighting	97	0	fight	dirt		Your kicked dirt misses the troll.	-	-
