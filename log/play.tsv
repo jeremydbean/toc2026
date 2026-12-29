@@ -32924,3 +32924,17 @@
 1798518927	cmd	Astarti	41	40077	dungeon.are	standing	86	0	-	recite	sight 'gloombrace sleeves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 constitution. // Gloombrace sleeves	-	+
 1798518934	cmd	Astarti	41	40078	dungeon.are	standing	87	0	-	east		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
 1798518935	cmd	Astarti	41	40078	dungeon.are	standing	87	0	-	kill	foe	Your slash *** DEVASTATES *** the sea-wolf! // The sea-wolf parries your attack. // Your slash *** DEVASTATES *** the sea-wolf!	-	-
+1798518938	cmd	Astarti	41	40078	dungeon.are	fighting	87	0	fight	dirt		The sea-wolf is blinded by the dirt in its eyes! // Your kicked dirt scratches the sea-wolf.	-	-
+1798518943	coin	Astarti	41	40078	dungeon.are	+1	loot	autoloot	corpse of the sea-wolf	86772756
+1798518943	coin	Astarti	41	40078	dungeon.are	+74	loot	(violence)	corpse of the sea-wolf	86772830
+1798518944	cmd	Astarti	41	40078	dungeon.are	standing	80	0	-	kick		You aren't fighting anyone.	-	-
+1798518944	cmd	Astarti	41	40078	dungeon.are	standing	80	0	-	kick		You aren't fighting anyone.	-	-
+1798518944	cmd	Astarti	41	40078	dungeon.are	standing	80	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (9/20 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4694 experience, 312 quest points.	-	+
+1798518945	cmd	Astarti	41	40077	dungeon.are	standing	80	0	-	west		A coral-crusted gallery //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1798518946	cmd	Astarti	41	40079	dungeon.are	standing	80	0	-	north		A dripping grotto //   A broken statue lies on its side, half sunk in silt.  The water here is // very still and very black.	-	+
+1798518947	cmd	Astarti	41	40080	dungeon.are	standing	80	0	-	west		A stair going down //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  Worn steps	-	+
+1798518949	cmd	Astarti	41	40080	dungeon.are	standing	80	0	-	kill	foe	Ilsabet the Barred Way parries your attack. // Your slash decimates Ilsabet the Barred Way! // Your slash *** DEVASTATES *** Ilsabet the Barred Way!	-	-
+1798518952	cmd	Astarti	41	40080	dungeon.are	fighting	80	0	fight	kick		Your kick hits Ilsabet the Barred Way.	-	-
+1798518954	cmd	Astarti	41	40080	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses Ilsabet the Barred Way.	-	-
+1798518960	cmd	Astarti	41	40080	dungeon.are	fighting	75	0	fight	kick		Your kick hits Ilsabet the Barred Way.	-	-
+1798518963	cmd	Astarti	41	40080	dungeon.are	fighting	75	0	fight	kick		Your kick grazes Ilsabet the Barred Way.	-	-
