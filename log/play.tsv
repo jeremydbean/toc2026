@@ -49978,3 +49978,29 @@
 1798555921	cmd	Astarti	36	40001	dungeon.are	standing	100	0	-	east		A forgotten shrine //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.  A shrine of	-	+
 1798555923	cmd	Astarti	36	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
 1798555924	cmd	Astarti	36	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === the captain! // Your backstab ^^^ DESTROYS ^^^ the captain! // Your backstab ^^^ DESTROYS ^^^ the captain!	-	-
+1798555930	cmd	Astarti	36	40001	dungeon.are	fighting	98	0	fight	trip		You trip the captain and the captain goes down! // Your trip scratches the captain.	-	-
+1798555936	cmd	Astarti	36	40001	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses the captain.	-	-
+1798555936	coin	Astarti	36	40001	dungeon.are	+1	loot	autoloot	corpse of the captain	1223410082
+1798555936	coin	Astarti	36	40001	dungeon.are	+70	loot	(violence)	corpse of the captain	1223410152
+1798555942	cmd	Astarti	36	40001	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798555942	cmd	Astarti	36	40001	dungeon.are	standing	93	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 36 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798555942	cmd	Astarti	36	40002	dungeon.are	standing	93	0	-	east		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798555942	cmd	Astarti	36	40002	dungeon.are	standing	93	0	-	east		Alas, you cannot go that way.	-	-
+1798555943	cmd	Astarti	36	40003	dungeon.are	standing	93	0	-	north		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798555945	cmd	Astarti	36	40003	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses The sailor.	-	-
+1798555950	cmd	Astarti	36	40003	dungeon.are	fighting	80	0	fight	trip		Your trip misses The sailor.	-	-
+1798555954	cmd	Astarti	36	40003	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses The sailor.	-	-
+1798555957	got	Astarti	36	40003	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of The sailor
+1798555957	coin	Astarti	36	40003	dungeon.are	+1	loot	autoloot	corpse of The sailor	1223410153
+1798555957	coin	Astarti	36	40003	dungeon.are	+66	loot	(violence)	corpse of The sailor	1223410219
+1798555960	cmd	Astarti	36	40003	dungeon.are	standing	78	0	-	trip		But you aren't fighting anyone!	-	-
+1798555960	cmd	Astarti	36	40003	dungeon.are	standing	78	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 36 (2/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798555960	cmd	Astarti	36	40004	dungeon.are	standing	78	0	-	west		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798555961	cmd	Astarti	36	40005	dungeon.are	standing	78	0	-	west		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798555962	cmd	Astarti	36	40005	dungeon.are	standing	78	0	-	shove	foe east	A champion angry pirate resists your efforts to move it.	-	-
+1798555966	refused	Astarti	36	40005	dungeon.are	fighting	77	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798555966	refused	Astarti	36	40005	dungeon.are	fighting	77	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798555966	cmd	Astarti	36	40005	dungeon.are	fighting	77	0	fight	trip		You trip a champion angry pirate and a champion angry pirate goes down! // Your trip scratches a champion angry pirate.	-	-
+1798555972	cmd	Astarti	36	40005	dungeon.are	fighting	75	0	fight	dirt		A champion angry pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches a champion angry pirate.	-	-
+1798555978	cmd	Astarti	36	40005	dungeon.are	fighting	72	0	fight	trip		You trip a champion angry pirate and a champion angry pirate goes down! // Your trip scratches a champion angry pirate.	-	-
+1798555984	cmd	Astarti	36	40005	dungeon.are	fighting	72	0	fight	trip		You trip a champion angry pirate and a champion angry pirate goes down! // Your trip grazes a champion angry pirate.	-	-
