@@ -56682,3 +56682,59 @@
 1798509491	cmd	Astarti	26	40252	dungeon.are	standing	74	1	-	kill	foe	A Black Slayer dodges your attack. // Your slash === OBLITERATES === a Black Slayer! // A Black Slayer parries your attack.	-	+
 1798509494	cmd	Astarti	26	40252	dungeon.are	standing	76	0	-	recite	sight 'wrathmantle wastes'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Wrathmantle of the Wastes	-	+
 1798509500	cmd	Astarti	26	40255	dungeon.are	standing	76	0	-	east		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
+1798509500	cmd	Astarti	26	40257	dungeon.are	standing	76	0	-	east		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798509501	got	Astarti	26	40257	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the mindflayer
+1798509501	got	Astarti	26	40257	dungeon.are	39828	Plain sleeves	armor	26	265408	autoloot	corpse of the mindflayer
+1798509501	got	Astarti	26	40257	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of the mindflayer
+1798509501	coin	Astarti	26	40257	dungeon.are	+255200	loot	autoloot	corpse of the mindflayer	21550555
+1798509501	coin	Astarti	26	40257	dungeon.are	+1	loot	autoloot	corpse of the mindflayer	21550556
+1798509501	coin	Astarti	26	40257	dungeon.are	+48	loot	kill	corpse of the mindflayer	21550604
+1798509501	cmd	Astarti	26	40257	dungeon.are	standing	76	2	-	kill	foe	Your slash === OBLITERATES === the mindflayer! // Your slash ^^^ DESTROYS ^^^ the mindflayer! // Your slash ^^^ DESTROYS ^^^ the mindflayer!	-	+
+1798509506	item	Astarti	26	40257	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798509506	cmd	Astarti	26	40257	dungeon.are	standing	76	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 38 quest points!	-	-
+1798509506	cmd	Astarti	26	40257	dungeon.are	standing	76	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798509506	cmd	Astarti	26	40261	dungeon.are	standing	76	0	-	north		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.	-	+
+1798509507	cmd	Astarti	26	40261	dungeon.are	standing	76	0	-	unlock	north	*Click*	-	-
+1798509508	cmd	Astarti	26	40261	dungeon.are	standing	76	0	-	open	north	Ok.	-	-
+1798509508	cmd	Astarti	26	40264	dungeon.are	standing	76	0	-	north		A sealed starvault //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.  An iron-bound	-	+
+1798509509	cmd	Astarti	26	40264	dungeon.are	standing	76	0	-	unlock	chest	*Click*	-	-
+1798509510	cmd	Astarti	26	40264	dungeon.are	standing	76	0	-	open	chest	Ok.	-	-
+1798509510	got	Astarti	26	40264	dungeon.are	39823	a Battleworn jerkin	armor	25	255200	get	an iron-bound chest
+1798509510	coin	Astarti	26	40264	dungeon.are	+765600	loot	get	an iron-bound chest	22316204
+1798509510	cmd	Astarti	26	40264	dungeon.are	standing	76	0	-	get	all chest	You get a Battleworn jerkin from an iron-bound chest. // Not an upgrade: -1% damage per round over a jerkin of Draga. // You get 7656 silver coins from an iron-bound chest.	-	-
+1798509511	cmd	Astarti	26	40261	dungeon.are	standing	76	0	-	south		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.	-	+
+1798509512	cmd	Astarti	26	40257	dungeon.are	standing	76	0	-	south		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798509513	cmd	Astarti	26	40255	dungeon.are	standing	76	0	-	west		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.  This	-	+
+1798509515	cmd	Astarti	26	40255	dungeon.are	standing	76	0	-	fill	skin spring	Your container is full.	-	-
+1798509516	cmd	Astarti	26	40252	dungeon.are	standing	76	0	-	west		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798509517	cmd	Astarti	26	40250	dungeon.are	standing	76	0	-	west		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.  The way	-	+
+1798509518	cmd	Astarti	26	40253	dungeon.are	standing	76	0	-	south		A corridor that goes on too long //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1798509519	got	Astarti	26	40253	dungeon.are	39823	a Rusted jerkin	armor	26	265408	autoloot	corpse of the mindflayer
+1798509519	coin	Astarti	26	40253	dungeon.are	+255200	loot	autoloot	corpse of the mindflayer	22571404
+1798509519	coin	Astarti	26	40253	dungeon.are	+1	loot	autoloot	corpse of the mindflayer	22571405
+1798509519	coin	Astarti	26	40253	dungeon.are	+42	loot	kill	corpse of the mindflayer	22571447
+1798509519	cmd	Astarti	26	40253	dungeon.are	standing	76	2	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the mindflayer! // The mindflayer dodges your attack. // Your slash ^^^ DESTROYS ^^^ the mindflayer!	-	+
+1798509524	cmd	Astarti	26	40256	dungeon.are	standing	76	0	-	south		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798509525	cmd	Astarti	26	40256	dungeon.are	standing	76	0	-	kill	foe	Your slash *** DEVASTATES *** A githyanki guardian! // A githyanki guardian dodges your attack. // A githyanki guardian parries your attack.	-	-
+1798509527	got	Astarti	26	40256	dungeon.are	39837	a healing draught	potion	26	132704	autoloot	corpse of A githyanki guardian
+1798509527	coin	Astarti	26	40256	dungeon.are	+255200	loot	autoloot	corpse of A githyanki guardian	22826647
+1798509527	coin	Astarti	26	40256	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	22826648
+1798509527	coin	Astarti	26	40256	dungeon.are	+42	loot	(violence)	corpse of A githyanki guardian	22826690
+1798509528	cmd	Astarti	26	40256	dungeon.are	standing	76	0	-	berserk		You get a little madder.	-	-
+1798509528	cmd	Astarti	26	40256	dungeon.are	standing	76	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 25 (5/20 cleared), 235 min left. // Below waits Sereth Unmade the Last Astronomer: Extra Strong. // This run: +2.1 levels (cap 0), 7073 experience, 344 quest points.	-	+
+1798509529	cmd	Astarti	26	40260	dungeon.are	standing	76	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798509530	cmd	Astarti	26	40260	dungeon.are	standing	76	0	-	kill	foe	Your slash === OBLITERATES === the guardian! // Your slash ^^^ DESTROYS ^^^ the guardian! // The guardian parries your attack.	-	-
+1798509530	coin	Astarti	26	40260	dungeon.are	+255200	loot	autoloot	corpse of the guardian	23081890
+1798509530	coin	Astarti	26	40260	dungeon.are	+1	loot	autoloot	corpse of the guardian	23081891
+1798509530	coin	Astarti	26	40260	dungeon.are	+46	loot	(violence)	corpse of the guardian	23081937
+1798509533	cmd	Astarti	26	40260	dungeon.are	standing	76	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 25 (6/20 cleared), 235 min left. // Below waits Sereth Unmade the Last Astronomer: Extra Strong. // This run: +2.1 levels (cap 0), 7223 experience, 344 quest points.	-	+
+1798509533	cmd	Astarti	26	40256	dungeon.are	standing	76	0	-	west		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798509535	cmd	Astarti	26	40259	dungeon.are	standing	76	0	-	west		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1798509536	cmd	Astarti	26	40259	dungeon.are	standing	76	0	-	kill	foe	A Black Slayer dodges your attack. // A Black Slayer parries your attack. // A Black Slayer parries your attack.	-	+
+1798509539	cmd	Astarti	26	40259	dungeon.are	fighting	74	0	fight	dirt		Your kicked dirt misses a Black Slayer.	-	-
+1798509539	got	Astarti	26	40259	dungeon.are	39837	a mana draught	potion	26	132704	autoloot	corpse of a Black Slayer
+1798509539	coin	Astarti	26	40259	dungeon.are	+255200	loot	autoloot	corpse of a Black Slayer	23337137
+1798509539	coin	Astarti	26	40259	dungeon.are	+1	loot	autoloot	corpse of a Black Slayer	23337138
+1798509539	coin	Astarti	26	40259	dungeon.are	+46	loot	(violence)	corpse of a Black Slayer	23337184
+1798509545	cmd	Astarti	26	40259	dungeon.are	standing	73	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 25 (7/20 cleared), 234 min left. // Below waits Sereth Unmade the Last Astronomer: Extra Strong. // This run: +2.2 levels (cap 0), 7373 experience, 344 quest points.	-	+
+1798509545	cmd	Astarti	26	40259	dungeon.are	standing	73	0	-	unlock	north	*Click*	-	-
