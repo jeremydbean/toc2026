@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798523880
+LogO 1798523946
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 23325
+Plyd 23391
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 50 640 48
 MeleeRatio 1797 640
 Scro 22
-Room 2402
+Room 39800
 Dungeon 215 1798523282 0 0 459
 DRenown 492 492 0 20816 215 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -45,7 +45,7 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
-HMV  743 743 1329 1329 215 382
+HMV  688 743 1329 1329 197 382
 NewGold 39
 NewPlat 146
 NewCopp 88
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798523880
+LastOut  1798523946
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -168,7 +168,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 31
-Trai 2
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -177,7 +176,7 @@ Alig  0
 Hit   26
 Dam   46
 ACs 157 157 157 157
-Attr 22 13 12 14 19 9
+Attr 22 13 12 16 19 9
 AMod 4 10 10 3 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Warrior~
@@ -185,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 676 1327 382
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -223,14 +222,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  47   1  90  17         64          0
-AffD 'berserk'  48   1   9  19         64          0
-AffD 'berserk'  48   1   9  18         64          0
-AffD 'bless'  45  44  -6  24          0          0
-AffD 'bless'  46  44   6  18          0          0
-AffD 'haste'  21  46   2   2    2097152          0
-AffD 'sanctuary'   0  46   0   0        128          0
-AffD 'sanctuary'   0  46   0   0        128          0
+AffD 'berserk'  47   0  90  17         64          0
+AffD 'berserk'  48   0   9  19         64          0
+AffD 'berserk'  48   0   9  18         64          0
+AffD 'bless'  45  43  -6  24          0          0
+AffD 'bless'  46  43   6  18          0          0
+AffD 'haste'  21  45   2   2    2097152          0
+AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'sanctuary'   0  45   0   0        128          0
 End
 
 #O
@@ -285,7 +284,6 @@ Wear -1
 Cost 48
 Cond 100
 Repd 1
-Val  20 8 0 0 0
 End
 
 #O
