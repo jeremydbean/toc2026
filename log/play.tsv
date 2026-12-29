@@ -30541,3 +30541,26 @@
 1798514215	cmd	Astarti	33	40012	dungeon.are	fighting	81	0	fight	dirt		A rogue noble is blinded by the dirt in its eyes! // Your kicked dirt scratches a rogue noble.	-	-
 1798514220	cmd	Astarti	33	40012	dungeon.are	fighting	81	0	fight	kick		Your kick injures a rogue noble.	-	-
 1798514223	cmd	Astarti	33	40012	dungeon.are	fighting	81	0	fight	kick		Your kick grazes a rogue noble.	-	-
+1798514226	cmd	Astarti	33	40012	dungeon.are	fighting	81	0	fight	kick		Your kick misses a rogue noble.	-	-
+1798514228	coin	Astarti	33	40012	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	46966362
+1798514228	coin	Astarti	33	40012	dungeon.are	+62	loot	(violence)	corpse of a rogue noble	46966424
+1798514229	cmd	Astarti	33	40012	dungeon.are	standing	77	0	-	kick		You aren't fighting anyone.	-	-
+1798514229	cmd	Astarti	33	40012	dungeon.are	standing	77	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (9/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 926 experience, 0 quest points.	-	+
+1798514230	cmd	Astarti	33	40013	dungeon.are	standing	77	0	-	west		A torchlit tunnel //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798514231	cmd	Astarti	33	40013	dungeon.are	standing	77	0	-	kill	foe	Your slash misses the thief. // Your slash *** DEVASTATES *** the thief! // Your slash DISEMBOWELS the thief!	-	-
+1798514234	cmd	Astarti	33	40013	dungeon.are	fighting	73	0	fight	dirt		Your kicked dirt misses the thief.	-	-
+1798514239	skill	Astarti	33	40013	dungeon.are	kick	79	81	mistake	kick
+1798514239	cmd	Astarti	33	40013	dungeon.are	fighting	73	0	fight	kick		Your kick misses the thief. // You learn from your mistakes, and your kick skill improves.	-	-
+1798514242	cmd	Astarti	33	40013	dungeon.are	fighting	73	0	fight	kick		Your kick wounds the thief.	-	-
+1798514243	got	Astarti	33	40013	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of the thief
+1798514243	coin	Astarti	33	40013	dungeon.are	+1	loot	autoloot	corpse of the thief	46966425
+1798514243	coin	Astarti	33	40013	dungeon.are	+64	loot	(violence)	corpse of the thief	46966489
+1798514245	cmd	Astarti	33	40013	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798514245	cmd	Astarti	33	40013	dungeon.are	standing	73	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (10/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1030 experience, 0 quest points.	-	+
+1798514245	cmd	Astarti	33	40014	dungeon.are	standing	73	0	-	south		A kennel of iron cages //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.	-	+
+1798514246	cmd	Astarti	33	40014	dungeon.are	standing	73	0	-	south		Alas, you cannot go that way.	-	-
+1798514246	laid	-	0	0	-	2102	herb	45	a sarsaparilla vine	24139	coven.are	scatter
+1798514246	laid	-	0	0	-	2103	herb	46	a juniper berry	24158	coven.are	scatter
+1798514246	laid	-	0	0	-	2104	component	70	a dragon tooth	15105	campus.are	scatter
+1798514247	cmd	Astarti	33	40014	dungeon.are	standing	75	0	-	kill	foe	Your slash *** DEVASTATES *** The midshipman! // The midshipman dodges your attack. // Your slash misses The midshipman.	-	-
+1798514250	cmd	Astarti	33	40014	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses The midshipman.	-	-
