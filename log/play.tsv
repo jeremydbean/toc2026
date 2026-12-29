@@ -32860,3 +32860,16 @@
 1798518828	cmd	Astarti	41	40073	dungeon.are	standing	56	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (3/20 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4090 experience, 312 quest points.	-	+
 1798518828	cmd	Astarti	41	40070	dungeon.are	standing	56	0	-	east		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
 1798518829	cmd	Astarti	41	40070	dungeon.are	standing	56	0	-	east		Alas, you cannot go that way.	-	-
+1798518830	cmd	Astarti	41	40069	dungeon.are	standing	56	0	-	north		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798518831	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	west		A collapsed sea cave //   The floor is slick with green slime.  The water here is very still and // very black.	-	+
+1798518832	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	kill	foe	A koalinth parries your attack. // Your slash *** DEVASTATES *** a koalinth! // Your slash *** DEVASTATES *** a koalinth!	-	-
+1798518835	cmd	Astarti	41	40068	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798518841	cmd	Astarti	41	40068	dungeon.are	fighting	56	0	fight	kick		Your kick injures a koalinth.	-	-
+1798518841	got	Astarti	41	40068	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a koalinth
+1798518841	coin	Astarti	41	40068	dungeon.are	+1	loot	autoloot	corpse of a koalinth	86772365
+1798518841	coin	Astarti	41	40068	dungeon.are	+74	loot	(violence)	corpse of a koalinth	86772439
+1798518844	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1798518844	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (4/20 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4190 experience, 312 quest points.	-	+
+1798518844	item	Astarti	41	40068	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798518844	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 37 quest points!	-	-
+1798518844	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	open	1.gift	I see no 1.gift here.	-	-
