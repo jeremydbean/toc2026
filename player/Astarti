@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798537943
+LogO 1798537989
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,16 +26,16 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 37388
+Plyd 37434
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 65 960 53
-MeleeRatio 2249 960
+SkillDamage 69 961 53
+MeleeRatio 2215 961
 Scro 22
 Room 39800
-Dungeon 221 1798538635 20816 404 459
+Dungeon 221 1798538635 20816 426 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 4
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  745 871 1351 1454 289 412
+HMV  697 871 1354 1454 312 412
 NewGold 4364
 NewPlat 693
-NewCopp 1933
+NewCopp 2040
 NewSilv 228
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1047
+AchKills 1048
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 24
 AchCount dungeon-runs 19
-AchCount dungeon-floors 34
+AchCount dungeon-floors 35
 AchCount dungeon-bosses 19
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798537943
+LastOut  1798537989
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,8 +145,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1284
-Exp  150924
+QuestPnts 1306
+Exp  151241
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   2 100  17         64          0
-AffD 'berserk'  52   2  10  19         64          0
-AffD 'berserk'  52   2  10  18         64          0
-AffD 'bless'  49  36  -6  24          0          0
-AffD 'bless'  50  36   6  18          0          0
-AffD 'haste'  28  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  53   9   3   2    2097152          0
+AffD 'berserk'  51   1 100  17         64          0
+AffD 'berserk'  52   1  10  19         64          0
+AffD 'berserk'  52   1  10  18         64          0
+AffD 'bless'  49  35  -6  24          0          0
+AffD 'bless'  50  35   6  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3031,6 +3031,26 @@ Val  15 15 15 15 0
 ExDe frayed sash junk provenance~ a Frayed sash, item level 53.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 2 of The Frozen Deep (run 221), 2026-12-29; serial 1798537621000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name boots branani magic~
+ShD  boots of Branani~
+Desc Boots of Branani lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+Affect -1 53 -1 -3 24 0 0
+ExDe boots branani magic provenance~ boots of Branani, item level 53.
+Quality: magic; made for a mage.
+Found by Astarti on floor 2 of The Frozen Deep (run 221), 2026-12-29; serial 1798537976000.
 ~
 End
 

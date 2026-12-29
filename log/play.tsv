@@ -41445,3 +41445,29 @@
 1798537939	cmd	Astarti	53	40039	dungeon.are	fighting	84	0	fight	kick		Your kick hits Drusilla the Faithful.	-	-
 1798537942	cmd	Astarti	53	40039	dungeon.are	fighting	84	0	fight	kick		Your kick scratches Drusilla the Faithful.	-	-
 1798537945	cmd	Astarti	53	40039	dungeon.are	fighting	85	0	fight	dirt		Drusilla the Faithful is blinded by the dirt in its eyes! // Your kicked dirt scratches Drusilla the Faithful.	-	-
+1798537951	cmd	Astarti	53	40039	dungeon.are	fighting	85	0	fight	kick		Your kick DISEMBOWELS Drusilla the Faithful!	-	-
+1798537954	cmd	Astarti	53	40039	dungeon.are	fighting	85	0	fight	kick		Your kick misses Drusilla the Faithful.	-	-
+1798537956	cmd	Astarti	53	40039	dungeon.are	fighting	85	0	fight	kick		Your kick maims Drusilla the Faithful!	-	-
+1798537959	cmd	Astarti	53	40039	dungeon.are	fighting	85	0	fight	kick		Your kick injures Drusilla the Faithful.	-	-
+1798537962	cmd	Astarti	53	40039	dungeon.are	fighting	85	0	fight	dirt		He's already been blinded.	-	-
+1798537965	cmd	Astarti	53	40039	dungeon.are	fighting	80	0	fight	kick		Your kick hits Drusilla the Faithful.	-	-
+1798537968	cmd	Astarti	53	40039	dungeon.are	fighting	80	0	fight	kick		Your kick MUTILATES Drusilla the Faithful!	-	-
+1798537971	cmd	Astarti	53	40039	dungeon.are	fighting	80	0	fight	kick		Your kick maims Drusilla the Faithful!	-	-
+1798537974	cmd	Astarti	53	40039	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Drusilla the Faithful.	-	-
+1798537976	got	Astarti	53	40039	dungeon.are	39826	boots of Branani	armor	53	28662612	autoloot	corpse of Drusilla the Faithful
+1798537976	coin	Astarti	53	40039	dungeon.are	+1	loot	autoloot	corpse of Drusilla the Faithful	736664734
+1798537976	coin	Astarti	53	40039	dungeon.are	+106	loot	(violence)	corpse of Drusilla the Faithful	736664840
+1798537977	cmd	Astarti	53	40039	dungeon.are	standing	80	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 53 (14/16 cleared), 231 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2685 experience, 38 quest points.	-	+
+1798537978	cmd	Astarti	53	40060	dungeon.are	standing	80	0	-	down		Found for you: Ashband, a cuff. // About the same as Grimband, an armband (+1 hidden). // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798537979	cmd	Astarti	53	40060	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798537981	cmd	Astarti	53	40061	dungeon.are	standing	80	0	-	south		A frost-touched shrine //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.  A shrine of pale stone	-	+
+1798537983	cmd	Astarti	53	40061	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798537984	cmd	Astarti	53	40062	dungeon.are	standing	80	0	-	south		A cracked ice corridor //   Frost feathers every surface in delicate white ferns.  Somewhere ice // cracks with a sound like a breaking bone.  The ice underfoot is cracked	-	+
+1798537986	cmd	Astarti	53	40062	dungeon.are	standing	79	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // Your slash *** DEVASTATES *** a Giant!	-	+
+1798537989	cmd	Astarti	53	40062	dungeon.are	fighting	79	0	fight	dirt		A Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Giant.	-	-
+1798537989	item	Astarti	53	40062	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798537989	item	Astarti	53	40062	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	obj_update
+1798537994	cmd	Astarti	53	40062	dungeon.are	fighting	80	0	fight	kick		Your kick decimates a Giant!	-	-
+1798537994	got	Astarti	53	40062	dungeon.are	39826	Grim boots of the Boar	armor	53	28662612	autoloot	corpse of a Giant
+1798537994	coin	Astarti	53	40062	dungeon.are	+1	loot	autoloot	corpse of a Giant	736664841
+1798537994	coin	Astarti	53	40062	dungeon.are	+98	loot	(violence)	corpse of a Giant	736664939
