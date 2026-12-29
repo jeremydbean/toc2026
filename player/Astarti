@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514089
+LogO 1798514160
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 13534
+Plyd 13605
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 35 365 33
-MeleeRatio 1748 365
+SkillDamage 54 370 33
+MeleeRatio 1980 370
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  272 469 841 935 114 292
+HMV  394 469 795 935 67 292
 NewGold 18
 NewPlat 46
-NewCopp 193
+NewCopp 504
 NewSilv 99
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 451
+AchKills 456
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514089
+LastOut  1798514160
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,9 +122,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4868
-Exp  75243
+Exp  75779
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -157,9 +157,9 @@ Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Alig  0
-Hit   5
-Dam   25
-ACs 53 53 53 53
+Hit   11
+Dam   29
+ACs 114 114 114 114
 Attr 22 13 12 12 18 9
 AMod 8 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -168,7 +168,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 460 935 292
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -184,12 +184,12 @@ Sk 75 'archery'
 Sk 79 'bash'
 Sk 75 'berserk'
 Sk 75 'danger sense'
-Sk 78 'dirt kicking'
+Sk 79 'dirt kicking'
 Sk 75 'disarm'
 Sk 1 'heroic grip'
 Sk 77 'dodge'
 Sk 86 'enhanced damage'
-Sk 78 'kick'
+Sk 79 'kick'
 Sk 82 'parry'
 Sk 75 'rescue'
 Sk 77 'second attack'
@@ -203,10 +203,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'   9  59   4   2    2097152          0
-AffD 'sanctuary'   2  59   0   0        128          0
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'poison'  33   1   0   0          0          0
+AffD 'berserk'  32   2  60  17         64          0
+AffD 'berserk'  33   2   6  19         64          0
+AffD 'berserk'  33   2   6  18         64          0
+AffD 'haste'   9  58   4   2    2097152          0
+AffD 'sanctuary'   2  58   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -1340,13 +1344,13 @@ Nest 0
 Name grim shield magic~
 ShD  a Grim shield~
 Desc A Grim shield lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  24
 Cost 489984
-Cond 100
+Cond 0
 Repd 0
-Val  1 1 1 1 0
+ArmorLost 1 1 1 1
 Affect -1 24 -1 2 19 0 0
 ExDe grim shield magic provenance~ a Grim shield, item level 24.
 Quality: magic; made for a warrior.
@@ -1865,21 +1869,6 @@ ExDe grimcinch girdle rare provenance~ Grimcinch, a girdle, item level 32.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  32
-Cost 244896
-Cond 100
-Repd 0
-Val  32 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39902
 Nest 0
 Wear -1
@@ -1944,6 +1933,24 @@ Affect -1 33 -1 2 19 0 0
 ExDe gloombrace sleeves rare provenance~ Gloombrace sleeves, item level 33.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514069000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name frayed cloak junk~
+ShD  a Frayed cloak~
+Desc A Frayed cloak lies here.~
+Wear -1
+Lev  33
+Cost 505098
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed cloak junk provenance~ a Frayed cloak, item level 33.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514132000.
 ~
 End
 

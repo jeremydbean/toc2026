@@ -30453,3 +30453,53 @@
 1798514089	laid	-	0	0	-	2057	component	71	a goblin's finger	20593	emerald.are	scatter
 1798514089	cmd	Astarti	33	40004	dungeon.are	fighting	57	0	fight	kick		Your kick scratches a rogue noble.	-	-
 1798514092	cmd	Astarti	33	40004	dungeon.are	fighting	55	0	fight	kick		Your kick hits a rogue noble.	-	-
+1798514095	cmd	Astarti	33	40004	dungeon.are	fighting	55	0	fight	dirt		A rogue noble is blinded by the dirt in its eyes! // Your kicked dirt scratches a rogue noble.	-	-
+1798514101	cmd	Astarti	33	40004	dungeon.are	fighting	52	0	fight	kick		Your kick mauls a rogue noble.	-	-
+1798514102	coin	Astarti	33	40004	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	46190094
+1798514102	coin	Astarti	33	40004	dungeon.are	+60	loot	(violence)	corpse of a rogue noble	46190154
+1798514103	cmd	Astarti	33	40004	dungeon.are	standing	52	0	-	kick		You aren't fighting anyone.	-	-
+1798514104	cmd	Astarti	33	40004	dungeon.are	standing	52	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (3/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 304 experience, 0 quest points.	-	+
+1798514104	cmd	Astarti	33	40004	dungeon.are	standing	52	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798514105	cmd	Astarti	33	40005	dungeon.are	standing	87	0	-	south		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798514107	cmd	Astarti	33	40005	dungeon.are	standing	87	0	-	kill	foe	Your slash decimates a rogue noble! // Your slash grazes a rogue noble. // Your slash MANGLES a rogue noble!	-	-
+1798514110	cmd	Astarti	33	40005	dungeon.are	fighting	84	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798514112	cmd	Astarti	33	40005	dungeon.are	fighting	98	0	fight	dirt		A rogue noble is blinded by the dirt in its eyes! // Your kicked dirt scratches a rogue noble.	-	-
+1798514117	coin	Astarti	33	40005	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	46190155
+1798514117	coin	Astarti	33	40005	dungeon.are	+58	loot	(violence)	corpse of a rogue noble	46190213
+1798514118	cmd	Astarti	33	40005	dungeon.are	standing	98	0	-	kick		You aren't fighting anyone.	-	-
+1798514118	cmd	Astarti	33	40005	dungeon.are	standing	98	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (4/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 404 experience, 0 quest points.	-	+
+1798514119	cmd	Astarti	33	40006	dungeon.are	standing	98	0	-	west		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798514120	cmd	Astarti	33	40006	dungeon.are	standing	98	0	-	kill	foe	The angry pirate dodges your attack. // The angry pirate parries your attack. // The angry pirate parries your attack.	-	-
+1798514123	cmd	Astarti	33	40006	dungeon.are	fighting	98	0	fight	kick		Your kick hits The angry pirate.	-	-
+1798514126	cmd	Astarti	33	40006	dungeon.are	fighting	94	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1798514128	cmd	Astarti	33	40006	dungeon.are	fighting	94	0	fight	dirt		Your kicked dirt misses The angry pirate.	-	-
+1798514132	got	Astarti	33	40006	dungeon.are	39830	a Frayed cloak	armor	33	505098	autoloot	corpse of The angry pirate
+1798514132	coin	Astarti	33	40006	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	46190214
+1798514132	coin	Astarti	33	40006	dungeon.are	+66	loot	(violence)	corpse of The angry pirate	46190280
+1798514134	cmd	Astarti	33	40006	dungeon.are	standing	85	0	-	kick		You aren't fighting anyone.	-	-
+1798514134	cmd	Astarti	33	40006	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (5/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 526 experience, 0 quest points.	-	+
+1798514135	cmd	Astarti	33	40007	dungeon.are	standing	85	0	-	north		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514135	cmd	Astarti	33	40007	dungeon.are	standing	85	0	-	north		Alas, you cannot go that way.	-	-
+1798514136	cmd	Astarti	33	40007	dungeon.are	standing	85	0	-	kill	foe	Your slash scratches The sailor. // The sailor parries your attack. // The sailor parries your attack.	-	+
+1798514139	cmd	Astarti	33	40007	dungeon.are	fighting	85	0	fight	kick		Your kick injures The sailor.	-	-
+1798514141	cmd	Astarti	33	40007	dungeon.are	fighting	82	0	fight	kick		Your kick injures The sailor.	-	-
+1798514144	skill	Astarti	33	40007	dungeon.are	dirt kicking	78	79	success	dirt
+1798514144	cmd	Astarti	33	40007	dungeon.are	fighting	82	0	fight	dirt		The sailor is blinded by the dirt in its eyes! // Your kicked dirt scratches The sailor. // You have become better at dirt kicking!	-	-
+1798514147	coin	Astarti	33	40007	dungeon.are	+1	loot	autoloot	corpse of The sailor	46190281
+1798514147	coin	Astarti	33	40007	dungeon.are	+60	loot	(violence)	corpse of The sailor	46190341
+1798514150	cmd	Astarti	33	40007	dungeon.are	standing	82	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (6/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 626 experience, 0 quest points.	-	+
+1798514150	cmd	Astarti	33	40008	dungeon.are	standing	82	0	-	west		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1798514151	cmd	Astarti	33	40008	dungeon.are	standing	82	0	-	kill	foe	Your slash devastates The midshipman! // Your slash wounds The midshipman. // Your slash maims The midshipman!	-	+
+1798514153	skill	Astarti	33	40008	dungeon.are	kick	78	79	success	kick
+1798514153	cmd	Astarti	33	40008	dungeon.are	fighting	82	0	fight	kick		Your kick hits The midshipman. // You have become better at kick!	-	-
+1798514156	cmd	Astarti	33	40008	dungeon.are	fighting	82	0	fight	kick		Your kick devastates The midshipman!	-	-
+1798514156	coin	Astarti	33	40008	dungeon.are	+1	loot	autoloot	corpse of The midshipman	46190342
+1798514156	coin	Astarti	33	40008	dungeon.are	+62	loot	(violence)	corpse of The midshipman	46190404
+1798514159	cmd	Astarti	33	40008	dungeon.are	standing	82	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (7/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 726 experience, 0 quest points.	-	+
+1798514159	cmd	Astarti	33	40009	dungeon.are	standing	82	0	-	south		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798514160	cmd	Astarti	33	40010	dungeon.are	standing	82	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A guardroom	-	+
+1798514160	laid	-	0	0	-	2070	herb	53	a huckleberry	4712	dresden_xmas.are	scatter
+1798514160	laid	-	0	0	-	2071	herb	39	a chervil leaf	4484	dresden_xmas.are	scatter
+1798514160	laid	-	0	0	-	2072	component	88	a vial of green slime	25158	underdrk.are	scatter
+1798514161	cmd	Astarti	33	39800	dungeon.are	standing	84	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798514164	cmd	Astarti	33	39800	dungeon.are	standing	84	0	-	compare	'frayed cloak'	A) a Frayed cloak -- Junk, item level 33 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
