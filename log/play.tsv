@@ -59331,3 +59331,40 @@
 1798584318	cmd	Astarti	54	40232	dungeon.are	standing	74	0	-	unlock	west	*Click*	-	-
 1798584318	cmd	Astarti	54	40232	dungeon.are	standing	74	0	-	open	west	Ok.	-	-
 1798584318	cmd	Astarti	54	40245	dungeon.are	standing	74	0	-	west		A sealed ice vault //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.  An iron-bound chest sits	-	+
+1798584319	cmd	Astarti	54	40245	dungeon.are	standing	74	0	-	open	west	I see no door west here.	-	-
+1798584319	cmd	Astarti	54	40245	dungeon.are	standing	74	0	-	west		Alas, you cannot go that way.	-	-
+1798584320	cmd	Astarti	54	40245	dungeon.are	standing	74	0	-	unlock	chest	*Click*	-	-
+1798584320	cmd	Astarti	54	40245	dungeon.are	standing	74	0	-	open	chest	Ok.	-	-
+1798584320	got	Astarti	54	40245	dungeon.are	39831	a Cracked girdle	armor	54	14601708	get	an iron-bound chest
+1798584320	coin	Astarti	54	40245	dungeon.are	+43800000	loot	get	an iron-bound chest	2511269489
+1798584320	cmd	Astarti	54	40245	dungeon.are	standing	74	0	-	get	all chest	You get a Cracked girdle from an iron-bound chest. // Not an upgrade: -3% damage per round over Girdle of the Oak's Root. // You get 4380 gold coins from an iron-bound chest.	-	-
+1798584321	cmd	Astarti	54	40232	dungeon.are	standing	74	0	-	east		A cave of black ice //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798584322	cmd	Astarti	54	40224	dungeon.are	standing	74	0	-	south		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Every sound is // muffled, as if the cold swallows it.	-	+
+1798584324	cmd	Astarti	54	40234	dungeon.are	standing	74	0	-	south		A frost-touched shrine //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  A shrine of	-	+
+1798584325	cmd	Astarti	54	40234	dungeon.are	standing	74	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798584327	cmd	Astarti	54	40234	dungeon.are	standing	74	0	-	kill	foe	A Blizzard Demon parries your attack. // Your stab <<< ERADICATES >>> A Blizzard Demon! // Your stab >>> ANNIHILATES <<< A Blizzard Demon!	-	+
+1798584329	cmd	Astarti	54	40234	dungeon.are	fighting	73	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip scratches A Blizzard Demon.	-	-
+1798584333	got	Astarti	54	40234	dungeon.are	39830	a Sturdy cloak	armor	54	14601708	autoloot	corpse of A Blizzard Demon
+1798584333	got	Astarti	54	40234	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of A Blizzard Demon
+1798584333	coin	Astarti	54	40234	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	2511269490
+1798584333	coin	Astarti	54	40234	dungeon.are	+108	loot	(violence)	corpse of A Blizzard Demon	2511269598
+1798584335	cmd	Astarti	54	40234	dungeon.are	standing	72	0	-	dirt		But you aren't in combat!	-	-
+1798584335	cmd	Astarti	54	40234	dungeon.are	standing	72	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 54 (9/21 cleared), 231 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still ho	-	+
+1798584336	cmd	Astarti	54	40224	dungeon.are	standing	72	0	-	north		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Every sound is // muffled, as if the cold swallows it.	-	+
+1798584336	cmd	Astarti	54	40225	dungeon.are	standing	72	0	-	west		A tunnel of blue ice //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798584337	cmd	Astarti	54	40225	dungeon.are	standing	72	0	-	kill	foe	Your stab >>> ANNIHILATES <<< a Storm Giant! // Your stab <<< ERADICATES >>> a Storm Giant! // Your stab misses a Storm Giant.	-	+
+1798584340	cmd	Astarti	54	40225	dungeon.are	fighting	70	0	fight	trip		You trip a Storm Giant and a Storm Giant goes down! // Your trip scratches a Storm Giant.	-	-
+1798584342	coin	Astarti	54	40225	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	2511269599
+1798584342	coin	Astarti	54	40225	dungeon.are	+100	loot	(violence)	corpse of a Storm Giant	2511269699
+1798584346	cmd	Astarti	54	40225	dungeon.are	standing	70	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 54 (10/21 cleared), 231 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1798584346	cmd	Astarti	54	40226	dungeon.are	standing	70	0	-	west		A cold vaulted hall //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1798584346	cmd	Astarti	54	40226	dungeon.are	standing	70	0	-	kill	foe	Your stab <<< ERADICATES >>> a Giant! // Your stab <<< ERADICATES >>> a Giant! // A Giant parries your attack.	-	+
+1798584349	cmd	Astarti	54	40226	dungeon.are	fighting	68	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798584354	coin	Astarti	54	40226	dungeon.are	+1	loot	autoloot	corpse of a Giant	2511269700
+1798584354	coin	Astarti	54	40226	dungeon.are	+104	loot	(violence)	corpse of a Giant	2511269804
+1798584355	cmd	Astarti	54	40226	dungeon.are	standing	68	0	-	dirt		But you aren't in combat!	-	-
+1798584355	cmd	Astarti	54	40226	dungeon.are	standing	68	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 54 (11/21 cleared), 231 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still h	-	+
+1798584355	cmd	Astarti	54	40227	dungeon.are	standing	68	0	-	north		A tunnel of blue ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.	-	+
+1798584356	cmd	Astarti	54	40228	dungeon.are	standing	68	0	-	north		A hall of icicles //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1798584357	cmd	Astarti	54	40228	dungeon.are	standing	68	0	-	kill	foe	A Blizzard Demon parries your attack. // Your stab <<< ERADICATES >>> A Blizzard Demon! // Your stab <<< ERADICATES >>> A Blizzard Demon!	-	+
+1798584360	cmd	Astarti	54	40228	dungeon.are	fighting	68	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip scratches A Blizzard Demon.	-	-
