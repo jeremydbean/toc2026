@@ -55594,3 +55594,29 @@
 1798507936	cmd	Astarti	20	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798507937	cmd	Astarti	20	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 356 (79 of the 300 a day allows earned today).  Bount	-	+
 1798507938	cmd	Astarti	20	40000	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Plain cloak. // Not an upgrade: -3% toughness over a cloak of the Oak. // Hollis Vane unlocks the grille.  "The Hollow Between," he says.	-	+
+1798507941	cmd	Astarti	20	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798507943	cmd	Astarti	20	40003	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798507944	cmd	Astarti	20	40003	dungeon.are	standing	100	0	-	kill	foe	The wraith parries your attack. // Your slash injures the wraith. // Your slash wounds the wraith.	-	-
+1798507947	cmd	Astarti	20	40003	dungeon.are	fighting	98	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798507956	cmd	Astarti	20	40003	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses the wraith.	-	-
+1798507957	coin	Astarti	20	40003	dungeon.are	+1	loot	autoloot	corpse of the wraith	10069253
+1798507957	coin	Astarti	20	40003	dungeon.are	+36	loot	(violence)	corpse of the wraith	10069289
+1798507961	cmd	Astarti	20	40003	dungeon.are	standing	95	0	-	bash		But you aren't fighting anyone!	-	-
+1798507962	cmd	Astarti	20	40003	dungeon.are	standing	95	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798507962	got	Astarti	20	40003	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798507962	cmd	Astarti	20	40003	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
+1798507962	cmd	Astarti	20	40006	dungeon.are	standing	95	0	-	east		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798507962	cmd	Astarti	20	40008	dungeon.are	standing	85	0	-	east		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798507963	cmd	Astarti	20	40008	dungeon.are	standing	85	0	-	kill	foe	Your slash mauls An invisible stalker. // Your slash decimates An invisible stalker! // Your slash grazes An invisible stalker.	-	-
+1798507966	cmd	Astarti	20	40008	dungeon.are	fighting	85	0	fight	dirt		An invisible stalker is blinded by the dirt in its eyes! // Your kicked dirt scratches An invisible stalker.	-	-
+1798507969	coin	Astarti	20	40008	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	10069290
+1798507969	coin	Astarti	20	40008	dungeon.are	+32	loot	(violence)	corpse of An invisible stalker	10069322
+1798507972	cmd	Astarti	20	40008	dungeon.are	standing	85	0	-	bash		But you aren't fighting anyone!	-	-
+1798507972	cmd	Astarti	20	40008	dungeon.are	standing	85	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (2/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798507972	cmd	Astarti	20	40015	dungeon.are	standing	85	0	-	north		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798507973	cmd	Astarti	20	40020	dungeon.are	standing	85	0	-	north		A room that folds in on itself //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798507974	cmd	Astarti	20	40020	dungeon.are	standing	85	0	-	kill	foe	Your slash injures a horsehead nebula. // Your slash MUTILATES a horsehead nebula! // A horsehead nebula parries your attack.	-	-
+1798507977	cmd	Astarti	20	40020	dungeon.are	fighting	85	0	fight	bash		You SLAM into a horsehead nebula, and send it flying! // Your bash scratches a horsehead nebula.	-	-
+1798507982	cmd	Astarti	20	40020	dungeon.are	fighting	85	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798507984	coin	Astarti	20	40020	dungeon.are	+1	loot	autoloot	corpse of a horsehead nebula	10069323
+1798507984	coin	Astarti	20	40020	dungeon.are	+38	loot	(violence)	corpse of a horsehead nebula	10069361
