@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798518824
+LogO 1798518871
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 18269
+Plyd 18316
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 57 504 41
-MeleeRatio 1893 504
+SkillDamage 53 507 41
+MeleeRatio 1874 507
 Scro 22
 Room 39800
 Dungeon 213 1798519204 0 0 459
@@ -44,10 +44,10 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  382 647 959 1146 177 340
+HMV  556 647 962 1146 191 340
 NewGold 376
 NewPlat 83
-NewCopp 2785
+NewCopp 3018
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 591
+AchKills 594
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798518824
+LastOut  1798518871
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -132,8 +132,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6178
-Exp  92820
+QuestPnts 6215
+Exp  93120
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -170,8 +170,8 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   11
-Dam   37
+Hit   5
+Dam   34
 ACs 66 66 66 66
 Attr 22 13 12 14 19 9
 AMod 4 10 10 4 11 0
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 575 1144 340
-Cond 0 24 24
+Cond 0 23 23
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -217,11 +217,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  40   0   3  19          0          0
-AffD 'bless'  37   0   6  18          0          0
-AffD 'haste'  36  59   2   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  36  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2000,21 +1998,6 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O

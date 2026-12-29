@@ -32873,3 +32873,20 @@
 1798518844	item	Astarti	41	40068	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1798518844	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 37 quest points!	-	-
 1798518844	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798518845	cmd	Astarti	41	40083	dungeon.are	standing	56	0	-	north		A barnacled stair landing //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.	-	+
+1798518847	cmd	Astarti	41	40083	dungeon.are	standing	56	0	-	kill	foe	A morkoth dodges your attack. // Your slash ^^^ DESTROYS ^^^ a morkoth! // Your slash misses a morkoth.	-	+
+1798518849	cmd	Astarti	41	40083	dungeon.are	fighting	56	0	fight	kick		Your kick injures a morkoth.	-	-
+1798518852	cmd	Astarti	41	40083	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses a morkoth.	-	-
+1798518856	coin	Astarti	41	40083	dungeon.are	+1	loot	autoloot	corpse of a morkoth	86772440
+1798518856	coin	Astarti	41	40083	dungeon.are	+78	loot	(violence)	corpse of a morkoth	86772518
+1798518858	cmd	Astarti	41	40083	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1798518858	cmd	Astarti	41	40083	dungeon.are	standing	56	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (5/20 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4290 experience, 312 quest points.	-	+
+1798518858	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	south		A collapsed sea cave //   The floor is slick with green slime.  The water here is very still and // very black.	-	+
+1798518859	cmd	Astarti	41	40068	dungeon.are	standing	56	0	-	south		Alas, you cannot go that way.	-	-
+1798518860	cmd	Astarti	41	40067	dungeon.are	standing	56	0	-	west		A tidal cistern //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798518861	cmd	Astarti	41	40067	dungeon.are	standing	56	0	-	kill	foe	Your slash *** DEVASTATES *** the kraken! // Your slash *** DEVASTATES *** the kraken! // Your slash injures the kraken.	-	-
+1798518864	cmd	Astarti	41	40067	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the kraken.	-	-
+1798518867	cmd	Astarti	41	40067	dungeon.are	fighting	53	0	fight	kick		Your kick scratches the kraken.	-	-
+1798518869	cmd	Astarti	41	40067	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798518872	cmd	Astarti	41	40067	dungeon.are	fighting	85	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798518875	cmd	Astarti	41	40067	dungeon.are	fighting	94	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
