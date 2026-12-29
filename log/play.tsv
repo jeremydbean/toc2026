@@ -54058,3 +54058,20 @@
 1798504661	cmd	Astarti	14	40265	dungeon.are	fighting	95	0	fight	bash		You SLAM into Old Puffcap Grandfather of the Bloom, and send it flying! // Your bash scratches Old Puffcap Grandfather of the Bloom.	-	-
 1798504667	cmd	Astarti	14	40265	dungeon.are	fighting	94	0	fight	bash		You SLAM into Old Puffcap Grandfather of the Bloom, and send it flying! // Your bash scratches Old Puffcap Grandfather of the Bloom.	-	-
 1798504672	cmd	Astarti	14	40265	dungeon.are	fighting	94	0	fight	bash		You SLAM into Old Puffcap Grandfather of the Bloom, and send it flying! // Your bash scratches Old Puffcap Grandfather of the Bloom.	-	-
+1798504678	cmd	Astarti	14	40265	dungeon.are	fighting	92	0	fight	time		It is 10 o'clock pm, Day of Freedom, 4th the Month of the Winter Wolf. // TOC started up at Mon Dec 28 23:47:37 2026 // The system time is Tue Dec 29 00:37:58 2026	-	+
+1798504678	cmd	Astarti	14	40265	dungeon.are	fighting	92	0	fight	bash		You SLAM into Old Puffcap Grandfather of the Bloom, and send it flying! // Your bash scratches Old Puffcap Grandfather of the Bloom.	-	-
+1798504683	achieved	Astarti	14	40265	dungeon.are	theme-fungal	10	240	(violence)
+1798504683	got	Astarti	14	40265	dungeon.are	39830	a cloak of the Oak	armor	14	142912	autoloot	corpse of Old Puffcap Grandfather of the Bloom
+1798504683	got	Astarti	14	40265	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of Old Puffcap Grandfather of the Bloom
+1798504683	coin	Astarti	14	40265	dungeon.are	+1	loot	autoloot	corpse of Old Puffcap Grandfather of the Bloom	4828760
+1798504683	coin	Astarti	14	40265	dungeon.are	+26	loot	(violence)	corpse of Old Puffcap Grandfather of the Bloom	4828786
+1798504684	cmd	Astarti	14	40265	dungeon.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798504684	cmd	Astarti	14	40265	dungeon.are	standing	90	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 13 (19/20 cleared), 219 min left. // This run: +3.3 levels (cap 0), 7488 experience, 615 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798504685	cmd	Astarti	14	40265	dungeon.are	standing	90	0	-	wear	'cloak oak'	You stop using a Cracked cloak. // You wear a cloak of the Oak about your body.	-	-
+1798504685	cmd	Astarti	14	40265	dungeon.are	standing	86	0	-	wear	'cloak oak'	You do not have that item.	-	-
+1798504685	item	Astarti	14	40265	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=36 cond=100 inside=0	dungeon
+1798504685	item	Astarti	14	40265	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=46 cond=100 inside=0	dungeon
+1798504685	cmd	Astarti	14	39800	dungeon.are	standing	86	5	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798504685	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798504690	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 13 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
+1798504691	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'moth-eaten sleeves'	A) Moth-eaten sleeves -- Junk, item level 13 // B) Stormbrace vambraces -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
