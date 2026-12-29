@@ -46097,3 +46097,16 @@
 1798547960	cmd	Astarti	18	40160	dungeon.are	standing	100	22	-	dungeon	start	Found for you: Duskgrip gloves. // Not an upgrade: -11% damage per round over Gauntlets of the Iron Choir (+1 hidden). // Found for you: a Cracked sash.	-	+
 1798547963	cmd	Astarti	18	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798547965	cmd	Astarti	18	40169	dungeon.are	standing	100	0	-	east		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
+1798547966	cmd	Astarti	18	40169	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a Lost Soul.	-	-
+1798547972	cmd	Astarti	18	40169	dungeon.are	fighting	100	0	fight	trip		You trip a Lost Soul and a Lost Soul goes down! // Your trip scratches a Lost Soul.	-	-
+1798547978	cmd	Astarti	18	40169	dungeon.are	fighting	100	0	fight	dirt		A Lost Soul is blinded by the dirt in its eyes! // Your kicked dirt scratches a Lost Soul.	-	-
+1798547983	cmd	Astarti	18	40169	dungeon.are	fighting	98	0	fight	trip		You trip a Lost Soul and a Lost Soul goes down! // Your trip scratches a Lost Soul.	-	-
+1798547987	got	Astarti	18	40169	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of a Lost Soul
+1798547987	skill	Astarti	18	40169	dungeon.are	sleight of hand	79	80	success	autoloot
+1798547987	coin	Astarti	18	40169	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	1178835765
+1798547987	coin	Astarti	18	40169	dungeon.are	+30	loot	(violence)	corpse of a Lost Soul	1178835795
+1798547989	cmd	Astarti	18	40169	dungeon.are	standing	99	0	-	trip		But you aren't fighting anyone!	-	-
+1798547989	cmd	Astarti	18	40169	dungeon.are	standing	99	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 18 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798547990	cmd	Astarti	18	40168	dungeon.are	standing	99	0	-	east		A gallery of frozen light //   Your shadow stretches the wrong way, toward nothing.  Light bends around // the corners of the room and pools on the ceiling.	-	+
+1798547990	cmd	Astarti	18	40168	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798547991	cmd	Astarti	18	40168	dungeon.are	standing	99	0	-	backstab	foe	Your backstab DISEMBOWELS A githyanki warrior! // Your backstab scratches A githyanki warrior. // Your backstab DISMEMBERS A githyanki warrior!	-	-
