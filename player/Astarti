@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798520590
+LogO 1798520642
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 20035
+Plyd 20087
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 69 544 43
-MeleeRatio 1757 544
+SkillDamage 69 545 43
+MeleeRatio 1737 545
 Scro 22
 Room 39800
 Dungeon 214 1798521407 0 0 459
-DRenown 462 462 0 20816 185 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 466 466 0 20816 189 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
@@ -45,10 +45,10 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  562 693 1105 1199 133 352
+HMV  508 693 1108 1199 151 352
 NewGold 16
 NewPlat 94
-NewCopp 768
+NewCopp 853
 NewSilv 39
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 631
+AchKills 632
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 14
 AchCount dungeon-runs 12
-AchCount dungeon-floors 18
+AchCount dungeon-floors 19
 AchCount dungeon-bosses 12
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -124,7 +124,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798520590
+LastOut  1798520642
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -135,8 +135,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6477
-Exp  97846
+QuestPnts 6601
+Exp  98091
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 603 1197 352
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -201,7 +201,7 @@ Sk 79 'bash'
 Sk 76 'berserk'
 Sk 75 'danger sense'
 Sk 75 'destruction'
-Sk 82 'dirt kicking'
+Sk 83 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
 Sk 81 'dodge'
@@ -221,14 +221,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  43   1  80  17         64          0
-AffD 'berserk'  43   1   8  19         64          0
-AffD 'berserk'  40   1   8  18         64          0
-AffD 'giant strength'  41   4   4  19          0          0
-AffD 'giant strength'  42   4   3   1          0          0
-AffD 'haste'  31  54   2   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  43   0  80  17         64          0
+AffD 'berserk'  42   0   8  19         64          0
+AffD 'berserk'  40   0   8  18         64          0
+AffD 'giant strength'  41   3   4  19          0          0
+AffD 'giant strength'  42   3   3   1          0          0
+AffD 'haste'  31  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -283,7 +283,6 @@ Wear -1
 Cost 48
 Cond 100
 Repd 1
-Val  20 2 0 0 0
 End
 
 #O
@@ -2148,6 +2147,47 @@ ExDe keen armband bear magic provenance~ a Keen armband of the Bear, item level 
 Quality: magic; made for a warrior.
 Found by Astarti on floor 1 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520483000.
 ~
+End
+
+#O
+Vnum 39831
+Nest 0
+Name grim sash magic~
+ShD  a Grim sash~
+Desc A Grim sash lies here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 1316316
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 1 19 0 0
+ExDe grim sash magic provenance~ a Grim sash, item level 43.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 1 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798520612000.
+~
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #END
