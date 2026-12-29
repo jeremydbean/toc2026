@@ -40630,3 +40630,50 @@
 1798536463	cmd	Astarti	53	40199	dungeon.are	standing	61	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 53 (7/17 cleared), 224 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2771 experience, 38 quest points.	-	+
 1798536464	cmd	Astarti	53	40220	dungeon.are	standing	61	0	-	down		Found for you: Rusted vambraces. // Not an upgrade: -3% damage per round over Grim sleeves. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1798536465	cmd	Astarti	53	40220	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798536467	cmd	Astarti	53	40221	dungeon.are	standing	61	0	-	north		A Healing Room //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.  This is a healing	-	+
+1798536468	cmd	Astarti	53	40221	dungeon.are	standing	61	0	-	fill	skin spring	Your container is full.	-	-
+1798536470	cmd	Astarti	53	40222	dungeon.are	standing	61	0	-	east		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798536471	cmd	Astarti	53	40222	dungeon.are	standing	61	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the lost soul! // The lost soul dodges your attack. // Your slash ^^^ DESTROYS ^^^ the lost soul!	-	-
+1798536474	cmd	Astarti	53	40222	dungeon.are	fighting	61	0	fight	dirt		The lost soul is blinded by the dirt in its eyes! // Your kicked dirt scratches the lost soul.	-	-
+1798536477	got	Astarti	53	40222	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of the lost soul
+1798536477	coin	Astarti	53	40222	dungeon.are	+1	loot	autoloot	corpse of the lost soul	680779433
+1798536477	coin	Astarti	53	40222	dungeon.are	+100	loot	(violence)	corpse of the lost soul	680779533
+1798536480	cmd	Astarti	53	40222	dungeon.are	standing	58	2	-	kick		You aren't fighting anyone.	-	-
+1798536480	cmd	Astarti	53	40222	dungeon.are	standing	58	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (1/21 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2871 experience, 38 quest points.	-	+
+1798536480	cmd	Astarti	53	40223	dungeon.are	standing	58	0	-	north		A chamber with no walls //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1798536480	cmd	Astarti	53	40223	dungeon.are	standing	58	0	-	north		A Night Gaunt lunges into your path before you can get away! // You parry A Night Gaunt's attack.	-	-
+1798536481	cmd	Astarti	53	40223	dungeon.are	fighting	58	0	fight	kick		Your kick mauls A Night Gaunt.	-	-
+1798536484	cmd	Astarti	53	40223	dungeon.are	fighting	58	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
+1798536487	cmd	Astarti	53	40223	dungeon.are	fighting	58	0	fight	kick		Your kick injures A Night Gaunt.	-	-
+1798536490	cmd	Astarti	53	40223	dungeon.are	fighting	58	0	fight	dirt		A Night Gaunt is blinded by the dirt in its eyes! // Your kicked dirt scratches A Night Gaunt.	-	-
+1798536493	stall	-	0	0	-	644ms	slowest mobile_update 640ms	command - 0ms	1 players	0 more since
+1798536496	achieved	Astarti	53	40223	dungeon.are	thousand-kills	25	665	(violence)
+1798536496	coin	Astarti	53	40223	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	680779534
+1798536496	coin	Astarti	53	40223	dungeon.are	+102	loot	(violence)	corpse of A Night Gaunt	680779636
+1798536497	cmd	Astarti	53	40223	dungeon.are	standing	54	0	-	kick		You aren't fighting anyone.	-	-
+1798536497	cmd	Astarti	53	40223	dungeon.are	standing	54	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (2/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2971 experience, 38 quest points.	-	+
+1798536497	got	Astarti	53	40223	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798536497	cmd	Astarti	53	40223	dungeon.are	standing	54	0	-	get	key	You get a tarnished vault key.	-	-
+1798536498	cmd	Astarti	53	40223	dungeon.are	standing	54	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798536500	cmd	Astarti	53	40226	dungeon.are	standing	96	0	-	north		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798536502	cmd	Astarti	53	40226	dungeon.are	standing	96	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A towering, black scaled demon! // A towering, black scaled demon parries your attack. // Your slash *** DEVASTATES *** A towering, black scaled demon!	-	+
+1798536504	cmd	Astarti	53	40226	dungeon.are	fighting	96	0	fight	kick		Your kick injures A towering, black scaled demon.	-	-
+1798536505	got	Astarti	53	40226	dungeon.are	39824	a Cracked circlet	armor	53	14331306	autoloot	corpse of A towering, black scaled demon
+1798536505	got	Astarti	53	40226	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A towering, black scaled demon
+1798536505	coin	Astarti	53	40226	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	680779637
+1798536505	coin	Astarti	53	40226	dungeon.are	+102	loot	(violence)	corpse of A towering, black scaled demon	680779739
+1798536507	cmd	Astarti	53	40226	dungeon.are	standing	96	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (3/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3071 experience, 38 quest points.	-	+
+1798536508	cmd	Astarti	53	40227	dungeon.are	standing	96	0	-	east		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798536508	cmd	Astarti	53	40227	dungeon.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1798536509	cmd	Astarti	53	40227	dungeon.are	standing	96	0	-	shove	foe west	A Night Gaunt resists your efforts to move it.	-	-
+1798536514	refused	Astarti	53	40227	dungeon.are	fighting	93	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798536514	cmd	Astarti	53	40227	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses A Night Gaunt.	-	-
+1798536520	cmd	Astarti	53	40227	dungeon.are	fighting	89	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
+1798536520	got	Astarti	53	40227	dungeon.are	39833	a Rusted ring	armor	53	14331306	autoloot	corpse of A Night Gaunt
+1798536520	got	Astarti	53	40227	dungeon.are	39954	a flawless gloomstone	treasure	24	1224960	autoloot	corpse of A Night Gaunt
+1798536520	got	Astarti	53	40227	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Night Gaunt
+1798536520	coin	Astarti	53	40227	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	680779740
+1798536520	coin	Astarti	53	40227	dungeon.are	+100	loot	(violence)	corpse of A Night Gaunt	680779840
+1798536522	cmd	Astarti	53	40227	dungeon.are	fighting	91	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
+1798536525	cmd	Astarti	53	40227	dungeon.are	fighting	91	0	fight	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (4/22 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3171 experience, 38 quest points.	-	+
+1798536525	cmd	Astarti	53	40227	dungeon.are	fighting	91	0	fight	bash		You SLAM into A Night Gaunt, and send it flying! // Your bash grazes A Night Gaunt.	-	-
