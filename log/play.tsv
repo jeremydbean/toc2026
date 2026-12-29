@@ -43979,3 +43979,18 @@
 1798542902	cmd	Astarti	9	40223	dungeon.are	standing	76	0	-	east		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
 1798542902	cmd	Astarti	9	40224	dungeon.are	standing	76	0	-	east		A drinking den //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1798542903	cmd	Astarti	9	40224	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses a vandal.	-	-
+1798542909	cmd	Astarti	9	40224	dungeon.are	fighting	75	0	fight	trip		You trip a vandal and a vandal goes down! // Your trip scratches a vandal.	-	-
+1798542911	coin	Astarti	9	40224	dungeon.are	+1	loot	autoloot	corpse of a vandal	1173252494
+1798542911	coin	Astarti	9	40224	dungeon.are	+10	loot	(violence)	corpse of a vandal	1173252504
+1798542914	cmd	Astarti	9	40224	dungeon.are	standing	75	0	-	dirt		But you aren't in combat!	-	-
+1798542915	cmd	Astarti	9	40224	dungeon.are	standing	75	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 8 (3/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3926 experience, 238 quest points.	-	+
+1798542915	cmd	Astarti	9	40225	dungeon.are	standing	75	0	-	east		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798542915	cmd	Astarti	9	40225	dungeon.are	standing	75	0	-	east		Alas, you cannot go that way.	-	-
+1798542916	cmd	Astarti	9	40225	dungeon.are	standing	75	0	-	backstab	foe	Your backstab misses the ferocious warg.	-	-
+1798542922	cmd	Astarti	9	40225	dungeon.are	fighting	74	0	fight	trip		You trip the ferocious warg and the ferocious warg goes down! // Your trip scratches the ferocious warg.	-	-
+1798542928	cmd	Astarti	9	40225	dungeon.are	fighting	74	0	fight	trip		You trip the ferocious warg and the ferocious warg goes down! // Your trip grazes the ferocious warg.	-	-
+1798542933	cmd	Astarti	9	40225	dungeon.are	fighting	75	0	fight	dirt		The ferocious warg is blinded by the dirt in its eyes! // Your kicked dirt scratches the ferocious warg.	-	-
+1798542935	got	Astarti	9	40225	dungeon.are	39830	a Sturdy cape	armor	9	918	autoloot	corpse of the ferocious warg
+1798542935	got	Astarti	9	40225	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the ferocious warg
+1798542935	coin	Astarti	9	40225	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	1173252505
+1798542935	coin	Astarti	9	40225	dungeon.are	+14	loot	(violence)	corpse of the ferocious warg	1173252519
