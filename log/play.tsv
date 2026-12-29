@@ -49006,3 +49006,29 @@
 1798553912	cmd	Astarti	32	40163	dungeon.are	standing	56	0	-	fill	skin spring	Your container is full.	-	-
 1798553913	cmd	Astarti	32	40164	dungeon.are	standing	56	0	-	south		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
 1798553914	cmd	Astarti	32	40164	dungeon.are	standing	57	0	-	backstab	foe	Your backstab misses A tortured mindflayer prisoner. // Your backstab ^^^ DESTROYS ^^^ A tortured mindflayer prisoner! // Your backstab MUTILATES A tortured mindflayer prisoner!	-	-
+1798553920	cmd	Astarti	32	40164	dungeon.are	fighting	57	0	fight	trip		You trip A tortured mindflayer prisoner and A tortured mindflayer prisoner goes down! // Your trip scratches A tortured mindflayer prisoner.	-	-
+1798553920	skill	Astarti	32	40164	dungeon.are	dagger	97	98	success	(violence)
+1798553923	coin	Astarti	32	40164	dungeon.are	+1	loot	autoloot	corpse of A tortured mindflayer prisoner	1211657911
+1798553923	coin	Astarti	32	40164	dungeon.are	+56	loot	(violence)	corpse of A tortured mindflayer prisoner	1211657967
+1798553925	cmd	Astarti	32	40164	dungeon.are	standing	57	0	-	dirt		But you aren't in combat!	-	-
+1798553926	cmd	Astarti	32	40164	dungeon.are	standing	57	0	-	trip		But you aren't fighting anyone!	-	-
+1798553926	cmd	Astarti	32	40164	dungeon.are	standing	57	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (2/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 214 experience, 0 quest points.	-	+
+1798553926	got	Astarti	32	40164	dungeon.are	17	the brains of A tortured mindflayer prisoner	food	0	0	get	the floor
+1798553926	cmd	Astarti	32	40164	dungeon.are	standing	57	0	-	get	all	You get the brains of A tortured mindflayer prisoner.	-	-
+1798553926	cmd	Astarti	32	40165	dungeon.are	standing	57	0	-	west		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Gravity // leans a little to one side, then rights itself.	-	+
+1798553927	cmd	Astarti	32	40165	dungeon.are	standing	57	0	-	west		Alas, you cannot go that way.	-	-
+1798553928	cmd	Astarti	32	40166	dungeon.are	standing	57	0	-	south		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1798553929	got	Astarti	32	40166	dungeon.are	39823	a Sound jerkin	armor	32	489792	autoloot	corpse of the guardian
+1798553929	got	Astarti	32	40166	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of the guardian
+1798553929	coin	Astarti	32	40166	dungeon.are	+1	loot	autoloot	corpse of the guardian	1211657968
+1798553929	coin	Astarti	32	40166	dungeon.are	+56	loot	backstab	corpse of the guardian	1211658024
+1798553929	cmd	Astarti	32	40166	dungeon.are	standing	57	2	-	backstab	foe	Your backstab === OBLITERATES === the guardian! // Your backstab === OBLITERATES === the guardian! // Your backstab === OBLITERATES === the guardian!	-	+
+1798553931	cmd	Astarti	32	40167	dungeon.are	standing	57	0	-	west		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798553932	cmd	Astarti	32	40168	dungeon.are	standing	57	0	-	south		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798553934	cmd	Astarti	32	40168	dungeon.are	standing	57	0	-	shove	foe north	A champion daemon resists your efforts to move it.	-	-
+1798553943	refused	Astarti	32	40168	dungeon.are	fighting	57	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798553944	refused	Astarti	32	40168	dungeon.are	fighting	57	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798553944	cmd	Astarti	32	40168	dungeon.are	fighting	57	0	fight	trip		You trip The guardian and The guardian goes down! // Your trip scratches The guardian.	-	-
+1798553950	cmd	Astarti	32	40168	dungeon.are	fighting	55	0	fight	dirt		The guardian is blinded by the dirt in its eyes! // Your kicked dirt scratches The guardian.	-	-
+1798553955	cmd	Astarti	32	40168	dungeon.are	fighting	53	0	fight	trip		You trip The guardian and The guardian goes down! // Your trip scratches The guardian.	-	-
+1798553961	cmd	Astarti	32	40168	dungeon.are	fighting	51	0	fight	trip		You trip The guardian and The guardian goes down! // Your trip scratches The guardian.	-	-
