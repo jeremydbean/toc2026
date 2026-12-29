@@ -36333,3 +36333,28 @@
 1798526537	cmd	Astarti	50	40269	dungeon.are	fighting	72	0	fight	kick		Your kick grazes Korvath the Bloodsworn.	-	-
 1798526540	cmd	Astarti	50	40269	dungeon.are	fighting	72	0	fight	kick		Your kick grazes Korvath the Bloodsworn.	-	-
 1798526543	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	kick		Your kick wounds Korvath the Bloodsworn.	-	-
+1798526545	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	kick		Your kick wounds Korvath the Bloodsworn.	-	-
+1798526548	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	dirt		Korvath the Bloodsworn is blinded by the dirt in its eyes! // Your kicked dirt scratches Korvath the Bloodsworn.	-	-
+1798526554	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	kick		Your kick decimates Korvath the Bloodsworn!	-	-
+1798526557	cmd	Astarti	50	40269	dungeon.are	fighting	68	0	fight	kick		Your kick grazes Korvath the Bloodsworn.	-	-
+1798526558	got	Astarti	50	40269	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Korvath the Bloodsworn
+1798526558	got	Astarti	50	40269	dungeon.are	39829	a Stout kite shield	armor	50	27040200	autoloot	corpse of Korvath the Bloodsworn
+1798526558	coin	Astarti	50	40269	dungeon.are	+1	loot	autoloot	corpse of Korvath the Bloodsworn	147778699
+1798526558	coin	Astarti	50	40269	dungeon.are	+100	loot	(violence)	corpse of Korvath the Bloodsworn	147778799
+1798526559	cmd	Astarti	50	40269	dungeon.are	standing	68	0	-	kick		You aren't fighting anyone.	-	-
+1798526560	cmd	Astarti	50	40269	dungeon.are	standing	68	0	-	kick		You aren't fighting anyone.	-	-
+1798526560	cmd	Astarti	50	40269	dungeon.are	standing	68	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 50 (16/16 cleared), 210 min left. // Below waits Lichenmaw Eater of the Fallen: Frenzied. // This run: +0.6 levels (cap 0), 1418 experience, 164 quest points.	-	+
+1798526560	cmd	Astarti	50	40268	dungeon.are	standing	68	0	-	east		The heart of the bloom //   Pale threads of fungus web the walls and creak softly when touched. // Clusters of tiny luminous mushrooms make a field of faint green stars.  A	-	+
+1798526562	cmd	Astarti	50	40268	dungeon.are	fighting	64	0	fight	dirt		Lichenmaw Eater of the Fallen is blinded by the dirt in its eyes! // Your kicked dirt scratches Lichenmaw Eater of the Fallen.	-	-
+1798526567	cmd	Astarti	50	40268	dungeon.are	fighting	60	0	fight	kick		Your kick scratches Lichenmaw Eater of the Fallen.	-	-
+1798526570	cmd	Astarti	50	40268	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Lichenmaw Eater of the Fallen.	-	-
+1798526573	got	Astarti	50	40268	dungeon.are	39823	a Plain hauberk	armor	50	13520100	autoloot	corpse of Lichenmaw Eater of the Fallen
+1798526573	got	Astarti	50	40268	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Lichenmaw Eater of the Fallen
+1798526573	coin	Astarti	50	40268	dungeon.are	+2	loot	autoloot	corpse of Lichenmaw Eater of the Fallen	147778801
+1798526573	coin	Astarti	50	40268	dungeon.are	+100	loot	kick	corpse of Lichenmaw Eater of the Fallen	147778901
+1798526573	cmd	Astarti	50	40268	dungeon.are	fighting	55	9	fight	kick		Your kick wounds Lichenmaw Eater of the Fallen. // Lichenmaw Eater of the Fallen is DEAD!! // Found for you: a Plain hauberk.	-	+
+1798526576	cmd	Astarti	50	40268	dungeon.are	standing	55	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 50 (16/16 cleared), 210 min left. // This run: +0.6 levels (cap 0), 1418 experience, 228 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798526576	item	Astarti	50	40268	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	dungeon
+1798526576	cmd	Astarti	50	39800	dungeon.are	standing	55	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798526576	cmd	Astarti	50	39800	dungeon.are	standing	55	0	-	compare	'plain hauberk'	A) a Plain hauberk -- Common, item level 50 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798526578	cmd	Astarti	50	39800	dungeon.are	standing	55	0	-	compare	'stout kite shield'	A) a Stout kite shield -- Magic, item level 50 // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
