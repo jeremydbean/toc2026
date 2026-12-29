@@ -56952,3 +56952,22 @@
 1798577523	coin	Astarti	53	40096	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	1776785037
 1798577525	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
 1798577525	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 53 (2/20 cleared), 203 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Lichenmaw Eater of the F	-	+
+1798577525	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	remove	'grim torc'	You stop using a Grim torc.	-	-
+1798577526	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	wear	'torc valhalla'	You wear a torc of Valhalla around your neck.	-	-
+1798577526	got	Astarti	53	40096	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798577526	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	get	key	You get a tarnished vault key.	-	-
+1798577526	got	Astarti	53	40096	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798577526	got	Astarti	53	40096	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798577526	got	Astarti	53	40096	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798577526	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key. // You get a tarnished vault key.	-	+
+1798577526	cmd	Astarti	53	40097	dungeon.are	standing	80	0	-	east		A dripping fungal gallery //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798577528	cmd	Astarti	53	40097	dungeon.are	standing	80	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner!	-	-
+1798577532	got	Astarti	53	40097	dungeon.are	39827	Moth-eaten gloves	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1798577532	coin	Astarti	53	40097	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1776785038
+1798577532	coin	Astarti	53	40097	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	1776785144
+1798577533	cmd	Astarti	53	40097	dungeon.are	standing	77	0	-	trip		But you aren't fighting anyone!	-	-
+1798577534	cmd	Astarti	53	40097	dungeon.are	standing	77	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 53 (3/20 cleared), 203 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Lichenmaw Eater of the F	-	+
+1798577534	cmd	Astarti	53	40098	dungeon.are	standing	77	0	-	east		A dripping fungal gallery //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798577535	cmd	Astarti	53	40098	dungeon.are	standing	77	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab DISMEMBERS A Dwarven Miner! // A Dwarven Miner dodges your attack.	-	-
+1798577538	cmd	Astarti	53	40098	dungeon.are	fighting	77	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577544	cmd	Astarti	53	40098	dungeon.are	fighting	75	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
