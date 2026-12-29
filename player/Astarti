@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798505807
+LogO 1798505854
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 5252
+Plyd 5299
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 176 15
-MeleeRatio 1245 176
+SkillDamage 15 178 16
+MeleeRatio 1253 178
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
-DRenown 328 328 0 20816 51 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 332 332 0 20816 55 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  129 264 390 488 184 190
+HMV  214 253 393 488 190 190
 NewGold 3
 NewPlat 5
-NewCopp 816
-NewSilv 5431
+NewCopp 909
+NewSilv 7063
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 202
+AchKills 205
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -87,7 +87,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 7
 AchCount dungeon-runs 3
-AchCount dungeon-floors 7
+AchCount dungeon-floors 8
 AchCount dungeon-bosses 3
 AchCount dungeon-epics 2
 AchCount gems-combined 3
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798505807
+LastOut  1798505854
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -107,8 +107,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1978
-Exp  36251
+QuestPnts 2161
+Exp  36515
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -146,17 +146,17 @@ HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   2
-Dam   2
-ACs 52 52 52 52
+Dam   3
+ACs 43 43 43 43
 Attr 17 13 12 12 15 9
-AMod 7 11 10 2 11 0
+AMod 7 10 10 2 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Lieutenant~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 227 488 190
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Alias ] recall~
 Sk 71 'axe'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  13   2   1   2    2097152          0
-AffD 'sanctuary'  11  52   0   0        128          0
+AffD 'haste'  12  59   1   2    2097152          0
+AffD 'sanctuary'  10  59   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 113 0 0
+Val  0 0 112 0 0
 End
 
 #O
@@ -849,21 +849,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  11
-Cost 28072
-Cond 100
-Repd 0
-Val  11 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -1294,7 +1279,7 @@ Name stout jerkin sage magic~
 ShD  a Stout jerkin of the Sage~
 Desc A Stout jerkin of the Sage lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  15
 Cost 153120
 Cond 100
@@ -1324,6 +1309,56 @@ ExDe plain leggings common provenance~ Plain leggings, item level 15.
 Quality: common; made for a warrior.
 Found by Astarti on floor 2 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505705000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name jerkin draga magic~
+ShD  a jerkin of Draga~
+Desc A jerkin of Draga lies here.~
+ExtF 64
+Wear 5
+Lev  16
+Cost 163328
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+Affect -1 16 -1 1 19 0 0
+ExDe jerkin draga magic provenance~ a jerkin of Draga, item level 16.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 2 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505807000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
