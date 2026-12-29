@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502842
+LogO 1798502886
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2298
+Plyd 2342
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 73 10
-MeleeRatio 1100 73
+SkillDamage 18 74 10
+MeleeRatio 1060 74
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 75 75 0 20816 8 20815 1 0 0 20816 2974 0 3 4 2 4 1 0 9 3 0 2 150 98 -
+DRenown 75 75 0 20816 8 20815 1 0 0 20816 2974 0 3 4 2 4 1 0 9 3 0 2 150 99 -
 DMastery ember 1
-HMV  136 153 264 332 127 154
+HMV  110 153 265 332 135 154
 NewGold 2
 NewPlat 2
-NewCopp 82
+NewCopp 104
 NewSilv 75
 BankCP 0
 IntTime 1798500574
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 99
+AchKills 100
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -60,6 +60,7 @@ AchTriforce 0
 Achv level-5 1798500618
 Achv level-10 1798502787
 Achv first-kill 1798500764
+Achv hundred-kills 1798502859
 Achv visit-mud-school 1798500551
 Achv carry-one-platinum 1798500906
 Achv four-denominations 1798500906
@@ -87,7 +88,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502842
+LastOut  1798502886
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -99,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1001
-Exp  22802
+Exp  22946
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -147,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 143 332 154
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -175,9 +176,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'   9   7 -19  17          0          0
-AffD 'haste'  20  59   3   2    2097152          0
-AffD 'sanctuary'  20  59   0   0        128          0
+AffD 'stone skin'   9   6 -19  17          0          0
+AffD 'haste'  20  58   3   2    2097152          0
+AffD 'sanctuary'  20  58   0   0        128          0
 End
 
 #O
@@ -187,7 +188,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 161 0 0
+Val  0 0 160 0 0
 End
 
 #O
@@ -766,18 +767,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 14
-Nest 0
-ShD  the arm of a tentacle~
-Desc The sliced-off arm of a tentacle is lying here.~
-Wear -1
-Time 1
-Cost 0
-Cond 25
-Repd 0
-End
-
-#O
 Vnum 39823
 Nest 0
 Name plain robe common~
@@ -829,6 +818,24 @@ Val  5 5 5 5 0
 ExDe plain gloves common provenance~ Plain gloves, item level 10.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502787000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name frayed lance junk~
+ShD  a Frayed lance~
+Desc A Frayed lance lies here.~
+Wear -1
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  3 1 11 11 0
+ExDe frayed lance junk provenance~ a Frayed lance, item level 10.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798502859000.
 ~
 End
 
