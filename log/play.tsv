@@ -36580,3 +36580,12 @@
 1798526959	cmd	Astarti	51	40003	dungeon.are	standing	51	0	-	west		A chamber of fallen rock //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
 1798526960	cmd	Astarti	51	40002	dungeon.are	standing	51	0	-	west		A Healing Room //   The rock sweats, and the air tastes of iron and earth.  Old bones lie in // a heap, cracked open for the marrow.  This is a healing room.  Nothing is	-	+
 1798526962	cmd	Astarti	51	40002	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
+1798527045	cmd	Astarti	51	40002	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798527047	cmd	Astarti	51	40008	dungeon.are	standing	99	0	-	south		A cramped side passage //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.	-	+
+1798527048	cmd	Astarti	51	40008	dungeon.are	standing	99	0	-	shove	foe north	A giant spider resists your efforts to move it.	-	-
+1798527053	refused	Astarti	51	40008	dungeon.are	fighting	99	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798527053	cmd	Astarti	51	40008	dungeon.are	fighting	99	0	fight	kill	foe	You do the best you can!	-	-
+1798527053	cmd	Astarti	51	40008	dungeon.are	fighting	99	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798527059	cmd	Astarti	51	40008	dungeon.are	fighting	99	0	fight	kick		Your kick MUTILATES a giant spider!	-	-
+1798527062	cmd	Astarti	51	40008	dungeon.are	fighting	99	0	fight	kick		Your kick hits a giant spider.	-	-
+1798527065	cmd	Astarti	51	40008	dungeon.are	fighting	99	0	fight	kick		Your kick injures a giant spider.	-	-
