@@ -41538,3 +41538,9 @@
 1798538101	cmd	Astarti	53	40068	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1798538103	cmd	Astarti	53	40069	dungeon.are	standing	93	0	-	west		A narrow ice crevasse //   Snow has drifted in through cracks above and lies knee deep.  Icicles as // long as spears hang from the ceiling.	-	+
 1798538104	cmd	Astarti	53	40069	dungeon.are	standing	93	0	-	shove	foe east	A champion Giant resists your efforts to move it.	-	-
+1798538108	refused	Astarti	53	40069	dungeon.are	fighting	90	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798538109	cmd	Astarti	53	40069	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses a champion Giant.	-	-
+1798538110	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=39 mobs_fought=29 secs=900
+1798538114	cmd	Astarti	53	40069	dungeon.are	fighting	91	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798538117	cmd	Astarti	53	40069	dungeon.are	fighting	100	0	fight	kick		Your kick DISMEMBERS a champion Giant!	-	-
+1798538120	cmd	Astarti	53	40069	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a champion Giant.	-	-
