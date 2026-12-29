@@ -35497,3 +35497,17 @@
 1798524611	cmd	Astarti	49	40116	dungeon.are	fighting	58	0	fight	dirt		Your kicked dirt misses Mother Slag the Unfinished Golem.	-	-
 1798524617	cmd	Astarti	49	40116	dungeon.are	fighting	58	0	fight	kick		Your kick hits Mother Slag the Unfinished Golem.	-	-
 1798524620	cmd	Astarti	49	40116	dungeon.are	fighting	58	0	fight	kick		Your kick injures Mother Slag the Unfinished Golem.	-	-
+1798524623	cmd	Astarti	49	40116	dungeon.are	fighting	58	0	fight	kick		Your kick mauls Mother Slag the Unfinished Golem.	-	-
+1798524625	cmd	Astarti	49	40116	dungeon.are	fighting	50	0	fight	kick		Your kick grazes Mother Slag the Unfinished Golem.	-	-
+1798524628	cmd	Astarti	49	40116	dungeon.are	fighting	50	0	fight	dirt		Mother Slag the Unfinished Golem is blinded by the dirt in its eyes! // Your kicked dirt scratches Mother Slag the Unfinished Golem.	-	-
+1798524631	achieved	Astarti	49	40116	dungeon.are	theme-forge	10	560	(violence)
+1798524631	got	Astarti	49	40116	dungeon.are	39826	Embertread sabatons	armor	49	2999976	autoloot	corpse of Mother Slag the Unfinished Golem
+1798524631	got	Astarti	49	40116	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Mother Slag the Unfinished Golem
+1798524631	coin	Astarti	49	40116	dungeon.are	+2	loot	autoloot	corpse of Mother Slag the Unfinished Golem	146396161
+1798524631	coin	Astarti	49	40116	dungeon.are	+94	loot	(violence)	corpse of Mother Slag the Unfinished Golem	146396255
+1798524634	cmd	Astarti	49	40116	dungeon.are	standing	43	0	-	kick		You aren't fighting anyone.	-	-
+1798524634	cmd	Astarti	49	40116	dungeon.are	standing	43	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (23/23 cleared), 198 min left. // This run: +3.1 levels (cap 0), 7031 experience, 535 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798524634	item	Astarti	49	40116	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798524634	item	Astarti	49	40116	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798524634	cmd	Astarti	49	39800	dungeon.are	standing	43	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798524635	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	dungeon	leave	You are not in a dungeon.	-	-
