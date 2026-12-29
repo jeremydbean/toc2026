@@ -53541,3 +53541,14 @@
 1798566598	cmd	Astarti	51	2405	dresden_xmas.are	standing	77	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
 1798566600	cmd	Astarti	51	2405	dresden_xmas.are	standing	77	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798566602	spotted	Astarti	51	4650	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	54942	3	scatter	arrive
+1798566602	passed	Astarti	51	4652	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	54942	0	3	scatter	4650	left
+1798566604	cmd	Astarti	51	4652	dresden_xmas.are	standing	77	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // vanish             3     shadow dance       3     heroism            2     	-	+
+1798566606	cmd	Astarti	51	4652	dresden_xmas.are	standing	77	0	-	gain	heroism	Freddy Krugar trains you in the art of heroism.	-	-
+1798566607	cmd	Astarti	51	4652	dresden_xmas.are	standing	77	0	-	gain	vanish	Freddy Krugar trains you in the art of vanish.	-	-
+1798566608	cmd	Astarti	51	4652	dresden_xmas.are	standing	77	0	-	gain	shadow dance	Freddy Krugar trains you in the art of shadow dance.	-	-
+1798566609	cmd	Astarti	51	4650	dresden_xmas.are	standing	77	0	-	west		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1798566611	cmd	Astarti	51	4649	dresden_xmas.are	standing	77	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798566612	area	Astarti	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	91	east
+1798566612	cmd	Astarti	51	39800	dungeon.are	standing	77	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798566614	cmd	Astarti	51	39800	dungeon.are	standing	77	0	-	dungeon		You are not in a dungeon.  You may start another in 1 minute. // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the 	-	+
+1798566615	cmd	Astarti	51	39800	dungeon.are	standing	77	0	-	sleep		You go to sleep.	-	-
