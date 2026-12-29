@@ -57333,3 +57333,9 @@
 1798578339	cmd	Astarti	53	40160	dungeon.are	standing	45	10	-	dungeon	start	Found for you: a Sturdy band. // Not an upgrade: -1% damage per round over a Lucky band of Draga. // {0RSomething rare walks this floor: Old Barnacle.	-	+
 1798578343	cmd	Astarti	53	40160	dungeon.are	standing	45	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798578344	cmd	Astarti	53	40162	dungeon.are	standing	45	0	-	east		A weed-choked corridor //   Cold water swirls about your knees, smelling of salt and rot.  Shells // crunch underfoot among the bones of drowned things.	-	+
+1798578346	cmd	Astarti	53	40162	dungeon.are	standing	45	0	-	shove	foe west	A champion giant squid resists your efforts to move it.	-	-
+1798578350	refused	Astarti	53	40162	dungeon.are	fighting	45	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798578350	refused	Astarti	53	40162	dungeon.are	fighting	45	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798578351	cmd	Astarti	53	40162	dungeon.are	fighting	45	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
+1798578356	cmd	Astarti	53	40162	dungeon.are	fighting	43	0	fight	dirt		Your kicked dirt misses the undead captain.	-	-
+1798578362	cmd	Astarti	53	40162	dungeon.are	fighting	41	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
