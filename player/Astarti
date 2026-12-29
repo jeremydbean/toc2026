@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502787
+LogO 1798502842
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2243
+Plyd 2298
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 72 9
-MeleeRatio 1100 72
+SkillDamage 18 73 10
+MeleeRatio 1100 73
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 96 -
+DRenown 75 75 0 20816 8 20815 1 0 0 20816 2974 0 3 4 2 4 1 0 9 3 0 2 150 98 -
 DMastery ember 1
-HMV  138 153 263 332 141 154
-NewGold 77
+HMV  136 153 264 332 127 154
+NewGold 2
 NewPlat 2
-NewCopp 212
-NewSilv 55
+NewCopp 82
+NewSilv 75
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 97
+AchKills 99
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -79,7 +79,7 @@ Achv bounty-first 1798501131
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount dungeon-runs 1
-AchCount dungeon-floors 4
+AchCount dungeon-floors 5
 AchCount dungeon-bosses 1
 AchCount dungeon-epics 2
 AchCount dungeon-bounties 1
@@ -87,7 +87,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502787
+LastOut  1798502842
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -98,8 +98,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 846
-Exp  22702
+QuestPnts 1001
+Exp  22802
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -137,17 +137,17 @@ HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   2
-Dam   3
-ACs 55 55 55 56
+Dam   4
+ACs 51 51 51 52
 Attr 17 13 12 12 15 9
-AMod 5 10 10 3 11 0
+AMod 4 10 10 3 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Combatant~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 143 332 154
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -175,10 +175,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'   9   0   0   0          0          0
-AffD 'stone skin'   9   8 -19  17          0          0
-AffD 'haste'  20  54   3   2    2097152          0
-AffD 'sanctuary'  20  54   0   0        128          0
+AffD 'stone skin'   9   7 -19  17          0          0
+AffD 'haste'  20  59   3   2    2097152          0
+AffD 'sanctuary'  20  59   0   0        128          0
 End
 
 #O
@@ -188,7 +187,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 162 0 0
+Val  0 0 161 0 0
 End
 
 #O
@@ -404,7 +403,7 @@ Name gloombrace armguards rare~
 ShD  Gloombrace armguards~
 Desc Gloombrace armguards lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  6
 Cost 2448
 Cond 100
@@ -650,7 +649,7 @@ Name stormbrace vambraces rare~
 ShD  Stormbrace vambraces~
 Desc Stormbrace vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  8
 Cost 3264
 Cond 100
@@ -701,24 +700,6 @@ Cond 100
 Repd 0
 Val  8 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine sash common provenance~ a Fine sash, item level 9.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 202), 2026-12-29; serial 1798502433000.
-~
 End
 
 #O
@@ -797,24 +778,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound armguards common~
-ShD  Sound armguards~
-Desc Sound armguards lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound armguards common provenance~ Sound armguards, item level 9.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502495001.
-~
-End
-
-#O
 Vnum 39823
 Nest 0
 Name plain robe common~
@@ -848,6 +811,24 @@ Val  2 2 2 2 0
 ExDe belt magic provenance~ a belt, item level 9.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502730000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name plain gloves common~
+ShD  Plain gloves~
+Desc Plain gloves lie here.~
+Wear 9
+Lev  10
+Cost 51040
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe plain gloves common provenance~ Plain gloves, item level 10.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502787000.
 ~
 End
 

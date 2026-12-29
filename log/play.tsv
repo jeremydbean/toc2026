@@ -53097,3 +53097,21 @@
 1798502820	cmd	Astarti	10	39800	dungeon.are	standing	90	0	-	compare	'gloombrace armguards'	A) Gloombrace armguards -- Rare, item level 6 (+1 hidden) // B) Stormbrace vambraces -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
 1798502821	cmd	Astarti	10	40094	dungeon.are	standing	90	0	-	dungeon	return	You step back through your portal. // A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  The stone	-	+
 1798502824	cmd	Astarti	10	40094	dungeon.are	standing	90	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798502826	got	Astarti	10	40094	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798502826	cmd	Astarti	10	40094	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
+1798502827	got	Astarti	10	40094	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798502827	got	Astarti	10	40094	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798502827	cmd	Astarti	10	40094	dungeon.are	standing	90	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key. // You can't take that.	-	+
+1798502828	cmd	Astarti	10	40094	dungeon.are	standing	90	0	-	fill	skin spring	Your container is full.	-	-
+1798502829	cmd	Astarti	10	40098	dungeon.are	standing	90	0	-	east		A floating causeway of black stone //   Pale lines of frost trace patterns no hand made on every surface.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798502830	cmd	Astarti	10	40098	dungeon.are	standing	90	0	-	kill	foe	Your slash hits An imprisoned githzerai. // Your slash scratches An imprisoned githzerai. // Your slash scratches An imprisoned githzerai.	-	-
+1798502833	cmd	Astarti	10	40098	dungeon.are	fighting	90	0	fight	bash		You SLAM into An imprisoned githzerai, and send it flying! // Your bash scratches An imprisoned githzerai.	-	-
+1798502835	coin	Astarti	10	40098	dungeon.are	+2	loot	autoloot	corpse of An imprisoned githzerai	2027570
+1798502835	coin	Astarti	10	40098	dungeon.are	+12	loot	(violence)	corpse of An imprisoned githzerai	2027582
+1798502839	cmd	Astarti	10	40098	dungeon.are	standing	90	0	-	look	map	A tattered map of floor 4 of 4 of The Hollow Between: //       [V] //   [ ]-[ ]+[V] [ ]	-	+
+1798502839	cmd	Astarti	10	40098	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 10 (1/17 cleared), 227 min left. // Below waits Nyzhal the Unborn Star. // This run: +2.5 levels (cap 0), 5638 experience, 455 quest points.	-	+
+1798502839	cmd	Astarti	10	40103	dungeon.are	standing	90	0	-	south		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798502840	cmd	Astarti	10	40103	dungeon.are	standing	90	0	-	kill	foe	Your slash scratches a tentacle. // Your slash hits a tentacle. // Your slash hits a tentacle.	-	-
+1798502842	laid	-	0	0	-	1086	herb	51	a piece of kelp	620	ofcol.are	scatter
+1798502842	laid	-	0	0	-	1087	component	65	a dragon's scale	25166	underdrk.are	scatter
+1798502843	cmd	Astarti	10	40103	dungeon.are	fighting	88	0	fight	bash		Your bash misses a tentacle. // You fall flat on your face!	-	-
