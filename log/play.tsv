@@ -30337,3 +30337,12 @@
 1798586562	cmd	Astarti	54	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798586562	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
 1798586562	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
+1798586567	cmd	Astarti	54	40099	dungeon.are	standing	0	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798586568	cmd	Astarti	54	40099	dungeon.are	standing	0	0	-	kill	foe	Your punch scratches A Blizzard Demon. // Your punch scratches A Blizzard Demon.	-	-
+1798586570	death	Astarti	54	40099	dungeon.are	mob 39810 A Blizzard Demon	killer_lvl=51 last=67 sting hp_before=1 from=39810 age=0s big=67 sting from=39810 age=0s max_hp=985 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=67 burst_secs=0 cause=(violence)
+1798586570	area	Astarti	54	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	8	death
+1798586571	cmd	Astarti	54	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798586573	cmd	Astarti	54	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798586574	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
+1798586574	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
+1798586578	cmd	Astarti	54	40099	dungeon.are	standing	0	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
