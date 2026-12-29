@@ -41371,3 +41371,15 @@
 1798537805	item	Astarti	53	40033	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1798537805	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 194 silver coins!	-	-
 1798537805	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798537806	got	Astarti	53	40033	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798537806	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	get	key	You get a tarnished vault key.	-	-
+1798537807	cmd	Astarti	53	40032	dungeon.are	standing	62	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. // A Healing Room	-	+
+1798537808	cmd	Astarti	53	40032	dungeon.are	standing	61	0	-	fill	skin spring	Your container is full.	-	-
+1798537809	cmd	Astarti	53	40031	dungeon.are	standing	61	0	-	east		A hall of icicles //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798537811	cmd	Astarti	53	40046	dungeon.are	standing	61	0	-	east		A narrow ice crevasse //   Icicles as long as spears hang from the ceiling.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1798537812	cmd	Astarti	53	40045	dungeon.are	standing	61	0	-	south		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1798537813	cmd	Astarti	53	40045	dungeon.are	standing	61	0	-	kill	foe	Your slash grazes A Blizzard Demon. // Your slash <<< ERADICATES >>> A Blizzard Demon! // A Blizzard Demon dodges your attack.	-	-
+1798537816	cmd	Astarti	53	40045	dungeon.are	fighting	61	0	fight	dirt		A Blizzard Demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A Blizzard Demon.	-	-
+1798537820	got	Astarti	53	40045	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Blizzard Demon
+1798537820	coin	Astarti	53	40045	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	693674528
+1798537820	coin	Astarti	53	40045	dungeon.are	+98	loot	(violence)	corpse of A Blizzard Demon	693674626
