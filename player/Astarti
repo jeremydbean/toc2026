@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798506775
+LogO 1798506789
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 17
+Levl 18
 Tru  70
-Plyd 6220
+Plyd 6234
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 12 204 17
-MeleeRatio 1361 204
+SkillDamage 12 206 17
+MeleeRatio 1439 206
 Scro 22
 Room 39800
 Dungeon 206 1798507759 0 0 814
@@ -40,10 +40,10 @@ DRenown 346 346 0 20816 69 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 2
 DMastery void 1
 DMastery fungal 1
-HMV  233 266 507 522 182 196
+HMV  228 281 507 549 181 202
 NewGold 60
 NewPlat 9
-NewCopp 66
+NewCopp 101
 NewSilv 10
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 231
+AchKills 232
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798506775
+LastOut  1798506789
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2474
-Exp  40311
+Exp  40563
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -138,6 +138,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
+Prac 4
+Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -149,11 +151,11 @@ ACs 13 13 13 13
 Attr 18 13 12 12 15 9
 AMod 6 10 10 2 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Champion~
+Titl  the Dragoon~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 240 515 196
+HMVP 255 542 202
 Cond 0 41 41
 Alias / who~
 Alias ] recall~
@@ -1085,6 +1087,21 @@ ExDe sturdy belt common provenance~ a Sturdy belt, item level 17.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798506744000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  17
+Cost 43384
+Cond 100
+Repd 0
+Val  17 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
