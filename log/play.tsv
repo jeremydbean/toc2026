@@ -52355,3 +52355,23 @@
 1798564378	cmd	Astarti	44	40053	dungeon.are	standing	100	0	-	west		A narrow priests' stair //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
 1798564380	cmd	Astarti	44	40053	dungeon.are	standing	100	0	-	kill	foe	Your stab hits the Warrior-Priest. // The Warrior-Priest parries your attack. // Your stab MASSACRES the Warrior-Priest!	-	-
 1798564383	cmd	Astarti	44	40053	dungeon.are	fighting	100	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip scratches the Warrior-Priest.	-	-
+1798564389	cmd	Astarti	44	40053	dungeon.are	fighting	97	0	fight	dirt		The Warrior-Priest is blinded by the dirt in its eyes! // Your kicked dirt scratches the Warrior-Priest.	-	-
+1798564394	cmd	Astarti	44	40053	dungeon.are	fighting	94	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip grazes the Warrior-Priest.	-	-
+1798564400	cmd	Astarti	44	40053	dungeon.are	fighting	91	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip scratches the Warrior-Priest.	-	-
+1798564404	coin	Astarti	44	40053	dungeon.are	+1	loot	autoloot	corpse of the Warrior-Priest	1244138036
+1798564404	coin	Astarti	44	40053	dungeon.are	+84	loot	(violence)	corpse of the Warrior-Priest	1244138120
+1798564406	cmd	Astarti	44	40053	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1798564406	cmd	Astarti	44	40053	dungeon.are	standing	89	0	-	dirt		But you aren't in combat!	-	-
+1798564406	cmd	Astarti	44	40053	dungeon.are	standing	89	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (14/23 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3416 experience, 113 quest points.	-	+
+1798564407	cmd	Astarti	44	40053	dungeon.are	standing	89	0	-	unlock	south	*Click*	-	-
+1798564407	cmd	Astarti	44	40053	dungeon.are	standing	89	0	-	open	south	Ok.	-	-
+1798564407	cmd	Astarti	44	40055	dungeon.are	standing	89	0	-	south		A sealed offering vault //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Thick // vines hang from the ceiling, and some of them are moving.  An iron-bound	-	+
+1798564407	cmd	Astarti	44	40055	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1798564408	cmd	Astarti	44	40055	dungeon.are	standing	89	0	-	unlock	chest	*Click*	-	-
+1798564409	cmd	Astarti	44	40055	dungeon.are	standing	89	0	-	open	chest	Ok.	-	-
+1798564409	got	Astarti	44	40055	dungeon.are	39833	Ravencoil, a signet	armor	43	2632632	get	an iron-bound chest
+1798564409	coin	Astarti	44	40055	dungeon.are	+1970000	loot	get	an iron-bound chest	1246108120
+1798564409	cmd	Astarti	44	40055	dungeon.are	standing	89	0	-	get	all chest	You get Ravencoil, a signet from an iron-bound chest. // About the same as a Lucky band of Draga (+1 hidden). // You get 197 gold coins from an iron-bound chest.	-	-
+1798564409	cmd	Astarti	44	40055	dungeon.are	standing	89	0	-	wear	'ravencoil signet'	You wear Ravencoil, a signet on your right finger.	-	-
+1798564410	cmd	Astarti	44	40053	dungeon.are	standing	88	0	-	north		A narrow priests' stair //   The stones here are carved with a calendar that ends in a picture of // fangs.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1798564411	cmd	Astarti	44	40054	dungeon.are	standing	88	0	-	west		A priests' stair going down //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
