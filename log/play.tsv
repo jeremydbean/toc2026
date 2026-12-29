@@ -57719,3 +57719,25 @@
 1798511812	cmd	Astarti	31	40160	dungeon.are	standing	100	8	-	dungeon	start	Found for you: a sash of the Oak. // Not an upgrade: +5% toughness over a girdle of Draga. // Found for you: a Sturdy shield.	-	+
 1798511815	cmd	Astarti	31	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798511816	cmd	Astarti	31	40161	dungeon.are	standing	100	0	-	east		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1798511817	cmd	Astarti	31	40161	dungeon.are	standing	100	0	-	kill	foe	Your slash devastates the giant lizard! // The giant lizard dodges your attack. // Your slash devastates the giant lizard!	-	-
+1798511820	cmd	Astarti	31	40161	dungeon.are	fighting	100	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798511826	got	Astarti	31	40161	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of the giant lizard
+1798511826	coin	Astarti	31	40161	dungeon.are	+1	loot	autoloot	corpse of the giant lizard	42270049
+1798511826	coin	Astarti	31	40161	dungeon.are	+54	loot	(violence)	corpse of the giant lizard	42270103
+1798511829	cmd	Astarti	31	40161	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798511829	cmd	Astarti	31	40161	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798511829	cmd	Astarti	31	40161	dungeon.are	standing	100	0	-	dungeon		Shrine of a Thousand Fangs, floor 1 of 4 at level 31 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798511830	cmd	Astarti	31	40162	dungeon.are	standing	100	0	-	east		A root-split chamber //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1798511830	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	east		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1798511831	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the Queen Wasp! // The Queen Wasp parries your attack. // The Queen Wasp dodges your attack.	-	+
+1798511834	cmd	Astarti	31	40163	dungeon.are	fighting	100	0	fight	kick		Your kick injures the Queen Wasp.	-	-
+1798511837	cmd	Astarti	31	40163	dungeon.are	fighting	100	0	fight	kick		Your kick grazes the Queen Wasp.	-	-
+1798511838	coin	Astarti	31	40163	dungeon.are	+1	loot	autoloot	corpse of the Queen Wasp	42270104
+1798511838	coin	Astarti	31	40163	dungeon.are	+62	loot	(violence)	corpse of the Queen Wasp	42270166
+1798511840	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	dungeon		Shrine of a Thousand Fangs, floor 1 of 4 at level 31 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 236 experience, 0 quest points.	-	+
+1798511840	cmd	Astarti	31	40164	dungeon.are	standing	100	0	-	east		A courtyard swallowed by trees //   The stones here are carved with a calendar that ends in a picture of // fangs.  Thick vines hang from the ceiling, and some of them are moving.	-	+
+1798511840	laid	-	0	0	-	1880	herb	37	a sprig of catnip	5642	tarin.are	scatter
+1798511840	laid	-	0	0	-	1881	herb	44	a sprig of aconite	5600	tarin.are	scatter
+1798511840	laid	-	0	0	-	1882	component	67	a beholder's eye	4308	dresden_xmas.are	scatter
+1798511840	cmd	Astarti	31	40164	dungeon.are	standing	100	0	-	east		The giant lizard lunges into your path before you can get away! // You parry the giant lizard's attack.	-	-
+1798511841	cmd	Astarti	31	40164	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses the giant lizard.	-	-
