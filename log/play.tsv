@@ -56993,3 +56993,44 @@
 1798510456	cmd	Astarti	27	40007	dungeon.are	standing	99	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 27 (4/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 642 experience, 0 quest points.	-	+
 1798510457	cmd	Astarti	27	40010	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A narrow crawlway	-	+
 1798510458	cmd	Astarti	27	40010	dungeon.are	standing	98	0	-	kill	foe	The troll parries your attack. // Your slash *** DEVASTATES *** the troll! // The troll dodges your attack.	-	-
+1798510461	cmd	Astarti	27	40010	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses the troll.	-	-
+1798510461	coin	Astarti	27	40010	dungeon.are	+1	loot	autoloot	corpse of the troll	33658099
+1798510461	coin	Astarti	27	40010	dungeon.are	+52	loot	(violence)	corpse of the troll	33658151
+1798510467	cmd	Astarti	27	40010	dungeon.are	standing	97	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 27 (5/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 807 experience, 0 quest points.	-	+
+1798510467	cmd	Astarti	27	40013	dungeon.are	standing	97	0	-	west		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1798510467	cmd	Astarti	27	40013	dungeon.are	standing	97	0	-	kill	foe	The coral snake dodges your attack. // Your slash === OBLITERATES === The coral snake! // The coral snake dodges your attack.	-	+
+1798510467	got	Astarti	27	40013	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of The coral snake
+1798510467	coin	Astarti	27	40013	dungeon.are	+1	loot	autoloot	corpse of The coral snake	33658152
+1798510467	coin	Astarti	27	40013	dungeon.are	+54	loot	(violence)	corpse of The coral snake	33658206
+1798510470	cmd	Astarti	27	40013	dungeon.are	standing	97	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 27 (6/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 999 experience, 0 quest points.	-	+
+1798510470	cmd	Astarti	27	40015	dungeon.are	standing	97	0	-	north		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1798510471	cmd	Astarti	27	40015	dungeon.are	standing	97	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Goblin Alchemist! // A Goblin Alchemist parries your attack. // A Goblin Alchemist parries your attack.	-	-
+1798510473	cmd	Astarti	27	40015	dungeon.are	fighting	97	0	fight	kick		Your kick grazes A Goblin Alchemist.	-	-
+1798510473	got	Astarti	27	40015	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A Goblin Alchemist
+1798510473	coin	Astarti	27	40015	dungeon.are	+1	loot	autoloot	corpse of A Goblin Alchemist	33658207
+1798510473	coin	Astarti	27	40015	dungeon.are	+52	loot	(violence)	corpse of A Goblin Alchemist	33658259
+1798510476	cmd	Astarti	27	40015	dungeon.are	standing	97	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 27 (7/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 1164 experience, 0 quest points.	-	+
+1798510477	cmd	Astarti	27	40021	dungeon.are	standing	97	0	-	east		A sloping shaft of loose scree //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1798510477	cmd	Astarti	27	40021	dungeon.are	standing	97	0	-	east		Alas, you cannot go that way.	-	-
+1798510478	skill	Astarti	27	40021	dungeon.are	enhanced damage	80	81	success	kill
+1798510478	coin	Astarti	27	40021	dungeon.are	+1	loot	autoloot	corpse of A swamp troll	33658260
+1798510478	coin	Astarti	27	40021	dungeon.are	+46	loot	kill	corpse of A swamp troll	33658306
+1798510478	cmd	Astarti	27	40021	dungeon.are	standing	97	1	-	kill	foe	Your slash === OBLITERATES === A swamp troll! // You have become better at enhanced damage! // Your slash ^^^ DESTROYS ^^^ A swamp troll!	-	+
+1798510482	cmd	Astarti	27	40015	dungeon.are	standing	97	0	-	west		A bat-haunted gallery //   The ceiling drops so low here that you must stoop.  A cold wind breathes // out of a crack too narrow to follow.	-	+
+1798510484	cmd	Astarti	27	40019	dungeon.are	standing	97	0	-	west		A shaft going down //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.  A black shaft drops away into	-	+
+1798510485	cmd	Astarti	27	40019	dungeon.are	standing	97	0	-	kill	foe	Skarn the Unbroken parries your attack. // Your slash ^^^ DESTROYS ^^^ Skarn the Unbroken! // Your slash === OBLITERATES === Skarn the Unbroken!	-	+
+1798510488	cmd	Astarti	27	40019	dungeon.are	fighting	97	0	fight	berserk		You get a little madder.	-	-
+1798510490	cmd	Astarti	27	40019	dungeon.are	fighting	97	0	fight	dirt		Your kicked dirt misses Skarn the Unbroken.	-	-
+1798510496	cmd	Astarti	27	40019	dungeon.are	fighting	97	0	fight	kick		Your kick hits Skarn the Unbroken.	-	-
+1798510499	cmd	Astarti	27	40019	dungeon.are	fighting	97	0	fight	kick		Your kick scratches Skarn the Unbroken.	-	-
+1798510500	level	Astarti	28	40019	dungeon.are	27	28	W	0	63372	888	(violence)
+1798510500	got	Astarti	28	40019	dungeon.are	39824	a Keen helm	armor	28	571648	autoloot	corpse of Skarn the Unbroken
+1798510500	coin	Astarti	28	40019	dungeon.are	+1	loot	autoloot	corpse of Skarn the Unbroken	33658307
+1798510500	coin	Astarti	28	40019	dungeon.are	+54	loot	(violence)	corpse of Skarn the Unbroken	33658361
+1798510501	cmd	Astarti	28	40019	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1798510502	cmd	Astarti	28	40019	dungeon.are	standing	94	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 27 (9/19 cleared), 239 min left. // The stair down is right here: go DOWN. // This run: +0.5 levels (cap 0), 1728 experience, 95 quest points.	-	+
+1798510502	cmd	Astarti	28	40019	dungeon.are	standing	94	0	-	spells		You know no spells.	-	-
+1798510502	cmd	Astarti	28	40019	dungeon.are	standing	94	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        76%   // spear               75%  sword               93%  whip                75%  	-	+
+1798510502	cmd	Astarti	28	40030	dungeon.are	standing	94	0	-	down		Found for you: Gravegrasp gauntlets. // Upgrade: +2% damage per round over Warding gauntlets (+1 hidden). // Found for you: a Sound armband.	-	+
+1798510503	cmd	Astarti	28	40030	dungeon.are	standing	94	0	-	wear	'gravegrasp gauntlets'	You do not have that item.	-	-
+1798510504	cmd	Astarti	28	40030	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
