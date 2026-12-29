@@ -57835,3 +57835,28 @@
 1798511998	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	east		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
 1798511998	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	east		Alas, you cannot go that way.	-	-
 1798511999	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	kill	foe	Your slash grazes the Old Treant. // The Old Treant parries your attack. // The Old Treant parries your attack.	-	-
+1798512002	cmd	Astarti	32	40200	dungeon.are	fighting	70	0	fight	kick		Your kick misses the Old Treant.	-	-
+1798512005	cmd	Astarti	32	40200	dungeon.are	fighting	70	0	fight	kick		Your kick misses the Old Treant.	-	-
+1798512006	got	Astarti	32	40200	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the Old Treant
+1798512006	got	Astarti	32	40200	dungeon.are	39828	Keen vambraces	armor	32	979584	autoloot	corpse of the Old Treant
+1798512006	coin	Astarti	32	40200	dungeon.are	+1	loot	autoloot	corpse of the Old Treant	42270531
+1798512006	coin	Astarti	32	40200	dungeon.are	+56	loot	(violence)	corpse of the Old Treant	42270587
+1798512008	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 31 (3/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1136 experience, 68 quest points.	-	+
+1798512008	item	Astarti	32	40200	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798512008	got	Astarti	32	40200	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	open	-
+1798512008	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a cup of hot spiced cider!	-	-
+1798512008	got	Astarti	32	40200	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798512008	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	get	key	You get a tarnished vault key.	-	-
+1798512008	item	Astarti	32	40200	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798512008	item	Astarti	32	40200	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798512008	laid	-	0	0	-	1910	component	59	a patch of lycanthrope fur	2474	dresden_xmas.are	scatter
+1798512009	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	west		A courtyard swallowed by trees //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1798512010	census	-	0	0	-	herbs=91/150 components=60/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=24 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=31 mobs_fought=16 secs=900
+1798512010	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	unlock	north	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1798512011	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	open	north	It's locked.	-	-
+1798512011	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	north		The door is closed.	-	-
+1798512011	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	open	north	It's locked.	-	-
+1798512012	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	north		The door is closed.	-	-
+1798512012	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	open	north	It's locked.	-	-
+1798512014	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	north		The door is closed.	-	-
+1798512014	cmd	Astarti	32	40196	dungeon.are	standing	72	0	-	open	north	It's locked.	-	-
