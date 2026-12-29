@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798545479
+LogO 1798545551
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 44924
+Plyd 44996
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 55 119 13
-MeleeRatio 988 119
+SkillDamage 45 121 13
+MeleeRatio 1062 121
 Scro 22
 Room 39800
 Dungeon 226 1798546679 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  217 364 417 574 216 270
+HMV  195 364 419 574 216 270
 NewGold 38
 NewPlat 1173
-NewCopp 48
+NewCopp 168
 NewSilv 60
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1299
+AchKills 1305
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798545479
+LastOut  1798545551
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2774
-Exp  26642
+Exp  27246
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -239,7 +239,7 @@ Sk 5 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
 Sk 1 'aggrostab'
-Sk 78 'backstab'
+Sk 81 'backstab'
 Sk 78 'dirt kicking'
 Sk 76 'dodge'
 Sk 1 'dual wield'
@@ -260,10 +260,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  14  15  -1  24          0          0
-AffD 'bless'  15  15   1  18          0          0
-AffD 'haste'   0  53   1   2    2097152          0
-AffD 'sanctuary'  17  53   0   0        128          0
+AffD 'bless'  14  14  -1  24          0          0
+AffD 'bless'  15  14   1  18          0          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'  17  59   0   0        128          0
 End
 
 #O
@@ -533,7 +533,7 @@ Cost 85987836
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 313 -1 38 0 0 0
+Affect -1 53 -1 38 13 0 0
 AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 5 19 0 0
 ExDe duskmantle wastes mantle epic provenance~ Duskmantle of the Wastes, item level 53.
@@ -574,9 +574,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 98
+Cond 97
 Repd 0
-Val  0 0 118 0 0
+Val  0 0 117 0 0
 End
 
 #O
@@ -1579,7 +1579,7 @@ ShD  a pale healing draught~
 Desc A pale healing draught lies here.~
 Wear -1
 Lev  12
-Time 255
+Time 254
 Cost 30624
 Cond 100
 Repd 0
@@ -1682,6 +1682,57 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name moth-eaten jerkin junk~
+ShD  a Moth-eaten jerkin~
+Desc A Moth-eaten jerkin lies here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe moth-eaten jerkin junk provenance~ a Moth-eaten jerkin, item level 13.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of Sunken Crypt (run 226), 2026-12-29; serial 1798545500000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name frayed kite shield junk~
+ShD  a Frayed kite shield~
+Desc A Frayed kite shield lies here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe frayed kite shield junk provenance~ a Frayed kite shield, item level 13.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of Sunken Crypt (run 226), 2026-12-29; serial 1798545527000.
+~
 End
 
 #STASH
