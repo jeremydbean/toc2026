@@ -55912,3 +55912,19 @@
 1798508415	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	east		Alas, you cannot go that way.	-	-
 1798508416	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	kill	foe	A tentacle dodges your attack. // Your slash misses a tentacle. // Your slash injures a tentacle.	-	-
 1798508419	cmd	Astarti	21	40047	dungeon.are	fighting	83	0	fight	bash		You SLAM into a tentacle, and send it flying! // Your bash scratches a tentacle.	-	-
+1798508425	cmd	Astarti	21	40047	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses a tentacle.	-	-
+1798508428	got	Astarti	21	40047	dungeon.are	39833	a Sturdy band	armor	21	214368	autoloot	corpse of a tentacle
+1798508428	coin	Astarti	21	40047	dungeon.are	+1	loot	autoloot	corpse of a tentacle	11101074
+1798508428	coin	Astarti	21	40047	dungeon.are	+34	loot	(violence)	corpse of a tentacle	11101108
+1798508431	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	bash		But you aren't fighting anyone!	-	-
+1798508431	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	wake		You are already standing.	-	-
+1798508431	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798508431	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	spells		You know no spells.	-	-
+1798508432	state	Astarti	21	40047	dungeon.are	lvl=21 hp=261/313 mana=376/627 mv=12/220 align=0 exp=48340 coin=11101108 bank=0 qp=3096 prac=4 train=1 stash=0/50 remorts=0
+1798508432	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	score		| Name:      Astarti | Level:         21 | Class:     Warrior | // | Played:    2 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798508432	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               87%  whip                75%  	-	+
+1798508432	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 20 (11/19 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3148 experience, 166 quest points.	-	+
+1798508433	cmd	Astarti	21	40047	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798508434	cmd	Astarti	21	40048	dungeon.are	standing	83	0	-	south		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.  Stepping stones	-	+
+1798508436	skill	Astarti	21	40048	dungeon.are	sword	87	88	success	kill
+1798508436	cmd	Astarti	21	40048	dungeon.are	standing	83	0	-	kill	foe	Your slash scratches Vashti the Patient. // Your slash DISEMBOWELS Vashti the Patient! // You have become better at sword!	-	+
