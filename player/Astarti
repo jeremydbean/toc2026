@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798550560
+LogO 1798550619
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 50005
+Plyd 50064
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 206 252 25
-MeleeRatio 1372 252
+SkillDamage 279 256 25
+MeleeRatio 1379 256
 Scro 22
 Room 39800
 Dungeon 230 1798551760 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  486 562 846 1013 282 354
+HMV  465 562 848 1013 287 354
 NewGold 0
 NewPlat 1187
-NewCopp 45
+NewCopp 280
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1495
+AchKills 1500
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798550560
+LastOut  1798550619
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4320
-Exp  50663
+Exp  51169
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -248,7 +248,7 @@ Sk 78 'dodge'
 Sk 75 'dual wield'
 Sk 75 'parry'
 Sk 86 'trip'
-Sk 76 'second attack'
+Sk 77 'second attack'
 Sk 1 'despair'
 Sk 75 'haggle'
 Sk 75 'hide'
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  19  50   2   2    2097152          0
-AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'haste'  19  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 33 0 0
+Val  0 0 32 0 0
 End
 
 #O
@@ -2101,6 +2101,21 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
