@@ -30307,3 +30307,11 @@
 1798586520	cmd	Astarti	54	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
 1798586520	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
 1798586520	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
+1798586525	cmd	Astarti	54	40099	dungeon.are	standing	0	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798586525	death	Astarti	54	40099	dungeon.are	mob 39810 A Blizzard Demon	killer_lvl=51 last=65 sting hp_before=1 from=39810 age=0s big=65 sting from=39810 age=0s max_hp=985 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=65 burst_secs=0 cause=(aggr)
+1798586525	area	Astarti	54	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	5	death
+1798586529	cmd	Astarti	54	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798586529	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
+1798586529	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
+1798586534	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798586535	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // Your punch misses A Blizzard Demon.	-	-
