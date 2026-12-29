@@ -57596,3 +57596,12 @@
 1798511401	item	Astarti	31	40115	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798511401	cmd	Astarti	31	39800	dungeon.are	standing	78	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1798511401	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798511406	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'stout helm'	A) a Stout helm -- Magic, item level 31 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798511407	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 31 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798511409	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'stout cloak'	A) a Stout cloak -- Magic, item level 30 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798511411	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'cracked pendant'	A) a Cracked pendant -- Junk, item level 30 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798511413	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'frayed sandals'	A) Frayed sandals -- Junk, item level 30 // B) Mirestride sabatons -- Rare, item level 22 (worn) //                        A            B	-	+
+1798511414	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'keen sash branani'	A) a Keen sash of Branani -- Magic, item level 30 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798511416	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'fine vambraces'	A) Fine vambraces -- Common, item level 30 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1798511418	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'sound vambraces'	A) Sound vambraces -- Common, item level 29 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1798511420	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'frayed gloves'	A) Frayed gloves -- Junk, item level 29 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
