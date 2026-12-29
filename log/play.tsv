@@ -43812,3 +43812,7 @@
 1798542602	cmd	Astarti	8	40201	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (8/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2573 experience, 115 quest points.	-	+
 1798542602	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
 1798542602	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses the thief.	-	-
+1798542608	cmd	Astarti	8	40202	dungeon.are	fighting	81	0	fight	trip		Your trip misses the thief.	-	-
+1798542610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=32 mobs_fought=25 secs=900
+1798542612	cmd	Astarti	8	40202	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses the thief.	-	-
+1798542617	cmd	Astarti	8	40202	dungeon.are	fighting	81	0	fight	trip		You trip the thief and the thief goes down! // Your trip scratches the thief.	-	-
