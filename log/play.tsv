@@ -31666,3 +31666,14 @@
 1798516719	cmd	Astarti	37	40174	dungeon.are	standing	63	0	-	west		A cave of packed snow //   Your breath smokes in the air and freezes on your collar.  A low wind // moans through the passages, bitterly cold.	-	+
 1798516720	cmd	Astarti	37	40174	dungeon.are	standing	63	0	-	kill	foe	The giant polar bear parries your attack. // Your slash MASSACRES the giant polar bear! // The giant polar bear dodges your attack.	-	-
 1798516723	cmd	Astarti	37	40174	dungeon.are	fighting	63	0	fight	kick		Your kick misses the giant polar bear.	-	-
+1798516725	cmd	Astarti	37	40174	dungeon.are	fighting	63	0	fight	kick		Your kick scratches the giant polar bear.	-	-
+1798516728	cmd	Astarti	37	40174	dungeon.are	fighting	63	0	fight	dirt		The giant polar bear is blinded by the dirt in its eyes! // Your kicked dirt scratches the giant polar bear.	-	-
+1798516730	coin	Astarti	37	40174	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	58419253
+1798516730	coin	Astarti	37	40174	dungeon.are	+64	loot	(violence)	corpse of the giant polar bear	58419317
+1798516734	cmd	Astarti	37	40174	dungeon.are	standing	63	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 36 (9/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1214 experience, 0 quest points.	-	+
+1798516734	cmd	Astarti	37	40173	dungeon.are	standing	63	0	-	north		A frozen stair going down //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.  Steps cut into the ice spiral down	-	+
+1798516735	cmd	Astarti	37	40173	dungeon.are	standing	63	0	-	north		Alas, you cannot go that way.	-	-
+1798516736	cmd	Astarti	37	40173	dungeon.are	standing	63	0	-	kill	foe	Grisel the Black Warden parries your attack. // Grisel the Black Warden parries your attack. // Your slash *** DEVASTATES *** Grisel the Black Warden!	-	-
+1798516738	cmd	Astarti	37	40173	dungeon.are	fighting	63	0	fight	kick		Your kick hits Grisel the Black Warden.	-	-
+1798516741	cmd	Astarti	37	40173	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Grisel the Black Warden.	-	-
+1798516744	cmd	Astarti	37	40173	dungeon.are	fighting	60	0	fight	dirt		Grisel the Black Warden is blinded by the dirt in its eyes! // Your kicked dirt scratches Grisel the Black Warden.	-	-
