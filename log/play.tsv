@@ -48695,3 +48695,20 @@
 1798553238	cmd	Astarti	31	40069	dungeon.are	standing	79	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get Plain vambraces from an iron-bound chest. // About the same as vambraces.	-	+
 1798553239	cmd	Astarti	31	40068	dungeon.are	standing	79	0	-	north		A drift-choked corridor //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
 1798553240	cmd	Astarti	31	40067	dungeon.are	standing	79	0	-	west		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.	-	+
+1798553241	cmd	Astarti	31	40079	dungeon.are	standing	79	0	-	north		A cracked ice corridor //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.  The ice underfoot is	-	+
+1798553243	cmd	Astarti	31	40080	dungeon.are	standing	78	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A tunnel of blue ice	-	+
+1798553244	cmd	Astarti	31	40080	dungeon.are	standing	77	0	-	kill	foe	Your stab decimates a polar bear! // Your stab devastates a polar bear! // Your stab hits a polar bear.	-	-
+1798553247	cmd	Astarti	31	40080	dungeon.are	fighting	75	0	fight	trip		You trip a polar bear and a polar bear goes down! // Your trip scratches a polar bear.	-	-
+1798553252	cmd	Astarti	31	40080	dungeon.are	fighting	73	0	fight	dirt		A polar bear is blinded by the dirt in its eyes! // Your kicked dirt scratches a polar bear.	-	-
+1798553258	cmd	Astarti	31	40080	dungeon.are	fighting	72	0	fight	trip		Your trip misses a polar bear.	-	-
+1798553262	cmd	Astarti	31	40080	dungeon.are	fighting	72	0	fight	trip		You trip a polar bear and a polar bear goes down! // Your trip scratches a polar bear.	-	-
+1798553266	got	Astarti	31	40080	dungeon.are	39833	a Plain ring	armor	31	474486	autoloot	corpse of a polar bear
+1798553266	got	Astarti	31	40080	dungeon.are	39837	a strong mana draught	potion	31	237243	autoloot	corpse of a polar bear
+1798553266	coin	Astarti	31	40080	dungeon.are	+1	loot	autoloot	corpse of a polar bear	1199694240
+1798553266	coin	Astarti	31	40080	dungeon.are	+60	loot	(violence)	corpse of a polar bear	1199694300
+1798553268	cmd	Astarti	31	40080	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798553268	cmd	Astarti	31	40080	dungeon.are	standing	69	0	-	dungeon		Rimevault of Mahn-Tor, floor 3 of 4 at level 30 (8/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3560 experience, 181 quest points.	-	+
+1798553268	cmd	Astarti	31	40081	dungeon.are	standing	69	0	-	west		A frozen stair going down //   Icicles as long as spears hang from the ceiling.  Every sound is muffled, // as if the cold swallows it.  Steps cut into the ice spiral down into	-	+
+1798553268	cmd	Astarti	31	40081	dungeon.are	standing	69	0	-	west		Alas, you cannot go that way.	-	-
+1798553269	cmd	Astarti	31	40081	dungeon.are	standing	69	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Sabeth the Unbending! // Your backstab === OBLITERATES === Sabeth the Unbending! // Your backstab ^^^ DESTROYS ^^^ Sabeth the Unbending!	-	-
+1798553275	cmd	Astarti	31	40081	dungeon.are	fighting	69	0	fight	trip		Your trip misses Sabeth the Unbending.	-	-
