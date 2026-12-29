@@ -43442,3 +43442,28 @@
 1798541680	cmd	Astarti	7	39800	dungeon.are	standing	53	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1798541680	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798541684	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	compare	armband	A) an armband -- Magic, item level 7 // B) a Rusted armband -- Junk, item level 4 (worn) //                        A            B	-	+
+1798541686	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	compare	'superior cloak'	A) a Superior cloak -- Magic, item level 6 // B) a cape -- Magic, item level 5 (worn) //                        A            B	-	+
+1798541688	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	compare	hood	A) a hood -- Magic, item level 6 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798541690	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	compare	cloak	A) a Superior cloak -- Magic, item level 6 // B) a cape -- Magic, item level 5 (worn) //                        A            B	-	+
+1798541692	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	wear	upgrade	You stop using a Rusted armband. // You wear an armband around your left wrist.	-	-
+1798541692	item	Astarti	7	39800	dungeon.are	39834	a Rusted pendant	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541692	item	Astarti	7	39800	dungeon.are	39830	a Superior cloak	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541692	item	Astarti	7	39800	dungeon.are	39824	a hood	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541692	item	Astarti	7	39800	dungeon.are	39830	a cloak	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541692	item	Astarti	7	39800	dungeon.are	39832	a Rusted armband	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541692	coin	Astarti	7	39800	dungeon.are	+4186	other	salvage	-	1174747985
+1798541692	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 5 pieces: 41s 86c.	-	-
+1798541692	state	Astarti	7	39800	dungeon.are	lvl=7 hp=139/259 mana=226/355 mv=201/228 align=0 exp=14291 coin=1174747985 bank=0 qp=1967 prac=23 train=5 stash=1/50 remorts=1
+1798541692	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	score		| Name:      Astarti | Level:          7 | Class:      Thief | // | Played:   11 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Human | Castle:      None |	-	+
+1798541692	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	practice		dagger              85%  flail                5%  whip                20%   // backstab            77%  dodge                1%  trip                78%   // hide                75%  pick lock            1%  sneak                1%  	-	+
+1798541694	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	remove	armband	You stop using an armband.	-	-
+1798541694	item	Astarti	7	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798541694	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	socket	'flawed emerald' armband	Mirabel sets a flawed emerald with a few quick turns of her pliers. // An armband has 1 socket: //   1) a flawed emerald	-	-
+1798541694	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	wear	armband	You wear an armband around your left wrist.	-	-
+1798541697	area	Astarti	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	279	west
+1798541697	cmd	Astarti	7	4649	dresden_xmas.are	standing	53	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798541699	cmd	Astarti	7	2401	dresden_xmas.are	standing	53	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798541701	cmd	Astarti	7	2402	dresden_xmas.are	standing	53	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798541702	cmd	Astarti	7	2415	dresden_xmas.are	standing	53	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798541704	cmd	Astarti	7	2485	dresden_xmas.are	standing	53	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798541705	cmd	Astarti	7	2494	dresden_xmas.are	standing	53	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
