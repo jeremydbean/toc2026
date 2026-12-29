@@ -48416,3 +48416,21 @@
 1798552749	cmd	Astarti	29	40012	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses Faelan the Faithful.	-	-
 1798552754	cmd	Astarti	29	40012	dungeon.are	fighting	88	0	fight	trip		You trip Faelan the Faithful and Faelan the Faithful goes down! // Your trip scratches Faelan the Faithful.	-	-
 1798552760	cmd	Astarti	29	40012	dungeon.are	fighting	86	0	fight	trip		You trip Faelan the Faithful and Faelan the Faithful goes down! // Your trip scratches Faelan the Faithful.	-	-
+1798552766	cmd	Astarti	29	40012	dungeon.are	fighting	80	0	fight	trip		You trip Faelan the Faithful and Faelan the Faithful goes down! // Your trip scratches Faelan the Faithful.	-	-
+1798552770	level	Astarti	30	40012	dungeon.are	29	30	T	1	60207	544	(violence)
+1798552770	got	Astarti	30	40012	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Faelan the Faithful
+1798552770	got	Astarti	30	40012	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Faelan the Faithful
+1798552770	got	Astarti	30	40012	dungeon.are	39820	a Rusted knife	weapon	30	459180	autoloot	corpse of Faelan the Faithful
+1798552770	coin	Astarti	30	40012	dungeon.are	+1	loot	autoloot	corpse of Faelan the Faithful	1196946592
+1798552770	coin	Astarti	30	40012	dungeon.are	+58	loot	(violence)	corpse of Faelan the Faithful	1196946650
+1798552772	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	dirt		But you aren't in combat!	-	-
+1798552772	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	trip		But you aren't fighting anyone!	-	-
+1798552772	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	trip		But you aren't fighting anyone!	-	-
+1798552772	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 29 (11/17 cleared), 237 min left. // The stair down is right here: go DOWN. // This run: +0.6 levels (cap 0), 1283 experience, 84 quest points.	-	+
+1798552773	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	spells		You know no spells.	-	-
+1798552773	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	practice		axe                 29%  dagger              95%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798552773	item	Astarti	30	40012	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798552773	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 65 silver coins!	-	-
+1798552773	cmd	Astarti	30	40012	dungeon.are	standing	75	0	-	open	gift	I see no gift here.	-	-
+1798552774	cmd	Astarti	30	40030	dungeon.are	standing	75	0	-	down		Found for you: a Moth-eaten jerkin. // Not an upgrade: -2% damage per round over a hauberk of Valhalla. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the 	-	+
+1798552775	cmd	Astarti	30	40030	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
