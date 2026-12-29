@@ -59239,3 +59239,9 @@
 1798584177	coin	Astarti	54	40213	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	2467454348
 1798584177	coin	Astarti	54	40213	dungeon.are	+102	loot	(violence)	corpse of a Whitish Troll	2467454450
 1798584184	cmd	Astarti	54	40203	dungeon.are	standing	84	0	-	south		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1798584185	cmd	Astarti	54	40204	dungeon.are	standing	84	0	-	south		A frozen stair going down //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.  Steps cut into the ice spiral down	-	+
+1798584186	item	Astarti	54	40204	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	obj_update
+1798584186	item	Astarti	54	40204	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798584187	cmd	Astarti	54	40204	dungeon.are	standing	85	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Yngvar the Grim! // Your backstab does UNSPEAKABLE things to Yngvar the Grim! // Your backstab does UNSPEAKABLE things to Yngvar the Grim!	-	-
+1798584192	cmd	Astarti	54	40204	dungeon.are	fighting	85	0	fight	trip		You trip Yngvar the Grim and Yngvar the Grim goes down! // Your trip scratches Yngvar the Grim.	-	-
+1798584198	cmd	Astarti	54	40204	dungeon.are	fighting	84	0	fight	dirt		Your kicked dirt misses Yngvar the Grim.	-	-
