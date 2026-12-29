@@ -41914,3 +41914,19 @@
 1798538838	cmd	Astarti	53	40117	dungeon.are	fighting	60	0	fight	kick		Your kick DISMEMBERS Hrimvald the Frozen Jarl!	-	-
 1798538841	cmd	Astarti	53	40117	dungeon.are	fighting	60	0	fight	dirt		Your kicked dirt misses Hrimvald the Frozen Jarl.	-	-
 1798538847	cmd	Astarti	53	40117	dungeon.are	fighting	60	0	fight	kick		Your kick grazes Hrimvald the Frozen Jarl.	-	-
+1798538849	cmd	Astarti	53	40117	dungeon.are	fighting	55	0	fight	kick		Your kick DISMEMBERS Hrimvald the Frozen Jarl!	-	-
+1798538852	cmd	Astarti	53	40117	dungeon.are	fighting	55	0	fight	kick		Your kick scratches Hrimvald the Frozen Jarl.	-	-
+1798538855	cmd	Astarti	53	40117	dungeon.are	fighting	55	0	fight	kick		Your kick DISMEMBERS Hrimvald the Frozen Jarl!	-	-
+1798538858	cmd	Astarti	53	40117	dungeon.are	fighting	55	0	fight	dirt		Hrimvald the Frozen Jarl is blinded by the dirt in its eyes! // Your kicked dirt scratches Hrimvald the Frozen Jarl.	-	-
+1798538862	got	Astarti	53	40117	dungeon.are	39830	Duskmantle of the Wastes	armor	53	85987836	autoloot	corpse of Hrimvald the Frozen Jarl
+1798538862	achieved	Astarti	53	40117	dungeon.are	epic-5	30	695	autoloot
+1798538862	got	Astarti	53	40117	dungeon.are	39906	a radiant ruby	treasure	36	3857112	autoloot	corpse of Hrimvald the Frozen Jarl
+1798538862	coin	Astarti	53	40117	dungeon.are	+2	loot	autoloot	corpse of Hrimvald the Frozen Jarl	779669649
+1798538862	coin	Astarti	53	40117	dungeon.are	+106	loot	(violence)	corpse of Hrimvald the Frozen Jarl	779669755
+1798538863	cmd	Astarti	53	40117	dungeon.are	standing	49	0	-	kick		You aren't fighting anyone.	-	-
+1798538864	cmd	Astarti	53	40117	dungeon.are	standing	49	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798538864	cmd	Astarti	53	40117	dungeon.are	standing	91	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 53 (19/24 cleared), 217 min left. // This run: +0.4 levels (cap 0), 7532 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798538864	item	Astarti	53	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=68 cond=100 inside=0	dungeon
+1798538864	item	Astarti	53	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
+1798538864	cmd	Astarti	53	39800	dungeon.are	standing	91	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798538864	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	dungeon	leave	You are not in a dungeon.	-	-

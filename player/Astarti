@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798538842
+LogO 1798538864
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,16 +26,16 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 38287
+Plyd 38309
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 60 994 53
-MeleeRatio 2119 994
+SkillDamage 66 995 53
+MeleeRatio 2100 995
 Scro 22
 Room 39800
-Dungeon 221 1798538635 20816 453 459
+Dungeon 0 1798538635 20816 485 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 4
@@ -43,14 +43,14 @@ DMastery fungal 2
 DMastery cave 2
 DMastery jungle 1
 DMastery bandit 1
-DMastery frost 1
+DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  516 846 1298 1454 292 412
+HMV  773 846 1298 1454 292 412
 NewGold 8663
 NewPlat 693
-NewCopp 5447
+NewCopp 5555
 NewSilv 342
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1081
+AchKills 1082
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -105,6 +105,7 @@ Achv loot-magic 1798500795
 Achv loot-rare 1798501308
 Achv loot-epic 1798501392
 Achv loot-legendary 1798513934
+Achv epic-5 1798538862
 Achv gem-first 1798501131
 Achv gem-perfect 1798511126
 Achv full-sockets 1798502593
@@ -123,10 +124,10 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 24
-AchCount dungeon-runs 19
+AchCount dungeon-runs 20
 AchCount dungeon-floors 37
-AchCount dungeon-bosses 19
-AchCount dungeon-epics 4
+AchCount dungeon-bosses 20
+AchCount dungeon-epics 5
 AchCount dungeon-legendaries 1
 AchCount gems-combined 13
 AchCount dungeon-bounties 5
@@ -134,7 +135,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798538842
+LastOut  1798538864
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,8 +146,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1333
-Exp  155244
+QuestPnts 1365
+Exp  156088
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -3242,21 +3243,6 @@ ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 53.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name embercharm amulet rare~
@@ -3443,6 +3429,38 @@ Nest 0
 Wear -1
 Lev  18
 Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name duskmantle wastes mantle epic~
+ShD  Duskmantle of the Wastes~
+Desc Duskmantle of the Wastes lies here.~
+ExtF 192
+Wear -1
+Lev  53
+Cost 85987836
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 38 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 5 19 0 0
+ExDe duskmantle wastes mantle epic provenance~ Duskmantle of the Wastes, item level 53.
+Quality: epic; made for a warrior.
+Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538862000.
+~
+End
+
+#O
+Vnum 39906
+Nest 0
+Wear -1
+Lev  36
+Cost 3857112
 Cond 100
 Repd 0
 End
