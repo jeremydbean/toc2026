@@ -55989,3 +55989,47 @@
 1798508572	cmd	Astarti	21	40080	dungeon.are	fighting	66	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
 1798508575	cmd	Astarti	21	40080	dungeon.are	fighting	79	0	fight	bash		You SLAM into Cassius the Unsleeping, and send it flying! // Your bash hits Cassius the Unsleeping.	-	-
 1798508581	cmd	Astarti	21	40080	dungeon.are	fighting	79	0	fight	bash		Your bash misses Cassius the Unsleeping. // You fall flat on your face!	-	-
+1798508587	skill	Astarti	21	40080	dungeon.are	enhanced damage	78	79	success	(violence)
+1798508589	cmd	Astarti	21	40080	dungeon.are	fighting	75	0	fight	dirt		Cassius the Unsleeping is blinded by the dirt in its eyes! // Your kicked dirt scratches Cassius the Unsleeping.	-	-
+1798508595	cmd	Astarti	21	40080	dungeon.are	fighting	70	0	fight	bash		You SLAM into Cassius the Unsleeping, and send it flying! // Your bash scratches Cassius the Unsleeping.	-	-
+1798508601	cmd	Astarti	21	40080	dungeon.are	fighting	70	0	fight	bash		You SLAM into Cassius the Unsleeping, and send it flying! // Your bash scratches Cassius the Unsleeping.	-	-
+1798508602	got	Astarti	21	40080	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Cassius the Unsleeping
+1798508602	got	Astarti	21	40080	dungeon.are	39833	a Sturdy band	armor	21	214368	autoloot	corpse of Cassius the Unsleeping
+1798508602	got	Astarti	21	40080	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Cassius the Unsleeping
+1798508602	coin	Astarti	21	40080	dungeon.are	+1	loot	autoloot	corpse of Cassius the Unsleeping	11101271
+1798508602	coin	Astarti	21	40080	dungeon.are	+42	loot	(violence)	corpse of Cassius the Unsleeping	11101313
+1798508607	cmd	Astarti	21	40080	dungeon.are	standing	70	0	-	dirt		But you aren't in combat!	-	-
+1798508607	cmd	Astarti	21	40080	dungeon.are	standing	70	0	-	bash		But you aren't fighting anyone!	-	-
+1798508607	cmd	Astarti	21	40080	dungeon.are	standing	70	0	-	bash		But you aren't fighting anyone!	-	-
+1798508607	cmd	Astarti	21	40080	dungeon.are	standing	70	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 21 (4/17 cleared), 229 min left. // The stair down is right here: go DOWN. // This run: +1.8 levels (cap 0), 4049 experience, 333 quest points.	-	+
+1798508608	cmd	Astarti	21	40090	dungeon.are	standing	70	0	-	down		Found for you: a Grim bracer. // Upgrade: +3% damage per round over an armband of the Fox. // Found for you: sabatons of Draga.	-	+
+1798508608	cmd	Astarti	21	40090	dungeon.are	standing	70	0	-	wear	'grim bracer'	You do not have that item.	-	-
+1798508609	cmd	Astarti	21	40090	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798508610	cmd	Astarti	21	40091	dungeon.are	standing	70	0	-	west		A forgotten shrine //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.  A shrine of pale	-	+
+1798508612	cmd	Astarti	21	40091	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1798508613	cmd	Astarti	21	40091	dungeon.are	standing	70	0	-	kill	foe	Your slash maims A githyanki guardian! // Your slash mauls A githyanki guardian. // Your slash wounds A githyanki guardian.	-	-
+1798508614	skill	Astarti	21	40091	dungeon.are	sword	89	90	success	(violence)
+1798508614	coin	Astarti	21	40091	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	11101314
+1798508614	coin	Astarti	21	40091	dungeon.are	+34	loot	(violence)	corpse of A githyanki guardian	11101348
+1798508616	cmd	Astarti	21	40091	dungeon.are	standing	70	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 21 (1/23 cleared), 229 min left. // Below waits Xoth Hunger at the Edge: Stoneskin. // This run: +1.8 levels (cap 0), 4149 experience, 333 quest points.	-	+
+1798508616	cmd	Astarti	21	40092	dungeon.are	standing	70	0	-	north		A pocket of whispering dark //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798508618	cmd	Astarti	21	40092	dungeon.are	standing	70	0	-	kill	foe	A Black Slayer parries your attack. // Your slash MUTILATES a Black Slayer! // Your slash mauls a Black Slayer.	-	-
+1798508620	cmd	Astarti	21	40092	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses a Black Slayer.	-	-
+1798508623	coin	Astarti	21	40092	dungeon.are	+1	loot	autoloot	corpse of a Black Slayer	11101349
+1798508623	coin	Astarti	21	40092	dungeon.are	+34	loot	(violence)	corpse of a Black Slayer	11101383
+1798508626	cmd	Astarti	21	40092	dungeon.are	standing	70	0	-	bash		But you aren't fighting anyone!	-	-
+1798508626	cmd	Astarti	21	40092	dungeon.are	standing	70	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 21 (2/23 cleared), 229 min left. // Below waits Xoth Hunger at the Edge: Stoneskin. // This run: +1.9 levels (cap 0), 4249 experience, 333 quest points.	-	+
+1798508627	cmd	Astarti	21	40093	dungeon.are	standing	70	0	-	west		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798508628	cmd	Astarti	21	40093	dungeon.are	standing	70	0	-	kill	foe	Your slash wounds A githyanki protector. // Your slash maims A githyanki protector! // Your slash *** DEMOLISHES *** A githyanki protector!	-	-
+1798508631	cmd	Astarti	21	40093	dungeon.are	fighting	70	0	fight	bash		You SLAM into A githyanki protector, and send it flying! // Your bash scratches A githyanki protector.	-	-
+1798508635	level	Astarti	22	40093	dungeon.are	21	22	W	0	49559	366	(violence)
+1798508635	coin	Astarti	22	40093	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	11101384
+1798508635	coin	Astarti	22	40093	dungeon.are	+40	loot	(violence)	corpse of A githyanki protector	11101424
+1798508636	laid	-	0	0	-	1392	herb	35	a sprig of angelica	3555	midennir_xmas.are	scatter
+1798508636	laid	-	0	0	-	1393	component	72	a minotaur's ear	4426	dresden_xmas.are	scatter
+1798508637	cmd	Astarti	22	40093	dungeon.are	standing	67	0	-	dirt		But you aren't in combat!	-	-
+1798508637	cmd	Astarti	22	40093	dungeon.are	standing	67	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 21 (3/23 cleared), 229 min left. // Below waits Xoth Hunger at the Edge: Stoneskin. // This run: +1.9 levels (cap 0), 4349 experience, 333 quest points.	-	+
+1798508637	cmd	Astarti	22	40093	dungeon.are	standing	67	0	-	spells		You know no spells.	-	-
+1798508637	cmd	Astarti	22	40093	dungeon.are	standing	67	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               90%  whip                75%  	-	+
+1798508638	cmd	Astarti	22	40094	dungeon.are	standing	67	0	-	north		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798508639	cmd	Astarti	22	40094	dungeon.are	standing	67	0	-	kill	foe	Your slash mauls An insubstantial ghost. // Your slash MASSACRES An insubstantial ghost! // Your slash devastates An insubstantial ghost!	-	-
