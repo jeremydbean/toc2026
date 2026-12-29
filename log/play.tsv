@@ -34955,3 +34955,36 @@
 1798523240	cmd	Astarti	48	40098	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
 1798523242	cmd	Astarti	48	40098	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses The Tidy Dwarf.	-	-
 1798523248	cmd	Astarti	48	40098	dungeon.are	fighting	95	0	fight	kick		Your kick scratches The Tidy Dwarf.	-	-
+1798523251	cmd	Astarti	48	40098	dungeon.are	fighting	95	0	fight	kick		Your kick hits The Tidy Dwarf.	-	-
+1798523254	cmd	Astarti	48	40098	dungeon.are	fighting	95	0	fight	kick		Your kick misses The Tidy Dwarf.	-	-
+1798523255	got	Astarti	48	40098	dungeon.are	39832	a Cracked bracer	armor	48	734688	autoloot	corpse of The Tidy Dwarf
+1798523255	coin	Astarti	48	40098	dungeon.are	+719300	loot	autoloot	corpse of The Tidy Dwarf	122678822
+1798523255	coin	Astarti	48	40098	dungeon.are	+1	loot	autoloot	corpse of The Tidy Dwarf	122678823
+1798523255	coin	Astarti	48	40098	dungeon.are	+94	loot	(violence)	corpse of The Tidy Dwarf	122678917
+1798523256	cmd	Astarti	48	40098	dungeon.are	standing	95	0	-	kick		You aren't fighting anyone.	-	-
+1798523257	cmd	Astarti	48	40098	dungeon.are	standing	95	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (6/23 cleared), 221 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +2.0 levels (cap 0), 4471 experience, 318 quest points.	-	+
+1798523257	cmd	Astarti	48	40099	dungeon.are	standing	95	0	-	north		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1798523258	cmd	Astarti	48	40099	dungeon.are	standing	95	0	-	kill	foe	An iron golem parries your attack. // Your slash devastates An iron golem! // Your slash ^^^ DESTROYS ^^^ An iron golem!	-	+
+1798523261	cmd	Astarti	48	40099	dungeon.are	fighting	95	0	fight	dirt		An iron golem is blinded by the dirt in its eyes! // Your kicked dirt scratches An iron golem.	-	-
+1798523261	got	Astarti	48	40099	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of An iron golem
+1798523261	coin	Astarti	48	40099	dungeon.are	+719300	loot	autoloot	corpse of An iron golem	123398217
+1798523261	coin	Astarti	48	40099	dungeon.are	+1	loot	autoloot	corpse of An iron golem	123398218
+1798523261	coin	Astarti	48	40099	dungeon.are	+90	loot	(violence)	corpse of An iron golem	123398308
+1798523267	cmd	Astarti	48	40099	dungeon.are	standing	95	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (7/23 cleared), 221 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +2.0 levels (cap 0), 4571 experience, 318 quest points.	-	+
+1798523267	item	Astarti	48	40099	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798523267	cmd	Astarti	48	40099	dungeon.are	standing	95	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1798523267	cmd	Astarti	48	40099	dungeon.are	standing	98	0	-	open	gift	I see no gift here.	-	-
+1798523268	cmd	Astarti	48	40100	dungeon.are	standing	98	0	-	north		A narrow ore chute //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1798523269	cmd	Astarti	48	40100	dungeon.are	standing	98	0	-	kill	foe	A Soot Gargoyle dodges your attack. // Your slash *** DEVASTATES *** A Soot Gargoyle! // Your slash DISMEMBERS A Soot Gargoyle!	-	+
+1798523272	cmd	Astarti	48	40100	dungeon.are	fighting	98	0	fight	kick		Your kick hits A Soot Gargoyle.	-	-
+1798523274	cmd	Astarti	48	40100	dungeon.are	fighting	98	0	fight	kick		Your kick scratches A Soot Gargoyle.	-	-
+1798523276	skill	Astarti	48	40100	dungeon.are	second attack	81	82	success	(violence)
+1798523277	cmd	Astarti	48	40100	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses A Soot Gargoyle.	-	-
+1798523282	coin	Astarti	48	40100	dungeon.are	+719300	loot	autoloot	corpse of A Soot Gargoyle	124117608
+1798523282	coin	Astarti	48	40100	dungeon.are	+1	loot	autoloot	corpse of A Soot Gargoyle	124117609
+1798523282	coin	Astarti	48	40100	dungeon.are	+94	loot	(violence)	corpse of A Soot Gargoyle	124117703
+1798523283	cmd	Astarti	48	40100	dungeon.are	standing	98	0	-	kick		You aren't fighting anyone.	-	-
+1798523283	cmd	Astarti	48	40100	dungeon.are	standing	98	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (8/23 cleared), 220 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +2.1 levels (cap 0), 4671 experience, 318 quest points.	-	+
+1798523284	cmd	Astarti	48	40101	dungeon.are	standing	98	0	-	east		A narrow ore chute //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1798523285	skill	Astarti	48	40101	dungeon.are	enhanced damage	96	97	success	kill
+1798523285	cmd	Astarti	48	40101	dungeon.are	standing	98	0	-	kill	foe	You have become better at enhanced damage! // Your slash === OBLITERATES === a blacksmith! // Your slash mauls a blacksmith.	-	+
