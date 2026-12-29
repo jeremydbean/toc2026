@@ -43017,3 +43017,43 @@
 1798541096	coin	Astarti	5	40064	dungeon.are	+1	loot	autoloot	corpse of the young troll	1176227372
 1798541096	coin	Astarti	5	40064	dungeon.are	+6	loot	trip	corpse of the young troll	1176227378
 1798541096	cmd	Astarti	5	40064	dungeon.are	fighting	82	38	fight	trip		You trip the young troll and the young troll goes down! // Your trip scratches the young troll. // The young troll is DEAD!!	-	+
+1798541102	cmd	Astarti	5	40064	dungeon.are	standing	77	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 4 (1/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4024 experience, 257 quest points.	-	+
+1798541102	cmd	Astarti	5	40064	dungeon.are	standing	77	0	-	spells		You know no spells.	-	-
+1798541102	cmd	Astarti	5	40064	dungeon.are	standing	77	0	-	practice		dagger              81%  whip                20%  backstab            76%   // dodge                1%  trip                76%  hide                75%   // sneak                1%  recall             100%  	-	+
+1798541103	cmd	Astarti	5	40068	dungeon.are	standing	77	0	-	east		A treacherous passage //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.  The ledge here is undercut	-	+
+1798541103	cmd	Astarti	5	40068	dungeon.are	standing	77	0	-	east		A small troll lunges into your path before you can get away! // A small troll misses you.	-	-
+1798541104	cmd	Astarti	5	40068	dungeon.are	fighting	77	0	fight	trip		You trip a small troll and a small troll goes down! // Your trip scratches a small troll.	-	-
+1798541111	got	Astarti	5	40068	dungeon.are	39830	a cape	armor	5	1020	autoloot	corpse of a small troll
+1798541111	coin	Astarti	5	40068	dungeon.are	+1	loot	autoloot	corpse of a small troll	1176227379
+1798541111	coin	Astarti	5	40068	dungeon.are	+6	loot	trip	corpse of a small troll	1176227385
+1798541111	cmd	Astarti	5	40068	dungeon.are	fighting	77	1	fight	trip		You trip a small troll and a small troll goes down! // Your trip grazes a small troll. // A small troll is DEAD!!	-	+
+1798541117	cmd	Astarti	5	40068	dungeon.are	standing	77	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 4 (2/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4124 experience, 257 quest points.	-	+
+1798541117	cmd	Astarti	5	40068	dungeon.are	standing	77	0	-	wear	cape	You wear a cape about your body.	-	-
+1798541117	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
+1798541118	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
+1798541118	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
+1798541119	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	compare	'rusted breastplate'	A) a Rusted breastplate -- Junk, item level 4 // B) the Deepdelver's harness -- Epic, item level 4 (worn) (+1 hidden) //                        A            B	-	+
+1798541120	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	compare	'sturdy longsword'	A) a Sturdy longsword -- Common, item level 4 // B) a Champion's knife of the Fox -- Magic, item level 4 (worn) //                        A            B	-	+
+1798541122	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	compare	'cracked jerkin'	A) a Cracked jerkin -- Junk, item level 3 // B) the Deepdelver's harness -- Epic, item level 4 (worn) (+1 hidden) //                        A            B	-	+
+1798541124	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	compare	'cracked gloves'	A) Cracked gloves -- Junk, item level 3 // B) Plain gauntlets -- Common, item level 4 (worn) //                        A            B	-	+
+1798541126	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798541126	item	Astarti	5	39800	dungeon.are	39823	a Rusted breastplate	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541126	item	Astarti	5	39800	dungeon.are	39832	a Moth-eaten armband	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541126	item	Astarti	5	39800	dungeon.are	39820	a Fine longsword	type=weapon level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541126	item	Astarti	5	39800	dungeon.are	39820	a Sturdy longsword	type=weapon level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541126	item	Astarti	5	39800	dungeon.are	39823	a Cracked jerkin	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541126	item	Astarti	5	39800	dungeon.are	39827	Cracked gloves	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541126	coin	Astarti	5	39800	dungeon.are	+21	other	salvage	-	1176227406
+1798541126	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 21c.	-	-
+1798541126	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	remove	'deepdelvers harness'	You stop using the Deepdelver's harness.	-	-
+1798541126	item	Astarti	5	39800	dungeon.are	39950	a chipped gloomstone	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798541126	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	socket	'chipped gloomstone' 'deepdelvers harness'	Mirabel sets a chipped gloomstone with a few quick turns of her pliers. // The Deepdelver's harness has 1 socket: //   1) a chipped gloomstone	-	-
+1798541127	cmd	Astarti	5	39800	dungeon.are	standing	77	0	-	wear	'deepdelvers harness'	You wear the Deepdelver's harness on your body.	-	-
+1798541128	cmd	Astarti	5	39800	dungeon.are	standing	76	0	-	remove	'champions knife fox'	You stop using a Champion's knife of the Fox.	-	-
+1798541128	item	Astarti	5	39800	dungeon.are	39930	a chipped topaz	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798541128	cmd	Astarti	5	39800	dungeon.are	standing	76	0	-	socket	'chipped topaz' 'champions knife fox'	Mirabel sets a chipped topaz with a few quick turns of her pliers. // A Champion's knife of the Fox has 1 socket: //   1) a chipped topaz	-	-
+1798541128	cmd	Astarti	5	39800	dungeon.are	standing	76	0	-	wear	'champions knife fox'	You wield a Champion's knife of the Fox. // You are skilled with a Champion's knife of the Fox.	-	-
+1798541131	cmd	Astarti	5	39800	dungeon.are	standing	76	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798541131	area	Astarti	5	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	397	walkto
+1798541137	coin	Astarti	5	4208	dresden_xmas.are	-750000	spent	heal	-	1175477406
+1798541137	cmd	Astarti	5	4208	dresden_xmas.are	standing	79	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
