@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-29.1"
+AP.VERSION = "2026-12-29.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -812,7 +812,8 @@ AP.defaults = {
   salvage = true,           -- salvages unworn dungeon gear in the hall
   salvage_tier = "magic",   -- highest tier to auto-salvage (junk|common|magic|rare|epic)
   climb = true,             -- progressively climb normal -&gt; hard -&gt; nightmare 1..10
-  max_deaths_per_run = 2,   -- in climb mode, this many deaths in one run = too hard
+  max_deaths_per_run = 2,   -- this many deaths in one run = too hard; recover corpse then leave
+  max_deaths_stop = 5,      -- hard circuit breaker: stop autopilot after this many deaths in one run
   split = true,             -- split crowded rooms via lure/bow pull or shove
   crowd_size = 2,           -- rooms with this many foes trigger pull/shove splitting
   stuck_after = 120,        -- seconds with no progress before a re-sweep
@@ -2303,6 +2304,32 @@ function AP:split_exit(visited_only)
   return fallback_dir, fallback_to
 end
 
+-- Find a safe adjacent room to retreat into when hurt in a room with foes.
+-- Prefers an adjacent healing/entry room, then a visited room with no known
+-- unfinished foes, then any visited room (deterministic exit order).
+function AP:retreat_exit()
+  local r = self.rooms[self.room]
+  if not r then return nil, nil end
+  local safe_dir, safe_to = nil, nil
+  local visited_dir, visited_to = nil, nil
+  for _, dir in ipairs({ "n", "e", "s", "w", "u" }) do
+    local to = r.exits and r.exits[dir]
+    if to and (r.doors[dir] == nil or r.doors[dir] == "open")
+        and (self.bad[tostring(self.room) .. ":" .. dir] or 0) &lt; 3 then
+      local kind = self.kinds and self.kinds[to]
+      if self.visited[to] and (kind == "healing" or kind == "entry") then
+        return dir, to
+      elseif self.visited[to] and not (self.unfinished_rooms and self.unfinished_rooms[to]) and not safe_dir then
+        safe_dir, safe_to = dir, to
+      elseif self.visited[to] and not visited_dir then
+        visited_dir, visited_to = dir, to
+      end
+    end
+  end
+  if safe_dir then return safe_dir, safe_to end
+  return visited_dir, visited_to
+end
+
 function AP:on_room(data)
   local num = tonumber(data.num)
   if not num then return end
@@ -2699,19 +2726,31 @@ function AP:line(text)
     end
     self.tk_needed = true
     self.tk_tries = 0
+    self.need_rest = true
     self.run_deaths = (self.run_deaths or 0) + 1
     if self:in_dungeon() or (self.left_at and self:now() - self.left_at &lt; 15) then
-      self.corpse_room = self.last_dungeon_room
+      -- Preserve the original corpse_room if we died naked on the way back to it,
+      -- so we recover our gear corpse rather than an empty one.
+      if not self.corpse_room then
+        self.corpse_room = self.last_dungeon_room
+      end
       self.run_over = false
-      if self.cfg.climb and self.run_deaths &gt;= (self.cfg.max_deaths_per_run or 2) then
+      local max_d = self.cfg.max_deaths_per_run or 2
+      if self.run_deaths &gt;= max_d then
         self.abandon_run = true
       end
     end
     self.waiting = nil
+    local hard_stop = self.cfg.max_deaths_stop or 5
+    if self.run_deaths &gt;= hard_stop then
+      self.dead = false
+      self:stop("stopping: died " .. self.run_deaths .. "x in one run — recover corpse manually to avoid a death loop.")
+      return
+    end
     if self.abandon_run then
-      self:say("died (" .. self.run_deaths .. "x this run) — too hard; recovering corpse then stepping down.")
+      self:say("died (" .. self.run_deaths .. "x this run) — too hard; resting, recovering corpse, then leaving.")
     else
-      self:say("died. Going back for the corpse.")
+      self:say("died. Returning to rest and recover the corpse.")
     end
     self:wait(3)
   elseif has(text, "You may start another in ") then
@@ -3726,6 +3765,22 @@ end
 function AP:decide(now)
   -- 1. In a fight.
   if self.fighting then
+    -- If we walked onto our corpse and an aggro foe engaged us immediately,
+    -- grab and re-wear our gear first so we don't flee or die naked.
+    if self.corpse_room and self.room == self.corpse_room then
+      self:send("get all corpse")
+      self:send("wear all")
+      self:say("corpse looted under fire.")
+      self.corpse_room = nil
+      self:wait(1.5)
+      return
+    end
+    if self.abandon_run and not self.corpse_room then
+      self:say("abandoning run: fleeing from combat to leave.")
+      self:send("flee")
+      self:wait(2)
+      return
+    end
     if self:hp_pct() &lt; self.cfg.flee_below_hp then
       self:say("hurt badly: fleeing.")
       if self.room then self.visited[self.room] = nil end
@@ -5091,11 +5146,46 @@ function AP:decide_dungeon(now)
     return
   end
 
+  -- Standing on our own corpse: grab and wear gear immediately before engaging foes or leaving.
+  if self.corpse_room and self.room == self.corpse_room then
+    self:send("get all corpse")
+    self:send("wear all")
+    self:say("corpse looted; carrying on.")
+    self.corpse_room = nil
+    self:wait(2)
+    return
+  end
+
+  -- Too many deaths in this run: once our corpse is recovered, leave immediately
+  -- rather than engaging foes again.
+  if self.abandon_run and not self.corpse_room then
+    self:say("leaving too-hard dungeon.")
+    self:send("dungeon leave")
+    self:wait(5)
+    return
+  end
+
   -- Something to fight here: split crowded rooms first (pull one with LURE
   -- or a bow from an adjacent safe room, or SHOVE an extra mob out), then
   -- open with the opener (a thief's backstab) or plain attacks.
   if self:foes_here() then
     if self.room then self.unfinished_rooms[self.room] = true end
+    -- Never initiate combat while critically hurt (e.g., right after fleeing into
+    -- an adjacent occupied room): quaff a draught or step back to a safe room to rest.
+    local too_hurt = self:hp_pct() &lt; cfg.rest_below_hp
+        or (self.need_rest and self:hp_pct() &lt; cfg.rest_until)
+    if too_hurt then
+      if self:quaff_draught(true, false) then
+        self:wait(1.5)
+        return
+      end
+      local rdir = self:retreat_exit()
+      if rdir then
+        self:say("hurt with foes here: stepping back to rest.")
+        self:step(rdir)
+        return
+      end
+    end
     local in_boss_room = self.room and self.kinds[self.room] == "boss"
     local foes = self:foe_count()
     if cfg.split and not in_boss_room and foes &gt;= (cfg.crowd_size or 2) then
@@ -5227,33 +5317,6 @@ function AP:decide_dungeon(now)
     return
   end
 
-  -- The corpse, after a death.
-  if self.corpse_room then
-    local r = self:go_to(self.corpse_room)
-    if r == true then
-      self:send("get all corpse")
-      self:send("wear all")
-      self:say("corpse looted; carrying on.")
-      self.corpse_room = nil
-      self:wait(2)
-      return
-    elseif r == nil then
-      self:send("where corpse")
-      self.corpse_room = nil
-      self:wait(2)
-      return
-    end
-    return
-  end
-
-  -- Too many deaths in climb mode: leave the dungeon after looting our corpse.
-  if self.abandon_run then
-    self:say("leaving too-hard dungeon to step down.")
-    self:send("dungeon leave")
-    self:wait(5)
-    return
-  end
-
   -- Bags full mid-dungeon: pop to town (portal or recall) to salvage/sell, then DUNGEON RETURN.
   if cfg.town_errands and self.bag_full and not self.fighting and not self.sleeping then
     self.return_to_dungeon = true
@@ -5308,6 +5371,12 @@ function AP:decide_dungeon(now)
     end
   end
 
+  -- Clear need_rest once already mended (e.g., after a heal or full-HP respawn).
+  if self.need_rest and self:hp_pct() &gt;= cfg.rest_until
+      and (not self:uses_mana() or self:mana_pct() &gt;= cfg.rest_until) then
+    self.need_rest = false
+  end
+
   -- Still hurt or drained with no draught left: mend, in the Healing Room when there is one.
   local low = self:hp_pct() &lt; cfg.rest_below_hp or self.tired or self.need_rest
       or (self:uses_mana() and self:mana_pct() &lt; cfg.rest_below_mana)
@@ -5358,6 +5427,25 @@ function AP:decide_dungeon(now)
     self:say("using " .. bsk.skill .. ".")
     self:send(bsk.cmd)
     self:wait(2)
+    return
+  end
+
+  -- Walk back to our corpse AFTER resting and re-buffing so we never corpse-run at 1 HP.
+  if self.corpse_room then
+    local r = self:go_to(self.corpse_room)
+    if r == true then
+      self:send("get all corpse")
+      self:send("wear all")
+      self:say("corpse looted; carrying on.")
+      self.corpse_room = nil
+      self:wait(2)
+      return
+    elseif r == nil then
+      self:send("where corpse")
+      self.corpse_room = nil
+      self:wait(2)
+      return
+    end
     return
   end
 

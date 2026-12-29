@@ -2503,5 +2503,94 @@ test("skills_first holds trains for skills/abilities and includes stationary cla
   yes(b.ap.errand and b.ap.errand.kind == "train", "trains stats at Dawn once all Hero gains are done")
 end)
 
+test("death recovery rests before corpse-running, loots before fighting, and never death-loops", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 4, floors = 5, rooms = {
+    { num = 40090, kind = "entry" } } })
+  b.ap.shrine_done = true
+  b.room(40090, { n = 40099 })
+  b.room(40099, { s = 40090, n = 40098 })
+  b.ap:line("You have been KILLED!!")
+  b.ap:gmcp("Dungeon.End", { run = 12, floor = 4, reason = "left" })
+  b.room(4216)
+  b.ap:gmcp("Char.Vitals", { hp = 10, maxhp = 100, mp = 50, maxmp = 50, mv = 100, maxmv = 100 })
+  b.take()
+  b.tick(4)
+  yes(has(b.take(), "dungeon return"), "returns to floor entry after death")
+
+  -- Back at floor entry at 10% HP: MUST sleep to heal BEFORE walking north to corpse_room!
+  b.ap:gmcp("Dungeon.Map", { run = 12, floor = 4, floors = 5, rooms = {
+    { num = 40090, kind = "entry" } } })
+  b.room(40090, { n = 40099 })
+  b.tick(6)
+  local s = b.take()
+  yes(has(s, "sleep"), "sleeps at entry when low HP after death instead of corpse-running at 10 HP")
+  yes(not has(s, "n"), "does not march straight into corpse_room at low HP")
+
+  -- Once mended to 100% HP, wakes and walks to corpse_room (40099).
+  b.ap:gmcp("Char.Vitals", { hp = 100, maxhp = 100, mp = 50, maxmp = 50, mv = 100, maxmv = 100 })
+  b.tick(3)
+  yes(has(b.take(), "wake"), "wakes once mended")
+  b.tick(3)
+  eq(b.take()[1], "n", "walks to corpse_room once healed")
+
+  -- Arrives in corpse_room (40099) where the Blizzard Demon is STILL standing:
+  -- MUST loot & wear corpse FIRST before attacking!
+  b.room(40099, { s = 40090, n = 40098 })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "A Blizzard Demon", npc = true } } })
+  b.tick(2)
+  s = b.take()
+  yes(has(s, "get all corpse") and has(s, "wear all"), "loots and wears corpse before fighting mob")
+  yes(not has(s, "kill foe"), "does not attack naked before looting corpse")
+  eq(b.ap.corpse_room, nil, "clears corpse_room after looting")
+end)
+
+test("death-loop protections: preserves original corpse, retreats when hurt, leaves after 2 deaths, stops at 5", function()
+  local b = bot()
+  b.ap:command("start")
+  b.ap:gmcp("Dungeon.Map", { run = 13, floor = 4, floors = 5, rooms = {
+    { num = 40090, kind = "entry" } } })
+  b.ap.shrine_done = true
+  b.room(40090, { n = 40099 })
+  b.room(40099, { s = 40090, n = 40098 })
+  b.ap:line("You have been KILLED!!")
+  eq(b.ap.corpse_room, 40099, "records original gear corpse room")
+
+  -- If we die again in another room (40098) before recovering 40099, keep 40099!
+  b.ap.dead = false
+  b.room(40098, { s = 40099 })
+  b.ap:line("You have been KILLED!!")
+  eq(b.ap.corpse_room, 40099, "preserves original gear corpse room instead of overwriting with empty corpse")
+  yes(b.ap.abandon_run, "marks run too hard after 2 deaths")
+
+  -- Loot corpse in 40099 while mob is present -> on next tick leaves instead of attacking!
+  b.ap.dead = false
+  b.room(40099, { s = 40090, n = 40098 })
+  b.ap:gmcp("Room.Chars", { chars = { { name = "A Blizzard Demon", npc = true } } })
+  b.take()
+  b.tick(4)
+  local s = b.take()
+  yes(has(s, "get all corpse") and has(s, "wear all"), "loots corpse first")
+  b.tick(3)
+  s = b.take()
+  yes(has(s, "dungeon leave"), "leaves too-hard dungeon immediately after looting corpse even with mob in room")
+  yes(not has(s, "kill foe"), "does not re-engage killer mob when abandoning run")
+
+  -- Hurt after fleeing into an occupied room: steps back to safe visited room instead of attacking!
+  b.ap.abandon_run = false
+  b.ap.need_rest = true
+  b.ap:gmcp("Char.Vitals", { hp = 15, maxhp = 100, mp = 50, maxmp = 50, mv = 100, maxmv = 100 })
+  b.tick(6)
+  s = b.take()
+  eq(s[1], "s", "retreats to safe visited room 40090 instead of attacking at 15% HP")
+  yes(not has(s, "kill foe"), "does not send kill foe at 15% HP")
+
+  -- Hard circuit breaker: 5 deaths in one run stops autopilot completely.
+  b.ap.run_deaths = 4
+  b.ap:line("You have been KILLED!!")
+  yes(not b.ap.running, "stops autopilot after 5 deaths in one run to prevent infinite death loop")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)
