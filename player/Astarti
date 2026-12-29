@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798545690
+LogO 1798545760
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 45135
+Plyd 45205
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 37 128 13
-MeleeRatio 1097 128
+SkillDamage 63 131 14
+MeleeRatio 963 131
 Scro 22
 Room 39800
 Dungeon 226 1798546679 20816 582 459
@@ -78,11 +78,11 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  329 376 423 612 225 277
+HMV  303 376 425 612 230 277
 NewGold 38
 NewPlat 1173
-NewCopp 358
-NewSilv 4040
+NewCopp 497
+NewSilv 6896
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1313
+AchKills 1318
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -140,6 +140,7 @@ Achv loot-rare 1798501308
 Achv loot-epic 1798501392
 Achv loot-legendary 1798513934
 Achv epic-5 1798538862
+Achv early-fortune 1798545695
 Achv gem-first 1798501131
 Achv gem-perfect 1798511126
 Achv full-sockets 1798502593
@@ -159,17 +160,17 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 25
 AchCount dungeon-runs 24
-AchCount dungeon-floors 45
+AchCount dungeon-floors 46
 AchCount dungeon-bosses 24
 AchCount dungeon-epics 6
-AchCount dungeon-legendaries 2
+AchCount dungeon-legendaries 3
 AchCount gems-combined 16
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798545690
+LastOut  1798545760
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -180,8 +181,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2774
-Exp  28110
+QuestPnts 2883
+Exp  28720
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -216,13 +217,13 @@ Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
+Save  -5
 Alig  0
-Hit   5
-Dam   4
-ACs 71 71 71 71
+Hit   6
+Dam   8
+ACs 77 77 77 77
 Attr 13 13 13 13 13 9
-AMod 3 10 10 3 10 0
+AMod 2 10 10 2 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Burglar~
 Pnts 2540
@@ -262,10 +263,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  14  12  -1  24          0          0
-AffD 'bless'  15  12   1  18          0          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'  16  57   0   0        128          0
+AffD 'bless'  14  11  -1  24          0          0
+AffD 'bless'  15  11   1  18          0          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'  16  59   0   0        128          0
 End
 
 #O
@@ -300,7 +301,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 100
+Cond 99
 Repd 6
 End
 
@@ -578,7 +579,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 0
-Val  0 0 115 0 0
+Val  0 0 114 0 0
 End
 
 #O
@@ -1300,7 +1301,7 @@ Nest 0
 Name rusted signet junk~
 ShD  a Rusted signet~
 Desc A Rusted signet lies here.~
-Wear 1
+Wear -1
 Lev  8
 Cost 816
 Cond 100
@@ -1615,7 +1616,7 @@ Name gloves hawk magic~
 ShD  gloves of the Hawk~
 Desc Gloves of the Hawk lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  12
 Cost 122496
 Cond 100
@@ -1817,6 +1818,65 @@ ExDe superior armband magic provenance~ a Superior armband, item level 13.
 Quality: magic; made for a thief.
 Found by Astarti on floor 1 of Sunken Crypt (run 226), 2026-12-29; serial 1798545635000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gauntlets iron choir gloves legendary~
+ShD  Gauntlets of the Iron Choir~
+Desc Gauntlets of the Iron Choir lie here.~
+ExtF 192
+Wear 9
+Lev  14
+Cost 428736
+Cond 100
+Repd 0
+AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 14 -1 2 19 0 0
+Affect -1 14 -1 1 19 0 0
+Affect -1 14 -1 2 18 0 0
+ExDe gauntlets iron choir gloves legendary provenance~ Gauntlets of the Iron Choir, item level 14.
+  "they sang when they struck."
+Quality: legendary; made for a thief.
+Found by Astarti on floor 1 of Sunken Crypt (run 226), 2026-12-29; serial 1798545695000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name lucky band draga magic~
+ShD  a Lucky band of Draga~
+Desc A Lucky band of Draga lies here.~
+ExtF 64
+Wear 1
+Lev  14
+Cost 142912
+Cond 100
+Repd 0
+Affect -1 14 -1 -1 24 0 0
+Affect -1 14 -1 1 19 0 0
+ExDe lucky band draga magic provenance~ a Lucky band of Draga, item level 14.
+Quality: magic; made for a thief.
+Found by Astarti on floor 2 of Sunken Crypt (run 226), 2026-12-29; serial 1798545746000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
