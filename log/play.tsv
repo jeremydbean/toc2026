@@ -53068,3 +53068,16 @@
 1798565703	cmd	Astarti	48	40202	dungeon.are	standing	90	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1798565703	cmd	Astarti	48	40203	dungeon.are	standing	100	0	-	south		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1798565705	cmd	Astarti	48	40202	dungeon.are	standing	100	0	-	north		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.	-	+
+1798565706	cmd	Astarti	48	40201	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1798565708	cmd	Astarti	48	40201	dungeon.are	standing	100	0	-	unlock	south	*Click*	-	-
+1798565708	cmd	Astarti	48	40201	dungeon.are	standing	100	0	-	open	south	Ok.	-	-
+1798565708	cmd	Astarti	48	40212	dungeon.are	standing	100	0	-	south		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  The floor is a // sheet of black ice, treacherous underfoot.  An iron-bound chest sits	-	+
+1798565709	cmd	Astarti	48	40212	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798565710	cmd	Astarti	48	40212	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798565710	got	Astarti	48	40212	dungeon.are	39829	a Sturdy kite shield	armor	47	719382	get	an iron-bound chest
+1798565710	coin	Astarti	48	40212	dungeon.are	+2150000	loot	get	an iron-bound chest	1259131096
+1798565710	cmd	Astarti	48	40212	dungeon.are	standing	100	0	-	get	all chest	You get a Sturdy kite shield from an iron-bound chest. // About the same as a Sound shield. // You get 215 gold coins from an iron-bound chest.	-	-
+1798565711	cmd	Astarti	48	40201	dungeon.are	standing	100	0	-	north		A cold vaulted hall //   Every sound is muffled, as if the cold swallows it.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1798565712	cmd	Astarti	48	40200	dungeon.are	standing	100	0	-	west		A frozen stair going down //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of // black ice, treacherous underfoot.  Steps cut into the ice spiral down	-	+
+1798565713	cmd	Astarti	48	40200	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Tarnwick the Gatekeeper! // Your backstab === OBLITERATES === Tarnwick the Gatekeeper! // Your backstab >>> ANNIHILATES <<< Tarnwick the Gatekeeper!	-	-
+1798565719	cmd	Astarti	48	40200	dungeon.are	fighting	97	0	fight	trip		You trip Tarnwick the Gatekeeper and Tarnwick the Gatekeeper goes down! // Your trip scratches Tarnwick the Gatekeeper.	-	-
