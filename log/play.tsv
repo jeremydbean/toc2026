@@ -40221,3 +40221,11 @@
 1798535410	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=3 picked=0 passed=3 cleared=0 rare=0 mobs_seen=16 mobs_fought=7 secs=900
 1798535411	spotted	Astarti	53	4452	dresden_xmas.are	1322	herb	48	an alfalfa sprout	27145	6	scatter	arrive
 1798535412	passed	Astarti	53	4407	dresden_xmas.are	1322	herb	48	an alfalfa sprout	27146	1	6	scatter	4452	left
+1798535423	cmd	Astarti	53	2405	dresden_xmas.are	standing	70	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798535425	cmd	Astarti	53	2405	dresden_xmas.are	standing	70	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798535427	spotted	Astarti	53	4650	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	23767	2	scatter	arrive
+1798535427	passed	Astarti	53	4652	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	23767	0	2	scatter	4650	left
+1798535429	cmd	Astarti	53	4652	dresden_xmas.are	standing	70	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // intimidating roar  3     last stand         3     bladestorm         3     	-	+
+1798535431	cmd	Astarti	53	4652	dresden_xmas.are	standing	70	0	-	gain	convert	Freddy Krugar helps you apply your practice to training	-	-
+1798535432	cmd	Astarti	53	4652	dresden_xmas.are	standing	70	0	-	practice		heroism             75%   // You have 17 practice sessions left.	-	-
+1798535435	cmd	Astarti	53	4650	dresden_xmas.are	standing	70	0	-	west		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
