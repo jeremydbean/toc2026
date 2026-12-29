@@ -47491,3 +47491,12 @@
 1798551214	cmd	Astarti	25	39800	dungeon.are	standing	91	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 25 (9/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 900 experience, 0 quest points.	-	+
 1798551215	cmd	Astarti	25	40177	dungeon.are	standing	91	0	-	dungeon	return	You step back through your portal. // A crumbling causeway //   Pale lines of frost trace patterns no hand made on every surface.  A	-	+
 1798551218	cmd	Astarti	25	40177	dungeon.are	standing	91	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798551220	got	Astarti	25	40177	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798551220	cmd	Astarti	25	40177	dungeon.are	standing	91	0	-	get	all	You get a tattered dungeon map.	-	-
+1798551221	cmd	Astarti	25	40178	dungeon.are	standing	91	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A stair of floating stones	-	+
+1798551222	cmd	Astarti	25	40178	dungeon.are	standing	90	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798551225	cmd	Astarti	25	40178	dungeon.are	standing	90	0	-	backstab	foe	Your backstab MANGLES Bregor the Watchful! // Your backstab *** DEVASTATES *** Bregor the Watchful! // Your backstab ^^^ DESTROYS ^^^ Bregor the Watchful!	-	-
+1798551231	cmd	Astarti	25	40178	dungeon.are	fighting	88	0	fight	trip		You trip Bregor the Watchful and Bregor the Watchful goes down! // Your trip scratches Bregor the Watchful.	-	-
+1798551237	cmd	Astarti	25	40178	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses Bregor the Watchful.	-	-
+1798551243	skill	Astarti	25	40178	dungeon.are	trip	86	87	mistake	trip
+1798551243	cmd	Astarti	25	40178	dungeon.are	fighting	83	0	fight	trip		Your trip misses Bregor the Watchful. // You learn from your mistakes, and your trip skill improves.	-	-
