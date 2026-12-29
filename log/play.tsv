@@ -50770,3 +50770,39 @@
 1798558271	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'sturdy bracer'	A) a Sturdy bracer -- Common, item level 38 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
 1798558272	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 38 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
 1798558274	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'duskmail robe'	A) Duskmail, a robe -- Rare, item level 38 (+1 hidden) // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798558275	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'champions leggings oak'	A) Champion's leggings of the Oak -- Magic, item level 38 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798558277	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'battleworn stiletto'	A) a Battleworn stiletto -- Junk, item level 37 // B) Ashedge, a dagger -- Rare, item level 32 (worn) //                        A            B	-	+
+1798558278	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'frayed sash'	A) a Frayed sash -- Junk, item level 37 // B) a Stout sash -- Magic, item level 39 (worn) //                        A            B	-	+
+1798558280	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'sound robe'	A) a Sound robe -- Common, item level 37 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798558281	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'sound cuff'	A) a Sound cuff -- Common, item level 37 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798558283	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'sound armguards'	A) Sound armguards -- Common, item level 37 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798558284	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'champions jerkin branani'	A) a Champion's jerkin of Branani -- Magic, item level 37 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798558286	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'cracked pendant'	A) a Cracked pendant -- Junk, item level 37 // B) a Grim torc -- Magic, item level 15 (worn) //                        A            B	-	+
+1798558287	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'rusted cape'	A) a Rusted cape -- Junk, item level 37 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798558289	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'superior girdle'	A) a Superior girdle -- Magic, item level 19 // B) a Stout sash -- Magic, item level 39 (worn) //                        A            B	-	+
+1798558290	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798558290	item	Astarti	39	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39832	a Fine armband	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39833	a Plain ring	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39825	Champion's leggings of the Oak	type=armor level=38 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39820	a Battleworn stiletto	type=weapon level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39831	a Frayed sash	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39823	a Sound robe	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39832	a Sound cuff	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39828	Sound armguards	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39823	a Champion's jerkin of Branani	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39834	a Cracked pendant	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39830	a Rusted cape	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	item	Astarti	39	39800	dungeon.are	39831	a Superior girdle	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798558290	coin	Astarti	39	39800	dungeon.are	+8183684	other	salvage	-	1235147650
+1798558290	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 8p 18g 36s 84c.	-	-
+1798558291	state	Astarti	39	39800	dungeon.are	lvl=39 hp=423/816 mana=1497/1533 mv=440/453 align=0 exp=78399 coin=1235147650 bank=0 qp=6084 prac=24 train=4 stash=1/50 remorts=1
+1798558291	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	score		| Name:      Astarti | Level:           39 | Class:     Thief | // | Played:   16 hours | Sex:           Male | Guild:     Thief | // | Age:      17 years | Race:         Human | Castle:     None |	-	+
+1798558291	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798558293	area	Astarti	39	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1354	west
+1798558293	cmd	Astarti	39	4649	dresden_xmas.are	standing	51	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798558294	cmd	Astarti	39	2401	dresden_xmas.are	standing	51	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798558295	cmd	Astarti	39	2402	dresden_xmas.are	standing	51	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798558297	cmd	Astarti	39	2415	dresden_xmas.are	standing	52	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798558298	cmd	Astarti	39	2485	dresden_xmas.are	standing	52	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798558300	cmd	Astarti	39	2494	dresden_xmas.are	standing	52	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
