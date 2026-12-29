@@ -42783,3 +42783,18 @@
 1798540817	coin	Astarti	3	40008	dungeon.are	+4	loot	(violence)	corpse of the green bat	1176227252
 1798540820	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	trip		But you aren't fighting anyone!	-	-
 1798540820	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (8/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 866 experience, 0 quest points.	-	+
+1798540820	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	wear	'cracked gloves'	You wear Cracked gloves on your hands.	-	-
+1798540821	cmd	Astarti	3	40010	dungeon.are	standing	96	0	-	south		A wide grotto //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798540821	cmd	Astarti	3	40010	dungeon.are	standing	96	0	-	south		The snake lunges into your path before you can get away! // The snake's bite misses you.	-	-
+1798540823	skill	Astarti	3	40010	dungeon.are	trip	75	76	success	trip
+1798540823	cmd	Astarti	3	40010	dungeon.are	fighting	96	0	fight	trip		You trip the snake and the snake goes down! // You have become better at trip! // Your trip scratches the snake.	-	-
+1798540827	got	Astarti	3	40010	dungeon.are	39837	a pale mana draught	potion	3	1	autoloot	corpse of the snake
+1798540827	coin	Astarti	3	40010	dungeon.are	+1	loot	autoloot	corpse of the snake	1176227253
+1798540827	coin	Astarti	3	40010	dungeon.are	+4	loot	(violence)	corpse of the snake	1176227257
+1798540830	cmd	Astarti	3	40010	dungeon.are	standing	96	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (9/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 976 experience, 0 quest points.	-	+
+1798540830	cmd	Astarti	3	40011	dungeon.are	standing	96	0	-	south		A cavern of broken columns //   A crude fire pit holds ashes that are not quite cold.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798540830	cmd	Astarti	3	40011	dungeon.are	standing	96	0	-	south		Alas, you cannot go that way.	-	-
+1798540831	cmd	Astarti	3	40011	dungeon.are	standing	96	0	-	backstab	foe	Your backstab scratches the large hobgoblin. // Your backstab scratches the large hobgoblin. // Your backstab scratches the large hobgoblin.	-	-
+1798540836	coin	Astarti	3	40011	dungeon.are	+1	loot	autoloot	corpse of the large hobgoblin	1176227258
+1798540836	coin	Astarti	3	40011	dungeon.are	+4	loot	(violence)	corpse of the large hobgoblin	1176227262
+1798540837	cmd	Astarti	3	40011	dungeon.are	standing	96	0	-	trip		But you aren't fighting anyone!	-	-
