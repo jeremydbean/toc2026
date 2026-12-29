@@ -49165,3 +49165,16 @@
 1798554204	cmd	Astarti	32	40177	dungeon.are	standing	61	0	-	east		Alas, you cannot go that way.	-	-
 1798554205	cmd	Astarti	32	40177	dungeon.are	standing	61	0	-	backstab	foe	Your backstab misses a tortured soul.	-	-
 1798554210	cmd	Astarti	32	40177	dungeon.are	fighting	58	0	fight	trip		You trip a tortured soul and a tortured soul goes down! // Your trip scratches a tortured soul.	-	-
+1798554216	cmd	Astarti	32	40177	dungeon.are	fighting	57	0	fight	dirt		A tortured soul is blinded by the dirt in its eyes! // Your kicked dirt scratches a tortured soul.	-	-
+1798554222	cmd	Astarti	32	40177	dungeon.are	fighting	57	0	fight	trip		You trip a tortured soul and a tortured soul goes down! // Your trip scratches a tortured soul.	-	-
+1798554227	coin	Astarti	32	40177	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	1209846503
+1798554227	coin	Astarti	32	40177	dungeon.are	+62	loot	(violence)	corpse of a tortured soul	1209846565
+1798554228	cmd	Astarti	32	40177	dungeon.are	standing	55	0	-	trip		But you aren't fighting anyone!	-	-
+1798554228	cmd	Astarti	32	40177	dungeon.are	standing	55	0	-	trip		But you aren't fighting anyone!	-	-
+1798554228	cmd	Astarti	32	40177	dungeon.are	standing	55	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (12/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1228 experience, 0 quest points.	-	+
+1798554228	cmd	Astarti	32	40178	dungeon.are	standing	55	0	-	north		A shard of drifting rock //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798554229	cmd	Astarti	32	40178	dungeon.are	standing	55	0	-	north		The door is closed.	-	-
+1798554230	cmd	Astarti	32	40178	dungeon.are	standing	55	0	-	shove	foe west	You shove Garrow the Gravewalker out of the room!	-	-
+1798554234	refused	Astarti	32	40178	dungeon.are	fighting	55	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554234	cmd	Astarti	32	40178	dungeon.are	fighting	55	0	fight	trip		You trip The lich-queen and The lich-queen goes down! // Your trip scratches The lich-queen.	-	-
+1798554240	cmd	Astarti	32	40178	dungeon.are	fighting	52	0	fight	dirt		Your kicked dirt misses The lich-queen.	-	-
