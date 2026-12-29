@@ -51557,3 +51557,21 @@
 1798561728	cmd	Astarti	41	40243	dungeon.are	fighting	73	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
 1798561734	cmd	Astarti	41	40243	dungeon.are	fighting	72	0	fight	dirt		The pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches The pirate.	-	-
 1798561740	cmd	Astarti	41	40243	dungeon.are	fighting	72	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798561746	skill	Astarti	41	40243	dungeon.are	trip	94	95	success	trip
+1798561746	cmd	Astarti	41	40243	dungeon.are	fighting	72	0	fight	trip		You trip The pirate and The pirate goes down! // You have become better at trip! // Your trip scratches The pirate.	-	-
+1798561751	cmd	Astarti	41	40243	dungeon.are	fighting	66	0	fight	trip		Your trip misses The pirate.	-	-
+1798561755	cmd	Astarti	41	40243	dungeon.are	fighting	66	0	fight	dirt		He's already been blinded.	-	-
+1798561755	cmd	Astarti	41	40243	dungeon.are	fighting	66	0	fight	trip		Your trip misses The pirate.	-	-
+1798561759	cmd	Astarti	41	40243	dungeon.are	fighting	66	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798561765	cmd	Astarti	41	40243	dungeon.are	fighting	63	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798561771	cmd	Astarti	41	40243	dungeon.are	fighting	62	0	fight	dirt		He's already been blinded.	-	-
+1798561771	cmd	Astarti	41	40243	dungeon.are	fighting	62	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798561771	got	Astarti	41	40243	dungeon.are	39826	Grim sabatons of Valhalla	armor	41	1255092	autoloot	corpse of The pirate
+1798561771	coin	Astarti	41	40243	dungeon.are	+1	loot	autoloot	corpse of The pirate	1238770005
+1798561771	coin	Astarti	41	40243	dungeon.are	+80	loot	(violence)	corpse of The pirate	1238770085
+1798561777	cmd	Astarti	41	40243	dungeon.are	standing	60	0	-	trip		But you aren't fighting anyone!	-	-
+1798561777	cmd	Astarti	41	40243	dungeon.are	standing	60	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (17/19 cleared), 184 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4445 experience, 179 quest points.	-	+
+1798561777	cmd	Astarti	41	40243	dungeon.are	standing	60	0	-	wear	'grim sabatons valhalla'	You stop using Grim sabatons of the Bear. // You wear Grim sabatons of Valhalla on your feet.	-	-
+1798561778	cmd	Astarti	41	40241	dungeon.are	standing	60	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A smugglers' stair going down	-	+
+1798561778	cmd	Astarti	41	40241	dungeon.are	standing	59	0	-	south		Alas, you cannot go that way.	-	-
+1798561779	cmd	Astarti	41	40241	dungeon.are	fighting	56	0	fight	kill	foe	You do the best you can!	-	-
