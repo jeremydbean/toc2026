@@ -56307,3 +56307,16 @@
 1798509072	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798509075	spotted	Astarti	23	4452	dresden_xmas.are	1322	herb	48	an alfalfa sprout	809	1	scatter	arrive
 1798509076	passed	Astarti	23	4407	dresden_xmas.are	1322	herb	48	an alfalfa sprout	810	1	1	scatter	4452	left
+1798509087	cmd	Astarti	23	2405	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 0 practices (GAIN CONVERT: 10 practices for one ses	-	+
+1798509089	cmd	Astarti	23	2405	dresden_xmas.are	standing	100	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  spear               75%   // sword               91%  whip                75%  archery              1%  	-	+
+1798509090	laid	-	0	0	-	1447	herb	43	a sprig of hyssop	1820	haven.are	scatter
+1798509091	cmd	Astarti	23	2405	dresden_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1798509091	cmd	Astarti	23	2405	dresden_xmas.are	standing	100	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  spear               75%   // sword               91%  whip                75%  archery              1%  	-	+
+1798509091	cmd	Astarti	23	2401	dresden_xmas.are	standing	100	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798509092	cmd	Astarti	23	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798509094	area	Astarti	23	39800	dungeon.are	dresden_xmas.are	dungeon.are	80	east
+1798509094	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798509095	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798509095	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798509096	area	Astarti	23	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798509096	cmd	Astarti	23	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
