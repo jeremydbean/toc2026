@@ -42942,3 +42942,45 @@
 1798540983	coin	Astarti	4	40043	dungeon.are	+2	loot	backstab	corpse of the goblin lieutenant	1176227340
 1798540983	cmd	Astarti	4	40043	dungeon.are	standing	90	2	-	backstab	foe	You have become better at backstab! // Your backstab scratches the goblin lieutenant. // Your backstab scratches the goblin lieutenant.	-	+
 1798540985	cmd	Astarti	4	40043	dungeon.are	standing	90	0	-	kill	foe	Your stab scratches the hobgoblin soldier. // Your stab scratches the hobgoblin soldier. // Your stab misses the hobgoblin soldier.	-	-
+1798540988	cmd	Astarti	4	40043	dungeon.are	fighting	90	0	fight	trip		You trip the hobgoblin soldier and the hobgoblin soldier goes down! // Your trip scratches the hobgoblin soldier.	-	-
+1798540989	got	Astarti	4	40043	dungeon.are	39820	a Fine longsword	weapon	4	4	autoloot	corpse of the hobgoblin soldier
+1798540989	coin	Astarti	4	40043	dungeon.are	+1	loot	autoloot	corpse of the hobgoblin soldier	1176227341
+1798540989	coin	Astarti	4	40043	dungeon.are	+4	loot	(violence)	corpse of the hobgoblin soldier	1176227345
+1798540994	cmd	Astarti	4	40043	dungeon.are	standing	90	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (13/23 cleared), 236 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798540994	cmd	Astarti	4	40044	dungeon.are	standing	90	0	-	west		A chamber of fallen rock //   The walls are scored with claw marks, some of them fresh.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798540994	cmd	Astarti	4	40044	dungeon.are	standing	90	0	-	west		The orc lunges into your path before you can get away! // The orc's beating misses you.	-	-
+1798540996	cmd	Astarti	4	40044	dungeon.are	fighting	90	0	fight	trip		You trip the orc and the orc goes down! // Your trip scratches the orc.	-	-
+1798540998	coin	Astarti	4	40044	dungeon.are	+1	loot	autoloot	corpse of the orc	1176227346
+1798540998	coin	Astarti	4	40044	dungeon.are	+2	loot	(violence)	corpse of the orc	1176227348
+1798541002	cmd	Astarti	4	40044	dungeon.are	standing	90	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (14/23 cleared), 236 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798541002	cmd	Astarti	4	40045	dungeon.are	standing	90	0	-	south		A low winding tunnel //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798541002	cmd	Astarti	4	40045	dungeon.are	standing	90	0	-	south		The door is closed.	-	-
+1798541003	got	Astarti	4	40045	dungeon.are	39837	a pale healing draught	potion	4	2	autoloot	corpse of the snake
+1798541003	coin	Astarti	4	40045	dungeon.are	+1	loot	autoloot	corpse of the snake	1176227349
+1798541003	coin	Astarti	4	40045	dungeon.are	+4	loot	backstab	corpse of the snake	1176227353
+1798541003	cmd	Astarti	4	40045	dungeon.are	standing	90	1	-	backstab	foe	Your backstab grazes the snake. // Your backstab grazes the snake. // The snake is DEAD!!	-	+
+1798541005	cmd	Astarti	4	40045	dungeon.are	standing	90	0	-	unlock	south	*Click*	-	-
+1798541006	cmd	Astarti	4	40045	dungeon.are	standing	90	0	-	open	south	Ok.	-	-
+1798541006	cmd	Astarti	4	40051	dungeon.are	standing	90	0	-	south		A sealed hoard-hole //   Pale fungus glows faintly in the seams of the rock.  A cold wind breathes // out of a crack too narrow to follow.  A chest sits on a ledge, half	-	+
+1798541007	cmd	Astarti	4	40051	dungeon.are	standing	90	0	-	unlock	chest	*Click*	-	-
+1798541007	cmd	Astarti	4	40051	dungeon.are	standing	90	0	-	open	chest	Ok.	-	-
+1798541008	got	Astarti	4	40051	dungeon.are	39832	a Moth-eaten armband	armor	3	3	get	an iron-bound chest
+1798541008	cmd	Astarti	4	40051	dungeon.are	standing	90	0	-	get	all chest	You get a Moth-eaten armband from an iron-bound chest. // About the same as a Rusted armband.	-	-
+1798541009	cmd	Astarti	4	40045	dungeon.are	standing	90	0	-	north		A low winding tunnel //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798541010	cmd	Astarti	4	40046	dungeon.are	standing	90	0	-	west		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  A crude fire pit // holds ashes that are not quite cold.  The ledge here is undercut and the	-	+
+1798541011	cmd	Astarti	4	40047	dungeon.are	standing	89	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A low winding tunnel	-	+
+1798541013	cmd	Astarti	4	40047	dungeon.are	standing	89	0	-	backstab	foe	Your backstab scratches a centipede. // Your backstab misses a centipede. // Your backstab grazes a centipede.	-	-
+1798541016	coin	Astarti	4	40047	dungeon.are	+1	loot	autoloot	corpse of a centipede	1176227354
+1798541016	coin	Astarti	4	40047	dungeon.are	+4	loot	(violence)	corpse of a centipede	1176227358
+1798541018	cmd	Astarti	4	40047	dungeon.are	standing	89	0	-	trip		But you aren't fighting anyone!	-	-
+1798541019	cmd	Astarti	4	40047	dungeon.are	standing	89	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (16/23 cleared), 236 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798541019	cmd	Astarti	4	40047	dungeon.are	standing	89	0	-	backstab	foe	They aren't here.	-	-
+1798541020	cmd	Astarti	4	40048	dungeon.are	standing	89	0	-	west		A low winding tunnel //   Loose stones shift underfoot, and the sound echoes away.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798541022	cmd	Astarti	4	40048	dungeon.are	standing	89	0	-	backstab	foe	Your backstab scratches the hobgoblin. // Your backstab scratches the hobgoblin. // Your backstab scratches the hobgoblin.	-	-
+1798541022	got	Astarti	4	40048	dungeon.are	39823	a Rusted breastplate	armor	4	4	autoloot	corpse of the hobgoblin
+1798541022	got	Astarti	4	40048	dungeon.are	39837	a pale healing draught	potion	4	2	autoloot	corpse of the hobgoblin
+1798541022	got	Astarti	4	40048	dungeon.are	39950	a chipped gloomstone	treasure	1	1	autoloot	corpse of the hobgoblin
+1798541022	coin	Astarti	4	40048	dungeon.are	+1	loot	autoloot	corpse of the hobgoblin	1176227359
+1798541022	coin	Astarti	4	40048	dungeon.are	+2	loot	(violence)	corpse of the hobgoblin	1176227361
+1798541029	refused	Astarti	4	40048	dungeon.are	fighting	89	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798541029	cmd	Astarti	4	40048	dungeon.are	fighting	89	0	fight	trip		You trip A hooded cobra snake and A hooded cobra snake goes down! // Your trip scratches A hooded cobra snake.	-	-

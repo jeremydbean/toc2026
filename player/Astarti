@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798540954
+LogO 1798541028
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 4
 Tru  70
-Plyd 40399
+Plyd 40473
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 13 13 4
-MeleeRatio 884 13
+SkillDamage 13 17 4
+MeleeRatio 798 17
 Scro 22
 Room 39800
 Dungeon 223 1798541937 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  198 215 203 237 186 207
+HMV  193 215 204 237 185 207
 NewGold 22
 NewPlat 1176
-NewCopp 121
+NewCopp 161
 NewSilv 72
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1149
+AchKills 1159
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -168,7 +168,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4448-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204448-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798540954
+LastOut  1798541028
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -180,7 +180,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1587
-Exp  8609
+Exp  9613
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -219,7 +219,7 @@ Save  -1
 Alig  0
 Hit   2
 Dam   1
-ACs 85 85 85 85
+ACs 84 84 84 84
 Attr 13 13 13 13 13 9
 AMod 0 10 10 2 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -240,7 +240,7 @@ Sk 5 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
 Sk 1 'aggrostab'
-Sk 75 'backstab'
+Sk 76 'backstab'
 Sk 1 'dodge'
 Sk 76 'trip'
 Sk 1 'second attack'
@@ -258,10 +258,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   3   9   1   2    2097152          0
-AffD 'bless'   2   6   1  19          0          0
-AffD 'bless'   2   6   2  18          0          0
-AffD 'sanctuary'  30  59   0   0        128          0
+AffD 'haste'   3   8   1   2    2097152          0
+AffD 'bless'   1   5   1  19          0          0
+AffD 'bless'   1   5   2  18          0          0
+AffD 'sanctuary'  30  58   0   0        128          0
 End
 
 #O
@@ -604,7 +604,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 194 0 0
+Val  0 0 193 0 0
 End
 
 #O
@@ -932,6 +932,178 @@ ExDe sturdy helm common provenance~ a Sturdy helm, item level 4.
 Quality: common; made for a thief.
 Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540945000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  4
+Cost 2
+Cond 100
+Repd 0
+Val  4 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  4
+Cost 2
+Cond 100
+Repd 0
+Val  4 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name rusted sabatons junk~
+ShD  Rusted sabatons~
+Desc Rusted sabatons lie here.~
+Wear 8
+Lev  4
+Cost 4
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 4.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540968000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  4
+Cost 2
+Cond 100
+Repd 0
+Val  4 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  4
+Cost 2
+Cond 100
+Repd 0
+Val  4 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name fine longsword common~
+ShD  a Fine longsword~
+Desc A Fine longsword lies here.~
+Wear -1
+Lev  4
+Cost 4
+Cond 100
+Repd 0
+Val  1 1 7 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine longsword common provenance~ a Fine longsword, item level 4.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540989000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  4
+Cost 2
+Cond 100
+Repd 0
+Val  4 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name moth-eaten armband junk~
+ShD  a Moth-eaten armband~
+Desc A Moth-eaten armband lies here.~
+Wear -1
+Lev  3
+Cost 3
+Cond 100
+Repd 0
+ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 3.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540906000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name rusted breastplate junk~
+ShD  a Rusted breastplate~
+Desc A Rusted breastplate lies here.~
+Wear -1
+Lev  4
+Cost 4
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe rusted breastplate junk provenance~ a Rusted breastplate, item level 4.
+Quality: junk; made for a monk.
+Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798541022000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  4
+Cost 2
+Cond 100
+Repd 0
+Val  4 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39950
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
