@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798539745
+LogO 1798539821
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 39190
+Plyd 39266
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 79 1000 54
-MeleeRatio 1917 1000
+SkillDamage 76 1000 54
+MeleeRatio 1870 1000
 Scro 22
 Room 39800
 Dungeon 222 1798540092 20816 550 459
@@ -47,10 +47,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  580 861 1174 1479 149 418
-NewGold 17220
+HMV  861 861 1180 1479 173 418
+NewGold 22952
 NewPlat 787
-NewCopp 3371
+NewCopp 3783
 NewSilv 62
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1114
+AchKills 1118
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -85,6 +85,7 @@ Achv four-denominations 1798500906
 Achv level-35 1798514820
 Achv level-45 1798521456
 Achv carry-ten-platinum 1798507560
+Achv carry-thousand-platinum 1798539787
 Achv mastered-1 1798516901
 Achv weapons-1 1798516901
 Achv repairs-1 1798504717
@@ -135,7 +136,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798539745
+LastOut  1798539821
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -234,14 +235,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   2 100  17         64          0
-AffD 'berserk'  51   2  10  19         64          0
-AffD 'berserk'  53   2  10  18         64          0
-AffD 'haste'  46  56   3   2    2097152          0
-AffD 'bless'  41   7  -6  24          0          0
-AffD 'bless'  45   7   6  18          0          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'berserk'  52   1 100  17         64          0
+AffD 'berserk'  51   1  10  19         64          0
+AffD 'berserk'  53   1  10  18         64          0
+AffD 'haste'  45  55   3   2    2097152          0
+AffD 'bless'  41   6  -6  24          0          0
+AffD 'bless'  45   6   6  18          0          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -3410,21 +3411,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39830
 Nest 0
 Name sound cloak common~
@@ -3488,18 +3474,36 @@ ExDe hauberk boar magic provenance~ a hauberk of the Boar, item level 54.
 End
 
 #O
+Vnum 39820
+Nest 0
+Name plain spear common~
+ShD  a Plain spear~
+Desc A Plain spear lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  3 5 10 11 0
+ExDe plain spear common provenance~ a Plain spear, item level 54.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of The Starless Reach (run 222), 2026-12-29; serial 1798539778000.
+~
+End
+
+#O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
 Wear -1
 Lev  54
 Cost 7300854
 Cond 100
 Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
