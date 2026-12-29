@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798513495
+LogO 1798513554
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 12940
+Plyd 12999
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 35 350 32
-MeleeRatio 1695 350
+SkillDamage 35 351 32
+MeleeRatio 1663 351
 Scro 22
 Room 39800
 Dungeon 210 1798513012 0 0 459
@@ -41,10 +41,10 @@ DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
-HMV  390 455 865 909 169 286
+HMV  455 455 869 909 184 286
 NewGold 27
 NewPlat 42
-NewCopp 823
+NewCopp 886
 NewSilv 0
 BankCP 0
 IntTime 1798500574
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 436
+AchKills 437
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -105,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798513495
+LastOut  1798513554
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -116,8 +116,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4613
-Exp  72595
+QuestPnts 4691
+Exp  72838
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -164,7 +164,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 445 909 286
-Cond 0 19 19
+Cond 0 18 18
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -185,7 +185,7 @@ Sk 75 'disarm'
 Sk 1 'heroic grip'
 Sk 76 'dodge'
 Sk 84 'enhanced damage'
-Sk 76 'kick'
+Sk 77 'kick'
 Sk 82 'parry'
 Sk 75 'rescue'
 Sk 76 'second attack'
@@ -199,13 +199,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  32   2  60  17         64          0
-AffD 'berserk'  32   2   6  19         64          0
-AffD 'berserk'  31   2   6  18         64          0
-AffD 'haste'  10  34   4   2    2097152          0
-AffD 'sanctuary'   5  34   0   0        128          0
-AffD 'haste'   0  34   1   2    2097152          0
-AffD 'sanctuary'   0  34   0   0        128          0
+AffD 'berserk'  32   1  60  17         64          0
+AffD 'berserk'  32   1   6  19         64          0
+AffD 'berserk'  31   1   6  18         64          0
+AffD 'haste'  10  59   4   2    2097152          0
+AffD 'sanctuary'   5  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1815,21 +1815,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a strong mana draught~
 Desc A strong mana draught lies here.~
@@ -1840,21 +1825,6 @@ Cond 100
 Repd 0
 Val  31 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
@@ -1957,6 +1927,27 @@ Cond 100
 Repd 0
 Val  32 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name grimcinch girdle rare~
+ShD  Grimcinch, a girdle~
+Desc Grimcinch, a girdle lies here.~
+ExtF 64
+Wear -1
+Lev  32
+Cost 1959168
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 301 -1 1 0 0 0
+Affect -1 32 -1 1 18 0 0
+ExDe grimcinch girdle rare provenance~ Grimcinch, a girdle, item level 32.
+Quality: rare; made for a thief.
+Found by Astarti on floor 2 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798513547000.
+~
 End
 
 #END
