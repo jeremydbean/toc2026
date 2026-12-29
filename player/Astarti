@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798522904
+LogO 1798522979
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 22349
+Plyd 22424
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 68 616 47
-MeleeRatio 1913 616
+SkillDamage 69 620 47
+MeleeRatio 1816 620
 Scro 22
 Room 39800
 Dungeon 215 1798523282 0 0 459
@@ -45,11 +45,11 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
-HMV  702 728 1176 1302 123 376
+HMV  519 728 1181 1302 141 376
 NewGold 20
 NewPlat 116
-NewCopp 2494
-NewSilv 17
+NewCopp 2860
+NewSilv 14403
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 703
+AchKills 707
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798522904
+LastOut  1798522979
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -137,7 +137,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7270
-Exp  107241
+Exp  107691
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -176,7 +176,7 @@ Save  -2
 Alig  0
 Hit   20
 Dam   46
-ACs 101 101 101 101
+ACs 157 157 157 157
 Attr 22 13 12 14 19 9
 AMod 4 10 10 3 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 661 1300 376
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -223,13 +223,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  47   4  90  17         64          0
-AffD 'berserk'  47   4   9  19         64          0
-AffD 'berserk'  47   4   9  18         64          0
-AffD 'stone skin'  46   0 -56  17          0          0
-AffD 'haste'  24  58   2   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  46   3  90  17         64          0
+AffD 'berserk'  47   3   9  19         64          0
+AffD 'berserk'  46   3   9  18         64          0
+AffD 'haste'  23  57   2   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
