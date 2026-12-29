@@ -33468,3 +33468,34 @@
 1798520272	cmd	Astarti	43	40164	dungeon.are	fighting	60	0	fight	kick		Your kick injures the carnivorous whale.	-	-
 1798520273	coin	Astarti	43	40164	dungeon.are	+1	loot	autoloot	corpse of the carnivorous whale	94913853
 1798520273	coin	Astarti	43	40164	dungeon.are	+80	loot	(violence)	corpse of the carnivorous whale	94913933
+1798520275	cmd	Astarti	43	40164	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1798520275	cmd	Astarti	43	40164	dungeon.are	standing	56	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 42 (3/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 344 experience, 0 quest points.	-	+
+1798520275	cmd	Astarti	43	39800	dungeon.are	standing	56	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798520278	cmd	Astarti	43	39800	dungeon.are	standing	56	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798520278	cmd	Astarti	43	39800	dungeon.are	standing	56	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798520279	cmd	Astarti	43	39800	dungeon.are	standing	56	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798520279	area	Astarti	43	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	74	walkto
+1798520285	coin	Astarti	43	4208	dresden_xmas.are	-750000	spent	heal	-	94163933
+1798520285	cmd	Astarti	43	4208	dresden_xmas.are	standing	56	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798520289	cmd	Astarti	43	4207	dresden_xmas.are	standing	56	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798520290	cmd	Astarti	43	4202	dresden_xmas.are	standing	56	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798520291	cmd	Astarti	43	4201	dresden_xmas.are	standing	56	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798520293	cmd	Astarti	43	2427	dresden_xmas.are	standing	56	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798520294	cmd	Astarti	43	2404	dresden_xmas.are	standing	56	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798520295	cmd	Astarti	43	2401	dresden_xmas.are	standing	56	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798520297	cmd	Astarti	43	4649	dresden_xmas.are	standing	56	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798520298	area	Astarti	43	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798520298	cmd	Astarti	43	39800	dungeon.are	standing	56	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798520299	cmd	Astarti	43	40164	dungeon.are	standing	56	0	-	dungeon	return	You step back through your portal. // A flooded corridor //   A broken statue lies on its side, half sunk in silt.  The water here is	-	+
+1798520303	cmd	Astarti	43	40164	dungeon.are	standing	56	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798520305	cmd	Astarti	43	40165	dungeon.are	standing	56	0	-	south		You choke and gag on noxious fumes that fill the air. // A tidal cistern //   A tide line runs along the wall well above your head.  Strands of black	-	+
+1798520306	cmd	Astarti	43	40165	dungeon.are	standing	56	0	-	kill	foe	A giant crab parries your attack. // Your slash DISEMBOWELS a giant crab! // Your slash misses a giant crab.	-	-
+1798520309	cmd	Astarti	43	40165	dungeon.are	fighting	56	0	fight	dirt		A giant crab is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant crab.	-	-
+1798520314	cmd	Astarti	43	40165	dungeon.are	fighting	56	0	fight	kick		Your kick decimates a giant crab!	-	-
+1798520315	coin	Astarti	43	40165	dungeon.are	+1	loot	autoloot	corpse of a giant crab	94163934
+1798520315	coin	Astarti	43	40165	dungeon.are	+78	loot	(violence)	corpse of a giant crab	94164012
+1798520317	cmd	Astarti	43	40165	dungeon.are	standing	54	0	-	kick		You aren't fighting anyone.	-	-
+1798520317	cmd	Astarti	43	40165	dungeon.are	standing	54	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 42 (4/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 444 experience, 0 quest points.	-	+
+1798520318	cmd	Astarti	43	40165	dungeon.are	standing	54	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798520318	cmd	Astarti	43	40166	dungeon.are	standing	89	0	-	south		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  The air is damp // and heavy, and every sound echoes.	-	+
+1798520320	cmd	Astarti	43	40166	dungeon.are	standing	89	0	-	kill	foe	Your slash mauls a shark. // Your slash scratches a shark. // Your slash MUTILATES a shark!	-	-

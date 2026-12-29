@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798520268
+LogO 1798520317
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 19713
+Plyd 19762
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 48 534 42
-MeleeRatio 1806 534
+SkillDamage 50 536 43
+MeleeRatio 1821 536
 Scro 22
 Room 39800
 Dungeon 214 1798521407 0 0 459
@@ -45,11 +45,11 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  419 693 1138 1199 122 352
-NewGold 91
+HMV  380 693 1143 1199 120 352
+NewGold 16
 NewPlat 94
-NewCopp 252
-NewSilv 36
+NewCopp 112
+NewSilv 39
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 621
+AchKills 623
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798520268
+LastOut  1798520317
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -136,9 +136,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6477
-Exp  96804
+Exp  97004
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -173,9 +173,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   15
-Dam   47
-ACs 146 146 146 146
+Hit   7
+Dam   39
+ACs 66 66 66 66
 Attr 22 13 12 14 19 9
 AMod 6 10 10 4 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 603 1197 352
-Cond 0 2 2
+Cond 0 1 1
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -221,15 +221,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  42   1   0   0          0          0
-AffD 'giant strength'  42   9   4  19          0          0
-AffD 'giant strength'  42   9   3   1          0          0
-AffD 'berserk'  42   0  80  17         64          0
-AffD 'berserk'  41   0   8  19         64          0
-AffD 'berserk'  42   0   8  18         64          0
-AffD 'haste'  32  59   2   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'giant strength'  42   8   4  19          0          0
+AffD 'giant strength'  42   8   3   1          0          0
+AffD 'haste'  32  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
