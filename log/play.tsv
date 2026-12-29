@@ -35714,3 +35714,24 @@
 1798525099	cmd	Astarti	49	40195	dungeon.are	standing	67	0	-	east		A hall of shelf fungus //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1798525099	cmd	Astarti	49	40195	dungeon.are	standing	67	0	-	east		Alas, you cannot go that way.	-	-
 1798525100	cmd	Astarti	49	40194	dungeon.are	standing	67	0	-	north		A Healing Room //   The air is warm and wet, thick with a sweet, rotten smell.  Shelf fungus // juts from the rock in tiers like the steps of a stair.  This is a healing	-	+
+1798525101	cmd	Astarti	49	40202	dungeon.are	standing	67	0	-	north		A forest of pale stalks //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798525103	cmd	Astarti	49	40192	dungeon.are	standing	67	0	-	west		A tunnel furred with mould //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798525104	cmd	Astarti	49	40192	dungeon.are	standing	67	0	-	shove	foe east	You shove The nasty, old troll out of the room!	-	-
+1798525108	cmd	Astarti	49	40192	dungeon.are	fighting	67	0	fight	kill	foe	You do the best you can!	-	-
+1798525109	cmd	Astarti	49	40192	dungeon.are	fighting	67	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798525115	cmd	Astarti	49	40192	dungeon.are	fighting	63	0	fight	kick		Your kick maims A Dwarven Miner!	-	-
+1798525117	cmd	Astarti	49	40192	dungeon.are	fighting	63	0	fight	kick		Your kick devastates A Dwarven Miner!	-	-
+1798525120	cmd	Astarti	49	40192	dungeon.are	fighting	63	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798525123	cmd	Astarti	49	40192	dungeon.are	fighting	63	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798525126	cmd	Astarti	49	40192	dungeon.are	fighting	63	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798525129	achieved	Astarti	50	40192	dungeon.are	level-50	20	580	(violence)
+1798525129	level	Astarti	50	40192	dungeon.are	49	50	W	0	112575	892	(violence)
+1798525129	coin	Astarti	50	40192	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	147774839
+1798525129	coin	Astarti	50	40192	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Miner	147774935
+1798525131	cmd	Astarti	50	40192	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
+1798525132	cmd	Astarti	50	40192	dungeon.are	standing	62	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (6/22 cleared), 234 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525132	cmd	Astarti	50	40192	dungeon.are	standing	62	0	-	spells		You know no spells.	-	-
+1798525132	cmd	Astarti	50	40192	dungeon.are	standing	62	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
+1798525132	cmd	Astarti	50	40193	dungeon.are	standing	62	0	-	west		A cave of glowing caps //   Every step raises a puff of drifting spores that glitter in the dark. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798525133	cmd	Astarti	50	40193	dungeon.are	standing	62	0	-	west		A Dwarven Miner lunges into your path before you can get away! // You block A Dwarven Miner's attack with your shield.	-	-
+1798525134	cmd	Astarti	50	40193	dungeon.are	fighting	62	0	fight	kick		Your kick DISEMBOWELS A Dwarven Miner!	-	-
