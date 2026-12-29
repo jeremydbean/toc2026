@@ -39439,3 +39439,22 @@
 1798533299	cmd	Astarti	52	40020	dungeon.are	standing	100	0	-	north		A drowned chapel //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.  A faint draught stirs along one wall.	-	+
 1798533300	cmd	Astarti	52	40020	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the kraken! // Your slash === OBLITERATES === the kraken! // The kraken parries your attack.	-	+
 1798533303	cmd	Astarti	52	40020	dungeon.are	fighting	100	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798533309	coin	Astarti	52	40020	dungeon.are	+1	loot	autoloot	corpse of the kraken	581139839
+1798533309	coin	Astarti	52	40020	dungeon.are	+96	loot	(violence)	corpse of the kraken	581139935
+1798533312	cmd	Astarti	52	40020	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798533312	cmd	Astarti	52	40020	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798533312	cmd	Astarti	52	40020	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (19/24 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2000 experience, 0 quest points.	-	+
+1798533313	cmd	Astarti	52	40021	dungeon.are	standing	100	0	-	north		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.  The	-	+
+1798533313	cmd	Astarti	52	40021	dungeon.are	standing	99	0	-	north		A koalinth lunges into your path before you can get away! // You parry a koalinth's attack.	-	-
+1798533314	cmd	Astarti	52	40021	dungeon.are	fighting	99	0	fight	kick		Your kick mauls a koalinth.	-	-
+1798533317	cmd	Astarti	52	40021	dungeon.are	fighting	99	0	fight	kick		Your kick grazes a koalinth.	-	-
+1798533320	cmd	Astarti	52	40021	dungeon.are	fighting	99	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798533326	cmd	Astarti	52	40021	dungeon.are	fighting	99	0	fight	kick		Your kick scratches a koalinth.	-	-
+1798533329	cmd	Astarti	52	40021	dungeon.are	fighting	99	0	fight	kick		Your kick hits a koalinth.	-	-
+1798533330	coin	Astarti	52	40021	dungeon.are	+1	loot	autoloot	corpse of a koalinth	581139936
+1798533330	coin	Astarti	52	40021	dungeon.are	+100	loot	(violence)	corpse of a koalinth	581140036
+1798533332	cmd	Astarti	52	40021	dungeon.are	standing	99	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (20/24 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2100 experience, 0 quest points.	-	+
+1798533332	cmd	Astarti	52	40022	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A narrow water tunnel	-	+
+1798533332	cmd	Astarti	52	40022	dungeon.are	standing	98	0	-	kill	foe	A giant crab parries your attack. // A giant crab dodges your attack. // A giant crab parries your attack.	-	-
+1798533335	cmd	Astarti	52	40022	dungeon.are	fighting	98	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798533338	cmd	Astarti	52	40022	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses a giant crab.	-	-
