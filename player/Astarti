@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798503535
+LogO 1798503581
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 2991
+Plyd 3037
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 16 89 11
-MeleeRatio 1057 89
+SkillDamage 14 92 11
+MeleeRatio 1092 92
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 130 130 0 20816 33 20816 2 0 0 20816 2974 2 3 4 3 4 1 1 9 3 1 2 150 114 -
+DRenown 130 130 0 20816 33 20816 2 0 0 20816 2974 2 3 4 3 4 1 1 9 3 1 2 150 117 -
 DMastery ember 1
 DMastery void 1
-HMV  127 168 303 358 133 160
+HMV  128 168 304 358 142 160
 NewGold 63
 NewPlat 1
-NewCopp 157
-NewSilv 3977
+NewCopp 223
+NewSilv 5660
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 115
+AchKills 118
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798503535
+LastOut  1798503581
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -102,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1195
-Exp  25463
+Exp  25807
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 158 358 160
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -178,8 +178,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  20  58   3   2    2097152          0
-AffD 'sanctuary'  20  58   0   0        128          0
+AffD 'haste'  20  57   3   2    2097152          0
+AffD 'sanctuary'  20  57   0   0        128          0
 End
 
 #O
@@ -189,7 +189,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 150 0 0
+Val  0 0 149 0 0
 End
 
 #O
@@ -976,6 +976,39 @@ Cond 100
 Repd 0
 Val  11 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound sandals common~
+ShD  Sound sandals~
+Desc Sound sandals lie here.~
+Wear -1
+Lev  11
+Cost 56144
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe sound sandals common provenance~ Sound sandals, item level 11.
+Quality: common; made for a mage.
+Found by Astarti on floor 1 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503568000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #END
