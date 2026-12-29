@@ -46229,3 +46229,19 @@
 1798548182	cmd	Astarti	19	40180	dungeon.are	standing	89	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1798548182	cmd	Astarti	19	40190	dungeon.are	standing	89	0	-	down		Found for you: an armband of the Oak. // About the same as a Superior armband. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1798548183	cmd	Astarti	19	40190	dungeon.are	standing	89	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798548185	cmd	Astarti	19	40191	dungeon.are	standing	89	0	-	west		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.  This is a healing	-	+
+1798548187	cmd	Astarti	19	40191	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
+1798548188	cmd	Astarti	19	40192	dungeon.are	standing	89	0	-	north		A chamber with no walls //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1798548189	cmd	Astarti	19	40192	dungeon.are	standing	89	0	-	backstab	foe	Your backstab mauls a wraith. // Your backstab MANGLES a wraith! // Your backstab *** DEVASTATES *** a wraith!	-	-
+1798548194	coin	Astarti	19	40192	dungeon.are	+1	loot	autoloot	corpse of a wraith	1178092330
+1798548194	coin	Astarti	19	40192	dungeon.are	+38	loot	(violence)	corpse of a wraith	1178092368
+1798548195	cmd	Astarti	19	40192	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798548195	cmd	Astarti	19	40192	dungeon.are	standing	85	0	-	dirt		But you aren't in combat!	-	-
+1798548195	cmd	Astarti	19	40192	dungeon.are	standing	85	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 19 (1/16 cleared), 237 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798548196	cmd	Astarti	19	40193	dungeon.are	standing	85	0	-	west		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798548196	cmd	Astarti	19	40193	dungeon.are	standing	85	0	-	west		Alas, you cannot go that way.	-	-
+1798548197	cmd	Astarti	19	40193	dungeon.are	standing	85	0	-	kill	foe	Your stab misses a wraith. // A wraith dodges your attack. // Your stab hits a wraith.	-	+
+1798548200	cmd	Astarti	19	40193	dungeon.are	fighting	86	0	fight	trip		You trip a wraith and a wraith goes down! // Your trip scratches a wraith.	-	-
+1798548203	got	Astarti	19	40193	dungeon.are	39831	a Superior girdle	armor	19	193952	autoloot	corpse of a wraith
+1798548203	coin	Astarti	19	40193	dungeon.are	+1	loot	autoloot	corpse of a wraith	1178092369
+1798548203	coin	Astarti	19	40193	dungeon.are	+30	loot	(violence)	corpse of a wraith	1178092399
