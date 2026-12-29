@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529223
+LogO 1798529294
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 28668
+Plyd 28739
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 66 765 51
-MeleeRatio 1305 765
+SkillDamage 66 768 51
+MeleeRatio 1296 768
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 65 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  695 812 1332 1405 194 400
+HMV  529 812 1335 1405 215 400
 NewGold 4151
 NewPlat 322
-NewCopp 2867
+NewCopp 3164
 NewSilv 20
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 852
+AchKills 855
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529223
+LastOut  1798529294
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 858
-Exp  122951
+Exp  123265
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -197,7 +197,7 @@ Sk 75 'dagger'
 Sk 75 'flail'
 Sk 75 'mace'
 Sk 75 'polearm'
-Sk 78 'shield block'
+Sk 79 'shield block'
 Sk 75 'spear'
 Sk 100 'sword'
 Sk 75 'whip'
@@ -228,14 +228,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   3 100  17         64          0
-AffD 'berserk'  51   3  10  19         64          0
-AffD 'berserk'  50   3  10  18         64          0
-AffD 'giant strength'  50   4   5  19          0          0
-AffD 'giant strength'  51   4   3   1          0          0
-AffD 'haste'  44  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  51   2 100  17         64          0
+AffD 'berserk'  51   2  10  19         64          0
+AffD 'berserk'  49   2  10  18         64          0
+AffD 'giant strength'  50   3   5  19          0          0
+AffD 'giant strength'  51   3   3   1          0          0
+AffD 'haste'  44  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -2799,6 +2799,52 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39935
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gauntlets oak magic~
+ShD  gauntlets of the Oak~
+Desc Gauntlets of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 31 13 0 0
+ExDe gauntlets oak magic provenance~ gauntlets of the Oak, item level 51.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529289000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
