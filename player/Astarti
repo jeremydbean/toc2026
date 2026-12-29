@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798516800
+LogO 1798516858
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 16245
+Plyd 16303
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 28 428 37
-MeleeRatio 1880 428
+SkillDamage 30 431 37
+MeleeRatio 1824 431
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  324 546 957 1050 105 316
+HMV  482 569 959 1050 114 316
 NewGold 41
 NewPlat 58
-NewCopp 717
+NewCopp 922
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 514
+AchKills 517
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -116,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798516800
+LastOut  1798516858
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -127,8 +127,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5387
-Exp  83412
+QuestPnts 5506
+Exp  83849
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -167,16 +167,16 @@ Save  -5
 Alig  0
 Hit   16
 Dam   33
-ACs 125 125 125 125
+ACs 130 130 130 130
 Attr 22 13 12 14 19 9
-AMod 6 10 10 7 11 0
+AMod 5 10 10 6 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 515 1041 316
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -211,15 +211,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  36   1  70  17         64          0
-AffD 'berserk'  36   1   7  19         64          0
-AffD 'berserk'  36   1   7  18         64          0
-AffD 'bless'  28  14  -4  24          0          0
-AffD 'bless'  29  14   4  18          0          0
-AffD 'haste'   0  52   4   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'haste'   0  52   1   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'berserk'  35   0  70  17         64          0
+AffD 'berserk'  36   0   7  19         64          0
+AffD 'berserk'  35   0   7  18         64          0
+AffD 'bless'  28  13  -4  24          0          0
+AffD 'bless'  29  13   4  18          0          0
+AffD 'haste'   0  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1088,7 +1088,7 @@ Name armband fox magic~
 ShD  an armband of the Fox~
 Desc An armband of the Fox lies here.~
 ExtF 64
-Wear 14
+Wear -1
 Lev  20
 Cost 408320
 Cond 100
@@ -1946,6 +1946,51 @@ ExDe morning star devota magic provenance~ a morning star of Devota, item level 
 Quality: magic; made for a cleric.
 Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516715000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name cuff oak magic~
+ShD  a cuff of the Oak~
+Desc A cuff of the Oak lies here.~
+ExtF 64
+Wear 14
+Lev  37
+Cost 1132644
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 23 13 0 0
+ExDe cuff oak magic provenance~ a cuff of the Oak, item level 37.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516805000.
+~
+End
+
+#O
+Vnum 39953
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  37
+Cost 283161
+Cond 100
+Repd 0
+Val  37 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

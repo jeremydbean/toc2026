@@ -31723,3 +31723,18 @@
 1798516830	cmd	Astarti	37	40190	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798516832	cmd	Astarti	37	40194	dungeon.are	standing	85	0	-	east		A Healing Room //   Icicles as long as spears hang from the ceiling.  Frost feathers every // surface in delicate white ferns.  This is a healing room.  Nothing is	-	+
 1798516833	cmd	Astarti	37	40194	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
+1798516835	cmd	Astarti	37	40195	dungeon.are	standing	85	0	-	north		A cave of black ice //   Every sound is muffled, as if the cold swallows it.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1798516836	cmd	Astarti	37	40195	dungeon.are	standing	85	0	-	kill	foe	The Great White Dragon dodges your attack. // Your slash injures the Great White Dragon. // Your slash *** DEVASTATES *** the Great White Dragon!	-	-
+1798516839	cmd	Astarti	37	40195	dungeon.are	fighting	85	0	fight	dirt		The Great White Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great White Dragon.	-	-
+1798516844	cmd	Astarti	37	40195	dungeon.are	fighting	83	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1798516847	cmd	Astarti	37	40195	dungeon.are	fighting	83	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1798516850	cmd	Astarti	37	40195	dungeon.are	fighting	83	0	fight	kick		Your kick misses the Great White Dragon.	-	-
+1798516853	got	Astarti	37	40195	dungeon.are	39837	a strong mana draught	potion	37	283161	autoloot	corpse of the Great White Dragon
+1798516853	coin	Astarti	37	40195	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	58419456
+1798516853	coin	Astarti	37	40195	dungeon.are	+66	loot	kick	corpse of the Great White Dragon	58419522
+1798516853	cmd	Astarti	37	40195	dungeon.are	fighting	83	2	fight	kick		Your kick maims the Great White Dragon! // The Great White Dragon is DEAD!! // You receive 100 experience points.	-	+
+1798516856	cmd	Astarti	37	40195	dungeon.are	standing	83	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 37 (1/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1651 experience, 119 quest points.	-	+
+1798516856	cmd	Astarti	37	40202	dungeon.are	standing	83	0	-	west		A frozen gallery //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frozen footprints, far too large, lead off into the dark.	-	+
+1798516856	cmd	Astarti	37	40204	dungeon.are	standing	83	0	-	west		A drift-choked corridor //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
+1798516857	cmd	Astarti	37	40204	dungeon.are	standing	83	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Whitish Troll! // A Whitish Troll parries your attack. // A Whitish Troll dodges your attack.	-	-
+1798516860	cmd	Astarti	37	40204	dungeon.are	fighting	84	0	fight	dirt		A Whitish Troll is blinded by the dirt in its eyes! // Your kicked dirt scratches a Whitish Troll.	-	-
