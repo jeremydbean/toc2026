@@ -53771,3 +53771,25 @@
 1798504164	cmd	Astarti	12	40231	dungeon.are	standing	90	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798504164	cmd	Astarti	12	40232	dungeon.are	standing	100	0	-	north		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1798504166	cmd	Astarti	12	40232	dungeon.are	standing	100	0	-	kill	foe	A roth dodges your attack. // A roth dodges your attack. // Your slash scratches a roth.	-	-
+1798504168	cmd	Astarti	12	40232	dungeon.are	fighting	100	0	fight	bash		You SLAM into a roth, and send it flying! // Your bash scratches a roth.	-	-
+1798504174	cmd	Astarti	12	40232	dungeon.are	fighting	96	0	fight	bash		You SLAM into a roth, and send it flying! // Your bash scratches a roth.	-	-
+1798504178	coin	Astarti	12	40232	dungeon.are	+61200	loot	autoloot	corpse of a roth	3461259
+1798504178	coin	Astarti	12	40232	dungeon.are	+2	loot	autoloot	corpse of a roth	3461261
+1798504178	coin	Astarti	12	40232	dungeon.are	+22	loot	(violence)	corpse of a roth	3461283
+1798504180	cmd	Astarti	12	40232	dungeon.are	standing	96	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (13/20 cleared), 228 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504180	cmd	Astarti	12	40236	dungeon.are	standing	96	0	-	east		A chamber of puffball heaps //   A slow drip feeds a pool skinned over with a scum of yellow slime. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798504181	cmd	Astarti	12	40237	dungeon.are	standing	96	0	-	east		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798504182	cmd	Astarti	12	40237	dungeon.are	standing	96	0	-	kill	foe	A drow taskmaster parries your attack. // A drow taskmaster parries your attack. // Your slash grazes a drow taskmaster.	-	-
+1798504184	cmd	Astarti	12	40237	dungeon.are	fighting	96	0	fight	bash		Your bash misses a drow taskmaster. // You fall flat on your face!	-	-
+1798504193	cmd	Astarti	12	40237	dungeon.are	fighting	93	0	fight	bash		You SLAM into a drow taskmaster, and send it flying! // Your bash scratches a drow taskmaster.	-	-
+1798504196	level	Astarti	13	40237	dungeon.are	12	13	W	0	29275	433	(violence)
+1798504196	coin	Astarti	13	40237	dungeon.are	+61200	loot	autoloot	corpse of a drow taskmaster	3522483
+1798504196	coin	Astarti	13	40237	dungeon.are	+2	loot	autoloot	corpse of a drow taskmaster	3522485
+1798504196	coin	Astarti	13	40237	dungeon.are	+22	loot	(violence)	corpse of a drow taskmaster	3522507
+1798504199	cmd	Astarti	13	40237	dungeon.are	standing	84	0	-	bash		But you aren't fighting anyone!	-	-
+1798504199	cmd	Astarti	13	40237	dungeon.are	standing	84	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (14/20 cleared), 227 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504199	cmd	Astarti	13	40237	dungeon.are	standing	84	0	-	spells		You know no spells.	-	-
+1798504200	cmd	Astarti	13	40237	dungeon.are	standing	84	0	-	practice		axe                 66%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
+1798504200	cmd	Astarti	13	40238	dungeon.are	standing	84	0	-	east		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Shelf fungus juts from the rock in tiers like the steps of a	-	+
+1798504200	cmd	Astarti	13	40238	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
+1798504201	cmd	Astarti	13	40239	dungeon.are	standing	84	0	-	south		A dripping fungal gallery //   Something has been dragged through here, leaving a trail of crushed caps. // A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
