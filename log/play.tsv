@@ -48989,3 +48989,9 @@
 1798553883	cmd	Astarti	32	4649	dresden_xmas.are	standing	64	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1798553885	area	Astarti	32	39800	dungeon.are	dresden_xmas.are	dungeon.are	82	east
 1798553885	cmd	Astarti	32	39800	dungeon.are	standing	64	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798553886	cmd	Astarti	32	39800	dungeon.are	standing	64	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798553887	cmd	Astarti	32	40160	dungeon.are	standing	64	9	-	dungeon	start	Found for you: a Keen hood of the Hawk. // Not an upgrade: -2% damage per round over Embercrown of Draga. // Found for you: Keen fist wraps.	-	+
+1798553890	cmd	Astarti	32	40160	dungeon.are	standing	64	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798553891	cmd	Astarti	32	40161	dungeon.are	standing	64	0	-	east		A pocket of whispering dark //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798553893	cmd	Astarti	32	40161	dungeon.are	standing	64	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the wraith! // Your backstab MUTILATES the wraith! // Your backstab === OBLITERATES === the wraith!	-	-
+1798553898	cmd	Astarti	32	40161	dungeon.are	fighting	64	0	fight	trip		You trip the wraith and the wraith goes down! // Your trip scratches the wraith.	-	-
