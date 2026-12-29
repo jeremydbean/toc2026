@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798504587
+LogO 1798504640
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 4043
+Plyd 4096
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 17 143 14
-MeleeRatio 1368 143
+SkillDamage 18 145 14
+MeleeRatio 1375 145
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
 DRenown 288 288 0 20816 41 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150 -
 DMastery ember 1
 DMastery void 1
-HMV  218 218 343 438 175 178
+HMV  217 218 345 438 178 178
 NewGold 97
 NewPlat 2
-NewCopp 815
+NewCopp 859
 NewSilv 18579
 BankCP 0
 IntTime 1798500574
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 169
+AchKills 171
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798504587
+LastOut  1798504640
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -102,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1644
-Exp  31640
+Exp  31846
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -150,7 +150,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 198 438 178
-Cond 0 28 28
+Cond 0 27 27
 Alias / who~
 Alias ] recall~
 Sk 67 'axe'
@@ -169,7 +169,7 @@ Sk 1 'disarm'
 Sk 1 'heroic grip'
 Sk 1 'enhanced damage'
 Sk 17 'kick'
-Sk 76 'parry'
+Sk 77 'parry'
 Sk 75 'rescue'
 Sk 1 'second attack'
 Sk 1 'despair'
@@ -180,8 +180,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  18  55   3   2    2097152          0
-AffD 'sanctuary'  17  55   0   0        128          0
+AffD 'haste'  18  54   3   2    2097152          0
+AffD 'sanctuary'  17  54   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 132 0 0
+Val  0 0 131 0 0
 End
 
 #O
