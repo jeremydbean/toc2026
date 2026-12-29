@@ -58966,3 +58966,38 @@
 1798583592	cmd	Astarti	54	39800	dungeon.are	standing	44	0	-	compare	'rusted vambraces'	A) Rusted vambraces -- Junk, item level 54 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
 1798583594	cmd	Astarti	54	39800	dungeon.are	standing	44	0	-	compare	'boots elestair'	A) boots of Elestair -- Magic, item level 54 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
 1798583596	cmd	Astarti	54	39800	dungeon.are	standing	44	0	-	compare	'jerkin draga'	A) a jerkin of Draga -- Magic, item level 54 // B) Ashhide of Breas -- Epic, item level 52 (worn) //                        A            B	-	+
+1798583597	cmd	Astarti	54	39800	dungeon.are	standing	45	0	-	compare	'plain cloak'	A) a Plain cloak -- Common, item level 54 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798583599	cmd	Astarti	54	39800	dungeon.are	standing	45	0	-	compare	'superior hood fox'	A) a Superior hood of the Fox -- Magic, item level 54 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798583600	cmd	Astarti	54	39800	dungeon.are	standing	45	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798583601	item	Astarti	54	39800	dungeon.are	39828	Sturdy armguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39834	a Frayed torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39828	Superior sleeves of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39832	a Frayed cuff	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39828	Rusted vambraces	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39826	boots of Elestair	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39823	a jerkin of Draga	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39830	a Plain cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	item	Astarti	54	39800	dungeon.are	39824	a Superior hood of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583601	coin	Astarti	54	39800	dungeon.are	+8954010	other	salvage	-	2423671151
+1798583601	cmd	Astarti	54	39800	dungeon.are	standing	45	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 8p 95g 40s 10c.	-	-
+1798583601	state	Astarti	54	39800	dungeon.are	lvl=54 hp=507/1112 mana=2086/2094 mv=558/558 align=0 exp=150703 coin=2423671151 bank=0 qp=2730 prac=53 train=1 stash=1/50 remorts=1
+1798583601	cmd	Astarti	54	39800	dungeon.are	standing	45	0	-	score		| Name:      Astarti | Level:           54 | Class:     Thief | // | Played:   23 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Human | Castle:     None |	-	+
+1798583601	cmd	Astarti	54	39800	dungeon.are	standing	45	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798583603	cmd	Astarti	54	39800	dungeon.are	standing	45	0	-	walkto	tia	You set off for Ninja master (City of Dresden), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583603	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	363	walkto
+1798583609	cmd	Astarti	54	2442	dresden_xmas.are	standing	45	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798583611	cmd	Astarti	54	2442	dresden_xmas.are	standing	45	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583617	cmd	Astarti	54	4504	dresden_xmas.are	standing	45	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 53 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798583618	cmd	Astarti	54	4504	dresden_xmas.are	standing	45	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           76%   // You have 53 practice sessions left.	-	-
+1798583620	cmd	Astarti	54	4504	dresden_xmas.are	standing	45	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583623	cmd	Astarti	54	4507	dresden_xmas.are	standing	45	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 53 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798583624	cmd	Astarti	54	4507	dresden_xmas.are	standing	45	0	-	practice		dirt kicking        88%  second attack       94%  trip               100%   // backstab            95%   // You have 53 practice sessions left.	-	-
+1798583626	cmd	Astarti	54	4507	dresden_xmas.are	standing	45	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583629	cmd	Astarti	54	4509	dresden_xmas.are	standing	45	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 53 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798583630	cmd	Astarti	54	4509	dresden_xmas.are	standing	45	0	-	practice		haggle              75%  sleight of hand     93%  dodge               88%   // You have 53 practice sessions left.	-	-
+1798583632	cmd	Astarti	54	4509	dresden_xmas.are	standing	45	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583636	cmd	Astarti	54	4505	dresden_xmas.are	standing	45	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 53 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798583637	cmd	Astarti	54	4505	dresden_xmas.are	standing	45	0	-	practice		pick lock           75%   // You have 53 practice sessions left.	-	-
+1798583640	cmd	Astarti	54	4505	dresden_xmas.are	standing	45	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583642	cmd	Astarti	54	4521	dresden_xmas.are	standing	45	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 53 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798583643	cmd	Astarti	54	4521	dresden_xmas.are	standing	45	0	-	practice		parry               95%  lore                75%   // You have 53 practice sessions left.	-	-
