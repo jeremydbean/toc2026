@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798575282
+LogO 1798575289
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 74727
+Plyd 74734
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,7 +66,7 @@ SkillDamage 306 753 52
 MeleeRatio 1872 753
 Scro 22
 Room 39800
-Dungeon 0 1798573601 20816 776 459
+Dungeon 239 1798576489 20816 776 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 4
 DMastery void 8
@@ -78,11 +78,11 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  318 998 2014 2014 544 544
-NewGold 42195
-NewPlat 1328
-NewCopp 7250
-NewSilv 4
+HMV  318 998 2014 2018 544 544
+NewGold 68
+NewPlat 1767
+NewCopp 98
+NewSilv 19
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798575282
+LastOut  1798575289
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -224,7 +224,7 @@ Hit   31
 Dam   37
 ACs 32 32 32 32
 Attr 14 13 13 21 13 9
-AMod 5 10 10 13 11 0
+AMod 5 10 11 14 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Hero of the Fourth Order~
 Pnts 2540
@@ -2247,25 +2247,6 @@ ExDe duskmail robe rare provenance~ Duskmail, a robe, item level 38.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name stout sash magic~
-ShD  a Stout sash~
-Desc A Stout sash lies here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Affect -1 39 -1 21 13 0 0
-ExDe stout sash magic provenance~ a Stout sash, item level 39.
-Quality: magic; made for a thief.
-Found by Astarti on floor 4 of Redhand Stockade (run 233), 2026-12-29; serial 1798558252000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2983,28 +2964,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name shield devota magic~
-ShD  a shield of Devota~
-Desc A shield of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-AffD 'socket' 145 -1 4 12 0 0
-AffD 'socket' 45 -1 1 4 0 0
-Affect -1 51 -1 20 12 0 0
-Affect -1 51 -1 1 4 0 0
-ExDe shield devota magic provenance~ a shield of Devota, item level 51.
-Quality: magic; made for a mage.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798569454000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name gravewardens grips set epic~
@@ -3057,16 +3016,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #O
@@ -3219,44 +3168,6 @@ ExDe bracer boar magic provenance~ a bracer of the Boar, item level 52.
 End
 
 #O
-Vnum 39824
-Nest 0
-Name battleworn circlet junk~
-ShD  a Battleworn circlet~
-Desc A Battleworn circlet lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn circlet junk provenance~ a Battleworn circlet, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798572708000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name superior legguards sage magic~
-ShD  Superior legguards of the Sage~
-Desc Superior legguards of the Sage lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 52 -1 2 3 0 0
-ExDe superior legguards sage magic provenance~ Superior legguards of the Sage, item level 52.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798572735000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3272,25 +3183,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sturdy robe common~
-ShD  a Sturdy robe~
-Desc A Sturdy robe lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy robe common provenance~ a Sturdy robe, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573094000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3303,61 +3195,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573129000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573234000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine vambraces common~
-ShD  Fine vambraces~
-Desc Fine vambraces lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine vambraces common provenance~ Fine vambraces, item level 52.
-Quality: common; made for a cleric.
-Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573453000.
-~
 End
 
 #O
@@ -3372,8 +3209,9 @@ Lev  52
 Cost 56243616
 Cond 100
 Repd 0
+AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
 AffD 'socket' 305 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 52 -1 3 18 0 0
 Affect -1 52 -1 4 19 0 0
 Affect -1 52 -1 3 18 0 0
@@ -3396,24 +3234,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name moth-eaten girdle junk~
-ShD  a Moth-eaten girdle~
-Desc A Moth-eaten girdle lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe moth-eaten girdle junk provenance~ a Moth-eaten girdle, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573534000.
-~
 End
 
 #O
@@ -3453,25 +3273,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name fine legguards common~
-ShD  Fine legguards~
-Desc Fine legguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine legguards common provenance~ Fine legguards, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573825000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3529,66 +3330,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name keen vambraces valhalla magic~
-ShD  Keen vambraces of Valhalla~
-Desc Keen vambraces of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 52 -1 2 18 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe keen vambraces valhalla magic provenance~ Keen vambraces of Valhalla, item level 52.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573934000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name rusted dirk junk~
-ShD  a Rusted dirk~
-Desc A Rusted dirk lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  2 5 6 2 0
-ExDe rusted dirk junk provenance~ a Rusted dirk, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573973000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name keen legguards magic~
-ShD  Keen legguards~
-Desc Keen legguards lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 3 18 0 0
-ExDe keen legguards magic provenance~ Keen legguards, item level 52.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798574006000.
-~
 End
 
 #O
@@ -3613,32 +3354,13 @@ Lev  52
 Cost 28121808
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 25 -1 1 2 0 0
 Affect -1 52 -1 -11 17 0 0
 Affect -1 52 -1 2 19 0 0
 Affect -1 52 -1 2 18 0 0
 ExDe warding belt valhalla magic provenance~ a Warding belt of Valhalla, item level 52.
 Quality: magic; made for a thief.
 Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573454001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name champions knife magic~
-ShD  a Champion's knife~
-Desc A Champion's knife lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  2 5 11 2 0
-ExDe champions knife magic provenance~ a Champion's knife, item level 52.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573454000.
 ~
 End
 
@@ -3681,60 +3403,6 @@ ExDe stormcoil band rare provenance~ Stormcoil, a band, item level 52.
 End
 
 #O
-Vnum 39832
-Nest 0
-Name battleworn cuff junk~
-ShD  a Battleworn cuff~
-Desc A Battleworn cuff lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe battleworn cuff junk provenance~ a Battleworn cuff, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 4 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798574651000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine breastplate common~
-ShD  a Fine breastplate~
-Desc A Fine breastplate lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe fine breastplate common provenance~ a Fine breastplate, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798574678000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine legguards common~
-ShD  Fine legguards~
-Desc Fine legguards lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine legguards common provenance~ Fine legguards, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798574808000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3777,45 +3445,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards valhalla magic~
-ShD  armguards of Valhalla~
-Desc Armguards of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 19 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe armguards valhalla magic provenance~ armguards of Valhalla, item level 52.
-Quality: magic; made for a monk.
-Found by Astarti on floor 4 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798575054000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy breastplate common~
-ShD  a Sturdy breastplate~
-Desc A Sturdy breastplate lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798575246000.
-~
 End
 
 #O
