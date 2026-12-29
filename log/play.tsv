@@ -30230,3 +30230,14 @@
 1798513717	laid	-	0	0	-	2022	component	72	a minotaur's ear	29038	korzath1.are	scatter
 1798513719	cmd	Astarti	32	40260	dungeon.are	fighting	96	0	fight	kick		Your kick scratches The ravening beast.	-	-
 1798513722	cmd	Astarti	32	40260	dungeon.are	fighting	96	0	fight	kick		Your kick grazes The ravening beast.	-	-
+1798513725	cmd	Astarti	32	40260	dungeon.are	fighting	93	0	fight	dirt		The ravening beast is blinded by the dirt in its eyes! // Your kicked dirt scratches The ravening beast.	-	-
+1798513731	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick misses The ravening beast.	-	-
+1798513733	skill	Astarti	32	40260	dungeon.are	dodge	76	77	success	(violence)
+1798513733	coin	Astarti	32	40260	dungeon.are	+1	loot	autoloot	corpse of The ravening beast	42271259
+1798513733	coin	Astarti	32	40260	dungeon.are	+58	loot	(violence)	corpse of The ravening beast	42271317
+1798513733	cmd	Astarti	32	40260	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798513734	cmd	Astarti	32	40260	dungeon.are	standing	91	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 32 (2/19 cleared), 208 min left. // Below waits Mother Venom High Priestess of the Fang: Extra Strong. // This run: +1.2 levels (cap 0), 2691 experience, 202 quest points.	-	+
+1798513734	cmd	Astarti	32	40260	dungeon.are	standing	91	0	-	kill	foe	The Warrior-Priest dodges your attack. // The Warrior-Priest parries your attack. // The Warrior-Priest parries your attack.	-	+
+1798513737	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick hits the Warrior-Priest.	-	-
+1798513740	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick misses the Warrior-Priest.	-	-
+1798513742	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	dirt		The Warrior-Priest is blinded by the dirt in its eyes! // Your kicked dirt scratches the Warrior-Priest.	-	-
