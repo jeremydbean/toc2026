@@ -37942,3 +37942,12 @@
 1798529930	cmd	Astarti	52	40160	dungeon.are	standing	100	17	-	dungeon	start	Found for you: a Sturdy ring. // Not an upgrade: -1% damage per round over a Grim band of the Oak. // Found for you: a Plain breastplate.	-	+
 1798529933	cmd	Astarti	52	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798529935	cmd	Astarti	52	40162	dungeon.are	standing	100	0	-	east		A crooked stair landing //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798529937	cmd	Astarti	52	40162	dungeon.are	standing	100	0	-	kill	foe	An ominous mummy dodges your attack. // An ominous mummy parries your attack. // An ominous mummy dodges your attack.	-	-
+1798529939	cmd	Astarti	52	40162	dungeon.are	fighting	100	0	fight	dirt		An ominous mummy is blinded by the dirt in its eyes! // Your kicked dirt scratches An ominous mummy.	-	-
+1798529945	cmd	Astarti	52	40162	dungeon.are	fighting	95	0	fight	kick		Your kick maims An ominous mummy!	-	-
+1798529948	cmd	Astarti	52	40162	dungeon.are	fighting	95	0	fight	kick		Your kick hits An ominous mummy.	-	-
+1798529951	cmd	Astarti	52	40162	dungeon.are	fighting	96	0	fight	kick		Your kick hits An ominous mummy.	-	-
+1798529953	cmd	Astarti	52	40162	dungeon.are	fighting	96	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798529956	got	Astarti	52	40162	dungeon.are	39821	a Sturdy glaive	weapon	52	14060904	autoloot	corpse of An ominous mummy
+1798529956	coin	Astarti	52	40162	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	415579690
+1798529956	coin	Astarti	52	40162	dungeon.are	+96	loot	(violence)	corpse of An ominous mummy	415579786

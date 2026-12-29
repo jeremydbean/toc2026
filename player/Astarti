@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529930
+LogO 1798529950
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 29375
+Plyd 29395
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -46,7 +46,7 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  835 835 1431 1431 249 406
+HMV  807 835 1431 1431 274 406
 NewGold 57
 NewPlat 415
 NewCopp 89
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529930
+LastOut  1798529950
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -144,7 +144,7 @@ SesQuest 0
 QuestPnts 908
 Exp  125262
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   23
-Dam   51
-ACs 170 170 170 170
+Hit   13
+Dam   41
+ACs 70 70 70 70
 Attr 22 13 12 16 19 9
 AMod 7 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -228,12 +228,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  50   0 100  17         64          0
-AffD 'berserk'  49   0  10  19         64          0
-AffD 'berserk'  51   0  10  18         64          0
-AffD 'haste'  42  44   3   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'haste'  42  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
