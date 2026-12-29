@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798504685
+LogO 1798504810
 Vers 4
 Prom ~
 Race dwarf~
@@ -14,7 +14,7 @@ PsiGrant 0
 PsiSpec ~
 PsiKnown ~
 FeatUsed 370
-FeatHint 808
+FeatHint 936
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 2
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 4141
+Plyd 4266
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 146 14
-MeleeRatio 1361 146
+SkillDamage 18 148 14
+MeleeRatio 1389 148
 Scro 22
 Room 39800
-Dungeon 0 1798504602 0 0 814
+Dungeon 204 1798505973 0 0 814
 DRenown 298 298 0 20816 51 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150 -
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  198 228 345 438 178 178
-NewGold 97
-NewPlat 2
-NewCopp 886
-NewSilv 18579
+HMV  185 224 351 438 123 178
+NewGold 3
+NewPlat 5
+NewCopp 138
+NewSilv 74
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 172
+AchKills 174
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -66,6 +66,7 @@ Achv hundred-kills 1798502859
 Achv visit-mud-school 1798500551
 Achv carry-one-platinum 1798500906
 Achv four-denominations 1798500906
+Achv repairs-1 1798504717
 Achv wings-of-mercy 1798500638
 Achv dungeon-first 1798501566
 Achv boss-first 1798501566
@@ -83,16 +84,18 @@ Achv theme-void 1798503126
 Achv bounty-first 1798501131
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
+AchCount repairs 7
 AchCount dungeon-runs 3
 AchCount dungeon-floors 7
 AchCount dungeon-bosses 3
 AchCount dungeon-epics 2
+AchCount gems-combined 2
 AchCount dungeon-bounties 4
 AchSet areas 246530360 1103516333 1674073230 ~
-AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
+AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798504685
+LastOut  1798504810
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -104,7 +107,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1860
-Exp  32477
+Exp  32677
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -134,8 +137,6 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 12
-Trai 4
 Tutorial 1 1820479
 TutSchool 1
 HeraldPamphlet 1
@@ -143,16 +144,16 @@ Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 55 55 55 56
+ACs 52 52 52 52
 Attr 17 13 12 12 15 9
-AMod 4 10 10 4 11 0
+AMod 5 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Mercenary~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 198 438 178
-Cond 0 27 27
+Cond 0 25 25
 Alias / who~
 Alias ] recall~
 Sk 67 'axe'
@@ -167,7 +168,8 @@ Sk 75 'whip'
 Sk 1 'archery'
 Sk 78 'bash'
 Sk 1 'berserk'
-Sk 1 'disarm'
+Sk 75 'dirt kicking'
+Sk 61 'disarm'
 Sk 1 'heroic grip'
 Sk 1 'enhanced damage'
 Sk 17 'kick'
@@ -182,8 +184,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  18  54   3   2    2097152          0
-AffD 'sanctuary'  17  54   0   0        128          0
+AffD 'haste'  18  60   3   2    2097152          0
+AffD 'sanctuary'  16  60   0   0        128          0
 End
 
 #O
@@ -191,9 +193,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 99
-Repd 0
-Val  0 0 131 0 0
+Cond 100
+Repd 1
+Val  0 0 129 0 0
 End
 
 #O
@@ -201,17 +203,17 @@ Vnum 3703
 Nest 0
 Wear -1
 Cost 0
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
 Vnum 3704
 Nest 0
-Wear 11
+Wear -1
 Cost 0
-Cond 98
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -219,8 +221,8 @@ Vnum 3702
 Nest 0
 Wear -1
 Cost 0
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -228,8 +230,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -246,8 +248,8 @@ Vnum 3138
 Nest 0
 Wear -1
 Cost 48
-Cond 90
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -297,7 +299,7 @@ Name stout circlet breas magic~
 ShD  a Stout circlet of Breas~
 Desc A Stout circlet of Breas lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  5
 Cost 1020
 Cond 100
@@ -324,24 +326,6 @@ Cond 100
 Repd 0
 Val  5 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound boots common~
-ShD  Sound boots~
-Desc Sound boots lie here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound boots common provenance~ Sound boots, item level 5.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Ember Deep (run 201), 2026-12-28; serial 1798501108000.
-~
 End
 
 #O
@@ -444,13 +428,13 @@ Name embercrown draga helm epic~
 ShD  Embercrown of Draga~
 Desc Embercrown of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 6
 Lev  6
 Cost 3672
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 AffD 'socket' 324 -1 -1 0 0 0
 ExDe embercrown draga helm epic provenance~ Embercrown of Draga, item level 6.
 Quality: epic; made for a warrior.
@@ -781,24 +765,6 @@ ExDe belt magic provenance~ a belt, item level 9.
 End
 
 #O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  10
-Cost 51040
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain gloves common provenance~ Plain gloves, item level 10.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502787000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -839,45 +805,23 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39829
 Nest 0
 Name ashward buckler rare~
 ShD  Ashward, a buckler~
 Desc Ashward, a buckler lies here.~
-ExtF 67108928
-Wear -1
+ExtF 64
+Wear 11
 Lev  11
 Cost 224576
-Cond 0
-Repd 0
-ArmorLost 1 1 1 1
-Val  -1 -1 -1 -1 0
+Cond 100
+Repd 1
 AffD 'socket' 312 -1 7 0 0 0
 Affect -1 11 -1 -3 17 0 0
 ExDe ashward buckler rare provenance~ Ashward, a buckler, item level 11.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798503126000.
 ~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -993,24 +937,6 @@ ExDe doomcrown coif rare provenance~ Doomcrown, a coif, item level 12.
 End
 
 #O
-Vnum 39830
-Nest 0
-Name cracked cloak junk~
-ShD  a Cracked cloak~
-Desc A Cracked cloak lies here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe cracked cloak junk provenance~ a Cracked cloak, item level 12.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503793000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1026,42 +952,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name cracked belt junk~
-ShD  a Cracked belt~
-Desc A Cracked belt lies here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-ExDe cracked belt junk provenance~ a Cracked belt, item level 12.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504124000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain robe common~
-ShD  a Plain robe~
-Desc A Plain robe lies here.~
-Wear -1
-Lev  12
-Cost 61248
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain robe common provenance~ a Plain robe, item level 12.
-Quality: common; made for a mage.
-Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504160000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1074,54 +964,6 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe fine gloves common provenance~ Fine gloves, item level 13.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504223000.
-~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #O
@@ -1173,30 +1015,11 @@ Cost 66352
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 112 -1 1 13 0 0
+AffD 'socket' 12 -1 1 1 0 0
 ExDe plain sandals common provenance~ Plain sandals, item level 13.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504313000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name signet magic~
-ShD  a signet~
-Desc A signet lies here.~
-ExtF 64
-Wear -1
-Lev  13
-Cost 132704
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe signet magic provenance~ a signet, item level 13.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504403000.
 ~
 End
 
@@ -1217,62 +1040,6 @@ Affect -1 13 -1 -3 17 0 0
 ExDe warding gauntlets magic provenance~ Warding gauntlets, item level 13.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504430000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name helm hawk magic~
-ShD  a helm of the Hawk~
-Desc A helm of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  13
-Cost 132704
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 13 -1 1 18 0 0
-ExDe helm hawk magic provenance~ a helm of the Hawk, item level 13.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504481000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name moth-eaten sleeves junk~
-ShD  Moth-eaten sleeves~
-Desc Moth-eaten sleeves lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe moth-eaten sleeves junk provenance~ Moth-eaten sleeves, item level 13.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504511000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 13.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504315001.
 ~
 End
 
@@ -1311,16 +1078,6 @@ ExDe cloak oak magic provenance~ a cloak of the Oak, item level 14.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504683000.
 ~
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
 End
 
 #END

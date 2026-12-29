@@ -54075,3 +54075,139 @@
 1798504685	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798504690	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 13 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
 1798504691	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'moth-eaten sleeves'	A) Moth-eaten sleeves -- Junk, item level 13 // B) Stormbrace vambraces -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
+1798504693	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'helm hawk'	A) a helm of the Hawk -- Magic, item level 13 // B) a Stout circlet of Breas -- Magic, item level 5 (worn) //                        A            B	-	+
+1798504694	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	signet	A) a signet -- Magic, item level 13 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798504696	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 13 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
+1798504697	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'plain robe'	A) a Plain robe -- Common, item level 12 // B) a Plain robe -- Common, item level 9 (worn) //                        A            B	-	+
+1798504699	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'cracked belt'	A) a Cracked belt -- Junk, item level 12 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
+1798504700	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 10 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
+1798504702	cmd	Astarti	14	39800	dungeon.are	standing	86	0	-	compare	'sound boots'	A) Sound boots -- Common, item level 5 // B) Plain sandals -- Common, item level 13 (worn) //                        A            B	-	+
+1798504703	laid	-	0	0	-	1366	component	73	a roper's tentacle	29541	lud.are	scatter
+1798504703	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798504704	item	Astarti	14	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39828	Moth-eaten sleeves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39824	a helm of the Hawk	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39833	a signet	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39827	Fine gloves	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39823	a Plain robe	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39831	a Cracked belt	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39830	a Cracked cloak	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39827	Plain gloves	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	item	Astarti	14	39800	dungeon.are	39826	Sound boots	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504704	coin	Astarti	14	39800	dungeon.are	+699758	other	salvage	-	5528544
+1798504704	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 69g 97s 58c.	-	-
+1798504704	coin	Astarti	14	39800	dungeon.are	-246216	spent	combine	-	5282328
+1798504704	item	Astarti	14	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798504704	item	Astarti	14	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798504704	item	Astarti	14	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798504704	item	Astarti	14	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798504704	item	Astarti	14	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798504704	got	Astarti	14	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1798504704	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	combine	all ruby	You pay Mirabel 24g 62s 16c, and she works down the tray: //   3 chipped rubies into a flawed ruby //   3 flawed rubies into a cut ruby	-	-
+1798504705	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	remove	'plain sandals'	You stop using Plain sandals.	-	-
+1798504705	item	Astarti	14	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798504705	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	socket	'cut ruby' 'plain sandals'	Mirabel sets a cut ruby with a few quick turns of her pliers. // Plain sandals has 1 socket: //   1) a cut ruby	-	-
+1798504705	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	wear	'plain sandals'	You wear Plain sandals on your feet.	-	-
+1798504707	state	Astarti	14	39800	dungeon.are	lvl=14 hp=205/229 mana=348/438 mv=178/178 align=0 exp=32477 coin=5282328 bank=0 qp=1860 prac=12 train=4 stash=0/50 remorts=0
+1798504707	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	score		| Name:      Astarti | Level:         14 | Class:     Warrior | // | Played:    1 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798504707	cmd	Astarti	14	39800	dungeon.are	standing	89	0	-	practice		axe                 67%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
+1798504709	area	Astarti	14	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	671	west
+1798504709	cmd	Astarti	14	4649	dresden_xmas.are	standing	89	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798504711	rare-seen	Astarti	14	2401	dresden_xmas.are	hermie	98	894	arrive
+1798504711	cmd	Astarti	14	2401	dresden_xmas.are	standing	89	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798504712	rare-passed	Astarti	14	2402	dresden_xmas.are	hermie	98	894	1	left
+1798504712	cmd	Astarti	14	2402	dresden_xmas.are	standing	89	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798504713	cmd	Astarti	14	2415	dresden_xmas.are	standing	89	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798504714	cmd	Astarti	14	2485	dresden_xmas.are	standing	89	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798504716	cmd	Astarti	14	2494	dresden_xmas.are	standing	89	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-10	spent	repair	-	5282318
+1798504717	achieved	Astarti	14	2494	dresden_xmas.are	repairs-1	5	245	repair
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=3138 cond=90 ac=20/20/0/0 -> cond=100 ac=20/20/0/0 cost=10
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-10	spent	repair	-	5282308
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-10	spent	repair	-	5282298
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=3702 cond=99 ac=1/1/6/3 -> cond=100 ac=1/1/6/3 cost=10
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-10	spent	repair	-	5282288
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=3704 cond=98 ac=1/1/1/0 -> cond=100 ac=1/1/1/0 cost=10
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-10	spent	repair	-	5282278
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=3703 cond=99 ac=1/1/1/0 -> cond=100 ac=1/1/1/0 cost=10
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-10	spent	repair	-	5282268
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=3716 cond=99 ac=0/0/130/0 -> cond=100 ac=0/0/130/0 cost=10
+1798504717	coin	Astarti	14	2494	dresden_xmas.are	-244778	spent	repair	-	5037490
+1798504717	outcome	Astarti	14	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=0 ac=-1/-1/-1/-1 -> cond=100 ac=0/0/0/0 cost=244778
+1798504717	cmd	Astarti	14	2494	dresden_xmas.are	standing	89	0	-	repair	all	                    ACHIEVEMENT EARNED // Good as New I  +5 points // Pay to have a damaged item repaired.	success:-	+
+1798504717	cmd	Astarti	14	2494	dresden_xmas.are	standing	89	0	-	wear	upgrade	You stop using a sub issue shield. // You wear Ashward, a buckler as a shield. // You stop using a Stout circlet of Breas.	-	+
+1798504718	cmd	Astarti	14	2485	dresden_xmas.are	standing	91	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798504720	cmd	Astarti	14	2415	dresden_xmas.are	standing	91	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798504721	cmd	Astarti	14	2402	dresden_xmas.are	standing	91	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798504722	cmd	Astarti	14	2401	dresden_xmas.are	standing	91	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798504723	cmd	Astarti	14	4649	dresden_xmas.are	standing	91	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798504725	area	Astarti	14	39800	dungeon.are	dresden_xmas.are	dungeon.are	16	east
+1798504725	cmd	Astarti	14	39800	dungeon.are	standing	91	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798504726	cmd	Astarti	14	39800	dungeon.are	standing	91	0	-	compare	'stout circlet breas'	A) a Stout circlet of Breas -- Magic, item level 5 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798504727	cmd	Astarti	14	39800	dungeon.are	standing	91	0	-	remove	'embercrown draga'	You stop using Embercrown of Draga.	-	-
+1798504728	item	Astarti	14	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798504728	cmd	Astarti	14	39800	dungeon.are	standing	91	0	-	socket	'flawed ruby' 'embercrown draga'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Embercrown of Draga has 1 socket: //   1) a flawed ruby	-	-
+1798504728	cmd	Astarti	14	39800	dungeon.are	standing	91	0	-	wear	'embercrown draga'	You wear Embercrown of Draga on your head.	-	-
+1798504731	cmd	Astarti	14	39800	dungeon.are	standing	91	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798504731	area	Astarti	14	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	6	walkto
+1798504740	cmd	Astarti	14	4411	dresden_xmas.are	standing	91	0	-	gain	list	(Tip: GAINLIST shows all skills your class and guild can learn; GAINLIST TRAINERS shows who teaches them.  [HINTS OFF to silence tips]) // group              cost  group              cost  group              cost  // skill              cos	-	+
+1798504742	cmd	Astarti	14	4411	dresden_xmas.are	standing	91	0	-	gain	dirt kicking	Geko the gladiator trains you in the art of dirt kicking.	-	-
+1798504743	cmd	Astarti	14	4411	dresden_xmas.are	standing	91	0	-	practice		bash                78%  dirt kicking         1%  shield block        75%   // You have 12 practice sessions left.	-	-
+1798504744	cmd	Astarti	14	4411	dresden_xmas.are	standing	91	0	-	practice	dirt kicking max	You are now learned at dirt kicking.	-	-
+1798504746	cmd	Astarti	14	4411	dresden_xmas.are	standing	91	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798504748	cmd	Astarti	14	4412	dresden_xmas.are	standing	91	0	-	practice		disarm               1%  rescue              75%  parry               77%   // You have 5 practice sessions left.	-	-
+1798504750	cmd	Astarti	14	4412	dresden_xmas.are	standing	91	0	-	practice	disarm max	You practice disarm 5 times, to 61%.	-	-
+1798504751	cmd	Astarti	14	4412	dresden_xmas.are	standing	91	0	-	practice	to max	You have no practice sessions left.	-	-
+1798504752	cmd	Astarti	14	4412	dresden_xmas.are	standing	91	0	-	spells		You know no spells.	-	-
+1798504752	cmd	Astarti	14	4412	dresden_xmas.are	standing	91	0	-	practice		disarm              61%  rescue              75%  parry               77%   // You have 0 practice sessions left.	-	-
+1798504753	cmd	Astarti	14	4409	dresden_xmas.are	standing	91	0	-	east		Western Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798504754	cmd	Astarti	14	4410	dresden_xmas.are	standing	91	0	-	south		Southwestern Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798504755	cmd	Astarti	14	4403	dresden_xmas.are	standing	91	0	-	east		Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798504756	cmd	Astarti	14	4402	dresden_xmas.are	standing	91	0	-	south		Tunnel to courtyard. //   You are in a 30 foot long tunnel that leads to the courtyard of the citadel. // As you pass under the porticulis and look up you see small openings in the	-	+
+1798504757	laid	-	0	0	-	1368	component	71	a goblin's finger	25128	underdrk.are	scatter
+1798504758	cmd	Astarti	14	4401	dresden_xmas.are	standing	94	0	-	south		Before Gates to the Citadel of War. //   Before you are the enormous gates of the citadel.  They are over 10 feet tall // and made of solid oak banded with iron.  The gates are part of a tall granite	-	+
+1798504759	cmd	Astarti	14	2425	dresden_xmas.are	standing	94	0	-	south		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798504760	cmd	Astarti	14	2424	dresden_xmas.are	standing	94	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798504761	cmd	Astarti	14	2423	dresden_xmas.are	standing	94	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798504763	cmd	Astarti	14	2422	dresden_xmas.are	standing	94	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798504764	cmd	Astarti	14	2421	dresden_xmas.are	standing	94	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798504765	cmd	Astarti	14	2420	dresden_xmas.are	standing	94	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798504766	cmd	Astarti	14	2403	dresden_xmas.are	standing	94	0	-	west		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798504768	cmd	Astarti	14	2401	dresden_xmas.are	standing	94	0	-	west		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798504769	cmd	Astarti	14	4649	dresden_xmas.are	standing	94	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798504771	area	Astarti	14	39800	dungeon.are	dresden_xmas.are	dungeon.are	40	east
+1798504771	cmd	Astarti	14	39800	dungeon.are	standing	94	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798504772	cmd	Astarti	14	39800	dungeon.are	standing	94	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 298 (51 of the 300 a day allows earned today).  Bount	-	+
+1798504773	cmd	Astarti	14	40000	dungeon.are	standing	94	16	-	dungeon	start	Found for you: Moth-eaten vambraces. // Not an upgrade: -5% damage per round over Stormbrace vambraces. // Found for you: a Sturdy cuff.	-	+
+1798504776	cmd	Astarti	14	40000	dungeon.are	standing	94	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798504778	cmd	Astarti	14	40001	dungeon.are	standing	94	0	-	east		A cave of packed snow //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.  A faint draught stirs	-	+
+1798504779	cmd	Astarti	14	40001	dungeon.are	standing	94	0	-	kill	foe	Your slash hits the wolf. // Your slash injures the wolf. // Your slash scratches the wolf.	-	-
+1798504782	cmd	Astarti	14	40001	dungeon.are	fighting	94	0	fight	dirt		The wolf is blinded by the dirt in its eyes! // Your kicked dirt scratches the wolf.	-	-
+1798504785	coin	Astarti	14	40001	dungeon.are	+2	loot	autoloot	corpse of the wolf	5037492
+1798504785	coin	Astarti	14	40001	dungeon.are	+20	loot	(violence)	corpse of the wolf	5037512
+1798504787	cmd	Astarti	14	40001	dungeon.are	standing	94	0	-	bash		But you aren't fighting anyone!	-	-
+1798504788	cmd	Astarti	14	40001	dungeon.are	standing	94	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 14 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798504788	cmd	Astarti	14	40004	dungeon.are	standing	94	0	-	east		A tunnel of blue ice //   Every sound is muffled, as if the cold swallows it.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798504794	refused	Astarti	14	40004	dungeon.are	fighting	83	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798504794	cmd	Astarti	14	40004	dungeon.are	fighting	83	0	fight	kill	foe	You do the best you can!	-	-
+1798504794	cmd	Astarti	14	40004	dungeon.are	fighting	83	0	fight	bash		You SLAM into an undead giant, and send it flying! // Your bash scratches an undead giant.	-	-
+1798504800	cmd	Astarti	14	40004	dungeon.are	fighting	83	0	fight	dirt		An undead giant is blinded by the dirt in its eyes! // Your kicked dirt scratches an undead giant.	-	-
+1798504803	coin	Astarti	14	40004	dungeon.are	+2	loot	autoloot	corpse of an undead giant	5037514
+1798504803	coin	Astarti	14	40004	dungeon.are	+24	loot	(violence)	corpse of an undead giant	5037538
+1798504806	cmd	Astarti	14	40004	dungeon.are	standing	82	0	-	bash		But you aren't fighting anyone!	-	-
+1798504806	cmd	Astarti	14	40004	dungeon.are	standing	82	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 14 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798504806	cmd	Astarti	14	40007	dungeon.are	standing	82	0	-	east		A cave of black ice //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.	-	+
+1798504807	cmd	Astarti	14	40007	dungeon.are	standing	82	0	-	east		Alas, you cannot go that way.	-	-
+1798504808	cmd	Astarti	14	40007	dungeon.are	standing	82	0	-	kill	foe	The ferocious warg parries your attack. // Your slash hits the ferocious warg. // Your slash grazes the ferocious warg.	-	-
+1798504810	sightings	Astarti	14	40007	dungeon.are	mob	98:2/0/0 29931:2/0/0 2411:2/0/0 4458:2/0/0 2435:3/0/0 4449:1/0/0 54:1/0/0 2433:2/0/0 2421:1/0/0 39801:2/0/0 39800:2/0/0 39810:124/115/9 39811:7/7/0 4202:1/0/0 4201:1/0/0 39812:2/2/0 2434:2/0/0 4445:1/0/0 4400:1/0/0 11:1/0/0 13:1/0/0 14:1/0/0 12:1/0/0 39870:1/0/0 2424:1/0/0
+1798504810	sightings	Astarti	14	40007	dungeon.are	item	39804:3/3 39800:8/7 13:3/1 16:8/0 15:1/0 14:3/1 17:3/0 12:2/0
+1798504810	session	Astarti	14	40007	dungeon.are	shutdown	3142s	+7 levels	+15525 exp	+755956 copper	123 kills	0 deaths	0 quests	1088 commands	2 refused	coin: loot 3p 81g 25s 34c, other 1p 20g 16s 76c, spent 4p 26g 20s 54c	spent on: buy 2g 10s, heal 3p 75g, combine 24g 62s 16c, repair 24g 48s 38c	exp: dungeon +15465, skilluse +60
+1798504821	area	Astarti	14	39800	dungeon.are	-	dungeon.are	-1	login
+1798504823	cmd	Astarti	14	39800	dungeon.are	standing	82	0	-	wake		You are already standing.	-	-
+1798504824	cmd	Astarti	14	39800	dungeon.are	standing	82	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798504824	cmd	Astarti	14	39800	dungeon.are	standing	82	0	-	spells		You know no spells.	-	-
+1798504824	state	Astarti	14	39800	dungeon.are	lvl=14 hp=185/224 mana=351/438 mv=123/178 align=0 exp=32677 coin=5037538 bank=0 qp=1860 prac=0 train=0 stash=0/50 remorts=0
+1798504824	cmd	Astarti	14	39800	dungeon.are	standing	82	0	-	score		| Name:      Astarti | Level:         14 | Class:     Warrior | // | Played:    1 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798504824	cmd	Astarti	14	39800	dungeon.are	standing	82	0	-	practice		axe                 67%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
+1798504825	cmd	Astarti	14	39800	dungeon.are	standing	82	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 298 (51 of the 300 a day allows earned today).  Bount	-	+
