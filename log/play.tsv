@@ -46204,3 +46204,15 @@
 1798548119	cmd	Astarti	19	40177	dungeon.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
 1798548120	cmd	Astarti	19	40179	dungeon.are	standing	93	0	-	north		A shard of drifting rock //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
 1798548122	cmd	Astarti	19	40179	dungeon.are	standing	93	0	-	backstab	foe	Your backstab DISEMBOWELS An insubstantial ghost! // Your backstab mauls An insubstantial ghost. // Your backstab injures An insubstantial ghost.	-	-
+1798548128	cmd	Astarti	19	40179	dungeon.are	fighting	91	0	fight	trip		You trip An insubstantial ghost and An insubstantial ghost goes down! // Your trip scratches An insubstantial ghost.	-	-
+1798548128	coin	Astarti	19	40179	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	1178092256
+1798548128	coin	Astarti	19	40179	dungeon.are	+36	loot	(violence)	corpse of An insubstantial ghost	1178092292
+1798548133	cmd	Astarti	19	40179	dungeon.are	standing	91	0	-	dirt		But you aren't in combat!	-	-
+1798548134	cmd	Astarti	19	40179	dungeon.are	standing	91	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 18 (10/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1000 experience, 0 quest points.	-	+
+1798548134	cmd	Astarti	19	40180	dungeon.are	standing	91	0	-	east		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.  Stepping stones hang in the	-	+
+1798548134	cmd	Astarti	19	40180	dungeon.are	standing	91	0	-	east		Alas, you cannot go that way.	-	-
+1798548135	cmd	Astarti	19	40180	dungeon.are	standing	91	0	-	backstab	foe	Your backstab decimates Ashka the Bloodsworn! // Your backstab DISEMBOWELS Ashka the Bloodsworn! // Your backstab decimates Ashka the Bloodsworn!	-	-
+1798548141	cmd	Astarti	19	40180	dungeon.are	fighting	91	0	fight	trip		You trip Ashka the Bloodsworn and Ashka the Bloodsworn goes down! // Your trip scratches Ashka the Bloodsworn.	-	-
+1798548147	cmd	Astarti	19	40180	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses Ashka the Bloodsworn.	-	-
+1798548152	cmd	Astarti	19	40180	dungeon.are	fighting	91	0	fight	trip		You trip Ashka the Bloodsworn and Ashka the Bloodsworn goes down! // Your trip scratches Ashka the Bloodsworn.	-	-
+1798548158	cmd	Astarti	19	40180	dungeon.are	fighting	92	0	fight	trip		You trip Ashka the Bloodsworn and Ashka the Bloodsworn goes down! // Your trip grazes Ashka the Bloodsworn.	-	-
