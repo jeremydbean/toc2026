@@ -54376,3 +54376,19 @@
 1798569626	cmd	Astarti	51	40063	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
 1798569817	cmd	Astarti	51	40063	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798569818	cmd	Astarti	51	40064	dungeon.are	standing	100	0	-	south		A trapped corridor //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.  Old pressure plates	-	+
+1798569820	cmd	Astarti	51	40065	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A narrow burial passage //   Something has gnawed the edges of the burial shelves.  Rusted iron rings	-	+
+1798569821	cmd	Astarti	51	40066	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1798569822	cmd	Astarti	51	40066	dungeon.are	standing	100	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ The Demi-Lich! // Your stab MANGLES The Demi-Lich! // Your stab ^^^ DESTROYS ^^^ The Demi-Lich!	-	-
+1798569825	cmd	Astarti	51	40066	dungeon.are	fighting	97	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
+1798569831	cmd	Astarti	51	40066	dungeon.are	fighting	95	0	fight	dirt		The Demi-Lich is blinded by the dirt in its eyes! // Your kicked dirt scratches The Demi-Lich.	-	-
+1798569835	got	Astarti	51	40066	dungeon.are	39828	Fine armguards	armor	51	13790502	autoloot	corpse of The Demi-Lich
+1798569835	got	Astarti	51	40066	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of The Demi-Lich
+1798569835	coin	Astarti	51	40066	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1267986455
+1798569835	coin	Astarti	51	40066	dungeon.are	+94	loot	(violence)	corpse of The Demi-Lich	1267986549
+1798569837	cmd	Astarti	51	40066	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798569837	cmd	Astarti	51	40066	dungeon.are	standing	95	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 51 (6/21 cleared), 194 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6275 experience, 38 quest points.	-	+
+1798569837	cmd	Astarti	51	40067	dungeon.are	standing	95	0	-	south		A low vaulted crypt //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798569837	cmd	Astarti	51	40067	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
+1798569839	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	west		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798569840	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a lacedon! // A lacedon dodges your attack. // A lacedon parries your attack.	-	-
+1798569843	cmd	Astarti	51	40068	dungeon.are	fighting	95	0	fight	trip		Your trip misses a lacedon.	-	-
