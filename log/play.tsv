@@ -32769,3 +32769,19 @@
 1798518625	cmd	Astarti	41	40053	dungeon.are	standing	73	0	-	kill	foe	A giant eel parries your attack. // Your slash *** DEVASTATES *** a giant eel! // A giant eel parries your attack.	-	+
 1798518628	cmd	Astarti	41	40053	dungeon.are	fighting	70	0	fight	kick		Your kick injures a giant eel.	-	-
 1798518630	cmd	Astarti	41	40053	dungeon.are	fighting	70	0	fight	dirt		A giant eel is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant eel.	-	-
+1798518636	cmd	Astarti	41	40053	dungeon.are	fighting	70	0	fight	kick		Your kick decimates a giant eel!	-	-
+1798518637	coin	Astarti	41	40053	dungeon.are	+1	loot	autoloot	corpse of a giant eel	86771980
+1798518637	coin	Astarti	41	40053	dungeon.are	+72	loot	(violence)	corpse of a giant eel	86772052
+1798518639	cmd	Astarti	41	40053	dungeon.are	standing	70	0	-	kick		You aren't fighting anyone.	-	-
+1798518639	cmd	Astarti	41	40053	dungeon.are	standing	70	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 40 (18/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3553 experience, 142 quest points.	-	+
+1798518639	cmd	Astarti	41	40054	dungeon.are	standing	70	0	-	north		A stair going down //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.  Worn steps	-	+
+1798518640	cmd	Astarti	41	40054	dungeon.are	standing	70	0	-	north		Alas, you cannot go that way.	-	-
+1798518641	cmd	Astarti	41	40054	dungeon.are	standing	70	0	-	kill	foe	Your slash DISMEMBERS Calloway Keeper of Keys! // Your slash *** DEVASTATES *** Calloway Keeper of Keys! // Your slash === OBLITERATES === Calloway Keeper of Keys!	-	-
+1798518644	cmd	Astarti	41	40054	dungeon.are	fighting	66	0	fight	kick		Your kick devastates Calloway Keeper of Keys!	-	-
+1798518646	cmd	Astarti	41	40054	dungeon.are	fighting	60	0	fight	dirt		Your kicked dirt misses Calloway Keeper of Keys.	-	-
+1798518652	cmd	Astarti	41	40054	dungeon.are	fighting	60	0	fight	kick		Your kick scratches Calloway Keeper of Keys.	-	-
+1798518655	cmd	Astarti	41	40054	dungeon.are	fighting	60	0	fight	kick		Your kick misses Calloway Keeper of Keys.	-	-
+1798518658	cmd	Astarti	41	40054	dungeon.are	fighting	60	0	fight	kick		Your kick decimates Calloway Keeper of Keys!	-	-
+1798518660	cmd	Astarti	41	40054	dungeon.are	fighting	56	0	fight	kick		Your kick misses Calloway Keeper of Keys.	-	-
+1798518663	skill	Astarti	41	40054	dungeon.are	dirt kicking	81	82	mistake	dirt
+1798518663	cmd	Astarti	41	40054	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses Calloway Keeper of Keys. // You learn from your mistakes, and your dirt kicking skill improves.	-	-
