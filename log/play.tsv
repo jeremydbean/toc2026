@@ -51325,3 +51325,33 @@
 1798560921	cmd	Astarti	40	40239	dungeon.are	standing	70	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (5/19 cleared), 198 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3245 experience, 179 quest points.	-	+
 1798560921	cmd	Astarti	40	40240	dungeon.are	standing	70	0	-	north		A forgotten shrine //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.  A shrine	-	+
 1798560921	cmd	Astarti	40	40240	dungeon.are	standing	70	0	-	north		Alas, you cannot go that way.	-	-
+1798560922	cmd	Astarti	40	40240	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798560924	cmd	Astarti	40	40239	dungeon.are	standing	70	0	-	south		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1798560925	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	south		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798560926	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	backstab	foe	Your backstab === OBLITERATES === The pirate! // Your backstab <<< ERADICATES >>> The pirate! // Your backstab === OBLITERATES === The pirate!	-	-
+1798560930	coin	Astarti	40	40221	dungeon.are	+1	loot	autoloot	corpse of The pirate	1236939154
+1798560930	coin	Astarti	40	40221	dungeon.are	+74	loot	(violence)	corpse of The pirate	1236939228
+1798560932	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	trip		But you aren't fighting anyone!	-	-
+1798560932	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (6/19 cleared), 198 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3345 experience, 179 quest points.	-	+
+1798560933	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	unlock	south	*Click*	-	-
+1798560933	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	open	south	Ok.	-	-
+1798560933	cmd	Astarti	40	40222	dungeon.are	standing	70	0	-	south		A locked strongroom //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.  An	-	+
+1798560933	cmd	Astarti	40	40222	dungeon.are	standing	70	0	-	south		Alas, you cannot go that way.	-	-
+1798560934	cmd	Astarti	40	40222	dungeon.are	standing	70	0	-	unlock	chest	*Click*	-	-
+1798560935	cmd	Astarti	40	40222	dungeon.are	standing	70	0	-	open	chest	Ok.	-	-
+1798560935	skill	Astarti	40	40222	dungeon.are	sleight of hand	86	87	success	get
+1798560935	got	Astarti	40	40222	dungeon.are	39831	a belt of Devota	armor	40	1224480	get	an iron-bound chest
+1798560935	coin	Astarti	40	40222	dungeon.are	+1830000	loot	get	an iron-bound chest	1238769228
+1798560935	cmd	Astarti	40	40222	dungeon.are	standing	70	0	-	get	all chest	You have become better at sleight of hand! // You get a belt of Devota from an iron-bound chest. // Not an upgrade: -3% toughness over a Stout sash.	-	+
+1798560936	cmd	Astarti	40	40221	dungeon.are	standing	70	0	-	north		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798560937	cmd	Astarti	40	40228	dungeon.are	standing	70	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1798560938	cmd	Astarti	40	40228	dungeon.are	standing	70	0	-	backstab	foe	Your backstab misses The swashbuckler.	-	-
+1798560944	cmd	Astarti	40	40228	dungeon.are	fighting	67	0	fight	trip		You trip The swashbuckler and The swashbuckler goes down! // Your trip scratches The swashbuckler.	-	-
+1798560950	cmd	Astarti	40	40228	dungeon.are	fighting	64	0	fight	dirt		Your kicked dirt misses The swashbuckler.	-	-
+1798560956	cmd	Astarti	40	40228	dungeon.are	fighting	62	0	fight	trip		Your trip misses The swashbuckler.	-	-
+1798560959	cmd	Astarti	40	40228	dungeon.are	fighting	62	0	fight	trip		You trip The swashbuckler and The swashbuckler goes down! // Your trip scratches The swashbuckler.	-	-
+1798560960	got	Astarti	40	40228	dungeon.are	39837	a strong healing draught	potion	40	306120	autoloot	corpse of The swashbuckler
+1798560960	coin	Astarti	40	40228	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	1238769229
+1798560960	coin	Astarti	40	40228	dungeon.are	+78	loot	(violence)	corpse of The swashbuckler	1238769307
+1798560965	cmd	Astarti	40	40228	dungeon.are	standing	60	0	-	trip		But you aren't fighting anyone!	-	-
+1798560965	cmd	Astarti	40	40228	dungeon.are	standing	60	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (7/19 cleared), 198 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3445 experience, 179 quest points.	-	+
