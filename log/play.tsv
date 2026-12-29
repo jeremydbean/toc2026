@@ -52060,3 +52060,16 @@
 1798563547	cmd	Astarti	42	40016	dungeon.are	fighting	68	0	fight	trip		You trip the Treant and the Treant goes down! // Your trip scratches the Treant.	-	-
 1798563553	cmd	Astarti	42	40016	dungeon.are	fighting	66	0	fight	dirt		The Treant is blinded by the dirt in its eyes! // Your kicked dirt scratches the Treant.	-	-
 1798563558	cmd	Astarti	42	40016	dungeon.are	fighting	61	0	fight	trip		You trip the Treant and the Treant goes down! // Your trip scratches the Treant.	-	-
+1798563563	skill	Astarti	42	40016	dungeon.are	second attack	82	83	success	(violence)
+1798563564	cmd	Astarti	42	40016	dungeon.are	fighting	59	0	fight	trip		You trip the Treant and the Treant goes down! // Your trip scratches the Treant.	-	-
+1798563566	level	Astarti	43	40016	dungeon.are	42	43	T	1	86097	1191	(violence)
+1798563566	coin	Astarti	43	40016	dungeon.are	+1	loot	autoloot	corpse of the Treant	1244136133
+1798563566	coin	Astarti	43	40016	dungeon.are	+84	loot	(violence)	corpse of the Treant	1244136217
+1798563570	cmd	Astarti	43	40016	dungeon.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1798563570	cmd	Astarti	43	40016	dungeon.are	standing	58	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (10/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1006 experience, 0 quest points.	-	+
+1798563570	cmd	Astarti	43	40016	dungeon.are	standing	58	0	-	spells		You know no spells.	-	-
+1798563571	cmd	Astarti	43	40016	dungeon.are	standing	58	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798563571	cmd	Astarti	43	40017	dungeon.are	standing	58	0	-	west		You choke and gag on noxious fumes that fill the air. // A hall of painted pillars //   Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1798563571	cmd	Astarti	43	40018	dungeon.are	standing	58	0	-	west		A collapsed step-court //   Roots as thick as a man have split the floor stones apart.  Faded // paintings show priests feeding something in a pit.	-	+
+1798563572	cmd	Astarti	43	40018	dungeon.are	standing	58	0	-	kill	foe	The Hydra parries your attack. // The Hydra dodges your attack. // Your stab *** DEMOLISHES *** the Hydra!	-	+
+1798563575	cmd	Astarti	43	40018	dungeon.are	fighting	58	0	fight	trip		You trip the Hydra and the Hydra goes down! // Your trip grazes the Hydra.	-	-
