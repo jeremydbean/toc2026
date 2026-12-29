@@ -50176,3 +50176,14 @@
 1798556380	cmd	Astarti	36	40013	dungeon.are	standing	68	0	-	south		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
 1798556381	cmd	Astarti	36	40014	dungeon.are	standing	68	0	-	south		A watch post //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798556382	cmd	Astarti	36	40014	dungeon.are	standing	68	0	-	backstab	foe	Your backstab mauls The angry pirate. // Your backstab === OBLITERATES === The angry pirate! // Your backstab hits The angry pirate.	-	-
+1798556388	cmd	Astarti	36	40014	dungeon.are	fighting	66	0	fight	trip		You trip The angry pirate and The angry pirate goes down! // Your trip scratches The angry pirate.	-	-
+1798556389	got	Astarti	36	40014	dungeon.are	39837	a strong healing draught	potion	36	275508	autoloot	corpse of The angry pirate
+1798556389	coin	Astarti	36	40014	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	1223771225
+1798556389	coin	Astarti	36	40014	dungeon.are	+66	loot	(violence)	corpse of The angry pirate	1223771291
+1798556394	cmd	Astarti	36	40014	dungeon.are	standing	64	0	-	dirt		But you aren't in combat!	-	-
+1798556394	cmd	Astarti	36	40014	dungeon.are	standing	64	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 36 (14/19 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1428 experience, 0 quest points.	-	+
+1798556394	cmd	Astarti	36	40015	dungeon.are	standing	64	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798556394	cmd	Astarti	36	40015	dungeon.are	standing	64	0	-	east		Alas, you cannot go that way.	-	-
+1798556396	cmd	Astarti	36	40015	dungeon.are	standing	64	0	-	kill	foe	The pirate dodges your attack. // Your stab grazes The pirate. // The pirate parries your attack.	-	-
+1798556398	cmd	Astarti	36	40015	dungeon.are	fighting	62	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798556404	cmd	Astarti	36	40015	dungeon.are	fighting	62	0	fight	dirt		Your kicked dirt misses The pirate.	-	-
