@@ -38087,3 +38087,39 @@
 1798530204	cmd	Astarti	52	40170	dungeon.are	standing	74	0	-	west		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.  A	-	+
 1798530206	cmd	Astarti	52	40170	dungeon.are	standing	74	0	-	kill	foe	An animated vampire dodges your attack. // An animated vampire dodges your attack. // Your slash ^^^ DESTROYS ^^^ an animated vampire!	-	+
 1798530208	cmd	Astarti	52	40170	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses an animated vampire.	-	-
+1798530214	cmd	Astarti	52	40170	dungeon.are	fighting	75	0	fight	kick		Your kick hits an animated vampire.	-	-
+1798530217	cmd	Astarti	52	40170	dungeon.are	fighting	75	0	fight	kick		Your kick scratches an animated vampire.	-	-
+1798530220	cmd	Astarti	52	40170	dungeon.are	fighting	75	0	fight	kick		Your kick mauls an animated vampire.	-	-
+1798530220	coin	Astarti	52	40170	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	415580698
+1798530220	coin	Astarti	52	40170	dungeon.are	+100	loot	(violence)	corpse of an animated vampire	415580798
+1798530223	cmd	Astarti	52	40170	dungeon.are	standing	75	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 52 (11/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1200 experience, 0 quest points.	-	+
+1798530223	cmd	Astarti	52	40173	dungeon.are	standing	75	0	-	west		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798530223	cmd	Astarti	52	40173	dungeon.are	standing	75	0	-	west		Alas, you cannot go that way.	-	-
+1798530224	cmd	Astarti	52	40173	dungeon.are	standing	75	0	-	kill	foe	Your slash === OBLITERATES === A Skeletal Warrior! // A Skeletal Warrior dodges your attack. // Your slash misses A Skeletal Warrior.	-	-
+1798530227	cmd	Astarti	52	40173	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses A Skeletal Warrior.	-	-
+1798530233	cmd	Astarti	52	40173	dungeon.are	fighting	75	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
+1798530235	coin	Astarti	52	40173	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	415580799
+1798530235	coin	Astarti	52	40173	dungeon.are	+98	loot	(violence)	corpse of A Skeletal Warrior	415580897
+1798530236	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	kick		You aren't fighting anyone.	-	-
+1798530236	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 52 (12/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1300 experience, 0 quest points.	-	+
+1798530236	got	Astarti	52	40173	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798530236	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	get	key	You get a tarnished vault key.	-	-
+1798530237	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	unlock	north	*Click*	-	-
+1798530238	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	open	north	Ok.	-	-
+1798530238	cmd	Astarti	52	40179	dungeon.are	standing	71	0	-	north		A sealed burial vault //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.  An iron-bound chest	-	+
+1798530239	cmd	Astarti	52	40179	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798530240	cmd	Astarti	52	40179	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1798530240	got	Astarti	52	40179	dungeon.are	39903	a clear ruby	treasure	18	367488	get	an iron-bound chest
+1798530240	got	Astarti	52	40179	dungeon.are	39833	a Sturdy ring	armor	52	14060904	get	an iron-bound chest
+1798530240	coin	Astarti	52	40179	dungeon.are	+42180000	loot	get	an iron-bound chest	457760897
+1798530240	cmd	Astarti	52	40179	dungeon.are	standing	71	0	-	get	all chest	You get a clear ruby from an iron-bound chest. // You get a Sturdy ring from an iron-bound chest. // Not an upgrade: -1% damage per round over a Grim band of the Oak.	-	+
+1798530241	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	south		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798530243	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	unlock	south	*Click*	-	-
+1798530243	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	open	south	Ok.	-	-
+1798530243	cmd	Astarti	52	40180	dungeon.are	standing	71	0	-	south		A sealed burial vault //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.  An	-	+
+1798530244	cmd	Astarti	52	40180	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798530245	cmd	Astarti	52	40180	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1798530245	got	Astarti	52	40180	dungeon.are	39906	a radiant ruby	treasure	36	3857112	get	an iron-bound chest
+1798530245	got	Astarti	52	40180	dungeon.are	39823	a Plain breastplate	armor	52	14060904	get	an iron-bound chest
+1798530245	coin	Astarti	52	40180	dungeon.are	+42180000	loot	get	an iron-bound chest	499940897
+1798530245	cmd	Astarti	52	40180	dungeon.are	standing	71	0	-	get	all chest	You get a radiant ruby from an iron-bound chest. // You get a Plain breastplate from an iron-bound chest. // Not an upgrade: -5% damage per round over a Grim hauberk of Valhalla.	-	+
