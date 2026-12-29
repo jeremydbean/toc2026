@@ -44998,3 +44998,14 @@
 1798545602	cmd	Astarti	13	40174	dungeon.are	standing	96	0	-	east		A sunken mourning chapel //   Candle stubs line a ledge, every one burned to the stone.  Faded // paintings of mourners walk in procession along the plaster.	-	+
 1798545602	cmd	Astarti	13	40175	dungeon.are	standing	96	0	-	east		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Faded // paintings of mourners walk in procession along the plaster.	-	+
 1798545604	cmd	Astarti	13	40175	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses the ghoul.	-	-
+1798545609	cmd	Astarti	13	40175	dungeon.are	fighting	95	0	fight	trip		You trip the ghoul and the ghoul goes down! // Your trip scratches the ghoul.	-	-
+1798545611	got	Astarti	13	40175	dungeon.are	39827	Rusted gloves	armor	13	66352	autoloot	corpse of the ghoul
+1798545611	coin	Astarti	13	40175	dungeon.are	+1	loot	autoloot	corpse of the ghoul	1173784267
+1798545611	coin	Astarti	13	40175	dungeon.are	+18	loot	(violence)	corpse of the ghoul	1173784285
+1798545615	cmd	Astarti	13	40175	dungeon.are	standing	95	0	-	dirt		But you aren't in combat!	-	-
+1798545615	cmd	Astarti	13	40175	dungeon.are	standing	95	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (11/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1129 experience, 0 quest points.	-	+
+1798545616	cmd	Astarti	13	40176	dungeon.are	standing	95	0	-	south		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.  Old pressure plates	-	+
+1798545616	cmd	Astarti	13	40176	dungeon.are	standing	95	0	-	south		The yellow crystal spider lunges into your path before you can get away! // You dodge the yellow crystal spider's attack.	-	-
+1798545617	cmd	Astarti	13	40176	dungeon.are	fighting	95	0	fight	trip		You trip the yellow crystal spider and the yellow crystal spider goes down! // Your trip scratches the yellow crystal spider.	-	-
+1798545620	coin	Astarti	13	40176	dungeon.are	+1	loot	autoloot	corpse of the yellow crystal spider	1173784286
+1798545620	coin	Astarti	13	40176	dungeon.are	+20	loot	(violence)	corpse of the yellow crystal spider	1173784306
