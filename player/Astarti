@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798534544
+LogO 1798534613
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 33989
+Plyd 34058
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -47,7 +47,7 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  555 837 1366 1429 230 406
+HMV  337 837 1369 1429 256 406
 NewGold 7031
 NewPlat 553
 NewCopp 4972
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798534544
+LastOut  1798534613
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1113
-Exp  139657
+Exp  139671
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -212,11 +212,11 @@ Sk 75 'destruction'
 Sk 99 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
-Sk 88 'dodge'
+Sk 89 'dodge'
 Sk 100 'enhanced damage'
 Sk 75 'hand to hand'
 Sk 100 'kick'
-Sk 95 'parry'
+Sk 96 'parry'
 Sk 75 'rescue'
 Sk 90 'second attack'
 Sk 77 'third attack'
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   2 100  17         64          0
-AffD 'berserk'  52   2  10  19         64          0
-AffD 'berserk'  51   2  10  18         64          0
-AffD 'haste'  38  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'berserk'  52   1 100  17         64          0
+AffD 'berserk'  52   1  10  19         64          0
+AffD 'berserk'  51   1  10  18         64          0
+AffD 'haste'  38  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -3002,21 +3002,6 @@ ExDe grim shield bear magic provenance~ a Grim shield of the Bear, item level 52
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of Halls beneath the Tide (run 219), 2026-12-29; serial 1798533774000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
