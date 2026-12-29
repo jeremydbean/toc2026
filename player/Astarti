@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798548453
+LogO 1798548516
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 47898
+Plyd 47961
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 150 198 20
-MeleeRatio 1005 198
+SkillDamage 123 200 20
+MeleeRatio 1098 200
 Scro 22
 Room 39800
 Dungeon 228 1798549160 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  399 466 660 829 319 319
+HMV  390 466 664 829 319 319
 NewGold 8
 NewPlat 1178
-NewCopp 762
+NewCopp 1132
 NewSilv 2060
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1414
+AchKills 1424
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798548453
+LastOut  1798548516
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3693
-Exp  40779
+Exp  41817
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -243,7 +243,7 @@ Sk 73 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
 Sk 75 'aggrostab'
-Sk 81 'backstab'
+Sk 82 'backstab'
 Sk 79 'dirt kicking'
 Sk 77 'dodge'
 Sk 75 'dual wield'
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   7  59   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   7  58   0   0        128          0
 End
 
 #O
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 70 0 0
+Val  0 0 69 0 0
 End
 
 #O
@@ -2208,6 +2208,91 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine torc common~
+ShD  a Fine torc~
+Desc A Fine torc lies here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe fine torc common provenance~ a Fine torc, item level 20.
+Quality: common; made for a thief.
+Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548453000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy sleeves common~
+ShD  Sturdy sleeves~
+Desc Sturdy sleeves lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 20.
+Quality: common; made for a thief.
+Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548482000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn shortsword junk~
+ShD  a Battleworn shortsword~
+Desc A Battleworn shortsword lies here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  1 2 12 3 0
+ExDe battleworn shortsword junk provenance~ a Battleworn shortsword, item level 20.
+Quality: junk; made for a thief.
+Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548497000.
+~
 End
 
 #STASH
