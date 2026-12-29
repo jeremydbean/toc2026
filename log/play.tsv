@@ -38372,3 +38372,43 @@
 1798530780	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'cape valhalla'	A) a cape of Valhalla -- Magic, item level 52 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
 1798530782	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'plain breastplate'	A) a Plain breastplate -- Common, item level 52 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
 1798530784	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'sturdy ring'	A) a Sturdy ring -- Common, item level 52 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798530786	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'cuff branani'	A) a cuff of Branani -- Magic, item level 52 // B) Grimband, an armband -- Rare, item level 44 (worn) //                        A            B	-	+
+1798530788	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'plain bracer'	A) a Plain bracer -- Common, item level 52 // B) Grimband, an armband -- Rare, item level 44 (worn) //                        A            B	-	+
+1798530790	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'superior war axe'	A) a Superior war axe -- Magic, item level 52 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798530791	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'sturdy glaive'	A) a Sturdy glaive -- Common, item level 52 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798530793	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'grim pendant boar'	A) a Grim pendant of the Boar -- Magic, item level 29 // B) a Grim pendant of Breas -- Magic, item level 52 (worn) //                        A            B	-	+
+1798530795	cmd	Astarti	52	39800	dungeon.are	standing	60	1	-	wear	upgrade	You stop using Stout sandals of Draga. // You wear Mirestride sabatons on your feet.	-	-
+1798530795	item	Astarti	52	39800	dungeon.are	39830	a cape of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39834	a Plain amulet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39823	a Plain breastplate	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39833	a Sturdy ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39832	a cuff of Branani	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39832	a Plain bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39820	a Superior war axe	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39821	a Sturdy glaive	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	got	Astarti	52	39800	dungeon.are	39965	a perfect diamond	treasure	30	2755080	salvage	-
+1798530795	item	Astarti	52	39800	dungeon.are	39826	Stout sandals of Draga	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	item	Astarti	52	39800	dungeon.are	39834	a Grim pendant of the Boar	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798530795	coin	Astarti	52	39800	dungeon.are	+9270566	other	salvage	-	509212875
+1798530795	cmd	Astarti	52	39800	dungeon.are	standing	62	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect diamond. // 10 pieces: 9p 27g 5s 66c.	-	-
+1798530795	coin	Astarti	52	39800	dungeon.are	-9337620	spent	combine	-	499875255
+1798530795	item	Astarti	52	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798530795	item	Astarti	52	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798530795	item	Astarti	52	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798530795	item	Astarti	52	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798530795	item	Astarti	52	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798530795	got	Astarti	52	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1798530795	cmd	Astarti	52	39800	dungeon.are	standing	62	0	-	combine	all ruby	You pay Mirabel 9p 33g 76s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby //   3 flawless rubies into a perfect ruby	-	-
+1798530796	cmd	Astarti	52	39800	dungeon.are	standing	62	0	-	remove	'grim pendant breas'	You stop using a Grim pendant of Breas.	-	-
+1798530796	item	Astarti	52	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798530796	cmd	Astarti	52	39800	dungeon.are	standing	64	0	-	socket	'radiant ruby' 'grim pendant breas'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Grim pendant of Breas has 1 socket: //   1) a radiant ruby	-	-
+1798530797	cmd	Astarti	52	39800	dungeon.are	standing	64	0	-	wear	'grim pendant breas'	You wear a Grim pendant of Breas around your neck.	-	-
+1798530799	cmd	Astarti	52	39800	dungeon.are	standing	62	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798530799	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	871	walkto
+1798530805	coin	Astarti	52	4208	dresden_xmas.are	-750000	spent	heal	-	499125255
+1798530805	cmd	Astarti	52	4208	dresden_xmas.are	standing	62	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798530810	cmd	Astarti	52	4207	dresden_xmas.are	standing	64	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798530811	cmd	Astarti	52	4202	dresden_xmas.are	standing	64	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798530812	cmd	Astarti	52	4201	dresden_xmas.are	standing	64	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798530814	cmd	Astarti	52	2427	dresden_xmas.are	standing	64	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798530815	cmd	Astarti	52	2404	dresden_xmas.are	standing	64	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
