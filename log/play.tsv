@@ -41173,3 +41173,13 @@
 1798537435	cmd	Astarti	53	40000	dungeon.are	standing	58	8	-	dungeon	start	Found for you: a Sturdy belt. // Not an upgrade: -4% damage per round over Nightbinding, a belt. // Found for you: a morning star of Draga.	-	+
 1798537438	cmd	Astarti	53	40000	dungeon.are	standing	58	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798537440	cmd	Astarti	53	40002	dungeon.are	standing	58	0	-	east		A frozen gallery //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+
+1798537441	cmd	Astarti	53	40002	dungeon.are	standing	58	0	-	kill	foe	Your slash mauls a Whitish Troll. // Your slash <<< ERADICATES >>> a Whitish Troll! // A Whitish Troll parries your attack.	-	-
+1798537444	cmd	Astarti	53	40002	dungeon.are	fighting	58	0	fight	dirt		Your kicked dirt misses a Whitish Troll.	-	-
+1798537445	coin	Astarti	53	40002	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	693653488
+1798537445	coin	Astarti	53	40002	dungeon.are	+98	loot	(violence)	corpse of a Whitish Troll	693653586
+1798537450	cmd	Astarti	53	40002	dungeon.are	standing	58	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 53 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798537450	cmd	Astarti	53	40021	dungeon.are	standing	58	0	-	east		A narrow ice crevasse //   Every sound is muffled, as if the cold swallows it.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798537450	cmd	Astarti	53	40021	dungeon.are	standing	58	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // Your slash === OBLITERATES === A Blizzard Demon!	-	-
+1798537453	cmd	Astarti	53	40021	dungeon.are	fighting	58	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1798537456	cmd	Astarti	53	40021	dungeon.are	fighting	58	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1798537459	cmd	Astarti	53	40021	dungeon.are	fighting	59	0	fight	dirt		A Blizzard Demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A Blizzard Demon.	-	-
