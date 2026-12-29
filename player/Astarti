@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514433
+LogO 1798514479
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,26 +26,26 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 13878
+Plyd 13924
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 43 380 34
-MeleeRatio 1888 380
+SkillDamage 44 381 34
+MeleeRatio 1843 381
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
-DRenown 412 412 0 20816 135 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 416 416 0 20816 139 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  253 482 757 961 71 298
+HMV  282 482 759 961 86 298
 NewGold 96
 NewPlat 46
-NewCopp 640
+NewCopp 707
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 466
+AchKills 467
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -100,7 +100,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 10
 AchCount dungeon-runs 9
-AchCount dungeon-floors 13
+AchCount dungeon-floors 14
 AchCount dungeon-bosses 9
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514433
+LastOut  1798514479
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -121,8 +121,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4868
-Exp  76859
+QuestPnts 5035
+Exp  77102
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -157,10 +157,9 @@ Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
 Alig  0
-Hit   15
-Dam   29
+Hit   16
+Dam   32
 ACs 114 114 114 114
 Attr 22 13 12 12 18 9
 AMod 8 10 10 7 11 2
@@ -170,7 +169,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 473 961 298
-Cond 0 3 3
+Cond 0 2 2
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -191,7 +190,7 @@ Sk 75 'disarm'
 Sk 1 'heroic grip'
 Sk 77 'dodge'
 Sk 86 'enhanced damage'
-Sk 81 'kick'
+Sk 82 'kick'
 Sk 82 'parry'
 Sk 75 'rescue'
 Sk 77 'second attack'
@@ -205,16 +204,16 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  32   1  60  17         64          0
-AffD 'berserk'  33   1   6  19         64          0
-AffD 'berserk'  33   1   6  18         64          0
-AffD 'bless'  33  36  -4  24          0          0
-AffD 'bless'  32  36   4  18          0          0
-AffD 'luck'  32   3   2  26          0          0
-AffD 'haste'   8  53   4   2    2097152          0
-AffD 'sanctuary'   1  53   0   0        128          0
-AffD 'haste'   0  53   1   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'bless'  33   9   3  19          0          0
+AffD 'bless'  34   9   5  18          0          0
+AffD 'berserk'  32   0  60  17         64          0
+AffD 'berserk'  33   0   6  19         64          0
+AffD 'berserk'  33   0   6  18         64          0
+AffD 'luck'  32   2   2  26          0          0
+AffD 'haste'   8  59   4   2    2097152          0
+AffD 'sanctuary'   1  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1443,21 +1442,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  26
-Cost 132704
-Cond 100
-Repd 0
-Val  26 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a mana draught~
 Desc A mana draught lies here.~
@@ -1928,6 +1912,34 @@ Cond 100
 Repd 0
 Val  34 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sound armband common~
+ShD  a Sound armband~
+Desc A Sound armband lies here.~
+Wear -1
+Lev  34
+Cost 520404
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sound armband common provenance~ a Sound armband, item level 34.
+Quality: common; made for a cleric.
+Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514457000.
+~
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
 End
 
 #END
