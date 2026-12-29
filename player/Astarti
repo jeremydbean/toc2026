@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798532799
+LogO 1798532873
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 32244
+Plyd 32318
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 87 850 52
-MeleeRatio 1599 850
+SkillDamage 95 852 52
+MeleeRatio 1638 852
 Scro 22
 Room 39800
 Dungeon 219 1798533702 20816 194 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  730 837 1357 1429 214 406
+HMV  624 837 1360 1429 237 406
 NewGold 1
 NewPlat 553
-NewCopp 1114
+NewCopp 1322
 NewSilv 79
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 937
+AchKills 939
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798532799
+LastOut  1798532873
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1023
-Exp  135037
+Exp  135252
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   4 100  17         64          0
-AffD 'berserk'  52   4  10  19         64          0
-AffD 'berserk'  51   4  10  18         64          0
-AffD 'haste'  44  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  52   3 100  17         64          0
+AffD 'berserk'  52   3  10  19         64          0
+AffD 'berserk'  51   3  10  18         64          0
+AffD 'haste'  43  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O

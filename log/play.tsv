@@ -39294,3 +39294,23 @@
 1798532824	cmd	Astarti	52	40015	dungeon.are	standing	82	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (12/24 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1255 experience, 0 quest points.	-	+
 1798532824	cmd	Astarti	52	40016	dungeon.are	standing	82	0	-	east		A flooded passage //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
 1798532824	cmd	Astarti	52	40016	dungeon.are	standing	82	0	-	east		The kraken lunges into your path before you can get away! // You parry the kraken's attack.	-	-
+1798532826	cmd	Astarti	52	40016	dungeon.are	fighting	82	0	fight	kick		Your kick injures the kraken.	-	-
+1798532829	cmd	Astarti	52	40016	dungeon.are	fighting	82	0	fight	kick		Your kick devastates the kraken!	-	-
+1798532832	cmd	Astarti	52	40016	dungeon.are	fighting	82	0	fight	kick		Your kick decimates the kraken!	-	-
+1798532835	cmd	Astarti	52	40016	dungeon.are	fighting	82	0	fight	kick		Your kick mauls the kraken.	-	-
+1798532839	cmd	Astarti	52	40016	dungeon.are	fighting	78	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798532844	cmd	Astarti	52	40016	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the kraken.	-	-
+1798532846	coin	Astarti	52	40016	dungeon.are	+1	loot	autoloot	corpse of the kraken	553019118
+1798532846	coin	Astarti	52	40016	dungeon.are	+104	loot	(violence)	corpse of the kraken	553019222
+1798532847	cmd	Astarti	52	40016	dungeon.are	standing	78	0	-	kick		You aren't fighting anyone.	-	-
+1798532847	cmd	Astarti	52	40016	dungeon.are	standing	78	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (13/24 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1370 experience, 0 quest points.	-	+
+1798532848	cmd	Astarti	52	40017	dungeon.are	standing	78	0	-	east		A narrow water tunnel //   The walls are crusted with barnacles and pale coral.  The air is damp and // heavy, and every sound echoes.	-	+
+1798532849	cmd	Astarti	52	40018	dungeon.are	standing	78	0	-	east		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.	-	+
+1798532851	cmd	Astarti	52	40018	dungeon.are	standing	78	0	-	kill	foe	A morkoth dodges your attack. // A morkoth parries your attack. // A morkoth parries your attack.	-	-
+1798532854	cmd	Astarti	52	40018	dungeon.are	fighting	78	0	fight	kick		Your kick hits a morkoth.	-	-
+1798532856	cmd	Astarti	52	40018	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses a morkoth.	-	-
+1798532862	cmd	Astarti	52	40018	dungeon.are	fighting	75	0	fight	kick		Your kick decimates a morkoth!	-	-
+1798532865	cmd	Astarti	52	40018	dungeon.are	fighting	73	0	fight	kick		Your kick grazes a morkoth.	-	-
+1798532868	cmd	Astarti	52	40018	dungeon.are	fighting	73	0	fight	kick		Your kick wounds a morkoth.	-	-
+1798532870	cmd	Astarti	52	40018	dungeon.are	fighting	73	0	fight	kick		Your kick hits a morkoth.	-	-
+1798532873	cmd	Astarti	52	40018	dungeon.are	fighting	74	0	fight	dirt		Your kicked dirt misses a morkoth.	-	-
