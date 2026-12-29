@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798530067
+LogO 1798530143
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 29512
+Plyd 29588
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 75 783 52
-MeleeRatio 1510 783
+SkillDamage 76 786 52
+MeleeRatio 1595 786
 Scro 22
 Room 39800
 Dungeon 218 1798531130 20816 97 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  808 835 1387 1431 185 406
+HMV  734 835 1392 1431 202 406
 NewGold 57
 NewPlat 415
-NewCopp 588
+NewCopp 893
 NewSilv 96
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 870
+AchKills 873
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798530067
+LastOut  1798530143
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 926
-Exp  125810
+Exp  126150
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   3 100  17         64          0
-AffD 'berserk'  51   3  10  19         64          0
-AffD 'berserk'  52   3  10  18         64          0
-AffD 'haste'  41  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  52   9   3   2    2097152          0
+AffD 'berserk'  52   2 100  17         64          0
+AffD 'berserk'  51   2  10  19         64          0
+AffD 'berserk'  52   2  10  18         64          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -2755,6 +2755,45 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name superior war axe magic~
+ShD  a Superior war axe~
+Desc A Superior war axe lies here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  5 5 11 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior war axe magic provenance~ a Superior war axe, item level 52.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 1 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530076000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name plain bracer common~
+ShD  a Plain bracer~
+Desc A Plain bracer lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain bracer common provenance~ a Plain bracer, item level 52.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530115000.
+~
 End
 
 #END
