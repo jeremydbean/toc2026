@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529950
+LogO 1798530010
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 29395
+Plyd 29455
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 63 778 51
-MeleeRatio 1387 778
+SkillDamage 72 781 52
+MeleeRatio 1455 781
 Scro 22
 Room 39800
 Dungeon 218 1798531130 20816 97 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  807 835 1431 1431 274 406
+HMV  835 835 1384 1431 161 406
 NewGold 57
 NewPlat 415
-NewCopp 89
+NewCopp 386
 NewSilv 96
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 865
+AchKills 868
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529950
+LastOut  1798530010
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -141,10 +141,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 908
-Exp  125262
+QuestPnts 926
+Exp  125590
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   13
-Dam   41
-ACs 70 70 70 70
+Hit   23
+Dam   51
+ACs 170 170 170 170
 Attr 22 13 12 16 19 9
 AMod 7 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -206,7 +206,7 @@ Sk 79 'bash'
 Sk 76 'berserk'
 Sk 75 'danger sense'
 Sk 75 'destruction'
-Sk 92 'dirt kicking'
+Sk 94 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
 Sk 86 'dodge'
@@ -228,9 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  42  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  52   4 100  17         64          0
+AffD 'berserk'  52   4  10  19         64          0
+AffD 'berserk'  52   4  10  18         64          0
+AffD 'haste'  41  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2689,6 +2692,39 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39821
+Nest 0
+Name sturdy glaive common~
+ShD  a Sturdy glaive~
+Desc A Sturdy glaive lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  8 5 9 3 32
+ExDe sturdy glaive common provenance~ a Sturdy glaive, item level 52.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798529956000.
+~
 End
 
 #O
