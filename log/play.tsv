@@ -37272,3 +37272,29 @@
 1798528511	cmd	Astarti	51	40073	dungeon.are	fighting	79	0	fight	dirt		Your kicked dirt misses a goblin captain.	-	-
 1798528517	cmd	Astarti	51	40073	dungeon.are	fighting	76	0	fight	kick		Your kick grazes a goblin captain.	-	-
 1798528520	cmd	Astarti	51	40073	dungeon.are	fighting	76	0	fight	kick		Your kick wounds a goblin captain.	-	-
+1798528523	cmd	Astarti	51	40073	dungeon.are	fighting	76	0	fight	kick		Your kick wounds a goblin captain.	-	-
+1798528525	coin	Astarti	51	40073	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	363512688
+1798528525	coin	Astarti	51	40073	dungeon.are	+94	loot	kick	corpse of a goblin captain	363512782
+1798528525	cmd	Astarti	51	40073	dungeon.are	fighting	76	1	fight	kick		Your kick injures a goblin captain. // A goblin captain is DEAD!! // You receive 100 experience points.	-	+
+1798528528	cmd	Astarti	51	40073	dungeon.are	standing	76	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (9/18 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5724 experience, 38 quest points.	-	+
+1798528529	cmd	Astarti	51	40074	dungeon.are	standing	76	0	-	north		A low winding tunnel //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798528529	cmd	Astarti	51	40074	dungeon.are	standing	76	0	-	north		Alas, you cannot go that way.	-	-
+1798528530	skill	Astarti	51	40074	dungeon.are	second attack	86	87	success	kill
+1798528530	cmd	Astarti	51	40074	dungeon.are	standing	76	0	-	kill	foe	Your slash injures An iron golem. // Your slash === OBLITERATES === An iron golem! // An iron golem parries your attack.	-	+
+1798528533	cmd	Astarti	51	40074	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses An iron golem.	-	-
+1798528535	coin	Astarti	51	40074	dungeon.are	+1	loot	autoloot	corpse of An iron golem	363512783
+1798528535	coin	Astarti	51	40074	dungeon.are	+96	loot	(violence)	corpse of An iron golem	363512879
+1798528539	cmd	Astarti	51	40074	dungeon.are	standing	72	0	-	kick		You aren't fighting anyone.	-	-
+1798528539	cmd	Astarti	51	40074	dungeon.are	standing	72	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (10/18 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5824 experience, 38 quest points.	-	+
+1798528539	cmd	Astarti	51	40075	dungeon.are	standing	72	0	-	east		A chamber of fallen rock //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
+1798528539	cmd	Astarti	51	40075	dungeon.are	standing	62	0	-	kill	foe	A Giant parries your attack. // Your slash *** DEMOLISHES *** a Giant! // A Giant parries your attack.	-	-
+1798528542	cmd	Astarti	51	40075	dungeon.are	fighting	57	0	fight	kick		Your kick hits a Giant.	-	-
+1798528545	cmd	Astarti	51	40075	dungeon.are	fighting	53	0	fight	kick		Your kick injures a Giant.	-	-
+1798528548	cmd	Astarti	51	40075	dungeon.are	fighting	53	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798528553	coin	Astarti	51	40075	dungeon.are	+1	loot	autoloot	corpse of a Giant	363512880
+1798528553	coin	Astarti	51	40075	dungeon.are	+96	loot	(violence)	corpse of a Giant	363512976
+1798528553	cmd	Astarti	51	40075	dungeon.are	standing	50	0	-	kick		You aren't fighting anyone.	-	-
+1798528554	cmd	Astarti	51	40075	dungeon.are	standing	50	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (11/18 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5924 experience, 38 quest points.	-	+
+1798528555	cmd	Astarti	51	40074	dungeon.are	standing	50	0	-	west		A low winding tunnel //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798528556	cmd	Astarti	51	40073	dungeon.are	standing	50	0	-	south		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798528557	cmd	Astarti	51	40072	dungeon.are	standing	50	0	-	south		A bat-haunted gallery //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
