@@ -52082,3 +52082,19 @@
 1798563593	cmd	Astarti	43	40018	dungeon.are	standing	53	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798563593	cmd	Astarti	43	40019	dungeon.are	standing	87	0	-	west		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
 1798563594	cmd	Astarti	43	40019	dungeon.are	standing	87	0	-	backstab	foe	Your backstab === OBLITERATES === An ominous mummy! // Your backstab <<< ERADICATES >>> An ominous mummy! // Your backstab misses An ominous mummy.	-	-
+1798563600	cmd	Astarti	43	40019	dungeon.are	fighting	87	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
+1798563605	got	Astarti	43	40019	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of An ominous mummy
+1798563605	coin	Astarti	43	40019	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1244136295
+1798563605	coin	Astarti	43	40019	dungeon.are	+82	loot	(violence)	corpse of An ominous mummy	1244136377
+1798563606	cmd	Astarti	43	40019	dungeon.are	standing	86	0	-	dirt		But you aren't in combat!	-	-
+1798563606	cmd	Astarti	43	40019	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798563606	cmd	Astarti	43	40019	dungeon.are	standing	86	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (12/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1206 experience, 0 quest points.	-	+
+1798563606	cmd	Astarti	43	40020	dungeon.are	standing	86	0	-	west		A courtyard swallowed by trees //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1798563608	cmd	Astarti	43	40020	dungeon.are	standing	76	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Warrior-Priest! // Your backstab >>> ANNIHILATES <<< the Warrior-Priest! // Your backstab ^^^ DESTROYS ^^^ the Warrior-Priest!	-	-
+1798563608	got	Astarti	43	40020	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of the Warrior-Priest
+1798563608	coin	Astarti	43	40020	dungeon.are	+1	loot	autoloot	corpse of the Warrior-Priest	1244136378
+1798563608	coin	Astarti	43	40020	dungeon.are	+78	loot	(violence)	corpse of the Warrior-Priest	1244136456
+1798563614	cmd	Astarti	43	40020	dungeon.are	standing	76	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (13/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1306 experience, 0 quest points.	-	+
+1798563614	cmd	Astarti	43	40021	dungeon.are	standing	76	0	-	west		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1798563614	cmd	Astarti	43	40022	dungeon.are	standing	76	0	-	west		A moss-slick tunnel //   Faded paintings show priests feeding something in a pit.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1798563615	cmd	Astarti	43	40022	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses The ravening beast.	-	-
