@@ -52234,3 +52234,22 @@
 1798564140	cmd	Astarti	43	40037	dungeon.are	standing	93	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (2/23 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2216 experience, 113 quest points.	-	+
 1798564140	cmd	Astarti	43	40038	dungeon.are	standing	93	0	-	east		A vine-choked corridor //   Bright birds scatter from the shadows, shrieking, and settle again. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
 1798564141	cmd	Astarti	43	40038	dungeon.are	standing	93	0	-	east		An ominous mummy lunges into your path before you can get away! // You parry An ominous mummy's attack.	-	-
+1798564143	cmd	Astarti	43	40038	dungeon.are	fighting	93	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
+1798564148	cmd	Astarti	43	40038	dungeon.are	fighting	91	0	fight	dirt		An ominous mummy is blinded by the dirt in its eyes! // Your kicked dirt scratches An ominous mummy.	-	-
+1798564154	cmd	Astarti	43	40038	dungeon.are	fighting	91	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
+1798564160	cmd	Astarti	43	40038	dungeon.are	fighting	91	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
+1798564161	coin	Astarti	43	40038	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	1244137109
+1798564161	coin	Astarti	43	40038	dungeon.are	+86	loot	(violence)	corpse of An ominous mummy	1244137195
+1798564166	cmd	Astarti	43	40038	dungeon.are	fighting	85	0	fight	trip		You trip A Prism Cat and A Prism Cat goes down! // Your trip scratches A Prism Cat.	-	-
+1798564172	cmd	Astarti	43	40038	dungeon.are	fighting	82	0	fight	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (3/23 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2316 experience, 113 quest points.	-	+
+1798564172	refused	Astarti	43	40038	dungeon.are	fighting	82	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798564172	cmd	Astarti	43	40038	dungeon.are	fighting	82	0	fight	dirt		A Prism Cat is blinded by the dirt in its eyes! // Your kicked dirt scratches A Prism Cat.	-	-
+1798564178	cmd	Astarti	43	40038	dungeon.are	fighting	82	0	fight	trip		Your trip misses A Prism Cat.	-	-
+1798564179	got	Astarti	43	40038	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of A Prism Cat
+1798564179	coin	Astarti	43	40038	dungeon.are	+1	loot	autoloot	corpse of A Prism Cat	1244137196
+1798564179	coin	Astarti	43	40038	dungeon.are	+82	loot	(violence)	corpse of A Prism Cat	1244137278
+1798564182	cmd	Astarti	43	40038	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798564182	cmd	Astarti	43	40038	dungeon.are	standing	82	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (4/23 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2416 experience, 113 quest points.	-	+
+1798564182	cmd	Astarti	43	40039	dungeon.are	standing	82	0	-	east		A narrow priests' stair //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Light falls in green shafts through holes in the broken roof.	-	+
+1798564182	cmd	Astarti	43	40040	dungeon.are	standing	82	0	-	east		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
+1798564183	cmd	Astarti	43	40040	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
