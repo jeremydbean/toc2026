@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798507544
+LogO 1798507572
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 6989
+Plyd 7017
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,17 +34,17 @@ NoteSeq 79
 SkillDamage 11 234 19
 MeleeRatio 1277 234
 Scro 22
-Room 39800
+Room 2421
 Dungeon 0 1798507759 0 0 814
 DRenown 356 356 0 20816 79 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 1
 DMastery fungal 1
-HMV  151 311 535 602 208 214
-NewGold 22
-NewPlat 9
-NewCopp 516
-NewSilv 2924
+HMV  158 311 538 605 212 214
+NewGold 6
+NewPlat 10
+NewCopp 52
+NewSilv 92
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -68,6 +68,7 @@ Achv hundred-kills 1798502859
 Achv visit-mud-school 1798500551
 Achv carry-one-platinum 1798500906
 Achv four-denominations 1798500906
+Achv carry-ten-platinum 1798507560
 Achv repairs-1 1798504717
 Achv wings-of-mercy 1798500638
 Achv dungeon-first 1798501566
@@ -91,13 +92,13 @@ AchCount dungeon-runs 5
 AchCount dungeon-floors 9
 AchCount dungeon-bosses 5
 AchCount dungeon-epics 2
-AchCount gems-combined 3
+AchCount gems-combined 4
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798507544
+LastOut  1798507572
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -147,17 +148,17 @@ HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   3
-Dam   5
+Dam   6
 ACs 37 37 37 37
 Attr 18 13 12 12 15 9
-AMod 5 10 10 1 11 2
+AMod 6 10 10 1 11 2
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Knight~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 282 595 214
-Cond 0 30 30
+Cond 0 29 29
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -189,9 +190,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'luck'  18   2   2  26          0          0
-AffD 'haste'   6  56   1   2    2097152          0
-AffD 'sanctuary'   3  56   0   0        128          0
+AffD 'luck'  18   1   2  26          0          0
+AffD 'haste'   6  55   1   2    2097152          0
+AffD 'sanctuary'   2  55   0   0        128          0
 End
 
 #O
@@ -201,7 +202,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 86 0 0
+Val  0 0 85 0 0
 End
 
 #O
@@ -769,28 +770,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name stout axe hawk magic~
-ShD  a Stout axe of the Hawk~
-Desc A Stout axe of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  13
-Cost 132704
-Cond 100
-Repd 0
-Val  5 2 11 3 0
-Affect -1 13 -1 1 2 0 0
-Affect -1 13 -1 1 18 0 0
-Affect -1 13 -1 10 13 0 0
-ExDe stout axe hawk magic provenance~ a Stout axe of the Hawk, item level 13.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504241000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -880,16 +859,6 @@ ExDe cloak oak magic provenance~ a cloak of the Oak, item level 14.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504683000.
 ~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -1053,26 +1022,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39930
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1148,47 +1097,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name grim hatchet hawk magic~
-ShD  a Grim hatchet of the Hawk~
-Desc A Grim hatchet of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  18
-Cost 183744
-Cond 100
-Repd 0
-Val  5 2 13 3 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 18 -1 1 19 0 0
-Affect -1 18 -1 1 18 0 0
-Affect -1 18 -1 1 2 0 0
-ExDe grim hatchet hawk magic provenance~ a Grim hatchet of the Hawk, item level 18.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507186000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn robe junk~
-ShD  a Battleworn robe~
-Desc A Battleworn robe lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe battleworn robe junk provenance~ a Battleworn robe, item level 19.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507204000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1216,7 +1124,8 @@ Cost 193952
 Cond 100
 Repd 0
 Val  1 2 13 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 140 -1 3 12 0 0
+AffD 'socket' 40 -1 1 19 0 0
 Affect -1 19 -1 13 13 0 0
 ExDe longsword oak magic provenance~ a longsword of the Oak, item level 19.
 Quality: magic; made for a warrior.
@@ -1225,24 +1134,6 @@ ExDe longsword oak magic provenance~ a longsword of the Oak, item level 19.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine girdle common~
-ShD  a Fine girdle~
-Desc A Fine girdle lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe fine girdle common provenance~ a Fine girdle, item level 19.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507269000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1270,42 +1161,6 @@ Cond 100
 Repd 0
 Val  19 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 19.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507368000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name frayed signet junk~
-ShD  a Frayed signet~
-Desc A Frayed signet lies here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-ExDe frayed signet junk provenance~ a Frayed signet, item level 19.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507377000.
-~
 End
 
 #O
@@ -1360,24 +1215,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  19
-Cost 96976
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 19.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507470000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name warding armband magic~
@@ -1389,22 +1226,12 @@ Lev  20
 Cost 408320
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 12 -1 1 1 0 0
 Affect -1 20 -1 -5 17 0 0
 ExDe warding armband magic provenance~ a Warding armband, item level 20.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507536000.
 ~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #END

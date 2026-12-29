@@ -55517,3 +55517,36 @@
 1798507553	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	compare	'fine girdle'	A) a Fine girdle -- Common, item level 19 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
 1798507554	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	compare	'battleworn robe'	A) a Battleworn robe -- Junk, item level 19 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
 1798507556	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	compare	'grim hatchet hawk'	A) a Grim hatchet of the Hawk -- Magic, item level 18 // B) a longsword of the Oak -- Magic, item level 19 (worn) //                        A            B	-	+
+1798507557	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	compare	'stout axe hawk'	A) a Stout axe of the Hawk -- Magic, item level 13 // B) a longsword of the Oak -- Magic, item level 19 (worn) //                        A            B	-	+
+1798507559	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	compare	'embercrown draga'	A) Embercrown of Draga -- Epic, item level 6 (+1 hidden) // B) Ironcrown, a circlet -- Rare, item level 19 (worn) (+1 hidden) //                        A            B	-	+
+1798507560	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798507560	item	Astarti	20	39800	dungeon.are	39825	Sturdy greaves	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	item	Astarti	20	39800	dungeon.are	39833	a Frayed signet	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	item	Astarti	20	39800	dungeon.are	39827	Sound gauntlets	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	item	Astarti	20	39800	dungeon.are	39831	a Fine girdle	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	item	Astarti	20	39800	dungeon.are	39823	a Battleworn robe	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	item	Astarti	20	39800	dungeon.are	39820	a Grim hatchet of the Hawk	type=weapon level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	item	Astarti	20	39800	dungeon.are	39820	a Stout axe of the Hawk	type=weapon level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798507560	coin	Astarti	20	39800	dungeon.are	+801328	other	salvage	-	10314244
+1798507560	achieved	Astarti	20	39800	dungeon.are	carry-ten-platinum	10	265	salvage
+1798507560	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. //                     ACHIEVEMENT EARNED // Heavy Pockets  +10 points	-	+
+1798507561	coin	Astarti	20	39800	dungeon.are	-244992	spent	combine	-	10069252
+1798507561	item	Astarti	20	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798507561	item	Astarti	20	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798507561	item	Astarti	20	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798507561	got	Astarti	20	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	combine	-
+1798507561	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	combine	all ruby	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed rubies into a cut ruby	-	-
+1798507562	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	remove	'warding armband'	You stop using a Warding armband.	-	-
+1798507562	item	Astarti	20	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798507562	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	socket	'cut ruby' 'warding armband'	Mirabel sets a cut ruby with a few quick turns of her pliers. // A Warding armband has 1 socket: //   1) a cut ruby	-	-
+1798507562	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	wear	'warding armband'	You wear a Warding armband around your right wrist.	-	-
+1798507564	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	remove	'longsword oak'	You stop using a longsword of the Oak.	-	-
+1798507564	item	Astarti	20	39800	dungeon.are	39930	a chipped topaz	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798507564	cmd	Astarti	20	39800	dungeon.are	standing	50	0	-	socket	'chipped topaz' 'longsword oak'	Mirabel sets a chipped topaz with a few quick turns of her pliers. // A longsword of the Oak has 1 socket: //   1) a chipped topaz	-	-
+1798507564	cmd	Astarti	20	39800	dungeon.are	standing	50	0	-	wear	'longsword oak'	You wield a longsword of the Oak. // You are skilled with a longsword of the Oak.	-	-
+1798507566	state	Astarti	20	39800	dungeon.are	lvl=20 hp=151/311 mana=535/605 mv=208/214 align=0 exp=45178 coin=10069252 bank=0 qp=2930 prac=12 train=3 stash=0/50 remorts=0
+1798507566	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	score		| Name:      Astarti | Level:         20 | Class:     Warrior | // | Played:    1 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798507566	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               85%  whip                75%  	-	+
+1798507568	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798507568	area	Astarti	20	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	616	walkto
+1798507572	laid	-	0	0	-	1255	component	55	a unicorn horn	20519	emerald.are	scatter
