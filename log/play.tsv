@@ -56828,3 +56828,28 @@
 1798509634	cmd	Astarti	27	40269	dungeon.are	fighting	68	0	fight	kick		Your kick scratches Sereth Unmade the Last Astronomer.	-	-
 1798509636	skill	Astarti	27	40269	dungeon.are	shield block	75	76	success	(violence)
 1798509637	cmd	Astarti	27	40269	dungeon.are	fighting	68	0	fight	berserk		You get a little madder.	-	-
+1798509638	cmd	Astarti	27	40269	dungeon.are	fighting	68	0	fight	dirt		He's already been blinded.	-	-
+1798509639	achieved	Astarti	27	40269	dungeon.are	top-of-the-board	30	305	(violence)
+1798509639	got	Astarti	27	40269	dungeon.are	39829	a shield of Valhalla	armor	27	551232	autoloot	corpse of Sereth Unmade the Last Astronomer
+1798509639	got	Astarti	27	40269	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Sereth Unmade the Last Astronomer
+1798509639	coin	Astarti	27	40269	dungeon.are	+255200	loot	autoloot	corpse of Sereth Unmade the Last Astronomer	26399950
+1798509639	coin	Astarti	27	40269	dungeon.are	+2	loot	autoloot	corpse of Sereth Unmade the Last Astronomer	26399952
+1798509639	coin	Astarti	27	40269	dungeon.are	+50	loot	(violence)	corpse of Sereth Unmade the Last Astronomer	26400002
+1798509639	cmd	Astarti	27	40269	dungeon.are	standing	68	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 25 (15/20 cleared), 233 min left. // This run: +2.8 levels (cap 0), 9567 experience, 524 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798509639	item	Astarti	27	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=42 cond=100 inside=0	dungeon
+1798509639	cmd	Astarti	27	39800	dungeon.are	standing	68	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798509639	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798509644	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'shield valhalla'	A) a shield of Valhalla -- Magic, item level 27 // B) a Grim shield -- Magic, item level 24 (worn) //                        A            B	-	+
+1798509646	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'robe valhalla'	A) a robe of Valhalla -- Magic, item level 27 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1798509647	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'moth-eaten vambraces'	A) Moth-eaten vambraces -- Junk, item level 26 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1798509649	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'moth-eaten band'	A) a Moth-eaten band -- Junk, item level 26 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798509650	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'plain torc'	A) a Plain torc -- Common, item level 25 // B) a Champion's pendant of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1798509652	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'rusted jerkin'	A) a Rusted jerkin -- Junk, item level 26 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1798509653	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'battleworn jerkin'	A) a Battleworn jerkin -- Junk, item level 25 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1798509655	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'plain sleeves'	A) Plain sleeves -- Common, item level 26 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1798509656	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'fine robe'	A) a Fine robe -- Common, item level 26 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1798509658	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'sturdy boots'	A) Sturdy boots -- Common, item level 25 // B) Mirestride sabatons -- Rare, item level 22 (worn) //                        A            B	-	+
+1798509659	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'fine circlet'	A) a Fine circlet -- Common, item level 25 // B) Ironcrown, a circlet -- Rare, item level 19 (worn) //                        A            B	-	+
+1798509661	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 25 // B) a Champion's pendant of the Boar -- Magic, item level 7 (worn) //                        A            B	-	+
+1798509662	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'frayed mantle'	A) a Frayed mantle -- Junk, item level 24 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798509664	cmd	Astarti	27	39800	dungeon.are	standing	68	0	-	compare	'cracked cuff'	A) a Cracked cuff -- Junk, item level 24 // B) an armband of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
