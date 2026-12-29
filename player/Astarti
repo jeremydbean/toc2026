@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798530448
+LogO 1798530501
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 29893
+Plyd 29946
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 74 795 52
-MeleeRatio 1750 795
+SkillDamage 77 796 52
+MeleeRatio 1749 796
 Scro 22
 Room 39800
-Dungeon 218 1798531130 20816 97 459
-DRenown 550 550 0 20816 273 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+Dungeon 218 1798531130 20816 113 459
+DRenown 554 554 0 20816 277 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 2
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  790 835 1357 1431 182 406
+HMV  718 835 1360 1431 206 406
 NewGold 8493
 NewPlat 415
-NewCopp 1798
+NewCopp 1903
 NewSilv 96
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 882
+AchKills 883
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -120,7 +120,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 20
 AchCount dungeon-runs 16
-AchCount dungeon-floors 30
+AchCount dungeon-floors 31
 AchCount dungeon-bosses 16
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798530448
+LastOut  1798530501
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -141,8 +141,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 926
-Exp  127141
+QuestPnts 942
+Exp  127466
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -216,7 +216,7 @@ Sk 100 'kick'
 Sk 95 'parry'
 Sk 75 'rescue'
 Sk 88 'second attack'
-Sk 76 'third attack'
+Sk 77 'third attack'
 Sk 75 'despair'
 Sk 81 'fast healing'
 Sk 75 'door bash'
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   4 100  17         64          0
-AffD 'berserk'  52   4  10  19         64          0
-AffD 'berserk'  52   4  10  18         64          0
-AffD 'haste'  49   4   3   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'berserk'  52   3 100  17         64          0
+AffD 'berserk'  52   3  10  19         64          0
+AffD 'berserk'  52   3  10  18         64          0
+AffD 'haste'  49  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2902,6 +2902,24 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name plain amulet common~
+ShD  a Plain amulet~
+Desc A Plain amulet lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe plain amulet common provenance~ a Plain amulet, item level 52.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530487000.
+~
 End
 
 #END
