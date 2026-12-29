@@ -47412,3 +47412,21 @@
 1798550641	cmd	Astarti	25	40169	dungeon.are	standing	79	0	-	backstab	foe	Your backstab MASSACRES An evil night hag! // Your backstab ^^^ DESTROYS ^^^ An evil night hag! // Your backstab MUTILATES An evil night hag!	-	-
 1798550645	coin	Astarti	25	40169	dungeon.are	+1	loot	autoloot	corpse of An evil night hag	1187009877
 1798550645	coin	Astarti	25	40169	dungeon.are	+46	loot	(violence)	corpse of An evil night hag	1187009923
+1798550647	cmd	Astarti	25	40169	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798550647	cmd	Astarti	25	40169	dungeon.are	standing	79	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 25 (8/22 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 800 experience, 0 quest points.	-	+
+1798550647	cmd	Astarti	25	40177	dungeon.are	standing	79	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A crumbling causeway	-	+
+1798550648	cmd	Astarti	25	40177	dungeon.are	standing	78	0	-	north		An invisible stalker lunges into your path before you can get away! // You parry An invisible stalker's attack.	-	-
+1798550649	cmd	Astarti	25	40177	dungeon.are	fighting	78	0	fight	trip		You trip An invisible stalker and An invisible stalker goes down! // Your trip scratches An invisible stalker.	-	-
+1798550654	coin	Astarti	25	40177	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	1187009924
+1798550654	coin	Astarti	25	40177	dungeon.are	+46	loot	(violence)	corpse of An invisible stalker	1187009970
+1798550654	cmd	Astarti	25	40177	dungeon.are	standing	78	0	-	dirt		But you aren't in combat!	-	-
+1798550655	cmd	Astarti	25	40177	dungeon.are	standing	78	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 25 (9/22 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 900 experience, 0 quest points.	-	+
+1798550655	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798550658	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	wear	upgrade	You stop using Wrathcuff, an armband. // You wear Bloodcuff, a cuff around your left wrist. // You stop using Bloodcuff, a cuff.	-	+
+1798550658	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798550658	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	remove	'runecharm dresden'	You stop using Runecharm of Dresden.	-	-
+1798550659	item	Astarti	25	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798550659	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	socket	'cut ruby' 'runecharm dresden'	Mirabel sets a cut ruby with a few quick turns of her pliers. // Runecharm of Dresden has 1 socket: //   1) a cut ruby	-	-
+1798550659	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	wear	'runecharm dresden'	You wear Runecharm of Dresden around your neck.	-	-
+1798550661	cmd	Astarti	25	39800	dungeon.are	standing	78	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550661	area	Astarti	25	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	104	walkto
