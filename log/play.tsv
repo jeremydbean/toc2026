@@ -39224,3 +39224,26 @@
 1798532693	got	Astarti	52	40009	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a lacedon
 1798532693	coin	Astarti	52	40009	dungeon.are	+1	loot	autoloot	corpse of a lacedon	553018512
 1798532693	coin	Astarti	52	40009	dungeon.are	+98	loot	(violence)	corpse of a lacedon	553018610
+1798532695	cmd	Astarti	52	40009	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798532695	cmd	Astarti	52	40009	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (7/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 740 experience, 0 quest points.	-	+
+1798532695	cmd	Astarti	52	40008	dungeon.are	standing	100	0	-	south		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
+1798532696	cmd	Astarti	52	40011	dungeon.are	standing	100	0	-	south		A narrow water tunnel //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.	-	+
+1798532697	cmd	Astarti	52	40011	dungeon.are	standing	100	0	-	shove	foe north	The sirene resists your efforts to move it.	-	-
+1798532701	refused	Astarti	52	40011	dungeon.are	fighting	100	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798532702	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	kill	foe	You do the best you can!	-	-
+1798532702	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	dirt		The sirene is blinded by the dirt in its eyes! // Your kicked dirt scratches the sirene.	-	-
+1798532708	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	kick		Your kick wounds the sirene.	-	-
+1798532710	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=17 mobs_fought=15 secs=900
+1798532711	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	kick		Your kick hits the sirene.	-	-
+1798532713	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	kick		Your kick injures the sirene.	-	-
+1798532716	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	kick		Your kick injures the sirene.	-	-
+1798532719	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
+1798532722	cmd	Astarti	52	40011	dungeon.are	fighting	100	0	fight	kick		Your kick wounds the sirene.	-	-
+1798532723	coin	Astarti	52	40011	dungeon.are	+1	loot	autoloot	corpse of the sirene	553018611
+1798532723	coin	Astarti	52	40011	dungeon.are	+100	loot	(violence)	corpse of the sirene	553018711
+1798532725	cmd	Astarti	52	40011	dungeon.are	fighting	96	0	fight	kick		Your kick scratches a giant crab.	-	-
+1798532728	cmd	Astarti	52	40011	dungeon.are	fighting	93	0	fight	kick		Your kick scratches a giant crab.	-	-
+1798532731	cmd	Astarti	52	40011	dungeon.are	fighting	93	0	fight	kick		Your kick scratches a giant crab.	-	-
+1798532734	skill	Astarti	52	40011	dungeon.are	dirt kicking	96	99	mistake	dirt
+1798532734	cmd	Astarti	52	40011	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses a giant crab. // You learn from your mistakes, and your dirt kicking skill improves.	-	-
+1798532740	cmd	Astarti	52	40011	dungeon.are	fighting	94	0	fight	kick		Your kick hits a giant crab.	-	-

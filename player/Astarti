@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798532689
+LogO 1798532735
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 32134
+Plyd 32180
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 77 845 52
-MeleeRatio 1539 845
+SkillDamage 73 847 52
+MeleeRatio 1518 847
 Scro 22
 Room 39800
 Dungeon 219 1798533702 20816 194 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  804 837 1399 1429 337 406
+HMV  790 837 1352 1429 192 406
 NewGold 1
 NewPlat 553
-NewCopp 611
+NewCopp 811
 NewSilv 79
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 932
+AchKills 934
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798532689
+LastOut  1798532735
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,9 +145,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1023
-Exp  134506
+Exp  134714
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -181,9 +181,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   13
-Dam   41
-ACs 56 56 56 56
+Hit   23
+Dam   51
+ACs 156 156 156 156
 Attr 22 13 12 16 19 9
 AMod 10 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -209,7 +209,7 @@ Sk 79 'bash'
 Sk 76 'berserk'
 Sk 75 'danger sense'
 Sk 75 'destruction'
-Sk 96 'dirt kicking'
+Sk 99 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
 Sk 87 'dodge'
@@ -231,9 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  44  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'berserk'  52   5 100  17         64          0
+AffD 'berserk'  52   5  10  19         64          0
+AffD 'berserk'  52   5  10  18         64          0
+AffD 'haste'  44  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -2840,6 +2843,21 @@ ExDe sturdy bracer common provenance~ a Sturdy bracer, item level 52.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of Halls beneath the Tide (run 219), 2026-12-29; serial 1798532675000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
