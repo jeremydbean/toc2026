@@ -52151,3 +52151,31 @@
 1798563773	cmd	Astarti	43	40023	dungeon.are	fighting	42	0	fight	trip		You trip a chimera and a chimera goes down! // Your trip scratches a chimera.	-	-
 1798563779	cmd	Astarti	43	40023	dungeon.are	fighting	39	0	fight	trip		You trip a chimera and a chimera goes down! // Your trip scratches a chimera.	-	-
 1798563785	cmd	Astarti	43	40023	dungeon.are	fighting	38	0	fight	trip		You trip a chimera and a chimera goes down! // Your trip grazes a chimera.	-	-
+1798563790	cmd	Astarti	43	40023	dungeon.are	fighting	38	0	fight	dirt		He's already been blinded.	-	-
+1798563791	cmd	Astarti	43	40023	dungeon.are	fighting	38	0	fight	trip		You trip a chimera and a chimera goes down! // Your trip scratches a chimera.	-	-
+1798563791	got	Astarti	43	40023	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a chimera
+1798563791	coin	Astarti	43	40023	dungeon.are	+1	loot	autoloot	corpse of a chimera	1244136700
+1798563791	coin	Astarti	43	40023	dungeon.are	+80	loot	(violence)	corpse of a chimera	1244136780
+1798563796	cmd	Astarti	43	40023	dungeon.are	standing	35	0	-	trip		But you aren't fighting anyone!	-	-
+1798563797	cmd	Astarti	43	40023	dungeon.are	standing	35	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (17/21 cleared), 232 min left. // The stair down is in A priests' stair going down, 2 rooms away: head north from here, then go DOWN. // This run: +0.9 levels (cap 0), 1816 experience, 11	-	+
+1798563797	item	Astarti	43	40023	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798563797	cmd	Astarti	43	40023	dungeon.are	standing	35	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 27 quest points!	-	-
+1798563797	cmd	Astarti	43	40023	dungeon.are	standing	35	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798563797	cmd	Astarti	43	40022	dungeon.are	standing	35	0	-	south		A moss-slick tunnel //   Faded paintings show priests feeding something in a pit.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1798563799	cmd	Astarti	43	40021	dungeon.are	standing	35	0	-	east		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1798563800	cmd	Astarti	43	40021	dungeon.are	standing	35	0	-	kill	foe	A chimera dodges your attack. // A chimera parries your attack. // Your stab MUTILATES a chimera!	-	-
+1798563803	cmd	Astarti	43	40021	dungeon.are	fighting	35	0	fight	trip		You trip a chimera and a chimera goes down! // Your trip scratches a chimera.	-	-
+1798563808	cmd	Astarti	43	40021	dungeon.are	fighting	30	0	fight	dirt		A chimera is blinded by the dirt in its eyes! // Your kicked dirt scratches a chimera.	-	-
+1798563814	cmd	Astarti	43	40021	dungeon.are	fighting	30	0	fight	trip		Your trip misses a chimera.	-	-
+1798563818	cmd	Astarti	43	40021	dungeon.are	fighting	30	0	fight	trip		Your trip misses a chimera.	-	-
+1798563821	coin	Astarti	43	40021	dungeon.are	+1	loot	autoloot	corpse of a chimera	1244136781
+1798563821	coin	Astarti	43	40021	dungeon.are	+82	loot	(violence)	corpse of a chimera	1244136863
+1798563822	cmd	Astarti	43	40021	dungeon.are	standing	28	0	-	trip		But you aren't fighting anyone!	-	-
+1798563822	cmd	Astarti	43	40021	dungeon.are	standing	28	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (18/21 cleared), 232 min left. // The stair down is in A priests' stair going down, 4 rooms away: head west from here, then go DOWN. // This run: +1.0 levels (cap 0), 1916 experience, 113	-	+
+1798563823	cmd	Astarti	43	40020	dungeon.are	standing	28	0	-	east		A courtyard swallowed by trees //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1798563824	cmd	Astarti	43	40019	dungeon.are	standing	28	0	-	east		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798563825	cmd	Astarti	43	40010	dungeon.are	standing	28	0	-	north		A collapsed step-court //   Bright birds scatter from the shadows, shrieking, and settle again.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1798563825	item	Astarti	43	40010	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798563825	item	Astarti	43	40010	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798563826	cmd	Astarti	43	40010	dungeon.are	standing	29	0	-	kill	foe	Your stab maims a giant spider! // Your stab misses a giant spider. // Your stab *** DEVASTATES *** a giant spider!	-	-
+1798563829	cmd	Astarti	43	40010	dungeon.are	fighting	29	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
