@@ -42312,3 +42312,39 @@
 1798539543	cmd	Astarti	53	40253	dungeon.are	standing	72	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  This is a	-	+
 1798539544	cmd	Astarti	53	40253	dungeon.are	standing	72	0	-	fill	skin spring	Your container is full.	-	-
 1798539545	cmd	Astarti	53	40254	dungeon.are	standing	72	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  A faint draught	-	+
+1798539546	cmd	Astarti	53	40254	dungeon.are	standing	72	0	-	kill	foe	Your slash === OBLITERATES === A Black Guardian! // A Black Guardian parries your attack. // Your slash ^^^ DESTROYS ^^^ A Black Guardian!	-	+
+1798539549	cmd	Astarti	53	40254	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses A Black Guardian.	-	-
+1798539555	cmd	Astarti	53	40254	dungeon.are	fighting	69	0	fight	kick		Your kick hits A Black Guardian.	-	-
+1798539556	coin	Astarti	53	40254	dungeon.are	+14330000	loot	autoloot	corpse of A Black Guardian	830238529
+1798539556	coin	Astarti	53	40254	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	830238530
+1798539556	coin	Astarti	53	40254	dungeon.are	+100	loot	(violence)	corpse of A Black Guardian	830238630
+1798539558	cmd	Astarti	53	40254	dungeon.are	standing	69	0	-	kick		You aren't fighting anyone.	-	-
+1798539558	cmd	Astarti	53	40254	dungeon.are	standing	69	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 53 (3/23 cleared), 229 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +0.2 levels (cap 0), 3387 experience, 65 quest points.	-	+
+1798539558	got	Astarti	53	40254	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798539558	cmd	Astarti	53	40254	dungeon.are	standing	69	0	-	get	key	You get a tarnished vault key.	-	-
+1798539559	cmd	Astarti	53	40255	dungeon.are	standing	69	0	-	south		A hall of upside-down pillars //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798539560	cmd	Astarti	53	40255	dungeon.are	standing	69	0	-	shove	foe north	You shove A Night Gaunt out of the room!	-	-
+1798539565	refused	Astarti	53	40255	dungeon.are	fighting	69	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798539565	cmd	Astarti	53	40255	dungeon.are	fighting	69	0	fight	dirt		A champion Black Guardian is blinded by the dirt in its eyes! // Your kicked dirt scratches a champion Black Guardian.	-	-
+1798539571	cmd	Astarti	53	40255	dungeon.are	fighting	64	0	fight	kick		Your kick decimates a champion Black Guardian!	-	-
+1798539573	cmd	Astarti	53	40255	dungeon.are	fighting	64	0	fight	kick		Your kick MUTILATES a champion Black Guardian!	-	-
+1798539576	cmd	Astarti	53	40255	dungeon.are	fighting	64	0	fight	kick		Your kick MUTILATES a champion Black Guardian!	-	-
+1798539579	cmd	Astarti	53	40255	dungeon.are	fighting	60	0	fight	kick		Your kick decimates a champion Black Guardian!	-	-
+1798539582	cmd	Astarti	53	40255	dungeon.are	fighting	52	0	fight	dirt		He's already been blinded.	-	-
+1798539583	cmd	Astarti	53	40255	dungeon.are	fighting	52	0	fight	kick		Your kick wounds a champion Black Guardian.	-	-
+1798539586	cmd	Astarti	53	40255	dungeon.are	fighting	52	0	fight	kick		Your kick scratches a champion Black Guardian.	-	-
+1798539589	cmd	Astarti	53	40255	dungeon.are	fighting	47	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798539589	got	Astarti	53	40255	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a champion Black Guardian
+1798539589	coin	Astarti	53	40255	dungeon.are	+14330000	loot	autoloot	corpse of a champion Black Guardian	844568630
+1798539589	coin	Astarti	53	40255	dungeon.are	+1	loot	autoloot	corpse of a champion Black Guardian	844568631
+1798539589	coin	Astarti	53	40255	dungeon.are	+106	loot	(violence)	corpse of a champion Black Guardian	844568737
+1798539589	cmd	Astarti	53	40255	dungeon.are	standing	85	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 53 (4/23 cleared), 229 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +0.2 levels (cap 0), 3507 experience, 65 quest points.	-	+
+1798539591	cmd	Astarti	53	40255	dungeon.are	standing	85	0	-	kill	foe	Your slash === OBLITERATES === A Night Gaunt! // A Night Gaunt dodges your attack. // Your slash maims A Night Gaunt!	-	-
+1798539593	cmd	Astarti	53	40255	dungeon.are	fighting	85	0	fight	kick		Your kick wounds A Night Gaunt.	-	-
+1798539596	cmd	Astarti	53	40255	dungeon.are	fighting	84	0	fight	dirt		A Night Gaunt is blinded by the dirt in its eyes! // Your kicked dirt scratches A Night Gaunt.	-	-
+1798539601	coin	Astarti	53	40255	dungeon.are	+14330000	loot	autoloot	corpse of A Night Gaunt	858898737
+1798539601	coin	Astarti	53	40255	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	858898738
+1798539601	coin	Astarti	53	40255	dungeon.are	+102	loot	(violence)	corpse of A Night Gaunt	858898840
+1798539602	cmd	Astarti	53	40255	dungeon.are	standing	82	0	-	kick		You aren't fighting anyone.	-	-
+1798539602	cmd	Astarti	53	40255	dungeon.are	standing	82	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 53 (5/23 cleared), 229 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +0.2 levels (cap 0), 3607 experience, 65 quest points.	-	+
+1798539603	cmd	Astarti	53	40255	dungeon.are	standing	82	0	-	kill	foe	Your slash *** DEVASTATES *** a champion Black Guardian! // A champion Black Guardian dodges your attack. // A champion Black Guardian dodges your attack.	-	-
