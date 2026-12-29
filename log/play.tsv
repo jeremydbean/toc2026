@@ -56946,3 +56946,10 @@
 1798510346	laid	-	0	0	-	1633	herb	47	a sprig of saffron	13226	solace.are	scatter
 1798510346	laid	-	0	0	-	1634	component	79	a glass container of cobwebs	28035	pyramid.are	scatter
 1798510351	cmd	Astarti	27	39800	dungeon.are	sleeping	100	0	-	time		It is 5 o'clock pm, Day of the Bull, 8th the Month of the Winter Wolf. // TOC started up at Tue Dec 29 00:40:10 2026 // The system time is Tue Dec 29 02:12:31 2026	-	+
+1798510405	laid	-	0	0	-	1635	herb	40	a clove	2065	catacomb.are	scatter
+1798510405	laid	-	0	0	-	1636	herb	38	a foxglove flower	2066	catacomb.are	scatter
+1798510405	laid	-	0	0	-	1637	component	77	a vial of medusa eye fluid	24553	abyss.are	scatter
+1798510405	cmd	Astarti	27	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798510407	cmd	Astarti	27	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798510407	achieved	Astarti	27	39800	dungeon.are	funny-sleepwalk	5	310	dungeon
+1798510407	refused	Astarti	27	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.) //                     ACHIEVEMENT EARNED // Sleepwalker  +5 points	refusal:position	+
