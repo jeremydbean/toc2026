@@ -52865,3 +52865,13 @@
 1798502501	cmd	Astarti	9	40068	dungeon.are	standing	70	0	-	north		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.	-	+
 1798502502	cmd	Astarti	9	40068	dungeon.are	standing	70	0	-	kill	foe	Your slash grazes A githyanki guardian. // Your slash misses A githyanki guardian. // Your slash hits A githyanki guardian.	-	-
 1798502505	cmd	Astarti	9	40068	dungeon.are	fighting	70	0	fight	bash		You SLAM into A githyanki guardian, and send it flying! // Your bash scratches A githyanki guardian.	-	-
+1798502511	coin	Astarti	9	40068	dungeon.are	+2	loot	autoloot	corpse of A githyanki guardian	3515000
+1798502511	coin	Astarti	9	40068	dungeon.are	+12	loot	(violence)	corpse of A githyanki guardian	3515012
+1798502511	cmd	Astarti	9	40068	dungeon.are	standing	68	0	-	bash		But you aren't fighting anyone!	-	-
+1798502511	cmd	Astarti	9	40068	dungeon.are	standing	68	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (1/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3748 experience, 300 quest points.	-	+
+1798502512	cmd	Astarti	9	40076	dungeon.are	standing	68	0	-	east		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798502513	cmd	Astarti	9	40076	dungeon.are	standing	68	0	-	kill	foe	The shadow dodges your attack. // Your slash grazes the shadow. // The shadow parries your attack.	-	-
+1798502517	cmd	Astarti	9	40076	dungeon.are	fighting	68	0	fight	bash		You SLAM into the shadow, and send it flying! // Your bash scratches the shadow.	-	-
+1798502523	cmd	Astarti	9	40076	dungeon.are	fighting	65	0	fight	bash		You SLAM into the shadow, and send it flying! // Your bash scratches the shadow.	-	-
+1798502523	coin	Astarti	9	40076	dungeon.are	+2	loot	autoloot	corpse of the shadow	3515014
+1798502523	coin	Astarti	9	40076	dungeon.are	+14	loot	(violence)	corpse of the shadow	3515028
