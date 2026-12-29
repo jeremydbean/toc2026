@@ -57454,3 +57454,22 @@
 1798578610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=2 picked=0 passed=2 cleared=0 rare=0 mobs_seen=42 mobs_fought=20 secs=900
 1798578759	cmd	Astarti	53	40163	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798578760	cmd	Astarti	53	40160	dungeon.are	standing	100	0	-	south		The foot of the flooded stair //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.  The stair you came down has vanished under	-	+
+1798578762	cmd	Astarti	53	40161	dungeon.are	standing	100	0	-	south		A tidal cistern //   Cold water swirls about your knees, smelling of salt and rot.  Carvings // of fish-headed figures line the walls, worn smooth by the water.	-	+
+1798578763	got	Astarti	53	40161	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a morkoth
+1798578763	coin	Astarti	53	40161	dungeon.are	+1	loot	autoloot	corpse of a morkoth	1829410474
+1798578763	coin	Astarti	53	40161	dungeon.are	+104	loot	backstab	corpse of a morkoth	1829410578
+1798578763	cmd	Astarti	53	40161	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a morkoth instantly!  *FATALITY* // You receive 120 experience points. // A morkoth's severed head plops on the ground.	-	+
+1798578765	cmd	Astarti	53	40164	dungeon.are	standing	100	0	-	south		A flooded corridor //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.  The water here hides sudden drops and sharp	-	+
+1798578767	cmd	Astarti	53	40167	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A collapsed sea cave	-	+
+1798578768	cmd	Astarti	53	40167	dungeon.are	standing	98	0	-	backstab	foe	Your backstab === OBLITERATES === a koalinth! // Your backstab <<< ERADICATES >>> a koalinth! // Your backstab <<< ERADICATES >>> a koalinth!	-	-
+1798578774	cmd	Astarti	53	40167	dungeon.are	fighting	97	0	fight	trip		You trip a koalinth and a koalinth goes down! // Your trip grazes a koalinth.	-	-
+1798578775	got	Astarti	53	40167	dungeon.are	39828	Frayed sleeves	armor	53	14331306	autoloot	corpse of a koalinth
+1798578775	coin	Astarti	53	40167	dungeon.are	+1	loot	autoloot	corpse of a koalinth	1829410579
+1798578775	coin	Astarti	53	40167	dungeon.are	+98	loot	(violence)	corpse of a koalinth	1829410677
+1798578779	cmd	Astarti	53	40167	dungeon.are	standing	97	0	-	dirt		But you aren't in combat!	-	-
+1798578780	cmd	Astarti	53	40167	dungeon.are	standing	97	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 53 (11/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1219 experience, 0 quest points.	-	+
+1798578780	cmd	Astarti	53	40170	dungeon.are	standing	97	0	-	east		A weed-choked corridor //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.	-	+
+1798578780	cmd	Astarti	53	40174	dungeon.are	standing	97	0	-	east		A forgotten shrine //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.  A shrine of pale stone	-	+
+1798578781	cmd	Astarti	53	40174	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798578783	cmd	Astarti	53	40174	dungeon.are	standing	97	0	-	backstab	foe	Your backstab misses the kraken.	-	-
+1798578789	cmd	Astarti	53	40174	dungeon.are	fighting	92	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip scratches the kraken.	-	-
