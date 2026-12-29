@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798509674
+LogO 1798509737
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 9119
+Plyd 9182
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,17 +34,17 @@ NoteSeq 79
 SkillDamage 14 303 27
 MeleeRatio 1017 303
 Scro 22
-Room 39800
+Room 2405
 Dungeon 0 1798510380 0 0 459
 DRenown 384 384 0 20816 107 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  272 382 704 775 240 256
-NewGold 10
-NewPlat 16
-NewCopp 2402
-NewSilv 102976
+HMV  280 384 708 775 207 256
+NewGold 65
+NewPlat 33
+NewCopp 90
+NewSilv 78
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -100,7 +100,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798509674
+LastOut  1798509737
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -143,25 +143,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 16
-Trai 4
+Prac 8
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Save  -9
 Alig  0
 Hit   43
-Dam   89
+Dam   90
 ACs -62 -62 -62 -62
 Attr 19 13 12 12 15 9
-AMod 27 25 25 17 26 0
+AMod 28 25 25 17 26 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Dragon Slayer~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 375 775 256
-Cond 0 38 38
+Cond 0 37 37
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -180,6 +179,7 @@ Sk 75 'danger sense'
 Sk 77 'dirt kicking'
 Sk 75 'disarm'
 Sk 1 'heroic grip'
+Sk 75 'dodge'
 Sk 80 'enhanced damage'
 Sk 75 'kick'
 Sk 82 'parry'
@@ -190,52 +190,52 @@ Sk 75 'fast healing'
 Sk 75 'door bash'
 Sk 1 'shove'
 Sk 50 'recall'
-Sk 73 'smite'
+Sk 75 'smite'
 Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'  23  21  50  16          0          0
-AffD 'empower'  21  21 -100  17          0          0
-AffD 'empower'  22  21  20  19          0          0
-AffD 'empower'  23  21  20  18          0          0
-AffD 'empower'  23  21  15   5          0          0
-AffD 'empower'  20  21  11   2          0          0
-AffD 'empower'  21  21  15   4          0          0
-AffD 'empower'  23  21  15   3          0          0
-AffD 'giant strength'  21  21  15   1          0          0
-AffD 'divine protection'  23  21   0   0          0       4096
-AffD 'fire shield'  21  21   0   0          0          8
-AffD 'protection evil'  22  21   0   0       8192          0
-AffD 'pass door'  21  21   0   0    1048576          0
-AffD 'fly'  23  21   0   0     524288          0
-AffD 'haste'  19  56   4   2    2097152          0
-AffD 'sanctuary'  20  56   0   0        128          0
-AffD 'empower'  21  21   0   0          0          0
-AffD 'shroud'  67  21 -35  17          0          0
-AffD 'power gloves'  69  21  42  19          0          0
-AffD 'detect evil'  67  21   0   0          4          0
-AffD 'detect good'  66  21   0   0          0          2
-AffD 'detect magic'  67  21   0   0         16          0
-AffD 'detect hidden'  69  21   0   0         32          0
-AffD 'detect invis'  67  21   0   0          8          0
-AffD 'frenzy'  69  21 110  17          0          0
-AffD 'frenzy'  69  21  11  19          0          0
-AffD 'frenzy'  67  21  11  18          0          0
-AffD 'divine protection'  68  21   0   0          0       4096
-AffD 'fire shield'  70  21   0   0          0          8
-AffD 'protection evil'  69  21   0   0       8192          0
-AffD 'pass door'  65  21   0   0    1048576          0
-AffD 'fly'  68  21   0   0     524288          0
-AffD 'stone skin'  68  21 -40  17          0          0
-AffD 'shield'  67  21 -20  17          0          0
-AffD 'bless'  67  21  -8  24          0          0
-AffD 'bless'  68  21   8  18          0          0
-AffD 'armor'  69  21 -20  17          0          0
-AffD 'giant strength'  17  21   2  19          0          0
-AffD 'giant strength'  17  21   2   1          0          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'empower'  22  20  50  16          0          0
+AffD 'empower'  21  20 -100  17          0          0
+AffD 'empower'  21  20  20  19          0          0
+AffD 'empower'  23  20  20  18          0          0
+AffD 'empower'  23  20  15   5          0          0
+AffD 'empower'  20  20  11   2          0          0
+AffD 'empower'  21  20  15   4          0          0
+AffD 'empower'  22  20  15   3          0          0
+AffD 'giant strength'  20  20  15   1          0          0
+AffD 'divine protection'  22  20   0   0          0       4096
+AffD 'fire shield'  20  20   0   0          0          8
+AffD 'protection evil'  22  20   0   0       8192          0
+AffD 'pass door'  21  20   0   0    1048576          0
+AffD 'fly'  23  20   0   0     524288          0
+AffD 'haste'  19  55   4   2    2097152          0
+AffD 'sanctuary'  20  55   0   0        128          0
+AffD 'empower'  21  20   0   0          0          0
+AffD 'shroud'  67  20 -35  17          0          0
+AffD 'power gloves'  69  20  42  19          0          0
+AffD 'detect evil'  67  20   0   0          4          0
+AffD 'detect good'  65  20   0   0          0          2
+AffD 'detect magic'  67  20   0   0         16          0
+AffD 'detect hidden'  69  20   0   0         32          0
+AffD 'detect invis'  67  20   0   0          8          0
+AffD 'frenzy'  69  20 110  17          0          0
+AffD 'frenzy'  69  20  11  19          0          0
+AffD 'frenzy'  67  20  11  18          0          0
+AffD 'divine protection'  68  20   0   0          0       4096
+AffD 'fire shield'  69  20   0   0          0          8
+AffD 'protection evil'  68  20   0   0       8192          0
+AffD 'pass door'  64  20   0   0    1048576          0
+AffD 'fly'  68  20   0   0     524288          0
+AffD 'stone skin'  68  20 -40  17          0          0
+AffD 'shield'  66  20 -20  17          0          0
+AffD 'bless'  66  20  -8  24          0          0
+AffD 'bless'  68  20   8  18          0          0
+AffD 'armor'  69  20 -20  17          0          0
+AffD 'giant strength'  16  20   2  19          0          0
+AffD 'giant strength'  17  20   2   1          0          0
+AffD 'haste'   0  55   1   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -245,7 +245,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 51 0 0
+Val  0 0 50 0 0
 End
 
 #O
@@ -1214,26 +1214,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sturdy sabre common~
-ShD  a Sturdy sabre~
-Desc A Sturdy sabre lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  1 2 15 3 0
-AffD 'socket' 111 -1 1 13 0 0
-AffD 'socket' 11 -1 1 19 0 0
-ExDe sturdy sabre common provenance~ a Sturdy sabre, item level 20.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508122000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name armband fox magic~
@@ -1400,25 +1380,6 @@ Repd 0
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sound cuff common~
-ShD  a Sound cuff~
-Desc A Sound cuff lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound cuff common provenance~ a Sound cuff, item level 23.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 208), 2026-12-29; serial 1798509197000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1434,124 +1395,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 23.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 208), 2026-12-29; serial 1798509233000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name superior shield bear magic~
-ShD  a Superior shield of the Bear~
-Desc A Superior shield of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 1 1 0 0
-ExDe superior shield bear magic provenance~ a Superior shield of the Bear, item level 23.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 208), 2026-12-29; serial 1798509239000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name keen kite shield magic~
-ShD  a Keen kite shield~
-Desc A Keen kite shield lies here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 23 -1 2 18 0 0
-ExDe keen kite shield magic provenance~ a Keen kite shield, item level 23.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 208), 2026-12-29; serial 1798509242000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name lucky gauntlets fox magic~
-ShD  Lucky gauntlets of the Fox~
-Desc Lucky gauntlets of the Fox lie here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 23 -1 -2 24 0 0
-Affect -1 23 -1 1 2 0 0
-ExDe lucky gauntlets fox magic provenance~ Lucky gauntlets of the Fox, item level 23.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 208), 2026-12-29; serial 1798509245000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain mantle common~
-ShD  a Plain mantle~
-Desc A Plain mantle lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain mantle common provenance~ a Plain mantle, item level 24.
-Quality: common; made for a monk.
-Found by Astarti on floor 2 of The Hollow Between (run 208), 2026-12-29; serial 1798509261000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name keen bracer magic~
-ShD  a Keen bracer~
-Desc A Keen bracer lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 24 -1 2 18 0 0
-ExDe keen bracer magic provenance~ a Keen bracer, item level 24.
-Quality: magic; made for a cleric.
-Found by Astarti on floor 2 of The Hollow Between (run 208), 2026-12-29; serial 1798509284000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1564,60 +1407,6 @@ Cond 100
 Repd 0
 Val  24 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name rusted sash junk~
-ShD  a Rusted sash~
-Desc A Rusted sash lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted sash junk provenance~ a Rusted sash, item level 24.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 208), 2026-12-29; serial 1798509311000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked cuff junk~
-ShD  a Cracked cuff~
-Desc A Cracked cuff lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe cracked cuff junk provenance~ a Cracked cuff, item level 24.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509338000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name frayed mantle junk~
-ShD  a Frayed mantle~
-Desc A Frayed mantle lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed mantle junk provenance~ a Frayed mantle, item level 24.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509312000.
-~
 End
 
 #O
@@ -1666,24 +1455,6 @@ ExDe grim shield magic provenance~ a Grim shield, item level 24.
 End
 
 #O
-Vnum 39834
-Nest 0
-Name rusted pendant junk~
-ShD  a Rusted pendant~
-Desc A Rusted pendant lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted pendant junk provenance~ a Rusted pendant, item level 25.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509365000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1711,25 +1482,6 @@ Cond 100
 Repd 0
 Val  25 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine circlet common~
-ShD  a Fine circlet~
-Desc A Fine circlet lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine circlet common provenance~ a Fine circlet, item level 25.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509410000.
-~
 End
 
 #O
@@ -1753,29 +1505,10 @@ Nest 0
 ShD  the arm of A tortured mindflayer prisoner~
 Desc The sliced-off arm of A tortured mindflayer prisoner is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy boots common~
-ShD  Sturdy boots~
-Desc Sturdy boots lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy boots common provenance~ Sturdy boots, item level 25.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509449000.
-~
 End
 
 #O
@@ -1806,46 +1539,11 @@ Cost 510400
 Cond 100
 Repd 0
 Val  1 3 12 3 2
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 111 -1 1 13 0 0
+AffD 'socket' 11 -1 1 19 0 0
 ExDe superior sabre mahn-tor magic provenance~ a Superior sabre of Mahn-Tor, item level 25.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509467000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine robe common~
-ShD  a Fine robe~
-Desc A Fine robe lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine robe common provenance~ a Fine robe, item level 26.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509488000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain sleeves common~
-ShD  Plain sleeves~
-Desc Plain sleeves lie here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain sleeves common provenance~ Plain sleeves, item level 26.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509501000.
 ~
 End
 
@@ -1862,42 +1560,6 @@ Cond 100
 Repd 0
 Val  26 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name battleworn jerkin junk~
-ShD  a Battleworn jerkin~
-Desc A Battleworn jerkin lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn jerkin junk provenance~ a Battleworn jerkin, item level 25.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509472000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name rusted jerkin junk~
-ShD  a Rusted jerkin~
-Desc A Rusted jerkin lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 26.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509519000.
-~
 End
 
 #O
@@ -1928,42 +1590,6 @@ Cond 100
 Repd 0
 Val  26 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain torc common~
-ShD  a Plain torc~
-Desc A Plain torc lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain torc common provenance~ a Plain torc, item level 25.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509472001.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name moth-eaten band junk~
-ShD  a Moth-eaten band~
-Desc A Moth-eaten band lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 26.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509560000.
-~
 End
 
 #O
@@ -1994,7 +1620,8 @@ Cost 530816
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
 Affect -1 26 -1 2 19 0 0
 Affect -1 26 -1 1 1 0 0
 ExDe grim armguards bear magic provenance~ Grim armguards of the Bear, item level 26.
@@ -2019,24 +1646,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name moth-eaten vambraces junk~
-ShD  Moth-eaten vambraces~
-Desc Moth-eaten vambraces lie here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe moth-eaten vambraces junk provenance~ Moth-eaten vambraces, item level 26.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509585000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2049,59 +1658,6 @@ Cond 100
 Repd 0
 Val  26 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name robe valhalla magic~
-ShD  a robe of Valhalla~
-Desc A robe of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  27
-Cost 551232
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 27 -1 1 19 0 0
-Affect -1 27 -1 1 18 0 0
-ExDe robe valhalla magic provenance~ a robe of Valhalla, item level 27.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509612000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name shield valhalla magic~
-ShD  a shield of Valhalla~
-Desc A shield of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  27
-Cost 551232
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 27 -1 1 19 0 0
-Affect -1 27 -1 1 18 0 0
-ExDe shield valhalla magic provenance~ a shield of Valhalla, item level 27.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509639000.
-~
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #END
