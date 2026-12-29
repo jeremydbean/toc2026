@@ -34988,3 +34988,26 @@
 1798523284	cmd	Astarti	48	40101	dungeon.are	standing	98	0	-	east		A narrow ore chute //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
 1798523285	skill	Astarti	48	40101	dungeon.are	enhanced damage	96	97	success	kill
 1798523285	cmd	Astarti	48	40101	dungeon.are	standing	98	0	-	kill	foe	You have become better at enhanced damage! // Your slash === OBLITERATES === a blacksmith! // Your slash mauls a blacksmith.	-	+
+1798523288	cmd	Astarti	48	40101	dungeon.are	fighting	98	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1798523290	cmd	Astarti	48	40101	dungeon.are	fighting	93	0	fight	kick		Your kick devastates a blacksmith!	-	-
+1798523293	cmd	Astarti	48	40101	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses a blacksmith.	-	-
+1798523294	got	Astarti	48	40101	dungeon.are	39830	a Fine cloak	armor	48	734688	autoloot	corpse of a blacksmith
+1798523294	coin	Astarti	48	40101	dungeon.are	+719300	loot	autoloot	corpse of a blacksmith	124837003
+1798523294	coin	Astarti	48	40101	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	124837004
+1798523294	coin	Astarti	48	40101	dungeon.are	+94	loot	(violence)	corpse of a blacksmith	124837098
+1798523299	cmd	Astarti	48	40101	dungeon.are	standing	88	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (9/23 cleared), 220 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +2.1 levels (cap 0), 4771 experience, 318 quest points.	-	+
+1798523299	cmd	Astarti	48	40101	dungeon.are	standing	88	0	-	unlock	east	*Click*	-	-
+1798523300	cmd	Astarti	48	40101	dungeon.are	standing	88	0	-	open	east	Ok.	-	-
+1798523300	cmd	Astarti	48	40117	dungeon.are	standing	88	0	-	east		A sealed strongroom //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Rails // for ore carts run along the floor and vanish into the dark.  An	-	+
+1798523301	cmd	Astarti	48	40117	dungeon.are	standing	88	0	-	unlock	chest	*Click*	-	-
+1798523301	cmd	Astarti	48	40117	dungeon.are	standing	88	0	-	open	chest	Ok.	-	-
+1798523302	got	Astarti	48	40117	dungeon.are	39923	a clear amethyst	treasure	18	367488	get	an iron-bound chest
+1798523302	got	Astarti	48	40117	dungeon.are	39829	a Sturdy tower shield	armor	47	719382	get	an iron-bound chest
+1798523302	coin	Astarti	48	40117	dungeon.are	+2150000	loot	get	an iron-bound chest	126987098
+1798523302	cmd	Astarti	48	40117	dungeon.are	standing	88	0	-	get	all chest	You get a clear amethyst from an iron-bound chest. // You get a Sturdy tower shield from an iron-bound chest. // Not an upgrade: -7% damage per round over a Grim kite shield of Draga.	-	+
+1798523303	cmd	Astarti	48	40101	dungeon.are	standing	88	0	-	west		A narrow ore chute //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1798523305	cmd	Astarti	48	40102	dungeon.are	standing	88	0	-	south		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1798523306	cmd	Astarti	48	40102	dungeon.are	standing	88	0	-	kill	foe	Your slash *** DEVASTATES *** A Slag Demon! // Your slash *** DEMOLISHES *** A Slag Demon! // Your slash devastates A Slag Demon!	-	+
+1798523309	cmd	Astarti	48	40102	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses A Slag Demon.	-	-
+1798523315	cmd	Astarti	48	40102	dungeon.are	fighting	80	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1798523315	skill	Astarti	48	40102	dungeon.are	enhanced damage	97	98	success	(violence)
