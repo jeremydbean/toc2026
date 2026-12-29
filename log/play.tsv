@@ -42299,3 +42299,16 @@
 1798539521	item	Astarti	53	40252	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798539523	cmd	Astarti	53	40252	dungeon.are	standing	72	0	-	kill	foe	The lost soul dodges your attack. // The lost soul dodges your attack. // Your slash *** DEVASTATES *** the lost soul!	-	+
 1798539525	cmd	Astarti	53	40252	dungeon.are	fighting	72	0	fight	kick		Your kick DISMEMBERS the lost soul!	-	-
+1798539528	cmd	Astarti	53	40252	dungeon.are	fighting	72	0	fight	kick		Your kick wounds the lost soul.	-	-
+1798539531	cmd	Astarti	53	40252	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798539537	cmd	Astarti	53	40252	dungeon.are	fighting	72	0	fight	kick		Your kick grazes the lost soul.	-	-
+1798539539	cmd	Astarti	53	40252	dungeon.are	fighting	72	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798539541	got	Astarti	53	40252	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of the lost soul
+1798539541	coin	Astarti	53	40252	dungeon.are	+14330000	loot	autoloot	corpse of the lost soul	815908426
+1798539541	coin	Astarti	53	40252	dungeon.are	+1	loot	autoloot	corpse of the lost soul	815908427
+1798539541	coin	Astarti	53	40252	dungeon.are	+102	loot	(violence)	corpse of the lost soul	815908529
+1798539542	cmd	Astarti	53	40252	dungeon.are	standing	72	0	-	kick		You aren't fighting anyone.	-	-
+1798539542	cmd	Astarti	53	40252	dungeon.are	standing	72	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 53 (2/23 cleared), 230 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +0.2 levels (cap 0), 3287 experience, 65 quest points.	-	+
+1798539543	cmd	Astarti	53	40253	dungeon.are	standing	72	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  This is a	-	+
+1798539544	cmd	Astarti	53	40253	dungeon.are	standing	72	0	-	fill	skin spring	Your container is full.	-	-
+1798539545	cmd	Astarti	53	40254	dungeon.are	standing	72	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  A faint draught	-	+
