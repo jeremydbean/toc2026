@@ -58385,3 +58385,45 @@
 1798582642	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	173	walkto
 1798582642	rare-seen	Astarti	53	2401	dresden_xmas.are	hermie	98	7681	arrive
 1798582645	cmd	Astarti	53	2401	dresden_xmas.are	standing	81	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You are already blessed.	-	+
+1798582647	rare-passed	Astarti	53	4649	dresden_xmas.are	hermie	98	7681	5	left
+1798582647	cmd	Astarti	53	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798582648	area	Astarti	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	east
+1798582648	cmd	Astarti	53	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798582650	cmd	Astarti	53	40014	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has	-	+
+1798582653	cmd	Astarti	53	40014	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798582654	got	Astarti	53	40014	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798582654	cmd	Astarti	53	40014	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1798582655	cmd	Astarti	53	40016	dungeon.are	standing	100	0	-	west		A forgotten shrine //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A shrine of	-	+
+1798582657	cmd	Astarti	53	40016	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798582658	got	Astarti	53	40016	dungeon.are	39830	a Moth-eaten cape	armor	53	14331306	autoloot	corpse of The pirate
+1798582658	got	Astarti	53	40016	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The pirate
+1798582658	coin	Astarti	53	40016	dungeon.are	+14330000	loot	autoloot	corpse of The pirate	1889939317
+1798582658	coin	Astarti	53	40016	dungeon.are	+1	loot	autoloot	corpse of The pirate	1889939318
+1798582658	coin	Astarti	53	40016	dungeon.are	+100	loot	backstab	corpse of The pirate	1889939418
+1798582658	cmd	Astarti	53	40016	dungeon.are	standing	100	2	-	backstab	foe	Your backstab does UNSPEAKABLE things to The pirate! // Your backstab does UNSPEAKABLE things to The pirate! // Your backstab does UNSPEAKABLE things to The pirate!	-	+
+1798582661	cmd	Astarti	53	40014	dungeon.are	standing	100	0	-	east		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798582662	cmd	Astarti	53	40002	dungeon.are	standing	100	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798582663	cmd	Astarti	53	40003	dungeon.are	standing	100	0	-	west		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798582665	cmd	Astarti	53	40003	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Captain! // Your backstab does UNSPEAKABLE things to the Captain! // Your backstab does UNSPEAKABLE things to the Captain!	-	-
+1798582667	got	Astarti	53	40003	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the Captain
+1798582667	coin	Astarti	53	40003	dungeon.are	+14330000	loot	autoloot	corpse of the Captain	1904269418
+1798582667	coin	Astarti	53	40003	dungeon.are	+1	loot	autoloot	corpse of the Captain	1904269419
+1798582667	coin	Astarti	53	40003	dungeon.are	+102	loot	(violence)	corpse of the Captain	1904269521
+1798582670	cmd	Astarti	53	40003	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1798582671	cmd	Astarti	53	40003	dungeon.are	standing	100	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (8/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 959 experience, 0 quest points.	-	+
+1798582671	cmd	Astarti	53	40004	dungeon.are	standing	100	0	-	west		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798582671	cmd	Astarti	53	40005	dungeon.are	standing	100	0	-	west		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798582672	coin	Astarti	53	40005	dungeon.are	+14330000	loot	autoloot	corpse of a goblin captain	1918599521
+1798582672	coin	Astarti	53	40005	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1918599522
+1798582672	coin	Astarti	53	40005	dungeon.are	+98	loot	backstab	corpse of a goblin captain	1918599620
+1798582672	cmd	Astarti	53	40005	dungeon.are	standing	100	2	-	backstab	foe	Your backstab does UNSPEAKABLE things to a goblin captain! // Your backstab does UNSPEAKABLE things to a goblin captain! // Your backstab does UNSPEAKABLE things to a goblin captain!	-	+
+1798582675	cmd	Astarti	53	40006	dungeon.are	standing	100	0	-	north		A watch post //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798582676	cmd	Astarti	53	40007	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798582677	got	Astarti	53	40007	dungeon.are	39831	a Keen girdle of Valhalla	armor	53	28662612	autoloot	corpse of The First Mate
+1798582677	coin	Astarti	53	40007	dungeon.are	+14330000	loot	autoloot	corpse of The First Mate	1932929620
+1798582677	coin	Astarti	53	40007	dungeon.are	+1	loot	autoloot	corpse of The First Mate	1932929621
+1798582677	coin	Astarti	53	40007	dungeon.are	+102	loot	backstab	corpse of The First Mate	1932929723
+1798582677	cmd	Astarti	53	40007	dungeon.are	standing	100	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing The First Mate instantly!  *FATALITY* // You receive 100 experience points. // You hear The First Mate's death cry.	-	+
+1798582680	cmd	Astarti	53	40008	dungeon.are	standing	100	0	-	east		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798582682	cmd	Astarti	53	40008	dungeon.are	standing	100	0	-	kill	foe	The First Mate parries your attack. // The First Mate parries your attack. // The First Mate dodges your attack.	-	+
+1798582685	cmd	Astarti	53	40008	dungeon.are	fighting	100	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip scratches The First Mate.	-	-
