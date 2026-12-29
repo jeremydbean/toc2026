@@ -57252,3 +57252,32 @@
 1798578210	cmd	Astarti	53	2401	dresden_xmas.are	standing	44	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1798578211	cmd	Astarti	53	2402	dresden_xmas.are	standing	44	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1798578212	cmd	Astarti	53	2415	dresden_xmas.are	standing	44	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798578214	cmd	Astarti	53	2485	dresden_xmas.are	standing	44	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798578215	cmd	Astarti	53	2494	dresden_xmas.are	standing	44	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798578216	coin	Astarti	53	2494	dresden_xmas.are	-10	spent	repair	-	1829572816
+1798578216	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39823 cond=88 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798578216	coin	Astarti	53	2494	dresden_xmas.are	-10	spent	repair	-	1829572806
+1798578216	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=77 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798578216	coin	Astarti	53	2494	dresden_xmas.are	-30602	spent	repair	-	1829542204
+1798578216	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=30602
+1798578216	coin	Astarti	53	2494	dresden_xmas.are	-40810	spent	repair	-	1829501394
+1798578216	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=91 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=40810
+1798578216	coin	Astarti	53	2494	dresden_xmas.are	-91850	spent	repair	-	1829409544
+1798578216	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39830 cond=99 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=91850
+1798578216	cmd	Astarti	53	2494	dresden_xmas.are	standing	44	0	-	repair	all	The weaponsmith repairs your the Deepdelver's harness. // It cost you 10c to repair the Deepdelver's harness.  It's been repaired 3 times now. // The weaponsmith repairs your a mud school diploma.	success:-	+
+1798578217	cmd	Astarti	53	2494	dresden_xmas.are	standing	44	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798578218	cmd	Astarti	53	2485	dresden_xmas.are	standing	44	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798578220	cmd	Astarti	53	2415	dresden_xmas.are	standing	44	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798578221	cmd	Astarti	53	2402	dresden_xmas.are	standing	44	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798578222	cmd	Astarti	53	2401	dresden_xmas.are	standing	44	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798578223	cmd	Astarti	53	4649	dresden_xmas.are	standing	44	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798578225	area	Astarti	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	17	east
+1798578225	cmd	Astarti	53	39800	dungeon.are	standing	44	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798578227	cmd	Astarti	53	39800	dungeon.are	standing	44	0	-	walkto	tia	You set off for Ninja master (City of Dresden), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798578227	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1798578233	cmd	Astarti	53	2442	dresden_xmas.are	standing	44	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798578234	cmd	Astarti	53	2442	dresden_xmas.are	standing	44	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798578239	spotted	Astarti	53	4504	dresden_xmas.are	1627	herb	44	a sprig of aconite	68389	9	scatter	arrive
+1798578240	cmd	Astarti	53	4504	dresden_xmas.are	standing	44	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 49 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798578242	cmd	Astarti	53	4504	dresden_xmas.are	standing	44	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           76%   // You have 49 practice sessions left.	-	-
+1798578244	cmd	Astarti	53	4504	dresden_xmas.are	standing	44	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
