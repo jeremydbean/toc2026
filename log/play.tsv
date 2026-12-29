@@ -40163,3 +40163,38 @@
 1798535337	item	Astarti	53	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=44 cond=100 inside=0	dungeon
 1798535337	item	Astarti	53	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798535337	cmd	Astarti	53	39800	dungeon.are	standing	66	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798535342	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'gloves boar'	A) gloves of the Boar -- Magic, item level 53 // B) Duskgrip gauntlets -- Rare, item level 37 (worn) //                        A            B	-	+
+1798535343	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'keen sash hawk'	A) a Keen sash of the Hawk -- Magic, item level 53 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798535345	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'stout circlet bear'	A) a Stout circlet of the Bear -- Magic, item level 52 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798535347	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'sound armguards'	A) Sound armguards -- Common, item level 52 // B) Grim sleeves -- Magic, item level 51 (worn) //                        A            B	-	+
+1798535348	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 52 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798535350	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'rusted ring'	A) a Rusted ring -- Junk, item level 52 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798535352	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'grim shield bear'	A) a Grim shield of the Bear -- Magic, item level 52 // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1798535354	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'keen shield'	A) a Keen shield -- Magic, item level 52 // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1798535355	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 52 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798535357	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'superior gauntlets'	A) Superior gauntlets -- Magic, item level 52 // B) Duskgrip gauntlets -- Rare, item level 37 (worn) //                        A            B	-	+
+1798535359	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'frayed sabatons'	A) Frayed sabatons -- Junk, item level 52 // B) Mirestride sabatons -- Rare, item level 22 (worn) //                        A            B	-	+
+1798535361	cmd	Astarti	53	39800	dungeon.are	standing	66	0	-	compare	'fine circlet'	A) a Fine circlet -- Common, item level 52 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798535363	cmd	Astarti	53	39800	dungeon.are	standing	68	0	-	compare	'sturdy bracer'	A) a Sturdy bracer -- Common, item level 52 // B) Grimband, an armband -- Rare, item level 44 (worn) //                        A            B	-	+
+1798535364	cmd	Astarti	53	39800	dungeon.are	standing	68	1	-	wear	upgrade	You stop using Wrathmantle of the Wastes. // You wear Bloodmantle, a mantle about your body.	-	-
+1798535365	item	Astarti	53	39800	dungeon.are	39827	gloves of the Boar	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39823	a Plain hauberk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39829	a Sturdy buckler	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39831	a Keen sash of the Hawk	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39824	a Stout circlet of the Bear	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39828	Sound armguards	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39824	a Fine coif	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39833	a Rusted ring	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39829	a Grim shield of the Bear	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39829	a Keen shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39827	Superior gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39826	Frayed sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39824	a Fine circlet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	item	Astarti	53	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798535365	coin	Astarti	53	39800	dungeon.are	+14464170	other	salvage	-	637787659
+1798535365	cmd	Astarti	53	39800	dungeon.are	standing	68	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 15 pieces: 14p 46g 41s 70c.	-	-
+1798535365	state	Astarti	53	39800	dungeon.are	lvl=53 hp=579/850 mana=1396/1454 mv=242/412 align=0 exp=141259 coin=637787659 bank=0 qp=1145 prac=27 train=1 stash=0/50 remorts=0
+1798535365	cmd	Astarti	53	39800	dungeon.are	standing	68	0	-	score		| Name:      Astarti | Level:           53 | Class:     Warrior | // | Played:    9 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Dwarf | Castle:       None |	-	+
+1798535365	cmd	Astarti	53	39800	dungeon.are	standing	68	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        81%   // spear               75%  sword              100%  whip                75%  	-	+
+1798535366	cmd	Astarti	53	39800	dungeon.are	standing	68	0	-	compare	'wrathmantle wastes'	A) Wrathmantle of the Wastes -- Epic, item level 22 // B) Bloodmantle, a mantle -- Rare, item level 52 (worn) //                        A            B	-	+
