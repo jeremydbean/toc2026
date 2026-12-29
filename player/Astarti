@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798517885
+LogO 1798517948
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 17330
+Plyd 17393
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 41 469 39
 MeleeRatio 2360 469
 Scro 22
-Room 39800
+Room 4411
 Dungeon 0 1798517589 0 0 459
 DRenown 444 444 0 20816 167 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -44,11 +44,11 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  381 599 1003 1095 127 328
-NewGold 727
-NewPlat 58
-NewCopp 3651
-NewSilv 86
+HMV  393 599 1008 1095 125 328
+NewGold 14
+NewPlat 83
+NewCopp 23
+NewSilv 95
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -114,13 +114,13 @@ AchCount dungeon-floors 16
 AchCount dungeon-bosses 11
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
-AchCount gems-combined 6
+AchCount gems-combined 7
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798517885
+LastOut  1798517948
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -167,20 +167,20 @@ Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -1
+Save  -2
 Alig  0
 Hit   17
 Dam   44
-ACs 138 138 138 138
+ACs 136 136 136 136
 Attr 22 13 12 14 19 9
-AMod 4 10 10 6 11 0
+AMod 4 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 545 1093 328
-Cond 0 40 40
+Cond 0 39 39
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -215,15 +215,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  39   2  70  17         64          0
-AffD 'berserk'  39   2   7  19         64          0
-AffD 'berserk'  39   2   7  18         64          0
-AffD 'bless'  38   6   3  19          0          0
-AffD 'bless'  38   6   5  18          0          0
-AffD 'haste'   0  52   4   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'haste'   0  52   1   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'berserk'  39   1  70  17         64          0
+AffD 'berserk'  39   1   7  19         64          0
+AffD 'berserk'  39   1   7  18         64          0
+AffD 'bless'  37   5   3  19          0          0
+AffD 'bless'  38   5   5  18          0          0
+AffD 'haste'   0  51   4   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'haste'   0  51   1   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -1066,47 +1066,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name warding armband magic~
-ShD  a Warding armband~
-Desc A Warding armband lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-AffD 'socket' 12 -1 1 1 0 0
-Affect -1 20 -1 -5 17 0 0
-ExDe warding armband magic provenance~ a Warding armband, item level 20.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507536000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name armband fox magic~
-ShD  an armband of the Fox~
-Desc An armband of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 12 -1 1 1 0 0
-Affect -1 20 -1 1 2 0 0
-ExDe armband fox magic provenance~ an armband of the Fox, item level 20.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508185000.
-~
-End
-
-#O
 Vnum 39830
 Nest 0
 Name ashmantle mantle rare~
@@ -1727,26 +1686,6 @@ Repd 0
 End
 
 #O
-Vnum 39827
-Nest 0
-Name grim gauntlets magic~
-ShD  Grim gauntlets~
-Desc Grim gauntlets lie here.~
-ExtF 64
-Wear -1
-Lev  35
-Cost 1071420
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 35 -1 2 19 0 0
-ExDe grim gauntlets magic provenance~ Grim gauntlets, item level 35.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of Fort Ransom (run 211), 2026-12-29; serial 1798514821000.
-~
-End
-
-#O
 Vnum 39831
 Nest 0
 Name gravecinch belt rare~
@@ -1802,53 +1741,6 @@ ExDe stout sandals draga magic provenance~ Stout sandals of Draga, item level 36
 End
 
 #O
-Vnum 39902
-Nest 0
-Wear -1
-Lev  12
-Cost 183744
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy shield common~
-ShD  a Sturdy shield~
-Desc A Sturdy shield lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy shield common provenance~ a Sturdy shield, item level 36.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516499000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name plain shield common~
-ShD  a Plain shield~
-Desc A Plain shield lies here.~
-Wear -1
-Lev  36
-Cost 551016
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain shield common provenance~ a Plain shield, item level 36.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516514000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1886,26 +1778,6 @@ ExDe raventread boots rare provenance~ Raventread boots, item level 36.
 End
 
 #O
-Vnum 39828
-Nest 0
-Name warding vambraces magic~
-ShD  Warding vambraces~
-Desc Warding vambraces lie here.~
-ExtF 64
-Wear -1
-Lev  36
-Cost 1102032
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 36 -1 -5 17 0 0
-ExDe warding vambraces magic provenance~ Warding vambraces, item level 36.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516685000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1921,28 +1793,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name morning star devota magic~
-ShD  a morning star of Devota~
-Desc A morning star of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-Val  4 4 5 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 14 12 0 0
-Affect -1 37 -1 1 4 0 0
-ExDe morning star devota magic provenance~ a morning star of Devota, item level 37.
-Quality: magic; made for a cleric.
-Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516715000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name cuff oak magic~
@@ -1954,7 +1804,7 @@ Lev  37
 Cost 1132644
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 24 -1 1 2 0 0
 Affect -1 37 -1 23 13 0 0
 ExDe cuff oak magic provenance~ a cuff of the Oak, item level 37.
 Quality: magic; made for a warrior.
@@ -1988,117 +1838,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 37.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516868000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn shield junk~
-ShD  a Battleworn shield~
-Desc A Battleworn shield lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe battleworn shield junk provenance~ a Battleworn shield, item level 37.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516901000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name band valhalla magic~
-ShD  a band of Valhalla~
-Desc A band of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  37
-Cost 1132644
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 37 -1 1 19 0 0
-ExDe band valhalla magic provenance~ a band of Valhalla, item level 37.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516829000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cracked mantle junk~
-ShD  a Cracked mantle~
-Desc A Cracked mantle lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked mantle junk provenance~ a Cracked mantle, item level 37.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516931000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine torc common~
-ShD  a Fine torc~
-Desc A Fine torc lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe fine torc common provenance~ a Fine torc, item level 37.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516943000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine legguards common~
-ShD  Fine legguards~
-Desc Fine legguards lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine legguards common provenance~ Fine legguards, item level 37.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516976000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name duskgrip gauntlets rare~
@@ -2111,77 +1850,13 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
 AffD 'socket' 313 -1 18 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 37 -1 2 19 0 0
 ExDe duskgrip gauntlets rare provenance~ Duskgrip gauntlets, item level 37.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517030000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name battleworn cape junk~
-ShD  a Battleworn cape~
-Desc A Battleworn cape lies here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe battleworn cape junk provenance~ a Battleworn cape, item level 37.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517048000.
-~
-End
-
-#O
-Vnum 39925
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  37
-Cost 566322
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 37.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517033000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name plain buckler common~
-ShD  a Plain buckler~
-Desc A Plain buckler lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain buckler common provenance~ a Plain buckler, item level 38.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517166000.
 ~
 End
 
@@ -2222,27 +1897,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name sash ox magic~
-ShD  a sash of the Ox~
-Desc A sash of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 38 -1 1 5 0 0
-ExDe sash ox magic provenance~ a sash of the Ox, item level 38.
-Quality: magic; made for a monk.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517496000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2258,24 +1912,6 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name rusted bracer junk~
-ShD  a Rusted bracer~
-Desc A Rusted bracer lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe rusted bracer junk provenance~ a Rusted bracer, item level 38.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517523000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2291,91 +1927,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name moth-eaten armband junk~
-ShD  a Moth-eaten armband~
-Desc A Moth-eaten armband lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe moth-eaten armband junk provenance~ a Moth-eaten armband, item level 38.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517416001.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name armguards valhalla magic~
-ShD  armguards of Valhalla~
-Desc Armguards of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 38 -1 1 19 0 0
-ExDe armguards valhalla magic provenance~ armguards of Valhalla, item level 38.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517604000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn greaves junk~
-ShD  Battleworn greaves~
-Desc Battleworn greaves lie here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn greaves junk provenance~ Battleworn greaves, item level 38.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517616000.
-~
-End
-
-#O
-Vnum 39914
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound coif common~
-ShD  a Sound coif~
-Desc A Sound coif lies here.~
-Wear -1
-Lev  38
-Cost 581628
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sound coif common provenance~ a Sound coif, item level 38.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517416000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2388,26 +1939,6 @@ Cond 100
 Repd 0
 Val  38 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name superior gauntlets ox magic~
-ShD  Superior gauntlets of the Ox~
-Desc Superior gauntlets of the Ox lie here.~
-ExtF 64
-Wear -1
-Lev  38
-Cost 1163256
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 38 -1 1 5 0 0
-ExDe superior gauntlets ox magic provenance~ Superior gauntlets of the Ox, item level 38.
-Quality: magic; made for a mage.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517658000.
-~
 End
 
 #O
@@ -2427,46 +1958,6 @@ Affect -1 38 -1 2 19 0 0
 ExDe grim cuff magic provenance~ a Grim cuff, item level 38.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517727000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten sabatons junk~
-ShD  Moth-eaten sabatons~
-Desc Moth-eaten sabatons lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten sabatons junk provenance~ Moth-eaten sabatons, item level 39.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517772000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen sandals valhalla magic~
-ShD  Keen sandals of Valhalla~
-Desc Keen sandals of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 39 -1 1 19 0 0
-Affect -1 39 -1 3 18 0 0
-ExDe keen sandals valhalla magic provenance~ Keen sandals of Valhalla, item level 39.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517817000.
 ~
 End
 
@@ -2491,6 +1982,16 @@ ExDe hollowedge mace rare provenance~ Hollowedge, a mace, item level 39.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517874000.
 ~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #O
