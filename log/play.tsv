@@ -55547,3 +55547,23 @@
 1798573399	cmd	Astarti	52	40210	dungeon.are	fighting	69	0	fight	trip		You trip Arnulf the Stubborn and Arnulf the Stubborn goes down! // Your trip scratches Arnulf the Stubborn.	-	-
 1798573405	cmd	Astarti	52	40210	dungeon.are	fighting	66	0	fight	dirt		He's already been blinded.	-	-
 1798573408	cmd	Astarti	52	40210	dungeon.are	fighting	67	0	fight	trip		You trip Arnulf the Stubborn and Arnulf the Stubborn goes down! // Your trip scratches Arnulf the Stubborn.	-	-
+1798573415	cmd	Astarti	52	40210	dungeon.are	fighting	64	0	fight	trip		Your trip misses Arnulf the Stubborn.	-	-
+1798573420	skill	Astarti	52	40210	dungeon.are	parry	94	95	success	(violence)
+1798573420	cmd	Astarti	52	40210	dungeon.are	fighting	64	0	fight	dirt		Arnulf the Stubborn is blinded by the dirt in its eyes! // Your kicked dirt scratches Arnulf the Stubborn.	-	-
+1798573426	cmd	Astarti	52	40210	dungeon.are	fighting	61	0	fight	trip		You trip Arnulf the Stubborn and Arnulf the Stubborn goes down! // Your trip scratches Arnulf the Stubborn.	-	-
+1798573432	cmd	Astarti	52	40210	dungeon.are	fighting	61	0	fight	trip		You trip Arnulf the Stubborn and Arnulf the Stubborn goes down! // Your trip scratches Arnulf the Stubborn.	-	-
+1798573438	cmd	Astarti	52	40210	dungeon.are	fighting	58	0	fight	dirt		He's already been blinded.	-	-
+1798573439	cmd	Astarti	52	40210	dungeon.are	fighting	54	0	fight	trip		You trip Arnulf the Stubborn and Arnulf the Stubborn goes down! // Your trip scratches Arnulf the Stubborn.	-	-
+1798573445	cmd	Astarti	52	40210	dungeon.are	fighting	51	0	fight	trip		Your trip misses Arnulf the Stubborn.	-	-
+1798573451	cmd	Astarti	52	40210	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798573453	got	Astarti	52	40210	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Arnulf the Stubborn
+1798573453	got	Astarti	52	40210	dungeon.are	39828	Fine vambraces	armor	52	14060904	autoloot	corpse of Arnulf the Stubborn
+1798573453	coin	Astarti	52	40210	dungeon.are	+1	loot	autoloot	corpse of Arnulf the Stubborn	1328153073
+1798573453	coin	Astarti	52	40210	dungeon.are	+104	loot	(violence)	corpse of Arnulf the Stubborn	1328153177
+1798573453	cmd	Astarti	52	40210	dungeon.are	standing	88	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 52 (17/20 cleared), 223 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 3351 experience, 38 quest points.	-	+
+1798573454	cmd	Astarti	52	40220	dungeon.are	standing	88	0	-	down		Found for you: a Champion's knife. // Not an upgrade: -6% damage per round over a knife of Mahn-Tor. // Found for you: a Warding belt of Valhalla.	-	+
+1798573455	cmd	Astarti	52	40220	dungeon.are	standing	88	0	-	wear	'warding belt valhalla'	You do not have that item.	-	-
+1798573456	cmd	Astarti	52	40220	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798573457	cmd	Astarti	52	40221	dungeon.are	standing	88	0	-	north		A ledge above glowing rock //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1798573464	refused	Astarti	52	40221	dungeon.are	fighting	79	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798573465	cmd	Astarti	52	40221	dungeon.are	fighting	79	0	fight	trip		You trip A Lava Horror and A Lava Horror goes down! // Your trip grazes A Lava Horror.	-	-
