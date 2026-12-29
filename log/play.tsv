@@ -30394,3 +30394,35 @@
 1798514006	laid	-	0	0	-	2038	herb	43	a sprig of hyssop	9165	dylan.are	scatter
 1798514009	spotted	Astarti	33	4452	dresden_xmas.are	1322	herb	48	an alfalfa sprout	5743	2	scatter	arrive
 1798514010	passed	Astarti	33	4407	dresden_xmas.are	1322	herb	48	an alfalfa sprout	5744	1	2	scatter	4452	left
+1798514021	cmd	Astarti	33	2405	dresden_xmas.are	standing	62	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 2 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798514022	cmd	Astarti	33	2405	dresden_xmas.are	standing	62	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  spear               75%   // sword               96%  whip                75%  archery             75%  	-	+
+1798514024	cmd	Astarti	33	2405	dresden_xmas.are	standing	62	0	-	practice	polearm max	You are now learned at polearm.	-	-
+1798514026	cmd	Astarti	33	2401	dresden_xmas.are	standing	62	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798514027	cmd	Astarti	33	4649	dresden_xmas.are	standing	62	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798514028	area	Astarti	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	57	east
+1798514028	cmd	Astarti	33	39800	dungeon.are	standing	62	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798514030	area	Astarti	33	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798514030	cmd	Astarti	33	4649	dresden_xmas.are	standing	62	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798514032	cmd	Astarti	33	2401	dresden_xmas.are	standing	62	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798514033	cmd	Astarti	33	2402	dresden_xmas.are	standing	62	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798514034	cmd	Astarti	33	2415	dresden_xmas.are	standing	62	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798514035	cmd	Astarti	33	2470	dresden_xmas.are	standing	62	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798514037	cmd	Astarti	33	2471	dresden_xmas.are	standing	62	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798514038	cmd	Astarti	33	4319	dresden_xmas.are	standing	62	0	-	north		Outside the doors to the University of Magic. //   You are standing in front of an open doorway that leads into the University. // As you move to go forward you get the feeling the doorway is not as unguarded	-	+
+1798514039	cmd	Astarti	33	4319	dresden_xmas.are	standing	62	0	-	train	str	Your strength is already at maximum.	-	-
+1798514040	cmd	Astarti	33	4319	dresden_xmas.are	standing	62	0	-	train	con	Your constitution increases!	-	-
+1798514041	cmd	Astarti	33	4319	dresden_xmas.are	standing	62	0	-	train	con	Your constitution increases!	-	-
+1798514042	cmd	Astarti	33	2471	dresden_xmas.are	standing	62	0	-	south		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798514044	cmd	Astarti	33	2470	dresden_xmas.are	standing	62	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798514045	cmd	Astarti	33	2415	dresden_xmas.are	standing	62	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798514046	cmd	Astarti	33	2402	dresden_xmas.are	standing	62	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798514048	cmd	Astarti	33	2401	dresden_xmas.are	standing	62	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798514048	laid	-	0	0	-	2042	herb	44	a sprig of aconite	10046	glitter.are	scatter
+1798514048	laid	-	0	0	-	2043	herb	53	a huckleberry	10050	glitter.are	scatter
+1798514048	laid	-	0	0	-	2044	component	80	a glass encased wing of a fairy	17791	landoz.are	scatter
+1798514049	cmd	Astarti	33	4649	dresden_xmas.are	standing	64	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798514051	area	Astarti	33	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798514051	cmd	Astarti	33	39800	dungeon.are	standing	64	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798514052	cmd	Astarti	33	39800	dungeon.are	standing	64	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 412 (135 of the 300 a day allows earned today).  Bount	-	+
+1798514053	cmd	Astarti	33	40000	dungeon.are	standing	64	9	-	dungeon	start	Found for you: a Sound jerkin. // Not an upgrade: -6% damage per round over a Grim hauberk of Valhalla. // Hollis Vane unlocks the grille.  "Fort Ransom," he says.	-	+
+1798514056	cmd	Astarti	33	40000	dungeon.are	standing	64	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-

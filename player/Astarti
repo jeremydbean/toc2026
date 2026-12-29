@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514006
+LogO 1798514053
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 13451
+Plyd 13498
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,15 +34,15 @@ NoteSeq 79
 SkillDamage 42 363 33
 MeleeRatio 1694 363
 Scro 22
-Room 4467
-Dungeon 0 1798513012 0 0 459
+Room 39800
+Dungeon 211 1798515253 0 0 459
 DRenown 412 412 0 20816 135 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  293 470 835 935 141 292
+HMV  301 470 839 935 102 292
 NewGold 18
 NewPlat 46
 NewCopp 69
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514006
+LastOut  1798514053
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -152,8 +152,7 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 24
-Trai 2
+Prac 20
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -161,7 +160,7 @@ Alig  0
 Hit   5
 Dam   25
 ACs 54 54 54 54
-Attr 22 13 12 12 16 9
+Attr 22 13 12 12 18 9
 AMod 10 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Tornadoes~
@@ -169,14 +168,14 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 460 935 292
-Cond 0 11 11
+Cond 0 10 10
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
 Sk 75 'dagger'
 Sk 75 'flail'
 Sk 75 'mace'
-Sk 35 'polearm'
+Sk 75 'polearm'
 Sk 76 'shield block'
 Sk 75 'spear'
 Sk 96 'sword'
@@ -204,10 +203,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  10  55   4   2    2097152          0
-AffD 'sanctuary'   3  55   0   0        128          0
-AffD 'haste'   0  55   1   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   9  54   4   2    2097152          0
+AffD 'sanctuary'   3  54   0   0        128          0
+AffD 'haste'   0  54   1   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
