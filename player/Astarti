@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798521117
+LogO 1798521177
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 20562
+Plyd 20622
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 58 562 44
-MeleeRatio 1807 562
+SkillDamage 53 564 44
+MeleeRatio 1788 564
 Scro 22
 Room 39800
 Dungeon 214 1798521407 0 0 459
@@ -45,10 +45,10 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  590 708 1119 1225 124 358
-NewGold 16
+HMV  636 708 1047 1225 45 358
+NewGold 218
 NewPlat 94
-NewCopp 2270
+NewCopp 2434
 NewSilv 39
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 649
+AchKills 651
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798521117
+LastOut  1798521177
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -136,9 +136,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6733
-Exp  100030
+Exp  100230
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -173,9 +173,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   13
-Dam   38
-ACs 66 66 66 66
+Hit   21
+Dam   46
+ACs 146 146 146 146
 Attr 22 13 12 14 19 9
 AMod 3 10 10 4 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 618 1223 358
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -221,11 +221,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  42   4   3  19          0          0
-AffD 'bless'  42   4   6  18          0          0
-AffD 'haste'  31  58   2   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  44   3  80  17         64          0
+AffD 'berserk'  44   3   8  19         64          0
+AffD 'berserk'  44   3   8  18         64          0
+AffD 'bless'  42   3   3  19          0          0
+AffD 'bless'  41   3   6  18          0          0
+AffD 'haste'  31  57   2   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -2291,6 +2294,42 @@ ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 44.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521114000.
 ~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name stout mantle valhalla magic~
+ShD  a Stout mantle of Valhalla~
+Desc A Stout mantle of Valhalla lies here.~
+ExtF 64
+Wear -1
+Lev  44
+Cost 1346928
+Cond 100
+Repd 0
+Affect -1 44 -1 2 19 0 0
+Affect -1 44 -1 2 18 0 0
+Affect -1 44 -1 27 13 0 0
+ExDe stout mantle valhalla magic provenance~ a Stout mantle of Valhalla, item level 44.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521045001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  44
+Cost 336732
+Cond 100
+Repd 0
+Val  44 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

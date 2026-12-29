@@ -33887,3 +33887,41 @@
 1798521115	cmd	Astarti	44	40236	dungeon.are	standing	83	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. // A dripping grotto	-	+
 1798521117	cmd	Astarti	44	40236	dungeon.are	standing	82	0	-	kill	foe	A giant eel parries your attack. // A giant eel parries your attack. // Your slash *** DEMOLISHES *** a giant eel!	-	-
 1798521119	cmd	Astarti	44	40236	dungeon.are	fighting	83	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798521128	cmd	Astarti	44	40236	dungeon.are	fighting	81	0	fight	dirt		A giant eel is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant eel.	-	-
+1798521129	coin	Astarti	44	40236	dungeon.are	+1	loot	autoloot	corpse of a giant eel	94166171
+1798521129	coin	Astarti	44	40236	dungeon.are	+82	loot	(violence)	corpse of a giant eel	94166253
+1798521134	cmd	Astarti	44	40236	dungeon.are	standing	81	0	-	kick		You aren't fighting anyone.	-	-
+1798521134	cmd	Astarti	44	40236	dungeon.are	standing	81	0	-	kick		You aren't fighting anyone.	-	-
+1798521134	cmd	Astarti	44	40236	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 44 (4/18 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3544 experience, 256 quest points.	-	+
+1798521135	cmd	Astarti	44	40236	dungeon.are	standing	81	0	-	unlock	east	*Click*	-	-
+1798521135	cmd	Astarti	44	40236	dungeon.are	standing	81	0	-	open	east	Ok.	-	-
+1798521135	cmd	Astarti	44	40240	dungeon.are	standing	81	0	-	east		A sealed tide vault //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.  An iron-bound chest	-	+
+1798521135	cmd	Astarti	44	40240	dungeon.are	standing	81	0	-	east		Alas, you cannot go that way.	-	-
+1798521137	cmd	Astarti	44	40240	dungeon.are	standing	81	0	-	unlock	chest	*Click*	-	-
+1798521137	cmd	Astarti	44	40240	dungeon.are	standing	81	0	-	open	chest	Ok.	-	-
+1798521137	got	Astarti	44	40240	dungeon.are	39830	a Stout mantle of Valhalla	armor	44	1346928	get	an iron-bound chest
+1798521137	coin	Astarti	44	40240	dungeon.are	+2020000	loot	get	an iron-bound chest	96186253
+1798521137	cmd	Astarti	44	40240	dungeon.are	standing	81	0	-	get	all chest	You get a Stout mantle of Valhalla from an iron-bound chest. // Not an upgrade: -6% damage per round over Wrathmantle of the Wastes. // You get 202 gold coins from an iron-bound chest.	-	-
+1798521138	cmd	Astarti	44	40236	dungeon.are	standing	81	0	-	west		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1798521140	cmd	Astarti	44	40241	dungeon.are	standing	81	0	-	west		A barnacled stair landing //   The floor is slick with green slime.  The walls are crusted with // barnacles and pale coral.	-	+
+1798521141	cmd	Astarti	44	40241	dungeon.are	standing	81	0	-	kill	foe	Your slash mauls a morkoth. // Your slash ^^^ DESTROYS ^^^ a morkoth! // A morkoth parries your attack.	-	+
+1798521144	cmd	Astarti	44	40241	dungeon.are	fighting	81	0	fight	dirt		A morkoth is blinded by the dirt in its eyes! // Your kicked dirt scratches a morkoth.	-	-
+1798521149	cmd	Astarti	44	40241	dungeon.are	fighting	81	0	fight	kick		Your kick scratches a morkoth.	-	-
+1798521152	cmd	Astarti	44	40241	dungeon.are	fighting	81	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798521155	cmd	Astarti	44	40241	dungeon.are	fighting	93	0	fight	kick		Your kick mauls a morkoth.	-	-
+1798521158	cmd	Astarti	44	40241	dungeon.are	fighting	91	0	fight	kick		Your kick injures a morkoth.	-	-
+1798521160	cmd	Astarti	44	40241	dungeon.are	fighting	91	0	fight	dirt		He's already been blinded.	-	-
+1798521162	cmd	Astarti	44	40241	dungeon.are	fighting	91	0	fight	kick		Your kick grazes a morkoth.	-	-
+1798521165	cmd	Astarti	44	40241	dungeon.are	fighting	91	0	fight	kick		Your kick grazes a morkoth.	-	-
+1798521168	got	Astarti	44	40241	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of a morkoth
+1798521168	coin	Astarti	44	40241	dungeon.are	+1	loot	autoloot	corpse of a morkoth	96186254
+1798521168	coin	Astarti	44	40241	dungeon.are	+80	loot	(violence)	corpse of a morkoth	96186334
+1798521168	cmd	Astarti	44	40241	dungeon.are	standing	91	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 44 (5/18 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3644 experience, 256 quest points.	-	+
+1798521169	cmd	Astarti	44	40236	dungeon.are	standing	91	0	-	east		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  The air is // damp and heavy, and every sound echoes.	-	+
+1798521171	cmd	Astarti	44	40232	dungeon.are	standing	91	0	-	south		A flooded corridor //   Small things dart away through the water at your feet.  Somewhere the // tide booms against stone, far off and deep.  The water here hides sudden	-	+
+1798521172	cmd	Astarti	44	40228	dungeon.are	standing	89	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A weed-choked corridor	-	+
+1798521173	cmd	Astarti	44	40224	dungeon.are	standing	88	0	-	west		A narrow water tunnel //   Small things dart away through the water at your feet.  The floor is // slick with green slime.	-	+
+1798521174	cmd	Astarti	44	40220	dungeon.are	standing	88	0	-	west		The foot of the flooded stair //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  The stair you came down has	-	+
+1798521176	cmd	Astarti	44	40221	dungeon.are	standing	88	0	-	north		A dripping grotto //   A tide line runs along the wall well above your head.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1798521177	cmd	Astarti	44	40221	dungeon.are	standing	88	0	-	kill	foe	Your slash DISMEMBERS a shark! // A shark dodges your attack. // A shark parries your attack.	-	-
+1798521180	cmd	Astarti	44	40221	dungeon.are	fighting	89	0	fight	dirt		Your kicked dirt misses a shark.	-	-
