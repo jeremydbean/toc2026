@@ -56264,3 +56264,15 @@
 1798576019	cmd	Astarti	52	40016	dungeon.are	standing	81	0	-	east		You choke and gag on noxious fumes that fill the air. // A forgotten shrine //   The floor is soft and gives underfoot, like walking on a wet sponge.  A	-	+
 1798576019	cmd	Astarti	52	40016	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1798576020	cmd	Astarti	52	40016	dungeon.are	standing	81	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The nasty, old troll! // Your backstab misses The nasty, old troll. // Your backstab >>> ANNIHILATES <<< The nasty, old troll!	-	-
+1798576026	cmd	Astarti	52	40016	dungeon.are	fighting	79	0	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll.	-	-
+1798576030	coin	Astarti	52	40016	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1767682399
+1798576030	coin	Astarti	52	40016	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	1767682499
+1798576032	cmd	Astarti	52	40016	dungeon.are	standing	79	0	-	dirt		But you aren't in combat!	-	-
+1798576032	cmd	Astarti	52	40016	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798576032	cmd	Astarti	52	40016	dungeon.are	standing	79	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 52 (5/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 532 experience, 0 quest points.	-	+
+1798576033	cmd	Astarti	52	40011	dungeon.are	standing	79	0	-	west		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Pale threads of fungus web the walls and creak softly when touched.  The	-	+
+1798576033	cmd	Astarti	52	40011	dungeon.are	standing	79	0	-	west		Alas, you cannot go that way.	-	-
+1798576034	cmd	Astarti	52	40007	dungeon.are	standing	79	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A tunnel furred with mould	-	+
+1798576035	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798576038	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	compare	'fine leggings'	A) Fine leggings -- Common, item level 52 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798576040	cmd	Astarti	52	39800	dungeon.are	standing	79	0	-	compare	'plain hood'	A) a Plain hood -- Common, item level 52 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
