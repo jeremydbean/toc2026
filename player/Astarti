@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798563700
+LogO 1798563747
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 63145
+Plyd 63192
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 359 526 43
-MeleeRatio 1442 526
+SkillDamage 324 527 43
+MeleeRatio 1472 527
 Scro 22
 Room 39800
 Dungeon 235 1798564515 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  513 869 1652 1680 481 481
+HMV  400 869 1655 1680 481 481
 NewGold 13
 NewPlat 1244
-NewCopp 1214
+NewCopp 1299
 NewSilv 54
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1800
+AchKills 1801
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -161,7 +161,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 34
 AchCount dungeon-runs 33
-AchCount dungeon-floors 60
+AchCount dungeon-floors 61
 AchCount dungeon-bosses 33
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 4
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798563700
+LastOut  1798563747
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6518
-Exp  86607
+QuestPnts 6631
+Exp  86817
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -271,9 +271,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  40   3 -52  17          0          0
-AffD 'haste'  36  53   4   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'stone skin'  40   2 -52  17          0          0
+AffD 'haste'  36  52   4   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -2607,6 +2607,27 @@ Cond 100
 Repd 0
 Val  43 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name grim greaves valhalla magic~
+ShD  Grim greaves of Valhalla~
+Desc Grim greaves of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  43
+Cost 1316316
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 43 -1 1 19 0 0
+Affect -1 43 -1 2 18 0 0
+ExDe grim greaves valhalla magic provenance~ Grim greaves of Valhalla, item level 43.
+Quality: magic; made for a thief.
+Found by Astarti on floor 1 of Vault of the Jade Serpent (run 235), 2026-12-29; serial 1798563731000.
+~
 End
 
 #STASH
