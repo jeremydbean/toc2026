@@ -42226,3 +42226,26 @@
 1798539382	coin	Astarti	53	40232	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	787248003
 1798539382	coin	Astarti	53	40232	dungeon.are	+104	loot	(violence)	corpse of A Night Gaunt	787248107
 1798539388	cmd	Astarti	53	40232	dungeon.are	standing	77	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 53 (4/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2599 experience, 38 quest points.	-	+
+1798539388	cmd	Astarti	53	40231	dungeon.are	standing	77	0	-	north		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798539388	cmd	Astarti	53	40230	dungeon.are	standing	77	0	-	north		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798539389	cmd	Astarti	53	40230	dungeon.are	standing	77	0	-	kill	foe	A towering, black scaled demon parries your attack. // Your slash === OBLITERATES === A towering, black scaled demon! // Your slash <<< ERADICATES >>> A towering, black scaled demon!	-	+
+1798539392	cmd	Astarti	53	40230	dungeon.are	fighting	75	0	fight	dirt		A towering, black scaled demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A towering, black scaled demon.	-	-
+1798539394	skill	Astarti	53	40230	dungeon.are	second attack	90	91	success	(violence)
+1798539398	cmd	Astarti	53	40230	dungeon.are	fighting	75	0	fight	kick		Your kick mauls A towering, black scaled demon.	-	-
+1798539401	cmd	Astarti	53	40230	dungeon.are	fighting	73	0	fight	kick		Your kick mauls A towering, black scaled demon.	-	-
+1798539403	cmd	Astarti	53	40230	dungeon.are	fighting	73	0	fight	kick		Your kick scratches A towering, black scaled demon.	-	-
+1798539406	got	Astarti	53	40230	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A towering, black scaled demon
+1798539406	got	Astarti	53	40230	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A towering, black scaled demon
+1798539406	coin	Astarti	53	40230	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	787248108
+1798539406	coin	Astarti	53	40230	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	787248212
+1798539406	cmd	Astarti	53	40230	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798539406	cmd	Astarti	53	40230	dungeon.are	standing	73	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 53 (5/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2750 experience, 38 quest points.	-	+
+1798539407	item	Astarti	53	40230	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798539407	got	Astarti	53	40230	dungeon.are	39830	Oakmantle, a cape	armor	53	57325224	open	-
+1798539407	cmd	Astarti	53	40230	dungeon.are	standing	73	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Oakmantle, a cape! // Not an upgrade: -2% damage per round over Bloodmantle, a mantle (+1 hidden).	-	-
+1798539409	cmd	Astarti	53	40229	dungeon.are	standing	73	0	-	west		A stair of floating stones //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  Stepping stones hang in	-	+
+1798539410	cmd	Astarti	53	40229	dungeon.are	standing	73	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Caedmon the Scarred! // Caedmon the Scarred parries your attack. // Caedmon the Scarred parries your attack.	-	+
+1798539413	cmd	Astarti	53	40229	dungeon.are	fighting	73	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798539415	cmd	Astarti	53	40229	dungeon.are	fighting	85	0	fight	dirt		Your kicked dirt misses Caedmon the Scarred.	-	-
+1798539421	cmd	Astarti	53	40229	dungeon.are	fighting	82	0	fight	kick		Your kick injures Caedmon the Scarred.	-	-
+1798539424	cmd	Astarti	53	40229	dungeon.are	fighting	82	0	fight	kick		Your kick devastates Caedmon the Scarred!	-	-
