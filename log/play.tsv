@@ -53558,3 +53558,21 @@
 1798567019	cmd	Astarti	51	40000	dungeon.are	standing	97	9	-	dungeon	start	Found for you: a Moth-eaten sabre. // Not an upgrade: -90% damage per round over Ashedge, a dagger. // Found for you: Frayed sandals.	-	+
 1798567022	cmd	Astarti	51	40000	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798567024	cmd	Astarti	51	40001	dungeon.are	standing	97	0	-	east		A forgotten shrine //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.  A shrine of pale stone	-	+
+1798567025	cmd	Astarti	51	40001	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798567027	cmd	Astarti	51	40001	dungeon.are	standing	97	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Skeletal Warrior! // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior! // Your backstab ^^^ DESTROYS ^^^ A Skeletal Warrior!	-	-
+1798567033	cmd	Astarti	51	40001	dungeon.are	fighting	95	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798567038	coin	Astarti	51	40001	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1267962558
+1798567038	coin	Astarti	51	40001	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	1267962658
+1798567038	cmd	Astarti	51	40001	dungeon.are	standing	95	0	-	dirt		But you aren't in combat!	-	-
+1798567039	cmd	Astarti	51	40001	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798567039	cmd	Astarti	51	40001	dungeon.are	standing	95	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 51 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 114 experience, 0 quest points.	-	+
+1798567039	got	Astarti	51	40001	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798567039	cmd	Astarti	51	40001	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
+1798567040	cmd	Astarti	51	40002	dungeon.are	standing	95	0	-	east		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.	-	+
+1798567042	cmd	Astarti	51	40002	dungeon.are	standing	95	0	-	backstab	foe	Your backstab === OBLITERATES === An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab ^^^ DESTROYS ^^^ An Ash Wraith!	-	-
+1798567047	cmd	Astarti	51	40002	dungeon.are	fighting	92	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798567053	cmd	Astarti	51	40002	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798567059	cmd	Astarti	51	40002	dungeon.are	fighting	92	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798567064	item	Astarti	51	40002	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798567065	cmd	Astarti	51	40002	dungeon.are	fighting	90	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798567065	skill	Astarti	51	40002	dungeon.are	parry	87	88	success	(violence)
