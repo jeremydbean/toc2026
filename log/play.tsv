@@ -44367,3 +44367,12 @@
 1798543770	cmd	Astarti	10	40008	dungeon.are	standing	79	0	-	east		Alas, you cannot go that way.	-	-
 1798543771	cmd	Astarti	10	40008	dungeon.are	standing	79	0	-	backstab	foe	Your backstab injures the putrid zombie. // Your backstab scratches the putrid zombie. // Your backstab scratches the putrid zombie.	-	-
 1798543777	cmd	Astarti	10	40008	dungeon.are	fighting	79	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip scratches the putrid zombie.	-	-
+1798543782	cmd	Astarti	10	40008	dungeon.are	fighting	79	0	fight	dirt		The putrid zombie is blinded by the dirt in its eyes! // Your kicked dirt scratches the putrid zombie.	-	-
+1798543788	cmd	Astarti	10	40008	dungeon.are	fighting	79	0	fight	trip		Your trip misses the putrid zombie.	-	-
+1798543792	coin	Astarti	10	40008	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	1173332119
+1798543792	coin	Astarti	10	40008	dungeon.are	+18	loot	trip	corpse of the putrid zombie	1173332137
+1798543792	cmd	Astarti	10	40008	dungeon.are	fighting	79	1	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip grazes the putrid zombie. // The putrid zombie is DEAD!!	-	+
+1798543798	cmd	Astarti	10	40008	dungeon.are	standing	79	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 10 (6/18 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 608 experience, 0 quest points.	-	+
+1798543798	cmd	Astarti	10	40022	dungeon.are	standing	79	0	-	north		A spore-choked shaft going down //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
+1798543798	cmd	Astarti	10	40022	dungeon.are	standing	79	0	-	backstab	foe	Your backstab grazes Morvane Stair-Holder. // Your backstab scratches Morvane Stair-Holder. // Your backstab scratches Morvane Stair-Holder.	-	-
+1798543804	cmd	Astarti	10	40022	dungeon.are	fighting	78	0	fight	trip		You trip Morvane Stair-Holder and Morvane Stair-Holder goes down! // Your trip scratches Morvane Stair-Holder.	-	-
