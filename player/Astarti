@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798568245
+LogO 1798568290
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 67690
+Plyd 67735
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 527 636 51
-MeleeRatio 1475 636
+SkillDamage 475 637 51
+MeleeRatio 1424 637
 Scro 22
 Room 39800
 Dungeon 237 1798568219 20816 598 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  627 1061 1977 1977 537 537
+HMV  1016 1061 1977 1977 537 537
 NewGold 96
 NewPlat 1267
-NewCopp 2851
+NewCopp 2948
 NewSilv 213
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1924
+AchKills 1925
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798568245
+LastOut  1798568290
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2279
-Exp  105303
+Exp  105403
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -275,10 +275,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  32  57   4   2    2097152          0
-AffD 'sanctuary'  34  57   0   0        128          0
-AffD 'haste'  24  57   4   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'  32  56   4   2    2097152          0
+AffD 'sanctuary'  34  56   0   0        128          0
+AffD 'haste'  24  56   4   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -3085,21 +3085,6 @@ ExDe doommantle mantle rare provenance~ Doommantle, a mantle, item level 51.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name sound gauntlets common~
@@ -3138,21 +3123,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  51
-Cost 6895251
-Cond 100
-Repd 0
-Val  51 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion second wind~
 ShD  a draught of second wind~
 Desc A draught of second wind lies here.~
@@ -3181,6 +3151,23 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine coif common provenance~ a Fine coif, item level 51.
 Quality: common; made for a thief.
 Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568233000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name rusted ring junk~
+ShD  a Rusted ring~
+Desc A Rusted ring lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+ExDe rusted ring junk provenance~ a Rusted ring, item level 51.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568278000.
 ~
 End
 

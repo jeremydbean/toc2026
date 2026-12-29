@@ -53992,3 +53992,23 @@
 1798568279	cmd	Astarti	51	40037	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
 1798568279	cmd	Astarti	51	40037	dungeon.are	standing	100	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 51 (8/24 cleared), 219 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1798568280	cmd	Astarti	51	40037	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses the lost soul.	-	-
+1798568285	cmd	Astarti	51	40037	dungeon.are	fighting	95	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
+1798568291	cmd	Astarti	51	40037	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798568297	cmd	Astarti	51	40037	dungeon.are	fighting	91	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip grazes the lost soul.	-	-
+1798568303	cmd	Astarti	51	40037	dungeon.are	fighting	91	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
+1798568308	cmd	Astarti	51	40037	dungeon.are	fighting	91	0	fight	dirt		The lost soul is blinded by the dirt in its eyes! // Your kicked dirt scratches the lost soul.	-	-
+1798568314	cmd	Astarti	51	40037	dungeon.are	fighting	89	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
+1798568317	got	Astarti	51	40037	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of the lost soul
+1798568317	coin	Astarti	51	40037	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1267984249
+1798568317	coin	Astarti	51	40037	dungeon.are	+102	loot	(violence)	corpse of the lost soul	1267984351
+1798568320	cmd	Astarti	51	40037	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798568320	cmd	Astarti	51	40037	dungeon.are	standing	87	0	-	dirt		But you aren't in combat!	-	-
+1798568320	cmd	Astarti	51	40037	dungeon.are	standing	87	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 51 (9/24 cleared), 219 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798568321	cmd	Astarti	51	40041	dungeon.are	standing	87	0	-	east		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1798568321	cmd	Astarti	51	40041	dungeon.are	standing	87	0	-	shove	foe west	The lost soul resists your efforts to move it.	-	-
+1798568322	stall	-	0	0	-	1302ms	slowest area_update 1302ms	command - 0ms	1 players	0 more since
+1798568326	cmd	Astarti	51	40041	dungeon.are	standing	87	0	-	shove	foe west	The lost soul resists your efforts to move it.	-	-
+1798568329	refused	Astarti	51	40041	dungeon.are	fighting	87	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798568329	cmd	Astarti	51	40041	dungeon.are	fighting	87	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
+1798568335	cmd	Astarti	51	40041	dungeon.are	fighting	87	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798568341	cmd	Astarti	51	40041	dungeon.are	fighting	87	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
