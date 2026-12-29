@@ -53326,3 +53326,15 @@
 1798566188	cmd	Astarti	50	40274	dungeon.are	standing	91	0	-	south		A frost-rimed landing //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
 1798566190	cmd	Astarti	50	40274	dungeon.are	standing	91	0	-	kill	foe	A Blizzard Demon parries your attack. // Your stab ^^^ DESTROYS ^^^ A Blizzard Demon! // A Blizzard Demon dodges your attack.	-	-
 1798566192	cmd	Astarti	50	40274	dungeon.are	fighting	91	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip scratches A Blizzard Demon.	-	-
+1798566198	cmd	Astarti	50	40274	dungeon.are	fighting	89	0	fight	dirt		A Blizzard Demon is blinded by the dirt in its eyes! // Your kicked dirt grazes A Blizzard Demon.	-	-
+1798566204	cmd	Astarti	50	40274	dungeon.are	fighting	89	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip scratches A Blizzard Demon.	-	-
+1798566210	cmd	Astarti	50	40274	dungeon.are	fighting	84	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip scratches A Blizzard Demon.	-	-
+1798566212	got	Astarti	50	40274	dungeon.are	39834	Thorncharm, a pendant	armor	50	54080400	autoloot	corpse of A Blizzard Demon
+1798566212	coin	Astarti	50	40274	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	1265270402
+1798566212	coin	Astarti	50	40274	dungeon.are	+94	loot	(violence)	corpse of A Blizzard Demon	1265270496
+1798566215	cmd	Astarti	50	40274	dungeon.are	standing	83	0	-	dirt		But you aren't in combat!	-	-
+1798566216	cmd	Astarti	50	40274	dungeon.are	standing	83	0	-	dungeon		Halls of the Long Winter, floor 4 of 4 at level 49 (4/21 cleared), 227 min left. // Below waits Yrsa Heart of the Glacier: Extra Strong. // This run: +1.9 levels (cap 0), 5633 experience, 220 quest points.	-	+
+1798566216	cmd	Astarti	50	40274	dungeon.are	standing	83	0	-	wear	'thorncharm pendant'	You stop using Runecharm of Dresden. // You wear Thorncharm, a pendant around your neck.	-	-
+1798566216	cmd	Astarti	50	40252	dungeon.are	standing	83	0	-	north		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1798566217	cmd	Astarti	50	40253	dungeon.are	standing	83	0	-	east		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
+1798566219	cmd	Astarti	50	40254	dungeon.are	standing	83	0	-	east		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
