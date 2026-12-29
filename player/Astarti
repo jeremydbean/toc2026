@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798535743
+LogO 1798535816
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 35188
+Plyd 35261
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 78 899 53
-MeleeRatio 1655 899
+SkillDamage 90 901 53
+MeleeRatio 1633 901
 Scro 22
 Room 39800
 Dungeon 220 1798536664 20816 291 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  461 870 1375 1454 184 412
+HMV  650 870 1378 1454 209 412
 NewGold 78
 NewPlat 637
-NewCopp 582
+NewCopp 790
 NewSilv 76
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 986
+AchKills 988
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798535743
+LastOut  1798535816
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1145
-Exp  141957
+Exp  142374
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  53   5 100  17         64          0
-AffD 'berserk'  52   5  10  19         64          0
-AffD 'berserk'  51   5  10  18         64          0
-AffD 'haste'  37  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'berserk'  52   4 100  17         64          0
+AffD 'berserk'  52   4  10  19         64          0
+AffD 'berserk'  51   4  10  18         64          0
+AffD 'haste'  37  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -2929,18 +2929,22 @@ ExDe cracked pendant junk provenance~ a Cracked pendant, item level 53.
 End
 
 #O
-Vnum 39837
+Vnum 39820
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name sturdy hatchet common~
+ShD  a Sturdy hatchet~
+Desc A Sturdy hatchet lies here.~
 Wear -1
 Lev  53
-Cost 7165653
+Cost 14331306
 Cond 100
 Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
+Val  5 5 7 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy hatchet common provenance~ a Sturdy hatchet, item level 53.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798535772000.
+~
 End
 
 #END
