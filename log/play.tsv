@@ -41839,3 +41839,16 @@
 1798538639	cmd	Astarti	53	40115	dungeon.are	standing	93	0	-	south		A cave of black ice //   Somewhere ice cracks with a sound like a breaking bone.  A low wind moans // through the passages, bitterly cold.	-	+
 1798538640	cmd	Astarti	53	40115	dungeon.are	standing	83	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Giant! // Your slash ^^^ DESTROYS ^^^ a Giant! // Your slash <<< ERADICATES >>> a Giant!	-	+
 1798538643	cmd	Astarti	53	40115	dungeon.are	fighting	83	0	fight	kick		Your kick maims a Giant!	-	-
+1798538645	cmd	Astarti	53	40115	dungeon.are	fighting	83	0	fight	dirt		A Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Giant.	-	-
+1798538649	got	Astarti	53	40115	dungeon.are	39825	Fine leggings	armor	53	14331306	autoloot	corpse of a Giant
+1798538649	coin	Astarti	53	40115	dungeon.are	+1	loot	autoloot	corpse of a Giant	779669436
+1798538649	coin	Astarti	53	40115	dungeon.are	+104	loot	(violence)	corpse of a Giant	779669540
+1798538651	cmd	Astarti	53	40115	dungeon.are	standing	79	0	-	kick		You aren't fighting anyone.	-	-
+1798538651	cmd	Astarti	53	40115	dungeon.are	standing	79	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 53 (18/24 cleared), 220 min left. // Below waits Hrimvald the Frozen Jarl: Extra Strong. // This run: +0.3 levels (cap 0), 6371 experience, 65 quest points.	-	+
+1798538652	cmd	Astarti	53	40116	dungeon.are	standing	79	0	-	south		An antechamber of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // The floor is a sheet of black ice, treacherous underfoot.  A great arch	-	+
+1798538653	cmd	Astarti	53	40116	dungeon.are	standing	79	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Quillon the Unbending! // Quillon the Unbending parries your attack. // Quillon the Unbending parries your attack.	-	+
+1798538656	cmd	Astarti	53	40116	dungeon.are	fighting	79	0	fight	kick		Your kick wounds Quillon the Unbending.	-	-
+1798538658	cmd	Astarti	53	40116	dungeon.are	fighting	79	0	fight	kick		Your kick DISMEMBERS Quillon the Unbending!	-	-
+1798538661	cmd	Astarti	53	40116	dungeon.are	fighting	79	0	fight	dirt		Your kicked dirt misses Quillon the Unbending.	-	-
+1798538667	cmd	Astarti	53	40116	dungeon.are	fighting	80	0	fight	kick		Your kick scratches Quillon the Unbending.	-	-
+1798538670	cmd	Astarti	53	40116	dungeon.are	fighting	80	0	fight	kick		Your kick hits Quillon the Unbending.	-	-
