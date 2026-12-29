@@ -44313,3 +44313,16 @@
 1798543675	cmd	Astarti	10	40000	dungeon.are	standing	80	9	-	dungeon	start	Found for you: Frayed greaves. // Not an upgrade: -14% damage per round over the Starless greaves. // Found for you: sabatons of the Sage.	-	+
 1798543678	cmd	Astarti	10	40000	dungeon.are	standing	80	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798543680	cmd	Astarti	10	40001	dungeon.are	standing	80	0	-	east		A Healing Room //   The floor is soft and gives underfoot, like walking on a wet sponge. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798543681	cmd	Astarti	10	40001	dungeon.are	standing	80	0	-	fill	skin spring	Your container is full.	-	-
+1798543682	cmd	Astarti	10	40002	dungeon.are	standing	80	0	-	east		A hall of shelf fungus //   Pale threads of fungus web the walls and creak softly when touched.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798543683	cmd	Astarti	10	40002	dungeon.are	standing	80	0	-	backstab	foe	Your backstab wounds the carrion crawler. // Your backstab injures the carrion crawler. // Your backstab injures the carrion crawler.	-	-
+1798543686	skill	Astarti	10	40002	dungeon.are	sleight of hand	76	77	success	autoloot
+1798543686	got	Astarti	10	40002	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the carrion crawler
+1798543686	coin	Astarti	10	40002	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	1173332042
+1798543686	coin	Astarti	10	40002	dungeon.are	+14	loot	(violence)	corpse of the carrion crawler	1173332056
+1798543689	cmd	Astarti	10	40002	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798543689	cmd	Astarti	10	40002	dungeon.are	standing	80	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 10 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798543690	cmd	Astarti	10	40003	dungeon.are	standing	80	0	-	east		A tunnel furred with mould //   The air is warm and wet, thick with a sweet, rotten smell.  Mushrooms as // tall as a man crowd the cavern, their caps glowing a faint blue.	-	+
+1798543690	cmd	Astarti	10	40003	dungeon.are	standing	80	0	-	east		A giant leech lunges into your path before you can get away! // You dodge A giant leech's attack.	-	-
+1798543691	cmd	Astarti	10	40003	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses A giant leech.	-	-
+1798543697	cmd	Astarti	10	40003	dungeon.are	fighting	82	0	fight	trip		You trip A giant leech and A giant leech goes down! // Your trip scratches A giant leech.	-	-
