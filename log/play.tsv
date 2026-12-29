@@ -59841,3 +59841,14 @@
 1798585501	cmd	Astarti	54	2415	dresden_xmas.are	standing	83	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1798585503	cmd	Astarti	54	2402	dresden_xmas.are	standing	83	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1798585504	cmd	Astarti	54	2401	dresden_xmas.are	standing	83	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798585506	cmd	Astarti	54	4649	dresden_xmas.are	standing	84	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798585507	area	Astarti	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	17	east
+1798585507	cmd	Astarti	54	39800	dungeon.are	standing	84	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798585509	cmd	Astarti	54	39800	dungeon.are	standing	84	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798585510	cmd	Astarti	54	40000	dungeon.are	standing	84	11	-	dungeon	start	Found for you: a Fine pendant. // Not an upgrade: -2% damage per round over a torc of Valhalla. // Found for you: a Plain pendant.	-	+
+1798585513	cmd	Astarti	54	40000	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798585515	cmd	Astarti	54	40003	dungeon.are	standing	84	0	-	east		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
+1798585516	cmd	Astarti	54	40003	dungeon.are	standing	84	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Whitish Troll! // Your backstab does UNSPEAKABLE things to a Whitish Troll! // Your backstab >>> ANNIHILATES <<< a Whitish Troll!	-	-
+1798585516	got	Astarti	54	40003	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a Whitish Troll
+1798585516	coin	Astarti	54	40003	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	2575651493
+1798585516	coin	Astarti	54	40003	dungeon.are	+102	loot	(violence)	corpse of a Whitish Troll	2575651595
