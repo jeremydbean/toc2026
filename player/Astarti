@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514727
+LogO 1798514791
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 14172
+Plyd 14236
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 33 392 34
-MeleeRatio 1913 392
+SkillDamage 30 394 34
+MeleeRatio 1930 394
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  391 482 725 961 106 298
+HMV  276 482 677 961 65 298
 NewGold 252
 NewPlat 46
-NewCopp 1418
+NewCopp 1544
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 478
+AchKills 480
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514727
+LastOut  1798514791
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,9 +122,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5106
-Exp  78478
+Exp  78684
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -158,9 +158,9 @@ Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Alig  0
-Hit   10
-Dam   26
-ACs 54 54 54 54
+Hit   16
+Dam   32
+ACs 114 114 114 114
 Attr 22 13 12 12 18 9
 AMod 8 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -169,7 +169,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 473 961 298
-Cond 0 45 45
+Cond 0 44 44
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -190,7 +190,7 @@ Sk 75 'disarm'
 Sk 1 'heroic grip'
 Sk 77 'dodge'
 Sk 87 'enhanced damage'
-Sk 82 'kick'
+Sk 83 'kick'
 Sk 82 'parry'
 Sk 75 'rescue'
 Sk 77 'second attack'
@@ -204,12 +204,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  31   4   3  19          0          0
-AffD 'bless'  33   4   5  18          0          0
-AffD 'haste'   7  58   4   2    2097152          0
-AffD 'sanctuary'   1  58   0   0        128          0
-AffD 'haste'   0  58   1   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  34   2  60  17         64          0
+AffD 'berserk'  34   2   6  19         64          0
+AffD 'berserk'  34   2   6  18         64          0
+AffD 'bless'  31   3   3  19          0          0
+AffD 'bless'  33   3   5  18          0          0
+AffD 'haste'   6  57   4   2    2097152          0
+AffD 'sanctuary'   1  57   0   0        128          0
+AffD 'haste'   0  57   1   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -353,7 +356,7 @@ ExtF 64
 Wear 4
 Lev  6
 Cost 1224
-Cond 100
+Cond 98
 Repd 0
 Val  3 3 3 3 0
 Affect -1 6 -1 -2 17 0 0
@@ -1970,6 +1973,24 @@ Cond 100
 Repd 0
 Val  34 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name frayed sleeves junk~
+ShD  Frayed sleeves~
+Desc Frayed sleeves lie here.~
+Wear -1
+Lev  34
+Cost 520404
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 34.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 3 of Fort Ransom (run 211), 2026-12-29; serial 1798514754000.
+~
 End
 
 #END
