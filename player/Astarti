@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798534349
+LogO 1798534418
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 33794
+Plyd 33863
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 69 882 52
-MeleeRatio 1896 882
+SkillDamage 78 885 52
+MeleeRatio 1845 885
 Scro 22
 Room 39800
 Dungeon 219 1798533702 20816 259 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  664 837 1353 1429 158 406
+HMV  567 837 1358 1429 181 406
 NewGold 7031
 NewPlat 553
-NewCopp 4360
+NewCopp 4663
 NewSilv 79
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 969
+AchKills 972
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798534349
+LastOut  1798534418
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -144,8 +144,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1088
-Exp  138979
+QuestPnts 1113
+Exp  139311
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   5 100  17         64          0
-AffD 'berserk'  52   5  10  19         64          0
-AffD 'berserk'  52   5  10  18         64          0
-AffD 'haste'  38  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  52   4 100  17         64          0
+AffD 'berserk'  52   4  10  19         64          0
+AffD 'berserk'  51   4  10  18         64          0
+AffD 'haste'  38  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -3093,6 +3093,21 @@ ExDe stout circlet bear magic provenance~ a Stout circlet of the Bear, item leve
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of Halls beneath the Tide (run 219), 2026-12-29; serial 1798534237000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
