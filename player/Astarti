@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798546856
+LogO 1798546915
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 16
+Levl 17
 Tru  70
-Plyd 46301
+Plyd 46360
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 80 157 16
-MeleeRatio 913 157
+SkillDamage 54 161 16
+MeleeRatio 1049 161
 Scro 22
 Room 39800
 Dungeon 227 1798547931 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  278 403 520 686 291 291
+HMV  270 427 522 723 291 298
 NewGold 44
 NewPlat 1178
-NewCopp 216
+NewCopp 332
 NewSilv 24
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1354
+AchKills 1358
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798546856
+LastOut  1798546915
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3173
-Exp  33427
+QuestPnts 3234
+Exp  34072
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -213,22 +213,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
+Prac 4
+Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
+Save  -3
 Alig  0
 Hit   6
-Dam   7
-ACs 63 63 63 63
+Dam   8
+ACs 56 56 56 56
 Attr 13 13 13 13 13 9
-AMod 5 10 10 4 10 0
+AMod 4 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Knifer~
+Titl  the Quick-Blade~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 402 682 291
+HMVP 417 719 298
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -264,8 +266,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  58   1   2    2097152          0
-AffD 'sanctuary'  12  58   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'  12  59   0   0        128          0
 End
 
 #O
@@ -339,7 +341,7 @@ Name embercrown draga helm epic~
 ShD  Embercrown of Draga~
 Desc Embercrown of Draga lies here.~
 ExtF 192
-Wear 6
+Wear -1
 Lev  6
 Cost 3672
 Cond 100
@@ -578,7 +580,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 97 0 0
+Val  0 0 96 0 0
 End
 
 #O
@@ -1799,6 +1801,53 @@ ExDe cracked band junk provenance~ a Cracked band, item level 16.
 Quality: junk; made for a thief.
 Found by Astarti on floor 1 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798546776000.
 ~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name grim circlet breas magic~
+ShD  a Grim circlet of Breas~
+Desc A Grim circlet of Breas lies here.~
+ExtF 64
+Wear 6
+Lev  16
+Cost 163328
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 16 -1 -3 17 0 0
+Affect -1 16 -1 9 13 0 0
+Affect -1 16 -1 1 19 0 0
+ExDe grim circlet breas magic provenance~ a Grim circlet of Breas, item level 16.
+Quality: magic; made for a thief.
+Found by Astarti on floor 1 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798546860000.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
