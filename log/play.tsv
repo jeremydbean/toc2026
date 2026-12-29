@@ -48643,3 +48643,16 @@
 1798553161	cmd	Astarti	31	40064	dungeon.are	standing	83	0	-	east		A chamber of frozen pillars //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
 1798553161	cmd	Astarti	31	40065	dungeon.are	standing	83	0	-	east		A cave of packed snow //   A low wind moans through the passages, bitterly cold.  Frost feathers // every surface in delicate white ferns.	-	+
 1798553162	cmd	Astarti	31	40065	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses the white dragon.	-	-
+1798553168	cmd	Astarti	31	40065	dungeon.are	fighting	83	0	fight	trip		You trip the white dragon and the white dragon goes down! // Your trip scratches the white dragon.	-	-
+1798553173	cmd	Astarti	31	40065	dungeon.are	fighting	80	0	fight	dirt		The white dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the white dragon.	-	-
+1798553179	cmd	Astarti	31	40065	dungeon.are	fighting	80	0	fight	trip		You trip the white dragon and the white dragon goes down! // Your trip scratches the white dragon.	-	-
+1798553182	got	Astarti	31	40065	dungeon.are	39833	a ring of the Hawk	armor	31	948972	autoloot	corpse of the white dragon
+1798553182	got	Astarti	31	40065	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of the white dragon
+1798553182	coin	Astarti	31	40065	dungeon.are	+1	loot	autoloot	corpse of the white dragon	1198324016
+1798553182	coin	Astarti	31	40065	dungeon.are	+52	loot	(violence)	corpse of the white dragon	1198324068
+1798553185	cmd	Astarti	31	40065	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798553185	cmd	Astarti	31	40065	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798553185	cmd	Astarti	31	40065	dungeon.are	standing	82	0	-	dungeon		Rimevault of Mahn-Tor, floor 3 of 4 at level 30 (4/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3160 experience, 181 quest points.	-	+
+1798553186	cmd	Astarti	31	40066	dungeon.are	standing	82	0	-	east		A tunnel of blue ice //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.	-	+
+1798553186	cmd	Astarti	31	40067	dungeon.are	standing	82	0	-	east		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.	-	+
+1798553187	cmd	Astarti	31	40067	dungeon.are	standing	82	0	-	kill	foe	Your stab hits the white dragon. // Your stab MUTILATES the white dragon! // Your stab mauls the white dragon.	-	-
