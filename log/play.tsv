@@ -54280,3 +54280,16 @@
 1798505221	cmd	Astarti	14	40002	dungeon.are	standing	94	0	-	east		A cooling lava tube //   Black glass crunches underfoot where the rock once ran like water.  The // air shimmers with heat, and every breath burns.	-	+
 1798505221	cmd	Astarti	14	40002	dungeon.are	standing	94	0	-	east		A fire newt leader lunges into your path before you can get away! // You parry a fire newt leader's attack.	-	-
 1798505222	cmd	Astarti	14	40002	dungeon.are	fighting	91	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash scratches a fire newt leader.	-	-
+1798505228	cmd	Astarti	14	40002	dungeon.are	fighting	91	0	fight	dirt		A fire newt leader is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt leader.	-	-
+1798505234	cmd	Astarti	14	40002	dungeon.are	fighting	91	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash scratches a fire newt leader.	-	-
+1798505239	cmd	Astarti	14	40002	dungeon.are	fighting	91	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash hits a fire newt leader.	-	-
+1798505240	skill	Astarti	14	40002	dungeon.are	parry	77	78	success	(violence)
+1798505241	laid	-	0	0	-	913	herb	52	an asparagus shoot	29071	korzath1.are	scatter
+1798505241	laid	-	0	0	-	914	component	68	a gorgon's horn	2576	limbo_xmas.are	scatter
+1798505243	got	Astarti	14	40002	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of a fire newt leader
+1798505243	coin	Astarti	14	40002	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	5037418
+1798505243	coin	Astarti	14	40002	dungeon.are	+28	loot	(violence)	corpse of a fire newt leader	5037446
+1798505245	cmd	Astarti	14	40002	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798505245	cmd	Astarti	14	40002	dungeon.are	standing	92	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 14 (4/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 476 experience, 0 quest points.	-	+
+1798505246	cmd	Astarti	14	40003	dungeon.are	standing	92	0	-	east		A smoking corridor //   A channel of molten rock glows sullen red along one wall.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
+1798505246	cmd	Astarti	14	40004	dungeon.are	standing	91	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of black glass	-	+

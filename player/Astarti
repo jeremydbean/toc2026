@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798505161
+LogO 1798505241
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 4606
+Plyd 4686
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 148 14
-MeleeRatio 1389 148
+SkillDamage 16 151 14
+MeleeRatio 1317 151
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
@@ -40,10 +40,10 @@ DRenown 298 298 0 20816 51 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  213 224 365 438 178 178
+HMV  208 224 367 445 178 178
 NewGold 3
 NewPlat 5
-NewCopp 34
+NewCopp 117
 NewSilv 73
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 174
+AchKills 177
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,7 +95,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798505161
+LastOut  1798505241
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -107,7 +107,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1860
-Exp  32677
+Exp  33031
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -153,7 +153,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 198 438 178
-Cond 0 20 20
+Cond 0 19 19
 Alias / who~
 Alias ] recall~
 Sk 67 'axe'
@@ -173,7 +173,7 @@ Sk 61 'disarm'
 Sk 1 'heroic grip'
 Sk 1 'enhanced damage'
 Sk 17 'kick'
-Sk 77 'parry'
+Sk 78 'parry'
 Sk 75 'rescue'
 Sk 1 'second attack'
 Sk 1 'despair'
@@ -184,8 +184,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'sanctuary'  14  59   0   0        128          0
-AffD 'haste'  17  59   3   2    2097152          0
+AffD 'sanctuary'  14  58   0   0        128          0
+AffD 'haste'  16  58   3   2    2097152          0
 End
 
 #O
@@ -193,9 +193,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 100
+Cond 99
 Repd 1
-Val  0 0 124 0 0
+Val  0 0 123 0 0
 End
 
 #O
@@ -786,7 +786,7 @@ Cost 224576
 Cond 100
 Repd 1
 Affect -1 11 -1 -3 17 0 0
-AffD 'socket' 312 -1 7 0 0 0
+Affect -1 11 -1 7 12 0 0
 ExDe ashward buckler rare provenance~ Ashward, a buckler, item level 11.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798503126000.
@@ -1047,6 +1047,39 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sound sash common~
+ShD  a Sound sash~
+Desc A Sound sash lies here.~
+Wear -1
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sound sash common provenance~ a Sound sash, item level 14.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505198000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  14
+Cost 35728
+Cond 100
+Repd 0
+Val  14 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
