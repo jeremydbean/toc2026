@@ -50101,3 +50101,25 @@
 1798556180	cmd	Astarti	36	40009	dungeon.are	standing	66	0	-	south		Alas, you cannot go that way.	-	-
 1798556181	cmd	Astarti	36	40010	dungeon.are	standing	66	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A cellar of stolen crates	-	+
 1798556182	cmd	Astarti	36	40010	dungeon.are	standing	65	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a rogue noble! // Your backstab mauls a rogue noble. // Your backstab ^^^ DESTROYS ^^^ a rogue noble!	-	-
+1798556188	cmd	Astarti	36	40010	dungeon.are	fighting	65	0	fight	trip		Your trip misses a rogue noble.	-	-
+1798556191	coin	Astarti	36	40010	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	1223762668
+1798556191	coin	Astarti	36	40010	dungeon.are	+70	loot	(violence)	corpse of a rogue noble	1223762738
+1798556191	cmd	Astarti	36	40010	dungeon.are	standing	64	0	-	dirt		But you aren't in combat!	-	-
+1798556192	cmd	Astarti	36	40010	dungeon.are	standing	64	0	-	trip		But you aren't fighting anyone!	-	-
+1798556192	cmd	Astarti	36	40010	dungeon.are	standing	64	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 36 (9/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 914 experience, 0 quest points.	-	+
+1798556192	cmd	Astarti	36	40013	dungeon.are	standing	64	0	-	east		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798556193	cmd	Astarti	36	40013	dungeon.are	standing	64	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ The drunk pirate! // The drunk pirate dodges your attack. // The drunk pirate parries your attack.	-	-
+1798556197	cmd	Astarti	36	40013	dungeon.are	fighting	62	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798556203	cmd	Astarti	36	40013	dungeon.are	fighting	62	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798556209	cmd	Astarti	36	40013	dungeon.are	fighting	59	0	fight	dirt		The drunk pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches The drunk pirate.	-	-
+1798556215	cmd	Astarti	36	40013	dungeon.are	fighting	59	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798556215	got	Astarti	36	40013	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The drunk pirate
+1798556215	coin	Astarti	36	40013	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	1223762739
+1798556215	coin	Astarti	36	40013	dungeon.are	+72	loot	(violence)	corpse of The drunk pirate	1223762811
+1798556221	cmd	Astarti	36	40013	dungeon.are	standing	57	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 36 (10/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1028 experience, 0 quest points.	-	+
+1798556221	item	Astarti	36	40013	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798556221	cmd	Astarti	36	40013	dungeon.are	standing	57	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 82 silver coins!	-	-
+1798556221	cmd	Astarti	36	40013	dungeon.are	standing	57	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798556221	cmd	Astarti	36	40016	dungeon.are	standing	57	0	-	east		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798556222	cmd	Astarti	36	40017	dungeon.are	standing	57	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798556223	cmd	Astarti	36	40017	dungeon.are	standing	57	0	-	kill	foe	A rogue noble dodges your attack. // A rogue noble dodges your attack. // Your stab misses a rogue noble.	-	+
