@@ -42763,3 +42763,23 @@
 1798540802	cmd	Astarti	3	40005	dungeon.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
 1798540803	cmd	Astarti	3	40005	dungeon.are	standing	97	0	-	fill	skin spring	Your container is full.	-	-
 1798540804	cmd	Astarti	3	40006	dungeon.are	standing	97	0	-	west		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  A crude fire // pit holds ashes that are not quite cold.  The ledge here is undercut and	-	+
+1798540805	got	Astarti	3	40006	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a bat
+1798540805	coin	Astarti	3	40006	dungeon.are	+1	loot	autoloot	corpse of a bat	1176227242
+1798540805	coin	Astarti	3	40006	dungeon.are	+2	loot	backstab	corpse of a bat	1176227244
+1798540805	cmd	Astarti	3	40006	dungeon.are	standing	97	1	-	backstab	foe	Your backstab grazes a bat. // Your backstab scratches a bat. // Your backstab grazes a bat.	-	+
+1798540808	cmd	Astarti	3	40007	dungeon.are	standing	97	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A narrow crawlway	-	+
+1798540809	cmd	Astarti	3	40007	dungeon.are	standing	96	0	-	kill	foe	Your pierce scratches the small troll. // Your pierce scratches the small troll. // Your pierce scratches the small troll.	-	-
+1798540810	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=30 mobs_fought=10 secs=900
+1798540811	got	Astarti	3	40007	dungeon.are	39837	a pale mana draught	potion	3	1	autoloot	corpse of the small troll
+1798540811	coin	Astarti	3	40007	dungeon.are	+1	loot	autoloot	corpse of the small troll	1176227245
+1798540811	coin	Astarti	3	40007	dungeon.are	+2	loot	(violence)	corpse of the small troll	1176227247
+1798540812	cmd	Astarti	3	40007	dungeon.are	standing	96	0	-	trip		But you aren't fighting anyone!	-	-
+1798540812	cmd	Astarti	3	40007	dungeon.are	standing	96	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (7/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 756 experience, 0 quest points.	-	+
+1798540813	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	west		A glittering crystal pocket //   Old bones lie in a heap, cracked open for the marrow.  The floor is slick // with mud and the droppings of bats.	-	+
+1798540814	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses the green bat.	-	-
+1798540817	got	Astarti	3	40008	dungeon.are	39827	Cracked gloves	armor	3	3	autoloot	corpse of the green bat
+1798540817	got	Astarti	3	40008	dungeon.are	39837	a pale healing draught	potion	3	1	autoloot	corpse of the green bat
+1798540817	coin	Astarti	3	40008	dungeon.are	+1	loot	autoloot	corpse of the green bat	1176227248
+1798540817	coin	Astarti	3	40008	dungeon.are	+4	loot	(violence)	corpse of the green bat	1176227252
+1798540820	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	trip		But you aren't fighting anyone!	-	-
+1798540820	cmd	Astarti	3	40008	dungeon.are	standing	96	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (8/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 866 experience, 0 quest points.	-	+
