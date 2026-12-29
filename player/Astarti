@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798581386
+LogO 1798581448
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 80831
+Plyd 80893
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,11 +62,11 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 1039 840 53
-MeleeRatio 1370 840
+SkillDamage 962 841 53
+MeleeRatio 1464 841
 Scro 22
 Room 39800
-Dungeon 240 1798579539 20816 889 459
+Dungeon 240 1798579539 20816 911 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 4
 DMastery void 8
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  820 1054 2056 2056 551 551
+HMV  731 1054 2056 2056 551 551
 NewGold 40
 NewPlat 1829
-NewCopp 2946
+NewCopp 3152
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2144
+AchKills 2146
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798581386
+LastOut  1798581448
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,8 +183,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2586
-Exp  135471
+QuestPnts 2608
+Exp  135888
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -274,9 +274,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   5  29   4   2    2097152          0
-AffD 'sanctuary'   0  29   0   0        128          0
-AffD 'sanctuary'   0  29   0   0        128          0
+AffD 'haste'   5  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3969,6 +3969,59 @@ ExDe arcane sash branani magic provenance~ an Arcane sash of Branani, item level
 Quality: magic; made for a mage.
 Found by Astarti on floor 2 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798581355000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name battleworn shortsword junk~
+ShD  a Battleworn shortsword~
+Desc A Battleworn shortsword lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  1 5 5 3 0
+ExDe battleworn shortsword junk provenance~ a Battleworn shortsword, item level 53.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798581436000.
+~
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
