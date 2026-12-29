@@ -49538,3 +49538,14 @@
 1798554996	cmd	Astarti	34	40241	dungeon.are	standing	75	0	-	north		A chamber of silent bells //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
 1798554996	cmd	Astarti	34	40241	dungeon.are	standing	75	0	-	north		Alas, you cannot go that way.	-	-
 1798554997	cmd	Astarti	34	40241	dungeon.are	standing	75	0	-	shove	foe south	The zombie resists your efforts to move it. // The zombie decides it's tired of being shoved around! // The zombie's grep hits you.	-	-
+1798555000	cmd	Astarti	34	40241	dungeon.are	fighting	74	0	fight	trip		You trip the zombie and the zombie goes down! // Your trip scratches the zombie.	-	-
+1798555006	cmd	Astarti	34	40241	dungeon.are	fighting	74	0	fight	dirt		Your kicked dirt misses the zombie.	-	-
+1798555011	cmd	Astarti	34	40241	dungeon.are	fighting	74	0	fight	trip		Your trip misses the zombie.	-	-
+1798555015	cmd	Astarti	34	40241	dungeon.are	fighting	74	0	fight	trip		You trip the zombie and the zombie goes down! // Your trip scratches the zombie.	-	-
+1798555020	got	Astarti	34	40241	dungeon.are	39820	a Sturdy stiletto	weapon	34	520404	autoloot	corpse of the zombie
+1798555020	coin	Astarti	34	40241	dungeon.are	+1	loot	autoloot	corpse of the zombie	1209848426
+1798555020	coin	Astarti	34	40241	dungeon.are	+66	loot	(violence)	corpse of the zombie	1209848492
+1798555021	cmd	Astarti	34	40241	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1798555021	cmd	Astarti	34	40241	dungeon.are	standing	71	0	-	dungeon		The Rift Below, floor 3 of 4 at level 33 (16/24 cleared), 222 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798555021	cmd	Astarti	34	40241	dungeon.are	standing	71	0	-	kill	foe	An Orgeem Imp dodges your attack. // Your stab *** DEVASTATES *** an Orgeem Imp! // An Orgeem Imp parries your attack.	-	+
+1798555024	cmd	Astarti	34	40241	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses an Orgeem Imp.	-	-
