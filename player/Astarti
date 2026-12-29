@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798520001
+LogO 1798520076
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 19446
+Plyd 19521
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 46 530 42
-MeleeRatio 1692 530
+SkillDamage 51 531 42
+MeleeRatio 1682 531
 Scro 22
 Room 39800
 Dungeon 213 1798519204 0 0 459
@@ -44,10 +44,10 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  681 681 1172 1172 244 346
+HMV  546 681 1125 1172 130 346
 NewGold 564
 NewPlat 83
-NewCopp 4837
+NewCopp 4918
 NewSilv 248
 BankCP 0
 IntTime 1798500574
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 617
+AchKills 618
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798520001
+LastOut  1798520076
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -133,9 +133,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6477
-Exp  95797
+Exp  95915
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -162,7 +162,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 31
 Trai 3
 Tutorial 1 1828671
@@ -170,9 +170,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   7
-Dam   35
-ACs 66 66 66 66
+Hit   15
+Dam   43
+ACs 146 146 146 146
 Attr 22 13 12 14 19 9
 AMod 3 10 10 4 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 591 1170 346
-Cond 0 6 6
+Cond 0 5 5
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -200,15 +200,15 @@ Sk 75 'danger sense'
 Sk 82 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
-Sk 79 'dodge'
+Sk 80 'dodge'
 Sk 93 'enhanced damage'
 Sk 75 'hand to hand'
 Sk 93 'kick'
 Sk 88 'parry'
 Sk 75 'rescue'
-Sk 79 'second attack'
+Sk 80 'second attack'
 Sk 75 'despair'
-Sk 78 'fast healing'
+Sk 79 'fast healing'
 Sk 75 'door bash'
 Sk 75 'shove'
 Sk 50 'recall'
@@ -217,9 +217,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  32  45   2   2    2097152          0
-AffD 'sanctuary'   0  45   0   0        128          0
-AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'berserk'  42   3  80  17         64          0
+AffD 'berserk'  42   3   8  19         64          0
+AffD 'berserk'  42   3   8  18         64          0
+AffD 'haste'  32  44   2   2    2097152          0
+AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'sanctuary'   0  44   0   0        128          0
 End
 
 #O
@@ -2433,6 +2436,39 @@ ExDe sound girdle common provenance~ a Sound girdle, item level 42.
 Quality: common; made for a monk.
 Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519657000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name plain legguards common~
+ShD  Plain legguards~
+Desc Plain legguards lie here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe plain legguards common provenance~ Plain legguards, item level 42.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798520054000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  42
+Cost 321426
+Cond 100
+Repd 0
+Val  42 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
