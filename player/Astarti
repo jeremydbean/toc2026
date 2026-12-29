@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798511147
+LogO 1798511169
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 10592
+Plyd 10614
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 29 331 30
-MeleeRatio 1534 331
+SkillDamage 28 332 31
+MeleeRatio 1587 332
 Scro 22
 Room 39800
 Dungeon 209 1798511614 0 0 459
@@ -40,10 +40,10 @@ DRenown 388 388 0 20816 111 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 15
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  239 439 765 882 172 280
+HMV  395 439 769 882 186 280
 NewGold 198
 NewPlat 34
-NewCopp 1384
+NewCopp 1502
 NewSilv 8919
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 416
+AchKills 418
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -103,7 +103,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798511147
+LastOut  1798511169
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -115,9 +115,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4350
-Exp  69783
+Exp  69883
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -152,18 +152,18 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   9
-Dam   31
-ACs 107 107 107 107
+Hit   3
+Dam   22
+ACs 6 6 6 6
 Attr 19 13 12 12 15 9
-AMod 11 10 10 6 11 0
+AMod 9 10 10 6 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Thunder~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 430 882 280
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -198,15 +198,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  29   0  60  17         64          0
-AffD 'berserk'  29   0   6  19         64          0
-AffD 'berserk'  28   0   6  18         64          0
-AffD 'giant strength'  25   0   3  19          0          0
-AffD 'giant strength'  27   0   2   1          0          0
-AffD 'haste'  17  55   4   2    2097152          0
-AffD 'sanctuary'  11  55   0   0        128          0
-AffD 'haste'   0  55   1   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'stone skin'  31   9 -41  17          0          0
+AffD 'haste'  16  54   4   2    2097152          0
+AffD 'sanctuary'  10  54   0   0        128          0
+AffD 'haste'   0  54   1   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -216,7 +212,7 @@ Wear 0
 Cost 0
 Cond 93
 Repd 2
-Val  0 0 25 0 0
+Val  0 0 24 0 0
 End
 
 #O
@@ -1929,21 +1925,6 @@ ExDe cracked pendant junk provenance~ a Cracked pendant, item level 30.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511042000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  30
-Cost 229590
-Cond 100
-Repd 0
-Val  30 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
