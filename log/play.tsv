@@ -44437,3 +44437,9 @@
 1798543958	cmd	Astarti	11	40034	dungeon.are	standing	68	0	-	practice		axe                  7%  dagger              88%  flail                5%   // mace                10%  sword               15%  whip                20%   // backstab            78%  dirt kicking        78%  dodge               76%  	-	+
 1798543958	cmd	Astarti	11	40035	dungeon.are	standing	68	0	-	east		A dripping fungal gallery //   Old mining timbers have rotted to sponge, bearded with grey mould.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
 1798543958	cmd	Astarti	11	40036	dungeon.are	standing	68	0	-	east		A cavern of ripe puffballs //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798543960	cmd	Astarti	11	40036	dungeon.are	standing	68	0	-	kill	foe	Your stab scratches the troll. // Your stab misses the troll. // Your stab misses the troll.	-	-
+1798543962	cmd	Astarti	11	40036	dungeon.are	fighting	69	0	fight	trip		Your trip misses the troll.	-	-
+1798543967	cmd	Astarti	11	40036	dungeon.are	fighting	68	0	fight	dirt		Your kicked dirt misses the troll.	-	-
+1798543973	cmd	Astarti	11	40036	dungeon.are	fighting	67	0	fight	trip		You trip the troll and the troll goes down! // Your trip scratches the troll.	-	-
+1798543974	coin	Astarti	11	40036	dungeon.are	+1	loot	autoloot	corpse of the troll	1173332206
+1798543974	coin	Astarti	11	40036	dungeon.are	+16	loot	(violence)	corpse of the troll	1173332222
