@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798521445
+LogO 1798521456
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 44
+Levl 45
 Tru  70
-Plyd 20890
+Plyd 20901
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 53 572 44
-MeleeRatio 1849 572
+SkillDamage 53 573 44
+MeleeRatio 1818 573
 Scro 22
 Room 39800
 Dungeon 214 1798521407 0 0 459
@@ -45,7 +45,7 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  509 685 1059 1225 96 358
+HMV  568 701 1009 1250 48 364
 NewGold 25
 NewPlat 107
 NewCopp 254
@@ -79,6 +79,7 @@ Achv carry-one-platinum 1798500906
 Achv carry-hundred-platinum 1798520137
 Achv four-denominations 1798500906
 Achv level-35 1798514820
+Achv level-45 1798521456
 Achv carry-ten-platinum 1798507560
 Achv mastered-1 1798516901
 Achv weapons-1 1798516901
@@ -124,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798521445
+LastOut  1798521456
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -136,9 +137,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6733
-Exp  101116
+Exp  101392
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -166,16 +167,16 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 22
-Trai 2
+Prac 26
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   11
-Dam   37
-ACs 66 66 66 66
+Hit   19
+Dam   45
+ACs 146 146 146 146
 Attr 22 13 12 14 19 9
 AMod 4 10 10 3 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -183,7 +184,7 @@ Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 618 1223 358
+HMVP 634 1248 364
 Cond 0 31 31
 Alias / who~
 Alias ] recall~
@@ -221,6 +222,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
+AffD 'berserk'  44   4  80  17         64          0
+AffD 'berserk'  44   4   8  19         64          0
+AffD 'berserk'  44   4   8  18         64          0
 AffD 'haste'  30  53   2   2    2097152          0
 AffD 'sanctuary'   0  53   0   0        128          0
 AffD 'sanctuary'   0  53   0   0        128          0
