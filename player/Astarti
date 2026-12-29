@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798567342
+LogO 1798567384
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 66787
+Plyd 66829
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 387 618 51
-MeleeRatio 1436 618
+SkillDamage 365 620 51
+MeleeRatio 1427 620
 Scro 22
 Room 39800
 Dungeon 237 1798568219 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  770 1061 1977 1977 537 537
+HMV  582 1061 1977 1977 537 537
 NewGold 96
 NewPlat 1267
-NewCopp 1049
+NewCopp 1253
 NewSilv 213
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1906
+AchKills 1908
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798567342
+LastOut  1798567384
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2263
-Exp  103102
+Exp  103348
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -275,12 +275,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  50   5   4  19          0          0
-AffD 'bless'  49   5   7  18          0          0
-AffD 'haste'  35  55   4   2    2097152          0
-AffD 'sanctuary'  37  55   0   0        128          0
-AffD 'haste'  25  55   4   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'bless'  50   4   4  19          0          0
+AffD 'bless'  49   4   7  18          0          0
+AffD 'haste'  35  54   4   2    2097152          0
+AffD 'sanctuary'  37  54   0   0        128          0
+AffD 'haste'  25  54   4   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -2931,6 +2931,62 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name keen pendant hawk magic~
+ShD  a Keen pendant of the Hawk~
+Desc A Keen pendant of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  51
+Cost 27581004
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 2 18 0 0
+Affect -1 51 -1 1 2 0 0
+Affect -1 51 -1 3 18 0 0
+ExDe keen pendant hawk magic provenance~ a Keen pendant of the Hawk, item level 51.
+Quality: magic; made for a thief.
+Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567380000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine boots common~
+ShD  Fine boots~
+Desc Fine boots lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe fine boots common provenance~ Fine boots, item level 51.
+Quality: common; made for a thief.
+Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567380001.
+~
 End
 
 #STASH
