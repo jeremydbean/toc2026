@@ -43864,3 +43864,48 @@
 1798542702	coin	Astarti	8	40209	dungeon.are	+1	loot	autoloot	corpse of a gang member	1173998339
 1798542702	coin	Astarti	8	40209	dungeon.are	+10	loot	trip	corpse of a gang member	1173998349
 1798542702	cmd	Astarti	8	40209	dungeon.are	fighting	82	1	fight	trip		You trip a gang member and a gang member goes down! // Your trip scratches a gang member. // A gang member is DEAD!!	-	+
+1798542708	cmd	Astarti	8	40209	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798542708	cmd	Astarti	8	40209	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (14/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3181 experience, 115 quest points.	-	+
+1798542708	cmd	Astarti	8	40210	dungeon.are	standing	82	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542708	cmd	Astarti	8	40210	dungeon.are	standing	82	0	-	east		Alas, you cannot go that way.	-	-
+1798542710	cmd	Astarti	8	40210	dungeon.are	standing	82	0	-	kill	foe	Your stab scratches the thief. // Your stab scratches the thief. // Your stab misses the thief.	-	-
+1798542712	cmd	Astarti	8	40210	dungeon.are	fighting	82	0	fight	trip		You trip the thief and the thief goes down! // Your trip scratches the thief.	-	-
+1798542713	got	Astarti	8	40210	dungeon.are	39827	Sound gloves	armor	8	816	autoloot	corpse of the thief
+1798542713	coin	Astarti	8	40210	dungeon.are	+1	loot	autoloot	corpse of the thief	1173998350
+1798542713	coin	Astarti	8	40210	dungeon.are	+8	loot	(violence)	corpse of the thief	1173998358
+1798542718	cmd	Astarti	8	40210	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (15/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3281 experience, 115 quest points.	-	+
+1798542719	cmd	Astarti	8	40211	dungeon.are	standing	82	0	-	south		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.  Tripwires are	-	+
+1798542719	cmd	Astarti	8	40212	dungeon.are	standing	81	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A rough-cut stair landing	-	+
+1798542720	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798542723	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	compare	'cracked knife'	A) a Cracked knife -- Junk, item level 8 // B) a Champion's knife of the Fox -- Magic, item level 4 (worn) //                        A            B	-	+
+1798542724	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	compare	'helm valhalla'	A) a helm of Valhalla -- Magic, item level 7 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798542726	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	compare	'moth-eaten dirk'	A) a Moth-eaten dirk -- Junk, item level 7 // B) a Champion's knife of the Fox -- Magic, item level 4 (worn) //                        A            B	-	+
+1798542728	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	compare	'battleworn kite shield'	A) a Battleworn kite shield -- Junk, item level 4 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798542729	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798542730	item	Astarti	8	39800	dungeon.are	39827	Sound gloves	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39827	Sound gloves	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39820	a Cracked knife	type=weapon level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39824	a Fine coif	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39824	a helm of Valhalla	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39820	a Moth-eaten dirk	type=weapon level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39829	a Battleworn kite shield	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	item	Astarti	8	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542730	coin	Astarti	8	39800	dungeon.are	+5311	other	salvage	-	1174003669
+1798542730	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 53s 11c.	-	-
+1798542730	coin	Astarti	8	39800	dungeon.are	-1224	spent	combine	-	1174002445
+1798542730	item	Astarti	8	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798542730	item	Astarti	8	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798542730	item	Astarti	8	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798542730	got	Astarti	8	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	combine	-
+1798542730	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	combine	all ruby	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped rubies into a flawed ruby	-	-
+1798542732	cmd	Astarti	8	39800	dungeon.are	standing	81	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798542732	area	Astarti	8	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	558	walkto
+1798542738	coin	Astarti	8	4208	dresden_xmas.are	-750000	spent	heal	-	1173252445
+1798542738	cmd	Astarti	8	4208	dresden_xmas.are	standing	81	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798542742	cmd	Astarti	8	4207	dresden_xmas.are	standing	83	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798542744	cmd	Astarti	8	4202	dresden_xmas.are	standing	83	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798542745	cmd	Astarti	8	4201	dresden_xmas.are	standing	83	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798542746	cmd	Astarti	8	2427	dresden_xmas.are	standing	83	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798542748	cmd	Astarti	8	2404	dresden_xmas.are	standing	83	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798542749	cmd	Astarti	8	2401	dresden_xmas.are	standing	83	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798542751	cmd	Astarti	8	4649	dresden_xmas.are	standing	83	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+

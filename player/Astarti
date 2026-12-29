@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798542699
+LogO 1798542741
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 8
 Tru  70
-Plyd 42144
+Plyd 42186
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,10 +62,10 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 33 61 8
-MeleeRatio 805 61
+SkillDamage 37 63 8
+MeleeRatio 885 63
 Scro 22
-Room 39800
+Room 4208
 Dungeon 224 1798543289 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -78,11 +78,11 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  232 282 295 393 235 235
-NewGold 99
+HMV  236 282 298 393 233 235
+NewGold 25
 NewPlat 1173
-NewCopp 338
-NewSilv 80
+NewCopp 45
+NewSilv 24
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1226
+AchKills 1228
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -163,13 +163,13 @@ AchCount dungeon-floors 43
 AchCount dungeon-bosses 22
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 2
-AchCount gems-combined 15
+AchCount gems-combined 16
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798542699
+LastOut  1798542741
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2082
-Exp  17390
+Exp  17590
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -260,9 +260,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'   7   6 -18  17          0          0
-AffD 'haste'   3  56   1   2    2097152          0
-AffD 'sanctuary'  22  56   0   0        128          0
+AffD 'stone skin'   6   5 -18  17          0          0
+AffD 'haste'   3  55   1   2    2097152          0
+AffD 'sanctuary'  22  55   0   0        128          0
 End
 
 #O
@@ -405,26 +405,6 @@ End
 
 #O
 Vnum 39920
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39900
 Nest 0
 Wear -1
 Lev  1
@@ -595,7 +575,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 166 0 0
+Val  0 0 165 0 0
 End
 
 #O
@@ -701,24 +681,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sturdy vambraces common~
-ShD  Sturdy vambraces~
-Desc Sturdy vambraces lie here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 3.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540902000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name champions knife fox magic~
@@ -753,24 +715,6 @@ Cond 100
 Repd 0
 Val  4 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn kite shield junk~
-ShD  a Battleworn kite shield~
-Desc A Battleworn kite shield lies here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn kite shield junk provenance~ a Battleworn kite shield, item level 4.
-Quality: junk; made for a monk.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540922000.
-~
 End
 
 #O
@@ -1265,61 +1209,6 @@ ExDe fine greaves common provenance~ Fine greaves, item level 7.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name moth-eaten dirk junk~
-ShD  a Moth-eaten dirk~
-Desc A Moth-eaten dirk lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  2 1 7 2 0
-ExDe moth-eaten dirk junk provenance~ a Moth-eaten dirk, item level 7.
-Quality: junk; made for a thief.
-Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542214000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name helm valhalla magic~
-ShD  a helm of Valhalla~
-Desc A helm of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Affect -1 7 -1 1 18 0 0
-ExDe helm valhalla magic provenance~ a helm of Valhalla, item level 7.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542244000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe fine coif common provenance~ a Fine coif, item level 7.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542337000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1349,42 +1238,6 @@ Val  3 3 3 3 0
 ExDe sound shield common provenance~ a Sound shield, item level 8.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542430000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name cracked knife junk~
-ShD  a Cracked knife~
-Desc A Cracked knife lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  2 1 8 2 0
-ExDe cracked knife junk provenance~ a Cracked knife, item level 8.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Blackrook Hold (run 224), 2026-12-29; serial 1798542471000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gloves common~
-ShD  Sound gloves~
-Desc Sound gloves lie here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sound gloves common provenance~ Sound gloves, item level 8.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Blackrook Hold (run 224), 2026-12-29; serial 1798542508000.
 ~
 End
 
@@ -1468,16 +1321,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39900
-Nest 0
-Wear -1
-Lev  1
-Cost 1
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1505,6 +1348,16 @@ Cond 100
 Repd 0
 Val  8 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #STASH
