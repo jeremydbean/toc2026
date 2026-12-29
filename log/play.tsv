@@ -35511,3 +35511,19 @@
 1798524634	item	Astarti	49	40116	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798524634	cmd	Astarti	49	39800	dungeon.are	standing	43	7	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798524635	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798524640	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	compare	'embertread sabatons'	A) Embertread sabatons -- Rare, item level 49 (+1 hidden) // B) Stout sandals of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1798524641	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	compare	'keen circlet draga'	A) a Keen circlet of Draga -- Magic, item level 49 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798524643	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	compare	'rimewall shield'	A) Rimewall, a shield -- Rare, item level 48 (+1 hidden) // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1798524645	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798524645	item	Astarti	49	39800	dungeon.are	39824	a Keen circlet of Draga	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798524645	coin	Astarti	49	39800	dungeon.are	+1377540	other	salvage	-	147773795
+1798524645	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	salvage	magic all	Mirabel breaks a Keen circlet of Draga down at her bench. // 1 piece: 1p 37g 75s 40c.	-	-
+1798524645	state	Astarti	49	39800	dungeon.are	lvl=49 hp=330/759 mana=1354/1354 mv=284/388 align=0 exp=111153 coin=147773795 bank=0 qp=7565 prac=35 train=1 stash=0/50 remorts=0
+1798524645	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	score		| Name:      Astarti | Level:           49 | Class:     Warrior | // | Played:    6 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Dwarf | Castle:       None |	-	+
+1798524645	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
+1798524648	cmd	Astarti	49	39800	dungeon.are	standing	43	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798524648	area	Astarti	49	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	752	walkto
+1798524659	cmd	Astarti	49	4411	dresden_xmas.are	standing	43	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 35 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798524660	cmd	Astarti	49	4411	dresden_xmas.are	standing	43	0	-	practice		bash                79%  berserk             76%  dirt kicking        89%   // dodge               82%  shield block        77%   // You have 35 practice sessions left.	-	-
+1798524663	cmd	Astarti	49	4411	dresden_xmas.are	standing	43	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798524665	cmd	Astarti	49	4412	dresden_xmas.are	standing	43	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 35 practices (GAIN CONVERT: 10 practices for one se	-	+
