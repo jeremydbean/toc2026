@@ -7,8 +7,8 @@ An automated dungeon runner and leveling companion for **Times of Chaos** in [Mu
 ## Requirements
 
 - **Mudlet** with **GMCP enabled** (*Settings → General → Enable GMCP*, on by default).
-- A character of **level 5+** (or **level 3+** after a remort) so random dungeons are unlocked.
-- Keeping your **Mud School Diploma** in inventory/held is recommended while leveling — the autopilot automatically keeps it held below level 59 for `+10 INT/WIS/CON` on every level-up.
+- A character who is at least **level 5** (or **level 3+** after a remort) **and already joined to a guild** before starting.
+- **Recommended:** **Wear/hold your Mud School Diploma** before starting — the autopilot will automatically protect it and keep it held below level 59 so you get `+10 INT/WIS/CON` on every level-up.
 
 ---
 
