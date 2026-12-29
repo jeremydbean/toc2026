@@ -56953,3 +56953,15 @@
 1798510407	cmd	Astarti	27	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1798510407	achieved	Astarti	27	39800	dungeon.are	funny-sleepwalk	5	310	dungeon
 1798510407	refused	Astarti	27	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.) //                     ACHIEVEMENT EARNED // Sleepwalker  +5 points	refusal:position	+
+1798510412	cmd	Astarti	27	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798510413	cmd	Astarti	27	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 384 (107 of the 300 a day allows earned today).  Bount	-	+
+1798510414	cmd	Astarti	27	40000	dungeon.are	standing	100	15	-	dungeon	start	Found for you: a Sturdy cuff. // About the same as an armband of the Fox. // Found for you: Fine sleeves.	-	+
+1798510417	cmd	Astarti	27	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798510419	cmd	Astarti	27	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.  This is a healing room.	-	+
+1798510420	cmd	Astarti	27	40001	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798510421	cmd	Astarti	27	40004	dungeon.are	standing	100	0	-	east		A cramped side passage //   Veins of pale quartz catch what little light there is.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798510423	cmd	Astarti	27	40004	dungeon.are	standing	100	0	-	kill	foe	A goblin dodges your attack. // A goblin parries your attack. // A goblin parries your attack.	-	+
+1798510425	cmd	Astarti	27	40004	dungeon.are	fighting	100	0	fight	berserk		You get a little madder.	-	-
+1798510425	coin	Astarti	27	40004	dungeon.are	+1	loot	autoloot	corpse of a goblin	33657891
+1798510425	coin	Astarti	27	40004	dungeon.are	+50	loot	(violence)	corpse of a goblin	33657941
+1798510426	cmd	Astarti	27	40004	dungeon.are	standing	100	0	-	dungeon		The Grey Warrens, floor 1 of 4 at level 27 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 150 experience, 0 quest points.	-	+
