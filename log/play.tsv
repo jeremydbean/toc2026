@@ -50586,3 +50586,25 @@
 1798557511	cmd	Astarti	38	40092	dungeon.are	standing	9	0	-	sleep		You go to sleep.	-	-
 1798557793	cmd	Astarti	38	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798557794	cmd	Astarti	38	40090	dungeon.are	standing	100	0	-	west		The foot of the hidden stair //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1798557795	cmd	Astarti	38	40093	dungeon.are	standing	100	0	-	north		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798557796	cmd	Astarti	38	40093	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The midshipman! // Your backstab *** DEVASTATES *** The midshipman! // Your backstab *** DEVASTATES *** The midshipman!	-	-
+1798557802	cmd	Astarti	38	40093	dungeon.are	fighting	97	0	fight	trip		You trip The midshipman and The midshipman goes down! // Your trip scratches The midshipman.	-	-
+1798557808	cmd	Astarti	38	40093	dungeon.are	fighting	93	0	fight	dirt		The midshipman is blinded by the dirt in its eyes! // Your kicked dirt scratches The midshipman.	-	-
+1798557810	coin	Astarti	38	40093	dungeon.are	+1	loot	autoloot	corpse of The midshipman	1225272895
+1798557810	coin	Astarti	38	40093	dungeon.are	+70	loot	(violence)	corpse of The midshipman	1225272965
+1798557813	cmd	Astarti	38	40093	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798557814	cmd	Astarti	38	40093	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798557814	cmd	Astarti	38	40093	dungeon.are	standing	93	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 37 (6/19 cleared), 209 min left. // Below waits Corvin Blackrook the Bandit Lord: Summoner. // This run: +2.2 levels (cap 0), 4463 experience, 247 quest points.	-	+
+1798557814	cmd	Astarti	38	40097	dungeon.are	standing	93	0	-	north		A rough-cut stair landing //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798557816	cmd	Astarti	38	40097	dungeon.are	standing	93	0	-	backstab	foe	Your backstab *** DEVASTATES *** The drunk pirate! // Your backstab ^^^ DESTROYS ^^^ The drunk pirate! // Your backstab ^^^ DESTROYS ^^^ The drunk pirate!	-	-
+1798557821	cmd	Astarti	38	40097	dungeon.are	fighting	91	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798557822	skill	Astarti	38	40097	dungeon.are	parry	78	79	success	(violence)
+1798557825	coin	Astarti	38	40097	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	1225272966
+1798557825	coin	Astarti	38	40097	dungeon.are	+68	loot	(violence)	corpse of The drunk pirate	1225273034
+1798557827	cmd	Astarti	38	40097	dungeon.are	standing	91	0	-	dirt		But you aren't in combat!	-	-
+1798557827	cmd	Astarti	38	40097	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798557828	cmd	Astarti	38	40097	dungeon.are	standing	91	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 37 (7/19 cleared), 209 min left. // Below waits Corvin Blackrook the Bandit Lord: Summoner. // This run: +2.3 levels (cap 0), 4563 experience, 247 quest points.	-	+
+1798557828	cmd	Astarti	38	40101	dungeon.are	standing	91	0	-	west		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798557829	cmd	Astarti	38	40101	dungeon.are	standing	91	0	-	kill	foe	A rogue noble parries your attack. // Your stab MASSACRES a rogue noble! // A rogue noble parries your attack.	-	-
+1798557832	cmd	Astarti	38	40101	dungeon.are	fighting	91	0	fight	trip		You trip a rogue noble and a rogue noble goes down! // Your trip scratches a rogue noble.	-	-
+1798557838	cmd	Astarti	38	40101	dungeon.are	fighting	88	0	fight	dirt		A rogue noble is blinded by the dirt in its eyes! // Your kicked dirt scratches a rogue noble.	-	-
