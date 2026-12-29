@@ -45908,3 +45908,27 @@
 1798547222	cmd	Astarti	18	40111	dungeon.are	standing	82	0	-	west		The shore of a frozen lake //   Frozen footprints, far too large, lead off into the dark.  Your breath // smokes in the air and freezes on your collar.	-	+
 1798547223	cmd	Astarti	18	40110	dungeon.are	standing	82	0	-	north		A cracked ice corridor //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of // black ice, treacherous underfoot.  The ice underfoot is cracked and	-	+
 1798547225	cmd	Astarti	18	39800	dungeon.are	standing	81	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798547228	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	compare	'sturdy knife'	A) a Sturdy knife -- Common, item level 17 // B) Wrathfang, a dagger -- Rare, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798547229	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	compare	'ironcrown coif'	A) Ironcrown, a coif -- Rare, item level 17 (+1 hidden) // B) a Grim circlet of Breas -- Magic, item level 16 (worn) //                        A            B	-	+
+1798547231	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	compare	'boots breas'	A) boots of Breas -- Magic, item level 17 // B) Grim sabatons of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1798547233	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 17 // B) a Plain sash -- Common, item level 5 (worn) //                        A            B	-	+
+1798547235	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	compare	'cracked band'	A) a Cracked band -- Junk, item level 16 // B) a Warding signet -- Magic, item level 11 (worn) //                        A            B	-	+
+1798547237	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798547237	item	Astarti	18	39800	dungeon.are	39834	a Cracked pendant	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547237	item	Astarti	18	39800	dungeon.are	39820	a Sturdy knife	type=weapon level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547237	item	Astarti	18	39800	dungeon.are	39826	boots of Breas	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547237	item	Astarti	18	39800	dungeon.are	39831	a Sturdy belt	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547237	item	Astarti	18	39800	dungeon.are	39833	a Cracked band	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547237	item	Astarti	18	39800	dungeon.are	39834	a Sturdy torc	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547237	coin	Astarti	18	39800	dungeon.are	+515507	other	salvage	-	1179219179
+1798547237	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 51g 55s 7c.	-	-
+1798547237	coin	Astarti	18	39800	dungeon.are	-1224	spent	combine	-	1179217955
+1798547237	item	Astarti	18	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798547237	item	Astarti	18	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798547237	item	Astarti	18	39800	dungeon.are	39910	a chipped emerald	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798547237	got	Astarti	18	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	combine	-
+1798547237	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	combine	all emerald	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped emeralds into a flawed emerald	-	-
+1798547238	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	remove	'hauberk valhalla'	You stop using a hauberk of Valhalla.	-	-
+1798547238	item	Astarti	18	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798547238	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	socket	'flawed emerald' 'hauberk valhalla'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A hauberk of Valhalla has 1 socket: //   1) a flawed emerald	-	-
+1798547239	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	wear	'hauberk valhalla'	You wear a hauberk of Valhalla on your body.	-	-
