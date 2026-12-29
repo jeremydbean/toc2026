@@ -38362,3 +38362,13 @@
 1798530764	cmd	Astarti	52	40203	dungeon.are	fighting	61	0	fight	kick		Your kick scratches A Death Knight.	-	-
 1798530767	cmd	Astarti	52	40203	dungeon.are	fighting	62	0	fight	kick		Your kick mauls A Death Knight.	-	-
 1798530769	cmd	Astarti	52	40203	dungeon.are	fighting	60	0	fight	dirt		A Death Knight is blinded by the dirt in its eyes! // Your kicked dirt scratches A Death Knight.	-	-
+1798530775	cmd	Astarti	52	40203	dungeon.are	fighting	60	0	fight	kick		Your kick scratches A Death Knight.	-	-
+1798530776	got	Astarti	52	40203	dungeon.are	39830	a cape of Valhalla	armor	52	28121808	autoloot	corpse of A Death Knight
+1798530776	coin	Astarti	52	40203	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	499942211
+1798530776	coin	Astarti	52	40203	dungeon.are	+98	loot	(violence)	corpse of A Death Knight	499942309
+1798530778	cmd	Astarti	52	40203	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1798530778	cmd	Astarti	52	40203	dungeon.are	standing	60	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 52 (7/17 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3295 experience, 16 quest points.	-	+
+1798530778	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798530780	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'cape valhalla'	A) a cape of Valhalla -- Magic, item level 52 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798530782	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'plain breastplate'	A) a Plain breastplate -- Common, item level 52 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798530784	cmd	Astarti	52	39800	dungeon.are	standing	60	0	-	compare	'sturdy ring'	A) a Sturdy ring -- Common, item level 52 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
