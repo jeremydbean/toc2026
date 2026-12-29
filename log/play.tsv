@@ -54740,3 +54740,15 @@
 1798506046	cmd	Astarti	16	40075	dungeon.are	standing	75	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (11/16 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 5040 experience, 291 quest points.	-	+
 1798506046	cmd	Astarti	16	40076	dungeon.are	standing	75	0	-	west		A hall of fused stone pillars //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.	-	+
 1798506047	cmd	Astarti	16	40077	dungeon.are	standing	75	0	-	west		A hall of fused stone pillars //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.  A faint draught	-	+
+1798506048	cmd	Astarti	16	40077	dungeon.are	standing	75	0	-	kill	foe	Your slash injures a fire newt priest. // Your slash hits a fire newt priest. // Your slash injures a fire newt priest.	-	-
+1798506050	cmd	Astarti	16	40077	dungeon.are	fighting	74	0	fight	dirt		A fire newt priest is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt priest.	-	-
+1798506054	coin	Astarti	16	40077	dungeon.are	+81600	loot	autoloot	corpse of a fire newt priest	6635089
+1798506054	coin	Astarti	16	40077	dungeon.are	+1	loot	autoloot	corpse of a fire newt priest	6635090
+1798506054	coin	Astarti	16	40077	dungeon.are	+26	loot	(violence)	corpse of a fire newt priest	6635116
+1798506056	cmd	Astarti	16	40077	dungeon.are	standing	74	0	-	bash		But you aren't fighting anyone!	-	-
+1798506056	cmd	Astarti	16	40077	dungeon.are	standing	74	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (12/16 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 5140 experience, 291 quest points.	-	+
+1798506057	cmd	Astarti	16	40078	dungeon.are	standing	74	0	-	south		A stair going down //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.  Steps of black glass lead down toward a	-	+
+1798506057	cmd	Astarti	16	40078	dungeon.are	standing	74	0	-	south		Alas, you cannot go that way.	-	-
+1798506058	skill	Astarti	16	40078	dungeon.are	axe	71	72	success	kill
+1798506058	cmd	Astarti	16	40078	dungeon.are	standing	74	0	-	kill	foe	Yrsa the Ashen parries your attack. // Yrsa the Ashen dodges your attack. // You have become better at axe!	-	+
+1798506061	cmd	Astarti	16	40078	dungeon.are	fighting	74	0	fight	bash		You SLAM into Yrsa the Ashen, and send it flying! // Your bash scratches Yrsa the Ashen.	-	-
