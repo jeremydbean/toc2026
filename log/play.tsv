@@ -50890,3 +50890,17 @@
 1798558444	cmd	Astarti	39	40160	dungeon.are	standing	47	0	-	west		The foot of the hidden stair //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798558445	cmd	Astarti	39	40173	dungeon.are	standing	47	0	-	south		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798558446	cmd	Astarti	39	40173	dungeon.are	standing	46	0	-	backstab	foe	Your backstab misses The midshipman.	-	-
+1798558452	cmd	Astarti	39	40173	dungeon.are	fighting	46	0	fight	trip		You trip The midshipman and The midshipman goes down! // Your trip scratches The midshipman.	-	-
+1798558458	cmd	Astarti	39	40173	dungeon.are	fighting	44	0	fight	dirt		The midshipman is blinded by the dirt in its eyes! // Your kicked dirt scratches The midshipman.	-	-
+1798558464	cmd	Astarti	39	40173	dungeon.are	fighting	41	0	fight	trip		You trip The midshipman and The midshipman goes down! // Your trip scratches The midshipman.	-	-
+1798558464	got	Astarti	39	40173	dungeon.are	39837	a strong mana draught	potion	39	298467	autoloot	corpse of The midshipman
+1798558464	coin	Astarti	39	40173	dungeon.are	+1	loot	autoloot	corpse of The midshipman	1235147164
+1798558464	coin	Astarti	39	40173	dungeon.are	+74	loot	(violence)	corpse of The midshipman	1235147238
+1798558469	cmd	Astarti	39	40173	dungeon.are	standing	41	0	-	trip		But you aren't fighting anyone!	-	-
+1798558470	cmd	Astarti	39	40173	dungeon.are	standing	41	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (3/16 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798558470	cmd	Astarti	39	40160	dungeon.are	standing	41	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the hidden stair	-	+
+1798558470	cmd	Astarti	39	40160	dungeon.are	standing	40	0	-	north		Alas, you cannot go that way.	-	-
+1798558471	cmd	Astarti	39	40161	dungeon.are	standing	40	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798558472	cmd	Astarti	39	40162	dungeon.are	standing	40	0	-	east		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.  This is a	-	+
+1798558474	cmd	Astarti	39	40162	dungeon.are	standing	40	0	-	fill	skin spring	Your container is full.	-	-
+1798558475	cmd	Astarti	39	40162	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
