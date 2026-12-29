@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798530809
+LogO 1798530866
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 30254
+Plyd 30311
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 82 804 52
-MeleeRatio 1963 804
+SkillDamage 80 805 52
+MeleeRatio 1905 805
 Scro 22
-Room 4208
+Room 39800
 Dungeon 218 1798531130 20816 113 459
 DRenown 554 554 0 20816 277 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  538 837 1357 1429 191 406
+HMV  547 837 1360 1429 204 406
 NewGold 12
 NewPlat 499
-NewCopp 55
+NewCopp 154
 NewSilv 52
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 891
+AchKills 892
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798530809
+LastOut  1798530866
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 942
-Exp  128585
+Exp  128685
 Act  65788
 AfBy 18875008
 Comm 24576
@@ -228,10 +228,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'weaken'  52  22 -10   1   16777216          0
-AffD 'haste'  48  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'weaken'  52  21 -10   1   16777216          0
+AffD 'haste'  48  52   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -2735,6 +2735,24 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name moth-eaten hood junk~
+ShD  a Moth-eaten hood~
+Desc A Moth-eaten hood lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe moth-eaten hood junk provenance~ a Moth-eaten hood, item level 52.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530848000.
+~
 End
 
 #END
