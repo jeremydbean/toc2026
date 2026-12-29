@@ -54312,3 +54312,18 @@
 1798505279	cmd	Astarti	14	40022	dungeon.are	standing	85	0	-	kill	foe	Your slash misses a fire lizard. // Your slash scratches a fire lizard. // A fire lizard parries your attack.	-	-
 1798505282	skill	Astarti	14	40022	dungeon.are	axe	67	68	success	(violence)
 1798505282	cmd	Astarti	14	40022	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses a fire lizard.	-	-
+1798505288	cmd	Astarti	14	40022	dungeon.are	fighting	83	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash scratches a fire lizard.	-	-
+1798505294	cmd	Astarti	14	40022	dungeon.are	fighting	81	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash scratches a fire lizard.	-	-
+1798505297	got	Astarti	14	40022	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a fire lizard
+1798505297	coin	Astarti	14	40022	dungeon.are	+1	loot	autoloot	corpse of a fire lizard	5037501
+1798505297	coin	Astarti	14	40022	dungeon.are	+28	loot	(violence)	corpse of a fire lizard	5037529
+1798505299	cmd	Astarti	14	40022	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798505300	cmd	Astarti	14	40022	dungeon.are	standing	81	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 14 (7/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 832 experience, 0 quest points.	-	+
+1798505300	cmd	Astarti	14	40013	dungeon.are	standing	81	0	-	west		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1798505300	cmd	Astarti	14	40013	dungeon.are	standing	81	0	-	west		Alas, you cannot go that way.	-	-
+1798505301	cmd	Astarti	14	40004	dungeon.are	standing	81	0	-	south		A hall of black glass //   The walls are streaked with soot in the shape of reaching hands.  The air // shimmers with heat, and every breath burns.	-	+
+1798505302	cmd	Astarti	14	40005	dungeon.are	standing	81	0	-	south		A hall of black glass //   The air shimmers with heat, and every breath burns.  The walls are // streaked with soot in the shape of reaching hands.	-	+
+1798505304	cmd	Astarti	14	40006	dungeon.are	standing	81	0	-	south		A cavern of ash //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1798505305	cmd	Astarti	14	40006	dungeon.are	standing	81	0	-	kill	foe	The red bat dodges your attack. // Your slash scratches the red bat. // Your slash hits the red bat.	-	-
+1798505307	laid	-	0	0	-	928	component	62	a nightmare's hoof clipping	1139	shire.are	scatter
+1798505308	cmd	Astarti	14	40006	dungeon.are	fighting	83	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
