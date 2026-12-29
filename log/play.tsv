@@ -56212,3 +56212,58 @@
 1798508943	cmd	Astarti	23	39800	dungeon.are	standing	90	30	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798508944	cmd	Astarti	23	39800	dungeon.are	standing	90	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798508948	cmd	Astarti	23	39800	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-
+1798508967	cmd	Astarti	23	39800	dungeon.are	sleeping	90	0	-	restore	self		-	-
+1798508968	cmd	Astarti	23	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798508969	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'ravencrown circlet'	A) Ravencrown, a circlet -- Rare, item level 23 (+1 hidden) // B) Ironcrown, a circlet -- Rare, item level 19 (worn) //                        A            B	-	+
+1798508971	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	sabatons	A) sabatons -- Magic, item level 22 // B) Mirestride sabatons -- Rare, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508972	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 22 // B) Stormbrace vambraces -- Rare, item level 8 (worn) //                        A            B	-	+
+1798508974	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'superior hood'	A) a Superior hood -- Magic, item level 22 // B) Ironcrown, a circlet -- Rare, item level 19 (worn) //                        A            B	-	+
+1798508975	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'sturdy sash'	A) a Sturdy sash -- Common, item level 22 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
+1798508977	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'superior cape oak'	A) a Superior cape of the Oak -- Magic, item level 22 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508978	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'sturdy band'	A) a Sturdy band -- Common, item level 21 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798508980	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 21 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
+1798508981	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'fine pendant'	A) a Fine pendant -- Common, item level 21 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798508983	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'sturdy vambraces'	A) Sturdy vambraces -- Common, item level 21 // B) Stormbrace vambraces -- Rare, item level 8 (worn) //                        A            B	-	+
+1798508984	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'armguards valhalla'	A) armguards of Valhalla -- Magic, item level 21 // B) Stormbrace vambraces -- Rare, item level 8 (worn) //                        A            B	-	+
+1798508986	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'ashmantle mantle'	A) Ashmantle, a mantle -- Rare, item level 20 (+1 hidden) // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508987	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'fine sabatons'	A) Fine sabatons -- Common, item level 20 // B) Mirestride sabatons -- Rare, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508989	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'battleworn bracer'	A) a Battleworn bracer -- Junk, item level 20 // B) an armband of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798508990	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'cracked tower shield'	A) a Cracked tower shield -- Junk, item level 20 // B) Ashward, a buckler -- Rare, item level 11 (worn) //                        A            B	-	+
+1798508992	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'plain cloak'	A) a Plain cloak -- Common, item level 20 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508993	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'frayed leggings'	A) Frayed leggings -- Junk, item level 20 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798508995	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'longsword oak'	A) a longsword of the Oak -- Magic, item level 19 // B) a Sturdy sabre -- Common, item level 20 (worn) //                        A            B	-	+
+1798508996	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'cloak oak'	A) a cloak of the Oak -- Magic, item level 14 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508998	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'plain sandals'	A) Plain sandals -- Common, item level 13 // B) Mirestride sabatons -- Rare, item level 22 (worn) (+1 hidden) //                        A            B	-	+
+1798508999	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'doomcrown coif'	A) Doomcrown, a coif -- Rare, item level 12 (+1 hidden) // B) Ironcrown, a circlet -- Rare, item level 19 (worn) //                        A            B	-	+
+1798509001	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'embercrown draga'	A) Embercrown of Draga -- Epic, item level 6 (+1 hidden) // B) Ironcrown, a circlet -- Rare, item level 19 (worn) //                        A            B	-	+
+1798509002	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	compare	'gloombrace armguards'	A) Gloombrace armguards -- Rare, item level 6 (+1 hidden) // B) Stormbrace vambraces -- Rare, item level 8 (worn) //                        A            B	-	+
+1798509004	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798509004	item	Astarti	23	39800	dungeon.are	39826	sabatons	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39824	a Superior hood	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39831	a Sturdy sash	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39830	a Superior cape of the Oak	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39833	a Sturdy band	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39827	Sturdy gloves	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39834	a Fine pendant	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39833	a Sturdy band	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39828	armguards of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39833	a Sturdy band	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39826	Fine sabatons	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39832	a Battleworn bracer	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39829	a Cracked tower shield	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39830	a Plain cloak	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39825	Frayed leggings	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	got	Astarti	23	39800	dungeon.are	39930	a chipped topaz	treasure	1	1	salvage	-
+1798509004	item	Astarti	23	39800	dungeon.are	39820	a longsword of the Oak	type=weapon level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39830	a cloak of the Oak	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	item	Astarti	23	39800	dungeon.are	39832	a Battleworn bracer	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	got	Astarti	23	39800	dungeon.are	39902	a cut ruby	treasure	12	183744	salvage	-
+1798509004	item	Astarti	23	39800	dungeon.are	39826	Plain sandals	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509004	coin	Astarti	23	39800	dungeon.are	+5007024	other	salvage	-	16109147
+1798509004	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a chipped topaz, a cut ruby. // 21 pieces: 5p 70s 24c.	-	-
+1798509004	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	remove	'mirestride sabatons'	You stop using Mirestride sabatons.	-	-
+1798509005	item	Astarti	23	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798509005	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	socket	'clear ruby' 'mirestride sabatons'	Mirabel sets a clear ruby with a few quick turns of her pliers. // Mirestride sabatons has 1 socket: //   1) a clear ruby	-	-
+1798509005	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	wear	'mirestride sabatons'	You wear Mirestride sabatons on your feet.	-	-
