@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798548583
+LogO 1798548663
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 48028
+Plyd 48108
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 112 201 20
-MeleeRatio 1104 201
+SkillDamage 152 204 21
+MeleeRatio 1022 204
 Scro 22
 Room 39800
 Dungeon 228 1798549160 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  382 482 666 866 326 326
+HMV  339 482 670 866 326 326
 NewGold 8
 NewPlat 1178
-NewCopp 1173
+NewCopp 1331
 NewSilv 2060
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1425
+AchKills 1429
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -161,7 +161,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 28
 AchCount dungeon-runs 26
-AchCount dungeon-floors 47
+AchCount dungeon-floors 48
 AchCount dungeon-bosses 26
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 3
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798548583
+LastOut  1798548663
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3693
-Exp  42064
+QuestPnts 3818
+Exp  42591
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -224,7 +224,7 @@ Hit   4
 Dam   8
 ACs 37 37 37 37
 Attr 13 13 13 13 13 9
-AMod 4 10 10 5 10 0
+AMod 4 10 10 6 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Spy~
 Pnts 2540
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'   6  57   0   0        128          0
+AffD 'haste'   0  56   1   2    2097152          0
+AffD 'sanctuary'   5  56   0   0        128          0
 End
 
 #O
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 68 0 0
+Val  0 0 67 0 0
 End
 
 #O
@@ -2162,7 +2162,7 @@ Cost 387904
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 302 -1 1 0 0 0
+Affect -1 19 -1 1 2 0 0
 ExDe ravencuff bracer rare provenance~ Ravencuff, a bracer, item level 19.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548323000.
@@ -2295,6 +2295,58 @@ Val  5 5 5 5 0
 ExDe fine mantle common provenance~ a Fine mantle, item level 21.
 Quality: common; made for a thief.
 Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548575000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name frayed pendant junk~
+ShD  a Frayed pendant~
+Desc A Frayed pendant lies here.~
+Wear -1
+Lev  21
+Cost 214368
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe frayed pendant junk provenance~ a Frayed pendant, item level 21.
+Quality: junk; made for a thief.
+Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548614000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  21
+Cost 107184
+Cond 100
+Repd 0
+Val  21 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound vambraces common~
+ShD  Sound vambraces~
+Desc Sound vambraces lie here.~
+Wear -1
+Lev  21
+Cost 214368
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound vambraces common provenance~ Sound vambraces, item level 21.
+Quality: common; made for a thief.
+Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548662000.
 ~
 End
 
