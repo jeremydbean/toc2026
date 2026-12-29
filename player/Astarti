@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798520995
+LogO 1798521117
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 44
 Tru  70
-Plyd 20440
+Plyd 20562
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 56 558 44
-MeleeRatio 1851 558
+SkillDamage 58 562 44
+MeleeRatio 1807 562
 Scro 22
 Room 39800
 Dungeon 214 1798521407 0 0 459
-DRenown 466 466 0 20816 189 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 470 470 0 20816 193 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
@@ -45,10 +45,10 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  429 708 1111 1225 85 358
+HMV  590 708 1119 1225 124 358
 NewGold 16
 NewPlat 94
-NewCopp 1928
+NewCopp 2270
 NewSilv 39
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 645
+AchKills 649
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,7 +114,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 14
 AchCount dungeon-runs 12
-AchCount dungeon-floors 19
+AchCount dungeon-floors 20
 AchCount dungeon-bosses 12
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -124,7 +124,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798520995
+LastOut  1798521117
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -135,10 +135,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6601
-Exp  99461
+QuestPnts 6733
+Exp  100030
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -173,9 +173,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   21
-Dam   46
-ACs 146 146 146 146
+Hit   13
+Dam   38
+ACs 66 66 66 66
 Attr 22 13 12 14 19 9
 AMod 3 10 10 4 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -184,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 618 1223 358
-Cond 0 38 38
+Cond 0 36 36
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -221,14 +221,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  43   1  80  17         64          0
-AffD 'berserk'  43   1   8  19         64          0
-AffD 'berserk'  42   1   8  18         64          0
-AffD 'bless'  42   6   3  19          0          0
-AffD 'bless'  43   6   6  18          0          0
-AffD 'haste'  31  53   2   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'bless'  42   4   3  19          0          0
+AffD 'bless'  42   4   6  18          0          0
+AffD 'haste'  31  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2239,21 +2236,6 @@ ExDe sturdy breastplate common provenance~ a Sturdy breastplate, item level 44.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  44
-Cost 336732
-Cond 100
-Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39823
 Nest 0
 Name sound breastplate common~
@@ -2273,18 +2255,42 @@ ExDe sound breastplate common provenance~ a Sound breastplate, item level 44.
 End
 
 #O
-Vnum 39837
+Vnum 39824
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name battleworn coif junk~
+ShD  a Battleworn coif~
+Desc A Battleworn coif lies here.~
 Wear -1
 Lev  44
-Cost 336732
+Cost 673464
 Cond 100
 Repd 0
-Val  44 33 -1 -1 1
-Spell 1 'cure critical'
+Val  5 5 5 5 0
+ExDe battleworn coif junk provenance~ a Battleworn coif, item level 44.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521042000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name armguards hawk magic~
+ShD  armguards of the Hawk~
+Desc Armguards of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  44
+Cost 1346928
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 44 -1 1 18 0 0
+ExDe armguards hawk magic provenance~ armguards of the Hawk, item level 44.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521114000.
+~
 End
 
 #END
