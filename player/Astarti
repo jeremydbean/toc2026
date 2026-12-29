@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798548198
+LogO 1798548254
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 47643
+Plyd 47699
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 196 187 19
-MeleeRatio 923 187
+SkillDamage 189 191 19
+MeleeRatio 1031 191
 Scro 22
 Room 39800
 Dungeon 228 1798549160 20816 582 459
@@ -78,11 +78,11 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  393 452 648 793 311 312
+HMV  353 452 650 793 312 312
 NewGold 8
 NewPlat 1178
-NewCopp 268
-NewSilv 121
+NewCopp 408
+NewSilv 2060
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1400
+AchKills 1404
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798548198
+LastOut  1798548254
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3578
-Exp  39062
+Exp  39496
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -222,7 +222,7 @@ Save  -2
 Alig  0
 Hit   6
 Dam   8
-ACs 39 39 39 39
+ACs 37 37 37 37
 Attr 13 13 13 13 13 9
 AMod 4 10 10 5 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   8  59   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   8  58   0   0        128          0
 End
 
 #O
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 74 0 0
+Val  0 0 73 0 0
 End
 
 #O
@@ -919,7 +919,7 @@ Nest 0
 Name plain sash common~
 ShD  a Plain sash~
 Desc A Plain sash lies here.~
-Wear 13
+Wear -1
 Lev  5
 Cost 510
 Cond 100
@@ -2110,6 +2110,58 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name superior girdle magic~
+ShD  a Superior girdle~
+Desc A Superior girdle lies here.~
+ExtF 64
+Wear 13
+Lev  19
+Cost 193952
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe superior girdle magic provenance~ a Superior girdle, item level 19.
+Quality: magic; made for a thief.
+Found by Astarti on floor 2 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548203000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name rusted boots junk~
+ShD  Rusted boots~
+Desc Rusted boots lie here.~
+Wear -1
+Lev  19
+Cost 96976
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted boots junk provenance~ Rusted boots, item level 19.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548212000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  19
+Cost 48488
+Cond 100
+Repd 0
+Val  19 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
