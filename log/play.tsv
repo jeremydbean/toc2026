@@ -58265,3 +58265,19 @@
 1798582435	cmd	Astarti	53	4532	dresden_xmas.are	standing	100	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798582439	cmd	Astarti	53	4519	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 49 practices (GAIN CONVERT: 10 practices for one s	-	+
 1798582440	cmd	Astarti	53	4519	dresden_xmas.are	standing	100	0	-	practice		hide                75%  sneak               75%  listen at door      75%   // You have 49 practice sessions left.	-	-
+1798582442	cmd	Astarti	53	4519	dresden_xmas.are	standing	100	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798582456	cmd	Astarti	53	2405	dresden_xmas.are	standing	100	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798582458	cmd	Astarti	53	2405	dresden_xmas.are	standing	100	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798582460	spotted	Astarti	53	4650	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	70800	5	scatter	arrive
+1798582461	passed	Astarti	53	4652	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	70801	1	5	scatter	4650	left
+1798582462	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 49 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798582464	cmd	Astarti	53	4652	dresden_xmas.are	standing	100	0	-	practice		heroism             75%   // You have 49 practice sessions left.	-	-
+1798582466	cmd	Astarti	53	4650	dresden_xmas.are	standing	100	0	-	west		Hall of Relaxation //   This is a large comfortal room.  There are quite a few couches, sofa's, // and recliners placed in an orderly manner about the room.  There are several	-	+
+1798582467	cmd	Astarti	53	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798582469	area	Astarti	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	90	east
+1798582469	cmd	Astarti	53	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798582470	cmd	Astarti	53	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798582471	cmd	Astarti	53	40000	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Fine cape. // Not an upgrade: -4% damage per round over Duskmantle of the Wastes. // Found for you: a band of Draga.	-	+
+1798582471	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	wear	'band draga'	You do not have that item.	-	-
+1798582474	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798582476	cmd	Astarti	53	40020	dungeon.are	standing	100	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
