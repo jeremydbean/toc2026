@@ -43422,3 +43422,23 @@
 1798541660	cmd	Astarti	6	40111	dungeon.are	fighting	58	0	fight	time		It is 6 o'clock am, Day of Deception, 30th the Month of the Winter Wolf. // TOC started up at Tue Dec 29 00:40:10 2026 // The system time is Tue Dec 29 10:54:20 2026	-	+
 1798541660	cmd	Astarti	6	40111	dungeon.are	fighting	58	0	fight	trip		You trip Bogrot Lord of the Dripping Dark and Bogrot Lord of the Dripping Dark goes down! // Your trip scratches Bogrot Lord of the Dripping Dark.	-	-
 1798541666	cmd	Astarti	6	40111	dungeon.are	fighting	57	0	fight	trip		Your trip misses Bogrot Lord of the Dripping Dark.	-	-
+1798541673	cmd	Astarti	6	40111	dungeon.are	fighting	57	0	fight	trip		You trip Bogrot Lord of the Dripping Dark and Bogrot Lord of the Dripping Dark goes down! // Your trip scratches Bogrot Lord of the Dripping Dark.	-	-
+1798541676	level	Astarti	7	40111	dungeon.are	6	7	T	1	14291	312	(violence)
+1798541676	got	Astarti	7	40111	dungeon.are	39832	an armband	armor	7	1428	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1798541676	got	Astarti	7	40111	dungeon.are	39911	a flawed emerald	treasure	6	1224	autoloot	corpse of Bogrot Lord of the Dripping Dark
+1798541676	coin	Astarti	7	40111	dungeon.are	+500	loot	autoloot	corpse of Bogrot Lord of the Dripping Dark	1174743787
+1798541676	coin	Astarti	7	40111	dungeon.are	+2	loot	autoloot	corpse of Bogrot Lord of the Dripping Dark	1174743789
+1798541676	coin	Astarti	7	40111	dungeon.are	+10	loot	(violence)	corpse of Bogrot Lord of the Dripping Dark	1174743799
+1798541679	cmd	Astarti	7	40111	dungeon.are	standing	53	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (20/20 cleared), 225 min left. // This run: +4.1 levels (cap 0), 8239 experience, 505 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798541679	cmd	Astarti	7	40111	dungeon.are	standing	53	0	-	spells		You know no spells.	-	-
+1798541679	cmd	Astarti	7	40111	dungeon.are	standing	53	0	-	practice		dagger              85%  flail                5%  whip                20%   // backstab            77%  dodge                1%  trip                78%   // hide                75%  pick lock            1%  sneak                1%  	-	+
+1798541680	cmd	Astarti	7	40111	dungeon.are	standing	53	0	-	wear	armband	You stop using a Rusted armband. // You wear an armband around your left wrist.	-	-
+1798541680	cmd	Astarti	7	40111	dungeon.are	standing	53	0	-	wear	armband	You stop using an armband. // You wear a Rusted armband around your left wrist.	-	-
+1798541680	item	Astarti	7	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=61 cond=100 inside=0	dungeon
+1798541680	item	Astarti	7	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798541680	item	Astarti	7	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=66 cond=100 inside=0	dungeon
+1798541680	item	Astarti	7	40111	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798541680	item	Astarti	7	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=38 cond=100 inside=0	dungeon
+1798541680	cmd	Astarti	7	39800	dungeon.are	standing	53	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798541680	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798541684	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	compare	armband	A) an armband -- Magic, item level 7 // B) a Rusted armband -- Junk, item level 4 (worn) //                        A            B	-	+
