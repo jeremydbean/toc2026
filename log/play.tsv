@@ -31437,3 +31437,59 @@
 1798515958	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'girdle oak'	A) a girdle of the Oak -- Magic, item level 36 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
 1798515959	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'plain flail'	A) a Plain flail -- Common, item level 35 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
 1798515961	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'greaves boar'	A) greaves of the Boar -- Magic, item level 35 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798515963	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798515963	item	Astarti	36	39800	dungeon.are	39826	Sound sabatons	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515963	item	Astarti	36	39800	dungeon.are	39827	Sound gauntlets	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515963	item	Astarti	36	39800	dungeon.are	39831	a girdle of the Oak	type=armor level=36 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515963	item	Astarti	36	39800	dungeon.are	39820	a Plain flail	type=weapon level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515963	item	Astarti	36	39800	dungeon.are	39825	greaves of the Boar	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515963	coin	Astarti	36	39800	dungeon.are	+3811194	other	salvage	-	58663949
+1798515963	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 5 pieces: 3p 81g 11s 94c.	-	-
+1798515963	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	remove	'stout sandals draga'	You stop using Stout sandals of Draga.	-	-
+1798515963	item	Astarti	36	39800	dungeon.are	39965	a perfect diamond	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798515963	cmd	Astarti	36	39800	dungeon.are	standing	83	0	-	socket	'perfect diamond' 'stout sandals draga'	Mirabel sets a perfect diamond with a few quick turns of her pliers. // Stout sandals of Draga has 1 socket: //   1) a perfect diamond	-	-
+1798515964	cmd	Astarti	36	39800	dungeon.are	standing	83	0	-	wear	'stout sandals draga'	You wear Stout sandals of Draga on your feet.	-	-
+1798515965	state	Astarti	36	39800	dungeon.are	lvl=36 hp=426/533 mana=967/1017 mv=97/310 align=0 exp=82174 coin=58663949 bank=0 qp=5387 prac=32 train=3 stash=0/50 remorts=0
+1798515965	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	score		| Name:      Astarti | Level:          36 | Class:     Warrior | // | Played:    4 hours | Sex:          Male | Guild:     Warrior | // | Age:      17 years | Race:        Dwarf | Castle:       None |	-	+
+1798515965	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        76%   // spear               75%  sword               98%  whip                75%  	-	+
+1798515967	area	Astarti	36	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	743	west
+1798515967	cmd	Astarti	36	4649	dresden_xmas.are	standing	79	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798515969	rare-seen	Astarti	36	2401	dresden_xmas.are	holiday-boss	29911	1726	arrive
+1798515969	cmd	Astarti	36	2401	dresden_xmas.are	standing	79	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798515970	rare-passed	Astarti	36	2402	dresden_xmas.are	holiday-boss	29911	1726	1	left
+1798515970	cmd	Astarti	36	2402	dresden_xmas.are	standing	79	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798515972	cmd	Astarti	36	2415	dresden_xmas.are	standing	79	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798515973	cmd	Astarti	36	2485	dresden_xmas.are	standing	79	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798515974	cmd	Astarti	36	2494	dresden_xmas.are	standing	79	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798515976	coin	Astarti	36	2494	dresden_xmas.are	-10	spent	repair	-	58663939
+1798515976	outcome	Astarti	36	2494	dresden_xmas.are	repair	success	-	-	vnum=3704 cond=97 ac=1/1/1/0 -> cond=100 ac=1/1/1/0 cost=10
+1798515976	coin	Astarti	36	2494	dresden_xmas.are	-265	spent	repair	-	58663674
+1798515976	outcome	Astarti	36	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=98 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=265
+1798515976	coin	Astarti	36	2494	dresden_xmas.are	-265	spent	repair	-	58663409
+1798515976	outcome	Astarti	36	2494	dresden_xmas.are	repair	success	-	-	vnum=39834 cond=96 ac=3/3/3/3 -> cond=100 ac=3/3/3/3 cost=265
+1798515976	coin	Astarti	36	2494	dresden_xmas.are	-244778	spent	repair	-	58418631
+1798515976	outcome	Astarti	36	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=0 ac=-1/-1/-1/-1 -> cond=100 ac=0/0/0/0 cost=244778
+1798515976	cmd	Astarti	36	2494	dresden_xmas.are	standing	79	0	-	repair	all	The weaponsmith repairs your a sub issue shield. // It cost you 10c to repair a sub issue shield.  It's been repaired 2 times now. // The weaponsmith repairs your a Grim band of the Oak.	success:-	+
+1798515976	cmd	Astarti	36	2494	dresden_xmas.are	standing	79	0	-	wear	upgrade	You stop using a sub issue shield. // You wear Ashward, a buckler as a shield.	-	-
+1798515977	cmd	Astarti	36	2485	dresden_xmas.are	standing	79	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798515979	cmd	Astarti	36	2415	dresden_xmas.are	standing	79	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798515980	cmd	Astarti	36	2402	dresden_xmas.are	standing	79	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798515982	cmd	Astarti	36	2401	dresden_xmas.are	standing	79	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798515983	cmd	Astarti	36	4649	dresden_xmas.are	standing	79	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798515985	area	Astarti	36	39800	dungeon.are	dresden_xmas.are	dungeon.are	18	east
+1798515985	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798515987	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798515987	area	Astarti	36	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1798515998	cmd	Astarti	36	4411	dresden_xmas.are	standing	79	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 32 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798515999	cmd	Astarti	36	4411	dresden_xmas.are	standing	79	0	-	practice		bash                79%  berserk             75%  dirt kicking        79%   // dodge               78%  shield block        76%   // You have 32 practice sessions left.	-	-
+1798516001	cmd	Astarti	36	4411	dresden_xmas.are	standing	79	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798516004	cmd	Astarti	36	4412	dresden_xmas.are	standing	79	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 32 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798516005	cmd	Astarti	36	4412	dresden_xmas.are	standing	79	0	-	practice		disarm              75%  dodge               78%  enhanced damage     89%   // rescue              75%  parry               84%  heroic grip          1%   // You have 32 practice sessions left.	-	-
+1798516007	cmd	Astarti	36	4412	dresden_xmas.are	standing	79	0	-	practice	heroic grip max	You are now learned at heroic grip.	-	-
+1798516009	cmd	Astarti	36	4412	dresden_xmas.are	standing	79	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798516013	cmd	Astarti	36	4421	dresden_xmas.are	standing	79	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // hand to hand       4     	-	+
+1798516015	cmd	Astarti	36	4421	dresden_xmas.are	standing	79	0	-	practice		kick                86%  second attack       78%  fast healing        77%   // danger sense        75%  heroic grip         75%   // You have 24 practice sessions left.	-	-
+1798516017	cmd	Astarti	36	4421	dresden_xmas.are	standing	79	0	-	walkto	vladamir	You set off for Vladamir the veteran (Citadel of War), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798516017	spotted	Astarti	36	4422	dresden_xmas.are	2227	component	88	a vial of green slime	959	1	scatter	arrive
+1798516018	passed	Astarti	36	4423	dresden_xmas.are	2227	component	88	a vial of green slime	960	1	1	scatter	4422	left
+1798516023	cmd	Astarti	36	4468	dresden_xmas.are	standing	81	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // destruction        4     third attack       4     	-	+
