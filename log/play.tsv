@@ -51018,3 +51018,41 @@
 1798558835	cmd	Astarti	39	40171	dungeon.are	standing	83	0	-	kill	foe	A goblin captain parries your attack. // A goblin captain parries your attack. // A goblin captain dodges your attack.	-	-
 1798558838	cmd	Astarti	39	40171	dungeon.are	fighting	83	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
 1798558844	cmd	Astarti	39	40171	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses a goblin captain.	-	-
+1798558849	skill	Astarti	39	40171	dungeon.are	parry	80	81	success	(violence)
+1798558849	cmd	Astarti	39	40171	dungeon.are	fighting	83	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798558852	coin	Astarti	39	40171	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1235147908
+1798558852	coin	Astarti	39	40171	dungeon.are	+76	loot	(violence)	corpse of a goblin captain	1235147984
+1798558854	item	Astarti	39	40171	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798558855	cmd	Astarti	39	40171	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
+1798558855	cmd	Astarti	39	40171	dungeon.are	standing	84	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (13/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1408 experience, 0 quest points.	-	+
+1798558856	got	Astarti	39	40171	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798558856	cmd	Astarti	39	40171	dungeon.are	standing	84	0	-	get	key	You get a tarnished vault key.	-	-
+1798558856	cmd	Astarti	39	40172	dungeon.are	standing	84	0	-	north		A narrow smugglers' passage //   Arrow slits look out onto nothing but rock and darkness.  Dice, bones and // empty bottles litter a table scarred with knife marks.	-	+
+1798558856	cmd	Astarti	39	40173	dungeon.are	standing	84	0	-	north		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798558857	cmd	Astarti	39	40172	dungeon.are	standing	83	0	-	south		You sweat profusely, and your skin burns. // You hit yourself. // A narrow smugglers' passage	-	+
+1798558859	cmd	Astarti	39	40172	dungeon.are	standing	82	0	-	backstab	foe	Your backstab misses The angry pirate.	-	-
+1798558864	cmd	Astarti	39	40172	dungeon.are	fighting	79	0	fight	trip		You trip The angry pirate and The angry pirate goes down! // Your trip scratches The angry pirate.	-	-
+1798558870	cmd	Astarti	39	40172	dungeon.are	fighting	79	0	fight	dirt		The angry pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches The angry pirate.	-	-
+1798558876	cmd	Astarti	39	40172	dungeon.are	fighting	77	0	fight	trip		Your trip misses The angry pirate.	-	-
+1798558876	got	Astarti	39	40172	dungeon.are	39837	a strong healing draught	potion	39	298467	autoloot	corpse of The angry pirate
+1798558876	coin	Astarti	39	40172	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	1235147985
+1798558876	coin	Astarti	39	40172	dungeon.are	+76	loot	(violence)	corpse of The angry pirate	1235148061
+1798558880	cmd	Astarti	39	40172	dungeon.are	standing	77	0	-	trip		But you aren't fighting anyone!	-	-
+1798558880	cmd	Astarti	39	40172	dungeon.are	standing	77	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (14/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1525 experience, 0 quest points.	-	+
+1798558880	cmd	Astarti	39	40171	dungeon.are	standing	77	0	-	south		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798558881	cmd	Astarti	39	40171	dungeon.are	standing	77	0	-	south		The door is closed.	-	-
+1798558882	cmd	Astarti	39	40171	dungeon.are	standing	77	0	-	unlock	south	*Click*	-	-
+1798558882	cmd	Astarti	39	40171	dungeon.are	standing	77	0	-	open	south	Ok.	-	-
+1798558882	cmd	Astarti	39	40179	dungeon.are	standing	77	0	-	south		A locked strongroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798558884	cmd	Astarti	39	40179	dungeon.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1798558884	cmd	Astarti	39	40179	dungeon.are	standing	77	0	-	open	chest	Ok.	-	-
+1798558884	got	Astarti	39	40179	dungeon.are	39902	a cut ruby	treasure	12	183744	get	an iron-bound chest
+1798558884	got	Astarti	39	40179	dungeon.are	39830	a Frayed cape	armor	39	596934	get	an iron-bound chest
+1798558884	coin	Astarti	39	40179	dungeon.are	+1790000	loot	get	an iron-bound chest	1236938061
+1798558884	cmd	Astarti	39	40179	dungeon.are	standing	77	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get a Frayed cape from an iron-bound chest. // Not an upgrade: -12% damage per round over Wrathmantle of the Wastes.	-	+
+1798558885	cmd	Astarti	39	40171	dungeon.are	standing	77	0	-	north		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798558886	cmd	Astarti	39	40170	dungeon.are	standing	77	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798558888	cmd	Astarti	39	40170	dungeon.are	standing	77	0	-	kill	foe	The pirate parries your attack. // Your stab injures The pirate. // Your stab grazes The pirate.	-	-
+1798558890	cmd	Astarti	39	40170	dungeon.are	fighting	77	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798558896	cmd	Astarti	39	40170	dungeon.are	fighting	74	0	fight	dirt		The pirate is blinded by the dirt in its eyes! // Your kicked dirt grazes The pirate.	-	-
+1798558902	cmd	Astarti	39	40170	dungeon.are	fighting	72	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
