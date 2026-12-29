@@ -35564,3 +35564,18 @@
 1798524735	cmd	Astarti	49	40161	dungeon.are	standing	46	0	-	east		A Healing Room //   Every step raises a puff of drifting spores that glitter in the dark. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1798524737	cmd	Astarti	49	40161	dungeon.are	standing	46	0	-	fill	skin spring	Your container is full.	-	-
 1798524738	cmd	Astarti	49	40161	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
+1798524823	cmd	Astarti	49	40161	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798524824	cmd	Astarti	49	40162	dungeon.are	standing	100	0	-	east		A damp, spore-filled cavern //   The air is warm and wet, thick with a sweet, rotten smell.  The floor is // soft and gives underfoot, like walking on a wet sponge.	-	+
+1798524826	cmd	Astarti	49	40162	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The nasty, old troll! // The nasty, old troll parries your attack. // The nasty, old troll parries your attack.	-	+
+1798524828	cmd	Astarti	49	40162	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798524831	cmd	Astarti	49	40162	dungeon.are	fighting	100	0	fight	dirt		The nasty, old troll is blinded by the dirt in its eyes! // Your kicked dirt scratches The nasty, old troll.	-	-
+1798524832	skill	Astarti	49	40162	dungeon.are	second attack	82	83	success	(violence)
+1798524835	got	Astarti	49	40162	dungeon.are	39837	a draught of deep mana	potion	49	374997	autoloot	corpse of The nasty, old troll
+1798524835	coin	Astarti	49	40162	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	147773796
+1798524835	coin	Astarti	49	40162	dungeon.are	+98	loot	(violence)	corpse of The nasty, old troll	147773894
+1798524837	cmd	Astarti	49	40162	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798524837	cmd	Astarti	49	40162	dungeon.are	standing	100	0	-	dungeon		The Gloamcap Hollows, floor 1 of 4 at level 49 (1/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 122 experience, 0 quest points.	-	+
+1798524837	cmd	Astarti	49	40163	dungeon.are	standing	100	0	-	east		A damp, spore-filled cavern //   Puffballs the size of barrels lean against each other, ready to burst.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798524838	cmd	Astarti	49	40163	dungeon.are	standing	100	0	-	east		A Dwarven Miner lunges into your path before you can get away! // A Dwarven Miner's punch devastates you!	-	-
+1798524839	cmd	Astarti	49	40163	dungeon.are	fighting	96	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798524842	cmd	Astarti	49	40163	dungeon.are	fighting	96	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
