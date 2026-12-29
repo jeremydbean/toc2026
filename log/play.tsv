@@ -33957,3 +33957,43 @@
 1798521228	cmd	Astarti	44	40233	dungeon.are	standing	64	0	-	kill	foe	A shark parries your attack. // Your slash DISEMBOWELS a shark! // Your slash ^^^ DESTROYS ^^^ a shark!	-	+
 1798521230	cmd	Astarti	44	40233	dungeon.are	fighting	64	0	fight	kick		Your kick hits a shark.	-	-
 1798521233	cmd	Astarti	44	40233	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses a shark.	-	-
+1798521239	cmd	Astarti	44	40233	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a shark.	-	-
+1798521242	cmd	Astarti	44	40233	dungeon.are	fighting	62	0	fight	kick		Your kick mauls a shark.	-	-
+1798521244	cmd	Astarti	44	40233	dungeon.are	fighting	62	0	fight	kick		Your kick misses a shark.	-	-
+1798521247	skill	Astarti	44	40233	dungeon.are	kick	95	96	success	kick
+1798521247	cmd	Astarti	44	40233	dungeon.are	fighting	62	0	fight	kick		Your kick grazes a shark. // You have become better at kick!	-	-
+1798521250	cmd	Astarti	44	40233	dungeon.are	fighting	62	0	fight	dirt		A shark is blinded by the dirt in its eyes! // Your kicked dirt scratches a shark.	-	-
+1798521252	coin	Astarti	44	40233	dungeon.are	+1	loot	autoloot	corpse of a shark	96186584
+1798521252	coin	Astarti	44	40233	dungeon.are	+88	loot	(violence)	corpse of a shark	96186672
+1798521256	cmd	Astarti	44	40233	dungeon.are	standing	57	0	-	kick		You aren't fighting anyone.	-	-
+1798521256	cmd	Astarti	44	40233	dungeon.are	standing	57	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 44 (9/18 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4080 experience, 256 quest points.	-	+
+1798521256	cmd	Astarti	44	40233	dungeon.are	standing	57	0	-	unlock	west	*Click*	-	-
+1798521256	cmd	Astarti	44	40233	dungeon.are	standing	57	0	-	open	west	Ok.	-	-
+1798521257	cmd	Astarti	44	40237	dungeon.are	standing	57	0	-	west		A sealed tide vault //   The air is damp and heavy, and every sound echoes.  The floor is slick // with green slime.  An iron-bound chest sits on a dry ledge above the	-	+
+1798521257	cmd	Astarti	44	40237	dungeon.are	standing	57	0	-	west		Alas, you cannot go that way.	-	-
+1798521258	cmd	Astarti	44	40237	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1798521258	cmd	Astarti	44	40237	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1798521259	got	Astarti	44	40237	dungeon.are	39832	Grimband, an armband	armor	44	2693856	get	an iron-bound chest
+1798521259	coin	Astarti	44	40237	dungeon.are	+2020000	loot	get	an iron-bound chest	98206672
+1798521259	cmd	Astarti	44	40237	dungeon.are	standing	57	0	-	get	all chest	You get Grimband, an armband from an iron-bound chest. // Upgrade: -3% toughness over a cuff of the Oak (+1 hidden). // You get 202 gold coins from an iron-bound chest.	-	-
+1798521259	cmd	Astarti	44	40237	dungeon.are	standing	57	0	-	wear	'grimband armband'	You stop using a cuff of the Oak. // You wear Grimband, an armband around your left wrist.	-	-
+1798521260	cmd	Astarti	44	40233	dungeon.are	standing	59	0	-	east		A barnacled stair landing //   Small things dart away through the water at your feet.  The water here is // very still and very black.	-	+
+1798521261	cmd	Astarti	44	40229	dungeon.are	standing	59	0	-	east		A coral-crusted gallery //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
+1798521262	cmd	Astarti	44	40225	dungeon.are	standing	59	0	-	south		A flooded passage //   The water here is very still and very black.  The walls are crusted with // barnacles and pale coral.	-	+
+1798521264	cmd	Astarti	44	40221	dungeon.are	standing	59	0	-	south		A dripping grotto //   A tide line runs along the wall well above your head.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1798521265	cmd	Astarti	44	40220	dungeon.are	standing	59	0	-	south		The foot of the flooded stair //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.  The stair you came down has	-	+
+1798521266	cmd	Astarti	44	40222	dungeon.are	standing	59	0	-	south		A half-sunken colonnade //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.	-	+
+1798521268	cmd	Astarti	44	40222	dungeon.are	standing	59	0	-	kill	foe	The kraken dodges your attack. // The kraken dodges your attack. // The kraken parries your attack.	-	-
+1798521270	cmd	Astarti	44	40222	dungeon.are	fighting	59	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798521276	cmd	Astarti	44	40222	dungeon.are	fighting	59	0	fight	kick		Your kick scratches the kraken.	-	-
+1798521279	cmd	Astarti	44	40222	dungeon.are	fighting	59	0	fight	kick		Your kick scratches the kraken.	-	-
+1798521279	coin	Astarti	44	40222	dungeon.are	+1	loot	autoloot	corpse of the kraken	98206673
+1798521279	coin	Astarti	44	40222	dungeon.are	+88	loot	(violence)	corpse of the kraken	98206761
+1798521282	cmd	Astarti	44	40222	dungeon.are	standing	59	0	-	kick		You aren't fighting anyone.	-	-
+1798521282	cmd	Astarti	44	40222	dungeon.are	standing	59	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 44 (10/18 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4216 experience, 256 quest points.	-	+
+1798521282	cmd	Astarti	44	40226	dungeon.are	standing	59	0	-	south		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  A broken statue // lies on its side, half sunk in silt.  The water here hides sudden drops	-	+
+1798521282	cmd	Astarti	44	40226	dungeon.are	standing	58	0	-	south		A shark lunges into your path before you can get away! // You parry a shark's attack.	-	-
+1798521284	cmd	Astarti	44	40226	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a shark.	-	-
+1798521287	cmd	Astarti	44	40226	dungeon.are	fighting	58	0	fight	dirt		A shark is blinded by the dirt in its eyes! // Your kicked dirt scratches a shark.	-	-
+1798521293	cmd	Astarti	44	40226	dungeon.are	fighting	59	0	fight	kick		Your kick decimates a shark!	-	-
+1798521295	cmd	Astarti	44	40226	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a shark.	-	-
