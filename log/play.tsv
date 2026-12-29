@@ -58900,3 +58900,12 @@
 1798583423	cmd	Astarti	54	40099	dungeon.are	standing	68	0	-	backstab	foe	They aren't here.	-	-
 1798583424	cmd	Astarti	54	40104	dungeon.are	standing	68	0	-	east		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798583426	cmd	Astarti	54	40104	dungeon.are	standing	68	0	-	kill	foe	Your stab does UNSPEAKABLE things to An Assassin! // An Assassin parries your attack. // An Assassin parries your attack.	-	+
+1798583428	cmd	Astarti	54	40104	dungeon.are	fighting	68	0	fight	trip		You trip An Assassin and An Assassin goes down! // Your trip grazes An Assassin.	-	-
+1798583429	got	Astarti	54	40104	dungeon.are	39828	Superior sleeves of Valhalla	armor	54	29203416	autoloot	corpse of An Assassin
+1798583429	got	Astarti	54	40104	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of An Assassin
+1798583429	coin	Astarti	54	40104	dungeon.are	+1	loot	autoloot	corpse of An Assassin	2414716620
+1798583429	coin	Astarti	54	40104	dungeon.are	+100	loot	(violence)	corpse of An Assassin	2414716720
+1798583434	cmd	Astarti	54	40104	dungeon.are	standing	68	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 53 (12/17 cleared), 224 min left. // Below waits Ironjaw Brask the Ransom-Taker: Summoner. // This run: +0.3 levels (cap 0), 9089 experience, 47 quest points.	-	+
+1798583435	cmd	Astarti	54	40099	dungeon.are	standing	68	0	-	west		A storeroom of plunder //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798583436	cmd	Astarti	54	40103	dungeon.are	standing	68	0	-	west		A fortified gate //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798583437	cmd	Astarti	54	40103	dungeon.are	standing	68	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Durnak the Stairwarden! // Your backstab does UNSPEAKABLE things to Durnak the Stairwarden! // Your backstab does UNSPEAKABLE things to Durnak the Stairwarden!	-	-
