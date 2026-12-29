@@ -56930,3 +56930,25 @@
 1798577471	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	221	walkto
 1798577477	coin	Astarti	53	4208	dresden_xmas.are	-750000	spent	heal	-	1776784934
 1798577477	cmd	Astarti	53	4208	dresden_xmas.are	standing	82	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798577481	cmd	Astarti	53	4207	dresden_xmas.are	standing	82	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798577482	cmd	Astarti	53	4202	dresden_xmas.are	standing	82	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798577484	cmd	Astarti	53	4201	dresden_xmas.are	standing	82	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798577485	cmd	Astarti	53	2427	dresden_xmas.are	standing	82	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798577486	cmd	Astarti	53	2404	dresden_xmas.are	standing	82	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798577488	cmd	Astarti	53	2401	dresden_xmas.are	standing	82	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798577489	cmd	Astarti	53	4649	dresden_xmas.are	standing	82	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798577490	area	Astarti	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798577490	cmd	Astarti	53	39800	dungeon.are	standing	82	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798577491	cmd	Astarti	53	40096	dungeon.are	standing	82	0	-	dungeon	return	You step back through your portal. // A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
+1798577495	cmd	Astarti	53	40096	dungeon.are	standing	82	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798577496	cmd	Astarti	53	40096	dungeon.are	fighting	82	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577502	cmd	Astarti	53	40096	dungeon.are	fighting	82	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798577508	cmd	Astarti	53	40096	dungeon.are	fighting	80	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577513	cmd	Astarti	53	40096	dungeon.are	fighting	80	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577519	cmd	Astarti	53	40096	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798577523	got	Astarti	53	40096	dungeon.are	39827	Sound gloves	armor	53	14331306	autoloot	corpse of A Dwarven Miner
+1798577523	got	Astarti	53	40096	dungeon.are	39834	a torc of Valhalla	armor	53	28662612	autoloot	corpse of A Dwarven Miner
+1798577523	coin	Astarti	53	40096	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1776784935
+1798577523	coin	Astarti	53	40096	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	1776785037
+1798577525	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798577525	cmd	Astarti	53	40096	dungeon.are	standing	80	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 53 (2/20 cleared), 203 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // Below waits Lichenmaw Eater of the F	-	+
