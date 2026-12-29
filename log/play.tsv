@@ -47926,3 +47926,18 @@
 1798551842	cmd	Astarti	27	40250	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798551843	cmd	Astarti	27	40251	dungeon.are	standing	83	0	-	east		A forgotten shrine //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.  A shrine of pale	-	+
 1798551844	cmd	Astarti	27	40251	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798551846	cmd	Astarti	27	40251	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses A githyanki guardian.	-	-
+1798551852	cmd	Astarti	27	40251	dungeon.are	fighting	82	0	fight	trip		You trip A githyanki guardian and A githyanki guardian goes down! // Your trip scratches A githyanki guardian.	-	-
+1798551854	got	Astarti	27	40251	dungeon.are	39831	a Sturdy girdle	armor	27	275616	autoloot	corpse of A githyanki guardian
+1798551854	got	Astarti	27	40251	dungeon.are	39837	a healing draught	potion	27	137808	autoloot	corpse of A githyanki guardian
+1798551854	coin	Astarti	27	40251	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	1189880856
+1798551854	coin	Astarti	27	40251	dungeon.are	+48	loot	(violence)	corpse of A githyanki guardian	1189880904
+1798551858	cmd	Astarti	27	40251	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798551858	cmd	Astarti	27	40251	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798551858	cmd	Astarti	27	40251	dungeon.are	standing	81	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 27 (1/26 cleared), 219 min left. // Below waits Xoth Hunger at the Edge: Stoneskin. // This run: +2.6 levels (cap 0), 5265 experience, 339 quest points.	-	+
+1798551859	cmd	Astarti	27	40252	dungeon.are	standing	81	0	-	east		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798551860	cmd	Astarti	27	40252	dungeon.are	standing	81	0	-	backstab	foe	Your backstab *** DEVASTATES *** a horsehead nebula! // Your backstab MASSACRES a horsehead nebula! // Your backstab ^^^ DESTROYS ^^^ a horsehead nebula!	-	-
+1798551860	level	Astarti	28	40252	dungeon.are	27	28	T	1	56064	291	(violence)
+1798551860	got	Astarti	28	40252	dungeon.are	39820	a Stout dirk	weapon	28	571648	autoloot	corpse of a horsehead nebula
+1798551860	coin	Astarti	28	40252	dungeon.are	+1	loot	autoloot	corpse of a horsehead nebula	1189880905
+1798551860	coin	Astarti	28	40252	dungeon.are	+50	loot	(violence)	corpse of a horsehead nebula	1189880955
