@@ -34549,3 +34549,22 @@
 1798522321	cmd	Astarti	46	40019	dungeon.are	standing	92	0	-	dungeon		The Anvil Deeps, floor 1 of 4 at level 46 (8/21 cleared), 237 min left. // The stair down is right here: go DOWN. // This run: +0.4 levels (cap 0), 1006 experience, 83 quest points.	-	+
 1798522323	cmd	Astarti	46	40030	dungeon.are	standing	92	0	-	down		Found for you: a Cracked band. // Not an upgrade: -1% damage per round over a Grim band of the Oak. // Found for you: a Keen signet.	-	+
 1798522324	cmd	Astarti	46	40030	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798522326	cmd	Astarti	46	40031	dungeon.are	standing	92	0	-	east		A smiths' shrine //   Coal dust lies thick on every ledge, printed with heavy boots.  The air // is hot and dry and tastes of iron and old coal smoke.  A shrine of pale	-	+
+1798522327	cmd	Astarti	46	40031	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798522329	cmd	Astarti	46	40032	dungeon.are	standing	92	0	-	south		A collapsed smelting room //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1798522336	cmd	Astarti	46	40032	dungeon.are	standing	82	0	-	kill	foe	Your slash MANGLES a metalurgist! // A metalurgist parries your attack. // Your slash *** DEVASTATES *** a metalurgist!	-	-
+1798522339	cmd	Astarti	46	40032	dungeon.are	fighting	82	0	fight	kill	foe	You do the best you can!	-	-
+1798522339	cmd	Astarti	46	40032	dungeon.are	fighting	78	0	fight	dirt		A metalurgist is blinded by the dirt in its eyes! // Your kicked dirt scratches a metalurgist.	-	-
+1798522345	cmd	Astarti	46	40032	dungeon.are	fighting	78	0	fight	kick		Your kick hits a metalurgist.	-	-
+1798522348	cmd	Astarti	46	40032	dungeon.are	fighting	73	0	fight	kick		Your kick scratches a metalurgist.	-	-
+1798522351	cmd	Astarti	46	40032	dungeon.are	fighting	70	0	fight	kick		Your kick decimates a metalurgist!	-	-
+1798522354	coin	Astarti	46	40032	dungeon.are	+1	loot	autoloot	corpse of a metalurgist	116202496
+1798522354	coin	Astarti	46	40032	dungeon.are	+84	loot	kick	corpse of a metalurgist	116202580
+1798522354	cmd	Astarti	46	40032	dungeon.are	fighting	66	1	fight	kick		Your kick grazes a metalurgist. // A metalurgist is DEAD!! // You receive 100 experience points.	-	+
+1798522357	cmd	Astarti	46	40032	dungeon.are	standing	68	0	-	dirt		But you aren't in combat!	-	-
+1798522357	cmd	Astarti	46	40032	dungeon.are	standing	68	0	-	dungeon		The Anvil Deeps, floor 2 of 4 at level 46 (1/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1106 experience, 83 quest points.	-	+
+1798522357	got	Astarti	46	40032	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798522357	cmd	Astarti	46	40032	dungeon.are	standing	68	0	-	get	key	You get a tarnished vault key.	-	-
+1798522357	cmd	Astarti	46	40033	dungeon.are	standing	68	0	-	east		A gallery of iron statues //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1798522358	cmd	Astarti	46	40034	dungeon.are	standing	68	0	-	east		A Healing Room //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Rails for ore carts run along the floor and vanish into the dark.  This	-	+
+1798522359	cmd	Astarti	46	40034	dungeon.are	standing	68	0	-	fill	skin spring	Your container is full.	-	-
