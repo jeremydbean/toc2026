@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798525469
+LogO 1798525525
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 24914
+Plyd 24970
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 79 671 50
-MeleeRatio 1743 671
+SkillDamage 91 673 50
+MeleeRatio 1689 673
 Scro 22
 Room 39800
 Dungeon 216 1798525931 0 0 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  681 777 1267 1380 171 394
+HMV  484 777 1270 1380 194 394
 NewGold 77
 NewPlat 147
-NewCopp 2488
+NewCopp 2680
 NewSilv 37
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 758
+AchKills 760
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -129,7 +129,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798525469
+LastOut  1798525525
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -189,7 +189,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 714 1378 394
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -227,14 +227,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  49   8   4  19          0          0
-AffD 'bless'  49   8   7  18          0          0
-AffD 'berserk'  49   2 100  17         64          0
-AffD 'berserk'  50   2  10  19         64          0
-AffD 'berserk'  49   2  10  18         64          0
-AffD 'haste'  17  58   2   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'bless'  49   7   4  19          0          0
+AffD 'bless'  49   7   7  18          0          0
+AffD 'berserk'  49   1 100  17         64          0
+AffD 'berserk'  50   1  10  19         64          0
+AffD 'berserk'  49   1  10  18         64          0
+AffD 'haste'  17  57   2   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -2623,6 +2623,21 @@ ExDe sound band common provenance~ a Sound band, item level 50.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of The Gloamcap Hollows (run 216), 2026-12-29; serial 1798525466000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  50
+Cost 6760050
+Cond 100
+Repd 0
+Val  50 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #O
