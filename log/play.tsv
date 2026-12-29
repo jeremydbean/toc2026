@@ -54274,3 +54274,27 @@
 1798569313	cmd	Astarti	51	40062	dungeon.are	standing	95	0	-	east		A Skeletal Warrior lunges into your path before you can get away! // You parry A Skeletal Warrior's attack.	-	-
 1798569314	cmd	Astarti	51	40062	dungeon.are	fighting	95	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
 1798569320	cmd	Astarti	51	40062	dungeon.are	fighting	94	0	fight	dirt		A Skeletal Warrior is blinded by the dirt in its eyes! // Your kicked dirt scratches A Skeletal Warrior.	-	-
+1798569326	cmd	Astarti	51	40062	dungeon.are	fighting	93	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798569331	cmd	Astarti	51	40062	dungeon.are	fighting	93	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798569337	got	Astarti	51	40062	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of A Skeletal Warrior
+1798569337	coin	Astarti	51	40062	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1267985946
+1798569337	coin	Astarti	51	40062	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	1267986046
+1798569337	cmd	Astarti	51	40062	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798569337	cmd	Astarti	51	40062	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1798569338	cmd	Astarti	51	40062	dungeon.are	standing	92	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 51 (2/21 cleared), 202 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 5494 experience, 38 quest points.	-	+
+1798569338	cmd	Astarti	51	40063	dungeon.are	standing	92	0	-	east		A Healing Room //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  This is a healing	-	+
+1798569338	cmd	Astarti	51	40063	dungeon.are	standing	92	0	-	fill	skin spring	Your container is full.	-	-
+1798569339	cmd	Astarti	51	40064	dungeon.are	standing	92	0	-	south		A trapped corridor //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.  Old pressure plates	-	+
+1798569341	cmd	Astarti	51	40064	dungeon.are	standing	92	0	-	backstab	foe	Your backstab *** DEVASTATES *** The Demi-Lich! // Your backstab misses The Demi-Lich. // Your backstab === OBLITERATES === The Demi-Lich!	-	-
+1798569346	cmd	Astarti	51	40064	dungeon.are	fighting	92	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
+1798569352	cmd	Astarti	51	40064	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798569355	got	Astarti	51	40064	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of The Demi-Lich
+1798569355	coin	Astarti	51	40064	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1267986047
+1798569355	coin	Astarti	51	40064	dungeon.are	+98	loot	(violence)	corpse of The Demi-Lich	1267986145
+1798569358	cmd	Astarti	51	40064	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1798569358	cmd	Astarti	51	40064	dungeon.are	standing	92	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 51 (3/21 cleared), 202 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 5594 experience, 38 quest points.	-	+
+1798569358	cmd	Astarti	51	40065	dungeon.are	standing	92	0	-	south		You choke and gag on noxious fumes that fill the air. // A narrow burial passage //   Something has gnawed the edges of the burial shelves.  Rusted iron rings	-	+
+1798569359	cmd	Astarti	51	40065	dungeon.are	standing	92	0	-	south		Alas, you cannot go that way.	-	-
+1798569360	cmd	Astarti	51	40065	dungeon.are	standing	92	0	-	shove	foe north	A champion Skeletal Warrior resists your efforts to move it.	-	-
+1798569364	refused	Astarti	51	40065	dungeon.are	fighting	90	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798569364	cmd	Astarti	51	40065	dungeon.are	fighting	90	0	fight	trip		You trip an animated vampire and an animated vampire goes down! // Your trip scratches an animated vampire.	-	-
