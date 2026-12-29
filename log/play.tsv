@@ -38021,3 +38021,29 @@
 1798530077	cmd	Astarti	52	40174	dungeon.are	standing	96	0	-	west		A low vaulted crypt //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
 1798530079	cmd	Astarti	52	40171	dungeon.are	standing	96	0	-	south		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
 1798530080	cmd	Astarti	52	40166	dungeon.are	standing	96	0	-	south		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798530082	cmd	Astarti	52	40162	dungeon.are	standing	96	0	-	west		A crooked stair landing //   Rusted iron rings are set into the walls at shoulder height.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798530083	cmd	Astarti	52	40160	dungeon.are	standing	96	0	-	west		The foot of the stair //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  The stair you	-	+
+1798530085	cmd	Astarti	52	40164	dungeon.are	standing	96	0	-	north		A Healing Room //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  This is a healing	-	+
+1798530086	cmd	Astarti	52	40164	dungeon.are	standing	96	0	-	fill	skin spring	Your container is full.	-	-
+1798530087	cmd	Astarti	52	40168	dungeon.are	standing	96	0	-	north		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1798530089	cmd	Astarti	52	40168	dungeon.are	standing	96	0	-	shove	foe south	You shove a champion animated vampire out of the room!	-	-
+1798530093	cmd	Astarti	52	40168	dungeon.are	standing	96	0	-	kill	foe	An Ash Wraith dodges your attack. // An Ash Wraith parries your attack. // Your slash ^^^ DESTROYS ^^^ An Ash Wraith!	-	-
+1798530096	cmd	Astarti	52	40168	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798530102	cmd	Astarti	52	40168	dungeon.are	fighting	96	0	fight	kick		Your kick injures An Ash Wraith.	-	-
+1798530104	cmd	Astarti	52	40168	dungeon.are	fighting	94	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
+1798530107	cmd	Astarti	52	40168	dungeon.are	fighting	94	0	fight	kick		Your kick decimates An Ash Wraith!	-	-
+1798530110	cmd	Astarti	52	40168	dungeon.are	fighting	91	0	fight	kick		Your kick mauls An Ash Wraith.	-	-
+1798530113	cmd	Astarti	52	40168	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798530115	got	Astarti	52	40168	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of An Ash Wraith
+1798530115	got	Astarti	52	40168	dungeon.are	39832	a Plain bracer	armor	52	14060904	autoloot	corpse of An Ash Wraith
+1798530115	coin	Astarti	52	40168	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	415580288
+1798530115	coin	Astarti	52	40168	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	415580390
+1798530118	cmd	Astarti	52	40168	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798530119	cmd	Astarti	52	40168	dungeon.are	standing	91	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 52 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 760 experience, 0 quest points.	-	+
+1798530119	cmd	Astarti	52	40172	dungeon.are	standing	91	0	-	east		A forgotten shrine //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.  A	-	+
+1798530119	cmd	Astarti	52	40172	dungeon.are	standing	91	0	-	east		Alas, you cannot go that way.	-	-
+1798530120	cmd	Astarti	52	40172	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798530122	cmd	Astarti	52	40172	dungeon.are	standing	91	0	-	kill	foe	An Ash Wraith parries your attack. // An Ash Wraith parries your attack. // An Ash Wraith dodges your attack.	-	-
+1798530125	cmd	Astarti	52	40172	dungeon.are	fighting	91	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
+1798530127	cmd	Astarti	52	40172	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798530133	cmd	Astarti	52	40172	dungeon.are	fighting	89	0	fight	kick		Your kick mauls An Ash Wraith.	-	-
