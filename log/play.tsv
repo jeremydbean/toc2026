@@ -31096,3 +31096,25 @@
 1798515116	cmd	Astarti	35	40109	dungeon.are	standing	67	0	-	kill	foe	Gutter Pell dodges your attack. // Gutter Pell parries your attack. // Gutter Pell parries your attack.	-	+
 1798515119	cmd	Astarti	35	40109	dungeon.are	fighting	56	0	fight	dirt		Gutter Pell is blinded by the dirt in its eyes! // Your kicked dirt scratches Gutter Pell.	-	-
 1798515124	cmd	Astarti	35	40109	dungeon.are	fighting	49	0	fight	kick		Your kick misses Gutter Pell.	-	-
+1798515127	cmd	Astarti	35	40109	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798515127	cmd	Astarti	35	40109	dungeon.are	fighting	84	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798515130	skill	Astarti	35	40109	dungeon.are	kick	85	86	success	kick
+1798515130	cmd	Astarti	35	40109	dungeon.are	fighting	100	0	fight	kick		Your kick injures Gutter Pell. // You have become better at kick!	-	-
+1798515133	cmd	Astarti	35	40109	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses Gutter Pell.	-	-
+1798515139	cmd	Astarti	35	40109	dungeon.are	fighting	77	0	fight	kick		Your kick injures Gutter Pell.	-	-
+1798515142	cmd	Astarti	35	40109	dungeon.are	fighting	70	0	fight	kick		Your kick scratches Gutter Pell.	-	-
+1798515144	cmd	Astarti	35	40109	dungeon.are	fighting	70	0	fight	kick		Your kick scratches Gutter Pell.	-	-
+1798515147	cmd	Astarti	35	40109	dungeon.are	fighting	70	0	fight	kick		Your kick scratches Gutter Pell.	-	-
+1798515150	cmd	Astarti	35	40109	dungeon.are	fighting	70	0	fight	dirt		Gutter Pell is blinded by the dirt in its eyes! // Your kicked dirt scratches Gutter Pell.	-	-
+1798515156	cmd	Astarti	35	40109	dungeon.are	fighting	61	0	fight	kick		Your kick scratches Gutter Pell.	-	-
+1798515158	cmd	Astarti	35	40109	dungeon.are	fighting	50	0	fight	kick		Your kick scratches Gutter Pell.	-	-
+1798515161	cmd	Astarti	35	40109	dungeon.are	fighting	50	0	fight	kick		Your kick grazes Gutter Pell.	-	-
+1798515164	cmd	Astarti	35	40109	dungeon.are	fighting	36	0	fight	kick		Your kick scratches Gutter Pell.	-	-
+1798515167	cmd	Astarti	35	40109	dungeon.are	fighting	27	0	fight	dirt		He's already been blinded.	-	-
+1798515168	cmd	Astarti	35	40108	dungeon.are	fighting	27	0	fight	flee		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798515168	cmd	Astarti	35	40108	dungeon.are	standing	27	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (15/21 cleared), 222 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric.	-	+
+1798515169	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1798515172	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'gravecinch belt'	A) Gravecinch, a belt -- Rare, item level 35 (+1 hidden) // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798515174	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'fine flail'	A) a Fine flail -- Common, item level 35 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798515176	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'battleworn lance'	A) a Battleworn lance -- Junk, item level 35 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798515178	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'fine jerkin'	A) a Fine jerkin -- Common, item level 35 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
