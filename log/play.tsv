@@ -56864,3 +56864,58 @@
 1798509676	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	compare	'sound cuff'	A) a Sound cuff -- Common, item level 23 // B) an armband of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
 1798509678	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	compare	'ashward buckler'	A) Ashward, a buckler -- Rare, item level 11 // B) a Grim shield -- Magic, item level 24 (worn) //                        A            B	-	+
 1798509679	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	compare	'stormbrace vambraces'	A) Stormbrace vambraces -- Rare, item level 8 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
+1798509681	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798509681	item	Astarti	27	39800	dungeon.are	39829	a shield of Valhalla	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39823	a robe of Valhalla	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39828	Moth-eaten vambraces	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39833	a Moth-eaten band	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39834	a Plain torc	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39823	a Rusted jerkin	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39823	a Battleworn jerkin	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39828	Plain sleeves	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39823	a Fine robe	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39826	Sturdy boots	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39824	a Fine circlet	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39834	a Rusted pendant	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39830	a Frayed mantle	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39832	a Cracked cuff	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39831	a Rusted sash	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39832	a Keen bracer	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39830	a Plain mantle	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39827	Lucky gauntlets of the Fox	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39829	a Keen kite shield	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39829	a Superior shield of the Bear	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39828	Plain vambraces	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	item	Astarti	27	39800	dungeon.are	39832	a Sound cuff	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	got	Astarti	27	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1798509681	item	Astarti	27	39800	dungeon.are	39820	a Sturdy sabre	type=weapon level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798509681	coin	Astarti	27	39800	dungeon.are	+7257888	other	salvage	-	33657890
+1798509681	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed ruby. // 23 pieces: 7p 25g 78s 88c.	-	-
+1798509681	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	remove	'grim armguards bear'	You stop using Grim armguards of the Bear.	-	-
+1798509681	item	Astarti	27	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798509681	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	socket	'clear ruby' 'grim armguards bear'	Mirabel sets a clear ruby with a few quick turns of her pliers. // Grim armguards of the Bear has 1 socket: //   1) a clear ruby	-	-
+1798509682	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	wear	'grim armguards bear'	You wear Grim armguards of the Bear on your arms.	-	-
+1798509683	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	remove	'superior sabre mahn-tor'	You stop using a Superior sabre of Mahn-Tor.	-	-
+1798509683	item	Astarti	27	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798509683	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	socket	'flawed ruby' 'superior sabre mahn-tor'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // A Superior sabre of Mahn-Tor has 1 socket: //   1) a flawed ruby	-	-
+1798509683	cmd	Astarti	27	39800	dungeon.are	standing	71	0	-	wear	'superior sabre mahn-tor'	You wield a Superior sabre of Mahn-Tor. // You feel quite confident with a Superior sabre of Mahn-Tor.	-	-
+1798509685	state	Astarti	27	39800	dungeon.are	lvl=27 hp=272/384 mana=704/775 mv=240/256 align=0 exp=61629 coin=33657890 bank=0 qp=4001 prac=16 train=4 stash=0/50 remorts=0
+1798509685	cmd	Astarti	27	39800	dungeon.are	standing	70	0	-	score		| Name:      Astarti | Level:         27 | Class:     Warrior | // | Played:    2 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798509685	cmd	Astarti	27	39800	dungeon.are	standing	70	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        76%   // spear               75%  sword               92%  whip                75%  	-	+
+1798509687	cmd	Astarti	27	39800	dungeon.are	standing	70	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509687	area	Astarti	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	573	walkto
+1798509688	rare-seen	Astarti	27	2401	dresden_xmas.are	hermie	98	1096	arrive
+1798509689	rare-passed	Astarti	27	2403	dresden_xmas.are	hermie	98	1096	1	left
+1798509697	cmd	Astarti	27	4411	dresden_xmas.are	standing	70	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              4     	-	+
+1798509698	cmd	Astarti	27	4411	dresden_xmas.are	standing	70	0	-	gain	dodge	Geko the gladiator trains you in the art of dodge.	-	-
+1798509700	cmd	Astarti	27	4411	dresden_xmas.are	standing	70	0	-	practice		bash                79%  berserk             75%  dirt kicking        77%   // dodge                1%  shield block        76%   // You have 16 practice sessions left.	-	-
+1798509701	cmd	Astarti	27	4411	dresden_xmas.are	standing	70	0	-	practice	dodge max	You are now learned at dodge.	-	-
+1798509703	cmd	Astarti	27	4411	dresden_xmas.are	standing	70	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509705	cmd	Astarti	27	4412	dresden_xmas.are	standing	70	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 9 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798509706	cmd	Astarti	27	4412	dresden_xmas.are	standing	70	0	-	practice		disarm              75%  dodge               75%  enhanced damage     80%   // rescue              75%  parry               82%   // You have 9 practice sessions left.	-	-
+1798509708	cmd	Astarti	27	4412	dresden_xmas.are	standing	70	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509712	cmd	Astarti	27	4421	dresden_xmas.are	standing	70	0	-	practice		kick                75%  second attack       76%  fast healing        75%   // danger sense        75%   // You have 9 practice sessions left.	-	-
+1798509714	cmd	Astarti	27	4421	dresden_xmas.are	standing	70	0	-	walkto	vladamir	You set off for Vladamir the veteran (Citadel of War), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509719	cmd	Astarti	27	4468	dresden_xmas.are	standing	70	0	-	practice		door bash           75%  smite               73%   // You have 9 practice sessions left.	-	-
+1798509720	cmd	Astarti	27	4468	dresden_xmas.are	standing	70	0	-	practice	smite max	You are now learned at smite.	-	-
+1798509722	cmd	Astarti	27	4468	dresden_xmas.are	standing	70	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
