@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798551319
+LogO 1798551348
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 50764
+Plyd 50793
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 304 261 25
-MeleeRatio 1546 261
+SkillDamage 275 262 26
+MeleeRatio 1490 262
 Scro 22
 Room 39800
 Dungeon 230 1798551760 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  456 577 886 1050 273 361
+HMV  455 577 888 1050 282 361
 NewGold 77
 NewPlat 1186
-NewCopp 68
+NewCopp 203
 NewSilv 4
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1506
+AchKills 1509
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798551319
+LastOut  1798551348
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4395
-Exp  52022
+Exp  52222
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -268,10 +268,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  25   9   2  19          0          0
-AffD 'bless'  24   9   4  18          0          0
-AffD 'haste'  15  59   2   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  25   8   2  19          0          0
+AffD 'bless'  24   8   4  18          0          0
+AffD 'haste'  15  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -584,7 +584,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 22 0 0
+Val  0 0 21 0 0
 End
 
 #O
@@ -2131,6 +2131,21 @@ ExDe runecharm dresden torc epic provenance~ Runecharm of Dresden, item level 25
 Quality: epic; made for a thief.
 Found by Astarti on floor 1 of The Hollow Between (run 230), 2026-12-29; serial 1798550621000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  26
+Cost 132704
+Cond 100
+Repd 0
+Val  26 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
