@@ -43728,3 +43728,26 @@
 1798542435	cmd	Astarti	8	40190	dungeon.are	standing	87	0	-	wear	'sound band'	You do not have that item.	-	-
 1798542436	cmd	Astarti	8	40190	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798542438	cmd	Astarti	8	40191	dungeon.are	standing	87	0	-	west		A forgotten shrine //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.  A	-	+
+1798542439	cmd	Astarti	8	40191	dungeon.are	standing	87	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798542441	cmd	Astarti	8	40191	dungeon.are	standing	87	0	-	backstab	foe	Your backstab scratches the gang leader. // Your backstab hits the gang leader. // Your backstab scratches the gang leader.	-	-
+1798542446	cmd	Astarti	8	40191	dungeon.are	fighting	87	0	fight	trip		You trip the gang leader and the gang leader goes down! // Your trip scratches the gang leader.	-	-
+1798542448	coin	Astarti	8	40191	dungeon.are	+1	loot	autoloot	corpse of the gang leader	1173998166
+1798542448	coin	Astarti	8	40191	dungeon.are	+12	loot	(violence)	corpse of the gang leader	1173998178
+1798542452	cmd	Astarti	8	40191	dungeon.are	standing	87	0	-	dirt		But you aren't in combat!	-	-
+1798542452	cmd	Astarti	8	40191	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (1/20 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1857 experience, 115 quest points.	-	+
+1798542453	cmd	Astarti	8	40192	dungeon.are	standing	87	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Arrow slits // look out onto nothing but rock and darkness.  This is a healing room.	-	+
+1798542453	cmd	Astarti	8	40193	dungeon.are	standing	87	0	-	west		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1798542454	cmd	Astarti	8	40193	dungeon.are	standing	87	0	-	backstab	foe	Your backstab misses A tomb thief.	-	-
+1798542460	cmd	Astarti	8	40193	dungeon.are	fighting	86	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
+1798542465	cmd	Astarti	8	40193	dungeon.are	fighting	86	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
+1798542471	got	Astarti	8	40193	dungeon.are	39820	a Cracked knife	weapon	8	816	autoloot	corpse of A tomb thief
+1798542471	coin	Astarti	8	40193	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	1173998179
+1798542471	coin	Astarti	8	40193	dungeon.are	+14	loot	dirt	corpse of A tomb thief	1173998193
+1798542471	cmd	Astarti	8	40193	dungeon.are	fighting	85	2	fight	dirt		A tomb thief is blinded by the dirt in its eyes! // Your kicked dirt scratches A tomb thief. // A tomb thief is DEAD!!	-	+
+1798542477	cmd	Astarti	8	40193	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798542477	cmd	Astarti	8	40193	dungeon.are	standing	85	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (2/20 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1957 experience, 115 quest points.	-	+
+1798542478	cmd	Astarti	8	40194	dungeon.are	standing	85	0	-	west		A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.  Tripwires are strung low	-	+
+1798542478	cmd	Astarti	8	40195	dungeon.are	standing	85	0	-	west		You choke and gag on noxious fumes that fill the air. // A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798542479	skill	Astarti	8	40195	dungeon.are	dagger	86	87	success	backstab
+1798542479	cmd	Astarti	8	40195	dungeon.are	standing	85	0	-	backstab	foe	Your backstab scratches a champion pitbull. // You have become better at dagger! // Your backstab scratches a champion pitbull.	-	+
+1798542485	cmd	Astarti	8	40195	dungeon.are	fighting	84	0	fight	trip		You trip a champion pitbull and a champion pitbull goes down! // Your trip grazes a champion pitbull.	-	-
