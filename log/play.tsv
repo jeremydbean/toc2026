@@ -38284,3 +38284,19 @@
 1798530565	cmd	Astarti	52	40197	dungeon.are	standing	77	0	-	east		A bone-lined gallery //   A lid lies broken beside an open coffin, and the coffin is empty.  The // air is cold and smells of wet stone and old incense.	-	+
 1798530565	cmd	Astarti	52	40197	dungeon.are	standing	77	0	-	kill	foe	An Ash Wraith parries your attack. // Your slash === OBLITERATES === An Ash Wraith! // An Ash Wraith parries your attack.	-	+
 1798530568	cmd	Astarti	52	40197	dungeon.are	fighting	74	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798530574	cmd	Astarti	52	40197	dungeon.are	fighting	74	0	fight	kick		Your kick grazes An Ash Wraith.	-	-
+1798530574	coin	Astarti	52	40197	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	499941904
+1798530574	coin	Astarti	52	40197	dungeon.are	+98	loot	(violence)	corpse of An Ash Wraith	499942002
+1798530577	cmd	Astarti	52	40197	dungeon.are	standing	74	0	-	kick		You aren't fighting anyone.	-	-
+1798530577	cmd	Astarti	52	40197	dungeon.are	standing	74	0	-	dungeon		Ossuary of the Drowned Kings, floor 2 of 4 at level 52 (5/17 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2736 experience, 16 quest points.	-	+
+1798530577	cmd	Astarti	52	40199	dungeon.are	standing	74	0	-	east		A crooked stair landing //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.	-	+
+1798530577	cmd	Astarti	52	40199	dungeon.are	standing	74	0	-	east		Alas, you cannot go that way.	-	-
+1798530578	cmd	Astarti	52	40199	dungeon.are	standing	74	0	-	shove	foe west	Aggresive monsters can't be shoved around.	-	-
+1798530580	cmd	Astarti	52	40199	dungeon.are	standing	74	0	-	kill	foe	Your slash <<< ERADICATES >>> Sexton Mordaunt! // Your slash MANGLES Sexton Mordaunt! // Your slash ^^^ DESTROYS ^^^ Sexton Mordaunt!	-	-
+1798530583	cmd	Astarti	52	40199	dungeon.are	fighting	74	0	fight	kick		Your kick hits Sexton Mordaunt.	-	-
+1798530586	cmd	Astarti	52	40199	dungeon.are	fighting	74	0	fight	dirt		Your kicked dirt misses Sexton Mordaunt.	-	-
+1798530591	cmd	Astarti	52	40199	dungeon.are	fighting	74	0	fight	kick		Your kick mauls Sexton Mordaunt.	-	-
+1798530594	cmd	Astarti	52	40199	dungeon.are	fighting	74	0	fight	kick		Your kick grazes Sexton Mordaunt.	-	-
+1798530597	cmd	Astarti	52	40199	dungeon.are	fighting	69	0	fight	kick		Your kick DISEMBOWELS Sexton Mordaunt!	-	-
+1798530600	cmd	Astarti	52	40199	dungeon.are	fighting	69	0	fight	kick		Your kick scratches Sexton Mordaunt.	-	-
+1798530602	cmd	Astarti	52	40199	dungeon.are	fighting	69	0	fight	dirt		Sexton Mordaunt is blinded by the dirt in its eyes! // Your kicked dirt scratches Sexton Mordaunt.	-	-
