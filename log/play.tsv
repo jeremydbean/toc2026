@@ -36011,3 +36011,22 @@
 1798525642	cmd	Astarti	50	40240	dungeon.are	standing	74	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 50 (11/18 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1418 experience, 110 quest points.	-	+
 1798525642	cmd	Astarti	50	40241	dungeon.are	standing	74	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. // A tunnel furred with mould	-	+
 1798525643	cmd	Astarti	50	40241	dungeon.are	standing	73	0	-	west		Alas, you cannot go that way.	-	-
+1798525644	cmd	Astarti	50	40241	dungeon.are	standing	73	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Black Troll! // Your slash DISEMBOWELS a Black Troll! // Your slash *** DEVASTATES *** a Black Troll!	-	+
+1798525647	cmd	Astarti	50	40241	dungeon.are	fighting	73	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798525649	cmd	Astarti	50	40241	dungeon.are	fighting	86	0	fight	kick		Your kick mauls a Black Troll.	-	-
+1798525652	cmd	Astarti	50	40241	dungeon.are	fighting	86	0	fight	dirt		A Black Troll is blinded by the dirt in its eyes! // Your kicked dirt scratches a Black Troll.	-	-
+1798525658	cmd	Astarti	50	40241	dungeon.are	fighting	86	0	fight	kick		Your kick wounds a Black Troll.	-	-
+1798525661	skill	Astarti	50	40241	dungeon.are	kick	99	100	success	kick
+1798525661	cmd	Astarti	50	40241	dungeon.are	fighting	86	0	fight	kick		Your kick scratches a Black Troll. // You have become better at kick!	-	-
+1798525661	got	Astarti	50	40241	dungeon.are	39832	a Frayed bracer	armor	50	13520100	autoloot	corpse of a Black Troll
+1798525661	coin	Astarti	50	40241	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	147777060
+1798525661	coin	Astarti	50	40241	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	147777152
+1798525664	cmd	Astarti	50	40241	dungeon.are	standing	86	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 50 (12/18 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1418 experience, 110 quest points.	-	+
+1798525664	cmd	Astarti	50	40242	dungeon.are	standing	86	0	-	south		A spore-choked shaft going down //   Something has been dragged through here, leaving a trail of crushed caps. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798525664	cmd	Astarti	50	40242	dungeon.are	standing	86	0	-	kill	foe	Edda the Grim parries your attack. // Your slash ^^^ DESTROYS ^^^ Edda the Grim! // Edda the Grim dodges your attack.	-	+
+1798525667	cmd	Astarti	50	40242	dungeon.are	fighting	86	0	fight	kick		Your kick injures Edda the Grim.	-	-
+1798525670	cmd	Astarti	50	40242	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses Edda the Grim.	-	-
+1798525675	cmd	Astarti	50	40242	dungeon.are	fighting	86	0	fight	kick		Your kick scratches Edda the Grim.	-	-
+1798525678	cmd	Astarti	50	40242	dungeon.are	fighting	86	0	fight	kick		Your kick mauls Edda the Grim.	-	-
+1798525681	cmd	Astarti	50	40242	dungeon.are	fighting	86	0	fight	kick		Your kick hits Edda the Grim.	-	-
+1798525684	cmd	Astarti	50	40242	dungeon.are	fighting	82	0	fight	kick		Your kick scratches Edda the Grim.	-	-
