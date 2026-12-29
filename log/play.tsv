@@ -49389,3 +49389,26 @@
 1798554718	cmd	Astarti	33	40235	dungeon.are	standing	86	0	-	east		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Faint, dying stars // drift past far below, too slow to watch.  A faint draught stirs along one	-	+
 1798554719	cmd	Astarti	33	40235	dungeon.are	standing	86	0	-	backstab	foe	Your backstab *** DEVASTATES *** The guardian! // Your backstab === OBLITERATES === The guardian! // Your backstab ^^^ DESTROYS ^^^ The guardian!	-	-
 1798554725	cmd	Astarti	33	40235	dungeon.are	fighting	86	0	fight	trip		You trip The guardian and The guardian goes down! // Your trip scratches The guardian.	-	-
+1798554725	got	Astarti	33	40235	dungeon.are	39837	a strong mana draught	potion	33	252549	autoloot	corpse of The guardian
+1798554725	coin	Astarti	33	40235	dungeon.are	+1	loot	autoloot	corpse of The guardian	1209847558
+1798554725	coin	Astarti	33	40235	dungeon.are	+60	loot	(violence)	corpse of The guardian	1209847618
+1798554730	cmd	Astarti	33	40235	dungeon.are	standing	86	0	-	dirt		But you aren't in combat!	-	-
+1798554731	cmd	Astarti	33	40235	dungeon.are	standing	86	0	-	dungeon		The Rift Below, floor 3 of 4 at level 33 (2/24 cleared), 226 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798554731	cmd	Astarti	33	40240	dungeon.are	standing	86	0	-	east		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798554731	cmd	Astarti	33	40240	dungeon.are	standing	86	0	-	east		Alas, you cannot go that way.	-	-
+1798554732	skill	Astarti	33	40240	dungeon.are	backstab	82	84	mistake	backstab
+1798554732	cmd	Astarti	33	40240	dungeon.are	standing	86	0	-	backstab	foe	You learn from your mistakes, and your backstab skill improves. // Your backstab misses a damned soul.	-	-
+1798554738	cmd	Astarti	33	40240	dungeon.are	fighting	81	0	fight	trip		You trip a damned soul and a damned soul goes down! // Your trip scratches a damned soul.	-	-
+1798554744	cmd	Astarti	33	40240	dungeon.are	fighting	77	0	fight	dirt		A damned soul is blinded by the dirt in its eyes! // Your kicked dirt scratches a damned soul.	-	-
+1798554749	cmd	Astarti	33	40240	dungeon.are	fighting	75	0	fight	trip		You trip a damned soul and a damned soul goes down! // Your trip scratches a damned soul.	-	-
+1798554755	cmd	Astarti	33	40240	dungeon.are	fighting	73	0	fight	trip		Your trip misses a damned soul.	-	-
+1798554755	got	Astarti	33	40240	dungeon.are	39824	a Moth-eaten circlet	armor	33	505098	autoloot	corpse of a damned soul
+1798554755	coin	Astarti	33	40240	dungeon.are	+1	loot	autoloot	corpse of a damned soul	1209847619
+1798554755	coin	Astarti	33	40240	dungeon.are	+62	loot	(violence)	corpse of a damned soul	1209847681
+1798554759	cmd	Astarti	33	40240	dungeon.are	standing	72	0	-	trip		But you aren't fighting anyone!	-	-
+1798554759	cmd	Astarti	33	40240	dungeon.are	standing	72	0	-	dungeon		The Rift Below, floor 3 of 4 at level 33 (3/24 cleared), 226 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798554759	cmd	Astarti	33	40242	dungeon.are	standing	72	0	-	north		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost // trace patterns no hand made on every surface.	-	+
+1798554760	cmd	Astarti	33	40242	dungeon.are	standing	72	0	-	north		Alas, you cannot go that way.	-	-
+1798554761	cmd	Astarti	33	40242	dungeon.are	standing	72	0	-	shove	foe south	A Death Knight resists your efforts to move it.	-	-
+1798554765	refused	Astarti	33	40242	dungeon.are	fighting	72	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554765	cmd	Astarti	33	40242	dungeon.are	fighting	72	0	fight	trip		You trip A Death Knight and A Death Knight goes down! // Your trip scratches A Death Knight.	-	-
