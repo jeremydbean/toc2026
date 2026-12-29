@@ -55153,3 +55153,49 @@
 1798506895	cmd	Astarti	18	40179	dungeon.are	fighting	70	0	fight	bash		You SLAM into Krull the Vigilant, and send it flying! // Your bash hits Krull the Vigilant.	-	-
 1798506897	laid	-	0	0	-	1154	component	71	a goblin's finger	8712	kerofk.are	scatter
 1798506900	cmd	Astarti	18	40179	dungeon.are	fighting	72	0	fight	bash		You SLAM into Krull the Vigilant, and send it flying! // Your bash scratches Krull the Vigilant.	-	-
+1798506906	cmd	Astarti	18	40179	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses Krull the Vigilant.	-	-
+1798506910	got	Astarti	18	40179	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Krull the Vigilant
+1798506910	got	Astarti	18	40179	dungeon.are	39826	Stout sandals of Branani	armor	18	183744	autoloot	corpse of Krull the Vigilant
+1798506910	coin	Astarti	18	40179	dungeon.are	+1	loot	autoloot	corpse of Krull the Vigilant	9608749
+1798506910	coin	Astarti	18	40179	dungeon.are	+34	loot	(violence)	corpse of Krull the Vigilant	9608783
+1798506912	cmd	Astarti	18	40179	dungeon.are	standing	71	0	-	bash		But you aren't fighting anyone!	-	-
+1798506912	cmd	Astarti	18	40179	dungeon.are	standing	71	0	-	bash		But you aren't fighting anyone!	-	-
+1798506912	cmd	Astarti	18	40179	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 17 (9/18 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +0.5 levels (cap 0), 1105 experience, 91 quest points.	-	+
+1798506913	cmd	Astarti	18	40190	dungeon.are	standing	71	0	-	down		Found for you: Sound sleeves. // Not an upgrade: -8% damage per round over Stormbrace vambraces. // Found for you: Moth-eaten vambraces.	-	+
+1798506914	cmd	Astarti	18	40190	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798506915	cmd	Astarti	18	40191	dungeon.are	standing	71	0	-	east		A furnace-hot vault //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1798506917	cmd	Astarti	18	40191	dungeon.are	standing	71	0	-	kill	foe	Your slash grazes a fire newt priest. // Your slash injures a fire newt priest. // Your slash injures a fire newt priest.	-	-
+1798506919	cmd	Astarti	18	40191	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses a fire newt priest.	-	-
+1798506922	got	Astarti	18	40191	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a fire newt priest
+1798506922	coin	Astarti	18	40191	dungeon.are	+1	loot	autoloot	corpse of a fire newt priest	9608784
+1798506922	coin	Astarti	18	40191	dungeon.are	+28	loot	(violence)	corpse of a fire newt priest	9608812
+1798506925	cmd	Astarti	18	40191	dungeon.are	standing	71	0	-	bash		But you aren't fighting anyone!	-	-
+1798506925	cmd	Astarti	18	40191	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 18 (1/17 cleared), 234 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1798506926	cmd	Astarti	18	40194	dungeon.are	standing	71	0	-	east		A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses // dimly through cracks in the rock.  Vents in the floor hiss with scalding	-	+
+1798506926	cmd	Astarti	18	40194	dungeon.are	standing	70	0	-	east		Alas, you cannot go that way.	-	-
+1798506927	cmd	Astarti	18	39800	dungeon.are	standing	70	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1798506930	cmd	Astarti	18	39800	dungeon.are	standing	70	0	-	compare	'stout sandals branani'	A) Stout sandals of Branani -- Magic, item level 18 // B) Plain sandals -- Common, item level 13 (worn) //                        A            B	-	+
+1798506931	cmd	Astarti	18	39800	dungeon.are	standing	70	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798506932	item	Astarti	18	39800	dungeon.are	39826	Stout sandals of Branani	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506932	item	Astarti	18	39800	dungeon.are	39831	a Sturdy belt	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506932	coin	Astarti	18	39800	dungeon.are	+270512	other	salvage	-	9879324
+1798506932	cmd	Astarti	18	39800	dungeon.are	standing	70	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 27g 5s 12c.	-	-
+1798506933	cmd	Astarti	18	39800	dungeon.are	standing	70	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798506933	area	Astarti	18	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	376	walkto
+1798506939	coin	Astarti	18	4208	dresden_xmas.are	-750000	spent	heal	-	9129324
+1798506939	cmd	Astarti	18	4208	dresden_xmas.are	standing	70	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798506943	cmd	Astarti	18	4207	dresden_xmas.are	standing	70	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798506944	cmd	Astarti	18	4202	dresden_xmas.are	standing	70	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798506945	cmd	Astarti	18	4201	dresden_xmas.are	standing	70	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798506947	cmd	Astarti	18	2427	dresden_xmas.are	standing	70	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798506948	cmd	Astarti	18	2404	dresden_xmas.are	standing	70	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798506949	cmd	Astarti	18	2401	dresden_xmas.are	standing	70	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798506950	cmd	Astarti	18	4649	dresden_xmas.are	standing	70	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798506952	area	Astarti	18	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798506952	cmd	Astarti	18	39800	dungeon.are	standing	70	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798506953	cmd	Astarti	18	40194	dungeon.are	standing	70	0	-	dungeon	return	You step back through your portal. // A smoking corridor //   Embers drift past on a hot wind from somewhere deeper.  Red light pulses	-	+
+1798506954	laid	-	0	0	-	1173	herb	50	a head of cabbage	25281	mushroom.are	scatter
+1798506954	laid	-	0	0	-	1174	component	83	a vial of thessalhydra venom	4214	dresden_xmas.are	scatter
+1798506956	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798506957	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	kill	foe	A fire newt sergeant parries your attack. // Your slash decimates a fire newt sergeant! // Your slash injures a fire newt sergeant.	-	-
+1798506958	skill	Astarti	18	40194	dungeon.are	axe	76	77	success	(violence)
