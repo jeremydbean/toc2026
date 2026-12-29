@@ -43661,3 +43661,35 @@
 1798542293	cmd	Astarti	7	40182	dungeon.are	standing	97	0	-	backstab	foe	You have become better at dagger! // Your backstab scratches A dog faced warrior. // Your backstab scratches A dog faced warrior.	-	+
 1798542294	item	Astarti	7	40182	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798542299	cmd	Astarti	7	40182	dungeon.are	fighting	98	0	fight	trip		Your trip misses A dog faced warrior.	-	-
+1798542303	cmd	Astarti	7	40182	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses A dog faced warrior.	-	-
+1798542304	coin	Astarti	7	40182	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	1173998103
+1798542304	coin	Astarti	7	40182	dungeon.are	+12	loot	(violence)	corpse of A dog faced warrior	1173998115
+1798542308	cmd	Astarti	7	40182	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798542309	cmd	Astarti	7	40182	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (12/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1209 experience, 0 quest points.	-	+
+1798542309	cmd	Astarti	7	40181	dungeon.are	standing	97	0	-	west		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1798542309	cmd	Astarti	7	40180	dungeon.are	standing	97	0	-	west		A guardroom //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798542311	cmd	Astarti	7	40179	dungeon.are	standing	97	0	-	south		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542312	cmd	Astarti	7	40178	dungeon.are	standing	97	0	-	south		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798542313	cmd	Astarti	7	40178	dungeon.are	standing	97	0	-	kill	foe	Your stab misses A dog faced warrior. // Your stab scratches A dog faced warrior. // Your stab scratches A dog faced warrior.	-	-
+1798542316	cmd	Astarti	7	40178	dungeon.are	fighting	97	0	fight	trip		Your trip misses A dog faced warrior.	-	-
+1798542316	coin	Astarti	7	40178	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	1173998116
+1798542316	coin	Astarti	7	40178	dungeon.are	+6	loot	(violence)	corpse of A dog faced warrior	1173998122
+1798542320	cmd	Astarti	7	40178	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (13/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1309 experience, 0 quest points.	-	+
+1798542320	got	Astarti	7	40178	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798542320	cmd	Astarti	7	40178	dungeon.are	standing	97	0	-	get	key	You get a tarnished vault key.	-	-
+1798542321	cmd	Astarti	7	40177	dungeon.are	standing	97	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798542321	cmd	Astarti	7	40177	dungeon.are	standing	97	0	-	east		The goblin lieutenant lunges into your path before you can get away! // You dodge the goblin lieutenant's attack.	-	-
+1798542322	cmd	Astarti	7	40177	dungeon.are	fighting	97	0	fight	trip		Your trip misses the goblin lieutenant.	-	-
+1798542326	cmd	Astarti	7	40177	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses the goblin lieutenant.	-	-
+1798542332	cmd	Astarti	7	40177	dungeon.are	fighting	94	0	fight	trip		You trip the goblin lieutenant and the goblin lieutenant goes down! // Your trip scratches the goblin lieutenant.	-	-
+1798542337	got	Astarti	7	40177	dungeon.are	39824	a Fine coif	armor	7	714	autoloot	corpse of the goblin lieutenant
+1798542337	got	Astarti	7	40177	dungeon.are	39837	a pale mana draught	potion	7	357	autoloot	corpse of the goblin lieutenant
+1798542337	coin	Astarti	7	40177	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	1173998123
+1798542337	coin	Astarti	7	40177	dungeon.are	+14	loot	(violence)	corpse of the goblin lieutenant	1173998137
+1798542337	cmd	Astarti	7	40177	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798542338	cmd	Astarti	7	40177	dungeon.are	standing	94	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (14/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1412 experience, 0 quest points.	-	+
+1798542339	cmd	Astarti	7	40177	dungeon.are	standing	94	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798542342	cmd	Astarti	7	40176	dungeon.are	standing	94	0	-	east		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798542343	cmd	Astarti	7	40176	dungeon.are	standing	94	0	-	kill	foe	Your stab scratches A tomb thief. // Your stab misses A tomb thief. // A tomb thief dodges your attack.	-	-
+1798542346	cmd	Astarti	7	40176	dungeon.are	fighting	94	0	fight	trip		Your trip misses A tomb thief.	-	-
+1798542350	cmd	Astarti	7	40176	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses A tomb thief.	-	-
