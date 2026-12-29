@@ -54985,3 +54985,20 @@
 1798571764	cmd	Astarti	52	40102	dungeon.are	standing	90	0	-	open	south	Ok.	-	-
 1798571764	cmd	Astarti	52	40103	dungeon.are	standing	90	0	-	south		A sealed burial vault //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.  An	-	+
 1798571765	cmd	Astarti	52	40103	dungeon.are	standing	90	0	-	unlock	chest	*Click*	-	-
+1798571765	cmd	Astarti	52	40103	dungeon.are	standing	90	0	-	open	chest	Ok.	-	-
+1798571766	got	Astarti	52	40103	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	get	an iron-bound chest
+1798571766	got	Astarti	52	40103	dungeon.are	39832	a Warding armband of the Hawk	armor	51	27581004	get	an iron-bound chest
+1798571766	coin	Astarti	52	40103	dungeon.are	+41370000	loot	get	an iron-bound chest	1330661496
+1798571766	cmd	Astarti	52	40103	dungeon.are	standing	90	0	-	get	all chest	You get a flawless amethyst from an iron-bound chest. // You get a Warding armband of the Hawk from an iron-bound chest. // About the same as Ravencuff, a bracer.	-	+
+1798571767	cmd	Astarti	52	40102	dungeon.are	standing	90	0	-	north		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798571768	cmd	Astarti	52	40101	dungeon.are	standing	90	0	-	north		A hall of stone coffins //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798571769	cmd	Astarti	52	40104	dungeon.are	standing	90	0	-	north		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798571771	cmd	Astarti	52	40105	dungeon.are	standing	90	0	-	north		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1798571772	cmd	Astarti	52	40106	dungeon.are	standing	90	0	-	north		A hall of stone coffins //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798571773	cmd	Astarti	52	40107	dungeon.are	standing	91	0	-	east		A row of empty niches //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1798571774	cmd	Astarti	52	40108	dungeon.are	standing	91	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798571776	cmd	Astarti	52	40109	dungeon.are	standing	91	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798571777	cmd	Astarti	52	40110	dungeon.are	standing	91	0	-	east		An antechamber of black stone //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.  A great	-	+
+1798571778	cmd	Astarti	52	40111	dungeon.are	standing	91	0	-	east		The burial throne //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.  A throne	-	+
+1798571779	cmd	Astarti	52	40111	dungeon.are	standing	91	0	-	backstab	dunmarrow	Your backstab <<< ERADICATES >>> Dunmarrow the Unburied! // Your backstab does UNSPEAKABLE things to Dunmarrow the Unburied! // Your backstab >>> ANNIHILATES <<< Dunmarrow the Unburied!	-	-
+1798571780	skill	Astarti	52	40111	dungeon.are	parry	92	93	success	(violence)
