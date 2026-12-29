@@ -50372,3 +50372,15 @@
 1798557018	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (5/17 cleared), 222 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798557019	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	north		A forgotten shrine //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1798557020	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798557021	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	backstab	foe	Your backstab === OBLITERATES === The angry pirate! // Your backstab ^^^ DESTROYS ^^^ The angry pirate! // Your backstab === OBLITERATES === The angry pirate!	-	-
+1798557027	cmd	Astarti	37	40050	dungeon.are	fighting	82	0	fight	trip		You trip The angry pirate and The angry pirate goes down! // Your trip scratches The angry pirate.	-	-
+1798557029	coin	Astarti	37	40050	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	1225271976
+1798557029	coin	Astarti	37	40050	dungeon.are	+68	loot	(violence)	corpse of The angry pirate	1225272044
+1798557033	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798557033	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798557033	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (6/17 cleared), 222 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798557034	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	south		A barracks of filthy cots //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798557034	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	south		Alas, you cannot go that way.	-	-
+1798557035	cmd	Astarti	37	40038	dungeon.are	standing	82	0	-	west		A cellar of stolen crates //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798557036	cmd	Astarti	37	40039	dungeon.are	standing	82	0	-	west		A smugglers' stair going down //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.  A	-	+
+1798557037	cmd	Astarti	37	40039	dungeon.are	standing	82	0	-	backstab	foe	Your backstab devastates Torvin the Cruel! // Your backstab ^^^ DESTROYS ^^^ Torvin the Cruel! // Your backstab === OBLITERATES === Torvin the Cruel!	-	-
