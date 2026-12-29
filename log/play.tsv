@@ -41078,3 +41078,22 @@
 1798537363	cmd	Astarti	53	40270	dungeon.are	fighting	61	0	fight	dirt		He's already been blinded.	-	-
 1798537367	cmd	Astarti	53	40270	dungeon.are	fighting	61	0	fight	kick		Your kick hits Sereth Unmade the Last Astronomer.	-	-
 1798537370	cmd	Astarti	53	40270	dungeon.are	fighting	57	0	fight	kick		Your kick decimates Sereth Unmade the Last Astronomer!	-	-
+1798537373	cmd	Astarti	53	40270	dungeon.are	fighting	57	0	fight	kick		Your kick grazes Sereth Unmade the Last Astronomer.	-	-
+1798537376	got	Astarti	53	40270	dungeon.are	39831	Nightbinding, a belt	armor	53	57325224	autoloot	corpse of Sereth Unmade the Last Astronomer
+1798537376	got	Astarti	53	40270	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Sereth Unmade the Last Astronomer
+1798537376	coin	Astarti	53	40270	dungeon.are	+2	loot	autoloot	corpse of Sereth Unmade the Last Astronomer	680782530
+1798537376	coin	Astarti	53	40270	dungeon.are	+106	loot	(violence)	corpse of Sereth Unmade the Last Astronomer	680782636
+1798537376	cmd	Astarti	53	40270	dungeon.are	standing	57	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 53 (10/20 cleared), 209 min left. // This run: +0.4 levels (cap 0), 7277 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798537377	cmd	Astarti	53	40270	dungeon.are	standing	57	0	-	wear	'nightbinding belt'	You stop using a girdle of Draga. // You wear Nightbinding, a belt about your waist.	-	-
+1798537377	cmd	Astarti	53	40270	dungeon.are	standing	57	0	-	wear	'nightbinding belt'	You do not have that item.	-	-
+1798537377	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	dungeon
+1798537377	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798537377	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=50 cond=100 inside=0	dungeon
+1798537377	item	Astarti	53	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=27 cond=100 inside=0	dungeon
+1798537377	cmd	Astarti	53	39800	dungeon.are	standing	57	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798537377	cmd	Astarti	53	39800	dungeon.are	standing	57	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798537382	cmd	Astarti	53	39800	dungeon.are	standing	57	0	-	compare	'sleeves hawk'	A) sleeves of the Hawk -- Magic, item level 53 // B) Grim sleeves -- Magic, item level 51 (worn) //                        A            B	-	+
+1798537383	cmd	Astarti	53	39800	dungeon.are	standing	57	0	-	compare	'frayed leggings'	A) Frayed leggings -- Junk, item level 53 // B) Doomguard legguards -- Rare, item level 41 (worn) //                        A            B	-	+
+1798537385	cmd	Astarti	53	39800	dungeon.are	standing	57	0	-	compare	'keen boots oak'	A) Keen boots of the Oak -- Magic, item level 53 // B) Mirestride sabatons -- Rare, item level 22 (worn) //                        A            B	-	+
+1798537387	cmd	Astarti	53	39800	dungeon.are	standing	57	0	-	compare	'frayed helm'	A) a Frayed helm -- Junk, item level 53 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798537389	cmd	Astarti	53	39800	dungeon.are	standing	57	0	-	compare	'sturdy lance'	A) a Sturdy lance -- Common, item level 53 // B) a Champion's shortsword -- Magic, item level 53 (worn) //                        A            B	-	+
