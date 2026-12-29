@@ -40733,3 +40733,13 @@
 1798536613	got	Astarti	53	40232	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Night Gaunt
 1798536613	coin	Astarti	53	40232	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	680780344
 1798536613	coin	Astarti	53	40232	dungeon.are	+104	loot	(violence)	corpse of A Night Gaunt	680780448
+1798536618	cmd	Astarti	53	40232	dungeon.are	standing	53	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (10/22 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3779 experience, 38 quest points.	-	+
+1798536618	item	Astarti	53	40232	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798536618	cmd	Astarti	53	40232	dungeon.are	standing	53	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1798536618	cmd	Astarti	53	40232	dungeon.are	standing	57	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798536618	cmd	Astarti	53	40232	dungeon.are	standing	57	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798536619	cmd	Astarti	53	40233	dungeon.are	standing	99	0	-	east		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1798536620	cmd	Astarti	53	40233	dungeon.are	standing	99	0	-	kill	foe	A towering, black scaled demon dodges your attack. // A towering, black scaled demon dodges your attack. // A towering, black scaled demon dodges your attack.	-	+
+1798536623	cmd	Astarti	53	40233	dungeon.are	fighting	99	0	fight	kick		Your kick wounds A towering, black scaled demon.	-	-
+1798536626	cmd	Astarti	53	40233	dungeon.are	fighting	99	0	fight	kick		Your kick scratches A towering, black scaled demon.	-	-
+1798536628	cmd	Astarti	53	40233	dungeon.are	fighting	99	0	fight	dirt		Your kicked dirt misses A towering, black scaled demon.	-	-
