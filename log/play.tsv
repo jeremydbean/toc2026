@@ -43539,3 +43539,20 @@
 1798542089	cmd	Astarti	7	40160	dungeon.are	standing	95	11	-	dungeon	start	Found for you: a Champion's belt. // About the same as a Plain sash. // Found for you: Frayed legguards.	-	+
 1798542092	cmd	Astarti	7	40160	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798542094	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	west		A cramped holding cell //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798542095	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	backstab	foe	Your backstab scratches a champion warrior. // Your backstab grazes a champion warrior. // Your backstab scratches a champion warrior.	-	-
+1798542101	cmd	Astarti	7	40161	dungeon.are	fighting	95	0	fight	trip		You trip a champion warrior and a champion warrior goes down! // Your trip scratches a champion warrior.	-	-
+1798542107	cmd	Astarti	7	40161	dungeon.are	fighting	95	0	fight	dirt		A champion warrior is blinded by the dirt in its eyes! // Your kicked dirt scratches a champion warrior.	-	-
+1798542112	got	Astarti	7	40161	dungeon.are	39826	Grim boots	armor	7	1428	autoloot	corpse of a champion warrior
+1798542112	coin	Astarti	7	40161	dungeon.are	+1	loot	autoloot	corpse of a champion warrior	1174747976
+1798542112	coin	Astarti	7	40161	dungeon.are	+10	loot	(violence)	corpse of a champion warrior	1174747986
+1798542113	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798542113	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798542113	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798542113	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	wear	'grim boots'	You stop using Rusted sabatons. // You wear Grim boots on your feet.	-	-
+1798542114	cmd	Astarti	7	40161	dungeon.are	standing	95	0	-	wear	'grim boots'	You do not have that item.	-	-
+1798542114	coin	Astarti	7	40161	dungeon.are	+1	loot	autoloot	corpse of the thief	1174747987
+1798542114	coin	Astarti	7	40161	dungeon.are	+6	loot	backstab	corpse of the thief	1174747993
+1798542114	cmd	Astarti	7	40161	dungeon.are	standing	95	1	-	backstab	foe	Your backstab grazes the thief. // Your backstab hits the thief. // The thief is DEAD!!	-	+
+1798542116	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	north		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798542117	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses A tomb thief.	-	-
+1798542123	cmd	Astarti	7	40162	dungeon.are	fighting	95	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
