@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798584454
+LogO 1798584523
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 83899
+Plyd 83968
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,11 +62,11 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 340 934 54
-MeleeRatio 1750 934
+SkillDamage 341 937 54
+MeleeRatio 1733 937
 Scro 22
 Room 39800
-Dungeon 242 1798584968 20816 1105 459
+Dungeon 242 1798584968 20816 1132 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 4
 DMastery void 8
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 4
 DMastery forge 1
 DMastery crypt 3
-HMV  644 1145 2094 2094 558 558
+HMV  996 1145 2094 2094 558 558
 NewGold 8825
 NewPlat 2423
-NewCopp 3548
+NewCopp 3875
 NewSilv 169
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2262
+AchKills 2265
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -162,7 +162,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 45
 AchCount dungeon-runs 40
-AchCount dungeon-floors 76
+AchCount dungeon-floors 77
 AchCount dungeon-bosses 40
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 4
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798584454
+LastOut  1798584523
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,8 +183,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2749
-Exp  156759
+QuestPnts 2762
+Exp  157630
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -275,47 +275,47 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  54   8   4  19          0          0
-AffD 'bless'  53   8   7  18          0          0
-AffD 'empower'  43   1  50  16          0          0
-AffD 'empower'  41   1 -100  17          0          0
-AffD 'empower'  46   1  20  19          0          0
-AffD 'empower'  48   1  20  18          0          0
-AffD 'empower'  48   1  15   5          0          0
-AffD 'empower'  50   1  11   2          0          0
-AffD 'empower'  46   1  15   4          0          0
-AffD 'empower'  43   1  15   3          0          0
-AffD 'giant strength'  50   1  15   1          0          0
-AffD 'divine protection'  48   1   0   0          0       4096
-AffD 'fire shield'  48   1   0   0          0          8
-AffD 'protection evil'  50   1   0   0       8192          0
-AffD 'pass door'  48   1   0   0    1048576          0
-AffD 'fly'  49   1   0   0     524288          0
-AffD 'haste'  48  56   4   2    2097152          0
-AffD 'sanctuary'  49  56   0   0        128          0
-AffD 'empower'  48   1   0   0          0          0
-AffD 'shroud'  64   1 -35  17          0          0
-AffD 'power gloves'  64   1  42  19          0          0
-AffD 'detect evil'  63   1   0   0          4          0
-AffD 'detect good'  63   1   0   0          0          2
-AffD 'detect magic'  65   1   0   0         16          0
-AffD 'detect hidden'  67   1   0   0         32          0
-AffD 'detect invis'  65   1   0   0          8          0
-AffD 'infravision'  64   1   0   0        512          0
-AffD 'frenzy'  62   1 110  17          0          0
-AffD 'frenzy'  66   1  11  19          0          0
-AffD 'frenzy'  61   1  11  18          0          0
-AffD 'giant strength'  59   1   4   1          0          0
-AffD 'divine protection'  67   1   0   0          0       4096
-AffD 'fire shield'  66   1   0   0          0          8
-AffD 'protection evil'  67   1   0   0       8192          0
-AffD 'pass door'  64   1   0   0    1048576          0
-AffD 'stone skin'  66   1 -40  17          0          0
-AffD 'shield'  64   1 -20  17          0          0
-AffD 'armor'  59   1 -20  17          0          0
-AffD 'haste'   0  56   4   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  54   7   4  19          0          0
+AffD 'bless'  53   7   7  18          0          0
+AffD 'empower'  43   0  50  16          0          0
+AffD 'empower'  41   0 -100  17          0          0
+AffD 'empower'  46   0  20  19          0          0
+AffD 'empower'  48   0  20  18          0          0
+AffD 'empower'  48   0  15   5          0          0
+AffD 'empower'  50   0  11   2          0          0
+AffD 'empower'  46   0  15   4          0          0
+AffD 'empower'  43   0  15   3          0          0
+AffD 'giant strength'  50   0  15   1          0          0
+AffD 'divine protection'  48   0   0   0          0       4096
+AffD 'fire shield'  48   0   0   0          0          8
+AffD 'protection evil'  50   0   0   0       8192          0
+AffD 'pass door'  48   0   0   0    1048576          0
+AffD 'fly'  48   0   0   0     524288          0
+AffD 'haste'  48  59   4   2    2097152          0
+AffD 'sanctuary'  48  59   0   0        128          0
+AffD 'empower'  48   0   0   0          0          0
+AffD 'shroud'  64   0 -35  17          0          0
+AffD 'power gloves'  64   0  42  19          0          0
+AffD 'detect evil'  63   0   0   0          4          0
+AffD 'detect good'  63   0   0   0          0          2
+AffD 'detect magic'  64   0   0   0         16          0
+AffD 'detect hidden'  67   0   0   0         32          0
+AffD 'detect invis'  65   0   0   0          8          0
+AffD 'infravision'  64   0   0   0        512          0
+AffD 'frenzy'  62   0 110  17          0          0
+AffD 'frenzy'  66   0  11  19          0          0
+AffD 'frenzy'  61   0  11  18          0          0
+AffD 'giant strength'  59   0   4   1          0          0
+AffD 'divine protection'  67   0   0   0          0       4096
+AffD 'fire shield'  66   0   0   0          0          8
+AffD 'protection evil'  67   0   0   0       8192          0
+AffD 'pass door'  64   0   0   0    1048576          0
+AffD 'stone skin'  66   0 -40  17          0          0
+AffD 'shield'  63   0 -20  17          0          0
+AffD 'armor'  58   0 -20  17          0          0
+AffD 'haste'   0  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -4070,21 +4070,6 @@ ExDe girdle draga magic provenance~ a girdle of Draga, item level 54.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39825
 Nest 0
 Name superior legguards valhalla magic~
@@ -4250,21 +4235,6 @@ ExDe keen gloves breas magic provenance~ Keen gloves of Breas, item level 54.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  54
-Cost 7300854
-Cond 100
-Repd 0
-Val  54 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39826
 Nest 0
 Name plain sabatons common~
@@ -4280,6 +4250,39 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain sabatons common provenance~ Plain sabatons, item level 54.
 Quality: common; made for a thief.
 Found by Astarti on floor 3 of The Hoarfrost Cellars (run 242), 2026-12-29; serial 1798584444000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name frayed signet junk~
+ShD  a Frayed signet~
+Desc A Frayed signet lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed signet junk provenance~ a Frayed signet, item level 54.
+Quality: junk; made for a thief.
+Found by Astarti on floor 3 of The Hoarfrost Cellars (run 242), 2026-12-29; serial 1798584516000.
 ~
 End
 

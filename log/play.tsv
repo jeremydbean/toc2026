@@ -59450,3 +59450,21 @@
 1798584482	cmd	Astarti	54	40244	dungeon.are	standing	95	0	-	south		A frozen stair going down //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.  Steps cut into the	-	+
 1798584482	cmd	Astarti	54	40244	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
 1798584484	cmd	Astarti	54	40244	dungeon.are	standing	95	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Edda the Bloodsworn! // Your backstab does UNSPEAKABLE things to Edda the Bloodsworn! // Your backstab does UNSPEAKABLE things to Edda the Bloodsworn!	-	-
+1798584489	cmd	Astarti	54	40244	dungeon.are	fighting	95	0	fight	trip		You trip Edda the Bloodsworn and Edda the Bloodsworn goes down! // Your trip grazes Edda the Bloodsworn.	-	-
+1798584495	cmd	Astarti	54	40244	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses Edda the Bloodsworn.	-	-
+1798584501	cmd	Astarti	54	40244	dungeon.are	fighting	91	0	fight	trip		You trip Edda the Bloodsworn and Edda the Bloodsworn goes down! // Your trip scratches Edda the Bloodsworn.	-	-
+1798584507	cmd	Astarti	54	40244	dungeon.are	fighting	88	0	fight	trip		You trip Edda the Bloodsworn and Edda the Bloodsworn goes down! // Your trip scratches Edda the Bloodsworn.	-	-
+1798584512	cmd	Astarti	54	40244	dungeon.are	fighting	86	0	fight	trip		You trip Edda the Bloodsworn and Edda the Bloodsworn goes down! // Your trip scratches Edda the Bloodsworn.	-	-
+1798584516	got	Astarti	54	40244	dungeon.are	39833	a Frayed signet	armor	54	14601708	autoloot	corpse of Edda the Bloodsworn
+1798584516	coin	Astarti	54	40244	dungeon.are	+1	loot	autoloot	corpse of Edda the Bloodsworn	2511270667
+1798584516	coin	Astarti	54	40244	dungeon.are	+108	loot	(violence)	corpse of Edda the Bloodsworn	2511270775
+1798584518	cmd	Astarti	54	40244	dungeon.are	standing	86	0	-	dirt		But you aren't in combat!	-	-
+1798584518	cmd	Astarti	54	40244	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798584519	cmd	Astarti	54	40244	dungeon.are	standing	86	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 54 (20/21 cleared), 228 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: g	-	+
+1798584519	cmd	Astarti	54	40250	dungeon.are	standing	86	0	-	down		Found for you: a Cracked band. // Not an upgrade: -6% toughness over Ravencoil, a signet. // Hrimvald the Frozen Jarl waits on this floor: Extra Strong.	-	+
+1798584520	cmd	Astarti	54	40250	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798584522	cmd	Astarti	54	40251	dungeon.are	standing	86	0	-	south		A cave of black ice //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.	-	+
+1798584523	cmd	Astarti	54	40251	dungeon.are	standing	86	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Giant! // Your backstab <<< ERADICATES >>> a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1798584528	coin	Astarti	54	40251	dungeon.are	+1	loot	autoloot	corpse of a Giant	2511270776
+1798584528	coin	Astarti	54	40251	dungeon.are	+104	loot	(violence)	corpse of a Giant	2511270880
+1798584529	cmd	Astarti	54	40251	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
