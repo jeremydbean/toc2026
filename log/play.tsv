@@ -32381,3 +32381,15 @@
 1798518010	cmd	Astarti	39	40001	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1798518012	cmd	Astarti	39	40001	dungeon.are	standing	67	0	-	kill	foe	Your slash misses a giant eel. // Your slash mauls a giant eel. // A giant eel dodges your attack.	-	-
 1798518015	cmd	Astarti	39	40001	dungeon.are	fighting	67	0	fight	dirt		Your kicked dirt misses a giant eel.	-	-
+1798518021	cmd	Astarti	39	40001	dungeon.are	fighting	67	0	fight	kick		Your kick decimates a giant eel!	-	-
+1798518023	cmd	Astarti	39	40001	dungeon.are	fighting	65	0	fight	kick		Your kick misses a giant eel.	-	-
+1798518026	cmd	Astarti	39	40001	dungeon.are	fighting	65	0	fight	kick		Your kick scratches a giant eel.	-	-
+1798518029	cmd	Astarti	39	40001	dungeon.are	fighting	65	0	fight	kick		Your kick scratches a giant eel.	-	-
+1798518030	coin	Astarti	39	40001	dungeon.are	+1	loot	autoloot	corpse of a giant eel	83149524
+1798518030	coin	Astarti	39	40001	dungeon.are	+74	loot	(violence)	corpse of a giant eel	83149598
+1798518032	cmd	Astarti	39	40001	dungeon.are	standing	65	0	-	dirt		But you aren't in combat!	-	-
+1798518032	cmd	Astarti	39	40001	dungeon.are	standing	65	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 39 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798518032	cmd	Astarti	39	40002	dungeon.are	standing	65	0	-	west		A Healing Room //   Small things dart away through the water at your feet.  The air is damp // and heavy, and every sound echoes.  This is a healing room.  Nothing is	-	+
+1798518032	cmd	Astarti	39	40002	dungeon.are	standing	65	0	-	fill	skin spring	Your container is full.	-	-
+1798518033	cmd	Astarti	39	40003	dungeon.are	standing	65	0	-	north		A coral-crusted gallery //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.	-	+
+1798518035	cmd	Astarti	39	40003	dungeon.are	standing	65	0	-	kill	foe	Your slash DISEMBOWELS a scrag! // A scrag dodges your attack. // Your slash ^^^ DESTROYS ^^^ a scrag!	-	-
