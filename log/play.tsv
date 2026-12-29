@@ -31962,3 +31962,22 @@
 1798517217	cmd	Astarti	38	40235	dungeon.are	fighting	31	0	fight	kick		Your kick grazes Thane the Unyielding.	-	-
 1798517220	cmd	Astarti	38	40235	dungeon.are	fighting	31	0	fight	kick		Your kick grazes Thane the Unyielding.	-	-
 1798517223	cmd	Astarti	38	40235	dungeon.are	fighting	31	0	fight	kick		Your kick scratches Thane the Unyielding.	-	-
+1798517226	cmd	Astarti	38	40235	dungeon.are	fighting	31	0	fight	dirt		Your kicked dirt misses Thane the Unyielding.	-	-
+1798517231	skill	Astarti	38	40235	dungeon.are	kick	91	92	success	kick
+1798517231	cmd	Astarti	38	40235	dungeon.are	fighting	25	0	fight	kick		Your kick grazes Thane the Unyielding. // You have become better at kick!	-	-
+1798517234	cmd	Astarti	38	40235	dungeon.are	fighting	25	0	fight	kick		Your kick scratches Thane the Unyielding.	-	-
+1798517237	cmd	Astarti	38	40235	dungeon.are	fighting	25	0	fight	kick		Your kick hits Thane the Unyielding.	-	-
+1798517240	cmd	Astarti	38	40235	dungeon.are	fighting	25	0	fight	kick		Your kick misses Thane the Unyielding.	-	-
+1798517242	cmd	Astarti	38	40235	dungeon.are	fighting	22	0	fight	dirt		Thane the Unyielding is blinded by the dirt in its eyes! // Your kicked dirt scratches Thane the Unyielding.	-	-
+1798517244	got	Astarti	38	40235	dungeon.are	39829	a Grim kite shield of Draga	armor	38	1163256	autoloot	corpse of Thane the Unyielding
+1798517244	coin	Astarti	38	40235	dungeon.are	+1	loot	autoloot	corpse of Thane the Unyielding	61800600
+1798517244	coin	Astarti	38	40235	dungeon.are	+74	loot	(violence)	corpse of Thane the Unyielding	61800674
+1798517248	cmd	Astarti	38	40235	dungeon.are	standing	18	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (8/21 cleared), 226 min left. // The stair down is right here: go DOWN. // This run: +1.6 levels (cap 0), 3682 experience, 295 quest points.	-	+
+1798517249	cmd	Astarti	38	40235	dungeon.are	standing	18	0	-	wear	'grim kite shield draga'	You stop using Ashward, a buckler. // You wear a Grim kite shield of Draga as a shield.	-	-
+1798517249	cmd	Astarti	38	40235	dungeon.are	standing	18	0	-	wear	'grim kite shield draga'	You do not have that item.	-	-
+1798517249	cmd	Astarti	38	40236	dungeon.are	standing	18	0	-	east		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798517251	cmd	Astarti	38	40237	dungeon.are	standing	18	0	-	north		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1798517252	cmd	Astarti	38	40240	dungeon.are	standing	18	0	-	east		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1798517253	cmd	Astarti	38	40241	dungeon.are	standing	18	0	-	east		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1798517254	cmd	Astarti	38	40243	dungeon.are	standing	18	0	-	south		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.  This is a healing room.	-	+
+1798517256	cmd	Astarti	38	40243	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
