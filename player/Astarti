@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798507086
+LogO 1798507155
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 6531
+Plyd 6600
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 13 217 18
-MeleeRatio 1340 217
+SkillDamage 12 221 18
+MeleeRatio 1272 221
 Scro 22
 Room 39800
 Dungeon 206 1798507759 0 0 814
@@ -40,10 +40,10 @@ DRenown 346 346 0 20816 69 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 2
 DMastery void 1
 DMastery fungal 1
-HMV  192 281 521 549 202 202
+HMV  189 281 524 549 202 202
 NewGold 12
 NewPlat 9
-NewCopp 191
+NewCopp 329
 NewSilv 93
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 244
+AchKills 248
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798507086
+LastOut  1798507155
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2632
-Exp  42072
+Exp  42571
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 255 542 202
-Cond 0 36 36
+Cond 0 35 35
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -172,7 +172,7 @@ Sk 1 'archery'
 Sk 79 'bash'
 Sk 1 'berserk'
 Sk 75 'danger sense'
-Sk 75 'dirt kicking'
+Sk 77 'dirt kicking'
 Sk 75 'disarm'
 Sk 1 'heroic grip'
 Sk 76 'enhanced damage'
@@ -188,10 +188,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  17   0   0   0          0          0
-AffD 'stone skin'  15   4 -27  17          0          0
-AffD 'haste'   7  59   1   2    2097152          0
-AffD 'sanctuary'   4  59   0   0        128          0
+AffD 'stone skin'  15   3 -27  17          0          0
+AffD 'haste'   7  58   1   2    2097152          0
+AffD 'sanctuary'   3  58   0   0        128          0
 End
 
 #O
@@ -201,7 +200,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 92 0 0
+Val  0 0 91 0 0
 End
 
 #O
@@ -1183,7 +1182,7 @@ Nest 0
 ShD  the guts of a fire newt sergeant~
 Desc A steaming pile of a fire newt sergeant's entrails is lying here.~
 Wear -1
-Time 5
+Time 4
 Cost 0
 Cond 25
 Repd 0
@@ -1220,6 +1219,21 @@ ExDe plain pendant common provenance~ a Plain pendant, item level 18.
 Quality: common; made for a warrior.
 Found by Astarti on floor 2 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507078000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
