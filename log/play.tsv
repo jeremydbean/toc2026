@@ -46366,3 +46366,33 @@
 1798548412	cmd	Astarti	20	40237	dungeon.are	fighting	84	0	fight	trip		You trip Morvane the Merciless and Morvane the Merciless goes down! // Your trip scratches Morvane the Merciless.	-	-
 1798548418	cmd	Astarti	20	40237	dungeon.are	fighting	84	0	fight	trip		You trip Morvane the Merciless and Morvane the Merciless goes down! // Your trip scratches Morvane the Merciless.	-	-
 1798548424	cmd	Astarti	20	40237	dungeon.are	fighting	84	0	fight	trip		Your trip misses Morvane the Merciless.	-	-
+1798548428	cmd	Astarti	20	40237	dungeon.are	fighting	84	0	fight	dirt		He's already been blinded.	-	-
+1798548428	cmd	Astarti	20	40237	dungeon.are	fighting	84	0	fight	trip		Your trip misses Morvane the Merciless.	-	-
+1798548428	skill	Astarti	20	40237	dungeon.are	dodge	76	77	success	(violence)
+1798548432	cmd	Astarti	20	40237	dungeon.are	fighting	84	0	fight	trip		Your trip misses Morvane the Merciless.	-	-
+1798548435	cmd	Astarti	20	40237	dungeon.are	fighting	85	0	fight	dirt		He's already been blinded.	-	-
+1798548438	cmd	Astarti	20	40237	dungeon.are	fighting	85	0	fight	trip		Your trip misses Morvane the Merciless.	-	-
+1798548443	skill	Astarti	20	40237	dungeon.are	sleight of hand	80	81	success	autoloot
+1798548443	got	Astarti	20	40237	dungeon.are	39820	a dagger of the Fox	weapon	20	408320	autoloot	corpse of Morvane the Merciless
+1798548443	got	Astarti	20	40237	dungeon.are	39912	a cut emerald	treasure	12	183744	autoloot	corpse of Morvane the Merciless
+1798548443	coin	Astarti	20	40237	dungeon.are	+1	loot	autoloot	corpse of Morvane the Merciless	1178286687
+1798548443	coin	Astarti	20	40237	dungeon.are	+38	loot	(violence)	corpse of Morvane the Merciless	1178286725
+1798548443	cmd	Astarti	20	40237	dungeon.are	standing	84	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 19 (6/17 cleared), 232 min left. // The stair down is right here: go DOWN. // This run: +1.5 levels (cap 0), 2956 experience, 194 quest points.	-	+
+1798548444	cmd	Astarti	20	40237	dungeon.are	standing	84	0	-	wear	'dagger fox'	You stop using Wrathfang, a dagger. // You wield a dagger of the Fox. // You feel quite confident with a dagger of the Fox.	-	-
+1798548444	cmd	Astarti	20	40237	dungeon.are	standing	84	0	-	wear	'dagger fox'	You do not have that item.	-	-
+1798548445	cmd	Astarti	20	40250	dungeon.are	standing	84	0	-	down		Found for you: gloves of the Bear. // Not an upgrade: -15% damage per round over Gauntlets of the Iron Choir. // {0RSomething rare walks this floor: Gaunt Seraphel.	-	+
+1798548446	cmd	Astarti	20	40250	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798548448	cmd	Astarti	20	40251	dungeon.are	standing	84	0	-	west		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798548449	coin	Astarti	20	40251	dungeon.are	+1	loot	autoloot	corpse of the shadow	1178286726
+1798548449	coin	Astarti	20	40251	dungeon.are	+36	loot	backstab	corpse of the shadow	1178286762
+1798548449	cmd	Astarti	20	40251	dungeon.are	standing	84	1	-	backstab	foe	Your backstab maims the shadow! // Your backstab DISEMBOWELS the shadow! // Your backstab ^^^ DESTROYS ^^^ the shadow!	-	+
+1798548452	cmd	Astarti	20	40252	dungeon.are	standing	84	0	-	west		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling.  The // stone underfoot is cold and smooth, and holds no reflection.  The stones	-	+
+1798548453	got	Astarti	20	40252	dungeon.are	39834	a Fine torc	armor	20	204160	autoloot	corpse of A vrock
+1798548453	got	Astarti	20	40252	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of A vrock
+1798548453	coin	Astarti	20	40252	dungeon.are	+1	loot	autoloot	corpse of A vrock	1178286763
+1798548453	coin	Astarti	20	40252	dungeon.are	+36	loot	backstab	corpse of A vrock	1178286799
+1798548453	cmd	Astarti	20	40252	dungeon.are	standing	85	2	-	backstab	foe	Your backstab *** DEMOLISHES *** A vrock! // Your backstab ^^^ DESTROYS ^^^ A vrock! // Your backstab ^^^ DESTROYS ^^^ A vrock!	-	+
+1798548456	cmd	Astarti	20	40253	dungeon.are	standing	85	0	-	west		You choke and gag on noxious fumes that fill the air. // A spiral of hanging stones //   Something vast moves in the black beyond the edge, and is gone.  Shards	-	+
+1798548457	coin	Astarti	20	40253	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	1178286800
+1798548457	coin	Astarti	20	40253	dungeon.are	+36	loot	backstab	corpse of A githyanki guardian	1178286836
+1798548457	cmd	Astarti	20	40253	dungeon.are	standing	85	1	-	backstab	foe	Your backstab MUTILATES A githyanki guardian! // Your backstab ^^^ DESTROYS ^^^ A githyanki guardian! // Your backstab MASSACRES A githyanki guardian!	-	+
