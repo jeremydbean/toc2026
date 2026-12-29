@@ -19,7 +19,7 @@ PASSWORD = "Zarrow1pass"
 HALLS = 4202            # Halls of Healing: not safe; north is 4203
 NORTH_HALL = 4203
 WORKER = 12002          # sentinel, so it stays put
-MOBLIN = 30226          # hyrule.are: sentinel, immune to weapons (D)
+TREE = 3621             # dkforest.are: sentinel, immune to weapons (D)
 SWORD = 3702            # made a bow below (weapon class 9)
 
 
@@ -75,11 +75,11 @@ class RangedShotLiveTests(unittest.TestCase):
                         archer.drain(3.5)       # archery lag, then the reply
 
                 # Immune to weapons: arrows land and do nothing.
-                run(warden, "load mob %d" % MOBLIN)
-                self.assertIn("weapon", run(warden, "stat mob moblin", 1.4))
-                before = hp("moblin")
-                volley("moblin", 3)
-                self.assertEqual(hp("moblin"), before, archer.transcript[-800:])
+                run(warden, "load mob %d" % TREE)
+                self.assertIn("weapon", run(warden, "stat mob tree", 1.4))
+                before = hp("tree")
+                volley("tree", 3)
+                self.assertEqual(hp("tree"), before, archer.transcript[-800:])
                 fighting = run(warden, "stat char zarcher", 1.4)
                 self.assertIn("Fighting: (none)", fighting)
 
