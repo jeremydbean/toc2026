@@ -45022,3 +45022,15 @@
 1798545636	cmd	Astarti	13	40177	dungeon.are	standing	94	0	-	remove	'plain bracer'	You stop using a Plain bracer.	-	-
 1798545637	cmd	Astarti	13	40177	dungeon.are	standing	94	0	-	wear	'superior armband'	You wear a Superior armband around your right wrist.	-	-
 1798545637	cmd	Astarti	13	40178	dungeon.are	standing	94	0	-	west		A crooked stair landing //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798545638	cmd	Astarti	13	40179	dungeon.are	standing	94	0	-	north		A low vaulted crypt //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.	-	+
+1798545640	cmd	Astarti	13	40180	dungeon.are	standing	94	0	-	west		A sunken mourning chapel //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798545641	cmd	Astarti	13	40180	dungeon.are	standing	94	0	-	backstab	foe	Your backstab devastates the shadow! // Your backstab decimates the shadow! // Your backstab devastates the shadow!	-	-
+1798545641	level	Astarti	14	40180	dungeon.are	13	14	T	1	28104	327	(violence)
+1798545641	coin	Astarti	14	40180	dungeon.are	+1	loot	autoloot	corpse of the shadow	1173784332
+1798545641	coin	Astarti	14	40180	dungeon.are	+26	loot	(violence)	corpse of the shadow	1173784358
+1798545647	cmd	Astarti	14	40180	dungeon.are	standing	90	0	-	spells		You know no spells.	-	-
+1798545647	cmd	Astarti	14	40180	dungeon.are	standing	90	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear                5%  sword               15%   // whip                20%  backstab            81%  dirt kicking        78%  	-	+
+1798545648	cmd	Astarti	14	40181	dungeon.are	standing	90	0	-	south		A stair going down //   The air is cold and smells of wet stone and old incense.  Candle stubs // line a ledge, every one burned to the stone.  A narrow stair winds down	-	+
+1798545649	cmd	Astarti	14	40181	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses Arnulf the Stairwarden. // Your backstab injures Arnulf the Stairwarden. // Your backstab injures Arnulf the Stairwarden.	-	-
+1798545655	cmd	Astarti	14	40181	dungeon.are	fighting	89	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
+1798545660	cmd	Astarti	14	40181	dungeon.are	fighting	89	0	fight	dirt		Arnulf the Stairwarden is blinded by the dirt in its eyes! // Your kicked dirt scratches Arnulf the Stairwarden.	-	-
