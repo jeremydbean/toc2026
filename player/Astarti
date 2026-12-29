@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798538109
+LogO 1798538172
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 37554
+Plyd 37617
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 68 967 53
-MeleeRatio 2188 967
+SkillDamage 61 970 53
+MeleeRatio 2235 970
 Scro 22
 Room 39800
 Dungeon 221 1798538635 20816 426 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  792 870 1360 1454 357 412
+HMV  814 870 1313 1454 202 412
 NewGold 4364
 NewPlat 693
-NewCopp 2658
+NewCopp 2971
 NewSilv 342
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1054
+AchKills 1057
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798538109
+LastOut  1798538172
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -146,9 +146,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1306
-Exp  151976
+Exp  152354
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -182,9 +182,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -11
 Alig  0
-Hit   23
-Dam   45
-ACs 39 39 39 39
+Hit   33
+Dam   55
+ACs 139 139 139 139
 Attr 22 13 12 16 19 9
 AMod 11 10 10 4 13 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -232,11 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  53   7   3   2    2097152          0
-AffD 'bless'  48  33  -6  24          0          0
-AffD 'bless'  49  33   6  18          0          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'berserk'  53   5 100  17         64          0
+AffD 'berserk'  53   5  10  19         64          0
+AffD 'berserk'  53   5  10  18         64          0
+AffD 'haste'  53   6   3   2    2097152          0
+AffD 'bless'  48  32  -6  24          0          0
+AffD 'bless'  49  32   6  18          0          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -3108,6 +3111,101 @@ ExDe fine sash common provenance~ a Fine sash, item level 53.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538072000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound scourge common~
+ShD  a Sound scourge~
+Desc A Sound scourge lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  7 5 7 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound scourge common provenance~ a Sound scourge, item level 53.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538136000.
+~
+End
+
+#O
+Vnum 39954
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves bear magic~
+ShD  sleeves of the Bear~
+Desc Sleeves of the Bear lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 1 0 0
+ExDe sleeves bear magic provenance~ sleeves of the Bear, item level 53.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538166000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
