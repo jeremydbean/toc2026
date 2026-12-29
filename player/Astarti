@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514246
+LogO 1798514316
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 13691
+Plyd 13761
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 54 373 33
-MeleeRatio 1864 373
+SkillDamage 54 376 33
+MeleeRatio 2029 376
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  354 469 801 942 73 292
+HMV  469 469 803 942 83 292
 NewGold 96
 NewPlat 46
-NewCopp 189
+NewCopp 384
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 459
+AchKills 462
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514246
+LastOut  1798514316
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,9 +122,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4868
-Exp  76089
+Exp  76433
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -156,19 +156,20 @@ Prac 20
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
+Save  -4
 Alig  0
-Hit   11
-Dam   29
-ACs 111 111 111 111
+Hit   9
+Dam   23
+ACs 51 51 51 51
 Attr 22 13 12 12 18 9
-AMod 8 10 10 7 11 0
+AMod 8 10 10 7 11 2
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Tornadoes~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 460 935 292
-Cond 0 6 6
+Cond 0 5 5
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -203,13 +204,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  31   0  60  17         64          0
-AffD 'berserk'  32   0   6  19         64          0
-AffD 'berserk'  33   0   6  18         64          0
-AffD 'haste'   8  56   4   2    2097152          0
-AffD 'sanctuary'   1  56   0   0        128          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  33  38  -4  24          0          0
+AffD 'bless'  32  38   4  18          0          0
+AffD 'luck'  32   5   2  26          0          0
+AffD 'haste'   8  55   4   2    2097152          0
+AffD 'sanctuary'   1  55   0   0        128          0
+AffD 'haste'   0  55   1   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -1539,21 +1540,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  28
-Cost 142912
-Cond 100
-Repd 0
-Val  28 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name grim pendant boar magic~
@@ -1903,18 +1889,21 @@ Repd 0
 End
 
 #O
-Vnum 39837
+Vnum 39825
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name fine leggings common~
+ShD  Fine leggings~
+Desc Fine leggings lie here.~
 Wear -1
 Lev  33
-Cost 252549
+Cost 505098
 Cond 100
 Repd 0
-Val  33 33 -1 -1 1
-Spell 1 'cure critical'
+Val  6 6 6 6 0
+ExDe fine leggings common provenance~ Fine leggings, item level 33.
+Quality: common; made for a warrior.
+Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514270000.
+~
 End
 
 #END
