@@ -59728,3 +59728,32 @@
 1798585374	cmd	Astarti	54	40263	dungeon.are	fighting	88	0	fight	trip		Your trip misses a Giant.	-	-
 1798585377	cmd	Astarti	54	40263	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
 1798585383	cmd	Astarti	54	40263	dungeon.are	fighting	88	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798585389	cmd	Astarti	54	40263	dungeon.are	fighting	85	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798585395	cmd	Astarti	54	40263	dungeon.are	fighting	82	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798585396	coin	Astarti	54	40263	dungeon.are	+1	loot	autoloot	corpse of a Giant	2511292300
+1798585396	coin	Astarti	54	40263	dungeon.are	+102	loot	(violence)	corpse of a Giant	2511292402
+1798585400	cmd	Astarti	54	40263	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798585401	cmd	Astarti	54	40263	dungeon.are	standing	82	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (21/21 cleared), 213 min left. // Below waits Hrimvald the Frozen Jarl: Extra Strong. // This run: +0.3 levels (cap 0), 9678 experience, 32 quest points.	-	+
+1798585401	cmd	Astarti	54	40262	dungeon.are	standing	82	0	-	north		A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798585402	cmd	Astarti	54	40261	dungeon.are	standing	82	0	-	north		A frozen gallery //   Somewhere ice cracks with a sound like a breaking bone.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1798585404	cmd	Astarti	54	40266	dungeon.are	standing	82	0	-	north		A frozen gallery //   Old furs lie frozen stiff in a corner, their owner long gone.  Your // breath smokes in the air and freezes on your collar.	-	+
+1798585405	cmd	Astarti	54	40267	dungeon.are	standing	82	0	-	north		A frozen gallery //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Old furs lie frozen stiff in a corner, their owner long gone.	-	+
+1798585407	cmd	Astarti	54	40268	dungeon.are	standing	82	0	-	east		A frost-rimed landing //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1798585408	cmd	Astarti	54	40268	dungeon.are	standing	82	0	-	unlock	south	*Click*	-	-
+1798585408	cmd	Astarti	54	40268	dungeon.are	standing	82	0	-	open	south	Ok.	-	-
+1798585408	cmd	Astarti	54	40269	dungeon.are	standing	82	0	-	south		A sealed ice vault //   Frost feathers every surface in delicate white ferns.  Somewhere ice // cracks with a sound like a breaking bone.  An iron-bound chest sits	-	+
+1798585410	cmd	Astarti	54	40269	dungeon.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1798585410	cmd	Astarti	54	40269	dungeon.are	standing	82	0	-	open	chest	Ok.	-	-
+1798585410	got	Astarti	54	40269	dungeon.are	39833	a Cracked band	armor	54	14601708	get	an iron-bound chest
+1798585410	coin	Astarti	54	40269	dungeon.are	+43800000	loot	get	an iron-bound chest	2555092402
+1798585410	cmd	Astarti	54	40269	dungeon.are	standing	82	0	-	get	all chest	You get a Cracked band from an iron-bound chest. // Not an upgrade: -6% toughness over Ravencoil, a signet. // You get 4380 gold coins from an iron-bound chest.	-	-
+1798585411	cmd	Astarti	54	40268	dungeon.are	standing	82	0	-	north		A frost-rimed landing //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1798585413	cmd	Astarti	54	40270	dungeon.are	standing	82	0	-	east		A chamber of frozen pillars //   Icicles as long as spears hang from the ceiling.  Your breath smokes in // the air and freezes on your collar.	-	+
+1798585414	cmd	Astarti	54	40271	dungeon.are	standing	82	0	-	east		A cave of packed snow //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1798585416	cmd	Astarti	54	40272	dungeon.are	standing	82	0	-	east		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798585417	cmd	Astarti	54	40273	dungeon.are	standing	82	0	-	north		A frost-rimed landing //   Somewhere ice cracks with a sound like a breaking bone.  Frost feathers // every surface in delicate white ferns.	-	+
+1798585418	cmd	Astarti	54	40274	dungeon.are	standing	82	0	-	east		An antechamber of black ice //   A low wind moans through the passages, bitterly cold.  Frost feathers // every surface in delicate white ferns.  A great arch of ice opens on a	-	+
+1798585419	cmd	Astarti	54	40275	dungeon.are	standing	82	0	-	east		The hall of the frozen throne //   Blue light seeps through the ice from somewhere far above.  Icicles as // long as spears hang from the ceiling.  A throne carved from a single	-	+
+1798585421	cmd	Astarti	54	40275	dungeon.are	fighting	82	0	fight	trip		You trip Hrimvald the Frozen Jarl and Hrimvald the Frozen Jarl goes down! // Your trip scratches Hrimvald the Frozen Jarl.	-	-
+1798585426	cmd	Astarti	54	40275	dungeon.are	fighting	82	0	fight	dirt		Hrimvald the Frozen Jarl is blinded by the dirt in its eyes! // Your kicked dirt scratches Hrimvald the Frozen Jarl.	-	-
+1798585432	cmd	Astarti	54	40275	dungeon.are	fighting	83	0	fight	trip		You trip Hrimvald the Frozen Jarl and Hrimvald the Frozen Jarl goes down! // Your trip scratches Hrimvald the Frozen Jarl.	-	-
