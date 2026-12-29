@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798558915
+LogO 1798558960
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 58360
+Plyd 58405
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  521 827 1533 1569 453 460
+HMV  416 827 1536 1569 460 460
 NewGold 193
 NewPlat 1235
-NewCopp 1061
+NewCopp 1140
 NewSilv 70
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1744
+AchKills 1745
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798558915
+LastOut  1798558960
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -271,8 +271,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  38   2   2   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'haste'  38   1   2   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -2534,6 +2534,21 @@ ExDe frayed cape junk provenance~ a Frayed cape, item level 39.
 Quality: junk; made for a thief.
 Found by Astarti on floor 1 of The Cutthroat Keep (run 234), 2026-12-29; serial 1798558397000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  40
+Cost 306120
+Cond 100
+Repd 0
+Val  40 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #STASH
