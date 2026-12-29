@@ -46977,3 +46977,20 @@
 1798549918	cmd	Astarti	23	40078	dungeon.are	standing	56	0	-	north		The orc lunges into your path before you can get away! // The orc's whip grazes you. // You parry the orc's attack.	-	-
 1798549919	cmd	Astarti	23	40078	dungeon.are	fighting	55	0	fight	trip		Your trip misses the orc.	-	-
 1798549923	cmd	Astarti	23	40078	dungeon.are	fighting	55	0	fight	dirt		The orc is blinded by the dirt in its eyes! // Your kicked dirt grazes the orc.	-	-
+1798549929	cmd	Astarti	23	40078	dungeon.are	fighting	54	0	fight	trip		Your trip misses the orc.	-	-
+1798549930	coin	Astarti	23	40078	dungeon.are	+1	loot	autoloot	corpse of the orc	1181673303
+1798549930	coin	Astarti	23	40078	dungeon.are	+38	loot	(violence)	corpse of the orc	1181673341
+1798549933	cmd	Astarti	23	40078	dungeon.are	standing	54	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 23 (13/23 cleared), 230 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798549933	cmd	Astarti	23	40078	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798549933	cmd	Astarti	23	40078	dungeon.are	standing	87	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798549934	cmd	Astarti	23	40081	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   Veins of pale quartz catch what little light there is.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798549936	cmd	Astarti	23	40081	dungeon.are	standing	100	0	-	backstab	foe	Your backstab mauls An orc grunt. // Your backstab *** DEVASTATES *** An orc grunt! // Your backstab MASSACRES An orc grunt!	-	-
+1798549936	coin	Astarti	23	40081	dungeon.are	+1	loot	autoloot	corpse of An orc grunt	1181673342
+1798549936	coin	Astarti	23	40081	dungeon.are	+38	loot	(violence)	corpse of An orc grunt	1181673380
+1798549942	cmd	Astarti	23	40081	dungeon.are	standing	100	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 23 (14/23 cleared), 230 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798549942	cmd	Astarti	23	40083	dungeon.are	standing	100	0	-	west		A den strewn with gnawed bones //   The floor is slick with mud and the droppings of bats.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798549942	cmd	Astarti	23	40083	dungeon.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798549943	coin	Astarti	23	40083	dungeon.are	+1	loot	autoloot	corpse of the rock wolf	1181673381
+1798549943	coin	Astarti	23	40083	dungeon.are	+42	loot	backstab	corpse of the rock wolf	1181673423
+1798549943	cmd	Astarti	23	40083	dungeon.are	standing	100	1	-	backstab	foe	Your backstab *** DEVASTATES *** the rock wolf! // Your backstab ^^^ DESTROYS ^^^ the rock wolf! // Your backstab ^^^ DESTROYS ^^^ the rock wolf!	-	+
+1798549945	cmd	Astarti	23	40084	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
