@@ -47464,3 +47464,17 @@
 1798551145	cmd	Astarti	25	39800	dungeon.are	standing	89	0	-	compare	'deepdelvers leggings'	A) the Deepdelver's leggings -- Epic, item level 30 (+1 hidden) // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
 1798551147	cmd	Astarti	25	39800	dungeon.are	standing	89	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
 1798551147	cmd	Astarti	25	39800	dungeon.are	standing	89	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798551148	cmd	Astarti	25	39800	dungeon.are	standing	89	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551148	area	Astarti	25	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	18	walkto
+1798551157	spotted	Astarti	25	4504	dresden_xmas.are	1627	herb	44	a sprig of aconite	41307	5	scatter	arrive
+1798551159	cmd	Astarti	25	4504	dresden_xmas.are	standing	89	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           75%   // You have 8 practice sessions left.	-	-
+1798551161	cmd	Astarti	25	4504	dresden_xmas.are	standing	89	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551161	passed	Astarti	25	4503	dresden_xmas.are	1627	herb	44	a sprig of aconite	41311	4	5	scatter	4504	left
+1798551163	cmd	Astarti	25	4507	dresden_xmas.are	standing	89	0	-	practice		dirt kicking        81%  second attack       77%  trip                86%   // backstab            82%   // You have 8 practice sessions left.	-	-
+1798551165	cmd	Astarti	25	4507	dresden_xmas.are	standing	89	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551167	cmd	Astarti	25	4509	dresden_xmas.are	standing	89	0	-	practice		haggle              75%  sleight of hand     84%  dodge               78%   // You have 8 practice sessions left.	-	-
+1798551169	cmd	Astarti	25	4509	dresden_xmas.are	standing	89	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551172	cmd	Astarti	25	4505	dresden_xmas.are	standing	89	0	-	practice		pick lock           75%   // You have 8 practice sessions left.	-	-
+1798551174	cmd	Astarti	25	4505	dresden_xmas.are	standing	89	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551177	cmd	Astarti	25	4521	dresden_xmas.are	standing	89	0	-	practice		parry               75%   // You have 8 practice sessions left.	-	-
+1798551179	cmd	Astarti	25	4521	dresden_xmas.are	standing	89	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
