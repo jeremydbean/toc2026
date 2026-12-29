@@ -49451,3 +49451,12 @@
 1798554842	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	south		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.  The stones here crumble	-	+
 1798554843	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	south		Alas, you cannot go that way.	-	-
 1798554844	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	shove	foe north	The wraith resists your efforts to move it.	-	-
+1798554848	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	shove	foe north	The wraith resists your efforts to move it.	-	-
+1798554851	refused	Astarti	33	40228	dungeon.are	fighting	58	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554851	cmd	Astarti	33	40228	dungeon.are	fighting	58	0	fight	trip		You trip the wraith and the wraith goes down! // Your trip scratches the wraith.	-	-
+1798554857	cmd	Astarti	33	40228	dungeon.are	fighting	58	0	fight	dirt		The wraith is blinded by the dirt in its eyes! // Your kicked dirt grazes the wraith.	-	-
+1798554860	coin	Astarti	33	40228	dungeon.are	+1	loot	autoloot	corpse of the wraith	1209847924
+1798554860	coin	Astarti	33	40228	dungeon.are	+60	loot	(violence)	corpse of the wraith	1209847984
+1798554863	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1798554863	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	dungeon		The Rift Below, floor 3 of 4 at level 33 (8/24 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798554863	cmd	Astarti	33	40228	dungeon.are	standing	58	0	-	backstab	foe	Your backstab === OBLITERATES === the wraith! // Your backstab *** DEVASTATES *** the wraith! // Your backstab ^^^ DESTROYS ^^^ the wraith!	-	-
