@@ -50654,3 +50654,28 @@
 1798557927	cmd	Astarti	38	40094	dungeon.are	standing	80	0	-	south		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1798557929	cmd	Astarti	38	40094	dungeon.are	standing	80	0	-	kill	foe	The sailor parries your attack. // The sailor parries your attack. // Your stab *** DEMOLISHES *** The sailor!	-	+
 1798557931	cmd	Astarti	38	40094	dungeon.are	fighting	80	0	fight	trip		You trip The sailor and The sailor goes down! // Your trip scratches The sailor.	-	-
+1798557936	coin	Astarti	38	40094	dungeon.are	+1	loot	autoloot	corpse of The sailor	1225273323
+1798557936	coin	Astarti	38	40094	dungeon.are	+66	loot	(violence)	corpse of The sailor	1225273389
+1798557937	cmd	Astarti	38	40094	dungeon.are	standing	80	0	-	dirt		But you aren't in combat!	-	-
+1798557937	cmd	Astarti	38	40094	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798557938	cmd	Astarti	38	40094	dungeon.are	standing	80	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 37 (12/19 cleared), 207 min left. // Below waits Corvin Blackrook the Bandit Lord: Summoner. // This run: +2.5 levels (cap 0), 5063 experience, 247 quest points.	-	+
+1798557938	cmd	Astarti	38	40098	dungeon.are	standing	80	0	-	south		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798557939	cmd	Astarti	38	40098	dungeon.are	standing	80	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The angry pirate! // Your backstab <<< ERADICATES >>> The angry pirate! // Your backstab misses The angry pirate.	-	-
+1798557942	coin	Astarti	38	40098	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	1225273390
+1798557942	coin	Astarti	38	40098	dungeon.are	+70	loot	(violence)	corpse of The angry pirate	1225273460
+1798557945	cmd	Astarti	38	40098	dungeon.are	standing	78	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 37 (13/19 cleared), 207 min left. // Below waits Corvin Blackrook the Bandit Lord: Summoner. // This run: +2.6 levels (cap 0), 5163 experience, 247 quest points.	-	+
+1798557945	cmd	Astarti	38	40098	dungeon.are	standing	78	0	-	unlock	west	*Click*	-	-
+1798557946	cmd	Astarti	38	40098	dungeon.are	standing	78	0	-	open	west	Ok.	-	-
+1798557946	cmd	Astarti	38	40102	dungeon.are	standing	78	0	-	west		A locked strongroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  An	-	+
+1798557947	cmd	Astarti	38	40102	dungeon.are	standing	78	0	-	unlock	chest	*Click*	-	-
+1798557947	cmd	Astarti	38	40102	dungeon.are	standing	78	0	-	open	chest	Ok.	-	-
+1798557948	got	Astarti	38	40102	dungeon.are	39833	a Plain ring	armor	37	566322	get	an iron-bound chest
+1798557948	coin	Astarti	38	40102	dungeon.are	+1690000	loot	get	an iron-bound chest	1226963460
+1798557948	cmd	Astarti	38	40102	dungeon.are	standing	78	0	-	get	all chest	You get a Plain ring from an iron-bound chest. // About the same as a Stout signet of Breas. // You get 169 gold coins from an iron-bound chest.	-	-
+1798557949	cmd	Astarti	38	40098	dungeon.are	standing	78	0	-	east		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798557950	cmd	Astarti	38	40094	dungeon.are	standing	78	0	-	north		A storeroom of plunder //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798557951	cmd	Astarti	38	40090	dungeon.are	standing	78	0	-	north		The foot of the hidden stair //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1798557952	cmd	Astarti	38	40091	dungeon.are	standing	78	0	-	west		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.  Tripwires are	-	+
+1798557954	cmd	Astarti	38	40091	dungeon.are	standing	77	0	-	kill	foe	The drunk pirate parries your attack. // Your stab grazes The drunk pirate. // The drunk pirate parries your attack.	-	+
+1798557956	cmd	Astarti	38	40091	dungeon.are	fighting	77	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798557962	cmd	Astarti	38	40091	dungeon.are	fighting	77	0	fight	dirt		The drunk pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches The drunk pirate.	-	-
