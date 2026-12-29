@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798553737
+LogO 1798553745
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 53182
+Plyd 53190
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -66,7 +66,7 @@ SkillDamage 181 344 31
 MeleeRatio 1338 344
 Scro 22
 Room 39800
-Dungeon 231 1798553743 20816 582 459
+Dungeon 0 1798553743 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 7
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  421 686 986 1271 397 404
+HMV  429 686 990 1271 404 404
 NewGold 368
 NewPlat 1196
-NewCopp 2215
+NewCopp 2279
 NewSilv 193
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1608
+AchKills 1609
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798553737
+LastOut  1798553745
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -268,8 +268,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   8  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   8  54   2   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -2792,6 +2792,37 @@ Nest 0
 Wear -1
 Lev  12
 Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39823
+Nest 0
+Name superior jerkin fox magic~
+ShD  a Superior jerkin of the Fox~
+Desc A Superior jerkin of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  32
+Cost 979584
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 32 -1 1 2 0 0
+ExDe superior jerkin fox magic provenance~ a Superior jerkin of the Fox, item level 32.
+Quality: magic; made for a thief.
+Found by Astarti on floor 4 of Rimevault of Mahn-Tor (run 231), 2026-12-29; serial 1798553737000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
 Cond 100
 Repd 0
 End
