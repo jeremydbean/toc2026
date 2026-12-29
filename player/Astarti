@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529294
+LogO 1798529372
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 28739
+Plyd 28817
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 66 768 51
-MeleeRatio 1296 768
+SkillDamage 57 771 51
+MeleeRatio 1233 771
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 65 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  529 812 1335 1405 215 400
+HMV  676 812 1338 1405 238 400
 NewGold 4151
 NewPlat 322
-NewCopp 3164
+NewCopp 3461
 NewSilv 20
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 855
+AchKills 858
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529294
+LastOut  1798529372
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 858
-Exp  123265
+Exp  123565
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,14 +228,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   2 100  17         64          0
-AffD 'berserk'  51   2  10  19         64          0
-AffD 'berserk'  49   2  10  18         64          0
-AffD 'giant strength'  50   3   5  19          0          0
-AffD 'giant strength'  51   3   3   1          0          0
-AffD 'haste'  44  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'berserk'  50   1 100  17         64          0
+AffD 'berserk'  51   1  10  19         64          0
+AffD 'berserk'  48   1  10  18         64          0
+AffD 'giant strength'  50   2   5  19          0          0
+AffD 'giant strength'  51   2   3   1          0          0
+AffD 'haste'  44  52   3   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -270,7 +270,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 93
+Cond 92
 Repd 3
 End
 
@@ -378,7 +378,7 @@ ExtF 64
 Wear 1
 Lev  6
 Cost 1224
-Cond 98
+Cond 95
 Repd 2
 Affect -1 6 -1 1 19 0 0
 Affect -1 6 -1 1 13 0 0
@@ -2829,6 +2829,61 @@ Affect -1 51 -1 31 13 0 0
 ExDe gauntlets oak magic provenance~ gauntlets of the Oak, item level 51.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529289000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name moth-eaten robe junk~
+ShD  a Moth-eaten robe~
+Desc A Moth-eaten robe lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe moth-eaten robe junk provenance~ a Moth-eaten robe, item level 51.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529340000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name fine longsword common~
+ShD  a Fine longsword~
+Desc A Fine longsword lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  1 5 7 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine longsword common provenance~ a Fine longsword, item level 51.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529340001.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name sturdy armband common~
+ShD  a Sturdy armband~
+Desc A Sturdy armband lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy armband common provenance~ a Sturdy armband, item level 51.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529355000.
 ~
 End
 
