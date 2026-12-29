@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798530866
+LogO 1798530915
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 30311
+Plyd 30360
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -46,7 +46,7 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  547 837 1360 1429 204 406
+HMV  539 837 1313 1429 128 406
 NewGold 12
 NewPlat 499
 NewCopp 154
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798530866
+LastOut  1798530915
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -144,7 +144,7 @@ SesQuest 0
 QuestPnts 942
 Exp  128685
 Act  65788
-AfBy 18875008
+AfBy 18875072
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   13
-Dam   41
-ACs 56 56 56 56
+Hit   23
+Dam   51
+ACs 156 156 156 156
 Attr 22 13 12 16 19 9
 AMod 0 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -228,10 +228,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'weaken'  52  21 -10   1   16777216          0
-AffD 'haste'  48  52   3   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'berserk'  52   6 100  17         64          0
+AffD 'berserk'  52   6  10  19         64          0
+AffD 'berserk'  52   6  10  18         64          0
+AffD 'weaken'  52  20 -10   1   16777216          0
+AffD 'haste'  48  51   3   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -1113,7 +1116,7 @@ ExtF 192
 Wear 12
 Lev  22
 Cost 1347456
-Cond 100
+Cond 99
 Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 113 -1 1 13 0 0
