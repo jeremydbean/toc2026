@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502369
+LogO 1798502433
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,24 +24,24 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 8
+Levl 9
 Tru  70
-Plyd 1825
+Plyd 1889
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 49 8
-MeleeRatio 1013 49
+SkillDamage 14 55 8
+MeleeRatio 1001 55
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 67 67 0 20815 37 20815 1 0 0 20815 2974 2 9 5 3 2 25 25 1 6 3 2 150 72 -
+DRenown 67 67 0 20816 0 20815 1 0 0 20816 2974 0 3 4 0 4 1 0 9 3 0 2 150 77 -
 DMastery ember 1
-HMV  106 124 248 281 127 142
+HMV  92 138 248 306 119 148
 NewGold 51
 NewPlat 3
-NewCopp 68
+NewCopp 136
 NewSilv 48
 BankCP 0
 IntTime 1798500574
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 73
+AchKills 78
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -85,7 +85,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502369
+LastOut  1798502433
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -97,7 +97,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 698
-Exp  19639
+Exp  20267
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -127,9 +127,9 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 4
-Trai 1
-Tutorial 1 1771327
+Prac 8
+Trai 2
+Tutorial 1 1787711
 TutSchool 1
 HeraldPamphlet 1
 Save  -2
@@ -140,11 +140,11 @@ ACs 77 77 77 81
 Attr 17 13 12 12 15 9
 AMod 4 10 10 3 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Swordsman~
+Titl  the Fencer~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 114 281 142
+HMVP 128 306 148
 Cond 0 17 17
 Alias / who~
 Alias ] recall~
@@ -203,7 +203,7 @@ Vnum 3704
 Nest 0
 Wear 11
 Cost 0
-Cond 100
+Cond 99
 Repd 0
 End
 
@@ -732,6 +732,43 @@ Cond 100
 Repd 0
 Val  8 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 13
+Nest 0
+ShD  the heart of An imprisoned githzerai~
+Desc The torn-out heart of An imprisoned githzerai is lying here.~
+Wear -1
+Time 3
+Cost 0
+Cond 25
+Repd 0
+End
+
+#O
+Vnum 39960
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
