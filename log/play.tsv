@@ -32073,3 +32073,17 @@
 1798517556	cmd	Astarti	38	40259	dungeon.are	standing	81	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A cave of packed snow	-	+
 1798517557	cmd	Astarti	38	40259	dungeon.are	standing	80	0	-	kill	foe	Your slash misses the Great White Dragon. // The Great White Dragon dodges your attack. // The Great White Dragon dodges your attack.	-	-
 1798517560	cmd	Astarti	38	40259	dungeon.are	fighting	80	0	fight	dirt		The Great White Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great White Dragon.	-	-
+1798517566	cmd	Astarti	38	40259	dungeon.are	fighting	81	0	fight	kick		Your kick grazes the Great White Dragon.	-	-
+1798517569	cmd	Astarti	38	40259	dungeon.are	fighting	78	0	fight	kick		Your kick scratches the Great White Dragon.	-	-
+1798517571	cmd	Astarti	38	40259	dungeon.are	fighting	78	0	fight	kick		Your kick hits the Great White Dragon.	-	-
+1798517574	cmd	Astarti	38	40259	dungeon.are	fighting	78	0	fight	kick		Your kick injures the Great White Dragon.	-	-
+1798517577	skill	Astarti	38	40259	dungeon.are	dirt kicking	79	81	mistake	dirt
+1798517577	cmd	Astarti	38	40259	dungeon.are	fighting	78	0	fight	dirt		Your kicked dirt misses the Great White Dragon. // You learn from your mistakes, and your dirt kicking skill improves.	-	-
+1798517577	got	Astarti	38	40259	dungeon.are	39837	a strong mana draught	potion	38	290814	autoloot	corpse of the Great White Dragon
+1798517577	coin	Astarti	38	40259	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	61801241
+1798517577	coin	Astarti	38	40259	dungeon.are	+70	loot	(violence)	corpse of the Great White Dragon	61801311
+1798517583	cmd	Astarti	38	40259	dungeon.are	standing	78	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 38 (9/21 cleared), 221 min left. // Below waits Kaldr Lord of Rime: Summoner. // This run: +2.0 levels (cap 0), 4582 experience, 295 quest points.	-	+
+1798517583	cmd	Astarti	38	40259	dungeon.are	standing	78	0	-	unlock	east	*Click*	-	-
+1798517583	cmd	Astarti	38	40259	dungeon.are	standing	78	0	-	open	east	Ok.	-	-
+1798517584	cmd	Astarti	38	40276	dungeon.are	standing	78	0	-	east		A sealed ice vault //   Blue light seeps through the ice from somewhere far above.  The floor is // a sheet of black ice, treacherous underfoot.  An iron-bound chest sits	-	+
+1798517585	cmd	Astarti	38	40276	dungeon.are	standing	78	0	-	unlock	chest	*Click*	-	-
