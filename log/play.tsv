@@ -56765,3 +56765,45 @@
 1798509562	item	Astarti	26	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=56 cond=100 inside=0	obj_update
 1798509566	cmd	Astarti	26	40270	dungeon.are	standing	75	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 25 (9/20 cleared), 234 min left. // Below waits Sereth Unmade the Last Astronomer: Extra Strong. // This run: +2.3 levels (cap 0), 7673 experience, 344 quest points.	-	+
 1798509566	cmd	Astarti	26	40273	dungeon.are	standing	75	0	-	west		A chamber with no walls //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.	-	+
+1798509568	got	Astarti	26	40273	dungeon.are	39837	a draught of second wind	potion	26	132704	autoloot	corpse of An evil night hag
+1798509568	coin	Astarti	26	40273	dungeon.are	+255200	loot	autoloot	corpse of An evil night hag	24868476
+1798509568	coin	Astarti	26	40273	dungeon.are	+1	loot	autoloot	corpse of An evil night hag	24868477
+1798509568	coin	Astarti	26	40273	dungeon.are	+42	loot	kill	corpse of An evil night hag	24868519
+1798509568	cmd	Astarti	26	40273	dungeon.are	standing	75	2	-	kill	foe	An evil night hag dodges your attack. // An evil night hag parries your attack. // Your slash ^^^ DESTROYS ^^^ An evil night hag!	-	+
+1798509572	cmd	Astarti	26	40270	dungeon.are	standing	75	0	-	east		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.	-	+
+1798509573	cmd	Astarti	26	40266	dungeon.are	standing	75	0	-	east		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798509574	cmd	Astarti	26	40259	dungeon.are	standing	75	0	-	north		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1798509576	cmd	Astarti	26	40256	dungeon.are	standing	75	0	-	east		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798509577	cmd	Astarti	26	40253	dungeon.are	standing	75	0	-	north		A corridor that goes on too long //   Pale lines of frost trace patterns no hand made on every surface.  The // air tastes of metal and of nothing, both at once.	-	+
+1798509578	cmd	Astarti	26	40250	dungeon.are	standing	75	0	-	north		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.  The way	-	+
+1798509579	cmd	Astarti	26	40251	dungeon.are	standing	75	0	-	west		A hall of upside-down pillars //   Pale lines of frost trace patterns no hand made on every surface.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798509581	cmd	Astarti	26	40251	dungeon.are	standing	75	0	-	kill	foe	The mindflayer dodges your attack. // The mindflayer parries your attack. // Your slash ^^^ DESTROYS ^^^ the mindflayer!	-	-
+1798509581	got	Astarti	26	40251	dungeon.are	39828	Grim armguards of the Bear	armor	26	530816	autoloot	corpse of the mindflayer
+1798509581	got	Astarti	26	40251	dungeon.are	39837	a mana draught	potion	26	132704	autoloot	corpse of the mindflayer
+1798509581	coin	Astarti	26	40251	dungeon.are	+255200	loot	autoloot	corpse of the mindflayer	25123719
+1798509581	coin	Astarti	26	40251	dungeon.are	+1	loot	autoloot	corpse of the mindflayer	25123720
+1798509581	coin	Astarti	26	40251	dungeon.are	+46	loot	(violence)	corpse of the mindflayer	25123766
+1798509584	cmd	Astarti	26	40251	dungeon.are	standing	75	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 25 (11/20 cleared), 234 min left. // Below waits Sereth Unmade the Last Astronomer: Extra Strong. // This run: +2.4 levels (cap 0), 7973 experience, 344 quest points.	-	+
+1798509584	cmd	Astarti	26	40251	dungeon.are	standing	75	0	-	wear	'grim armguards bear'	You stop using Stormbrace vambraces. // You wear Grim armguards of the Bear on your arms.	-	-
+1798509584	cmd	Astarti	26	40254	dungeon.are	standing	75	0	-	west		A corridor that goes on too long //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798509585	got	Astarti	26	40254	dungeon.are	39828	Moth-eaten vambraces	armor	26	265408	autoloot	corpse of A hezrou
+1798509585	coin	Astarti	26	40254	dungeon.are	+255200	loot	autoloot	corpse of A hezrou	25378966
+1798509585	coin	Astarti	26	40254	dungeon.are	+1	loot	autoloot	corpse of A hezrou	25378967
+1798509585	coin	Astarti	26	40254	dungeon.are	+42	loot	kill	corpse of A hezrou	25379009
+1798509585	cmd	Astarti	26	40254	dungeon.are	standing	75	3	-	kill	foe	A hezrou parries your attack. // Your slash === OBLITERATES === A hezrou! // Your slash ^^^ DESTROYS ^^^ A hezrou!	-	+
+1798509590	cmd	Astarti	26	40258	dungeon.are	standing	75	0	-	north		A floating causeway of black stone //   The stone underfoot is cold and smooth, and holds no reflection.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798509591	got	Astarti	26	40258	dungeon.are	39837	a mana draught	potion	26	132704	autoloot	corpse of A githyanki guardian
+1798509591	coin	Astarti	26	40258	dungeon.are	+255200	loot	autoloot	corpse of A githyanki guardian	25634209
+1798509591	coin	Astarti	26	40258	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	25634210
+1798509591	coin	Astarti	26	40258	dungeon.are	+42	loot	kill	corpse of A githyanki guardian	25634252
+1798509591	cmd	Astarti	26	40258	dungeon.are	standing	75	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A githyanki guardian! // Your slash ^^^ DESTROYS ^^^ A githyanki guardian! // Your slash ^^^ DESTROYS ^^^ A githyanki guardian!	-	+
+1798509595	cmd	Astarti	26	40262	dungeon.are	standing	75	0	-	east		A crumbling causeway //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.  The	-	+
+1798509597	skill	Astarti	26	40262	dungeon.are	second attack	75	76	success	kill
+1798509597	cmd	Astarti	26	40262	dungeon.are	standing	75	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ An invisible stalker! // An invisible stalker dodges your attack. // Your slash ^^^ DESTROYS ^^^ An invisible stalker!	-	+
+1798509597	coin	Astarti	26	40262	dungeon.are	+255200	loot	autoloot	corpse of An invisible stalker	25889452
+1798509597	coin	Astarti	26	40262	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	25889453
+1798509597	coin	Astarti	26	40262	dungeon.are	+46	loot	(violence)	corpse of An invisible stalker	25889499
+1798509601	cmd	Astarti	26	40267	dungeon.are	standing	73	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A threshold of broken light	-	+
+1798509602	cmd	Astarti	26	40267	dungeon.are	standing	72	0	-	kill	foe	Your slash === OBLITERATES === Katla the Grim! // Katla the Grim parries your attack. // Your slash === OBLITERATES === Katla the Grim!	-	-
+1798509605	laid	-	0	0	-	1617	herb	44	a sprig of aconite	24107	coven.are	scatter
+1798509605	cmd	Astarti	26	40267	dungeon.are	fighting	74	0	fight	berserk		You get a little madder.	-	-
