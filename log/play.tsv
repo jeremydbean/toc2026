@@ -31493,3 +31493,12 @@
 1798516017	spotted	Astarti	36	4422	dresden_xmas.are	2227	component	88	a vial of green slime	959	1	scatter	arrive
 1798516018	passed	Astarti	36	4423	dresden_xmas.are	2227	component	88	a vial of green slime	960	1	1	scatter	4422	left
 1798516023	cmd	Astarti	36	4468	dresden_xmas.are	standing	81	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // destruction        4     third attack       4     	-	+
+1798516024	cmd	Astarti	36	4468	dresden_xmas.are	standing	81	0	-	practice		door bash           75%  smite               75%  heroic grip         75%   // You have 24 practice sessions left.	-	-
+1798516027	cmd	Astarti	36	4468	dresden_xmas.are	standing	81	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798516043	cmd	Astarti	36	2405	dresden_xmas.are	standing	81	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798516044	cmd	Astarti	36	2405	dresden_xmas.are	standing	81	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  spear               75%   // sword               98%  whip                75%  archery             75%  	-	+
+1798516047	cmd	Astarti	36	2401	dresden_xmas.are	standing	81	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798516048	cmd	Astarti	36	4649	dresden_xmas.are	standing	81	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798516050	area	Astarti	36	39800	dungeon.are	dresden_xmas.are	dungeon.are	63	east
+1798516050	cmd	Astarti	36	39800	dungeon.are	standing	81	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798516051	cmd	Astarti	36	39800	dungeon.are	standing	81	0	-	sleep		You go to sleep.	-	-
