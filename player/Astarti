@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798517692
+LogO 1798517764
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 38
+Levl 39
 Tru  70
-Plyd 17137
+Plyd 17209
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 39 462 38
-MeleeRatio 2303 462
+SkillDamage 38 466 38
+MeleeRatio 2191 466
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  371 584 1035 1068 177 322
+HMV  357 599 1045 1095 189 328
 NewGold 727
 NewPlat 58
-NewCopp 3137
+NewCopp 3427
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 548
+AchKills 552
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798517692
+LastOut  1798517764
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -130,9 +130,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5682
-Exp  87426
+Exp  87826
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -160,25 +160,25 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 32
-Trai 2
+Prac 36
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   17
-Dam   42
-ACs 134 134 134 134
+Hit   10
+Dam   37
+ACs 68 68 68 68
 Attr 22 13 12 14 19 9
-AMod 5 10 10 6 11 0
+AMod 4 10 10 6 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 530 1066 322
-Cond 0 43 43
+HMVP 545 1093 328
+Cond 0 42 42
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -213,15 +213,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  38   9   3  19          0          0
-AffD 'bless'  38   9   5  18          0          0
-AffD 'berserk'  37   0  70  17         64          0
-AffD 'berserk'  36   0   7  19         64          0
-AffD 'berserk'  38   0   7  18         64          0
-AffD 'haste'   0  55   4   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'haste'   0  55   1   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'bless'  38   8   3  19          0          0
+AffD 'bless'  38   8   5  18          0          0
+AffD 'haste'   0  54   4   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   0  54   1   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -276,7 +273,6 @@ Wear -1
 Cost 48
 Cond 100
 Repd 1
-Val  20 9 0 0 0
 End
 
 #O
@@ -1071,7 +1067,7 @@ Name warding armband magic~
 ShD  a Warding armband~
 Desc A Warding armband lies here.~
 ExtF 64
-Wear 15
+Wear -1
 Lev  20
 Cost 408320
 Cond 100
@@ -2407,6 +2403,41 @@ ExDe superior gauntlets ox magic provenance~ Superior gauntlets of the Ox, item 
 Quality: magic; made for a mage.
 Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517658000.
 ~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name grim cuff magic~
+ShD  a Grim cuff~
+Desc A Grim cuff lies here.~
+ExtF 64
+Wear 15
+Lev  38
+Cost 1163256
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 38 -1 2 19 0 0
+ExDe grim cuff magic provenance~ a Grim cuff, item level 38.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517727000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  39
+Cost 298467
+Cond 100
+Repd 0
+Val  39 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
