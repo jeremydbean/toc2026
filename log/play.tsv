@@ -30722,3 +30722,37 @@
 1798514523	cmd	Astarti	34	40033	dungeon.are	standing	79	0	-	kick		You aren't fighting anyone.	-	-
 1798514524	cmd	Astarti	34	40033	dungeon.are	standing	79	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (3/17 cleared), 233 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1798514524	cmd	Astarti	34	40034	dungeon.are	standing	81	0	-	south		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.  A	-	+
+1798514525	cmd	Astarti	34	40035	dungeon.are	standing	81	0	-	south		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798514527	cmd	Astarti	34	40035	dungeon.are	standing	81	0	-	kill	foe	The thief dodges your attack. // The thief parries your attack. // The thief parries your attack.	-	+
+1798514530	cmd	Astarti	34	40035	dungeon.are	fighting	81	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798514532	cmd	Astarti	34	40035	dungeon.are	fighting	91	0	fight	dirt		The thief is blinded by the dirt in its eyes! // Your kicked dirt scratches the thief.	-	-
+1798514538	cmd	Astarti	34	40035	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the thief.	-	-
+1798514541	cmd	Astarti	34	40035	dungeon.are	fighting	91	0	fight	kick		Your kick hits the thief.	-	-
+1798514544	cmd	Astarti	34	40035	dungeon.are	fighting	91	0	fight	kick		Your kick scratches the thief.	-	-
+1798514546	coin	Astarti	34	40035	dungeon.are	+1	loot	autoloot	corpse of the thief	46967201
+1798514546	coin	Astarti	34	40035	dungeon.are	+64	loot	kick	corpse of the thief	46967265
+1798514546	cmd	Astarti	34	40035	dungeon.are	fighting	86	1	fight	kick		Your kick wounds the thief. // The thief is DEAD!! // You receive 103 experience points.	-	+
+1798514549	cmd	Astarti	34	40035	dungeon.are	standing	86	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 34 (4/17 cleared), 232 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798514550	cmd	Astarti	34	40036	dungeon.are	standing	86	0	-	south		A cellar of stolen crates //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1798514550	cmd	Astarti	34	40036	dungeon.are	standing	86	0	-	south		Alas, you cannot go that way.	-	-
+1798514551	cmd	Astarti	34	40037	dungeon.are	standing	86	0	-	west		A torchlit tunnel //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798514552	cmd	Astarti	34	40037	dungeon.are	standing	86	0	-	kill	foe	The sleepy pirate dodges your attack. // The sleepy pirate parries your attack. // The sleepy pirate parries your attack.	-	-
+1798514555	cmd	Astarti	34	40037	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses The sleepy pirate.	-	-
+1798514561	cmd	Astarti	34	40037	dungeon.are	fighting	81	0	fight	kick		Your kick hits The sleepy pirate.	-	-
+1798514563	cmd	Astarti	34	40037	dungeon.are	fighting	81	0	fight	kick		Your kick misses The sleepy pirate.	-	-
+1798514566	cmd	Astarti	34	40037	dungeon.are	fighting	81	0	fight	kick		Your kick misses The sleepy pirate.	-	-
+1798514569	cmd	Astarti	34	40037	dungeon.are	fighting	81	0	fight	kick		Your kick devastates The sleepy pirate!	-	-
+1798514572	cmd	Astarti	34	40037	dungeon.are	fighting	81	0	fight	dirt		The sleepy pirate is blinded by the dirt in its eyes! // Your kicked dirt scratches The sleepy pirate.	-	-
+1798514573	item	Astarti	34	40037	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=54 cond=100 inside=0	obj_update
+1798514573	item	Astarti	34	40037	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798514573	laid	-	0	0	-	2146	herb	39	a chervil leaf	3754	school.are	scatter
+1798514573	laid	-	0	0	-	2147	herb	44	a sprig of aconite	3702	school.are	scatter
+1798514577	coin	Astarti	34	40037	dungeon.are	+1	loot	autoloot	corpse of The sleepy pirate	46967266
+1798514577	coin	Astarti	34	40037	dungeon.are	+68	loot	(violence)	corpse of The sleepy pirate	46967334
+1798514577	cmd	Astarti	34	40037	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798514578	cmd	Astarti	34	40037	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798514578	cmd	Astarti	34	40037	dungeon.are	standing	73	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798514578	cmd	Astarti	34	40037	dungeon.are	standing	73	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798514578	cmd	Astarti	34	40037	dungeon.are	standing	73	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1798514579	got	Astarti	34	40037	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798514579	cmd	Astarti	34	40037	dungeon.are	standing	73	0	-	get	key	You get a tarnished vault key.	-	-
