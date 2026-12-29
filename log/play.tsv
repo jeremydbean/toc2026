@@ -52818,3 +52818,31 @@
 1798502437	cmd	Astarti	9	40038	dungeon.are	standing	66	0	-	wear	'fine sash'	You wear a Fine sash about your waist.	-	-
 1798502437	cmd	Astarti	9	40037	dungeon.are	standing	66	0	-	east		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
 1798502437	cmd	Astarti	9	40037	dungeon.are	standing	66	0	-	east		A beautiful star lunges into your path before you can get away! // A beautiful star's blast misses you.	-	-
+1798502438	cmd	Astarti	9	40037	dungeon.are	fighting	66	0	fight	bash		You SLAM into a beautiful star, and send it flying! // Your bash grazes a beautiful star.	-	-
+1798502439	got	Astarti	9	40037	dungeon.are	39828	Sturdy sleeves	armor	9	918	autoloot	corpse of a beautiful star
+1798502439	coin	Astarti	9	40037	dungeon.are	+2	loot	autoloot	corpse of a beautiful star	3514950
+1798502439	coin	Astarti	9	40037	dungeon.are	+8	loot	(violence)	corpse of a beautiful star	3514958
+1798502444	cmd	Astarti	9	40037	dungeon.are	standing	65	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 8 (13/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3211 experience, 152 quest points.	-	+
+1798502445	got	Astarti	9	40037	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798502445	cmd	Astarti	9	40037	dungeon.are	standing	65	0	-	get	key	You get a tarnished vault key.	-	-
+1798502445	cmd	Astarti	9	40043	dungeon.are	standing	65	0	-	east		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798502445	laid	-	0	0	-	1008	herb	42	a marjoram plant	1830	haven.are	scatter
+1798502445	laid	-	0	0	-	1009	herb	39	a chervil leaf	1815	haven.are	scatter
+1798502445	laid	-	0	0	-	1010	component	86	an inert gelatinous cube	9115	dylan.are	scatter
+1798502445	cmd	Astarti	9	40041	dungeon.are	standing	70	0	-	east		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798502446	cmd	Astarti	9	40041	dungeon.are	standing	70	0	-	kill	foe	Your slash scratches a tentacle. // Your slash misses a tentacle. // Your slash grazes a tentacle.	-	-
+1798502449	cmd	Astarti	9	40041	dungeon.are	fighting	70	0	fight	bash		You SLAM into a tentacle, and send it flying! // Your bash scratches a tentacle.	-	-
+1798502451	coin	Astarti	9	40041	dungeon.are	+2	loot	autoloot	corpse of a tentacle	3514960
+1798502451	coin	Astarti	9	40041	dungeon.are	+10	loot	(violence)	corpse of a tentacle	3514970
+1798502455	cmd	Astarti	9	40041	dungeon.are	standing	70	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 8 (14/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3311 experience, 152 quest points.	-	+
+1798502455	cmd	Astarti	9	40048	dungeon.are	standing	70	0	-	east		A crumbling causeway //   Pale lines of frost trace patterns no hand made on every surface.  A // whisper repeats your last words back to you, slightly wrong.  The stones	-	+
+1798502455	cmd	Astarti	9	40048	dungeon.are	standing	69	0	-	east		Alas, you cannot go that way.	-	-
+1798502457	cmd	Astarti	9	40048	dungeon.are	standing	69	0	-	kill	foe	Your slash grazes the nightmare. // Your slash misses the nightmare. // Your slash grazes the nightmare.	-	-
+1798502457	coin	Astarti	9	40048	dungeon.are	+2	loot	autoloot	corpse of the nightmare	3514972
+1798502457	coin	Astarti	9	40048	dungeon.are	+8	loot	(violence)	corpse of the nightmare	3514980
+1798502461	cmd	Astarti	9	40050	dungeon.are	standing	69	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A stair of floating stones	-	+
+1798502462	cmd	Astarti	9	40050	dungeon.are	standing	68	0	-	kill	foe	Ambrose the Bone Warden parries your attack. // Your slash hits Ambrose the Bone Warden. // Your slash grazes Ambrose the Bone Warden.	-	-
+1798502465	cmd	Astarti	9	40050	dungeon.are	fighting	68	0	fight	bash		You SLAM into Ambrose the Bone Warden, and send it flying! // Your bash grazes Ambrose the Bone Warden.	-	-
+1798502471	cmd	Astarti	9	40050	dungeon.are	fighting	68	0	fight	bash		You SLAM into Ambrose the Bone Warden, and send it flying! // Your bash scratches Ambrose the Bone Warden.	-	-
+1798502476	cmd	Astarti	9	40050	dungeon.are	fighting	67	0	fight	bash		You SLAM into Ambrose the Bone Warden, and send it flying! // Your bash grazes Ambrose the Bone Warden.	-	-
+1798502482	cmd	Astarti	9	40050	dungeon.are	fighting	66	0	fight	bash		You SLAM into Ambrose the Bone Warden, and send it flying! // Your bash scratches Ambrose the Bone Warden.	-	-
