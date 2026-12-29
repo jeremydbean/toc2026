@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798503763
+LogO 1798503783
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3219
+Plyd 3239
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -36,14 +36,14 @@ MeleeRatio 1166 102
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 130 130 0 20816 33 20816 2 0 0 20816 2974 2 3 4 3 4 1 1 9 3 1 2 150 126 -
+DRenown 164 164 0 20816 37 20816 3 0 0 20816 2974 3 3 4 4 4 1 1 9 3 1 2 150 127 -
 DMastery ember 1
 DMastery void 1
-HMV  100 180 307 385 160 166
+HMV  104 180 309 385 166 166
 NewGold 63
 NewPlat 1
-NewCopp 397
-NewSilv 10709
+NewCopp 421
+NewSilv 11270
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 127
+AchKills 128
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -82,15 +82,15 @@ Achv bounty-first 1798501131
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount dungeon-runs 2
-AchCount dungeon-floors 5
+AchCount dungeon-floors 6
 AchCount dungeon-bosses 2
 AchCount dungeon-epics 2
-AchCount dungeon-bounties 2
+AchCount dungeon-bounties 3
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798503763
+LastOut  1798503783
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -101,7 +101,7 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1195
+QuestPnts 1377
 Exp  27031
 Act  65788
 AfBy 2097792
@@ -150,7 +150,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 170 385 166
-Cond 0 42 42
+Cond 0 41 41
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -180,8 +180,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  19  54   3   2    2097152          0
-AffD 'sanctuary'  20  54   0   0        128          0
+AffD 'haste'  19  59   3   2    2097152          0
+AffD 'sanctuary'  20  59   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 146 0 0
+Val  0 0 145 0 0
 End
 
 #O
@@ -1074,6 +1074,38 @@ Cond 100
 Repd 0
 Val  11 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name doomcrown coif rare~
+ShD  Doomcrown, a coif~
+Desc Doomcrown, a coif lies here.~
+ExtF 64
+Wear -1
+Lev  12
+Cost 244992
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe doomcrown coif rare provenance~ Doomcrown, a coif, item level 12.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 1 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503763000.
+~
 End
 
 #END
