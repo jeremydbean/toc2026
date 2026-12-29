@@ -49223,3 +49223,27 @@
 1798554354	cmd	Astarti	32	40182	dungeon.are	fighting	69	0	fight	trip		You trip Morvane the Bitter and Morvane the Bitter goes down! // Your trip grazes Morvane the Bitter.	-	-
 1798554360	cmd	Astarti	32	40182	dungeon.are	fighting	64	0	fight	dirt		He's already been blinded.	-	-
 1798554360	cmd	Astarti	32	40182	dungeon.are	fighting	64	0	fight	trip		You trip Morvane the Bitter and Morvane the Bitter goes down! // Your trip scratches Morvane the Bitter.	-	-
+1798554366	cmd	Astarti	32	40182	dungeon.are	fighting	62	0	fight	trip		You trip Morvane the Bitter and Morvane the Bitter goes down! // Your trip scratches Morvane the Bitter.	-	-
+1798554371	cmd	Astarti	32	40182	dungeon.are	fighting	62	0	fight	trip		You trip Morvane the Bitter and Morvane the Bitter goes down! // Your trip scratches Morvane the Bitter.	-	-
+1798554377	cmd	Astarti	32	40182	dungeon.are	fighting	58	0	fight	dirt		He's already been blinded.	-	-
+1798554377	cmd	Astarti	32	40182	dungeon.are	fighting	58	0	fight	trip		You trip Morvane the Bitter and Morvane the Bitter goes down! // Your trip scratches Morvane the Bitter.	-	-
+1798554380	got	Astarti	32	40182	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Morvane the Bitter
+1798554380	got	Astarti	32	40182	dungeon.are	39833	a Plain ring	armor	32	489792	autoloot	corpse of Morvane the Bitter
+1798554380	coin	Astarti	32	40182	dungeon.are	+1	loot	autoloot	corpse of Morvane the Bitter	1209846759
+1798554380	coin	Astarti	32	40182	dungeon.are	+64	loot	(violence)	corpse of Morvane the Bitter	1209846823
+1798554383	cmd	Astarti	32	40182	dungeon.are	standing	54	0	-	trip		But you aren't fighting anyone!	-	-
+1798554383	cmd	Astarti	32	40182	dungeon.are	standing	54	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (16/19 cleared), 232 min left. // The stair down is right here: go DOWN. // This run: +0.9 levels (cap 0), 1801 experience, 118 quest points.	-	+
+1798554384	cmd	Astarti	32	40182	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798554384	cmd	Astarti	32	40182	dungeon.are	standing	85	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798554384	cmd	Astarti	32	40190	dungeon.are	standing	100	0	-	down		Found for you: Grim gauntlets of Draga. // About the same as Gauntlets of the Iron Choir. // Found for you: gauntlets of the Ox.	-	+
+1798554385	cmd	Astarti	32	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798554387	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	east		A spiral of hanging stones //   Something vast moves in the black beyond the edge, and is gone.  The air // tastes of metal and of nothing, both at once.	-	+
+1798554388	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses A vrock.	-	-
+1798554394	cmd	Astarti	32	40191	dungeon.are	fighting	100	0	fight	trip		You trip A vrock and A vrock goes down! // Your trip scratches A vrock.	-	-
+1798554400	cmd	Astarti	32	40191	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses A vrock.	-	-
+1798554401	level	Astarti	33	40191	dungeon.are	32	33	T	1	66026	664	(violence)
+1798554401	coin	Astarti	33	40191	dungeon.are	+1	loot	autoloot	corpse of A vrock	1209846824
+1798554401	coin	Astarti	33	40191	dungeon.are	+56	loot	(violence)	corpse of A vrock	1209846880
+1798554403	item	Astarti	33	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	obj_update
+1798554403	item	Astarti	33	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798554405	cmd	Astarti	33	40191	dungeon.are	fighting	96	0	fight	trip		You trip the guardian and the guardian goes down! // Your trip scratches the guardian.	-	-
