@@ -30629,3 +30629,6 @@
 1798587443	cmd	Astarti	54	40090	dungeon.are	standing	42	0	-	south		The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.  The ice stair you came down has	-	+
 1798587444	cmd	Astarti	54	40102	dungeon.are	standing	42	0	-	east		A Healing Room //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.  This is a healing room.  Nothing	-	+
 1798587445	cmd	Astarti	54	40102	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
+1798587545	cmd	Astarti	54	40102	dungeon.are	sleeping	73	0	-	wake		You wake and stand up.	-	-
+1798587545	cmd	Astarti	54	40102	dungeon.are	standing	73	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798587545	cmd	Astarti	54	40102	dungeon.are	standing	73	0	-	spells		You know no spells.	-	-
