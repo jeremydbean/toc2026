@@ -57051,3 +57051,46 @@
 1798510518	cmd	Astarti	28	40034	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
 1798510519	skill	Astarti	28	40034	dungeon.are	enhanced damage	81	82	success	kill
 1798510519	cmd	Astarti	28	40034	dungeon.are	standing	100	0	-	kill	foe	The giant rock snake parries your attack. // Your slash *** DEVASTATES *** The giant rock snake! // You have become better at enhanced damage!	-	+
+1798510522	skill	Astarti	28	40034	dungeon.are	enhanced damage	82	83	success	(violence)
+1798510522	cmd	Astarti	28	40034	dungeon.are	fighting	100	0	fight	berserk		You get a little madder.	-	-
+1798510524	cmd	Astarti	28	40034	dungeon.are	fighting	100	0	fight	kick		Your kick misses The giant rock snake.	-	-
+1798510525	coin	Astarti	28	40034	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	33658415
+1798510525	coin	Astarti	28	40034	dungeon.are	+50	loot	(violence)	corpse of The giant rock snake	33658465
+1798510527	cmd	Astarti	28	40034	dungeon.are	standing	100	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (2/16 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 2043 experience, 95 quest points.	-	+
+1798510528	cmd	Astarti	28	40035	dungeon.are	standing	100	0	-	east		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1798510528	cmd	Astarti	28	40035	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The giant rock snake! // Your slash ^^^ DESTROYS ^^^ The giant rock snake! // The giant rock snake dodges your attack.	-	-
+1798510531	cmd	Astarti	28	40035	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses The giant rock snake.	-	-
+1798510531	got	Astarti	28	40035	dungeon.are	39837	a healing draught	potion	28	142912	autoloot	corpse of The giant rock snake
+1798510531	coin	Astarti	28	40035	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	33658466
+1798510531	coin	Astarti	28	40035	dungeon.are	+54	loot	(violence)	corpse of The giant rock snake	33658520
+1798510537	cmd	Astarti	28	40035	dungeon.are	standing	96	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (3/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 2241 experience, 95 quest points.	-	+
+1798510537	cmd	Astarti	28	40036	dungeon.are	standing	96	0	-	east		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  The rock sweats, // and the air tastes of iron and earth.  The ledge here is undercut and the	-	+
+1798510537	cmd	Astarti	28	40036	dungeon.are	standing	96	0	-	kill	foe	Your slash *** DEMOLISHES *** The giant rock snake! // The giant rock snake dodges your attack. // Your slash === OBLITERATES === The giant rock snake!	-	+
+1798510540	skill	Astarti	28	40036	dungeon.are	dodge	75	76	success	(violence)
+1798510540	coin	Astarti	28	40036	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	33658521
+1798510540	coin	Astarti	28	40036	dungeon.are	+56	loot	(violence)	corpse of The giant rock snake	33658577
+1798510540	cmd	Astarti	28	40036	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1798510540	cmd	Astarti	28	40036	dungeon.are	standing	96	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (4/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 2472 experience, 95 quest points.	-	+
+1798510541	cmd	Astarti	28	40037	dungeon.are	standing	96	0	-	south		You choke and gag on noxious fumes that fill the air. // A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift	-	+
+1798510543	cmd	Astarti	28	40037	dungeon.are	standing	96	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A swamp troll! // A swamp troll parries your attack. // Your slash === OBLITERATES === A swamp troll!	-	+
+1798510543	got	Astarti	28	40037	dungeon.are	39837	a healing draught	potion	28	142912	autoloot	corpse of A swamp troll
+1798510543	coin	Astarti	28	40037	dungeon.are	+1	loot	autoloot	corpse of A swamp troll	33658578
+1798510543	coin	Astarti	28	40037	dungeon.are	+56	loot	(violence)	corpse of A swamp troll	33658634
+1798510547	cmd	Astarti	28	40038	dungeon.are	standing	96	0	-	south		A low winding tunnel //   The rock sweats, and the air tastes of iron and earth.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798510548	cmd	Astarti	28	40038	dungeon.are	standing	96	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the cyclops! // The cyclops dodges your attack. // The cyclops dodges your attack.	-	-
+1798510551	cmd	Astarti	28	40038	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses the cyclops.	-	-
+1798510552	coin	Astarti	28	40038	dungeon.are	+1	loot	autoloot	corpse of the cyclops	33658635
+1798510552	coin	Astarti	28	40038	dungeon.are	+56	loot	(violence)	corpse of the cyclops	33658691
+1798510557	cmd	Astarti	28	40038	dungeon.are	standing	96	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (6/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2934 experience, 95 quest points.	-	+
+1798510557	cmd	Astarti	28	40039	dungeon.are	standing	96	0	-	south		A shaft going down //   The ceiling drops so low here that you must stoop.  A crude fire pit // holds ashes that are not quite cold.  A black shaft drops away into	-	+
+1798510557	laid	-	0	0	-	1700	herb	45	a sarsaparilla vine	29471	world.are	scatter
+1798510557	laid	-	0	0	-	1701	herb	43	a sprig of hyssop	29474	world.are	scatter
+1798510557	laid	-	0	0	-	1702	component	56	a dragons claw	24505	abyss.are	scatter
+1798510558	cmd	Astarti	28	40040	dungeon.are	standing	99	0	-	south		A wide grotto //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798510559	cmd	Astarti	28	40040	dungeon.are	standing	99	0	-	kill	foe	An orc grunt parries your attack. // Your slash === OBLITERATES === An orc grunt! // Your slash === OBLITERATES === An orc grunt!	-	-
+1798510561	got	Astarti	28	40040	dungeon.are	39832	a Rusted cuff	armor	28	285824	autoloot	corpse of An orc grunt
+1798510561	coin	Astarti	28	40040	dungeon.are	+1	loot	autoloot	corpse of An orc grunt	33658692
+1798510561	coin	Astarti	28	40040	dungeon.are	+56	loot	(violence)	corpse of An orc grunt	33658748
+1798510562	cmd	Astarti	28	40040	dungeon.are	standing	99	0	-	berserk		You get a little madder.	-	-
+1798510562	cmd	Astarti	28	40040	dungeon.are	standing	99	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (7/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 3165 experience, 95 quest points.	-	+
+1798510562	cmd	Astarti	28	40041	dungeon.are	standing	99	0	-	west		A low winding tunnel //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
