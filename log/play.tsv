@@ -31585,3 +31585,17 @@
 1798516592	cmd	Astarti	36	40183	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
 1798516594	skill	Astarti	36	40183	dungeon.are	enhanced damage	89	90	success	kill
 1798516594	cmd	Astarti	36	40183	dungeon.are	standing	100	0	-	kill	foe	The giant polar bear parries your attack. // The giant polar bear dodges your attack. // You have become better at enhanced damage!	-	+
+1798516597	cmd	Astarti	36	40183	dungeon.are	fighting	100	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798516598	got	Astarti	36	40183	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of the giant polar bear
+1798516598	coin	Astarti	36	40183	dungeon.are	+1	loot	autoloot	corpse of the giant polar bear	58418772
+1798516598	coin	Astarti	36	40183	dungeon.are	+64	loot	(violence)	corpse of the giant polar bear	58418836
+1798516606	cmd	Astarti	36	40183	dungeon.are	standing	100	0	-	dungeon		The Icebound Warrens, floor 1 of 4 at level 36 (2/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 476 experience, 0 quest points.	-	+
+1798516606	cmd	Astarti	36	40182	dungeon.are	standing	100	0	-	south		A hall of icicles //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1798516606	cmd	Astarti	36	40182	dungeon.are	standing	100	0	-	south		The white dragon lunges into your path before you can get away! // You block the white dragon's attack with your shield.	-	-
+1798516606	refused	Astarti	36	40182	dungeon.are	fighting	100	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798516607	cmd	Astarti	36	40182	dungeon.are	fighting	100	0	fight	dirt		The white dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the white dragon.	-	-
+1798516613	cmd	Astarti	36	40182	dungeon.are	fighting	95	0	fight	kick		Your kick hits the white dragon.	-	-
+1798516616	cmd	Astarti	36	40182	dungeon.are	fighting	95	0	fight	kick		Your kick hits the white dragon.	-	-
+1798516619	cmd	Astarti	36	40182	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the white dragon.	-	-
+1798516621	cmd	Astarti	36	40182	dungeon.are	fighting	95	0	fight	kick		Your kick scratches the white dragon.	-	-
+1798516624	cmd	Astarti	36	40182	dungeon.are	fighting	95	0	fight	dirt		He's already been blinded.	-	-
