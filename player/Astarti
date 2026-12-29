@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798545256
+LogO 1798545314
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 12
+Levl 13
 Tru  70
-Plyd 44701
+Plyd 44759
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 43 115 12
-MeleeRatio 955 115
+SkillDamage 57 118 12
+MeleeRatio 959 118
 Scro 22
 Room 39800
 Dungeon 225 1798544875 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  245 348 406 538 263 263
+HMV  229 364 408 574 263 270
 NewGold 6
 NewPlat 1173
-NewCopp 305
+NewCopp 345
 NewSilv 92
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1295
+AchKills 1297
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798545256
+LastOut  1798545314
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2654
-Exp  25624
+Exp  26069
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -211,8 +211,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 9
-Trai 2
+Prac 13
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -224,11 +224,11 @@ ACs 71 71 71 71
 Attr 13 13 13 13 13 9
 AMod 2 10 10 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Magsman~
+Titl  the Highwayman~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 347 534 263
+HMVP 363 570 270
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -261,10 +261,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  15  19  -1  24          0          0
-AffD 'bless'  15  19   1  18          0          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'  17  57   0   0        128          0
+AffD 'bless'  14  18  -1  24          0          0
+AffD 'bless'  15  18   1  18          0          0
+AffD 'haste'   0  56   1   2    2097152          0
+AffD 'sanctuary'  17  56   0   0        128          0
 End
 
 #O
@@ -577,7 +577,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 122 0 0
+Val  0 0 121 0 0
 End
 
 #O
@@ -1608,7 +1608,7 @@ ShD  a pale healing draught~
 Desc A pale healing draught lies here.~
 Wear -1
 Lev  12
-Time 259
+Time 257
 Cost 30624
 Cond 100
 Repd 0
@@ -1725,6 +1725,21 @@ ExDe battleworn hood junk provenance~ a Battleworn hood, item level 12.
 Quality: junk; made for a thief.
 Found by Astarti on floor 4 of The Gloamcap Hollows (run 225), 2026-12-29; serial 1798545221000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  12
+Cost 30624
+Cond 100
+Repd 0
+Val  12 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #O
