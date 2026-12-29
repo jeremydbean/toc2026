@@ -52435,3 +52435,16 @@
 1798564558	cmd	Astarti	44	40078	dungeon.are	standing	62	0	-	south		A courtyard swallowed by trees //   The air is hot, wet and loud with the drone of insects.  Faded paintings // show priests feeding something in a pit.	-	+
 1798564559	cmd	Astarti	44	40079	dungeon.are	standing	62	0	-	north		A hall of painted pillars //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
 1798564560	cmd	Astarti	44	40079	dungeon.are	standing	62	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a giant spider! // Your backstab <<< ERADICATES >>> a giant spider! // Your backstab === OBLITERATES === a giant spider!	-	-
+1798564566	cmd	Astarti	44	40079	dungeon.are	fighting	62	0	fight	trip		Your trip misses a giant spider.	-	-
+1798564566	got	Astarti	44	40079	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of a giant spider
+1798564566	coin	Astarti	44	40079	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1246108469
+1798564566	coin	Astarti	44	40079	dungeon.are	+86	loot	(violence)	corpse of a giant spider	1246108555
+1798564570	cmd	Astarti	44	40079	dungeon.are	standing	62	0	-	dirt		But you aren't in combat!	-	-
+1798564570	cmd	Astarti	44	40079	dungeon.are	standing	62	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 44 (4/18 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4072 experience, 219 quest points.	-	+
+1798564570	cmd	Astarti	44	40071	dungeon.are	standing	62	0	-	west		A hall of painted pillars //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The stones here are carved with a calendar that ends in a picture	-	+
+1798564570	cmd	Astarti	44	40071	dungeon.are	standing	62	0	-	west		The guardian demon lunges into your path before you can get away! // The guardian demon's smash injures you.	-	-
+1798564571	cmd	Astarti	44	40071	dungeon.are	fighting	60	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798564577	cmd	Astarti	44	40071	dungeon.are	fighting	58	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip grazes the guardian demon.	-	-
+1798564583	cmd	Astarti	44	40071	dungeon.are	fighting	58	0	fight	dirt		Your kicked dirt misses the guardian demon.	-	-
+1798564589	cmd	Astarti	44	40071	dungeon.are	fighting	58	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798564595	cmd	Astarti	44	40071	dungeon.are	fighting	55	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
