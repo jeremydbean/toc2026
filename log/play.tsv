@@ -47352,3 +47352,25 @@
 1798550557	cmd	Astarti	25	39800	dungeon.are	standing	86	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798550559	cmd	Astarti	25	39800	dungeon.are	standing	86	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
 1798550560	cmd	Astarti	25	40160	dungeon.are	standing	86	11	-	dungeon	start	Found for you: a Frayed cloak. // Not an upgrade: -16% damage per round over Wrathmantle of the Wastes. // Hollis Vane unlocks the grille.  "The Hollow Between," he says.	-	+
+1798550563	cmd	Astarti	25	40160	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798550564	cmd	Astarti	25	40161	dungeon.are	standing	86	0	-	east		A room that folds in on itself //   Beyond the edge of the floor there is nothing at all, not even darkness. // Gravity leans a little to one side, then rights itself.	-	+
+1798550566	coin	Astarti	25	40161	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	1187009546
+1798550566	coin	Astarti	25	40161	dungeon.are	+44	loot	backstab	corpse of a Shadow Daemon	1187009590
+1798550566	cmd	Astarti	25	40161	dungeon.are	standing	86	2	-	backstab	foe	Your backstab === OBLITERATES === a Shadow Daemon! // Your backstab ^^^ DESTROYS ^^^ a Shadow Daemon! // Your backstab MUTILATES a Shadow Daemon!	-	+
+1798550568	cmd	Astarti	25	40161	dungeon.are	standing	86	0	-	backstab	foe	Your backstab *** DEVASTATES *** A vrock! // Your backstab DISMEMBERS A vrock! // Your backstab devastates A vrock!	-	-
+1798550573	coin	Astarti	25	40161	dungeon.are	+1	loot	autoloot	corpse of A vrock	1187009591
+1798550573	coin	Astarti	25	40161	dungeon.are	+44	loot	(violence)	corpse of A vrock	1187009635
+1798550574	cmd	Astarti	25	40161	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798550574	cmd	Astarti	25	40161	dungeon.are	standing	85	0	-	dirt		But you aren't in combat!	-	-
+1798550574	cmd	Astarti	25	40161	dungeon.are	standing	85	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 25 (2/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798550575	cmd	Astarti	25	40162	dungeon.are	standing	85	0	-	east		A room that folds in on itself //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798550575	cmd	Astarti	25	40162	dungeon.are	standing	85	0	-	backstab	foe	Your backstab *** DEVASTATES *** A githyanki guardian! // Your backstab *** DEVASTATES *** A githyanki guardian! // Your backstab ^^^ DESTROYS ^^^ A githyanki guardian!	-	-
+1798550576	skill	Astarti	25	40162	dungeon.are	second attack	76	77	success	(violence)
+1798550579	coin	Astarti	25	40162	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	1187009636
+1798550579	coin	Astarti	25	40162	dungeon.are	+46	loot	(violence)	corpse of A githyanki guardian	1187009682
+1798550581	cmd	Astarti	25	40162	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798550581	cmd	Astarti	25	40162	dungeon.are	standing	83	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 25 (3/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798550581	cmd	Astarti	25	40163	dungeon.are	standing	83	0	-	east		A chamber with no walls //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.	-	+
+1798550581	cmd	Astarti	25	40164	dungeon.are	standing	83	0	-	east		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1798550582	cmd	Astarti	25	40164	dungeon.are	standing	83	0	-	kill	foe	Your stab decimates A vrock! // A vrock dodges your attack. // Your stab maims A vrock!	-	+
+1798550585	cmd	Astarti	25	40164	dungeon.are	fighting	83	0	fight	trip		Your trip misses A vrock.	-	-
