@@ -52932,3 +52932,29 @@
 1798565460	cmd	Astarti	47	40170	dungeon.are	standing	94	0	-	north		A frost-rimed landing //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
 1798565460	cmd	Astarti	47	40170	dungeon.are	standing	94	0	-	north		The Great White Dragon lunges into your path before you can get away! // You parry the Great White Dragon's attack.	-	-
 1798565462	cmd	Astarti	47	40170	dungeon.are	fighting	93	0	fight	trip		You trip the Great White Dragon and the Great White Dragon goes down! // Your trip grazes the Great White Dragon.	-	-
+1798565469	cmd	Astarti	47	40170	dungeon.are	fighting	92	0	fight	trip		You trip the Great White Dragon and the Great White Dragon goes down! // Your trip scratches the Great White Dragon.	-	-
+1798565470	got	Astarti	47	40170	dungeon.are	39834	a Plain amulet	armor	47	719382	autoloot	corpse of the Great White Dragon
+1798565470	coin	Astarti	47	40170	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	1256958307
+1798565470	coin	Astarti	47	40170	dungeon.are	+92	loot	(violence)	corpse of the Great White Dragon	1256958399
+1798565475	cmd	Astarti	47	40170	dungeon.are	standing	90	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (3/15 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 559 experience, 0 quest points.	-	+
+1798565475	cmd	Astarti	47	40171	dungeon.are	standing	90	0	-	north		A wind-scoured passage //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1798565475	cmd	Astarti	47	40171	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
+1798565476	cmd	Astarti	47	40171	dungeon.are	standing	90	0	-	kill	foe	Your stab === OBLITERATES === a Giant! // Your stab MUTILATES a Giant! // Your stab misses a Giant.	-	+
+1798565479	cmd	Astarti	47	40171	dungeon.are	fighting	90	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798565485	cmd	Astarti	47	40171	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798565485	coin	Astarti	47	40171	dungeon.are	+1	loot	autoloot	corpse of a Giant	1256958400
+1798565485	coin	Astarti	47	40171	dungeon.are	+90	loot	(violence)	corpse of a Giant	1256958490
+1798565491	cmd	Astarti	47	40171	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1798565491	cmd	Astarti	47	40171	dungeon.are	standing	88	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (4/15 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 716 experience, 0 quest points.	-	+
+1798565491	cmd	Astarti	47	40172	dungeon.are	standing	88	0	-	west		A hall of icicles //   The floor is a sheet of black ice, treacherous underfoot.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798565491	cmd	Astarti	47	40173	dungeon.are	standing	88	0	-	west		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it.  A // low wind moans through the passages, bitterly cold.  The ice underfoot is	-	+
+1798565493	cmd	Astarti	47	40173	dungeon.are	standing	87	0	-	kill	foe	A Giant parries your attack. // Your stab ^^^ DESTROYS ^^^ a Giant! // Your stab maims a Giant!	-	-
+1798565495	cmd	Astarti	47	40173	dungeon.are	fighting	87	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip grazes a Giant.	-	-
+1798565500	coin	Astarti	47	40173	dungeon.are	+1	loot	autoloot	corpse of a Giant	1256958491
+1798565500	coin	Astarti	47	40173	dungeon.are	+86	loot	(violence)	corpse of a Giant	1256958577
+1798565501	cmd	Astarti	47	40173	dungeon.are	standing	87	0	-	dirt		But you aren't in combat!	-	-
+1798565501	cmd	Astarti	47	40173	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798565502	cmd	Astarti	47	40173	dungeon.are	standing	88	0	-	dungeon		Halls of the Long Winter, floor 1 of 4 at level 47 (5/15 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 866 experience, 0 quest points.	-	+
+1798565502	cmd	Astarti	47	40174	dungeon.are	standing	88	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A frozen stair going down	-	+
+1798565502	cmd	Astarti	47	40174	dungeon.are	standing	87	0	-	west		Alas, you cannot go that way.	-	-
+1798565503	cmd	Astarti	47	40174	dungeon.are	standing	87	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Mordreth the Chained! // Your backstab *** DEMOLISHES *** Mordreth the Chained! // Your backstab *** DEVASTATES *** Mordreth the Chained!	-	-
