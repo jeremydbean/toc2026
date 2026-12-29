@@ -49485,3 +49485,14 @@
 1798554898	cmd	Astarti	34	40221	dungeon.are	standing	100	0	-	kill	foe	Your stab MANGLES an Orgeem Imp! // An Orgeem Imp parries your attack. // An Orgeem Imp parries your attack.	-	+
 1798554901	cmd	Astarti	34	40221	dungeon.are	fighting	100	0	fight	trip		Your trip misses an Orgeem Imp.	-	-
 1798554904	cmd	Astarti	34	40221	dungeon.are	fighting	97	0	fight	dirt		An Orgeem Imp is blinded by the dirt in its eyes! // Your kicked dirt scratches an Orgeem Imp.	-	-
+1798554905	got	Astarti	34	40221	dungeon.are	39837	a strong healing draught	potion	34	260202	autoloot	corpse of an Orgeem Imp
+1798554905	coin	Astarti	34	40221	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1209848111
+1798554905	coin	Astarti	34	40221	dungeon.are	+58	loot	(violence)	corpse of an Orgeem Imp	1209848169
+1798554910	cmd	Astarti	34	40221	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798554910	cmd	Astarti	34	40221	dungeon.are	standing	95	0	-	dungeon		The Rift Below, floor 3 of 4 at level 33 (11/24 cleared), 223 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798554911	cmd	Astarti	34	40222	dungeon.are	standing	95	0	-	west		A gallery of frozen light //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1798554911	cmd	Astarti	34	40223	dungeon.are	standing	95	0	-	west		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798554912	cmd	Astarti	34	40223	dungeon.are	standing	95	0	-	shove	foe east	The wraith resists your efforts to move it.	-	-
+1798554916	refused	Astarti	34	40223	dungeon.are	fighting	96	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554917	refused	Astarti	34	40223	dungeon.are	fighting	96	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554917	cmd	Astarti	34	40223	dungeon.are	fighting	96	0	fight	trip		You trip the wraith and the wraith goes down! // Your trip scratches the wraith.	-	-
