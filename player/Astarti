@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514820
+LogO 1798514866
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 14265
+Plyd 14311
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 30 395 34
-MeleeRatio 1920 395
+SkillDamage 36 397 35
+MeleeRatio 2044 397
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  457 496 677 988 65 304
+HMV  336 496 679 988 76 304
 NewGold 252
 NewPlat 46
-NewCopp 1544
+NewCopp 1751
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 480
+AchKills 483
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514820
+LastOut  1798514866
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,8 +122,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5106
-Exp  78972
+QuestPnts 5178
+Exp  79200
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -160,17 +160,17 @@ TutSchool 1
 HeraldPamphlet 1
 Alig  0
 Hit   16
-Dam   32
+Dam   35
 ACs 114 114 114 114
 Attr 22 13 12 12 18 9
-AMod 8 10 10 7 11 0
+AMod 10 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Meteors~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 487 988 304
-Cond 0 44 44
+Cond 0 43 43
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -196,7 +196,7 @@ Sk 83 'parry'
 Sk 75 'rescue'
 Sk 77 'second attack'
 Sk 75 'despair'
-Sk 75 'fast healing'
+Sk 76 'fast healing'
 Sk 75 'door bash'
 Sk 75 'shove'
 Sk 50 'recall'
@@ -205,15 +205,17 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  34   2  60  17         64          0
-AffD 'berserk'  34   2   6  19         64          0
-AffD 'berserk'  34   2   6  18         64          0
-AffD 'bless'  31   3   3  19          0          0
-AffD 'bless'  33   3   5  18          0          0
-AffD 'haste'   6  57   4   2    2097152          0
-AffD 'sanctuary'   1  57   0   0        128          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  35   9   3  19          0          0
+AffD 'giant strength'  35   9   2   1          0          0
+AffD 'berserk'  33   1  60  17         64          0
+AffD 'berserk'  34   1   6  19         64          0
+AffD 'berserk'  34   1   6  18         64          0
+AffD 'bless'  31   2   3  19          0          0
+AffD 'bless'  33   2   5  18          0          0
+AffD 'haste'   6  59   4   2    2097152          0
+AffD 'sanctuary'   1  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -268,7 +270,6 @@ Wear -1
 Cost 48
 Cond 100
 Repd 1
-Val  20 6 0 0 0
 End
 
 #O
@@ -1962,6 +1963,57 @@ ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 34.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 3 of Fort Ransom (run 211), 2026-12-29; serial 1798514754000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves breas magic~
+ShD  sleeves of Breas~
+Desc Sleeves of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  35
+Cost 1071420
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 35 -1 -6 17 0 0
+Affect -1 35 -1 9 13 0 0
+ExDe sleeves breas magic provenance~ sleeves of Breas, item level 35.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of Fort Ransom (run 211), 2026-12-29; serial 1798514820000.
+~
+End
+
+#O
+Vnum 39932
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39808
+Nest 0
+Wear -1
+Lev  1
+Cost 0
+Cond 100
+Repd 0
 End
 
 #END
