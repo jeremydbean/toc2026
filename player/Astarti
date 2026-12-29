@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514623
+LogO 1798514664
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 14068
+Plyd 14109
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 41 386 34
-MeleeRatio 1708 386
+SkillDamage 40 388 34
+MeleeRatio 1746 388
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  282 482 717 961 80 298
+HMV  302 482 721 961 95 298
 NewGold 96
 NewPlat 46
-NewCopp 1034
+NewCopp 1168
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 472
+AchKills 474
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514623
+LastOut  1798514664
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -121,8 +121,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5035
-Exp  77699
+QuestPnts 5106
+Exp  78078
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -169,7 +169,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 473 961 298
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -204,15 +204,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  34   1  60  17         64          0
-AffD 'berserk'  34   1   6  19         64          0
-AffD 'berserk'  34   1   6  18         64          0
-AffD 'bless'  32   6   3  19          0          0
-AffD 'bless'  33   6   5  18          0          0
-AffD 'haste'   7  56   4   2    2097152          0
-AffD 'sanctuary'   1  56   0   0        128          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'berserk'  34   0  60  17         64          0
+AffD 'berserk'  34   0   6  19         64          0
+AffD 'berserk'  34   0   6  18         64          0
+AffD 'bless'  32   5   3  19          0          0
+AffD 'bless'  33   5   5  18          0          0
+AffD 'haste'   7  59   4   2    2097152          0
+AffD 'sanctuary'   1  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1906,18 +1906,21 @@ ExDe fine band common provenance~ a Fine band, item level 34.
 End
 
 #O
-Vnum 39837
+Vnum 39834
 Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
+Name plain amulet common~
+ShD  a Plain amulet~
+Desc A Plain amulet lies here.~
 Wear -1
 Lev  34
-Cost 260202
+Cost 520404
 Cond 100
 Repd 0
-Val  34 33 -1 -1 1
-Spell 1 'cure critical'
+Val  10 10 10 10 0
+ExDe plain amulet common provenance~ a Plain amulet, item level 34.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of Fort Ransom (run 211), 2026-12-29; serial 1798514646000.
+~
 End
 
 #END
