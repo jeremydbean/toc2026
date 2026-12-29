@@ -44147,3 +44147,25 @@
 1798543307	cmd	Astarti	9	40265	dungeon.are	standing	55	0	-	east		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798543309	cmd	Astarti	9	40265	dungeon.are	standing	55	0	-	kill	foe	Your stab grazes the thief. // Your stab grazes the thief. // Your stab misses the thief.	-	-
 1798543311	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	trip		Your trip misses the thief.	-	-
+1798543315	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses the thief.	-	-
+1798543321	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	trip		You trip the thief and the thief goes down! // Your trip grazes the thief.	-	-
+1798543327	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	trip		Your trip misses the thief.	-	-
+1798543330	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses the thief.	-	-
+1798543336	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	trip		Your trip misses the thief.	-	-
+1798543340	got	Astarti	9	40265	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of the thief
+1798543340	coin	Astarti	9	40265	dungeon.are	+1	loot	autoloot	corpse of the thief	1173252738
+1798543340	coin	Astarti	9	40265	dungeon.are	+18	loot	trip	corpse of the thief	1173252756
+1798543340	cmd	Astarti	9	40265	dungeon.are	fighting	56	1	fight	trip		You trip the thief and the thief goes down! // Your trip scratches the thief. // The thief is DEAD!!	-	+
+1798543346	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	dungeon		Blackrook Hold, floor 4 of 4 at level 9 (12/20 cleared), 220 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Ironjaw Brask the Ransom-Taker.	-	+
+1798543346	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	dirt		A punk is blinded by the dirt in its eyes! // Your kicked dirt scratches a punk.	-	-
+1798543352	cmd	Astarti	9	40265	dungeon.are	fighting	56	0	fight	trip		Your trip misses a punk.	-	-
+1798543355	level	Astarti	10	40265	dungeon.are	9	10	T	1	20079	477	(violence)
+1798543355	coin	Astarti	10	40265	dungeon.are	+1	loot	autoloot	corpse of a punk	1173252757
+1798543355	coin	Astarti	10	40265	dungeon.are	+14	loot	(violence)	corpse of a punk	1173252771
+1798543356	cmd	Astarti	10	40265	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
+1798543356	cmd	Astarti	10	40265	dungeon.are	standing	53	0	-	dungeon		Blackrook Hold, floor 4 of 4 at level 9 (13/20 cleared), 219 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Ironjaw Brask the Ransom-Taker.	-	+
+1798543356	cmd	Astarti	10	40265	dungeon.are	standing	53	0	-	spells		You know no spells.	-	-
+1798543356	cmd	Astarti	10	40265	dungeon.are	standing	53	0	-	practice		axe                  7%  dagger              87%  flail                5%   // mace                10%  whip                20%  backstab            78%   // dirt kicking        75%  dodge               76%  trip                78%  	-	+
+1798543357	cmd	Astarti	10	40265	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798543359	cmd	Astarti	10	40266	dungeon.are	standing	88	0	-	south		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1798543360	cmd	Astarti	10	40267	dungeon.are	standing	88	0	-	south		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
