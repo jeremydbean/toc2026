@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798510577
+LogO 1798510614
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 10022
+Plyd 10059
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 310 28
-MeleeRatio 974 310
+SkillDamage 10 311 29
+MeleeRatio 987 311
 Scro 22
 Room 39800
 Dungeon 209 1798511614 0 0 459
@@ -40,10 +40,10 @@ DRenown 384 384 0 20816 107 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 15
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  388 410 783 828 257 268
+HMV  338 410 787 828 264 268
 NewGold 65
 NewPlat 33
-NewCopp 1054
+NewCopp 1321
 NewSilv 78
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 386
+AchKills 391
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -101,7 +101,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798510577
+LastOut  1798510614
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4096
-Exp  65385
+Exp  66054
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -162,7 +162,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 401 828 268
-Cond 0 22 22
+Cond 0 21 21
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -172,7 +172,7 @@ Sk 75 'mace'
 Sk 35 'polearm'
 Sk 76 'shield block'
 Sk 75 'spear'
-Sk 93 'sword'
+Sk 94 'sword'
 Sk 75 'whip'
 Sk 75 'archery'
 Sk 79 'bash'
@@ -197,46 +197,46 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  28  10   3  19          0          0
-AffD 'giant strength'  28  10   2   1          0          0
-AffD 'empower'  18   5  50  16          0          0
-AffD 'empower'  20   5 -100  17          0          0
-AffD 'empower'  18   5  20  19          0          0
-AffD 'empower'  18   5  20  18          0          0
-AffD 'empower'  20   5  15   5          0          0
-AffD 'empower'  17   5  11   2          0          0
-AffD 'empower'  18   5  15   4          0          0
-AffD 'empower'  22   5  15   3          0          0
-AffD 'divine protection'  21   5   0   0          0       4096
-AffD 'fire shield'  15   5   0   0          0          8
-AffD 'protection evil'  19   5   0   0       8192          0
-AffD 'pass door'  16   5   0   0    1048576          0
-AffD 'fly'  21   5   0   0     524288          0
-AffD 'haste'  19  58   4   2    2097152          0
-AffD 'sanctuary'  15  58   0   0        128          0
-AffD 'empower'  17   5   0   0          0          0
-AffD 'shroud'  65   5 -35  17          0          0
-AffD 'power gloves'  66   5  42  19          0          0
-AffD 'detect evil'  66   5   0   0          4          0
-AffD 'detect good'  63   5   0   0          0          2
-AffD 'detect magic'  63   5   0   0         16          0
-AffD 'detect hidden'  65   5   0   0         32          0
-AffD 'detect invis'  63   5   0   0          8          0
-AffD 'frenzy'  67   5 110  17          0          0
-AffD 'frenzy'  66   5  11  19          0          0
-AffD 'frenzy'  63   5  11  18          0          0
-AffD 'divine protection'  65   5   0   0          0       4096
-AffD 'fire shield'  66   5   0   0          0          8
-AffD 'protection evil'  65   5   0   0       8192          0
-AffD 'pass door'  61   5   0   0    1048576          0
-AffD 'fly'  65   5   0   0     524288          0
-AffD 'stone skin'  63   5 -40  17          0          0
-AffD 'shield'  63   5 -20  17          0          0
-AffD 'bless'  62   5  -8  24          0          0
-AffD 'bless'  65   5   8  18          0          0
-AffD 'armor'  64   5 -20  17          0          0
-AffD 'haste'   0  58   1   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'giant strength'  27   9   3  19          0          0
+AffD 'giant strength'  28   9   2   1          0          0
+AffD 'empower'  18   4  50  16          0          0
+AffD 'empower'  19   4 -100  17          0          0
+AffD 'empower'  18   4  20  19          0          0
+AffD 'empower'  18   4  20  18          0          0
+AffD 'empower'  20   4  15   5          0          0
+AffD 'empower'  16   4  11   2          0          0
+AffD 'empower'  18   4  15   4          0          0
+AffD 'empower'  22   4  15   3          0          0
+AffD 'divine protection'  21   4   0   0          0       4096
+AffD 'fire shield'  15   4   0   0          0          8
+AffD 'protection evil'  19   4   0   0       8192          0
+AffD 'pass door'  16   4   0   0    1048576          0
+AffD 'fly'  21   4   0   0     524288          0
+AffD 'haste'  18  57   4   2    2097152          0
+AffD 'sanctuary'  15  57   0   0        128          0
+AffD 'empower'  17   4   0   0          0          0
+AffD 'shroud'  64   4 -35  17          0          0
+AffD 'power gloves'  66   4  42  19          0          0
+AffD 'detect evil'  66   4   0   0          4          0
+AffD 'detect good'  63   4   0   0          0          2
+AffD 'detect magic'  62   4   0   0         16          0
+AffD 'detect hidden'  65   4   0   0         32          0
+AffD 'detect invis'  63   4   0   0          8          0
+AffD 'frenzy'  67   4 110  17          0          0
+AffD 'frenzy'  66   4  11  19          0          0
+AffD 'frenzy'  63   4  11  18          0          0
+AffD 'divine protection'  64   4   0   0          0       4096
+AffD 'fire shield'  66   4   0   0          0          8
+AffD 'protection evil'  65   4   0   0       8192          0
+AffD 'pass door'  61   4   0   0    1048576          0
+AffD 'fly'  65   4   0   0     524288          0
+AffD 'stone skin'  63   4 -40  17          0          0
+AffD 'shield'  63   4 -20  17          0          0
+AffD 'bless'  62   4  -8  24          0          0
+AffD 'bless'  64   4   8  18          0          0
+AffD 'armor'  64   4 -20  17          0          0
+AffD 'haste'   0  57   1   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -246,7 +246,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 35 0 0
+Val  0 0 34 0 0
 End
 
 #O
@@ -1781,6 +1781,24 @@ Cond 100
 Repd 0
 Val  28 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name battleworn gauntlets junk~
+ShD  Battleworn gauntlets~
+Desc Battleworn gauntlets lie here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 29.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of The Grey Warrens (run 209), 2026-12-29; serial 1798510599000.
+~
 End
 
 #END
