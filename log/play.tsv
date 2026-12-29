@@ -47888,3 +47888,30 @@
 1798551772	area	Astarti	27	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
 1798551772	cmd	Astarti	27	39800	dungeon.are	standing	89	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798551774	cmd	Astarti	27	40241	dungeon.are	standing	89	0	-	dungeon	return	You step back through your portal. // A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling.	-	+
+1798551777	cmd	Astarti	27	40241	dungeon.are	standing	89	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798551778	cmd	Astarti	27	40241	dungeon.are	standing	89	0	-	backstab	foe	Your backstab misses a Lost Soul.	-	-
+1798551784	cmd	Astarti	27	40241	dungeon.are	fighting	87	0	fight	trip		Your trip misses a Lost Soul.	-	-
+1798551788	cmd	Astarti	27	40241	dungeon.are	fighting	87	0	fight	dirt		A Lost Soul is blinded by the dirt in its eyes! // Your kicked dirt scratches a Lost Soul.	-	-
+1798551788	coin	Astarti	27	40241	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	1189880703
+1798551788	coin	Astarti	27	40241	dungeon.are	+50	loot	(violence)	corpse of a Lost Soul	1189880753
+1798551793	cmd	Astarti	27	40241	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798551794	cmd	Astarti	27	40241	dungeon.are	standing	87	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (20/26 cleared), 220 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551794	got	Astarti	27	40241	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798551794	cmd	Astarti	27	40241	dungeon.are	standing	87	0	-	get	key	You get a tarnished vault key.	-	-
+1798551794	got	Astarti	27	40241	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798551794	got	Astarti	27	40241	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798551794	cmd	Astarti	27	40241	dungeon.are	standing	87	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key.	-	-
+1798551794	cmd	Astarti	27	40242	dungeon.are	standing	87	0	-	south		You choke and gag on noxious fumes that fill the air. // A floating causeway of black stone //   Your shadow stretches the wrong way, toward nothing.  Pale lines of frost	-	+
+1798551795	cmd	Astarti	27	40242	dungeon.are	standing	87	0	-	south		Alas, you cannot go that way.	-	-
+1798551796	cmd	Astarti	27	40242	dungeon.are	standing	87	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a damned soul! // Your backstab *** DEVASTATES *** a damned soul! // Your backstab *** DEMOLISHES *** a damned soul!	-	-
+1798551797	coin	Astarti	27	40242	dungeon.are	+1	loot	autoloot	corpse of a damned soul	1189880754
+1798551797	coin	Astarti	27	40242	dungeon.are	+48	loot	(violence)	corpse of a damned soul	1189880802
+1798551802	cmd	Astarti	27	40242	dungeon.are	standing	87	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (21/26 cleared), 220 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551802	cmd	Astarti	27	40243	dungeon.are	standing	87	0	-	east		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798551802	cmd	Astarti	27	40243	dungeon.are	standing	87	0	-	east		Alas, you cannot go that way.	-	-
+1798551803	cmd	Astarti	27	40244	dungeon.are	standing	87	0	-	north		A stair of floating stones //   Shards of rock hang in the air, turning slowly, never falling.  Your // shadow stretches the wrong way, toward nothing.  Stepping stones hang in	-	+
+1798551805	cmd	Astarti	27	40244	dungeon.are	standing	87	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Norrin Bane of Delvers! // Your backstab === OBLITERATES === Norrin Bane of Delvers! // Your backstab grazes Norrin Bane of Delvers.	-	-
+1798551810	cmd	Astarti	27	40244	dungeon.are	fighting	87	0	fight	trip		You trip Norrin Bane of Delvers and Norrin Bane of Delvers goes down! // Your trip scratches Norrin Bane of Delvers.	-	-
+1798551816	cmd	Astarti	27	40244	dungeon.are	fighting	87	0	fight	dirt		Your kicked dirt misses Norrin Bane of Delvers.	-	-
+1798551822	cmd	Astarti	27	40244	dungeon.are	fighting	87	0	fight	trip		You trip Norrin Bane of Delvers and Norrin Bane of Delvers goes down! // Your trip scratches Norrin Bane of Delvers.	-	-
+1798551828	cmd	Astarti	27	40244	dungeon.are	fighting	86	0	fight	trip		You trip Norrin Bane of Delvers and Norrin Bane of Delvers goes down! // Your trip scratches Norrin Bane of Delvers.	-	-
