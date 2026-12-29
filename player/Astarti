@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798526004
+LogO 1798526077
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 25449
+Plyd 25522
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -46,7 +46,7 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  473 777 1246 1380 249 394
+HMV  431 777 1249 1380 273 394
 NewGold 77
 NewPlat 147
 NewCopp 4800
@@ -129,7 +129,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798526004
+LastOut  1798526077
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -143,7 +143,7 @@ SesQuest 0
 QuestPnts 7729
 Exp  112575
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   21
-Dam   50
-ACs 111 111 111 111
+Hit   11
+Dam   40
+ACs 11 11 11 11
 Attr 22 13 12 16 19 9
 AMod 4 10 10 3 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -189,7 +189,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 714 1378 394
-Cond 0 3 3
+Cond 0 2 2
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -197,7 +197,7 @@ Sk 75 'dagger'
 Sk 75 'flail'
 Sk 75 'mace'
 Sk 75 'polearm'
-Sk 77 'shield block'
+Sk 78 'shield block'
 Sk 75 'spear'
 Sk 100 'sword'
 Sk 75 'whip'
@@ -215,7 +215,7 @@ Sk 75 'hand to hand'
 Sk 100 'kick'
 Sk 90 'parry'
 Sk 75 'rescue'
-Sk 83 'second attack'
+Sk 84 'second attack'
 Sk 76 'third attack'
 Sk 75 'despair'
 Sk 79 'fast healing'
@@ -227,13 +227,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  50   6 -60  17          0          0
-AffD 'berserk'  50   0 100  17         64          0
-AffD 'berserk'  47   0  10  19         64          0
-AffD 'berserk'  49   0  10  18         64          0
-AffD 'haste'  14  56   2   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'stone skin'  50   5 -60  17          0          0
+AffD 'haste'  14  55   2   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -2769,21 +2766,6 @@ Cond 100
 Repd 0
 Val  50 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #END
