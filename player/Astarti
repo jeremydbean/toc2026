@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798565575
+LogO 1798565593
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 47
+Levl 48
 Tru  70
-Plyd 65020
+Plyd 65038
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 328 576 47
-MeleeRatio 1681 576
+SkillDamage 297 577 47
+MeleeRatio 1741 577
 Scro 22
 Room 39800
 Dungeon 236 1798566618 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  651 971 1828 1828 509 509
+HMV  634 1019 1828 1865 506 516
 NewGold 95
 NewPlat 1256
-NewCopp 665
+NewCopp 760
 NewSilv 81
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1860
+AchKills 1861
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798565575
+LastOut  1798565593
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7033
-Exp  95809
+Exp  96121
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -215,24 +215,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 28
-Trai 8
+Prac 32
+Trai 9
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Save  -17
 Alig  0
-Hit   46
-Dam   67
+Hit   48
+Dam   68
 ACs -70 -70 -70 -70
 Attr 13 13 13 17 13 9
-AMod 25 25 26 28 25 0
+AMod 24 25 26 28 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Thief~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 880 1824 509
+HMVP 897 1861 516
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -1128,7 +1128,7 @@ Name gauntlets iron choir gloves legendary~
 ShD  Gauntlets of the Iron Choir~
 Desc Gauntlets of the Iron Choir lie here.~
 ExtF 192
-Wear 9
+Wear -1
 Lev  14
 Cost 428736
 Cond 99
@@ -2802,6 +2802,43 @@ ExDe sound amulet common provenance~ a Sound amulet, item level 47.
 Quality: common; made for a thief.
 Found by Astarti on floor 2 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798565572000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name grimgrip gauntlets rare~
+ShD  Grimgrip gauntlets~
+Desc Grimgrip gauntlets lie here.~
+ExtF 64
+Wear 9
+Lev  47
+Cost 2877528
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 47 -1 31 13 0 0
+Affect -1 47 -1 4 18 0 0
+Affect -1 47 -1 4 19 0 0
+ExDe grimgrip gauntlets rare provenance~ Grimgrip gauntlets, item level 47.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 2 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798565584000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  47
+Cost 359691
+Cond 100
+Repd 0
+Val  47 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
