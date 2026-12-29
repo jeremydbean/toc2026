@@ -56702,3 +56702,13 @@
 1798577023	cmd	Astarti	53	40067	dungeon.are	standing	87	0	-	north		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
 1798577023	cmd	Astarti	53	40068	dungeon.are	standing	87	0	-	north		A tunnel furred with mould //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
 1798577024	cmd	Astarti	53	40068	dungeon.are	standing	87	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab injures A Dwarven Miner.	-	-
+1798577027	cmd	Astarti	53	40068	dungeon.are	fighting	87	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577033	cmd	Astarti	53	40068	dungeon.are	fighting	87	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577038	cmd	Astarti	53	40068	dungeon.are	fighting	87	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798577039	coin	Astarti	53	40068	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1769024456
+1798577039	coin	Astarti	53	40068	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Miner	1769024552
+1798577039	stall	-	0	0	-	322ms	slowest violence_update 318ms	command - 0ms	1 players	0 more since
+1798577044	cmd	Astarti	53	40068	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798577045	cmd	Astarti	53	40068	dungeon.are	standing	87	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (6/21 cleared), 211 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4715 experience, 38 quest points.	-	+
+1798577045	cmd	Astarti	53	40069	dungeon.are	standing	87	0	-	north		A hall of shelf fungus //   Pale threads of fungus web the walls and creak softly when touched.  Old // mining timbers have rotted to sponge, bearded with grey mould.  A faint	-	+
+1798577045	cmd	Astarti	53	40069	dungeon.are	standing	87	0	-	north		Alas, you cannot go that way.	-	-
