@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798511327
+LogO 1798511401
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,25 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 10772
+Plyd 10846
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 24 336 31
-MeleeRatio 1659 336
+SkillDamage 26 337 31
+MeleeRatio 1679 337
 Scro 22
 Room 39800
-Dungeon 209 1798511614 0 0 459
-DRenown 392 392 0 20816 115 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+Dungeon 0 1798511614 0 0 459
+DRenown 402 402 0 20816 125 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  304 439 673 882 41 280
+DMastery cave 1
+HMV  343 439 677 882 56 280
 NewGold 198
 NewPlat 34
-NewCopp 1732
+NewCopp 1794
 NewSilv 8919
 BankCP 0
 IntTime 1798500574
@@ -52,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 422
+AchKills 423
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -85,6 +86,7 @@ Achv loot-epic 1798501392
 Achv gem-first 1798501131
 Achv gem-perfect 1798511126
 Achv full-sockets 1798502593
+Achv theme-cave 1798511399
 Achv theme-ember 1798501566
 Achv theme-fungal 1798504683
 Achv theme-void 1798503126
@@ -93,9 +95,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 8
-AchCount dungeon-runs 7
+AchCount dungeon-runs 8
 AchCount dungeon-floors 13
-AchCount dungeon-bosses 7
+AchCount dungeon-bosses 8
 AchCount dungeon-epics 4
 AchCount gems-combined 4
 AchCount dungeon-bounties 5
@@ -103,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798511327
+LastOut  1798511401
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -115,7 +117,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4545
-Exp  70420
+Exp  71051
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -152,9 +154,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   9
-Dam   28
-ACs 66 66 66 66
+Hit   11
+Dam   31
+ACs 72 72 72 72
 Attr 19 13 12 12 15 9
 AMod 9 10 10 6 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -163,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 430 882 280
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -198,14 +200,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  31   2  60  17         64          0
-AffD 'berserk'  30   2   6  19         64          0
-AffD 'berserk'  30   2   6  18         64          0
-AffD 'stone skin'  29   7 -41  17          0          0
-AffD 'haste'  15  52   4   2    2097152          0
-AffD 'sanctuary'  10  52   0   0        128          0
-AffD 'haste'   0  52   1   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'berserk'  31   1  60  17         64          0
+AffD 'berserk'  30   1   6  19         64          0
+AffD 'berserk'  30   1   6  18         64          0
+AffD 'stone skin'  29   6 -41  17          0          0
+AffD 'haste'  14  51   4   2    2097152          0
+AffD 'sanctuary'  10  51   0   0        128          0
+AffD 'haste'   0  51   1   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -215,7 +217,7 @@ Wear 0
 Cost 0
 Cond 93
 Repd 2
-Val  0 0 22 0 0
+Val  0 0 21 0 0
 End
 
 #O
@@ -894,7 +896,7 @@ Name jerkin draga magic~
 ShD  a jerkin of Draga~
 Desc A jerkin of Draga lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  16
 Cost 163328
 Cond 100
@@ -1976,21 +1978,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39833
 Nest 0
 Name plain ring common~
@@ -2026,6 +2013,39 @@ ExDe stout helm magic provenance~ a Stout helm, item level 31.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511315000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name grim hauberk valhalla magic~
+ShD  a Grim hauberk of Valhalla~
+Desc A Grim hauberk of Valhalla lies here.~
+ExtF 64
+Wear 5
+Lev  31
+Cost 948972
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 31 -1 2 19 0 0
+Affect -1 31 -1 2 19 0 0
+Affect -1 31 -1 2 18 0 0
+ExDe grim hauberk valhalla magic provenance~ a Grim hauberk of Valhalla, item level 31.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511399000.
+~
+End
+
+#O
+Vnum 39903
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #END
