@@ -48982,3 +48982,10 @@
 1798553864	cmd	Astarti	32	4519	dresden_xmas.are	standing	63	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 6 practices (GAIN CONVERT: 10 practices for one ses	-	+
 1798553865	cmd	Astarti	32	4519	dresden_xmas.are	standing	64	0	-	practice		hide                75%  sneak               75%  listen at door      75%   // You have 6 practice sessions left.	-	-
 1798553867	cmd	Astarti	32	4519	dresden_xmas.are	standing	64	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798553880	cmd	Astarti	32	2405	dresden_xmas.are	standing	64	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798553882	cmd	Astarti	32	2405	dresden_xmas.are	standing	64	0	-	spells		You know no spells.	-	-
+1798553882	cmd	Astarti	32	2405	dresden_xmas.are	standing	64	0	-	practice		axe                 29%  dagger              97%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798553882	cmd	Astarti	32	2401	dresden_xmas.are	standing	64	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798553883	cmd	Astarti	32	4649	dresden_xmas.are	standing	64	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798553885	area	Astarti	32	39800	dungeon.are	dresden_xmas.are	dungeon.are	82	east
+1798553885	cmd	Astarti	32	39800	dungeon.are	standing	64	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
