@@ -46720,3 +46720,34 @@
 1798549455	cmd	Astarti	22	40035	dungeon.are	standing	79	0	-	recite	sight 'grimcharm torc'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // Grimcharm, a torc	-	+
 1798549461	cmd	Astarti	22	40036	dungeon.are	standing	79	0	-	south		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
 1798549463	cmd	Astarti	22	40036	dungeon.are	standing	79	0	-	backstab	foe	Your backstab devastates the troll! // Your backstab misses the troll. // Your backstab *** DEMOLISHES *** the troll!	-	-
+1798549468	cmd	Astarti	22	40036	dungeon.are	fighting	78	0	fight	trip		You trip the troll and the troll goes down! // Your trip scratches the troll.	-	-
+1798549470	coin	Astarti	22	40036	dungeon.are	+1	loot	autoloot	corpse of the troll	1180528975
+1798549470	coin	Astarti	22	40036	dungeon.are	+42	loot	(violence)	corpse of the troll	1180529017
+1798549474	cmd	Astarti	22	40036	dungeon.are	standing	77	0	-	dirt		But you aren't in combat!	-	-
+1798549474	cmd	Astarti	22	40036	dungeon.are	standing	77	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (5/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1378 experience, 57 quest points.	-	+
+1798549475	cmd	Astarti	22	40036	dungeon.are	standing	77	0	-	unlock	east	*Click*	-	-
+1798549475	cmd	Astarti	22	40036	dungeon.are	standing	77	0	-	open	east	Ok.	-	-
+1798549475	cmd	Astarti	22	40054	dungeon.are	standing	77	0	-	east		A sealed hoard-hole //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.  A chest sits on a ledge,	-	+
+1798549475	cmd	Astarti	22	40054	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
+1798549476	cmd	Astarti	22	40054	dungeon.are	standing	77	0	-	unlock	chest	*Click*	-	-
+1798549477	cmd	Astarti	22	40054	dungeon.are	standing	77	0	-	open	chest	Ok.	-	-
+1798549477	got	Astarti	22	40054	dungeon.are	39831	a girdle	armor	22	449152	get	an iron-bound chest
+1798549477	coin	Astarti	22	40054	dungeon.are	+673700	loot	get	an iron-bound chest	1181202717
+1798549477	cmd	Astarti	22	40054	dungeon.are	standing	77	0	-	get	all chest	You get a girdle from an iron-bound chest. // About the same as a Superior girdle. // You get 6737 silver coins from an iron-bound chest.	-	-
+1798549478	cmd	Astarti	22	40036	dungeon.are	standing	77	0	-	west		A chamber of fallen rock //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1798549479	cmd	Astarti	22	40037	dungeon.are	standing	77	0	-	south		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  Veins of pale // quartz catch what little light there is.	-	+
+1798549481	cmd	Astarti	22	40038	dungeon.are	standing	77	0	-	south		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798549482	cmd	Astarti	22	40038	dungeon.are	standing	77	0	-	backstab	foe	Your backstab *** DEVASTATES *** a champion troll! // Your backstab scratches a champion troll. // Your backstab *** DEVASTATES *** a champion troll!	-	-
+1798549488	cmd	Astarti	22	40038	dungeon.are	fighting	75	0	fight	trip		Your trip misses a champion troll.	-	-
+1798549488	coin	Astarti	22	40038	dungeon.are	+1	loot	autoloot	corpse of a champion troll	1181202718
+1798549488	coin	Astarti	22	40038	dungeon.are	+44	loot	(violence)	corpse of a champion troll	1181202762
+1798549491	cmd	Astarti	22	40038	dungeon.are	fighting	72	0	fight	dirt		The giant pygmy rattlesnake is blinded by the dirt in its eyes! // Your kicked dirt scratches the giant pygmy rattlesnake.	-	-
+1798549497	skill	Astarti	22	40038	dungeon.are	trip	80	83	mistake	trip
+1798549497	cmd	Astarti	22	40038	dungeon.are	fighting	72	0	fight	trip		Your trip misses the giant pygmy rattlesnake. // You learn from your mistakes, and your trip skill improves.	-	-
+1798549500	got	Astarti	22	40038	dungeon.are	39837	a healing draught	potion	22	112288	autoloot	corpse of the giant pygmy rattlesnake
+1798549500	coin	Astarti	22	40038	dungeon.are	+1	loot	autoloot	corpse of the giant pygmy rattlesnake	1181202763
+1798549500	coin	Astarti	22	40038	dungeon.are	+40	loot	(violence)	corpse of the giant pygmy rattlesnake	1181202803
+1798549501	cmd	Astarti	22	40038	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1798549501	cmd	Astarti	22	40038	dungeon.are	standing	71	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (7/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1586 experience, 57 quest points.	-	+
+1798549502	cmd	Astarti	22	40039	dungeon.are	standing	71	0	-	south		A bat-haunted gallery //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1798549503	cmd	Astarti	22	40039	dungeon.are	standing	72	0	-	kill	foe	Your stab devastates the troll! // Your stab misses the troll. // The troll dodges your attack.	-	+
