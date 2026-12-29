@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798516755
+LogO 1798516800
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 16200
+Plyd 16245
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -43,7 +43,7 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  336 546 955 1050 87 316
+HMV  324 546 957 1050 105 316
 NewGold 41
 NewPlat 58
 NewCopp 717
@@ -116,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798516755
+LastOut  1798516800
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -128,7 +128,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5387
-Exp  83406
+Exp  83412
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -176,7 +176,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 515 1041 316
-Cond 0 11 11
+Cond 0 10 10
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -198,7 +198,7 @@ Sk 75 'heroic grip'
 Sk 78 'dodge'
 Sk 90 'enhanced damage'
 Sk 86 'kick'
-Sk 84 'parry'
+Sk 85 'parry'
 Sk 75 'rescue'
 Sk 78 'second attack'
 Sk 75 'despair'
@@ -211,15 +211,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  36   2  70  17         64          0
-AffD 'berserk'  36   2   7  19         64          0
-AffD 'berserk'  36   2   7  18         64          0
-AffD 'bless'  29  15  -4  24          0          0
-AffD 'bless'  29  15   4  18          0          0
-AffD 'haste'   0  53   4   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'haste'   0  53   1   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'berserk'  36   1  70  17         64          0
+AffD 'berserk'  36   1   7  19         64          0
+AffD 'berserk'  36   1   7  18         64          0
+AffD 'bless'  28  14  -4  24          0          0
+AffD 'bless'  29  14   4  18          0          0
+AffD 'haste'   0  52   4   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'   0  52   1   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
