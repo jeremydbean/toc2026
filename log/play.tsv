@@ -50332,3 +50332,30 @@
 1798556956	cmd	Astarti	37	40033	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses The sailor.	-	-
 1798556962	cmd	Astarti	37	40033	dungeon.are	fighting	88	0	fight	trip		Your trip misses The sailor.	-	-
 1798556966	cmd	Astarti	37	40033	dungeon.are	fighting	89	0	fight	trip		You trip The sailor and The sailor goes down! // Your trip scratches The sailor.	-	-
+1798556971	cmd	Astarti	37	40033	dungeon.are	fighting	86	0	fight	trip		You trip The sailor and The sailor goes down! // Your trip scratches The sailor.	-	-
+1798556972	got	Astarti	37	40033	dungeon.are	39830	a Rusted cape	armor	37	566322	autoloot	corpse of The sailor
+1798556972	coin	Astarti	37	40033	dungeon.are	+1	loot	autoloot	corpse of The sailor	1225271688
+1798556972	coin	Astarti	37	40033	dungeon.are	+72	loot	(violence)	corpse of The sailor	1225271760
+1798556977	cmd	Astarti	37	40033	dungeon.are	standing	86	0	-	dirt		But you aren't in combat!	-	-
+1798556977	cmd	Astarti	37	40033	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798556978	cmd	Astarti	37	40033	dungeon.are	standing	86	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (2/17 cleared), 223 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798556978	got	Astarti	37	40033	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798556978	cmd	Astarti	37	40033	dungeon.are	standing	86	0	-	get	key	You get a tarnished vault key.	-	-
+1798556978	cmd	Astarti	37	40034	dungeon.are	standing	86	0	-	south		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798556978	cmd	Astarti	37	40034	dungeon.are	standing	86	0	-	south		Alas, you cannot go that way.	-	-
+1798556979	cmd	Astarti	37	40034	dungeon.are	standing	86	0	-	backstab	foe	Your backstab *** DEMOLISHES *** The pirate! // Your backstab *** DEVASTATES *** The pirate! // Your backstab <<< ERADICATES >>> The pirate!	-	-
+1798556985	cmd	Astarti	37	40034	dungeon.are	fighting	86	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798556990	coin	Astarti	37	40034	dungeon.are	+1	loot	autoloot	corpse of The pirate	1225271761
+1798556990	coin	Astarti	37	40034	dungeon.are	+70	loot	(violence)	corpse of The pirate	1225271831
+1798556991	cmd	Astarti	37	40034	dungeon.are	standing	83	0	-	dirt		But you aren't in combat!	-	-
+1798556991	cmd	Astarti	37	40034	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798556991	cmd	Astarti	37	40034	dungeon.are	standing	83	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (3/17 cleared), 223 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798556992	cmd	Astarti	37	40035	dungeon.are	standing	83	0	-	west		A storeroom of plunder //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.	-	+
+1798556993	cmd	Astarti	37	40035	dungeon.are	standing	83	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The midshipman! // Your backstab === OBLITERATES === The midshipman! // Your backstab ^^^ DESTROYS ^^^ The midshipman!	-	-
+1798556999	cmd	Astarti	37	40035	dungeon.are	fighting	83	0	fight	trip		You trip The midshipman and The midshipman goes down! // Your trip scratches The midshipman.	-	-
+1798557002	coin	Astarti	37	40035	dungeon.are	+1	loot	autoloot	corpse of The midshipman	1225271832
+1798557002	coin	Astarti	37	40035	dungeon.are	+68	loot	(violence)	corpse of The midshipman	1225271900
+1798557004	cmd	Astarti	37	40035	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798557005	cmd	Astarti	37	40035	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798557005	cmd	Astarti	37	40035	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (4/17 cleared), 222 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798557005	cmd	Astarti	37	40036	dungeon.are	standing	82	0	-	west		A kennel of iron cages //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
