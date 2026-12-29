@@ -57807,3 +57807,31 @@
 1798511956	cmd	Astarti	31	40191	dungeon.are	standing	84	0	-	east		A courtyard swallowed by trees //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Roots as thick as a man have split the floor stones apart.	-	+
 1798511957	cmd	Astarti	31	40193	dungeon.are	standing	84	0	-	east		A corridor of loose flagstones //   Faded paintings show priests feeding something in a pit.  Flowers the // size of shields open slowly, breathing out a heavy perfume.  Some of the	-	+
 1798511959	cmd	Astarti	31	40193	dungeon.are	standing	83	0	-	kill	foe	The ravening beast parries your attack. // Your slash ^^^ DESTROYS ^^^ The ravening beast! // The ravening beast parries your attack.	-	-
+1798511961	cmd	Astarti	31	40193	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses The ravening beast.	-	-
+1798511967	cmd	Astarti	31	40193	dungeon.are	fighting	83	0	fight	kick		Your kick injures The ravening beast.	-	-
+1798511970	cmd	Astarti	31	40193	dungeon.are	fighting	83	0	fight	kick		Your kick wounds The ravening beast.	-	-
+1798511973	cmd	Astarti	31	40193	dungeon.are	fighting	83	0	fight	kick		Your kick misses The ravening beast.	-	-
+1798511973	got	Astarti	31	40193	dungeon.are	39825	Sturdy leggings	armor	31	474486	autoloot	corpse of The ravening beast
+1798511973	coin	Astarti	31	40193	dungeon.are	+1	loot	autoloot	corpse of The ravening beast	42270409
+1798511973	coin	Astarti	31	40193	dungeon.are	+60	loot	(violence)	corpse of The ravening beast	42270469
+1798511975	cmd	Astarti	31	40193	dungeon.are	standing	78	0	-	kick		You aren't fighting anyone.	-	-
+1798511976	cmd	Astarti	31	40193	dungeon.are	standing	78	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 31 (1/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 932 experience, 68 quest points.	-	+
+1798511976	cmd	Astarti	31	40196	dungeon.are	standing	78	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A courtyard swallowed by trees	-	+
+1798511976	cmd	Astarti	31	40196	dungeon.are	standing	77	0	-	north		The door is closed.	-	-
+1798511977	cmd	Astarti	31	40196	dungeon.are	standing	77	0	-	kill	foe	The Old Treant parries your attack. // The Old Treant parries your attack. // The Old Treant dodges your attack.	-	-
+1798511980	cmd	Astarti	31	40196	dungeon.are	fighting	73	0	fight	dirt		Your kicked dirt misses the Old Treant.	-	-
+1798511986	cmd	Astarti	31	40196	dungeon.are	fighting	73	0	fight	kick		Your kick grazes the Old Treant.	-	-
+1798511988	cmd	Astarti	31	40196	dungeon.are	fighting	73	0	fight	kick		Your kick hits the Old Treant.	-	-
+1798511991	cmd	Astarti	31	40196	dungeon.are	fighting	73	0	fight	kick		Your kick scratches the Old Treant.	-	-
+1798511994	cmd	Astarti	31	40196	dungeon.are	fighting	73	0	fight	kick		Your kick scratches the Old Treant.	-	-
+1798511994	level	Astarti	32	40196	dungeon.are	31	32	W	0	72087	847	(violence)
+1798511994	got	Astarti	32	40196	dungeon.are	39833	a Sound band	armor	32	489792	autoloot	corpse of the Old Treant
+1798511994	coin	Astarti	32	40196	dungeon.are	+1	loot	autoloot	corpse of the Old Treant	42270470
+1798511994	coin	Astarti	32	40196	dungeon.are	+60	loot	(violence)	corpse of the Old Treant	42270530
+1798511997	cmd	Astarti	32	40196	dungeon.are	standing	70	0	-	dirt		But you aren't in combat!	-	-
+1798511997	cmd	Astarti	32	40196	dungeon.are	standing	70	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 31 (2/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1036 experience, 68 quest points.	-	+
+1798511997	cmd	Astarti	32	40196	dungeon.are	standing	70	0	-	spells		You know no spells.	-	-
+1798511998	cmd	Astarti	32	40196	dungeon.are	standing	70	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        76%   // spear               75%  sword               94%  whip                75%  	-	+
+1798511998	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	east		A hall of carved serpents //   Thick vines hang from the ceiling, and some of them are moving.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
+1798511998	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	east		Alas, you cannot go that way.	-	-
+1798511999	cmd	Astarti	32	40200	dungeon.are	standing	70	0	-	kill	foe	Your slash grazes the Old Treant. // The Old Treant parries your attack. // The Old Treant parries your attack.	-	-
