@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798551461
+LogO 1798551519
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 50906
+Plyd 50964
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 192 270 26
-MeleeRatio 1433 270
+SkillDamage 200 271 26
+MeleeRatio 1476 271
 Scro 22
 Room 39800
 Dungeon 230 1798551760 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  383 577 892 1050 299 361
+HMV  486 577 894 1050 307 361
 NewGold 77
 NewPlat 1186
-NewCopp 628
+NewCopp 779
 NewSilv 4
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1518
+AchKills 1521
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -161,7 +161,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 30
 AchCount dungeon-runs 28
-AchCount dungeon-floors 50
+AchCount dungeon-floors 51
 AchCount dungeon-bosses 28
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 3
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798551461
+LastOut  1798551519
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4395
-Exp  53130
+QuestPnts 4507
+Exp  53544
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -235,7 +235,7 @@ Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
 Sk 29 'axe'
-Sk 94 'dagger'
+Sk 95 'dagger'
 Sk 75 'flail'
 Sk 10 'mace'
 Sk 3 'polearm'
@@ -268,10 +268,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  25   6   2  19          0          0
-AffD 'bless'  24   6   4  18          0          0
-AffD 'haste'  14  56   2   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  26   9   2  19          0          0
+AffD 'bless'  26   9   4  18          0          0
+AffD 'haste'  13  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -584,7 +584,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 19 0 0
+Val  0 0 18 0 0
 End
 
 #O
@@ -2227,18 +2227,61 @@ ExDe fine kite shield common provenance~ a Fine kite shield, item level 26.
 End
 
 #O
+Vnum 39832
+Nest 0
+Name runecuff cuff rare~
+ShD  Runecuff, a cuff~
+Desc Runecuff, a cuff lies here.~
+ExtF 64
+Wear -1
+Lev  26
+Cost 1061632
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 318 -1 1 0 0 0
+Affect -1 26 -1 1 18 0 0
+ExDe runecuff cuff rare provenance~ Runecuff, a cuff, item level 26.
+Quality: rare; made for a thief.
+Found by Astarti on floor 2 of The Hollow Between (run 230), 2026-12-29; serial 1798551470000.
+~
+End
+
+#O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
 Wear -1
 Lev  26
 Cost 132704
 Cond 100
 Repd 0
-Val  26 38 -1 -1 1
-Spell 1 'cure serious'
+Val  26 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name champions gauntlets valhalla magic~
+ShD  Champion's gauntlets of Valhalla~
+Desc Champion's gauntlets of Valhalla lie here.~
+ExtF 64
+Wear -1
+Lev  26
+Cost 530816
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 26 -1 1 19 0 0
+Affect -1 26 -1 1 18 0 0
+ExDe champions gauntlets valhalla magic provenance~ Champion's gauntlets of Valhalla, item level 26.
+Quality: magic; made for a thief.
+Found by Astarti on floor 2 of The Hollow Between (run 230), 2026-12-29; serial 1798551506000.
+~
 End
 
 #STASH

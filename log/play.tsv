@@ -47665,3 +47665,21 @@
 1798551476	cmd	Astarti	26	40211	dungeon.are	standing	66	0	-	east		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
 1798551477	cmd	Astarti	26	40211	dungeon.are	standing	66	0	-	backstab	foe	Your backstab *** DEVASTATES *** Hestra the Scarred! // Your backstab ^^^ DESTROYS ^^^ Hestra the Scarred! // Your backstab *** DEVASTATES *** Hestra the Scarred!	-	-
 1798551483	cmd	Astarti	26	40211	dungeon.are	fighting	64	0	fight	trip		Your trip misses Hestra the Scarred.	-	-
+1798551487	cmd	Astarti	26	40211	dungeon.are	fighting	62	0	fight	dirt		Your kicked dirt misses Hestra the Scarred.	-	-
+1798551493	cmd	Astarti	26	40211	dungeon.are	fighting	59	0	fight	trip		Your trip misses Hestra the Scarred.	-	-
+1798551496	cmd	Astarti	26	40211	dungeon.are	fighting	59	0	fight	trip		You trip Hestra the Scarred and Hestra the Scarred goes down! // Your trip scratches Hestra the Scarred.	-	-
+1798551502	cmd	Astarti	26	40211	dungeon.are	fighting	53	0	fight	dirt		Hestra the Scarred is blinded by the dirt in its eyes! // Your kicked dirt scratches Hestra the Scarred.	-	-
+1798551503	skill	Astarti	26	40211	dungeon.are	dagger	94	95	success	(violence)
+1798551506	got	Astarti	26	40211	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Hestra the Scarred
+1798551506	got	Astarti	26	40211	dungeon.are	39827	Champion's gauntlets of Valhalla	armor	26	530816	autoloot	corpse of Hestra the Scarred
+1798551506	coin	Astarti	26	40211	dungeon.are	+1	loot	autoloot	corpse of Hestra the Scarred	1186771129
+1798551506	coin	Astarti	26	40211	dungeon.are	+50	loot	(violence)	corpse of Hestra the Scarred	1186771179
+1798551508	cmd	Astarti	26	40211	dungeon.are	standing	51	0	-	trip		But you aren't fighting anyone!	-	-
+1798551508	cmd	Astarti	26	40211	dungeon.are	standing	51	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 25 (16/19 cleared), 225 min left. // The stair down is right here: go DOWN. // This run: +1.4 levels (cap 0), 2855 experience, 187 quest points.	-	+
+1798551508	cmd	Astarti	26	40211	dungeon.are	standing	51	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798551509	cmd	Astarti	26	40220	dungeon.are	standing	83	0	-	down		Found for you: a helm of Breas. // Not an upgrade: +3% toughness over Embercrown of Draga. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798551510	cmd	Astarti	26	40220	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798551512	cmd	Astarti	26	40221	dungeon.are	standing	83	0	-	east		A forgotten shrine //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.  A	-	+
+1798551513	cmd	Astarti	26	40221	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798551515	cmd	Astarti	26	40221	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses an Orgeem Imp.	-	-
+1798551520	cmd	Astarti	26	40221	dungeon.are	fighting	84	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
