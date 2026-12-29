@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798543838
+LogO 1798543905
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 43283
+Plyd 43350
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 25 91 10
-MeleeRatio 843 91
+SkillDamage 24 92 10
+MeleeRatio 851 92
 Scro 22
 Room 39800
 Dungeon 225 1798544875 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  247 320 341 466 198 249
+HMV  234 320 343 466 207 249
 NewGold 33
 NewPlat 1173
-NewCopp 137
+NewCopp 158
 NewSilv 20
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1259
+AchKills 1260
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798543838
+LastOut  1798543905
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -180,8 +180,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2395
-Exp  21462
+QuestPnts 2451
+Exp  21707
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -260,8 +260,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   1  57   1   2    2097152          0
-AffD 'sanctuary'  19  57   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'  19  59   0   0        128          0
 End
 
 #O
@@ -574,7 +574,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 147 0 0
+Val  0 0 146 0 0
 End
 
 #O
@@ -1540,6 +1540,26 @@ Cond 100
 Repd 0
 Val  10 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name superior breastplate draga magic~
+ShD  a Superior breastplate of Draga~
+Desc A Superior breastplate of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 10 -1 1 19 0 0
+ExDe superior breastplate draga magic provenance~ a Superior breastplate of Draga, item level 10.
+Quality: magic; made for a thief.
+Found by Astarti on floor 1 of The Gloamcap Hollows (run 225), 2026-12-29; serial 1798543888000.
+~
 End
 
 #STASH
