@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798585431
+LogO 1798585444
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 84876
+Plyd 84889
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,11 +62,11 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 144 957 54
-MeleeRatio 1519 957
+SkillDamage 131 958 54
+MeleeRatio 1473 958
 Scro 22
 Room 39800
-Dungeon 242 1798584968 20816 1132 459
+Dungeon 242 1798584968 20816 1164 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 4
 DMastery void 8
@@ -74,11 +74,11 @@ DMastery fungal 4
 DMastery cave 4
 DMastery jungle 2
 DMastery bandit 5
-DMastery frost 5
+DMastery frost 6
 DMastery drowned 4
 DMastery forge 1
 DMastery crypt 3
-HMV  955 1145 2094 2094 558 558
+HMV  901 1145 2094 2094 558 558
 NewGold 13205
 NewPlat 2423
 NewCopp 6102
@@ -161,9 +161,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 45
-AchCount dungeon-runs 40
+AchCount dungeon-runs 41
 AchCount dungeon-floors 78
-AchCount dungeon-bosses 40
+AchCount dungeon-bosses 41
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 4
 AchCount gems-combined 30
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798585431
+LastOut  1798585444
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,8 +183,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2762
-Exp  160395
+QuestPnts 2778
+Exp  161239
 Act  65788
 AfBy 2621568
 Comm 24576
