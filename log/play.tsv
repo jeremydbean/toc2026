@@ -44891,3 +44891,55 @@
 1798545479	cmd	Astarti	13	40160	dungeon.are	standing	57	22	-	dungeon	start	Found for you: Stout gloves of the Ox. // Not an upgrade: -9% damage per round over gloves of the Hawk. // Found for you: Fine gauntlets.	-	+
 1798545482	cmd	Astarti	13	40160	dungeon.are	standing	59	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798545484	cmd	Astarti	13	40161	dungeon.are	standing	59	0	-	south		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.  This	-	+
+1798545485	cmd	Astarti	13	40161	dungeon.are	standing	59	0	-	fill	skin spring	Your container is full.	-	-
+1798545487	cmd	Astarti	13	40164	dungeon.are	standing	59	0	-	south		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798545488	got	Astarti	13	40164	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of the centipede
+1798545488	coin	Astarti	13	40164	dungeon.are	+1	loot	autoloot	corpse of the centipede	1173386049
+1798545488	coin	Astarti	13	40164	dungeon.are	+18	loot	backstab	corpse of the centipede	1173386067
+1798545488	cmd	Astarti	13	40164	dungeon.are	standing	59	1	-	backstab	foe	Your backstab hits the centipede. // Your backstab wounds the centipede. // Your backstab MUTILATES the centipede!	-	+
+1798545491	cmd	Astarti	13	40165	dungeon.are	standing	59	0	-	south		A bone-lined gallery //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.	-	+
+1798545492	got	Astarti	13	40165	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the white bat
+1798545492	coin	Astarti	13	40165	dungeon.are	+1	loot	autoloot	corpse of the white bat	1173386068
+1798545492	coin	Astarti	13	40165	dungeon.are	+20	loot	backstab	corpse of the white bat	1173386088
+1798545492	cmd	Astarti	13	40165	dungeon.are	standing	59	2	-	backstab	foe	Your backstab DISMEMBERS the white bat! // Your backstab misses the white bat. // Your backstab maims the white bat!	-	+
+1798545495	cmd	Astarti	13	40165	dungeon.are	standing	59	0	-	backstab	foe	They aren't here.	-	-
+1798545496	cmd	Astarti	13	40166	dungeon.are	standing	59	0	-	west		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798545497	skill	Astarti	13	40166	dungeon.are	backstab	78	81	mistake	backstab
+1798545497	cmd	Astarti	13	40166	dungeon.are	standing	59	0	-	backstab	foe	You learn from your mistakes, and your backstab skill improves. // Your backstab misses the small bat.	-	-
+1798545500	got	Astarti	13	40166	dungeon.are	39823	a Moth-eaten jerkin	armor	13	66352	autoloot	corpse of the small bat
+1798545500	coin	Astarti	13	40166	dungeon.are	+1	loot	autoloot	corpse of the small bat	1173386089
+1798545500	coin	Astarti	13	40166	dungeon.are	+18	loot	(violence)	corpse of the small bat	1173386107
+1798545503	cmd	Astarti	13	40166	dungeon.are	standing	59	0	-	trip		But you aren't fighting anyone!	-	-
+1798545503	cmd	Astarti	13	40166	dungeon.are	standing	59	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (3/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798545503	cmd	Astarti	13	40163	dungeon.are	standing	59	0	-	north		A dripping catacomb //   A lid lies broken beside an open coffin, and the coffin is empty.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1798545503	cmd	Astarti	13	40162	dungeon.are	standing	59	0	-	north		A trapped corridor //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.  Old	-	+
+1798545505	cmd	Astarti	13	40162	dungeon.are	standing	59	0	-	kill	foe	Your stab grazes the centipede. // Your stab grazes the centipede. // Your stab injures the centipede.	-	+
+1798545507	got	Astarti	13	40162	dungeon.are	39838	a scroll of plain sight	scroll	13	33176	autoloot	corpse of the centipede
+1798545507	coin	Astarti	13	40162	dungeon.are	+1	loot	autoloot	corpse of the centipede	1173386108
+1798545507	coin	Astarti	13	40162	dungeon.are	+18	loot	trip	corpse of the centipede	1173386126
+1798545507	cmd	Astarti	13	40162	dungeon.are	fighting	59	1	fight	trip		You trip the centipede and the centipede goes down! // Your trip scratches the centipede. // The centipede is DEAD!!	-	+
+1798545513	cmd	Astarti	13	40162	dungeon.are	standing	59	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (4/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1798545514	got	Astarti	13	40162	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798545514	cmd	Astarti	13	40162	dungeon.are	standing	59	0	-	get	key	You get a tarnished vault key.	-	-
+1798545514	cmd	Astarti	13	40162	dungeon.are	standing	59	0	-	recite	sight 'duskmantle wastes'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +38 hp. // Duskmantle of the Wastes	-	+
+1798545520	cmd	Astarti	13	40162	dungeon.are	standing	59	0	-	compare	'duskmantle wastes'	A) Duskmantle of the Wastes -- Epic, item level 53 // B) a cape -- Magic, item level 5 (worn) //                        A            B	-	+
+1798545520	cmd	Astarti	13	40163	dungeon.are	standing	59	0	-	south		You choke and gag on noxious fumes that fill the air. // A dripping catacomb //   A lid lies broken beside an open coffin, and the coffin is empty.  Water	-	+
+1798545520	cmd	Astarti	13	40166	dungeon.are	standing	59	0	-	south		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798545522	cmd	Astarti	13	40167	dungeon.are	standing	59	0	-	west		A dripping catacomb //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798545523	cmd	Astarti	13	40167	dungeon.are	standing	59	0	-	backstab	foe	Your backstab misses the zombie gnome.	-	-
+1798545527	got	Astarti	13	40167	dungeon.are	39829	a Frayed kite shield	armor	13	66352	autoloot	corpse of the zombie gnome
+1798545527	coin	Astarti	13	40167	dungeon.are	+1	loot	autoloot	corpse of the zombie gnome	1173386127
+1798545527	coin	Astarti	13	40167	dungeon.are	+22	loot	(violence)	corpse of the zombie gnome	1173386149
+1798545529	cmd	Astarti	13	40167	dungeon.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1798545529	cmd	Astarti	13	40167	dungeon.are	standing	58	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (5/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 500 experience, 0 quest points.	-	+
+1798545529	cmd	Astarti	13	40168	dungeon.are	standing	58	0	-	north		A cramped burial cell //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1798545530	cmd	Astarti	13	40169	dungeon.are	standing	58	0	-	north		A choked tomb corridor //   Candle stubs line a ledge, every one burned to the stone.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798545531	cmd	Astarti	13	40169	dungeon.are	standing	58	0	-	backstab	foe	Your backstab mauls a skeleton. // Your backstab injures a skeleton. // Your backstab scratches a skeleton.	-	-
+1798545533	coin	Astarti	13	40169	dungeon.are	+1	loot	autoloot	corpse of a skeleton	1173386150
+1798545533	coin	Astarti	13	40169	dungeon.are	+18	loot	(violence)	corpse of a skeleton	1173386168
+1798545536	cmd	Astarti	13	40169	dungeon.are	standing	57	0	-	trip		But you aren't fighting anyone!	-	-
+1798545537	cmd	Astarti	13	40169	dungeon.are	standing	57	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (6/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 600 experience, 0 quest points.	-	+
+1798545537	cmd	Astarti	13	40170	dungeon.are	standing	57	0	-	west		A row of empty niches //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798545537	cmd	Astarti	13	40170	dungeon.are	standing	57	0	-	west		A wraith lunges into your path before you can get away! // A wraith's sting scratches you.	-	-
+1798545538	cmd	Astarti	13	40170	dungeon.are	fighting	57	0	fight	dirt		Your kicked dirt misses a wraith.	-	-
+1798545544	cmd	Astarti	13	40170	dungeon.are	fighting	54	0	fight	trip		Your trip misses a wraith.	-	-
