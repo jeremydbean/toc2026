@@ -53425,3 +53425,19 @@
 1798566417	cmd	Astarti	50	40266	dungeon.are	fighting	78	0	fight	dirt		He's already been blinded.	-	-
 1798566418	cmd	Astarti	50	40266	dungeon.are	fighting	78	0	fight	trip		You trip Yrsa Heart of the Glacier and Yrsa Heart of the Glacier goes down! // Your trip scratches Yrsa Heart of the Glacier.	-	-
 1798566425	cmd	Astarti	50	40266	dungeon.are	fighting	75	0	fight	trip		You trip Yrsa Heart of the Glacier and Yrsa Heart of the Glacier goes down! // Your trip scratches Yrsa Heart of the Glacier.	-	-
+1798566431	cmd	Astarti	50	40266	dungeon.are	fighting	75	0	fight	dirt		He's already been blinded.	-	-
+1798566434	cmd	Astarti	50	40266	dungeon.are	fighting	75	0	fight	trip		You trip Yrsa Heart of the Glacier and Yrsa Heart of the Glacier goes down! // Your trip scratches Yrsa Heart of the Glacier.	-	-
+1798566441	cmd	Astarti	50	40266	dungeon.are	fighting	75	0	fight	trip		You trip Yrsa Heart of the Glacier and Yrsa Heart of the Glacier goes down! // Your trip scratches Yrsa Heart of the Glacier.	-	-
+1798566446	cmd	Astarti	50	40266	dungeon.are	fighting	75	0	fight	dirt		He's already been blinded.	-	-
+1798566449	cmd	Astarti	50	40266	dungeon.are	fighting	75	0	fight	trip		You trip Yrsa Heart of the Glacier and Yrsa Heart of the Glacier goes down! // Your trip scratches Yrsa Heart of the Glacier.	-	-
+1798566452	got	Astarti	50	40266	dungeon.are	39824	a Warding coif of Valhalla	armor	50	27040200	autoloot	corpse of Yrsa Heart of the Glacier
+1798566452	got	Astarti	50	40266	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Yrsa Heart of the Glacier
+1798566452	coin	Astarti	50	40266	dungeon.are	+2	loot	autoloot	corpse of Yrsa Heart of the Glacier	1265271256
+1798566452	coin	Astarti	50	40266	dungeon.are	+98	loot	(violence)	corpse of Yrsa Heart of the Glacier	1265271354
+1798566455	cmd	Astarti	50	40266	dungeon.are	standing	75	0	-	dungeon		Halls of the Long Winter, floor 4 of 4 at level 49 (12/21 cleared), 223 min left. // This run: +1.9 levels (cap 0), 5633 experience, 284 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798566456	cmd	Astarti	50	40266	dungeon.are	standing	75	0	-	wear	'warding coif valhalla'	You stop using a Sound coif. // You wear a Warding coif of Valhalla on your head.	-	-
+1798566456	cmd	Astarti	50	40266	dungeon.are	standing	76	0	-	wear	'warding coif valhalla'	You do not have that item.	-	-
+1798566456	item	Astarti	50	40266	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=52 cond=100 inside=0	dungeon
+1798566456	item	Astarti	50	40266	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=37 cond=100 inside=0	dungeon
+1798566456	cmd	Astarti	50	39800	dungeon.are	standing	76	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798566456	cmd	Astarti	50	39800	dungeon.are	standing	76	0	-	dungeon	leave	You are not in a dungeon.	-	-
