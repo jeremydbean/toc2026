@@ -49472,3 +49472,16 @@
 1798554874	cmd	Astarti	34	40239	dungeon.are	standing	57	0	-	west		You choke and gag on noxious fumes that fill the air. // A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it.	-	+
 1798554875	cmd	Astarti	34	40239	dungeon.are	standing	57	0	-	kill	foe	Your stab misses the wraith. // The wraith parries your attack. // The wraith dodges your attack.	-	-
 1798554878	cmd	Astarti	34	40239	dungeon.are	fighting	57	0	fight	trip		You trip the wraith and the wraith goes down! // Your trip scratches the wraith.	-	-
+1798554884	cmd	Astarti	34	40239	dungeon.are	fighting	55	0	fight	trip		You trip the wraith and the wraith goes down! // Your trip scratches the wraith.	-	-
+1798554890	cmd	Astarti	34	40239	dungeon.are	fighting	53	0	fight	dirt		The wraith is blinded by the dirt in its eyes! // Your kicked dirt grazes the wraith.	-	-
+1798554890	coin	Astarti	34	40239	dungeon.are	+1	loot	autoloot	corpse of the wraith	1209848048
+1798554890	coin	Astarti	34	40239	dungeon.are	+62	loot	(violence)	corpse of the wraith	1209848110
+1798554895	cmd	Astarti	34	40239	dungeon.are	standing	51	0	-	trip		But you aren't fighting anyone!	-	-
+1798554896	cmd	Astarti	34	40239	dungeon.are	standing	51	0	-	dungeon		The Rift Below, floor 3 of 4 at level 33 (10/24 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798554896	cmd	Astarti	34	40239	dungeon.are	standing	51	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798554896	cmd	Astarti	34	40239	dungeon.are	standing	82	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798554896	cmd	Astarti	34	40239	dungeon.are	standing	100	0	-	quaff	healing	You quaff a pale healing draught. // You feel better!	-	-
+1798554897	cmd	Astarti	34	40221	dungeon.are	standing	100	0	-	north		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1798554898	cmd	Astarti	34	40221	dungeon.are	standing	100	0	-	kill	foe	Your stab MANGLES an Orgeem Imp! // An Orgeem Imp parries your attack. // An Orgeem Imp parries your attack.	-	+
+1798554901	cmd	Astarti	34	40221	dungeon.are	fighting	100	0	fight	trip		Your trip misses an Orgeem Imp.	-	-
+1798554904	cmd	Astarti	34	40221	dungeon.are	fighting	97	0	fight	dirt		An Orgeem Imp is blinded by the dirt in its eyes! // Your kicked dirt scratches an Orgeem Imp.	-	-
