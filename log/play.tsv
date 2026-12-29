@@ -31981,3 +31981,11 @@
 1798517253	cmd	Astarti	38	40241	dungeon.are	standing	18	0	-	east		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
 1798517254	cmd	Astarti	38	40243	dungeon.are	standing	18	0	-	south		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.  This is a healing room.	-	+
 1798517256	cmd	Astarti	38	40243	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
+1798517407	cmd	Astarti	38	40243	dungeon.are	resting	95	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798517408	cmd	Astarti	38	40243	dungeon.are	resting	95	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798517408	cmd	Astarti	38	40243	dungeon.are	resting	95	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1798517409	cmd	Astarti	38	40241	dungeon.are	resting	95	0	-	north		You stand up. // A cave of packed snow //   Icicles as long as spears hang from the ceiling.  The walls are sheathed	-	+
+1798517410	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=3 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=30 mobs_fought=27 secs=900
+1798517410	cmd	Astarti	38	40240	dungeon.are	standing	95	0	-	west		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1798517411	cmd	Astarti	38	40237	dungeon.are	standing	95	0	-	west		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1798517413	cmd	Astarti	38	40236	dungeon.are	standing	95	0	-	south		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
