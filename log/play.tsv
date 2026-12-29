@@ -53338,3 +53338,19 @@
 1798566216	cmd	Astarti	50	40252	dungeon.are	standing	83	0	-	north		A cold vaulted hall //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
 1798566217	cmd	Astarti	50	40253	dungeon.are	standing	83	0	-	east		A wind-scoured passage //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
 1798566219	cmd	Astarti	50	40254	dungeon.are	standing	83	0	-	east		A frozen gallery //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.	-	+
+1798566220	cmd	Astarti	50	40254	dungeon.are	standing	83	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a Whitish Troll! // Your backstab >>> ANNIHILATES <<< a Whitish Troll! // Your backstab does UNSPEAKABLE things to a Whitish Troll!	-	-
+1798566224	coin	Astarti	50	40254	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	1265270497
+1798566224	coin	Astarti	50	40254	dungeon.are	+98	loot	(violence)	corpse of a Whitish Troll	1265270595
+1798566226	cmd	Astarti	50	40254	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798566226	cmd	Astarti	50	40254	dungeon.are	standing	80	0	-	dungeon		Halls of the Long Winter, floor 4 of 4 at level 49 (5/21 cleared), 227 min left. // Below waits Yrsa Heart of the Glacier: Extra Strong. // This run: +1.9 levels (cap 0), 5633 experience, 220 quest points.	-	+
+1798566226	cmd	Astarti	50	40255	dungeon.are	standing	80	0	-	east		A wind-scoured passage //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1798566228	cmd	Astarti	50	40255	dungeon.are	standing	80	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a Storm Giant! // Your backstab >>> ANNIHILATES <<< a Storm Giant! // Your backstab misses a Storm Giant.	-	-
+1798566233	coin	Astarti	50	40255	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	1265270596
+1798566233	coin	Astarti	50	40255	dungeon.are	+92	loot	(violence)	corpse of a Storm Giant	1265270688
+1798566234	cmd	Astarti	50	40255	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798566234	cmd	Astarti	50	40255	dungeon.are	standing	79	0	-	dirt		But you aren't in combat!	-	-
+1798566234	cmd	Astarti	50	40255	dungeon.are	standing	79	0	-	dungeon		Halls of the Long Winter, floor 4 of 4 at level 49 (6/21 cleared), 227 min left. // Below waits Yrsa Heart of the Glacier: Extra Strong. // This run: +1.9 levels (cap 0), 5633 experience, 220 quest points.	-	+
+1798566234	cmd	Astarti	50	40256	dungeon.are	standing	79	0	-	east		A frost-rimed landing //   Old furs lie frozen stiff in a corner, their owner long gone.  Frozen // footprints, far too large, lead off into the dark.	-	+
+1798566236	cmd	Astarti	50	40256	dungeon.are	standing	79	0	-	kill	foe	A Storm Giant parries your attack. // A Storm Giant parries your attack. // A Storm Giant dodges your attack.	-	-
+1798566239	cmd	Astarti	50	40256	dungeon.are	fighting	79	0	fight	trip		You trip a Storm Giant and a Storm Giant goes down! // Your trip scratches a Storm Giant.	-	-
+1798566244	cmd	Astarti	50	40256	dungeon.are	fighting	79	0	fight	trip		You trip a Storm Giant and a Storm Giant goes down! // Your trip scratches a Storm Giant.	-	-
