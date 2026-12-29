@@ -53965,3 +53965,18 @@
 1798568221	coin	Astarti	51	40031	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	1267983952
 1798568221	coin	Astarti	51	40031	dungeon.are	+102	loot	(violence)	corpse of an animated vampire	1267984054
 1798568225	cmd	Astarti	51	40031	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798568225	cmd	Astarti	51	40031	dungeon.are	standing	65	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 51 (6/24 cleared), 220 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798568226	cmd	Astarti	51	40034	dungeon.are	standing	65	0	-	south		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798568226	cmd	Astarti	51	40034	dungeon.are	standing	65	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Death knight! // Your backstab <<< ERADICATES >>> the Death knight! // Your backstab *** DEVASTATES *** the Death knight!	-	-
+1798568232	cmd	Astarti	51	40034	dungeon.are	fighting	61	0	fight	trip		You trip the Death knight and the Death knight goes down! // Your trip scratches the Death knight.	-	-
+1798568233	got	Astarti	51	40034	dungeon.are	39824	a Fine coif	armor	51	13790502	autoloot	corpse of the Death knight
+1798568233	coin	Astarti	51	40034	dungeon.are	+1	loot	autoloot	corpse of the Death knight	1267984055
+1798568233	coin	Astarti	51	40034	dungeon.are	+96	loot	(violence)	corpse of the Death knight	1267984151
+1798568237	cmd	Astarti	51	40034	dungeon.are	standing	61	0	-	dirt		But you aren't in combat!	-	-
+1798568238	cmd	Astarti	51	40034	dungeon.are	standing	61	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 51 (7/24 cleared), 220 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798568238	cmd	Astarti	51	40037	dungeon.are	standing	61	0	-	south		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798568238	cmd	Astarti	51	40037	dungeon.are	standing	61	0	-	south		Alas, you cannot go that way.	-	-
+1798568239	cmd	Astarti	51	40037	dungeon.are	standing	61	0	-	shove	foe north	You shove A Skeletal Warrior out of the room!	-	-
+1798568244	refused	Astarti	51	40037	dungeon.are	fighting	58	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798568244	cmd	Astarti	51	40037	dungeon.are	fighting	58	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798568250	cmd	Astarti	51	40037	dungeon.are	fighting	59	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
