@@ -31175,3 +31175,16 @@
 1798515224	area	Astarti	35	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
 1798515224	cmd	Astarti	35	39800	dungeon.are	standing	30	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798515225	cmd	Astarti	35	40108	dungeon.are	standing	30	0	-	dungeon	return	You step back through your portal. // A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798515228	cmd	Astarti	35	40108	dungeon.are	standing	30	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798515230	got	Astarti	35	40108	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798515230	cmd	Astarti	35	40108	dungeon.are	standing	30	0	-	get	key	You get a tarnished vault key.	-	-
+1798515231	cmd	Astarti	35	40107	dungeon.are	standing	30	0	-	west		A kennel of iron cages //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798515232	cmd	Astarti	35	40106	dungeon.are	standing	30	0	-	south		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798515234	cmd	Astarti	35	40105	dungeon.are	standing	30	0	-	south		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798515235	cmd	Astarti	35	40104	dungeon.are	standing	30	0	-	east		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798515236	cmd	Astarti	35	40103	dungeon.are	standing	30	0	-	east		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798515238	cmd	Astarti	35	40102	dungeon.are	standing	30	0	-	east		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798515239	cmd	Astarti	35	40101	dungeon.are	standing	30	0	-	south		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798515240	cmd	Astarti	35	40100	dungeon.are	standing	30	0	-	south		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798515242	cmd	Astarti	35	40100	dungeon.are	standing	30	0	-	kill	foe	Your slash MUTILATES The midshipman! // The midshipman dodges your attack. // The midshipman parries your attack.	-	-
+1798515244	cmd	Astarti	35	40100	dungeon.are	fighting	30	0	fight	dirt		The midshipman is blinded by the dirt in its eyes! // Your kicked dirt scratches The midshipman.	-	-
