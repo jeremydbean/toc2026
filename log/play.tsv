@@ -57200,3 +57200,16 @@
 1798510798	cmd	Astarti	29	40039	dungeon.are	standing	90	0	-	kill	foe	Zaleth the Stonehearted dodges your attack. // Your slash ^^^ DESTROYS ^^^ Zaleth the Stonehearted! // Zaleth the Stonehearted parries your attack.	-	-
 1798510801	cmd	Astarti	29	40039	dungeon.are	fighting	90	0	fight	berserk		You get a little madder.	-	-
 1798510803	cmd	Astarti	29	40039	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses Zaleth the Stonehearted.	-	-
+1798510809	cmd	Astarti	29	40039	dungeon.are	fighting	88	0	fight	kick		Your kick misses Zaleth the Stonehearted.	-	-
+1798510812	cmd	Astarti	29	40039	dungeon.are	fighting	88	0	fight	kick		Your kick injures Zaleth the Stonehearted.	-	-
+1798510813	got	Astarti	29	40039	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Zaleth the Stonehearted
+1798510813	got	Astarti	29	40039	dungeon.are	39827	Frayed gloves	armor	29	296032	autoloot	corpse of Zaleth the Stonehearted
+1798510813	coin	Astarti	29	40039	dungeon.are	+1	loot	autoloot	corpse of Zaleth the Stonehearted	34613913
+1798510813	coin	Astarti	29	40039	dungeon.are	+56	loot	(violence)	corpse of Zaleth the Stonehearted	34613969
+1798510814	cmd	Astarti	29	40039	dungeon.are	standing	88	0	-	kick		You aren't fighting anyone.	-	-
+1798510815	cmd	Astarti	29	40039	dungeon.are	standing	88	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (16/16 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +1.5 levels (cap 0), 4894 experience, 269 quest points.	-	+
+1798510815	cmd	Astarti	29	40060	dungeon.are	standing	88	0	-	down		Found for you: a Fine robe. // About the same as a jerkin of Draga. // Found for you: a Grim pendant of the Boar.	-	+
+1798510815	cmd	Astarti	29	40060	dungeon.are	standing	88	0	-	wear	'grim pendant boar'	You do not have that item.	-	-
+1798510816	cmd	Astarti	29	40060	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798510818	cmd	Astarti	29	40061	dungeon.are	standing	88	0	-	north		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.  This is a healing room.	-	+
+1798510819	cmd	Astarti	29	40061	dungeon.are	standing	88	0	-	fill	skin spring	Your container is full.	-	-
