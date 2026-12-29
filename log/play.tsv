@@ -55335,3 +55335,21 @@
 1798507205	cmd	Astarti	19	40226	dungeon.are	standing	62	0	-	spells		You know no spells.	-	-
 1798507205	cmd	Astarti	19	40226	dungeon.are	standing	62	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
 1798507205	cmd	Astarti	19	40232	dungeon.are	standing	62	0	-	east		A cavern of ash //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798507206	cmd	Astarti	19	40232	dungeon.are	standing	62	0	-	kill	foe	Your slash misses the red bat. // Your slash hits the red bat. // Your slash wounds the red bat.	-	-
+1798507209	cmd	Astarti	19	40232	dungeon.are	fighting	62	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
+1798507215	cmd	Astarti	19	40232	dungeon.are	fighting	60	0	fight	dirt		Your kicked dirt misses the red bat.	-	-
+1798507216	got	Astarti	19	40232	dungeon.are	39820	a longsword of the Oak	weapon	19	193952	autoloot	corpse of the red bat
+1798507216	coin	Astarti	19	40232	dungeon.are	+1	loot	autoloot	corpse of the red bat	9221574
+1798507216	coin	Astarti	19	40232	dungeon.are	+32	loot	(violence)	corpse of the red bat	9221606
+1798507221	cmd	Astarti	19	40232	dungeon.are	standing	60	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 18 (7/17 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2784 experience, 158 quest points.	-	+
+1798507221	cmd	Astarti	19	40232	dungeon.are	standing	60	0	-	wear	'longsword oak'	You stop using a Grim hatchet of the Hawk. // You wield a longsword of the Oak. // You are skilled with a longsword of the Oak.	-	-
+1798507221	cmd	Astarti	19	40237	dungeon.are	standing	57	0	-	north		A smoking fissure //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798507222	cmd	Astarti	19	40239	dungeon.are	standing	57	0	-	north		A stair going down //   A channel of molten rock glows sullen red along one wall.  Every so often // the floor trembles, and dust sifts down.  Steps of black glass lead down	-	+
+1798507223	cmd	Astarti	19	40239	dungeon.are	standing	57	0	-	kill	foe	Xerxa the Gatekeeper parries your attack. // Your slash injures Xerxa the Gatekeeper. // Your slash scratches Xerxa the Gatekeeper.	-	-
+1798507225	cmd	Astarti	19	40239	dungeon.are	fighting	57	0	fight	bash		You SLAM into Xerxa the Gatekeeper, and send it flying! // Your bash scratches Xerxa the Gatekeeper.	-	-
+1798507227	stall	-	0	0	-	8201ms	slowest corpse_registry_update 8201ms	command - 0ms	1 players	0 more since
+1798507239	cmd	Astarti	19	40239	dungeon.are	fighting	56	0	fight	dirt		Xerxa the Gatekeeper is blinded by the dirt in its eyes! // Your kicked dirt scratches Xerxa the Gatekeeper.	-	-
+1798507242	laid	-	0	0	-	1214	herb	40	a clove	18251	gelidia.are	scatter
+1798507242	laid	-	0	0	-	1215	component	71	a goblin's finger	15156	campus.are	scatter
+1798507245	cmd	Astarti	19	40239	dungeon.are	fighting	58	0	fight	bash		You SLAM into Xerxa the Gatekeeper, and send it flying! // Your bash scratches Xerxa the Gatekeeper.	-	-
+1798507251	cmd	Astarti	19	40239	dungeon.are	fighting	56	0	fight	bash		You SLAM into Xerxa the Gatekeeper, and send it flying! // Your bash grazes Xerxa the Gatekeeper.	-	-
