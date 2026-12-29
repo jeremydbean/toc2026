@@ -32421,3 +32421,23 @@
 1798518075	cmd	Astarti	39	40009	dungeon.are	standing	56	0	-	north		A flooded passage //   The air is damp and heavy, and every sound echoes.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
 1798518076	cmd	Astarti	39	40009	dungeon.are	standing	56	0	-	kill	foe	The kraken dodges your attack. // The kraken dodges your attack. // The kraken dodges your attack.	-	-
 1798518079	cmd	Astarti	39	40009	dungeon.are	fighting	56	0	fight	kick		Your kick decimates the kraken!	-	-
+1798518082	cmd	Astarti	39	40009	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798518088	cmd	Astarti	39	40009	dungeon.are	fighting	56	0	fight	kick		Your kick wounds the kraken.	-	-
+1798518090	cmd	Astarti	39	40009	dungeon.are	fighting	56	0	fight	kick		Your kick scratches the kraken.	-	-
+1798518093	cmd	Astarti	39	40009	dungeon.are	fighting	56	0	fight	kick		Your kick MUTILATES the kraken!	-	-
+1798518094	skill	Astarti	39	40009	dungeon.are	enhanced damage	90	91	success	(violence)
+1798518094	coin	Astarti	39	40009	dungeon.are	+1	loot	autoloot	corpse of the kraken	83149828
+1798518094	coin	Astarti	39	40009	dungeon.are	+72	loot	(violence)	corpse of the kraken	83149900
+1798518096	cmd	Astarti	39	40009	dungeon.are	standing	56	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 39 (5/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 508 experience, 0 quest points.	-	+
+1798518096	cmd	Astarti	39	40010	dungeon.are	standing	56	0	-	west		A weed-choked corridor //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1798518097	cmd	Astarti	39	40010	dungeon.are	standing	56	0	-	kill	foe	The kraken dodges your attack. // The kraken dodges your attack. // The kraken dodges your attack.	-	+
+1798518099	cmd	Astarti	39	40010	dungeon.are	fighting	56	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
+1798518105	cmd	Astarti	39	40010	dungeon.are	fighting	56	0	fight	kick		Your kick grazes the kraken.	-	-
+1798518108	cmd	Astarti	39	40010	dungeon.are	fighting	56	0	fight	kick		Your kick mauls the kraken.	-	-
+1798518111	cmd	Astarti	39	40010	dungeon.are	fighting	56	0	fight	kick		Your kick misses the kraken.	-	-
+1798518113	cmd	Astarti	39	40010	dungeon.are	fighting	57	0	fight	kick		Your kick hits the kraken.	-	-
+1798518115	got	Astarti	39	40010	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the kraken
+1798518115	got	Astarti	39	40010	dungeon.are	39829	a Sturdy buckler	armor	39	596934	autoloot	corpse of the kraken
+1798518115	coin	Astarti	39	40010	dungeon.are	+1	loot	autoloot	corpse of the kraken	83149901
+1798518115	coin	Astarti	39	40010	dungeon.are	+76	loot	(violence)	corpse of the kraken	83149977
+1798518116	cmd	Astarti	39	40010	dungeon.are	fighting	57	0	fight	dirt		A scrag is blinded by the dirt in its eyes! // Your kicked dirt scratches a scrag.	-	-
