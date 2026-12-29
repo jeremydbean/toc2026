@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798515400
+LogO 1798515433
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 35
+Levl 36
 Tru  70
-Plyd 14845
+Plyd 14878
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 41 412 35
-MeleeRatio 1585 412
+SkillDamage 40 414 35
+MeleeRatio 1580 414
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  288 496 791 988 72 304
+HMV  178 511 791 1015 71 310
 NewGold 85
 NewPlat 54
-NewCopp 138
+NewCopp 203
 NewSilv 22
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 498
+AchKills 499
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798515400
+LastOut  1798515433
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -123,7 +123,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5178
-Exp  80898
+Exp  81098
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -153,8 +153,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 28
-Trai 2
+Prac 32
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -166,11 +166,11 @@ ACs 57 57 57 58
 Attr 22 13 12 12 18 9
 AMod 10 10 10 7 11 2
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Baron of Meteors~
+Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 487 988 304
+HMVP 502 1015 310
 Cond 0 34 34
 Alias / who~
 Alias ] recall~
@@ -1801,6 +1801,24 @@ Affect -1 35 -1 1 1 0 0
 ExDe greaves boar magic provenance~ greaves of the Boar, item level 35.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of Fort Ransom (run 211), 2026-12-29; serial 1798515387000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name plain flail common~
+ShD  a Plain flail~
+Desc A Plain flail lies here.~
+Wear -1
+Lev  35
+Cost 535710
+Cond 100
+Repd 0
+Val  6 3 12 8 0
+ExDe plain flail common provenance~ a Plain flail, item level 35.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Fort Ransom (run 211), 2026-12-29; serial 1798515404000.
 ~
 End
 
