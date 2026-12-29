@@ -55752,3 +55752,33 @@
 1798508152	cmd	Astarti	20	40000	dungeon.are	standing	89	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Grim band of the Oak	-	+
 1798508153	cmd	Astarti	20	40002	dungeon.are	standing	89	0	-	south		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
 1798508154	cmd	Astarti	20	40002	dungeon.are	standing	89	0	-	kill	foe	Your slash mauls a tentacle. // A tentacle parries your attack. // Your slash injures a tentacle.	-	-
+1798508157	cmd	Astarti	20	40002	dungeon.are	fighting	89	0	fight	dirt		Your kicked dirt misses a tentacle.	-	-
+1798508158	got	Astarti	20	40002	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of a tentacle
+1798508158	coin	Astarti	20	40002	dungeon.are	+1	loot	autoloot	corpse of a tentacle	10682142
+1798508158	coin	Astarti	20	40002	dungeon.are	+32	loot	(violence)	corpse of a tentacle	10682174
+1798508162	cmd	Astarti	20	40002	dungeon.are	standing	89	0	-	compare	longsword	A) a longsword of the Oak -- Magic, item level 19 // B) a Sturdy sabre -- Common, item level 20 (worn) //                        A            B	-	+
+1798508163	cmd	Astarti	20	40002	dungeon.are	standing	89	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (14/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1532 experience, 0 quest points.	-	+
+1798508163	cmd	Astarti	20	40005	dungeon.are	standing	89	0	-	south		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.  A narrow crawlway leads east	-	+
+1798508163	cmd	Astarti	20	40005	dungeon.are	standing	89	0	-	south		The master mindflayer lunges into your path before you can get away! // The master mindflayer's whip grazes you.	-	-
+1798508164	cmd	Astarti	20	40005	dungeon.are	fighting	87	0	fight	bash		You SLAM into the master mindflayer, and send it flying! // Your bash scratches the master mindflayer.	-	-
+1798508170	cmd	Astarti	20	40005	dungeon.are	fighting	87	0	fight	bash		You SLAM into the master mindflayer, and send it flying! // Your bash scratches the master mindflayer.	-	-
+1798508173	coin	Astarti	20	40005	dungeon.are	+1	loot	autoloot	corpse of the master mindflayer	10682175
+1798508173	coin	Astarti	20	40005	dungeon.are	+36	loot	(violence)	corpse of the master mindflayer	10682211
+1798508176	cmd	Astarti	20	40005	dungeon.are	standing	87	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (15/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1632 experience, 0 quest points.	-	+
+1798508176	cmd	Astarti	20	40007	dungeon.are	standing	87	0	-	south		A hall of upside-down pillars //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1798508177	cmd	Astarti	20	40007	dungeon.are	standing	87	0	-	south		Alas, you cannot go that way.	-	-
+1798508178	cmd	Astarti	20	40013	dungeon.are	standing	87	0	-	east		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.  The stones here crumble into	-	+
+1798508179	cmd	Astarti	20	40013	dungeon.are	standing	86	0	-	kill	foe	Your slash scratches An evil gish. // An evil gish dodges your attack. // Your slash wounds An evil gish.	-	-
+1798508182	cmd	Astarti	20	40013	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses An evil gish.	-	-
+1798508185	got	Astarti	20	40013	dungeon.are	39832	an armband of the Fox	armor	20	408320	autoloot	corpse of An evil gish
+1798508185	got	Astarti	20	40013	dungeon.are	39838	a scroll of plain sight	scroll	20	102080	autoloot	corpse of An evil gish
+1798508185	coin	Astarti	20	40013	dungeon.are	+1	loot	autoloot	corpse of An evil gish	10682212
+1798508185	coin	Astarti	20	40013	dungeon.are	+38	loot	(violence)	corpse of An evil gish	10682250
+1798508187	cmd	Astarti	20	40013	dungeon.are	standing	86	0	-	bash		But you aren't fighting anyone!	-	-
+1798508188	cmd	Astarti	20	40013	dungeon.are	standing	86	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (16/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1742 experience, 0 quest points.	-	+
+1798508188	cmd	Astarti	20	40013	dungeon.are	standing	86	0	-	wear	'armband fox'	You stop using a Battleworn bracer. // You wear an armband of the Fox around your left wrist.	-	-
+1798508188	cmd	Astarti	20	40013	dungeon.are	standing	86	0	-	recite	sight 'ironcrown circlet'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // Ironcrown, a circlet	-	+
+1798508194	cmd	Astarti	20	40018	dungeon.are	standing	86	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A stair of floating stones	-	+
+1798508194	cmd	Astarti	20	40018	dungeon.are	standing	85	0	-	east		Alas, you cannot go that way.	-	-
+1798508195	cmd	Astarti	20	40018	dungeon.are	standing	85	0	-	kill	foe	Your slash mauls Ostrava the Gatekeeper. // Your slash grazes Ostrava the Gatekeeper. // Your slash scratches Ostrava the Gatekeeper.	-	-
+1798508198	cmd	Astarti	20	40018	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses Ostrava the Gatekeeper.	-	-
