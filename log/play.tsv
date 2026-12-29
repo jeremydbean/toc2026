@@ -31936,3 +31936,13 @@
 1798517153	cmd	Astarti	38	40236	dungeon.are	standing	61	0	-	south		A chamber of frozen pillars //   The floor is a sheet of black ice, treacherous underfoot.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
 1798517154	cmd	Astarti	38	40236	dungeon.are	standing	61	0	-	south		Alas, you cannot go that way.	-	-
 1798517155	cmd	Astarti	38	40236	dungeon.are	standing	61	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a polar bear! // Your slash MANGLES a polar bear! // Your slash ^^^ DESTROYS ^^^ a polar bear!	-	-
+1798517158	cmd	Astarti	38	40236	dungeon.are	fighting	62	0	fight	kick		Your kick decimates a polar bear!	-	-
+1798517160	cmd	Astarti	38	40236	dungeon.are	fighting	58	0	fight	dirt		A polar bear is blinded by the dirt in its eyes! // Your kicked dirt scratches a polar bear.	-	-
+1798517166	got	Astarti	38	40236	dungeon.are	39829	a Plain buckler	armor	38	581628	autoloot	corpse of a polar bear
+1798517166	coin	Astarti	38	40236	dungeon.are	+1	loot	autoloot	corpse of a polar bear	61800531
+1798517166	coin	Astarti	38	40236	dungeon.are	+68	loot	(violence)	corpse of a polar bear	61800599
+1798517166	cmd	Astarti	38	40236	dungeon.are	standing	58	0	-	kick		You aren't fighting anyone.	-	-
+1798517167	cmd	Astarti	38	40236	dungeon.are	standing	58	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (7/21 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3445 experience, 215 quest points.	-	+
+1798517167	cmd	Astarti	38	40235	dungeon.are	standing	58	0	-	west		A frozen stair going down //   The floor is a sheet of black ice, treacherous underfoot.  Frozen // footprints, far too large, lead off into the dark.  Steps cut into the	-	+
+1798517168	cmd	Astarti	38	40235	dungeon.are	standing	58	0	-	kill	foe	Your slash misses Thane the Unyielding. // Your slash *** DEVASTATES *** Thane the Unyielding! // Your slash misses Thane the Unyielding.	-	-
+1798517171	cmd	Astarti	38	40235	dungeon.are	fighting	58	0	fight	kick		Your kick grazes Thane the Unyielding.	-	-
