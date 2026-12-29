@@ -55056,3 +55056,35 @@
 1798506723	laid	-	0	0	-	1127	herb	50	a head of cabbage	25159	underdrk.are	scatter
 1798506723	laid	-	0	0	-	1128	herb	45	a sarsaparilla vine	25182	underdrk.are	scatter
 1798506723	laid	-	0	0	-	1129	component	76	a vial of dragons blood	15118	campus.are	scatter
+1798506731	cmd	Astarti	17	40160	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1798506732	cmd	Astarti	17	40162	dungeon.are	standing	97	0	-	north		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.  This is a healing	-	+
+1798506733	cmd	Astarti	17	40162	dungeon.are	standing	97	0	-	fill	skin spring	You fill a buffalo water skin.	-	-
+1798506734	cmd	Astarti	17	40165	dungeon.are	standing	97	0	-	north		A forgotten fire shrine //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.  A shrine of pale stone glows here,	-	+
+1798506736	cmd	Astarti	17	40165	dungeon.are	standing	97	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798506737	cmd	Astarti	17	40165	dungeon.are	standing	97	0	-	kill	foe	Your slash grazes a fire newt general. // Your slash scratches a fire newt general. // Your slash misses a fire newt general.	-	+
+1798506738	skill	Astarti	17	40165	dungeon.are	parry	80	81	success	(violence)
+1798506740	cmd	Astarti	17	40165	dungeon.are	fighting	97	0	fight	dirt		A fire newt general is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt general.	-	-
+1798506744	got	Astarti	17	40165	dungeon.are	39831	a Sturdy belt	armor	17	86768	autoloot	corpse of a fire newt general
+1798506744	got	Astarti	17	40165	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of a fire newt general
+1798506744	coin	Astarti	17	40165	dungeon.are	+1	loot	autoloot	corpse of a fire newt general	9601003
+1798506744	coin	Astarti	17	40165	dungeon.are	+32	loot	(violence)	corpse of a fire newt general	9601035
+1798506746	cmd	Astarti	17	40165	dungeon.are	standing	97	0	-	bash		But you aren't fighting anyone!	-	-
+1798506746	cmd	Astarti	17	40165	dungeon.are	standing	97	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 17 (1/18 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 116 experience, 0 quest points.	-	+
+1798506746	cmd	Astarti	17	40162	dungeon.are	standing	97	0	-	south		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  Every // so often the floor trembles, and dust sifts down.  This is a healing	-	+
+1798506747	cmd	Astarti	17	40160	dungeon.are	standing	97	0	-	south		The foot of the cinder stair //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.  The stair you came down has	-	+
+1798506748	cmd	Astarti	17	40161	dungeon.are	standing	97	0	-	south		A cavern of ash //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1798506749	cmd	Astarti	17	40161	dungeon.are	standing	97	0	-	kill	foe	Your slash scratches the red bat. // Your slash scratches the red bat. // The red bat dodges your attack.	-	-
+1798506752	cmd	Astarti	17	40161	dungeon.are	fighting	97	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
+1798506757	cmd	Astarti	17	40161	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses the red bat.	-	-
+1798506762	got	Astarti	17	40161	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the red bat
+1798506762	got	Astarti	17	40161	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the red bat
+1798506762	coin	Astarti	17	40161	dungeon.are	+1	loot	autoloot	corpse of the red bat	9601036
+1798506762	coin	Astarti	17	40161	dungeon.are	+30	loot	(violence)	corpse of the red bat	9601066
+1798506763	cmd	Astarti	17	40161	dungeon.are	fighting	94	0	fight	bash		You SLAM into a fire newt general, and send it flying! // Your bash scratches a fire newt general.	-	-
+1798506769	cmd	Astarti	17	40161	dungeon.are	fighting	89	0	fight	bash		You SLAM into a fire newt general, and send it flying! // Your bash scratches a fire newt general.	-	-
+1798506775	cmd	Astarti	17	40161	dungeon.are	fighting	86	0	fight	dirt		A fire newt general is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt general.	-	-
+1798506775	laid	-	0	0	-	1135	component	57	a trolls fingernail	3630	dkforest.are	scatter
+1798506777	got	Astarti	17	40161	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of a fire newt general
+1798506777	coin	Astarti	17	40161	dungeon.are	+1	loot	autoloot	corpse of a fire newt general	9601067
+1798506777	coin	Astarti	17	40161	dungeon.are	+34	loot	(violence)	corpse of a fire newt general	9601101
+1798506780	cmd	Astarti	17	40161	dungeon.are	standing	87	0	-	bash		But you aren't fighting anyone!	-	-
