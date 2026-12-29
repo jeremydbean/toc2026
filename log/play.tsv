@@ -57659,3 +57659,11 @@
 1798511454	cmd	Astarti	31	39800	dungeon.are	standing	80	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798511457	cmd	Astarti	31	39800	dungeon.are	standing	80	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798511457	area	Astarti	31	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1798511467	cmd	Astarti	31	4411	dresden_xmas.are	standing	80	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 16 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798511468	cmd	Astarti	31	4411	dresden_xmas.are	standing	80	0	-	practice		bash                79%  berserk             75%  dirt kicking        77%   // dodge               76%  shield block        76%   // You have 16 practice sessions left.	-	-
+1798511470	cmd	Astarti	31	4411	dresden_xmas.are	standing	80	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798511473	cmd	Astarti	31	4412	dresden_xmas.are	standing	80	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 16 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798511474	cmd	Astarti	31	4412	dresden_xmas.are	standing	80	0	-	practice		disarm              75%  dodge               76%  enhanced damage     84%   // rescue              75%  parry               82%   // You have 16 practice sessions left.	-	-
+1798511476	cmd	Astarti	31	4412	dresden_xmas.are	standing	80	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798511478	cmd	Astarti	31	4417	dresden_xmas.are	standing	80	0	-	sleep		You go to sleep.	-	-
+1798511518	laid	-	0	0	-	1856	herb	49	a pomegranate	7730	ultima.are	scatter
