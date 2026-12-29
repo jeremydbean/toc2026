@@ -40687,3 +40687,36 @@
 1798536540	cmd	Astarti	53	40228	dungeon.are	standing	83	0	-	south		A room that folds in on itself //   Gravity leans a little to one side, then rights itself.  The stone // underfoot is cold and smooth, and holds no reflection.  A faint draught	-	+
 1798536541	cmd	Astarti	53	40228	dungeon.are	standing	83	0	-	kill	foe	Your slash *** DEVASTATES *** The Demi-Lich! // Your slash <<< ERADICATES >>> The Demi-Lich! // Your slash ^^^ DESTROYS ^^^ The Demi-Lich!	-	-
 1798536543	cmd	Astarti	53	40228	dungeon.are	fighting	83	0	fight	kick		Your kick devastates The Demi-Lich!	-	-
+1798536546	cmd	Astarti	53	40228	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798536550	coin	Astarti	53	40228	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	680779944
+1798536550	coin	Astarti	53	40228	dungeon.are	+98	loot	(violence)	corpse of The Demi-Lich	680780042
+1798536552	cmd	Astarti	53	40228	dungeon.are	standing	77	0	-	kick		You aren't fighting anyone.	-	-
+1798536552	cmd	Astarti	53	40228	dungeon.are	standing	77	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (6/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3371 experience, 38 quest points.	-	+
+1798536552	cmd	Astarti	53	40229	dungeon.are	standing	77	0	-	south		A room that folds in on itself //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798536553	skill	Astarti	53	40229	dungeon.are	parry	98	99	success	south
+1798536553	cmd	Astarti	53	40229	dungeon.are	standing	77	0	-	south		The lost soul lunges into your path before you can get away! // You parry the lost soul's attack. // You have become better at parry!	-	-
+1798536554	cmd	Astarti	53	40229	dungeon.are	fighting	77	0	fight	kick		Your kick wounds the lost soul.	-	-
+1798536557	cmd	Astarti	53	40229	dungeon.are	fighting	75	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798536560	cmd	Astarti	53	40229	dungeon.are	fighting	75	0	fight	kick		Your kick DISMEMBERS the lost soul!	-	-
+1798536564	cmd	Astarti	53	40229	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798536568	got	Astarti	53	40229	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of the lost soul
+1798536568	coin	Astarti	53	40229	dungeon.are	+1	loot	autoloot	corpse of the lost soul	680780043
+1798536568	coin	Astarti	53	40229	dungeon.are	+100	loot	(violence)	corpse of the lost soul	680780143
+1798536569	cmd	Astarti	53	40229	dungeon.are	standing	75	0	-	kick		You aren't fighting anyone.	-	-
+1798536570	cmd	Astarti	53	40229	dungeon.are	standing	75	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (7/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3471 experience, 38 quest points.	-	+
+1798536570	cmd	Astarti	53	40230	dungeon.are	standing	75	0	-	south		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1798536570	cmd	Astarti	53	40230	dungeon.are	standing	75	0	-	south		Alas, you cannot go that way.	-	-
+1798536571	cmd	Astarti	53	40230	dungeon.are	standing	75	0	-	kill	foe	The Guardian parries your attack. // Your slash misses The Guardian. // Your slash maims The Guardian!	-	+
+1798536574	cmd	Astarti	53	40230	dungeon.are	fighting	75	0	fight	kick		Your kick scratches The Guardian.	-	-
+1798536577	cmd	Astarti	53	40230	dungeon.are	fighting	72	0	fight	kick		Your kick mauls The Guardian.	-	-
+1798536579	cmd	Astarti	53	40230	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses The Guardian.	-	-
+1798536583	coin	Astarti	53	40230	dungeon.are	+1	loot	autoloot	corpse of The Guardian	680780144
+1798536583	coin	Astarti	53	40230	dungeon.are	+98	loot	(violence)	corpse of The Guardian	680780242
+1798536585	cmd	Astarti	53	40230	dungeon.are	standing	70	0	-	kick		You aren't fighting anyone.	-	-
+1798536585	cmd	Astarti	53	40230	dungeon.are	standing	70	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 53 (8/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3571 experience, 38 quest points.	-	+
+1798536586	cmd	Astarti	53	40231	dungeon.are	standing	70	0	-	west		A shard of drifting rock //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.	-	+
+1798536586	cmd	Astarti	53	40231	dungeon.are	standing	70	0	-	west		Alas, you cannot go that way.	-	-
+1798536587	cmd	Astarti	53	40231	dungeon.are	standing	70	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the guardian demon! // Your slash decimates the guardian demon! // Your slash DISMEMBERS the guardian demon!	-	-
+1798536590	cmd	Astarti	53	40231	dungeon.are	fighting	70	0	fight	kick		Your kick DISMEMBERS the guardian demon!	-	-
+1798536593	cmd	Astarti	53	40231	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the guardian demon.	-	-
+1798536595	cmd	Astarti	53	40231	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses the guardian demon.	-	-
