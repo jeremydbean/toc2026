@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798525194
+LogO 1798525248
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 24639
+Plyd 24693
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 74 660 50
-MeleeRatio 1719 660
+SkillDamage 72 663 50
+MeleeRatio 1928 663
 Scro 22
 Room 39800
 Dungeon 216 1798525931 0 0 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  400 777 1327 1380 288 394
+HMV  662 777 1305 1380 167 394
 NewGold 77
 NewPlat 147
-NewCopp 1423
+NewCopp 1706
 NewSilv 37
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 747
+AchKills 750
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -128,7 +128,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798525194
+LastOut  1798525248
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -188,7 +188,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 714 1378 394
-Cond 0 17 17
+Cond 0 16 16
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -226,11 +226,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  40  22  -6  24          0          0
-AffD 'bless'  41  22   6  18          0          0
-AffD 'haste'  17  56   2   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  39  21  -6  24          0          0
+AffD 'bless'  41  21   6  18          0          0
+AffD 'haste'  17  55   2   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O

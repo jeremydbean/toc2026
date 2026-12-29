@@ -35786,3 +35786,16 @@
 1798525222	cmd	Astarti	50	40209	dungeon.are	standing	90	0	-	north		A dripping fungal gallery //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
 1798525224	cmd	Astarti	50	40209	dungeon.are	standing	90	0	-	kill	foe	Your slash DISEMBOWELS a Black Troll! // Your slash *** DEMOLISHES *** a Black Troll! // A Black Troll parries your attack.	-	+
 1798525226	cmd	Astarti	50	40209	dungeon.are	fighting	90	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798525231	got	Astarti	50	40209	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of a Black Troll
+1798525231	coin	Astarti	50	40209	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	147775314
+1798525231	coin	Astarti	50	40209	dungeon.are	+92	loot	(violence)	corpse of a Black Troll	147775406
+1798525235	cmd	Astarti	50	40209	dungeon.are	standing	90	0	-	dirt		But you aren't in combat!	-	-
+1798525235	cmd	Astarti	50	40209	dungeon.are	standing	90	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (11/22 cleared), 232 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525236	cmd	Astarti	50	40196	dungeon.are	standing	90	0	-	north		A sunken mushroom grove //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.	-	+
+1798525236	cmd	Astarti	50	40196	dungeon.are	standing	90	0	-	north		A Dwarven Miner lunges into your path before you can get away! // You parry A Dwarven Miner's attack.	-	-
+1798525237	cmd	Astarti	50	40196	dungeon.are	fighting	90	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798525240	cmd	Astarti	50	40196	dungeon.are	fighting	90	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798525243	cmd	Astarti	50	40196	dungeon.are	fighting	90	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798525246	cmd	Astarti	50	40196	dungeon.are	fighting	87	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
+1798525248	item	Astarti	50	40196	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	obj_update
+1798525252	cmd	Astarti	50	40196	dungeon.are	fighting	85	0	fight	kick		Your kick devastates A Dwarven Miner!	-	-
