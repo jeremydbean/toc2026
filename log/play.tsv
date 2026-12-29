@@ -36059,3 +36059,27 @@
 1798525755	cmd	Astarti	50	40250	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798525757	cmd	Astarti	50	40251	dungeon.are	standing	75	0	-	west		A forgotten shrine //   A bone pokes out of a mound of fungus, half eaten away by the growth. // Clusters of tiny luminous mushrooms make a field of faint green stars.  A	-	+
 1798525759	cmd	Astarti	50	40251	dungeon.are	standing	75	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798525760	cmd	Astarti	50	40251	dungeon.are	standing	75	0	-	kill	foe	The nasty, old troll parries your attack. // Your slash ^^^ DESTROYS ^^^ The nasty, old troll! // The nasty, old troll parries your attack.	-	-
+1798525763	cmd	Astarti	50	40251	dungeon.are	fighting	75	0	fight	kick		Your kick maims The nasty, old troll!	-	-
+1798525766	cmd	Astarti	50	40251	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses The nasty, old troll.	-	-
+1798525771	cmd	Astarti	50	40251	dungeon.are	fighting	70	0	fight	kick		Your kick hits The nasty, old troll.	-	-
+1798525772	got	Astarti	50	40251	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of The nasty, old troll
+1798525772	coin	Astarti	50	40251	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	147777254
+1798525772	coin	Astarti	50	40251	dungeon.are	+94	loot	(violence)	corpse of The nasty, old troll	147777348
+1798525774	cmd	Astarti	50	40251	dungeon.are	standing	70	0	-	kick		You aren't fighting anyone.	-	-
+1798525774	cmd	Astarti	50	40251	dungeon.are	standing	70	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 50 (1/16 cleared), 223 min left. // Below waits Lichenmaw Eater of the Fallen: Frenzied. // This run: +0.6 levels (cap 0), 1418 experience, 164 quest points.	-	+
+1798525775	cmd	Astarti	50	40252	dungeon.are	standing	70	0	-	north		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1798525776	cmd	Astarti	50	40252	dungeon.are	standing	70	0	-	fill	skin spring	Your container is full.	-	-
+1798525777	cmd	Astarti	50	40253	dungeon.are	standing	70	0	-	east		A cavern of ripe puffballs //   Old mining timbers have rotted to sponge, bearded with grey mould. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798525779	cmd	Astarti	50	40253	dungeon.are	standing	69	0	-	kill	foe	Your slash MASSACRES a giant spider! // A giant spider parries your attack. // Your slash *** DEVASTATES *** a giant spider!	-	-
+1798525782	cmd	Astarti	50	40253	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798525787	cmd	Astarti	50	40253	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798525790	cmd	Astarti	50	40253	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798525790	coin	Astarti	50	40253	dungeon.are	+1	loot	autoloot	corpse of a giant spider	147777349
+1798525790	coin	Astarti	50	40253	dungeon.are	+96	loot	(violence)	corpse of a giant spider	147777445
+1798525793	cmd	Astarti	50	40253	dungeon.are	standing	61	0	-	kick		You aren't fighting anyone.	-	-
+1798525793	cmd	Astarti	50	40253	dungeon.are	standing	61	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 50 (2/16 cleared), 223 min left. // Below waits Lichenmaw Eater of the Fallen: Frenzied. // This run: +0.6 levels (cap 0), 1418 experience, 164 quest points.	-	+
+1798525794	cmd	Astarti	50	40254	dungeon.are	standing	61	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A dripping fungal gallery	-	+
+1798525795	cmd	Astarti	50	40254	dungeon.are	standing	60	0	-	kill	foe	A Dwarven Miner parries your attack. // A Dwarven Miner parries your attack. // A Dwarven Miner dodges your attack.	-	+
+1798525798	cmd	Astarti	50	40254	dungeon.are	fighting	60	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798525804	cmd	Astarti	50	40254	dungeon.are	fighting	58	0	fight	kick		Your kick decimates A Dwarven Miner!	-	-
