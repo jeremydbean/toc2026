@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798520098
+LogO 1798520138
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 19543
+Plyd 19583
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -45,11 +45,11 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 1
-HMV  433 681 1125 1172 130 346
-NewGold 564
-NewPlat 83
-NewCopp 5002
-NewSilv 248
+HMV  442 681 1130 1172 151 346
+NewGold 91
+NewPlat 94
+NewCopp 90
+NewSilv 36
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -76,6 +76,7 @@ Achv hundred-kills 1798502859
 Achv visit-mud-school 1798500551
 Achv five-hundred-kills 1798515433
 Achv carry-one-platinum 1798500906
+Achv carry-hundred-platinum 1798520137
 Achv four-denominations 1798500906
 Achv level-35 1798514820
 Achv carry-ten-platinum 1798507560
@@ -117,13 +118,13 @@ AchCount dungeon-floors 18
 AchCount dungeon-bosses 12
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
-AchCount gems-combined 7
+AchCount gems-combined 9
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798520098
+LastOut  1798520138
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +184,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 591 1170 346
-Cond 0 5 5
+Cond 0 4 4
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -219,12 +220,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  42   3  80  17         64          0
-AffD 'berserk'  42   3   8  19         64          0
-AffD 'berserk'  42   3   8  18         64          0
-AffD 'haste'  32  44   2   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'berserk'  42   2  80  17         64          0
+AffD 'berserk'  41   2   8  19         64          0
+AffD 'berserk'  42   2   8  18         64          0
+AffD 'haste'  32  43   2   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
@@ -1710,16 +1711,6 @@ ExDe gravecinch belt rare provenance~ Gravecinch, a belt, item level 35.
 End
 
 #O
-Vnum 39904
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39826
 Nest 0
 Name stout sandals draga magic~
@@ -1956,154 +1947,6 @@ ExDe hollowedge mace rare provenance~ Hollowedge, a mace, item level 39.
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy buckler common~
-ShD  a Sturdy buckler~
-Desc A Sturdy buckler lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy buckler common provenance~ a Sturdy buckler, item level 39.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518115000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked belt junk~
-ShD  a Cracked belt~
-Desc A Cracked belt lies here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-ExDe cracked belt junk provenance~ a Cracked belt, item level 39.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518133000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sound gloves common~
-ShD  Sound gloves~
-Desc Sound gloves lie here.~
-Wear -1
-Lev  39
-Cost 596934
-Cond 100
-Repd 0
-ExDe sound gloves common provenance~ Sound gloves, item level 39.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518196000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons ox magic~
-ShD  sabatons of the Ox~
-Desc Sabatons of the Ox lie here.~
-ExtF 64
-Wear -1
-Lev  39
-Cost 1193868
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 39 -1 1 5 0 0
-ExDe sabatons ox magic provenance~ sabatons of the Ox, item level 39.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518004001.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 40.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518217000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine cloak common~
-ShD  a Fine cloak~
-Desc A Fine cloak lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine cloak common provenance~ a Fine cloak, item level 40.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518244000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sash common provenance~ a Fine sash, item level 40.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Flooded Deep (run 213), 2026-12-29; serial 1798518289000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
@@ -2111,42 +1954,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name sturdy pendant common~
-ShD  a Sturdy pendant~
-Desc A Sturdy pendant lies here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 40.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Flooded Deep (run 213), 2026-12-29; serial 1798518337000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name fine gloves common~
-ShD  Fine gloves~
-Desc Fine gloves lie here.~
-Wear -1
-Lev  40
-Cost 612240
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe fine gloves common provenance~ Fine gloves, item level 40.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Flooded Deep (run 213), 2026-12-29; serial 1798518290001.
-~
 End
 
 #O
@@ -2165,37 +1972,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name arcane helm branani magic~
-ShD  an Arcane helm of Branani~
-Desc An Arcane helm of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  41
-Cost 1255092
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 41 -1 26 12 0 0
-Affect -1 41 -1 -3 24 0 0
-ExDe arcane helm branani magic provenance~ an Arcane helm of Branani, item level 41.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of The Flooded Deep (run 213), 2026-12-29; serial 1798518778000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2238,78 +2014,6 @@ Cond 100
 Repd 0
 Val  41 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39823
-Nest 0
-Name frayed hauberk junk~
-ShD  a Frayed hauberk~
-Desc A Frayed hauberk lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe frayed hauberk junk provenance~ a Frayed hauberk, item level 41.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Flooded Deep (run 213), 2026-12-29; serial 1798519016000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 41.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519034000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain armguards common provenance~ Plain armguards, item level 41.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519017000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name cracked armband junk~
-ShD  a Cracked armband~
-Desc A Cracked armband lies here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe cracked armband junk provenance~ a Cracked armband, item level 41.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519085000.
-~
 End
 
 #O
@@ -2320,25 +2024,6 @@ Lev  12
 Cost 183744
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  41
-Cost 627546
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 41.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519112000.
-~
 End
 
 #O
@@ -2379,86 +2064,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name tower shield oak magic~
-ShD  a tower shield of the Oak~
-Desc A tower shield of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 42 -1 26 13 0 0
-ExDe tower shield oak magic provenance~ a tower shield of the Oak, item level 42.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519462000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name grim leggings hawk magic~
-ShD  Grim leggings of the Hawk~
-Desc Grim leggings of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 42 -1 3 19 0 0
-Affect -1 42 -1 2 18 0 0
-Affect -1 42 -1 1 2 0 0
-ExDe grim leggings hawk magic provenance~ Grim leggings of the Hawk, item level 42.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519543000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sound girdle common~
-ShD  a Sound girdle~
-Desc A Sound girdle lies here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound girdle common provenance~ a Sound girdle, item level 42.
-Quality: common; made for a monk.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519657000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain legguards common~
-ShD  Plain legguards~
-Desc Plain legguards lie here.~
-Wear -1
-Lev  42
-Cost 642852
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe plain legguards common provenance~ Plain legguards, item level 42.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798520054000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2474,31 +2079,11 @@ Spell 1 'cure critical'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name whip bear magic~
-ShD  a whip of the Bear~
-Desc A whip of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  42
-Cost 1285704
-Cond 100
-Repd 0
-Val  7 4 10 4 0
-Affect -1 42 -1 1 1 0 0
-ExDe whip bear magic provenance~ a whip of the Bear, item level 42.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798520096000.
-~
-End
-
-#O
-Vnum 39904
+Vnum 39905
 Nest 0
 Wear -1
-Lev  24
-Cost 1224960
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End

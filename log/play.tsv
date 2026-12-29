@@ -33347,3 +33347,60 @@
 1798520098	item	Astarti	42	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=25 cond=100 inside=0	dungeon
 1798520098	cmd	Astarti	42	39800	dungeon.are	standing	63	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798520099	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798520104	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'whip bear'	A) a whip of the Bear -- Magic, item level 42 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798520105	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'plain legguards'	A) Plain legguards -- Common, item level 42 // B) Doomguard legguards -- Rare, item level 41 (worn) //                        A            B	-	+
+1798520107	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'sound girdle'	A) a Sound girdle -- Common, item level 42 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798520109	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'grim leggings hawk'	A) Grim leggings of the Hawk -- Magic, item level 42 // B) Doomguard legguards -- Rare, item level 41 (worn) //                        A            B	-	+
+1798520110	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=11 secs=900
+1798520110	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'tower shield oak'	A) a tower shield of the Oak -- Magic, item level 42 // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1798520112	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'cracked armband'	A) a Cracked armband -- Junk, item level 41 // B) a cuff of the Oak -- Magic, item level 37 (worn) //                        A            B	-	+
+1798520114	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'plain armguards'	A) Plain armguards -- Common, item level 41 // B) Gloombrace sleeves -- Rare, item level 33 (worn) //                        A            B	-	+
+1798520116	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 41 // B) Gloombrace sleeves -- Rare, item level 33 (worn) //                        A            B	-	+
+1798520117	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'frayed hauberk'	A) a Frayed hauberk -- Junk, item level 41 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798520119	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'arcane helm branani'	A) an Arcane helm of Branani -- Magic, item level 41 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798520121	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 40 // B) Duskgrip gauntlets -- Rare, item level 37 (worn) //                        A            B	-	+
+1798520123	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'sturdy pendant'	A) a Sturdy pendant -- Common, item level 40 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798520125	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'fine sash'	A) a Fine sash -- Common, item level 40 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798520126	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 40 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798520128	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'sabatons ox'	A) sabatons of the Ox -- Magic, item level 39 // B) Stout sandals of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1798520130	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'sound gloves'	A) Sound gloves -- Common, item level 39 // B) Duskgrip gauntlets -- Rare, item level 37 (worn) //                        A            B	-	+
+1798520132	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'cracked belt'	A) a Cracked belt -- Junk, item level 39 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798520134	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'sturdy buckler'	A) a Sturdy buckler -- Common, item level 39 // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1798520135	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	compare	'deepdelvers leggings'	A) the Deepdelver's leggings -- Epic, item level 30 (+1 hidden) // B) Doomguard legguards -- Rare, item level 41 (worn) //                        A            B	-	+
+1798520137	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798520137	item	Astarti	42	39800	dungeon.are	39820	a whip of the Bear	type=weapon level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39825	Plain legguards	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39831	a Sound girdle	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39825	Grim leggings of the Hawk	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39829	a tower shield of the Oak	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39826	Sound sabatons	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39832	a Cracked armband	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39828	Plain armguards	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39823	a Frayed hauberk	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39824	an Arcane helm of Branani	type=armor level=41 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39827	Fine gloves	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39831	a Fine sash	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39830	a Fine cloak	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39830	a Fine cloak	type=armor level=40 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39826	sabatons of the Ox	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39827	Sound gloves	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39831	a Cracked belt	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	item	Astarti	42	39800	dungeon.are	39829	a Sturdy buckler	type=armor level=39 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798520137	coin	Astarti	42	39800	dungeon.are	+15581508	other	salvage	-	104251310
+1798520137	achieved	Astarti	42	39800	dungeon.are	carry-hundred-platinum	20	535	salvage
+1798520137	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. //                     ACHIEVEMENT EARNED // Liquid Assets  +20 points	-	+
+1798520138	coin	Astarti	42	39800	dungeon.are	-9337620	spent	combine	-	94913690
+1798520138	item	Astarti	42	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798520138	item	Astarti	42	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798520138	item	Astarti	42	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798520138	item	Astarti	42	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798520138	item	Astarti	42	39800	dungeon.are	39904	a flawless ruby	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798520138	got	Astarti	42	39800	dungeon.are	39905	a perfect ruby	treasure	30	2755080	combine	-
+1798520138	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	combine	all ruby	You pay Mirabel 9p 33g 76s 20c, and she works down the tray: //   3 clear rubies into a flawless ruby //   3 flawless rubies into a perfect ruby	-	-
+1798520139	state	Astarti	42	39800	dungeon.are	lvl=42 hp=442/681 mana=1130/1172 mv=151/346 align=0 exp=96552 coin=94913690 bank=0 qp=6477 prac=31 train=3 stash=0/50 remorts=0
+1798520139	cmd	Astarti	42	39800	dungeon.are	standing	64	0	-	score		| Name:      Astarti | Level:           42 | Class:     Warrior | // | Played:    5 hours | Sex:           Male | Guild:     Warrior | // | Age:      17 years | Race:         Dwarf | Castle:       None |	-	+
+1798520139	cmd	Astarti	42	39800	dungeon.are	standing	64	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
+1798520141	cmd	Astarti	42	39800	dungeon.are	standing	64	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798520141	area	Astarti	42	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2140	walkto
