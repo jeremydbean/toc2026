@@ -38872,3 +38872,14 @@
 1798531804	cmd	Astarti	52	40262	dungeon.are	standing	75	0	-	unlock	east	*Click*	-	-
 1798531804	cmd	Astarti	52	40262	dungeon.are	standing	75	0	-	open	east	Ok.	-	-
 1798531804	cmd	Astarti	52	40263	dungeon.are	standing	75	0	-	east		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.  An iron-bound	-	+
+1798531806	cmd	Astarti	52	40263	dungeon.are	standing	75	0	-	unlock	chest	*Click*	-	-
+1798531806	cmd	Astarti	52	40263	dungeon.are	standing	75	0	-	open	chest	Ok.	-	-
+1798531806	got	Astarti	52	40263	dungeon.are	39826	Sound sabatons	armor	52	14060904	get	an iron-bound chest
+1798531806	coin	Astarti	52	40263	dungeon.are	+42180000	loot	get	an iron-bound chest	541308097
+1798531806	cmd	Astarti	52	40263	dungeon.are	standing	75	0	-	get	all chest	You get Sound sabatons from an iron-bound chest. // Not an upgrade: -2% damage per round over Mirestride sabatons. // You get 4218 gold coins from an iron-bound chest.	-	-
+1798531808	cmd	Astarti	52	40262	dungeon.are	standing	75	0	-	west		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798531809	cmd	Astarti	52	40264	dungeon.are	standing	75	0	-	west		A row of empty niches //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.	-	+
+1798531810	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=26 secs=900
+1798531810	cmd	Astarti	52	40265	dungeon.are	standing	75	0	-	north		A cold embalming room //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798531812	cmd	Astarti	52	40265	dungeon.are	standing	75	0	-	kill	foe	An animated vampire parries your attack. // Your slash ^^^ DESTROYS ^^^ an animated vampire! // Your slash === OBLITERATES === an animated vampire!	-	-
+1798531815	cmd	Astarti	52	40265	dungeon.are	fighting	75	0	fight	dirt		An animated vampire is blinded by the dirt in its eyes! // Your kicked dirt grazes an animated vampire.	-	-
