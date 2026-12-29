@@ -47805,3 +47805,40 @@
 1798551671	cmd	Astarti	27	40234	dungeon.are	fighting	96	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip grazes the putrid zombie.	-	-
 1798551674	coin	Astarti	27	40234	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	1187567966
 1798551674	coin	Astarti	27	40234	dungeon.are	+44	loot	(violence)	corpse of the putrid zombie	1187568010
+1798551677	skill	Astarti	27	40234	dungeon.are	parry	75	76	success	(violence)
+1798551677	cmd	Astarti	27	40234	dungeon.are	fighting	96	0	fight	dungeon		The Hollow Between, floor 3 of 4 at level 26 (13/26 cleared), 222 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551678	refused	Astarti	27	40234	dungeon.are	fighting	96	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798551678	cmd	Astarti	27	40234	dungeon.are	fighting	96	0	fight	trip		You trip a damned soul and a damned soul goes down! // Your trip scratches a damned soul.	-	-
+1798551683	coin	Astarti	27	40234	dungeon.are	+1	loot	autoloot	corpse of a damned soul	1187568011
+1798551683	coin	Astarti	27	40234	dungeon.are	+48	loot	(violence)	corpse of a damned soul	1187568059
+1798551684	cmd	Astarti	27	40234	dungeon.are	standing	94	0	-	dirt		But you aren't in combat!	-	-
+1798551684	cmd	Astarti	27	40234	dungeon.are	standing	94	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (14/26 cleared), 222 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551685	cmd	Astarti	27	40235	dungeon.are	standing	94	0	-	north		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1798551685	cmd	Astarti	27	40235	dungeon.are	standing	94	0	-	north		Alas, you cannot go that way.	-	-
+1798551686	coin	Astarti	27	40235	dungeon.are	+1	loot	autoloot	corpse of A glabrezu	1187568060
+1798551686	coin	Astarti	27	40235	dungeon.are	+48	loot	backstab	corpse of A glabrezu	1187568108
+1798551686	cmd	Astarti	27	40235	dungeon.are	standing	94	2	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A glabrezu! // Your backstab DISEMBOWELS A glabrezu! // Your backstab === OBLITERATES === A glabrezu!	-	+
+1798551688	cmd	Astarti	27	40236	dungeon.are	standing	94	0	-	west		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  The air // tastes of metal and of nothing, both at once.	-	+
+1798551689	cmd	Astarti	27	40236	dungeon.are	standing	94	0	-	backstab	foe	Your backstab *** DEVASTATES *** a Black Slayer! // Your backstab ^^^ DESTROYS ^^^ a Black Slayer! // Your backstab mauls a Black Slayer.	-	-
+1798551692	coin	Astarti	27	40236	dungeon.are	+1	loot	autoloot	corpse of a Black Slayer	1187568109
+1798551692	coin	Astarti	27	40236	dungeon.are	+48	loot	(violence)	corpse of a Black Slayer	1187568157
+1798551695	cmd	Astarti	27	40236	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798551695	cmd	Astarti	27	40236	dungeon.are	standing	94	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (16/26 cleared), 222 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551696	cmd	Astarti	27	40237	dungeon.are	standing	94	0	-	south		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1798551696	cmd	Astarti	27	40237	dungeon.are	standing	94	0	-	backstab	foe	Your backstab *** DEVASTATES *** the shadow! // Your backstab devastates the shadow! // Your backstab *** DEVASTATES *** the shadow!	-	-
+1798551701	coin	Astarti	27	40237	dungeon.are	+1	loot	autoloot	corpse of the shadow	1187568158
+1798551701	coin	Astarti	27	40237	dungeon.are	+48	loot	(violence)	corpse of the shadow	1187568206
+1798551702	cmd	Astarti	27	40237	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1798551702	cmd	Astarti	27	40237	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798551702	cmd	Astarti	27	40237	dungeon.are	standing	92	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (17/26 cleared), 221 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551702	cmd	Astarti	27	40238	dungeon.are	standing	92	0	-	south		A crumbling causeway //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.  The stones here	-	+
+1798551703	cmd	Astarti	27	40238	dungeon.are	standing	91	0	-	south		An invisible stalker lunges into your path before you can get away! // You dodge An invisible stalker's attack.	-	-
+1798551704	cmd	Astarti	27	40238	dungeon.are	fighting	91	0	fight	trip		You trip An invisible stalker and An invisible stalker goes down! // Your trip scratches An invisible stalker.	-	-
+1798551711	cmd	Astarti	27	40238	dungeon.are	fighting	90	0	fight	trip		You trip An invisible stalker and An invisible stalker goes down! // Your trip scratches An invisible stalker.	-	-
+1798551713	got	Astarti	27	40238	dungeon.are	39837	a draught of second wind	potion	27	137808	autoloot	corpse of An invisible stalker
+1798551713	coin	Astarti	27	40238	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	1187568207
+1798551713	coin	Astarti	27	40238	dungeon.are	+46	loot	(violence)	corpse of An invisible stalker	1187568253
+1798551717	cmd	Astarti	27	40238	dungeon.are	standing	91	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (18/26 cleared), 221 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551717	cmd	Astarti	27	40239	dungeon.are	standing	91	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cavern lit by dead stars	-	+
+1798551717	cmd	Astarti	27	40239	dungeon.are	standing	91	0	-	south		Alas, you cannot go that way.	-	-
+1798551718	cmd	Astarti	27	40239	dungeon.are	standing	91	0	-	backstab	foe	Your backstab decimates A pitch-black nightmare! // Your backstab decimates A pitch-black nightmare! // Your backstab misses A pitch-black nightmare.	-	-
