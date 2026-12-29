@@ -55199,3 +55199,49 @@
 1798506956	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	dungeon	shrine	There is no shrine here.	-	-
 1798506957	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	kill	foe	A fire newt sergeant parries your attack. // Your slash decimates a fire newt sergeant! // Your slash injures a fire newt sergeant.	-	-
 1798506958	skill	Astarti	18	40194	dungeon.are	axe	76	77	success	(violence)
+1798506960	cmd	Astarti	18	40194	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses a fire newt sergeant.	-	-
+1798506964	coin	Astarti	18	40194	dungeon.are	+1	loot	autoloot	corpse of a fire newt sergeant	9129325
+1798506964	coin	Astarti	18	40194	dungeon.are	+30	loot	(violence)	corpse of a fire newt sergeant	9129355
+1798506966	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	bash		But you aren't fighting anyone!	-	-
+1798506966	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 18 (2/17 cleared), 234 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1798506966	got	Astarti	18	40194	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798506966	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	get	key	You get a tarnished vault key.	-	-
+1798506967	got	Astarti	18	40194	dungeon.are	16	the guts of a fire newt sergeant	food	0	0	get	the floor
+1798506967	got	Astarti	18	40194	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798506967	cmd	Astarti	18	40194	dungeon.are	standing	72	0	-	get	all	You get the guts of a fire newt sergeant. // You get a tattered dungeon map.	-	-
+1798506967	cmd	Astarti	18	40198	dungeon.are	standing	72	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A smoking fissure	-	+
+1798506968	cmd	Astarti	18	40198	dungeon.are	standing	72	0	-	kill	foe	A fire newt general parries your attack. // Your slash misses a fire newt general. // Your slash scratches a fire newt general.	-	-
+1798506971	cmd	Astarti	18	40198	dungeon.are	fighting	70	0	fight	bash		You SLAM into a fire newt general, and send it flying! // Your bash scratches a fire newt general.	-	-
+1798506977	cmd	Astarti	18	40198	dungeon.are	fighting	70	0	fight	dirt		A fire newt general is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt general.	-	-
+1798506982	coin	Astarti	18	40198	dungeon.are	+1	loot	autoloot	corpse of a fire newt general	9129356
+1798506982	coin	Astarti	18	40198	dungeon.are	+30	loot	(violence)	corpse of a fire newt general	9129386
+1798506982	cmd	Astarti	18	40198	dungeon.are	standing	69	0	-	bash		But you aren't fighting anyone!	-	-
+1798506983	cmd	Astarti	18	40198	dungeon.are	standing	69	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 18 (3/17 cleared), 233 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1798506983	cmd	Astarti	18	40201	dungeon.are	standing	69	0	-	south		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798506984	cmd	Astarti	18	40201	dungeon.are	standing	69	0	-	kill	foe	A fire lizard dodges your attack. // A fire lizard parries your attack. // Your slash mauls a fire lizard.	-	-
+1798506987	cmd	Astarti	18	40201	dungeon.are	fighting	69	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash scratches a fire lizard.	-	-
+1798506993	cmd	Astarti	18	40201	dungeon.are	fighting	68	0	fight	dirt		A fire lizard is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire lizard.	-	-
+1798506998	cmd	Astarti	18	40201	dungeon.are	fighting	68	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash scratches a fire lizard.	-	-
+1798507000	got	Astarti	18	40201	dungeon.are	39837	a draught of second wind	potion	18	45936	autoloot	corpse of a fire lizard
+1798507000	coin	Astarti	18	40201	dungeon.are	+1	loot	autoloot	corpse of a fire lizard	9129387
+1798507000	coin	Astarti	18	40201	dungeon.are	+36	loot	(violence)	corpse of a fire lizard	9129423
+1798507004	cmd	Astarti	18	40201	dungeon.are	standing	68	0	-	bash		But you aren't fighting anyone!	-	-
+1798507004	cmd	Astarti	18	40201	dungeon.are	standing	68	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 18 (4/17 cleared), 233 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1798507005	cmd	Astarti	18	40201	dungeon.are	standing	68	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798507005	cmd	Astarti	18	40205	dungeon.are	standing	68	0	-	south		A ruined forge //   Ash drifts down from cracks in the ceiling like grey snow.  Red light // pulses dimly through cracks in the rock.	-	+
+1798507005	cmd	Astarti	18	40205	dungeon.are	standing	68	0	-	south		Alas, you cannot go that way.	-	-
+1798507006	skill	Astarti	18	40205	dungeon.are	enhanced damage	75	76	success	kill
+1798507006	cmd	Astarti	18	40205	dungeon.are	standing	68	0	-	kill	foe	A fire newt leader parries your attack. // Your slash scratches a fire newt leader. // You have become better at enhanced damage!	-	+
+1798507009	cmd	Astarti	18	40205	dungeon.are	fighting	68	0	fight	dirt		A fire newt leader is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt leader.	-	-
+1798507015	cmd	Astarti	18	40205	dungeon.are	fighting	68	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash hits a fire newt leader.	-	-
+1798507018	skill	Astarti	18	40205	dungeon.are	parry	81	82	success	(violence)
+1798507018	coin	Astarti	18	40205	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	9129424
+1798507018	coin	Astarti	18	40205	dungeon.are	+30	loot	(violence)	corpse of a fire newt leader	9129454
+1798507020	item	Astarti	18	40205	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798507020	item	Astarti	18	40205	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=41 cond=100 inside=0	obj_update
+1798507020	laid	-	0	0	-	1185	herb	37	a sprig of catnip	7849	valley.are	scatter
+1798507021	cmd	Astarti	18	40205	dungeon.are	standing	71	0	-	bash		But you aren't fighting anyone!	-	-
+1798507021	cmd	Astarti	18	40205	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 18 (5/17 cleared), 233 min left. // Floor 2 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down	-	+
+1798507021	cmd	Astarti	18	40205	dungeon.are	standing	71	0	-	kill	foe	They aren't here.	-	-
+1798507022	cmd	Astarti	18	40209	dungeon.are	standing	71	0	-	east		A stair going down //   Red light pulses dimly through cracks in the rock.  A channel of molten // rock glows sullen red along one wall.  Steps of black glass lead down	-	+
+1798507024	cmd	Astarti	18	40209	dungeon.are	standing	71	0	-	kill	foe	Rurik the Chained parries your attack. // Your slash scratches Rurik the Chained. // Rurik the Chained dodges your attack.	-	-
