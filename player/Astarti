@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798510858
+LogO 1798510892
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 10303
+Plyd 10337
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 12 315 29
-MeleeRatio 1055 315
+SkillDamage 14 316 30
+MeleeRatio 1070 316
 Scro 22
 Room 39800
 Dungeon 209 1798511614 0 0 459
@@ -40,10 +40,10 @@ DRenown 388 388 0 20816 111 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 15
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  373 426 803 855 262 274
+HMV  373 426 807 855 274 274
 NewGold 61
 NewPlat 34
-NewCopp 299
+NewCopp 468
 NewSilv 8919
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 397
+AchKills 400
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -95,14 +95,14 @@ AchCount repairs 8
 AchCount dungeon-runs 7
 AchCount dungeon-floors 12
 AchCount dungeon-bosses 7
-AchCount dungeon-epics 3
+AchCount dungeon-epics 4
 AchCount gems-combined 4
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798510858
+LastOut  1798510892
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -113,11 +113,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4270
-Exp  67526
+QuestPnts 4350
+Exp  68031
 Act  65788
-AfBy 3678908
-AfBy2 4106
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -150,20 +149,20 @@ Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -9
+Save  -1
 Alig  0
-Hit   42
-Dam   94
-ACs -59 -59 -59 -59
+Hit   3
+Dam   23
+ACs 46 46 46 46
 Attr 19 13 12 12 15 9
-AMod 12 25 25 17 26 0
+AMod 11 10 10 6 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Overlord~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 417 855 274
-Cond 0 17 17
+Cond 0 16 16
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -198,44 +197,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  25   5   3  19          0          0
-AffD 'giant strength'  28   5   2   1          0          0
-AffD 'empower'  17   0  50  16          0          0
-AffD 'empower'  19   0 -100  17          0          0
-AffD 'empower'  17   0  20  19          0          0
-AffD 'empower'  16   0  20  18          0          0
-AffD 'empower'  19   0  15   5          0          0
-AffD 'empower'  16   0  11   2          0          0
-AffD 'empower'  18   0  15   4          0          0
-AffD 'empower'  22   0  15   3          0          0
-AffD 'divine protection'  18   0   0   0          0       4096
-AffD 'fire shield'  14   0   0   0          0          8
-AffD 'protection evil'  18   0   0   0       8192          0
-AffD 'pass door'  16   0   0   0    1048576          0
-AffD 'fly'  20   0   0   0     524288          0
+AffD 'giant strength'  25   4   3  19          0          0
+AffD 'giant strength'  27   4   2   1          0          0
 AffD 'haste'  17  59   4   2    2097152          0
 AffD 'sanctuary'  12  59   0   0        128          0
-AffD 'empower'  16   0   0   0          0          0
-AffD 'shroud'  62   0 -35  17          0          0
-AffD 'power gloves'  65   0  42  19          0          0
-AffD 'detect evil'  66   0   0   0          4          0
-AffD 'detect good'  62   0   0   0          0          2
-AffD 'detect magic'  61   0   0   0         16          0
-AffD 'detect hidden'  65   0   0   0         32          0
-AffD 'detect invis'  62   0   0   0          8          0
-AffD 'frenzy'  67   0 110  17          0          0
-AffD 'frenzy'  66   0  11  19          0          0
-AffD 'frenzy'  60   0  11  18          0          0
-AffD 'divine protection'  62   0   0   0          0       4096
-AffD 'fire shield'  66   0   0   0          0          8
-AffD 'protection evil'  64   0   0   0       8192          0
-AffD 'pass door'  60   0   0   0    1048576          0
-AffD 'fly'  64   0   0   0     524288          0
-AffD 'stone skin'  63   0 -40  17          0          0
-AffD 'shield'  60   0 -20  17          0          0
-AffD 'bless'  61   0  -8  24          0          0
-AffD 'bless'  63   0   8  18          0          0
-AffD 'armor'  62   0 -20  17          0          0
 AffD 'haste'   0  59   1   2    2097152          0
 AffD 'sanctuary'   0  59   0   0        128          0
 End
@@ -247,7 +212,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 30 0 0
+Val  0 0 29 0 0
 End
 
 #O
@@ -597,7 +562,7 @@ Name starless greaves set epic~
 ShD  the Starless greaves~
 Desc The Starless greaves lie here.~
 ExtF 192
-Wear 7
+Wear -1
 Lev  9
 Cost 5508
 Cond 100
@@ -1810,6 +1775,50 @@ Cond 100
 Repd 0
 Val  29 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39825
+Nest 0
+Name deepdelvers leggings set epic~
+ShD  the Deepdelver's leggings~
+Desc The Deepdelver's leggings lie here.~
+ExtF 192
+Wear 7
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'set bonus' 3 -1 0 0 0 0
+AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 30 -1 1 18 0 0
+Affect -1 30 -1 2 19 0 0
+ExDe deepdelvers leggings set epic provenance~ the Deepdelver's leggings, item level 30.
+Quality: epic; made for a warrior.
+Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510858000.
+One of The Deepdelver's Harness.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name fine vambraces common~
+ShD  Fine vambraces~
+Desc Fine vambraces lie here.~
+Wear -1
+Lev  30
+Cost 459180
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine vambraces common provenance~ Fine vambraces, item level 30.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510888000.
+~
 End
 
 #END
