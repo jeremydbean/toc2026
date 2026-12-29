@@ -54773,3 +54773,21 @@
 1798506109	cmd	Astarti	16	40090	dungeon.are	standing	66	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798506111	cmd	Astarti	16	40091	dungeon.are	standing	66	0	-	east		A cavern of ash //   The air shimmers with heat, and every breath burns.  The stink of sulphur // hangs heavy here.	-	+
 1798506112	cmd	Astarti	16	40091	dungeon.are	standing	66	0	-	kill	foe	Your slash injures a firedrake. // Your slash hits a firedrake. // Your slash scratches a firedrake.	-	-
+1798506115	cmd	Astarti	16	40091	dungeon.are	fighting	66	0	fight	dirt		Your kicked dirt misses a firedrake.	-	-
+1798506121	cmd	Astarti	16	40091	dungeon.are	fighting	65	0	fight	bash		You SLAM into a firedrake, and send it flying! // Your bash scratches a firedrake.	-	-
+1798506123	got	Astarti	16	40091	dungeon.are	39837	a draught of second wind	potion	16	40832	autoloot	corpse of a firedrake
+1798506123	coin	Astarti	16	40091	dungeon.are	+81600	loot	autoloot	corpse of a firedrake	6798349
+1798506123	coin	Astarti	16	40091	dungeon.are	+1	loot	autoloot	corpse of a firedrake	6798350
+1798506123	coin	Astarti	16	40091	dungeon.are	+26	loot	(violence)	corpse of a firedrake	6798376
+1798506127	cmd	Astarti	16	40091	dungeon.are	standing	65	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 16 (1/15 cleared), 224 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Pyrrha the Undying Flame.	-	+
+1798506127	cmd	Astarti	16	40105	dungeon.are	standing	65	0	-	east		A hall of fused stone pillars //   Red light pulses dimly through cracks in the rock.  The air shimmers with // heat, and every breath burns.	-	+
+1798506129	cmd	Astarti	16	40105	dungeon.are	standing	65	0	-	kill	foe	The fire bat dodges your attack. // Your slash hits the fire bat. // Your slash scratches the fire bat.	-	-
+1798506132	cmd	Astarti	16	40105	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses the fire bat.	-	-
+1798506137	cmd	Astarti	16	40105	dungeon.are	fighting	62	0	fight	bash		You SLAM into the fire bat, and send it flying! // Your bash scratches the fire bat.	-	-
+1798506138	level	Astarti	17	40105	dungeon.are	16	17	W	0	38363	331	(violence)
+1798506138	got	Astarti	17	40105	dungeon.are	39824	a Moth-eaten circlet	armor	17	86768	autoloot	corpse of the fire bat
+1798506138	coin	Astarti	17	40105	dungeon.are	+81600	loot	autoloot	corpse of the fire bat	6879976
+1798506138	coin	Astarti	17	40105	dungeon.are	+1	loot	autoloot	corpse of the fire bat	6879977
+1798506138	coin	Astarti	17	40105	dungeon.are	+28	loot	(violence)	corpse of the fire bat	6880005
+1798506143	cmd	Astarti	17	40105	dungeon.are	standing	57	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 16 (2/15 cleared), 224 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Pyrrha the Undying Flame.	-	+
+1798506144	cmd	Astarti	17	40105	dungeon.are	standing	57	0	-	spells		You know no spells.	-	-
