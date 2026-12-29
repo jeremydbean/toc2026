@@ -58459,3 +58459,43 @@
 1798582730	cmd	Astarti	53	40000	dungeon.are	standing	98	0	-	south		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  The	-	+
 1798582731	cmd	Astarti	53	40020	dungeon.are	standing	98	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1798582733	cmd	Astarti	53	40023	dungeon.are	standing	98	0	-	south		A hall of dice tables //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.  A faint	-	+
+1798582734	cmd	Astarti	53	40023	dungeon.are	standing	98	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ The swashbuckler! // Your stab >>> ANNIHILATES <<< The swashbuckler! // Your stab >>> ANNIHILATES <<< The swashbuckler!	-	+
+1798582737	cmd	Astarti	53	40023	dungeon.are	fighting	97	0	fight	trip		You trip The swashbuckler and The swashbuckler goes down! // Your trip scratches The swashbuckler.	-	-
+1798582743	cmd	Astarti	53	40023	dungeon.are	fighting	97	0	fight	dirt		The swashbuckler is blinded by the dirt in its eyes! // Your kicked dirt scratches The swashbuckler.	-	-
+1798582743	got	Astarti	53	40023	dungeon.are	39824	Gloomcrown, a hood	armor	53	57325224	autoloot	corpse of The swashbuckler
+1798582743	got	Astarti	53	40023	dungeon.are	39837	a draught of second wind	potion	53	7165653	autoloot	corpse of The swashbuckler
+1798582743	coin	Astarti	53	40023	dungeon.are	+14330000	loot	autoloot	corpse of The swashbuckler	1990250034
+1798582743	coin	Astarti	53	40023	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	1990250035
+1798582743	coin	Astarti	53	40023	dungeon.are	+102	loot	(violence)	corpse of The swashbuckler	1990250137
+1798582749	cmd	Astarti	53	40023	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798582749	cmd	Astarti	53	40023	dungeon.are	standing	97	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (14/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1947 experience, 0 quest points.	-	+
+1798582749	cmd	Astarti	53	40023	dungeon.are	standing	97	0	-	wear	'gloomcrown hood'	You stop using a Grim hood of Branani. // You wear Gloomcrown, a hood on your head.	-	-
+1798582749	cmd	Astarti	53	40020	dungeon.are	standing	93	0	-	north		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798582750	cmd	Astarti	53	40020	dungeon.are	standing	93	0	-	north		Alas, you cannot go that way.	-	-
+1798582751	cmd	Astarti	53	40000	dungeon.are	standing	93	0	-	west		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  The	-	+
+1798582752	cmd	Astarti	53	40001	dungeon.are	standing	93	0	-	south		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  This is a	-	+
+1798582753	cmd	Astarti	53	40002	dungeon.are	standing	93	0	-	west		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798582754	cmd	Astarti	53	40003	dungeon.are	standing	93	0	-	west		A narrow smugglers' passage //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798582756	cmd	Astarti	53	40004	dungeon.are	standing	93	0	-	west		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798582757	cmd	Astarti	53	40015	dungeon.are	standing	93	0	-	south		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798582759	cmd	Astarti	53	40015	dungeon.are	standing	93	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the warrior-woman! // Your backstab does UNSPEAKABLE things to the warrior-woman! // Your backstab does UNSPEAKABLE things to the warrior-woman!	-	-
+1798582761	coin	Astarti	53	40015	dungeon.are	+14330000	loot	autoloot	corpse of the warrior-woman	2004580137
+1798582761	coin	Astarti	53	40015	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	2004580138
+1798582761	coin	Astarti	53	40015	dungeon.are	+100	loot	(violence)	corpse of the warrior-woman	2004580238
+1798582764	cmd	Astarti	53	40015	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798582765	cmd	Astarti	53	40015	dungeon.are	standing	93	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (15/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2097 experience, 0 quest points.	-	+
+1798582765	cmd	Astarti	53	40019	dungeon.are	standing	93	0	-	east		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798582765	cmd	Astarti	53	40019	dungeon.are	standing	93	0	-	east		Alas, you cannot go that way.	-	-
+1798582766	got	Astarti	53	40019	dungeon.are	39820	a Grim whip	weapon	53	28662612	autoloot	corpse of The bucaneer
+1798582766	coin	Astarti	53	40019	dungeon.are	+14330000	loot	autoloot	corpse of The bucaneer	2018910238
+1798582766	coin	Astarti	53	40019	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	2018910239
+1798582766	coin	Astarti	53	40019	dungeon.are	+98	loot	backstab	corpse of The bucaneer	2018910337
+1798582766	cmd	Astarti	53	40019	dungeon.are	standing	93	2	-	backstab	foe	Your backstab does UNSPEAKABLE things to The bucaneer! // Your backstab does UNSPEAKABLE things to The bucaneer! // Your backstab does UNSPEAKABLE things to The bucaneer!	-	+
+1798582769	cmd	Astarti	53	40015	dungeon.are	standing	93	0	-	west		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798582770	cmd	Astarti	53	40004	dungeon.are	standing	93	0	-	north		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798582771	cmd	Astarti	53	40005	dungeon.are	standing	94	0	-	west		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798582772	cmd	Astarti	53	40017	dungeon.are	standing	94	0	-	south		A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798582774	cmd	Astarti	53	40017	dungeon.are	standing	94	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab >>> ANNIHILATES <<< an insane lieutenant!	-	-
+1798582776	coin	Astarti	53	40017	dungeon.are	+14330000	loot	autoloot	corpse of an insane lieutenant	2033240337
+1798582776	coin	Astarti	53	40017	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	2033240338
+1798582776	coin	Astarti	53	40017	dungeon.are	+102	loot	(violence)	corpse of an insane lieutenant	2033240440
