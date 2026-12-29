@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529121
+LogO 1798529176
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 28566
+Plyd 28621
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 77 762 51
-MeleeRatio 1471 762
+SkillDamage 72 763 51
+MeleeRatio 1430 763
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 65 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  720 812 1326 1405 147 400
+HMV  442 812 1329 1405 170 400
 NewGold 4151
 NewPlat 322
-NewCopp 2560
+NewCopp 2661
 NewSilv 20
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 849
+AchKills 850
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529121
+LastOut  1798529176
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 858
-Exp  122629
+Exp  122731
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -178,7 +178,7 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   21
+Hit   23
 Dam   56
 ACs 171 171 171 171
 Attr 22 13 12 16 19 9
@@ -220,7 +220,7 @@ Sk 76 'third attack'
 Sk 75 'despair'
 Sk 80 'fast healing'
 Sk 75 'door bash'
-Sk 78 'shove'
+Sk 80 'shove'
 Sk 50 'recall'
 Sk 75 'smite'
 Sk 75 'heroism'
@@ -228,14 +228,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   5 100  17         64          0
-AffD 'berserk'  51   5  10  19         64          0
-AffD 'berserk'  51   5  10  18         64          0
-AffD 'giant strength'  50   6   5  19          0          0
-AffD 'giant strength'  51   6   3   1          0          0
-AffD 'haste'  44  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'berserk'  51   4 100  17         64          0
+AffD 'berserk'  51   4  10  19         64          0
+AffD 'berserk'  50   4  10  18         64          0
+AffD 'giant strength'  50   5   5  19          0          0
+AffD 'giant strength'  51   5   3   1          0          0
+AffD 'haste'  44  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -2090,7 +2090,7 @@ Cost 2693856
 Cond 100
 Repd 0
 AffD 'socket' 15 -1 1 1 0 0
-AffD 'socket' 318 -1 2 0 0 0
+Affect -1 44 -1 2 18 0 0
 Affect -1 44 -1 2 19 0 0
 Affect -1 44 -1 4 18 0 0
 ExDe grimband armband rare provenance~ Grimband, an armband, item level 44.
