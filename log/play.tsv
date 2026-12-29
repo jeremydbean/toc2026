@@ -42914,3 +42914,31 @@
 1798540956	cmd	Astarti	4	40039	dungeon.are	standing	92	1	-	backstab	foe	Your backstab scratches a hobgoblin miner. // Your backstab scratches a hobgoblin miner. // Your backstab grazes a hobgoblin miner.	-	+
 1798540959	refused	Astarti	4	40039	dungeon.are	fighting	92	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1798540960	cmd	Astarti	4	40039	dungeon.are	fighting	92	0	fight	trip		You trip the green crystal spider and the green crystal spider goes down! // Your trip scratches the green crystal spider.	-	-
+1798540962	got	Astarti	4	40039	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of the green crystal spider
+1798540962	coin	Astarti	4	40039	dungeon.are	+1	loot	autoloot	corpse of the green crystal spider	1176227325
+1798540962	coin	Astarti	4	40039	dungeon.are	+2	loot	(violence)	corpse of the green crystal spider	1176227327
+1798540966	cmd	Astarti	4	40039	dungeon.are	standing	92	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (9/22 cleared), 237 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798540966	cmd	Astarti	4	40040	dungeon.are	standing	92	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A bat-haunted gallery	-	+
+1798540966	cmd	Astarti	4	40031	dungeon.are	standing	91	0	-	east		A miners' shrine //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.  A cairn of pale stone left by	-	+
+1798540967	cmd	Astarti	4	40040	dungeon.are	standing	91	0	-	west		A bat-haunted gallery //   Stalactites hang from the ceiling like teeth, dripping slowly.  A cold // wind breathes out of a crack too narrow to follow.	-	+
+1798540968	got	Astarti	4	40040	dungeon.are	39826	Rusted sabatons	armor	4	4	autoloot	corpse of the goblin leader
+1798540968	got	Astarti	4	40040	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of the goblin leader
+1798540968	coin	Astarti	4	40040	dungeon.are	+1	loot	autoloot	corpse of the goblin leader	1176227328
+1798540968	coin	Astarti	4	40040	dungeon.are	+6	loot	backstab	corpse of the goblin leader	1176227334
+1798540968	cmd	Astarti	4	40040	dungeon.are	standing	91	2	-	backstab	foe	Your backstab scratches the goblin leader. // Your backstab grazes the goblin leader. // Your backstab hits the goblin leader.	-	+
+1798540969	cmd	Astarti	4	40040	dungeon.are	standing	91	0	-	wear	'rusted sabatons'	You wear Rusted sabatons on your feet.	-	-
+1798540970	cmd	Astarti	4	40041	dungeon.are	standing	91	0	-	north		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798540971	cmd	Astarti	4	40041	dungeon.are	standing	91	0	-	backstab	foe	Your backstab misses the Tunnel Troll.	-	-
+1798540977	cmd	Astarti	4	40041	dungeon.are	fighting	90	0	fight	trip		Your trip misses the Tunnel Troll.	-	-
+1798540980	got	Astarti	4	40041	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of the Tunnel Troll
+1798540980	coin	Astarti	4	40041	dungeon.are	+1	loot	autoloot	corpse of the Tunnel Troll	1176227335
+1798540980	coin	Astarti	4	40041	dungeon.are	+2	loot	(violence)	corpse of the Tunnel Troll	1176227337
+1798540981	cmd	Astarti	4	40041	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798540981	cmd	Astarti	4	40041	dungeon.are	standing	90	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (11/22 cleared), 236 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798540981	cmd	Astarti	4	40042	dungeon.are	standing	90	0	-	north		A sloping shaft of loose scree //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.	-	+
+1798540981	cmd	Astarti	4	40043	dungeon.are	standing	90	0	-	north		A sloping shaft of loose scree //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798540983	skill	Astarti	4	40043	dungeon.are	backstab	75	76	success	backstab
+1798540983	coin	Astarti	4	40043	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	1176227338
+1798540983	coin	Astarti	4	40043	dungeon.are	+2	loot	backstab	corpse of the goblin lieutenant	1176227340
+1798540983	cmd	Astarti	4	40043	dungeon.are	standing	90	2	-	backstab	foe	You have become better at backstab! // Your backstab scratches the goblin lieutenant. // Your backstab scratches the goblin lieutenant.	-	+
+1798540985	cmd	Astarti	4	40043	dungeon.are	standing	90	0	-	kill	foe	Your stab scratches the hobgoblin soldier. // Your stab scratches the hobgoblin soldier. // Your stab misses the hobgoblin soldier.	-	-
