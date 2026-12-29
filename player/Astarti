@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798535514
+LogO 1798535573
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 34959
+Plyd 35018
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 76 895 53
-MeleeRatio 1712 895
+SkillDamage 79 897 53
+MeleeRatio 1634 897
 Scro 22
 Room 39800
 Dungeon 220 1798536664 20816 291 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  572 870 1409 1454 221 412
+HMV  483 870 1414 1454 244 412
 NewGold 78
 NewPlat 637
-NewCopp 166
+NewCopp 372
 NewSilv 76
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 982
+AchKills 984
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798535514
+LastOut  1798535573
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1145
-Exp  141425
+Exp  141667
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   1 100  17         64          0
-AffD 'berserk'  50   1  10  19         64          0
-AffD 'berserk'  52   1  10  18         64          0
-AffD 'haste'  37  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  51   0 100  17         64          0
+AffD 'berserk'  50   0  10  19         64          0
+AffD 'berserk'  51   0  10  18         64          0
+AffD 'haste'  37  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2890,6 +2890,39 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name cracked boots junk~
+ShD  Cracked boots~
+Desc Cracked boots lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe cracked boots junk provenance~ Cracked boots, item level 53.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798535571000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
