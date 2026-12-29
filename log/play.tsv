@@ -36260,3 +36260,11 @@
 1798526147	cmd	Astarti	50	40253	dungeon.are	standing	2	0	-	west		A cavern of ripe puffballs //   Old mining timbers have rotted to sponge, bearded with grey mould. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1798526148	cmd	Astarti	50	40252	dungeon.are	standing	1	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // You sure are BLEEDING!	-	+
 1798526150	cmd	Astarti	50	40252	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-
+1798526191	cmd	Astarti	50	40252	dungeon.are	resting	28	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798526191	cmd	Astarti	50	40252	dungeon.are	resting	28	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798526192	cmd	Astarti	50	40252	dungeon.are	resting	28	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1798526193	got	Astarti	50	40252	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798526193	cmd	Astarti	50	40252	dungeon.are	resting	28	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798526193	got	Astarti	50	40252	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798526193	cmd	Astarti	50	40252	dungeon.are	resting	28	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798526194	cmd	Astarti	50	40252	dungeon.are	resting	28	0	-	sleep		You go to sleep.	-	-
