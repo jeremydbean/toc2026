@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798509493
+LogO 1798509562
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 26
 Tru  70
-Plyd 8938
+Plyd 9007
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 299 25
-MeleeRatio 1027 299
+SkillDamage 14 301 26
+MeleeRatio 953 301
 Scro 22
 Room 39800
 Dungeon 208 1798510380 0 0 814
@@ -40,11 +40,11 @@ DRenown 374 374 0 20816 97 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 3
 DMastery void 2
 DMastery fungal 1
-HMV  283 370 694 748 232 250
+HMV  281 370 698 748 227 250
 NewGold 10
 NewPlat 16
-NewCopp 1755
-NewSilv 51936
+NewCopp 2076
+NewSilv 85112
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 354
+AchKills 361
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -99,7 +99,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798509493
+LastOut  1798509562
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -110,8 +110,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3783
-Exp  58673
+QuestPnts 3821
+Exp  59723
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -153,14 +153,14 @@ Hit   43
 Dam   88
 ACs -60 -60 -60 -60
 Attr 19 13 12 12 15 9
-AMod 26 25 25 17 26 0
+AMod 27 25 25 17 26 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Greater Demon Slayer~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 363 748 250
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -194,47 +194,47 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'  23  24  50  16          0          0
-AffD 'empower'  21  24 -100  17          0          0
-AffD 'empower'  22  24  20  19          0          0
-AffD 'empower'  23  24  20  18          0          0
-AffD 'empower'  23  24  15   5          0          0
-AffD 'empower'  21  24  11   2          0          0
-AffD 'empower'  21  24  15   4          0          0
-AffD 'empower'  23  24  15   3          0          0
-AffD 'giant strength'  22  24  15   1          0          0
-AffD 'divine protection'  23  24   0   0          0       4096
-AffD 'fire shield'  21  24   0   0          0          8
-AffD 'protection evil'  23  24   0   0       8192          0
-AffD 'pass door'  22  24   0   0    1048576          0
-AffD 'fly'  23  24   0   0     524288          0
-AffD 'haste'  21  59   4   2    2097152          0
-AffD 'sanctuary'  22  59   0   0        128          0
-AffD 'empower'  22  24   0   0          0          0
-AffD 'shroud'  69  24 -35  17          0          0
-AffD 'power gloves'  70  24  42  19          0          0
-AffD 'detect evil'  68  24   0   0          4          0
-AffD 'detect good'  68  24   0   0          0          2
-AffD 'detect magic'  68  24   0   0         16          0
-AffD 'detect hidden'  70  24   0   0         32          0
-AffD 'detect invis'  68  24   0   0          8          0
-AffD 'frenzy'  70  24 110  17          0          0
-AffD 'frenzy'  69  24  11  19          0          0
-AffD 'frenzy'  68  24  11  18          0          0
-AffD 'divine protection'  69  24   0   0          0       4096
-AffD 'fire shield'  70  24   0   0          0          8
-AffD 'protection evil'  69  24   0   0       8192          0
-AffD 'pass door'  68  24   0   0    1048576          0
-AffD 'fly'  69  24   0   0     524288          0
-AffD 'stone skin'  69  24 -40  17          0          0
-AffD 'shield'  68  24 -20  17          0          0
-AffD 'bless'  68  24  -8  24          0          0
-AffD 'bless'  68  24   8  18          0          0
-AffD 'armor'  70  24 -20  17          0          0
-AffD 'giant strength'  17  24   2  19          0          0
-AffD 'giant strength'  18  24   2   1          0          0
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'empower'  23  23  50  16          0          0
+AffD 'empower'  21  23 -100  17          0          0
+AffD 'empower'  22  23  20  19          0          0
+AffD 'empower'  23  23  20  18          0          0
+AffD 'empower'  23  23  15   5          0          0
+AffD 'empower'  21  23  11   2          0          0
+AffD 'empower'  21  23  15   4          0          0
+AffD 'empower'  23  23  15   3          0          0
+AffD 'giant strength'  21  23  15   1          0          0
+AffD 'divine protection'  23  23   0   0          0       4096
+AffD 'fire shield'  21  23   0   0          0          8
+AffD 'protection evil'  23  23   0   0       8192          0
+AffD 'pass door'  22  23   0   0    1048576          0
+AffD 'fly'  23  23   0   0     524288          0
+AffD 'haste'  20  58   4   2    2097152          0
+AffD 'sanctuary'  21  58   0   0        128          0
+AffD 'empower'  22  23   0   0          0          0
+AffD 'shroud'  68  23 -35  17          0          0
+AffD 'power gloves'  69  23  42  19          0          0
+AffD 'detect evil'  68  23   0   0          4          0
+AffD 'detect good'  67  23   0   0          0          2
+AffD 'detect magic'  68  23   0   0         16          0
+AffD 'detect hidden'  70  23   0   0         32          0
+AffD 'detect invis'  67  23   0   0          8          0
+AffD 'frenzy'  69  23 110  17          0          0
+AffD 'frenzy'  69  23  11  19          0          0
+AffD 'frenzy'  68  23  11  18          0          0
+AffD 'divine protection'  69  23   0   0          0       4096
+AffD 'fire shield'  70  23   0   0          0          8
+AffD 'protection evil'  69  23   0   0       8192          0
+AffD 'pass door'  67  23   0   0    1048576          0
+AffD 'fly'  68  23   0   0     524288          0
+AffD 'stone skin'  68  23 -40  17          0          0
+AffD 'shield'  67  23 -20  17          0          0
+AffD 'bless'  68  23  -8  24          0          0
+AffD 'bless'  68  23   8  18          0          0
+AffD 'armor'  70  23 -20  17          0          0
+AffD 'giant strength'  17  23   2  19          0          0
+AffD 'giant strength'  18  23   2   1          0          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -244,7 +244,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 54 0 0
+Val  0 0 53 0 0
 End
 
 #O
@@ -1335,7 +1335,7 @@ Repd 0
 Val  1 1 1 1 0
 AffD 'socket' 113 -1 1 13 0 0
 AffD 'socket' 13 -1 1 1 0 0
-AffD 'socket' 301 -1 1 0 0 0
+Affect -1 22 -1 1 1 0 0
 Affect -1 22 -1 2 19 0 0
 Affect -1 22 -1 3 19 0 0
 ExDe wrathmantle wastes cape epic provenance~ Wrathmantle of the Wastes, item level 22.
@@ -1737,7 +1737,7 @@ Nest 0
 ShD  the heart of A tortured mindflayer prisoner~
 Desc The torn-out heart of A tortured mindflayer prisoner is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
@@ -1764,7 +1764,7 @@ Nest 0
 ShD  the arm of A tortured mindflayer prisoner~
 Desc The sliced-off arm of A tortured mindflayer prisoner is lying here.~
 Wear -1
-Time 6
+Time 5
 Cost 0
 Cond 25
 Repd 0
@@ -1825,21 +1825,6 @@ ExDe superior sabre mahn-tor magic provenance~ a Superior sabre of Mahn-Tor, ite
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  26
-Cost 132704
-Cond 100
-Repd 0
-Val  26 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39823
 Nest 0
 Name fine robe common~
@@ -1854,6 +1839,141 @@ Val  7 7 7 7 0
 ExDe fine robe common provenance~ a Fine robe, item level 26.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509488000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain sleeves common~
+ShD  Plain sleeves~
+Desc Plain sleeves lie here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe plain sleeves common provenance~ Plain sleeves, item level 26.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509501000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  26
+Cost 132704
+Cond 100
+Repd 0
+Val  26 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name battleworn jerkin junk~
+ShD  a Battleworn jerkin~
+Desc A Battleworn jerkin lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe battleworn jerkin junk provenance~ a Battleworn jerkin, item level 25.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509472000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name rusted jerkin junk~
+ShD  a Rusted jerkin~
+Desc A Rusted jerkin lies here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe rusted jerkin junk provenance~ a Rusted jerkin, item level 26.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509519000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  26
+Cost 132704
+Cond 100
+Repd 0
+Val  26 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  26
+Cost 132704
+Cond 100
+Repd 0
+Val  26 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name plain torc common~
+ShD  a Plain torc~
+Desc A Plain torc lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+ExDe plain torc common provenance~ a Plain torc, item level 25.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509472001.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name moth-eaten band junk~
+ShD  a Moth-eaten band~
+Desc A Moth-eaten band lies here.~
+Wear -1
+Lev  26
+Cost 265408
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe moth-eaten band junk provenance~ a Moth-eaten band, item level 26.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 208), 2026-12-29; serial 1798509560000.
 ~
 End
 
