@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798576029
+LogO 1798576086
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 75474
+Plyd 75531
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 236 757 52
-MeleeRatio 1844 757
+SkillDamage 330 758 52
+MeleeRatio 1777 758
 Scro 22
 Room 39800
 Dungeon 239 1798576489 20816 776 459
@@ -78,11 +78,11 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  797 998 2018 2018 544 544
-NewGold 68
-NewPlat 1767
-NewCopp 498
-NewSilv 19
+HMV  754 998 2018 2018 544 544
+NewGold 99
+NewPlat 1768
+NewCopp 108
+NewSilv 88
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2053
+AchKills 2055
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798576029
+LastOut  1798576086
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2473
-Exp  122838
+Exp  123042
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -243,7 +243,7 @@ Sk 73 'spear'
 Sk 15 'sword'
 Sk 20 'whip'
 Sk 76 'aggrostab'
-Sk 88 'backstab'
+Sk 91 'backstab'
 Sk 85 'dirt kicking'
 Sk 85 'dodge'
 Sk 75 'dual wield'
@@ -274,11 +274,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  52   9   4  19          0          0
-AffD 'bless'  52   9   7  18          0          0
-AffD 'haste'  28  47   4   2    2097152          0
-AffD 'sanctuary'   8  47   0   0        128          0
-AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'bless'  51   8   4  19          0          0
+AffD 'bless'  52   8   7  18          0          0
+AffD 'haste'  28  46   4   2    2097152          0
+AffD 'sanctuary'   7  46   0   0        128          0
+AffD 'sanctuary'   0  46   0   0        128          0
 End
 
 #O
@@ -3458,43 +3458,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name plain hood common~
-ShD  a Plain hood~
-Desc A Plain hood lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain hood common provenance~ a Plain hood, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798575973000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound greaves common~
-ShD  Sound greaves~
-Desc Sound greaves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound greaves common provenance~ Sound greaves, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576000000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3510,22 +3473,18 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
+Vnum 39837
 Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
 Wear -1
 Lev  52
-Cost 14060904
+Cost 7030452
 Cond 100
 Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576015000.
-~
+Val  52 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH

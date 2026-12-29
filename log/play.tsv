@@ -56309,3 +56309,11 @@
 1798576077	skill	Astarti	52	40015	dungeon.are	backstab	88	91	mistake	backstab
 1798576077	cmd	Astarti	52	40015	dungeon.are	standing	77	0	-	backstab	foe	You learn from your mistakes, and your backstab skill improves. // Your backstab misses The nasty, old troll.	-	-
 1798576082	cmd	Astarti	52	40015	dungeon.are	fighting	74	0	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll.	-	-
+1798576088	cmd	Astarti	52	40015	dungeon.are	fighting	75	0	fight	dirt		The nasty, old troll is blinded by the dirt in its eyes! // Your kicked dirt scratches The nasty, old troll.	-	-
+1798576094	coin	Astarti	52	40015	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1768998909
+1798576094	coin	Astarti	52	40015	dungeon.are	+100	loot	trip	corpse of The nasty, old troll	1768999009
+1798576094	cmd	Astarti	52	40015	dungeon.are	fighting	73	1	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll. // The nasty, old troll is DEAD!!	-	+
+1798576100	cmd	Astarti	52	40015	dungeon.are	standing	73	0	-	trip		But you aren't fighting anyone!	-	-
+1798576100	cmd	Astarti	52	40015	dungeon.are	standing	73	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 52 (7/21 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 732 experience, 0 quest points.	-	+
+1798576100	cmd	Astarti	52	40010	dungeon.are	standing	73	0	-	west		A dripping fungal gallery //   Every step raises a puff of drifting spores that glitter in the dark. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
+1798576101	cmd	Astarti	52	40025	dungeon.are	standing	73	0	-	west		A slime-slick passage //   A bone pokes out of a mound of fungus, half eaten away by the growth.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
