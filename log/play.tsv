@@ -44257,3 +44257,8 @@
 1798543560	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	wear	'coif draga'	You wear a coif of Draga on your head.	-	-
 1798543563	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798543563	area	Astarti	10	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	811	walkto
+1798543573	spotted	Astarti	10	4504	dresden_xmas.are	1627	herb	44	a sprig of aconite	33723	2	scatter	arrive
+1798543575	cmd	Astarti	10	4504	dresden_xmas.are	standing	76	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 14 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798543576	cmd	Astarti	10	4504	dresden_xmas.are	standing	78	0	-	practice		steal                1%  peek                 1%  search              75%   // You have 14 practice sessions left.	-	-
+1798543578	cmd	Astarti	10	4504	dresden_xmas.are	standing	78	0	-	practice	peek max	You are now learned at peek.	-	-
+1798543579	cmd	Astarti	10	4504	dresden_xmas.are	standing	78	0	-	practice	steal max	You are now learned at steal.	-	-
