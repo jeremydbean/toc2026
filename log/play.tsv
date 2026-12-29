@@ -41145,3 +41145,31 @@
 1798537411	item	Astarti	53	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
 1798537411	cmd	Astarti	53	39800	dungeon.are	standing	58	0	-	socket	'radiant ruby' 'nightbinding belt'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // Nightbinding, a belt has 1 socket: //   1) a radiant ruby	-	-
 1798537412	cmd	Astarti	53	39800	dungeon.are	standing	58	0	-	wear	'nightbinding belt'	You wear Nightbinding, a belt about your waist.	-	-
+1798537414	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1953	west
+1798537414	cmd	Astarti	53	4649	dresden_xmas.are	standing	58	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798537416	cmd	Astarti	53	2401	dresden_xmas.are	standing	58	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798537417	cmd	Astarti	53	2402	dresden_xmas.are	standing	58	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798537419	cmd	Astarti	53	2415	dresden_xmas.are	standing	58	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798537420	cmd	Astarti	53	2485	dresden_xmas.are	standing	58	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798537422	cmd	Astarti	53	2494	dresden_xmas.are	standing	58	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798537423	coin	Astarti	53	2494	dresden_xmas.are	-10	spent	repair	-	693980644
+1798537423	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=83 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798537423	coin	Astarti	53	2494	dresden_xmas.are	-636	spent	repair	-	693980008
+1798537423	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=76 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=636
+1798537423	coin	Astarti	53	2494	dresden_xmas.are	-91850	spent	repair	-	693888158
+1798537423	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39830 cond=97 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=91850
+1798537423	coin	Astarti	53	2494	dresden_xmas.are	-234671	spent	repair	-	693653487
+1798537423	outcome	Astarti	53	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=90 ac=1/1/1/1 -> cond=100 ac=2/2/2/2 cost=234671
+1798537423	cmd	Astarti	53	2494	dresden_xmas.are	standing	58	0	-	repair	all	The weaponsmith repairs your a mud school diploma. // It cost you 10c to repair a mud school diploma.  It's been repaired 5 times now. // The weaponsmith repairs your a Grim band of the Oak.	success:-	+
+1798537424	cmd	Astarti	53	2494	dresden_xmas.are	standing	58	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798537425	cmd	Astarti	53	2485	dresden_xmas.are	standing	58	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798537427	cmd	Astarti	53	2415	dresden_xmas.are	standing	58	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798537428	cmd	Astarti	53	2402	dresden_xmas.are	standing	58	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798537430	cmd	Astarti	53	2401	dresden_xmas.are	standing	58	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798537431	cmd	Astarti	53	4649	dresden_xmas.are	standing	58	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798537432	area	Astarti	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	18	east
+1798537432	cmd	Astarti	53	39800	dungeon.are	standing	58	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798537434	cmd	Astarti	53	39800	dungeon.are	standing	58	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798537435	cmd	Astarti	53	40000	dungeon.are	standing	58	8	-	dungeon	start	Found for you: a Sturdy belt. // Not an upgrade: -4% damage per round over Nightbinding, a belt. // Found for you: a morning star of Draga.	-	+
+1798537438	cmd	Astarti	53	40000	dungeon.are	standing	58	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798537440	cmd	Astarti	53	40002	dungeon.are	standing	58	0	-	east		A frozen gallery //   Somewhere ice cracks with a sound like a breaking bone.  Blue light seeps // through the ice from somewhere far above.	-	+

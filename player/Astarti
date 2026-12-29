@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798537409
+LogO 1798537435
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 36854
+Plyd 36880
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 90 942 53
 MeleeRatio 2085 942
 Scro 22
 Room 39800
-Dungeon 0 1798536664 20816 388 459
+Dungeon 221 1798538635 20816 388 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 4
@@ -47,11 +47,11 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  510 869 1367 1454 281 412
-NewGold 4377
-NewPlat 637
-NewCopp 5036
-NewSilv 76
+HMV  510 871 1367 1454 263 412
+NewGold 65
+NewPlat 693
+NewCopp 87
+NewSilv 34
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -122,19 +122,19 @@ Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
-AchCount repairs 20
+AchCount repairs 24
 AchCount dungeon-runs 19
 AchCount dungeon-floors 34
 AchCount dungeon-bosses 19
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
-AchCount gems-combined 11
+AchCount gems-combined 13
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798537409
+LastOut  1798537435
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,9 +184,9 @@ Save  -11
 Alig  0
 Hit   33
 Dam   53
-ACs 152 152 152 152
+ACs 151 151 151 151
 Attr 22 13 12 16 19 9
-AMod 10 10 10 4 12 0
+AMod 12 10 10 4 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Knight of the Castle~
 Pnts 0
@@ -274,8 +274,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 83
-Repd 4
+Cond 100
+Repd 5
 End
 
 #O
@@ -382,8 +382,8 @@ ExtF 64
 Wear 1
 Lev  6
 Cost 1224
-Cond 76
-Repd 3
+Cond 100
+Repd 4
 Affect -1 6 -1 1 19 0 0
 Affect -1 6 -1 1 13 0 0
 ExDe grim band oak magic provenance~ a Grim band of the Oak, item level 6.
@@ -1121,8 +1121,8 @@ ExtF 192
 Wear -1
 Lev  22
 Cost 1347456
-Cond 97
-Repd 1
+Cond 100
+Repd 2
 Val  1 1 1 1 0
 AffD 'socket' 113 -1 1 13 0 0
 AffD 'socket' 13 -1 1 1 0 0
@@ -1190,16 +1190,6 @@ Repd 0
 End
 
 #O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1212,27 +1202,6 @@ Cond 100
 Repd 0
 Val  25 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name superior sabre mahn-tor magic~
-ShD  a Superior sabre of Mahn-Tor~
-Desc A Superior sabre of Mahn-Tor lies here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 98
-Repd 0
-Val  1 3 12 3 2
-AffD 'socket' 111 -1 1 13 0 0
-AffD 'socket' 11 -1 1 19 0 0
-ExDe superior sabre mahn-tor magic provenance~ a Superior sabre of Mahn-Tor, item level 25.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 208), 2026-12-29; serial 1798509467000.
-~
 End
 
 #O
@@ -1382,26 +1351,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name girdle draga magic~
-ShD  a girdle of Draga~
-Desc A girdle of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  30
-Cost 918360
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 30 -1 2 19 0 0
-ExDe girdle draga magic provenance~ a girdle of Draga, item level 30.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798510890000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1467,16 +1416,6 @@ ExDe grim hauberk valhalla magic provenance~ a Grim hauberk of Valhalla, item le
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511399000.
 ~
-End
-
-#O
-Vnum 39901
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #O
@@ -1781,10 +1720,9 @@ ExtF 64
 Wear 11
 Lev  38
 Cost 1163256
-Cond 90
-Repd 1
-ArmorLost 1 1 1 1
-Val  1 1 1 1 0
+Cond 100
+Repd 2
+Val  2 2 2 2 0
 Affect -1 38 -1 3 19 0 0
 Affect -1 38 -1 3 19 0 0
 ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 38.
@@ -2609,16 +2547,6 @@ Repd 0
 End
 
 #O
-Vnum 39906
-Nest 0
-Wear -1
-Lev  36
-Cost 3857112
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2726,16 +2654,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2803,16 +2721,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #O
@@ -2896,101 +2804,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798535571000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name cracked pendant junk~
-ShD  a Cracked pendant~
-Desc A Cracked pendant lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked pendant junk provenance~ a Cracked pendant, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798535609000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy hatchet common~
-ShD  a Sturdy hatchet~
-Desc A Sturdy hatchet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  5 5 7 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy hatchet common provenance~ a Sturdy hatchet, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798535772000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name battleworn torc junk~
-ShD  a Battleworn torc~
-Desc A Battleworn torc lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe battleworn torc junk provenance~ a Battleworn torc, item level 53.
-Quality: junk; made for a monk.
-Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798535832000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name grim pendant hawk magic~
-ShD  a Grim pendant of the Hawk~
-Desc A Grim pendant of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 2 18 0 0
-Affect -1 53 -1 1 2 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim pendant hawk magic provenance~ a Grim pendant of the Hawk, item level 53.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536015000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3025,46 +2838,6 @@ ExDe champions shortsword magic provenance~ a Champion's shortsword, item level 
 End
 
 #O
-Vnum 39828
-Nest 0
-Name rusted sleeves junk~
-ShD  Rusted sleeves~
-Desc Rusted sleeves lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536367000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name stout band hawk magic~
-ShD  a Stout band of the Hawk~
-Desc A Stout band of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 53 -1 33 13 0 0
-Affect -1 53 -1 2 18 0 0
-Affect -1 53 -1 1 2 0 0
-ExDe stout band hawk magic provenance~ a Stout band of the Hawk, item level 53.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536462000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3080,24 +2853,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name cracked circlet junk~
-ShD  a Cracked circlet~
-Desc A Cracked circlet lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe cracked circlet junk provenance~ a Cracked circlet, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536505000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3110,24 +2865,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted ring junk~
-ShD  a Rusted ring~
-Desc A Rusted ring lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe rusted ring junk provenance~ a Rusted ring, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536520000.
-~
 End
 
 #O
@@ -3156,62 +2893,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound lance common~
-ShD  a Sound lance~
-Desc A Sound lance lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  3 5 8 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound lance common provenance~ a Sound lance, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536679000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name frayed ring junk~
-ShD  a Frayed ring~
-Desc A Frayed ring lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed ring junk provenance~ a Frayed ring, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536724000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy lance common~
-ShD  a Sturdy lance~
-Desc A Sturdy lance lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  3 5 8 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy lance common provenance~ a Sturdy lance, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536740000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3239,103 +2920,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound band common provenance~ a Sound band, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536931000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed helm junk~
-ShD  a Frayed helm~
-Desc A Frayed helm lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe frayed helm junk provenance~ a Frayed helm, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536973000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name keen boots oak magic~
-ShD  Keen boots of the Oak~
-Desc Keen boots of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 3 18 0 0
-Affect -1 53 -1 33 13 0 0
-ExDe keen boots oak magic provenance~ Keen boots of the Oak, item level 53.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798537023000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name frayed leggings junk~
-ShD  Frayed leggings~
-Desc Frayed leggings lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe frayed leggings junk provenance~ Frayed leggings, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798537112000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sleeves hawk magic~
-ShD  sleeves of the Hawk~
-Desc Sleeves of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 18 0 0
-Affect -1 53 -1 1 2 0 0
-ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 53.
-Quality: magic; made for a monk.
-Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798537223000.
-~
 End
 
 #O
@@ -3351,8 +2935,9 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  6 6 6 6 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 4 18 0 0
 Affect -1 53 -1 4 19 0 0
 ExDe nightbinding belt rare provenance~ Nightbinding, a belt, item level 53.
@@ -3362,11 +2947,21 @@ ExDe nightbinding belt rare provenance~ Nightbinding, a belt, item level 53.
 End
 
 #O
-Vnum 39903
+Vnum 39902
 Nest 0
 Wear -1
-Lev  18
-Cost 367488
+Lev  12
+Cost 183744
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
 End
