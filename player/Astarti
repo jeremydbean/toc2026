@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798518778
+LogO 1798518824
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 41
 Tru  70
-Plyd 18223
+Plyd 18269
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 48 502 41
-MeleeRatio 1951 502
+SkillDamage 57 504 41
+MeleeRatio 1893 504
 Scro 22
 Room 39800
 Dungeon 213 1798519204 0 0 459
-DRenown 444 444 0 20816 167 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 448 448 0 20816 171 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
@@ -44,10 +44,10 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  417 647 956 1146 165 340
+HMV  382 647 959 1146 177 340
 NewGold 376
 NewPlat 83
-NewCopp 2552
+NewCopp 2785
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 588
+AchKills 591
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 14
 AchCount dungeon-runs 11
-AchCount dungeon-floors 16
+AchCount dungeon-floors 17
 AchCount dungeon-bosses 11
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -121,7 +121,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798518778
+LastOut  1798518824
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -132,8 +132,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 6008
-Exp  92383
+QuestPnts 6178
+Exp  92820
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 575 1144 340
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -217,11 +217,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  40   1   3  19          0          0
-AffD 'bless'  37   1   6  18          0          0
-AffD 'haste'  37  51   2   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'bless'  40   0   3  19          0          0
+AffD 'bless'  37   0   6  18          0          0
+AffD 'haste'  36  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2214,6 +2214,42 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39824
+Nest 0
+Name arcane helm branani magic~
+ShD  an Arcane helm of Branani~
+Desc An Arcane helm of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  41
+Cost 1255092
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+Affect -1 41 -1 26 12 0 0
+Affect -1 41 -1 -3 24 0 0
+ExDe arcane helm branani magic provenance~ an Arcane helm of Branani, item level 41.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 2 of The Flooded Deep (run 213), 2026-12-29; serial 1798518778000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  41
+Cost 313773
+Cond 100
+Repd 0
+Val  41 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

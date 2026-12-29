@@ -32829,3 +32829,34 @@
 1798518780	cmd	Astarti	41	40060	dungeon.are	standing	64	0	-	down		Found for you: a Rusted shield. // Not an upgrade: -8% damage per round over a Grim kite shield of Draga. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to th	-	+
 1798518781	cmd	Astarti	41	40060	dungeon.are	standing	64	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798518783	cmd	Astarti	41	40071	dungeon.are	standing	64	0	-	east		A Healing Room //   Shells crunch underfoot among the bones of drowned things.  A tide line // runs along the wall well above your head.  This is a healing room.	-	+
+1798518784	cmd	Astarti	41	40071	dungeon.are	standing	64	0	-	fill	skin spring	Your container is full.	-	-
+1798518785	cmd	Astarti	41	40070	dungeon.are	standing	64	0	-	north		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798518787	cmd	Astarti	41	40070	dungeon.are	standing	64	0	-	kill	foe	The triton king dodges your attack. // Your slash ^^^ DESTROYS ^^^ the triton king! // The triton king parries your attack.	-	-
+1798518789	cmd	Astarti	41	40070	dungeon.are	fighting	64	0	fight	kick		Your kick mauls the triton king.	-	-
+1798518792	cmd	Astarti	41	40070	dungeon.are	fighting	64	0	fight	kick		Your kick wounds the triton king.	-	-
+1798518795	cmd	Astarti	41	40070	dungeon.are	fighting	64	0	fight	dirt		The triton king is blinded by the dirt in its eyes! // Your kicked dirt scratches the triton king.	-	-
+1798518796	coin	Astarti	41	40070	dungeon.are	+1	loot	autoloot	corpse of the triton king	86772134
+1798518796	coin	Astarti	41	40070	dungeon.are	+74	loot	(violence)	corpse of the triton king	86772208
+1798518801	cmd	Astarti	41	40070	dungeon.are	standing	64	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (1/20 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3890 experience, 312 quest points.	-	+
+1798518801	cmd	Astarti	41	40069	dungeon.are	standing	64	0	-	north		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798518801	cmd	Astarti	41	40086	dungeon.are	standing	64	0	-	north		A tidal cistern //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Somewhere the tide booms against stone, far off and deep.	-	+
+1798518802	cmd	Astarti	41	40086	dungeon.are	standing	64	0	-	kill	foe	Your slash *** DEVASTATES *** the froghemoth! // Your slash ^^^ DESTROYS ^^^ the froghemoth! // Your slash ^^^ DESTROYS ^^^ the froghemoth!	-	+
+1798518805	got	Astarti	41	40086	dungeon.are	39837	a strong mana draught	potion	41	313773	autoloot	corpse of the froghemoth
+1798518805	coin	Astarti	41	40086	dungeon.are	+1	loot	autoloot	corpse of the froghemoth	86772209
+1798518805	coin	Astarti	41	40086	dungeon.are	+76	loot	kick	corpse of the froghemoth	86772285
+1798518805	cmd	Astarti	41	40086	dungeon.are	fighting	60	1	fight	kick		Your kick injures the froghemoth. // The froghemoth is DEAD!! // You receive 100 experience points.	-	+
+1798518808	cmd	Astarti	41	40086	dungeon.are	standing	60	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (2/20 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3990 experience, 312 quest points.	-	+
+1798518808	cmd	Astarti	41	40069	dungeon.are	standing	60	0	-	south		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798518809	cmd	Astarti	41	40070	dungeon.are	standing	60	0	-	south		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798518810	cmd	Astarti	41	40073	dungeon.are	standing	60	0	-	west		A coral-crusted gallery //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1798518811	cmd	Astarti	41	40073	dungeon.are	standing	60	0	-	kill	foe	Your slash injures a giant eel. // A giant eel parries your attack. // Your slash DISMEMBERS a giant eel!	-	-
+1798518814	cmd	Astarti	41	40073	dungeon.are	fighting	60	0	fight	dirt		A giant eel is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant eel.	-	-
+1798518820	cmd	Astarti	41	40073	dungeon.are	fighting	60	0	fight	kick		Your kick hits a giant eel.	-	-
+1798518822	cmd	Astarti	41	40073	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a giant eel.	-	-
+1798518825	cmd	Astarti	41	40073	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a giant eel.	-	-
+1798518826	coin	Astarti	41	40073	dungeon.are	+1	loot	autoloot	corpse of a giant eel	86772286
+1798518826	coin	Astarti	41	40073	dungeon.are	+78	loot	(violence)	corpse of a giant eel	86772364
+1798518828	cmd	Astarti	41	40073	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1798518828	cmd	Astarti	41	40073	dungeon.are	standing	56	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (3/20 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4090 experience, 312 quest points.	-	+
+1798518828	cmd	Astarti	41	40070	dungeon.are	standing	56	0	-	east		A coral-crusted gallery //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798518829	cmd	Astarti	41	40070	dungeon.are	standing	56	0	-	east		Alas, you cannot go that way.	-	-
