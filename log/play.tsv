@@ -52253,3 +52253,17 @@
 1798564182	cmd	Astarti	43	40039	dungeon.are	standing	82	0	-	east		A narrow priests' stair //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Light falls in green shafts through holes in the broken roof.	-	+
 1798564182	cmd	Astarti	43	40040	dungeon.are	standing	82	0	-	east		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  Flowers // the size of shields open slowly, breathing out a heavy perfume.	-	+
 1798564183	cmd	Astarti	43	40040	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
+1798564189	cmd	Astarti	43	40040	dungeon.are	fighting	81	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798564195	cmd	Astarti	43	40040	dungeon.are	fighting	81	0	fight	dirt		A giant spider is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant spider.	-	-
+1798564201	cmd	Astarti	43	40040	dungeon.are	fighting	81	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798564203	got	Astarti	43	40040	dungeon.are	39830	a Fine cloak	armor	43	658158	autoloot	corpse of a giant spider
+1798564203	coin	Astarti	43	40040	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1244137279
+1798564203	coin	Astarti	43	40040	dungeon.are	+84	loot	(violence)	corpse of a giant spider	1244137363
+1798564206	cmd	Astarti	43	40040	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798564207	cmd	Astarti	43	40040	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798564207	cmd	Astarti	43	40040	dungeon.are	standing	81	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (5/23 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2516 experience, 113 quest points.	-	+
+1798564207	cmd	Astarti	43	40041	dungeon.are	standing	81	0	-	north		A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1798564207	cmd	Astarti	43	40041	dungeon.are	standing	81	0	-	north		Alas, you cannot go that way.	-	-
+1798564209	cmd	Astarti	43	40041	dungeon.are	standing	81	0	-	backstab	foe	Your backstab maims the guardian demon! // Your backstab hits the guardian demon. // Your backstab *** DEMOLISHES *** the guardian demon!	-	-
+1798564210	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=25 secs=900
+1798564214	cmd	Astarti	43	40041	dungeon.are	fighting	78	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip grazes the guardian demon.	-	-
