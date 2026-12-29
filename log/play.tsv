@@ -46318,3 +46318,14 @@
 1798548327	cmd	Astarti	19	40220	dungeon.are	standing	66	0	-	wear	'grim girdle'	You do not have that item.	-	-
 1798548329	cmd	Astarti	19	40220	dungeon.are	standing	66	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798548330	cmd	Astarti	19	40233	dungeon.are	standing	66	0	-	north		A crumbling causeway //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.  The stones here crumble into the	-	+
+1798548332	cmd	Astarti	19	40233	dungeon.are	standing	65	0	-	backstab	foe	Your backstab devastates A glabrezu! // Your backstab MANGLES A glabrezu! // Your backstab wounds A glabrezu.	-	-
+1798548332	level	Astarti	20	40233	dungeon.are	19	20	T	1	40041	321	(violence)
+1798548332	coin	Astarti	20	40233	dungeon.are	+1	loot	autoloot	corpse of A glabrezu	1178286514
+1798548332	coin	Astarti	20	40233	dungeon.are	+32	loot	(violence)	corpse of A glabrezu	1178286546
+1798548338	cmd	Astarti	20	40233	dungeon.are	standing	63	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 19 (1/17 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2326 experience, 146 quest points.	-	+
+1798548338	cmd	Astarti	20	40233	dungeon.are	standing	63	0	-	spells		You know no spells.	-	-
+1798548338	cmd	Astarti	20	40233	dungeon.are	standing	63	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear               73%  sword               15%   // whip                20%  aggrostab           75%  backstab            81%  	-	+
+1798548338	cmd	Astarti	20	40232	dungeon.are	standing	63	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A Healing Room	-	+
+1798548339	cmd	Astarti	20	40231	dungeon.are	standing	63	0	-	north		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798548340	cmd	Astarti	20	40231	dungeon.are	standing	63	0	-	backstab	foe	Your backstab misses the spectre.	-	-
+1798548346	cmd	Astarti	20	40231	dungeon.are	fighting	62	0	fight	trip		You trip the spectre and the spectre goes down! // Your trip scratches the spectre.	-	-
