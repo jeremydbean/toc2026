@@ -53642,3 +53642,14 @@
 1798567221	got	Astarti	51	40011	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the lost soul
 1798567221	coin	Astarti	51	40011	dungeon.are	+1	loot	autoloot	corpse of the lost soul	1267981956
 1798567221	coin	Astarti	51	40011	dungeon.are	+102	loot	(violence)	corpse of the lost soul	1267982058
+1798567225	cmd	Astarti	51	40011	dungeon.are	standing	52	0	-	trip		But you aren't fighting anyone!	-	-
+1798567225	cmd	Astarti	51	40011	dungeon.are	standing	52	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 51 (7/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 792 experience, 0 quest points.	-	+
+1798567225	item	Astarti	51	40011	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798567225	got	Astarti	51	40011	dungeon.are	29933	a cup of hot spiced cider	food	0	250000	open	-
+1798567225	cmd	Astarti	51	40011	dungeon.are	standing	52	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a cup of hot spiced cider!	-	-
+1798567226	cmd	Astarti	51	40011	dungeon.are	standing	52	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798567226	cmd	Astarti	51	40011	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798567227	cmd	Astarti	51	40012	dungeon.are	standing	91	0	-	west		A choked tomb corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798567228	cmd	Astarti	51	40013	dungeon.are	standing	91	0	-	west		A cramped burial cell //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798567230	cmd	Astarti	51	40013	dungeon.are	standing	91	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Death knight! // Your backstab >>> ANNIHILATES <<< the Death knight! // Your backstab === OBLITERATES === the Death knight!	-	-
+1798567235	cmd	Astarti	51	40013	dungeon.are	fighting	90	0	fight	trip		Your trip misses the Death knight.	-	-
