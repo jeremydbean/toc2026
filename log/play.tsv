@@ -34153,3 +34153,35 @@
 1798521553	cmd	Astarti	45	40252	dungeon.are	standing	62	0	-	north		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
 1798521554	cmd	Astarti	45	40252	dungeon.are	standing	65	0	-	kill	foe	Your slash maims a koalinth! // A koalinth dodges your attack. // Your slash injures a koalinth.	-	-
 1798521557	cmd	Astarti	45	40252	dungeon.are	fighting	65	0	fight	dirt		A koalinth is blinded by the dirt in its eyes! // Your kicked dirt scratches a koalinth.	-	-
+1798521563	cmd	Astarti	45	40252	dungeon.are	fighting	60	0	fight	kick		Your kick injures a koalinth.	-	-
+1798521564	skill	Astarti	45	40252	dungeon.are	enhanced damage	94	95	success	(violence)
+1798521566	cmd	Astarti	45	40252	dungeon.are	fighting	60	0	fight	kick		Your kick scratches a koalinth.	-	-
+1798521568	cmd	Astarti	45	40252	dungeon.are	fighting	60	0	fight	kick		Your kick grazes a koalinth.	-	-
+1798521571	cmd	Astarti	45	40252	dungeon.are	fighting	60	0	fight	kick		Your kick mauls a koalinth.	-	-
+1798521574	cmd	Astarti	45	40252	dungeon.are	fighting	60	0	fight	dirt		He's already been blinded.	-	-
+1798521575	cmd	Astarti	45	40252	dungeon.are	fighting	60	0	fight	kick		Your kick grazes a koalinth.	-	-
+1798521576	got	Astarti	45	40252	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of a koalinth
+1798521576	coin	Astarti	45	40252	dungeon.are	+1	loot	autoloot	corpse of a koalinth	107253292
+1798521576	coin	Astarti	45	40252	dungeon.are	+90	loot	(violence)	corpse of a koalinth	107253382
+1798521578	cmd	Astarti	45	40252	dungeon.are	standing	56	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 45 (5/17 cleared), 218 min left. // Below waits Oszrel Voice of the Deep Tide: Stoneskin. // This run: +2.4 levels (cap 0), 5404 experience, 394 quest points.	-	+
+1798521578	cmd	Astarti	45	40255	dungeon.are	standing	56	0	-	north		A temple hall knee-deep in water //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798521580	cmd	Astarti	45	40255	dungeon.are	standing	56	0	-	kill	foe	A morkoth parries your attack. // A morkoth parries your attack. // A morkoth dodges your attack.	-	-
+1798521582	cmd	Astarti	45	40255	dungeon.are	fighting	56	0	fight	kick		Your kick hits a morkoth.	-	-
+1798521585	cmd	Astarti	45	40255	dungeon.are	fighting	53	0	fight	kick		Your kick wounds a morkoth.	-	-
+1798521588	cmd	Astarti	45	40255	dungeon.are	fighting	53	0	fight	dirt		Your kicked dirt misses a morkoth.	-	-
+1798521594	cmd	Astarti	45	40255	dungeon.are	fighting	50	0	fight	kick		Your kick grazes a morkoth.	-	-
+1798521594	got	Astarti	45	40255	dungeon.are	39831	a Moth-eaten girdle	armor	45	688770	autoloot	corpse of a morkoth
+1798521594	got	Astarti	45	40255	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of a morkoth
+1798521594	coin	Astarti	45	40255	dungeon.are	+1	loot	autoloot	corpse of a morkoth	107253383
+1798521594	coin	Astarti	45	40255	dungeon.are	+82	loot	(violence)	corpse of a morkoth	107253465
+1798521596	cmd	Astarti	45	40255	dungeon.are	standing	50	0	-	kick		You aren't fighting anyone.	-	-
+1798521597	cmd	Astarti	45	40255	dungeon.are	standing	50	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 45 (6/17 cleared), 217 min left. // Below waits Oszrel Voice of the Deep Tide: Stoneskin. // This run: +2.4 levels (cap 0), 5504 experience, 394 quest points.	-	+
+1798521597	cmd	Astarti	45	40255	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798521598	cmd	Astarti	45	40257	dungeon.are	standing	94	0	-	north		A dripping grotto //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1798521599	cmd	Astarti	45	40257	dungeon.are	standing	94	0	-	kill	foe	Your slash mauls a scrag. // Your slash *** DEVASTATES *** a scrag! // A scrag parries your attack.	-	+
+1798521602	cmd	Astarti	45	40257	dungeon.are	fighting	94	0	fight	kick		Your kick scratches a scrag.	-	-
+1798521603	got	Astarti	45	40257	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of a scrag
+1798521603	coin	Astarti	45	40257	dungeon.are	+1	loot	autoloot	corpse of a scrag	107253466
+1798521603	coin	Astarti	45	40257	dungeon.are	+86	loot	(violence)	corpse of a scrag	107253552
+1798521605	cmd	Astarti	45	40257	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 45 (7/17 cleared), 217 min left. // Below waits Oszrel Voice of the Deep Tide: Stoneskin. // This run: +2.5 levels (cap 0), 5607 experience, 394 quest points.	-	+
+1798521605	cmd	Astarti	45	40263	dungeon.are	standing	94	0	-	east		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.  A faint draught stirs along one	-	+
