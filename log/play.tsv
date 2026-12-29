@@ -55550,3 +55550,40 @@
 1798507568	cmd	Astarti	20	39800	dungeon.are	standing	48	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798507568	area	Astarti	20	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	616	walkto
 1798507572	laid	-	0	0	-	1255	component	55	a unicorn horn	20519	emerald.are	scatter
+1798507578	cmd	Astarti	20	4411	dresden_xmas.are	standing	50	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              4     	-	+
+1798507579	cmd	Astarti	20	4411	dresden_xmas.are	standing	50	0	-	practice		bash                79%  berserk              1%  dirt kicking        77%   // shield block        75%   // You have 12 practice sessions left.	-	-
+1798507581	cmd	Astarti	20	4411	dresden_xmas.are	standing	50	0	-	practice	berserk max	You are now learned at berserk.	-	-
+1798507582	cmd	Astarti	20	4411	dresden_xmas.are	standing	50	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798507585	cmd	Astarti	20	4412	dresden_xmas.are	standing	50	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              4     	-	+
+1798507586	cmd	Astarti	20	4412	dresden_xmas.are	standing	50	0	-	practice		disarm              75%  enhanced damage     77%  rescue              75%   // parry               82%   // You have 5 practice sessions left.	-	-
+1798507588	cmd	Astarti	20	4412	dresden_xmas.are	standing	50	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798507592	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // hand to hand       4     fast healing       3     	-	+
+1798507593	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	gain	fast healing	Breark the troll trains you in the art of fast healing.	-	-
+1798507594	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	practice		kick                17%  second attack       25%  fast healing         1%   // danger sense        75%   // You have 5 practice sessions left.	-	-
+1798507596	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	practice	fast healing max	You are now learned at fast healing.	-	-
+1798507597	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	practice	kick max	You have no practice sessions left.	-	-
+1798507598	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	spells		You know no spells.	-	-
+1798507599	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	practice		kick                17%  second attack       25%  fast healing        75%   // danger sense        75%   // You have 0 practice sessions left.	-	-
+1798507599	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	east		The door is closed.	-	-
+1798507599	cmd	Astarti	20	4421	dresden_xmas.are	standing	50	0	-	open	east	Ok.	-	-
+1798507600	cmd	Astarti	20	4434	dresden_xmas.are	standing	50	0	-	east		Battlements. //   You are on the battlements that surround the entire citadel.  To the south you // can see Battle Road.	-	+
+1798507601	cmd	Astarti	20	4434	dresden_xmas.are	standing	50	0	-	east		The door is closed.	-	-
+1798507602	cmd	Astarti	20	4434	dresden_xmas.are	standing	50	0	-	open	east	Ok.	-	-
+1798507603	cmd	Astarti	20	4433	dresden_xmas.are	standing	50	0	-	east		Upper Floor of Gatehouse. //   You are in a wide open room that extends above the tunnel leading into the // courtyard.  At various spots on the floor you see small trapdoors that	-	+
+1798507604	cmd	Astarti	20	4433	dresden_xmas.are	standing	50	0	-	down		The trapdoor is closed.	-	-
+1798507604	cmd	Astarti	20	4433	dresden_xmas.are	standing	50	0	-	open	down	Ok.	-	-
+1798507605	cmd	Astarti	20	4402	dresden_xmas.are	standing	50	0	-	down		Tunnel to courtyard. //   You are in a 30 foot long tunnel that leads to the courtyard of the citadel. // As you pass under the porticulis and look up you see small openings in the	-	+
+1798507606	cmd	Astarti	20	4401	dresden_xmas.are	standing	50	0	-	south		Before Gates to the Citadel of War. //   Before you are the enormous gates of the citadel.  They are over 10 feet tall // and made of solid oak banded with iron.  The gates are part of a tall granite	-	+
+1798507608	cmd	Astarti	20	2425	dresden_xmas.are	standing	50	0	-	south		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798507609	cmd	Astarti	20	2424	dresden_xmas.are	standing	50	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798507610	cmd	Astarti	20	2423	dresden_xmas.are	standing	50	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798507611	cmd	Astarti	20	2422	dresden_xmas.are	standing	50	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798507613	cmd	Astarti	20	2421	dresden_xmas.are	standing	50	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798507614	cmd	Astarti	20	2420	dresden_xmas.are	standing	50	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798507615	cmd	Astarti	20	2403	dresden_xmas.are	standing	50	0	-	west		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798507616	cmd	Astarti	20	2401	dresden_xmas.are	standing	50	0	-	west		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798507618	cmd	Astarti	20	4649	dresden_xmas.are	standing	50	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798507619	area	Astarti	20	39800	dungeon.are	dresden_xmas.are	dungeon.are	51	east
+1798507619	cmd	Astarti	20	39800	dungeon.are	standing	50	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798507620	cmd	Astarti	20	39800	dungeon.are	standing	50	0	-	dungeon		You are not in a dungeon.  You may start another in 3 minutes. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 356 (79 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, the	-	+
+1798507621	cmd	Astarti	20	39800	dungeon.are	standing	50	0	-	sleep		You go to sleep.	-	-
