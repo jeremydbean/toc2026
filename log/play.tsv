@@ -47229,3 +47229,20 @@
 1798550409	cmd	Astarti	25	40113	dungeon.are	fighting	91	0	fight	trip		You trip Ulgo King under the Stone and Ulgo King under the Stone goes down! // Your trip scratches Ulgo King under the Stone.	-	-
 1798550414	cmd	Astarti	25	40113	dungeon.are	fighting	88	0	fight	dirt		Ulgo King under the Stone is blinded by the dirt in its eyes! // Your kicked dirt scratches Ulgo King under the Stone.	-	-
 1798550420	cmd	Astarti	25	40113	dungeon.are	fighting	82	0	fight	trip		You trip Ulgo King under the Stone and Ulgo King under the Stone goes down! // Your trip scratches Ulgo King under the Stone.	-	-
+1798550426	cmd	Astarti	25	40113	dungeon.are	fighting	82	0	fight	trip		You trip Ulgo King under the Stone and Ulgo King under the Stone goes down! // Your trip scratches Ulgo King under the Stone.	-	-
+1798550431	got	Astarti	25	40113	dungeon.are	39832	Wrathcuff, an armband	armor	25	1020800	autoloot	corpse of Ulgo King under the Stone
+1798550431	got	Astarti	25	40113	dungeon.are	39911	a flawed emerald	treasure	6	1224	autoloot	corpse of Ulgo King under the Stone
+1798550431	coin	Astarti	25	40113	dungeon.are	+2	loot	autoloot	corpse of Ulgo King under the Stone	1182378763
+1798550431	coin	Astarti	25	40113	dungeon.are	+46	loot	(violence)	corpse of Ulgo King under the Stone	1182378809
+1798550432	cmd	Astarti	25	40113	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798550432	cmd	Astarti	25	40113	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798550432	cmd	Astarti	25	40113	dungeon.are	standing	81	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 23 (22/22 cleared), 222 min left. // This run: +3.7 levels (cap 0), 7469 experience, 460 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798550432	item	Astarti	25	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798550432	item	Astarti	25	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798550432	item	Astarti	25	40113	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=36 cond=100 inside=0	dungeon
+1798550432	cmd	Astarti	25	39800	dungeon.are	standing	81	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798550433	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	compare	'wrathcuff armband'	A) Wrathcuff, an armband -- Rare, item level 25 (+1 hidden) // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798550434	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	compare	'sound legguards'	A) Sound legguards -- Common, item level 25 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798550436	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	compare	'rusted armguards'	A) Rusted armguards -- Junk, item level 24 // B) vambraces -- Magic, item level 8 (worn) //                        A            B	-	+
+1798550437	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	compare	'rusted torc'	A) a Rusted torc -- Junk, item level 23 // B) Grimcharm, a torc -- Rare, item level 21 (worn) //                        A            B	-	+
+1798550439	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 24 // B) a Superior girdle -- Magic, item level 19 (worn) //                        A            B	-	+
