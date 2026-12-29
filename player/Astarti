@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798517877
+LogO 1798517885
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 17322
+Plyd 17330
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,7 +44,7 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  367 599 998 1095 108 328
+HMV  381 599 1003 1095 127 328
 NewGold 727
 NewPlat 58
 NewCopp 3651
@@ -120,7 +120,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798517877
+LastOut  1798517885
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -180,7 +180,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 545 1093 328
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -215,15 +215,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  39   3  70  17         64          0
-AffD 'berserk'  39   3   7  19         64          0
-AffD 'berserk'  39   3   7  18         64          0
-AffD 'bless'  38   7   3  19          0          0
-AffD 'bless'  38   7   5  18          0          0
-AffD 'haste'   0  53   4   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'haste'   0  53   1   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'berserk'  39   2  70  17         64          0
+AffD 'berserk'  39   2   7  19         64          0
+AffD 'berserk'  39   2   7  18         64          0
+AffD 'bless'  38   6   3  19          0          0
+AffD 'bless'  38   6   5  18          0          0
+AffD 'haste'   0  52   4   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'   0  52   1   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
