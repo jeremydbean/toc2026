@@ -45219,3 +45219,42 @@
 1798545894	cmd	Astarti	15	40224	dungeon.are	standing	68	0	-	north		The putrid zombie lunges into your path before you can get away! // The putrid zombie's claw grazes you.	-	-
 1798545896	cmd	Astarti	15	40224	dungeon.are	fighting	67	0	fight	trip		Your trip misses the putrid zombie.	-	-
 1798545899	cmd	Astarti	15	40224	dungeon.are	fighting	66	0	fight	dirt		The putrid zombie is blinded by the dirt in its eyes! // Your kicked dirt scratches the putrid zombie.	-	-
+1798545905	cmd	Astarti	15	40224	dungeon.are	fighting	67	0	fight	trip		You trip the putrid zombie and the putrid zombie goes down! // Your trip scratches the putrid zombie.	-	-
+1798545905	got	Astarti	15	40224	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the putrid zombie
+1798545905	coin	Astarti	15	40224	dungeon.are	+71400	loot	autoloot	corpse of the putrid zombie	1175070036
+1798545905	coin	Astarti	15	40224	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	1175070037
+1798545905	coin	Astarti	15	40224	dungeon.are	+26	loot	(violence)	corpse of the putrid zombie	1175070063
+1798545911	cmd	Astarti	15	40224	dungeon.are	standing	65	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 14 (6/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3663 experience, 197 quest points.	-	+
+1798545911	cmd	Astarti	15	40223	dungeon.are	standing	65	0	-	north		A sunken mourning chapel //   Rusted iron rings are set into the walls at shoulder height.  The air is // cold and smells of wet stone and old incense.	-	+
+1798545912	cmd	Astarti	15	40223	dungeon.are	standing	65	0	-	north		An evil wight lunges into your path before you can get away! // An evil wight's wrath grazes you.	-	-
+1798545913	cmd	Astarti	15	40223	dungeon.are	fighting	63	0	fight	trip		Your trip misses an evil wight.	-	-
+1798545917	skill	Astarti	15	40223	dungeon.are	dirt kicking	78	79	success	dirt
+1798545917	cmd	Astarti	15	40223	dungeon.are	fighting	63	0	fight	dirt		An evil wight is blinded by the dirt in its eyes! // Your kicked dirt grazes an evil wight. // You have become better at dirt kicking!	-	-
+1798545922	cmd	Astarti	15	40223	dungeon.are	fighting	64	0	fight	trip		You trip an evil wight and an evil wight goes down! // Your trip scratches an evil wight.	-	-
+1798545926	got	Astarti	15	40223	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of an evil wight
+1798545926	got	Astarti	15	40223	dungeon.are	39828	Plain armguards	armor	15	76560	autoloot	corpse of an evil wight
+1798545926	coin	Astarti	15	40223	dungeon.are	+71400	loot	autoloot	corpse of an evil wight	1175141463
+1798545926	coin	Astarti	15	40223	dungeon.are	+1	loot	autoloot	corpse of an evil wight	1175141464
+1798545926	coin	Astarti	15	40223	dungeon.are	+26	loot	(violence)	corpse of an evil wight	1175141490
+1798545928	cmd	Astarti	15	40223	dungeon.are	fighting	64	0	fight	trip		You trip the zombie gnome and the zombie gnome goes down! // Your trip scratches the zombie gnome.	-	-
+1798545934	cmd	Astarti	15	40223	dungeon.are	fighting	62	0	fight	dungeon		Sunken Crypt, floor 3 of 4 at level 14 (7/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3763 experience, 197 quest points.	-	+
+1798545934	cmd	Astarti	15	40223	dungeon.are	fighting	62	0	fight	trip		Your trip misses the zombie gnome.	-	-
+1798545938	cmd	Astarti	15	40223	dungeon.are	fighting	62	0	fight	dirt		Your kicked dirt misses the zombie gnome.	-	-
+1798545938	got	Astarti	15	40223	dungeon.are	39830	a Sound cape	armor	15	76560	autoloot	corpse of the zombie gnome
+1798545938	coin	Astarti	15	40223	dungeon.are	+71400	loot	autoloot	corpse of the zombie gnome	1175212890
+1798545938	coin	Astarti	15	40223	dungeon.are	+1	loot	autoloot	corpse of the zombie gnome	1175212891
+1798545938	coin	Astarti	15	40223	dungeon.are	+28	loot	(violence)	corpse of the zombie gnome	1175212919
+1798545944	cmd	Astarti	15	40223	dungeon.are	standing	62	0	-	trip		But you aren't fighting anyone!	-	-
+1798545944	cmd	Astarti	15	40223	dungeon.are	standing	62	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 14 (8/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3880 experience, 197 quest points.	-	+
+1798545944	cmd	Astarti	15	40223	dungeon.are	standing	62	0	-	wear	'sound cape'	You stop using a cape. // You wear a Sound cape about your body.	-	-
+1798545944	item	Astarti	15	40223	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798545944	cmd	Astarti	15	40223	dungeon.are	standing	62	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1798545945	cmd	Astarti	15	40221	dungeon.are	standing	65	0	-	north		A forgotten shrine //   A draught moves along the floor, though there is no door to let it in. // Something has gnawed the edges of the burial shelves.  A shrine of pale	-	+
+1798545945	cmd	Astarti	15	40221	dungeon.are	standing	65	0	-	north		The door is closed.	-	-
+1798545946	cmd	Astarti	15	40221	dungeon.are	standing	65	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798545948	cmd	Astarti	15	40221	dungeon.are	standing	65	0	-	backstab	foe	Your backstab misses the centipede.	-	-
+1798545954	cmd	Astarti	15	40221	dungeon.are	fighting	64	0	fight	trip		You trip the centipede and the centipede goes down! // Your trip scratches the centipede.	-	-
+1798545960	cmd	Astarti	15	40221	dungeon.are	fighting	65	0	fight	dirt		The centipede is blinded by the dirt in its eyes! // Your kicked dirt scratches the centipede.	-	-
+1798545960	coin	Astarti	15	40221	dungeon.are	+71400	loot	autoloot	corpse of the centipede	1175284319
+1798545960	coin	Astarti	15	40221	dungeon.are	+1	loot	autoloot	corpse of the centipede	1175284320
+1798545960	coin	Astarti	15	40221	dungeon.are	+24	loot	(violence)	corpse of the centipede	1175284344
