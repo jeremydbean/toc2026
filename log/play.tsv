@@ -48675,3 +48675,23 @@
 1798553215	cmd	Astarti	31	40070	dungeon.are	standing	78	0	-	north		Alas, you cannot go that way.	-	-
 1798553216	cmd	Astarti	31	40070	dungeon.are	standing	78	0	-	backstab	foe	Your backstab misses an undead giant.	-	-
 1798553222	cmd	Astarti	31	40070	dungeon.are	fighting	78	0	fight	trip		You trip an undead giant and an undead giant goes down! // Your trip scratches an undead giant.	-	-
+1798553228	cmd	Astarti	31	40070	dungeon.are	fighting	78	0	fight	dirt		An undead giant is blinded by the dirt in its eyes! // Your kicked dirt scratches an undead giant.	-	-
+1798553233	got	Astarti	31	40070	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of an undead giant
+1798553233	coin	Astarti	31	40070	dungeon.are	+1	loot	autoloot	corpse of an undead giant	1198324185
+1798553233	coin	Astarti	31	40070	dungeon.are	+54	loot	(violence)	corpse of an undead giant	1198324239
+1798553234	cmd	Astarti	31	40070	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798553234	cmd	Astarti	31	40070	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798553234	cmd	Astarti	31	40070	dungeon.are	standing	79	0	-	dungeon		Rimevault of Mahn-Tor, floor 3 of 4 at level 30 (7/21 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3460 experience, 181 quest points.	-	+
+1798553234	cmd	Astarti	31	40068	dungeon.are	standing	79	0	-	south		A drift-choked corridor //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798553235	cmd	Astarti	31	40068	dungeon.are	standing	79	0	-	south		The door is closed.	-	-
+1798553236	cmd	Astarti	31	40068	dungeon.are	standing	79	0	-	unlock	south	*Click*	-	-
+1798553236	cmd	Astarti	31	40068	dungeon.are	standing	79	0	-	open	south	Ok.	-	-
+1798553236	cmd	Astarti	31	40069	dungeon.are	standing	79	0	-	south		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.  An iron-bound chest sits frozen	-	+
+1798553237	cmd	Astarti	31	40069	dungeon.are	standing	79	0	-	unlock	chest	*Click*	-	-
+1798553238	cmd	Astarti	31	40069	dungeon.are	standing	79	0	-	open	chest	Ok.	-	-
+1798553238	got	Astarti	31	40069	dungeon.are	39902	a cut ruby	treasure	12	183744	get	an iron-bound chest
+1798553238	got	Astarti	31	40069	dungeon.are	39828	Plain vambraces	armor	30	459180	get	an iron-bound chest
+1798553238	coin	Astarti	31	40069	dungeon.are	+1370000	loot	get	an iron-bound chest	1199694239
+1798553238	cmd	Astarti	31	40069	dungeon.are	standing	79	0	-	get	all chest	You get a cut ruby from an iron-bound chest. // You get Plain vambraces from an iron-bound chest. // About the same as vambraces.	-	+
+1798553239	cmd	Astarti	31	40068	dungeon.are	standing	79	0	-	north		A drift-choked corridor //   Every sound is muffled, as if the cold swallows it.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798553240	cmd	Astarti	31	40067	dungeon.are	standing	79	0	-	west		A frost-rimed landing //   Snow has drifted in through cracks above and lies knee deep.  Somewhere // ice cracks with a sound like a breaking bone.	-	+
