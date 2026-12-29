@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798515946
+LogO 1798515950
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 15391
+Plyd 15395
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 35 418 36
 MeleeRatio 1499 418
 Scro 22
 Room 39800
-Dungeon 211 1798515253 0 0 459
+Dungeon 0 1798515253 0 0 459
 DRenown 430 430 0 20816 153 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  426 511 967 1015 97 310
+HMV  426 533 967 1015 97 310
 NewGold 85
 NewPlat 54
-NewCopp 483
+NewCopp 555
 NewSilv 22
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 503
+AchKills 504
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -116,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798515946
+LastOut  1798515950
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -166,10 +166,10 @@ HeraldPamphlet 1
 Save  -4
 Alig  0
 Hit   16
-Dam   32
+Dam   33
 ACs 127 127 127 128
 Attr 22 13 12 12 18 9
-AMod 8 10 10 7 11 0
+AMod 6 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Master Warrior~
 Pnts 0
@@ -1187,7 +1187,7 @@ Name mirestride sabatons rare~
 ShD  Mirestride sabatons~
 Desc Mirestride sabatons lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  22
 Cost 898304
 Cond 100
@@ -1889,6 +1889,37 @@ Nest 0
 Wear -1
 Lev  30
 Cost 2755080
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39826
+Nest 0
+Name stout sandals draga magic~
+ShD  Stout sandals of Draga~
+Desc Stout sandals of Draga lie here.~
+ExtF 64
+Wear 8
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 36 -1 2 19 0 0
+Affect -1 36 -1 23 13 0 0
+ExDe stout sandals draga magic provenance~ Stout sandals of Draga, item level 36.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of Fort Ransom (run 211), 2026-12-29; serial 1798515946000.
+~
+End
+
+#O
+Vnum 39902
+Nest 0
+Wear -1
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End

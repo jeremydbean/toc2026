@@ -31425,3 +31425,15 @@
 1798515946	got	Astarti	36	40112	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Mag Redhand Queen of Thieves
 1798515946	coin	Astarti	36	40112	dungeon.are	+2	loot	autoloot	corpse of Mag Redhand Queen of Thieves	54852685
 1798515946	coin	Astarti	36	40112	dungeon.are	+70	loot	(violence)	corpse of Mag Redhand Queen of Thieves	54852755
+1798515949	cmd	Astarti	36	40112	dungeon.are	standing	83	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (21/21 cleared), 209 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This run: +3.1 levels (cap 0), 7053 experience, 519 quest points	-	+
+1798515949	cmd	Astarti	36	40112	dungeon.are	standing	83	0	-	wear	'stout sandals draga'	You stop using Mirestride sabatons. // You wear Stout sandals of Draga on your feet.	-	-
+1798515949	cmd	Astarti	36	40112	dungeon.are	standing	79	0	-	wear	'stout sandals draga'	You do not have that item.	-	-
+1798515950	item	Astarti	36	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798515950	item	Astarti	36	40112	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798515950	cmd	Astarti	36	39800	dungeon.are	standing	79	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798515950	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798515955	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'sound sabatons'	A) Sound sabatons -- Common, item level 36 // B) Stout sandals of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1798515956	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 36 // B) Grim gauntlets -- Magic, item level 35 (worn) //                        A            B	-	+
+1798515958	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'girdle oak'	A) a girdle of the Oak -- Magic, item level 36 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798515959	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'plain flail'	A) a Plain flail -- Common, item level 35 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798515961	cmd	Astarti	36	39800	dungeon.are	standing	79	0	-	compare	'greaves boar'	A) greaves of the Boar -- Magic, item level 35 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
