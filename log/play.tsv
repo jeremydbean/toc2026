@@ -53180,3 +53180,13 @@
 1798502941	cmd	Astarti	10	40091	dungeon.are	standing	67	0	-	south		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
 1798502942	cmd	Astarti	10	40091	dungeon.are	standing	67	0	-	kill	foe	Your slash grazes a Lost Soul. // Your slash grazes a Lost Soul. // Your slash hits a Lost Soul.	-	-
 1798502945	cmd	Astarti	10	40091	dungeon.are	fighting	66	0	fight	bash		Your bash misses a Lost Soul. // You fall flat on your face!	-	-
+1798502952	got	Astarti	10	40091	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of a Lost Soul
+1798502952	coin	Astarti	10	40091	dungeon.are	+2	loot	autoloot	corpse of a Lost Soul	2180796
+1798502952	coin	Astarti	10	40091	dungeon.are	+20	loot	(violence)	corpse of a Lost Soul	2180816
+1798502954	cmd	Astarti	10	40091	dungeon.are	standing	60	0	-	bash		But you aren't fighting anyone!	-	-
+1798502954	cmd	Astarti	10	40091	dungeon.are	standing	60	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 10 (8/17 cleared), 226 min left. // Below waits Nyzhal the Unborn Star. // This run: +2.9 levels (cap 0), 6477 experience, 455 quest points.	-	+
+1798502954	cmd	Astarti	10	40095	dungeon.are	standing	60	0	-	south		A crumbling causeway //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.  The stones	-	+
+1798502955	cmd	Astarti	10	40095	dungeon.are	standing	60	0	-	kill	foe	Your slash scratches An invisible stalker. // An invisible stalker dodges your attack. // Your slash grazes An invisible stalker.	-	-
+1798502956	laid	-	0	0	-	1109	herb	37	a sprig of catnip	2437	dresden_xmas.are	scatter
+1798502956	laid	-	0	0	-	1110	component	69	a basilisks tongue	7599	astral.are	scatter
+1798502958	cmd	Astarti	10	40095	dungeon.are	fighting	63	0	fight	bash		You SLAM into An invisible stalker, and send it flying! // Your bash scratches An invisible stalker.	-	-
