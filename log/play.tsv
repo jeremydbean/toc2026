@@ -30315,3 +30315,17 @@
 1798586529	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
 1798586534	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
 1798586535	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	kill	foe	A Blizzard Demon parries your attack. // A Blizzard Demon parries your attack. // Your punch misses A Blizzard Demon.	-	-
+1798586538	cmd	Astarti	54	40090	dungeon.are	fighting	1	0	fight	flee		The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.  The ice stair you came down has	-	+
+1798586538	cmd	Astarti	54	40090	dungeon.are	standing	1	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (4/18 cleared), 223 min left. // Below waits Yrsa Heart of the Glacier: Stoneskin. // This run: +0.2 levels (cap 0), 4586 experience, 32 quest points.	-	+
+1798586539	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798586540	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	kill	foe	Your punch scratches A Blizzard Demon. // A Blizzard Demon dodges your attack.	-	-
+1798586543	cmd	Astarti	54	40098	dungeon.are	fighting	1	0	fight	flee		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798586543	cmd	Astarti	54	40098	dungeon.are	standing	1	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (4/18 cleared), 223 min left. // Below waits Yrsa Heart of the Glacier: Stoneskin. // This run: +0.2 levels (cap 0), 4586 experience, 32 quest points.	-	+
+1798586544	cmd	Astarti	54	40098	dungeon.are	standing	1	0	-	kill	foe	Corvath the Whisperer dodges your attack. // Corvath the Whisperer dodges your attack. // Corvath the Whisperer dodges your attack.	-	-
+1798586547	cmd	Astarti	54	40099	dungeon.are	fighting	1	0	fight	flee		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798586547	cmd	Astarti	54	40099	dungeon.are	standing	1	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (4/18 cleared), 223 min left. // Below waits Yrsa Heart of the Glacier: Stoneskin. // This run: +0.2 levels (cap 0), 4586 experience, 32 quest points.	-	+
+1798586547	death	Astarti	54	40099	dungeon.are	mob 39810 A Blizzard Demon	killer_lvl=51 last=70 sting hp_before=18 from=39810 age=0s big=70 sting from=39810 age=0s max_hp=985 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=70 burst_secs=0 cause=(aggr)
+1798586547	area	Astarti	54	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	18	death
+1798586550	cmd	Astarti	54	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798586551	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
+1798586551	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
