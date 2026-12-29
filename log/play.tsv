@@ -46155,3 +46155,36 @@
 1798548047	cmd	Astarti	19	2427	dresden_xmas.are	standing	94	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1798548049	cmd	Astarti	19	2404	dresden_xmas.are	standing	94	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
 1798548050	cmd	Astarti	19	2401	dresden_xmas.are	standing	96	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798548052	cmd	Astarti	19	4649	dresden_xmas.are	standing	96	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798548053	area	Astarti	19	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798548053	cmd	Astarti	19	39800	dungeon.are	standing	96	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798548054	cmd	Astarti	19	40165	dungeon.are	standing	96	0	-	dungeon	return	You step back through your portal. // A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Sound comes a	-	+
+1798548058	cmd	Astarti	19	40165	dungeon.are	standing	96	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798548059	got	Astarti	19	40165	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798548059	cmd	Astarti	19	40165	dungeon.are	standing	96	0	-	get	all	You get a tattered dungeon map.	-	-
+1798548060	cmd	Astarti	19	40164	dungeon.are	standing	96	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A hall of upside-down pillars	-	+
+1798548062	cmd	Astarti	19	40164	dungeon.are	standing	95	0	-	backstab	foe	Your backstab grazes a mysterious wraith. // Your backstab DISEMBOWELS a mysterious wraith! // Your backstab devastates a mysterious wraith!	-	-
+1798548068	cmd	Astarti	19	40164	dungeon.are	fighting	93	0	fight	trip		You trip a mysterious wraith and a mysterious wraith goes down! // Your trip scratches a mysterious wraith.	-	-
+1798548074	cmd	Astarti	19	40164	dungeon.are	fighting	93	0	fight	dirt		A mysterious wraith is blinded by the dirt in its eyes! // Your kicked dirt scratches a mysterious wraith.	-	-
+1798548074	coin	Astarti	19	40164	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	1178085922
+1798548074	coin	Astarti	19	40164	dungeon.are	+34	loot	(violence)	corpse of a mysterious wraith	1178085956
+1798548080	cmd	Astarti	19	40164	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798548080	cmd	Astarti	19	40164	dungeon.are	standing	93	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 18 (6/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 600 experience, 0 quest points.	-	+
+1798548080	cmd	Astarti	19	40171	dungeon.are	standing	93	0	-	north		A pocket of whispering dark //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798548081	cmd	Astarti	19	40171	dungeon.are	standing	93	0	-	backstab	foe	Your backstab scratches A githyanki protector. // Your backstab decimates A githyanki protector! // Your backstab MUTILATES A githyanki protector!	-	-
+1798548086	skill	Astarti	19	40171	dungeon.are	trip	79	80	mistake	trip
+1798548086	cmd	Astarti	19	40171	dungeon.are	fighting	91	0	fight	trip		Your trip misses A githyanki protector. // You learn from your mistakes, and your trip skill improves.	-	-
+1798548090	cmd	Astarti	19	40171	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses A githyanki protector.	-	-
+1798548096	cmd	Astarti	19	40171	dungeon.are	fighting	91	0	fight	trip		Your trip misses A githyanki protector.	-	-
+1798548098	got	Astarti	19	40171	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A githyanki protector
+1798548098	got	Astarti	19	40171	dungeon.are	39825	leggings	armor	19	193952	autoloot	corpse of A githyanki protector
+1798548098	got	Astarti	19	40171	dungeon.are	39837	a healing draught	potion	19	48488	autoloot	corpse of A githyanki protector
+1798548098	coin	Astarti	19	40171	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	1178085957
+1798548098	coin	Astarti	19	40171	dungeon.are	+36	loot	(violence)	corpse of A githyanki protector	1178085993
+1798548100	cmd	Astarti	19	40171	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798548100	cmd	Astarti	19	40171	dungeon.are	standing	91	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 18 (7/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 700 experience, 0 quest points.	-	+
+1798548100	item	Astarti	19	40171	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798548100	cmd	Astarti	19	40171	dungeon.are	standing	91	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 62 silver coins!	-	-
+1798548100	cmd	Astarti	19	40171	dungeon.are	standing	91	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798548104	cmd	Astarti	19	40175	dungeon.are	standing	91	0	-	east		A chamber of silent bells //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1798548105	cmd	Astarti	19	40175	dungeon.are	standing	91	0	-	backstab	foe	Your backstab wounds An invisible stalker. // Your backstab mauls An invisible stalker. // Your backstab wounds An invisible stalker.	-	-
