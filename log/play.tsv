@@ -35748,3 +35748,25 @@
 1798525152	cmd	Astarti	50	40191	dungeon.are	standing	58	0	-	south		A cave of glowing caps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Something has been dragged through here, leaving a trail of crushed caps.	-	+
 1798525153	cmd	Astarti	50	40191	dungeon.are	standing	58	0	-	south		A giant spider lunges into your path before you can get away! // You parry a giant spider's attack.	-	-
 1798525154	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	kick		Your kick mauls a giant spider.	-	-
+1798525157	skill	Astarti	50	40191	dungeon.are	dirt kicking	89	90	mistake	dirt
+1798525157	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	dirt		Your kicked dirt misses a giant spider. // You learn from your mistakes, and your dirt kicking skill improves.	-	-
+1798525163	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	kick		Your kick maims a giant spider!	-	-
+1798525165	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798525168	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798525171	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798525174	cmd	Astarti	50	40191	dungeon.are	fighting	58	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798525174	skill	Astarti	50	40191	dungeon.are	parry	89	90	success	(violence)
+1798525177	skill	Astarti	50	40191	dungeon.are	enhanced damage	99	100	success	(violence)
+1798525177	coin	Astarti	50	40191	dungeon.are	+1	loot	autoloot	corpse of a giant spider	147775033
+1798525177	coin	Astarti	50	40191	dungeon.are	+90	loot	(violence)	corpse of a giant spider	147775123
+1798525179	cmd	Astarti	50	40191	dungeon.are	standing	58	0	-	kick		You aren't fighting anyone.	-	-
+1798525180	cmd	Astarti	50	40191	dungeon.are	standing	58	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (8/22 cleared), 233 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525180	cmd	Astarti	50	40200	dungeon.are	standing	58	0	-	south		A bend of rotting timbers //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798525180	cmd	Astarti	50	40200	dungeon.are	standing	58	0	-	south		Alas, you cannot go that way.	-	-
+1798525181	skill	Astarti	50	40200	dungeon.are	shove	75	78	mistake	shove
+1798525181	cmd	Astarti	50	40200	dungeon.are	standing	58	0	-	shove	foe north	A Black Troll resists your efforts to move it. // You learn from your mistakes, and your shove skill improves.	-	-
+1798525185	cmd	Astarti	50	40200	dungeon.are	standing	58	0	-	shove	foe north	A Black Troll resists your efforts to move it.	-	-
+1798525188	cmd	Astarti	50	40200	dungeon.are	fighting	54	0	fight	kill	foe	You do the best you can!	-	-
+1798525189	cmd	Astarti	50	40200	dungeon.are	fighting	54	0	fight	dirt		Your kicked dirt misses The nasty, old troll.	-	-
+1798525194	cmd	Astarti	50	40200	dungeon.are	fighting	51	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1798525197	cmd	Astarti	50	40200	dungeon.are	fighting	51	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
