@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798508042
+LogO 1798508099
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 20
 Tru  70
-Plyd 7487
+Plyd 7544
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 240 20
-MeleeRatio 1381 240
+SkillDamage 12 243 20
+MeleeRatio 1403 243
 Scro 22
 Room 39800
 Dungeon 207 1798509138 0 0 814
@@ -40,10 +40,10 @@ DRenown 356 356 0 20816 79 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 3
 DMastery void 1
 DMastery fungal 1
-HMV  278 311 512 605 35 214
+HMV  257 311 515 605 40 214
 NewGold 6
 NewPlat 10
-NewCopp 278
+NewCopp 430
 NewSilv 6216
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 268
+AchKills 272
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798508042
+LastOut  1798508099
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -110,9 +110,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2930
-Exp  45826
+Exp  46282
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -145,9 +145,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   7
-Dam   10
-ACs 77 77 77 77
+Hit   3
+Dam   6
+ACs 37 37 37 37
 Attr 18 13 12 12 15 9
 AMod 6 10 10 1 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 282 595 214
-Cond 0 21 21
+Cond 0 20 20
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -189,11 +189,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  20   0  40  17         64          0
-AffD 'berserk'  20   0   4  19         64          0
-AffD 'berserk'  20   0   4  18         64          0
-AffD 'haste'   5  58   1   2    2097152          0
-AffD 'sanctuary'   2  58   0   0        128          0
+AffD 'haste'   5  57   1   2    2097152          0
+AffD 'sanctuary'   1  57   0   0        128          0
 End
 
 #O
@@ -203,7 +200,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 77 0 0
+Val  0 0 76 0 0
 End
 
 #O
@@ -1313,6 +1310,58 @@ Cond 100
 Repd 0
 Val  20 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name battleworn bracer junk~
+ShD  a Battleworn bracer~
+Desc A Battleworn bracer lies here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe battleworn bracer junk provenance~ a Battleworn bracer, item level 20.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508077000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  20
+Cost 102080
+Cond 100
+Repd 0
+Val  20 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name fine sabatons common~
+ShD  Fine sabatons~
+Desc Fine sabatons lie here.~
+Wear -1
+Lev  20
+Cost 204160
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sabatons common provenance~ Fine sabatons, item level 20.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508095000.
+~
 End
 
 #END
