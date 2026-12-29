@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529431
+LogO 1798529503
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 28876
+Plyd 28948
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 58 773 51
-MeleeRatio 1140 773
+SkillDamage 58 776 51
+MeleeRatio 1360 776
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 65 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  784 812 1343 1405 262 400
+HMV  614 812 1346 1405 282 400
 NewGold 8288
 NewPlat 322
-NewCopp 3665
+NewCopp 3958
 NewSilv 20
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 860
+AchKills 863
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529431
+LastOut  1798529503
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,9 +142,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 876
-Exp  123775
+Exp  124075
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   23
-Dam   56
-ACs 171 171 171 171
+Hit   13
+Dam   46
+ACs 71 71 71 71
 Attr 22 13 12 16 19 9
 AMod 10 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -228,14 +228,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  50   0 100  17         64          0
-AffD 'berserk'  51   0  10  19         64          0
-AffD 'berserk'  48   0  10  18         64          0
-AffD 'giant strength'  50   1   5  19          0          0
-AffD 'giant strength'  51   1   3   1          0          0
-AffD 'haste'  44  51   3   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'giant strength'  50   0   5  19          0          0
+AffD 'giant strength'  51   0   3   1          0          0
+AffD 'haste'  44  50   3   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -2907,6 +2904,40 @@ ExDe stout jerkin valhalla magic provenance~ a Stout jerkin of Valhalla, item le
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798528928000.
 ~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sound hatchet common~
+ShD  a Sound hatchet~
+Desc A Sound hatchet lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  5 5 7 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sound hatchet common provenance~ a Sound hatchet, item level 51.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529463000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
