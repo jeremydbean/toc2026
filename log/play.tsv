@@ -54589,3 +54589,19 @@
 1798505782	cmd	Astarti	15	40052	dungeon.are	fighting	51	0	fight	bash		You SLAM into Saskia the Bloodsworn, and send it flying! // Your bash hits Saskia the Bloodsworn.	-	-
 1798505787	laid	-	0	0	-	1002	component	57	a trolls fingernail	15062	campus.are	scatter
 1798505787	cmd	Astarti	15	40052	dungeon.are	fighting	53	0	fight	bash		Your bash misses Saskia the Bloodsworn. // You fall flat on your face!	-	-
+1798505796	cmd	Astarti	15	40052	dungeon.are	fighting	52	0	fight	dirt		Your kicked dirt misses Saskia the Bloodsworn.	-	-
+1798505802	cmd	Astarti	15	40052	dungeon.are	fighting	52	0	fight	bash		You SLAM into Saskia the Bloodsworn, and send it flying! // Your bash grazes Saskia the Bloodsworn.	-	-
+1798505807	level	Astarti	16	40052	dungeon.are	15	16	W	0	36251	403	(violence)
+1798505807	got	Astarti	16	40052	dungeon.are	39823	a jerkin of Draga	armor	16	163328	autoloot	corpse of Saskia the Bloodsworn
+1798505807	coin	Astarti	16	40052	dungeon.are	+1	loot	autoloot	corpse of Saskia the Bloodsworn	5573917
+1798505807	coin	Astarti	16	40052	dungeon.are	+30	loot	(violence)	corpse of Saskia the Bloodsworn	5573947
+1798505808	cmd	Astarti	16	40052	dungeon.are	standing	48	0	-	bash		But you aren't fighting anyone!	-	-
+1798505808	cmd	Astarti	16	40052	dungeon.are	standing	48	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (19/20 cleared), 229 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // The stair down is right here: go DOWN.	-	+
+1798505808	cmd	Astarti	16	40052	dungeon.are	standing	48	0	-	spells		You know no spells.	-	-
+1798505808	cmd	Astarti	16	40052	dungeon.are	standing	48	0	-	practice		axe                 71%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
+1798505809	cmd	Astarti	16	40052	dungeon.are	standing	48	0	-	wear	'jerkin draga'	You stop using a Stout jerkin of the Sage. // You wear a jerkin of Draga on your body.	-	-
+1798505809	cmd	Astarti	16	40052	dungeon.are	standing	50	0	-	wear	'jerkin draga'	You do not have that item.	-	-
+1798505809	cmd	Astarti	16	40052	dungeon.are	standing	50	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798505811	cmd	Astarti	16	40060	dungeon.are	standing	84	0	-	down		Found for you: a Grim jerkin of Breas. // Upgrade: +5% toughness over a jerkin of Draga. // {0RSomething rare walks this floor: Ashwife Morra.	-	+
+1798505811	cmd	Astarti	16	40060	dungeon.are	standing	84	0	-	wear	'grim jerkin breas'	You do not have that item.	-	-
+1798505812	cmd	Astarti	16	40060	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
