@@ -54921,3 +54921,21 @@
 1798506411	coin	Astarti	17	40104	dungeon.are	+32	loot	(violence)	corpse of Pyrrha the Undying Flame	7696302
 1798506416	cmd	Astarti	17	40104	dungeon.are	standing	26	0	-	dirt		But you aren't in combat!	-	-
 1798506416	cmd	Astarti	17	40104	dungeon.are	standing	26	0	-	bash		But you aren't fighting anyone!	-	-
+1798506417	cmd	Astarti	17	40104	dungeon.are	standing	26	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798506417	cmd	Astarti	17	40104	dungeon.are	standing	26	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798506417	cmd	Astarti	17	40104	dungeon.are	standing	26	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1798506417	item	Astarti	17	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=72 cond=100 inside=0	dungeon
+1798506417	item	Astarti	17	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	dungeon
+1798506417	item	Astarti	17	40104	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798506417	item	Astarti	17	40104	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798506417	cmd	Astarti	17	39800	dungeon.are	standing	26	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798506418	cmd	Astarti	17	39800	dungeon.are	standing	26	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798506421	laid	-	0	0	-	1095	herb	35	a sprig of angelica	29443	world.are	scatter
+1798506422	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	pendant	A) a pendant -- Magic, item level 17 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798506423	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'girdle devota'	A) a girdle of Devota -- Magic, item level 17 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
+1798506425	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'moth-eaten circlet'	A) a Moth-eaten circlet -- Junk, item level 17 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798506426	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'superior coif'	A) a Superior coif -- Magic, item level 16 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798506428	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'sound boots'	A) Sound boots -- Common, item level 16 // B) Plain sandals -- Common, item level 13 (worn) //                        A            B	-	+
+1798506429	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'battleworn pendant'	A) a Battleworn pendant -- Junk, item level 16 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798506431	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'battleworn signet'	A) a Battleworn signet -- Junk, item level 16 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798506432	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'plain leggings'	A) Plain leggings -- Common, item level 15 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
