@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529573
+LogO 1798529631
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 29018
+Plyd 29076
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 58 776 51
-MeleeRatio 1360 776
+SkillDamage 62 777 51
+MeleeRatio 1359 777
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 65 459
-DRenown 536 536 0 20816 259 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 540 540 0 20816 263 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 2
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  617 812 1299 1405 166 400
+HMV  548 812 1302 1405 190 400
 NewGold 8288
 NewPlat 322
-NewCopp 3958
+NewCopp 4061
 NewSilv 20
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 863
+AchKills 864
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -120,7 +120,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 16
 AchCount dungeon-runs 15
-AchCount dungeon-floors 29
+AchCount dungeon-floors 30
 AchCount dungeon-bosses 15
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529573
+LastOut  1798529631
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 876
-Exp  124075
+Exp  124392
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   5 100  17         64          0
-AffD 'berserk'  51   5  10  19         64          0
-AffD 'berserk'  51   5  10  18         64          0
-AffD 'haste'  43  49   3   2    2097152          0
-AffD 'sanctuary'   0  49   0   0        128          0
-AffD 'sanctuary'   0  49   0   0        128          0
+AffD 'berserk'  51   4 100  17         64          0
+AffD 'berserk'  51   4  10  19         64          0
+AffD 'berserk'  51   4  10  18         64          0
+AffD 'haste'  42  48   3   2    2097152          0
+AffD 'sanctuary'   0  48   0   0        128          0
+AffD 'sanctuary'   0  48   0   0        128          0
 End
 
 #O
@@ -2939,6 +2939,25 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name plain armguards common~
+ShD  Plain armguards~
+Desc Plain armguards lie here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain armguards common provenance~ Plain armguards, item level 51.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529619000.
+~
 End
 
 #END
