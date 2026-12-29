@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798529808
+LogO 1798529870
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 29253
+Plyd 29315
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 63 778 51
 MeleeRatio 1387 778
 Scro 22
-Room 39800
+Room 4423
 Dungeon 0 1798527927 20816 97 459
 DRenown 550 550 0 20816 273 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -46,11 +46,11 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  246 825 1313 1431 266 406
-NewGold 8288
-NewPlat 322
-NewCopp 4165
-NewSilv 20
+HMV  825 825 1431 1431 315 406
+NewGold 57
+NewPlat 415
+NewCopp 89
+NewSilv 96
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -118,7 +118,7 @@ Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
-AchCount repairs 16
+AchCount repairs 20
 AchCount dungeon-runs 16
 AchCount dungeon-floors 30
 AchCount dungeon-bosses 16
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798529808
+LastOut  1798529870
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ Save  -2
 Alig  0
 Hit   23
 Dam   51
-ACs 171 171 171 171
+ACs 170 170 170 170
 Attr 22 13 12 16 19 9
 AMod 7 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -229,12 +229,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   1 100  17         64          0
-AffD 'berserk'  49   1  10  19         64          0
-AffD 'berserk'  51   1  10  18         64          0
-AffD 'haste'  42  45   3   2    2097152          0
-AffD 'sanctuary'   0  45   0   0        128          0
-AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'berserk'  50   0 100  17         64          0
+AffD 'berserk'  49   0  10  19         64          0
+AffD 'berserk'  51   0  10  18         64          0
+AffD 'haste'  42  44   3   2    2097152          0
+AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'sanctuary'   0  44   0   0        128          0
 End
 
 #O
@@ -269,8 +269,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 92
-Repd 3
+Cond 100
+Repd 4
 End
 
 #O
@@ -377,8 +377,8 @@ ExtF 64
 Wear 1
 Lev  6
 Cost 1224
-Cond 95
-Repd 2
+Cond 100
+Repd 3
 Affect -1 6 -1 1 19 0 0
 Affect -1 6 -1 1 13 0 0
 ExDe grim band oak magic provenance~ a Grim band of the Oak, item level 6.
@@ -1116,8 +1116,8 @@ ExtF 192
 Wear 12
 Lev  22
 Cost 1347456
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 AffD 'socket' 113 -1 1 13 0 0
 AffD 'socket' 13 -1 1 1 0 0
@@ -1819,10 +1819,9 @@ ExtF 64
 Wear 11
 Lev  38
 Cost 1163256
-Cond 90
-Repd 0
-ArmorLost 1 1 1 1
-Val  1 1 1 1 0
+Cond 100
+Repd 1
+Val  2 2 2 2 0
 Affect -1 38 -1 3 19 0 0
 Affect -1 38 -1 3 19 0 0
 ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 38.
@@ -2632,79 +2631,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name sturdy torc common~
-ShD  a Sturdy torc~
-Desc A Sturdy torc lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe sturdy torc common provenance~ a Sturdy torc, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798528266000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain vambraces common~
-ShD  Plain vambraces~
-Desc Plain vambraces lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain vambraces common provenance~ Plain vambraces, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798528574000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn tower shield junk~
-ShD  a Battleworn tower shield~
-Desc A Battleworn tower shield lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe battleworn tower shield junk provenance~ a Battleworn tower shield, item level 51.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798528775000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound circlet common~
-ShD  a Sound circlet~
-Desc A Sound circlet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sound circlet common provenance~ a Sound circlet, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798528926000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2720,24 +2646,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name frayed armguards junk~
-ShD  Frayed armguards~
-Desc Frayed armguards lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed armguards junk provenance~ Frayed armguards, item level 51.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529029000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -2750,24 +2658,6 @@ Cond 100
 Repd 0
 Val  51 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain spear common~
-ShD  a Plain spear~
-Desc A Plain spear lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  3 5 8 11 0
-ExDe plain spear common provenance~ a Plain spear, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529116000.
-~
 End
 
 #O
@@ -2793,160 +2683,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39827
-Nest 0
-Name gauntlets oak magic~
-ShD  gauntlets of the Oak~
-Desc Gauntlets of the Oak lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 31 13 0 0
-ExDe gauntlets oak magic provenance~ gauntlets of the Oak, item level 51.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529289000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name moth-eaten robe junk~
-ShD  a Moth-eaten robe~
-Desc A Moth-eaten robe lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe moth-eaten robe junk provenance~ a Moth-eaten robe, item level 51.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529340000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name fine longsword common~
-ShD  a Fine longsword~
-Desc A Fine longsword lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  1 5 7 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine longsword common provenance~ a Fine longsword, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529340001.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sturdy armband common~
-ShD  a Sturdy armband~
-Desc A Sturdy armband lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe sturdy armband common provenance~ a Sturdy armband, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529355000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name stout jerkin valhalla magic~
-ShD  a Stout jerkin of Valhalla~
-Desc A Stout jerkin of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 51 -1 31 13 0 0
-Affect -1 51 -1 2 19 0 0
-Affect -1 51 -1 2 18 0 0
-ExDe stout jerkin valhalla magic provenance~ a Stout jerkin of Valhalla, item level 51.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798528928000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sound hatchet common~
-ShD  a Sound hatchet~
-Desc A Sound hatchet lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  5 5 7 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound hatchet common provenance~ a Sound hatchet, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529463000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name plain armguards common~
-ShD  Plain armguards~
-Desc Plain armguards lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain armguards common provenance~ Plain armguards, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529619000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sturdy sandals common~
-ShD  Sturdy sandals~
-Desc Sturdy sandals lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy sandals common provenance~ Sturdy sandals, item level 52.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798529787000.
-~
 End
 
 #O
