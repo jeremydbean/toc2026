@@ -48228,3 +48228,47 @@
 1798552427	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'plain jerkin'	A) a Plain jerkin -- Common, item level 28 // B) a hauberk of Valhalla -- Magic, item level 17 (worn) //                        A            B	-	+
 1798552428	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'keen sabre wastes'	A) a Keen sabre of the Wastes -- Magic, item level 27 // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
 1798552430	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'moth-eaten dirk'	A) a Moth-eaten dirk -- Junk, item level 27 // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798552431	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'cracked vambraces'	A) Cracked vambraces -- Junk, item level 28 // B) vambraces -- Magic, item level 8 (worn) //                        A            B	-	+
+1798552433	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'sturdy signet'	A) a Sturdy signet -- Common, item level 28 // B) a Stout signet of Breas -- Magic, item level 27 (worn) //                        A            B	-	+
+1798552434	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'rusted sash'	A) a Rusted sash -- Junk, item level 28 // B) a Superior girdle -- Magic, item level 19 (worn) //                        A            B	-	+
+1798552436	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'stout dirk'	A) a Stout dirk -- Magic, item level 28 // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798552437	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 27 // B) a Superior girdle -- Magic, item level 19 (worn) //                        A            B	-	+
+1798552439	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'gloomtread boots'	A) Gloomtread boots -- Rare, item level 27 (+1 hidden) // B) Grim sabatons of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1798552440	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798552441	item	Astarti	29	39800	dungeon.are	39825	Champion's leggings	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39823	a Champion's breastplate of the Hawk	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39824	a Battleworn coif	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39832	a Sound armband	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39823	a Plain jerkin	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39820	a Keen sabre of the Wastes	type=weapon level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39820	a Moth-eaten dirk	type=weapon level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39828	Cracked vambraces	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39833	a Sturdy signet	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39831	a Rusted sash	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39824	a Sound coif	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39820	a Stout dirk	type=weapon level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	item	Astarti	29	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798552441	coin	Astarti	29	39800	dungeon.are	+4859008	other	salvage	-	1196946057
+1798552441	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 4p 85g 90s 8c.	-	-
+1798552441	state	Astarti	29	39800	dungeon.are	lvl=29 hp=440/641 mana=934/1161 mv=382/382 align=0 exp=58922 coin=1196946057 bank=0 qp=4904 prac=24 train=4 stash=1/50 remorts=1
+1798552441	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	score		| Name:      Astarti | Level:          29 | Class:     Thief | // | Played:   14 hours | Sex:          Male | Guild:     Thief | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1798552441	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	practice		axe                 29%  dagger              95%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798552443	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798552443	area	Astarti	29	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	671	walkto
+1798552454	cmd	Astarti	29	4504	dresden_xmas.are	standing	68	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798552456	cmd	Astarti	29	4504	dresden_xmas.are	standing	68	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           75%   // You have 24 practice sessions left.	-	-
+1798552458	cmd	Astarti	29	4504	dresden_xmas.are	standing	68	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798552460	cmd	Astarti	29	4507	dresden_xmas.are	standing	68	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798552461	cmd	Astarti	29	4507	dresden_xmas.are	standing	68	0	-	practice		dirt kicking        81%  second attack       77%  trip                87%   // backstab            82%   // You have 24 practice sessions left.	-	-
+1798552463	cmd	Astarti	29	4507	dresden_xmas.are	standing	68	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798552465	cmd	Astarti	29	4509	dresden_xmas.are	standing	68	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798552467	cmd	Astarti	29	4509	dresden_xmas.are	standing	68	0	-	practice		haggle              75%  sleight of hand     84%  dodge               79%   // You have 24 practice sessions left.	-	-
+1798552469	cmd	Astarti	29	4509	dresden_xmas.are	standing	68	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798552472	cmd	Astarti	29	4505	dresden_xmas.are	standing	68	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798552474	cmd	Astarti	29	4505	dresden_xmas.are	standing	68	0	-	practice		pick lock           75%   // You have 24 practice sessions left.	-	-
+1798552476	cmd	Astarti	29	4505	dresden_xmas.are	standing	68	0	-	walkto	stout	You set off for Stout the Fence (House of Thieves), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798552478	cmd	Astarti	29	4521	dresden_xmas.are	standing	68	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // lore               5     	-	+
+1798552479	cmd	Astarti	29	4521	dresden_xmas.are	standing	68	0	-	practice		parry               77%   // You have 24 practice sessions left.	-	-
+1798552481	cmd	Astarti	29	4521	dresden_xmas.are	standing	68	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798552488	cmd	Astarti	29	4532	dresden_xmas.are	standing	69	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // fatality           5     stealth            5     	-	+
+1798552489	cmd	Astarti	29	4532	dresden_xmas.are	standing	69	0	-	practice		dual wield          75%  track               75%   // You have 24 practice sessions left.	-	-
