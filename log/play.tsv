@@ -58311,3 +58311,16 @@
 1798582534	cmd	Astarti	53	40001	dungeon.are	standing	85	0	-	south		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  This is a	-	+
 1798582535	cmd	Astarti	53	40001	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
 1798582536	cmd	Astarti	53	40001	dungeon.are	standing	85	0	-	sleep		You go to sleep.	-	-
+1798582547	cmd	Astarti	53	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798582548	cmd	Astarti	53	40021	dungeon.are	standing	100	0	-	south		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798582550	cmd	Astarti	53	40021	dungeon.are	standing	100	0	-	kill	foe	A goblin captain parries your attack. // Your stab ^^^ DESTROYS ^^^ a goblin captain! // A goblin captain dodges your attack.	-	+
+1798582552	cmd	Astarti	53	40021	dungeon.are	fighting	98	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798582558	cmd	Astarti	53	40021	dungeon.are	fighting	97	0	fight	dirt		A goblin captain is blinded by the dirt in its eyes! // Your kicked dirt scratches a goblin captain.	-	-
+1798582559	coin	Astarti	53	40021	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1831098466
+1798582559	coin	Astarti	53	40021	dungeon.are	+98	loot	(violence)	corpse of a goblin captain	1831098564
+1798582564	cmd	Astarti	53	40021	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798582564	cmd	Astarti	53	40021	dungeon.are	standing	95	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (3/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 359 experience, 0 quest points.	-	+
+1798582564	cmd	Astarti	53	40021	dungeon.are	standing	95	0	-	unlock	south	*Click*	-	-
+1798582565	cmd	Astarti	53	40021	dungeon.are	standing	95	0	-	open	south	Ok.	-	-
+1798582565	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	south		A locked strongroom //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.  An iron-bound chest	-	+
+1798582565	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
