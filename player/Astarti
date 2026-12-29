@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798517451
+LogO 1798517513
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 38
 Tru  70
-Plyd 16896
+Plyd 16958
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 29 449 38
-MeleeRatio 2178 449
+SkillDamage 42 452 38
+MeleeRatio 2113 452
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  584 584 1021 1068 121 322
+HMV  502 584 1024 1068 137 322
 NewGold 379
 NewPlat 58
-NewCopp 2216
+NewCopp 2429
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 535
+AchKills 538
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798517451
+LastOut  1798517513
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -130,7 +130,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5682
-Exp  86112
+Exp  86418
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 530 1066 322
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -200,7 +200,7 @@ Sk 75 'heroic grip'
 Sk 78 'dodge'
 Sk 90 'enhanced damage'
 Sk 92 'kick'
-Sk 85 'parry'
+Sk 86 'parry'
 Sk 75 'rescue'
 Sk 79 'second attack'
 Sk 75 'despair'
@@ -213,15 +213,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  37   4  70  17         64          0
-AffD 'berserk'  38   4   7  19         64          0
-AffD 'berserk'  38   4   7  18         64          0
-AffD 'bless'  27   3  -4  24          0          0
-AffD 'bless'  26   3   4  18          0          0
-AffD 'haste'   0  59   4   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  37   3  70  17         64          0
+AffD 'berserk'  37   3   7  19         64          0
+AffD 'berserk'  38   3   7  18         64          0
+AffD 'bless'  26   2  -4  24          0          0
+AffD 'bless'  26   2   4  18          0          0
+AffD 'haste'   0  58   4   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2202,6 +2202,42 @@ Affect -1 38 -1 3 19 0 0
 ExDe grim kite shield draga magic provenance~ a Grim kite shield of Draga, item level 38.
 Quality: magic; made for a monk.
 Found by Astarti on floor 3 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517244000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  38
+Cost 290814
+Cond 100
+Repd 0
+Val  38 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sash ox magic~
+ShD  a sash of the Ox~
+Desc A sash of the Ox lies here.~
+ExtF 64
+Wear -1
+Lev  38
+Cost 1163256
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 38 -1 1 5 0 0
+ExDe sash ox magic provenance~ a sash of the Ox, item level 38.
+Quality: magic; made for a monk.
+Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517496000.
 ~
 End
 
