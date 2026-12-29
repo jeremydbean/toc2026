@@ -35347,3 +35347,35 @@
 1798524039	cmd	Astarti	48	40094	dungeon.are	standing	40	0	-	east		A Healing Room //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.  This is a	-	+
 1798524040	cmd	Astarti	48	40094	dungeon.are	standing	40	0	-	sleep		You go to sleep.	-	-
 1798524198	cmd	Astarti	48	40094	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798524199	cmd	Astarti	48	40095	dungeon.are	standing	100	0	-	west		A collapsed smelting room //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1798524200	cmd	Astarti	48	40096	dungeon.are	standing	100	0	-	west		A chamber of silent bellows //   Slag has run and set in black glassy puddles across the floor.  Heat // breathes up through grates in the floor from fires far below.	-	+
+1798524202	cmd	Astarti	48	40097	dungeon.are	standing	100	0	-	north		A soot-blackened gallery //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1798524203	cmd	Astarti	48	40098	dungeon.are	standing	100	0	-	north		A collapsed smelting room //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1798524204	cmd	Astarti	48	40099	dungeon.are	standing	100	0	-	north		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1798524205	cmd	Astarti	48	40100	dungeon.are	standing	100	0	-	north		A narrow ore chute //   Heat breathes up through grates in the floor from fires far below.  The // air is hot and dry and tastes of iron and old coal smoke.	-	+
+1798524207	cmd	Astarti	48	40101	dungeon.are	standing	100	0	-	east		A narrow ore chute //   Rows of anvils stand in the gloom, every one worn into a shallow bowl.  A // great chain hangs from the ceiling, its hook big enough to lift a wagon.	-	+
+1798524208	cmd	Astarti	48	40102	dungeon.are	standing	100	0	-	south		A furnace-warm passage //   Coal dust lies thick on every ledge, printed with heavy boots.  Statues // of bearded smiths stand guard in alcoves, hammers raised.	-	+
+1798524210	cmd	Astarti	48	40103	dungeon.are	standing	100	0	-	south		A soot-blackened gallery //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1798524211	cmd	Astarti	48	40104	dungeon.are	standing	100	0	-	east		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1798524213	cmd	Astarti	48	40105	dungeon.are	standing	100	0	-	east		A cart-track tunnel //   Statues of bearded smiths stand guard in alcoves, hammers raised.  Slag // has run and set in black glassy puddles across the floor.	-	+
+1798524214	cmd	Astarti	48	40106	dungeon.are	standing	100	0	-	east		A chamber of silent bellows //   Coal dust lies thick on every ledge, printed with heavy boots.  Somewhere // far off a hammer rings, slow and steady, though no one is there.	-	+
+1798524216	cmd	Astarti	48	40107	dungeon.are	standing	100	0	-	east		A slag-run corridor //   Heat breathes up through grates in the floor from fires far below. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1798524217	cmd	Astarti	48	40108	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A collapsed smelting room	-	+
+1798524218	cmd	Astarti	48	40109	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   Rails for ore carts run along the floor and vanish into the dark. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1798524220	cmd	Astarti	48	40110	dungeon.are	standing	99	0	-	south		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
+1798524221	cmd	Astarti	48	40111	dungeon.are	standing	99	0	-	south		A cart-track tunnel //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1798524223	cmd	Astarti	48	40112	dungeon.are	standing	99	0	-	south		A quenching hall //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1798524224	cmd	Astarti	48	40113	dungeon.are	standing	99	0	-	south		A narrow ore chute //   Coal dust lies thick on every ledge, printed with heavy boots.  Statues // of bearded smiths stand guard in alcoves, hammers raised.  A faint	-	+
+1798524226	cmd	Astarti	48	40113	dungeon.are	standing	99	0	-	kill	foe	A Cinder Stalker parries your attack. // Your slash ^^^ DESTROYS ^^^ A Cinder Stalker! // Your slash *** DEVASTATES *** A Cinder Stalker!	-	+
+1798524228	cmd	Astarti	48	40113	dungeon.are	fighting	99	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798524231	cmd	Astarti	48	40113	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses A Cinder Stalker.	-	-
+1798524237	cmd	Astarti	48	40113	dungeon.are	fighting	95	0	fight	kick		Your kick wounds A Cinder Stalker.	-	-
+1798524237	level	Astarti	49	40113	dungeon.are	48	49	W	0	110324	1150	(violence)
+1798524237	coin	Astarti	49	40113	dungeon.are	+1	loot	autoloot	corpse of A Cinder Stalker	146395877
+1798524237	coin	Astarti	49	40113	dungeon.are	+92	loot	(violence)	corpse of A Cinder Stalker	146395969
+1798524240	cmd	Astarti	49	40113	dungeon.are	standing	93	0	-	kick		You aren't fighting anyone.	-	-
+1798524240	cmd	Astarti	49	40113	dungeon.are	standing	93	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (21/23 cleared), 205 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +2.8 levels (cap 0), 6208 experience, 318 quest points.	-	+
+1798524240	cmd	Astarti	49	40113	dungeon.are	standing	93	0	-	spells		You know no spells.	-	-
+1798524240	cmd	Astarti	49	40113	dungeon.are	standing	93	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
+1798524241	cmd	Astarti	49	40114	dungeon.are	standing	93	0	-	south		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // The air is hot and dry and tastes of iron and old coal smoke.	-	+
+1798524242	cmd	Astarti	49	40114	dungeon.are	standing	93	0	-	kill	foe	Your slash decimates A Magma Troll! // A Magma Troll dodges your attack. // Your slash misses A Magma Troll.	-	+
