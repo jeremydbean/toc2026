@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798510614
+LogO 1798510662
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 10059
+Plyd 10107
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,17 +34,17 @@ NoteSeq 79
 SkillDamage 10 311 29
 MeleeRatio 987 311
 Scro 22
-Room 39800
+Room 4201
 Dungeon 209 1798511614 0 0 459
 DRenown 384 384 0 20816 107 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  338 410 787 828 264 268
-NewGold 65
-NewPlat 33
-NewCopp 1321
-NewSilv 78
+HMV  349 410 791 828 262 268
+NewGold 61
+NewPlat 34
+NewCopp 12
+NewSilv 39
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 391
+AchKills 392
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -99,9 +99,9 @@ AchCount gems-combined 4
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
-AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
-AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798510614
+AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
+AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
+LastOut  1798510662
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -113,7 +113,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4096
-Exp  66054
+Exp  66219
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -151,9 +151,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -9
 Alig  0
-Hit   43
-Dam   91
-ACs -62 -62 -62 -62
+Hit   42
+Dam   92
+ACs -63 -63 -63 -63
 Attr 19 13 12 12 15 9
 AMod 13 25 25 17 26 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -162,7 +162,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 401 828 268
-Cond 0 21 21
+Cond 0 20 20
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -197,46 +197,46 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  27   9   3  19          0          0
-AffD 'giant strength'  28   9   2   1          0          0
-AffD 'empower'  18   4  50  16          0          0
-AffD 'empower'  19   4 -100  17          0          0
-AffD 'empower'  18   4  20  19          0          0
-AffD 'empower'  18   4  20  18          0          0
-AffD 'empower'  20   4  15   5          0          0
-AffD 'empower'  16   4  11   2          0          0
-AffD 'empower'  18   4  15   4          0          0
-AffD 'empower'  22   4  15   3          0          0
-AffD 'divine protection'  21   4   0   0          0       4096
-AffD 'fire shield'  15   4   0   0          0          8
-AffD 'protection evil'  19   4   0   0       8192          0
-AffD 'pass door'  16   4   0   0    1048576          0
-AffD 'fly'  21   4   0   0     524288          0
-AffD 'haste'  18  57   4   2    2097152          0
-AffD 'sanctuary'  15  57   0   0        128          0
-AffD 'empower'  17   4   0   0          0          0
-AffD 'shroud'  64   4 -35  17          0          0
-AffD 'power gloves'  66   4  42  19          0          0
-AffD 'detect evil'  66   4   0   0          4          0
-AffD 'detect good'  63   4   0   0          0          2
-AffD 'detect magic'  62   4   0   0         16          0
-AffD 'detect hidden'  65   4   0   0         32          0
-AffD 'detect invis'  63   4   0   0          8          0
-AffD 'frenzy'  67   4 110  17          0          0
-AffD 'frenzy'  66   4  11  19          0          0
-AffD 'frenzy'  63   4  11  18          0          0
-AffD 'divine protection'  64   4   0   0          0       4096
-AffD 'fire shield'  66   4   0   0          0          8
-AffD 'protection evil'  65   4   0   0       8192          0
-AffD 'pass door'  61   4   0   0    1048576          0
-AffD 'fly'  65   4   0   0     524288          0
-AffD 'stone skin'  63   4 -40  17          0          0
-AffD 'shield'  63   4 -20  17          0          0
-AffD 'bless'  62   4  -8  24          0          0
-AffD 'bless'  64   4   8  18          0          0
-AffD 'armor'  64   4 -20  17          0          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'giant strength'  26   8   3  19          0          0
+AffD 'giant strength'  28   8   2   1          0          0
+AffD 'empower'  18   3  50  16          0          0
+AffD 'empower'  19   3 -100  17          0          0
+AffD 'empower'  17   3  20  19          0          0
+AffD 'empower'  18   3  20  18          0          0
+AffD 'empower'  20   3  15   5          0          0
+AffD 'empower'  16   3  11   2          0          0
+AffD 'empower'  18   3  15   4          0          0
+AffD 'empower'  22   3  15   3          0          0
+AffD 'divine protection'  20   3   0   0          0       4096
+AffD 'fire shield'  15   3   0   0          0          8
+AffD 'protection evil'  19   3   0   0       8192          0
+AffD 'pass door'  16   3   0   0    1048576          0
+AffD 'fly'  20   3   0   0     524288          0
+AffD 'haste'  18  56   4   2    2097152          0
+AffD 'sanctuary'  14  56   0   0        128          0
+AffD 'empower'  17   3   0   0          0          0
+AffD 'shroud'  64   3 -35  17          0          0
+AffD 'power gloves'  66   3  42  19          0          0
+AffD 'detect evil'  66   3   0   0          4          0
+AffD 'detect good'  63   3   0   0          0          2
+AffD 'detect magic'  61   3   0   0         16          0
+AffD 'detect hidden'  65   3   0   0         32          0
+AffD 'detect invis'  62   3   0   0          8          0
+AffD 'frenzy'  67   3 110  17          0          0
+AffD 'frenzy'  66   3  11  19          0          0
+AffD 'frenzy'  62   3  11  18          0          0
+AffD 'divine protection'  63   3   0   0          0       4096
+AffD 'fire shield'  66   3   0   0          0          8
+AffD 'protection evil'  64   3   0   0       8192          0
+AffD 'pass door'  61   3   0   0    1048576          0
+AffD 'fly'  65   3   0   0     524288          0
+AffD 'stone skin'  63   3 -40  17          0          0
+AffD 'shield'  62   3 -20  17          0          0
+AffD 'bless'  62   3  -8  24          0          0
+AffD 'bless'  63   3   8  18          0          0
+AffD 'armor'  63   3 -20  17          0          0
+AffD 'haste'   0  56   1   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -246,7 +246,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 34 0 0
+Val  0 0 33 0 0
 End
 
 #O
@@ -1150,7 +1150,7 @@ Name ironcrown circlet rare~
 ShD  Ironcrown, a circlet~
 Desc Ironcrown, a circlet lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  19
 Cost 387904
 Cond 100
@@ -1355,12 +1355,12 @@ Name ravencrown circlet rare~
 ShD  Ravencrown, a circlet~
 Desc Ravencrown, a circlet lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  23
 Cost 939136
 Cond 100
 Repd 0
-AffD 'socket' 319 -1 1 0 0 0
+Affect -1 23 -1 1 19 0 0
 Affect -1 23 -1 -1 17 0 0
 Affect -1 23 -1 2 18 0 0
 Affect -1 23 -1 2 19 0 0
@@ -1650,26 +1650,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39833
-Nest 0
-Name keen band magic~
-ShD  a Keen band~
-Desc A Keen band lies here.~
-ExtF 64
-Wear -1
-Lev  27
-Cost 551232
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 27 -1 2 18 0 0
-ExDe keen band magic provenance~ a Keen band, item level 27.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of The Grey Warrens (run 209), 2026-12-29; serial 1798510431000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1700,27 +1680,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name keen helm magic~
-ShD  a Keen helm~
-Desc A Keen helm lies here.~
-ExtF 64
-Wear -1
-Lev  28
-Cost 571648
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 28 -1 2 18 0 0
-ExDe keen helm magic provenance~ a Keen helm, item level 28.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 1 of The Grey Warrens (run 209), 2026-12-29; serial 1798510500000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1751,24 +1710,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name rusted cuff junk~
-ShD  a Rusted cuff~
-Desc A Rusted cuff lies here.~
-Wear -1
-Lev  28
-Cost 285824
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted cuff junk provenance~ a Rusted cuff, item level 28.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Grey Warrens (run 209), 2026-12-29; serial 1798510561000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1781,24 +1722,6 @@ Cond 100
 Repd 0
 Val  28 38 -1 -1 1
 Spell 1 'cure serious'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name battleworn gauntlets junk~
-ShD  Battleworn gauntlets~
-Desc Battleworn gauntlets lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe battleworn gauntlets junk provenance~ Battleworn gauntlets, item level 29.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Grey Warrens (run 209), 2026-12-29; serial 1798510599000.
-~
 End
 
 #END

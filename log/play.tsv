@@ -57145,3 +57145,41 @@
 1798510615	cmd	Astarti	29	40032	dungeon.are	standing	82	0	-	east		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
 1798510616	cmd	Astarti	29	40033	dungeon.are	standing	82	0	-	east		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1798510618	cmd	Astarti	29	40033	dungeon.are	standing	82	0	-	kill	foe	The giant parries your attack. // Your slash === OBLITERATES === the giant! // Your slash ^^^ DESTROYS ^^^ the giant!	-	-
+1798510621	cmd	Astarti	29	40033	dungeon.are	fighting	82	0	fight	dirt		The giant is blinded by the dirt in its eyes! // Your kicked dirt scratches the giant.	-	-
+1798510621	got	Astarti	29	40033	dungeon.are	39838	a scroll of plain sight	scroll	29	148016	autoloot	corpse of the giant
+1798510621	coin	Astarti	29	40033	dungeon.are	+1	loot	autoloot	corpse of the giant	33659122
+1798510621	coin	Astarti	29	40033	dungeon.are	+54	loot	(violence)	corpse of the giant	33659176
+1798510627	cmd	Astarti	29	40033	dungeon.are	standing	82	0	-	dungeon		The Grey Warrens, floor 2 of 4 at level 28 (15/16 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 4539 experience, 95 quest points.	-	+
+1798510627	cmd	Astarti	29	40033	dungeon.are	standing	82	0	-	recite	sight 'ravencrown circlet'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 damage roll. // Ravencrown, a circlet	-	+
+1798510633	cmd	Astarti	29	40033	dungeon.are	standing	82	0	-	compare	'ravencrown circlet'	A) Ravencrown, a circlet -- Rare, item level 23 // B) Ironcrown, a circlet -- Rare, item level 19 (worn) //                        A            B	-	+
+1798510633	cmd	Astarti	29	40034	dungeon.are	standing	82	0	-	east		A cave of dripping stone //   The ceiling drops so low here that you must stoop.  Veins of pale quartz // catch what little light there is.	-	+
+1798510633	cmd	Astarti	29	40035	dungeon.are	standing	82	0	-	east		A cavern of broken columns //   The ceiling drops so low here that you must stoop.  Somewhere water runs, // loud in the dark and never seen.	-	+
+1798510634	cmd	Astarti	29	40035	dungeon.are	standing	82	0	-	wear	'ravencrown circlet'	You stop using Ironcrown, a circlet. // You wear Ravencrown, a circlet on your head.	-	-
+1798510634	cmd	Astarti	29	40036	dungeon.are	standing	82	0	-	east		A treacherous passage //   A crude fire pit holds ashes that are not quite cold.  The rock sweats, // and the air tastes of iron and earth.  The ledge here is undercut and the	-	+
+1798510635	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798510638	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	compare	'battleworn gauntlets'	A) Battleworn gauntlets -- Junk, item level 29 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
+1798510640	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	compare	'rusted cuff'	A) a Rusted cuff -- Junk, item level 28 // B) an armband of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798510641	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	compare	'keen helm'	A) a Keen helm -- Magic, item level 28 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798510643	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	compare	'keen band'	A) a Keen band -- Magic, item level 27 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798510645	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	compare	'ironcrown circlet'	A) Ironcrown, a circlet -- Rare, item level 19 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798510647	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798510647	item	Astarti	29	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798510647	item	Astarti	29	39800	dungeon.are	39832	a Rusted cuff	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798510647	item	Astarti	29	39800	dungeon.are	39824	a Keen helm	type=armor level=28 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798510647	item	Astarti	29	39800	dungeon.are	39833	a Keen band	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798510647	coin	Astarti	29	39800	dungeon.are	+1704736	other	salvage	-	35363912
+1798510647	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 1p 70g 47s 36c.	-	-
+1798510648	cmd	Astarti	29	39800	dungeon.are	standing	81	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798510648	area	Astarti	29	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	901	walkto
+1798510649	rare-seen	Astarti	29	2401	dresden_xmas.are	holiday-boss	29911	1726	arrive
+1798510650	rare-passed	Astarti	29	2404	dresden_xmas.are	holiday-boss	29911	1726	1	left
+1798510654	coin	Astarti	29	4208	dresden_xmas.are	-750000	spent	heal	-	34613912
+1798510654	cmd	Astarti	29	4208	dresden_xmas.are	standing	81	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798510658	cmd	Astarti	29	4207	dresden_xmas.are	standing	81	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798510660	cmd	Astarti	29	4202	dresden_xmas.are	standing	81	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798510661	cmd	Astarti	29	4201	dresden_xmas.are	standing	81	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798510662	laid	-	0	0	-	1727	component	71	a goblin's finger	789	camelot.are	scatter
+1798510662	cmd	Astarti	29	2427	dresden_xmas.are	standing	85	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798510664	cmd	Astarti	29	2404	dresden_xmas.are	standing	85	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798510665	cmd	Astarti	29	2401	dresden_xmas.are	standing	85	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798510667	cmd	Astarti	29	4649	dresden_xmas.are	standing	85	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
