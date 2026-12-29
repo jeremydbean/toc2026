@@ -52308,3 +52308,15 @@
 1798564263	cmd	Astarti	44	40048	dungeon.are	standing	67	0	-	south		A vine-choked corridor //   Light falls in green shafts through holes in the broken roof.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
 1798564263	cmd	Astarti	44	40048	dungeon.are	standing	67	0	-	south		Alas, you cannot go that way.	-	-
 1798564264	cmd	Astarti	44	40048	dungeon.are	standing	67	0	-	kill	foe	Your stab MUTILATES the Warrior-Priest! // The Warrior-Priest parries your attack. // The Warrior-Priest parries your attack.	-	+
+1798564267	cmd	Astarti	44	40048	dungeon.are	fighting	67	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip scratches the Warrior-Priest.	-	-
+1798564272	cmd	Astarti	44	40048	dungeon.are	fighting	67	0	fight	dirt		The Warrior-Priest is blinded by the dirt in its eyes! // Your kicked dirt scratches the Warrior-Priest.	-	-
+1798564278	cmd	Astarti	44	40048	dungeon.are	fighting	67	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip scratches the Warrior-Priest.	-	-
+1798564284	cmd	Astarti	44	40048	dungeon.are	fighting	64	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip scratches the Warrior-Priest.	-	-
+1798564284	got	Astarti	44	40048	dungeon.are	39837	a strong healing draught	potion	44	336732	autoloot	corpse of the Warrior-Priest
+1798564284	coin	Astarti	44	40048	dungeon.are	+1	loot	autoloot	corpse of the Warrior-Priest	1244137702
+1798564284	coin	Astarti	44	40048	dungeon.are	+82	loot	(violence)	corpse of the Warrior-Priest	1244137784
+1798564290	cmd	Astarti	44	40048	dungeon.are	standing	62	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (10/23 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3016 experience, 113 quest points.	-	+
+1798564290	cmd	Astarti	44	40049	dungeon.are	standing	62	0	-	west		A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798564290	cmd	Astarti	44	40049	dungeon.are	standing	62	0	-	west		An ominous mummy lunges into your path before you can get away! // You dodge An ominous mummy's attack.	-	-
+1798564292	cmd	Astarti	44	40049	dungeon.are	fighting	62	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
+1798564297	cmd	Astarti	44	40049	dungeon.are	fighting	60	0	fight	dirt		Your kicked dirt misses An ominous mummy.	-	-
