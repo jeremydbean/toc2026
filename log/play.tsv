@@ -53245,3 +53245,17 @@
 1798566032	cmd	Astarti	49	40224	dungeon.are	standing	82	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 48 (9/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 4568 experience, 134 quest points.	-	+
 1798566033	cmd	Astarti	49	40227	dungeon.are	standing	82	0	-	west		A cold vaulted hall //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.	-	+
 1798566033	cmd	Astarti	49	40227	dungeon.are	standing	82	0	-	west		Alas, you cannot go that way.	-	-
+1798566034	cmd	Astarti	49	40227	dungeon.are	standing	82	0	-	kill	foe	Your stab MANGLES a Whitish Troll! // A Whitish Troll dodges your attack. // Your stab *** DEMOLISHES *** a Whitish Troll!	-	+
+1798566037	cmd	Astarti	49	40227	dungeon.are	fighting	82	0	fight	trip		You trip a Whitish Troll and a Whitish Troll goes down! // Your trip scratches a Whitish Troll.	-	-
+1798566042	cmd	Astarti	49	40227	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses a Whitish Troll.	-	-
+1798566044	got	Astarti	49	40227	dungeon.are	39837	a draught of deep mana	potion	49	374997	autoloot	corpse of a Whitish Troll
+1798566044	coin	Astarti	49	40227	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	1265269830
+1798566044	coin	Astarti	49	40227	dungeon.are	+96	loot	(violence)	corpse of a Whitish Troll	1265269926
+1798566048	cmd	Astarti	49	40227	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798566048	cmd	Astarti	49	40227	dungeon.are	standing	79	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 48 (10/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 4718 experience, 134 quest points.	-	+
+1798566049	cmd	Astarti	49	40230	dungeon.are	standing	79	0	-	north		A cold vaulted hall //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.	-	+
+1798566049	cmd	Astarti	49	40230	dungeon.are	standing	79	0	-	north		A Blizzard Demon lunges into your path before you can get away! // You dodge A Blizzard Demon's attack.	-	-
+1798566050	skill	Astarti	49	40230	dungeon.are	trip	96	98	mistake	trip
+1798566050	cmd	Astarti	49	40230	dungeon.are	fighting	79	0	fight	trip		Your trip misses A Blizzard Demon. // You learn from your mistakes, and your trip skill improves.	-	-
+1798566054	cmd	Astarti	49	40230	dungeon.are	fighting	79	0	fight	dirt		A Blizzard Demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A Blizzard Demon.	-	-
+1798566060	cmd	Astarti	49	40230	dungeon.are	fighting	79	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip scratches A Blizzard Demon.	-	-
