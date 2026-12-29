@@ -54715,3 +54715,17 @@
 1798506011	cmd	Astarti	16	40072	dungeon.are	standing	78	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A sulphur-choked passage	-	+
 1798506011	cmd	Astarti	16	40072	dungeon.are	standing	77	0	-	west		The red bat lunges into your path before you can get away! // You block the red bat's attack with your shield.	-	-
 1798506012	cmd	Astarti	16	40072	dungeon.are	fighting	77	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash grazes the red bat.	-	-
+1798506018	coin	Astarti	16	40072	dungeon.are	+81600	loot	autoloot	corpse of the red bat	6390202
+1798506018	coin	Astarti	16	40072	dungeon.are	+1	loot	autoloot	corpse of the red bat	6390203
+1798506018	coin	Astarti	16	40072	dungeon.are	+26	loot	(violence)	corpse of the red bat	6390229
+1798506018	cmd	Astarti	16	40072	dungeon.are	standing	77	0	-	dirt		But you aren't in combat!	-	-
+1798506018	cmd	Astarti	16	40072	dungeon.are	standing	77	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (9/16 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4786 experience, 291 quest points.	-	+
+1798506019	cmd	Astarti	16	40073	dungeon.are	standing	77	0	-	south		A smoking fissure //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798506020	cmd	Astarti	16	40074	dungeon.are	standing	77	0	-	west		A sulphur-choked passage //   Embers drift past on a hot wind from somewhere deeper.  Every so often // the floor trembles, and dust sifts down.	-	+
+1798506021	cmd	Astarti	16	40074	dungeon.are	standing	77	0	-	kill	foe	Your slash wounds the fire bat. // Your slash mauls the fire bat. // Your slash injures the fire bat.	-	-
+1798506024	cmd	Astarti	16	40074	dungeon.are	fighting	77	0	fight	bash		You SLAM into the fire bat, and send it flying! // Your bash scratches the fire bat.	-	-
+1798506027	got	Astarti	16	40074	dungeon.are	39826	Sound boots	armor	16	81664	autoloot	corpse of the fire bat
+1798506027	coin	Astarti	16	40074	dungeon.are	+81600	loot	autoloot	corpse of the fire bat	6471829
+1798506027	coin	Astarti	16	40074	dungeon.are	+1	loot	autoloot	corpse of the fire bat	6471830
+1798506027	coin	Astarti	16	40074	dungeon.are	+26	loot	(violence)	corpse of the fire bat	6471856
+1798506030	cmd	Astarti	16	40074	dungeon.are	standing	75	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (10/16 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4886 experience, 291 quest points.	-	+
