@@ -48307,3 +48307,15 @@
 1798552542	cmd	Astarti	29	39800	dungeon.are	standing	71	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
 1798552543	cmd	Astarti	29	40000	dungeon.are	standing	71	9	-	dungeon	start	Found for you: a jerkin of Breas. // Not an upgrade: +4% toughness over a hauberk of Valhalla. // Found for you: a Plain kite shield.	-	+
 1798552546	cmd	Astarti	29	40000	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798552548	cmd	Astarti	29	40001	dungeon.are	standing	71	0	-	east		The shore of a frozen lake //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.	-	+
+1798552549	cmd	Astarti	29	40001	dungeon.are	standing	71	0	-	backstab	foe	Your backstab MASSACRES the white dragon! // Your backstab devastates the white dragon! // Your backstab MUTILATES the white dragon!	-	-
+1798552555	cmd	Astarti	29	40001	dungeon.are	fighting	68	0	fight	trip		You trip the white dragon and the white dragon goes down! // Your trip scratches the white dragon.	-	-
+1798552560	got	Astarti	29	40001	dungeon.are	39825	Sturdy leggings	armor	29	296032	autoloot	corpse of the white dragon
+1798552560	coin	Astarti	29	40001	dungeon.are	+1	loot	autoloot	corpse of the white dragon	1196946058
+1798552560	coin	Astarti	29	40001	dungeon.are	+50	loot	(violence)	corpse of the white dragon	1196946108
+1798552561	cmd	Astarti	29	40001	dungeon.are	standing	67	0	-	dirt		But you aren't in combat!	-	-
+1798552561	cmd	Astarti	29	40001	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798552561	cmd	Astarti	29	40001	dungeon.are	standing	67	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 29 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798552561	cmd	Astarti	29	40002	dungeon.are	standing	67	0	-	east		A Healing Room //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.  This is a healing room.  Nothing	-	+
+1798552562	cmd	Astarti	29	40003	dungeon.are	standing	67	0	-	east		A cracked ice corridor //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.  The ice underfoot is cracked and	-	+
+1798552563	cmd	Astarti	29	40003	dungeon.are	standing	66	0	-	backstab	foe	Your backstab wounds a polar bear. // Your backstab mauls a polar bear. // Your backstab *** DEVASTATES *** a polar bear!	-	-
