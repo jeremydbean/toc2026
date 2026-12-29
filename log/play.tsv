@@ -50879,3 +50879,14 @@
 1798558423	cmd	Astarti	39	40178	dungeon.are	standing	51	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1798558425	cmd	Astarti	39	40178	dungeon.are	standing	51	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the captain! // Your backstab <<< ERADICATES >>> the captain! // Your backstab *** DEVASTATES *** the captain!	-	-
 1798558431	cmd	Astarti	39	40178	dungeon.are	fighting	49	0	fight	trip		You trip the captain and the captain goes down! // Your trip scratches the captain.	-	-
+1798558436	cmd	Astarti	39	40178	dungeon.are	fighting	49	0	fight	dirt		The captain is blinded by the dirt in its eyes! // Your kicked dirt scratches the captain.	-	-
+1798558437	got	Astarti	39	40178	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of the captain
+1798558437	coin	Astarti	39	40178	dungeon.are	+1	loot	autoloot	corpse of the captain	1235147093
+1798558437	coin	Astarti	39	40178	dungeon.are	+70	loot	(violence)	corpse of the captain	1235147163
+1798558442	cmd	Astarti	39	40178	dungeon.are	standing	47	0	-	trip		But you aren't fighting anyone!	-	-
+1798558442	cmd	Astarti	39	40178	dungeon.are	standing	47	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (2/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798558443	cmd	Astarti	39	40160	dungeon.are	standing	47	0	-	east		The foot of the hidden stair //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798558443	cmd	Astarti	39	40161	dungeon.are	standing	47	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798558444	cmd	Astarti	39	40160	dungeon.are	standing	47	0	-	west		The foot of the hidden stair //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798558445	cmd	Astarti	39	40173	dungeon.are	standing	47	0	-	south		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798558446	cmd	Astarti	39	40173	dungeon.are	standing	46	0	-	backstab	foe	Your backstab misses The midshipman.	-	-
