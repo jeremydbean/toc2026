@@ -39470,3 +39470,32 @@
 1798533355	cmd	Astarti	52	40023	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses a giant crab.	-	-
 1798533361	cmd	Astarti	52	40023	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a giant crab.	-	-
 1798533364	cmd	Astarti	52	40023	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a giant crab.	-	-
+1798533367	cmd	Astarti	52	40023	dungeon.are	fighting	100	0	fight	kick		Your kick maims a giant crab!	-	-
+1798533369	cmd	Astarti	52	40023	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a giant crab.	-	-
+1798533372	cmd	Astarti	52	40023	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses a giant crab.	-	-
+1798533375	coin	Astarti	52	40023	dungeon.are	+1	loot	autoloot	corpse of a giant crab	581140134
+1798533375	coin	Astarti	52	40023	dungeon.are	+104	loot	(violence)	corpse of a giant crab	581140238
+1798533378	cmd	Astarti	52	40023	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798533378	cmd	Astarti	52	40023	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (22/24 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2315 experience, 0 quest points.	-	+
+1798533378	cmd	Astarti	52	40024	dungeon.are	standing	100	0	-	west		A pool-filled chamber //   The water here is very still and very black.  The floor is slick with // green slime.	-	+
+1798533384	cmd	Astarti	52	40024	dungeon.are	standing	90	0	-	west		Alas, you cannot go that way.	-	-
+1798533385	cmd	Astarti	52	40024	dungeon.are	standing	90	0	-	kill	foe	Your slash === OBLITERATES === a lacedon! // A lacedon dodges your attack. // A lacedon parries your attack.	-	-
+1798533387	cmd	Astarti	52	40024	dungeon.are	fighting	90	0	fight	kick		Your kick wounds a lacedon.	-	-
+1798533390	cmd	Astarti	52	40024	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses a lacedon.	-	-
+1798533396	cmd	Astarti	52	40024	dungeon.are	fighting	90	0	fight	kick		Your kick wounds a lacedon.	-	-
+1798533399	cmd	Astarti	52	40024	dungeon.are	fighting	86	0	fight	kick		Your kick maims a lacedon!	-	-
+1798533399	skill	Astarti	52	40024	dungeon.are	second attack	88	89	success	(violence)
+1798533401	cmd	Astarti	52	40024	dungeon.are	fighting	86	0	fight	kick		Your kick wounds a lacedon.	-	-
+1798533404	cmd	Astarti	52	40024	dungeon.are	fighting	86	0	fight	kick		Your kick wounds a lacedon.	-	-
+1798533405	got	Astarti	52	40024	dungeon.are	39823	a Sturdy jerkin	armor	52	14060904	autoloot	corpse of a lacedon
+1798533405	got	Astarti	52	40024	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a lacedon
+1798533405	coin	Astarti	52	40024	dungeon.are	+1	loot	autoloot	corpse of a lacedon	581140239
+1798533405	coin	Astarti	52	40024	dungeon.are	+100	loot	(violence)	corpse of a lacedon	581140339
+1798533407	cmd	Astarti	52	40024	dungeon.are	standing	86	0	-	dirt		But you aren't in combat!	-	-
+1798533407	cmd	Astarti	52	40024	dungeon.are	standing	86	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (23/24 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2415 experience, 0 quest points.	-	+
+1798533407	cmd	Astarti	52	40025	dungeon.are	standing	86	0	-	south		A stair going down //   Small things dart away through the water at your feet.  Strands of black // weed hang from the ceiling, dripping.  Worn steps lead down into deeper,	-	+
+1798533408	cmd	Astarti	52	40025	dungeon.are	standing	86	0	-	south		Alas, you cannot go that way.	-	-
+1798533409	cmd	Astarti	52	40025	dungeon.are	standing	86	0	-	kill	foe	Torvin the Barred Way parries your attack. // Torvin the Barred Way parries your attack. // Your slash DISEMBOWELS Torvin the Barred Way!	-	+
+1798533412	cmd	Astarti	52	40025	dungeon.are	fighting	86	0	fight	kick		Your kick wounds Torvin the Barred Way.	-	-
+1798533414	cmd	Astarti	52	40025	dungeon.are	fighting	87	0	fight	kick		Your kick DISEMBOWELS Torvin the Barred Way!	-	-
+1798533417	cmd	Astarti	52	40025	dungeon.are	fighting	87	0	fight	kick		Your kick hits Torvin the Barred Way.	-	-
