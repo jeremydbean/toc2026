@@ -35139,3 +35139,15 @@
 1798523700	cmd	Astarti	48	40110	dungeon.are	standing	74	0	-	south		A hall of cold anvils //   Runes of oath and warning are cut deep into the stone above the doors. // Rows of anvils stand in the gloom, every one worn into a shallow bowl.	-	+
 1798523701	cmd	Astarti	48	40110	dungeon.are	standing	64	0	-	kill	foe	Your slash maims a blacksmith! // A blacksmith parries your attack. // Your slash grazes a blacksmith.	-	-
 1798523704	cmd	Astarti	48	40110	dungeon.are	fighting	60	0	fight	kick		Your kick decimates a blacksmith!	-	-
+1798523707	cmd	Astarti	48	40110	dungeon.are	fighting	60	0	fight	dirt		A blacksmith is blinded by the dirt in its eyes! // Your kicked dirt scratches a blacksmith.	-	-
+1798523710	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=27 mobs_fought=25 secs=900
+1798523712	got	Astarti	48	40110	dungeon.are	39830	a Plain cape	armor	48	734688	autoloot	corpse of a blacksmith
+1798523712	coin	Astarti	48	40110	dungeon.are	+1	loot	autoloot	corpse of a blacksmith	129865033
+1798523712	coin	Astarti	48	40110	dungeon.are	+86	loot	(violence)	corpse of a blacksmith	129865119
+1798523713	cmd	Astarti	48	40110	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1798523713	cmd	Astarti	48	40110	dungeon.are	standing	60	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (18/23 cleared), 213 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +2.5 levels (cap 0), 5671 experience, 318 quest points.	-	+
+1798523713	cmd	Astarti	48	40111	dungeon.are	standing	60	0	-	south		A cart-track tunnel //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Half-finished armour hangs on racks, waiting for hands that never	-	+
+1798523715	cmd	Astarti	48	40111	dungeon.are	standing	60	0	-	kill	foe	Your slash MUTILATES a blacksmith! // A blacksmith parries your attack. // A blacksmith dodges your attack.	-	+
+1798523718	cmd	Astarti	48	40111	dungeon.are	fighting	60	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1798523720	cmd	Astarti	48	40111	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a blacksmith.	-	-
+1798523723	cmd	Astarti	48	40111	dungeon.are	fighting	61	0	fight	dirt		A blacksmith is blinded by the dirt in its eyes! // Your kicked dirt grazes a blacksmith.	-	-
