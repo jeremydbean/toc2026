@@ -54476,3 +54476,8 @@
 1798505572	cmd	Astarti	15	40036	dungeon.are	standing	73	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (8/20 cleared), 233 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798505572	cmd	Astarti	15	40035	dungeon.are	standing	73	0	-	west		A smoking corridor //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.  Vents in the	-	+
 1798505573	cmd	Astarti	15	40035	dungeon.are	standing	73	0	-	west		Alas, you cannot go that way.	-	-
+1798505574	cmd	Astarti	15	40035	dungeon.are	standing	73	0	-	kill	foe	Your slash scratches a fire newt general. // Your slash grazes a fire newt general. // Your slash grazes a fire newt general.	-	-
+1798505577	cmd	Astarti	15	40035	dungeon.are	fighting	73	0	fight	bash		You SLAM into a fire newt general, and send it flying! // Your bash scratches a fire newt general.	-	-
+1798505582	cmd	Astarti	15	40035	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses a fire newt general.	-	-
+1798505585	coin	Astarti	15	40035	dungeon.are	+1	loot	autoloot	corpse of a fire newt general	5573639
+1798505585	coin	Astarti	15	40035	dungeon.are	+26	loot	(violence)	corpse of a fire newt general	5573665
