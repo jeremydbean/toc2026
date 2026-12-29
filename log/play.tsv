@@ -45600,3 +45600,12 @@
 1798546618	sightings	Alaric	54	29004	korzath1.are	mob	4202:1/0/0 4468:1/0/0 4201:1/0/0 2434:1/0/0 9538:1/0/0 9541:1/0/0 9561:3/0/0 9562:2/0/0 9544:1/0/0 29032:1/0/0
 1798546618	session	Alaric	54	29004	korzath1.are	quit	41s	+0 levels	+0 exp	+0 copper	0 kills	0 deaths	0 quests	34 commands	0 refused	coin: spent 1p 80g	spent on: heal 1p 80g	exp: none
 1798546668	cmd	Astarti	16	39800	dungeon.are	sleeping	100	0	-	time		It is 6 o'clock pm, Day of the Great Gods, 33rd the Month of the Winter Wolf. // TOC started up at Tue Dec 29 00:40:10 2026 // The system time is Tue Dec 29 12:17:48 2026	-	+
+1798546722	cmd	Astarti	16	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798546723	cmd	Astarti	16	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798546724	refused	Astarti	16	39800	dungeon.are	sleeping	100	0	-	dungeon		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1798546729	cmd	Astarti	16	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798546730	cmd	Astarti	16	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798546731	cmd	Astarti	16	40000	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Champion's hood of the Fox. // Upgrade: +5% toughness over Embercrown of Draga. // Hollis Vane unlocks the grille.  "Rimevault of Mahn-Tor," he says.	-	+
+1798546731	cmd	Astarti	16	40000	dungeon.are	standing	100	0	-	wear	'champions hood fox'	You do not have that item.	-	-
+1798546734	cmd	Astarti	16	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798546736	cmd	Astarti	16	40001	dungeon.are	standing	100	0	-	east		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
