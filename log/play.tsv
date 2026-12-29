@@ -39403,3 +39403,19 @@
 1798533062	cmd	Astarti	52	40011	dungeon.are	standing	27	0	-	north		A narrow water tunnel //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.	-	+
 1798533064	cmd	Astarti	52	40008	dungeon.are	standing	27	0	-	north		A flooded passage //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
 1798533065	cmd	Astarti	52	40007	dungeon.are	standing	27	0	-	east		A narrow water tunnel //   Shells crunch underfoot among the bones of drowned things.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798533066	cmd	Astarti	52	40006	dungeon.are	standing	27	0	-	east		A half-sunken colonnade //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798533068	cmd	Astarti	52	40005	dungeon.are	standing	27	0	-	north		A coral-crusted gallery //   The air is damp and heavy, and every sound echoes.  A tide line runs // along the wall well above your head.	-	+
+1798533069	cmd	Astarti	52	40004	dungeon.are	standing	27	0	-	east		A tidal cistern //   The floor is slick with green slime.  Carvings of fish-headed figures // line the walls, worn smooth by the water.	-	+
+1798533071	cmd	Astarti	52	40004	dungeon.are	standing	27	0	-	kill	foe	Your slash decimates a hopoacinth! // A hopoacinth dodges your attack. // Your slash ^^^ DESTROYS ^^^ a hopoacinth!	-	+
+1798533073	cmd	Astarti	52	40004	dungeon.are	fighting	27	0	fight	dirt		Your kicked dirt misses a hopoacinth.	-	-
+1798533079	cmd	Astarti	52	40004	dungeon.are	fighting	23	0	fight	kick		Your kick scratches a hopoacinth.	-	-
+1798533081	coin	Astarti	52	40004	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	581139738
+1798533081	coin	Astarti	52	40004	dungeon.are	+100	loot	(violence)	corpse of a hopoacinth	581139838
+1798533082	cmd	Astarti	52	40004	dungeon.are	standing	23	0	-	kick		You aren't fighting anyone.	-	-
+1798533082	cmd	Astarti	52	40004	dungeon.are	standing	23	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (18/24 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1900 experience, 0 quest points.	-	+
+1798533082	cmd	Astarti	52	40003	dungeon.are	standing	23	0	-	east		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798533083	cmd	Astarti	52	40002	dungeon.are	standing	23	0	-	east		A coral-crusted gallery //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798533083	item	Astarti	52	40002	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798533083	item	Astarti	52	40002	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798533084	cmd	Astarti	52	40001	dungeon.are	standing	25	0	-	east		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.  This is a healing room.	-	+
+1798533085	cmd	Astarti	52	40001	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
