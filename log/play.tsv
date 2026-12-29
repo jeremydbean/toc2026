@@ -50289,3 +50289,17 @@
 1798556877	cmd	Astarti	37	40030	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798556879	cmd	Astarti	37	40031	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1798556880	cmd	Astarti	37	40031	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses The drunk pirate. // Your backstab === OBLITERATES === The drunk pirate! // Your backstab === OBLITERATES === The drunk pirate!	-	-
+1798556886	cmd	Astarti	37	40031	dungeon.are	fighting	94	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798556891	cmd	Astarti	37	40031	dungeon.are	fighting	94	0	fight	dirt		Your kicked dirt misses The drunk pirate.	-	-
+1798556897	cmd	Astarti	37	40031	dungeon.are	fighting	94	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798556903	cmd	Astarti	37	40031	dungeon.are	fighting	90	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798556906	got	Astarti	37	40031	dungeon.are	39830	a Frayed cape	armor	37	566322	autoloot	corpse of The drunk pirate
+1798556906	coin	Astarti	37	40031	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	1223771633
+1798556906	coin	Astarti	37	40031	dungeon.are	+72	loot	(violence)	corpse of The drunk pirate	1223771705
+1798556909	cmd	Astarti	37	40031	dungeon.are	standing	89	0	-	trip		But you aren't fighting anyone!	-	-
+1798556909	cmd	Astarti	37	40031	dungeon.are	standing	89	0	-	dirt		But you aren't in combat!	-	-
+1798556909	cmd	Astarti	37	40031	dungeon.are	standing	89	0	-	trip		But you aren't fighting anyone!	-	-
+1798556909	cmd	Astarti	37	40031	dungeon.are	standing	89	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (1/17 cleared), 224 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798556910	cmd	Astarti	37	40032	dungeon.are	standing	89	0	-	south		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798556910	cmd	Astarti	37	40033	dungeon.are	standing	89	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A rough-cut stair landing	-	+
+1798556911	cmd	Astarti	37	39800	dungeon.are	standing	88	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
