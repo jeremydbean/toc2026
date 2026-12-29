@@ -52979,3 +52979,21 @@
 1798502643	cmd	Astarti	9	40074	dungeon.are	fighting	56	0	fight	bash		You SLAM into the nightmare, and send it flying! // Your bash grazes the nightmare.	-	-
 1798502643	coin	Astarti	9	40074	dungeon.are	+2	loot	autoloot	corpse of the nightmare	2772902
 1798502643	coin	Astarti	9	40074	dungeon.are	+10	loot	(violence)	corpse of the nightmare	2772912
+1798502649	cmd	Astarti	9	40074	dungeon.are	standing	56	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (8/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4512 experience, 300 quest points.	-	+
+1798502649	cmd	Astarti	9	40074	dungeon.are	standing	56	0	-	unlock	east	*Click*	-	-
+1798502649	cmd	Astarti	9	40074	dungeon.are	standing	56	0	-	open	east	Ok.	-	-
+1798502649	cmd	Astarti	9	40079	dungeon.are	standing	56	0	-	east		A sealed starvault //   A whisper repeats your last words back to you, slightly wrong.  Your // shadow stretches the wrong way, toward nothing.  An iron-bound chest	-	+
+1798502650	cmd	Astarti	9	40079	dungeon.are	standing	56	0	-	east		Alas, you cannot go that way.	-	-
+1798502651	cmd	Astarti	9	40079	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798502651	cmd	Astarti	9	40079	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1798502651	got	Astarti	9	40079	dungeon.are	39828	Sound armguards	armor	9	918	get	an iron-bound chest
+1798502651	coin	Astarti	9	40079	dungeon.are	+2700	loot	get	an iron-bound chest	2775612
+1798502651	cmd	Astarti	9	40079	dungeon.are	standing	56	0	-	get	all chest	You get Sound armguards from an iron-bound chest. // About the same as Gloombrace armguards. // You get 27 silver coins from an iron-bound chest.	-	-
+1798502652	cmd	Astarti	9	40074	dungeon.are	standing	56	0	-	west		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798502653	cmd	Astarti	9	40066	dungeon.are	standing	56	0	-	north		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798502653	laid	-	0	0	-	1055	component	72	a minotaur's ear	1808	haven.are	scatter
+1798502655	cmd	Astarti	9	40080	dungeon.are	standing	60	0	-	west		A forgotten shrine //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.  A shrine of pale stone	-	+
+1798502656	cmd	Astarti	9	40080	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798502658	skill	Astarti	9	40080	dungeon.are	sword	81	82	success	kill
+1798502658	cmd	Astarti	9	40080	dungeon.are	standing	60	0	-	kill	foe	Your slash grazes An imprisoned githzerai. // You have become better at sword! // Your slash scratches An imprisoned githzerai.	-	+
+1798502660	cmd	Astarti	9	40080	dungeon.are	fighting	60	0	fight	bash		You SLAM into An imprisoned githzerai, and send it flying! // Your bash scratches An imprisoned githzerai.	-	-

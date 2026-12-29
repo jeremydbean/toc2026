@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502606
+LogO 1798502653
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,23 +26,23 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2062
+Plyd 2109
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 62 9
-MeleeRatio 1027 62
+SkillDamage 19 65 9
+MeleeRatio 1063 65
 Scro 22
-Room 4207
+Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 87 -
+DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 90 -
 DMastery ember 1
-HMV  83 138 258 306 132 148
+HMV  84 138 261 306 129 148
 NewGold 77
 NewPlat 2
-NewCopp 74
-NewSilv 28
+NewCopp 112
+NewSilv 55
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 88
+AchKills 91
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -86,7 +86,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502606
+LastOut  1798502653
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -98,7 +98,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 846
-Exp  21368
+Exp  21668
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -146,7 +146,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 128 306 148
-Cond 0 13 13
+Cond 0 12 12
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -174,10 +174,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  21  57   3   2    2097152          0
-AffD 'sanctuary'  21  57   0   0        128          0
-AffD 'bless'   9   2   1  18          0          0
-AffD 'bless'   9   2  -1  24          0          0
+AffD 'haste'  21  56   3   2    2097152          0
+AffD 'sanctuary'  20  56   0   0        128          0
+AffD 'bless'   9   1   1  18          0          0
+AffD 'bless'   9   1  -1  24          0          0
 End
 
 #O
@@ -187,7 +187,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 165 0 0
+Val  0 0 164 0 0
 End
 
 #O
@@ -204,7 +204,7 @@ Vnum 3704
 Nest 0
 Wear 11
 Cost 0
-Cond 99
+Cond 98
 Repd 0
 End
 
@@ -796,6 +796,51 @@ Cond 100
 Repd 0
 Val  9 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  9
+Cost 459
+Cond 100
+Repd 0
+Val  9 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 14
+Nest 0
+ShD  the arm of a tentacle~
+Desc The sliced-off arm of a tentacle is lying here.~
+Wear -1
+Time 4
+Cost 0
+Cond 25
+Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound armguards common~
+ShD  Sound armguards~
+Desc Sound armguards lie here.~
+Wear -1
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound armguards common provenance~ Sound armguards, item level 9.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502495001.
+~
 End
 
 #END
