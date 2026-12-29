@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502445
+LogO 1798502501
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 1901
+Plyd 1957
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 14 55 8
-MeleeRatio 1001 55
+SkillDamage 14 57 9
+MeleeRatio 1042 57
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 67 67 0 20816 0 20815 1 0 0 20816 2974 0 3 4 0 4 1 0 9 3 0 2 150 79 -
+DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 82 -
 DMastery ember 1
-HMV  97 138 251 306 129 148
+HMV  97 138 254 306 135 148
 NewGold 51
 NewPlat 3
-NewCopp 158
+NewCopp 198
 NewSilv 48
 BankCP 0
 IntTime 1798500574
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 80
+AchKills 83
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -77,15 +77,15 @@ Achv bounty-first 1798501131
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount dungeon-runs 1
-AchCount dungeon-floors 3
+AchCount dungeon-floors 4
 AchCount dungeon-bosses 1
-AchCount dungeon-epics 1
+AchCount dungeon-epics 2
 AchCount dungeon-bounties 1
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502445
+LastOut  1798502501
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -96,8 +96,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 698
-Exp  20367
+QuestPnts 846
+Exp  20804
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -136,7 +136,7 @@ Save  -2
 Alig  0
 Hit   3
 Dam   3
-ACs 75 75 75 79
+ACs 77 77 77 81
 Attr 17 13 12 12 15 9
 AMod 4 10 10 3 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -145,7 +145,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 128 306 148
-Cond 0 16 16
+Cond 0 15 15
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -173,10 +173,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  23  57   3   2    2097152          0
-AffD 'sanctuary'  21  57   0   0        128          0
-AffD 'bless'   9   5   1  18          0          0
-AffD 'bless'   9   5  -1  24          0          0
+AffD 'haste'  22  59   3   2    2097152          0
+AffD 'sanctuary'  21  59   0   0        128          0
+AffD 'bless'   9   4   1  18          0          0
+AffD 'bless'   9   4  -1  24          0          0
 End
 
 #O
@@ -186,7 +186,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 168 0 0
+Val  0 0 167 0 0
 End
 
 #O
@@ -299,7 +299,7 @@ Nest 0
 Name sturdy greaves common~
 ShD  Sturdy greaves~
 Desc Sturdy greaves lie here.~
-Wear 7
+Wear -1
 Lev  5
 Cost 510
 Cond 100
@@ -740,7 +740,7 @@ Nest 0
 ShD  the heart of An imprisoned githzerai~
 Desc The torn-out heart of An imprisoned githzerai is lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
@@ -805,6 +805,39 @@ ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 9.
 Quality: common; made for a warrior.
 Found by Astarti on floor 2 of The Hollow Between (run 202), 2026-12-29; serial 1798502439000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name starless greaves set epic~
+ShD  the Starless greaves~
+Desc The Starless greaves lie here.~
+ExtF 192
+Wear 7
+Lev  9
+Cost 5508
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'set bonus' 19 -1 0 0 0 0
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe starless greaves set epic provenance~ the Starless greaves, item level 9.
+Quality: epic; made for a warrior.
+Found by Astarti on floor 2 of The Hollow Between (run 202), 2026-12-29; serial 1798502490000.
+One of The Starless Plate.
+~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #END
