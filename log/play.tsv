@@ -58582,3 +58582,19 @@
 1798582918	cmd	Astarti	53	40052	dungeon.are	standing	77	0	-	south		A drinking den //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1798582918	cmd	Astarti	53	40052	dungeon.are	standing	77	0	-	south		Alas, you cannot go that way.	-	-
 1798582919	cmd	Astarti	53	40052	dungeon.are	standing	77	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Hired Assassin Guard! // Your backstab misses The Hired Assassin Guard. // Your backstab does UNSPEAKABLE things to The Hired Assassin Guard!	-	-
+1798582925	cmd	Astarti	53	40052	dungeon.are	fighting	77	0	fight	trip		You trip The Hired Assassin Guard and The Hired Assassin Guard goes down! // Your trip scratches The Hired Assassin Guard.	-	-
+1798582927	got	Astarti	53	40052	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of The Hired Assassin Guard
+1798582927	coin	Astarti	53	40052	dungeon.are	+14330000	loot	autoloot	corpse of The Hired Assassin Guard	2133551060
+1798582927	coin	Astarti	53	40052	dungeon.are	+1	loot	autoloot	corpse of The Hired Assassin Guard	2133551061
+1798582927	coin	Astarti	53	40052	dungeon.are	+102	loot	(violence)	corpse of The Hired Assassin Guard	2133551163
+1798582930	cmd	Astarti	53	40052	dungeon.are	standing	77	0	-	dirt		But you aren't in combat!	-	-
+1798582931	cmd	Astarti	53	40052	dungeon.are	standing	77	0	-	trip		But you aren't fighting anyone!	-	-
+1798582931	cmd	Astarti	53	40052	dungeon.are	standing	77	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 53 (6/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3772 experience, 16 quest points.	-	+
+1798582931	cmd	Astarti	53	40054	dungeon.are	standing	77	0	-	east		A smugglers' stair going down //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  A narrow stair	-	+
+1798582931	cmd	Astarti	53	40054	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
+1798582932	cmd	Astarti	53	40054	dungeon.are	standing	77	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Rhosk the Undying! // Your backstab >>> ANNIHILATES <<< Rhosk the Undying! // Your backstab does UNSPEAKABLE things to Rhosk the Undying!	-	-
+1798582938	cmd	Astarti	53	40054	dungeon.are	fighting	77	0	fight	trip		Your trip misses Rhosk the Undying.	-	-
+1798582942	cmd	Astarti	53	40054	dungeon.are	fighting	77	0	fight	dirt		Rhosk the Undying is blinded by the dirt in its eyes! // Your kicked dirt scratches Rhosk the Undying.	-	-
+1798582948	cmd	Astarti	53	40054	dungeon.are	fighting	74	0	fight	trip		You trip Rhosk the Undying and Rhosk the Undying goes down! // Your trip scratches Rhosk the Undying.	-	-
+1798582954	cmd	Astarti	53	40054	dungeon.are	fighting	72	0	fight	trip		Your trip misses Rhosk the Undying.	-	-
+1798582957	cmd	Astarti	53	40054	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses Rhosk the Undying.	-	-
