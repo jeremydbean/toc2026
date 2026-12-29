@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798576466
+LogO 1798576544
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 75911
+Plyd 75989
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,11 +62,11 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 151 767 52
-MeleeRatio 1795 767
+SkillDamage 313 769 52
+MeleeRatio 1857 769
 Scro 22
 Room 39800
-Dungeon 239 1798576489 20816 776 459
+Dungeon 239 1798576489 20816 792 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 4
 DMastery void 8
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  673 998 2018 2018 544 544
+HMV  918 998 2018 2018 544 544
 NewGold 99
 NewPlat 1768
-NewCopp 1219
+NewCopp 1520
 NewSilv 88
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2066
+AchKills 2069
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -162,7 +162,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 40
 AchCount dungeon-runs 37
-AchCount dungeon-floors 70
+AchCount dungeon-floors 71
 AchCount dungeon-bosses 37
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 4
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798576466
+LastOut  1798576544
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,8 +183,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2473
-Exp  124437
+QuestPnts 2489
+Exp  124960
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -245,7 +245,7 @@ Sk 20 'whip'
 Sk 76 'aggrostab'
 Sk 91 'backstab'
 Sk 85 'dirt kicking'
-Sk 85 'dodge'
+Sk 86 'dodge'
 Sk 75 'dual wield'
 Sk 75 'fatality'
 Sk 95 'parry'
@@ -274,11 +274,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  50   1   4  19          0          0
-AffD 'bless'  50   1   7  18          0          0
-AffD 'haste'  27  39   4   2    2097152          0
-AffD 'sanctuary'   6  39   0   0        128          0
-AffD 'sanctuary'   0  39   0   0        128          0
+AffD 'bless'  50   0   4  19          0          0
+AffD 'bless'  49   0   7  18          0          0
+AffD 'haste'  26  59   4   2    2097152          0
+AffD 'sanctuary'   5  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3458,21 +3458,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39828
 Nest 0
 Name frayed sleeves junk~
@@ -3519,6 +3504,24 @@ Affect -1 52 -1 -11 17 0 0
 ExDe warding hauberk sage magic provenance~ a Warding hauberk of the Sage, item level 52.
 Quality: magic; made for a mage.
 Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576366000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name frayed armband junk~
+ShD  a Frayed armband~
+Desc A Frayed armband lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe frayed armband junk provenance~ a Frayed armband, item level 52.
+Quality: junk; made for a cleric.
+Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576513000.
 ~
 End
 
