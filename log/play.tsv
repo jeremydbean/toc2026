@@ -53181,3 +53181,48 @@
 1798565940	item	Astarti	49	40239	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=63 cond=100 inside=0	obj_update
 1798565940	item	Astarti	49	40239	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798565944	cmd	Astarti	49	40239	dungeon.are	fighting	86	0	fight	dirt		A Blizzard Demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A Blizzard Demon.	-	-
+1798565948	coin	Astarti	49	40239	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	1259131847
+1798565948	coin	Astarti	49	40239	dungeon.are	+96	loot	(violence)	corpse of A Blizzard Demon	1259131943
+1798565950	cmd	Astarti	49	40239	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798565950	cmd	Astarti	49	40239	dungeon.are	standing	83	0	-	dungeon		Halls of the Long Winter, floor 3 of 4 at level 48 (7/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 4268 experience, 134 quest points.	-	+
+1798565950	cmd	Astarti	49	40234	dungeon.are	standing	83	0	-	north		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798565950	cmd	Astarti	49	40229	dungeon.are	standing	83	0	-	north		A frozen gallery //   Blue light seeps through the ice from somewhere far above.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1798565952	cmd	Astarti	49	40226	dungeon.are	standing	83	0	-	west		A drift-choked corridor //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798565953	cmd	Astarti	49	40223	dungeon.are	standing	83	0	-	west		A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  The walls // are sheathed in clear ice; dark shapes are frozen inside it.  The ice	-	+
+1798565954	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798565958	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'champions belt bear'	A) a Champion's belt of the Bear -- Magic, item level 49 // B) a Stout sash -- Magic, item level 39 (worn) //                        A            B	-	+
+1798565959	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'fine bracer'	A) a Fine bracer -- Common, item level 49 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798565961	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'battleworn greaves'	A) Battleworn greaves -- Junk, item level 48 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798565963	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'plain kite shield'	A) a Plain kite shield -- Common, item level 48 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798565965	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'sound amulet'	A) a Sound amulet -- Common, item level 47 // B) Runecharm of Dresden -- Epic, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798565966	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'plain amulet'	A) a Plain amulet -- Common, item level 47 // B) Runecharm of Dresden -- Epic, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798565968	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'cracked signet'	A) a Cracked signet -- Junk, item level 47 // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798565970	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	compare	'gauntlets iron choir'	A) Gauntlets of the Iron Choir -- Legendary, item level 14 (+1 hidden) // B) Grimgrip gauntlets -- Rare, item level 47 (worn) (+1 hidden) //                        A            B	-	+
+1798565972	cmd	Astarti	49	39800	dungeon.are	standing	82	3	-	wear	upgrade	You stop using a robe of the Oak. // You wear Duskmail, a robe on your body. // You stop using Duskmail, a robe.	-	+
+1798565972	item	Astarti	49	39800	dungeon.are	39831	a Champion's belt of the Bear	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39832	a Fine bracer	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39825	Battleworn greaves	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39829	a Sturdy kite shield	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39829	a Plain kite shield	type=armor level=48 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39834	a Sound amulet	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39834	a Plain amulet	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	item	Astarti	49	39800	dungeon.are	39833	a Cracked signet	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565972	coin	Astarti	49	39800	dungeon.are	+6887700	other	salvage	-	1266019643
+1798565972	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 6p 88g 77s.	-	-
+1798565973	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798565973	area	Astarti	49	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	558	walkto
+1798565979	coin	Astarti	49	4208	dresden_xmas.are	-750000	spent	heal	-	1265269643
+1798565979	cmd	Astarti	49	4208	dresden_xmas.are	standing	82	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798565983	cmd	Astarti	49	4207	dresden_xmas.are	standing	82	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798565984	cmd	Astarti	49	4202	dresden_xmas.are	standing	82	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798565986	cmd	Astarti	49	4201	dresden_xmas.are	standing	82	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798565987	cmd	Astarti	49	2427	dresden_xmas.are	standing	82	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798565989	cmd	Astarti	49	2404	dresden_xmas.are	standing	82	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798565990	cmd	Astarti	49	2401	dresden_xmas.are	standing	82	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798565992	cmd	Astarti	49	4649	dresden_xmas.are	standing	82	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798565993	area	Astarti	49	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798565993	cmd	Astarti	49	39800	dungeon.are	standing	82	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798565994	cmd	Astarti	49	40223	dungeon.are	standing	82	0	-	dungeon	return	You step back through your portal. // A cracked ice corridor //   Snow has drifted in through cracks above and lies knee deep.  The walls	-	+
+1798565997	cmd	Astarti	49	40223	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798565999	cmd	Astarti	49	40223	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses a Whitish Troll. // Your backstab <<< ERADICATES >>> a Whitish Troll! // Your backstab ^^^ DESTROYS ^^^ a Whitish Troll!	-	-
