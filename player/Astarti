@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514375
+LogO 1798514433
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 13820
+Plyd 13878
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 44 379 34
-MeleeRatio 1922 379
+SkillDamage 43 380 34
+MeleeRatio 1888 380
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  344 482 755 961 55 298
+HMV  253 482 757 961 71 298
 NewGold 96
 NewPlat 46
-NewCopp 579
+NewCopp 640
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 465
+AchKills 466
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514375
+LastOut  1798514433
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,7 +122,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4868
-Exp  76759
+Exp  76859
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -170,7 +170,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 473 961 298
-Cond 0 4 4
+Cond 0 3 3
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -205,16 +205,16 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  32   2  60  17         64          0
-AffD 'berserk'  33   2   6  19         64          0
-AffD 'berserk'  33   2   6  18         64          0
-AffD 'bless'  33  37  -4  24          0          0
-AffD 'bless'  32  37   4  18          0          0
-AffD 'luck'  32   4   2  26          0          0
-AffD 'haste'   8  54   4   2    2097152          0
-AffD 'sanctuary'   1  54   0   0        128          0
-AffD 'haste'   0  54   1   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  32   1  60  17         64          0
+AffD 'berserk'  33   1   6  19         64          0
+AffD 'berserk'  33   1   6  18         64          0
+AffD 'bless'  33  36  -4  24          0          0
+AffD 'bless'  32  36   4  18          0          0
+AffD 'luck'  32   3   2  26          0          0
+AffD 'haste'   8  53   4   2    2097152          0
+AffD 'sanctuary'   1  53   0   0        128          0
+AffD 'haste'   0  53   1   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -1531,21 +1531,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  27
-Cost 137808
-Cond 100
-Repd 0
-Val  27 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name grim pendant boar magic~
@@ -1928,6 +1913,21 @@ ExDe sound greaves common provenance~ Sound greaves, item level 34.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514348000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  34
+Cost 260202
+Cond 100
+Repd 0
+Val  34 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
