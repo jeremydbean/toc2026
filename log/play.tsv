@@ -58362,3 +58362,26 @@
 1798582622	cmd	Astarti	53	40014	dungeon.are	standing	81	0	-	north		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
 1798582622	cmd	Astarti	53	40014	dungeon.are	standing	81	0	-	north		Alas, you cannot go that way.	-	-
 1798582623	cmd	Astarti	53	40014	dungeon.are	standing	81	0	-	backstab	foe	Your backstab <<< ERADICATES >>> an insane lieutenant! // Your backstab <<< ERADICATES >>> an insane lieutenant! // Your backstab <<< ERADICATES >>> an insane lieutenant!	-	-
+1798582628	coin	Astarti	53	40014	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	1874088767
+1798582628	coin	Astarti	53	40014	dungeon.are	+98	loot	(violence)	corpse of an insane lieutenant	1874088865
+1798582629	cmd	Astarti	53	40014	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798582629	cmd	Astarti	53	40014	dungeon.are	standing	80	0	-	dirt		But you aren't in combat!	-	-
+1798582630	cmd	Astarti	53	40014	dungeon.are	standing	80	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (6/20 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 659 experience, 0 quest points.	-	+
+1798582630	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798582633	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	compare	'sound cuff'	A) a Sound cuff -- Common, item level 53 // B) Wrathcuff, an armband -- Rare, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798582635	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	compare	'rusted boots'	A) Rusted boots -- Junk, item level 53 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798582636	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	compare	'lucky band draga'	A) a Lucky band of Draga -- Magic, item level 14 // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798582638	cmd	Astarti	53	39800	dungeon.are	standing	80	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798582638	item	Astarti	53	39800	dungeon.are	39832	a Sound cuff	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798582638	item	Astarti	53	39800	dungeon.are	39826	Rusted boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798582638	item	Astarti	53	39800	dungeon.are	39833	a Lucky band of Draga	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798582638	coin	Astarti	53	39800	dungeon.are	+1520452	other	salvage	-	1875609317
+1798582638	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 1p 52g 4s 52c.	-	-
+1798582639	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	remove	'band draga'	You stop using a band of Draga.	-	-
+1798582639	item	Astarti	53	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798582639	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	socket	'radiant ruby' 'band draga'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A band of Draga has 1 socket: //   1) a radiant ruby	-	-
+1798582639	cmd	Astarti	53	39800	dungeon.are	standing	80	0	-	wear	'band draga'	You wear a band of Draga on your left finger.	-	-
+1798582642	cmd	Astarti	53	39800	dungeon.are	standing	81	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798582642	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	173	walkto
+1798582642	rare-seen	Astarti	53	2401	dresden_xmas.are	hermie	98	7681	arrive
+1798582645	cmd	Astarti	53	2401	dresden_xmas.are	standing	81	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You are already blessed.	-	+
