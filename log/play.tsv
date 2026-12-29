@@ -33410,3 +33410,14 @@
 1798520158	cmd	Astarti	42	4412	dresden_xmas.are	standing	64	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 31 practices (GAIN CONVERT: 10 practices for one s	-	+
 1798520159	cmd	Astarti	42	4412	dresden_xmas.are	standing	64	0	-	practice		disarm              75%  dodge               80%  enhanced damage     93%   // rescue              75%  parry               88%  heroic grip         75%   // You have 31 practice sessions left.	-	-
 1798520162	cmd	Astarti	42	4412	dresden_xmas.are	standing	64	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798520166	cmd	Astarti	42	4421	dresden_xmas.are	standing	64	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 31 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798520168	cmd	Astarti	42	4421	dresden_xmas.are	standing	64	0	-	practice		hand to hand        75%  kick                94%  second attack       80%   // fast healing        79%  danger sense        75%  heroic grip         75%   // You have 31 practice sessions left.	-	-
+1798520170	cmd	Astarti	42	4421	dresden_xmas.are	standing	64	0	-	walkto	vladamir	You set off for Vladamir the veteran (Citadel of War), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798520170	spotted	Astarti	42	4422	dresden_xmas.are	2227	component	88	a vial of green slime	5112	2	scatter	arrive
+1798520171	passed	Astarti	42	4423	dresden_xmas.are	2227	component	88	a vial of green slime	5113	1	2	scatter	4422	left
+1798520176	cmd	Astarti	42	4468	dresden_xmas.are	standing	64	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // destruction        4     third attack       4     	-	+
+1798520178	cmd	Astarti	42	4468	dresden_xmas.are	standing	64	0	-	gain	convert	Vladamir the veteran helps you apply your practice to training	-	-
+1798520179	cmd	Astarti	42	4468	dresden_xmas.are	standing	64	0	-	gain	destruction	Vladamir the veteran trains you in the art of destruction.	-	-
+1798520181	cmd	Astarti	42	4468	dresden_xmas.are	standing	64	0	-	practice		destruction          1%  door bash           75%  smite               75%   // heroic grip         75%   // You have 21 practice sessions left.	-	-
+1798520182	cmd	Astarti	42	4468	dresden_xmas.are	standing	64	0	-	practice	destruction max	You are now learned at destruction.	-	-
+1798520184	cmd	Astarti	42	4468	dresden_xmas.are	standing	64	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
