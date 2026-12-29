@@ -43011,3 +43011,9 @@
 1798541077	cmd	Astarti	4	40060	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798541079	cmd	Astarti	4	40064	dungeon.are	standing	92	0	-	east		A glittering crystal pocket //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.	-	+
 1798541081	cmd	Astarti	4	40064	dungeon.are	standing	82	0	-	backstab	foe	Your backstab misses the young troll.	-	-
+1798541086	cmd	Astarti	4	40064	dungeon.are	fighting	82	0	fight	trip		You trip the young troll and the young troll goes down! // Your trip scratches the young troll.	-	-
+1798541092	cmd	Astarti	4	40064	dungeon.are	fighting	82	0	fight	trip		Your trip misses the young troll.	-	-
+1798541096	level	Astarti	5	40064	dungeon.are	4	5	T	1	10040	182	trip
+1798541096	coin	Astarti	5	40064	dungeon.are	+1	loot	autoloot	corpse of the young troll	1176227372
+1798541096	coin	Astarti	5	40064	dungeon.are	+6	loot	trip	corpse of the young troll	1176227378
+1798541096	cmd	Astarti	5	40064	dungeon.are	fighting	82	38	fight	trip		You trip the young troll and the young troll goes down! // Your trip scratches the young troll. // The young troll is DEAD!!	-	+
