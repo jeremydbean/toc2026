@@ -50757,3 +50757,16 @@
 1798558255	cmd	Astarti	39	40111	dungeon.are	standing	72	0	-	wear	'stout sash'	You do not have that item.	-	-
 1798558255	cmd	Astarti	39	40111	dungeon.are	fighting	68	0	fight	dungeon	leave	Not while you are fighting.	-	-
 1798558255	cmd	Astarti	39	40111	dungeon.are	fighting	68	0	fight	dungeon	leave	Not while you are fighting.	-	-
+1798558259	cmd	Astarti	39	40111	dungeon.are	fighting	61	0	fight	trip		You trip The drunk pirate and The drunk pirate goes down! // Your trip scratches The drunk pirate.	-	-
+1798558264	coin	Astarti	39	40111	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	1226963896
+1798558264	coin	Astarti	39	40111	dungeon.are	+70	loot	(violence)	corpse of The drunk pirate	1226963966
+1798558265	cmd	Astarti	39	40111	dungeon.are	standing	51	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 37 (18/19 cleared), 201 min left. // This run: +3.1 levels (cap 0), 6224 experience, 353 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798558266	item	Astarti	39	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=61 cond=100 inside=0	dungeon
+1798558266	item	Astarti	39	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=32 cond=100 inside=0	dungeon
+1798558266	item	Astarti	39	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=58 cond=100 inside=0	dungeon
+1798558266	item	Astarti	39	40111	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=34 cond=100 inside=0	dungeon
+1798558266	cmd	Astarti	39	39800	dungeon.are	standing	51	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798558266	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798558271	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'sturdy bracer'	A) a Sturdy bracer -- Common, item level 38 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798558272	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 38 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798558274	cmd	Astarti	39	39800	dungeon.are	standing	51	0	-	compare	'duskmail robe'	A) Duskmail, a robe -- Rare, item level 38 (+1 hidden) // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
