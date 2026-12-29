@@ -52842,3 +52842,39 @@
 1798565305	item	Astarti	47	40108	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798565305	cmd	Astarti	47	39800	dungeon.are	standing	28	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798565305	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798565309	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	compare	'plain armband'	A) a Plain armband -- Common, item level 47 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798565311	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 46 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798565312	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	compare	'cracked buckler'	A) a Cracked buckler -- Junk, item level 46 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798565314	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	compare	'sturdy torc'	A) a Sturdy torc -- Common, item level 45 // B) Runecharm of Dresden -- Epic, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798565316	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	compare	'wrathcuff armband'	A) Wrathcuff, an armband -- Rare, item level 25 (+1 hidden) // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798565317	cmd	Astarti	47	39800	dungeon.are	standing	28	2	-	wear	upgrade	You stop using a robe of the Oak. // You wear Duskmail, a robe on your body. // You stop using Duskmail, a robe.	-	+
+1798565317	item	Astarti	47	39800	dungeon.are	39832	a Plain armband	type=armor level=47 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565317	item	Astarti	47	39800	dungeon.are	39825	Sound greaves	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565317	item	Astarti	47	39800	dungeon.are	39829	a Cracked buckler	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565317	item	Astarti	47	39800	dungeon.are	39834	a Sturdy torc	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798565317	coin	Astarti	47	39800	dungeon.are	+2755080	other	salvage	-	1259408042
+1798565317	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 2p 75g 50s 80c.	-	-
+1798565318	coin	Astarti	47	39800	dungeon.are	-2449920	spent	combine	-	1256958122
+1798565318	item	Astarti	47	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798565318	item	Astarti	47	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798565318	item	Astarti	47	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798565318	got	Astarti	47	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	combine	-
+1798565318	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	combine	all emerald	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear emeralds into a flawless emerald	-	-
+1798565319	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	remove	'stout armband'	You stop using a Stout armband.	-	-
+1798565319	item	Astarti	47	39800	dungeon.are	39935	a perfect topaz	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798565319	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	socket	'perfect topaz' 'stout armband'	Mirabel sets a perfect topaz with a few quick turns of her pliers. // A Stout armband has 1 socket: //   1) a perfect topaz	-	-
+1798565320	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	wear	'stout armband'	You wear a Stout armband around your left wrist.	-	-
+1798565321	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	remove	'robe oak'	You stop using a robe of the Oak.	-	-
+1798565322	item	Astarti	47	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798565322	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	socket	'perfect emerald' 'robe oak'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A robe of the Oak has 1 socket: //   1) a perfect emerald	-	-
+1798565322	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	wear	'robe oak'	You wear a robe of the Oak on your body.	-	-
+1798565324	state	Astarti	47	39800	dungeon.are	lvl=47 hp=272/971 mana=1768/1828 mv=502/509 align=0 exp=94426 coin=1256958122 bank=0 qp=6979 prac=46 train=8 stash=1/50 remorts=1
+1798565324	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	score		| Name:      Astarti | Level:           47 | Class:     Thief | // | Played:   17 hours | Sex:           Male | Guild:     Thief | // | Age:      17 years | Race:         Human | Castle:     None |	-	+
+1798565324	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798565326	cmd	Astarti	47	39800	dungeon.are	standing	28	0	-	walkto	tia	You set off for Ninja master (City of Dresden), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798565326	area	Astarti	47	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	449	walkto
+1798565332	cmd	Astarti	47	2442	dresden_xmas.are	standing	28	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798565335	cmd	Astarti	47	2442	dresden_xmas.are	standing	28	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798565341	cmd	Astarti	47	4504	dresden_xmas.are	standing	28	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 8 training sessions and 46 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798565342	cmd	Astarti	47	4504	dresden_xmas.are	standing	28	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           76%   // You have 46 practice sessions left.	-	-
+1798565345	cmd	Astarti	47	4504	dresden_xmas.are	standing	28	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
