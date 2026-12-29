@@ -30415,3 +30415,10 @@
 1798586702	cmd	Astarti	54	40098	dungeon.are	standing	12	0	-	kill	foe	A Giant dodges your attack. // Your punch scratches a Giant.	-	-
 1798586705	cmd	Astarti	54	40099	dungeon.are	fighting	2	0	fight	flee		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
 1798586705	cmd	Astarti	54	40099	dungeon.are	standing	2	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (6/18 cleared), 221 min left. // Below waits Yrsa Heart of the Glacier: Stoneskin. // This run: +0.2 levels (cap 0), 4586 experience, 32 quest points.	-	+
+1798586706	cmd	Astarti	54	40098	dungeon.are	standing	2	0	-	north		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798586706	death	Astarti	54	40098	dungeon.are	mob 39810 a Giant	killer_lvl=52 last=129 crush hp_before=28 from=39810 age=0s big=129 crush from=39810 age=0s max_hp=985 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=237 burst_secs=4 cause=(aggr)
+1798586706	area	Astarti	54	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	75	death
+1798586710	cmd	Astarti	54	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798586710	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
+1798586710	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
+1798586710	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=29 mobs_fought=24 secs=900
