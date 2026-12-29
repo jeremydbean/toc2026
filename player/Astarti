@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798566652
+LogO 1798566713
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 66097
+Plyd 66158
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,7 +78,7 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  856 1061 1917 1977 267 537
+HMV  886 1061 1935 1977 305 537
 NewGold 96
 NewPlat 1267
 NewCopp 57
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798566652
+LastOut  1798566713
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -186,8 +186,7 @@ SesQuest 0
 QuestPnts 2263
 Exp  102000
 Act  65788
-AfBy 3678908
-AfBy2 4106
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -220,13 +219,13 @@ Trai 4
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -16
+Save  -8
 Alig  0
-Hit   53
-Dam   77
-ACs -89 -89 -89 -89
+Hit   14
+Dam   32
+ACs 16 16 16 16
 Attr 13 13 13 17 13 9
-AMod 22 25 26 27 25 0
+AMod 3 10 11 16 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Hero of the Fifth Order~
 Pnts 2540
@@ -276,47 +275,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'empower'  40   0  50  16          0          0
-AffD 'empower'  36   0 -100  17          0          0
-AffD 'empower'  36   0  20  19          0          0
-AffD 'empower'  38   0  20  18          0          0
-AffD 'empower'  42   0  15   5          0          0
-AffD 'empower'  38   0  11   2          0          0
-AffD 'empower'  42   0  15   4          0          0
-AffD 'empower'  32   0  15   3          0          0
-AffD 'giant strength'  43   0  15   1          0          0
-AffD 'divine protection'  37   0   0   0          0       4096
-AffD 'fire shield'  41   0   0   0          0          8
-AffD 'protection evil'  41   0   0   0       8192          0
-AffD 'pass door'  42   0   0   0    1048576          0
-AffD 'fly'  38   0   0   0     524288          0
-AffD 'haste'  37  51   4   2    2097152          0
-AffD 'sanctuary'  39  51   0   0        128          0
-AffD 'empower'  40   0   0   0          0          0
-AffD 'shroud'  66   0 -35  17          0          0
-AffD 'power gloves'  63   0  14  19          0          0
-AffD 'detect evil'  64   0   0   0          4          0
-AffD 'detect good'  65   0   0   0          0          2
-AffD 'detect magic'  64   0   0   0         16          0
-AffD 'detect hidden'  63   0   0   0         32          0
-AffD 'detect invis'  65   0   0   0          8          0
-AffD 'infravision'  63   0   0   0        512          0
-AffD 'frenzy'  65   0 110  17          0          0
-AffD 'frenzy'  64   0  11  19          0          0
-AffD 'frenzy'  66   0  11  18          0          0
-AffD 'giant strength'  67   0   4   1          0          0
-AffD 'divine protection'  68   0   0   0          0       4096
-AffD 'fire shield'  64   0   0   0          0          8
-AffD 'protection evil'  67   0   0   0       8192          0
-AffD 'pass door'  64   0   0   0    1048576          0
-AffD 'fly'  64   0   0   0     524288          0
-AffD 'stone skin'  65   0 -40  17          0          0
-AffD 'shield'  65   0 -20  17          0          0
-AffD 'bless'  64   0  -8  24          0          0
-AffD 'bless'  61   0   8  18          0          0
-AffD 'armor'  63   0 -20  17          0          0
-AffD 'haste'  28  51   4   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'haste'  36  50   4   2    2097152          0
+AffD 'sanctuary'  39  50   0   0        128          0
+AffD 'haste'  28  50   4   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
