@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798505854
+LogO 1798505934
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 5299
+Plyd 5379
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 178 16
-MeleeRatio 1253 178
+SkillDamage 14 180 16
+MeleeRatio 1278 180
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
@@ -40,11 +40,11 @@ DRenown 332 332 0 20816 55 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  214 253 393 488 190 190
+HMV  228 253 395 488 190 190
 NewGold 3
 NewPlat 5
-NewCopp 909
-NewSilv 7063
+NewCopp 971
+NewSilv 8695
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 205
+AchKills 207
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798505854
+LastOut  1798505934
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2161
-Exp  36515
+Exp  36907
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 227 488 190
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Alias ] recall~
 Sk 71 'axe'
@@ -176,7 +176,7 @@ Sk 61 'disarm'
 Sk 1 'heroic grip'
 Sk 1 'enhanced damage'
 Sk 17 'kick'
-Sk 78 'parry'
+Sk 79 'parry'
 Sk 75 'rescue'
 Sk 1 'second attack'
 Sk 1 'despair'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  12  59   1   2    2097152          0
-AffD 'sanctuary'  10  59   0   0        128          0
+AffD 'haste'  12  58   1   2    2097152          0
+AffD 'sanctuary'   9  58   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 112 0 0
+Val  0 0 111 0 0
 End
 
 #O
@@ -734,21 +734,6 @@ ExDe belt magic provenance~ a belt, item level 9.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502730000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  10
-Cost 25520
-Cond 100
-Repd 0
-Val  10 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -1332,33 +1317,21 @@ ExDe jerkin draga magic provenance~ a jerkin of Draga, item level 16.
 End
 
 #O
-Vnum 39837
+Vnum 39833
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name battleworn signet junk~
+ShD  a Battleworn signet~
+Desc A Battleworn signet lies here.~
 Wear -1
 Lev  16
-Cost 40832
+Cost 81664
 Cond 100
 Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  16
-Cost 40832
-Cond 100
-Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
+Val  1 1 1 1 0
+ExDe battleworn signet junk provenance~ a Battleworn signet, item level 16.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 3 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505931000.
+~
 End
 
 #END
