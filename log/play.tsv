@@ -31118,3 +31118,60 @@
 1798515174	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'fine flail'	A) a Fine flail -- Common, item level 35 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
 1798515176	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'battleworn lance'	A) a Battleworn lance -- Junk, item level 35 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
 1798515178	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'fine jerkin'	A) a Fine jerkin -- Common, item level 35 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798515180	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'cracked coif'	A) a Cracked coif -- Junk, item level 35 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798515181	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'sleeves breas'	A) sleeves of Breas -- Magic, item level 35 // B) Gloombrace sleeves -- Rare, item level 33 (worn) (+1 hidden) //                        A            B	-	+
+1798515183	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 34 // B) Gloombrace sleeves -- Rare, item level 33 (worn) (+1 hidden) //                        A            B	-	+
+1798515185	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 34 // B) Gloombrace sleeves -- Rare, item level 33 (worn) (+1 hidden) //                        A            B	-	+
+1798515187	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'moth-eaten hood'	A) a Moth-eaten hood -- Junk, item level 34 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798515188	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'plain amulet'	A) a Plain amulet -- Common, item level 34 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798515190	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'fine band'	A) a Fine band -- Common, item level 34 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798515192	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'sound armband'	A) a Sound armband -- Common, item level 34 // B) a Warding armband -- Magic, item level 20 (worn) //                        A            B	-	+
+1798515193	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 34 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798515195	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'fine leggings'	A) Fine leggings -- Common, item level 33 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798515197	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'mirestride sabatons'	A) Mirestride sabatons -- Rare, item level 22 // B) Grim sandals of the Hawk -- Magic, item level 35 (worn) //                        A            B	-	+
+1798515199	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	compare	'warding gauntlets'	A) Warding gauntlets -- Magic, item level 13 // B) Grim gauntlets -- Magic, item level 35 (worn) //                        A            B	-	+
+1798515200	cmd	Astarti	35	39800	dungeon.are	standing	27	1	-	wear	upgrade	You wear a sub issue shield as a shield. // You stop using Grim sandals of the Hawk. // You wear Mirestride sabatons on your feet.	-	-
+1798515201	item	Astarti	35	39800	dungeon.are	39820	a Fine flail	type=weapon level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39820	a Battleworn lance	type=weapon level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39823	a Fine jerkin	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39826	Grim sandals of the Hawk	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39824	a Cracked coif	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39828	sleeves of Breas	type=armor level=35 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39828	Frayed sleeves	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39828	Sound sleeves	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39824	a Moth-eaten hood	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39834	a Plain amulet	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39833	a Fine band	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39832	a Sound armband	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39825	Sound greaves	type=armor level=34 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39825	Fine leggings	type=armor level=33 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	item	Astarti	35	39800	dungeon.are	39827	Warding gauntlets	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798515201	coin	Astarti	35	39800	dungeon.are	+8566310	other	salvage	-	58695226
+1798515201	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 15 pieces: 8p 56g 63s 10c.	-	-
+1798515201	coin	Astarti	35	39800	dungeon.are	-3093024	spent	combine	-	55602202
+1798515201	item	Astarti	35	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798515201	item	Astarti	35	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798515201	item	Astarti	35	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798515201	item	Astarti	35	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798515201	item	Astarti	35	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798515201	got	Astarti	35	39800	dungeon.are	39904	a flawless ruby	treasure	24	1224960	combine	-
+1798515201	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	combine	all ruby	You pay Mirabel 3p 9g 30s 24c, and she works down the tray: //   3 cut rubies into a clear ruby //   3 clear rubies into a flawless ruby	-	-
+1798515203	cmd	Astarti	35	39800	dungeon.are	standing	27	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798515203	area	Astarti	35	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1013	walkto
+1798515204	rare-seen	Astarti	35	2401	dresden_xmas.are	hermie	98	1096	arrive
+1798515204	rare-passed	Astarti	35	2404	dresden_xmas.are	hermie	98	1096	0	left
+1798515210	coin	Astarti	35	4208	dresden_xmas.are	-750000	spent	heal	-	54852202
+1798515210	cmd	Astarti	35	4208	dresden_xmas.are	standing	27	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798515214	cmd	Astarti	35	4207	dresden_xmas.are	standing	27	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798515215	cmd	Astarti	35	4202	dresden_xmas.are	standing	27	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798515217	cmd	Astarti	35	4201	dresden_xmas.are	standing	27	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798515218	cmd	Astarti	35	2427	dresden_xmas.are	standing	27	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798515219	cmd	Astarti	35	2404	dresden_xmas.are	standing	27	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798515220	laid	-	0	0	-	2239	herb	34	an amaranth plant	17190	highland.are	scatter
+1798515220	laid	-	0	0	-	2240	herb	37	a sprig of catnip	17251	highland.are	scatter
+1798515220	laid	-	0	0	-	2241	component	83	a vial of thessalhydra venom	5622	tarin.are	scatter
+1798515221	cmd	Astarti	35	2401	dresden_xmas.are	standing	30	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798515222	cmd	Astarti	35	4649	dresden_xmas.are	standing	30	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798515224	area	Astarti	35	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798515224	cmd	Astarti	35	39800	dungeon.are	standing	30	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798515225	cmd	Astarti	35	40108	dungeon.are	standing	30	0	-	dungeon	return	You step back through your portal. // A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
