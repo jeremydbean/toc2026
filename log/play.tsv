@@ -40002,3 +40002,8 @@
 1798534652	cmd	Astarti	52	40094	dungeon.are	standing	17	0	-	south		A weed-choked corridor //   The floor is slick with green slime.  A broken statue lies on its side, // half sunk in silt.	-	+
 1798534653	cmd	Astarti	52	40091	dungeon.are	standing	17	0	-	south		A Healing Room //   The walls are crusted with barnacles and pale coral.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  This is a	-	+
 1798534654	cmd	Astarti	52	40091	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798534825	cmd	Astarti	52	40091	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798534826	cmd	Astarti	52	40100	dungeon.are	standing	100	0	-	west		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  The floor is // slick with green slime.	-	+
+1798534827	cmd	Astarti	52	40100	dungeon.are	standing	100	0	-	shove	foe east	Aggresive monsters can't be shoved around.	-	-
+1798534829	cmd	Astarti	52	40100	dungeon.are	standing	100	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Old Barnacle! // Your slash scratches Old Barnacle. // Old Barnacle parries your attack.	-	+
+1798534832	cmd	Astarti	52	40100	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
