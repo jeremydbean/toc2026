@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798521919
+LogO 1798521978
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,19 +24,19 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 45
+Levl 46
 Tru  70
-Plyd 21364
+Plyd 21423
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 51 588 45
-MeleeRatio 1846 588
+SkillDamage 56 589 45
+MeleeRatio 1839 589
 Scro 22
 Room 39800
-Dungeon 214 1798521407 0 0 459
-DRenown 478 478 0 20816 201 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+Dungeon 0 1798521407 0 0 459
+DRenown 488 488 0 20816 211 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
@@ -44,11 +44,11 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-DMastery drowned 1
-HMV  556 701 989 1250 129 364
+DMastery drowned 2
+HMV  438 714 994 1277 152 370
 NewGold 231
 NewPlat 107
-NewCopp 1658
+NewCopp 1750
 NewSilv 26
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 675
+AchKills 676
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -114,9 +114,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 14
-AchCount dungeon-runs 12
+AchCount dungeon-runs 13
 AchCount dungeon-floors 22
-AchCount dungeon-bosses 12
+AchCount dungeon-bosses 13
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
 AchCount gems-combined 9
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798521919
+LastOut  1798521978
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -137,7 +137,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7030
-Exp  103334
+Exp  104070
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -167,8 +167,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 26
-Trai 3
+Prac 30
+Trai 4
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -184,8 +184,8 @@ Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 634 1248 364
-Cond 0 23 23
+HMVP 647 1275 370
+Cond 0 22 22
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -222,12 +222,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  44   2  90  17         64          0
-AffD 'berserk'  45   2   9  19         64          0
-AffD 'berserk'  43   2   9  18         64          0
-AffD 'haste'  27  52   2   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'berserk'  44   1  90  17         64          0
+AffD 'berserk'  45   1   9  19         64          0
+AffD 'berserk'  43   1   9  18         64          0
+AffD 'haste'  26  51   2   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -2336,6 +2336,34 @@ ExDe sturdy morning star common provenance~ a Sturdy morning star, item level 45
 Quality: common; made for a warrior.
 Found by Astarti on floor 4 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521832000.
 ~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gauntlets common~
+ShD  Sturdy gauntlets~
+Desc Sturdy gauntlets lie here.~
+Wear -1
+Lev  46
+Cost 704076
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy gauntlets common provenance~ Sturdy gauntlets, item level 46.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521973000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
