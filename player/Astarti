@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798537178
+LogO 1798537239
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 36623
+Plyd 36684
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 81 940 53
-MeleeRatio 2175 940
+SkillDamage 88 941 53
+MeleeRatio 2127 941
 Scro 22
 Room 39800
 Dungeon 220 1798536664 20816 356 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  590 869 1403 1454 382 412
+HMV  490 869 1406 1454 407 412
 NewGold 4377
 NewPlat 637
-NewCopp 4821
+NewCopp 4928
 NewSilv 76
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1027
+AchKills 1028
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798537178
+LastOut  1798537239
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -146,7 +146,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1236
-Exp  147395
+Exp  147712
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -232,11 +232,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  53  50  -6  24          0          0
-AffD 'bless'  52  50   6  18          0          0
-AffD 'haste'  31  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'bless'  53  49  -6  24          0          0
+AffD 'bless'  52  49   6  18          0          0
+AffD 'haste'  31  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -3340,6 +3340,28 @@ Val  8 8 8 8 0
 ExDe frayed leggings junk provenance~ Frayed leggings, item level 53.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798537112000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sleeves hawk magic~
+ShD  sleeves of the Hawk~
+Desc Sleeves of the Hawk lie here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 18 0 0
+Affect -1 53 -1 1 2 0 0
+ExDe sleeves hawk magic provenance~ sleeves of the Hawk, item level 53.
+Quality: magic; made for a monk.
+Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798537223000.
 ~
 End
 
