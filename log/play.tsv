@@ -39574,3 +39574,13 @@
 1798533595	cmd	Astarti	52	40049	dungeon.are	standing	85	0	-	kill	foe	The kraken parries your attack. // Your slash *** DEVASTATES *** the kraken! // Your slash devastates the kraken!	-	+
 1798533598	cmd	Astarti	52	40049	dungeon.are	fighting	85	0	fight	kick		Your kick MUTILATES the kraken!	-	-
 1798533601	cmd	Astarti	52	40049	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798533607	cmd	Astarti	52	40049	dungeon.are	fighting	78	0	fight	kick		Your kick grazes the kraken.	-	-
+1798533609	cmd	Astarti	52	40049	dungeon.are	fighting	74	0	fight	kick		Your kick hits the kraken.	-	-
+1798533610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=20 secs=900
+1798533612	cmd	Astarti	52	40049	dungeon.are	fighting	74	0	fight	kick		Your kick grazes the kraken.	-	-
+1798533615	coin	Astarti	52	40049	dungeon.are	+1	loot	autoloot	corpse of the kraken	581140649
+1798533615	coin	Astarti	52	40049	dungeon.are	+102	loot	kick	corpse of the kraken	581140751
+1798533615	cmd	Astarti	52	40049	dungeon.are	fighting	74	1	fight	kick		Your kick mauls the kraken. // The kraken is DEAD!! // You receive 126 experience points.	-	+
+1798533618	cmd	Astarti	52	40049	dungeon.are	standing	74	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 52 (3/19 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3089 experience, 16 quest points.	-	+
+1798533618	cmd	Astarti	52	40052	dungeon.are	standing	74	0	-	south		A stair going down //   Strands of black weed hang from the ceiling, dripping.  A broken statue // lies on its side, half sunk in silt.  Worn steps lead down into deeper,	-	+
+1798533618	cmd	Astarti	52	40052	dungeon.are	standing	74	0	-	kill	foe	Ashka the Deep Warden dodges your attack. // Your slash DISMEMBERS Ashka the Deep Warden! // Ashka the Deep Warden parries your attack.	-	-
