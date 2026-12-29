@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798533558
+LogO 1798533629
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 33003
+Plyd 33074
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 76 864 52
-MeleeRatio 1805 864
+SkillDamage 83 867 52
+MeleeRatio 1920 867
 Scro 22
 Room 39800
 Dungeon 219 1798533702 20816 210 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  456 837 1369 1429 220 406
+HMV  633 837 1372 1429 240 406
 NewGold 2813
 NewPlat 553
-NewCopp 2544
+NewCopp 2851
 NewSilv 79
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 951
+AchKills 954
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798533558
+LastOut  1798533629
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1039
-Exp  136618
+Exp  136975
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   1 100  17         64          0
-AffD 'berserk'  51   1  10  19         64          0
-AffD 'berserk'  52   1  10  18         64          0
-AffD 'haste'  42  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  51   0 100  17         64          0
+AffD 'berserk'  51   0  10  19         64          0
+AffD 'berserk'  52   0  10  18         64          0
+AffD 'haste'  41  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2959,21 +2959,6 @@ ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 52.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of Halls beneath the Tide (run 219), 2026-12-29; serial 1798533405000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  52
-Cost 7030452
-Cond 100
-Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
