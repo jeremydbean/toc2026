@@ -44871,3 +44871,23 @@
 1798545431	cmd	Astarti	13	4521	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // parry              5     lore               5     	-	+
 1798545433	cmd	Astarti	13	4521	dresden_xmas.are	standing	57	0	-	practice		You have 9 practice sessions left.	-	-
 1798545435	cmd	Astarti	13	4521	dresden_xmas.are	standing	57	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798545443	cmd	Astarti	13	4532	dresden_xmas.are	standing	57	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // fatality           5     stealth            5     dual wield         3     	-	+
+1798545444	cmd	Astarti	13	4532	dresden_xmas.are	standing	57	0	-	gain	dual wield	Mizry the assassin trains you in the art of dual wield.	-	-
+1798545445	cmd	Astarti	13	4532	dresden_xmas.are	standing	57	0	-	practice		You have 9 practice sessions left.	-	-
+1798545448	cmd	Astarti	13	4532	dresden_xmas.are	standing	57	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798545453	cmd	Astarti	13	4519	dresden_xmas.are	standing	57	0	-	practice		hide                75%  sneak               75%   // You have 9 practice sessions left.	-	-
+1798545455	cmd	Astarti	13	4519	dresden_xmas.are	standing	57	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798545467	cmd	Astarti	13	2405	dresden_xmas.are	standing	57	0	-	practice		axe                  7%  dagger              89%  flail                5%   // mace                10%  sword               15%  whip                20%   // You have 9 practice sessions left.	-	-
+1798545468	cmd	Astarti	13	2405	dresden_xmas.are	standing	57	0	-	practice	flail max	You are now learned at flail.	-	-
+1798545470	cmd	Astarti	13	2405	dresden_xmas.are	standing	57	0	-	practice	axe max	You practice axe 2 times, to 29%.	-	-
+1798545471	cmd	Astarti	13	2405	dresden_xmas.are	standing	57	0	-	practice	mace max	You have no practice sessions left.	-	-
+1798545473	cmd	Astarti	13	2405	dresden_xmas.are	standing	57	0	-	spells		You know no spells.	-	-
+1798545473	cmd	Astarti	13	2405	dresden_xmas.are	standing	57	0	-	practice		axe                 29%  dagger              89%  flail               75%   // mace                10%  sword               15%  whip                20%   // You have 0 practice sessions left.	-	-
+1798545473	cmd	Astarti	13	2401	dresden_xmas.are	standing	57	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798545475	cmd	Astarti	13	4649	dresden_xmas.are	standing	57	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798545476	area	Astarti	13	39800	dungeon.are	dresden_xmas.are	dungeon.are	84	east
+1798545476	cmd	Astarti	13	39800	dungeon.are	standing	57	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798545478	cmd	Astarti	13	39800	dungeon.are	standing	57	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798545479	cmd	Astarti	13	40160	dungeon.are	standing	57	22	-	dungeon	start	Found for you: Stout gloves of the Ox. // Not an upgrade: -9% damage per round over gloves of the Hawk. // Found for you: Fine gauntlets.	-	+
+1798545482	cmd	Astarti	13	40160	dungeon.are	standing	59	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798545484	cmd	Astarti	13	40161	dungeon.are	standing	59	0	-	south		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.  This	-	+
