@@ -59779,3 +59779,65 @@
 1798585458	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'warding helm valhalla'	A) a Warding helm of Valhalla -- Magic, item level 54 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
 1798585460	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'battleworn sandals'	A) Battleworn sandals -- Junk, item level 54 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
 1798585462	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'keen knife'	A) a Keen knife -- Magic, item level 54 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798585463	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'battleworn longsword'	A) a Battleworn longsword -- Junk, item level 54 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798585465	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'jerkin bear'	A) a jerkin of the Bear -- Magic, item level 54 // B) Ashhide of Breas -- Epic, item level 52 (worn) //                        A            B	-	+
+1798585466	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'frayed signet'	A) a Frayed signet -- Junk, item level 54 // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798585468	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'keen gloves breas'	A) Keen gloves of Breas -- Magic, item level 54 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798585470	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'sturdy cloak'	A) a Sturdy cloak -- Common, item level 54 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798585471	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'cracked girdle'	A) a Cracked girdle -- Junk, item level 54 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798585473	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'cracked pendant'	A) a Cracked pendant -- Junk, item level 54 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798585475	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'sturdy sandals'	A) Sturdy sandals -- Common, item level 54 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798585476	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'superior legguards valhalla'	A) Superior legguards of Valhalla -- Magic, item level 54 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798585478	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'girdle draga'	A) a girdle of Draga -- Magic, item level 54 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798585480	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'superior armband'	A) a Superior armband -- Magic, item level 54 // B) a bracer of the Boar -- Magic, item level 52 (worn) //                        A            B	-	+
+1798585481	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'sound armband'	A) a Sound armband -- Common, item level 54 // B) a bracer of the Boar -- Magic, item level 52 (worn) //                        A            B	-	+
+1798585483	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'cuff bear'	A) a cuff of the Bear -- Magic, item level 54 // B) a bracer of the Boar -- Magic, item level 52 (worn) //                        A            B	-	+
+1798585484	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'wrathcuff armband'	A) Wrathcuff, an armband -- Rare, item level 25 (+1 hidden) // B) a bracer of the Boar -- Magic, item level 52 (worn) //                        A            B	-	+
+1798585486	cmd	Astarti	54	39800	dungeon.are	standing	81	5	-	wear	upgrade	You stop using a Keen cuff of the Oak. // You wear Bloodcuff, a cuff around your left wrist. // You stop using Bloodcuff, a cuff.	-	+
+1798585486	item	Astarti	54	39800	dungeon.are	39828	Fine sleeves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39833	a Cracked band	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39824	a Warding helm of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39826	Battleworn sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39820	a Keen knife	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39820	a Battleworn longsword	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39823	a jerkin of the Bear	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39833	a Frayed signet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39826	Plain sabatons	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39827	Keen gloves of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39830	a Sturdy cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39831	a Cracked girdle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39834	a Cracked pendant	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39826	Sturdy sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39828	Frayed vambraces	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39825	Superior legguards of Valhalla	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39831	a girdle of Draga	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39832	a Superior armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39832	a Keen cuff of the Oak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39832	a Sound armband	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	item	Astarti	54	39800	dungeon.are	39832	a cuff of the Bear	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798585486	coin	Astarti	54	39800	dungeon.are	+20663100	other	salvage	-	2575755612
+1798585486	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 21 pieces: 20p 66g 31s.	-	-
+1798585487	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	remove	'keen cuff oak'	You do not have that item.	-	-
+1798585487	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	socket	'radiant ruby' 'keen cuff oak'	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1798585487	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	wear	'keen cuff oak'	You do not have that item.	-	-
+1798585490	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1725	west
+1798585490	cmd	Astarti	54	4649	dresden_xmas.are	standing	83	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798585491	rare-seen	Astarti	54	2401	dresden_xmas.are	hermie	98	7681	arrive
+1798585491	cmd	Astarti	54	2401	dresden_xmas.are	standing	83	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798585492	rare-passed	Astarti	54	2402	dresden_xmas.are	hermie	98	7681	1	left
+1798585492	cmd	Astarti	54	2402	dresden_xmas.are	standing	83	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798585494	cmd	Astarti	54	2415	dresden_xmas.are	standing	83	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798585495	cmd	Astarti	54	2485	dresden_xmas.are	standing	83	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798585497	cmd	Astarti	54	2494	dresden_xmas.are	standing	83	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798585498	coin	Astarti	54	2494	dresden_xmas.are	-10	spent	repair	-	2575755602
+1798585498	outcome	Astarti	54	2494	dresden_xmas.are	repair	success	-	-	vnum=3138 cond=90 ac=20/20/0/0 -> cond=100 ac=20/20/0/0 cost=10
+1798585498	coin	Astarti	54	2494	dresden_xmas.are	-10	spent	repair	-	2575755592
+1798585498	outcome	Astarti	54	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=93 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798585498	coin	Astarti	54	2494	dresden_xmas.are	-104100	spent	repair	-	2575651492
+1798585498	outcome	Astarti	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39832 cond=96 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=104100
+1798585498	cmd	Astarti	54	2494	dresden_xmas.are	standing	83	0	-	repair	all	The weaponsmith repairs your a buffalo water skin. // It cost you 10c to repair a buffalo water skin.  It's been repaired 1 times now. // The weaponsmith repairs your a mud school diploma.	success:-	+
+1798585499	cmd	Astarti	54	2494	dresden_xmas.are	standing	83	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798585500	cmd	Astarti	54	2485	dresden_xmas.are	standing	83	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798585501	cmd	Astarti	54	2415	dresden_xmas.are	standing	83	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798585503	cmd	Astarti	54	2402	dresden_xmas.are	standing	83	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798585504	cmd	Astarti	54	2401	dresden_xmas.are	standing	83	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
