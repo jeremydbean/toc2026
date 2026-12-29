@@ -54438,3 +54438,41 @@
 1798505522	cmd	Astarti	15	40040	dungeon.are	standing	76	0	-	north		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
 1798505523	cmd	Astarti	15	40039	dungeon.are	standing	76	0	-	west		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.  A faint	-	+
 1798505525	cmd	Astarti	15	40039	dungeon.are	standing	76	0	-	kill	foe	Your slash hits a fire newt leader. // A fire newt leader dodges your attack. // Your slash grazes a fire newt leader.	-	-
+1798505527	cmd	Astarti	15	40039	dungeon.are	fighting	76	0	fight	dirt		A fire newt leader is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt leader.	-	-
+1798505533	cmd	Astarti	15	40039	dungeon.are	fighting	73	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash scratches a fire newt leader.	-	-
+1798505539	cmd	Astarti	15	40039	dungeon.are	fighting	71	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash scratches a fire newt leader.	-	-
+1798505540	coin	Astarti	15	40039	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	5267356
+1798505540	coin	Astarti	15	40039	dungeon.are	+30	loot	(violence)	corpse of a fire newt leader	5267386
+1798505545	cmd	Astarti	15	40039	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (6/20 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798505545	cmd	Astarti	15	40039	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798505545	cmd	Astarti	15	40039	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1798505546	got	Astarti	15	40039	dungeon.are	39831	a Sturdy belt	armor	15	76560	get	an iron-bound chest
+1798505546	coin	Astarti	15	40039	dungeon.are	+153100	loot	get	an iron-bound chest	5420486
+1798505546	cmd	Astarti	15	40039	dungeon.are	standing	71	0	-	get	all chest	You get a Sturdy belt from an iron-bound chest. // About the same as a belt. // You get 1531 silver coins from an iron-bound chest.	-	-
+1798505546	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	west		A ruined forge //   The stone underfoot is warm, and in places hot to the touch.  Embers // drift past on a hot wind from somewhere deeper.	-	+
+1798505546	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	west		Alas, you cannot go that way.	-	-
+1798505547	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	kill	foe	Your slash hits a fire newt general. // Your slash wounds a fire newt general. // Your slash wounds a fire newt general.	-	-
+1798505549	skill	Astarti	15	40038	dungeon.are	axe	68	69	success	(violence)
+1798505549	skill	Astarti	15	40038	dungeon.are	axe	69	70	success	(violence)
+1798505549	coin	Astarti	15	40038	dungeon.are	+1	loot	autoloot	corpse of a fire newt general	5420487
+1798505549	coin	Astarti	15	40038	dungeon.are	+22	loot	(violence)	corpse of a fire newt general	5420509
+1798505550	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	dirt		But you aren't in combat!	-	-
+1798505550	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (7/20 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798505550	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	unlock	chest	*Click*	-	-
+1798505551	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	open	chest	Ok.	-	-
+1798505551	coin	Astarti	15	40038	dungeon.are	+153100	loot	get	an iron-bound chest	5573609
+1798505551	cmd	Astarti	15	40038	dungeon.are	standing	71	0	-	get	all chest	You get 1531 silver coins from an iron-bound chest.	-	-
+1798505552	cmd	Astarti	15	40037	dungeon.are	standing	71	3267	-	north		A furnace-hot vault //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798505552	stall	-	0	0	-	3268ms	slowest input 3267ms	command north 3267ms	1 players	0 more since
+1798505556	cmd	Astarti	15	40036	dungeon.are	standing	71	0	-	north		A chamber of cracked basalt //   Old chains hang from the walls, their links fused together by heat.  Red // light pulses dimly through cracks in the rock.	-	+
+1798505558	skill	Astarti	15	40036	dungeon.are	axe	70	71	success	kill
+1798505558	cmd	Astarti	15	40036	dungeon.are	standing	71	0	-	kill	foe	Your slash wounds the red bat. // You have become better at axe! // The red bat dodges your attack.	-	+
+1798505560	cmd	Astarti	15	40036	dungeon.are	fighting	71	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
+1798505566	cmd	Astarti	15	40036	dungeon.are	fighting	71	0	fight	dirt		The red bat is blinded by the dirt in its eyes! // Your kicked dirt scratches the red bat.	-	-
+1798505567	got	Astarti	15	40036	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of the red bat
+1798505567	coin	Astarti	15	40036	dungeon.are	+1	loot	autoloot	corpse of the red bat	5573610
+1798505567	coin	Astarti	15	40036	dungeon.are	+28	loot	(violence)	corpse of the red bat	5573638
+1798505572	cmd	Astarti	15	40036	dungeon.are	standing	73	0	-	bash		But you aren't fighting anyone!	-	-
+1798505572	cmd	Astarti	15	40036	dungeon.are	standing	73	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (8/20 cleared), 233 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798505572	cmd	Astarti	15	40035	dungeon.are	standing	73	0	-	west		A smoking corridor //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.  Vents in the	-	+
+1798505573	cmd	Astarti	15	40035	dungeon.are	standing	73	0	-	west		Alas, you cannot go that way.	-	-
