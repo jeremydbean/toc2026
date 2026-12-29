@@ -34417,3 +34417,19 @@
 1798522049	spotted	Astarti	46	4426	dresden_xmas.are	1393	component	72	a minotaur's ear	13413	4	scatter	arrive
 1798522050	passed	Astarti	46	4470	dresden_xmas.are	1393	component	72	a minotaur's ear	13414	1	4	scatter	4426	left
 1798522052	cmd	Astarti	46	4468	dresden_xmas.are	standing	63	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // third attack       4     	-	+
+1798522053	cmd	Astarti	46	4468	dresden_xmas.are	standing	63	0	-	gain	third attack	Vladamir the veteran trains you in the art of third attack.	-	-
+1798522055	cmd	Astarti	46	4468	dresden_xmas.are	standing	63	0	-	practice		destruction         75%  third attack         1%  door bash           75%   // smite               75%  heroic grip         75%   // You have 30 practice sessions left.	-	-
+1798522056	cmd	Astarti	46	4468	dresden_xmas.are	standing	63	0	-	practice	third attack max	You are now learned at third attack.	-	-
+1798522059	cmd	Astarti	46	4468	dresden_xmas.are	standing	63	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798522062	spotted	Astarti	46	4452	dresden_xmas.are	1322	herb	48	an alfalfa sprout	13796	4	scatter	arrive
+1798522063	passed	Astarti	46	4407	dresden_xmas.are	1322	herb	48	an alfalfa sprout	13797	1	4	scatter	4452	left
+1798522074	cmd	Astarti	46	2405	dresden_xmas.are	standing	63	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798522076	cmd	Astarti	46	2405	dresden_xmas.are	standing	63	0	-	spells		You know no spells.	-	-
+1798522076	cmd	Astarti	46	2405	dresden_xmas.are	standing	63	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
+1798522076	cmd	Astarti	46	2401	dresden_xmas.are	standing	63	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798522078	cmd	Astarti	46	4649	dresden_xmas.are	standing	63	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798522079	area	Astarti	46	39800	dungeon.are	dresden_xmas.are	dungeon.are	62	east
+1798522079	cmd	Astarti	46	39800	dungeon.are	standing	63	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798522080	cmd	Astarti	46	39800	dungeon.are	standing	63	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7030/7000 quest points (100%). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798522082	cmd	Astarti	46	40000	dungeon.are	standing	63	8	-	dungeon	start	Found for you: a Superior jerkin of Valhalla. // Not an upgrade: -2% damage per round over a Grim hauberk of Valhalla. // Hollis Vane unlocks the grille.  "The Anvil Deeps," he says.	-	+
+1798522085	cmd	Astarti	46	40000	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
