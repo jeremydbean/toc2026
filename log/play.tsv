@@ -42862,3 +42862,55 @@
 1798540918	cmd	Astarti	4	40031	dungeon.are	standing	90	0	-	wear	'champions knife fox'	You stop using a sub issue dagger. // You wield a Champion's knife of the Fox. // You are skilled with a Champion's knife of the Fox.	-	-
 1798540919	cmd	Astarti	4	40032	dungeon.are	standing	90	0	-	south		A Healing Room //   A crude fire pit holds ashes that are not quite cold.  A cold wind // breathes out of a crack too narrow to follow.  This is a healing room.	-	+
 1798540919	cmd	Astarti	4	40032	dungeon.are	standing	90	0	-	south		Alas, you cannot go that way.	-	-
+1798540920	cmd	Astarti	4	40032	dungeon.are	standing	90	0	-	fill	skin spring	Your container is full.	-	-
+1798540921	cmd	Astarti	4	40033	dungeon.are	standing	90	0	-	west		A glittering crystal pocket //   A cold wind breathes out of a crack too narrow to follow.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1798540922	got	Astarti	4	40033	dungeon.are	39829	a Battleworn kite shield	armor	4	4	autoloot	corpse of the goblin lieutenant
+1798540922	coin	Astarti	4	40033	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	1176227298
+1798540922	coin	Astarti	4	40033	dungeon.are	+2	loot	backstab	corpse of the goblin lieutenant	1176227300
+1798540922	cmd	Astarti	4	40033	dungeon.are	standing	90	2	-	backstab	foe	Your backstab grazes the goblin lieutenant. // Your backstab grazes the goblin lieutenant. // The goblin lieutenant is DEAD!!	-	+
+1798540923	cmd	Astarti	4	40033	dungeon.are	standing	90	0	-	wear	'battleworn kite shield'	You stop using a sub issue shield. // You wear a Battleworn kite shield as a shield.	-	-
+1798540924	cmd	Astarti	4	40034	dungeon.are	standing	90	0	-	west		A narrow crawlway //   Stalactites hang from the ceiling like teeth, dripping slowly.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1798540925	cmd	Astarti	4	40034	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses the hill giant. // Your backstab scratches the hill giant. // Your backstab scratches the hill giant.	-	-
+1798540929	got	Astarti	4	40034	dungeon.are	39832	a Rusted armband	armor	4	4	autoloot	corpse of the hill giant
+1798540929	got	Astarti	4	40034	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of the hill giant
+1798540929	coin	Astarti	4	40034	dungeon.are	+1	loot	autoloot	corpse of the hill giant	1176227301
+1798540929	coin	Astarti	4	40034	dungeon.are	+6	loot	(violence)	corpse of the hill giant	1176227307
+1798540931	cmd	Astarti	4	40034	dungeon.are	standing	89	0	-	trip		But you aren't fighting anyone!	-	-
+1798540931	cmd	Astarti	4	40034	dungeon.are	standing	89	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (3/22 cleared), 237 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798540932	cmd	Astarti	4	40034	dungeon.are	standing	89	0	-	wear	'rusted armband'	You wear a Rusted armband around your left wrist.	-	-
+1798540932	cmd	Astarti	4	40035	dungeon.are	standing	89	0	-	west		A cramped side passage //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798540932	cmd	Astarti	4	40035	dungeon.are	standing	89	0	-	west		The hobgoblin lunges into your path before you can get away! // The hobgoblin's beating scratches you.	-	-
+1798540933	cmd	Astarti	4	40035	dungeon.are	fighting	89	0	fight	trip		You trip the hobgoblin and the hobgoblin goes down! // Your trip scratches the hobgoblin.	-	-
+1798540935	got	Astarti	4	40035	dungeon.are	39827	Plain gauntlets	armor	4	4	autoloot	corpse of the hobgoblin
+1798540935	got	Astarti	4	40035	dungeon.are	39837	a pale healing draught	potion	4	2	autoloot	corpse of the hobgoblin
+1798540935	got	Astarti	4	40035	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of the hobgoblin
+1798540935	coin	Astarti	4	40035	dungeon.are	+1	loot	autoloot	corpse of the hobgoblin	1176227308
+1798540935	coin	Astarti	4	40035	dungeon.are	+2	loot	(violence)	corpse of the hobgoblin	1176227310
+1798540939	cmd	Astarti	4	40035	dungeon.are	standing	89	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (4/22 cleared), 237 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798540940	cmd	Astarti	4	40035	dungeon.are	standing	89	0	-	wear	'plain gauntlets'	You stop using Cracked gloves. // You wear Plain gauntlets on your hands.	-	-
+1798540940	cmd	Astarti	4	40036	dungeon.are	standing	89	0	-	west		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1798540940	cmd	Astarti	4	40036	dungeon.are	standing	89	0	-	west		Alas, you cannot go that way.	-	-
+1798540941	got	Astarti	4	40036	dungeon.are	39820	a Sturdy longsword	weapon	4	4	autoloot	corpse of an Orc guard
+1798540941	coin	Astarti	4	40036	dungeon.are	+1	loot	autoloot	corpse of an Orc guard	1176227311
+1798540941	coin	Astarti	4	40036	dungeon.are	+4	loot	backstab	corpse of an Orc guard	1176227315
+1798540941	cmd	Astarti	4	40036	dungeon.are	standing	89	4	-	backstab	foe	Your backstab hits an Orc guard. // An Orc guard is DEAD!! // You receive 100 experience points.	-	+
+1798540944	cmd	Astarti	4	40037	dungeon.are	standing	89	0	-	north		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1798540945	got	Astarti	4	40037	dungeon.are	39824	a Sturdy helm	armor	4	4	autoloot	corpse of the brown bear
+1798540945	coin	Astarti	4	40037	dungeon.are	+1	loot	autoloot	corpse of the brown bear	1176227316
+1798540945	coin	Astarti	4	40037	dungeon.are	+2	loot	backstab	corpse of the brown bear	1176227318
+1798540945	cmd	Astarti	4	40037	dungeon.are	standing	89	2	-	backstab	foe	Your backstab hits the brown bear. // The brown bear is DEAD!! // You receive 100 experience points.	-	+
+1798540946	cmd	Astarti	4	40037	dungeon.are	standing	89	0	-	wear	'sturdy helm'	You wear a Sturdy helm on your head.	-	-
+1798540947	cmd	Astarti	4	40038	dungeon.are	standing	89	0	-	east		A low winding tunnel //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.  A faint draught stirs along one wall.	-	+
+1798540948	cmd	Astarti	4	40038	dungeon.are	standing	89	0	-	backstab	foe	Your backstab misses the wolf.	-	-
+1798540953	coin	Astarti	4	40038	dungeon.are	+1	loot	autoloot	corpse of the wolf	1176227319
+1798540953	coin	Astarti	4	40038	dungeon.are	+2	loot	(violence)	corpse of the wolf	1176227321
+1798540954	cmd	Astarti	4	40038	dungeon.are	standing	89	0	-	trip		But you aren't fighting anyone!	-	-
+1798540954	cmd	Astarti	4	40038	dungeon.are	standing	89	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 3 (7/22 cleared), 237 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798540954	cmd	Astarti	4	40039	dungeon.are	standing	89	0	-	east		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  Somewhere // water runs, loud in the dark and never seen.  The ledge here is undercut	-	+
+1798540955	cmd	Astarti	4	40039	dungeon.are	standing	92	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1798540956	got	Astarti	4	40039	dungeon.are	39837	a pale mana draught	potion	4	2	autoloot	corpse of a hobgoblin miner
+1798540956	coin	Astarti	4	40039	dungeon.are	+1	loot	autoloot	corpse of a hobgoblin miner	1176227322
+1798540956	coin	Astarti	4	40039	dungeon.are	+2	loot	backstab	corpse of a hobgoblin miner	1176227324
+1798540956	cmd	Astarti	4	40039	dungeon.are	standing	92	1	-	backstab	foe	Your backstab scratches a hobgoblin miner. // Your backstab scratches a hobgoblin miner. // Your backstab grazes a hobgoblin miner.	-	+
+1798540959	refused	Astarti	4	40039	dungeon.are	fighting	92	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798540960	cmd	Astarti	4	40039	dungeon.are	fighting	92	0	fight	trip		You trip the green crystal spider and the green crystal spider goes down! // Your trip scratches the green crystal spider.	-	-
