@@ -40563,3 +40563,27 @@
 1798536326	cmd	Astarti	53	40202	dungeon.are	standing	91	0	-	north		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
 1798536326	cmd	Astarti	53	40202	dungeon.are	standing	91	0	-	kill	foe	A Night Gaunt dodges your attack. // A Night Gaunt parries your attack. // A Night Gaunt parries your attack.	-	-
 1798536329	cmd	Astarti	53	40202	dungeon.are	fighting	87	0	fight	kick		Your kick grazes A Night Gaunt.	-	-
+1798536331	cmd	Astarti	53	40202	dungeon.are	fighting	87	0	fight	kick		Your kick mauls A Night Gaunt.	-	-
+1798536334	cmd	Astarti	53	40202	dungeon.are	fighting	87	0	fight	kick		Your kick MASSACRES A Night Gaunt!	-	-
+1798536337	cmd	Astarti	53	40202	dungeon.are	fighting	87	0	fight	kick		Your kick scratches A Night Gaunt.	-	-
+1798536340	cmd	Astarti	53	40202	dungeon.are	fighting	82	0	fight	dirt		Your kicked dirt misses A Night Gaunt.	-	-
+1798536345	got	Astarti	53	40202	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A Night Gaunt
+1798536345	coin	Astarti	53	40202	dungeon.are	+1	loot	autoloot	corpse of A Night Gaunt	637789116
+1798536345	coin	Astarti	53	40202	dungeon.are	+104	loot	(violence)	corpse of A Night Gaunt	637789220
+1798536346	cmd	Astarti	53	40202	dungeon.are	standing	78	0	-	kick		You aren't fighting anyone.	-	-
+1798536346	cmd	Astarti	53	40202	dungeon.are	standing	78	0	-	dungeon		Where the Stars Went Out, floor 2 of 4 at level 53 (5/17 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2312 experience, 16 quest points.	-	+
+1798536347	cmd	Astarti	53	40202	dungeon.are	standing	78	0	-	unlock	east	*Click*	-	-
+1798536347	cmd	Astarti	53	40202	dungeon.are	standing	78	0	-	open	east	Ok.	-	-
+1798536347	cmd	Astarti	53	40208	dungeon.are	standing	78	0	-	east		A sealed starvault //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.  An iron-bound chest hangs here	-	+
+1798536348	cmd	Astarti	53	40208	dungeon.are	standing	78	0	-	unlock	chest	*Click*	-	-
+1798536349	cmd	Astarti	53	40208	dungeon.are	standing	78	0	-	open	chest	Ok.	-	-
+1798536349	got	Astarti	53	40208	dungeon.are	39820	a Champion's shortsword	weapon	53	28662612	get	an iron-bound chest
+1798536349	coin	Astarti	53	40208	dungeon.are	+42990000	loot	get	an iron-bound chest	680779220
+1798536349	cmd	Astarti	53	40208	dungeon.are	standing	78	0	-	get	all chest	You get a Champion's shortsword from an iron-bound chest. // Upgrade: +16% damage per round over a Superior sabre of Mahn-Tor. // You get 4299 gold coins from an iron-bound chest.	-	-
+1798536349	cmd	Astarti	53	40208	dungeon.are	standing	78	0	-	wear	'champions shortsword'	You stop using a Superior sabre of Mahn-Tor. // You wield a Champion's shortsword. // A Champion's shortsword feels like a part of you!	-	-
+1798536350	cmd	Astarti	53	40202	dungeon.are	standing	78	0	-	west		A hall of upside-down pillars //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1798536352	cmd	Astarti	53	40201	dungeon.are	standing	78	0	-	north		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798536353	cmd	Astarti	53	40201	dungeon.are	standing	78	0	-	kill	foe	The lost soul dodges your attack. // Your slash DISEMBOWELS the lost soul! // The lost soul dodges your attack.	-	+
+1798536356	cmd	Astarti	53	40201	dungeon.are	fighting	78	0	fight	kick		Your kick DISEMBOWELS the lost soul!	-	-
+1798536359	cmd	Astarti	53	40201	dungeon.are	fighting	78	0	fight	dirt		The lost soul is blinded by the dirt in its eyes! // Your kicked dirt scratches the lost soul.	-	-
+1798536364	cmd	Astarti	53	40201	dungeon.are	fighting	78	0	fight	kick		Your kick wounds the lost soul.	-	-
