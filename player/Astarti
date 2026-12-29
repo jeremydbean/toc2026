@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798535076
+LogO 1798535116
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 52
+Levl 53
 Tru  70
-Plyd 34521
+Plyd 34561
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 82 888 52
-MeleeRatio 1754 888
+SkillDamage 79 889 52
+MeleeRatio 1763 889
 Scro 22
 Room 39800
 Dungeon 219 1798533702 20816 259 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  837 837 1429 1429 311 406
+HMV  776 851 1432 1454 336 412
 NewGold 7031
 NewPlat 553
-NewCopp 4972
+NewCopp 5077
 NewSilv 79
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 975
+AchKills 976
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798535076
+LastOut  1798535116
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1113
-Exp  139639
+Exp  139956
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -174,8 +174,9 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
-Prac 23
+Pos  8
+Prac 27
+Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -187,11 +188,11 @@ ACs 157 157 157 157
 Attr 22 13 12 16 19 9
 AMod 10 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Hero of the Third Order~
+Titl  the Knight of the Castle~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 771 1429 406
+HMVP 785 1454 412
 Cond 0 24 24
 Alias / who~
 Alias ] recall~
@@ -231,12 +232,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  50   2 100  17         64          0
-AffD 'berserk'  52   2  10  19         64          0
-AffD 'berserk'  52   2  10  18         64          0
-AffD 'haste'  38  47   3   2    2097152          0
-AffD 'sanctuary'   0  47   0   0        128          0
-AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'berserk'  49   1 100  17         64          0
+AffD 'berserk'  52   1  10  19         64          0
+AffD 'berserk'  52   1  10  18         64          0
+AffD 'haste'  38  46   3   2    2097152          0
+AffD 'sanctuary'   0  46   0   0        128          0
+AffD 'sanctuary'   0  46   0   0        128          0
 End
 
 #O
@@ -3093,6 +3094,28 @@ Cond 100
 Repd 0
 Val  52 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name keen sash hawk magic~
+ShD  a Keen sash of the Hawk~
+Desc A Keen sash of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 18 0 0
+Affect -1 53 -1 1 2 0 0
+ExDe keen sash hawk magic provenance~ a Keen sash of the Hawk, item level 53.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of Halls beneath the Tide (run 219), 2026-12-29; serial 1798535111000.
+~
 End
 
 #END
