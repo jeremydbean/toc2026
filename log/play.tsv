@@ -54852,3 +54852,15 @@
 1798506241	cmd	Astarti	17	40097	dungeon.are	standing	78	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 16 (8/15 cleared), 222 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Pyrrha the Undying Flame.	-	+
 1798506241	cmd	Astarti	17	40099	dungeon.are	standing	78	0	-	east		A hall of fused stone pillars //   A channel of molten rock glows sullen red along one wall.  Every so often // the floor trembles, and dust sifts down.	-	+
 1798506243	cmd	Astarti	17	40099	dungeon.are	standing	78	0	-	kill	foe	Your slash injures the red bat. // Your slash wounds the red bat. // Your slash scratches the red bat.	-	-
+1798506246	cmd	Astarti	17	40099	dungeon.are	fighting	77	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
+1798506248	laid	-	0	0	-	1081	herb	51	a piece of kelp	608	ofcol.are	scatter
+1798506248	laid	-	0	0	-	1082	component	78	a vial of demons blood	16079	pirate.are	scatter
+1798506249	skill	Astarti	17	40099	dungeon.are	axe	72	73	success	(violence)
+1798506251	cmd	Astarti	17	40099	dungeon.are	fighting	75	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
+1798506252	got	Astarti	17	40099	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the red bat
+1798506252	coin	Astarti	17	40099	dungeon.are	+81600	loot	autoloot	corpse of the red bat	7451375
+1798506252	coin	Astarti	17	40099	dungeon.are	+1	loot	autoloot	corpse of the red bat	7451376
+1798506252	coin	Astarti	17	40099	dungeon.are	+30	loot	(violence)	corpse of the red bat	7451406
+1798506257	cmd	Astarti	17	40099	dungeon.are	standing	74	0	-	dungeon		Forge of the Ashen King, floor 4 of 4 at level 16 (9/15 cleared), 222 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Pyrrha the Undying Flame.	-	+
+1798506258	cmd	Astarti	17	40106	dungeon.are	standing	74	0	-	north		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798506259	cmd	Astarti	17	40106	dungeon.are	standing	74	0	-	kill	foe	Your slash hits a fire lizard. // Your slash scratches a fire lizard. // Your slash injures a fire lizard.	-	-
