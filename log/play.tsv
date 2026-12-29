@@ -48389,3 +48389,27 @@
 1798552679	cmd	Astarti	29	40010	dungeon.are	standing	93	0	-	north		A hall of icicles //   The floor is a sheet of black ice, treacherous underfoot.  Frozen // footprints, far too large, lead off into the dark.	-	+
 1798552681	cmd	Astarti	29	40010	dungeon.are	standing	93	0	-	kill	foe	The white dragon parries your attack. // Your stab mauls the white dragon. // Your stab grazes the white dragon.	-	-
 1798552683	cmd	Astarti	29	40010	dungeon.are	fighting	93	0	fight	trip		You trip the white dragon and the white dragon goes down! // Your trip scratches the white dragon.	-	-
+1798552689	cmd	Astarti	29	40010	dungeon.are	fighting	94	0	fight	dirt		The white dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the white dragon.	-	-
+1798552695	cmd	Astarti	29	40010	dungeon.are	fighting	94	0	fight	trip		You trip the white dragon and the white dragon goes down! // Your trip scratches the white dragon.	-	-
+1798552698	coin	Astarti	29	40010	dungeon.are	+1	loot	autoloot	corpse of the white dragon	1196946484
+1798552698	coin	Astarti	29	40010	dungeon.are	+52	loot	(violence)	corpse of the white dragon	1196946536
+1798552701	cmd	Astarti	29	40010	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798552701	cmd	Astarti	29	40010	dungeon.are	standing	94	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 29 (9/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 938 experience, 0 quest points.	-	+
+1798552701	cmd	Astarti	29	40011	dungeon.are	standing	94	0	-	north		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798552701	cmd	Astarti	29	40011	dungeon.are	standing	94	0	-	north		Alas, you cannot go that way.	-	-
+1798552702	cmd	Astarti	29	40011	dungeon.are	standing	94	0	-	backstab	foe	Your backstab maims the giant! // Your backstab ^^^ DESTROYS ^^^ the giant! // Your backstab hits the giant.	-	-
+1798552708	cmd	Astarti	29	40011	dungeon.are	fighting	94	0	fight	trip		You trip the giant and the giant goes down! // Your trip scratches the giant.	-	-
+1798552713	got	Astarti	29	40011	dungeon.are	39820	a Sturdy dagger	weapon	29	296032	autoloot	corpse of the giant
+1798552713	coin	Astarti	29	40011	dungeon.are	+1	loot	autoloot	corpse of the giant	1196946537
+1798552713	coin	Astarti	29	40011	dungeon.are	+54	loot	(violence)	corpse of the giant	1196946591
+1798552714	cmd	Astarti	29	40011	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798552714	cmd	Astarti	29	40011	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1798552714	cmd	Astarti	29	40011	dungeon.are	standing	92	0	-	dungeon		Rimevault of Mahn-Tor, floor 1 of 4 at level 29 (10/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1038 experience, 0 quest points.	-	+
+1798552715	cmd	Astarti	29	40012	dungeon.are	standing	92	0	-	west		A frozen stair going down //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.  Steps cut into the	-	+
+1798552715	cmd	Astarti	29	40012	dungeon.are	standing	92	0	-	west		Alas, you cannot go that way.	-	-
+1798552716	cmd	Astarti	29	40012	dungeon.are	standing	92	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Faelan the Faithful! // Your backstab mauls Faelan the Faithful. // Your backstab ^^^ DESTROYS ^^^ Faelan the Faithful!	-	-
+1798552722	cmd	Astarti	29	40012	dungeon.are	fighting	89	0	fight	trip		Your trip misses Faelan the Faithful.	-	-
+1798552726	cmd	Astarti	29	40012	dungeon.are	fighting	89	0	fight	dirt		Faelan the Faithful is blinded by the dirt in its eyes! // Your kicked dirt scratches Faelan the Faithful.	-	-
+1798552731	cmd	Astarti	29	40012	dungeon.are	fighting	89	0	fight	trip		You trip Faelan the Faithful and Faelan the Faithful goes down! // Your trip scratches Faelan the Faithful.	-	-
+1798552737	cmd	Astarti	29	40012	dungeon.are	fighting	89	0	fight	trip		You trip Faelan the Faithful and Faelan the Faithful goes down! // Your trip scratches Faelan the Faithful.	-	-
+1798552743	cmd	Astarti	29	40012	dungeon.are	fighting	87	0	fight	trip		You trip Faelan the Faithful and Faelan the Faithful goes down! // Your trip scratches Faelan the Faithful.	-	-
