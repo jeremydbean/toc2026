@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798503696
+LogO 1798503739
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 3152
+Plyd 3195
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 99 11
-MeleeRatio 1147 99
+SkillDamage 15 101 11
+MeleeRatio 1158 101
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 130 130 0 20816 33 20816 2 0 0 20816 2974 2 3 4 3 4 1 1 9 3 1 2 150 124 -
+DRenown 130 130 0 20816 33 20816 2 0 0 20816 2974 2 3 4 3 4 1 1 9 3 1 2 150 126 -
 DMastery ember 1
 DMastery void 1
-HMV  116 168 306 358 158 160
+HMV  109 168 307 358 160 160
 NewGold 63
 NewPlat 1
-NewCopp 365
-NewSilv 9587
+NewCopp 397
+NewSilv 10709
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 125
+AchKills 127
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798503696
+LastOut  1798503739
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -102,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1195
-Exp  26555
+Exp  26755
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 158 358 160
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -178,8 +178,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  20  55   3   2    2097152          0
-AffD 'sanctuary'  20  55   0   0        128          0
+AffD 'haste'  19  54   3   2    2097152          0
+AffD 'sanctuary'  20  54   0   0        128          0
 End
 
 #O
@@ -189,7 +189,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 147 0 0
+Val  0 0 146 0 0
 End
 
 #O
@@ -1042,6 +1042,21 @@ ExDe moth-eaten hauberk junk provenance~ a Moth-eaten hauberk, item level 11.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 1 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503664000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  11
+Cost 28072
+Cond 100
+Repd 0
+Val  11 35 -1 -1 1
+Spell 1 'cure light'
 End
 
 #O
