@@ -39247,3 +39247,21 @@
 1798532734	skill	Astarti	52	40011	dungeon.are	dirt kicking	96	99	mistake	dirt
 1798532734	cmd	Astarti	52	40011	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses a giant crab. // You learn from your mistakes, and your dirt kicking skill improves.	-	-
 1798532740	cmd	Astarti	52	40011	dungeon.are	fighting	94	0	fight	kick		Your kick hits a giant crab.	-	-
+1798532741	skill	Astarti	52	40011	dungeon.are	dodge	87	88	success	(violence)
+1798532741	coin	Astarti	52	40011	dungeon.are	+1	loot	autoloot	corpse of a giant crab	553018712
+1798532741	coin	Astarti	52	40011	dungeon.are	+100	loot	(violence)	corpse of a giant crab	553018812
+1798532743	cmd	Astarti	52	40011	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1798532743	cmd	Astarti	52	40011	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (9/24 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 940 experience, 0 quest points.	-	+
+1798532744	cmd	Astarti	52	40012	dungeon.are	standing	94	0	-	south		A pool-filled chamber //   The water here is very still and very black.  Somewhere the tide booms // against stone, far off and deep.	-	+
+1798532744	cmd	Astarti	52	40012	dungeon.are	standing	94	0	-	kill	foe	A hopoacinth dodges your attack. // A hopoacinth parries your attack. // Your slash *** DEVASTATES *** a hopoacinth!	-	-
+1798532747	cmd	Astarti	52	40012	dungeon.are	fighting	94	0	fight	kick		Your kick devastates a hopoacinth!	-	-
+1798532749	cmd	Astarti	52	40012	dungeon.are	fighting	94	0	fight	kick		Your kick DISEMBOWELS a hopoacinth!	-	-
+1798532750	got	Astarti	52	40012	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of a hopoacinth
+1798532750	coin	Astarti	52	40012	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	553018813
+1798532750	coin	Astarti	52	40012	dungeon.are	+96	loot	(violence)	corpse of a hopoacinth	553018909
+1798532752	cmd	Astarti	52	40012	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (10/24 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1040 experience, 0 quest points.	-	+
+1798532753	cmd	Astarti	52	40013	dungeon.are	standing	94	0	-	south		A tidal cistern //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.	-	+
+1798532753	cmd	Astarti	52	40014	dungeon.are	standing	94	0	-	south		A dripping grotto //   The walls are crusted with barnacles and pale coral.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798532754	cmd	Astarti	52	40014	dungeon.are	standing	94	0	-	kill	foe	A giant crab parries your attack. // Your slash ^^^ DESTROYS ^^^ a giant crab! // Your slash misses a giant crab.	-	+
+1798532757	cmd	Astarti	52	40014	dungeon.are	fighting	94	0	fight	dirt		A giant crab is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant crab.	-	-
+1798532763	cmd	Astarti	52	40014	dungeon.are	fighting	94	0	fight	kick		Your kick hits a giant crab.	-	-
