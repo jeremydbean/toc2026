@@ -52875,3 +52875,27 @@
 1798502523	cmd	Astarti	9	40076	dungeon.are	fighting	65	0	fight	bash		You SLAM into the shadow, and send it flying! // Your bash scratches the shadow.	-	-
 1798502523	coin	Astarti	9	40076	dungeon.are	+2	loot	autoloot	corpse of the shadow	3515014
 1798502523	coin	Astarti	9	40076	dungeon.are	+14	loot	(violence)	corpse of the shadow	3515028
+1798502529	cmd	Astarti	9	40076	dungeon.are	standing	63	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (2/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3858 experience, 300 quest points.	-	+
+1798502529	cmd	Astarti	9	40076	dungeon.are	standing	63	0	-	unlock	south	*Click*	-	-
+1798502529	cmd	Astarti	9	40076	dungeon.are	standing	63	0	-	open	south	Ok.	-	-
+1798502529	cmd	Astarti	9	40078	dungeon.are	standing	63	0	-	south		A sealed starvault //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.  An	-	+
+1798502530	cmd	Astarti	9	40078	dungeon.are	standing	63	0	-	south		Alas, you cannot go that way.	-	-
+1798502531	cmd	Astarti	9	40078	dungeon.are	standing	63	0	-	unlock	chest	*Click*	-	-
+1798502531	cmd	Astarti	9	40078	dungeon.are	standing	63	0	-	open	chest	Ok.	-	-
+1798502531	got	Astarti	9	40078	dungeon.are	39820	a Moth-eaten chain flail	weapon	9	918	get	an iron-bound chest
+1798502531	coin	Astarti	9	40078	dungeon.are	+2700	loot	get	an iron-bound chest	3517728
+1798502531	cmd	Astarti	9	40078	dungeon.are	standing	63	0	-	get	all chest	You get a Moth-eaten chain flail from an iron-bound chest. // Not an upgrade: -32% damage per round over a sub issue sword. // You get 27 silver coins from an iron-bound chest.	-	-
+1798502532	cmd	Astarti	9	40076	dungeon.are	standing	63	0	-	north		A chamber of silent bells //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798502533	cmd	Astarti	9	40068	dungeon.are	standing	63	0	-	west		A floating causeway of black stone //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798502535	cmd	Astarti	9	40070	dungeon.are	standing	63	0	-	north		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.  The stones here	-	+
+1798502536	cmd	Astarti	9	40070	dungeon.are	standing	61	0	-	kill	foe	Your slash scratches the master mindflayer. // Your slash scratches the master mindflayer. // Your slash scratches the master mindflayer.	-	-
+1798502539	cmd	Astarti	9	40070	dungeon.are	fighting	61	0	fight	bash		You SLAM into the master mindflayer, and send it flying! // Your bash scratches the master mindflayer.	-	-
+1798502543	laid	-	0	0	-	1036	herb	44	a sprig of aconite	4492	dresden_xmas.are	scatter
+1798502543	laid	-	0	0	-	1037	herb	48	an alfalfa sprout	4352	dresden_xmas.are	scatter
+1798502544	got	Astarti	9	40070	dungeon.are	39828	Plain sleeves	armor	9	918	autoloot	corpse of the master mindflayer
+1798502544	coin	Astarti	9	40070	dungeon.are	+2	loot	autoloot	corpse of the master mindflayer	3517730
+1798502544	coin	Astarti	9	40070	dungeon.are	+10	loot	(violence)	corpse of the master mindflayer	3517740
+1798502544	cmd	Astarti	9	40070	dungeon.are	standing	61	0	-	bash		But you aren't fighting anyone!	-	-
+1798502545	cmd	Astarti	9	40070	dungeon.are	standing	61	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (3/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3958 experience, 300 quest points.	-	+
+1798502545	cmd	Astarti	9	40075	dungeon.are	standing	61	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A hall of upside-down pillars	-	+
+1798502546	cmd	Astarti	9	40075	dungeon.are	standing	60	0	-	kill	foe	Your slash grazes A githyanki guardian. // A githyanki guardian dodges your attack. // Your slash grazes A githyanki guardian.	-	-
