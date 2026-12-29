@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798565013
+LogO 1798565062
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 45
+Levl 46
 Tru  70
-Plyd 64458
+Plyd 64507
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 324 559 45
-MeleeRatio 1339 559
+SkillDamage 800 563 45
+MeleeRatio 1263 563
 Scro 22
 Room 39800
 Dungeon 235 1798564515 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  782 886 1754 1754 495 495
+HMV  686 902 1754 1791 489 502
 NewGold 57
 NewPlat 1254
-NewCopp 664
+NewCopp 1006
 NewSilv 36
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1838
+AchKills 1842
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798565013
+LastOut  1798565062
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6870
-Exp  91246
+Exp  92061
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -214,8 +214,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 38
-Trai 6
+Prac 42
+Trai 7
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -231,7 +231,7 @@ Titl  the Master Thief~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 851 1750 495
+HMVP 867 1787 502
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -249,7 +249,7 @@ Sk 81 'dirt kicking'
 Sk 81 'dodge'
 Sk 75 'dual wield'
 Sk 1 'fatality'
-Sk 86 'parry'
+Sk 87 'parry'
 Sk 96 'trip'
 Sk 83 'second attack'
 Sk 1 'despair'
@@ -2698,6 +2698,21 @@ Cond 100
 Repd 0
 Val  45 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  45
+Cost 344385
+Cond 100
+Repd 0
+Val  45 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
