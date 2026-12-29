@@ -33689,3 +33689,41 @@
 1798520703	cmd	Astarti	43	40191	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
 1798520714	item	Astarti	43	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798520714	item	Astarti	43	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798520768	cmd	Astarti	43	40191	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798520769	cmd	Astarti	43	40209	dungeon.are	standing	99	0	-	north		A pool-filled chamber //   Shells crunch underfoot among the bones of drowned things.  Strands of // black weed hang from the ceiling, dripping.	-	+
+1798520770	cmd	Astarti	43	40209	dungeon.are	standing	99	0	-	kill	foe	Your slash *** DEVASTATES *** a lacedon! // A lacedon parries your attack. // A lacedon dodges your attack.	-	-
+1798520773	cmd	Astarti	43	40209	dungeon.are	fighting	99	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798520775	skill	Astarti	43	40209	dungeon.are	parry	88	89	success	(violence)
+1798520778	got	Astarti	43	40209	dungeon.are	39837	a strong healing draught	potion	43	329079	autoloot	corpse of a lacedon
+1798520778	coin	Astarti	43	40209	dungeon.are	+1	loot	autoloot	corpse of a lacedon	94164916
+1798520778	coin	Astarti	43	40209	dungeon.are	+82	loot	(violence)	corpse of a lacedon	94164998
+1798520782	cmd	Astarti	43	40209	dungeon.are	standing	95	0	-	dirt		But you aren't in combat!	-	-
+1798520782	cmd	Astarti	43	40209	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 43 (3/18 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1811 experience, 124 quest points.	-	+
+1798520782	cmd	Astarti	43	40191	dungeon.are	standing	95	0	-	south		A Healing Room //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.  This is a healing room.	-	+
+1798520782	cmd	Astarti	43	40191	dungeon.are	standing	95	0	-	south		The door is closed.	-	-
+1798520784	cmd	Astarti	43	40192	dungeon.are	standing	95	0	-	east		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798520785	cmd	Astarti	43	40211	dungeon.are	standing	95	0	-	north		A forgotten shrine //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.  A shrine of pale stone glows	-	+
+1798520786	cmd	Astarti	43	40211	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798520788	cmd	Astarti	43	40211	dungeon.are	standing	95	0	-	shove	foe south	A koalinth resists your efforts to move it.	-	-
+1798520792	refused	Astarti	43	40211	dungeon.are	fighting	95	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798520793	cmd	Astarti	43	40211	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798520798	cmd	Astarti	43	40211	dungeon.are	fighting	95	0	fight	kick		Your kick hits a koalinth.	-	-
+1798520799	got	Astarti	43	40211	dungeon.are	39837	a strong mana draught	potion	43	329079	autoloot	corpse of a koalinth
+1798520799	coin	Astarti	43	40211	dungeon.are	+1	loot	autoloot	corpse of a koalinth	94164999
+1798520799	coin	Astarti	43	40211	dungeon.are	+84	loot	(violence)	corpse of a koalinth	94165083
+1798520801	cmd	Astarti	43	40211	dungeon.are	fighting	95	0	fight	kick		Your kick injures a koalinth.	-	-
+1798520804	cmd	Astarti	43	40211	dungeon.are	fighting	95	0	fight	dungeon		Halls beneath the Tide, floor 2 of 4 at level 43 (4/18 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1927 experience, 124 quest points.	-	+
+1798520804	cmd	Astarti	43	40211	dungeon.are	fighting	95	0	fight	bash		You SLAM into a koalinth, and send it flying! // Your bash scratches a koalinth.	-	-
+1798520810	cmd	Astarti	43	40211	dungeon.are	fighting	95	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798520817	coin	Astarti	43	40211	dungeon.are	+1	loot	autoloot	corpse of a koalinth	94165084
+1798520817	coin	Astarti	43	40211	dungeon.are	+82	loot	(violence)	corpse of a koalinth	94165166
+1798520819	cmd	Astarti	43	40211	dungeon.are	standing	91	0	-	dirt		But you aren't in combat!	-	-
+1798520819	cmd	Astarti	43	40211	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798520819	cmd	Astarti	43	40211	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798520819	cmd	Astarti	43	40211	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798520820	cmd	Astarti	43	40211	dungeon.are	standing	91	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 43 (5/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2027 experience, 124 quest points.	-	+
+1798520820	cmd	Astarti	43	40192	dungeon.are	standing	91	0	-	south		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798520820	cmd	Astarti	43	40199	dungeon.are	standing	91	0	-	south		A barnacled stair landing //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798520821	cmd	Astarti	43	40192	dungeon.are	standing	91	0	-	north		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798520823	cmd	Astarti	43	40193	dungeon.are	standing	91	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1798520824	cmd	Astarti	43	40194	dungeon.are	standing	91	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  The air is damp // and heavy, and every sound echoes.	-	+
