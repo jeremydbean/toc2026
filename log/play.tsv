@@ -30983,3 +30983,39 @@
 1798514944	laid	-	0	0	-	2207	herb	38	a foxglove flower	2062	catacomb.are	scatter
 1798514944	laid	-	0	0	-	2208	component	88	a vial of green slime	5924	mid_ruin.are	scatter
 1798514945	cmd	Astarti	35	40101	dungeon.are	standing	85	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514946	cmd	Astarti	35	40101	dungeon.are	standing	85	0	-	shove	foe south	You shove The midshipman out of the room!	-	-
+1798514950	cmd	Astarti	35	40101	dungeon.are	fighting	77	0	fight	kill	foe	You do the best you can!	-	-
+1798514951	cmd	Astarti	35	40101	dungeon.are	fighting	77	0	fight	dirt		Your kicked dirt misses The midshipman.	-	-
+1798514957	cmd	Astarti	35	40101	dungeon.are	fighting	77	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798514960	cmd	Astarti	35	40101	dungeon.are	fighting	73	0	fight	kick		Your kick hits The midshipman.	-	-
+1798514963	cmd	Astarti	35	40101	dungeon.are	fighting	69	0	fight	kick		Your kick grazes The midshipman.	-	-
+1798514964	got	Astarti	35	40101	dungeon.are	39826	Grim sandals of the Hawk	armor	35	1071420	autoloot	corpse of The midshipman
+1798514964	got	Astarti	35	40101	dungeon.are	39837	a strong healing draught	potion	35	267855	autoloot	corpse of The midshipman
+1798514964	coin	Astarti	35	40101	dungeon.are	+1	loot	autoloot	corpse of The midshipman	48528389
+1798514964	coin	Astarti	35	40101	dungeon.are	+62	loot	(violence)	corpse of The midshipman	48528451
+1798514965	cmd	Astarti	35	40101	dungeon.are	standing	66	0	-	kick		You aren't fighting anyone.	-	-
+1798514966	cmd	Astarti	35	40101	dungeon.are	standing	66	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (8/21 cleared), 225 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric.	-	+
+1798514966	cmd	Astarti	35	40101	dungeon.are	standing	66	0	-	wear	'grim sandals hawk'	You stop using Mirestride sabatons. // You wear Grim sandals of the Hawk on your feet.	-	-
+1798514966	cmd	Astarti	35	40102	dungeon.are	standing	66	0	-	north		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798514967	cmd	Astarti	35	40102	dungeon.are	standing	66	0	-	kill	foe	A rogue noble parries your attack. // A rogue noble parries your attack. // Your slash *** DEVASTATES *** a rogue noble!	-	-
+1798514970	cmd	Astarti	35	40102	dungeon.are	fighting	66	0	fight	dirt		Your kicked dirt misses a rogue noble.	-	-
+1798514976	cmd	Astarti	35	40102	dungeon.are	fighting	62	0	fight	kick		Your kick mauls a rogue noble.	-	-
+1798514979	cmd	Astarti	35	40102	dungeon.are	fighting	62	0	fight	kick		Your kick misses a rogue noble.	-	-
+1798514981	cmd	Astarti	35	40102	dungeon.are	fighting	62	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1798514982	coin	Astarti	35	40102	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	48528452
+1798514982	coin	Astarti	35	40102	dungeon.are	+62	loot	(violence)	corpse of a rogue noble	48528514
+1798514984	cmd	Astarti	35	40102	dungeon.are	standing	58	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (9/21 cleared), 225 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric.	-	+
+1798514985	cmd	Astarti	35	40102	dungeon.are	standing	58	0	-	unlock	east	*Click*	-	-
+1798514985	cmd	Astarti	35	40102	dungeon.are	standing	58	0	-	open	east	Ok.	-	-
+1798514985	cmd	Astarti	35	40113	dungeon.are	standing	58	0	-	east		A locked strongroom //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.  An	-	+
+1798514986	cmd	Astarti	35	40113	dungeon.are	standing	58	0	-	unlock	chest	*Click*	-	-
+1798514987	cmd	Astarti	35	40113	dungeon.are	standing	58	0	-	open	chest	Ok.	-	-
+1798514987	got	Astarti	35	40113	dungeon.are	39827	Grim gauntlets	armor	35	1071420	get	an iron-bound chest
+1798514987	coin	Astarti	35	40113	dungeon.are	+1600000	loot	get	an iron-bound chest	50128514
+1798514987	cmd	Astarti	35	40113	dungeon.are	standing	58	0	-	get	all chest	You get Grim gauntlets from an iron-bound chest. // Upgrade: +3% damage per round over Warding gauntlets. // You get 160 gold coins from an iron-bound chest.	-	-
+1798514987	laid	-	0	0	-	2214	herb	48	an alfalfa sprout	11015	ancala.are	scatter
+1798514987	laid	-	0	0	-	2215	herb	47	a sprig of saffron	11030	ancala.are	scatter
+1798514987	cmd	Astarti	35	40113	dungeon.are	standing	61	0	-	wear	'grim gauntlets'	You stop using Warding gauntlets. // You wear Grim gauntlets on your hands.	-	-
+1798514988	cmd	Astarti	35	40102	dungeon.are	standing	61	0	-	west		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798514990	cmd	Astarti	35	40103	dungeon.are	standing	61	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514991	cmd	Astarti	35	40103	dungeon.are	standing	51	0	-	kill	foe	Your slash MANGLES the gangster! // The gangster parries your attack. // The gangster dodges your attack.	-	+
