@@ -42094,3 +42094,17 @@
 1798539120	cmd	Astarti	53	40195	dungeon.are	fighting	58	0	fight	kill	foe	You do the best you can!	-	-
 1798539121	cmd	Astarti	53	40195	dungeon.are	fighting	58	0	fight	kick		Your kick mauls the lost soul.	-	-
 1798539123	cmd	Astarti	53	40195	dungeon.are	fighting	58	0	fight	kick		Your kick maims the lost soul!	-	-
+1798539126	cmd	Astarti	53	40195	dungeon.are	fighting	58	0	fight	kick		Your kick injures the lost soul.	-	-
+1798539129	cmd	Astarti	53	40195	dungeon.are	fighting	55	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798539133	coin	Astarti	53	40195	dungeon.are	+1	loot	autoloot	corpse of the lost soul	787247161
+1798539133	coin	Astarti	53	40195	dungeon.are	+102	loot	(violence)	corpse of the lost soul	787247263
+1798539135	cmd	Astarti	53	40195	dungeon.are	standing	53	0	-	kick		You aren't fighting anyone.	-	-
+1798539135	cmd	Astarti	53	40195	dungeon.are	standing	53	0	-	dungeon		The Starless Reach, floor 2 of 4 at level 53 (2/23 cleared), 236 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798539135	got	Astarti	53	40195	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798539135	cmd	Astarti	53	40195	dungeon.are	standing	53	0	-	get	key	You get a tarnished vault key.	-	-
+1798539135	cmd	Astarti	53	40195	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798539137	cmd	Astarti	53	40199	dungeon.are	standing	96	0	-	east		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798539138	cmd	Astarti	53	40204	dungeon.are	standing	96	0	-	north		A cavern lit by dead stars //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798539140	cmd	Astarti	53	40208	dungeon.are	standing	86	0	-	north		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798539141	cmd	Astarti	53	40208	dungeon.are	standing	86	0	-	kill	foe	The lost soul dodges your attack. // Your slash ^^^ DESTROYS ^^^ the lost soul! // Your slash MASSACRES the lost soul!	-	-
+1798539144	cmd	Astarti	53	40208	dungeon.are	fighting	86	0	fight	kick		Your kick scratches the lost soul.	-	-
