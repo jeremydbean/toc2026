@@ -37338,3 +37338,20 @@
 1798528739	cmd	Astarti	51	40075	dungeon.are	standing	100	0	-	east		A chamber of fallen rock //   The ceiling drops so low here that you must stoop.  Stalactites hang from // the ceiling like teeth, dripping slowly.	-	+
 1798528740	cmd	Astarti	51	40076	dungeon.are	standing	100	0	-	east		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.  A faint draught stirs	-	+
 1798528742	cmd	Astarti	51	40076	dungeon.are	standing	100	0	-	shove	foe west	You shove a champion nasty, old troll out of the room!	-	-
+1798528746	cmd	Astarti	51	40076	dungeon.are	standing	100	0	-	kill	foe	The nasty, old troll dodges your attack. // Your slash ^^^ DESTROYS ^^^ The nasty, old troll! // Your slash MANGLES The nasty, old troll!	-	-
+1798528749	cmd	Astarti	51	40076	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798528752	cmd	Astarti	51	40076	dungeon.are	fighting	100	0	fight	dirt		The nasty, old troll is blinded by the dirt in its eyes! // Your kicked dirt scratches The nasty, old troll.	-	-
+1798528757	cmd	Astarti	51	40076	dungeon.are	fighting	100	0	fight	kick		Your kick mauls The nasty, old troll.	-	-
+1798528760	cmd	Astarti	51	40076	dungeon.are	fighting	100	0	fight	kick		Your kick injures The nasty, old troll.	-	-
+1798528760	coin	Astarti	51	40076	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	363513177
+1798528760	coin	Astarti	51	40076	dungeon.are	+96	loot	(violence)	corpse of The nasty, old troll	363513273
+1798528763	cmd	Astarti	51	40076	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798528763	cmd	Astarti	51	40076	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (14/18 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6269 experience, 38 quest points.	-	+
+1798528763	cmd	Astarti	51	40077	dungeon.are	standing	100	0	-	east		A cavern of broken columns //   Veins of pale quartz catch what little light there is.  The floor is // slick with mud and the droppings of bats.	-	+
+1798528764	cmd	Astarti	51	40077	dungeon.are	standing	100	0	-	east		A Giant lunges into your path before you can get away! // You dodge a Giant's attack.	-	-
+1798528765	cmd	Astarti	51	40077	dungeon.are	fighting	100	0	fight	kick		Your kick devastates a Giant!	-	-
+1798528768	cmd	Astarti	51	40077	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798528774	cmd	Astarti	51	40077	dungeon.are	fighting	97	0	fight	kick		Your kick mauls a Giant.	-	-
+1798528775	got	Astarti	51	40077	dungeon.are	39829	a Battleworn tower shield	armor	51	13790502	autoloot	corpse of a Giant
+1798528775	coin	Astarti	51	40077	dungeon.are	+1	loot	autoloot	corpse of a Giant	363513274
+1798528775	coin	Astarti	51	40077	dungeon.are	+98	loot	(violence)	corpse of a Giant	363513372
