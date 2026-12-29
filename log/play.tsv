@@ -44614,3 +44614,20 @@
 1798545009	cmd	Astarti	12	40076	dungeon.are	standing	69	0	-	look		You can't see a thing!	-	-
 1798545026	cmd	Astarti	12	40077	dungeon.are	standing	71	0	-	south		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
 1798545027	cmd	Astarti	12	40077	dungeon.are	standing	71	0	-	backstab	foe	Your backstab misses a giant snail.	-	-
+1798545033	cmd	Astarti	12	40077	dungeon.are	fighting	69	0	fight	trip		Your trip misses a giant snail.	-	-
+1798545037	cmd	Astarti	12	40077	dungeon.are	fighting	69	0	fight	dirt		A giant snail is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant snail.	-	-
+1798545038	coin	Astarti	12	40077	dungeon.are	+1	loot	autoloot	corpse of a giant snail	1173332490
+1798545038	coin	Astarti	12	40077	dungeon.are	+22	loot	(violence)	corpse of a giant snail	1173332512
+1798545043	cmd	Astarti	12	40077	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798545043	cmd	Astarti	12	40077	dungeon.are	standing	69	0	-	dungeon		The Gloamcap Hollows, floor 3 of 4 at level 11 (14/20 cleared), 218 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3334 experience, 109 quest points.	-	+
+1798545043	spotted	Astarti	12	40076	dungeon.are	4803	coin	2	a copper coin	370	1	world	arrive
+1798545043	spotted	Astarti	12	40076	dungeon.are	4801	coin	2	a copper coin	414	1	world	arrive
+1798545043	cmd	Astarti	12	40076	dungeon.are	standing	69	0	-	north		A cave of glowing caps //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798545044	picked	Astarti	12	40076	dungeon.are	4803	coin	2	a copper coin	371	1	1	world	get
+1798545044	coin	Astarti	12	40076	dungeon.are	+1	loot	get	the floor	1173332513
+1798545044	got	Astarti	12	40076	dungeon.are	39827	Cracked gauntlets	armor	11	56144	get	the floor
+1798545044	picked	Astarti	12	40076	dungeon.are	4801	coin	2	a copper coin	415	1	1	world	get
+1798545044	coin	Astarti	12	40076	dungeon.are	+1	loot	get	the floor	1173332514
+1798545044	got	Astarti	12	40076	dungeon.are	39837	a pale healing draught	potion	12	30624	get	the floor
+1798545044	cmd	Astarti	12	40076	dungeon.are	standing	69	0	-	get	all	You get a copper coin. // You get Cracked gauntlets. // About the same as Plain gauntlets.	-	+
+1798545045	cmd	Astarti	12	40077	dungeon.are	standing	69	0	-	south		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
