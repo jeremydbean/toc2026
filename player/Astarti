@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798527896
+LogO 1798527963
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 27341
+Plyd 27408
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 94 732 51
-MeleeRatio 1698 732
+SkillDamage 90 734 51
+MeleeRatio 1656 734
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 16 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  709 811 1361 1405 189 400
+HMV  524 811 1364 1405 210 400
 NewGold 11080
 NewPlat 159
-NewCopp 3296
+NewCopp 3500
 NewSilv 92
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 819
+AchKills 821
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798527896
+LastOut  1798527963
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 809
-Exp  118864
+Exp  119098
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  51   4 100  17         64          0
-AffD 'berserk'  50   4  10  19         64          0
-AffD 'berserk'  51   4  10  18         64          0
-AffD 'haste'  49  51   3   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'berserk'  51   3 100  17         64          0
+AffD 'berserk'  50   3  10  19         64          0
+AffD 'berserk'  50   3  10  18         64          0
+AffD 'haste'  49  50   3   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -2790,6 +2790,24 @@ Affect -1 51 -1 3 18 0 0
 ExDe keen leggings magic provenance~ Keen leggings, item level 51.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798527391000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine amulet common~
+ShD  a Fine amulet~
+Desc A Fine amulet lies here.~
+Wear -1
+Lev  51
+Cost 13790502
+Cond 100
+Repd 0
+Val  12 12 12 12 0
+ExDe fine amulet common provenance~ a Fine amulet, item level 51.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798527904000.
 ~
 End
 
