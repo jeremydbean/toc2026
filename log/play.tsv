@@ -55602,3 +55602,45 @@
 1798573539	cmd	Astarti	52	40224	dungeon.are	standing	53	0	-	fill	skin spring	Your container is full.	-	-
 1798573540	cmd	Astarti	52	40224	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
 1798573740	cmd	Astarti	52	40224	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798573741	cmd	Astarti	52	40225	dungeon.are	standing	100	0	-	north		A cavern of ash //   The walls are streaked with soot in the shape of reaching hands.  The // stink of sulphur hangs heavy here.	-	+
+1798573742	cmd	Astarti	52	40225	dungeon.are	standing	90	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a hellhound! // Your backstab <<< ERADICATES >>> a hellhound! // Your backstab >>> ANNIHILATES <<< a hellhound!	-	-
+1798573747	coin	Astarti	52	40225	dungeon.are	+1	loot	autoloot	corpse of a hellhound	1328153489
+1798573747	coin	Astarti	52	40225	dungeon.are	+98	loot	(violence)	corpse of a hellhound	1328153587
+1798573748	cmd	Astarti	52	40225	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798573748	cmd	Astarti	52	40225	dungeon.are	standing	87	0	-	dirt		But you aren't in combat!	-	-
+1798573748	cmd	Astarti	52	40225	dungeon.are	standing	87	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (4/22 cleared), 218 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573749	cmd	Astarti	52	40226	dungeon.are	standing	87	0	-	east		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  The air // shimmers with heat, and every breath burns.	-	+
+1798573749	cmd	Astarti	52	40226	dungeon.are	standing	87	0	-	kill	foe	The Great Red Dragon dodges your attack. // Your stab *** DEVASTATES *** the Great Red Dragon! // The Great Red Dragon dodges your attack.	-	-
+1798573752	cmd	Astarti	52	40226	dungeon.are	fighting	87	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798573757	cmd	Astarti	52	40226	dungeon.are	fighting	87	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798573763	cmd	Astarti	52	40226	dungeon.are	fighting	87	0	fight	dirt		The Great Red Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great Red Dragon.	-	-
+1798573765	got	Astarti	52	40226	dungeon.are	39833	Gloomcoil, a band	armor	52	56243616	autoloot	corpse of the Great Red Dragon
+1798573765	coin	Astarti	52	40226	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	1328153588
+1798573765	coin	Astarti	52	40226	dungeon.are	+96	loot	(violence)	corpse of the Great Red Dragon	1328153684
+1798573769	cmd	Astarti	52	40226	dungeon.are	standing	84	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (5/22 cleared), 218 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573769	cmd	Astarti	52	40227	dungeon.are	standing	84	0	-	east		A ruined forge //   A broken anvil lies half sunk in hardened slag.  Red light pulses dimly // through cracks in the rock.	-	+
+1798573770	cmd	Astarti	52	40227	dungeon.are	standing	84	0	-	kill	foe	Your stab misses the Great Red Dragon. // Your stab ^^^ DESTROYS ^^^ the Great Red Dragon! // The Great Red Dragon parries your attack.	-	+
+1798573772	cmd	Astarti	52	40227	dungeon.are	fighting	82	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798573778	cmd	Astarti	52	40227	dungeon.are	fighting	82	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798573783	skill	Astarti	52	40227	dungeon.are	second attack	87	88	success	(violence)
+1798573784	cmd	Astarti	52	40227	dungeon.are	fighting	82	0	fight	dirt		The Great Red Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great Red Dragon.	-	-
+1798573789	got	Astarti	52	40227	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of the Great Red Dragon
+1798573789	coin	Astarti	52	40227	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	1328153685
+1798573789	coin	Astarti	52	40227	dungeon.are	+104	loot	(violence)	corpse of the Great Red Dragon	1328153789
+1798573790	cmd	Astarti	52	40227	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798573790	cmd	Astarti	52	40227	dungeon.are	standing	79	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (6/22 cleared), 217 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573791	cmd	Astarti	52	40228	dungeon.are	standing	79	0	-	east		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  The // air shimmers with heat, and every breath burns.	-	+
+1798573792	cmd	Astarti	52	40228	dungeon.are	standing	79	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the hellhound! // Your backstab >>> ANNIHILATES <<< the hellhound! // Your backstab >>> ANNIHILATES <<< the hellhound!	-	-
+1798573792	coin	Astarti	52	40228	dungeon.are	+1	loot	autoloot	corpse of the hellhound	1328153790
+1798573792	coin	Astarti	52	40228	dungeon.are	+98	loot	(violence)	corpse of the hellhound	1328153888
+1798573798	cmd	Astarti	52	40228	dungeon.are	standing	79	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (7/22 cleared), 217 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573798	cmd	Astarti	52	40229	dungeon.are	standing	79	0	-	east		A furnace-hot vault //   Every so often the floor trembles, and dust sifts down.  Embers drift // past on a hot wind from somewhere deeper.	-	+
+1798573798	cmd	Astarti	52	40229	dungeon.are	standing	79	0	-	shove	foe west	A champion Lava Horror resists your efforts to move it.	-	-
+1798573802	coin	Astarti	52	40229	dungeon.are	+1	loot	autoloot	corpse of a champion Lava Horror	1328153889
+1798573802	coin	Astarti	52	40229	dungeon.are	+100	loot	(aggr)	corpse of a champion Lava Horror	1328153989
+1798573802	coin	Astarti	52	40229	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	1328153990
+1798573802	coin	Astarti	52	40229	dungeon.are	+98	loot	(aggr)	corpse of A Scorched Giant	1328154088
+1798573803	cmd	Astarti	52	40229	dungeon.are	standing	80	0	-	shove	foe west	They aren't here.	-	-
+1798573804	cmd	Astarti	52	40229	dungeon.are	standing	80	0	-	backstab	foe	They aren't here.	-	-
+1798573804	cmd	Astarti	52	40230	dungeon.are	standing	80	0	-	east		A cooling lava tube //   The air shimmers with heat, and every breath burns.  A channel of molten // rock glows sullen red along one wall.	-	+
+1798573805	cmd	Astarti	52	40230	dungeon.are	standing	80	0	-	kill	foe	The hellhound parries your attack. // The hellhound parries your attack. // Your stab ^^^ DESTROYS ^^^ the hellhound!	-	+
