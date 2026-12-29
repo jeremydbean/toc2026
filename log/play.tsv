@@ -30845,3 +30845,24 @@
 1798514728	cmd	Astarti	34	40068	dungeon.are	standing	81	0	-	north		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1798514728	cmd	Astarti	34	40068	dungeon.are	standing	81	0	-	kill	foe	Your slash maims a rogue noble! // A rogue noble dodges your attack. // Your slash ^^^ DESTROYS ^^^ a rogue noble!	-	+
 1798514731	cmd	Astarti	34	40068	dungeon.are	fighting	81	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798514734	cmd	Astarti	34	40068	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1798514736	coin	Astarti	34	40068	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	48527719
+1798514736	coin	Astarti	34	40068	dungeon.are	+62	loot	(violence)	corpse of a rogue noble	48527781
+1798514737	cmd	Astarti	34	40068	dungeon.are	standing	95	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 34 (5/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3507 experience, 238 quest points.	-	+
+1798514737	cmd	Astarti	34	40067	dungeon.are	standing	95	0	-	west		A drinking den //   The smell of stale ale and old sweat hangs heavy in the air.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514738	cmd	Astarti	34	40077	dungeon.are	standing	95	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1798514740	cmd	Astarti	34	40077	dungeon.are	standing	95	0	-	kill	foe	The midshipman parries your attack. // The midshipman parries your attack. // The midshipman parries your attack.	-	-
+1798514742	cmd	Astarti	34	40077	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses The midshipman.	-	-
+1798514748	skill	Astarti	34	40077	dungeon.are	kick	82	83	success	kick
+1798514748	cmd	Astarti	34	40077	dungeon.are	fighting	88	0	fight	kick		Your kick grazes The midshipman. // You have become better at kick!	-	-
+1798514751	cmd	Astarti	34	40077	dungeon.are	fighting	88	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798514754	cmd	Astarti	34	40077	dungeon.are	fighting	84	0	fight	kick		Your kick misses The midshipman.	-	-
+1798514754	got	Astarti	34	40077	dungeon.are	39828	Frayed sleeves	armor	34	520404	autoloot	corpse of The midshipman
+1798514754	coin	Astarti	34	40077	dungeon.are	+1	loot	autoloot	corpse of The midshipman	48527782
+1798514754	coin	Astarti	34	40077	dungeon.are	+62	loot	(violence)	corpse of The midshipman	48527844
+1798514756	cmd	Astarti	34	40077	dungeon.are	standing	80	0	-	kick		You aren't fighting anyone.	-	-
+1798514757	cmd	Astarti	34	40077	dungeon.are	standing	80	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 34 (6/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3607 experience, 238 quest points.	-	+
+1798514757	cmd	Astarti	34	40080	dungeon.are	standing	80	0	-	east		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798514757	cmd	Astarti	34	40082	dungeon.are	standing	80	0	-	east		A smugglers' stair going down //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.  A narrow	-	+
+1798514758	cmd	Astarti	34	40082	dungeon.are	standing	80	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ Leofric the Cold! // Your slash devastates Leofric the Cold! // Your slash ^^^ DESTROYS ^^^ Leofric the Cold!	-	-
+1798514761	cmd	Astarti	34	40082	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses Leofric the Cold.	-	-
