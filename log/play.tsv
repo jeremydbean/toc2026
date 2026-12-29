@@ -59185,3 +59185,57 @@
 1798584108	cmd	Astarti	54	40190	dungeon.are	standing	56	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798584110	cmd	Astarti	54	40201	dungeon.are	standing	56	0	-	east		A Healing Room //   A low wind moans through the passages, bitterly cold.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  This is a	-	+
 1798584111	cmd	Astarti	54	40201	dungeon.are	standing	56	0	-	fill	skin spring	Your container is full.	-	-
+1798584112	cmd	Astarti	54	40202	dungeon.are	standing	56	0	-	north		A drift-choked corridor //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1798584114	cmd	Astarti	54	40202	dungeon.are	standing	56	0	-	unlock	east	*Click*	-	-
+1798584114	cmd	Astarti	54	40202	dungeon.are	standing	56	0	-	open	east	Ok.	-	-
+1798584114	cmd	Astarti	54	40211	dungeon.are	standing	56	0	-	east		A sealed ice vault //   Frozen footprints, far too large, lead off into the dark.  Frost feathers // every surface in delicate white ferns.  An iron-bound chest sits frozen	-	+
+1798584115	cmd	Astarti	54	40211	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798584116	cmd	Astarti	54	40211	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1798584116	got	Astarti	54	40211	dungeon.are	39915	a perfect emerald	treasure	30	2755080	get	an iron-bound chest
+1798584116	got	Astarti	54	40211	dungeon.are	39832	a Sound armband	armor	54	14601708	get	an iron-bound chest
+1798584116	coin	Astarti	54	40211	dungeon.are	+43800000	loot	get	an iron-bound chest	2467453923
+1798584116	cmd	Astarti	54	40211	dungeon.are	standing	56	0	-	get	all chest	You get a perfect emerald from an iron-bound chest. // You get a Sound armband from an iron-bound chest. // About the same as Wrathcuff, an armband.	-	+
+1798584117	cmd	Astarti	54	40202	dungeon.are	standing	56	0	-	west		A drift-choked corridor //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1798584118	cmd	Astarti	54	40207	dungeon.are	standing	56	0	-	north		A frost-rimed landing //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1798584120	cmd	Astarti	54	40207	dungeon.are	standing	56	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Blizzard Demon! // Your backstab does UNSPEAKABLE things to A Blizzard Demon! // Your backstab does UNSPEAKABLE things to A Blizzard Demon!	-	-
+1798584120	got	Astarti	54	40207	dungeon.are	39832	a Keen cuff of the Oak	armor	54	29203416	autoloot	corpse of A Blizzard Demon
+1798584120	coin	Astarti	54	40207	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	2467453924
+1798584120	coin	Astarti	54	40207	dungeon.are	+104	loot	(violence)	corpse of A Blizzard Demon	2467454028
+1798584126	cmd	Astarti	54	40207	dungeon.are	standing	54	0	-	wear	'keen cuff oak'	You stop using Wrathcuff, an armband. // You wear a Keen cuff of the Oak around your left wrist.	-	-
+1798584126	cmd	Astarti	54	40207	dungeon.are	standing	53	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798584126	cmd	Astarti	54	40202	dungeon.are	standing	92	0	-	south		A drift-choked corridor //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.	-	+
+1798584130	cmd	Astarti	54	40201	dungeon.are	standing	92	0	-	south		A Healing Room //   A low wind moans through the passages, bitterly cold.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.  This is a	-	+
+1798584131	cmd	Astarti	54	40192	dungeon.are	standing	92	0	-	south		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  A low wind moans // through the passages, bitterly cold.	-	+
+1798584133	cmd	Astarti	54	40192	dungeon.are	standing	92	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Giant! // Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1798584135	got	Astarti	54	40192	dungeon.are	39832	a Superior armband	armor	54	29203416	autoloot	corpse of a Giant
+1798584135	coin	Astarti	54	40192	dungeon.are	+1	loot	autoloot	corpse of a Giant	2467454029
+1798584135	coin	Astarti	54	40192	dungeon.are	+106	loot	(violence)	corpse of a Giant	2467454135
+1798584138	cmd	Astarti	54	40192	dungeon.are	standing	89	0	-	trip		But you aren't fighting anyone!	-	-
+1798584139	cmd	Astarti	54	40192	dungeon.are	standing	89	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 54 (2/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2287 experience, 8 quest points.	-	+
+1798584139	cmd	Astarti	54	40198	dungeon.are	standing	89	0	-	east		A cracked ice corridor //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.  The ice underfoot is cracked and	-	+
+1798584139	cmd	Astarti	54	40198	dungeon.are	standing	89	0	-	east		Alas, you cannot go that way.	-	-
+1798584140	cmd	Astarti	54	40200	dungeon.are	standing	89	0	-	south		You choke and gag on noxious fumes that fill the air. // A hall of icicles //   Snow has drifted in through cracks above and lies knee deep.  Icicles as	-	+
+1798584142	cmd	Astarti	54	40200	dungeon.are	standing	89	0	-	kill	foe	A Giant parries your attack. // A Giant parries your attack. // A Giant parries your attack.	-	-
+1798584145	cmd	Astarti	54	40200	dungeon.are	fighting	89	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798584150	cmd	Astarti	54	40200	dungeon.are	fighting	89	0	fight	dirt		A Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Giant.	-	-
+1798584153	coin	Astarti	54	40200	dungeon.are	+1	loot	autoloot	corpse of a Giant	2467454136
+1798584153	coin	Astarti	54	40200	dungeon.are	+104	loot	(violence)	corpse of a Giant	2467454240
+1798584156	cmd	Astarti	54	40200	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1798584156	cmd	Astarti	54	40200	dungeon.are	standing	88	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 54 (3/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2437 experience, 8 quest points.	-	+
+1798584157	cmd	Astarti	54	40203	dungeon.are	standing	88	0	-	east		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1798584157	cmd	Astarti	54	40203	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1798584158	cmd	Astarti	54	40203	dungeon.are	standing	88	0	-	shove	foe west	You shove Brannoch the Bonecutter out of the room!	-	-
+1798584162	cmd	Astarti	54	40203	dungeon.are	fighting	86	0	fight	kill	foe	You do the best you can!	-	-
+1798584163	cmd	Astarti	54	40203	dungeon.are	fighting	86	0	fight	trip		You trip A Blizzard Demon and A Blizzard Demon goes down! // Your trip grazes A Blizzard Demon.	-	-
+1798584168	cmd	Astarti	54	40203	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses A Blizzard Demon.	-	-
+1798584174	got	Astarti	54	40203	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Blizzard Demon
+1798584174	coin	Astarti	54	40203	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	2467454241
+1798584174	coin	Astarti	54	40203	dungeon.are	+106	loot	(violence)	corpse of A Blizzard Demon	2467454347
+1798584174	cmd	Astarti	54	40203	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
+1798584174	cmd	Astarti	54	40203	dungeon.are	standing	84	0	-	dungeon		The Hoarfrost Cellars, floor 2 of 4 at level 54 (4/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2608 experience, 8 quest points.	-	+
+1798584175	cmd	Astarti	54	40213	dungeon.are	standing	84	0	-	north		A frozen gallery //   Somewhere ice cracks with a sound like a breaking bone.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798584177	cmd	Astarti	54	40213	dungeon.are	standing	84	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Whitish Troll! // Your backstab does UNSPEAKABLE things to a Whitish Troll! // Your backstab does UNSPEAKABLE things to a Whitish Troll!	-	-
+1798584177	got	Astarti	54	40213	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of a Whitish Troll
+1798584177	coin	Astarti	54	40213	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	2467454348
+1798584177	coin	Astarti	54	40213	dungeon.are	+102	loot	(violence)	corpse of a Whitish Troll	2467454450
+1798584184	cmd	Astarti	54	40203	dungeon.are	standing	84	0	-	south		A cave of black ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Snow has // drifted in through cracks above and lies knee deep.	-	+
