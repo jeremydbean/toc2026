@@ -30169,3 +30169,24 @@
 1798586257	cmd	Astarti	54	40075	dungeon.are	standing	73	0	-	east		A chamber of frozen pillars //   Every sound is muffled, as if the cold swallows it.  Frozen footprints, // far too large, lead off into the dark.	-	+
 1798586257	cmd	Astarti	54	40075	dungeon.are	standing	73	0	-	east		Alas, you cannot go that way.	-	-
 1798586258	cmd	Astarti	54	40075	dungeon.are	standing	73	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a Whitish Troll! // Your backstab <<< ERADICATES >>> a Whitish Troll! // Your backstab >>> ANNIHILATES <<< a Whitish Troll!	-	-
+1798586264	cmd	Astarti	54	40075	dungeon.are	fighting	71	0	fight	trip		You trip a Whitish Troll and a Whitish Troll goes down! // Your trip scratches a Whitish Troll.	-	-
+1798586267	coin	Astarti	54	40075	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	2575654237
+1798586267	coin	Astarti	54	40075	dungeon.are	+102	loot	(violence)	corpse of a Whitish Troll	2575654339
+1798586270	cmd	Astarti	54	40075	dungeon.are	standing	70	0	-	dirt		But you aren't in combat!	-	-
+1798586270	cmd	Astarti	54	40075	dungeon.are	standing	70	0	-	trip		But you aren't fighting anyone!	-	-
+1798586270	cmd	Astarti	54	40075	dungeon.are	standing	70	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 54 (2/16 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3379 experience, 19 quest points.	-	+
+1798586271	cmd	Astarti	54	40074	dungeon.are	standing	70	0	-	north		A wind-scoured passage //   Your breath smokes in the air and freezes on your collar.  Every sound is // muffled, as if the cold swallows it.	-	+
+1798586271	cmd	Astarti	54	40073	dungeon.are	standing	70	0	-	north		A wind-scoured passage //   Snow has drifted in through cracks above and lies knee deep.  Old furs // lie frozen stiff in a corner, their owner long gone.	-	+
+1798586272	cmd	Astarti	54	40073	dungeon.are	standing	70	0	-	backstab	foe	Your backstab *** DEVASTATES *** a Giant! // Your backstab does UNSPEAKABLE things to a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1798586276	coin	Astarti	54	40073	dungeon.are	+1	loot	autoloot	corpse of a Giant	2575654340
+1798586276	coin	Astarti	54	40073	dungeon.are	+108	loot	(violence)	corpse of a Giant	2575654448
+1798586278	cmd	Astarti	54	40073	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798586278	cmd	Astarti	54	40073	dungeon.are	standing	67	0	-	dungeon		The Hoarfrost Cellars, floor 3 of 4 at level 54 (3/16 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3556 experience, 19 quest points.	-	+
+1798586278	got	Astarti	54	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798586278	cmd	Astarti	54	40073	dungeon.are	standing	67	0	-	get	key	You get a tarnished vault key.	-	-
+1798586279	cmd	Astarti	54	40072	dungeon.are	standing	67	0	-	north		A drift-choked corridor //   Every sound is muffled, as if the cold swallows it.  Frost feathers every // surface in delicate white ferns.	-	+
+1798586280	coin	Astarti	54	40072	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	2575654449
+1798586280	coin	Astarti	54	40072	dungeon.are	+106	loot	backstab	corpse of A Blizzard Demon	2575654555
+1798586280	cmd	Astarti	54	40072	dungeon.are	standing	67	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Blizzard Demon instantly!  *FATALITY* // You receive 151 experience points. // You hear A Blizzard Demon's death cry.	-	+
+1798586282	cmd	Astarti	54	40071	dungeon.are	standing	67	0	-	west		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  Snow has // drifted in through cracks above and lies knee deep.	-	+
+1798586284	cmd	Astarti	54	40070	dungeon.are	standing	67	0	-	west		A hall of icicles //   Old furs lie frozen stiff in a corner, their owner long gone.  The floor // is a sheet of black ice, treacherous underfoot.	-	+
