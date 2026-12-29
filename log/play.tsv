@@ -56686,3 +56686,19 @@
 1798576998	cmd	Astarti	52	40066	dungeon.are	standing	89	0	-	backstab	foe	Your backstab misses a giant spider.	-	-
 1798577004	cmd	Astarti	52	40066	dungeon.are	fighting	89	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
 1798577010	cmd	Astarti	52	40066	dungeon.are	fighting	89	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798577015	cmd	Astarti	52	40066	dungeon.are	fighting	89	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798577018	level	Astarti	53	40066	dungeon.are	52	53	T	1	127043	5562	(violence)
+1798577018	got	Astarti	53	40066	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a giant spider
+1798577018	coin	Astarti	53	40066	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1769001757
+1798577018	coin	Astarti	53	40066	dungeon.are	+98	loot	(violence)	corpse of a giant spider	1769001855
+1798577021	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798577021	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	dirt		But you aren't in combat!	-	-
+1798577022	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (5/21 cleared), 212 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 4615 experience, 38 quest points.	-	+
+1798577022	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	spells		You know no spells.	-	-
+1798577022	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798577022	item	Astarti	53	40066	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798577022	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 226 silver coins!	-	-
+1798577023	cmd	Astarti	53	40066	dungeon.are	standing	87	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798577023	cmd	Astarti	53	40067	dungeon.are	standing	87	0	-	north		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge. // Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1798577023	cmd	Astarti	53	40068	dungeon.are	standing	87	0	-	north		A tunnel furred with mould //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798577024	cmd	Astarti	53	40068	dungeon.are	standing	87	0	-	kill	foe	A Dwarven Miner parries your attack. // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner! // Your stab injures A Dwarven Miner.	-	-
