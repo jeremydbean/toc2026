@@ -54939,3 +54939,65 @@
 1798506429	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'battleworn pendant'	A) a Battleworn pendant -- Junk, item level 16 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
 1798506431	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'battleworn signet'	A) a Battleworn signet -- Junk, item level 16 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
 1798506432	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'plain leggings'	A) Plain leggings -- Common, item level 15 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798506434	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'stout jerkin sage'	A) a Stout jerkin of the Sage -- Magic, item level 15 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1798506435	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'cracked cape'	A) a Cracked cape -- Junk, item level 15 // B) a cloak of the Oak -- Magic, item level 14 (worn) //                        A            B	-	+
+1798506437	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'rusted signet'	A) a Rusted signet -- Junk, item level 15 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798506438	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'moth-eaten greaves'	A) Moth-eaten greaves -- Junk, item level 15 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798506440	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'sturdy belt'	A) a Sturdy belt -- Common, item level 15 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
+1798506441	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	torc	A) a torc -- Magic, item level 15 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798506443	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'buckler bear'	A) a buckler of the Bear -- Magic, item level 15 // B) nothing -- the slot is empty //                        A            B	-	+
+1798506444	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'sound cloak'	A) a Sound cloak -- Common, item level 15 // B) a cloak of the Oak -- Magic, item level 14 (worn) //                        A            B	-	+
+1798506446	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'sound torc'	A) a Sound torc -- Common, item level 14 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798506447	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'sound sash'	A) a Sound sash -- Common, item level 14 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
+1798506449	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'ashward buckler'	A) Ashward, a buckler -- Rare, item level 11 // B) nothing -- the slot is empty //                        A            B	-	+
+1798506450	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	compare	'plain robe'	A) a Plain robe -- Common, item level 9 // B) a jerkin of Draga -- Magic, item level 16 (worn) //                        A            B	-	+
+1798506452	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	wear	upgrade	You wear Ashward, a buckler as a shield.	-	-
+1798506452	item	Astarti	17	39800	dungeon.are	39834	a pendant	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39831	a girdle of Devota	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39824	a Moth-eaten circlet	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39824	a Superior coif	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39826	Sound boots	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39834	a Battleworn pendant	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39833	a Battleworn signet	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39825	Plain leggings	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39823	a Stout jerkin of the Sage	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39830	a Cracked cape	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39833	a Rusted signet	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39825	Moth-eaten greaves	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39831	a Sturdy belt	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39834	a torc	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39829	a buckler of the Bear	type=armor level=15 worn=0 nested=0 timer=0 cond=0 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39830	a Sound cloak	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39834	a Sound torc	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39831	a Sound sash	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	item	Astarti	17	39800	dungeon.are	39823	a Plain robe	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798506452	coin	Astarti	17	39800	dungeon.are	+1904710	other	salvage	-	9601012
+1798506452	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 19 pieces: 1p 90g 47s 10c.	-	-
+1798506452	state	Astarti	17	39800	dungeon.are	lvl=17 hp=77/266 mana=414/522 mv=196/196 align=0 exp=40089 coin=9601012 bank=0 qp=2474 prac=12 train=3 stash=0/50 remorts=0
+1798506452	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	score		| Name:      Astarti | Level:         17 | Class:     Warrior | // | Played:    1 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798506452	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	practice		axe                 74%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
+1798506454	area	Astarti	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1633	west
+1798506454	cmd	Astarti	17	4649	dresden_xmas.are	standing	28	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798506455	rare-seen	Astarti	17	2401	dresden_xmas.are	hermie	98	1096	arrive
+1798506455	cmd	Astarti	17	2401	dresden_xmas.are	standing	28	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798506457	rare-passed	Astarti	17	2402	dresden_xmas.are	hermie	98	1096	2	left
+1798506457	cmd	Astarti	17	2402	dresden_xmas.are	standing	28	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798506458	cmd	Astarti	17	2415	dresden_xmas.are	standing	28	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798506460	cmd	Astarti	17	2485	dresden_xmas.are	standing	28	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798506461	cmd	Astarti	17	2494	dresden_xmas.are	standing	28	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798506463	coin	Astarti	17	2494	dresden_xmas.are	-10	spent	repair	-	9601002
+1798506463	outcome	Astarti	17	2494	dresden_xmas.are	repair	success	-	-	vnum=3716 cond=97 ac=0/0/103/0 -> cond=100 ac=0/0/103/0 cost=10
+1798506463	cmd	Astarti	17	2494	dresden_xmas.are	standing	28	0	-	repair	all	The weaponsmith repairs your a war banner. // It cost you 10c to repair a war banner.  It's been repaired 2 times now. // 1 item repaired for 10c in all.	success:-	-
+1798506463	cmd	Astarti	17	2494	dresden_xmas.are	standing	28	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798506464	cmd	Astarti	17	2485	dresden_xmas.are	standing	28	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798506465	cmd	Astarti	17	2415	dresden_xmas.are	standing	28	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798506467	cmd	Astarti	17	2402	dresden_xmas.are	standing	28	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798506468	cmd	Astarti	17	2401	dresden_xmas.are	standing	28	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798506469	cmd	Astarti	17	4649	dresden_xmas.are	standing	28	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798506470	area	Astarti	17	39800	dungeon.are	dresden_xmas.are	dungeon.are	16	east
+1798506470	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798506473	cmd	Astarti	17	39800	dungeon.are	standing	28	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798506473	area	Astarti	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1798506482	cmd	Astarti	17	4411	dresden_xmas.are	standing	28	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              4     	-	+
+1798506483	cleared	-	0	0	-	957	herb	34	an amaranth plant	1009	0	scatter	mob 4613	(mobile_update)	0	-
+1798506484	cmd	Astarti	17	4411	dresden_xmas.are	standing	28	0	-	practice		bash                78%  dirt kicking        75%  shield block        75%   // You have 12 practice sessions left.	-	-
