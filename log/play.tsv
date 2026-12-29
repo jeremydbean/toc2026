@@ -54217,3 +54217,28 @@
 1798505014	laid	-	0	0	-	897	herb	53	a huckleberry	25217	mushroom.are	scatter
 1798505014	laid	-	0	0	-	898	herb	41	a sprig of mistletoe	25277	mushroom.are	scatter
 1798505087	laid	-	0	0	-	899	herb	37	a sprig of catnip	10026	glitter.are	scatter
+1798505127	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	wake		You are already standing.	-	-
+1798505127	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798505127	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	spells		You know no spells.	-	-
+1798505128	state	Astarti	14	39800	dungeon.are	lvl=14 hp=213/224 mana=363/438 mv=171/178 align=0 exp=32677 coin=5037538 bank=0 qp=1860 prac=0 train=0 stash=0/50 remorts=0
+1798505128	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	score		| Name:      Astarti | Level:         14 | Class:     Warrior | // | Played:    1 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798505128	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	practice		axe                 67%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               84%  whip                75%  	-	+
+1798505128	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 298 (51 of the 300 a day allows earned today).  Bount	-	+
+1798505129	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	compare	'doomcrown coif'	A) Doomcrown, a coif -- Rare, item level 12 (+1 hidden) // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798505130	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	compare	'gloombrace armguards'	A) Gloombrace armguards -- Rare, item level 6 (+1 hidden) // B) Stormbrace vambraces -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
+1798505132	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	compare	'stout circlet breas'	A) a Stout circlet of Breas -- Magic, item level 5 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798505134	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798505134	got	Astarti	14	39800	dungeon.are	39900	a chipped ruby	treasure	1	1	salvage	-
+1798505134	item	Astarti	14	39800	dungeon.are	39824	a Stout circlet of Breas	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798505134	coin	Astarti	14	39800	dungeon.are	+1020	other	salvage	-	5038558
+1798505134	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	salvage	magic all	Mirabel breaks a Stout circlet of Breas down at her bench. // First the stones set in it, back whole: a chipped ruby. // 1 piece: 10s 20c.	-	-
+1798505134	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 298 (51 of the 300 a day allows earned today).  Bount	-	+
+1798505135	coin	Astarti	14	39800	dungeon.are	-1224	spent	combine	-	5037334
+1798505135	item	Astarti	14	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798505135	item	Astarti	14	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798505135	item	Astarti	14	39800	dungeon.are	39900	a chipped ruby	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798505135	got	Astarti	14	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	combine	-
+1798505135	cmd	Astarti	14	39800	dungeon.are	standing	95	0	-	combine	all ruby	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped rubies into a flawed ruby	-	-
+1798505136	cmd	Astarti	14	40000	dungeon.are	standing	95	12	-	dungeon	start	Found for you: a Sturdy shield. // About the same as Ashward, a buckler. // Hollis Vane unlocks the grille.  "Forge of the Ashen King," he says.	-	+
+1798505139	cmd	Astarti	14	40000	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798505141	cmd	Astarti	14	40018	dungeon.are	standing	95	0	-	east		A scorched tunnel //   Old chains hang from the walls, their links fused together by heat.  Black // glass crunches underfoot where the rock once ran like water.	-	+
