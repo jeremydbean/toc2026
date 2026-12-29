@@ -36922,3 +36922,43 @@
 1798527706	cmd	Astarti	51	40052	dungeon.are	standing	48	0	-	east		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
 1798527707	cmd	Astarti	51	40052	dungeon.are	standing	48	0	-	fill	skin spring	Your container is full.	-	-
 1798527708	cmd	Astarti	51	40052	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
+1798527779	cmd	Astarti	51	40052	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798527780	cmd	Astarti	51	40051	dungeon.are	standing	100	0	-	west		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
+1798527781	cmd	Astarti	51	40031	dungeon.are	standing	100	0	-	south		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1798527783	cmd	Astarti	51	40032	dungeon.are	standing	100	0	-	east		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1798527784	cmd	Astarti	51	40033	dungeon.are	standing	100	0	-	east		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798527785	cmd	Astarti	51	40053	dungeon.are	standing	100	0	-	north		A cave of dripping stone //   The floor is slick with mud and the droppings of bats.  Somewhere water // runs, loud in the dark and never seen.  A faint draught stirs along one	-	+
+1798527787	cmd	Astarti	51	40053	dungeon.are	standing	90	0	-	kill	foe	An iron golem parries your attack. // An iron golem parries your attack. // An iron golem parries your attack.	-	-
+1798527789	cmd	Astarti	51	40053	dungeon.are	fighting	90	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798527792	cmd	Astarti	51	40053	dungeon.are	fighting	100	0	fight	dirt		An iron golem is blinded by the dirt in its eyes! // Your kicked dirt scratches An iron golem.	-	-
+1798527798	cmd	Astarti	51	40053	dungeon.are	fighting	100	0	fight	kick		Your kick injures An iron golem.	-	-
+1798527801	cmd	Astarti	51	40053	dungeon.are	fighting	100	0	fight	kick		Your kick scratches An iron golem.	-	-
+1798527803	cmd	Astarti	51	40053	dungeon.are	fighting	100	0	fight	kick		Your kick DISMEMBERS An iron golem!	-	-
+1798527806	cmd	Astarti	51	40053	dungeon.are	fighting	100	0	fight	kick		Your kick wounds An iron golem.	-	-
+1798527808	coin	Astarti	51	40053	dungeon.are	+1	loot	autoloot	corpse of An iron golem	187072109
+1798527808	coin	Astarti	51	40053	dungeon.are	+94	loot	(violence)	corpse of An iron golem	187072203
+1798527809	cmd	Astarti	51	40053	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798527809	cmd	Astarti	51	40053	dungeon.are	standing	100	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (14/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3794 experience, 16 quest points.	-	+
+1798527810	cmd	Astarti	51	40033	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798527811	cmd	Astarti	51	40045	dungeon.are	standing	100	0	-	south		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798527812	cmd	Astarti	51	40045	dungeon.are	standing	100	0	-	kill	foe	Your slash MANGLES a Black Troll! // Your slash MANGLES a Black Troll! // A Black Troll dodges your attack.	-	-
+1798527815	cmd	Astarti	51	40045	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a Black Troll.	-	-
+1798527818	cmd	Astarti	51	40045	dungeon.are	fighting	95	0	fight	kick		Your kick hits a Black Troll.	-	-
+1798527820	cmd	Astarti	51	40045	dungeon.are	fighting	95	0	fight	kick		Your kick mauls a Black Troll.	-	-
+1798527820	coin	Astarti	51	40045	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	187072204
+1798527820	coin	Astarti	51	40045	dungeon.are	+94	loot	(violence)	corpse of a Black Troll	187072298
+1798527823	cmd	Astarti	51	40045	dungeon.are	standing	95	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (15/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3894 experience, 16 quest points.	-	+
+1798527824	cmd	Astarti	51	40046	dungeon.are	standing	95	0	-	east		A sloping shaft of loose scree //   A crude fire pit holds ashes that are not quite cold.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798527824	cmd	Astarti	51	40046	dungeon.are	standing	95	0	-	kill	foe	A Black Troll parries your attack. // A Black Troll dodges your attack. // A Black Troll parries your attack.	-	-
+1798527827	cmd	Astarti	51	40046	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses a Black Troll.	-	-
+1798527832	cmd	Astarti	51	40046	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a Black Troll.	-	-
+1798527835	cmd	Astarti	51	40046	dungeon.are	fighting	95	0	fight	kick		Your kick scratches a Black Troll.	-	-
+1798527838	cmd	Astarti	51	40046	dungeon.are	fighting	95	0	fight	kick		Your kick grazes a Black Troll.	-	-
+1798527841	cmd	Astarti	51	40046	dungeon.are	fighting	96	0	fight	kick		Your kick DISMEMBERS a Black Troll!	-	-
+1798527841	coin	Astarti	51	40046	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	187072299
+1798527841	coin	Astarti	51	40046	dungeon.are	+98	loot	(violence)	corpse of a Black Troll	187072397
+1798527843	cmd	Astarti	51	40046	dungeon.are	standing	93	0	-	dirt		But you aren't in combat!	-	-
+1798527844	cmd	Astarti	51	40046	dungeon.are	standing	93	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (16/22 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3994 experience, 16 quest points.	-	+
+1798527844	cmd	Astarti	51	40045	dungeon.are	standing	93	0	-	west		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798527844	cmd	Astarti	51	40045	dungeon.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
+1798527845	cmd	Astarti	51	40033	dungeon.are	standing	93	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
