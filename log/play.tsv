@@ -54453,3 +54453,8 @@
 1798570003	coin	Astarti	51	40072	dungeon.are	+94	loot	backstab	corpse of the Death knight	1267997642
 1798570003	cmd	Astarti	51	40072	dungeon.are	standing	79	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the Death knight instantly!  *FATALITY* // You receive 100 experience points. // You hear the Death knight's death cry.	-	+
 1798570005	cmd	Astarti	51	40073	dungeon.are	standing	79	0	-	north		A dripping catacomb //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798570007	cmd	Astarti	51	40073	dungeon.are	standing	79	0	-	kill	foe	An ominous mummy dodges your attack. // An ominous mummy parries your attack.	-	-
+1798570009	cmd	Astarti	51	40073	dungeon.are	fighting	79	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
+1798570015	cmd	Astarti	51	40073	dungeon.are	fighting	77	0	fight	dirt		Your kicked dirt misses An ominous mummy.	-	-
+1798570020	skill	Astarti	51	40073	dungeon.are	parry	90	91	success	(violence)
+1798570021	cmd	Astarti	51	40073	dungeon.are	fighting	77	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip scratches An ominous mummy.	-	-
