@@ -42615,3 +42615,44 @@
 1798540073	cmd	Astarti	54	39800	dungeon.are	standing	59	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798540078	cmd	Astarti	54	39800	dungeon.are	standing	59	0	-	sleep		You go to sleep.	-	-
 1798540601	cmd	Astarti	54	39800	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
+1798540602	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'band hawk'	A) a band of the Hawk -- Magic, item level 54 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798540604	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'fine robe'	A) a Fine robe -- Common, item level 54 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798540605	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'frayed amulet'	A) a Frayed amulet -- Junk, item level 54 // B) a Grim pendant -- Magic, item level 49 (worn) //                        A            B	-	+
+1798540607	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'hauberk boar'	A) a hauberk of the Boar -- Magic, item level 54 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798540609	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'sound cloak'	A) a Sound cloak -- Common, item level 54 // B) Bloodmantle, a mantle -- Rare, item level 52 (worn) //                        A            B	-	+
+1798540611	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'moth-eaten ring'	A) a Moth-eaten ring -- Junk, item level 53 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798540612	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'oakmantle cape'	A) Oakmantle, a cape -- Rare, item level 53 (+1 hidden) // B) Bloodmantle, a mantle -- Rare, item level 52 (worn) //                        A            B	-	+
+1798540614	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'sturdy armguards'	A) Sturdy armguards -- Common, item level 53 // B) Grim sleeves -- Magic, item level 51 (worn) //                        A            B	-	+
+1798540616	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'robe boar'	A) a robe of the Boar -- Magic, item level 53 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798540618	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'buckler draga'	A) a buckler of Draga -- Magic, item level 53 // B) a Grim kite shield of Draga -- Magic, item level 38 (worn) //                        A            B	-	+
+1798540619	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	compare	'champions shortsword'	A) a Champion's shortsword -- Magic, item level 53 // B) Gloomreaver, a broadsword -- Rare, item level 54 (worn) //                        A            B	-	+
+1798540621	cmd	Astarti	54	39800	dungeon.are	standing	96	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798540621	item	Astarti	54	39800	dungeon.are	39833	a band of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39823	a Fine robe	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39827	Grim gauntlets	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39834	a Frayed amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39820	a Plain spear	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39823	a hauberk of the Boar	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39830	a Sound cloak	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39830	a Battleworn cape	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39833	a Moth-eaten ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39828	Sturdy armguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39823	a robe of the Boar	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39829	a buckler of Draga	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	item	Astarti	54	39800	dungeon.are	39820	a Champion's shortsword	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798540621	coin	Astarti	54	39800	dungeon.are	+13086630	other	salvage	-	1187247438
+1798540621	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 13p 8g 66s 30c.	-	-
+1798540622	coin	Astarti	54	39800	dungeon.are	-11020320	spent	combine	-	1176227118
+1798540622	item	Astarti	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798540622	item	Astarti	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798540622	item	Astarti	54	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798540622	got	Astarti	54	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	combine	-
+1798540622	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	combine	all ruby	You pay Mirabel 11p 2g 3s 20c, and she works down the tray: //   3 perfect rubies into a radiant ruby	-	-
+1798540623	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	remove	'girdle oaks root'	You stop using Girdle of the Oak's Root.	-	-
+1798540623	item	Astarti	54	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798540623	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	socket	'radiant ruby' 'girdle oaks root'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // Girdle of the Oak's Root has 2 sockets: //   1) a radiant ruby	-	+
+1798540623	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	wear	'girdle oaks root'	You wear Girdle of the Oak's Root about your waist.	-	-
+1798540625	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	remove	'girdle oaks root'	You stop using Girdle of the Oak's Root.	-	-
+1798540625	item	Astarti	54	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798540625	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	socket	'radiant ruby' 'girdle oaks root'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // Girdle of the Oak's Root has 2 sockets: //   1) a radiant ruby	-	+
+1798540625	cmd	Astarti	54	39800	dungeon.are	standing	96	0	-	wear	'girdle oaks root'	You wear Girdle of the Oak's Root about your waist.	-	-
