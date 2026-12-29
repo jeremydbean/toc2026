@@ -45161,3 +45161,47 @@
 1798545830	cmd	Astarti	14	40202	dungeon.are	fighting	75	0	fight	trip		You trip Gorrim the Last Door and Gorrim the Last Door goes down! // Your trip scratches Gorrim the Last Door.	-	-
 1798545836	cmd	Astarti	14	40202	dungeon.are	fighting	72	0	fight	dirt		Gorrim the Last Door is blinded by the dirt in its eyes! // Your kicked dirt scratches Gorrim the Last Door.	-	-
 1798545842	cmd	Astarti	14	40202	dungeon.are	fighting	70	0	fight	trip		You trip Gorrim the Last Door and Gorrim the Last Door goes down! // Your trip scratches Gorrim the Last Door.	-	-
+1798545847	cmd	Astarti	14	40202	dungeon.are	fighting	70	0	fight	trip		You trip Gorrim the Last Door and Gorrim the Last Door goes down! // Your trip grazes Gorrim the Last Door.	-	-
+1798545853	cmd	Astarti	14	40202	dungeon.are	fighting	68	0	fight	dirt		He's already been blinded.	-	-
+1798545853	cmd	Astarti	14	40202	dungeon.are	fighting	68	0	fight	trip		You trip Gorrim the Last Door and Gorrim the Last Door goes down! // Your trip scratches Gorrim the Last Door.	-	-
+1798545857	got	Astarti	14	40202	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Gorrim the Last Door
+1798545857	got	Astarti	14	40202	dungeon.are	39826	Grim boots of the Hawk	armor	14	142912	autoloot	corpse of Gorrim the Last Door
+1798545857	coin	Astarti	14	40202	dungeon.are	+71400	loot	autoloot	corpse of Gorrim the Last Door	1174641482
+1798545857	coin	Astarti	14	40202	dungeon.are	+1	loot	autoloot	corpse of Gorrim the Last Door	1174641483
+1798545857	coin	Astarti	14	40202	dungeon.are	+28	loot	(violence)	corpse of Gorrim the Last Door	1174641511
+1798545859	cmd	Astarti	14	40202	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798545859	cmd	Astarti	14	40202	dungeon.are	standing	67	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 14 (12/23 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +1.5 levels (cap 0), 3009 experience, 197 quest points.	-	+
+1798545860	cmd	Astarti	14	40202	dungeon.are	standing	67	0	-	wear	'grim boots hawk'	You stop using Grim boots. // You wear Grim boots of the Hawk on your feet.	-	-
+1798545860	cmd	Astarti	14	40202	dungeon.are	standing	67	0	-	wear	'grim boots hawk'	You do not have that item.	-	-
+1798545860	cmd	Astarti	14	40220	dungeon.are	standing	67	0	-	down		Found for you: Sturdy gloves. // Not an upgrade: -20% damage per round over Gauntlets of the Iron Choir. // Found for you: a Moth-eaten cuff.	-	+
+1798545862	cmd	Astarti	14	40220	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798545863	cmd	Astarti	14	40230	dungeon.are	standing	67	0	-	east		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.  Old	-	+
+1798545865	got	Astarti	14	40230	dungeon.are	39825	Rusted leggings	armor	14	71456	autoloot	corpse of the putrid zombie
+1798545865	got	Astarti	14	40230	dungeon.are	39837	a pale mana draught	potion	14	35728	autoloot	corpse of the putrid zombie
+1798545865	coin	Astarti	14	40230	dungeon.are	+71400	loot	autoloot	corpse of the putrid zombie	1174712911
+1798545865	coin	Astarti	14	40230	dungeon.are	+1	loot	autoloot	corpse of the putrid zombie	1174712912
+1798545865	coin	Astarti	14	40230	dungeon.are	+26	loot	backstab	corpse of the putrid zombie	1174712938
+1798545865	cmd	Astarti	14	40230	dungeon.are	standing	66	2	-	backstab	foe	Your backstab DISEMBOWELS the putrid zombie! // Your backstab MASSACRES the putrid zombie! // Your backstab injures the putrid zombie.	-	+
+1798545867	cmd	Astarti	14	40232	dungeon.are	standing	67	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A collapsed ossuary	-	+
+1798545869	coin	Astarti	14	40232	dungeon.are	+71400	loot	autoloot	corpse of the yellow crystal spider	1174784338
+1798545869	coin	Astarti	14	40232	dungeon.are	+1	loot	autoloot	corpse of the yellow crystal spider	1174784339
+1798545869	coin	Astarti	14	40232	dungeon.are	+24	loot	backstab	corpse of the yellow crystal spider	1174784363
+1798545869	cmd	Astarti	14	40232	dungeon.are	standing	67	1	-	backstab	foe	Your backstab MUTILATES the yellow crystal spider! // Your backstab MASSACRES the yellow crystal spider! // The yellow crystal spider is DEAD!!	-	+
+1798545871	cmd	Astarti	14	40222	dungeon.are	standing	67	0	-	west		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  This is a	-	+
+1798545872	cmd	Astarti	14	40222	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
+1798545874	cmd	Astarti	14	40228	dungeon.are	standing	67	0	-	south		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798545875	cmd	Astarti	14	40228	dungeon.are	standing	67	0	-	backstab	foe	Your backstab grazes A mummy. // Your backstab decimates A mummy! // Your backstab wounds A mummy.	-	-
+1798545878	level	Astarti	15	40228	dungeon.are	14	15	T	1	30019	237	(violence)
+1798545878	coin	Astarti	15	40228	dungeon.are	+71400	loot	autoloot	corpse of A mummy	1174855763
+1798545878	coin	Astarti	15	40228	dungeon.are	+1	loot	autoloot	corpse of A mummy	1174855764
+1798545878	coin	Astarti	15	40228	dungeon.are	+28	loot	(violence)	corpse of A mummy	1174855792
+1798545881	cmd	Astarti	15	40228	dungeon.are	standing	66	0	-	trip		But you aren't fighting anyone!	-	-
+1798545881	cmd	Astarti	15	40228	dungeon.are	standing	66	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 14 (3/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3363 experience, 197 quest points.	-	+
+1798545881	cmd	Astarti	15	40228	dungeon.are	standing	66	0	-	spells		You know no spells.	-	-
+1798545882	cmd	Astarti	15	40228	dungeon.are	standing	66	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear                5%  sword               15%   // whip                20%  aggrostab            1%  backstab            81%  	-	+
+1798545882	cmd	Astarti	15	40235	dungeon.are	standing	66	0	-	south		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798545882	cmd	Astarti	15	40235	dungeon.are	standing	66	0	-	south		Alas, you cannot go that way.	-	-
+1798545883	coin	Astarti	15	40235	dungeon.are	+71400	loot	autoloot	corpse of an evil wight	1174927192
+1798545883	coin	Astarti	15	40235	dungeon.are	+1	loot	autoloot	corpse of an evil wight	1174927193
+1798545883	coin	Astarti	15	40235	dungeon.are	+20	loot	backstab	corpse of an evil wight	1174927213
+1798545883	cmd	Astarti	15	40235	dungeon.are	standing	66	2	-	backstab	foe	Your backstab MUTILATES an evil wight! // Your backstab MASSACRES an evil wight! // An evil wight is DEAD!!	-	+
