@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798515895
+LogO 1798515946
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,23 +26,24 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 15340
+Plyd 15391
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 36 417 36
-MeleeRatio 1468 417
+SkillDamage 35 418 36
+MeleeRatio 1499 418
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
-DRenown 420 420 0 20816 143 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 430 430 0 20816 153 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  511 511 1015 1015 171 310
+DMastery bandit 1
+HMV  426 511 967 1015 97 310
 NewGold 85
 NewPlat 54
 NewCopp 483
@@ -80,6 +81,7 @@ Achv wings-of-mercy 1798500638
 Achv funny-sleepwalk 1798510407
 Achv funny-flee-nothing 1798515440
 Achv dungeon-first 1798501566
+Achv dungeon-10 1798515946
 Achv boss-first 1798501566
 Achv deathless 1798501566
 Achv solo 1798501566
@@ -96,15 +98,16 @@ Achv theme-cave 1798511399
 Achv theme-ember 1798501566
 Achv theme-fungal 1798504683
 Achv theme-jungle 1798513934
+Achv theme-bandit 1798515946
 Achv theme-void 1798503126
 Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 10
-AchCount dungeon-runs 9
+AchCount dungeon-runs 10
 AchCount dungeon-floors 15
-AchCount dungeon-bosses 9
+AchCount dungeon-bosses 10
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
 AchCount gems-combined 6
@@ -113,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798515895
+LastOut  1798515946
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -125,9 +128,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5387
-Exp  81539
+Exp  82174
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -154,7 +157,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 32
 Trai 3
 Tutorial 1 1828671
@@ -162,9 +165,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -4
 Alig  0
-Hit   9
-Dam   25
-ACs 57 57 57 58
+Hit   16
+Dam   32
+ACs 127 127 127 128
 Attr 22 13 12 12 18 9
 AMod 8 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -173,7 +176,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 502 1015 310
-Cond 0 26 26
+Cond 0 25 25
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -183,7 +186,7 @@ Sk 75 'mace'
 Sk 75 'polearm'
 Sk 76 'shield block'
 Sk 75 'spear'
-Sk 97 'sword'
+Sk 98 'sword'
 Sk 75 'whip'
 Sk 75 'archery'
 Sk 79 'bash'
@@ -208,12 +211,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  33  30  -4  24          0          0
-AffD 'bless'  33  30   4  18          0          0
-AffD 'haste'   4  42   4   2    2097152          0
-AffD 'sanctuary'   0  42   0   0        128          0
-AffD 'haste'   0  42   1   2    2097152          0
-AffD 'sanctuary'   0  42   0   0        128          0
+AffD 'berserk'  35   3  70  17         64          0
+AffD 'berserk'  36   3   7  19         64          0
+AffD 'berserk'  36   3   7  18         64          0
+AffD 'bless'  33  29  -4  24          0          0
+AffD 'bless'  33  29   4  18          0          0
+AffD 'haste'   3  41   4   2    2097152          0
+AffD 'sanctuary'   0  41   0   0        128          0
+AffD 'haste'   0  41   1   2    2097152          0
+AffD 'sanctuary'   0  41   0   0        128          0
 End
 
 #O

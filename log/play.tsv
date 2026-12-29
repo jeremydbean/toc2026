@@ -31395,3 +31395,33 @@
 1798515755	laid	-	0	0	-	2270	component	77	a vial of medusa eye fluid	5325	mirror.are	scatter
 1798515820	laid	-	0	0	-	2271	component	67	a beholder's eye	1415	htower.are	scatter
 1798515895	laid	-	0	0	-	2272	component	70	a dragon tooth	5619	tarin.are	scatter
+1798515902	cmd	Astarti	36	40093	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798515903	cmd	Astarti	36	40100	dungeon.are	standing	100	0	-	east		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798515904	cmd	Astarti	36	40101	dungeon.are	standing	100	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798515906	cmd	Astarti	36	40102	dungeon.are	standing	100	0	-	north		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798515907	cmd	Astarti	36	40103	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798515908	cmd	Astarti	36	40104	dungeon.are	standing	100	0	-	west		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798515910	cmd	Astarti	36	40105	dungeon.are	standing	100	0	-	west		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798515911	cmd	Astarti	36	40106	dungeon.are	standing	100	0	-	north		A drinking den //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798515912	cmd	Astarti	36	40107	dungeon.are	standing	100	0	-	north		A kennel of iron cages //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798515914	cmd	Astarti	36	40108	dungeon.are	standing	100	0	-	east		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798515915	cmd	Astarti	36	40109	dungeon.are	standing	100	0	-	east		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798515916	cmd	Astarti	36	40110	dungeon.are	standing	100	0	-	east		A cramped holding cell //   The smell of stale ale and old sweat hangs heavy in the air.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1798515918	cmd	Astarti	36	40111	dungeon.are	standing	100	0	-	south		A fortified gate //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.  A heavy gate stands	-	+
+1798515919	cmd	Astarti	36	40112	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.  A	-	+
+1798515920	cmd	Astarti	36	40112	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798515923	cmd	Astarti	36	40112	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses Mag Redhand Queen of Thieves.	-	-
+1798515928	skill	Astarti	36	40112	dungeon.are	sword	97	98	success	(violence)
+1798515929	cmd	Astarti	36	40112	dungeon.are	fighting	96	0	fight	kick		Your kick scratches Mag Redhand Queen of Thieves.	-	-
+1798515932	cmd	Astarti	36	40112	dungeon.are	fighting	92	0	fight	kick		Your kick scratches Mag Redhand Queen of Thieves.	-	-
+1798515935	cmd	Astarti	36	40112	dungeon.are	fighting	90	0	fight	kick		Your kick scratches Mag Redhand Queen of Thieves.	-	-
+1798515937	cmd	Astarti	36	40112	dungeon.are	fighting	90	0	fight	kick		Your kick hits Mag Redhand Queen of Thieves.	-	-
+1798515940	cmd	Astarti	36	40112	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses Mag Redhand Queen of Thieves.	-	-
+1798515942	laid	-	0	0	-	2273	component	83	a vial of thessalhydra venom	1024	uargo.are	scatter
+1798515946	cmd	Astarti	36	40112	dungeon.are	fighting	84	0	fight	kick		Your kick scratches Mag Redhand Queen of Thieves.	-	-
+1798515946	achieved	Astarti	36	40112	dungeon.are	dungeon-10	10	450	(violence)
+1798515946	achieved	Astarti	36	40112	dungeon.are	theme-bandit	10	460	(violence)
+1798515946	got	Astarti	36	40112	dungeon.are	39826	Stout sandals of Draga	armor	36	1102032	autoloot	corpse of Mag Redhand Queen of Thieves
+1798515946	got	Astarti	36	40112	dungeon.are	39902	a cut ruby	treasure	12	183744	autoloot	corpse of Mag Redhand Queen of Thieves
+1798515946	coin	Astarti	36	40112	dungeon.are	+2	loot	autoloot	corpse of Mag Redhand Queen of Thieves	54852685
+1798515946	coin	Astarti	36	40112	dungeon.are	+70	loot	(violence)	corpse of Mag Redhand Queen of Thieves	54852755
