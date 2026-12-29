@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798523440
+LogO 1798523520
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 48
 Tru  70
-Plyd 22885
+Plyd 22965
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -45,7 +45,7 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
-HMV  510 743 1329 1329 193 382
+HMV  702 743 1329 1329 225 382
 NewGold 235
 NewPlat 116
 NewCopp 4162
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798523440
+LastOut  1798523520
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 676 1327 382
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -223,14 +223,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  47  51  -6  24          0          0
-AffD 'bless'  46  51   6  18          0          0
-AffD 'berserk'  46   1  90  17         64          0
-AffD 'berserk'  47   1   9  19         64          0
-AffD 'berserk'  48   1   9  18         64          0
-AffD 'haste'  22  53   2   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'bless'  47  50  -6  24          0          0
+AffD 'bless'  46  50   6  18          0          0
+AffD 'berserk'  46   0  90  17         64          0
+AffD 'berserk'  47   0   9  19         64          0
+AffD 'berserk'  48   0   9  18         64          0
+AffD 'haste'  22  52   2   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
