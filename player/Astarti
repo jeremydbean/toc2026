@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798581589
+LogO 1798581663
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 81034
+Plyd 81108
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 627 847 53
-MeleeRatio 1457 847
+SkillDamage 461 850 53
+MeleeRatio 1483 850
 Scro 22
 Room 39800
 Dungeon 240 1798579539 20816 911 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  812 1054 2056 2056 551 551
+HMV  671 1054 2056 2056 551 551
 NewGold 40
 NewPlat 1829
-NewCopp 3770
+NewCopp 4081
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2152
+AchKills 2155
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798581589
+LastOut  1798581663
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2608
-Exp  136536
+Exp  136859
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -274,9 +274,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   5  57   4   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'haste'   5  56   4   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -4055,6 +4055,64 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name cracked hood junk~
+ShD  a Cracked hood~
+Desc A Cracked hood lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe cracked hood junk provenance~ a Cracked hood, item level 53.
+Quality: junk; made for a thief.
+Found by Astarti on floor 3 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798581601000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39923
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
