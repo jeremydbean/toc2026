@@ -47604,3 +47604,25 @@
 1798551393	cmd	Astarti	26	40203	dungeon.are	standing	74	0	-	east		A chamber with no walls //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
 1798551393	cmd	Astarti	26	40203	dungeon.are	standing	74	0	-	backstab	foe	Your backstab misses A pitch-black nightmare.	-	-
 1798551399	cmd	Astarti	26	40203	dungeon.are	fighting	75	0	fight	trip		You trip A pitch-black nightmare and A pitch-black nightmare goes down! // Your trip scratches A pitch-black nightmare.	-	-
+1798551404	got	Astarti	26	40203	dungeon.are	39828	Fine sleeves	armor	26	265408	autoloot	corpse of A pitch-black nightmare
+1798551404	coin	Astarti	26	40203	dungeon.are	+1	loot	autoloot	corpse of A pitch-black nightmare	1186770790
+1798551404	coin	Astarti	26	40203	dungeon.are	+46	loot	(violence)	corpse of A pitch-black nightmare	1186770836
+1798551405	cmd	Astarti	26	40203	dungeon.are	standing	74	0	-	dirt		But you aren't in combat!	-	-
+1798551405	cmd	Astarti	26	40203	dungeon.are	standing	74	0	-	trip		But you aren't fighting anyone!	-	-
+1798551405	cmd	Astarti	26	40203	dungeon.are	standing	74	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 25 (9/19 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2045 experience, 75 quest points.	-	+
+1798551405	cmd	Astarti	26	40204	dungeon.are	standing	74	0	-	east		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798551406	cmd	Astarti	26	40204	dungeon.are	standing	74	0	-	east		A horsehead nebula lunges into your path before you can get away! // You dodge a horsehead nebula's attack.	-	-
+1798551409	cmd	Astarti	26	40204	dungeon.are	fighting	74	0	fight	trip		You trip a horsehead nebula and a horsehead nebula goes down! // Your trip scratches a horsehead nebula.	-	-
+1798551413	got	Astarti	26	40204	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a horsehead nebula
+1798551413	coin	Astarti	26	40204	dungeon.are	+1	loot	autoloot	corpse of a horsehead nebula	1186770837
+1798551413	coin	Astarti	26	40204	dungeon.are	+44	loot	(violence)	corpse of a horsehead nebula	1186770881
+1798551415	cmd	Astarti	26	40204	dungeon.are	standing	74	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 25 (10/19 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2145 experience, 75 quest points.	-	+
+1798551415	item	Astarti	26	40204	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798551415	got	Astarti	26	40204	dungeon.are	29929	a jaunty felt elf hat	armor	0	1000000	open	-
+1798551415	cmd	Astarti	26	40204	dungeon.are	standing	74	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a jaunty felt elf hat!	-	-
+1798551416	cmd	Astarti	26	40204	dungeon.are	standing	74	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798551417	cmd	Astarti	26	40205	dungeon.are	standing	74	0	-	east		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1798551418	cmd	Astarti	26	40205	dungeon.are	standing	74	0	-	shove	foe west	A champion insubstantial ghost resists your efforts to move it.	-	-
+1798551423	refused	Astarti	26	40205	dungeon.are	fighting	72	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798551423	refused	Astarti	26	40205	dungeon.are	fighting	72	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798551423	cmd	Astarti	26	40205	dungeon.are	fighting	72	0	fight	trip		You trip a champion insubstantial ghost and a champion insubstantial ghost goes down! // Your trip scratches a champion insubstantial ghost.	-	-
