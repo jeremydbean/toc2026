@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798551276
+LogO 1798551319
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 25
+Levl 26
 Tru  70
-Plyd 50721
+Plyd 50764
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,11 +78,11 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  456 562 886 1013 297 354
-NewGold 0
-NewPlat 1187
-NewCopp 521
-NewSilv 95
+HMV  456 577 886 1050 273 361
+NewGold 77
+NewPlat 1186
+NewCopp 68
+NewSilv 4
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1505
+AchKills 1506
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798551276
+LastOut  1798551319
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4395
-Exp  51822
+Exp  52022
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -213,7 +213,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 8
+Prac 12
+Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -225,11 +226,11 @@ ACs 49 49 49 49
 Attr 13 13 13 13 13 9
 AMod 8 10 10 10 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Greater Assassin~
+Titl  the Master of Vision~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 561 1013 354
+HMVP 576 1050 361
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -269,7 +270,6 @@ Gr 'thief default'
 Gr 'thief guild'
 AffD 'bless'  25   9   2  19          0          0
 AffD 'bless'  24   9   4  18          0          0
-AffD 'poison'  25   1   0   0          0          0
 AffD 'haste'  15  59   2   2    2097152          0
 AffD 'sanctuary'   0  59   0   0        128          0
 End
@@ -2130,26 +2130,6 @@ Affect -1 25 -1 2 2 0 0
 ExDe runecharm dresden torc epic provenance~ Runecharm of Dresden, item level 25.
 Quality: epic; made for a thief.
 Found by Astarti on floor 1 of The Hollow Between (run 230), 2026-12-29; serial 1798550621000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name champions greaves magic~
-ShD  Champion's greaves~
-Desc Champion's greaves lie here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe champions greaves magic provenance~ Champion's greaves, item level 25.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of The Hollow Between (run 230), 2026-12-29; serial 1798551265000.
 ~
 End
 
