@@ -41392,3 +41392,25 @@
 1798537826	cmd	Astarti	53	40049	dungeon.are	standing	61	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // A Giant dodges your attack.	-	+
 1798537829	cmd	Astarti	53	40049	dungeon.are	fighting	61	0	fight	kick		Your kick scratches a Giant.	-	-
 1798537832	cmd	Astarti	53	40049	dungeon.are	fighting	57	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798537837	cmd	Astarti	53	40049	dungeon.are	fighting	57	0	fight	kick		Your kick scratches a Giant.	-	-
+1798537840	cmd	Astarti	53	40049	dungeon.are	fighting	54	0	fight	kick		Your kick hits a Giant.	-	-
+1798537843	cmd	Astarti	53	40049	dungeon.are	fighting	50	0	fight	kick		Your kick scratches a Giant.	-	-
+1798537846	cmd	Astarti	53	40049	dungeon.are	fighting	50	0	fight	kick		Your kick maims a Giant!	-	-
+1798537848	cmd	Astarti	53	40049	dungeon.are	fighting	50	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798537850	got	Astarti	53	40049	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a Giant
+1798537850	coin	Astarti	53	40049	dungeon.are	+1	loot	autoloot	corpse of a Giant	693674627
+1798537850	coin	Astarti	53	40049	dungeon.are	+106	loot	(violence)	corpse of a Giant	693674733
+1798537854	cmd	Astarti	53	40049	dungeon.are	standing	50	0	-	kick		You aren't fighting anyone.	-	-
+1798537854	cmd	Astarti	53	40049	dungeon.are	standing	50	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 53 (13/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2368 experience, 16 quest points.	-	+
+1798537855	cmd	Astarti	53	40049	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798537855	cmd	Astarti	53	40049	dungeon.are	standing	92	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798537855	cmd	Astarti	53	40049	dungeon.are	standing	100	0	-	quaff	healing	You quaff a draught of deep healing. // A warm feeling fills your body.	-	-
+1798537856	cmd	Astarti	53	40050	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   Your breath smokes in the air and freezes on your collar.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798537857	cmd	Astarti	53	40050	dungeon.are	standing	100	0	-	unlock	west	*Click*	-	-
+1798537858	cmd	Astarti	53	40050	dungeon.are	standing	100	0	-	open	west	Ok.	-	-
+1798537858	cmd	Astarti	53	40051	dungeon.are	standing	100	0	-	west		A sealed ice vault //   Icicles as long as spears hang from the ceiling.  Blue light seeps // through the ice from somewhere far above.  An iron-bound chest sits	-	+
+1798537859	cmd	Astarti	53	40051	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798537859	cmd	Astarti	53	40051	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798537860	got	Astarti	53	40051	dungeon.are	39831	a Frayed sash	armor	53	14331306	get	an iron-bound chest
+1798537860	coin	Astarti	53	40051	dungeon.are	+42990000	loot	get	an iron-bound chest	736664733
+1798537860	cmd	Astarti	53	40051	dungeon.are	standing	100	0	-	get	all chest	You get a Frayed sash from an iron-bound chest. // Not an upgrade: -4% damage per round over Nightbinding, a belt. // You get 4299 gold coins from an iron-bound chest.	-	-

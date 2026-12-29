@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798537770
+LogO 1798537840
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 37215
+Plyd 37285
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 84 955 53
-MeleeRatio 2155 955
+SkillDamage 66 959 53
+MeleeRatio 2326 959
 Scro 22
 Room 39800
 Dungeon 221 1798538635 20816 404 459
@@ -47,11 +47,11 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  617 871 1342 1454 232 412
+HMV  476 871 1345 1454 247 412
 NewGold 65
 NewPlat 693
-NewCopp 1426
-NewSilv 34
+NewCopp 1826
+NewSilv 228
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1042
+AchKills 1046
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798537770
+LastOut  1798537840
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -146,7 +146,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1284
-Exp  150321
+Exp  150747
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  53   5 100  17         64          0
-AffD 'berserk'  53   5  10  19         64          0
-AffD 'berserk'  52   5  10  18         64          0
-AffD 'bless'  49  39  -6  24          0          0
-AffD 'bless'  50  39   6  18          0          0
-AffD 'haste'  28  56   3   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'berserk'  53   4 100  17         64          0
+AffD 'berserk'  53   4  10  19         64          0
+AffD 'berserk'  52   4  10  18         64          0
+AffD 'bless'  49  38  -6  24          0          0
+AffD 'bless'  50  38   6  18          0          0
+AffD 'haste'  28  55   3   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -2999,6 +2999,36 @@ ExDe sleeves devota magic provenance~ sleeves of Devota, item level 53.
 Quality: magic; made for a cleric.
 Found by Astarti on floor 2 of The Frozen Deep (run 221), 2026-12-29; serial 1798537724000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
