@@ -2417,5 +2417,56 @@ test("ordered remort plan and Mud School Diploma protection", function()
   yes(not has(b.take(), "hold diploma"), "does not force diploma at level 59")
 end)
 
+test("2-slot equipment upgrades remove the weaker slot 2 item before wearing", function()
+  local b = bot()
+  b.ap:gmcp("Char.Status", { level = 20, class = "warrior" })
+  b.ap:gmcp("Char.Items", {
+    inventory = {},
+    equipment = {
+      { slot = 1,  name = "a dragonbone signet" },
+      { slot = 2,  name = "a rusted band" },
+      { slot = 3,  name = "a ruby amulet" },
+      { slot = 4,  name = "a frayed cord" },
+      { slot = 14, name = "a steel vambrace" },
+      { slot = 15, name = "a leather bracer" },
+      { slot = 17, name = "a mud school diploma" },
+    },
+  })
+
+  -- Ring upgrade over slot 2 (right finger): must remove rusted band first!
+  b.ap:line("You get a sapphire ring from the corpse of a goblin.")
+  b.ap:line("Upgrade: +14% damage per round over a rusted band.")
+  local s1 = b.take()
+  eq(s1[1], "remove 'rusted band'", "removes weaker right-finger ring first")
+  eq(s1[2], "wear 'sapphire ring'", "wears new ring into freed right finger")
+
+  -- Wrist upgrade over slot 15 (right wrist): must remove leather bracer first!
+  b.ap:line("You get a runed bracer from the corpse of a goblin.")
+  b.ap:line("Upgrade: +9% toughness over a leather bracer.")
+  local s2 = b.take()
+  eq(s2[1], "remove 'leather bracer'", "removes weaker right-wrist bracer first")
+  eq(s2[2], "wear 'runed bracer'", "wears new bracer into freed right wrist")
+
+  -- Neck upgrade over slot 4 (neck 2): must remove frayed cord first!
+  b.ap:line("You get a silver torque from the corpse of a goblin.")
+  b.ap:line("Upgrade: +11% toughness over a frayed cord.")
+  local s3 = b.take()
+  eq(s3[1], "remove 'frayed cord'", "removes weaker 2nd neck item first")
+  eq(s3[2], "wear 'silver torque'", "wears new neck item into freed 2nd neck slot")
+
+  -- Ring upgrade over slot 1 (left finger): wears directly without removing slot 2!
+  b.ap:line("You get a mythic signet from the corpse of a goblin.")
+  b.ap:line("Upgrade: +20% damage per round over a dragonbone signet.")
+  local s4 = b.take()
+  eq(#s4, 1, "does not send remove when replacing slot 1")
+  eq(s4[1], "wear 'mythic signet'", "wears directly into slot 1")
+
+  -- Held upgrade over Mud School Diploma while < 59: skipped!
+  b.ap:line("You get a glowing orb from the corpse of a goblin.")
+  b.ap:line("Upgrade: +15% toughness over a mud school diploma.")
+  local s5 = b.take()
+  eq(#s5, 0, "skips replacing Mud School Diploma while below level 59")
+end)
+
 print(string.format("%d tests, %d failures", count, failures))
 os.exit(failures == 0 and 0 or 1)

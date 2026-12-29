@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-28.1"
+AP.VERSION = "2026-12-28.2"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1941,12 +1941,15 @@ function AP:gmcp(name, data)
       local has_light = false
       local wielded_name = nil
       local diploma_held = false
+      local eq_by_slot = {}
       local hidden_eq, sockets_list = {}, {}
       for _, it in ipairs(data.equipment) do
         if type(it) == "table" and type(it.name) == "string" then
           local low = it.name:lower()
-          if tonumber(it.slot) == 0 then has_light = true end
-          if tonumber(it.slot) == 16 then wielded_name = it.name end
+          local slot = tonumber(it.slot)
+          if slot then eq_by_slot[slot] = it.name end
+          if slot == 0 then has_light = true end
+          if slot == 16 then wielded_name = it.name end
           if string.find(low, "diploma", 1, true) then diploma_held = true end
           if string.find(low, "%f[%a]bow%f[%A]")
               or string.find(low, "shortbow", 1, true)
@@ -1976,6 +1979,7 @@ function AP:gmcp(name, data)
       self.has_light = has_light
       self.wielded_weapon_name = wielded_name
       self.diploma_held = diploma_held
+      self.eq_by_slot = eq_by_slot
       self.hidden_eq = hidden_eq
       local eq_set = {}
       for _, n in ipairs(hidden_eq) do eq_set[n] = true end
@@ -2888,16 +2892,13 @@ function AP:line(text)
     if string.find(low_it, "wrapped gift", 1, true) then self.gifts = (self.gifts or 0) + 1 end
   elseif string.match(text, "^Upgrade: ") and self.last_item then
     -- A dungeon piece better than what is worn: put it on using a precise
-    -- multi-word target so WEAR hits this exact item instead of another
-    -- piece sharing the last word (e.g. "of the bear").
+    -- multi-word target, and for 2-slot gear (finger/neck/wrist) remove the
+    -- weaker 2nd-slot item first so WEAR doesn't overwrite the stronger 1st slot.
     if has(text, "(+1 hidden)") and self.last_item_picked then
       self.hidden_items[#self.hidden_items + 1] = self.last_item
     end
-    local target = item_target(self.last_item)
-    if target then
-      self:say("wearing an upgrade: " .. self.last_item)
-      self:send("wear " .. target)
-    end
+    local worn_raw = string.match(text, " over (.+)%.$")
+    self:wear_upgrade_item(self.last_item, worn_raw, "wearing an upgrade")
     self.last_item = nil
     self.last_item_picked = nil
   elseif string.match(text, "^Not an upgrade: ") and self.last_item then
@@ -2912,23 +2913,19 @@ function AP:line(text)
     end
     local worn_raw = string.match(text, "^About the same as (.+)%.$")
     if worn_raw then
-      worn_raw = worn_raw:gsub("%s*%(%+1 hidden%)$", ""):gsub("^your%s+", "")
+      local worn_clean = worn_raw:gsub("%s*%(%+1 hidden%)$", ""):gsub("^your%s+", "")
       local new_rank = self.item_rank[self.last_item:lower()]
-      local worn_rank = self.item_rank[worn_raw:lower()]
+      local worn_rank = self.item_rank[worn_clean:lower()]
       if worn_rank == nil then
         for k, r in pairs(self.item_rank or {}) do
-          if k == worn_raw:lower() or k:sub(-#worn_raw) == worn_raw:lower() then
+          if k == worn_clean:lower() or k:sub(-#worn_clean) == worn_clean:lower() then
             worn_rank = r
             break
           end
         end
       end
       if new_rank ~= nil and new_rank &gt; (worn_rank or -1) then
-        local target = item_target(self.last_item)
-        if target then
-          self:say("wearing rarer equivalent: " .. self.last_item)
-          self:send("wear " .. target)
-        end
+        self:wear_upgrade_item(self.last_item, worn_raw, "wearing rarer equivalent")
       end
     end
     self.last_item = nil
@@ -4522,6 +4519,83 @@ function AP:save_remort_plan()
     parts[#parts + 1] = e.cls .. "/" .. e.guild .. "/" .. (e.race or "human")
   end
   self.io.save_remort_plan(table.concat(parts, " "))
+end
+
+-- Two-slot equipment pairs (WEAR_* from src/merc.h): wear_obj() always
+-- replaces slot 1 first when both are full, so if COMPARE says an item is
+-- an upgrade over slot 2 we must REMOVE slot 2 before WEARING the new piece.
+local DUAL_WEAR_SLOTS = {
+  { 1, 2 },   -- left / right finger (rings)
+  { 3, 4 },   -- neck 1 / neck 2
+  { 14, 15 }, -- left / right wrist (bracers / bracelets)
+}
+
+local function norm_item_name(s)
+  if type(s) ~= "string" then return "" end
+  local low = s:lower()
+  low = low:gsub("%s*%(%+1 hidden%)$", "")
+  low = low:gsub("%s*%[[%a]+%]$", "")
+  low = low:gsub("^your%s+", "")
+  low = low:gsub("^an?%s+", ""):gsub("^the%s+", ""):gsub("^some%s+", "")
+  low = low:gsub("^%s+", ""):gsub("%s+$", "")
+  return low
+end
+
+function AP:wear_upgrade_item(new_item, worn_raw, reason)
+  local target = item_target(new_item)
+  if not target then return end
+  local worn_norm = norm_item_name(worn_raw)
+  -- Never replace the Mud School Diploma while keep_diploma is active (&lt; 59).
+  if self.cfg.keep_diploma and not self.hyrule_mode and (self.level or 1) &lt; 59
+      and worn_norm ~= "" and string.find(worn_norm, "diploma", 1, true) then
+    self:say("keeping Mud School Diploma instead of " .. new_item .. ".")
+    return
+  end
+
+  local eq = self.eq_by_slot or {}
+  local remove_cmd = nil
+  local replaced_slot = nil
+  if worn_norm ~= "" and worn_norm ~= "empty slot" then
+    for _, pair in ipairs(DUAL_WEAR_SLOTS) do
+      local s1, s2 = pair[1], pair[2]
+      local n1, n2 = eq[s1], eq[s2]
+      if n1 and n2 then
+        local k1, k2 = norm_item_name(n1), norm_item_name(n2)
+        local m1 = (k1 == worn_norm)
+        local m2 = (k2 == worn_norm)
+        if m2 and not m1 then
+          local t1 = item_target(n1)
+          local t2 = item_target(n2)
+          if t2 then
+            if t1 == t2 then
+              -- Strip surrounding quotes if item_target returned 'word1 word2' -&gt; 2.'word1 word2'
+              remove_cmd = "remove 2." .. t2
+            else
+              remove_cmd = "remove " .. t2
+            end
+            replaced_slot = s2
+          end
+          break
+        elseif m1 then
+          replaced_slot = s1
+          break
+        end
+      end
+    end
+  end
+
+  if remove_cmd then
+    self:say((reason or "wearing an upgrade") .. ": " .. new_item
+             .. " (replacing " .. tostring(eq[replaced_slot] or worn_raw) .. ")")
+    self:send(remove_cmd)
+    self:send("wear " .. target)
+  else
+    self:say((reason or "wearing an upgrade") .. ": " .. new_item)
+    self:send("wear " .. target)
+  end
+  if replaced_slot then
+    eq[replaced_slot] = new_item
+  end
 end
 
 function AP:ensure_diploma(now)
