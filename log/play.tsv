@@ -56267,3 +56267,22 @@
 1798509005	item	Astarti	23	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
 1798509005	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	socket	'clear ruby' 'mirestride sabatons'	Mirabel sets a clear ruby with a few quick turns of her pliers. // Mirestride sabatons has 1 socket: //   1) a clear ruby	-	-
 1798509005	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	wear	'mirestride sabatons'	You wear Mirestride sabatons on your feet.	-	-
+1798509006	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	remove	'wrathmantle wastes'	You stop using Wrathmantle of the Wastes.	-	-
+1798509006	item	Astarti	23	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798509006	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	socket	'clear ruby' 'wrathmantle wastes'	Mirabel sets a clear ruby with a few quick turns of her pliers. // Wrathmantle of the Wastes has 1 socket: //   1) a clear ruby	-	-
+1798509006	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	wear	'wrathmantle wastes'	You wear Wrathmantle of the Wastes about your body.	-	-
+1798509008	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	remove	'armband fox'	You stop using an armband of the Fox.	-	-
+1798509008	item	Astarti	23	39800	dungeon.are	39902	a cut ruby	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798509008	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	socket	'cut ruby' 'armband fox'	Mirabel sets a cut ruby with a few quick turns of her pliers. // An armband of the Fox has 1 socket: //   1) a cut ruby	-	-
+1798509008	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	wear	'armband fox'	You wear an armband of the Fox around your left wrist.	-	-
+1798509010	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	remove	'sturdy sabre'	You stop using a Sturdy sabre.	-	-
+1798509010	item	Astarti	23	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798509010	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	socket	'flawed ruby' 'sturdy sabre'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // A Sturdy sabre has 1 socket: //   1) a flawed ruby	-	-
+1798509010	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	wear	'sturdy sabre'	You wield a Sturdy sabre. // You feel quite confident with a Sturdy sabre.	-	-
+1798509012	state	Astarti	23	39800	dungeon.are	lvl=23 hp=326/329 mana=678/678 mv=232/232 align=0 exp=52035 coin=16109147 bank=0 qp=3439 prac=12 train=3 stash=0/50 remorts=0
+1798509012	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	score		| Name:      Astarti | Level:         23 | Class:     Warrior | // | Played:    2 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798509012	cmd	Astarti	23	39800	dungeon.are	standing	99	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               91%  whip                75%  	-	+
+1798509012	laid	-	0	0	-	1444	herb	53	a huckleberry	20536	emerald.are	scatter
+1798509012	laid	-	0	0	-	1445	component	85	a vial of crushed tarrasque scale	18065	icekeep.are	scatter
+1798509014	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509014	area	Astarti	23	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1395	walkto

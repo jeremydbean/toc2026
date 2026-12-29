@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798508943
+LogO 1798509012
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 8388
+Plyd 8457
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -40,11 +40,11 @@ DRenown 374 374 0 20816 97 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 3
 DMastery void 2
 DMastery fungal 1
-HMV  295 326 178 678 22 232
-NewGold 6
-NewPlat 10
-NewCopp 2123
-NewSilv 10400
+HMV  329 329 678 678 232 232
+NewGold 10
+NewPlat 16
+NewCopp 47
+NewSilv 91
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -98,7 +98,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798508943
+LastOut  1798509012
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -148,17 +148,17 @@ HeraldPamphlet 1
 Save  -1
 Alig  0
 Hit   8
-Dam   17
+Dam   18
 ACs 83 83 83 83
 Attr 18 13 12 12 15 9
-AMod 7 10 10 2 11 0
+AMod 10 10 10 2 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Paladin~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 321 671 232
-Cond 0 6 6
+Cond 0 48 48
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -191,13 +191,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  22   1  40  17         64          0
-AffD 'berserk'  21   1   4  19         64          0
-AffD 'berserk'  21   1   4  18         64          0
-AffD 'giant strength'  21   4   2  19          0          0
-AffD 'giant strength'  19   4   2   1          0          0
-AffD 'haste'   0  54   1   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  22   0  40  17         64          0
+AffD 'berserk'  21   0   4  19         64          0
+AffD 'berserk'  21   0   4  18         64          0
+AffD 'giant strength'  20   3   2  19          0          0
+AffD 'giant strength'  19   3   2   1          0          0
+AffD 'haste'   0  53   1   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -207,7 +207,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 2
-Val  0 0 62 0 0
+Val  0 0 61 0 0
 End
 
 #O
@@ -790,26 +790,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name plain sandals common~
-ShD  Plain sandals~
-Desc Plain sandals lie here.~
-Wear -1
-Lev  13
-Cost 66352
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 12 -1 1 1 0 0
-AffD 'socket' 112 -1 1 13 0 0
-ExDe plain sandals common provenance~ Plain sandals, item level 13.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504313000.
-~
-End
-
-#O
 Vnum 39827
 Nest 0
 Name warding gauntlets magic~
@@ -826,43 +806,6 @@ Affect -1 13 -1 -3 17 0 0
 ExDe warding gauntlets magic provenance~ Warding gauntlets, item level 13.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504430000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name battleworn bracer junk~
-ShD  a Battleworn bracer~
-Desc A Battleworn bracer lies here.~
-Wear -1
-Lev  14
-Cost 71456
-Cond 100
-Repd 0
-ExDe battleworn bracer junk provenance~ a Battleworn bracer, item level 14.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504568000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name cloak oak magic~
-ShD  a cloak of the Oak~
-Desc A cloak of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  14
-Cost 142912
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 14 -1 10 13 0 0
-ExDe cloak oak magic provenance~ a cloak of the Oak, item level 14.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504683000.
 ~
 End
 
@@ -1117,28 +1060,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name longsword oak magic~
-ShD  a longsword of the Oak~
-Desc A longsword of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  19
-Cost 193952
-Cond 100
-Repd 0
-Val  1 2 13 3 0
-AffD 'socket' 140 -1 3 12 0 0
-AffD 'socket' 40 -1 1 19 0 0
-Affect -1 19 -1 13 13 0 0
-ExDe longsword oak magic provenance~ a longsword of the Oak, item level 19.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507216000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1240,71 +1161,6 @@ ExDe warding armband magic provenance~ a Warding armband, item level 20.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name frayed leggings junk~
-ShD  Frayed leggings~
-Desc Frayed leggings lie here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed leggings junk provenance~ Frayed leggings, item level 20.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508017000.
-~
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain cloak common~
-ShD  a Plain cloak~
-Desc A Plain cloak lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain cloak common provenance~ a Plain cloak, item level 20.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798507938000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked tower shield junk~
-ShD  a Cracked tower shield~
-Desc A Cracked tower shield lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked tower shield junk provenance~ a Cracked tower shield, item level 20.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508035000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1320,43 +1176,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name battleworn bracer junk~
-ShD  a Battleworn bracer~
-Desc A Battleworn bracer lies here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn bracer junk provenance~ a Battleworn bracer, item level 20.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508077000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sabatons common~
-ShD  Fine sabatons~
-Desc Fine sabatons lie here.~
-Wear -1
-Lev  20
-Cost 204160
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sabatons common provenance~ Fine sabatons, item level 20.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508095000.
-~
-End
-
-#O
 Vnum 39820
 Nest 0
 Name sturdy sabre common~
@@ -1368,7 +1187,8 @@ Cost 204160
 Cond 100
 Repd 0
 Val  1 2 15 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 111 -1 1 13 0 0
+AffD 'socket' 11 -1 1 19 0 0
 ExDe sturdy sabre common provenance~ a Sturdy sabre, item level 20.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508122000.
@@ -1388,7 +1208,7 @@ Cost 408320
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 12 -1 1 1 0 0
 Affect -1 20 -1 1 2 0 0
 ExDe armband fox magic provenance~ an armband of the Fox, item level 20.
 Quality: magic; made for a warrior.
@@ -1419,24 +1239,6 @@ ExDe ashmantle mantle rare provenance~ Ashmantle, a mantle, item level 20.
 End
 
 #O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 21.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 207), 2026-12-29; serial 1798508269000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1452,26 +1254,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name armguards valhalla magic~
-ShD  armguards of Valhalla~
-Desc Armguards of Valhalla lie here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Affect -1 21 -1 1 19 0 0
-Affect -1 21 -1 1 18 0 0
-ExDe armguards valhalla magic provenance~ armguards of Valhalla, item level 21.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 207), 2026-12-29; serial 1798508350000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1484,202 +1266,6 @@ Cond 100
 Repd 0
 Val  21 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 21.
-Quality: common; made for a mage.
-Found by Astarti on floor 2 of The Hollow Between (run 207), 2026-12-29; serial 1798508428000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy vambraces common~
-ShD  Sturdy vambraces~
-Desc Sturdy vambraces lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 21.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of The Hollow Between (run 207), 2026-12-29; serial 1798508482000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine pendant common~
-ShD  a Fine pendant~
-Desc A Fine pendant lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe fine pendant common provenance~ a Fine pendant, item level 21.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 207), 2026-12-29; serial 1798508506000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 21.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 207), 2026-12-29; serial 1798508536000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sturdy band common~
-ShD  a Sturdy band~
-Desc A Sturdy band lies here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe sturdy band common provenance~ a Sturdy band, item level 21.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 207), 2026-12-29; serial 1798508602000.
-~
-End
-
-#O
-Vnum 39903
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name superior cape oak magic~
-ShD  a Superior cape of the Oak~
-Desc A Superior cape of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 22 -1 15 13 0 0
-ExDe superior cape oak magic provenance~ a Superior cape of the Oak, item level 22.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508678000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy sash common~
-ShD  a Sturdy sash~
-Desc A Sturdy sash lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy sash common provenance~ a Sturdy sash, item level 22.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508690000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name superior hood magic~
-ShD  a Superior hood~
-Desc A Superior hood lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe superior hood magic provenance~ a Superior hood, item level 22.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508726000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 22.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508732000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sabatons magic~
-ShD  sabatons~
-Desc Sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sabatons magic provenance~ sabatons, item level 22.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508762000.
-~
 End
 
 #O
@@ -1710,8 +1296,9 @@ Cost 1347456
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
 AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 22 -1 2 19 0 0
 Affect -1 22 -1 3 19 0 0
 ExDe wrathmantle wastes cape epic provenance~ Wrathmantle of the Wastes, item level 22.
@@ -1732,8 +1319,9 @@ Lev  22
 Cost 898304
 Cond 100
 Repd 0
+AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
 AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 22 -1 1 19 0 0
 ExDe mirestride sabatons rare provenance~ Mirestride sabatons, item level 22.
 Quality: rare; made for a warrior.
@@ -1764,11 +1352,11 @@ ExDe ravencrown circlet rare provenance~ Ravencrown, a circlet, item level 23.
 End
 
 #O
-Vnum 39901
+Vnum 39930
 Nest 0
 Wear -1
-Lev  6
-Cost 1224
+Lev  1
+Cost 1
 Cond 100
 Repd 0
 End
