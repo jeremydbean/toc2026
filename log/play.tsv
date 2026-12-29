@@ -30076,3 +30076,25 @@
 1798586033	cmd	Astarti	54	40022	dungeon.are	fighting	69	0	fight	dirt		He's already been blinded.	-	-
 1798586033	cmd	Astarti	54	40022	dungeon.are	fighting	69	0	fight	trip		You trip Pellam Lord of the Landing and Pellam Lord of the Landing goes down! // Your trip grazes Pellam Lord of the Landing.	-	-
 1798586039	cmd	Astarti	54	40022	dungeon.are	fighting	69	0	fight	trip		You trip Pellam Lord of the Landing and Pellam Lord of the Landing goes down! // Your trip scratches Pellam Lord of the Landing.	-	-
+1798586045	cmd	Astarti	54	40022	dungeon.are	fighting	67	0	fight	dirt		Your kicked dirt misses Pellam Lord of the Landing.	-	-
+1798586051	cmd	Astarti	54	40022	dungeon.are	fighting	67	0	fight	trip		You trip Pellam Lord of the Landing and Pellam Lord of the Landing goes down! // Your trip scratches Pellam Lord of the Landing.	-	-
+1798586056	cmd	Astarti	54	40022	dungeon.are	fighting	64	0	fight	trip		You trip Pellam Lord of the Landing and Pellam Lord of the Landing goes down! // Your trip scratches Pellam Lord of the Landing.	-	-
+1798586062	cmd	Astarti	54	40022	dungeon.are	fighting	61	0	fight	dirt		Pellam Lord of the Landing is blinded by the dirt in its eyes! // Your kicked dirt scratches Pellam Lord of the Landing.	-	-
+1798586068	cmd	Astarti	54	40022	dungeon.are	fighting	61	0	fight	trip		You trip Pellam Lord of the Landing and Pellam Lord of the Landing goes down! // Your trip scratches Pellam Lord of the Landing.	-	-
+1798586074	cmd	Astarti	54	40022	dungeon.are	fighting	61	0	fight	trip		You trip Pellam Lord of the Landing and Pellam Lord of the Landing goes down! // Your trip scratches Pellam Lord of the Landing.	-	-
+1798586075	got	Astarti	54	40022	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Pellam Lord of the Landing
+1798586075	got	Astarti	54	40022	dungeon.are	39826	Fine sandals	armor	54	14601708	autoloot	corpse of Pellam Lord of the Landing
+1798586075	got	Astarti	54	40022	dungeon.are	39926	a radiant amethyst	treasure	36	3857112	autoloot	corpse of Pellam Lord of the Landing
+1798586075	coin	Astarti	54	40022	dungeon.are	+1	loot	autoloot	corpse of Pellam Lord of the Landing	2575653504
+1798586075	coin	Astarti	54	40022	dungeon.are	+108	loot	(violence)	corpse of Pellam Lord of the Landing	2575653612
+1798586079	cmd	Astarti	54	40022	dungeon.are	standing	61	0	-	dirt		But you aren't in combat!	-	-
+1798586080	cmd	Astarti	54	40022	dungeon.are	standing	61	0	-	dungeon		The Hoarfrost Cellars, floor 1 of 4 at level 54 (20/21 cleared), 231 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2447 experience, 8 quest points.	-	+
+1798586080	cmd	Astarti	54	40030	dungeon.are	standing	61	1	-	down		Found for you: a Fine bracer. // About the same as Runecuff, a cuff. // Found for you: a Keen amulet of Valhalla.	-	+
+1798586080	cmd	Astarti	54	40030	dungeon.are	standing	61	0	-	remove	'torc valhalla'	You stop using a torc of Valhalla.	-	-
+1798586080	cmd	Astarti	54	40030	dungeon.are	standing	61	0	-	wear	'keen amulet valhalla'	You do not have that item.	-	-
+1798586081	cmd	Astarti	54	40030	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798586083	cmd	Astarti	54	40033	dungeon.are	standing	61	0	-	north		A cave of black ice //   The floor is a sheet of black ice, treacherous underfoot.  Frost feathers // every surface in delicate white ferns.	-	+
+1798586084	cmd	Astarti	54	40033	dungeon.are	standing	61	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a Giant! // Your backstab does UNSPEAKABLE things to a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1798586087	item	Astarti	54	40033	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=74 cond=100 inside=0	obj_update
+1798586087	item	Astarti	54	40033	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798586090	cmd	Astarti	54	40033	dungeon.are	fighting	58	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
