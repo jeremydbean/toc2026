@@ -45034,3 +45034,19 @@
 1798545649	cmd	Astarti	14	40181	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses Arnulf the Stairwarden. // Your backstab injures Arnulf the Stairwarden. // Your backstab injures Arnulf the Stairwarden.	-	-
 1798545655	cmd	Astarti	14	40181	dungeon.are	fighting	89	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
 1798545660	cmd	Astarti	14	40181	dungeon.are	fighting	89	0	fight	dirt		Arnulf the Stairwarden is blinded by the dirt in its eyes! // Your kicked dirt scratches Arnulf the Stairwarden.	-	-
+1798545666	cmd	Astarti	14	40181	dungeon.are	fighting	89	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
+1798545672	cmd	Astarti	14	40181	dungeon.are	fighting	88	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
+1798545678	cmd	Astarti	14	40181	dungeon.are	fighting	87	0	fight	dirt		He's already been blinded.	-	-
+1798545678	cmd	Astarti	14	40181	dungeon.are	fighting	87	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
+1798545683	skill	Astarti	14	40181	dungeon.are	second attack	75	76	success	(violence)
+1798545684	cmd	Astarti	14	40181	dungeon.are	fighting	86	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
+1798545689	cmd	Astarti	14	40181	dungeon.are	fighting	86	0	fight	dirt		He's already been blinded.	-	-
+1798545690	cmd	Astarti	14	40181	dungeon.are	fighting	86	0	fight	trip		You trip Arnulf the Stairwarden and Arnulf the Stairwarden goes down! // Your trip scratches Arnulf the Stairwarden.	-	-
+1798545695	got	Astarti	14	40181	dungeon.are	39827	Gauntlets of the Iron Choir	armor	14	428736	autoloot	corpse of Arnulf the Stairwarden
+1798545695	achieved	Astarti	14	40181	dungeon.are	early-fortune	15	775	autoloot
+1798545695	coin	Astarti	14	40181	dungeon.are	+1	loot	autoloot	corpse of Arnulf the Stairwarden	1173784359
+1798545695	coin	Astarti	14	40181	dungeon.are	+26	loot	(violence)	corpse of Arnulf the Stairwarden	1173784385
+1798545695	cmd	Astarti	14	40181	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798545696	cmd	Astarti	14	40181	dungeon.are	standing	86	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 13 (15/18 cleared), 237 min left. // The stair down is right here: go DOWN. // This run: +0.8 levels (cap 0), 1664 experience, 109 quest points.	-	+
+1798545696	cmd	Astarti	14	40181	dungeon.are	standing	86	0	-	wear	'gauntlets iron choir'	You stop using gloves of the Hawk. // You wear Gauntlets of the Iron Choir on your hands.	-	-
+1798545696	cmd	Astarti	14	40181	dungeon.are	standing	86	0	-	wear	'gauntlets iron choir'	You do not have that item.	-	-
