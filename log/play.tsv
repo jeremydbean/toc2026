@@ -45205,3 +45205,17 @@
 1798545883	coin	Astarti	15	40235	dungeon.are	+1	loot	autoloot	corpse of an evil wight	1174927193
 1798545883	coin	Astarti	15	40235	dungeon.are	+20	loot	backstab	corpse of an evil wight	1174927213
 1798545883	cmd	Astarti	15	40235	dungeon.are	standing	66	2	-	backstab	foe	Your backstab MUTILATES an evil wight! // Your backstab MASSACRES an evil wight! // An evil wight is DEAD!!	-	+
+1798545886	cmd	Astarti	15	40238	dungeon.are	standing	68	0	-	west		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Rusted iron // rings are set into the walls at shoulder height.	-	+
+1798545888	cmd	Astarti	15	40238	dungeon.are	standing	68	0	-	backstab	foe	Your backstab hits the shadow. // Your backstab maims the shadow! // Your backstab scratches the shadow.	-	-
+1798545890	got	Astarti	15	40238	dungeon.are	39823	a Sturdy hauberk	armor	15	76560	autoloot	corpse of the shadow
+1798545890	coin	Astarti	15	40238	dungeon.are	+71400	loot	autoloot	corpse of the shadow	1174998613
+1798545890	coin	Astarti	15	40238	dungeon.are	+1	loot	autoloot	corpse of the shadow	1174998614
+1798545890	coin	Astarti	15	40238	dungeon.are	+22	loot	(violence)	corpse of the shadow	1174998636
+1798545893	cmd	Astarti	15	40238	dungeon.are	standing	68	0	-	trip		But you aren't fighting anyone!	-	-
+1798545894	cmd	Astarti	15	40238	dungeon.are	standing	68	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 14 (5/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3563 experience, 197 quest points.	-	+
+1798545894	got	Astarti	15	40238	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798545894	cmd	Astarti	15	40238	dungeon.are	standing	68	0	-	get	key	You get a tarnished vault key.	-	-
+1798545894	cmd	Astarti	15	40224	dungeon.are	standing	68	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Bones are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798545894	cmd	Astarti	15	40224	dungeon.are	standing	68	0	-	north		The putrid zombie lunges into your path before you can get away! // The putrid zombie's claw grazes you.	-	-
+1798545896	cmd	Astarti	15	40224	dungeon.are	fighting	67	0	fight	trip		Your trip misses the putrid zombie.	-	-
+1798545899	cmd	Astarti	15	40224	dungeon.are	fighting	66	0	fight	dirt		The putrid zombie is blinded by the dirt in its eyes! // Your kicked dirt scratches the putrid zombie.	-	-
