@@ -43120,3 +43120,53 @@
 1798541219	cmd	Astarti	5	40063	dungeon.are	standing	69	0	-	backstab	foe	Your backstab scratches the goblin leader. // Your backstab misses the goblin leader. // Your backstab grazes the goblin leader.	-	-
 1798541220	coin	Astarti	5	40063	dungeon.are	+1	loot	autoloot	corpse of the goblin leader	1175477440
 1798541220	coin	Astarti	5	40063	dungeon.are	+2	loot	(violence)	corpse of the goblin leader	1175477442
+1798541225	cmd	Astarti	5	40063	dungeon.are	standing	69	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 4 (8/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.4 levels (cap 0), 4758 experience, 257 quest points.	-	+
+1798541226	cmd	Astarti	5	40063	dungeon.are	standing	69	0	-	unlock	north	*Click*	-	-
+1798541226	cmd	Astarti	5	40063	dungeon.are	standing	69	0	-	open	north	Ok.	-	-
+1798541226	cmd	Astarti	5	40067	dungeon.are	standing	69	0	-	north		A sealed hoard-hole //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.  A chest sits on a ledge, half	-	+
+1798541226	cmd	Astarti	5	40067	dungeon.are	standing	69	0	-	north		Alas, you cannot go that way.	-	-
+1798541227	cmd	Astarti	5	40067	dungeon.are	standing	69	0	-	unlock	chest	*Click*	-	-
+1798541228	cmd	Astarti	5	40067	dungeon.are	standing	69	0	-	open	chest	Ok.	-	-
+1798541228	got	Astarti	5	40067	dungeon.are	39901	a flawed ruby	treasure	6	1224	get	an iron-bound chest
+1798541228	got	Astarti	5	40067	dungeon.are	39820	a longsword of the Hawk	weapon	4	8	get	an iron-bound chest
+1798541228	cmd	Astarti	5	40067	dungeon.are	standing	69	0	-	get	all chest	You get a flawed ruby from an iron-bound chest. // You get a longsword of the Hawk from an iron-bound chest. // Not an upgrade: -88% damage per round over a Champion's knife of the Fox.	-	-
+1798541229	cmd	Astarti	5	40063	dungeon.are	standing	69	0	-	south		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1798541231	cmd	Astarti	5	40060	dungeon.are	standing	69	0	-	south		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.  The way you came in is a slope of	-	+
+1798541232	cmd	Astarti	5	40062	dungeon.are	standing	69	0	-	south		A Healing Room //   The floor is slick with mud and the droppings of bats.  The walls are // scored with claw marks, some of them fresh.  This is a healing room.	-	+
+1798541233	cmd	Astarti	5	40062	dungeon.are	standing	69	0	-	fill	skin spring	Your container is full.	-	-
+1798541235	cmd	Astarti	5	40062	dungeon.are	standing	69	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798541238	cmd	Astarti	5	40066	dungeon.are	standing	69	0	-	south		A wide grotto //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
+1798541239	got	Astarti	5	40066	dungeon.are	39834	a Plain amulet	armor	5	510	autoloot	corpse of A horrible asp
+1798541239	coin	Astarti	5	40066	dungeon.are	+1	loot	autoloot	corpse of A horrible asp	1175477443
+1798541239	coin	Astarti	5	40066	dungeon.are	+2	loot	backstab	corpse of A horrible asp	1175477445
+1798541239	cmd	Astarti	5	40066	dungeon.are	standing	69	1	-	backstab	foe	Your backstab scratches A horrible asp. // Your backstab grazes A horrible asp. // Your backstab hits A horrible asp.	-	+
+1798541242	cmd	Astarti	5	40070	dungeon.are	standing	69	0	-	south		A miners' shrine //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.  A cairn of pale stone left by	-	+
+1798541243	cmd	Astarti	5	40070	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798541245	cmd	Astarti	5	40066	dungeon.are	standing	69	0	-	north		A wide grotto //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
+1798541246	cmd	Astarti	5	40062	dungeon.are	standing	69	0	-	north		A Healing Room //   The floor is slick with mud and the droppings of bats.  The walls are // scored with claw marks, some of them fresh.  This is a healing room.	-	+
+1798541247	cmd	Astarti	5	40060	dungeon.are	standing	69	0	-	north		The foot of the scree //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.  The way you came in is a slope of	-	+
+1798541249	cmd	Astarti	5	40061	dungeon.are	standing	69	0	-	west		A cave of dripping stone //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1798541250	cmd	Astarti	5	40061	dungeon.are	standing	69	0	-	kill	foe	Your stab scratches the small troll. // Your stab scratches the small troll. // Your stab scratches the small troll.	-	-
+1798541253	cmd	Astarti	5	40061	dungeon.are	fighting	69	0	fight	trip		You trip the small troll and the small troll goes down! // Your trip scratches the small troll.	-	-
+1798541253	coin	Astarti	5	40061	dungeon.are	+100	loot	autoloot	corpse of the small troll	1175477545
+1798541253	coin	Astarti	5	40061	dungeon.are	+1	loot	autoloot	corpse of the small troll	1175477546
+1798541253	coin	Astarti	5	40061	dungeon.are	+4	loot	(violence)	corpse of the small troll	1175477550
+1798541259	cmd	Astarti	5	40061	dungeon.are	standing	69	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 4 (10/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 4958 experience, 257 quest points.	-	+
+1798541259	got	Astarti	5	40061	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798541259	cmd	Astarti	5	40061	dungeon.are	standing	69	0	-	get	key	You get a tarnished vault key.	-	-
+1798541260	cmd	Astarti	5	40065	dungeon.are	standing	69	0	-	west		A cavern of broken columns //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1798541260	cmd	Astarti	5	40069	dungeon.are	standing	69	0	-	west		A cramped side passage //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798541261	got	Astarti	5	40069	dungeon.are	39820	a Rusted dagger	weapon	5	510	autoloot	corpse of the orc
+1798541261	coin	Astarti	5	40069	dungeon.are	+100	loot	autoloot	corpse of the orc	1175477650
+1798541261	coin	Astarti	5	40069	dungeon.are	+1	loot	autoloot	corpse of the orc	1175477651
+1798541261	coin	Astarti	5	40069	dungeon.are	+2	loot	backstab	corpse of the orc	1175477653
+1798541261	cmd	Astarti	5	40069	dungeon.are	standing	69	2	-	backstab	foe	Your backstab grazes the orc. // Your backstab scratches the orc. // Your backstab grazes the orc.	-	+
+1798541264	cmd	Astarti	5	40072	dungeon.are	standing	69	0	-	north		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798541265	cmd	Astarti	5	40072	dungeon.are	standing	69	0	-	backstab	foe	Your backstab misses a hobgoblin miner.	-	-
+1798541268	got	Astarti	5	40072	dungeon.are	39830	a Plain cape	armor	5	510	autoloot	corpse of a hobgoblin miner
+1798541268	got	Astarti	5	40072	dungeon.are	39838	a scroll of plain sight	scroll	5	255	autoloot	corpse of a hobgoblin miner
+1798541268	coin	Astarti	5	40072	dungeon.are	+100	loot	autoloot	corpse of a hobgoblin miner	1175477753
+1798541268	coin	Astarti	5	40072	dungeon.are	+1	loot	autoloot	corpse of a hobgoblin miner	1175477754
+1798541268	coin	Astarti	5	40072	dungeon.are	+6	loot	(violence)	corpse of a hobgoblin miner	1175477760
+1798541271	cmd	Astarti	5	40072	dungeon.are	fighting	68	0	fight	trip		You trip the centipede and the centipede goes down! // Your trip scratches the centipede.	-	-
+1798541277	cmd	Astarti	5	40072	dungeon.are	fighting	70	0	fight	trip		You trip the centipede and the centipede goes down! // Your trip scratches the centipede.	-	-
