@@ -42704,3 +42704,18 @@
 1798540704	cmd	Astarti	3	4532	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // fatality           5     stealth            5     dual wield         3     	-	+
 1798540705	cmd	Astarti	3	4532	dresden_xmas.are	standing	100	0	-	gain	track	Mizry the assassin trains you in the art of track.	-	-
 1798540707	cmd	Astarti	3	4532	dresden_xmas.are	standing	100	0	-	practice		You have 10 practice sessions left.	-	-
+1798540709	cmd	Astarti	3	4532	dresden_xmas.are	standing	100	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798540713	cmd	Astarti	3	4519	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // listen at door     1     	-	+
+1798540715	cmd	Astarti	3	4519	dresden_xmas.are	standing	100	0	-	gain	listen at door	Warder the nightmaster trains you in the art of listen at door.	-	-
+1798540717	cmd	Astarti	3	4519	dresden_xmas.are	standing	100	0	-	practice		hide                 1%   // You have 10 practice sessions left.	-	-
+1798540718	cmd	Astarti	3	4519	dresden_xmas.are	standing	100	0	-	practice	hide max	You are now learned at hide.	-	-
+1798540721	cmd	Astarti	3	4519	dresden_xmas.are	standing	100	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798540732	cmd	Astarti	3	2401	dresden_xmas.are	standing	100	0	-	west		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798540733	cmd	Astarti	3	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798540734	area	Astarti	3	39800	dungeon.are	dresden_xmas.are	dungeon.are	91	east
+1798540734	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798540736	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798540737	cmd	Astarti	3	40000	dungeon.are	standing	100	8	-	dungeon	start	Found for you: a Rusted buckler. // About the same as a sub issue shield. // Found for you: an armband of Branani.	-	+
+1798540737	cmd	Astarti	3	40000	dungeon.are	standing	100	0	-	wear	'armband branani'	You do not have that item.	-	-
+1798540740	cmd	Astarti	3	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1798540742	cmd	Astarti	3	40001	dungeon.are	standing	100	0	-	east		A miners' shrine //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  A cairn of pale stone left	-	+
