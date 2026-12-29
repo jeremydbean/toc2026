@@ -36367,3 +36367,43 @@
 1798526589	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	compare	'rusted pendant'	A) a Rusted pendant -- Junk, item level 50 // B) a Grim pendant of the Boar -- Magic, item level 29 (worn) //                        A            B	-	+
 1798526591	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	compare	'sturdy signet'	A) a Sturdy signet -- Common, item level 50 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
 1798526593	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	compare	'cloak valhalla'	A) a cloak of Valhalla -- Magic, item level 50 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798526594	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	compare	'cracked sabatons'	A) Cracked sabatons -- Junk, item level 49 // B) Stout sandals of Draga -- Magic, item level 36 (worn) //                        A            B	-	+
+1798526596	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	compare	'sturdy sash'	A) a Sturdy sash -- Common, item level 49 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798526597	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	compare	'warding pendant breas'	A) a Warding pendant of Breas -- Magic, item level 6 // B) a Grim pendant of the Boar -- Magic, item level 29 (worn) //                        A            B	-	+
+1798526599	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798526599	item	Astarti	50	39800	dungeon.are	39823	a Plain hauberk	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39829	a Stout kite shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39829	a Plain tower shield	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39828	Rusted sleeves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39825	Sturdy greaves	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39821	a Rusted poleaxe	type=weapon level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39832	a Frayed bracer	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39833	a Sound band	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39827	Grim gauntlets of the Bear	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39834	a Rusted pendant	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39833	a Sturdy signet	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39830	a cloak of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39826	Cracked sabatons	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39831	a Sturdy sash	type=armor level=49 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798526599	item	Astarti	50	39800	dungeon.are	39834	a Warding pendant of Breas	type=armor level=6 worn=0 nested=0 timer=0 cond=95 inside=0	salvage
+1798526599	coin	Astarti	50	39800	dungeon.are	+11710314	other	salvage	-	159489215
+1798526599	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 15 pieces: 11p 71g 3s 14c.	-	-
+1798526599	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	remove	'grim pendant'	You stop using a Grim pendant.	-	-
+1798526600	item	Astarti	50	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798526600	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	socket	'radiant ruby' 'grim pendant'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // A Grim pendant has 1 socket: //   1) a radiant ruby	-	-
+1798526600	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	wear	'grim pendant'	You wear a Grim pendant around your neck.	-	-
+1798526601	cmd	Astarti	50	39800	dungeon.are	standing	56	0	-	aquest	points	Quest Points: 7793	-	-
+1798526604	area	Astarti	50	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1876	west
+1798526604	cmd	Astarti	50	4649	dresden_xmas.are	standing	56	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798526605	cmd	Astarti	50	2401	dresden_xmas.are	standing	56	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798526607	cmd	Astarti	50	2410	dresden_xmas.are	standing	56	0	-	up		Climbing the Christmas Tree... //   You feel a little dizzy as you look around and see you are now about 30 feet // above the ground.  You see more branches above you but can only see a little	-	+
+1798526608	cmd	Astarti	50	2411	dresden_xmas.are	standing	56	0	-	up		Up in the Christmas Tree. //   You must be at the heart of the tree now. The surrounding leaves are blocking // any light from penetrating. You hold tightly to the nearest branch as a breeze	-	+
+1798526609	cmd	Astarti	50	2414	dresden_xmas.are	standing	56	0	-	up		Top of the tree. //   The branches begin to get smaller and the leaf cover thinner as you climb // higher.  When you look up you are almost blinded by a brilliant light	-	+
+1798526610	cmd	Astarti	50	2497	dresden_xmas.are	standing	56	0	-	up		The Questmaster's Globe, above the Oak //   A sudden wind blows you from the top branch!  You reach out for a nearby // branch, but to no avail!  You feel the sensation of free-fall before you	-	+
+1798526612	level	Astarti	51	2497	dresden_xmas.are	50	51	W	0	114750	1483	aquest
+1798526612	cmd	Astarti	51	2497	dresden_xmas.are	standing	56	34	-	aquest	buy hero	You raise a level!  Your gain is: 14/791 hp, 25/1405 m, 6/400 end 4/43 prac. // [INFO] Astarti is now a hero! // (Tip: Type AREAS <level> (e.g. AREAS 10 or AREAS 10 TO 20) to find hunting zones for your level.  [HINTS OFF to silence tips])	-	+
+1798526612	cmd	Astarti	51	2497	dresden_xmas.are	standing	55	0	-	spells		You know no spells.	-	-
+1798526612	cmd	Astarti	51	2497	dresden_xmas.are	standing	55	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        78%   // spear               75%  sword              100%  whip                75%  	-	+
+1798526612	cmd	Astarti	51	4207	dresden_xmas.are	standing	55	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798526615	cmd	Astarti	51	4202	dresden_xmas.are	standing	55	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798526616	cmd	Astarti	51	4201	dresden_xmas.are	standing	55	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
