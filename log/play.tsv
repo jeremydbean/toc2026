@@ -43556,3 +43556,36 @@
 1798542116	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	north		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1798542117	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses A tomb thief.	-	-
 1798542123	cmd	Astarti	7	40162	dungeon.are	fighting	95	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
+1798542129	cmd	Astarti	7	40162	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses A tomb thief.	-	-
+1798542134	cmd	Astarti	7	40162	dungeon.are	fighting	95	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
+1798542136	got	Astarti	7	40162	dungeon.are	39825	Fine greaves	armor	7	714	autoloot	corpse of A tomb thief
+1798542136	coin	Astarti	7	40162	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	1174747994
+1798542136	coin	Astarti	7	40162	dungeon.are	+10	loot	(violence)	corpse of A tomb thief	1174748004
+1798542140	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798542141	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (3/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798542141	cmd	Astarti	7	40162	dungeon.are	standing	95	0	-	wear	'fine greaves'	You wear Fine greaves on your legs.	-	-
+1798542141	cmd	Astarti	7	40163	dungeon.are	standing	95	0	-	north		A Healing Room //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798542141	cmd	Astarti	7	40163	dungeon.are	standing	95	0	-	north		Alas, you cannot go that way.	-	-
+1798542143	cmd	Astarti	7	40163	dungeon.are	standing	95	0	-	fill	skin spring	Your container is full.	-	-
+1798542144	cmd	Astarti	7	40164	dungeon.are	standing	95	0	-	west		A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798542145	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798542148	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	compare	'rusted sabatons'	A) Rusted sabatons -- Junk, item level 4 // B) Grim boots -- Magic, item level 7 (worn) //                        A            B	-	+
+1798542150	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798542150	item	Astarti	7	39800	dungeon.are	39826	Rusted sabatons	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798542150	coin	Astarti	7	39800	dungeon.are	+4	other	salvage	-	1174748008
+1798542150	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	salvage	magic all	Mirabel breaks Rusted sabatons down at her bench. // 1 piece: 4c.	-	-
+1798542150	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	remove	'fine greaves'	You stop using Fine greaves.	-	-
+1798542151	item	Astarti	7	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798542151	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	socket	'flawed amethyst' 'fine greaves'	Mirabel sets a flawed amethyst with a few quick turns of her pliers. // Fine greaves has 1 socket: //   1) a flawed amethyst	-	-
+1798542151	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	wear	'fine greaves'	You wear Fine greaves on your legs.	-	-
+1798542153	cmd	Astarti	7	39800	dungeon.are	standing	95	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798542153	area	Astarti	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	323	walkto
+1798542159	coin	Astarti	7	4208	dresden_xmas.are	-750000	spent	heal	-	1173998008
+1798542159	cmd	Astarti	7	4208	dresden_xmas.are	standing	95	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798542163	cmd	Astarti	7	4207	dresden_xmas.are	standing	95	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798542165	cmd	Astarti	7	4202	dresden_xmas.are	standing	95	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798542166	cmd	Astarti	7	4201	dresden_xmas.are	standing	95	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798542168	cmd	Astarti	7	2427	dresden_xmas.are	standing	98	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798542169	cmd	Astarti	7	2404	dresden_xmas.are	standing	98	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798542171	cmd	Astarti	7	2401	dresden_xmas.are	standing	98	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798542172	cmd	Astarti	7	4649	dresden_xmas.are	standing	98	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+

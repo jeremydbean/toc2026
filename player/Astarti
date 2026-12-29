@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798542121
+LogO 1798542167
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 41566
+Plyd 41612
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,10 +62,10 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 37 7
-MeleeRatio 755 37
+SkillDamage 17 38 7
+MeleeRatio 746 38
 Scro 22
-Room 39800
+Room 4201
 Dungeon 224 1798543289 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -78,11 +78,11 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  258 269 278 355 215 228
-NewGold 74
-NewPlat 1174
-NewCopp 93
-NewSilv 79
+HMV  264 269 281 355 211 228
+NewGold 99
+NewPlat 1173
+NewCopp 8
+NewSilv 80
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1199
+AchKills 1200
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798542121
+LastOut  1798542167
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1967
-Exp  14491
+Exp  14591
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -215,11 +215,11 @@ Prac 2
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -3
 Alig  0
 Hit   1
 Dam   3
-ACs 83 83 83 83
+ACs 81 81 81 81
 Attr 13 13 13 13 13 9
 AMod 1 10 10 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -259,8 +259,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   3  59   1   2    2097152          0
-AffD 'sanctuary'  24  59   0   0        128          0
+AffD 'haste'   3  58   1   2    2097152          0
+AffD 'sanctuary'  24  58   0   0        128          0
 End
 
 #O
@@ -593,7 +593,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 175 0 0
+Val  0 0 174 0 0
 End
 
 #O
@@ -862,24 +862,6 @@ Cond 100
 Repd 0
 Val  4 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted sabatons junk~
-ShD  Rusted sabatons~
-Desc Rusted sabatons lie here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe rusted sabatons junk provenance~ Rusted sabatons, item level 4.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798540968000.
-~
 End
 
 #O
@@ -1222,16 +1204,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39921
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39832
 Nest 0
 Name armband magic~
@@ -1268,6 +1240,25 @@ Affect -1 7 -1 1 19 0 0
 ExDe grim boots magic provenance~ Grim boots, item level 7.
 Quality: magic; made for a thief.
 Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542112000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name fine greaves common~
+ShD  Fine greaves~
+Desc Fine greaves lie here.~
+Wear 7
+Lev  7
+Cost 714
+Cond 100
+Repd 0
+AffD 'socket' 131 -1 -1 24 0 0
+AffD 'socket' 31 -1 -2 17 0 0
+ExDe fine greaves common provenance~ Fine greaves, item level 7.
+Quality: common; made for a monk.
+Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542136000.
 ~
 End
 
