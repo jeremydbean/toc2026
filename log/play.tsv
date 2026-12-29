@@ -54520,3 +54520,14 @@
 1798570203	got	Astarti	51	40083	dungeon.are	39830	a Fine mantle	armor	51	13790502	autoloot	corpse of a lacedon
 1798570203	coin	Astarti	51	40083	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1267998043
 1798570203	coin	Astarti	51	40083	dungeon.are	+100	loot	(violence)	corpse of a lacedon	1267998143
+1798570206	cmd	Astarti	51	40083	dungeon.are	standing	90	0	-	dirt		But you aren't in combat!	-	-
+1798570206	cmd	Astarti	51	40083	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798570206	cmd	Astarti	51	40083	dungeon.are	standing	90	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 51 (16/21 cleared), 187 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 7367 experience, 38 quest points.	-	+
+1798570207	got	Astarti	51	40083	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798570207	cmd	Astarti	51	40083	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
+1798570207	cmd	Astarti	51	40084	dungeon.are	standing	90	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798570207	cmd	Astarti	51	40084	dungeon.are	standing	90	0	-	east		Alas, you cannot go that way.	-	-
+1798570208	cmd	Astarti	51	40084	dungeon.are	standing	90	0	-	kill	foe	The Demi-Lich parries your attack. // The Demi-Lich dodges your attack.	-	-
+1798570211	cmd	Astarti	51	40084	dungeon.are	fighting	89	0	fight	trip		Your trip misses The Demi-Lich.	-	-
+1798570215	cmd	Astarti	51	40084	dungeon.are	fighting	89	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798570221	cmd	Astarti	51	40084	dungeon.are	fighting	89	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
