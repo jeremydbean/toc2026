@@ -53646,3 +53646,44 @@
 1798503957	cmd	Astarti	12	40224	dungeon.are	fighting	73	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash hits A drow cleric.	-	-
 1798503961	laid	-	0	0	-	1251	component	67	a beholder's eye	5755	mid_ruin.are	scatter
 1798503963	cmd	Astarti	12	40224	dungeon.are	fighting	76	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash scratches A drow cleric.	-	-
+1798503969	cmd	Astarti	12	40224	dungeon.are	fighting	76	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash scratches A drow cleric.	-	-
+1798503971	coin	Astarti	12	40224	dungeon.are	+61200	loot	autoloot	corpse of A drow cleric	3308389
+1798503971	coin	Astarti	12	40224	dungeon.are	+2	loot	autoloot	corpse of A drow cleric	3308391
+1798503971	coin	Astarti	12	40224	dungeon.are	+18	loot	(violence)	corpse of A drow cleric	3308409
+1798503975	cmd	Astarti	12	40224	dungeon.are	standing	76	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (3/20 cleared), 231 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798503976	cmd	Astarti	12	40225	dungeon.are	standing	76	0	-	west		A cavern of ripe puffballs //   The air is warm and wet, thick with a sweet, rotten smell.  Something has // been dragged through here, leaving a trail of crushed caps.  The	-	+
+1798503976	cmd	Astarti	12	40225	dungeon.are	standing	75	0	-	west		The troll lunges into your path before you can get away! // The troll's smash misses you.	-	-
+1798503977	cmd	Astarti	12	40225	dungeon.are	fighting	75	0	fight	bash		You SLAM into the troll, and send it flying! // Your bash scratches the troll.	-	-
+1798503983	cmd	Astarti	12	40225	dungeon.are	fighting	74	0	fight	bash		You SLAM into the troll, and send it flying! // Your bash scratches the troll.	-	-
+1798503989	coin	Astarti	12	40225	dungeon.are	+61200	loot	autoloot	corpse of the troll	3369609
+1798503989	coin	Astarti	12	40225	dungeon.are	+2	loot	autoloot	corpse of the troll	3369611
+1798503989	coin	Astarti	12	40225	dungeon.are	+20	loot	(violence)	corpse of the troll	3369631
+1798503989	cmd	Astarti	12	40225	dungeon.are	fighting	70	0	fight	bash		You SLAM into a roth, and send it flying! // Your bash scratches a roth.	-	-
+1798503995	cmd	Astarti	12	40225	dungeon.are	fighting	67	0	fight	bash		You SLAM into a roth, and send it flying! // Your bash scratches a roth.	-	-
+1798504001	got	Astarti	12	40225	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a roth
+1798504001	coin	Astarti	12	40225	dungeon.are	+61200	loot	autoloot	corpse of a roth	3430831
+1798504001	coin	Astarti	12	40225	dungeon.are	+2	loot	autoloot	corpse of a roth	3430833
+1798504001	coin	Astarti	12	40225	dungeon.are	+22	loot	(violence)	corpse of a roth	3430855
+1798504001	cmd	Astarti	12	40225	dungeon.are	standing	62	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (5/20 cleared), 231 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504002	item	Astarti	12	40225	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798504002	cmd	Astarti	12	40225	dungeon.are	standing	62	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 38 silver coins!	-	-
+1798504003	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798504006	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 12 // B) a Grim band of the Oak -- Magic, item level 6 (worn) //                        A            B	-	+
+1798504008	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'cracked cloak'	A) a Cracked cloak -- Junk, item level 12 // B) a cloak -- Magic, item level 5 (worn) //                        A            B	-	+
+1798504009	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'doomcrown coif'	A) Doomcrown, a coif -- Rare, item level 12 (+1 hidden) // B) a Stout circlet of Breas -- Magic, item level 5 (worn) //                        A            B	-	+
+1798504011	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'moth-eaten hauberk'	A) a Moth-eaten hauberk -- Junk, item level 11 // B) a Plain robe -- Common, item level 9 (worn) //                        A            B	-	+
+1798504012	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'sound sandals'	A) Sound sandals -- Common, item level 11 // B) Sound boots -- Common, item level 5 (worn) //                        A            B	-	+
+1798504014	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'rusted flail'	A) a Rusted flail -- Junk, item level 11 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1798504015	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'plain vambraces'	A) Plain vambraces -- Common, item level 11 // B) Stormbrace vambraces -- Rare, item level 8 (worn) (+1 hidden) //                        A            B	-	+
+1798504017	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	compare	'ashward buckler'	A) Ashward, a buckler -- Rare, item level 11 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1798504018	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	wear	upgrade	You wear a sub issue shield as a shield. // You stop using a cloak. // You wear a Cracked cloak about your body.	-	-
+1798504018	item	Astarti	12	39800	dungeon.are	39833	a Plain ring	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504018	item	Astarti	12	39800	dungeon.are	39823	a Moth-eaten hauberk	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504018	item	Astarti	12	39800	dungeon.are	39826	Sound sandals	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504018	item	Astarti	12	39800	dungeon.are	39820	a Rusted flail	type=weapon level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504018	item	Astarti	12	39800	dungeon.are	39828	Plain vambraces	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504018	item	Astarti	12	39800	dungeon.are	39830	a cloak	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798504018	coin	Astarti	12	39800	dungeon.are	+286844	other	salvage	-	3721499
+1798504018	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 28g 68s 44c.	-	-
+1798504019	cmd	Astarti	12	39800	dungeon.are	standing	62	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798504019	area	Astarti	12	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	798	walkto
