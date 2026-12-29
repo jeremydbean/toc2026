@@ -44169,3 +44169,10 @@
 1798543357	cmd	Astarti	10	40265	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798543359	cmd	Astarti	10	40266	dungeon.are	standing	88	0	-	south		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
 1798543360	cmd	Astarti	10	40267	dungeon.are	standing	88	0	-	south		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1798543362	cmd	Astarti	10	40267	dungeon.are	standing	88	0	-	kill	foe	Your stab misses the warrior. // Your stab scratches the warrior. // Your stab scratches the warrior.	-	-
+1798543364	cmd	Astarti	10	40267	dungeon.are	fighting	88	0	fight	trip		You trip the warrior and the warrior goes down! // Your trip grazes the warrior.	-	-
+1798543370	cmd	Astarti	10	40267	dungeon.are	fighting	88	0	fight	dirt		The warrior is blinded by the dirt in its eyes! // Your kicked dirt scratches the warrior.	-	-
+1798543376	cmd	Astarti	10	40267	dungeon.are	fighting	88	0	fight	trip		Your trip misses the warrior.	-	-
+1798543376	coin	Astarti	10	40267	dungeon.are	+1	loot	autoloot	corpse of the warrior	1173252772
+1798543376	coin	Astarti	10	40267	dungeon.are	+12	loot	(violence)	corpse of the warrior	1173252784
+1798543380	cmd	Astarti	10	40267	dungeon.are	fighting	88	0	fight	trip		You trip the thief and the thief goes down! // Your trip scratches the thief.	-	-
