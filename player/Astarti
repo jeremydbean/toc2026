@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798526264
+LogO 1798526333
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 50
 Tru  70
-Plyd 25709
+Plyd 25778
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -46,7 +46,7 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  404 777 1380 1380 352 394
+HMV  656 777 1380 1380 386 394
 NewGold 77
 NewPlat 147
 NewCopp 4800
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798526264
+LastOut  1798526333
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 714 1378 394
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -228,10 +228,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  50   2 -60  17          0          0
-AffD 'haste'  13  52   2   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'stone skin'  50   1 -60  17          0          0
+AffD 'haste'  12  51   2   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
