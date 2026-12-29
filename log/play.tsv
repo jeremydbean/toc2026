@@ -56378,3 +56378,29 @@
 1798509214	cmd	Astarti	23	40183	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.	-	+
 1798509214	cmd	Astarti	23	40184	dungeon.are	standing	100	0	-	east		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  Stepping stones hang in	-	+
 1798509215	cmd	Astarti	23	40184	dungeon.are	standing	100	0	-	kill	foe	Rhosk the Cold parries your attack. // Rhosk the Cold dodges your attack. // Rhosk the Cold parries your attack.	-	+
+1798509218	cmd	Astarti	23	40184	dungeon.are	fighting	100	0	fight	kick		Your kick injures Rhosk the Cold.	-	-
+1798509221	cmd	Astarti	23	40184	dungeon.are	fighting	96	0	fight	berserk		You get a little madder.	-	-
+1798509223	cmd	Astarti	23	40184	dungeon.are	fighting	96	0	fight	kick		Your kick scratches Rhosk the Cold.	-	-
+1798509226	cmd	Astarti	23	40184	dungeon.are	fighting	96	0	fight	kick		Your kick hits Rhosk the Cold.	-	-
+1798509229	cmd	Astarti	23	40184	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses Rhosk the Cold.	-	-
+1798509233	got	Astarti	23	40184	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Rhosk the Cold
+1798509233	got	Astarti	23	40184	dungeon.are	39828	Plain vambraces	armor	23	234784	autoloot	corpse of Rhosk the Cold
+1798509233	coin	Astarti	23	40184	dungeon.are	+1	loot	autoloot	corpse of Rhosk the Cold	16109324
+1798509233	coin	Astarti	23	40184	dungeon.are	+46	loot	(violence)	corpse of Rhosk the Cold	16109370
+1798509234	cmd	Astarti	23	40184	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1798509235	cmd	Astarti	23	40184	dungeon.are	standing	96	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 23 (5/19 cleared), 240 min left. // The stair down is right here: go DOWN. // This run: +0.3 levels (cap 0), 1098 experience, 60 quest points.	-	+
+1798509235	cmd	Astarti	23	40190	dungeon.are	standing	96	0	-	down		Found for you: a Champion's kite shield of the Bear. // About the same as Ashward, a buckler. // Found for you: Sound gloves.	-	+
+1798509236	cmd	Astarti	23	40190	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798509238	cmd	Astarti	23	40191	dungeon.are	standing	96	0	-	east		A corridor that goes on too long //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798509239	got	Astarti	23	40191	dungeon.are	39829	a Superior shield of the Bear	armor	23	469568	autoloot	corpse of An evil gish
+1798509239	got	Astarti	23	40191	dungeon.are	39838	a scroll of plain sight	scroll	23	117392	autoloot	corpse of An evil gish
+1798509239	coin	Astarti	23	40191	dungeon.are	+1	loot	autoloot	corpse of An evil gish	16109371
+1798509239	coin	Astarti	23	40191	dungeon.are	+38	loot	kill	corpse of An evil gish	16109409
+1798509239	cmd	Astarti	23	40191	dungeon.are	standing	96	2	-	kill	foe	An evil gish dodges your attack. // Your slash ^^^ DESTROYS ^^^ An evil gish! // Your slash ^^^ DESTROYS ^^^ An evil gish!	-	+
+1798509242	got	Astarti	23	40191	dungeon.are	39829	a Keen kite shield	armor	23	469568	autoloot	corpse of An invisible stalker
+1798509242	coin	Astarti	23	40191	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	16109410
+1798509242	coin	Astarti	23	40191	dungeon.are	+42	loot	(violence)	corpse of An invisible stalker	16109452
+1798509244	cmd	Astarti	23	40191	dungeon.are	standing	96	0	-	kill	foe	The lich-queen dodges your attack. // Your slash ^^^ DESTROYS ^^^ The lich-queen! // The lich-queen dodges your attack.	-	-
+1798509245	got	Astarti	23	40191	dungeon.are	39827	Lucky gauntlets of the Fox	armor	23	469568	autoloot	corpse of The lich-queen
+1798509245	coin	Astarti	23	40191	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	16109453
+1798509245	coin	Astarti	23	40191	dungeon.are	+46	loot	(violence)	corpse of The lich-queen	16109499
