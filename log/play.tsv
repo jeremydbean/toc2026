@@ -35011,3 +35011,21 @@
 1798523309	cmd	Astarti	48	40102	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses A Slag Demon.	-	-
 1798523315	cmd	Astarti	48	40102	dungeon.are	fighting	80	0	fight	kick		Your kick scratches A Slag Demon.	-	-
 1798523315	skill	Astarti	48	40102	dungeon.are	enhanced damage	97	98	success	(violence)
+1798523318	cmd	Astarti	48	40102	dungeon.are	fighting	80	0	fight	kick		Your kick injures A Slag Demon.	-	-
+1798523320	cmd	Astarti	48	40102	dungeon.are	fighting	80	0	fight	kick		Your kick decimates A Slag Demon!	-	-
+1798523321	got	Astarti	48	40102	dungeon.are	39834	a Sound torc	armor	48	734688	autoloot	corpse of A Slag Demon
+1798523321	coin	Astarti	48	40102	dungeon.are	+719300	loot	autoloot	corpse of A Slag Demon	127706398
+1798523321	coin	Astarti	48	40102	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	127706399
+1798523321	coin	Astarti	48	40102	dungeon.are	+94	loot	(violence)	corpse of A Slag Demon	127706493
+1798523323	cmd	Astarti	48	40102	dungeon.are	standing	80	0	-	kick		You aren't fighting anyone.	-	-
+1798523323	cmd	Astarti	48	40102	dungeon.are	standing	80	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798523324	cmd	Astarti	48	40102	dungeon.are	standing	80	0	-	drink	skin	You drink water from a buffalo water skin. // You do not feel thirsty.	-	-
+1798523324	cmd	Astarti	48	40102	dungeon.are	standing	80	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
+1798523324	cmd	Astarti	48	40103	dungeon.are	standing	80	0	-	south		A soot-blackened gallery //   Coal dust lies thick on every ledge, printed with heavy boots.  Rails for // ore carts run along the floor and vanish into the dark.	-	+
+1798523325	cmd	Astarti	48	40104	dungeon.are	standing	80	0	-	east		A storeroom of rusted ingots //   Runes of oath and warning are cut deep into the stone above the doors. // Slag has run and set in black glassy puddles across the floor.	-	+
+1798523327	cmd	Astarti	48	40104	dungeon.are	standing	80	0	-	shove	foe west	You shove a champion Dwarven Miner out of the room!	-	-
+1798523332	refused	Astarti	48	40104	dungeon.are	fighting	80	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798523332	cmd	Astarti	48	40104	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses a champion Dwarven Miner.	-	-
+1798523338	cmd	Astarti	48	40104	dungeon.are	fighting	71	0	fight	kick		Your kick hits a champion Dwarven Miner.	-	-
+1798523340	cmd	Astarti	48	40104	dungeon.are	fighting	71	0	fight	kick		Your kick scratches a champion Dwarven Miner.	-	-
+1798523343	cmd	Astarti	48	40104	dungeon.are	fighting	67	0	fight	kick		Your kick DISEMBOWELS a champion Dwarven Miner!	-	-
