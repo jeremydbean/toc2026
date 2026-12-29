@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798543648
+LogO 1798543675
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 43093
+Plyd 43120
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -65,8 +65,8 @@ NoteSeq 79
 SkillDamage 18 86 10
 MeleeRatio 925 86
 Scro 22
-Room 4649
-Dungeon 0 1798543289 20816 582 459
+Room 39800
+Dungeon 225 1798544875 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 5
@@ -78,8 +78,8 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  249 310 335 466 196 249
-NewGold 36
+HMV  259 320 335 466 171 249
+NewGold 33
 NewPlat 1173
 NewCopp 41
 NewSilv 20
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798543648
+LastOut  1798543675
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -212,7 +212,6 @@ Color 17 10
 Color 18 12
 Pos  8
 Prac 1
-Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -228,7 +227,7 @@ Titl  the Rogue~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 309 459 249
+HMVP 319 459 249
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
