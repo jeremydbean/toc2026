@@ -43620,3 +43620,44 @@
 1798542232	coin	Astarti	7	40168	dungeon.are	+14	loot	(violence)	corpse of A tomb thief	1173998047
 1798542238	cmd	Astarti	7	40168	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
 1798542238	cmd	Astarti	7	40168	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (6/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 606 experience, 0 quest points.	-	+
+1798542238	cmd	Astarti	7	40169	dungeon.are	standing	97	0	-	south		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798542238	skill	Astarti	7	40169	dungeon.are	backstab	77	78	success	backstab
+1798542238	cmd	Astarti	7	40169	dungeon.are	standing	97	0	-	backstab	foe	You have become better at backstab! // Your backstab injures the gang leader. // Your backstab scratches the gang leader.	-	+
+1798542244	cmd	Astarti	7	40169	dungeon.are	fighting	97	0	fight	trip		You trip the gang leader and the gang leader goes down! // Your trip scratches the gang leader.	-	-
+1798542244	got	Astarti	7	40169	dungeon.are	39824	a helm of Valhalla	armor	7	1428	autoloot	corpse of the gang leader
+1798542244	coin	Astarti	7	40169	dungeon.are	+1	loot	autoloot	corpse of the gang leader	1173998048
+1798542244	coin	Astarti	7	40169	dungeon.are	+14	loot	(violence)	corpse of the gang leader	1173998062
+1798542250	cmd	Astarti	7	40169	dungeon.are	standing	97	0	-	dirt		But you aren't in combat!	-	-
+1798542250	cmd	Astarti	7	40169	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (7/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 709 experience, 0 quest points.	-	+
+1798542251	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	south		A drinking den //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798542251	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	backstab	foe	Your backstab grazes the vicious warg. // Your backstab scratches the vicious warg. // Your backstab hits the vicious warg.	-	-
+1798542256	got	Astarti	7	40170	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the vicious warg
+1798542256	coin	Astarti	7	40170	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	1173998063
+1798542256	coin	Astarti	7	40170	dungeon.are	+10	loot	(violence)	corpse of the vicious warg	1173998073
+1798542257	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798542257	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (8/21 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 809 experience, 0 quest points.	-	+
+1798542259	cmd	Astarti	7	40170	dungeon.are	fighting	97	0	fight	trip		You trip a bruiser and a bruiser goes down! // Your trip scratches a bruiser.	-	-
+1798542264	cmd	Astarti	7	40170	dungeon.are	fighting	97	0	fight	dirt		A bruiser is blinded by the dirt in its eyes! // Your kicked dirt scratches a bruiser.	-	-
+1798542270	cmd	Astarti	7	40170	dungeon.are	fighting	97	0	fight	trip		You trip a bruiser and a bruiser goes down! // Your trip scratches a bruiser.	-	-
+1798542274	coin	Astarti	7	40170	dungeon.are	+1	loot	autoloot	corpse of a bruiser	1173998074
+1798542274	coin	Astarti	7	40170	dungeon.are	+10	loot	(violence)	corpse of a bruiser	1173998084
+1798542276	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798542276	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (9/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 909 experience, 0 quest points.	-	+
+1798542276	cmd	Astarti	7	40170	dungeon.are	standing	97	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798542279	cmd	Astarti	7	40179	dungeon.are	standing	97	0	-	east		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542280	cmd	Astarti	7	40179	dungeon.are	standing	97	0	-	backstab	foe	Your backstab scratches the hoodlum. // Your backstab hits the hoodlum. // Your backstab scratches the hoodlum.	-	-
+1798542283	coin	Astarti	7	40179	dungeon.are	+1	loot	autoloot	corpse of the hoodlum	1173998085
+1798542283	coin	Astarti	7	40179	dungeon.are	+6	loot	(violence)	corpse of the hoodlum	1173998091
+1798542286	cmd	Astarti	7	40179	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798542286	cmd	Astarti	7	40179	dungeon.are	standing	97	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (10/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1009 experience, 0 quest points.	-	+
+1798542286	cmd	Astarti	7	40180	dungeon.are	standing	97	0	-	north		A guardroom //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798542286	cmd	Astarti	7	40180	dungeon.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
+1798542288	coin	Astarti	7	40180	dungeon.are	+1	loot	autoloot	corpse of the thief	1173998092
+1798542288	coin	Astarti	7	40180	dungeon.are	+10	loot	backstab	corpse of the thief	1173998102
+1798542288	cmd	Astarti	7	40180	dungeon.are	standing	97	1	-	backstab	foe	Your backstab hits the thief. // Your backstab hits the thief. // Your backstab injures the thief.	-	+
+1798542290	cmd	Astarti	7	40181	dungeon.are	standing	97	0	-	east		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Wagon wheels and harness, taken from some caravan, are piled in a	-	+
+1798542292	cmd	Astarti	7	40182	dungeon.are	standing	97	0	-	east		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542293	skill	Astarti	7	40182	dungeon.are	dagger	85	86	success	backstab
+1798542293	cmd	Astarti	7	40182	dungeon.are	standing	97	0	-	backstab	foe	You have become better at dagger! // Your backstab scratches A dog faced warrior. // Your backstab scratches A dog faced warrior.	-	+
+1798542294	item	Astarti	7	40182	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798542299	cmd	Astarti	7	40182	dungeon.are	fighting	98	0	fight	trip		Your trip misses A dog faced warrior.	-	-
