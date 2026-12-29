@@ -31580,3 +31580,8 @@
 1798516516	cmd	Astarti	36	40162	dungeon.are	standing	52	0	-	south		A Healing Room //   Icicles as long as spears hang from the ceiling.  Old furs lie frozen // stiff in a corner, their owner long gone.  This is a healing room.	-	+
 1798516517	cmd	Astarti	36	40162	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
 1798516525	laid	-	0	0	-	2290	component	61	a mummy's wrapping	2428	dresden_xmas.are	scatter
+1798516589	laid	-	0	0	-	2291	component	55	a unicorn horn	24598	abyss.are	scatter
+1798516591	cmd	Astarti	36	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798516592	cmd	Astarti	36	40183	dungeon.are	standing	100	0	-	south		The shore of a frozen lake //   Every sound is muffled, as if the cold swallows it.  A low wind moans // through the passages, bitterly cold.	-	+
+1798516594	skill	Astarti	36	40183	dungeon.are	enhanced damage	89	90	success	kill
+1798516594	cmd	Astarti	36	40183	dungeon.are	standing	100	0	-	kill	foe	The giant polar bear parries your attack. // The giant polar bear dodges your attack. // You have become better at enhanced damage!	-	+
