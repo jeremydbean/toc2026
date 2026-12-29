@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798536901
+LogO 1798536963
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,16 +26,16 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 36346
+Plyd 36408
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 83 930 53
-MeleeRatio 2083 930
+SkillDamage 79 932 53
+MeleeRatio 1973 932
 Scro 22
 Room 39800
-Dungeon 220 1798536664 20816 329 459
+Dungeon 220 1798536664 20816 356 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  681 869 1391 1454 290 412
+HMV  659 869 1394 1454 312 412
 NewGold 4377
 NewPlat 637
-NewCopp 3783
+NewCopp 3991
 NewSilv 76
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1017
+AchKills 1019
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 20
 AchCount dungeon-runs 18
-AchCount dungeon-floors 33
+AchCount dungeon-floors 34
 AchCount dungeon-bosses 18
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798536901
+LastOut  1798536963
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,8 +145,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1183
-Exp  146060
+QuestPnts 1210
+Exp  146477
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   3 100  17         64          0
-AffD 'berserk'  52   3  10  19         64          0
-AffD 'berserk'  52   3  10  18         64          0
-AffD 'bless'  53  54  -6  24          0          0
-AffD 'bless'  52  54   6  18          0          0
-AffD 'haste'  34  53   3   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'berserk'  52   2 100  17         64          0
+AffD 'berserk'  52   2  10  19         64          0
+AffD 'berserk'  52   2  10  18         64          0
+AffD 'bless'  53  53  -6  24          0          0
+AffD 'bless'  52  53   6  18          0          0
+AffD 'haste'  34  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3269,6 +3269,24 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39833
+Nest 0
+Name sound band common~
+ShD  a Sound band~
+Desc A Sound band lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  11 11 11 11 0
+ExDe sound band common provenance~ a Sound band, item level 53.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536931000.
+~
 End
 
 #END
