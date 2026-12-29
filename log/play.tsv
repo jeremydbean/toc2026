@@ -49845,3 +49845,17 @@
 1798555677	cmd	Astarti	35	40255	dungeon.are	fighting	45	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798555678	cmd	Astarti	35	40255	dungeon.are	fighting	75	0	fight	trip		You trip Gormund the Wrathful and Gormund the Wrathful goes down! // Your trip grazes Gormund the Wrathful.	-	-
 1798555683	cmd	Astarti	35	40255	dungeon.are	fighting	75	0	fight	dirt		Gormund the Wrathful is blinded by the dirt in its eyes! // Your kicked dirt scratches Gormund the Wrathful.	-	-
+1798555689	cmd	Astarti	35	40255	dungeon.are	fighting	75	0	fight	trip		You trip Gormund the Wrathful and Gormund the Wrathful goes down! // Your trip scratches Gormund the Wrathful.	-	-
+1798555692	got	Astarti	35	40255	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Gormund the Wrathful
+1798555692	got	Astarti	35	40255	dungeon.are	39827	Frayed gauntlets	armor	35	535710	autoloot	corpse of Gormund the Wrathful
+1798555692	coin	Astarti	35	40255	dungeon.are	+1	loot	autoloot	corpse of Gormund the Wrathful	1211410039
+1798555692	coin	Astarti	35	40255	dungeon.are	+68	loot	(violence)	corpse of Gormund the Wrathful	1211410107
+1798555695	cmd	Astarti	35	40255	dungeon.are	standing	75	0	-	trip		But you aren't fighting anyone!	-	-
+1798555695	cmd	Astarti	35	40255	dungeon.are	standing	75	0	-	trip		But you aren't fighting anyone!	-	-
+1798555695	cmd	Astarti	35	40255	dungeon.are	standing	75	0	-	dirt		But you aren't in combat!	-	-
+1798555696	cmd	Astarti	35	40255	dungeon.are	standing	75	0	-	trip		But you aren't fighting anyone!	-	-
+1798555696	cmd	Astarti	35	40255	dungeon.are	standing	75	0	-	dungeon		The Rift Below, floor 4 of 4 at level 34 (16/19 cleared), 210 min left. // Below waits Nyzhal the Unborn Star: Extra Strong. // This run: +3.7 levels (cap 0), 7441 experience, 488 quest points.	-	+
+1798555696	cmd	Astarti	35	40263	dungeon.are	standing	75	0	-	east		The heart of the rift //   Shards of rock hang in the air, turning slowly, never falling.  Your // shadow stretches the wrong way, toward nothing.  A pit of perfect black	-	+
+1798555697	cmd	Astarti	35	40263	dungeon.are	standing	75	0	-	backstab	nyzhal	Your backstab MASSACRES Nyzhal the Unborn Star! // Your backstab === OBLITERATES === Nyzhal the Unborn Star! // Your backstab === OBLITERATES === Nyzhal the Unborn Star!	-	-
+1798555703	cmd	Astarti	35	40263	dungeon.are	fighting	75	0	fight	trip		You trip Nyzhal the Unborn Star and Nyzhal the Unborn Star goes down! // Your trip scratches Nyzhal the Unborn Star.	-	-
+1798555709	cmd	Astarti	35	40263	dungeon.are	fighting	68	0	fight	trip		You trip Nyzhal the Unborn Star and Nyzhal the Unborn Star goes down! // Your trip scratches Nyzhal the Unborn Star.	-	-
