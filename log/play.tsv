@@ -58018,3 +58018,23 @@
 1798581961	cmd	Astarti	53	40254	dungeon.are	standing	91	0	-	south		A weed-choked corridor //   Somewhere the tide booms against stone, far off and deep.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
 1798581962	cmd	Astarti	53	40268	dungeon.are	standing	91	0	-	west		A dripping grotto //   Strands of black weed hang from the ceiling, dripping.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
 1798581963	cmd	Astarti	53	40268	dungeon.are	standing	91	0	-	kill	foe	The kraken dodges your attack. // Your stab ^^^ DESTROYS ^^^ the kraken! // The kraken parries your attack.	-	+
+1798581966	cmd	Astarti	53	40268	dungeon.are	fighting	91	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip scratches the kraken.	-	-
+1798581972	cmd	Astarti	53	40268	dungeon.are	fighting	89	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798581974	coin	Astarti	53	40268	dungeon.are	+1	loot	autoloot	corpse of the kraken	1829414523
+1798581974	coin	Astarti	53	40268	dungeon.are	+98	loot	(violence)	corpse of the kraken	1829414621
+1798581978	cmd	Astarti	53	40268	dungeon.are	fighting	85	0	fight	trip		You trip a morkoth and a morkoth goes down! // Your trip scratches a morkoth.	-	-
+1798581983	cmd	Astarti	53	40268	dungeon.are	fighting	85	0	fight	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (9/18 cleared), 180 min left. // Below waits Oszrel Voice of the Deep Tide: Summoner. // This run: +0.3 levels (cap 0), 6544 experience, 65 quest points.	-	+
+1798581984	refused	Astarti	53	40268	dungeon.are	fighting	85	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798581984	cmd	Astarti	53	40268	dungeon.are	fighting	85	0	fight	trip		You trip a morkoth and a morkoth goes down! // Your trip scratches a morkoth.	-	-
+1798581990	cmd	Astarti	53	40268	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses a morkoth.	-	-
+1798581995	cmd	Astarti	53	40268	dungeon.are	fighting	80	0	fight	trip		You trip a morkoth and a morkoth goes down! // Your trip scratches a morkoth.	-	-
+1798582001	cmd	Astarti	53	40268	dungeon.are	fighting	78	0	fight	trip		Your trip misses a morkoth.	-	-
+1798582005	cmd	Astarti	53	40268	dungeon.are	fighting	75	0	fight	dirt		A morkoth is blinded by the dirt in its eyes! // Your kicked dirt scratches a morkoth.	-	-
+1798582007	coin	Astarti	53	40268	dungeon.are	+1	loot	autoloot	corpse of a morkoth	1829414622
+1798582007	coin	Astarti	53	40268	dungeon.are	+104	loot	(violence)	corpse of a morkoth	1829414726
+1798582011	cmd	Astarti	53	40268	dungeon.are	standing	75	0	-	trip		But you aren't fighting anyone!	-	-
+1798582011	cmd	Astarti	53	40268	dungeon.are	standing	75	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 53 (10/18 cleared), 179 min left. // Below waits Oszrel Voice of the Deep Tide: Summoner. // This run: +0.3 levels (cap 0), 6678 experience, 65 quest points.	-	+
+1798582011	cmd	Astarti	53	40253	dungeon.are	standing	75	0	-	south		A barnacled stair landing //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1798582012	cmd	Astarti	53	40256	dungeon.are	standing	76	0	-	south		A flooded passage //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Shells crunch underfoot among the bones of drowned things.	-	+
+1798582014	cmd	Astarti	53	40256	dungeon.are	standing	76	0	-	kill	foe	A koalinth parries your attack. // A koalinth dodges your attack. // A koalinth dodges your attack.	-	+
+1798582016	cmd	Astarti	53	40256	dungeon.are	fighting	76	0	fight	trip		You trip a koalinth and a koalinth goes down! // Your trip grazes a koalinth.	-	-
