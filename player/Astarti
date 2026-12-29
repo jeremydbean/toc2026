@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502653
+LogO 1798502720
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 9
 Tru  70
-Plyd 2109
+Plyd 2176
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 19 65 9
-MeleeRatio 1063 65
+SkillDamage 18 70 9
+MeleeRatio 1119 70
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 90 -
+DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 95 -
 DMastery ember 1
-HMV  84 138 261 306 129 148
+HMV  82 138 262 306 131 148
 NewGold 77
 NewPlat 2
-NewCopp 112
+NewCopp 194
 NewSilv 55
 BankCP 0
 IntTime 1798500574
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 91
+AchKills 96
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -86,7 +86,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502653
+LastOut  1798502720
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -98,7 +98,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 846
-Exp  21668
+Exp  22290
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -137,7 +137,7 @@ Save  -2
 Alig  0
 Hit   3
 Dam   3
-ACs 77 77 77 81
+ACs 55 55 55 56
 Attr 17 13 12 12 15 9
 AMod 5 10 10 3 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -146,7 +146,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 128 306 148
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -156,7 +156,7 @@ Sk 75 'mace'
 Sk 35 'polearm'
 Sk 25 'shield block'
 Sk 75 'spear'
-Sk 81 'sword'
+Sk 82 'sword'
 Sk 75 'whip'
 Sk 1 'archery'
 Sk 75 'bash'
@@ -174,10 +174,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  21  56   3   2    2097152          0
-AffD 'sanctuary'  20  56   0   0        128          0
-AffD 'bless'   9   1   1  18          0          0
-AffD 'bless'   9   1  -1  24          0          0
+AffD 'poison'   9   1   0   0          0          0
+AffD 'stone skin'   9   9 -19  17          0          0
+AffD 'haste'  20  55   3   2    2097152          0
+AffD 'sanctuary'  20  55   0   0        128          0
+AffD 'bless'   9   0   1  18          0          0
+AffD 'bless'   8   0  -1  24          0          0
 End
 
 #O
@@ -187,13 +189,13 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 164 0 0
+Val  0 0 163 0 0
 End
 
 #O
 Vnum 3703
 Nest 0
-Wear 5
+Wear -1
 Cost 0
 Cond 99
 Repd 0
@@ -819,7 +821,7 @@ Nest 0
 ShD  the arm of a tentacle~
 Desc The sliced-off arm of a tentacle is lying here.~
 Wear -1
-Time 4
+Time 3
 Cost 0
 Cond 25
 Repd 0
@@ -840,6 +842,24 @@ Val  1 1 1 1 0
 ExDe sound armguards common provenance~ Sound armguards, item level 9.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502495001.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name plain robe common~
+ShD  a Plain robe~
+Desc A Plain robe lies here.~
+Wear 5
+Lev  9
+Cost 918
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe plain robe common provenance~ a Plain robe, item level 9.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502664000.
 ~
 End
 
