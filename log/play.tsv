@@ -30241,3 +30241,36 @@
 1798513737	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick hits the Warrior-Priest.	-	-
 1798513740	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick misses the Warrior-Priest.	-	-
 1798513742	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	dirt		The Warrior-Priest is blinded by the dirt in its eyes! // Your kicked dirt scratches the Warrior-Priest.	-	-
+1798513748	skill	Astarti	32	40260	dungeon.are	second attack	76	77	success	(violence)
+1798513748	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick misses the Warrior-Priest.	-	-
+1798513751	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick hits the Warrior-Priest.	-	-
+1798513754	cmd	Astarti	32	40260	dungeon.are	fighting	91	0	fight	kick		Your kick hits the Warrior-Priest.	-	-
+1798513754	got	Astarti	32	40260	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of the Warrior-Priest
+1798513754	coin	Astarti	32	40260	dungeon.are	+1	loot	autoloot	corpse of the Warrior-Priest	42271318
+1798513754	coin	Astarti	32	40260	dungeon.are	+64	loot	(violence)	corpse of the Warrior-Priest	42271382
+1798513756	cmd	Astarti	32	40260	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798513757	cmd	Astarti	32	40260	dungeon.are	standing	91	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 32 (3/19 cleared), 208 min left. // Below waits Mother Venom High Priestess of the Fang: Extra Strong. // This run: +1.3 levels (cap 0), 2819 experience, 202 quest points.	-	+
+1798513757	cmd	Astarti	32	40263	dungeon.are	standing	91	0	-	north		A corridor of loose flagstones //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Bright birds scatter from the shadows, shrieking, and settle	-	+
+1798513758	cmd	Astarti	32	40263	dungeon.are	standing	91	0	-	kill	foe	Your slash wounds the Queen Wasp. // The Queen Wasp dodges your attack. // The Queen Wasp parries your attack.	-	+
+1798513761	skill	Astarti	32	40263	dungeon.are	dirt kicking	77	78	success	dirt
+1798513761	cmd	Astarti	32	40263	dungeon.are	fighting	91	0	fight	dirt		The Queen Wasp is blinded by the dirt in its eyes! // Your kicked dirt grazes the Queen Wasp. // You have become better at dirt kicking!	-	-
+1798513767	cmd	Astarti	32	40263	dungeon.are	fighting	91	0	fight	kick		Your kick misses the Queen Wasp.	-	-
+1798513769	coin	Astarti	32	40263	dungeon.are	+1	loot	autoloot	corpse of the Queen Wasp	42271383
+1798513769	coin	Astarti	32	40263	dungeon.are	+56	loot	(violence)	corpse of the Queen Wasp	42271439
+1798513769	cmd	Astarti	32	40263	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798513770	cmd	Astarti	32	40263	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798513770	cmd	Astarti	32	40263	dungeon.are	standing	91	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 32 (4/19 cleared), 208 min left. // Below waits Mother Venom High Priestess of the Fang: Extra Strong. // This run: +1.3 levels (cap 0), 2919 experience, 202 quest points.	-	+
+1798513770	cmd	Astarti	32	40267	dungeon.are	standing	91	0	-	west		You choke and gag on noxious fumes that fill the air. // A narrow priests' stair //   Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1798513771	cmd	Astarti	32	40267	dungeon.are	standing	91	0	-	kill	foe	Your slash *** DEVASTATES *** the Warrior-Priest! // Your slash MUTILATES the Warrior-Priest! // The Warrior-Priest parries your attack.	-	+
+1798513774	cmd	Astarti	32	40267	dungeon.are	fighting	91	0	fight	kick		Your kick devastates the Warrior-Priest!	-	-
+1798513775	coin	Astarti	32	40267	dungeon.are	+1	loot	autoloot	corpse of the Warrior-Priest	42271440
+1798513775	coin	Astarti	32	40267	dungeon.are	+62	loot	(violence)	corpse of the Warrior-Priest	42271502
+1798513777	cmd	Astarti	32	40267	dungeon.are	standing	91	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 32 (5/19 cleared), 208 min left. // Below waits Mother Venom High Priestess of the Fang: Extra Strong. // This run: +1.3 levels (cap 0), 3029 experience, 202 quest points.	-	+
+1798513777	cmd	Astarti	32	40269	dungeon.are	standing	91	0	-	west		A hall of serpent pillars //   Roots as thick as a man have split the floor stones apart.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
+1798513779	cmd	Astarti	32	40269	dungeon.are	standing	91	0	-	kill	foe	Ebon the Stubborn parries your attack. // Your slash *** DEVASTATES *** Ebon the Stubborn! // Ebon the Stubborn parries your attack.	-	-
+1798513781	cmd	Astarti	32	40269	dungeon.are	fighting	91	0	fight	dirt		Ebon the Stubborn is blinded by the dirt in its eyes! // Your kicked dirt scratches Ebon the Stubborn.	-	-
+1798513787	cmd	Astarti	32	40269	dungeon.are	fighting	86	0	fight	kick		Your kick hits Ebon the Stubborn.	-	-
+1798513790	cmd	Astarti	32	40269	dungeon.are	fighting	86	0	fight	kick		Your kick hits Ebon the Stubborn.	-	-
+1798513793	cmd	Astarti	32	40269	dungeon.are	fighting	86	0	fight	kick		Your kick scratches Ebon the Stubborn.	-	-
+1798513795	cmd	Astarti	32	40269	dungeon.are	fighting	86	0	fight	kick		Your kick misses Ebon the Stubborn.	-	-
+1798513798	cmd	Astarti	32	40269	dungeon.are	fighting	87	0	fight	dirt		Your kicked dirt misses Ebon the Stubborn.	-	-

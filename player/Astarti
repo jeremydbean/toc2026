@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798513717
+LogO 1798513795
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 13162
+Plyd 13240
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 32 357 32
-MeleeRatio 1630 357
+SkillDamage 42 361 32
+MeleeRatio 1728 361
 Scro 22
 Room 39800
 Dungeon 210 1798513012 0 0 459
@@ -41,10 +41,10 @@ DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
-HMV  455 455 825 909 117 286
+HMV  400 455 827 909 130 286
 NewGold 27
 NewPlat 42
-NewCopp 1258
+NewCopp 1502
 NewSilv 0
 BankCP 0
 IntTime 1798500574
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 443
+AchKills 447
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -105,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798513717
+LastOut  1798513795
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -117,7 +117,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4747
-Exp  73658
+Exp  74116
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -164,7 +164,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 445 909 286
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -180,15 +180,15 @@ Sk 75 'archery'
 Sk 79 'bash'
 Sk 75 'berserk'
 Sk 75 'danger sense'
-Sk 77 'dirt kicking'
+Sk 78 'dirt kicking'
 Sk 75 'disarm'
 Sk 1 'heroic grip'
-Sk 76 'dodge'
+Sk 77 'dodge'
 Sk 84 'enhanced damage'
 Sk 78 'kick'
 Sk 82 'parry'
 Sk 75 'rescue'
-Sk 76 'second attack'
+Sk 77 'second attack'
 Sk 75 'despair'
 Sk 75 'fast healing'
 Sk 75 'door bash'
@@ -199,13 +199,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  31   3  60  17         64          0
-AffD 'berserk'  32   3   6  19         64          0
-AffD 'berserk'  32   3   6  18         64          0
-AffD 'haste'  10  59   4   2    2097152          0
-AffD 'sanctuary'   4  59   0   0        128          0
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  31   2  60  17         64          0
+AffD 'berserk'  32   2   6  19         64          0
+AffD 'berserk'  31   2   6  18         64          0
+AffD 'haste'  10  58   4   2    2097152          0
+AffD 'sanctuary'   4  58   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -1956,6 +1956,21 @@ ExDe vambraces draga magic provenance~ vambraces of Draga, item level 32.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798513679000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  32
+Cost 244896
+Cond 100
+Repd 0
+Val  32 33 -1 -1 1
+Spell 1 'cure critical'
 End
 
 #END
