@@ -46672,3 +46672,29 @@
 1798549376	cmd	Astarti	21	40019	dungeon.are	standing	91	2	-	backstab	foe	Your backstab misses the goblin leader. // Your backstab ^^^ DESTROYS ^^^ the goblin leader! // Your backstab *** DEVASTATES *** the goblin leader!	-	+
 1798549378	cmd	Astarti	21	40020	dungeon.are	standing	91	0	-	north		You choke and gag on noxious fumes that fill the air. // A shaft going down //   Old bones lie in a heap, cracked open for the marrow.  The floor is slick	-	+
 1798549380	cmd	Astarti	21	40020	dungeon.are	standing	91	0	-	backstab	foe	Your backstab MANGLES Harrow the Patient! // Your backstab devastates Harrow the Patient! // Your backstab ^^^ DESTROYS ^^^ Harrow the Patient!	-	-
+1798549385	cmd	Astarti	21	40020	dungeon.are	fighting	87	0	fight	trip		You trip Harrow the Patient and Harrow the Patient goes down! // Your trip scratches Harrow the Patient.	-	-
+1798549391	cmd	Astarti	21	40020	dungeon.are	fighting	86	0	fight	dirt		Harrow the Patient is blinded by the dirt in its eyes! // Your kicked dirt scratches Harrow the Patient.	-	-
+1798549397	cmd	Astarti	21	40020	dungeon.are	fighting	86	0	fight	trip		You trip Harrow the Patient and Harrow the Patient goes down! // Your trip scratches Harrow the Patient.	-	-
+1798549403	cmd	Astarti	21	40020	dungeon.are	fighting	86	0	fight	trip		Your trip misses Harrow the Patient.	-	-
+1798549406	cmd	Astarti	21	40020	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses Harrow the Patient.	-	-
+1798549412	cmd	Astarti	21	40020	dungeon.are	fighting	85	0	fight	trip		You trip Harrow the Patient and Harrow the Patient goes down! // Your trip scratches Harrow the Patient.	-	-
+1798549418	cmd	Astarti	21	40020	dungeon.are	fighting	84	0	fight	trip		You trip Harrow the Patient and Harrow the Patient goes down! // Your trip scratches Harrow the Patient.	-	-
+1798549419	level	Astarti	22	40020	dungeon.are	21	22	T	1	44022	844	(violence)
+1798549419	got	Astarti	22	40020	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Harrow the Patient
+1798549419	got	Astarti	22	40020	dungeon.are	39833	a Plain signet	armor	22	224576	autoloot	corpse of Harrow the Patient
+1798549419	coin	Astarti	22	40020	dungeon.are	+1	loot	autoloot	corpse of Harrow the Patient	1180528772
+1798549419	coin	Astarti	22	40020	dungeon.are	+42	loot	(violence)	corpse of Harrow the Patient	1180528814
+1798549424	cmd	Astarti	22	40020	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798549424	cmd	Astarti	22	40020	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798549424	cmd	Astarti	22	40020	dungeon.are	standing	81	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 21 (7/18 cleared), 239 min left. // The stair down is right here: go DOWN. // This run: +0.4 levels (cap 0), 870 experience, 57 quest points.	-	+
+1798549424	cmd	Astarti	22	40020	dungeon.are	standing	81	0	-	spells		You know no spells.	-	-
+1798549425	cmd	Astarti	22	40020	dungeon.are	standing	81	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear               73%  sword               15%   // whip                20%  aggrostab           75%  backstab            82%  	-	+
+1798549425	cmd	Astarti	22	40030	dungeon.are	standing	81	0	-	down		Found for you: a Fine ring. // About the same as a Warding signet. // Found for you: a girdle.	-	+
+1798549426	cmd	Astarti	22	40030	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798549428	cmd	Astarti	22	40031	dungeon.are	standing	81	0	-	west		A miners' shrine //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.  A cairn of pale stone left	-	+
+1798549429	cmd	Astarti	22	40031	dungeon.are	standing	81	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798549431	got	Astarti	22	40031	dungeon.are	39826	Cracked boots	armor	22	224576	autoloot	corpse of a kobold slave
+1798549431	coin	Astarti	22	40031	dungeon.are	+1	loot	autoloot	corpse of a kobold slave	1180528815
+1798549431	coin	Astarti	22	40031	dungeon.are	+38	loot	backstab	corpse of a kobold slave	1180528853
+1798549431	cmd	Astarti	22	40031	dungeon.are	standing	81	2	-	backstab	foe	Your backstab decimates a kobold slave! // Your backstab *** DEMOLISHES *** a kobold slave! // Your backstab ^^^ DESTROYS ^^^ a kobold slave!	-	+
+1798549434	cmd	Astarti	22	40032	dungeon.are	standing	81	0	-	west		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
