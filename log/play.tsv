@@ -55104,3 +55104,31 @@
 1798506791	cmd	Astarti	18	40168	dungeon.are	standing	81	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A ledge above glowing rock	-	+
 1798506792	cmd	Astarti	18	40168	dungeon.are	standing	80	0	-	kill	foe	Your slash injures the red bat. // Your slash wounds the red bat. // The red bat dodges your attack.	-	-
 1798506795	cmd	Astarti	18	40168	dungeon.are	fighting	80	0	fight	bash		You SLAM into the red bat, and send it flying! // Your bash scratches the red bat.	-	-
+1798506799	got	Astarti	18	40168	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of the red bat
+1798506799	coin	Astarti	18	40168	dungeon.are	+1	loot	autoloot	corpse of the red bat	9601135
+1798506799	coin	Astarti	18	40168	dungeon.are	+30	loot	(violence)	corpse of the red bat	9601165
+1798506801	cmd	Astarti	18	40168	dungeon.are	standing	80	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 17 (5/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 568 experience, 0 quest points.	-	+
+1798506801	item	Astarti	18	40168	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798506801	cmd	Astarti	18	40168	dungeon.are	standing	80	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 75 silver coins!	-	-
+1798506802	cmd	Astarti	18	40168	dungeon.are	standing	80	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798506802	cmd	Astarti	18	40169	dungeon.are	standing	80	0	-	east		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.	-	+
+1798506803	cmd	Astarti	18	40169	dungeon.are	standing	80	0	-	kill	foe	Your slash scratches the fire bat. // The fire bat dodges your attack. // Your slash grazes the fire bat.	-	-
+1798506806	cmd	Astarti	18	40169	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses the fire bat.	-	-
+1798506812	cmd	Astarti	18	40169	dungeon.are	fighting	79	0	fight	bash		You SLAM into the fire bat, and send it flying! // Your bash hits the fire bat.	-	-
+1798506814	coin	Astarti	18	40169	dungeon.are	+1	loot	autoloot	corpse of the fire bat	9608666
+1798506814	coin	Astarti	18	40169	dungeon.are	+28	loot	(violence)	corpse of the fire bat	9608694
+1798506818	cmd	Astarti	18	40169	dungeon.are	standing	79	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 17 (6/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 668 experience, 0 quest points.	-	+
+1798506818	cmd	Astarti	18	40174	dungeon.are	standing	79	0	-	north		A smoking fissure //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.	-	+
+1798506818	cmd	Astarti	18	40174	dungeon.are	standing	79	0	-	north		A fire lizard lunges into your path before you can get away! // You parry a fire lizard's attack.	-	-
+1798506819	cmd	Astarti	18	40174	dungeon.are	fighting	79	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash grazes a fire lizard.	-	-
+1798506820	skill	Astarti	18	40174	dungeon.are	axe	74	75	success	(violence)
+1798506825	cmd	Astarti	18	40174	dungeon.are	fighting	79	0	fight	dirt		A fire lizard is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire lizard.	-	-
+1798506826	got	Astarti	18	40174	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a fire lizard
+1798506826	coin	Astarti	18	40174	dungeon.are	+1	loot	autoloot	corpse of a fire lizard	9608695
+1798506826	coin	Astarti	18	40174	dungeon.are	+26	loot	(violence)	corpse of a fire lizard	9608721
+1798506828	laid	-	0	0	-	1150	component	56	a dragons claw	17256	highland.are	scatter
+1798506831	cmd	Astarti	18	40174	dungeon.are	standing	81	0	-	bash		But you aren't fighting anyone!	-	-
+1798506831	cmd	Astarti	18	40174	dungeon.are	standing	81	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 17 (7/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 768 experience, 0 quest points.	-	+
+1798506831	cmd	Astarti	18	40176	dungeon.are	standing	81	0	-	north		A cinder-strewn gallery //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1798506831	cmd	Astarti	18	40176	dungeon.are	standing	81	0	-	north		A fire newt general lunges into your path before you can get away! // You block a fire newt general's attack with your shield.	-	-
+1798506832	cmd	Astarti	18	40176	dungeon.are	fighting	81	0	fight	bash		You SLAM into a fire newt general, and send it flying! // Your bash scratches a fire newt general.	-	-

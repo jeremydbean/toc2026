@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798506789
+LogO 1798506828
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 6234
+Plyd 6273
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 12 206 17
-MeleeRatio 1439 206
+SkillDamage 14 209 18
+MeleeRatio 1386 209
 Scro 22
 Room 39800
 Dungeon 206 1798507759 0 0 814
@@ -40,11 +40,11 @@ DRenown 346 346 0 20816 69 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 2
 DMastery void 1
 DMastery fungal 1
-HMV  228 281 507 549 181 202
+HMV  230 281 510 549 190 202
 NewGold 60
 NewPlat 9
-NewCopp 101
-NewSilv 10
+NewCopp 221
+NewSilv 85
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 232
+AchKills 236
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798506789
+LastOut  1798506828
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2474
-Exp  40563
+Exp  40871
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,10 +156,10 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 255 542 202
-Cond 0 41 41
+Cond 0 40 40
 Alias / who~
 Alias ] recall~
-Sk 74 'axe'
+Sk 75 'axe'
 Sk 75 'dagger'
 Sk 75 'flail'
 Sk 75 'mace'
@@ -188,9 +188,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  17   9 -27  17          0          0
-AffD 'haste'   7  55   1   2    2097152          0
-AffD 'sanctuary'   6  55   0   0        128          0
+AffD 'stone skin'  17   8 -27  17          0          0
+AffD 'haste'   7  54   1   2    2097152          0
+AffD 'sanctuary'   6  54   0   0        128          0
 End
 
 #O
@@ -200,7 +200,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 97 0 0
+Val  0 0 96 0 0
 End
 
 #O
@@ -1132,6 +1132,36 @@ Cond 100
 Repd 0
 Val  17 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  18
+Cost 45936
+Cond 100
+Repd 0
+Val  18 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
