@@ -39025,3 +39025,30 @@
 1798532174	cmd	Astarti	52	40256	dungeon.are	standing	17	0	-	west		A dripping catacomb //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
 1798532176	cmd	Astarti	52	40253	dungeon.are	standing	17	0	-	north		A Healing Room //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  This is a healing	-	+
 1798532177	cmd	Astarti	52	40253	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
+1798532343	cmd	Astarti	52	40253	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798532344	cmd	Astarti	52	40254	dungeon.are	standing	100	0	-	west		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798532346	cmd	Astarti	52	40254	dungeon.are	standing	100	0	-	shove	foe east	The Demi-Lich resists your efforts to move it.	-	-
+1798532350	refused	Astarti	52	40254	dungeon.are	fighting	100	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798532350	cmd	Astarti	52	40254	dungeon.are	fighting	100	0	fight	kill	foe	You do the best you can!	-	-
+1798532351	cmd	Astarti	52	40254	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798532354	cmd	Astarti	52	40254	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798532360	cmd	Astarti	52	40254	dungeon.are	fighting	100	0	fight	kick		Your kick hits The Demi-Lich.	-	-
+1798532363	cmd	Astarti	52	40254	dungeon.are	fighting	96	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798532365	cmd	Astarti	52	40254	dungeon.are	fighting	91	0	fight	kick		Your kick wounds The Demi-Lich.	-	-
+1798532368	cmd	Astarti	52	40254	dungeon.are	fighting	87	0	fight	kick		Your kick devastates The Demi-Lich!	-	-
+1798532371	cmd	Astarti	52	40254	dungeon.are	fighting	87	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798532377	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798532379	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798532382	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick injures The Demi-Lich.	-	-
+1798532382	coin	Astarti	52	40254	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	541308506
+1798532382	coin	Astarti	52	40254	dungeon.are	+104	loot	(violence)	corpse of The Demi-Lich	541308610
+1798532385	cmd	Astarti	52	40254	dungeon.are	standing	83	0	-	dungeon		Ossuary of the Drowned Kings, floor 4 of 4 at level 52 (18/19 cleared), 200 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Dunmarrow the Unburied: Vampiric.	-	+
+1798532385	cmd	Astarti	52	40254	dungeon.are	standing	83	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a lacedon! // A lacedon dodges your attack. // A lacedon dodges your attack.	-	-
+1798532388	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	dirt		A lacedon is blinded by the dirt in its eyes! // Your kicked dirt scratches a lacedon.	-	-
+1798532391	skill	Astarti	52	40254	dungeon.are	shield block	80	81	success	(violence)
+1798532394	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick scratches a lacedon.	-	-
+1798532397	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick injures a lacedon.	-	-
+1798532399	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick scratches a lacedon.	-	-
+1798532402	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick hits a lacedon.	-	-
+1798532405	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	dirt		He's already been blinded.	-	-
+1798532405	cmd	Astarti	52	40254	dungeon.are	fighting	83	0	fight	kick		Your kick decimates a lacedon!	-	-
