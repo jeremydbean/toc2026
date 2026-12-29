@@ -44661,3 +44661,10 @@
 1798545066	item	Astarti	12	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
 1798545066	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	socket	'flawed emerald' 'grim dagger draga'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A Grim dagger of Draga has 1 socket: //   1) a flawed emerald	-	-
 1798545066	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	wear	'grim dagger draga'	You wield a Grim dagger of Draga. // You feel quite confident with a Grim dagger of Draga.	-	-
+1798545068	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798545068	area	Astarti	12	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1396	walkto
+1798545074	coin	Astarti	12	4208	dresden_xmas.are	-750000	spent	heal	-	1173069255
+1798545074	cmd	Astarti	12	4208	dresden_xmas.are	standing	71	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798545079	cmd	Astarti	12	4207	dresden_xmas.are	standing	71	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798545080	cmd	Astarti	12	4202	dresden_xmas.are	standing	71	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798545081	cmd	Astarti	12	4201	dresden_xmas.are	standing	71	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
