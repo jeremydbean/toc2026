@@ -49281,3 +49281,32 @@
 1798554471	cmd	Astarti	33	40203	dungeon.are	fighting	85	0	fight	dungeon		The Rift Below, floor 2 of 4 at level 32 (4/19 cleared), 231 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1798554471	refused	Astarti	33	40203	dungeon.are	fighting	85	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1798554471	cmd	Astarti	33	40203	dungeon.are	fighting	85	0	fight	trip		You trip The lich-queen and The lich-queen goes down! // Your trip scratches The lich-queen.	-	-
+1798554477	cmd	Astarti	33	40203	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses The lich-queen.	-	-
+1798554483	cmd	Astarti	33	40203	dungeon.are	fighting	81	0	fight	trip		You trip The lich-queen and The lich-queen goes down! // Your trip scratches The lich-queen.	-	-
+1798554485	got	Astarti	33	40203	dungeon.are	39824	a Rusted helm	armor	33	505098	autoloot	corpse of The lich-queen
+1798554485	coin	Astarti	33	40203	dungeon.are	+1	loot	autoloot	corpse of The lich-queen	1209847066
+1798554485	coin	Astarti	33	40203	dungeon.are	+60	loot	(violence)	corpse of The lich-queen	1209847126
+1798554489	cmd	Astarti	33	40203	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798554489	cmd	Astarti	33	40203	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798554489	cmd	Astarti	33	40203	dungeon.are	standing	81	0	-	dungeon		The Rift Below, floor 2 of 4 at level 32 (5/19 cleared), 230 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798554489	cmd	Astarti	33	40200	dungeon.are	standing	81	0	-	south		A shard of drifting rock //   Sound comes a moment late, as if the air must think about carrying it. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1798554490	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	south		A narrow bridge over nothing //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798554491	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	backstab	foe	Your backstab MANGLES A githyanki protector! // Your backstab misses A githyanki protector. // Your backstab ^^^ DESTROYS ^^^ A githyanki protector!	-	-
+1798554496	cmd	Astarti	33	40198	dungeon.are	fighting	81	0	fight	trip		You trip A githyanki protector and A githyanki protector goes down! // Your trip scratches A githyanki protector.	-	-
+1798554500	got	Astarti	33	40198	dungeon.are	39837	a strong healing draught	potion	33	252549	autoloot	corpse of A githyanki protector
+1798554500	coin	Astarti	33	40198	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	1209847127
+1798554500	coin	Astarti	33	40198	dungeon.are	+58	loot	(violence)	corpse of A githyanki protector	1209847185
+1798554502	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798554502	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798554503	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	dungeon		The Rift Below, floor 2 of 4 at level 32 (6/19 cleared), 230 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798554503	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	shove	foe north	You can't shove someone who is fighting.	-	-
+1798554503	cmd	Astarti	33	40198	dungeon.are	standing	81	0	-	shove	foe north	You can't shove someone who is fighting.	-	-
+1798554504	cmd	Astarti	33	40198	dungeon.are	fighting	81	0	fight	trip		You trip the daemon and the daemon goes down! // Your trip grazes the daemon.	-	-
+1798554511	cmd	Astarti	33	40198	dungeon.are	fighting	81	0	fight	trip		You trip the daemon and the daemon goes down! // Your trip scratches the daemon.	-	-
+1798554516	cmd	Astarti	33	40198	dungeon.are	fighting	79	0	fight	dirt		The daemon is blinded by the dirt in its eyes! // Your kicked dirt scratches the daemon.	-	-
+1798554522	cmd	Astarti	33	40198	dungeon.are	fighting	79	0	fight	trip		You trip the daemon and the daemon goes down! // Your trip scratches the daemon.	-	-
+1798554527	coin	Astarti	33	40198	dungeon.are	+1	loot	autoloot	corpse of the daemon	1209847186
+1798554527	coin	Astarti	33	40198	dungeon.are	+60	loot	(violence)	corpse of the daemon	1209847246
+1798554528	cmd	Astarti	33	40198	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798554528	cmd	Astarti	33	40198	dungeon.are	standing	80	0	-	dungeon		The Rift Below, floor 2 of 4 at level 32 (7/19 cleared), 230 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798554528	cmd	Astarti	33	40198	dungeon.are	standing	80	0	-	backstab	foe	Your backstab *** DEVASTATES *** An evil night hag! // Your backstab misses An evil night hag. // Your backstab === OBLITERATES === An evil night hag!	-	-
