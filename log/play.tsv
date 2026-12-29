@@ -39647,3 +39647,32 @@
 1798533902	skill	Astarti	52	40031	dungeon.are	fast healing	82	83	success	(char)
 1798533903	cmd	Astarti	52	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798533904	cmd	Astarti	52	40035	dungeon.are	standing	100	0	-	east		A temple hall knee-deep in water //   The walls are crusted with barnacles and pale coral.  Strands of black // weed hang from the ceiling, dripping.	-	+
+1798533906	cmd	Astarti	52	40039	dungeon.are	standing	100	0	-	east		A temple hall knee-deep in water //   Strands of black weed hang from the ceiling, dripping.  The water here is // very still and very black.	-	+
+1798533907	cmd	Astarti	52	40043	dungeon.are	standing	100	0	-	south		A tidal cistern //   Cold water swirls about your knees, smelling of salt and rot.  The walls // are crusted with barnacles and pale coral.	-	+
+1798533909	cmd	Astarti	52	40049	dungeon.are	standing	100	0	-	south		A half-sunken colonnade //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1798533910	cmd	Astarti	52	40052	dungeon.are	standing	100	0	-	south		A stair going down //   Strands of black weed hang from the ceiling, dripping.  A broken statue // lies on its side, half sunk in silt.  Worn steps lead down into deeper,	-	+
+1798533911	cmd	Astarti	52	40060	dungeon.are	standing	100	0	-	down		Found for you: Bloodbite, a sabre. // Upgrade: +20% damage per round over a Superior sabre of Mahn-Tor (+1 hidden). // Found for you: Sturdy gauntlets.	-	+
+1798533912	cmd	Astarti	52	40060	dungeon.are	standing	100	0	-	wear	'bloodbite sabre'	You do not have that item.	-	-
+1798533913	cmd	Astarti	52	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798533914	cmd	Astarti	52	40062	dungeon.are	standing	100	0	-	east		A collapsed sea cave //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The water here is very still and very black.	-	+
+1798533916	cmd	Astarti	52	40062	dungeon.are	standing	100	0	-	kill	foe	A koalinth parries your attack. // A koalinth dodges your attack. // Your slash ^^^ DESTROYS ^^^ a koalinth!	-	-
+1798533918	cmd	Astarti	52	40062	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798533921	cmd	Astarti	52	40062	dungeon.are	fighting	100	0	fight	dirt		A koalinth is blinded by the dirt in its eyes! // Your kicked dirt scratches a koalinth.	-	-
+1798533927	cmd	Astarti	52	40062	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a koalinth.	-	-
+1798533928	coin	Astarti	52	40062	dungeon.are	+1	loot	autoloot	corpse of a koalinth	581140857
+1798533928	coin	Astarti	52	40062	dungeon.are	+100	loot	(violence)	corpse of a koalinth	581140957
+1798533930	cmd	Astarti	52	40062	dungeon.are	standing	100	0	-	kick		You aren't fighting anyone.	-	-
+1798533930	cmd	Astarti	52	40062	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 52 (1/20 cleared), 217 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3506 experience, 38 quest points.	-	+
+1798533930	cmd	Astarti	52	40068	dungeon.are	standing	100	0	-	east		A barnacled stair landing //   Strands of black weed hang from the ceiling, dripping.  The floor is // slick with green slime.	-	+
+1798533930	cmd	Astarti	52	40068	dungeon.are	standing	100	0	-	kill	foe	Your slash grazes a lacedon. // A lacedon dodges your attack. // Your slash === OBLITERATES === a lacedon!	-	+
+1798533933	cmd	Astarti	52	40068	dungeon.are	fighting	100	0	fight	kick		Your kick scratches a lacedon.	-	-
+1798533936	cmd	Astarti	52	40068	dungeon.are	fighting	100	0	fight	kick		Your kick grazes a lacedon.	-	-
+1798533939	cmd	Astarti	52	40068	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses a lacedon.	-	-
+1798533940	coin	Astarti	52	40068	dungeon.are	+1	loot	autoloot	corpse of a lacedon	581140958
+1798533940	coin	Astarti	52	40068	dungeon.are	+96	loot	(violence)	corpse of a lacedon	581141054
+1798533945	cmd	Astarti	52	40068	dungeon.are	standing	100	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 52 (2/20 cleared), 216 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3606 experience, 38 quest points.	-	+
+1798533945	cmd	Astarti	52	40074	dungeon.are	standing	100	0	-	east		A weed-choked corridor //   The floor is slick with green slime.  The water here is very still and // very black.	-	+
+1798533945	cmd	Astarti	52	40074	dungeon.are	standing	100	0	-	shove	foe west	A giant eel resists your efforts to move it. // A giant eel decides it's tired of being shoved around! // You parry a giant eel's attack.	-	-
+1798533948	cmd	Astarti	52	40074	dungeon.are	fighting	97	0	fight	kick		Your kick wounds a giant eel.	-	-
+1798533951	cmd	Astarti	52	40074	dungeon.are	fighting	98	0	fight	kick		Your kick grazes a giant eel.	-	-
+1798533954	cmd	Astarti	52	40074	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses a giant eel.	-	-
