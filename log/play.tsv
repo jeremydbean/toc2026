@@ -45712,3 +45712,50 @@
 1798546916	cmd	Astarti	17	40047	dungeon.are	standing	63	0	-	trip		But you aren't fighting anyone!	-	-
 1798546916	cmd	Astarti	17	40047	dungeon.are	standing	63	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 16 (4/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1336 experience, 61 quest points.	-	+
 1798546916	cmd	Astarti	17	40047	dungeon.are	standing	63	0	-	spells		You know no spells.	-	-
+1798546917	cmd	Astarti	17	40047	dungeon.are	standing	63	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear               73%  sword               15%   // whip                20%  aggrostab           75%  backstab            81%  	-	+
+1798546917	cmd	Astarti	17	40056	dungeon.are	standing	63	0	-	north		A tunnel of blue ice //   Icicles as long as spears hang from the ceiling.  Snow has drifted in // through cracks above and lies knee deep.	-	+
+1798546917	cmd	Astarti	17	40056	dungeon.are	standing	63	0	-	north		Alas, you cannot go that way.	-	-
+1798546918	cmd	Astarti	17	40056	dungeon.are	standing	63	0	-	backstab	foe	Your backstab wounds the giant troll. // Your backstab decimates the giant troll! // Your backstab injures the giant troll.	-	-
+1798546924	cmd	Astarti	17	40056	dungeon.are	fighting	63	0	fight	trip		You trip the giant troll and the giant troll goes down! // Your trip scratches the giant troll.	-	-
+1798546927	coin	Astarti	17	40056	dungeon.are	+1	loot	autoloot	corpse of the giant troll	1178442762
+1798546927	coin	Astarti	17	40056	dungeon.are	+32	loot	(violence)	corpse of the giant troll	1178442794
+1798546930	cmd	Astarti	17	40056	dungeon.are	standing	63	0	-	dirt		But you aren't in combat!	-	-
+1798546930	cmd	Astarti	17	40056	dungeon.are	standing	63	0	-	trip		But you aren't fighting anyone!	-	-
+1798546930	cmd	Astarti	17	40056	dungeon.are	standing	63	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 16 (5/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1436 experience, 61 quest points.	-	+
+1798546930	cmd	Astarti	17	40047	dungeon.are	standing	63	0	-	south		A cold vaulted hall //   Old furs lie frozen stiff in a corner, their owner long gone.  Every // sound is muffled, as if the cold swallows it.	-	+
+1798546931	cmd	Astarti	17	40047	dungeon.are	standing	63	0	-	south		Alas, you cannot go that way.	-	-
+1798546932	cmd	Astarti	17	40046	dungeon.are	standing	63	0	-	west		A drift-choked corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Blue light seeps through the ice from somewhere far above.	-	+
+1798546933	cmd	Astarti	17	40046	dungeon.are	standing	63	0	-	kill	foe	The vicious warg dodges your attack. // Your stab injures the vicious warg. // The vicious warg dodges your attack.	-	-
+1798546936	cmd	Astarti	17	40046	dungeon.are	fighting	63	0	fight	trip		You trip the vicious warg and the vicious warg goes down! // Your trip grazes the vicious warg.	-	-
+1798546939	got	Astarti	17	40046	dungeon.are	39921	a flawed amethyst	treasure	6	1224	autoloot	corpse of the vicious warg
+1798546939	got	Astarti	17	40046	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the vicious warg
+1798546939	coin	Astarti	17	40046	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	1178442795
+1798546939	coin	Astarti	17	40046	dungeon.are	+28	loot	(violence)	corpse of the vicious warg	1178442823
+1798546942	cmd	Astarti	17	40046	dungeon.are	standing	63	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 16 (6/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1536 experience, 61 quest points.	-	+
+1798546942	cmd	Astarti	17	40045	dungeon.are	standing	63	0	-	west		A drift-choked corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Old furs lie frozen stiff in a corner, their owner long gone.	-	+
+1798546942	skill	Astarti	17	40045	dungeon.are	sleight of hand	78	79	success	autoloot
+1798546942	got	Astarti	17	40045	dungeon.are	39831	a Sturdy belt	armor	17	86768	autoloot	corpse of the bear
+1798546942	got	Astarti	17	40045	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of the bear
+1798546942	coin	Astarti	17	40045	dungeon.are	+1	loot	autoloot	corpse of the bear	1178442824
+1798546942	coin	Astarti	17	40045	dungeon.are	+24	loot	backstab	corpse of the bear	1178442848
+1798546942	cmd	Astarti	17	40045	dungeon.are	standing	63	2	-	backstab	foe	Your backstab devastates the bear! // Your backstab maims the bear! // Your backstab decimates the bear!	-	+
+1798546945	cmd	Astarti	17	40044	dungeon.are	standing	64	0	-	west		A chamber of frozen pillars //   Frost feathers every surface in delicate white ferns.  Every sound is // muffled, as if the cold swallows it.	-	+
+1798546946	cmd	Astarti	17	40044	dungeon.are	standing	54	0	-	backstab	foe	Your backstab MASSACRES a bear! // Your backstab mauls a bear. // Your backstab devastates a bear!	-	-
+1798546948	coin	Astarti	17	40044	dungeon.are	+1	loot	autoloot	corpse of a bear	1178442849
+1798546948	coin	Astarti	17	40044	dungeon.are	+32	loot	(violence)	corpse of a bear	1178442881
+1798546952	cmd	Astarti	17	40044	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
+1798546952	cmd	Astarti	17	40044	dungeon.are	standing	53	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 16 (8/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1736 experience, 61 quest points.	-	+
+1798546952	cmd	Astarti	17	40044	dungeon.are	standing	53	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798546952	cmd	Astarti	17	40044	dungeon.are	standing	86	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798546953	cmd	Astarti	17	40043	dungeon.are	standing	100	0	-	south		A frost-rimed landing //   The floor is a sheet of black ice, treacherous underfoot.  A low wind // moans through the passages, bitterly cold.	-	+
+1798546954	cmd	Astarti	17	40043	dungeon.are	standing	100	0	-	kill	foe	A bear parries your attack. // Your stab wounds a bear. // Your stab grazes a bear.	-	+
+1798546957	cmd	Astarti	17	40043	dungeon.are	fighting	100	0	fight	trip		You trip a bear and a bear goes down! // Your trip scratches a bear.	-	-
+1798546960	got	Astarti	17	40043	dungeon.are	39826	boots of Breas	armor	17	173536	autoloot	corpse of a bear
+1798546960	got	Astarti	17	40043	dungeon.are	39910	a chipped emerald	treasure	1	1	autoloot	corpse of a bear
+1798546960	coin	Astarti	17	40043	dungeon.are	+1	loot	autoloot	corpse of a bear	1178442882
+1798546960	coin	Astarti	17	40043	dungeon.are	+30	loot	(violence)	corpse of a bear	1178442912
+1798546962	cmd	Astarti	17	40043	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798546963	cmd	Astarti	17	40043	dungeon.are	standing	100	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 16 (9/23 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1836 experience, 61 quest points.	-	+
+1798546963	cmd	Astarti	17	40042	dungeon.are	standing	100	0	-	south		A drift-choked corridor //   Icicles as long as spears hang from the ceiling.  Frozen footprints, far // too large, lead off into the dark.	-	+
+1798546963	cmd	Astarti	17	40041	dungeon.are	standing	100	0	-	south		A frozen stair going down //   Your breath smokes in the air and freezes on your collar.  Icicles as // long as spears hang from the ceiling.  Steps cut into the ice spiral down	-	+
+1798546964	cmd	Astarti	17	40041	dungeon.are	standing	100	0	-	backstab	foe	Your backstab injures Grimald the Last Guard. // Your backstab maims Grimald the Last Guard! // Your backstab MANGLES Grimald the Last Guard!	-	-

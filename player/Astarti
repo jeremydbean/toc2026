@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798546915
+LogO 1798546961
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 46360
+Plyd 46406
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 54 161 16
-MeleeRatio 1049 161
+SkillDamage 60 164 17
+MeleeRatio 1152 164
 Scro 22
 Room 39800
 Dungeon 227 1798547931 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  270 427 522 723 291 298
+HMV  427 427 525 723 297 298
 NewGold 44
 NewPlat 1178
-NewCopp 332
+NewCopp 512
 NewSilv 24
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1358
+AchKills 1364
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798546915
+LastOut  1798546961
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3234
-Exp  34072
+Exp  34574
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -258,7 +258,7 @@ Sk 75 'pick lock'
 Sk 75 'shove'
 Sk 75 'sneak'
 Sk 75 'search'
-Sk 78 'sleight of hand'
+Sk 79 'sleight of hand'
 Sk 75 'steal'
 Sk 1 'track'
 Sk 100 'recall'
@@ -266,8 +266,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'  12  59   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'  11  58   0   0        128          0
 End
 
 #O
@@ -580,7 +580,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 96 0 0
+Val  0 0 95 0 0
 End
 
 #O
@@ -1836,18 +1836,77 @@ Repd 0
 End
 
 #O
-Vnum 39837
+Vnum 39921
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
 Wear -1
-Lev  16
-Cost 40832
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
-Val  16 38 -1 -1 1
-Spell 1 'cure serious'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name sturdy belt common~
+ShD  a Sturdy belt~
+Desc A Sturdy belt lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy belt common provenance~ a Sturdy belt, item level 17.
+Quality: common; made for a thief.
+Found by Astarti on floor 2 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798546942000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  17
+Cost 43384
+Cond 100
+Repd 0
+Val  17 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name boots breas magic~
+ShD  boots of Breas~
+Desc Boots of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  17
+Cost 173536
+Cond 100
+Repd 0
+Val  7 7 7 7 0
+Affect -1 17 -1 -3 17 0 0
+Affect -1 17 -1 9 13 0 0
+ExDe boots breas magic provenance~ boots of Breas, item level 17.
+Quality: magic; made for a thief.
+Found by Astarti on floor 2 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798546960000.
+~
+End
+
+#O
+Vnum 39910
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
 End
 
 #STASH
