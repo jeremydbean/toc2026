@@ -34782,3 +34782,29 @@
 1798522855	cmd	Astarti	47	40061	dungeon.are	standing	88	0	-	east		A cart-track tunnel //   Bellows the size of a house sag against the wall, their leather cracked. // Runes of oath and warning are cut deep into the stone above the doors.	-	+
 1798522857	cmd	Astarti	47	40061	dungeon.are	standing	88	0	-	shove	foe west	You shove a champion Tidy Dwarf out of the room!	-	-
 1798522861	cmd	Astarti	47	40061	dungeon.are	standing	89	0	-	kill	foe	A Dwarven Guard parries your attack. // A Dwarven Guard dodges your attack. // Your slash decimates A Dwarven Guard!	-	+
+1798522864	cmd	Astarti	47	40061	dungeon.are	fighting	86	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798522867	cmd	Astarti	47	40061	dungeon.are	fighting	99	0	fight	dirt		Your kicked dirt misses A Dwarven Guard.	-	-
+1798522868	skill	Astarti	47	40061	dungeon.are	second attack	80	81	success	(violence)
+1798522871	coin	Astarti	47	40061	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Guard	116204013
+1798522871	coin	Astarti	47	40061	dungeon.are	+88	loot	(violence)	corpse of A Dwarven Guard	116204101
+1798522872	cmd	Astarti	47	40061	dungeon.are	standing	99	0	-	kick		You aren't fighting anyone.	-	-
+1798522873	cmd	Astarti	47	40061	dungeon.are	standing	99	0	-	dungeon		The Anvil Deeps, floor 3 of 4 at level 47 (1/17 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 3021 experience, 240 quest points.	-	+
+1798522873	cmd	Astarti	47	40062	dungeon.are	standing	99	0	-	east		A Healing Room //   Statues of bearded smiths stand guard in alcoves, hammers raised.  The // air is hot and dry and tastes of iron and old coal smoke.  This is a	-	+
+1798522873	cmd	Astarti	47	40063	dungeon.are	standing	99	0	-	east		A hall of cold anvils //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Somewhere far off a hammer rings, slow and steady, though no one is	-	+
+1798522874	cmd	Astarti	47	40063	dungeon.are	standing	99	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ The Tidy Dwarf! // The Tidy Dwarf dodges your attack. // Your slash wounds The Tidy Dwarf.	-	-
+1798522877	cmd	Astarti	47	40063	dungeon.are	fighting	99	0	fight	kick		Your kick hits The Tidy Dwarf.	-	-
+1798522880	cmd	Astarti	47	40063	dungeon.are	fighting	99	0	fight	kick		Your kick mauls The Tidy Dwarf.	-	-
+1798522882	cmd	Astarti	47	40063	dungeon.are	fighting	99	0	fight	dirt		The Tidy Dwarf is blinded by the dirt in its eyes! // Your kicked dirt scratches The Tidy Dwarf.	-	-
+1798522886	got	Astarti	47	40063	dungeon.are	39825	Rusted legguards	armor	47	719382	autoloot	corpse of The Tidy Dwarf
+1798522886	coin	Astarti	47	40063	dungeon.are	+1	loot	autoloot	corpse of The Tidy Dwarf	116204102
+1798522886	coin	Astarti	47	40063	dungeon.are	+92	loot	(violence)	corpse of The Tidy Dwarf	116204194
+1798522888	cmd	Astarti	47	40063	dungeon.are	standing	99	0	-	kick		You aren't fighting anyone.	-	-
+1798522888	cmd	Astarti	47	40063	dungeon.are	standing	99	0	-	dungeon		The Anvil Deeps, floor 3 of 4 at level 47 (2/17 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3145 experience, 240 quest points.	-	+
+1798522889	cmd	Astarti	47	40064	dungeon.are	standing	99	0	-	east		A forge-lit corridor //   Bellows the size of a house sag against the wall, their leather cracked. // Heat breathes up through grates in the floor from fires far below.	-	+
+1798522889	cmd	Astarti	47	40065	dungeon.are	standing	99	0	-	east		A hall of cold anvils //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Rows of anvils stand in the gloom, every one worn into a shallow	-	+
+1798522890	cmd	Astarti	47	40065	dungeon.are	standing	99	0	-	kill	foe	Your slash *** DEVASTATES *** The Tidy Dwarf! // Your slash MANGLES The Tidy Dwarf! // Your slash MUTILATES The Tidy Dwarf!	-	-
+1798522893	cmd	Astarti	47	40065	dungeon.are	fighting	95	0	fight	kick		Your kick mauls The Tidy Dwarf.	-	-
+1798522896	cmd	Astarti	47	40065	dungeon.are	fighting	95	0	fight	kick		Your kick grazes The Tidy Dwarf.	-	-
+1798522898	cmd	Astarti	47	40065	dungeon.are	fighting	95	0	fight	dirt		The Tidy Dwarf is blinded by the dirt in its eyes! // Your kicked dirt scratches The Tidy Dwarf.	-	-
+1798522904	cmd	Astarti	47	40065	dungeon.are	fighting	95	0	fight	kick		Your kick misses The Tidy Dwarf.	-	-
+1798522907	cmd	Astarti	47	40065	dungeon.are	fighting	96	0	fight	kick		Your kick mauls The Tidy Dwarf.	-	-

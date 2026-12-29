@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798522857
+LogO 1798522904
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 22302
+Plyd 22349
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 73 614 47
-MeleeRatio 1802 614
+SkillDamage 68 616 47
+MeleeRatio 1913 616
 Scro 22
 Room 39800
 Dungeon 215 1798523282 0 0 459
@@ -45,10 +45,10 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
-HMV  654 728 1223 1302 209 376
+HMV  702 728 1176 1302 123 376
 NewGold 20
 NewPlat 116
-NewCopp 2312
+NewCopp 2494
 NewSilv 17
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 701
+AchKills 703
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798522857
+LastOut  1798522904
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -137,9 +137,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7270
-Exp  107013
+Exp  107241
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -174,9 +174,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   11
-Dam   37
-ACs 11 11 11 11
+Hit   20
+Dam   46
+ACs 101 101 101 101
 Attr 22 13 12 14 19 9
 AMod 4 10 10 3 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 661 1300 376
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -211,7 +211,7 @@ Sk 75 'hand to hand'
 Sk 98 'kick'
 Sk 89 'parry'
 Sk 75 'rescue'
-Sk 80 'second attack'
+Sk 81 'second attack'
 Sk 75 'third attack'
 Sk 75 'despair'
 Sk 79 'fast healing'
@@ -223,10 +223,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'stone skin'  46   1 -56  17          0          0
-AffD 'haste'  24  59   2   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  47   4  90  17         64          0
+AffD 'berserk'  47   4   9  19         64          0
+AffD 'berserk'  47   4   9  18         64          0
+AffD 'stone skin'  46   0 -56  17          0          0
+AffD 'haste'  24  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2417,6 +2420,24 @@ Val  8 8 8 8 0
 ExDe battleworn gloves junk provenance~ Battleworn gloves, item level 47.
 Quality: junk; made for a cleric.
 Found by Astarti on floor 2 of The Anvil Deeps (run 215), 2026-12-29; serial 1798522850000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name rusted legguards junk~
+ShD  Rusted legguards~
+Desc Rusted legguards lie here.~
+Wear -1
+Lev  47
+Cost 719382
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe rusted legguards junk provenance~ Rusted legguards, item level 47.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 3 of The Anvil Deeps (run 215), 2026-12-29; serial 1798522886000.
 ~
 End
 
