@@ -44281,3 +44281,15 @@
 1798543619	cmd	Astarti	10	4532	dresden_xmas.are	standing	78	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // fatality           5     stealth            5     dual wield         3     	-	+
 1798543620	cmd	Astarti	10	4532	dresden_xmas.are	standing	78	0	-	practice		You have 1 practice sessions left.	-	-
 1798543622	cmd	Astarti	10	4532	dresden_xmas.are	standing	78	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798543626	cmd	Astarti	10	4519	dresden_xmas.are	standing	78	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 1 practices (GAIN CONVERT: 10 practices for one ses	-	+
+1798543628	cmd	Astarti	10	4519	dresden_xmas.are	standing	78	0	-	practice		hide                75%  sneak               75%   // You have 1 practice sessions left.	-	-
+1798543630	cmd	Astarti	10	4519	dresden_xmas.are	standing	78	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798543644	cmd	Astarti	10	2405	dresden_xmas.are	standing	78	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798543646	cmd	Astarti	10	2405	dresden_xmas.are	standing	78	0	-	spells		You know no spells.	-	-
+1798543646	cmd	Astarti	10	2405	dresden_xmas.are	standing	78	0	-	practice		axe                  7%  dagger              87%  flail                5%   // mace                10%  whip                20%  backstab            78%   // dirt kicking        75%  dodge               76%  trip                78%  	-	+
+1798543647	cmd	Astarti	10	2401	dresden_xmas.are	standing	78	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798543648	cmd	Astarti	10	4649	dresden_xmas.are	standing	78	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798543650	area	Astarti	10	39800	dungeon.are	dresden_xmas.are	dungeon.are	87	east
+1798543650	cmd	Astarti	10	39800	dungeon.are	standing	80	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798543652	area	Astarti	10	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798543652	cmd	Astarti	10	4649	dresden_xmas.are	standing	80	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
