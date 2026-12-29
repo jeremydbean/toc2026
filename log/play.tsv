@@ -58324,3 +58324,20 @@
 1798582565	cmd	Astarti	53	40021	dungeon.are	standing	95	0	-	open	south	Ok.	-	-
 1798582565	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	south		A locked strongroom //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.  An iron-bound chest	-	+
 1798582565	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
+1798582566	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	unlock	chest	*Click*	-	-
+1798582567	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	open	chest	Ok.	-	-
+1798582567	got	Astarti	53	40022	dungeon.are	39833	a band of Draga	armor	53	28662612	get	an iron-bound chest
+1798582567	coin	Astarti	53	40022	dungeon.are	+42990000	loot	get	an iron-bound chest	1874088564
+1798582567	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	get	all chest	You get a band of Draga from an iron-bound chest. // Upgrade: +2% damage per round over a Lucky band of Draga. // You get 4299 gold coins from an iron-bound chest.	-	-
+1798582567	cmd	Astarti	53	40022	dungeon.are	standing	95	0	-	wear	'band draga'	You stop using a Lucky band of Draga. // You wear a band of Draga on your left finger.	-	-
+1798582568	cmd	Astarti	53	40021	dungeon.are	standing	95	0	-	north		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798582569	cmd	Astarti	53	40001	dungeon.are	standing	95	0	-	north		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  This is a	-	+
+1798582571	cmd	Astarti	53	40002	dungeon.are	standing	95	0	-	west		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798582572	cmd	Astarti	53	40002	dungeon.are	standing	95	0	-	shove	foe east	A champion swashbuckler resists your efforts to move it.	-	-
+1798582576	refused	Astarti	53	40002	dungeon.are	fighting	94	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798582576	refused	Astarti	53	40002	dungeon.are	fighting	94	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798582577	cmd	Astarti	53	40002	dungeon.are	fighting	94	0	fight	trip		You trip a champion swashbuckler and a champion swashbuckler goes down! // Your trip scratches a champion swashbuckler.	-	-
+1798582582	cmd	Astarti	53	40002	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses a champion swashbuckler.	-	-
+1798582588	cmd	Astarti	53	40002	dungeon.are	fighting	92	0	fight	trip		You trip a champion swashbuckler and a champion swashbuckler goes down! // Your trip scratches a champion swashbuckler.	-	-
+1798582594	cmd	Astarti	53	40002	dungeon.are	fighting	90	0	fight	trip		You trip a champion swashbuckler and a champion swashbuckler goes down! // Your trip scratches a champion swashbuckler.	-	-
+1798582600	cmd	Astarti	53	40002	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses a champion swashbuckler.	-	-
