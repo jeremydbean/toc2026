@@ -58753,3 +58753,37 @@
 1798583190	cmd	Astarti	54	40100	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
 1798583190	cmd	Astarti	54	40100	dungeon.are	standing	84	0	-	dungeon		The Robbers' Roost, floor 4 of 4 at level 53 (3/17 cleared), 229 min left. // Below waits Ironjaw Brask the Ransom-Taker: Summoner. // This run: +0.2 levels (cap 0), 7117 experience, 47 quest points.	-	+
 1798583191	cmd	Astarti	54	40105	dungeon.are	standing	84	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison hits you. // A torchlit tunnel	-	+
+1798583192	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798583195	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'battleworn ring'	A) a Battleworn ring -- Junk, item level 53 // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798583197	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'keen kite shield breas'	A) a Keen kite shield of Breas -- Magic, item level 53 // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798583198	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 53 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798583200	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 53 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) (+1 hidden) //                        A            B	-	+
+1798583202	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'frayed knife'	A) a Frayed knife -- Junk, item level 53 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798583204	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'grim whip'	A) a Grim whip -- Magic, item level 53 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798583205	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'keen girdle valhalla'	A) a Keen girdle of Valhalla -- Magic, item level 53 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798583207	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'moth-eaten cape'	A) a Moth-eaten cape -- Junk, item level 53 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798583209	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	compare	'grim hood branani'	A) a Grim hood of Branani -- Magic, item level 53 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798583211	cmd	Astarti	54	39800	dungeon.are	standing	83	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798583211	item	Astarti	54	39800	dungeon.are	39833	a Cracked ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39833	a Battleworn ring	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39829	a Keen kite shield of Breas	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39827	Plain gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39820	a Frayed knife	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39820	a Grim whip	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39831	a Keen girdle of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39830	a Moth-eaten cape	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	item	Astarti	54	39800	dungeon.are	39824	a Grim hood of Branani	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798583211	coin	Astarti	54	39800	dungeon.are	+9642780	other	salvage	-	2372475575
+1798583211	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 9p 64g 27s 80c.	-	-
+1798583211	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	remove	'gloomcrown hood'	You stop using Gloomcrown, a hood.	-	-
+1798583211	item	Astarti	54	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798583211	cmd	Astarti	54	39800	dungeon.are	standing	86	0	-	socket	'radiant emerald' 'gloomcrown hood'	Mirabel sets a radiant emerald with a few quick turns of her pliers. // Gloomcrown, a hood has 2 sockets: //   1) a radiant emerald	-	+
+1798583212	cmd	Astarti	54	39800	dungeon.are	standing	86	0	-	wear	'gloomcrown hood'	You wear Gloomcrown, a hood on your head.	-	-
+1798583213	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	remove	'gloomcrown hood'	You stop using Gloomcrown, a hood.	-	-
+1798583213	item	Astarti	54	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798583213	cmd	Astarti	54	39800	dungeon.are	standing	86	0	-	socket	'flawless amethyst' 'gloomcrown hood'	Mirabel sets a flawless amethyst with a few quick turns of her pliers. // Gloomcrown, a hood has 2 sockets: //   1) a flawless amethyst	-	+
+1798583213	cmd	Astarti	54	39800	dungeon.are	standing	86	0	-	wear	'gloomcrown hood'	You wear Gloomcrown, a hood on your head.	-	-
+1798583215	cmd	Astarti	54	39800	dungeon.are	standing	83	3	-	remort		(withheld)	-	-
+1798583220	cmd	Astarti	54	39800	dungeon.are	standing	83	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798583220	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	572	walkto
