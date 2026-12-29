@@ -57605,3 +57605,36 @@
 1798511416	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'fine vambraces'	A) Fine vambraces -- Common, item level 30 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
 1798511418	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'sound vambraces'	A) Sound vambraces -- Common, item level 29 // B) Grim armguards of the Bear -- Magic, item level 26 (worn) //                        A            B	-	+
 1798511420	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'frayed gloves'	A) Frayed gloves -- Junk, item level 29 // B) Warding gauntlets -- Magic, item level 13 (worn) //                        A            B	-	+
+1798511421	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'jerkin draga'	A) a jerkin of Draga -- Magic, item level 16 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798511423	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	belt	A) a belt -- Magic, item level 9 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798511425	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'starless greaves'	A) the Starless greaves -- Epic, item level 9 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798511426	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	compare	'champions pendant boar'	A) a Champion's pendant of the Boar -- Magic, item level 7 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798511428	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798511428	item	Astarti	31	39800	dungeon.are	39824	a Stout helm	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39833	a Plain ring	type=armor level=31 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39830	a Stout cloak	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39834	a Cracked pendant	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39826	Frayed sandals	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39831	a Keen sash of Branani	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39828	Fine vambraces	type=armor level=30 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39828	Sound vambraces	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39827	Frayed gloves	type=armor level=29 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39823	a jerkin of Draga	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	item	Astarti	31	39800	dungeon.are	39831	a belt	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798511428	got	Astarti	31	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1798511428	item	Astarti	31	39800	dungeon.are	39834	a Champion's pendant of the Boar	type=armor level=7 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1798511428	coin	Astarti	31	39800	dungeon.are	+5396374	other	salvage	-	42270068
+1798511428	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed ruby. // 12 pieces: 5p 39g 63s 74c.	-	-
+1798511429	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	remove	'grim hauberk valhalla'	You stop using a Grim hauberk of Valhalla.	-	-
+1798511429	item	Astarti	31	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798511429	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	socket	'perfect emerald' 'grim hauberk valhalla'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A Grim hauberk of Valhalla has 1 socket: //   1) a perfect emerald	-	-
+1798511429	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	wear	'grim hauberk valhalla'	You wear a Grim hauberk of Valhalla on your body.	-	-
+1798511430	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	remove	'deepdelvers leggings'	You stop using the Deepdelver's leggings.	-	-
+1798511431	item	Astarti	31	39800	dungeon.are	39903	a clear ruby	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798511431	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	socket	'clear ruby' 'deepdelvers leggings'	Mirabel sets a clear ruby with a few quick turns of her pliers. // The Deepdelver's leggings has 1 socket: //   1) a clear ruby	-	-
+1798511431	cmd	Astarti	31	39800	dungeon.are	standing	78	0	-	wear	'deepdelvers leggings'	You wear the Deepdelver's leggings on your legs.	-	-
+1798511433	state	Astarti	31	39800	dungeon.are	lvl=31 hp=343/440 mana=677/882 mv=56/280 align=0 exp=71051 coin=42270068 bank=0 qp=4545 prac=16 train=4 stash=0/50 remorts=0
+1798511433	cmd	Astarti	31	39800	dungeon.are	standing	77	0	-	score		| Name:      Astarti | Level:         31 | Class:     Warrior | // | Played:    3 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798511433	cmd	Astarti	31	39800	dungeon.are	standing	77	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        76%   // spear               75%  sword               94%  whip                75%  	-	+
+1798511436	area	Astarti	31	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	768	west
+1798511436	cmd	Astarti	31	4649	dresden_xmas.are	standing	77	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
