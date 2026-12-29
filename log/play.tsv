@@ -58281,3 +58281,17 @@
 1798582471	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	wear	'band draga'	You do not have that item.	-	-
 1798582474	cmd	Astarti	53	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798582476	cmd	Astarti	53	40020	dungeon.are	standing	100	0	-	east		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798582477	cmd	Astarti	53	40020	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Assassin! // Your backstab >>> ANNIHILATES <<< An Assassin! // Your backstab does UNSPEAKABLE things to An Assassin!	-	-
+1798582483	cmd	Astarti	53	40020	dungeon.are	fighting	100	0	fight	trip		You trip An Assassin and An Assassin goes down! // Your trip scratches An Assassin.	-	-
+1798582489	cmd	Astarti	53	40020	dungeon.are	fighting	94	0	fight	dirt		Your kicked dirt misses An Assassin.	-	-
+1798582490	got	Astarti	53	40020	dungeon.are	39838	a scroll of plain sight	scroll	53	7165653	autoloot	corpse of An Assassin
+1798582490	coin	Astarti	53	40020	dungeon.are	+1	loot	autoloot	corpse of An Assassin	1831098254
+1798582490	coin	Astarti	53	40020	dungeon.are	+104	loot	(violence)	corpse of An Assassin	1831098358
+1798582495	cmd	Astarti	53	40020	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798582495	cmd	Astarti	53	40020	dungeon.are	standing	94	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 120 experience, 0 quest points.	-	+
+1798582495	got	Astarti	53	40020	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798582495	cmd	Astarti	53	40020	dungeon.are	standing	94	0	-	get	key	You get a tarnished vault key.	-	-
+1798582495	cmd	Astarti	53	40020	dungeon.are	standing	94	0	-	recite	sight 'ashhide breas'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +2 dexterity. // Ashhide of Breas	-	+
+1798582501	cmd	Astarti	53	40000	dungeon.are	standing	95	0	-	west		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  The	-	+
+1798582502	cmd	Astarti	53	40000	dungeon.are	standing	95	0	-	recite	sight 'graveward kite shield'	You do not have that scroll.	-	-
+1798582502	cmd	Astarti	53	40000	dungeon.are	standing	95	0	-	west		Alas, you cannot go that way.	-	-
