@@ -31188,3 +31188,20 @@
 1798515240	cmd	Astarti	35	40100	dungeon.are	standing	30	0	-	south		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798515242	cmd	Astarti	35	40100	dungeon.are	standing	30	0	-	kill	foe	Your slash MUTILATES The midshipman! // The midshipman dodges your attack. // The midshipman parries your attack.	-	-
 1798515244	cmd	Astarti	35	40100	dungeon.are	fighting	30	0	fight	dirt		The midshipman is blinded by the dirt in its eyes! // Your kicked dirt scratches The midshipman.	-	-
+1798515250	cmd	Astarti	35	40100	dungeon.are	fighting	30	0	fight	kick		Your kick injures The midshipman.	-	-
+1798515253	cmd	Astarti	35	40100	dungeon.are	fighting	30	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798515256	cmd	Astarti	35	40100	dungeon.are	fighting	30	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798515258	cmd	Astarti	35	40100	dungeon.are	fighting	30	0	fight	kick		Your kick misses The midshipman.	-	-
+1798515261	cmd	Astarti	35	40100	dungeon.are	fighting	26	0	fight	dirt		He's already been blinded.	-	-
+1798515263	cmd	Astarti	35	40100	dungeon.are	fighting	26	0	fight	kick		Your kick misses The midshipman.	-	-
+1798515264	got	Astarti	35	40100	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The midshipman
+1798515264	coin	Astarti	35	40100	dungeon.are	+1	loot	autoloot	corpse of The midshipman	54852203
+1798515264	coin	Astarti	35	40100	dungeon.are	+64	loot	(violence)	corpse of The midshipman	54852267
+1798515266	cmd	Astarti	35	40100	dungeon.are	standing	26	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (16/21 cleared), 220 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric.	-	+
+1798515266	item	Astarti	35	40100	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798515266	cmd	Astarti	35	40100	dungeon.are	standing	26	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // You feel righteous. // You can't move any faster!	-	+
+1798515267	cmd	Astarti	35	40093	dungeon.are	standing	26	0	-	west		A Healing Room //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.  This is a	-	+
+1798515268	cmd	Astarti	35	40093	dungeon.are	standing	26	0	-	fill	skin spring	Your container is full.	-	-
+1798515269	cmd	Astarti	35	40093	dungeon.are	standing	26	0	-	sleep		You go to sleep.	-	-
+1798515271	laid	-	0	0	-	2244	herb	43	a sprig of hyssop	28009	pyramid.are	scatter
+1798515271	laid	-	0	0	-	2245	herb	48	an alfalfa sprout	28041	pyramid.are	scatter

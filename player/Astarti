@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798515220
+LogO 1798515271
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,15 +26,15 @@ AbilRel 30
 Cast none
 Levl 35
 Tru  70
-Plyd 14665
+Plyd 14716
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 43 410 35
-MeleeRatio 1700 410
+SkillDamage 42 411 35
+MeleeRatio 1626 411
 Scro 22
-Room 2404
+Room 39800
 Dungeon 211 1798515253 0 0 459
 DRenown 416 416 0 20816 139 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  151 496 646 988 79 304
+HMV  372 496 730 988 93 304
 NewGold 85
 NewPlat 54
-NewCopp 2
+NewCopp 67
 NewSilv 22
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 496
+AchKills 497
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -111,7 +111,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798515220
+LastOut  1798515271
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -123,9 +123,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5178
-Exp  80518
+Exp  80618
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -152,25 +152,26 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 28
 Trai 2
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
+Save  -4
 Alig  0
-Hit   12
-Dam   35
-ACs 127 127 127 128
+Hit   9
+Dam   28
+ACs 57 57 57 58
 Attr 22 13 12 12 18 9
-AMod 10 10 10 7 11 0
+AMod 10 10 10 7 11 2
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Meteors~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 487 988 304
-Cond 0 37 37
+Cond 0 36 36
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -205,15 +206,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  35   0  70  17         64          0
-AffD 'berserk'  34   0   7  19         64          0
-AffD 'berserk'  34   0   7  18         64          0
-AffD 'giant strength'  34   3   3  19          0          0
-AffD 'giant strength'  35   3   2   1          0          0
-AffD 'haste'   6  53   4   2    2097152          0
-AffD 'sanctuary'   1  53   0   0        128          0
-AffD 'haste'   0  53   1   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'bless'  35  40  -4  24          0          0
+AffD 'bless'  35  40   4  18          0          0
+AffD 'luck'  35   5   2  26          0          0
+AffD 'giant strength'  34   2   3  19          0          0
+AffD 'giant strength'  35   2   2   1          0          0
+AffD 'haste'   6  52   4   2    2097152          0
+AffD 'sanctuary'   1  52   0   0        128          0
+AffD 'haste'   0  52   1   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
