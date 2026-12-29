@@ -50156,3 +50156,23 @@
 1798556294	cmd	Astarti	36	40004	dungeon.are	standing	48	0	-	east		A Healing Room //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798556296	cmd	Astarti	36	40004	dungeon.are	standing	48	0	-	fill	skin spring	Your container is full.	-	-
 1798556297	cmd	Astarti	36	40004	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
+1798556351	cmd	Astarti	36	40004	dungeon.are	sleeping	70	0	-	wake		You wake and stand up.	-	-
+1798556352	cmd	Astarti	36	40004	dungeon.are	standing	70	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798556355	cmd	Astarti	36	40001	dungeon.are	standing	70	0	-	south		A forgotten shrine //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.  A shrine of	-	+
+1798556356	cmd	Astarti	36	40001	dungeon.are	standing	70	0	-	dungeon	shrine	The shrine is dark: its blessing is spent.	-	-
+1798556358	cmd	Astarti	36	40012	dungeon.are	standing	70	0	-	south		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1798556359	cmd	Astarti	36	40011	dungeon.are	standing	70	0	-	west		A cellar of stolen crates //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798556360	cmd	Astarti	36	40011	dungeon.are	standing	70	0	-	backstab	foe	Your backstab === OBLITERATES === The pirate! // Your backstab ^^^ DESTROYS ^^^ The pirate! // Your backstab === OBLITERATES === The pirate!	-	-
+1798556366	cmd	Astarti	36	40011	dungeon.are	fighting	69	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798556372	cmd	Astarti	36	40011	dungeon.are	fighting	69	0	fight	dirt		Your kicked dirt misses The pirate.	-	-
+1798556374	got	Astarti	36	40011	dungeon.are	39837	a strong mana draught	potion	36	275508	autoloot	corpse of The pirate
+1798556374	coin	Astarti	36	40011	dungeon.are	+1	loot	autoloot	corpse of The pirate	1223771154
+1798556374	coin	Astarti	36	40011	dungeon.are	+70	loot	(violence)	corpse of The pirate	1223771224
+1798556378	cmd	Astarti	36	40011	dungeon.are	standing	68	0	-	trip		But you aren't fighting anyone!	-	-
+1798556378	cmd	Astarti	36	40011	dungeon.are	standing	68	0	-	trip		But you aren't fighting anyone!	-	-
+1798556378	cmd	Astarti	36	40011	dungeon.are	standing	68	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 36 (13/19 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1328 experience, 0 quest points.	-	+
+1798556378	cmd	Astarti	36	40012	dungeon.are	standing	68	0	-	east		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1798556379	cmd	Astarti	36	40012	dungeon.are	standing	68	0	-	east		Alas, you cannot go that way.	-	-
+1798556380	cmd	Astarti	36	40013	dungeon.are	standing	68	0	-	south		A narrow smugglers' passage //   Bedrolls and dirty blankets lie in heaps along the walls.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798556381	cmd	Astarti	36	40014	dungeon.are	standing	68	0	-	south		A watch post //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798556382	cmd	Astarti	36	40014	dungeon.are	standing	68	0	-	backstab	foe	Your backstab mauls The angry pirate. // Your backstab === OBLITERATES === The angry pirate! // Your backstab hits The angry pirate.	-	-
