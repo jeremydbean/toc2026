@@ -53699,3 +53699,10 @@
 1798504038	area	Astarti	12	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
 1798504038	cmd	Astarti	12	39800	dungeon.are	standing	66	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798504040	cmd	Astarti	12	40225	dungeon.are	standing	66	0	-	dungeon	return	You step back through your portal. // A cavern of ripe puffballs //   The air is warm and wet, thick with a sweet, rotten smell.  Something has	-	+
+1798504043	cmd	Astarti	12	40225	dungeon.are	standing	66	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798504044	got	Astarti	12	40225	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798504044	cmd	Astarti	12	40225	dungeon.are	standing	66	0	-	get	key	You get a tarnished vault key.	-	-
+1798504045	cmd	Astarti	12	40226	dungeon.are	standing	66	0	-	west		You choke and gag on noxious fumes that fill the air. // A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.	-	+
+1798504046	cmd	Astarti	12	40226	dungeon.are	standing	66	0	-	kill	foe	Your slash grazes a duergar mercenary. // A duergar mercenary parries your attack. // Your slash scratches a duergar mercenary.	-	-
+1798504049	cmd	Astarti	12	40226	dungeon.are	fighting	66	0	fight	bash		You SLAM into a duergar mercenary, and send it flying! // Your bash grazes a duergar mercenary.	-	-
+1798504055	cmd	Astarti	12	40226	dungeon.are	fighting	66	0	fight	bash		Your bash misses a duergar mercenary. // You fall flat on your face!	-	-
