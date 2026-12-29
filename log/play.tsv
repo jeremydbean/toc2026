@@ -32890,3 +32890,18 @@
 1798518869	cmd	Astarti	41	40067	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798518872	cmd	Astarti	41	40067	dungeon.are	fighting	85	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
 1798518875	cmd	Astarti	41	40067	dungeon.are	fighting	94	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
+1798518881	cmd	Astarti	41	40067	dungeon.are	fighting	94	0	fight	kick		Your kick hits the kraken.	-	-
+1798518884	cmd	Astarti	41	40067	dungeon.are	fighting	94	0	fight	kick		Your kick scratches the kraken.	-	-
+1798518887	cmd	Astarti	41	40067	dungeon.are	fighting	90	0	fight	kick		Your kick misses the kraken.	-	-
+1798518889	cmd	Astarti	41	40067	dungeon.are	fighting	90	0	fight	kick		Your kick scratches the kraken.	-	-
+1798518892	cmd	Astarti	41	40067	dungeon.are	fighting	86	0	fight	dirt		He's already been blinded.	-	-
+1798518892	got	Astarti	41	40067	dungeon.are	39837	a strong mana draught	potion	41	313773	autoloot	corpse of the kraken
+1798518892	coin	Astarti	41	40067	dungeon.are	+1	loot	autoloot	corpse of the kraken	86772519
+1798518892	coin	Astarti	41	40067	dungeon.are	+80	loot	(violence)	corpse of the kraken	86772599
+1798518893	cmd	Astarti	41	40067	dungeon.are	standing	86	0	-	dungeon		The Flooded Deep, floor 3 of 4 at level 41 (6/20 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4394 experience, 312 quest points.	-	+
+1798518894	cmd	Astarti	41	40082	dungeon.are	standing	86	0	-	south		A pool-filled chamber //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798518895	cmd	Astarti	41	40067	dungeon.are	standing	86	0	-	north		A tidal cistern //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798518896	cmd	Astarti	41	40066	dungeon.are	standing	86	0	-	west		A barnacled stair landing //   The floor is slick with green slime.  Carvings of fish-headed figures // line the walls, worn smooth by the water.	-	+
+1798518898	cmd	Astarti	41	40066	dungeon.are	standing	86	0	-	kill	foe	Your slash MUTILATES the froghemoth! // Your slash DISEMBOWELS the froghemoth! // The froghemoth parries your attack.	-	-
+1798518900	cmd	Astarti	41	40066	dungeon.are	fighting	86	0	fight	kick		Your kick hits the froghemoth.	-	-
+1798518903	cmd	Astarti	41	40066	dungeon.are	fighting	86	0	fight	kick		Your kick scratches the froghemoth.	-	-
