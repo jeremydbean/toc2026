@@ -43311,3 +43311,31 @@
 1798541433	cmd	Astarti	6	40100	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
 1798541434	cmd	Astarti	6	40100	dungeon.are	standing	67	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (10/20 cleared), 229 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.3 levels (cap 0), 6568 experience, 366 quest points.	-	+
 1798541434	cmd	Astarti	6	40099	dungeon.are	standing	67	0	-	south		A narrow crawlway //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1798541436	cmd	Astarti	6	40099	dungeon.are	standing	67	0	-	backstab	foe	Your backstab misses the troll.	-	-
+1798541442	cmd	Astarti	6	40099	dungeon.are	fighting	66	0	fight	trip		You trip the troll and the troll goes down! // Your trip scratches the troll.	-	-
+1798541442	got	Astarti	6	40099	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of the troll
+1798541442	coin	Astarti	6	40099	dungeon.are	+500	loot	autoloot	corpse of the troll	1174737219
+1798541442	coin	Astarti	6	40099	dungeon.are	+1	loot	autoloot	corpse of the troll	1174737220
+1798541442	coin	Astarti	6	40099	dungeon.are	+8	loot	(violence)	corpse of the troll	1174737228
+1798541448	cmd	Astarti	6	40099	dungeon.are	standing	66	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (11/20 cleared), 229 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.3 levels (cap 0), 6668 experience, 366 quest points.	-	+
+1798541448	cmd	Astarti	6	40098	dungeon.are	standing	66	0	-	west		A sloping shaft of loose scree //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1798541449	got	Astarti	6	40098	dungeon.are	39830	a cloak	armor	6	1224	autoloot	corpse of the orc
+1798541449	coin	Astarti	6	40098	dungeon.are	+500	loot	autoloot	corpse of the orc	1174737728
+1798541449	coin	Astarti	6	40098	dungeon.are	+1	loot	autoloot	corpse of the orc	1174737729
+1798541449	coin	Astarti	6	40098	dungeon.are	+2	loot	backstab	corpse of the orc	1174737731
+1798541449	cmd	Astarti	6	40098	dungeon.are	standing	66	2	-	backstab	foe	Your backstab hits the orc. // The orc is DEAD!! // You receive 100 experience points.	-	+
+1798541452	cmd	Astarti	6	40097	dungeon.are	standing	66	0	-	west		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1798541453	skill	Astarti	6	40097	dungeon.are	dagger	82	83	success	backstab
+1798541453	cmd	Astarti	6	40097	dungeon.are	standing	66	0	-	backstab	foe	Your backstab scratches an Orc guard. // You have become better at dagger! // Your backstab hits an Orc guard.	-	+
+1798541459	cmd	Astarti	6	40097	dungeon.are	fighting	65	0	fight	trip		Your trip misses an Orc guard.	-	-
+1798541460	coin	Astarti	6	40097	dungeon.are	+500	loot	autoloot	corpse of an Orc guard	1174738231
+1798541460	coin	Astarti	6	40097	dungeon.are	+1	loot	autoloot	corpse of an Orc guard	1174738232
+1798541460	coin	Astarti	6	40097	dungeon.are	+10	loot	(violence)	corpse of an Orc guard	1174738242
+1798541463	cmd	Astarti	6	40097	dungeon.are	standing	65	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (13/20 cleared), 228 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.4 levels (cap 0), 6868 experience, 366 quest points.	-	+
+1798541464	cmd	Astarti	6	40096	dungeon.are	standing	65	0	-	west		A glittering crystal pocket //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.	-	+
+1798541465	got	Astarti	6	40096	dungeon.are	39824	a hood	armor	6	1224	autoloot	corpse of the centipede
+1798541465	got	Astarti	6	40096	dungeon.are	39837	a pale healing draught	potion	6	306	autoloot	corpse of the centipede
+1798541465	coin	Astarti	6	40096	dungeon.are	+500	loot	autoloot	corpse of the centipede	1174738742
+1798541465	coin	Astarti	6	40096	dungeon.are	+1	loot	autoloot	corpse of the centipede	1174738743
+1798541465	coin	Astarti	6	40096	dungeon.are	+2	loot	backstab	corpse of the centipede	1174738745
+1798541465	cmd	Astarti	6	40096	dungeon.are	standing	65	2	-	backstab	foe	Your backstab grazes the centipede. // Your backstab grazes the centipede. // The centipede is DEAD!!	-	+
