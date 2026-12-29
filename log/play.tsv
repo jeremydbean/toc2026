@@ -43782,3 +43782,14 @@
 1798542544	cmd	Astarti	8	40197	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (5/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2265 experience, 115 quest points.	-	+
 1798542544	cmd	Astarti	8	40198	dungeon.are	standing	82	0	-	west		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1798542544	cmd	Astarti	8	40198	dungeon.are	standing	82	0	-	west		Alas, you cannot go that way.	-	-
+1798542545	cmd	Astarti	8	40198	dungeon.are	standing	82	0	-	backstab	foe	Your backstab grazes the Warrior. // Your backstab scratches the Warrior. // Your backstab scratches the Warrior.	-	-
+1798542551	got	Astarti	8	40198	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of the Warrior
+1798542551	coin	Astarti	8	40198	dungeon.are	+1	loot	autoloot	corpse of the Warrior	1173998233
+1798542551	coin	Astarti	8	40198	dungeon.are	+8	loot	trip	corpse of the Warrior	1173998241
+1798542551	cmd	Astarti	8	40198	dungeon.are	fighting	82	1	fight	trip		You trip the Warrior and the Warrior goes down! // Your trip grazes the Warrior. // The Warrior is DEAD!!	-	+
+1798542557	cmd	Astarti	8	40198	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798542557	cmd	Astarti	8	40198	dungeon.are	standing	82	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (6/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2365 experience, 115 quest points.	-	+
+1798542558	cmd	Astarti	8	40199	dungeon.are	standing	82	0	-	south		A kennel of iron cages //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798542558	cmd	Astarti	8	40200	dungeon.are	standing	82	0	-	south		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798542559	cmd	Astarti	8	40200	dungeon.are	standing	82	0	-	backstab	foe	Your backstab grazes the warrior. // Your backstab hits the warrior. // Your backstab misses the warrior.	-	-
+1798542565	cmd	Astarti	8	40200	dungeon.are	fighting	82	0	fight	trip		You trip the warrior and the warrior goes down! // Your trip scratches the warrior.	-	-
