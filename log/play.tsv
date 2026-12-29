@@ -30824,3 +30824,24 @@
 1798514700	cmd	Astarti	34	40071	dungeon.are	standing	58	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1798514701	cmd	Astarti	34	40070	dungeon.are	standing	57	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A watch post	-	+
 1798514703	cmd	Astarti	34	40070	dungeon.are	standing	56	0	-	kill	foe	The thief parries your attack. // Your slash ^^^ DESTROYS ^^^ the thief! // The thief dodges your attack.	-	+
+1798514705	cmd	Astarti	34	40070	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses the thief.	-	-
+1798514710	census	-	0	0	-	herbs=138/150 components=85/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=23 spotted=3 picked=0 passed=3 cleared=0 rare=0 mobs_seen=34 mobs_fought=29 secs=900
+1798514711	cmd	Astarti	34	40070	dungeon.are	fighting	56	0	fight	kick		Your kick misses the thief.	-	-
+1798514712	got	Astarti	34	40070	dungeon.are	39837	a strong mana draught	potion	34	260202	autoloot	corpse of the thief
+1798514712	coin	Astarti	34	40070	dungeon.are	+1	loot	autoloot	corpse of the thief	48527597
+1798514712	coin	Astarti	34	40070	dungeon.are	+60	loot	(violence)	corpse of the thief	48527657
+1798514714	cmd	Astarti	34	40070	dungeon.are	standing	52	0	-	kick		You aren't fighting anyone.	-	-
+1798514714	cmd	Astarti	34	40070	dungeon.are	standing	52	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 34 (3/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3307 experience, 238 quest points.	-	+
+1798514714	cmd	Astarti	34	40070	dungeon.are	standing	52	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798514715	cmd	Astarti	34	40069	dungeon.are	standing	86	0	-	north		A drinking den //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798514716	cmd	Astarti	34	40069	dungeon.are	standing	86	0	-	kill	foe	Your slash hits the gangster. // Your slash *** DEVASTATES *** the gangster! // Your slash MASSACRES the gangster!	-	-
+1798514719	cmd	Astarti	34	40069	dungeon.are	fighting	86	0	fight	kick		Your kick grazes the gangster.	-	-
+1798514722	cmd	Astarti	34	40069	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses the gangster.	-	-
+1798514724	got	Astarti	34	40069	dungeon.are	39837	a strong healing draught	potion	34	260202	autoloot	corpse of the gangster
+1798514724	coin	Astarti	34	40069	dungeon.are	+1	loot	autoloot	corpse of the gangster	48527658
+1798514724	coin	Astarti	34	40069	dungeon.are	+60	loot	(violence)	corpse of the gangster	48527718
+1798514727	laid	-	0	0	-	2176	component	83	a vial of thessalhydra venom	5107	drow1.are	scatter
+1798514728	cmd	Astarti	34	40069	dungeon.are	standing	81	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 34 (4/18 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3407 experience, 238 quest points.	-	+
+1798514728	cmd	Astarti	34	40068	dungeon.are	standing	81	0	-	north		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798514728	cmd	Astarti	34	40068	dungeon.are	standing	81	0	-	kill	foe	Your slash maims a rogue noble! // A rogue noble dodges your attack. // Your slash ^^^ DESTROYS ^^^ a rogue noble!	-	+
+1798514731	cmd	Astarti	34	40068	dungeon.are	fighting	81	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
