@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798574743
+LogO 1798574786
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 74188
+Plyd 74231
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 476 743 52
-MeleeRatio 1857 743
+SkillDamage 642 745 52
+MeleeRatio 1774 745
 Scro 22
 Room 39800
 Dungeon 238 1798573601 20816 744 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  932 998 2014 2014 544 544
-NewGold 29541
+HMV  887 998 2014 2014 544 544
+NewGold 32353
 NewPlat 1328
-NewCopp 6132
+NewCopp 6340
 NewSilv 4
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2038
+AchKills 2040
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798574743
+LastOut  1798574786
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2441
-Exp  120265
+Exp  120511
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -274,11 +274,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  45  29  -6  24          0          0
-AffD 'bless'  46  29   6  18          0          0
-AffD 'haste'  33  52   4   2    2097152          0
-AffD 'sanctuary'  13  52   0   0        128          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'bless'  45  28  -6  24          0          0
+AffD 'bless'  46  28   6  18          0          0
+AffD 'haste'  33  51   4   2    2097152          0
+AffD 'sanctuary'  13  51   0   0        128          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
