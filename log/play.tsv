@@ -32683,3 +32683,16 @@
 1798518479	cmd	Astarti	40	40037	dungeon.are	fighting	71	0	fight	kick		Your kick scratches the sea-wolf.	-	-
 1798518481	cmd	Astarti	40	40037	dungeon.are	fighting	71	0	fight	kick		Your kick grazes the sea-wolf.	-	-
 1798518484	cmd	Astarti	40	40037	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses the sea-wolf.	-	-
+1798518490	cmd	Astarti	40	40037	dungeon.are	fighting	71	0	fight	kick		Your kick hits the sea-wolf.	-	-
+1798518490	coin	Astarti	40	40037	dungeon.are	+1	loot	autoloot	corpse of the sea-wolf	86771431
+1798518490	coin	Astarti	40	40037	dungeon.are	+76	loot	(violence)	corpse of the sea-wolf	86771507
+1798518493	cmd	Astarti	40	40037	dungeon.are	standing	67	0	-	kick		You aren't fighting anyone.	-	-
+1798518493	cmd	Astarti	40	40037	dungeon.are	standing	67	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 40 (11/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2838 experience, 142 quest points.	-	+
+1798518493	item	Astarti	40	40037	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798518493	item	Astarti	40	40037	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798518493	cmd	Astarti	40	40042	dungeon.are	standing	69	0	-	south		A collapsed sea cave //   The floor is slick with green slime.  Small things dart away through the // water at your feet.	-	+
+1798518494	cmd	Astarti	40	40042	dungeon.are	standing	69	0	-	south		Alas, you cannot go that way.	-	-
+1798518495	cmd	Astarti	40	40043	dungeon.are	standing	69	0	-	west		A drowned chapel //   A broken statue lies on its side, half sunk in silt.  Small things dart // away through the water at your feet.	-	+
+1798518496	cmd	Astarti	40	40044	dungeon.are	standing	69	0	-	north		A coral-crusted gallery //   Small things dart away through the water at your feet.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798518497	cmd	Astarti	40	40045	dungeon.are	standing	59	0	-	west		A temple hall knee-deep in water //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
+1798518499	cmd	Astarti	40	40045	dungeon.are	standing	59	0	-	kill	foe	A giant eel dodges your attack. // Your slash ^^^ DESTROYS ^^^ a giant eel! // Your slash *** DEVASTATES *** a giant eel!	-	+
