@@ -57766,3 +57766,16 @@
 1798511880	cmd	Astarti	31	40168	dungeon.are	standing	91	0	-	east		A hall of carved serpents //   Light falls in green shafts through holes in the broken roof.  Carved // serpents coil along the walls, their eyes set with dull green stone.	-	+
 1798511881	cmd	Astarti	31	40168	dungeon.are	standing	91	0	-	kill	foe	Your slash *** DEVASTATES *** a roc! // Your slash mauls a roc. // Your slash injures a roc.	-	+
 1798511884	cmd	Astarti	31	40168	dungeon.are	fighting	91	0	fight	kick		Your kick injures a roc.	-	-
+1798511886	cmd	Astarti	31	40168	dungeon.are	fighting	91	0	fight	kick		Your kick hits a roc.	-	-
+1798511889	got	Astarti	31	40168	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a roc
+1798511889	got	Astarti	31	40168	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of a roc
+1798511889	coin	Astarti	31	40168	dungeon.are	+1	loot	autoloot	corpse of a roc	42270287
+1798511889	coin	Astarti	31	40168	dungeon.are	+58	loot	(violence)	corpse of a roc	42270345
+1798511889	cmd	Astarti	31	40168	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798511889	cmd	Astarti	31	40168	dungeon.are	standing	91	0	-	dungeon		Shrine of a Thousand Fangs, floor 1 of 4 at level 31 (5/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 552 experience, 0 quest points.	-	+
+1798511890	cmd	Astarti	31	40169	dungeon.are	standing	91	0	-	east		A priests' stair going down //   The stones here are carved with a calendar that ends in a picture of // fangs.  Carved serpents coil along the walls, their eyes set with dull	-	+
+1798511890	laid	-	0	0	-	1892	herb	34	an amaranth plant	25130	underdrk.are	scatter
+1798511890	laid	-	0	0	-	1893	component	81	a vial of squid ink	2602	arena.are	scatter
+1798511891	cmd	Astarti	31	40169	dungeon.are	standing	93	0	-	kill	foe	Krull the Old Sentinel dodges your attack. // Krull the Old Sentinel dodges your attack. // Your slash mauls Krull the Old Sentinel.	-	-
+1798511894	cmd	Astarti	31	40169	dungeon.are	fighting	93	0	fight	dirt		Krull the Old Sentinel is blinded by the dirt in its eyes! // Your kicked dirt scratches Krull the Old Sentinel.	-	-
+1798511900	cmd	Astarti	31	40169	dungeon.are	fighting	93	0	fight	kick		Your kick wounds Krull the Old Sentinel.	-	-

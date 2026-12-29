@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798511840
+LogO 1798511890
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 11285
+Plyd 11335
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 27 339 31
-MeleeRatio 1809 339
+SkillDamage 34 342 31
+MeleeRatio 1764 342
 Scro 22
 Room 39800
 Dungeon 210 1798513012 0 0 459
@@ -41,10 +41,10 @@ DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
-HMV  440 440 861 882 136 280
+HMV  412 440 815 882 78 280
 NewGold 27
 NewPlat 42
-NewCopp 166
+NewCopp 345
 NewSilv 0
 BankCP 0
 IntTime 1798500574
@@ -53,7 +53,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 425
+AchKills 428
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -105,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798511840
+LastOut  1798511890
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -117,9 +117,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4545
-Exp  71287
+Exp  71603
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -153,9 +153,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   5
-Dam   25
-ACs 53 53 53 53
+Hit   11
+Dam   31
+ACs 113 113 113 113
 Attr 22 13 12 12 16 9
 AMod 10 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -164,7 +164,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 430 882 280
-Cond 0 47 47
+Cond 0 46 46
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -199,10 +199,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  14  59   4   2    2097152          0
-AffD 'sanctuary'  10  59   0   0        128          0
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  31   3  60  17         64          0
+AffD 'berserk'  30   3   6  19         64          0
+AffD 'berserk'  31   3   6  18         64          0
+AffD 'haste'  14  58   4   2    2097152          0
+AffD 'sanctuary'  10  58   0   0        128          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -212,7 +215,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 3
-Val  0 0 14 0 0
+Val  0 0 13 0 0
 End
 
 #O
@@ -1802,6 +1805,51 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a strong healing draught~
+Desc A strong healing draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 33 -1 -1 1
+Spell 1 'cure critical'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  31
+Cost 237243
+Cond 100
+Repd 0
+Val  31 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O
