@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798566456
+LogO 1798566487
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 50
+Levl 51
 Tru  70
-Plyd 65901
+Plyd 65932
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -65,7 +65,7 @@ NoteSeq 79
 SkillDamage 456 608 50
 MeleeRatio 1576 608
 Scro 22
-Room 39800
+Room 2497
 Dungeon 0 1798566618 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -78,11 +78,11 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  806 1048 1887 1940 530 530
-NewGold 26
-NewPlat 1265
-NewCopp 1754
-NewSilv 96
+HMV  806 1061 1887 1977 524 537
+NewGold 2
+NewPlat 1268
+NewCopp 34
+NewSilv 64
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798566456
+LastOut  1798566487
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,8 +183,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 7263
-Exp  100071
+QuestPnts 2263
+Exp  102000
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -215,8 +215,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 40
-Trai 11
+Prac 44
+Trai 12
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -226,13 +226,13 @@ Hit   53
 Dam   77
 ACs -89 -89 -89 -89
 Attr 13 13 13 17 13 9
-AMod 22 25 26 26 25 0
+AMod 22 25 26 27 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Master Thief~
+Titl  the Hero of the Fifth Order~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 926 1936 530
+HMVP 939 1973 537
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -2838,25 +2838,6 @@ ExDe rimeguards armguards set epic provenance~ the Rimeguard's armguards, item l
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sound coif common~
-ShD  a Sound coif~
-Desc A Sound coif lies here.~
-Wear -1
-Lev  49
-Cost 749994
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound coif common provenance~ a Sound coif, item level 49.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566143000.
-~
-End
-
-#O
 Vnum 39924
 Nest 0
 Wear -1
@@ -2864,24 +2845,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39834
-Nest 0
-Name moth-eaten pendant junk~
-ShD  a Moth-eaten pendant~
-Desc A Moth-eaten pendant lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe moth-eaten pendant junk provenance~ a Moth-eaten pendant, item level 50.
-Quality: junk; made for a thief.
-Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566179000.
-~
 End
 
 #O
@@ -2897,51 +2860,14 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  6 6 6 6 0
+AffD 'socket' 25 -1 1 2 0 0
 AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 50 -1 3 19 0 0
 Affect -1 50 -1 3 18 0 0
 Affect -1 50 -1 4 19 0 0
 ExDe thorncharm pendant rare provenance~ Thorncharm, a pendant, item level 50.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566212000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 50.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566302000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine belt common~
-ShD  a Fine belt~
-Desc A Fine belt lies here.~
-Wear -1
-Lev  50
-Cost 13520100
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine belt common provenance~ a Fine belt, item level 50.
-Quality: common; made for a cleric.
-Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566356000.
 ~
 End
 
@@ -2965,16 +2891,6 @@ ExDe warding coif valhalla magic provenance~ a Warding coif of Valhalla, item le
 Quality: magic; made for a thief.
 Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566452000.
 ~
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
 End
 
 #STASH
