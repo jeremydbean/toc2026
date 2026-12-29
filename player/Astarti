@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798539313
+LogO 1798539383
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 38758
+Plyd 38828
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 67 1000 53
-MeleeRatio 2212 1000
+SkillDamage 78 1000 53
+MeleeRatio 2462 1000
 Scro 22
 Room 39800
 Dungeon 222 1798540092 20816 523 459
@@ -47,10 +47,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  830 846 1274 1454 322 412
+HMV  657 846 1204 1454 64 412
 NewGold 24
 NewPlat 787
-NewCopp 1489
+NewCopp 1907
 NewSilv 62
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1096
+AchKills 1100
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -135,7 +135,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798539313
+LastOut  1798539383
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -147,7 +147,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1403
-Exp  158086
+Exp  158699
 Act  65788
 AfBy 2622080
 Comm 24576
@@ -214,7 +214,7 @@ Sk 75 'destruction'
 Sk 100 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
-Sk 89 'dodge'
+Sk 90 'dodge'
 Sk 100 'enhanced damage'
 Sk 75 'hand to hand'
 Sk 100 'kick'
@@ -233,11 +233,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  48  59   3   2    2097152          0
-AffD 'bless'  42  13  -6  24          0          0
-AffD 'bless'  46  13   6  18          0          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  48  58   3   2    2097152          0
+AffD 'bless'  42  12  -6  24          0          0
+AffD 'bless'  46  12   6  18          0          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -3224,6 +3224,81 @@ Affect -1 53 -1 -11 17 0 0
 ExDe warding band draga magic provenance~ a Warding band of Draga, item level 53.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of The Starless Reach (run 222), 2026-12-29; serial 1798539307000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name buckler draga magic~
+ShD  a buckler of Draga~
+Desc A buckler of Draga lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 3 19 0 0
+ExDe buckler draga magic provenance~ a buckler of Draga, item level 53.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of The Starless Reach (run 222), 2026-12-29; serial 1798539325000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name robe boar magic~
+ShD  a robe of the Boar~
+Desc A robe of the Boar lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  16 16 16 16 0
+Affect -1 53 -1 1 5 0 0
+Affect -1 53 -1 1 1 0 0
+ExDe robe boar magic provenance~ a robe of the Boar, item level 53.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of The Starless Reach (run 222), 2026-12-29; serial 1798539349000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy armguards common~
+ShD  Sturdy armguards~
+Desc Sturdy armguards lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sturdy armguards common provenance~ Sturdy armguards, item level 53.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Starless Reach (run 222), 2026-12-29; serial 1798539382000.
 ~
 End
 
