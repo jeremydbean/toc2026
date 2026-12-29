@@ -50907,3 +50907,36 @@
 1798558610	cmd	Astarti	39	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798558611	cmd	Astarti	39	40163	dungeon.are	standing	100	0	-	east		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798558612	cmd	Astarti	39	40163	dungeon.are	standing	100	0	-	backstab	foe	Your backstab === OBLITERATES === The drunk pirate! // Your backstab ^^^ DESTROYS ^^^ The drunk pirate! // Your backstab <<< ERADICATES >>> The drunk pirate!	-	-
+1798558618	coin	Astarti	39	40163	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	1235147239
+1798558618	coin	Astarti	39	40163	dungeon.are	+70	loot	(violence)	corpse of The drunk pirate	1235147309
+1798558618	cmd	Astarti	39	40163	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1798558618	cmd	Astarti	39	40163	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798558618	cmd	Astarti	39	40163	dungeon.are	standing	100	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (4/16 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1798558619	cmd	Astarti	39	40164	dungeon.are	standing	100	0	-	east		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798558620	cmd	Astarti	39	40165	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798558621	cmd	Astarti	39	40165	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** The pirate! // Your backstab === OBLITERATES === The pirate! // Your backstab *** DEVASTATES *** The pirate!	-	-
+1798558627	cmd	Astarti	39	40165	dungeon.are	fighting	100	0	fight	trip		Your trip misses The pirate.	-	-
+1798558630	coin	Astarti	39	40165	dungeon.are	+1	loot	autoloot	corpse of The pirate	1235147310
+1798558630	coin	Astarti	39	40165	dungeon.are	+78	loot	(violence)	corpse of The pirate	1235147388
+1798558631	cmd	Astarti	39	40165	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1798558631	cmd	Astarti	39	40165	dungeon.are	standing	100	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (5/16 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 537 experience, 0 quest points.	-	+
+1798558631	cmd	Astarti	39	40166	dungeon.are	standing	100	0	-	south		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798558632	cmd	Astarti	39	40166	dungeon.are	standing	100	0	-	south		The bucaneer lunges into your path before you can get away! // You parry The bucaneer's attack.	-	-
+1798558633	cmd	Astarti	39	40166	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses The bucaneer.	-	-
+1798558639	cmd	Astarti	39	40166	dungeon.are	fighting	98	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip scratches The bucaneer.	-	-
+1798558644	cmd	Astarti	39	40166	dungeon.are	fighting	96	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip scratches The bucaneer.	-	-
+1798558650	cmd	Astarti	39	40166	dungeon.are	fighting	94	0	fight	trip		Your trip misses The bucaneer.	-	-
+1798558654	cmd	Astarti	39	40166	dungeon.are	fighting	94	0	fight	dirt		The bucaneer is blinded by the dirt in its eyes! // Your kicked dirt scratches The bucaneer.	-	-
+1798558657	coin	Astarti	39	40166	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	1235147389
+1798558657	coin	Astarti	39	40166	dungeon.are	+74	loot	(violence)	corpse of The bucaneer	1235147463
+1798558660	cmd	Astarti	39	40166	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798558660	cmd	Astarti	39	40166	dungeon.are	standing	94	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 39 (6/16 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 637 experience, 0 quest points.	-	+
+1798558660	cmd	Astarti	39	40167	dungeon.are	standing	94	0	-	south		A storeroom of plunder //   Somewhere a dog barks, and somebody curses it into silence.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798558660	cmd	Astarti	39	40167	dungeon.are	standing	94	0	-	south		Alas, you cannot go that way.	-	-
+1798558661	cmd	Astarti	39	40167	dungeon.are	standing	94	0	-	kill	foe	Your stab MUTILATES the captain! // The captain dodges your attack. // The captain parries your attack.	-	+
+1798558664	cmd	Astarti	39	40167	dungeon.are	fighting	93	0	fight	trip		You trip the captain and the captain goes down! // Your trip scratches the captain.	-	-
+1798558670	cmd	Astarti	39	40167	dungeon.are	fighting	91	0	fight	dirt		The captain is blinded by the dirt in its eyes! // Your kicked dirt scratches the captain.	-	-
+1798558676	cmd	Astarti	39	40167	dungeon.are	fighting	90	0	fight	trip		You trip the captain and the captain goes down! // Your trip scratches the captain.	-	-
+1798558678	got	Astarti	39	40167	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the captain
+1798558678	coin	Astarti	39	40167	dungeon.are	+1	loot	autoloot	corpse of the captain	1235147464
+1798558678	coin	Astarti	39	40167	dungeon.are	+70	loot	(violence)	corpse of the captain	1235147534
