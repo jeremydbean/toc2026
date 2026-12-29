@@ -43962,3 +43962,20 @@
 1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 8 (1/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3726 experience, 238 quest points.	-	+
 1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	spells		You know no spells.	-	-
 1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	practice		axe                  7%  dagger              87%  flail                5%   // mace                10%  whip                20%  backstab            78%   // dirt kicking        75%  dodge               76%  trip                78%  	-	+
+1798542883	got	Astarti	9	40235	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	get	key	You get a tarnished vault key.	-	-
+1798542884	cmd	Astarti	9	40220	dungeon.are	standing	76	0	-	west		The foot of the hidden stair //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.  The	-	+
+1798542884	cmd	Astarti	9	40220	dungeon.are	standing	76	0	-	west		Alas, you cannot go that way.	-	-
+1798542885	cmd	Astarti	9	40221	dungeon.are	standing	76	0	-	north		A Healing Room //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.  This is a	-	+
+1798542887	cmd	Astarti	9	40221	dungeon.are	standing	76	0	-	fill	skin spring	Your container is full.	-	-
+1798542888	cmd	Astarti	9	40222	dungeon.are	standing	76	0	-	east		A storeroom of plunder //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798542889	cmd	Astarti	9	40222	dungeon.are	standing	76	0	-	kill	foe	Your stab grazes the goblin lieutenant. // Your stab scratches the goblin lieutenant. // Your stab scratches the goblin lieutenant.	-	-
+1798542892	cmd	Astarti	9	40222	dungeon.are	fighting	76	0	fight	trip		Your trip misses the goblin lieutenant.	-	-
+1798542895	got	Astarti	9	40222	dungeon.are	39823	a Sturdy hauberk	armor	9	918	autoloot	corpse of the goblin lieutenant
+1798542895	coin	Astarti	9	40222	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	1173252485
+1798542895	coin	Astarti	9	40222	dungeon.are	+8	loot	dirt	corpse of the goblin lieutenant	1173252493
+1798542895	cmd	Astarti	9	40222	dungeon.are	fighting	76	1	fight	dirt		The goblin lieutenant is blinded by the dirt in its eyes! // Your kicked dirt scratches the goblin lieutenant. // The goblin lieutenant is DEAD!!	-	+
+1798542901	cmd	Astarti	9	40222	dungeon.are	standing	76	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 8 (2/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3826 experience, 238 quest points.	-	+
+1798542902	cmd	Astarti	9	40223	dungeon.are	standing	76	0	-	east		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1798542902	cmd	Astarti	9	40224	dungeon.are	standing	76	0	-	east		A drinking den //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798542903	cmd	Astarti	9	40224	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses a vandal.	-	-
