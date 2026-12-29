@@ -57219,3 +57219,36 @@
 1798578188	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'vambraces sage'	A) vambraces of the Sage -- Magic, item level 53 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
 1798578189	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'breastplate fox'	A) a breastplate of the Fox -- Magic, item level 53 // B) Ashhide of Breas -- Epic, item level 52 (worn) (+1 hidden) //                        A            B	-	+
 1798578191	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'plain coif'	A) a Plain coif -- Common, item level 53 // B) a Grim hood of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
+1798578193	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'battleworn sash'	A) a Battleworn sash -- Junk, item level 53 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798578195	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'frayed stiletto'	A) a Frayed stiletto -- Junk, item level 53 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798578196	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'moth-eaten gloves'	A) Moth-eaten gloves -- Junk, item level 53 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) (+1 hidden) //                        A            B	-	+
+1798578198	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'sound gloves'	A) Sound gloves -- Common, item level 53 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) (+1 hidden) //                        A            B	-	+
+1798578200	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'warding coif valhalla'	A) a Warding coif of Valhalla -- Magic, item level 50 // B) a Grim hood of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
+1798578201	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'grim torc'	A) Grimcharm, a torc -- Rare, item level 21 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798578203	cmd	Astarti	53	39800	dungeon.are	standing	43	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798578203	item	Astarti	53	39800	dungeon.are	39828	vambraces of the Sage	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39826	Fine boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39823	a breastplate of the Fox	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39824	a Plain coif	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39831	a Battleworn sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39833	a Sturdy signet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39820	a Frayed stiletto	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39834	a Frayed amulet	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39827	Moth-eaten gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39827	Sound gloves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39824	a Warding coif of Valhalla	type=armor level=50 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798578203	item	Astarti	53	39800	dungeon.are	39834	a Grim torc	type=armor level=15 worn=0 nested=0 timer=0 cond=97 inside=0	salvage
+1798578203	coin	Astarti	53	39800	dungeon.are	+9795900	other	salvage	-	1829572826
+1798578203	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 9p 79g 59s.	-	-
+1798578204	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	remove	'torc valhalla'	You stop using a torc of Valhalla.	-	-
+1798578204	item	Astarti	53	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798578204	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	socket	'perfect emerald' 'torc valhalla'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // A torc of Valhalla has 1 socket: //   1) a perfect emerald	-	-
+1798578204	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	wear	'torc valhalla'	You wear a torc of Valhalla around your neck.	-	-
+1798578205	state	Astarti	53	39800	dungeon.are	lvl=53 hp=460/1054 mana=2056/2056 mv=551/551 align=0 exp=131781 coin=1829572826 bank=0 qp=2570 prac=49 train=1 stash=1/50 remorts=1
+1798578205	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	score		| Name:      Astarti | Level:           53 | Class:     Thief | // | Played:   21 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Human | Castle:     None |	-	+
+1798578205	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798578208	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	718	west
+1798578208	cmd	Astarti	53	4649	dresden_xmas.are	standing	44	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798578210	cmd	Astarti	53	2401	dresden_xmas.are	standing	44	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798578211	cmd	Astarti	53	2402	dresden_xmas.are	standing	44	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798578212	cmd	Astarti	53	2415	dresden_xmas.are	standing	44	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
