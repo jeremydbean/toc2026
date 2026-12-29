@@ -49101,3 +49101,34 @@
 1798554110	cmd	Astarti	32	40173	dungeon.are	fighting	74	0	fight	trip		You trip a tortured soul and a tortured soul goes down! // Your trip scratches a tortured soul.	-	-
 1798554116	cmd	Astarti	32	40173	dungeon.are	fighting	74	0	fight	dirt		A tortured soul is blinded by the dirt in its eyes! // Your kicked dirt scratches a tortured soul.	-	-
 1798554121	cmd	Astarti	32	40173	dungeon.are	fighting	74	0	fight	trip		You trip a tortured soul and a tortured soul goes down! // Your trip scratches a tortured soul.	-	-
+1798554127	cmd	Astarti	32	40173	dungeon.are	fighting	74	0	fight	trip		Your trip misses a tortured soul.	-	-
+1798554128	coin	Astarti	32	40173	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	1211658328
+1798554128	coin	Astarti	32	40173	dungeon.are	+62	loot	(violence)	corpse of a tortured soul	1211658390
+1798554131	cmd	Astarti	32	40173	dungeon.are	standing	74	0	-	trip		But you aren't fighting anyone!	-	-
+1798554131	cmd	Astarti	32	40173	dungeon.are	standing	74	0	-	dirt		But you aren't in combat!	-	-
+1798554131	cmd	Astarti	32	40173	dungeon.are	standing	74	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (9/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 914 experience, 0 quest points.	-	+
+1798554132	cmd	Astarti	32	40174	dungeon.are	standing	74	0	-	south		A crumbling causeway //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  The stones here	-	+
+1798554132	cmd	Astarti	32	40174	dungeon.are	standing	74	0	-	south		An Orgeem Imp lunges into your path before you can get away! // You dodge an Orgeem Imp's attack.	-	-
+1798554133	cmd	Astarti	32	40174	dungeon.are	fighting	74	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798554139	cmd	Astarti	32	40174	dungeon.are	fighting	72	0	fight	trip		Your trip misses an Orgeem Imp.	-	-
+1798554143	cmd	Astarti	32	40174	dungeon.are	fighting	72	0	fight	dirt		Your kicked dirt misses an Orgeem Imp.	-	-
+1798554146	got	Astarti	32	40174	dungeon.are	39837	a strong healing draught	potion	32	244896	autoloot	corpse of an Orgeem Imp
+1798554146	coin	Astarti	32	40174	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1211658391
+1798554146	coin	Astarti	32	40174	dungeon.are	+62	loot	(violence)	corpse of an Orgeem Imp	1211658453
+1798554148	cmd	Astarti	32	40174	dungeon.are	standing	72	0	-	trip		But you aren't fighting anyone!	-	-
+1798554149	cmd	Astarti	32	40174	dungeon.are	standing	72	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (10/19 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1014 experience, 0 quest points.	-	+
+1798554149	cmd	Astarti	32	40175	dungeon.are	standing	72	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison scratches you. // A gallery of frozen light	-	+
+1798554149	cmd	Astarti	32	40176	dungeon.are	standing	72	0	-	south		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1798554150	cmd	Astarti	32	39800	dungeon.are	standing	72	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798554153	cmd	Astarti	32	39800	dungeon.are	standing	72	0	-	compare	'ashedge dagger'	A) Ashedge, a dagger -- Rare, item level 32 (+1 hidden) // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798554155	cmd	Astarti	32	39800	dungeon.are	standing	73	0	-	compare	'sturdy kite shield'	A) a Sturdy kite shield -- Common, item level 32 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798554156	cmd	Astarti	32	39800	dungeon.are	standing	73	0	-	compare	'sound jerkin'	A) a Sound jerkin -- Common, item level 32 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798554158	cmd	Astarti	32	39800	dungeon.are	standing	73	1	-	wear	upgrade	You stop using a dagger of the Fox. // You wield Ashedge, a dagger. // You feel quite confident with Ashedge, a dagger.	-	-
+1798554158	item	Astarti	32	39800	dungeon.are	39829	a Sturdy kite shield	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798554158	item	Astarti	32	39800	dungeon.are	39823	a Sound jerkin	type=armor level=32 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798554158	got	Astarti	32	39800	dungeon.are	39913	a clear emerald	treasure	18	367488	salvage	-
+1798554158	item	Astarti	32	39800	dungeon.are	39820	a dagger of the Fox	type=weapon level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798554158	coin	Astarti	32	39800	dungeon.are	+1387904	other	salvage	-	1213046357
+1798554158	cmd	Astarti	32	39800	dungeon.are	standing	73	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a clear emerald. // 3 pieces: 1p 38g 79s 4c.	-	-
+1798554159	cmd	Astarti	32	39800	dungeon.are	standing	73	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798554159	area	Astarti	32	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	274	walkto
