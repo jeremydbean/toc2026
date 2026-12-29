@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798527200
+LogO 1798527260
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 26645
+Plyd 26705
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 91 711 51
-MeleeRatio 1642 711
+SkillDamage 90 713 51
+MeleeRatio 1614 713
 Scro 22
 Room 39800
 Dungeon 217 1798527927 0 0 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  591 811 1405 1405 220 400
+HMV  531 811 1360 1405 128 400
 NewGold 2806
 NewPlat 159
-NewCopp 1211
+NewCopp 1417
 NewSilv 92
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 798
+AchKills 800
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798527200
+LastOut  1798527260
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,9 +142,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 793
-Exp  116307
+Exp  116619
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -178,9 +178,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   11
-Dam   41
-ACs 71 71 71 71
+Hit   21
+Dam   51
+ACs 171 171 171 171
 Attr 22 13 12 16 19 9
 AMod 6 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -228,9 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  51   9   3   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'berserk'  51   5 100  17         64          0
+AffD 'berserk'  50   5  10  19         64          0
+AffD 'berserk'  51   5  10  18         64          0
+AffD 'haste'  51   8   3   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -2646,6 +2649,21 @@ ExDe champions greaves oak magic provenance~ Champion's greaves of the Oak, item
 Quality: magic; made for a warrior.
 Found by Astarti on floor 1 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798527171000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #END
