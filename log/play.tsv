@@ -33432,3 +33432,27 @@
 1798520207	cmd	Astarti	42	40160	dungeon.are	standing	67	17	-	dungeon	start	Found for you: a Moth-eaten armband. // Not an upgrade: -3% toughness over a cuff of the Oak. // Found for you: a Moth-eaten cloak.	-	+
 1798520211	cmd	Astarti	42	40160	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798520213	cmd	Astarti	42	40161	dungeon.are	standing	67	0	-	east		A forgotten shrine //   A broken statue lies on its side, half sunk in silt.  Somewhere the tide // booms against stone, far off and deep.  A shrine of pale stone glows	-	+
+1798520214	cmd	Astarti	42	40161	dungeon.are	standing	67	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1798520216	cmd	Astarti	42	40161	dungeon.are	standing	67	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a koalinth! // A koalinth dodges your attack. // A koalinth dodges your attack.	-	-
+1798520219	cmd	Astarti	42	40161	dungeon.are	fighting	67	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798520219	got	Astarti	42	40161	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of a koalinth
+1798520219	got	Astarti	42	40161	dungeon.are	39837	a strong mana draught	potion	42	321426	autoloot	corpse of a koalinth
+1798520219	coin	Astarti	42	40161	dungeon.are	+1	loot	autoloot	corpse of a koalinth	94913691
+1798520219	coin	Astarti	42	40161	dungeon.are	+76	loot	(violence)	corpse of a koalinth	94913767
+1798520225	cmd	Astarti	42	40161	dungeon.are	standing	67	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 42 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798520225	cmd	Astarti	42	40162	dungeon.are	standing	67	0	-	south		A flooded corridor //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.  The water here hides sudden drops	-	+
+1798520225	cmd	Astarti	42	40162	dungeon.are	standing	66	0	-	kill	foe	A giant crab dodges your attack. // A giant crab parries your attack. // Your slash ^^^ DESTROYS ^^^ a giant crab!	-	+
+1798520228	cmd	Astarti	42	40162	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a giant crab.	-	-
+1798520231	cmd	Astarti	42	40162	dungeon.are	fighting	66	0	fight	kick		Your kick grazes a giant crab.	-	-
+1798520233	cmd	Astarti	42	40162	dungeon.are	fighting	66	0	fight	dirt		Your kicked dirt misses a giant crab.	-	-
+1798520239	cmd	Astarti	42	40162	dungeon.are	fighting	66	0	fight	kick		Your kick wounds a giant crab.	-	-
+1798520240	level	Astarti	43	40162	dungeon.are	42	43	W	0	96796	1086	(violence)
+1798520240	coin	Astarti	43	40162	dungeon.are	+1	loot	autoloot	corpse of a giant crab	94913768
+1798520240	coin	Astarti	43	40162	dungeon.are	+84	loot	(violence)	corpse of a giant crab	94913852
+1798520242	cmd	Astarti	43	40162	dungeon.are	standing	65	0	-	kick		You aren't fighting anyone.	-	-
+1798520242	cmd	Astarti	43	40162	dungeon.are	standing	65	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 42 (2/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 244 experience, 0 quest points.	-	+
+1798520242	cmd	Astarti	43	40162	dungeon.are	standing	65	0	-	spells		You know no spells.	-	-
+1798520243	cmd	Astarti	43	40162	dungeon.are	standing	65	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
+1798520243	cmd	Astarti	43	40163	dungeon.are	standing	65	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A Healing Room	-	+
+1798520243	cmd	Astarti	43	40163	dungeon.are	standing	63	0	-	south		Alas, you cannot go that way.	-	-
+1798520244	cmd	Astarti	43	40163	dungeon.are	standing	63	0	-	fill	skin spring	Your container is full.	-	-
