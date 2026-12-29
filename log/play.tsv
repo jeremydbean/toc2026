@@ -56287,3 +56287,23 @@
 1798509014	cmd	Astarti	23	39800	dungeon.are	standing	100	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798509014	area	Astarti	23	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1395	walkto
 1798509022	cmd	Astarti	23	4402	dresden_xmas.are	standing	100	0	-	skills		Level  1: axe                 78%      dagger              75%       //           flail               75%      mace                75%       //           sword               91%      whip                75%      	-	+
+1798509041	cmd	Astarti	23	4402	dresden_xmas.are	standing	100	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509045	cmd	Astarti	23	4412	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              4     	-	+
+1798509046	cmd	Astarti	23	4412	dresden_xmas.are	standing	100	0	-	practice		disarm              75%  enhanced damage     79%  rescue              75%   // parry               82%   // You have 12 practice sessions left.	-	-
+1798509048	cmd	Astarti	23	4412	dresden_xmas.are	standing	100	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509052	cmd	Astarti	23	4421	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // hand to hand       4     	-	+
+1798509054	cmd	Astarti	23	4421	dresden_xmas.are	standing	100	0	-	practice		kick                17%  second attack       26%  fast healing        75%   // danger sense        75%   // You have 12 practice sessions left.	-	-
+1798509055	cmd	Astarti	23	4421	dresden_xmas.are	standing	100	0	-	practice	kick max	You are now learned at kick.	-	-
+1798509056	cmd	Astarti	23	4421	dresden_xmas.are	standing	100	0	-	practice	second attack max	You are now learned at second attack.	-	-
+1798509058	cmd	Astarti	23	4421	dresden_xmas.are	standing	100	0	-	walkto	vladamir	You set off for Vladamir the veteran (Citadel of War), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509061	spotted	Astarti	23	4426	dresden_xmas.are	1393	component	72	a minotaur's ear	425	1	scatter	arrive
+1798509062	passed	Astarti	23	4470	dresden_xmas.are	1393	component	72	a minotaur's ear	426	1	1	scatter	4426	left
+1798509063	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // destruction        4     third attack       4     smite              2     	-	+
+1798509065	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	gain	smite	Vladamir the veteran trains you in the art of smite.	-	-
+1798509066	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	practice		door bash            1%  smite                1%   // You have 5 practice sessions left.	-	-
+1798509067	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	practice	door bash max	You are now learned at door bash.	-	-
+1798509069	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	practice	smite max	You practice smite 3 times, to 73%.	-	-
+1798509070	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	practice	to max	You have no practice sessions left.	-	-
+1798509072	cmd	Astarti	23	4468	dresden_xmas.are	standing	100	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798509075	spotted	Astarti	23	4452	dresden_xmas.are	1322	herb	48	an alfalfa sprout	809	1	scatter	arrive
+1798509076	passed	Astarti	23	4407	dresden_xmas.are	1322	herb	48	an alfalfa sprout	810	1	1	scatter	4452	left
