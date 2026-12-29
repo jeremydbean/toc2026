@@ -33727,3 +33727,8 @@
 1798520821	cmd	Astarti	43	40192	dungeon.are	standing	91	0	-	north		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
 1798520823	cmd	Astarti	43	40193	dungeon.are	standing	91	0	-	east		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
 1798520824	cmd	Astarti	43	40194	dungeon.are	standing	91	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  The air is damp // and heavy, and every sound echoes.	-	+
+1798520826	cmd	Astarti	43	40194	dungeon.are	standing	91	0	-	kill	foe	The kraken dodges your attack. // The kraken parries your attack. // The kraken parries your attack.	-	+
+1798520828	cmd	Astarti	43	40194	dungeon.are	fighting	91	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
+1798520834	cmd	Astarti	43	40194	dungeon.are	fighting	93	0	fight	kick		Your kick wounds the kraken.	-	-
+1798520837	cmd	Astarti	43	40194	dungeon.are	fighting	93	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798520840	cmd	Astarti	43	40194	dungeon.are	fighting	100	0	fight	kick		Your kick mauls the kraken.	-	-
