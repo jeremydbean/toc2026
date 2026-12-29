@@ -41973,3 +41973,25 @@
 1798538892	cmd	Astarti	53	40160	dungeon.are	standing	91	9	-	dungeon	start	Found for you: Wrathmantle, a mantle. // Not an upgrade: -3% damage per round over Bloodmantle, a mantle (+1 hidden). // Hollis Vane unlocks the grille.  "The Starless Reach," he says.	-	+
 1798538895	cmd	Astarti	53	40160	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798538896	cmd	Astarti	53	40161	dungeon.are	standing	91	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1798538898	cmd	Astarti	53	40161	dungeon.are	standing	91	0	-	kill	foe	A towering, black scaled demon parries your attack. // A towering, black scaled demon dodges your attack. // Your slash DISEMBOWELS A towering, black scaled demon!	-	+
+1798538901	cmd	Astarti	53	40161	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses A towering, black scaled demon.	-	-
+1798538904	got	Astarti	53	40161	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of A towering, black scaled demon
+1798538904	got	Astarti	53	40161	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of A towering, black scaled demon
+1798538904	coin	Astarti	53	40161	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	787246226
+1798538904	coin	Astarti	53	40161	dungeon.are	+100	loot	(violence)	corpse of A towering, black scaled demon	787246326
+1798538906	cmd	Astarti	53	40161	dungeon.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
+1798538907	cmd	Astarti	53	40161	dungeon.are	standing	89	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 53 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798538907	cmd	Astarti	53	40162	dungeon.are	standing	89	0	-	south		A floating causeway of black stone //   Shards of rock hang in the air, turning slowly, never falling.  Gravity // leans a little to one side, then rights itself.	-	+
+1798538907	cmd	Astarti	53	40162	dungeon.are	standing	89	0	-	south		Alas, you cannot go that way.	-	-
+1798538908	cmd	Astarti	53	40162	dungeon.are	standing	89	0	-	kill	foe	The Guardian dodges your attack. // The Guardian parries your attack. // Your slash === OBLITERATES === The Guardian!	-	+
+1798538911	cmd	Astarti	53	40162	dungeon.are	fighting	89	0	fight	kick		Your kick scratches The Guardian.	-	-
+1798538913	coin	Astarti	53	40162	dungeon.are	+1	loot	autoloot	corpse of The Guardian	787246327
+1798538913	coin	Astarti	53	40162	dungeon.are	+98	loot	(violence)	corpse of The Guardian	787246425
+1798538914	cmd	Astarti	53	40162	dungeon.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
+1798538914	cmd	Astarti	53	40162	dungeon.are	standing	89	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 53 (2/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798538915	cmd	Astarti	53	40178	dungeon.are	standing	89	0	-	east		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.  This is a	-	+
+1798538916	cmd	Astarti	53	40178	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
+1798538917	cmd	Astarti	53	40177	dungeon.are	standing	89	0	-	east		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798538919	cmd	Astarti	53	40176	dungeon.are	standing	89	0	-	north		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798538920	cmd	Astarti	53	40176	dungeon.are	standing	89	0	-	kill	foe	Your slash misses the guardian demon. // The guardian demon parries your attack. // Your slash *** DEVASTATES *** the guardian demon!	-	-
+1798538923	cmd	Astarti	53	40176	dungeon.are	fighting	90	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
