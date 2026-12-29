@@ -47701,3 +47701,24 @@
 1798551540	cmd	Astarti	26	40225	dungeon.are	standing	82	0	-	get	key	You get a tarnished vault key.	-	-
 1798551540	cmd	Astarti	26	40226	dungeon.are	standing	82	0	-	west		A narrow bridge over nothing //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
 1798551541	cmd	Astarti	26	40226	dungeon.are	standing	82	0	-	shove	foe east	You shove the shadow out of the room!	-	-
+1798551546	refused	Astarti	26	40226	dungeon.are	fighting	81	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798551546	cmd	Astarti	26	40226	dungeon.are	fighting	81	0	fight	trip		You trip A tortured mindflayer prisoner and A tortured mindflayer prisoner goes down! // Your trip scratches A tortured mindflayer prisoner.	-	-
+1798551552	cmd	Astarti	26	40226	dungeon.are	fighting	79	0	fight	dirt		A tortured mindflayer prisoner is blinded by the dirt in its eyes! // Your kicked dirt scratches A tortured mindflayer prisoner.	-	-
+1798551557	coin	Astarti	26	40226	dungeon.are	+1	loot	autoloot	corpse of A tortured mindflayer prisoner	1186771272
+1798551557	coin	Astarti	26	40226	dungeon.are	+48	loot	(violence)	corpse of A tortured mindflayer prisoner	1186771320
+1798551558	cmd	Astarti	26	40226	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798551558	cmd	Astarti	26	40226	dungeon.are	standing	79	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (3/26 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551558	cmd	Astarti	26	40226	dungeon.are	standing	79	0	-	get	all	I see nothing here.	-	-
+1798551559	cmd	Astarti	26	40227	dungeon.are	standing	79	0	-	north		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1798551560	cmd	Astarti	26	40227	dungeon.are	standing	69	0	-	backstab	foe	Your backstab misses a horsehead nebula.	-	-
+1798551566	coin	Astarti	26	40227	dungeon.are	+1	loot	autoloot	corpse of a horsehead nebula	1186771321
+1798551566	coin	Astarti	26	40227	dungeon.are	+46	loot	(violence)	corpse of a horsehead nebula	1186771367
+1798551566	cmd	Astarti	26	40227	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798551566	cmd	Astarti	26	40227	dungeon.are	standing	69	0	-	dirt		But you aren't in combat!	-	-
+1798551567	cmd	Astarti	26	40227	dungeon.are	standing	69	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (4/26 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551567	cmd	Astarti	26	40228	dungeon.are	standing	69	0	-	west		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
+1798551568	cmd	Astarti	26	40228	dungeon.are	standing	69	0	-	backstab	foe	Your backstab MANGLES a Lost Soul! // Your backstab ^^^ DESTROYS ^^^ a Lost Soul! // Your backstab mauls a Lost Soul.	-	-
+1798551569	level	Astarti	27	40228	dungeon.are	26	27	T	1	54044	250	(violence)
+1798551569	coin	Astarti	27	40228	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	1186771368
+1798551569	coin	Astarti	27	40228	dungeon.are	+48	loot	(violence)	corpse of a Lost Soul	1186771416
+1798551574	cmd	Astarti	27	40228	dungeon.are	standing	65	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (5/26 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
