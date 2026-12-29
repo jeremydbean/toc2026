@@ -36962,3 +36962,42 @@
 1798527844	cmd	Astarti	51	40045	dungeon.are	standing	93	0	-	west		A cramped side passage //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.	-	+
 1798527844	cmd	Astarti	51	40045	dungeon.are	standing	93	0	-	west		Alas, you cannot go that way.	-	-
 1798527845	cmd	Astarti	51	40033	dungeon.are	standing	93	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798527847	cmd	Astarti	51	40034	dungeon.are	standing	93	0	-	east		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1798527848	cmd	Astarti	51	40035	dungeon.are	standing	93	0	-	east		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
+1798527850	cmd	Astarti	51	40054	dungeon.are	standing	93	0	-	north		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
+1798527851	cmd	Astarti	51	40054	dungeon.are	standing	93	0	-	kill	foe	A Giant dodges your attack. // A Giant dodges your attack. // A Giant parries your attack.	-	+
+1798527854	cmd	Astarti	51	40054	dungeon.are	fighting	93	0	fight	kick		Your kick devastates a Giant!	-	-
+1798527857	cmd	Astarti	51	40054	dungeon.are	fighting	93	0	fight	kick		Your kick grazes a Giant.	-	-
+1798527859	cmd	Astarti	51	40054	dungeon.are	fighting	93	0	fight	dirt		A Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Giant.	-	-
+1798527865	cmd	Astarti	51	40054	dungeon.are	fighting	90	0	fight	kick		Your kick devastates a Giant!	-	-
+1798527868	cmd	Astarti	51	40054	dungeon.are	fighting	90	0	fight	kick		Your kick scratches a Giant.	-	-
+1798527871	cmd	Astarti	51	40054	dungeon.are	fighting	90	0	fight	kick		Your kick mauls a Giant.	-	-
+1798527873	cmd	Astarti	51	40054	dungeon.are	fighting	90	0	fight	kick		Your kick injures a Giant.	-	-
+1798527874	coin	Astarti	51	40054	dungeon.are	+1	loot	autoloot	corpse of a Giant	187072398
+1798527874	coin	Astarti	51	40054	dungeon.are	+98	loot	(violence)	corpse of a Giant	187072496
+1798527876	cmd	Astarti	51	40054	dungeon.are	standing	90	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (17/22 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 4094 experience, 16 quest points.	-	+
+1798527877	cmd	Astarti	51	40054	dungeon.are	standing	90	0	-	unlock	north	*Click*	-	-
+1798527877	cmd	Astarti	51	40054	dungeon.are	standing	90	0	-	open	north	Ok.	-	-
+1798527877	cmd	Astarti	51	40055	dungeon.are	standing	90	0	-	north		A sealed hoard-hole //   The walls are scored with claw marks, some of them fresh.  The ceiling // drops so low here that you must stoop.  A chest sits on a ledge, half	-	+
+1798527877	cmd	Astarti	51	40055	dungeon.are	standing	90	0	-	north		Alas, you cannot go that way.	-	-
+1798527879	cmd	Astarti	51	40055	dungeon.are	standing	90	0	-	unlock	chest	*Click*	-	-
+1798527879	cmd	Astarti	51	40055	dungeon.are	standing	90	0	-	open	chest	Ok.	-	-
+1798527879	got	Astarti	51	40055	dungeon.are	39825	Fine legguards	armor	51	13790502	get	an iron-bound chest
+1798527879	coin	Astarti	51	40055	dungeon.are	+41370000	loot	get	an iron-bound chest	228442496
+1798527879	cmd	Astarti	51	40055	dungeon.are	standing	90	0	-	get	all chest	You get Fine legguards from an iron-bound chest. // Not an upgrade: -3% damage per round over Doomguard legguards. // You get 4137 gold coins from an iron-bound chest.	-	-
+1798527880	cmd	Astarti	51	40054	dungeon.are	standing	90	0	-	south		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
+1798527881	cmd	Astarti	51	40035	dungeon.are	standing	90	0	-	south		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
+1798527883	cmd	Astarti	51	40035	dungeon.are	standing	90	0	-	unlock	south	*Click*	-	-
+1798527883	cmd	Astarti	51	40035	dungeon.are	standing	90	0	-	open	south	Ok.	-	-
+1798527883	cmd	Astarti	51	40044	dungeon.are	standing	90	0	-	south		A sealed hoard-hole //   A crude fire pit holds ashes that are not quite cold.  The walls are // scored with claw marks, some of them fresh.  A chest sits on a ledge,	-	+
+1798527885	cmd	Astarti	51	40044	dungeon.are	standing	90	0	-	unlock	chest	*Click*	-	-
+1798527885	cmd	Astarti	51	40044	dungeon.are	standing	90	0	-	open	chest	Ok.	-	-
+1798527885	got	Astarti	51	40044	dungeon.are	39825	Keen leggings	armor	51	27581004	get	an iron-bound chest
+1798527885	coin	Astarti	51	40044	dungeon.are	+41370000	loot	get	an iron-bound chest	269812496
+1798527885	cmd	Astarti	51	40044	dungeon.are	standing	90	0	-	get	all chest	You get Keen leggings from an iron-bound chest. // Not an upgrade: -3% damage per round over Doomguard legguards. // You get 4137 gold coins from an iron-bound chest.	-	-
+1798527887	cmd	Astarti	51	40035	dungeon.are	standing	90	0	-	north		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
+1798527888	cmd	Astarti	51	40036	dungeon.are	standing	90	0	-	east		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1798527890	cmd	Astarti	51	40056	dungeon.are	standing	90	0	-	north		A narrow crawlway //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
+1798527891	cmd	Astarti	51	40056	dungeon.are	standing	90	0	-	kill	foe	An iron golem dodges your attack. // Your slash DISMEMBERS An iron golem! // An iron golem parries your attack.	-	-
+1798527894	cmd	Astarti	51	40056	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses An iron golem.	-	-
+1798527900	cmd	Astarti	51	40056	dungeon.are	fighting	87	0	fight	kick		Your kick injures An iron golem.	-	-
