@@ -53793,3 +53793,15 @@
 1798504200	cmd	Astarti	13	40238	dungeon.are	standing	84	0	-	east		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  Shelf fungus juts from the rock in tiers like the steps of a	-	+
 1798504200	cmd	Astarti	13	40238	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
 1798504201	cmd	Astarti	13	40239	dungeon.are	standing	84	0	-	south		A dripping fungal gallery //   Something has been dragged through here, leaving a trail of crushed caps. // A slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798504203	cmd	Astarti	13	40239	dungeon.are	standing	84	0	-	kill	foe	A drow cleric dodges your attack. // Your slash scratches A drow cleric. // Your slash scratches A drow cleric.	-	-
+1798504205	cmd	Astarti	13	40239	dungeon.are	fighting	84	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash scratches A drow cleric.	-	-
+1798504211	cmd	Astarti	13	40239	dungeon.are	fighting	84	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash scratches A drow cleric.	-	-
+1798504211	got	Astarti	13	40239	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of A drow cleric
+1798504211	coin	Astarti	13	40239	dungeon.are	+61200	loot	autoloot	corpse of A drow cleric	3583707
+1798504211	coin	Astarti	13	40239	dungeon.are	+2	loot	autoloot	corpse of A drow cleric	3583709
+1798504211	coin	Astarti	13	40239	dungeon.are	+18	loot	(violence)	corpse of A drow cleric	3583727
+1798504213	laid	-	0	0	-	1285	herb	46	a juniper berry	24503	abyss.are	scatter
+1798504213	laid	-	0	0	-	1286	herb	38	a foxglove flower	24537	abyss.are	scatter
+1798504217	cmd	Astarti	13	40239	dungeon.are	standing	88	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (15/20 cleared), 227 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504217	cmd	Astarti	13	40240	dungeon.are	standing	88	0	-	south		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1798504218	cmd	Astarti	13	40240	dungeon.are	standing	88	0	-	south		Alas, you cannot go that way.	-	-

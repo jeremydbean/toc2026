@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798504196
+LogO 1798504213
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 3652
+Plyd 3669
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 16 122 12
-MeleeRatio 1082 122
+SkillDamage 16 123 13
+MeleeRatio 1099 123
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 164 164 0 20816 37 20816 3 0 0 20816 2974 3 3 4 4 4 1 1 9 3 2 2 150 146 -
+DRenown 164 164 0 20816 37 20816 3 0 0 20816 2974 3 3 4 4 4 1 1 9 3 2 2 150 148 -
 DMastery ember 1
 DMastery void 1
-HMV  165 195 325 411 163 172
+HMV  172 195 328 411 172 172
 NewGold 97
 NewPlat 2
-NewCopp 283
-NewSilv 4910
+NewCopp 327
+NewSilv 6134
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 147
+AchKills 149
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798504196
+LastOut  1798504213
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -102,7 +102,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1441
-Exp  29275
+Exp  29375
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -150,7 +150,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 185 411 172
-Cond 0 35 35
+Cond 0 34 34
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -180,8 +180,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  19  56   3   2    2097152          0
-AffD 'sanctuary'  18  56   0   0        128          0
+AffD 'haste'  19  55   3   2    2097152          0
+AffD 'sanctuary'  18  55   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 139 0 0
+Val  0 0 138 0 0
 End
 
 #O
@@ -1072,6 +1072,21 @@ ExDe plain robe common provenance~ a Plain robe, item level 12.
 Quality: common; made for a mage.
 Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504160000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
