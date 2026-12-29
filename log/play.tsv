@@ -46525,3 +46525,17 @@
 1798548711	coin	Astarti	21	40267	dungeon.are	+40	loot	(violence)	corpse of Xoth Hunger at the Edge	1178287373
 1798548716	cmd	Astarti	21	40267	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
 1798548716	cmd	Astarti	21	40267	dungeon.are	standing	53	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 20 (15/16 cleared), 228 min left. // This run: +2.7 levels (cap 0), 5423 experience, 319 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798548716	cmd	Astarti	21	40267	dungeon.are	standing	53	0	-	wear	'grimcharm torc'	You stop using a Superior amulet. // You wear Grimcharm, a torc around your neck.	-	-
+1798548716	cmd	Astarti	21	40267	dungeon.are	standing	53	0	-	wear	'grimcharm torc'	You do not have that item.	-	-
+1798548717	item	Astarti	21	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798548717	item	Astarti	21	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=45 cond=100 inside=0	dungeon
+1798548717	item	Astarti	21	40267	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798548717	cmd	Astarti	21	39800	dungeon.are	standing	53	11	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798548717	cmd	Astarti	21	39800	dungeon.are	standing	53	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798548721	cmd	Astarti	21	39800	dungeon.are	standing	53	0	-	compare	'fine mantle'	A) a Fine mantle -- Common, item level 21 // B) a Sound cape -- Common, item level 15 (worn) //                        A            B	-	+
+1798548723	cmd	Astarti	21	39800	dungeon.are	standing	53	0	-	compare	'battleworn shortsword'	A) a Battleworn shortsword -- Junk, item level 20 // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798548725	cmd	Astarti	21	39800	dungeon.are	standing	55	0	-	compare	'rusted boots'	A) Rusted boots -- Junk, item level 19 // B) Grim sabatons of the Bear -- Magic, item level 16 (worn) //                        A            B	-	+
+1798548726	cmd	Astarti	21	39800	dungeon.are	standing	55	0	-	compare	'keen robe'	A) a Keen robe -- Magic, item level 19 // B) a hauberk of Valhalla -- Magic, item level 17 (worn) //                        A            B	-	+
+1798548728	cmd	Astarti	21	39800	dungeon.are	standing	55	0	-	compare	torc	A) a Fine torc -- Common, item level 20 // B) Grimcharm, a torc -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
+1798548730	cmd	Astarti	21	39800	dungeon.are	standing	55	0	-	compare	leggings	A) leggings -- Magic, item level 19 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798548731	cmd	Astarti	21	39800	dungeon.are	standing	55	0	-	compare	'superior amulet'	A) a Superior amulet -- Magic, item level 17 // B) Grimcharm, a torc -- Rare, item level 21 (worn) (+1 hidden) //                        A            B	-	+
