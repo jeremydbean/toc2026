@@ -46130,3 +46130,20 @@
 1798548013	cmd	Astarti	19	40176	dungeon.are	standing	94	0	-	north		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1798548014	cmd	Astarti	19	40176	dungeon.are	standing	94	0	-	north		Alas, you cannot go that way.	-	-
 1798548015	cmd	Astarti	19	40176	dungeon.are	standing	94	0	-	backstab	foe	Your backstab DISEMBOWELS the senior mindflayer! // Your backstab scratches the senior mindflayer. // Your backstab devastates the senior mindflayer!	-	-
+1798548017	got	Astarti	19	40176	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the senior mindflayer
+1798548017	coin	Astarti	19	40176	dungeon.are	+1	loot	autoloot	corpse of the senior mindflayer	1178835862
+1798548017	coin	Astarti	19	40176	dungeon.are	+30	loot	(violence)	corpse of the senior mindflayer	1178835892
+1798548020	cmd	Astarti	19	40176	dungeon.are	standing	94	0	-	dirt		But you aren't in combat!	-	-
+1798548021	cmd	Astarti	19	40176	dungeon.are	standing	94	0	-	dungeon		Where the Stars Went Out, floor 1 of 4 at level 18 (4/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1798548021	cmd	Astarti	19	40166	dungeon.are	standing	94	0	-	south		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798548021	cmd	Astarti	19	40167	dungeon.are	standing	94	0	-	south		A room that folds in on itself //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798548022	coin	Astarti	19	40167	dungeon.are	+1	loot	autoloot	corpse of A glabrezu	1178835893
+1798548022	coin	Astarti	19	40167	dungeon.are	+28	loot	backstab	corpse of A glabrezu	1178835921
+1798548022	cmd	Astarti	19	40167	dungeon.are	standing	94	1	-	backstab	foe	Your backstab MANGLES A glabrezu! // Your backstab MASSACRES A glabrezu! // A glabrezu is DEAD!!	-	+
+1798548025	cmd	Astarti	19	40166	dungeon.are	standing	94	0	-	north		A chamber of silent bells //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798548026	cmd	Astarti	19	40165	dungeon.are	standing	94	0	-	west		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.  The stones here	-	+
+1798548028	cmd	Astarti	19	39800	dungeon.are	standing	94	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798548031	cmd	Astarti	19	39800	dungeon.are	standing	94	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798548031	cmd	Astarti	19	39800	dungeon.are	standing	94	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798548032	cmd	Astarti	19	39800	dungeon.are	standing	94	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798548032	area	Astarti	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	499	walkto
