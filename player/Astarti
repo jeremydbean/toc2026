@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798516994
+LogO 1798517041
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 16439
+Plyd 16486
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 22 438 37
-MeleeRatio 2012 438
+SkillDamage 27 439 37
+MeleeRatio 2002 439
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  397 569 913 1050 77 316
+HMV  454 569 915 1050 93 316
 NewGold 210
 NewPlat 58
-NewCopp 1421
+NewCopp 1496
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 524
+AchKills 525
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -118,7 +118,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798516994
+LastOut  1798517041
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -129,8 +129,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5506
-Exp  84657
+QuestPnts 5602
+Exp  84933
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -169,7 +169,7 @@ Save  -5
 Alig  0
 Hit   16
 Dam   33
-ACs 130 130 130 130
+ACs 133 133 133 133
 Attr 22 13 12 14 19 9
 AMod 5 10 10 6 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -178,7 +178,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 515 1041 316
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -213,15 +213,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  37   3  70  17         64          0
-AffD 'berserk'  37   3   7  19         64          0
-AffD 'berserk'  37   3   7  18         64          0
-AffD 'bless'  27  11  -4  24          0          0
-AffD 'bless'  29  11   4  18          0          0
-AffD 'haste'   0  57   4   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'berserk'  37   2  70  17         64          0
+AffD 'berserk'  37   2   7  19         64          0
+AffD 'berserk'  36   2   7  18         64          0
+AffD 'bless'  27  10  -4  24          0          0
+AffD 'bless'  29  10   4  18          0          0
+AffD 'haste'   0  59   4   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1741,7 +1741,7 @@ Name grim gauntlets magic~
 ShD  Grim gauntlets~
 Desc Grim gauntlets lie here.~
 ExtF 64
-Wear 9
+Wear -1
 Lev  35
 Cost 1071420
 Cond 100
@@ -2032,21 +2032,6 @@ ExDe battleworn shield junk provenance~ a Battleworn shield, item level 37.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  37
-Cost 283161
-Cond 100
-Repd 0
-Val  37 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39833
 Nest 0
 Name band valhalla magic~
@@ -2118,6 +2103,28 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe fine legguards common provenance~ Fine legguards, item level 37.
 Quality: common; made for a thief.
 Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516976000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name duskgrip gauntlets rare~
+ShD  Duskgrip gauntlets~
+Desc Duskgrip gauntlets lie here.~
+ExtF 64
+Wear 9
+Lev  37
+Cost 2265288
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 18 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 2 19 0 0
+ExDe duskgrip gauntlets rare provenance~ Duskgrip gauntlets, item level 37.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517030000.
 ~
 End
 
