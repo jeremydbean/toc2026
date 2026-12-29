@@ -46807,3 +46807,27 @@
 1798549580	cmd	Astarti	22	40047	dungeon.are	standing	63	0	-	north		A chamber of fallen rock //   The rock sweats, and the air tastes of iron and earth.  The floor is // slick with mud and the droppings of bats.	-	+
 1798549580	cmd	Astarti	22	40047	dungeon.are	standing	63	0	-	north		The troll lunges into your path before you can get away! // The troll's claw scratches you.	-	-
 1798549581	cmd	Astarti	22	40047	dungeon.are	fighting	62	0	fight	trip		Your trip misses the troll.	-	-
+1798549587	got	Astarti	22	40047	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of the troll
+1798549587	coin	Astarti	22	40047	dungeon.are	+1	loot	autoloot	corpse of the troll	1181203064
+1798549587	coin	Astarti	22	40047	dungeon.are	+36	loot	(violence)	corpse of the troll	1181203100
+1798549588	cmd	Astarti	22	40047	dungeon.are	standing	60	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (14/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2302 experience, 57 quest points.	-	+
+1798549589	cmd	Astarti	22	40048	dungeon.are	standing	60	0	-	north		A chamber of fallen rock //   Loose stones shift underfoot, and the sound echoes away.  Veins of pale // quartz catch what little light there is.	-	+
+1798549591	cmd	Astarti	22	40048	dungeon.are	standing	60	0	-	backstab	foe	Your backstab DISEMBOWELS the goblin chief! // Your backstab DISMEMBERS the goblin chief! // Your backstab ^^^ DESTROYS ^^^ the goblin chief!	-	-
+1798549591	coin	Astarti	22	40048	dungeon.are	+1	loot	autoloot	corpse of the goblin chief	1181203101
+1798549591	coin	Astarti	22	40048	dungeon.are	+40	loot	(violence)	corpse of the goblin chief	1181203141
+1798549598	cmd	Astarti	22	40049	dungeon.are	standing	60	0	-	west		A chamber of fallen rock //   A cold wind breathes out of a crack too narrow to follow.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1798549605	refused	Astarti	22	40049	dungeon.are	fighting	50	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798549605	cmd	Astarti	22	40049	dungeon.are	fighting	50	0	fight	trip		Your trip misses the giant troll.	-	-
+1798549609	cmd	Astarti	22	40049	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798549609	cmd	Astarti	22	40049	dungeon.are	fighting	82	0	fight	trip		Your trip misses the giant troll.	-	-
+1798549613	cmd	Astarti	22	40049	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses the giant troll.	-	-
+1798549618	coin	Astarti	22	40049	dungeon.are	+1	loot	autoloot	corpse of the giant troll	1181203142
+1798549618	coin	Astarti	22	40049	dungeon.are	+38	loot	(violence)	corpse of the giant troll	1181203180
+1798549619	cmd	Astarti	22	40049	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798549619	cmd	Astarti	22	40049	dungeon.are	standing	81	0	-	dungeon		Rootdeep Caverns, floor 2 of 4 at level 22 (16/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2502 experience, 57 quest points.	-	+
+1798549619	cmd	Astarti	22	40050	dungeon.are	standing	81	0	-	south		A cavern of broken columns //   Somewhere water runs, loud in the dark and never seen.  Veins of pale // quartz catch what little light there is.	-	+
+1798549620	cmd	Astarti	22	40051	dungeon.are	standing	81	0	-	south		A muddy stream bank //   Veins of pale quartz catch what little light there is.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798549621	cmd	Astarti	22	40051	dungeon.are	standing	81	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a bear! // Your backstab devastates a bear! // Your backstab wounds a bear.	-	-
+1798549621	got	Astarti	22	40051	dungeon.are	39837	a mana draught	potion	22	112288	autoloot	corpse of a bear
+1798549621	coin	Astarti	22	40051	dungeon.are	+1	loot	autoloot	corpse of a bear	1181203181
+1798549621	coin	Astarti	22	40051	dungeon.are	+38	loot	(violence)	corpse of a bear	1181203219
