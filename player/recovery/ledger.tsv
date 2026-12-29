@@ -4408,3 +4408,8 @@
 4408	1798586774	corpse	archived	P6b32f0c710975566	Astarti	c6b344152087636	gone	Astarti: sacrifice	ended (gone): it is gone; 0 objects left in it	89f92a70
 4409	1798586776	corpse	archived	P6b32f0c710975566	Astarti	c6b34410307d83b	gone	Astarti: sacrifice	ended (gone): it is gone; 0 objects left in it	e63bc433
 4410	1798586785	corpse	archived	P6b32f0c710975566	Astarti	c6b3440d90657cb	gone	Astarti: sacrifice	ended (gone): it is gone; 0 objects left in it	da1a51d5
+4411	1798587638	snapshot	committed	P6b32f0c710975566	Astarti	-	prepenalty	-	Astarti.20261229_234038.prepenalty fnv 4051ea89 113076 bytes	6c22d7ab
+4412	1798587638	snapshot	committed	P6b32f0c710975566	Astarti	-	death	-	Astarti.20261229_234038.death fnv 953bbbde 113076 bytes	857ef23f
+4413	1798587638	request	pending	P6b32f0c710975566	Astarti	death:c6b3444f609ff0d	death	(violence_update)	corpse c6b3444f609ff0d in room 40109	4d52e14e
+4414	1798587638	corpse	created	P6b32f0c710975566	Astarti	c6b3444f609ff0d	death	-	made in room 40109 holding 268 objects; death snapshot Astarti.20261229_234038.death	e8a27de7
+4415	1798587638	request	committed	P6b32f0c710975566	Astarti	death:c6b3444f609ff0d	death	-	their save reached the disk	1ecd7224
