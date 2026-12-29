@@ -55105,3 +55105,44 @@
 1798572277	area	Astarti	52	29304	korzath2.are	dungeon.are	korzath2.are	9	at
 1798572277	area	Astarti	52	39800	dungeon.are	korzath2.are	dungeon.are	0	at
 1798572277	cmd	Astarti	52	39800	dungeon.are	standing	38	2	-	at	healer cure critic	Huh?	-	-
+1798572277	cmd	Astarti	52	39800	dungeon.are	standing	38	0	-	compare	'champions armband hawk'	A) a Champion's armband of the Hawk -- Magic, item level 51 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798572278	cmd	Astarti	52	39800	dungeon.are	standing	38	0	-	compare	'moth-eaten girdle'	A) a Moth-eaten girdle -- Junk, item level 51 // B) a Stout sash -- Magic, item level 39 (worn) //                        A            B	-	+
+1798572280	cmd	Astarti	52	39800	dungeon.are	standing	38	0	-	compare	'moth-eaten vambraces'	A) Moth-eaten vambraces -- Junk, item level 51 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798572281	cmd	Astarti	52	39800	dungeon.are	standing	38	3	-	wear	upgrade	You stop using a Stout armband. // You wear Bloodcuff, a cuff around your left wrist. // You stop using Bloodcuff, a cuff.	-	+
+1798572282	item	Astarti	52	39800	dungeon.are	39832	a Warding armband of the Hawk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	item	Astarti	52	39800	dungeon.are	39833	a Sound signet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	item	Astarti	52	39800	dungeon.are	39832	a Champion's armband of the Hawk	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	item	Astarti	52	39800	dungeon.are	39831	a Moth-eaten girdle	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	item	Astarti	52	39800	dungeon.are	39831	a Cracked belt	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	item	Astarti	52	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	item	Astarti	52	39800	dungeon.are	39828	Moth-eaten vambraces	type=armor level=51 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	got	Astarti	52	39800	dungeon.are	39935	a perfect topaz	treasure	30	2755080	salvage	-
+1798572282	item	Astarti	52	39800	dungeon.are	39832	a Stout armband	type=armor level=46 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798572282	coin	Astarti	52	39800	dungeon.are	+7576470	other	salvage	-	1337488070
+1798572282	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect topaz. // 8 pieces: 7p 57g 64s 70c.	-	-
+1798572282	coin	Astarti	52	39800	dungeon.are	-6887700	spent	combine	-	1330600370
+1798572282	item	Astarti	52	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798572282	item	Astarti	52	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798572282	item	Astarti	52	39800	dungeon.are	39924	a flawless amethyst	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798572282	got	Astarti	52	39800	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	combine	-
+1798572282	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	combine	all amethyst	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless amethysts into a perfect amethyst	-	-
+1798572283	coin	Astarti	52	39800	dungeon.are	-2449920	spent	combine	-	1328150450
+1798572283	item	Astarti	52	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798572283	item	Astarti	52	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798572283	item	Astarti	52	39800	dungeon.are	39913	a clear emerald	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798572283	got	Astarti	52	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	combine	-
+1798572283	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	combine	all emerald	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear emeralds into a flawless emerald	-	-
+1798572284	area	Astarti	52	29304	korzath2.are	dungeon.are	korzath2.are	7	at
+1798572284	area	Astarti	52	39800	dungeon.are	korzath2.are	dungeon.are	0	at
+1798572284	cmd	Astarti	52	39800	dungeon.are	standing	39	2	-	at	healer cure critic	Huh?	-	-
+1798572285	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	remove	'gravemarch leggings'	You stop using Gravemarch leggings.	-	-
+1798572285	item	Astarti	52	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798572285	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	socket	'perfect emerald' 'gravemarch leggings'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // Gravemarch leggings has 1 socket: //   1) a perfect emerald	-	-
+1798572285	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	wear	'gravemarch leggings'	You wear Gravemarch leggings on your legs.	-	-
+1798572286	state	Astarti	52	39800	dungeon.are	lvl=52 hp=401/1019 mana=2042/2038 mv=544/544 align=0 exp=113043 coin=1328150450 bank=0 qp=2376 prac=48 train=5 stash=1/50 remorts=1
+1798572286	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	score		| Name:      Astarti | Level:           52 | Class:     Thief | // | Played:   19 hours | Sex:           Male | Guild:     Thief | // | Age:      17 years | Race:         Human | Castle:     None |	-	+
+1798572287	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798572289	cmd	Astarti	52	39800	dungeon.are	standing	39	0	-	walkto	tia	You set off for Ninja master (City of Dresden), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798572289	area	Astarti	52	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	5	walkto
+1798572294	cmd	Astarti	52	2442	dresden_xmas.are	standing	39	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798572296	cmd	Astarti	52	2442	dresden_xmas.are	standing	40	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
