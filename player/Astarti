@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798538417
+LogO 1798538486
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 37862
+Plyd 37931
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 70 980 53
-MeleeRatio 2484 980
+SkillDamage 64 983 53
+MeleeRatio 2178 983
 Scro 22
 Room 39800
 Dungeon 221 1798538635 20816 453 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  520 846 1325 1454 291 412
+HMV  563 846 1328 1454 316 412
 NewGold 4364
 NewPlat 693
-NewCopp 3997
+NewCopp 4314
 NewSilv 342
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1067
+AchKills 1070
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798538417
+LastOut  1798538486
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -146,7 +146,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1333
-Exp  153612
+Exp  153927
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   1 100  17         64          0
-AffD 'berserk'  53   1  10  19         64          0
-AffD 'berserk'  52   1  10  18         64          0
-AffD 'haste'  52  58   3   2    2097152          0
-AffD 'bless'  47  28  -6  24          0          0
-AffD 'bless'  48  28   6  18          0          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  52   0 100  17         64          0
+AffD 'berserk'  53   0  10  19         64          0
+AffD 'berserk'  52   0  10  18         64          0
+AffD 'haste'  52  57   3   2    2097152          0
+AffD 'bless'  47  27  -6  24          0          0
+AffD 'bless'  48  27   6  18          0          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -3282,6 +3282,39 @@ End
 #O
 Vnum 39837
 Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name cracked boots junk~
+ShD  Cracked boots~
+Desc Cracked boots lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe cracked boots junk provenance~ Cracked boots, item level 53.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538436000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
 Name draught potion healing~
 ShD  a draught of deep healing~
 Desc A draught of deep healing lies here.~
@@ -3292,6 +3325,25 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name sturdy war axe common~
+ShD  a Sturdy war axe~
+Desc A Sturdy war axe lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  5 5 9 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy war axe common provenance~ a Sturdy war axe, item level 53.
+Quality: common; made for a warrior.
+Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538436001.
+~
 End
 
 #O
