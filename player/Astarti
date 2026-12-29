@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798553974
+LogO 1798554032
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 53419
+Plyd 53477
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 222 347 32
-MeleeRatio 1237 347
+SkillDamage 201 348 32
+MeleeRatio 1201 348
 Scro 22
 Room 39800
 Dungeon 232 1798555087 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  344 688 1004 1275 366 404
+HMV  619 688 1006 1275 381 404
 NewGold 65
 NewPlat 1211
-NewCopp 285
+NewCopp 346
 NewSilv 78
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1613
+AchKills 1614
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798553974
+LastOut  1798554032
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5243
-Exp  64539
+Exp  64639
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -269,8 +269,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   6  58   2   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'   6  57   2   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -1151,36 +1151,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  9
-Cost 459
-Cond 100
-Repd 0
-Val  9 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -1281,36 +1251,6 @@ Cond 100
 Repd 0
 Val  10 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  11
-Cost 28072
-Cond 100
-Repd 0
-Val  11 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  11
-Cost 28072
-Cond 100
-Repd 0
-Val  11 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -2401,27 +2341,12 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  32
-Cost 244896
-Cond 100
-Repd 0
-Val  32 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 17
 Nest 0
 ShD  the brains of A tortured mindflayer prisoner~
 Desc The splattered brains of A tortured mindflayer prisoner are lying here.~
 Wear -1
-Time 7
+Time 6
 Cost 0
 Cond 25
 Repd 0
@@ -2443,21 +2368,6 @@ ExDe sound jerkin common provenance~ a Sound jerkin, item level 32.
 Quality: common; made for a thief.
 Found by Astarti on floor 1 of The Rift Below (run 232), 2026-12-29; serial 1798553929000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  32
-Cost 244896
-Cond 100
-Repd 0
-Val  32 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #STASH
