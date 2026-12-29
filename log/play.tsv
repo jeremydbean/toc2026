@@ -57706,3 +57706,18 @@
 1798581272	cmd	Astarti	53	40195	dungeon.are	standing	100	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (2/17 cleared), 192 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3080 experience, 16 quest points.	-	+
 1798581273	cmd	Astarti	53	40195	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
 1798581274	cmd	Astarti	53	40193	dungeon.are	standing	100	0	-	east		A narrow water tunnel //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798581276	cmd	Astarti	53	40193	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant crab! // Your backstab does UNSPEAKABLE things to a giant crab! // Your backstab does UNSPEAKABLE things to a giant crab!	-	-
+1798581280	got	Astarti	53	40193	dungeon.are	39832	a Battleworn bracer	armor	53	14331306	autoloot	corpse of a giant crab
+1798581280	got	Astarti	53	40193	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of a giant crab
+1798581280	coin	Astarti	53	40193	dungeon.are	+1	loot	autoloot	corpse of a giant crab	1829411932
+1798581280	coin	Astarti	53	40193	dungeon.are	+102	loot	(violence)	corpse of a giant crab	1829412034
+1798581281	cmd	Astarti	53	40193	dungeon.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
+1798581282	cmd	Astarti	53	40193	dungeon.are	standing	98	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 53 (3/17 cleared), 191 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3198 experience, 16 quest points.	-	+
+1798581282	cmd	Astarti	53	40210	dungeon.are	standing	98	0	-	south		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798581282	cmd	Astarti	53	40210	dungeon.are	standing	98	0	-	south		Alas, you cannot go that way.	-	-
+1798581283	cmd	Astarti	53	40210	dungeon.are	standing	98	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a lacedon! // Your backstab <<< ERADICATES >>> a lacedon! // Your backstab >>> ANNIHILATES <<< a lacedon!	-	-
+1798581289	cmd	Astarti	53	40210	dungeon.are	fighting	98	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798581295	cmd	Astarti	53	40210	dungeon.are	fighting	96	0	fight	dirt		A lacedon is blinded by the dirt in its eyes! // Your kicked dirt scratches a lacedon.	-	-
+1798581300	cmd	Astarti	53	40210	dungeon.are	fighting	96	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798581301	coin	Astarti	53	40210	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1829412035
+1798581301	coin	Astarti	53	40210	dungeon.are	+104	loot	(violence)	corpse of a lacedon	1829412139
