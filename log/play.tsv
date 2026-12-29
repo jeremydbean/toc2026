@@ -52193,3 +52193,44 @@
 1798563853	cmd	Astarti	43	40004	dungeon.are	standing	25	0	-	north		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
 1798563855	cmd	Astarti	43	40003	dungeon.are	standing	25	0	-	east		A Healing Room //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
 1798563856	cmd	Astarti	43	40003	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
+1798564083	cmd	Astarti	43	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798564084	cmd	Astarti	43	40004	dungeon.are	standing	100	0	-	west		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798564086	cmd	Astarti	43	40005	dungeon.are	standing	100	0	-	south		A root-split chamber //   Light falls in green shafts through holes in the broken roof.  Roots as // thick as a man have split the floor stones apart.	-	+
+1798564087	cmd	Astarti	43	40006	dungeon.are	standing	100	0	-	south		A steaming, overgrown passage //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Faded paintings show priests feeding something in a pit.	-	+
+1798564088	cmd	Astarti	43	40007	dungeon.are	standing	100	0	-	south		A gallery of jade masks //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1798564090	cmd	Astarti	43	40008	dungeon.are	standing	100	0	-	south		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1798564091	cmd	Astarti	43	40009	dungeon.are	standing	100	0	-	east		A vine-choked corridor //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
+1798564093	cmd	Astarti	43	40010	dungeon.are	standing	100	0	-	east		A collapsed step-court //   Bright birds scatter from the shadows, shrieking, and settle again.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1798564094	cmd	Astarti	43	40019	dungeon.are	standing	100	0	-	south		A narrow priests' stair //   Light falls in green shafts through holes in the broken roof.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798564095	cmd	Astarti	43	40020	dungeon.are	standing	100	0	-	west		A courtyard swallowed by trees //   Roots as thick as a man have split the floor stones apart.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1798564096	cmd	Astarti	43	40021	dungeon.are	standing	100	0	-	west		A narrow priests' stair //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1798564098	cmd	Astarti	43	40022	dungeon.are	standing	100	0	-	west		A moss-slick tunnel //   Faded paintings show priests feeding something in a pit.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1798564099	cmd	Astarti	43	40023	dungeon.are	standing	100	0	-	north		A courtyard swallowed by trees //   Light falls in green shafts through holes in the broken roof.  The stones // here are carved with a calendar that ends in a picture of fangs.	-	+
+1798564100	cmd	Astarti	43	40024	dungeon.are	standing	100	0	-	north		A hall of carved serpents //   Faded paintings show priests feeding something in a pit.  The stones here // are carved with a calendar that ends in a picture of fangs.	-	+
+1798564101	cmd	Astarti	43	40025	dungeon.are	standing	100	0	-	north		A priests' stair going down //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Old // offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1798564103	cmd	Astarti	43	40030	dungeon.are	standing	100	1	-	down		Found for you: Ravencoil, a signet. // Upgrade: +4% toughness over a Stout signet of Breas (+1 hidden). // Found for you: a Sound band.	-	+
+1798564103	cmd	Astarti	43	40030	dungeon.are	standing	100	0	-	remove	'stout signet breas'	You stop using a Stout signet of Breas.	-	-
+1798564103	cmd	Astarti	43	40030	dungeon.are	standing	102	0	-	wear	'ravencoil signet'	You do not have that item.	-	-
+1798564104	cmd	Astarti	43	40030	dungeon.are	standing	102	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798564105	cmd	Astarti	43	40031	dungeon.are	standing	102	0	-	west		A sunken offering pool //   Faded paintings show priests feeding something in a pit.  Old offering // bowls are stacked by the wall, stained dark at the bottom.	-	+
+1798564107	cmd	Astarti	43	40031	dungeon.are	standing	102	0	-	backstab	foe	Your backstab *** DEVASTATES *** the Warrior-Priest! // Your backstab MANGLES the Warrior-Priest! // Your backstab <<< ERADICATES >>> the Warrior-Priest!	-	-
+1798564112	cmd	Astarti	43	40031	dungeon.are	fighting	102	0	fight	trip		You trip the Warrior-Priest and the Warrior-Priest goes down! // Your trip grazes the Warrior-Priest.	-	-
+1798564116	coin	Astarti	43	40031	dungeon.are	+1	loot	autoloot	corpse of the Warrior-Priest	1244136941
+1798564116	coin	Astarti	43	40031	dungeon.are	+84	loot	(violence)	corpse of the Warrior-Priest	1244137025
+1798564118	cmd	Astarti	43	40031	dungeon.are	standing	102	0	-	dirt		But you aren't in combat!	-	-
+1798564118	cmd	Astarti	43	40031	dungeon.are	standing	102	0	-	trip		But you aren't fighting anyone!	-	-
+1798564119	cmd	Astarti	43	40031	dungeon.are	standing	102	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (1/23 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2116 experience, 113 quest points.	-	+
+1798564119	cmd	Astarti	43	40036	dungeon.are	standing	102	0	-	south		A Healing Room //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.  This	-	+
+1798564119	cmd	Astarti	43	40036	dungeon.are	standing	102	0	-	south		Alas, you cannot go that way.	-	-
+1798564120	cmd	Astarti	43	40036	dungeon.are	standing	102	0	-	fill	skin spring	Your container is full.	-	-
+1798564121	cmd	Astarti	43	40037	dungeon.are	standing	102	0	-	east		A hall of carved serpents //   The stones here are carved with a calendar that ends in a picture of // fangs.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1798564122	cmd	Astarti	43	40037	dungeon.are	standing	102	0	-	backstab	foe	Your backstab misses The giant rock snake.	-	-
+1798564128	cmd	Astarti	43	40037	dungeon.are	fighting	98	0	fight	trip		You trip The giant rock snake and The giant rock snake goes down! // Your trip scratches The giant rock snake.	-	-
+1798564134	cmd	Astarti	43	40037	dungeon.are	fighting	93	0	fight	dirt		The giant rock snake is blinded by the dirt in its eyes! // Your kicked dirt scratches The giant rock snake.	-	-
+1798564137	coin	Astarti	43	40037	dungeon.are	+1	loot	autoloot	corpse of The giant rock snake	1244137026
+1798564137	coin	Astarti	43	40037	dungeon.are	+82	loot	(violence)	corpse of The giant rock snake	1244137108
+1798564140	cmd	Astarti	43	40037	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798564140	cmd	Astarti	43	40037	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798564140	cmd	Astarti	43	40037	dungeon.are	standing	93	0	-	dungeon		Vault of the Jade Serpent, floor 2 of 4 at level 43 (2/23 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2216 experience, 113 quest points.	-	+
+1798564140	cmd	Astarti	43	40038	dungeon.are	standing	93	0	-	east		A vine-choked corridor //   Bright birds scatter from the shadows, shrieking, and settle again. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1798564141	cmd	Astarti	43	40038	dungeon.are	standing	93	0	-	east		An ominous mummy lunges into your path before you can get away! // You parry An ominous mummy's attack.	-	-
