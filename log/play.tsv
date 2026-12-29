@@ -32609,3 +32609,14 @@
 1798518361	cmd	Astarti	40	40034	dungeon.are	standing	78	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798518363	cmd	Astarti	40	40035	dungeon.are	standing	100	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A dripping grotto	-	+
 1798518364	cmd	Astarti	40	40035	dungeon.are	standing	98	0	-	kill	foe	A koalinth dodges your attack. // Your slash ^^^ DESTROYS ^^^ a koalinth! // A koalinth parries your attack.	-	-
+1798518367	cmd	Astarti	40	40035	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798518373	cmd	Astarti	40	40035	dungeon.are	fighting	94	0	fight	kick		Your kick injures a koalinth.	-	-
+1798518375	cmd	Astarti	40	40035	dungeon.are	fighting	94	0	fight	kick		Your kick maims a koalinth!	-	-
+1798518376	coin	Astarti	40	40035	dungeon.are	+1	loot	autoloot	corpse of a koalinth	86770902
+1798518376	coin	Astarti	40	40035	dungeon.are	+78	loot	(violence)	corpse of a koalinth	86770980
+1798518378	cmd	Astarti	40	40035	dungeon.are	standing	94	0	-	kick		You aren't fighting anyone.	-	-
+1798518378	cmd	Astarti	40	40035	dungeon.are	standing	94	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 40 (4/21 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2138 experience, 142 quest points.	-	+
+1798518379	cmd	Astarti	40	40036	dungeon.are	standing	94	0	-	south		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798518379	cmd	Astarti	40	40036	dungeon.are	standing	94	0	-	south		A giant eel lunges into your path before you can get away! // You block a giant eel's attack with your shield.	-	-
+1798518380	cmd	Astarti	40	40036	dungeon.are	fighting	96	0	fight	kick		Your kick hits a giant eel.	-	-
+1798518383	cmd	Astarti	40	40036	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses a giant eel.	-	-

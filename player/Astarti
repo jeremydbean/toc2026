@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798518309
+LogO 1798518379
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 17754
+Plyd 17824
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 53 485 40
-MeleeRatio 2169 485
+SkillDamage 59 488 40
+MeleeRatio 2169 488
 Scro 22
 Room 39800
 Dungeon 213 1798519204 0 0 459
@@ -44,10 +44,10 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  394 613 980 1120 101 334
-NewGold 193
+HMV  590 613 983 1120 116 334
+NewGold 376
 NewPlat 83
-NewCopp 1247
+NewCopp 1480
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -56,7 +56,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 571
+AchKills 574
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -121,7 +121,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798518309
+LastOut  1798518379
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -133,7 +133,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6008
-Exp  90633
+Exp  90948
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 559 1118 334
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -217,14 +217,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  40   9   3  19          0          0
-AffD 'bless'  40   9   6  18          0          0
-AffD 'berserk'  39   2  70  17         64          0
-AffD 'berserk'  39   2   7  19         64          0
-AffD 'berserk'  39   2   7  18         64          0
-AffD 'haste'  38  59   2   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'bless'  40   8   3  19          0          0
+AffD 'bless'  40   8   6  18          0          0
+AffD 'berserk'  39   1  70  17         64          0
+AffD 'berserk'  39   1   7  19         64          0
+AffD 'berserk'  39   1   7  18         64          0
+AffD 'haste'  38  58   2   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2071,21 +2071,6 @@ ExDe cracked belt junk provenance~ a Cracked belt, item level 39.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  39
-Cost 298467
-Cond 100
-Repd 0
-Val  39 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name sound gloves common~
@@ -2160,21 +2145,6 @@ ExDe fine cloak common provenance~ a Fine cloak, item level 40.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  40
-Cost 306120
-Cond 100
-Repd 0
-Val  40 33 -1 -1 1
-Spell 1 'cure critical'
-End
-
-#O
 Vnum 39831
 Nest 0
 Name fine sash common~
@@ -2201,6 +2171,42 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy pendant common~
+ShD  a Sturdy pendant~
+Desc A Sturdy pendant lies here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy pendant common provenance~ a Sturdy pendant, item level 40.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of The Flooded Deep (run 213), 2026-12-29; serial 1798518337000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name fine gloves common~
+ShD  Fine gloves~
+Desc Fine gloves lie here.~
+Wear -1
+Lev  40
+Cost 612240
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe fine gloves common provenance~ Fine gloves, item level 40.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of The Flooded Deep (run 213), 2026-12-29; serial 1798518290001.
+~
 End
 
 #END
