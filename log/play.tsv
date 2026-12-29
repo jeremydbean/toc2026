@@ -43839,3 +43839,28 @@
 1798542661	cmd	Astarti	8	40205	dungeon.are	standing	82	0	-	east		A hall of dice tables //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1798542661	cmd	Astarti	8	40205	dungeon.are	standing	82	0	-	east		The thief lunges into your path before you can get away! // The thief's punch scratches you.	-	-
 1798542664	cmd	Astarti	8	40205	dungeon.are	fighting	81	0	fight	trip		You trip the thief and the thief goes down! // Your trip grazes the thief.	-	-
+1798542670	cmd	Astarti	8	40205	dungeon.are	fighting	81	0	fight	dirt		The thief is blinded by the dirt in its eyes! // Your kicked dirt scratches the thief.	-	-
+1798542674	got	Astarti	8	40205	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of the thief
+1798542674	coin	Astarti	8	40205	dungeon.are	+1	loot	autoloot	corpse of the thief	1173998306
+1798542674	coin	Astarti	8	40205	dungeon.are	+14	loot	(violence)	corpse of the thief	1173998320
+1798542675	cmd	Astarti	8	40205	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798542676	cmd	Astarti	8	40205	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (11/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2881 experience, 115 quest points.	-	+
+1798542676	cmd	Astarti	8	40206	dungeon.are	standing	81	0	-	east		A guardroom //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798542676	cmd	Astarti	8	40206	dungeon.are	standing	81	0	-	east		A tomb thief lunges into your path before you can get away! // A tomb thief's pound misses you.	-	-
+1798542680	cmd	Astarti	8	40206	dungeon.are	fighting	81	0	fight	trip		You trip A tomb thief and A tomb thief goes down! // Your trip scratches A tomb thief.	-	-
+1798542686	coin	Astarti	8	40206	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	1173998321
+1798542686	coin	Astarti	8	40206	dungeon.are	+8	loot	(violence)	corpse of A tomb thief	1173998329
+1798542686	cmd	Astarti	8	40206	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798542686	cmd	Astarti	8	40206	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (12/20 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2981 experience, 115 quest points.	-	+
+1798542687	cmd	Astarti	8	40207	dungeon.are	standing	81	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.	-	+
+1798542688	cmd	Astarti	8	40207	dungeon.are	standing	81	0	-	backstab	foe	Your backstab scratches the hoodlum. // Your backstab injures the hoodlum. // Your backstab scratches the hoodlum.	-	-
+1798542692	coin	Astarti	8	40207	dungeon.are	+1	loot	autoloot	corpse of the hoodlum	1173998330
+1798542692	coin	Astarti	8	40207	dungeon.are	+8	loot	(violence)	corpse of the hoodlum	1173998338
+1798542694	cmd	Astarti	8	40207	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798542694	cmd	Astarti	8	40207	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (13/20 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3081 experience, 115 quest points.	-	+
+1798542695	cmd	Astarti	8	40208	dungeon.are	standing	81	0	-	east		A guardroom //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798542695	cmd	Astarti	8	40209	dungeon.are	standing	81	0	-	east		A storeroom of plunder //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798542696	cmd	Astarti	8	40209	dungeon.are	standing	81	0	-	backstab	foe	Your backstab scratches a gang member. // Your backstab scratches a gang member. // Your backstab hits a gang member.	-	-
+1798542702	coin	Astarti	8	40209	dungeon.are	+1	loot	autoloot	corpse of a gang member	1173998339
+1798542702	coin	Astarti	8	40209	dungeon.are	+10	loot	trip	corpse of a gang member	1173998349
+1798542702	cmd	Astarti	8	40209	dungeon.are	fighting	82	1	fight	trip		You trip a gang member and a gang member goes down! // Your trip scratches a gang member. // A gang member is DEAD!!	-	+
