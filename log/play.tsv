@@ -57213,3 +57213,28 @@
 1798510816	cmd	Astarti	29	40060	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798510818	cmd	Astarti	29	40061	dungeon.are	standing	88	0	-	north		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.  This is a healing room.	-	+
 1798510819	cmd	Astarti	29	40061	dungeon.are	standing	88	0	-	fill	skin spring	Your container is full.	-	-
+1798510820	cmd	Astarti	29	40080	dungeon.are	standing	88	0	-	east		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  The floor is slick // with mud and the droppings of bats.	-	+
+1798510822	cmd	Astarti	29	40080	dungeon.are	standing	88	0	-	kill	foe	Your slash === OBLITERATES === An orc grunt! // Your slash ^^^ DESTROYS ^^^ An orc grunt! // Your slash *** DEVASTATES *** An orc grunt!	-	-
+1798510822	coin	Astarti	29	40080	dungeon.are	+1	loot	autoloot	corpse of An orc grunt	34613970
+1798510822	coin	Astarti	29	40080	dungeon.are	+58	loot	(violence)	corpse of An orc grunt	34614028
+1798510825	cmd	Astarti	29	40080	dungeon.are	standing	88	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 29 (1/17 cleared), 234 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798510825	cmd	Astarti	29	40080	dungeon.are	standing	88	0	-	unlock	east	*Click*	-	-
+1798510825	cmd	Astarti	29	40080	dungeon.are	standing	88	0	-	open	east	Ok.	-	-
+1798510825	cmd	Astarti	29	40081	dungeon.are	standing	88	0	-	east		A sealed hoard-hole //   Old bones lie in a heap, cracked open for the marrow.  Somewhere water // runs, loud in the dark and never seen.  A chest sits on a ledge, half	-	+
+1798510826	cmd	Astarti	29	40081	dungeon.are	standing	88	0	-	east		Alas, you cannot go that way.	-	-
+1798510827	cmd	Astarti	29	40081	dungeon.are	standing	88	0	-	unlock	chest	*Click*	-	-
+1798510827	laid	-	0	0	-	1742	herb	41	a sprig of mistletoe	750	camelot.are	scatter
+1798510827	cmd	Astarti	29	40081	dungeon.are	standing	90	0	-	open	chest	Ok.	-	-
+1798510827	got	Astarti	29	40081	dungeon.are	39834	a Grim pendant of the Boar	armor	29	592064	get	an iron-bound chest
+1798510827	coin	Astarti	29	40081	dungeon.are	+888000	loot	get	an iron-bound chest	35502028
+1798510827	cmd	Astarti	29	40081	dungeon.are	standing	90	0	-	get	all chest	You get a Grim pendant of the Boar from an iron-bound chest. // Upgrade: +2% damage per round over a Champion's pendant of the Boar. // You get 8880 silver coins from an iron-bound chest.	-	-
+1798510827	cmd	Astarti	29	40081	dungeon.are	standing	90	0	-	wear	'grim pendant boar'	You stop using a Champion's pendant of the Boar. // You wear a Grim pendant of the Boar around your neck.	-	-
+1798510828	cmd	Astarti	29	40080	dungeon.are	standing	90	0	-	west		A low winding tunnel //   Old bones lie in a heap, cracked open for the marrow.  The floor is slick // with mud and the droppings of bats.	-	+
+1798510829	cmd	Astarti	29	40079	dungeon.are	standing	90	0	-	south		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798510831	cmd	Astarti	29	40079	dungeon.are	standing	90	0	-	kill	foe	A swamp troll parries your attack. // Your slash ^^^ DESTROYS ^^^ A swamp troll! // A swamp troll parries your attack.	-	+
+1798510833	cmd	Astarti	29	40079	dungeon.are	fighting	90	0	fight	berserk		You get a little madder.	-	-
+1798510834	got	Astarti	29	40079	dungeon.are	39837	a mana draught	potion	29	148016	autoloot	corpse of A swamp troll
+1798510834	coin	Astarti	29	40079	dungeon.are	+1	loot	autoloot	corpse of A swamp troll	35502029
+1798510834	coin	Astarti	29	40079	dungeon.are	+58	loot	(violence)	corpse of A swamp troll	35502087
+1798510834	cmd	Astarti	29	40079	dungeon.are	standing	90	0	-	dungeon		The Grey Warrens, floor 3 of 4 at level 29 (2/17 cleared), 233 min left. // Floor 3 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798510835	cmd	Astarti	29	40078	dungeon.are	standing	90	0	-	east		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
