@@ -54392,3 +54392,17 @@
 1798569839	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	west		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
 1798569840	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ a lacedon! // A lacedon dodges your attack. // A lacedon parries your attack.	-	-
 1798569843	cmd	Astarti	51	40068	dungeon.are	fighting	95	0	fight	trip		Your trip misses a lacedon.	-	-
+1798569846	cmd	Astarti	51	40068	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses a lacedon.	-	-
+1798569852	cmd	Astarti	51	40068	dungeon.are	fighting	95	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798569858	cmd	Astarti	51	40068	dungeon.are	fighting	95	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798569859	got	Astarti	51	40068	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a lacedon
+1798569859	coin	Astarti	51	40068	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1267986550
+1798569859	coin	Astarti	51	40068	dungeon.are	+96	loot	(violence)	corpse of a lacedon	1267986646
+1798569864	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	dungeon		Charnel Deep, floor 3 of 4 at level 51 (7/21 cleared), 193 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6375 experience, 38 quest points.	-	+
+1798569864	item	Astarti	51	40068	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798569864	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 106 silver coins!	-	-
+1798569864	cmd	Astarti	51	40068	dungeon.are	standing	95	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798569865	cmd	Astarti	51	40069	dungeon.are	standing	95	0	-	north		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty. // Something has gnawed the edges of the burial shelves.	-	+
+1798569865	cmd	Astarti	51	40069	dungeon.are	standing	95	0	-	north		Alas, you cannot go that way.	-	-
+1798569866	cmd	Astarti	51	40069	dungeon.are	standing	95	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the lost soul! // Your backstab === OBLITERATES === the lost soul! // Your backstab ^^^ DESTROYS ^^^ the lost soul!	-	-
+1798569872	cmd	Astarti	51	40069	dungeon.are	fighting	95	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
