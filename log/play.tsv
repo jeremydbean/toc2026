@@ -47683,3 +47683,21 @@
 1798551513	cmd	Astarti	26	40221	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
 1798551515	cmd	Astarti	26	40221	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses an Orgeem Imp.	-	-
 1798551520	cmd	Astarti	26	40221	dungeon.are	fighting	84	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798551526	cmd	Astarti	26	40221	dungeon.are	fighting	84	0	fight	dirt		An Orgeem Imp is blinded by the dirt in its eyes! // Your kicked dirt scratches an Orgeem Imp.	-	-
+1798551527	got	Astarti	26	40221	dungeon.are	39827	Battleworn gloves	armor	26	265408	autoloot	corpse of an Orgeem Imp
+1798551527	coin	Astarti	26	40221	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1186771180
+1798551527	coin	Astarti	26	40221	dungeon.are	+46	loot	(violence)	corpse of an Orgeem Imp	1186771226
+1798551532	cmd	Astarti	26	40221	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798551532	cmd	Astarti	26	40221	dungeon.are	standing	82	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 26 (1/26 cleared), 224 min left. // Floor 3 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
+1798551532	cmd	Astarti	26	40222	dungeon.are	standing	82	0	-	south		A shard of drifting rock //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798551533	cmd	Astarti	26	40223	dungeon.are	standing	82	0	-	south		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.  This is a healing room.	-	+
+1798551534	cmd	Astarti	26	40223	dungeon.are	standing	82	0	-	fill	skin spring	Your container is full.	-	-
+1798551535	cmd	Astarti	26	40224	dungeon.are	standing	82	0	-	south		A pocket of whispering dark //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1798551536	cmd	Astarti	26	40225	dungeon.are	standing	82	0	-	west		A room that folds in on itself //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798551537	coin	Astarti	26	40225	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	1186771227
+1798551537	coin	Astarti	26	40225	dungeon.are	+44	loot	backstab	corpse of a Shadow Daemon	1186771271
+1798551537	cmd	Astarti	26	40225	dungeon.are	standing	82	2	-	backstab	foe	Your backstab === OBLITERATES === a Shadow Daemon! // Your backstab === OBLITERATES === a Shadow Daemon! // A Shadow Daemon is DEAD!!	-	+
+1798551540	got	Astarti	26	40225	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798551540	cmd	Astarti	26	40225	dungeon.are	standing	82	0	-	get	key	You get a tarnished vault key.	-	-
+1798551540	cmd	Astarti	26	40226	dungeon.are	standing	82	0	-	west		A narrow bridge over nothing //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798551541	cmd	Astarti	26	40226	dungeon.are	standing	82	0	-	shove	foe east	You shove the shadow out of the room!	-	-
