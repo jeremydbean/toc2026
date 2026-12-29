@@ -56206,3 +56206,9 @@
 1798508943	cmd	Astarti	23	40115	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 21 (20/23 cleared), 224 min left. // This run: +3.0 levels (cap 0), 6817 experience, 509 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
 1798508943	cmd	Astarti	23	40115	dungeon.are	standing	90	0	-	spells		You know no spells.	-	-
 1798508943	cmd	Astarti	23	40115	dungeon.are	standing	90	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               91%  whip                75%  	-	+
+1798508943	item	Astarti	23	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798508943	item	Astarti	23	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=70 cond=100 inside=0	dungeon
+1798508943	item	Astarti	23	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=63 cond=100 inside=0	dungeon
+1798508943	cmd	Astarti	23	39800	dungeon.are	standing	90	30	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798508944	cmd	Astarti	23	39800	dungeon.are	standing	90	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798508948	cmd	Astarti	23	39800	dungeon.are	standing	90	0	-	sleep		You go to sleep.	-	-

@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798508939
+LogO 1798508943
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 8384
+Plyd 8388
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 9 283 22
 MeleeRatio 1485 283
 Scro 22
 Room 39800
-Dungeon 207 1798509138 0 0 814
+Dungeon 0 1798509138 0 0 814
 DRenown 374 374 0 20816 97 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 2
@@ -43,7 +43,7 @@ DMastery fungal 1
 HMV  295 326 178 678 22 232
 NewGold 6
 NewPlat 10
-NewCopp 2079
+NewCopp 2123
 NewSilv 10400
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 315
+AchKills 316
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798508939
+LastOut  1798508943
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -1739,6 +1739,38 @@ ExDe mirestride sabatons rare provenance~ Mirestride sabatons, item level 22.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508840000.
 ~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name ravencrown circlet rare~
+ShD  Ravencrown, a circlet~
+Desc Ravencrown, a circlet lies here.~
+ExtF 64
+Wear -1
+Lev  23
+Cost 939136
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 23 -1 -1 17 0 0
+Affect -1 23 -1 2 18 0 0
+Affect -1 23 -1 2 19 0 0
+ExDe ravencrown circlet rare provenance~ Ravencrown, a circlet, item level 23.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508939000.
+~
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #END
