@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798553693
+LogO 1798553737
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 31
+Levl 32
 Tru  70
-Plyd 53138
+Plyd 53182
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 193 343 31
-MeleeRatio 1339 343
+SkillDamage 181 344 31
+MeleeRatio 1338 344
 Scro 22
 Room 39800
 Dungeon 231 1798553743 20816 582 459
@@ -74,11 +74,11 @@ DMastery fungal 3
 DMastery cave 4
 DMastery jungle 1
 DMastery bandit 2
-DMastery frost 3
+DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  305 672 986 1234 397 397
+HMV  421 686 986 1271 397 404
 NewGold 368
 NewPlat 1196
 NewCopp 2215
@@ -160,9 +160,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 30
-AchCount dungeon-runs 29
+AchCount dungeon-runs 30
 AchCount dungeon-floors 53
-AchCount dungeon-bosses 29
+AchCount dungeon-bosses 30
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 3
 AchCount gems-combined 18
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798553693
+LastOut  1798553737
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5151
-Exp  63467
+QuestPnts 5243
+Exp  64121
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -213,8 +213,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 32
-Trai 2
+Prac 36
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -226,11 +226,11 @@ ACs 50 50 50 50
 Attr 13 13 13 17 13 9
 AMod 8 10 10 10 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Crime Lord~
+Titl  the Infamous Crime Lord~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 653 1234 397
+HMVP 667 1271 404
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -1347,21 +1347,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  11
-Cost 28072
-Cond 100
-Repd 0
-Val  11 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39921
 Nest 0
 Wear -1
@@ -2066,21 +2051,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  25
-Cost 127600
-Cond 100
-Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name runecharm dresden torc epic~
@@ -2591,21 +2561,6 @@ Cond 100
 Repd 0
 Val  30 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a strong healing draught~
-Desc A strong healing draught lies here.~
-Wear -1
-Lev  31
-Cost 237243
-Cond 100
-Repd 0
-Val  31 33 -1 -1 1
-Spell 1 'cure critical'
 End
 
 #O
