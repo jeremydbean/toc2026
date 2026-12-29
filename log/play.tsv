@@ -53758,3 +53758,16 @@
 1798504142	cmd	Astarti	12	40231	dungeon.are	standing	56	0	-	east		A slime-slick passage //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
 1798504142	cmd	Astarti	12	40231	dungeon.are	standing	56	0	-	east		Alas, you cannot go that way.	-	-
 1798504143	cmd	Astarti	12	40231	dungeon.are	standing	56	0	-	kill	foe	Your slash scratches a giant snail. // A giant snail parries your attack. // Your slash scratches a giant snail.	-	-
+1798504146	cmd	Astarti	12	40231	dungeon.are	fighting	56	0	fight	bash		You SLAM into a giant snail, and send it flying! // Your bash scratches a giant snail.	-	-
+1798504152	cmd	Astarti	12	40231	dungeon.are	fighting	55	0	fight	bash		You SLAM into a giant snail, and send it flying! // Your bash scratches a giant snail.	-	-
+1798504157	cmd	Astarti	12	40231	dungeon.are	fighting	55	0	fight	bash		You SLAM into a giant snail, and send it flying! // Your bash scratches a giant snail.	-	-
+1798504160	got	Astarti	12	40231	dungeon.are	39823	a Plain robe	armor	12	61248	autoloot	corpse of a giant snail
+1798504160	coin	Astarti	12	40231	dungeon.are	+61200	loot	autoloot	corpse of a giant snail	3400035
+1798504160	coin	Astarti	12	40231	dungeon.are	+2	loot	autoloot	corpse of a giant snail	3400037
+1798504160	coin	Astarti	12	40231	dungeon.are	+22	loot	(violence)	corpse of a giant snail	3400059
+1798504160	laid	-	0	0	-	1277	herb	43	a sprig of hyssop	7746	ultima.are	scatter
+1798504163	cmd	Astarti	12	40231	dungeon.are	standing	57	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (12/20 cleared), 228 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504164	cmd	Astarti	12	40231	dungeon.are	standing	57	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798504164	cmd	Astarti	12	40231	dungeon.are	standing	90	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798504164	cmd	Astarti	12	40232	dungeon.are	standing	100	0	-	north		A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798504166	cmd	Astarti	12	40232	dungeon.are	standing	100	0	-	kill	foe	A roth dodges your attack. // A roth dodges your attack. // Your slash scratches a roth.	-	-
