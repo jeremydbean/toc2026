@@ -53331,3 +53331,22 @@
 1798503401	cmd	Astarti	11	39800	dungeon.are	resting	92	0	-	eat	bread	You eat a loaf of hearth bread. // You are no longer hungry.	-	-
 1798503401	cmd	Astarti	11	39800	dungeon.are	resting	92	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 130 (33 of the 300 a day allows earned today).  Bount	-	+
 1798503402	cmd	Astarti	11	40160	dungeon.are	resting	92	7	-	dungeon	start	Found for you: Sturdy leggings. // Not an upgrade: -7% damage per round over the Starless greaves. // Found for you: a Sound shield.	-	+
+1798503405	cmd	Astarti	11	40160	dungeon.are	resting	92	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798503407	cmd	Astarti	11	40161	dungeon.are	resting	92	0	-	north		You stand up. // A forgotten shrine //   Old mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798503408	cmd	Astarti	11	40161	dungeon.are	standing	92	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798503410	cmd	Astarti	11	40161	dungeon.are	standing	92	0	-	kill	foe	Your slash grazes A drow cleric. // Your slash hits A drow cleric. // Your slash scratches A drow cleric.	-	-
+1798503412	cmd	Astarti	11	40161	dungeon.are	fighting	92	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash grazes A drow cleric.	-	-
+1798503415	coin	Astarti	11	40161	dungeon.are	+56100	loot	autoloot	corpse of A drow cleric	1691163
+1798503415	coin	Astarti	11	40161	dungeon.are	+2	loot	autoloot	corpse of A drow cleric	1691165
+1798503415	coin	Astarti	11	40161	dungeon.are	+14	loot	(violence)	corpse of A drow cleric	1691179
+1798503418	cmd	Astarti	11	40161	dungeon.are	standing	90	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 11 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798503419	cmd	Astarti	11	40162	dungeon.are	standing	90	0	-	east		A bend of rotting timbers //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.  A faint	-	+
+1798503419	cmd	Astarti	11	40163	dungeon.are	standing	90	0	-	east		A Healing Room //   Something has been dragged through here, leaving a trail of crushed caps. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798503420	cmd	Astarti	11	40163	dungeon.are	standing	90	0	-	fill	skin spring	You fill a buffalo water skin.	-	-
+1798503420	got	Astarti	11	40163	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798503420	cmd	Astarti	11	40163	dungeon.are	standing	90	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798503420	got	Astarti	11	40163	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798503420	cmd	Astarti	11	40163	dungeon.are	standing	90	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798503421	cmd	Astarti	11	40164	dungeon.are	standing	90	0	-	south		A forest of pale stalks //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1798503422	cmd	Astarti	11	40164	dungeon.are	standing	90	0	-	kill	foe	Your slash hits Ruukh the Flayer. // Your slash misses Ruukh the Flayer. // Your slash misses Ruukh the Flayer.	-	-
+1798503425	cmd	Astarti	11	40164	dungeon.are	fighting	89	0	fight	bash		You SLAM into Ruukh the Flayer, and send it flying! // Your bash scratches Ruukh the Flayer.	-	-
