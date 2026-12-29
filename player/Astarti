@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798512070
+LogO 1798512134
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 11515
+Plyd 11579
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -41,7 +41,7 @@ DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
-HMV  342 455 825 909 119 286
+HMV  351 455 829 909 135 286
 NewGold 27
 NewPlat 42
 NewCopp 587
@@ -105,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798512070
+LastOut  1798512134
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -119,7 +119,7 @@ SesQuest 0
 QuestPnts 4613
 Exp  72187
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -154,9 +154,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   11
-Dam   31
-ACs 113 113 113 113
+Hit   5
+Dam   25
+ACs 53 53 53 53
 Attr 22 13 12 12 16 9
 AMod 10 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -165,7 +165,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 445 909 286
-Cond 0 43 43
+Cond 0 42 42
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -200,13 +200,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  30   0  60  17         64          0
-AffD 'berserk'  30   0   6  19         64          0
-AffD 'berserk'  29   0   6  18         64          0
-AffD 'haste'  14  58   4   2    2097152          0
-AffD 'sanctuary'  10  58   0   0        128          0
-AffD 'haste'   0  58   1   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  14  57   4   2    2097152          0
+AffD 'sanctuary'  10  57   0   0        128          0
+AffD 'haste'   0  57   1   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -216,7 +213,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 3
-Val  0 0 10 0 0
+Val  0 0 9 0 0
 End
 
 #O
