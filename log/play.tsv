@@ -55049,3 +55049,31 @@
 1798572015	cmd	Astarti	52	40093	dungeon.are	sleeping	40	0	-	wake		You wake and stand up.	-	-
 1798572016	cmd	Astarti	52	40093	dungeon.are	standing	40	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1798572019	cmd	Astarti	52	40093	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
+1798572188	cmd	Astarti	52	40093	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798572189	cmd	Astarti	52	40094	dungeon.are	standing	95	0	-	west		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798572190	cmd	Astarti	52	40095	dungeon.are	standing	95	0	-	west		A dripping catacomb //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.	-	+
+1798572192	cmd	Astarti	52	40096	dungeon.are	standing	95	0	-	west		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798572193	cmd	Astarti	52	40097	dungeon.are	standing	95	0	-	south		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.	-	+
+1798572194	cmd	Astarti	52	40098	dungeon.are	standing	95	0	-	west		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  Old pressure	-	+
+1798572195	cmd	Astarti	52	40098	dungeon.are	standing	94	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798572198	cmd	Astarti	52	40099	dungeon.are	standing	94	0	-	north		You choke and gag on noxious fumes that fill the air. // A dripping catacomb //   Faded paintings of mourners walk in procession along the plaster.  Names	-	+
+1798572200	cmd	Astarti	52	40100	dungeon.are	standing	94	0	-	north		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798572201	cmd	Astarti	52	40101	dungeon.are	standing	94	0	-	west		A hall of stone coffins //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798572202	cmd	Astarti	52	40104	dungeon.are	standing	94	0	-	north		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  Candle // stubs line a ledge, every one burned to the stone.	-	+
+1798572204	cmd	Astarti	52	40105	dungeon.are	standing	94	0	-	north		A hall of stone coffins //   Candle stubs line a ledge, every one burned to the stone.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1798572205	cmd	Astarti	52	40106	dungeon.are	standing	94	0	-	north		A hall of stone coffins //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798572206	cmd	Astarti	52	40107	dungeon.are	standing	94	0	-	east		A row of empty niches //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1798572208	cmd	Astarti	52	40108	dungeon.are	standing	94	0	-	east		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798572209	cmd	Astarti	52	40109	dungeon.are	standing	94	0	-	east		A cramped burial cell //   Roots have pushed through the ceiling and hang down like grey hair.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798572210	cmd	Astarti	52	40110	dungeon.are	standing	94	0	-	east		An antechamber of black stone //   Faded paintings of mourners walk in procession along the plaster.  Bones // are stacked in the walls here, skulls facing out in neat rows.  A great	-	+
+1798572211	cmd	Astarti	52	40111	dungeon.are	standing	94	0	-	east		The burial throne //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.  A throne	-	+
+1798572213	cmd	Astarti	52	40111	dungeon.are	standing	94	0	-	backstab	dunmarrow	Your backstab <<< ERADICATES >>> Dunmarrow the Unburied! // Your backstab >>> ANNIHILATES <<< Dunmarrow the Unburied! // Your backstab does UNSPEAKABLE things to Dunmarrow the Unburied!	-	-
+1798572218	cmd	Astarti	52	40111	dungeon.are	fighting	88	0	fight	trip		You trip Dunmarrow the Unburied and Dunmarrow the Unburied goes down! // Your trip scratches Dunmarrow the Unburied.	-	-
+1798572224	cmd	Astarti	52	40111	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses Dunmarrow the Unburied.	-	-
+1798572230	cmd	Astarti	52	40111	dungeon.are	fighting	62	0	fight	trip		You trip Dunmarrow the Unburied and Dunmarrow the Unburied goes down! // Your trip scratches Dunmarrow the Unburied.	-	-
+1798572236	cmd	Astarti	52	40111	dungeon.are	fighting	62	0	fight	trip		You trip Dunmarrow the Unburied and Dunmarrow the Unburied goes down! // Your trip grazes Dunmarrow the Unburied.	-	-
+1798572241	area	Astarti	52	29304	korzath2.are	dungeon.are	korzath2.are	1216	at
+1798572241	coin	Astarti	52	29304	korzath2.are	-750000	spent	at	-	1329911496
+1798572241	area	Astarti	52	40111	dungeon.are	korzath2.are	dungeon.are	0	at
+1798572241	cmd	Astarti	52	40111	dungeon.are	fighting	51	1	fight	at	healer heal poison	A healer utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798572244	cmd	Astarti	52	40111	dungeon.are	fighting	51	0	fight	trip		You trip Dunmarrow the Unburied and Dunmarrow the Unburied goes down! // Your trip scratches Dunmarrow the Unburied.	-	-
