@@ -55207,3 +55207,19 @@
 1798572401	cmd	Astarti	52	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: Fine legguards. // Not an upgrade: -4% damage per round over Gravemarch leggings. // Found for you: Keen gloves.	-	+
 1798572404	cmd	Astarti	52	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798572406	cmd	Astarti	52	40164	dungeon.are	standing	100	0	-	east		A ledge above glowing rock //   Ash drifts down from cracks in the ceiling like grey snow.  A broken // anvil lies half sunk in hardened slag.	-	+
+1798572407	cmd	Astarti	52	40164	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Great Red Dragon! // Your backstab <<< ERADICATES >>> the Great Red Dragon! // Your backstab >>> ANNIHILATES <<< the Great Red Dragon!	-	-
+1798572411	got	Astarti	52	40164	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of the Great Red Dragon
+1798572411	coin	Astarti	52	40164	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	1328150451
+1798572411	coin	Astarti	52	40164	dungeon.are	+96	loot	(violence)	corpse of the Great Red Dragon	1328150547
+1798572413	cmd	Astarti	52	40164	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1798572413	cmd	Astarti	52	40164	dungeon.are	standing	100	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 52 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798572413	cmd	Astarti	52	40168	dungeon.are	standing	100	0	-	east		A smoking corridor //   Ash drifts down from cracks in the ceiling like grey snow.  Embers drift // past on a hot wind from somewhere deeper.  Vents in the floor hiss with	-	+
+1798572413	cmd	Astarti	52	40172	dungeon.are	standing	99	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A hall of black glass	-	+
+1798572414	cmd	Astarti	52	40172	dungeon.are	standing	98	0	-	backstab	foe	Your backstab === OBLITERATES === A Lava Horror! // Your backstab === OBLITERATES === A Lava Horror! // Your backstab <<< ERADICATES >>> A Lava Horror!	-	-
+1798572420	got	Astarti	52	40172	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Lava Horror
+1798572420	coin	Astarti	52	40172	dungeon.are	+1	loot	autoloot	corpse of A Lava Horror	1328150548
+1798572420	coin	Astarti	52	40172	dungeon.are	+100	loot	(violence)	corpse of A Lava Horror	1328150648
+1798572420	cmd	Astarti	52	40172	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798572420	cmd	Astarti	52	40172	dungeon.are	standing	93	0	-	dirt		But you aren't in combat!	-	-
+1798572421	cmd	Astarti	52	40172	dungeon.are	standing	93	0	-	dungeon		Slag-Pits of the Wastes, floor 1 of 4 at level 52 (2/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798572421	cmd	Astarti	52	40175	dungeon.are	standing	93	0	-	north		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.	-	+
