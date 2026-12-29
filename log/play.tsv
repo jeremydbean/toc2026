@@ -43296,3 +43296,18 @@
 1798541418	area	Astarti	6	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
 1798541418	cmd	Astarti	6	39800	dungeon.are	standing	67	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798541419	cmd	Astarti	6	40101	dungeon.are	standing	67	0	-	dungeon	return	You step back through your portal. // A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  A crude fire	-	+
+1798541422	cmd	Astarti	6	40101	dungeon.are	standing	67	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798541424	got	Astarti	6	40101	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798541424	cmd	Astarti	6	40101	dungeon.are	standing	67	0	-	get	key	You get a tarnished vault key.	-	-
+1798541425	got	Astarti	6	40101	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798541425	got	Astarti	6	40101	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798541425	got	Astarti	6	40101	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798541425	cmd	Astarti	6	40101	dungeon.are	standing	67	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key. // You get a tarnished vault key.	-	-
+1798541426	cmd	Astarti	6	40100	dungeon.are	standing	67	0	-	south		A bat-haunted gallery //   Veins of pale quartz catch what little light there is.  Loose stones // shift underfoot, and the sound echoes away.	-	+
+1798541428	cmd	Astarti	6	40100	dungeon.are	standing	67	0	-	backstab	foe	Your backstab misses A horrible asp. // Your backstab grazes A horrible asp. // Your backstab scratches A horrible asp.	-	-
+1798541433	coin	Astarti	6	40100	dungeon.are	+500	loot	autoloot	corpse of A horrible asp	1174736712
+1798541433	coin	Astarti	6	40100	dungeon.are	+1	loot	autoloot	corpse of A horrible asp	1174736713
+1798541433	coin	Astarti	6	40100	dungeon.are	+6	loot	(violence)	corpse of A horrible asp	1174736719
+1798541433	cmd	Astarti	6	40100	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798541434	cmd	Astarti	6	40100	dungeon.are	standing	67	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (10/20 cleared), 229 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.3 levels (cap 0), 6568 experience, 366 quest points.	-	+
+1798541434	cmd	Astarti	6	40099	dungeon.are	standing	67	0	-	south		A narrow crawlway //   The ceiling drops so low here that you must stoop.  Loose stones shift // underfoot, and the sound echoes away.	-	+
