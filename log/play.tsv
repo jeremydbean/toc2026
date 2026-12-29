@@ -32522,3 +32522,13 @@
 1798518220	cmd	Astarti	40	40021	dungeon.are	standing	95	0	-	south		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  A tide line // runs along the wall well above your head.	-	+
 1798518220	cmd	Astarti	40	40021	dungeon.are	standing	95	0	-	south		Alas, you cannot go that way.	-	-
 1798518221	cmd	Astarti	40	40022	dungeon.are	standing	95	0	-	west		A temple hall knee-deep in water //   A broken statue lies on its side, half sunk in silt.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798518222	cmd	Astarti	40	40022	dungeon.are	standing	95	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the aboleth! // The aboleth parries your attack. // The aboleth dodges your attack.	-	-
+1798518225	cmd	Astarti	40	40022	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses the aboleth.	-	-
+1798518231	cmd	Astarti	40	40022	dungeon.are	fighting	92	0	fight	kick		Your kick devastates the aboleth!	-	-
+1798518232	coin	Astarti	40	40022	dungeon.are	+1	loot	autoloot	corpse of the aboleth	84940434
+1798518232	coin	Astarti	40	40022	dungeon.are	+78	loot	(violence)	corpse of the aboleth	84940512
+1798518234	cmd	Astarti	40	40022	dungeon.are	standing	87	0	-	kick		You aren't fighting anyone.	-	-
+1798518234	cmd	Astarti	40	40022	dungeon.are	standing	87	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 39 (13/20 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1382 experience, 0 quest points.	-	+
+1798518234	cmd	Astarti	40	40023	dungeon.are	standing	87	0	-	north		A half-sunken colonnade //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798518234	cmd	Astarti	40	40023	dungeon.are	standing	87	0	-	north		A koalinth lunges into your path before you can get away! // You parry a koalinth's attack.	-	-
+1798518235	cmd	Astarti	40	40023	dungeon.are	fighting	87	0	fight	kick		Your kick scratches a koalinth.	-	-
