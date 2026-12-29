@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798522625
+LogO 1798522655
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 22070
+Plyd 22100
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 70 604 46
-MeleeRatio 1533 604
+SkillDamage 62 606 47
+MeleeRatio 1773 606
 Scro 22
 Room 39800
 Dungeon 215 1798523282 0 0 459
@@ -45,10 +45,10 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
-HMV  666 728 1207 1302 129 376
+HMV  642 728 1210 1302 149 376
 NewGold 20
 NewPlat 116
-NewCopp 1325
+NewCopp 1594
 NewSilv 17
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 690
+AchKills 693
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798522625
+LastOut  1798522655
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -137,7 +137,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7113
-Exp  105840
+Exp  106040
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 661 1300 376
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -223,15 +223,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  45   3  90  17         64          0
-AffD 'berserk'  46   3   9  19         64          0
-AffD 'berserk'  45   3   9  18         64          0
-AffD 'stone skin'  46   5 -56  17          0          0
-AffD 'bless'  44   3   4  19          0          0
-AffD 'bless'  43   3   6  18          0          0
-AffD 'haste'  26  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'berserk'  44   2  90  17         64          0
+AffD 'berserk'  46   2   9  19         64          0
+AffD 'berserk'  45   2   9  18         64          0
+AffD 'stone skin'  46   4 -56  17          0          0
+AffD 'bless'  44   2   4  19          0          0
+AffD 'bless'  42   2   6  18          0          0
+AffD 'haste'  25  54   2   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -2279,6 +2279,42 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  47
+Cost 359691
+Cond 100
+Repd 0
+Val  47 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name breastplate fox magic~
+ShD  a breastplate of the Fox~
+Desc A breastplate of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  47
+Cost 1438764
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 47 -1 2 2 0 0
+ExDe breastplate fox magic provenance~ a breastplate of the Fox, item level 47.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 2 of The Anvil Deeps (run 215), 2026-12-29; serial 1798522646000.
+~
 End
 
 #END
