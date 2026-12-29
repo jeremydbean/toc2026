@@ -52675,3 +52675,21 @@
 1798565015	cmd	Astarti	45	40096	dungeon.are	standing	87	0	-	fill	skin spring	Your container is full.	-	-
 1798565016	cmd	Astarti	45	40098	dungeon.are	standing	87	0	-	north		A vine-choked corridor //   The air is hot, wet and loud with the drone of insects.  Light falls in // green shafts through holes in the broken roof.	-	+
 1798565018	cmd	Astarti	45	40098	dungeon.are	standing	77	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a chimera! // Your backstab <<< ERADICATES >>> a chimera! // Your backstab <<< ERADICATES >>> a chimera!	-	-
+1798565023	got	Astarti	45	40098	dungeon.are	39837	a draught of deep healing	potion	45	344385	autoloot	corpse of a chimera
+1798565023	coin	Astarti	45	40098	dungeon.are	+1	loot	autoloot	corpse of a chimera	1254574265
+1798565023	coin	Astarti	45	40098	dungeon.are	+84	loot	(violence)	corpse of a chimera	1254574349
+1798565023	cmd	Astarti	45	40098	dungeon.are	standing	77	0	-	trip		But you aren't fighting anyone!	-	-
+1798565024	cmd	Astarti	45	40098	dungeon.are	standing	77	0	-	dirt		But you aren't in combat!	-	-
+1798565024	cmd	Astarti	45	40098	dungeon.are	standing	77	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 45 (2/16 cleared), 212 min left. // Below waits Old Xochi Keeper of the Jade Idol: Fire Enchanted. // This run: +2.9 levels (cap 0), 6263 experience, 325 quest points.	-	+
+1798565024	cmd	Astarti	45	40100	dungeon.are	standing	77	0	-	east		A hall of carved serpents //   Bright birds scatter from the shadows, shrieking, and settle again. // Flowers the size of shields open slowly, breathing out a heavy perfume.	-	+
+1798565025	cmd	Astarti	45	40100	dungeon.are	standing	77	0	-	backstab	foe	Your backstab === OBLITERATES === the High Priest! // Your backstab ^^^ DESTROYS ^^^ the High Priest! // Your backstab <<< ERADICATES >>> the High Priest!	-	-
+1798565031	cmd	Astarti	45	40100	dungeon.are	fighting	77	0	fight	trip		You trip the High Priest and the High Priest goes down! // Your trip scratches the High Priest.	-	-
+1798565032	coin	Astarti	45	40100	dungeon.are	+1	loot	autoloot	corpse of the High Priest	1254574350
+1798565032	coin	Astarti	45	40100	dungeon.are	+84	loot	(violence)	corpse of the High Priest	1254574434
+1798565037	cmd	Astarti	45	40100	dungeon.are	standing	77	0	-	dungeon		Vault of the Jade Serpent, floor 4 of 4 at level 45 (3/16 cleared), 212 min left. // Below waits Old Xochi Keeper of the Jade Idol: Fire Enchanted. // This run: +3.0 levels (cap 0), 6413 experience, 325 quest points.	-	+
+1798565037	cmd	Astarti	45	40102	dungeon.are	standing	77	0	-	east		A chamber of fallen idols //   Light falls in green shafts through holes in the broken roof.  Faded // paintings show priests feeding something in a pit.  A faint draught stirs	-	+
+1798565039	cmd	Astarti	45	40102	dungeon.are	standing	77	0	-	kill	foe	The Hydra parries your attack. // Your stab *** DEVASTATES *** the Hydra! // The Hydra dodges your attack.	-	-
+1798565041	skill	Astarti	45	40102	dungeon.are	parry	86	87	success	(violence)
+1798565042	cmd	Astarti	45	40102	dungeon.are	fighting	77	0	fight	trip		You trip the Hydra and the Hydra goes down! // Your trip grazes the Hydra.	-	-
+1798565044	coin	Astarti	45	40102	dungeon.are	+1	loot	autoloot	corpse of the Hydra	1254574435
+1798565044	coin	Astarti	45	40102	dungeon.are	+82	loot	(violence)	corpse of the Hydra	1254574517
