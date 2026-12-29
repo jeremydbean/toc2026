@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798506138
+LogO 1798506189
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 5583
+Plyd 5634
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 14 192 16
-MeleeRatio 1338 192
+SkillDamage 15 194 17
+MeleeRatio 1368 194
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
@@ -40,11 +40,11 @@ DRenown 336 336 0 20816 59 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  154 266 403 515 188 196
+HMV  238 266 405 515 196 196
 NewGold 3
 NewPlat 5
-NewCopp 1276
-NewSilv 17671
+NewCopp 1363
+NewSilv 20119
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 218
+AchKills 221
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798506138
+LastOut  1798506189
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2316
-Exp  38363
+Exp  38581
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 240 515 196
-Cond 0 4 4
+Cond 0 3 3
 Alias / who~
 Alias ] recall~
 Sk 72 'axe'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  11  60   1   2    2097152          0
-AffD 'sanctuary'   9  60   0   0        128          0
+AffD 'haste'  11  59   1   2    2097152          0
+AffD 'sanctuary'   9  59   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 108 0 0
+Val  0 0 107 0 0
 End
 
 #O
@@ -514,36 +514,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  7
-Cost 357
-Cond 100
-Repd 0
-Val  7 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion mana~
 ShD  a pale mana draught~
 Desc A pale mana draught lies here.~
@@ -554,36 +524,6 @@ Cond 100
 Repd 0
 Val  7 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
@@ -1446,6 +1386,24 @@ Cond 100
 Repd 0
 Val  16 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name moth-eaten circlet junk~
+ShD  a Moth-eaten circlet~
+Desc A Moth-eaten circlet lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe moth-eaten circlet junk provenance~ a Moth-eaten circlet, item level 17.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 4 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798506138000.
+~
 End
 
 #END
