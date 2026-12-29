@@ -49247,3 +49247,14 @@
 1798554403	item	Astarti	33	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=49 cond=100 inside=0	obj_update
 1798554403	item	Astarti	33	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798554405	cmd	Astarti	33	40191	dungeon.are	fighting	96	0	fight	trip		You trip the guardian and the guardian goes down! // Your trip scratches the guardian.	-	-
+1798554411	cmd	Astarti	33	40191	dungeon.are	fighting	94	0	fight	dungeon		The Rift Below, floor 2 of 4 at level 32 (1/19 cleared), 232 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798554411	cmd	Astarti	33	40191	dungeon.are	fighting	94	0	fight	spells		You know no spells.	-	-
+1798554412	cmd	Astarti	33	40191	dungeon.are	fighting	94	0	fight	practice		axe                 29%  dagger              98%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798554412	refused	Astarti	33	40191	dungeon.are	fighting	94	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554412	refused	Astarti	33	40191	dungeon.are	fighting	94	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798554412	cmd	Astarti	33	40191	dungeon.are	fighting	94	0	fight	trip		You trip the guardian and the guardian goes down! // Your trip scratches the guardian.	-	-
+1798554418	cmd	Astarti	33	40191	dungeon.are	fighting	94	0	fight	dirt		The guardian is blinded by the dirt in its eyes! // Your kicked dirt scratches the guardian.	-	-
+1798554424	cmd	Astarti	33	40191	dungeon.are	fighting	94	0	fight	trip		You trip the guardian and the guardian goes down! // Your trip scratches the guardian.	-	-
+1798554425	got	Astarti	33	40191	dungeon.are	39833	a Sturdy signet	armor	33	505098	autoloot	corpse of the guardian
+1798554425	coin	Astarti	33	40191	dungeon.are	+1	loot	autoloot	corpse of the guardian	1209846881
+1798554425	coin	Astarti	33	40191	dungeon.are	+58	loot	(violence)	corpse of the guardian	1209846939
