@@ -37179,3 +37179,15 @@
 1798528358	cmd	Astarti	51	4649	dresden_xmas.are	standing	97	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1798528360	area	Astarti	51	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
 1798528360	cmd	Astarti	51	39800	dungeon.are	standing	97	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798528361	cmd	Astarti	51	40062	dungeon.are	standing	97	0	-	dungeon	return	You step back through your portal. // A treacherous passage //   Pale fungus glows faintly in the seams of the rock.  Veins of pale quartz	-	+
+1798528364	cmd	Astarti	51	40062	dungeon.are	standing	97	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798528366	got	Astarti	51	40062	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798528366	cmd	Astarti	51	40062	dungeon.are	standing	97	0	-	get	key	You get a tarnished vault key.	-	-
+1798528367	cmd	Astarti	51	40063	dungeon.are	standing	97	0	-	south		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of	-	+
+1798528369	cmd	Astarti	51	40063	dungeon.are	standing	97	0	-	fill	skin spring	Your container is full.	-	-
+1798528370	cmd	Astarti	51	40064	dungeon.are	standing	97	0	-	south		A cramped side passage //   Pale fungus glows faintly in the seams of the rock.  The floor is slick // with mud and the droppings of bats.	-	+
+1798528371	cmd	Astarti	51	40064	dungeon.are	standing	97	0	-	kill	foe	A Giant parries your attack. // Your slash ^^^ DESTROYS ^^^ a Giant! // A Giant parries your attack.	-	+
+1798528374	cmd	Astarti	51	40064	dungeon.are	fighting	97	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798528377	cmd	Astarti	51	40064	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses a Giant.	-	-
+1798528383	cmd	Astarti	51	40064	dungeon.are	fighting	96	0	fight	kick		Your kick grazes a Giant.	-	-
+1798528385	cmd	Astarti	51	40064	dungeon.are	fighting	96	0	fight	kick		Your kick injures a Giant.	-	-
