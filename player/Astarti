@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798527648
+LogO 1798527722
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 27093
+Plyd 27167
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 79 726 51
-MeleeRatio 1743 726
+SkillDamage 84 728 51
+MeleeRatio 1716 728
 Scro 22
 Room 39800
 Dungeon 217 1798527927 20816 16 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  419 811 1382 1405 254 400
+HMV  582 811 1405 1405 279 400
 NewGold 2806
 NewPlat 159
-NewCopp 2712
+NewCopp 2908
 NewSilv 92
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 813
+AchKills 815
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798527648
+LastOut  1798527722
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 809
-Exp  118248
+Exp  118464
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -171,7 +171,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 19
 Tutorial 1 1828671
 TutSchool 1
@@ -206,7 +206,7 @@ Sk 79 'bash'
 Sk 76 'berserk'
 Sk 75 'danger sense'
 Sk 75 'destruction'
-Sk 90 'dirt kicking'
+Sk 91 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
 Sk 85 'dodge'
@@ -228,9 +228,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  49  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'  49  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -2719,6 +2719,21 @@ ExDe fine legguards common provenance~ Fine legguards, item level 51.
 Quality: common; made for a warrior.
 Found by Astarti on floor 2 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798527528000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #O

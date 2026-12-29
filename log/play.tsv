@@ -36899,3 +36899,26 @@
 1798527665	cmd	Astarti	51	40032	dungeon.are	standing	51	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (12/22 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3586 experience, 16 quest points.	-	+
 1798527665	cmd	Astarti	51	40031	dungeon.are	standing	51	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
 1798527665	cmd	Astarti	51	40051	dungeon.are	standing	51	0	-	north		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
+1798527667	cmd	Astarti	51	40031	dungeon.are	standing	51	0	-	south		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1798527668	cmd	Astarti	51	40032	dungeon.are	standing	51	0	-	east		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1798527669	cmd	Astarti	51	40042	dungeon.are	standing	51	0	-	south		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798527670	cmd	Astarti	51	40042	dungeon.are	standing	51	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll parries your attack. // Your slash decimates The nasty, old troll!	-	-
+1798527673	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	dirt		The nasty, old troll is blinded by the dirt in its eyes! // Your kicked dirt scratches The nasty, old troll.	-	-
+1798527679	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798527682	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick hits The nasty, old troll.	-	-
+1798527684	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick decimates The nasty, old troll!	-	-
+1798527687	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1798527690	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	dirt		He's already been blinded.	-	-
+1798527691	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick scratches The nasty, old troll.	-	-
+1798527692	stall	-	0	0	-	1088ms	slowest area_update 1088ms	command - 0ms	1 players	0 more since
+1798527695	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1798527698	cmd	Astarti	51	40042	dungeon.are	fighting	51	0	fight	kick		Your kick injures The nasty, old troll.	-	-
+1798527700	coin	Astarti	51	40042	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	187072008
+1798527700	coin	Astarti	51	40042	dungeon.are	+100	loot	(violence)	corpse of The nasty, old troll	187072108
+1798527701	cmd	Astarti	51	40042	dungeon.are	standing	48	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (13/22 cleared), 224 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3694 experience, 16 quest points.	-	+
+1798527701	cmd	Astarti	51	40032	dungeon.are	standing	48	0	-	north		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1798527703	cmd	Astarti	51	40031	dungeon.are	standing	48	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1798527704	cmd	Astarti	51	40051	dungeon.are	standing	48	0	-	north		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
+1798527706	cmd	Astarti	51	40052	dungeon.are	standing	48	0	-	east		A Healing Room //   The walls are scored with claw marks, some of them fresh.  Loose stones // shift underfoot, and the sound echoes away.  This is a healing room.	-	+
+1798527707	cmd	Astarti	51	40052	dungeon.are	standing	48	0	-	fill	skin spring	Your container is full.	-	-
+1798527708	cmd	Astarti	51	40052	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
