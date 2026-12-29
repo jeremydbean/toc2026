@@ -42719,3 +42719,28 @@
 1798540737	cmd	Astarti	3	40000	dungeon.are	standing	100	0	-	wear	'armband branani'	You do not have that item.	-	-
 1798540740	cmd	Astarti	3	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1798540742	cmd	Astarti	3	40001	dungeon.are	standing	100	0	-	east		A miners' shrine //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.  A cairn of pale stone left	-	+
+1798540743	cmd	Astarti	3	40001	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798540745	cmd	Astarti	3	40001	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a kobold slave.	-	-
+1798540745	skill	Astarti	3	40001	dungeon.are	dagger	80	81	success	(violence)
+1798540748	coin	Astarti	3	40001	dungeon.are	+1	loot	autoloot	corpse of a kobold slave	1176227119
+1798540748	coin	Astarti	3	40001	dungeon.are	+2	loot	(violence)	corpse of a kobold slave	1176227121
+1798540751	cmd	Astarti	3	40001	dungeon.are	standing	99	0	-	trip		But you aren't fighting anyone!	-	-
+1798540751	cmd	Astarti	3	40001	dungeon.are	standing	99	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798540751	cmd	Astarti	3	40002	dungeon.are	standing	99	0	-	east		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
+1798540752	cmd	Astarti	3	40002	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798540753	cmd	Astarti	3	40002	dungeon.are	standing	99	0	-	backstab	foe	Your backstab scratches the small troll. // Your backstab scratches the small troll. // Your backstab scratches the small troll.	-	-
+1798540757	coin	Astarti	3	40002	dungeon.are	+1	loot	autoloot	corpse of the small troll	1176227122
+1798540757	coin	Astarti	3	40002	dungeon.are	+6	loot	(violence)	corpse of the small troll	1176227128
+1798540759	cmd	Astarti	3	40002	dungeon.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
+1798540759	cmd	Astarti	3	40002	dungeon.are	standing	98	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (2/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 228 experience, 0 quest points.	-	+
+1798540759	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	north		A wide grotto //   Pale fungus glows faintly in the seams of the rock.  Veins of pale quartz // catch what little light there is.	-	+
+1798540759	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	north		Alas, you cannot go that way.	-	-
+1798540760	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	backstab	foe	Your backstab misses the goblin lieutenant. // Your backstab scratches the goblin lieutenant. // Your backstab scratches the goblin lieutenant.	-	-
+1798540763	got	Astarti	3	40003	dungeon.are	39837	a pale mana draught	potion	3	1	autoloot	corpse of the goblin lieutenant
+1798540763	coin	Astarti	3	40003	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	1176227129
+1798540763	coin	Astarti	3	40003	dungeon.are	+2	loot	(violence)	corpse of the goblin lieutenant	1176227131
+1798540766	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	trip		But you aren't fighting anyone!	-	-
+1798540766	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 3 (3/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 328 experience, 0 quest points.	-	+
+1798540767	cmd	Astarti	3	40004	dungeon.are	standing	98	0	-	west		A muddy stream bank //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1798540767	cmd	Astarti	3	40004	dungeon.are	standing	98	0	-	west		Garrow the Hollow-Eyed lunges into your path before you can get away! // Garrow the Hollow-Eyed's punch misses you.	-	-
+1798540768	cmd	Astarti	3	40004	dungeon.are	fighting	98	0	fight	trip		You trip Garrow the Hollow-Eyed and Garrow the Hollow-Eyed goes down! // Your trip scratches Garrow the Hollow-Eyed.	-	-
