@@ -48211,3 +48211,20 @@
 1798552410	got	Astarti	29	40275	dungeon.are	39911	a flawed emerald	treasure	6	1224	autoloot	corpse of Xoth Hunger at the Edge
 1798552410	coin	Astarti	29	40275	dungeon.are	+2	loot	autoloot	corpse of Xoth Hunger at the Edge	1192086995
 1798552410	coin	Astarti	29	40275	dungeon.are	+54	loot	(violence)	corpse of Xoth Hunger at the Edge	1192087049
+1798552415	cmd	Astarti	29	40275	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798552415	cmd	Astarti	29	40275	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798552416	cmd	Astarti	29	40275	dungeon.are	standing	67	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 27 (25/26 cleared), 210 min left. // This run: +4.1 levels (cap 0), 8207 experience, 508 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798552416	item	Astarti	29	40275	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798552416	item	Astarti	29	40275	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798552416	item	Astarti	29	40275	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798552416	item	Astarti	29	40275	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=44 cond=100 inside=0	dungeon
+1798552416	cmd	Astarti	29	39800	dungeon.are	standing	67	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798552416	cmd	Astarti	29	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798552416	cmd	Astarti	29	39800	dungeon.are	standing	67	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798552421	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'champions leggings'	A) Champion's leggings -- Magic, item level 29 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798552422	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'champions breastplate hawk'	A) a Champion's breastplate of the Hawk -- Magic, item level 29 // B) a hauberk of Valhalla -- Magic, item level 17 (worn) //                        A            B	-	+
+1798552424	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'battleworn coif'	A) a Battleworn coif -- Junk, item level 28 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798552425	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'sound armband'	A) a Sound armband -- Common, item level 28 // B) Ravencuff, a bracer -- Rare, item level 19 (worn) //                        A            B	-	+
+1798552427	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'plain jerkin'	A) a Plain jerkin -- Common, item level 28 // B) a hauberk of Valhalla -- Magic, item level 17 (worn) //                        A            B	-	+
+1798552428	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'keen sabre wastes'	A) a Keen sabre of the Wastes -- Magic, item level 27 // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
+1798552430	cmd	Astarti	29	39800	dungeon.are	standing	68	0	-	compare	'moth-eaten dirk'	A) a Moth-eaten dirk -- Junk, item level 27 // B) a dagger of the Fox -- Magic, item level 20 (worn) //                        A            B	-	+
