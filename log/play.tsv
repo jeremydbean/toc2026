@@ -44228,3 +44228,32 @@
 1798543540	item	Astarti	10	40269	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798543540	cmd	Astarti	10	39800	dungeon.are	standing	75	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798543541	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798543545	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'frayed robe'	A) a Frayed robe -- Junk, item level 9 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798543547	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'moth-eaten legguards'	A) Moth-eaten legguards -- Junk, item level 9 // B) Superior leggings of Breas -- Magic, item level 10 (worn) //                        A            B	-	+
+1798543549	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'coif draga'	A) a coif of Draga -- Magic, item level 9 // B) Embercrown of Draga -- Epic, item level 6 (worn) (+1 hidden) //                        A            B	-	+
+1798543551	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'fine shield'	A) a Fine shield -- Common, item level 9 // B) a Sound shield -- Common, item level 8 (worn) //                        A            B	-	+
+1798543552	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'sturdy robe'	A) a Sturdy robe -- Common, item level 9 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798543554	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'sturdy cape'	A) a Sturdy cape -- Common, item level 9 // B) a cape -- Magic, item level 5 (worn) //                        A            B	-	+
+1798543556	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	compare	'sturdy hauberk'	A) a Sturdy hauberk -- Common, item level 9 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798543558	cmd	Astarti	10	39800	dungeon.are	standing	75	0	-	wear	upgrade	You stop using Superior leggings of Breas. // You wear the Starless greaves on your legs. // You stop using Embercrown of Draga.	-	+
+1798543558	item	Astarti	10	39800	dungeon.are	39825	Superior leggings of Breas	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39823	a Frayed robe	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39825	Moth-eaten legguards	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39832	a Sound cuff	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39829	a Fine shield	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39823	a Sturdy robe	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39830	a Sturdy cape	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	item	Astarti	10	39800	dungeon.are	39823	a Sturdy hauberk	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	got	Astarti	10	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	salvage	-
+1798543558	item	Astarti	10	39800	dungeon.are	39825	Fine greaves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798543558	coin	Astarti	10	39800	dungeon.are	+109220	other	salvage	-	1173362041
+1798543558	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed amethyst. // 9 pieces: 10g 92s 20c.	-	-
+1798543558	state	Astarti	10	39800	dungeon.are	lvl=10 hp=237/310 mana=329/466 mv=249/249 align=0 exp=20840 coin=1173362041 bank=0 qp=2395 prac=14 train=4 stash=1/50 remorts=1
+1798543558	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	score		| Name:      Astarti | Level:         10 | Class:      Thief | // | Played:   11 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Human | Castle:      None |	-	+
+1798543558	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	practice		axe                  7%  dagger              87%  flail                5%   // mace                10%  whip                20%  backstab            78%   // dirt kicking        75%  dodge               76%  trip                78%  	-	+
+1798543559	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	remove	'coif draga'	You stop using a coif of Draga.	-	-
+1798543559	item	Astarti	10	39800	dungeon.are	39921	a flawed amethyst	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798543559	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	socket	'flawed amethyst' 'coif draga'	Mirabel sets a flawed amethyst with a few quick turns of her pliers. // A coif of Draga has 1 socket: //   1) a flawed amethyst	-	-
+1798543560	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	wear	'coif draga'	You wear a coif of Draga on your head.	-	-
+1798543563	cmd	Astarti	10	39800	dungeon.are	standing	76	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798543563	area	Astarti	10	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	811	walkto
