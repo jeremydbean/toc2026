@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798577209
+LogO 1798577286
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 76654
+Plyd 76731
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 73 791 53
-MeleeRatio 1944 791
+SkillDamage 348 793 53
+MeleeRatio 1829 793
 Scro 22
 Room 39800
 Dungeon 239 1798576489 20816 814 459
@@ -78,11 +78,11 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  637 1014 2033 2056 551 551
-NewGold 99
-NewPlat 1768
-NewCopp 3857
-NewSilv 314
+HMV  619 1054 2036 2056 551 551
+NewGold 77
+NewPlat 1774
+NewCopp 243
+NewSilv 93
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2092
+AchKills 2094
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -166,13 +166,13 @@ AchCount dungeon-floors 71
 AchCount dungeon-bosses 37
 AchCount dungeon-epics 9
 AchCount dungeon-legendaries 4
-AchCount gems-combined 26
+AchCount gems-combined 27
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798577209
+LastOut  1798577286
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,9 +184,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2511
-Exp  127883
+Exp  128083
 Act  65788
-AfBy 2097280
+AfBy 2621568
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -221,11 +221,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -6
 Alig  0
-Hit   25
-Dam   37
-ACs -30 -30 -30 -30
+Hit   31
+Dam   44
+ACs -60 -60 -60 -60
 Attr 14 13 13 21 13 9
-AMod 5 10 11 14 11 0
+AMod 9 10 12 14 13 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Hero of the Third Order~
 Pnts 2540
@@ -275,11 +275,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  52   1   0   0          0          0
-AffD 'stone skin'  51   5 -62  17          0          0
-AffD 'haste'  21  55   4   2    2097152          0
-AffD 'sanctuary'   2  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'stone skin'  51   4 -62  17          0          0
+AffD 'haste'  21  54   4   2    2097152          0
+AffD 'sanctuary'   2  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -437,7 +436,7 @@ Name wrathmantle wastes cape epic~
 ShD  Wrathmantle of the Wastes~
 Desc Wrathmantle of the Wastes lies here.~
 ExtF 192
-Wear 12
+Wear -1
 Lev  22
 Cost 1347456
 Cond 99
@@ -543,14 +542,14 @@ Name duskmantle wastes mantle epic~
 ShD  Duskmantle of the Wastes~
 Desc Duskmantle of the Wastes lies here.~
 ExtF 192
-Wear -1
+Wear 12
 Lev  53
 Cost 85987836
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 25 -1 1 2 0 0
 Affect -1 53 -1 38 13 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 53 -1 5 19 0 0
 ExDe duskmantle wastes mantle epic provenance~ Duskmantle of the Wastes, item level 53.
 Quality: epic; made for a warrior.
@@ -565,7 +564,7 @@ Name girdle oaks root legendary~
 ShD  Girdle of the Oak's Root~
 Desc Girdle of the Oak's Root lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  53
 Cost 85987836
 Cond 100
@@ -751,7 +750,7 @@ Name deepdelvers harness set epic~
 ShD  the Deepdelver's harness~
 Desc The Deepdelver's harness lies here.~
 ExtF 192
-Wear 5
+Wear -1
 Lev  4
 Cost 24
 Cond 88
@@ -2385,16 +2384,6 @@ ExDe shroud ashen king cape legendary provenance~ Shroud of the Ashen King, item
 End
 
 #O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -3078,26 +3067,6 @@ ExDe gravemarch leggings rare provenance~ Gravemarch leggings, item level 52.
 End
 
 #O
-Vnum 39935
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39925
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39914
 Nest 0
 Wear -1
@@ -3120,16 +3089,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
 End
 
 #O
@@ -3344,28 +3303,6 @@ Repd 0
 End
 
 #O
-Vnum 39831
-Nest 0
-Name warding belt valhalla magic~
-ShD  a Warding belt of Valhalla~
-Desc A Warding belt of Valhalla lies here.~
-ExtF 64
-Wear 13
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-AffD 'socket' 25 -1 1 2 0 0
-Affect -1 52 -1 -11 17 0 0
-Affect -1 52 -1 2 19 0 0
-Affect -1 52 -1 2 18 0 0
-ExDe warding belt valhalla magic provenance~ a Warding belt of Valhalla, item level 52.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573454001.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3459,24 +3396,6 @@ Repd 0
 End
 
 #O
-Vnum 39828
-Nest 0
-Name frayed sleeves junk~
-ShD  Frayed sleeves~
-Desc Frayed sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576165000.
-~
-End
-
-#O
 Vnum 39915
 Nest 0
 Wear -1
@@ -3487,64 +3406,6 @@ Repd 0
 End
 
 #O
-Vnum 39823
-Nest 0
-Name warding hauberk sage magic~
-ShD  a Warding hauberk of the Sage~
-Desc A Warding hauberk of the Sage lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 2 3 0 0
-Affect -1 52 -1 -11 17 0 0
-ExDe warding hauberk sage magic provenance~ a Warding hauberk of the Sage, item level 52.
-Quality: magic; made for a mage.
-Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576366000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name frayed armband junk~
-ShD  a Frayed armband~
-Desc A Frayed armband lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe frayed armband junk provenance~ a Frayed armband, item level 52.
-Quality: junk; made for a cleric.
-Found by Astarti on floor 1 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576513000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted sandals junk~
-ShD  Rusted sandals~
-Desc Rusted sandals lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe rusted sandals junk provenance~ Rusted sandals, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576588000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3560,53 +3421,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39923
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 52.
-Quality: common; made for a monk.
-Found by Astarti on floor 2 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576697000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sturdy coif common~
-ShD  a Sturdy coif~
-Desc A Sturdy coif lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy coif common provenance~ a Sturdy coif, item level 52.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576901000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3619,24 +3433,6 @@ Cond 100
 Repd 0
 Val  52 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name cracked belt junk~
-ShD  a Cracked belt~
-Desc A Cracked belt lies here.~
-Wear -1
-Lev  52
-Cost 14060904
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe cracked belt junk provenance~ a Cracked belt, item level 52.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576958000.
-~
 End
 
 #O
@@ -3646,15 +3442,17 @@ Name ashhide breas robe epic~
 ShD  Ashhide of Breas~
 Desc Ashhide of Breas lies here.~
 ExtF 64
-Wear -1
+Wear 5
 Lev  52
 Cost 84365424
 Cond 100
 Repd 0
 Val  13 13 13 13 0
+AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
+AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
 AffD 'socket' 302 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 52 -1 5 19 0 0
 Affect -1 52 -1 2 5 0 0
 Affect -1 52 -1 2 1 0 0
@@ -3662,27 +3460,6 @@ Affect -1 52 -1 5 18 0 0
 ExDe ashhide breas robe epic provenance~ Ashhide of Breas, item level 52.
 Quality: epic; made for a thief.
 Made in the warden's hall, 2026-12-29; serial 1798576964000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name circlet oak magic~
-ShD  a circlet of the Oak~
-Desc A circlet of the Oak lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 52 -1 32 13 0 0
-ExDe circlet oak magic provenance~ a circlet of the Oak, item level 52.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of The Mycelial Deep (run 239), 2026-12-29; serial 1798576994000.
 ~
 End
 
@@ -3702,21 +3479,65 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39825
+Vnum 39924
 Nest 0
-Name frayed legguards junk~
-ShD  Frayed legguards~
-Desc Frayed legguards lie here.~
 Wear -1
-Lev  53
-Cost 14331306
+Lev  24
+Cost 1224960
 Cond 100
 Repd 0
-Val  10 10 10 10 0
-ExDe frayed legguards junk provenance~ Frayed legguards, item level 53.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of The Mycelial Deep (run 239), 2026-12-29; serial 1798577146000.
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name circlet hawk magic~
+ShD  a circlet of the Hawk~
+Desc A circlet of the Hawk lies here.~
+ExtF 64
+Wear -1
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 2 18 0 0
+Affect -1 53 -1 1 2 0 0
+ExDe circlet hawk magic provenance~ a circlet of the Hawk, item level 53.
+Quality: magic; made for a thief.
+Found by Astarti on floor 3 of The Mycelial Deep (run 239), 2026-12-29; serial 1798577280000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
