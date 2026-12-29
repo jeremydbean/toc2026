@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798538665
+LogO 1798538725
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 38110
+Plyd 38170
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -47,7 +47,7 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  681 846 1289 1454 215 412
+HMV  487 846 1292 1454 241 412
 NewGold 8663
 NewPlat 693
 NewCopp 5340
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798538665
+LastOut  1798538725
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  53   3 100  17         64          0
-AffD 'berserk'  52   3  10  19         64          0
-AffD 'berserk'  53   3  10  18         64          0
-AffD 'haste'  52  54   3   2    2097152          0
-AffD 'bless'  47  24  -6  24          0          0
-AffD 'bless'  48  24   6  18          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  53   2 100  17         64          0
+AffD 'berserk'  51   2  10  19         64          0
+AffD 'berserk'  53   2  10  18         64          0
+AffD 'haste'  51  53   3   2    2097152          0
+AffD 'bless'  47  23  -6  24          0          0
+AffD 'bless'  48  23   6  18          0          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
