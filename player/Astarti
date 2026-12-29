@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798513937
+LogO 1798514006
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 13382
+Plyd 13451
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 42 363 33
 MeleeRatio 1694 363
 Scro 22
-Room 39800
+Room 4467
 Dungeon 0 1798513012 0 0 459
 DRenown 412 412 0 20816 135 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -42,11 +42,11 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  282 470 831 935 161 292
-NewGold 27
-NewPlat 42
-NewCopp 1633
-NewSilv 0
+HMV  293 470 835 935 141 292
+NewGold 18
+NewPlat 46
+NewCopp 69
+NewSilv 99
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798513937
+LastOut  1798514006
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -124,7 +124,7 @@ SesQuest 0
 QuestPnts 4868
 Exp  75033
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -158,9 +158,9 @@ Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Alig  0
-Hit   11
-Dam   31
-ACs 114 114 114 114
+Hit   5
+Dam   25
+ACs 54 54 54 54
 Attr 22 13 12 12 16 9
 AMod 10 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -169,7 +169,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 460 935 292
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -204,13 +204,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  31   0  60  17         64          0
-AffD 'berserk'  32   0   6  19         64          0
-AffD 'berserk'  31   0   6  18         64          0
-AffD 'haste'  10  56   4   2    2097152          0
-AffD 'sanctuary'   3  56   0   0        128          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'haste'  10  55   4   2    2097152          0
+AffD 'sanctuary'   3  55   0   0        128          0
+AffD 'haste'   0  55   1   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -1824,63 +1821,6 @@ ExDe ravenguard greaves rare provenance~ Ravenguard greaves, item level 31.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 31.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798511973000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name sound band common~
-ShD  a Sound band~
-Desc A Sound band lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound band common provenance~ a Sound band, item level 32.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798511994000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name keen vambraces magic~
-ShD  Keen vambraces~
-Desc Keen vambraces lie here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 32 -1 2 18 0 0
-ExDe keen vambraces magic provenance~ Keen vambraces, item level 32.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798512006000.
-~
-End
-
-#O
 Vnum 29933
 Nest 0
 Wear -1
@@ -1926,44 +1866,6 @@ ExDe grimcinch girdle rare provenance~ Grimcinch, a girdle, item level 32.
 End
 
 #O
-Vnum 39824
-Nest 0
-Name battleworn coif junk~
-ShD  a Battleworn coif~
-Desc A Battleworn coif lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn coif junk provenance~ a Battleworn coif, item level 32.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798513604000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name vambraces draga magic~
-ShD  vambraces of Draga~
-Desc Vambraces of Draga lie here.~
-ExtF 64
-Wear -1
-Lev  32
-Cost 979584
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 32 -1 2 19 0 0
-ExDe vambraces draga magic provenance~ vambraces of Draga, item level 32.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798513679000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1976,24 +1878,6 @@ Cond 100
 Repd 0
 Val  32 33 -1 -1 1
 Spell 1 'cure critical'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted armband junk~
-ShD  a Rusted armband~
-Desc A Rusted armband lies here.~
-Wear -1
-Lev  33
-Cost 505098
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted armband junk provenance~ a Rusted armband, item level 33.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798513841000.
-~
 End
 
 #O

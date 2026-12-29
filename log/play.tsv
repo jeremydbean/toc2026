@@ -30378,3 +30378,19 @@
 1798513981	cmd	Astarti	33	4411	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 2 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
 1798513982	cmd	Astarti	33	4411	dresden_xmas.are	standing	60	0	-	practice		bash                79%  berserk             75%  dirt kicking        78%   // dodge               77%  shield block        76%   // You have 24 practice sessions left.	-	-
 1798513984	cmd	Astarti	33	4411	dresden_xmas.are	standing	60	0	-	walkto	dolonar	You set off for Dolonar the blacksmith (Citadel of War), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798513986	cmd	Astarti	33	4412	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 2 training sessions and 24 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798513988	cmd	Astarti	33	4412	dresden_xmas.are	standing	60	0	-	practice		disarm              75%  dodge               77%  enhanced damage     85%   // rescue              75%  parry               82%   // You have 24 practice sessions left.	-	-
+1798513990	cmd	Astarti	33	4412	dresden_xmas.are	standing	60	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798513993	cmd	Astarti	33	4421	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // hand to hand       4     	-	+
+1798513995	cmd	Astarti	33	4421	dresden_xmas.are	standing	60	0	-	practice		kick                78%  second attack       77%  fast healing        75%   // danger sense        75%   // You have 24 practice sessions left.	-	-
+1798513997	cmd	Astarti	33	4421	dresden_xmas.are	standing	60	0	-	walkto	vladamir	You set off for Vladamir the veteran (Citadel of War), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798513997	spotted	Astarti	33	4423	dresden_xmas.are	1626	herb	35	a sprig of angelica	4147	1	scatter	arrive
+1798513998	passed	Astarti	33	4424	dresden_xmas.are	1626	herb	35	a sprig of angelica	4148	1	1	scatter	4423	left
+1798514000	spotted	Astarti	33	4426	dresden_xmas.are	1393	component	72	a minotaur's ear	5364	2	scatter	arrive
+1798514000	passed	Astarti	33	4470	dresden_xmas.are	1393	component	72	a minotaur's ear	5364	0	2	scatter	4426	left
+1798514002	cmd	Astarti	33	4468	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // destruction        4     third attack       4     	-	+
+1798514003	cmd	Astarti	33	4468	dresden_xmas.are	standing	60	0	-	practice		door bash           75%  smite               75%   // You have 24 practice sessions left.	-	-
+1798514005	cmd	Astarti	33	4468	dresden_xmas.are	standing	60	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 20 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798514006	laid	-	0	0	-	2038	herb	43	a sprig of hyssop	9165	dylan.are	scatter
+1798514009	spotted	Astarti	33	4452	dresden_xmas.are	1322	herb	48	an alfalfa sprout	5743	2	scatter	arrive
+1798514010	passed	Astarti	33	4407	dresden_xmas.are	1322	herb	48	an alfalfa sprout	5744	1	2	scatter	4452	left
