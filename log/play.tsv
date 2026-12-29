@@ -53653,3 +53653,16 @@
 1798567228	cmd	Astarti	51	40013	dungeon.are	standing	91	0	-	west		A cramped burial cell //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.	-	+
 1798567230	cmd	Astarti	51	40013	dungeon.are	standing	91	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Death knight! // Your backstab >>> ANNIHILATES <<< the Death knight! // Your backstab === OBLITERATES === the Death knight!	-	-
 1798567235	cmd	Astarti	51	40013	dungeon.are	fighting	90	0	fight	trip		Your trip misses the Death knight.	-	-
+1798567239	cmd	Astarti	51	40013	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses the Death knight.	-	-
+1798567239	got	Astarti	51	40013	dungeon.are	39838	a scroll of plain sight	scroll	51	6895251	autoloot	corpse of the Death knight
+1798567239	coin	Astarti	51	40013	dungeon.are	+1	loot	autoloot	corpse of the Death knight	1267982059
+1798567239	coin	Astarti	51	40013	dungeon.are	+94	loot	(violence)	corpse of the Death knight	1267982153
+1798567245	cmd	Astarti	51	40013	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798567245	cmd	Astarti	51	40013	dungeon.are	standing	90	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 51 (8/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 892 experience, 0 quest points.	-	+
+1798567246	cmd	Astarti	51	40013	dungeon.are	standing	90	0	-	recite	sight 'thorncharm pendant'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 strength. // Thorncharm, a pendant	-	+
+1798567252	cmd	Astarti	51	40014	dungeon.are	standing	90	0	-	south		A dripping catacomb //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
+1798567252	cmd	Astarti	51	40014	dungeon.are	standing	90	0	-	south		Alas, you cannot go that way.	-	-
+1798567252	cmd	Astarti	51	40014	dungeon.are	standing	90	0	-	south		Alas, you cannot go that way.	-	-
+1798567253	cmd	Astarti	51	40014	dungeon.are	standing	90	0	-	kill	foe	Your stab scratches the Death knight. // The Death knight parries your attack. // Your stab misses the Death knight.	-	+
+1798567256	cmd	Astarti	51	40014	dungeon.are	fighting	90	0	fight	trip		You trip the Death knight and the Death knight goes down! // Your trip scratches the Death knight.	-	-
+1798567262	cmd	Astarti	51	40014	dungeon.are	fighting	87	0	fight	dirt		Your kicked dirt misses the Death knight.	-	-
