@@ -41208,3 +41208,12 @@
 1798537501	cmd	Astarti	53	40024	dungeon.are	standing	100	0	-	east		A hall of icicles //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Icicles as long as spears hang from the ceiling.	-	+
 1798537502	cmd	Astarti	53	40018	dungeon.are	standing	100	0	-	north		The shore of a frozen lake //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
 1798537503	cmd	Astarti	53	40018	dungeon.are	standing	100	0	-	kill	foe	A Giant parries your attack. // Your slash <<< ERADICATES >>> a Giant! // A Giant parries your attack.	-	-
+1798537506	cmd	Astarti	53	40018	dungeon.are	fighting	100	0	fight	kick		Your kick hits a Giant.	-	-
+1798537509	cmd	Astarti	53	40018	dungeon.are	fighting	100	0	fight	dirt		A Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Giant.	-	-
+1798537514	cmd	Astarti	53	40018	dungeon.are	fighting	97	0	fight	kick		Your kick wounds a Giant.	-	-
+1798537517	coin	Astarti	53	40018	dungeon.are	+1	loot	autoloot	corpse of a Giant	693653797
+1798537517	coin	Astarti	53	40018	dungeon.are	+100	loot	(violence)	corpse of a Giant	693653897
+1798537517	cmd	Astarti	53	40018	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1798537517	cmd	Astarti	53	40018	dungeon.are	standing	97	0	-	dungeon		The Frozen Deep, floor 1 of 4 at level 53 (4/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 440 experience, 0 quest points.	-	+
+1798537518	cmd	Astarti	53	40025	dungeon.are	standing	97	0	-	east		A chamber of frozen pillars //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1798537520	cmd	Astarti	53	40018	dungeon.are	standing	97	0	-	west		The shore of a frozen lake //   Blue light seeps through the ice from somewhere far above.  Frozen // footprints, far too large, lead off into the dark.	-	+
