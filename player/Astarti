@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514573
+LogO 1798514623
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 34
 Tru  70
-Plyd 14018
+Plyd 14068
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 41 385 34
-MeleeRatio 1772 385
+SkillDamage 41 386 34
+MeleeRatio 1708 386
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  376 482 715 961 64 298
+HMV  282 482 717 961 80 298
 NewGold 96
 NewPlat 46
-NewCopp 965
+NewCopp 1034
 NewSilv 63
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 471
+AchKills 472
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514573
+LastOut  1798514623
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,7 +122,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5035
-Exp  77555
+Exp  77699
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -162,14 +162,14 @@ Hit   16
 Dam   32
 ACs 114 114 114 114
 Attr 22 13 12 12 18 9
-AMod 8 10 10 7 11 2
+AMod 8 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Hurricanes~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 473 961 298
-Cond 0 0 0
+Cond 0 47 47
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -204,16 +204,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  34   2  60  17         64          0
-AffD 'berserk'  34   2   6  19         64          0
-AffD 'berserk'  34   2   6  18         64          0
-AffD 'bless'  32   7   3  19          0          0
-AffD 'bless'  33   7   5  18          0          0
-AffD 'luck'  32   0   2  26          0          0
-AffD 'haste'   7  57   4   2    2097152          0
-AffD 'sanctuary'   1  57   0   0        128          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'berserk'  34   1  60  17         64          0
+AffD 'berserk'  34   1   6  19         64          0
+AffD 'berserk'  34   1   6  18         64          0
+AffD 'bless'  32   6   3  19          0          0
+AffD 'bless'  33   6   5  18          0          0
+AffD 'haste'   7  56   4   2    2097152          0
+AffD 'sanctuary'   1  56   0   0        128          0
+AffD 'haste'   0  56   1   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -268,6 +267,7 @@ Wear -1
 Cost 48
 Cond 100
 Repd 1
+Val  20 6 0 0 0
 End
 
 #O
@@ -632,16 +632,6 @@ ExDe ashward buckler rare provenance~ Ashward, a buckler, item level 11.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798503126000.
 ~
-End
-
-#O
-Vnum 39808
-Nest 0
-Wear -1
-Lev  1
-Cost 0
-Cond 100
-Repd 0
 End
 
 #O
