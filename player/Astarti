@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798578367
+LogO 1798578445
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 77812
+Plyd 77890
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 155 814 53
-MeleeRatio 1839 814
+SkillDamage 146 816 53
+MeleeRatio 1713 816
 Scro 22
 Room 39800
 Dungeon 240 1798579539 20816 873 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  383 1054 2056 2056 512 551
+HMV  926 1054 2056 2056 551 551
 NewGold 40
 NewPlat 1829
-NewCopp 44
+NewCopp 254
 NewSilv 95
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2116
+AchKills 2118
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798578367
+LastOut  1798578445
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2570
-Exp  131781
+Exp  132011
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -274,9 +274,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  18  59   4   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  17  58   4   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -3570,6 +3570,43 @@ Affect -1 53 -1 2 2 0 0
 ExDe ravenwall shield rare provenance~ Ravenwall, a shield, item level 53.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of The Mycelial Deep (run 239), 2026-12-29; serial 1798578184000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name fine cape common~
+ShD  a Fine cape~
+Desc A Fine cape lies here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine cape common provenance~ a Fine cape, item level 53.
+Quality: common; made for a thief.
+Found by Astarti on floor 1 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798578376000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name rusted gauntlets junk~
+ShD  Rusted gauntlets~
+Desc Rusted gauntlets lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+ExDe rusted gauntlets junk provenance~ Rusted gauntlets, item level 53.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of Tidecaller's Grotto (run 240), 2026-12-29; serial 1798578442000.
 ~
 End
 
