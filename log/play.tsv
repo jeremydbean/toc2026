@@ -47158,3 +47158,35 @@
 1798550236	cmd	Astarti	24	40105	dungeon.are	standing	80	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 23 (16/22 cleared), 225 min left. // Below waits Ulgo King under the Stone: Vampiric. // This run: +3.1 levels (cap 0), 6292 experience, 308 quest points.	-	+
 1798550236	cmd	Astarti	24	40106	dungeon.are	standing	80	0	-	north		A sloping shaft of loose scree //   Old bones lie in a heap, cracked open for the marrow.  A cold wind // breathes out of a crack too narrow to follow.	-	+
 1798550238	cmd	Astarti	24	40106	dungeon.are	standing	80	0	-	kill	foe	Your stab misses the troll. // Your stab grazes the troll. // Your stab decimates the troll!	-	+
+1798550240	skill	Astarti	24	40106	dungeon.are	trip	83	86	mistake	trip
+1798550240	cmd	Astarti	24	40106	dungeon.are	fighting	80	0	fight	trip		Your trip misses the troll. // You learn from your mistakes, and your trip skill improves.	-	-
+1798550242	coin	Astarti	24	40106	dungeon.are	+1	loot	autoloot	corpse of the troll	1182378506
+1798550242	coin	Astarti	24	40106	dungeon.are	+40	loot	(violence)	corpse of the troll	1182378546
+1798550244	cmd	Astarti	24	40106	dungeon.are	standing	80	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 23 (17/22 cleared), 225 min left. // Below waits Ulgo King under the Stone: Vampiric. // This run: +3.2 levels (cap 0), 6392 experience, 308 quest points.	-	+
+1798550245	cmd	Astarti	24	40107	dungeon.are	standing	80	0	-	north		A cramped side passage //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1798550246	coin	Astarti	24	40107	dungeon.are	+1	loot	autoloot	corpse of the giant snake	1182378547
+1798550246	coin	Astarti	24	40107	dungeon.are	+42	loot	backstab	corpse of the giant snake	1182378589
+1798550246	cmd	Astarti	24	40107	dungeon.are	standing	80	2	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the giant snake! // Your backstab *** DEVASTATES *** the giant snake! // Your backstab MASSACRES the giant snake!	-	+
+1798550248	cmd	Astarti	24	40108	dungeon.are	standing	80	0	-	north		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1798550249	cmd	Astarti	24	40108	dungeon.are	standing	80	0	-	backstab	foe	Your backstab misses the deadly asp.	-	-
+1798550255	cmd	Astarti	24	40108	dungeon.are	fighting	79	0	fight	trip		You trip the deadly asp and the deadly asp goes down! // Your trip scratches the deadly asp.	-	-
+1798550261	cmd	Astarti	24	40108	dungeon.are	fighting	79	0	fight	dirt		Your kicked dirt misses the deadly asp.	-	-
+1798550263	coin	Astarti	24	40108	dungeon.are	+1	loot	autoloot	corpse of the deadly asp	1182378590
+1798550263	coin	Astarti	24	40108	dungeon.are	+38	loot	(violence)	corpse of the deadly asp	1182378628
+1798550267	cmd	Astarti	24	40108	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798550267	cmd	Astarti	24	40108	dungeon.are	standing	79	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 23 (19/22 cleared), 224 min left. // Below waits Ulgo King under the Stone: Vampiric. // This run: +3.3 levels (cap 0), 6592 experience, 308 quest points.	-	+
+1798550267	cmd	Astarti	24	40109	dungeon.are	standing	79	0	-	north		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1798550269	cmd	Astarti	24	40109	dungeon.are	standing	79	0	-	kill	foe	Your stab injures the giant snake. // Your stab MANGLES the giant snake! // Your stab devastates the giant snake!	-	-
+1798550271	cmd	Astarti	24	40109	dungeon.are	fighting	77	0	fight	trip		Your trip misses the giant snake.	-	-
+1798550272	got	Astarti	24	40109	dungeon.are	39837	a mana draught	potion	24	122496	autoloot	corpse of the giant snake
+1798550272	coin	Astarti	24	40109	dungeon.are	+1	loot	autoloot	corpse of the giant snake	1182378629
+1798550272	coin	Astarti	24	40109	dungeon.are	+38	loot	(violence)	corpse of the giant snake	1182378667
+1798550275	cmd	Astarti	24	40109	dungeon.are	standing	76	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 23 (20/22 cleared), 224 min left. // Below waits Ulgo King under the Stone: Vampiric. // This run: +3.3 levels (cap 0), 6692 experience, 308 quest points.	-	+
+1798550276	cmd	Astarti	24	40110	dungeon.are	standing	76	0	-	west		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1798550277	cmd	Astarti	24	40110	dungeon.are	standing	76	0	-	backstab	foe	Your backstab devastates a goblin! // Your backstab ^^^ DESTROYS ^^^ a goblin! // Your backstab ^^^ DESTROYS ^^^ a goblin!	-	-
+1798550278	got	Astarti	24	40110	dungeon.are	39828	Rusted armguards	armor	24	244992	autoloot	corpse of a goblin
+1798550278	coin	Astarti	24	40110	dungeon.are	+1	loot	autoloot	corpse of a goblin	1182378668
+1798550278	coin	Astarti	24	40110	dungeon.are	+46	loot	(violence)	corpse of a goblin	1182378714
+1798550283	cmd	Astarti	24	40110	dungeon.are	standing	75	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 23 (21/22 cleared), 224 min left. // Below waits Ulgo King under the Stone: Vampiric. // This run: +3.4 levels (cap 0), 6792 experience, 308 quest points.	-	+
+1798550283	cmd	Astarti	24	40111	dungeon.are	standing	75	0	-	west		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798550285	cmd	Astarti	24	40112	dungeon.are	standing	75	0	-	west		A wide cavern //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.  At its far end a tunnel opens on	-	+
