@@ -56788,3 +56788,78 @@
 1798577211	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'sturdy coif'	A) a Sturdy coif -- Common, item level 52 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
 1798577213	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 52 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
 1798577214	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'frayed armband'	A) a Frayed armband -- Junk, item level 52 // B) Wrathcuff, an armband -- Rare, item level 25 (worn) (+1 hidden) //                        A            B	-	+
+1798577216	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'warding hauberk sage'	A) a Warding hauberk of the Sage -- Magic, item level 52 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798577217	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'frayed sleeves'	A) Frayed sleeves -- Junk, item level 52 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798577219	cmd	Astarti	53	39800	dungeon.are	standing	62	3	-	wear	upgrade	You stop using the Deepdelver's harness. // You wear Ashhide of Breas on your body. // You stop using a Warding belt of Valhalla.	-	+
+1798577220	item	Astarti	53	39800	dungeon.are	39825	Frayed legguards	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39824	a circlet of the Oak	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39831	a Cracked belt	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39824	a Sturdy coif	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39826	Rusted sandals	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39832	a Frayed armband	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39823	a Warding hauberk of the Sage	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	item	Astarti	53	39800	dungeon.are	39828	Frayed sleeves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	got	Astarti	53	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	salvage	-
+1798577220	item	Astarti	53	39800	dungeon.are	39831	a Warding belt of Valhalla	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798577220	coin	Astarti	53	39800	dungeon.are	+8954010	other	salvage	-	1777979267
+1798577220	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect emerald. // 10 pieces: 8p 95g 40s 10c.	-	-
+1798577220	coin	Astarti	53	39800	dungeon.are	-2449920	spent	combine	-	1775529347
+1798577220	item	Astarti	53	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798577220	item	Astarti	53	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798577220	item	Astarti	53	39800	dungeon.are	39923	a clear amethyst	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798577220	got	Astarti	53	39800	dungeon.are	39924	a flawless amethyst	treasure	24	1224960	combine	-
+1798577220	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	combine	all amethyst	You pay Mirabel 2p 44g 99s 20c, and she works down the tray: //   3 clear amethysts into a flawless amethyst	-	-
+1798577221	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	compare	'wrathmantle wastes'	A) Wrathmantle of the Wastes -- Epic, item level 22 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798577223	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	remove	'ashhide breas'	You stop using Ashhide of Breas.	-	-
+1798577223	item	Astarti	53	39800	dungeon.are	39925	a perfect amethyst	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798577223	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	socket	'perfect amethyst' 'ashhide breas'	Mirabel sets a perfect amethyst with a few quick turns of her pliers. // Ashhide of Breas has 2 sockets: //   1) a perfect amethyst	-	+
+1798577223	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	wear	'ashhide breas'	You wear Ashhide of Breas on your body.	-	-
+1798577225	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	remove	'ashhide breas'	You stop using Ashhide of Breas.	-	-
+1798577225	item	Astarti	53	39800	dungeon.are	39935	a perfect topaz	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798577225	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	socket	'perfect topaz' 'ashhide breas'	Mirabel sets a perfect topaz with a few quick turns of her pliers. // Ashhide of Breas has 2 sockets: //   1) a perfect topaz	-	+
+1798577226	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	wear	'ashhide breas'	You wear Ashhide of Breas on your body.	-	-
+1798577227	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	remove	'duskmantle wastes'	You stop using Duskmantle of the Wastes.	-	-
+1798577228	item	Astarti	53	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798577228	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	socket	'perfect emerald' 'duskmantle wastes'	Mirabel sets a perfect emerald with a few quick turns of her pliers. // Duskmantle of the Wastes has 1 socket: //   1) a perfect emerald	-	-
+1798577228	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	wear	'duskmantle wastes'	You wear Duskmantle of the Wastes about your body.	-	-
+1798577231	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798577231	area	Astarti	53	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1169	walkto
+1798577236	coin	Astarti	53	4208	dresden_xmas.are	-750000	spent	heal	-	1774779347
+1798577236	cmd	Astarti	53	4208	dresden_xmas.are	standing	60	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798577241	cmd	Astarti	53	4207	dresden_xmas.are	standing	60	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798577242	cmd	Astarti	53	4202	dresden_xmas.are	standing	60	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798577243	cmd	Astarti	53	4201	dresden_xmas.are	standing	60	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798577245	cmd	Astarti	53	2427	dresden_xmas.are	standing	60	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798577246	cmd	Astarti	53	2404	dresden_xmas.are	standing	60	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798577247	cmd	Astarti	53	2401	dresden_xmas.are	standing	60	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798577249	cmd	Astarti	53	4649	dresden_xmas.are	standing	60	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798577250	area	Astarti	53	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798577250	cmd	Astarti	53	39800	dungeon.are	standing	60	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798577251	cmd	Astarti	53	40078	dungeon.are	standing	60	0	-	dungeon	return	You step back through your portal. // A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.	-	+
+1798577254	cmd	Astarti	53	40078	dungeon.are	standing	60	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798577256	cmd	Astarti	53	40078	dungeon.are	fighting	60	0	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll.	-	-
+1798577262	cmd	Astarti	53	40078	dungeon.are	fighting	60	0	fight	dirt		The nasty, old troll is blinded by the dirt in its eyes! // Your kicked dirt scratches The nasty, old troll.	-	-
+1798577267	cmd	Astarti	53	40078	dungeon.are	fighting	60	0	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll.	-	-
+1798577268	got	Astarti	53	40078	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The nasty, old troll
+1798577268	coin	Astarti	53	40078	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1774779348
+1798577268	coin	Astarti	53	40078	dungeon.are	+98	loot	(violence)	corpse of The nasty, old troll	1774779446
+1798577274	cmd	Astarti	53	40078	dungeon.are	standing	58	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (14/21 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5543 experience, 38 quest points.	-	+
+1798577274	got	Astarti	53	40078	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798577274	cmd	Astarti	53	40078	dungeon.are	standing	58	0	-	get	key	You get a tarnished vault key.	-	-
+1798577274	got	Astarti	53	40078	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798577274	got	Astarti	53	40078	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798577274	cmd	Astarti	53	40078	dungeon.are	standing	58	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key.	-	-
+1798577274	cmd	Astarti	53	40079	dungeon.are	standing	58	0	-	west		A sunken mushroom grove //   A slow drip feeds a pool skinned over with a scum of yellow slime.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798577275	cmd	Astarti	53	40080	dungeon.are	standing	58	0	-	west		A hall of shelf fungus //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1798577276	cmd	Astarti	53	40080	dungeon.are	standing	58	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Dwarven Miner! // Your backstab === OBLITERATES === A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner!	-	-
+1798577280	got	Astarti	53	40080	dungeon.are	39824	a circlet of the Hawk	armor	53	28662612	autoloot	corpse of A Dwarven Miner
+1798577280	got	Astarti	53	40080	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Dwarven Miner
+1798577280	coin	Astarti	53	40080	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1774779447
+1798577280	coin	Astarti	53	40080	dungeon.are	+96	loot	(violence)	corpse of A Dwarven Miner	1774779543
+1798577282	cmd	Astarti	53	40080	dungeon.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1798577282	cmd	Astarti	53	40080	dungeon.are	standing	58	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (15/21 cleared), 207 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 5643 experience, 38 quest points.	-	+
+1798577282	cmd	Astarti	53	40081	dungeon.are	standing	58	0	-	north		A chamber of puffball heaps //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.	-	+
+1798577282	cmd	Astarti	53	40082	dungeon.are	standing	58	0	-	north		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798577283	cmd	Astarti	53	40083	dungeon.are	standing	58	0	-	north		A sunken mushroom grove //   The air is warm and wet, thick with a sweet, rotten smell.  A bone pokes // out of a mound of fungus, half eaten away by the growth.  A faint draught	-	+
+1798577285	cmd	Astarti	53	40083	dungeon.are	standing	58	0	-	kill	foe	Your stab *** DEVASTATES *** A Dwarven Miner! // A Dwarven Miner parries your attack. // Your stab wounds A Dwarven Miner.	-	-
