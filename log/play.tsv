@@ -54042,3 +54042,12 @@
 1798568413	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	shove	foe west	You can't shove someone who is fighting.	-	-
 1798568413	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Skeletal Warrior! // Your backstab misses A Skeletal Warrior. // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior!	-	-
 1798568419	cmd	Astarti	51	40045	dungeon.are	fighting	84	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798568424	cmd	Astarti	51	40045	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses A Skeletal Warrior.	-	-
+1798568430	cmd	Astarti	51	40045	dungeon.are	fighting	81	0	fight	dungeon		Charnel Deep, floor 2 of 4 at level 51 (12/24 cleared), 217 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798568430	refused	Astarti	51	40045	dungeon.are	fighting	81	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798568431	cmd	Astarti	51	40045	dungeon.are	fighting	81	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798568436	got	Astarti	51	40045	dungeon.are	39837	a draught of second wind	potion	51	6895251	autoloot	corpse of A Skeletal Warrior
+1798568436	coin	Astarti	51	40045	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1267984651
+1798568436	coin	Astarti	51	40045	dungeon.are	+94	loot	(violence)	corpse of A Skeletal Warrior	1267984745
+1798568436	cmd	Astarti	51	40045	dungeon.are	standing	76	0	-	trip		But you aren't fighting anyone!	-	-
+1798568437	cmd	Astarti	51	40045	dungeon.are	standing	76	0	-	dirt		But you aren't in combat!	-	-
