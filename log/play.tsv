@@ -30369,3 +30369,20 @@
 1798586605	cmd	Astarti	54	40098	dungeon.are	standing	88	0	-	north		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1798586606	cmd	Astarti	54	40098	dungeon.are	standing	89	0	-	kill	foe	Your punch scratches Corvath the Whisperer. // Your punch scratches Corvath the Whisperer. // Your punch misses Corvath the Whisperer.	-	-
 1798586609	cmd	Astarti	54	40098	dungeon.are	fighting	81	0	fight	trip		You trip Corvath the Whisperer and Corvath the Whisperer goes down! // Your trip scratches Corvath the Whisperer.	-	-
+1798586615	refused	Astarti	54	40098	dungeon.are	fighting	63	1	fight	(unknown)		Huh?	refusal:unknown-command	-
+1798586615	cmd	Astarti	54	40098	dungeon.are	fighting	63	0	fight	trip		You trip Corvath the Whisperer and Corvath the Whisperer goes down! // Your trip scratches Corvath the Whisperer.	-	-
+1798586621	cmd	Astarti	54	40098	dungeon.are	fighting	33	0	fight	slay	cov	They aren't here.	-	-
+1798586621	cmd	Astarti	54	40098	dungeon.are	fighting	33	0	fight	dirt		Your kicked dirt misses Corvath the Whisperer.	-	-
+1798586627	cmd	Astarti	54	40098	dungeon.are	fighting	12	1	fight	slay	cor	BRUTALITY!  A relentless flurry of blows reduces Corvath the Whisperer to a pile of gibs at your feet. // Found for you: a stiletto of the Bear. // Upgrade: +7964% damage per round over an empty slot.	-	+
+1798586627	cmd	Astarti	54	40098	dungeon.are	standing	12	0	-	flee		You aren't fighting anyone.	-	-
+1798586627	cmd	Astarti	54	40098	dungeon.are	standing	12	0	-	flee		You aren't fighting anyone.	-	-
+1798586627	cmd	Astarti	54	40098	dungeon.are	standing	12	0	-	flee		You aren't fighting anyone.	-	-
+1798586627	death	Astarti	54	40098	dungeon.are	mob 39810 a Giant	killer_lvl=52 last=56 crush hp_before=4 from=39810 age=0s big=120 crush from=39810 age=0s max_hp=985 foes=2 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=382 burst_secs=6 cause=(violence)
+1798586627	area	Astarti	54	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	38	death
+1798586628	cmd	Astarti	54	4216	dresden_xmas.are	resting	0	0	-	restore	self	Astarti restored.	-	-
+1798586628	cmd	Astarti	54	4216	dresden_xmas.are	resting	100	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798586628	cmd	Astarti	54	4216	dresden_xmas.are	standing	100	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (6/18 cleared), 222 min left. // Below waits Yrsa Heart of the Glacier: Stoneskin. // This run: +0.2 levels (cap 0), 4586 experience, 32 quest points.	-	+
+1798586628	cmd	Astarti	54	4216	dresden_xmas.are	standing	100	0	-	wear	'stiletto bear'	You do not have that item.	-	-
+1798586631	cmd	Astarti	54	4216	dresden_xmas.are	standing	100	0	-	stand		You are already standing.	-	-
+1798586631	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
+1798586631	cmd	Astarti	54	40090	dungeon.are	standing	100	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
