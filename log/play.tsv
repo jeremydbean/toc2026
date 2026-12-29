@@ -36885,3 +36885,17 @@
 1798527642	cmd	Astarti	51	40037	dungeon.are	standing	49	0	-	north		Alas, you cannot go that way.	-	-
 1798527643	cmd	Astarti	51	40036	dungeon.are	standing	49	0	-	west		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  Pale fungus // glows faintly in the seams of the rock.	-	+
 1798527644	cmd	Astarti	51	40035	dungeon.are	standing	49	0	-	west		A low winding tunnel //   Stalactites hang from the ceiling like teeth, dripping slowly.  The walls // are scored with claw marks, some of them fresh.	-	+
+1798527646	cmd	Astarti	51	40034	dungeon.are	standing	49	0	-	west		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The ceiling drops // so low here that you must stoop.	-	+
+1798527647	cmd	Astarti	51	40033	dungeon.are	standing	49	0	-	west		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798527649	cmd	Astarti	51	40032	dungeon.are	standing	51	0	-	west		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  The floor is // slick with mud and the droppings of bats.	-	+
+1798527650	cmd	Astarti	51	40032	dungeon.are	standing	51	0	-	kill	foe	Your slash === OBLITERATES === An iron golem! // An iron golem parries your attack. // Your slash grazes An iron golem.	-	+
+1798527653	skill	Astarti	51	40032	dungeon.are	dirt kicking	90	91	success	dirt
+1798527653	cmd	Astarti	51	40032	dungeon.are	fighting	51	0	fight	dirt		An iron golem is blinded by the dirt in its eyes! // Your kicked dirt scratches An iron golem. // You have become better at dirt kicking!	-	-
+1798527659	cmd	Astarti	51	40032	dungeon.are	fighting	51	0	fight	kick		Your kick MUTILATES An iron golem!	-	-
+1798527662	got	Astarti	51	40032	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of An iron golem
+1798527662	coin	Astarti	51	40032	dungeon.are	+1	loot	autoloot	corpse of An iron golem	187071913
+1798527662	coin	Astarti	51	40032	dungeon.are	+94	loot	kick	corpse of An iron golem	187072007
+1798527662	cmd	Astarti	51	40032	dungeon.are	fighting	51	1	fight	kick		Your kick wounds An iron golem. // An iron golem is DEAD!! // You receive 100 experience points.	-	+
+1798527665	cmd	Astarti	51	40032	dungeon.are	standing	51	0	-	dungeon		Gloomwater Caverns, floor 2 of 4 at level 51 (12/22 cleared), 225 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 3586 experience, 16 quest points.	-	+
+1798527665	cmd	Astarti	51	40031	dungeon.are	standing	51	0	-	west		A chamber of fallen rock //   Old bones lie in a heap, cracked open for the marrow.  The ceiling drops // so low here that you must stoop.	-	+
+1798527665	cmd	Astarti	51	40051	dungeon.are	standing	51	0	-	north		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The ceiling // drops so low here that you must stoop.	-	+
