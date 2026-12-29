@@ -53576,3 +53576,33 @@
 1798567064	item	Astarti	51	40002	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798567065	cmd	Astarti	51	40002	dungeon.are	fighting	90	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
 1798567065	skill	Astarti	51	40002	dungeon.are	parry	87	88	success	(violence)
+1798567070	cmd	Astarti	51	40002	dungeon.are	fighting	90	0	fight	dirt		An Ash Wraith is blinded by the dirt in its eyes! // Your kicked dirt scratches An Ash Wraith.	-	-
+1798567074	got	Astarti	51	40002	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of An Ash Wraith
+1798567074	coin	Astarti	51	40002	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	1267962659
+1798567074	coin	Astarti	51	40002	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	1267962761
+1798567076	cmd	Astarti	51	40002	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798567076	cmd	Astarti	51	40002	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798567077	cmd	Astarti	51	40002	dungeon.are	standing	90	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 51 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 246 experience, 0 quest points.	-	+
+1798567077	cmd	Astarti	51	40007	dungeon.are	standing	90	0	-	east		A Healing Room //   Candle stubs line a ledge, every one burned to the stone.  The floor // slopes gently downward, worn smooth by a thousand funerals.  This is a	-	+
+1798567077	cmd	Astarti	51	40006	dungeon.are	standing	90	0	-	east		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1798567078	cmd	Astarti	51	40006	dungeon.are	standing	90	1	-	shove	foe west	You shove A Skeletal Warrior out of the room!	-	-
+1798567083	cmd	Astarti	51	40006	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses The Demi-Lich.	-	-
+1798567089	cmd	Astarti	51	40006	dungeon.are	fighting	89	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
+1798567094	cmd	Astarti	51	40006	dungeon.are	fighting	84	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798567100	cmd	Astarti	51	40006	dungeon.are	fighting	81	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
+1798567101	got	Astarti	51	40006	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of The Demi-Lich
+1798567101	coin	Astarti	51	40006	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	1267962762
+1798567101	coin	Astarti	51	40006	dungeon.are	+96	loot	(violence)	corpse of The Demi-Lich	1267962858
+1798567106	cmd	Astarti	51	40006	dungeon.are	standing	78	0	-	trip		But you aren't fighting anyone!	-	-
+1798567106	cmd	Astarti	51	40006	dungeon.are	standing	78	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 51 (3/21 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 346 experience, 0 quest points.	-	+
+1798567106	cmd	Astarti	51	40009	dungeon.are	standing	78	0	-	north		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair. // Something has gnawed the edges of the burial shelves.	-	+
+1798567107	cmd	Astarti	51	40009	dungeon.are	standing	78	0	-	north		A Skeletal Warrior lunges into your path before you can get away! // You dodge A Skeletal Warrior's attack.	-	-
+1798567108	cmd	Astarti	51	40009	dungeon.are	fighting	78	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798567113	cmd	Astarti	51	40009	dungeon.are	fighting	76	0	fight	dirt		Your kicked dirt misses A Skeletal Warrior.	-	-
+1798567119	cmd	Astarti	51	40009	dungeon.are	fighting	76	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798567125	cmd	Astarti	51	40009	dungeon.are	fighting	76	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798567131	cmd	Astarti	51	40009	dungeon.are	fighting	76	0	fight	dirt		Your kicked dirt misses A Skeletal Warrior.	-	-
+1798567131	got	Astarti	51	40009	dungeon.are	39820	a Plain knife	weapon	51	13790502	autoloot	corpse of A Skeletal Warrior
+1798567131	coin	Astarti	51	40009	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1267962859
+1798567131	coin	Astarti	51	40009	dungeon.are	+100	loot	(violence)	corpse of A Skeletal Warrior	1267962959
+1798567136	cmd	Astarti	51	40009	dungeon.are	fighting	76	0	fight	trip		Your trip misses A Skeletal Warrior.	-	-
