@@ -52907,3 +52907,11 @@
 1798565416	cmd	Astarti	47	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 6979/5000 quest points (100%). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
 1798565418	cmd	Astarti	47	40160	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Warding shield of the Bear. // About the same as a Sound shield. // Hollis Vane unlocks the grille.  "Halls of the Long Winter," he says.	-	+
 1798565421	cmd	Astarti	47	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798565423	cmd	Astarti	47	40161	dungeon.are	standing	100	0	-	east		A cracked ice corridor //   The walls are sheathed in clear ice; dark shapes are frozen inside it. // Frost feathers every surface in delicate white ferns.  The ice underfoot	-	+
+1798565424	cmd	Astarti	47	40161	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses the Great White Dragon.	-	-
+1798565430	cmd	Astarti	47	40161	dungeon.are	fighting	98	0	fight	trip		You trip the Great White Dragon and the Great White Dragon goes down! // Your trip scratches the Great White Dragon.	-	-
+1798565435	cmd	Astarti	47	40161	dungeon.are	fighting	96	0	fight	dirt		The Great White Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great White Dragon.	-	-
+1798565437	got	Astarti	47	40161	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the Great White Dragon
+1798565437	got	Astarti	47	40161	dungeon.are	39833	a Cracked signet	armor	47	719382	autoloot	corpse of the Great White Dragon
+1798565437	coin	Astarti	47	40161	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	1256958123
+1798565437	coin	Astarti	47	40161	dungeon.are	+94	loot	(violence)	corpse of the Great White Dragon	1256958217
