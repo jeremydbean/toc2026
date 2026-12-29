@@ -53504,3 +53504,15 @@
 1798503699	cmd	Astarti	11	40180	dungeon.are	standing	69	0	-	north		A bend of rotting timbers //   Something has been dragged through here, leaving a trail of crushed caps. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
 1798503700	cmd	Astarti	11	40180	dungeon.are	standing	69	0	-	north		Alas, you cannot go that way.	-	-
 1798503701	cmd	Astarti	11	40180	dungeon.are	standing	69	0	-	kill	foe	Your slash misses the mushroom man. // Your slash hits the mushroom man. // Your slash grazes the mushroom man.	-	-
+1798503703	cmd	Astarti	11	40180	dungeon.are	fighting	69	0	fight	bash		You SLAM into the mushroom man, and send it flying! // Your bash scratches the mushroom man.	-	-
+1798503706	got	Astarti	11	40180	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of the mushroom man
+1798503706	coin	Astarti	11	40180	dungeon.are	+56100	loot	autoloot	corpse of the mushroom man	2701281
+1798503706	coin	Astarti	11	40180	dungeon.are	+2	loot	autoloot	corpse of the mushroom man	2701283
+1798503706	coin	Astarti	11	40180	dungeon.are	+14	loot	(violence)	corpse of the mushroom man	2701297
+1798503709	cmd	Astarti	11	40180	dungeon.are	standing	69	0	-	dungeon		The Mycelial Deep, floor 1 of 4 at level 11 (17/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1814 experience, 0 quest points.	-	+
+1798503710	cmd	Astarti	11	40181	dungeon.are	standing	69	0	-	east		A cave of glowing caps //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798503710	cmd	Astarti	11	40181	dungeon.are	standing	69	0	-	east		Alas, you cannot go that way.	-	-
+1798503711	cmd	Astarti	11	40182	dungeon.are	standing	69	0	-	south		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst. // The air is warm and wet, thick with a sweet, rotten smell.  A shaft	-	+
+1798503712	cmd	Astarti	11	40182	dungeon.are	standing	69	0	-	kill	foe	Your slash hits Bastok the Iron Warden. // Your slash scratches Bastok the Iron Warden. // Your slash grazes Bastok the Iron Warden.	-	-
+1798503715	cmd	Astarti	11	40182	dungeon.are	fighting	69	0	fight	bash		Your bash misses Bastok the Iron Warden. // You fall flat on your face!	-	-
+1798503724	cmd	Astarti	11	40182	dungeon.are	fighting	69	0	fight	bash		Your bash misses Bastok the Iron Warden. // You fall flat on your face!	-	-
