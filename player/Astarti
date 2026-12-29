@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798506559
+LogO 1798506574
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 17
 Tru  70
-Plyd 6004
+Plyd 6019
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -40,7 +40,7 @@ DRenown 346 346 0 20816 69 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 2
 DMastery void 1
 DMastery fungal 1
-HMV  84 266 417 522 99 196
+HMV  128 266 439 522 118 196
 NewGold 60
 NewPlat 9
 NewCopp 2
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798506559
+LastOut  1798506574
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -137,7 +137,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -154,7 +154,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 240 515 196
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 74 'axe'
@@ -186,8 +186,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'   9  54   1   2    2097152          0
-AffD 'sanctuary'   8  54   0   0        128          0
+AffD 'haste'   8  59   1   2    2097152          0
+AffD 'sanctuary'   7  59   0   0        128          0
 End
 
 #O
@@ -197,7 +197,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 102 0 0
+Val  0 0 101 0 0
 End
 
 #O
