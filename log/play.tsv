@@ -54293,3 +54293,22 @@
 1798505245	cmd	Astarti	14	40002	dungeon.are	standing	92	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 14 (4/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 476 experience, 0 quest points.	-	+
 1798505246	cmd	Astarti	14	40003	dungeon.are	standing	92	0	-	east		A smoking corridor //   A channel of molten rock glows sullen red along one wall.  The stone // underfoot is warm, and in places hot to the touch.  Vents in the floor	-	+
 1798505246	cmd	Astarti	14	40004	dungeon.are	standing	91	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of black glass	-	+
+1798505247	cmd	Astarti	14	40004	dungeon.are	standing	91	0	-	kill	foe	Your slash scratches a fire newt mother. // Your slash wounds a fire newt mother. // Your slash grazes a fire newt mother.	-	-
+1798505250	cmd	Astarti	14	40004	dungeon.are	fighting	91	0	fight	bash		You SLAM into a fire newt mother, and send it flying! // Your bash grazes a fire newt mother.	-	-
+1798505255	coin	Astarti	14	40004	dungeon.are	+1	loot	autoloot	corpse of a fire newt mother	5037447
+1798505255	coin	Astarti	14	40004	dungeon.are	+24	loot	(violence)	corpse of a fire newt mother	5037471
+1798505255	cmd	Astarti	14	40004	dungeon.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798505256	cmd	Astarti	14	40004	dungeon.are	standing	90	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 14 (5/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 576 experience, 0 quest points.	-	+
+1798505256	cmd	Astarti	14	40013	dungeon.are	standing	90	0	-	north		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1798505257	cmd	Astarti	14	40013	dungeon.are	standing	90	0	-	kill	foe	Your slash grazes the pyrohydra. // Your slash hits the pyrohydra. // Your slash mauls the pyrohydra.	-	-
+1798505260	cmd	Astarti	14	40013	dungeon.are	fighting	87	0	fight	dirt		The pyrohydra is blinded by the dirt in its eyes! // Your kicked dirt scratches the pyrohydra.	-	-
+1798505266	cmd	Astarti	14	40013	dungeon.are	fighting	85	0	fight	bash		You SLAM into the pyrohydra, and send it flying! // Your bash scratches the pyrohydra.	-	-
+1798505272	coin	Astarti	14	40013	dungeon.are	+1	loot	autoloot	corpse of the pyrohydra	5037472
+1798505272	coin	Astarti	14	40013	dungeon.are	+28	loot	bash	corpse of the pyrohydra	5037500
+1798505272	cmd	Astarti	14	40013	dungeon.are	fighting	85	1	fight	bash		You SLAM into the pyrohydra, and send it flying! // Your bash scratches the pyrohydra. // The pyrohydra is DEAD!!	-	+
+1798505278	cmd	Astarti	14	40013	dungeon.are	standing	85	0	-	dungeon		Forge of the Ashen King, floor 1 of 4 at level 14 (6/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 704 experience, 0 quest points.	-	+
+1798505278	cmd	Astarti	14	40022	dungeon.are	standing	85	0	-	east		A furnace-hot vault //   Black glass crunches underfoot where the rock once ran like water.  The // air shimmers with heat, and every breath burns.	-	+
+1798505278	cmd	Astarti	14	40022	dungeon.are	standing	85	0	-	east		Alas, you cannot go that way.	-	-
+1798505279	cmd	Astarti	14	40022	dungeon.are	standing	85	0	-	kill	foe	Your slash misses a fire lizard. // Your slash scratches a fire lizard. // A fire lizard parries your attack.	-	-
+1798505282	skill	Astarti	14	40022	dungeon.are	axe	67	68	success	(violence)
+1798505282	cmd	Astarti	14	40022	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses a fire lizard.	-	-
