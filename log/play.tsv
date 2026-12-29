@@ -43467,3 +43467,19 @@
 1798541702	cmd	Astarti	7	2415	dresden_xmas.are	standing	53	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1798541704	cmd	Astarti	7	2485	dresden_xmas.are	standing	53	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
 1798541705	cmd	Astarti	7	2494	dresden_xmas.are	standing	53	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798541707	coin	Astarti	7	2494	dresden_xmas.are	-10	spent	repair	-	1174747975
+1798541707	achieved	Astarti	7	2494	dresden_xmas.are	repairs-25	15	760	repair
+1798541707	outcome	Astarti	7	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=94 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798541707	cmd	Astarti	7	2494	dresden_xmas.are	standing	53	0	-	repair	all	                    ACHIEVEMENT EARNED // Good as New II  +15 points // Pay to have 25 damaged items repaired.	success:-	+
+1798541707	cmd	Astarti	7	2494	dresden_xmas.are	standing	53	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798541708	cmd	Astarti	7	2485	dresden_xmas.are	standing	53	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798541710	cmd	Astarti	7	2415	dresden_xmas.are	standing	53	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798541710	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=85 mobs_fought=64 secs=900
+1798541711	cmd	Astarti	7	2402	dresden_xmas.are	standing	53	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798541713	cmd	Astarti	7	2401	dresden_xmas.are	standing	53	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798541714	cmd	Astarti	7	4649	dresden_xmas.are	standing	53	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798541716	area	Astarti	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798541716	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798541718	cmd	Astarti	7	39800	dungeon.are	standing	53	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798541718	area	Astarti	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	walkto
+1798541729	cmd	Astarti	7	4504	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 5 training sessions and 23 practices (GAIN CONVERT: 10 practices for one s	-	+
