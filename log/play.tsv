@@ -33997,3 +33997,64 @@
 1798521287	cmd	Astarti	44	40226	dungeon.are	fighting	58	0	fight	dirt		A shark is blinded by the dirt in its eyes! // Your kicked dirt scratches a shark.	-	-
 1798521293	cmd	Astarti	44	40226	dungeon.are	fighting	59	0	fight	kick		Your kick decimates a shark!	-	-
 1798521295	cmd	Astarti	44	40226	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a shark.	-	-
+1798521298	cmd	Astarti	44	40226	dungeon.are	fighting	59	0	fight	kick		Your kick scratches a shark.	-	-
+1798521300	coin	Astarti	44	40226	dungeon.are	+1	loot	autoloot	corpse of a shark	98206762
+1798521300	coin	Astarti	44	40226	dungeon.are	+82	loot	(violence)	corpse of a shark	98206844
+1798521301	cmd	Astarti	44	40226	dungeon.are	standing	59	0	-	kick		You aren't fighting anyone.	-	-
+1798521301	cmd	Astarti	44	40226	dungeon.are	standing	59	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 44 (11/18 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4316 experience, 256 quest points.	-	+
+1798521301	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through.	-	+
+1798521305	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'stout mantle valhalla'	A) a Stout mantle of Valhalla -- Magic, item level 44 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798521306	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'armguards hawk'	A) armguards of the Hawk -- Magic, item level 44 // B) Gloombrace sleeves -- Rare, item level 33 (worn) //                        A            B	-	+
+1798521308	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'sound breastplate'	A) a Sound breastplate -- Common, item level 44 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798521310	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'sturdy breastplate'	A) a Sturdy breastplate -- Common, item level 44 // B) a Grim hauberk of Valhalla -- Magic, item level 31 (worn) //                        A            B	-	+
+1798521312	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'grim sash'	A) a Grim sash -- Magic, item level 43 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798521313	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'keen armband bear'	A) a Keen armband of the Bear -- Magic, item level 43 // B) Grimband, an armband -- Rare, item level 44 (worn) (+1 hidden) //                        A            B	-	+
+1798521315	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'battleworn helm'	A) a Battleworn helm -- Junk, item level 43 // B) Ravencrown, a circlet -- Rare, item level 23 (worn) //                        A            B	-	+
+1798521317	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	compare	'cracked poleaxe'	A) a Cracked poleaxe -- Junk, item level 43 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798521318	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798521319	item	Astarti	44	39800	dungeon.are	39830	a Stout mantle of Valhalla	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39828	armguards of the Hawk	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39824	a Battleworn coif	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39823	a Sound breastplate	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39823	a Sturdy breastplate	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39831	a Grim sash	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39832	a Keen armband of the Bear	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39824	a Battleworn helm	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	item	Astarti	44	39800	dungeon.are	39821	a Cracked poleaxe	type=weapon level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	got	Astarti	44	39800	dungeon.are	39914	a flawless emerald	treasure	24	1224960	salvage	-
+1798521319	item	Astarti	44	39800	dungeon.are	39832	a cuff of the Oak	type=armor level=37 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798521319	coin	Astarti	44	39800	dungeon.are	+9795840	other	salvage	-	108002684
+1798521319	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawless emerald. // 10 pieces: 9p 79g 58s 40c.	-	-
+1798521319	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	remove	'grimband armband'	You stop using Grimband, an armband.	-	-
+1798521319	item	Astarti	44	39800	dungeon.are	39905	a perfect ruby	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798521319	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	socket	'perfect ruby' 'grimband armband'	Mirabel sets a perfect ruby with a few quick turns of her pliers. // Grimband, an armband has 1 socket: //   1) a perfect ruby	-	-
+1798521319	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	wear	'grimband armband'	You wear Grimband, an armband around your left wrist.	-	-
+1798521322	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798521322	area	Astarti	44	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1024	walkto
+1798521328	coin	Astarti	44	4208	dresden_xmas.are	-750000	spent	heal	-	107252684
+1798521328	cmd	Astarti	44	4208	dresden_xmas.are	standing	59	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798521332	cmd	Astarti	44	4207	dresden_xmas.are	standing	59	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798521333	cmd	Astarti	44	4202	dresden_xmas.are	standing	59	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798521335	cmd	Astarti	44	4201	dresden_xmas.are	standing	59	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798521336	cmd	Astarti	44	2427	dresden_xmas.are	standing	59	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798521338	cmd	Astarti	44	2404	dresden_xmas.are	standing	59	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798521339	cmd	Astarti	44	2401	dresden_xmas.are	standing	59	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798521341	cmd	Astarti	44	4649	dresden_xmas.are	standing	59	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798521342	area	Astarti	44	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798521342	cmd	Astarti	44	39800	dungeon.are	standing	59	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798521344	cmd	Astarti	44	40226	dungeon.are	standing	59	0	-	dungeon	return	You step back through your portal. // A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  A broken statue	-	+
+1798521347	cmd	Astarti	44	40226	dungeon.are	standing	59	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798521349	got	Astarti	44	40226	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798521349	cmd	Astarti	44	40226	dungeon.are	standing	59	0	-	get	key	You get a tarnished vault key.	-	-
+1798521350	cmd	Astarti	44	40230	dungeon.are	standing	59	0	-	south		You choke and gag on noxious fumes that fill the air. // A collapsed sea cave //   A tide line runs along the wall well above your head.  A broken statue	-	+
+1798521351	cmd	Astarti	44	40230	dungeon.are	standing	59	0	-	kill	foe	The sea-wolf dodges your attack. // Your slash ^^^ DESTROYS ^^^ the sea-wolf! // Your slash DISEMBOWELS the sea-wolf!	-	-
+1798521354	cmd	Astarti	44	40230	dungeon.are	fighting	59	0	fight	dirt		Your kicked dirt misses the sea-wolf.	-	-
+1798521360	cmd	Astarti	44	40230	dungeon.are	fighting	59	0	fight	kick		Your kick wounds the sea-wolf.	-	-
+1798521360	got	Astarti	44	40230	dungeon.are	39837	a draught of second wind	potion	44	336732	autoloot	corpse of the sea-wolf
+1798521360	coin	Astarti	44	40230	dungeon.are	+1	loot	autoloot	corpse of the sea-wolf	107252685
+1798521360	coin	Astarti	44	40230	dungeon.are	+84	loot	(violence)	corpse of the sea-wolf	107252769
+1798521363	cmd	Astarti	44	40230	dungeon.are	standing	59	0	-	kick		You aren't fighting anyone.	-	-
+1798521363	cmd	Astarti	44	40230	dungeon.are	standing	59	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 44 (12/18 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4416 experience, 256 quest points.	-	+
+1798521363	cmd	Astarti	44	40234	dungeon.are	standing	59	0	-	west		A weed-choked corridor //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1798521363	cmd	Astarti	44	40234	dungeon.are	standing	59	0	-	west		A giant crab lunges into your path before you can get away! // You dodge a giant crab's attack.	-	-
+1798521365	cmd	Astarti	44	40234	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a giant crab.	-	-
