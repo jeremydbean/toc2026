@@ -44752,3 +44752,23 @@
 1798545213	cmd	Astarti	12	40104	dungeon.are	standing	72	0	-	south		A narrow root-choked crawl //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
 1798545214	cmd	Astarti	12	40113	dungeon.are	standing	72	0	-	south		A hall of shelf fungus //   Puffballs the size of barrels lean against each other, ready to burst. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
 1798545215	cmd	Astarti	12	40113	dungeon.are	standing	72	0	-	backstab	foe	Your backstab scratches a kobold slave. // Your backstab scratches a kobold slave. // Your backstab hits a kobold slave.	-	-
+1798545221	got	Astarti	12	40113	dungeon.are	39824	a Battleworn hood	armor	12	61248	autoloot	corpse of a kobold slave
+1798545221	coin	Astarti	12	40113	dungeon.are	+1	loot	autoloot	corpse of a kobold slave	1173069443
+1798545221	coin	Astarti	12	40113	dungeon.are	+20	loot	(violence)	corpse of a kobold slave	1173069463
+1798545221	cmd	Astarti	12	40113	dungeon.are	standing	72	0	-	trip		But you aren't fighting anyone!	-	-
+1798545221	cmd	Astarti	12	40113	dungeon.are	standing	72	0	-	dirt		But you aren't in combat!	-	-
+1798545222	cmd	Astarti	12	40113	dungeon.are	standing	72	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 12 (6/20 cleared), 215 min left. // Below waits Old Puffcap Grandfather of the Bloom. // This run: +2.3 levels (cap 0), 4560 experience, 259 quest points.	-	+
+1798545222	cmd	Astarti	12	40115	dungeon.are	standing	72	0	-	east		A slime-slick passage //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // bone pokes out of a mound of fungus, half eaten away by the growth.	-	+
+1798545223	cmd	Astarti	12	40115	dungeon.are	standing	72	0	-	backstab	foe	Your backstab hits a killer frog. // Your backstab grazes a killer frog. // Your backstab MUTILATES a killer frog!	-	-
+1798545224	got	Astarti	12	40115	dungeon.are	39838	a scroll of plain sight	scroll	12	30624	autoloot	corpse of a killer frog
+1798545224	coin	Astarti	12	40115	dungeon.are	+1	loot	autoloot	corpse of a killer frog	1173069464
+1798545224	coin	Astarti	12	40115	dungeon.are	+16	loot	(violence)	corpse of a killer frog	1173069480
+1798545229	cmd	Astarti	12	40115	dungeon.are	standing	72	0	-	dungeon		The Gloamcap Hollows, floor 4 of 4 at level 12 (7/20 cleared), 215 min left. // Below waits Old Puffcap Grandfather of the Bloom. // This run: +2.3 levels (cap 0), 4660 experience, 259 quest points.	-	+
+1798545230	cmd	Astarti	12	40115	dungeon.are	standing	72	0	-	recite	sight 'embercrown draga'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: -1 save vs spell. // Embercrown of Draga	-	+
+1798545236	cmd	Astarti	12	40116	dungeon.are	standing	72	0	-	south		A sunken mushroom grove //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
+1798545236	cmd	Astarti	12	40116	dungeon.are	standing	72	0	-	south		Alas, you cannot go that way.	-	-
+1798545237	cmd	Astarti	12	40116	dungeon.are	standing	72	0	-	backstab	foe	Your backstab scratches the mindflayer. // Your backstab hits the mindflayer. // Your backstab mauls the mindflayer.	-	-
+1798545243	cmd	Astarti	12	40116	dungeon.are	fighting	70	0	fight	trip		You trip the mindflayer and the mindflayer goes down! // Your trip grazes the mindflayer.	-	-
+1798545245	got	Astarti	12	40116	dungeon.are	39837	a pale healing draught	potion	12	30624	autoloot	corpse of the mindflayer
+1798545245	coin	Astarti	12	40116	dungeon.are	+1	loot	autoloot	corpse of the mindflayer	1173069481
+1798545245	coin	Astarti	12	40116	dungeon.are	+24	loot	(violence)	corpse of the mindflayer	1173069505
