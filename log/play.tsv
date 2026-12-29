@@ -58527,3 +58527,15 @@
 1798582860	cmd	Astarti	53	40024	dungeon.are	standing	76	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (18/20 cleared), 234 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 2872 experience, 16 quest points.	-	+
 1798582860	cmd	Astarti	53	40030	dungeon.are	standing	76	0	-	down		Found for you: a Sturdy mantle. // Not an upgrade: -3% damage per round over Duskmantle of the Wastes. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the h	-	+
 1798582861	cmd	Astarti	53	40030	dungeon.are	standing	76	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798582863	cmd	Astarti	53	40031	dungeon.are	standing	76	0	-	east		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  This is a	-	+
+1798582864	cmd	Astarti	53	40032	dungeon.are	standing	76	0	-	east		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798582865	cmd	Astarti	53	40032	dungeon.are	standing	76	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab >>> ANNIHILATES <<< an insane lieutenant!	-	-
+1798582867	got	Astarti	53	40032	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of an insane lieutenant
+1798582867	coin	Astarti	53	40032	dungeon.are	+14330000	loot	autoloot	corpse of an insane lieutenant	2061900547
+1798582867	coin	Astarti	53	40032	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	2061900548
+1798582867	coin	Astarti	53	40032	dungeon.are	+102	loot	(violence)	corpse of an insane lieutenant	2061900650
+1798582871	cmd	Astarti	53	40032	dungeon.are	standing	76	0	-	trip		But you aren't fighting anyone!	-	-
+1798582871	cmd	Astarti	53	40032	dungeon.are	standing	76	0	-	dungeon		The Robbers' Roost, floor 2 of 4 at level 53 (1/22 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3022 experience, 16 quest points.	-	+
+1798582872	cmd	Astarti	53	40033	dungeon.are	standing	76	0	-	east		A cellar of stolen crates //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798582872	cmd	Astarti	53	40041	dungeon.are	standing	76	0	-	east		A torchlit tunnel //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798582873	cmd	Astarti	53	40041	dungeon.are	standing	76	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The bucaneer! // Your backstab does UNSPEAKABLE things to The bucaneer! // Your backstab >>> ANNIHILATES <<< The bucaneer!	-	-
