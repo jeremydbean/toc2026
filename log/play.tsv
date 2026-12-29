@@ -54035,3 +54035,10 @@
 1798568402	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	east		A crooked stair landing //   The air is cold and smells of wet stone and old incense.  A draught moves // along the floor, though there is no door to let it in.	-	+
 1798568402	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	east		Alas, you cannot go that way.	-	-
 1798568403	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	shove	foe west	A Skeletal Warrior resists your efforts to move it.	-	-
+1798568412	got	Astarti	51	40045	dungeon.are	39827	Keen gauntlets of the Hawk	armor	51	27581004	autoloot	corpse of A Skeletal Warrior
+1798568412	got	Astarti	51	40045	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of A Skeletal Warrior
+1798568412	coin	Astarti	51	40045	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1267984554
+1798568412	coin	Astarti	51	40045	dungeon.are	+96	loot	(violence)	corpse of A Skeletal Warrior	1267984650
+1798568413	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	shove	foe west	You can't shove someone who is fighting.	-	-
+1798568413	cmd	Astarti	51	40045	dungeon.are	standing	85	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ A Skeletal Warrior! // Your backstab misses A Skeletal Warrior. // Your backstab >>> ANNIHILATES <<< A Skeletal Warrior!	-	-
+1798568419	cmd	Astarti	51	40045	dungeon.are	fighting	84	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
