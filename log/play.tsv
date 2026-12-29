@@ -51513,3 +51513,10 @@
 1798561333	cmd	Astarti	41	40223	dungeon.are	standing	10	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (14/19 cleared), 192 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4145 experience, 179 quest points.	-	+
 1798561334	cmd	Astarti	41	40223	dungeon.are	standing	10	0	-	sleep		You go to sleep.	-	-
 1798561510	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=18 secs=900
+1798561604	cmd	Astarti	41	40223	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798561605	cmd	Astarti	41	40227	dungeon.are	standing	100	0	-	south		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798561606	cmd	Astarti	41	40227	dungeon.are	standing	100	0	-	kill	foe	A champion goblin captain parries your attack. // Your stab *** DEVASTATES *** a champion goblin captain! // A champion goblin captain parries your attack.	-	-
+1798561609	cmd	Astarti	41	40227	dungeon.are	fighting	97	0	fight	trip		Your trip misses a champion goblin captain.	-	-
+1798561613	cmd	Astarti	41	40227	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses a champion goblin captain.	-	-
+1798561619	cmd	Astarti	41	40227	dungeon.are	fighting	95	0	fight	trip		You trip a champion goblin captain and a champion goblin captain goes down! // Your trip scratches a champion goblin captain.	-	-
+1798561624	cmd	Astarti	41	40227	dungeon.are	fighting	93	0	fight	trip		Your trip misses a champion goblin captain.	-	-
