@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798504213
+LogO 1798504274
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 3669
+Plyd 3730
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 16 123 13
-MeleeRatio 1099 123
+SkillDamage 15 125 13
+MeleeRatio 1146 125
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 164 164 0 20816 37 20816 3 0 0 20816 2974 3 3 4 4 4 1 1 9 3 2 2 150 148 -
+DRenown 284 284 0 20816 37 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150 -
 DMastery ember 1
 DMastery void 1
-HMV  172 195 328 411 172 172
+HMV  149 205 330 411 172 172
 NewGold 97
 NewPlat 2
-NewCopp 327
-NewSilv 6134
+NewCopp 371
+NewSilv 7358
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 149
+AchKills 151
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -85,12 +85,12 @@ AchCount dungeon-runs 2
 AchCount dungeon-floors 6
 AchCount dungeon-bosses 2
 AchCount dungeon-epics 2
-AchCount dungeon-bounties 3
+AchCount dungeon-bounties 4
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798504213
+LastOut  1798504274
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -101,8 +101,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1441
-Exp  29375
+QuestPnts 1481
+Exp  29587
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -139,18 +139,18 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   3
-Dam   4
+Hit   2
+Dam   2
 ACs 66 66 66 67
 Attr 17 13 12 12 15 9
-AMod 4 10 10 3 11 0
+AMod 4 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Swashbuckler~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 185 411 172
-Cond 0 34 34
+Cond 0 33 33
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -163,7 +163,7 @@ Sk 75 'spear'
 Sk 84 'sword'
 Sk 75 'whip'
 Sk 1 'archery'
-Sk 76 'bash'
+Sk 77 'bash'
 Sk 1 'berserk'
 Sk 1 'disarm'
 Sk 1 'heroic grip'
@@ -180,8 +180,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  19  55   3   2    2097152          0
-AffD 'sanctuary'  18  55   0   0        128          0
+AffD 'haste'  19  54   3   2    2097152          0
+AffD 'sanctuary'  18  54   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 138 0 0
+Val  0 0 137 0 0
 End
 
 #O
@@ -215,7 +215,7 @@ End
 #O
 Vnum 3702
 Nest 0
-Wear 16
+Wear -1
 Cost 0
 Cond 99
 Repd 0
@@ -1071,6 +1071,91 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe plain robe common provenance~ a Plain robe, item level 12.
 Quality: common; made for a mage.
 Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504160000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a pale mana draught~
+Desc A pale mana draught lies here.~
+Wear -1
+Lev  13
+Cost 33176
+Cond 100
+Repd 0
+Val  13 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name fine gloves common~
+ShD  Fine gloves~
+Desc Fine gloves lie here.~
+Wear -1
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe fine gloves common provenance~ Fine gloves, item level 13.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504223000.
+~
+End
+
+#O
+Vnum 39901
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39820
+Nest 0
+Name stout axe hawk magic~
+ShD  a Stout axe of the Hawk~
+Desc A Stout axe of the Hawk lies here.~
+ExtF 64
+Wear 16
+Lev  13
+Cost 132704
+Cond 100
+Repd 0
+Val  5 2 11 3 0
+Affect -1 13 -1 10 13 0 0
+Affect -1 13 -1 1 18 0 0
+Affect -1 13 -1 1 2 0 0
+ExDe stout axe hawk magic provenance~ a Stout axe of the Hawk, item level 13.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504241000.
 ~
 End
 
