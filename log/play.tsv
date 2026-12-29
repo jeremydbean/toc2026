@@ -51261,3 +51261,31 @@
 1798560206	cmd	Astarti	40	40201	dungeon.are	standing	33	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 40 (7/19 cleared), 210 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // The stair down is right here: go DO	-	+
 1798560206	cmd	Astarti	40	40201	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
 1798560610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798560789	cmd	Astarti	40	40201	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798560790	cmd	Astarti	40	40220	dungeon.are	standing	100	0	-	down		Found for you: a belt of Devota. // Not an upgrade: -3% toughness over a Stout sash. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798560791	cmd	Astarti	40	40220	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798560792	cmd	Astarti	40	40223	dungeon.are	standing	100	0	-	east		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  This is a	-	+
+1798560794	cmd	Astarti	40	40223	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798560795	cmd	Astarti	40	40237	dungeon.are	standing	100	0	-	east		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798560796	cmd	Astarti	40	40237	dungeon.are	standing	100	0	-	backstab	foe	Your backstab *** DEVASTATES *** The sailor! // Your backstab ^^^ DESTROYS ^^^ The sailor! // Your backstab ^^^ DESTROYS ^^^ The sailor!	-	-
+1798560802	cmd	Astarti	40	40237	dungeon.are	fighting	97	0	fight	trip		You trip The sailor and The sailor goes down! // Your trip scratches The sailor.	-	-
+1798560807	coin	Astarti	40	40237	dungeon.are	+1	loot	autoloot	corpse of The sailor	1236938767
+1798560807	coin	Astarti	40	40237	dungeon.are	+74	loot	(violence)	corpse of The sailor	1236938841
+1798560807	cmd	Astarti	40	40237	dungeon.are	standing	95	0	-	dirt		But you aren't in combat!	-	-
+1798560808	cmd	Astarti	40	40237	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798560808	cmd	Astarti	40	40237	dungeon.are	standing	95	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (1/19 cleared), 200 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2831 experience, 179 quest points.	-	+
+1798560808	cmd	Astarti	40	40236	dungeon.are	standing	95	0	-	north		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.	-	+
+1798560809	cmd	Astarti	40	40236	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses The bucaneer.	-	-
+1798560815	cmd	Astarti	40	40236	dungeon.are	fighting	95	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip scratches The bucaneer.	-	-
+1798560821	cmd	Astarti	40	40236	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses The bucaneer.	-	-
+1798560827	cmd	Astarti	40	40236	dungeon.are	fighting	92	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip grazes The bucaneer.	-	-
+1798560831	coin	Astarti	40	40236	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	1236938842
+1798560831	coin	Astarti	40	40236	dungeon.are	+76	loot	(violence)	corpse of The bucaneer	1236938918
+1798560832	cmd	Astarti	40	40236	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798560833	cmd	Astarti	40	40236	dungeon.are	standing	87	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 40 (2/19 cleared), 200 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 2931 experience, 179 quest points.	-	+
+1798560833	cmd	Astarti	40	40242	dungeon.are	standing	87	0	-	north		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798560833	cmd	Astarti	40	40242	dungeon.are	standing	87	0	-	north		Alas, you cannot go that way.	-	-
+1798560834	cmd	Astarti	40	40242	dungeon.are	standing	87	0	-	backstab	foe	Your backstab *** DEMOLISHES *** the Captain! // Your backstab <<< ERADICATES >>> the Captain! // Your backstab <<< ERADICATES >>> the Captain!	-	-
+1798560840	cmd	Astarti	40	40242	dungeon.are	fighting	85	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798560840	coin	Astarti	40	40242	dungeon.are	+1	loot	autoloot	corpse of the Captain	1236938919
+1798560840	coin	Astarti	40	40242	dungeon.are	+76	loot	(violence)	corpse of the Captain	1236938995
