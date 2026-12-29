@@ -41704,3 +41704,9 @@
 1798538403	cmd	Astarti	53	40097	dungeon.are	standing	61	0	-	kick		You aren't fighting anyone.	-	-
 1798538403	cmd	Astarti	53	40097	dungeon.are	standing	61	0	-	dungeon		The Frozen Deep, floor 4 of 4 at level 53 (5/24 cleared), 224 min left. // Below waits Hrimvald the Frozen Jarl: Extra Strong. // This run: +0.3 levels (cap 0), 5056 experience, 65 quest points.	-	+
 1798538404	cmd	Astarti	53	40098	dungeon.are	standing	61	0	-	north		A wind-scoured passage //   Icicles as long as spears hang from the ceiling.  A low wind moans // through the passages, bitterly cold.	-	+
+1798538406	cmd	Astarti	53	40098	dungeon.are	standing	61	0	-	shove	foe south	A champion Blizzard Demon resists your efforts to move it.	-	-
+1798538410	refused	Astarti	53	40098	dungeon.are	fighting	61	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798538410	cmd	Astarti	53	40098	dungeon.are	fighting	61	0	fight	dirt		Your kicked dirt misses a champion Blizzard Demon.	-	-
+1798538416	cmd	Astarti	53	40098	dungeon.are	fighting	60	0	fight	kick		Your kick scratches a champion Blizzard Demon.	-	-
+1798538419	cmd	Astarti	53	40098	dungeon.are	fighting	54	0	fight	kick		Your kick scratches a champion Blizzard Demon.	-	-
+1798538422	cmd	Astarti	53	40098	dungeon.are	fighting	50	0	fight	kick		Your kick devastates a champion Blizzard Demon!	-	-
