@@ -51948,3 +51948,25 @@
 1798563315	cmd	Astarti	42	40000	dungeon.are	standing	55	11	-	dungeon	start	Found for you: a Plain belt. // About the same as a Stout sash. // Hollis Vane unlocks the grille.  "Vault of the Jade Serpent," he says.	-	+
 1798563318	cmd	Astarti	42	40000	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798563320	cmd	Astarti	42	40001	dungeon.are	standing	55	0	-	north		A forgotten shrine //   Bright birds scatter from the shadows, shrieking, and settle again. // Flowers the size of shields open slowly, breathing out a heavy perfume.  A	-	+
+1798563321	cmd	Astarti	42	40001	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798563323	cmd	Astarti	42	40002	dungeon.are	standing	55	0	-	west		A courtyard swallowed by trees //   Thick vines hang from the ceiling, and some of them are moving.  A // snake's shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798563324	cmd	Astarti	42	40002	dungeon.are	standing	55	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a giant spider! // Your backstab === OBLITERATES === a giant spider! // Your backstab *** DEVASTATES *** a giant spider!	-	-
+1798563327	skill	Astarti	42	40002	dungeon.are	dodge	79	80	success	(violence)
+1798563330	cmd	Astarti	42	40002	dungeon.are	fighting	55	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798563333	got	Astarti	42	40002	dungeon.are	39837	a draught of second wind	potion	42	321426	autoloot	corpse of a giant spider
+1798563333	coin	Astarti	42	40002	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1244135404
+1798563333	coin	Astarti	42	40002	dungeon.are	+76	loot	(violence)	corpse of a giant spider	1244135480
+1798563335	cmd	Astarti	42	40002	dungeon.are	standing	50	0	-	dirt		But you aren't in combat!	-	-
+1798563336	cmd	Astarti	42	40002	dungeon.are	standing	50	0	-	trip		But you aren't fighting anyone!	-	-
+1798563336	cmd	Astarti	42	40002	dungeon.are	standing	50	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798563336	cmd	Astarti	42	40003	dungeon.are	standing	50	0	-	west		A Healing Room //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
+1798563336	cmd	Astarti	42	40004	dungeon.are	standing	50	0	-	west		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798563337	cmd	Astarti	42	40004	dungeon.are	standing	50	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Priest! // Your backstab <<< ERADICATES >>> the Priest! // Your backstab === OBLITERATES === the Priest!	-	-
+1798563339	got	Astarti	42	40004	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the Priest
+1798563339	got	Astarti	42	40004	dungeon.are	39837	a strong mana draught	potion	42	321426	autoloot	corpse of the Priest
+1798563339	coin	Astarti	42	40004	dungeon.are	+1	loot	autoloot	corpse of the Priest	1244135481
+1798563339	coin	Astarti	42	40004	dungeon.are	+78	loot	(violence)	corpse of the Priest	1244135559
+1798563343	cmd	Astarti	42	40004	dungeon.are	standing	50	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798563344	cmd	Astarti	42	40004	dungeon.are	standing	50	0	-	backstab	foe	Your backstab *** DEVASTATES *** the Treant! // Your backstab ^^^ DESTROYS ^^^ the Treant! // Your backstab <<< ERADICATES >>> the Treant!	-	-
+1798563349	cmd	Astarti	42	40004	dungeon.are	fighting	50	0	fight	trip		You trip the Treant and the Treant goes down! // Your trip scratches the Treant.	-	-
+1798563355	cmd	Astarti	42	40004	dungeon.are	fighting	48	0	fight	dirt		The Treant is blinded by the dirt in its eyes! // Your kicked dirt scratches the Treant.	-	-
