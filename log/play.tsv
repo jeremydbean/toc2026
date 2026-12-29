@@ -56345,3 +56345,36 @@
 1798509180	cmd	Astarti	23	40160	dungeon.are	standing	100	14	-	dungeon	start	Found for you: Sturdy gauntlets. // About the same as Warding gauntlets. // Found for you: a Battleworn mantle.	-	+
 1798509183	cmd	Astarti	23	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798509184	cmd	Astarti	23	40163	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798509185	cmd	Astarti	23	40163	dungeon.are	standing	100	0	-	kill	foe	Your slash misses A githyanki warrior. // A githyanki warrior parries your attack. // A githyanki warrior dodges your attack.	-	-
+1798509188	cmd	Astarti	23	40163	dungeon.are	fighting	100	0	fight	berserk		You get a little madder.	-	-
+1798509190	cmd	Astarti	23	40163	dungeon.are	fighting	99	0	fight	dirt		Your kicked dirt misses A githyanki warrior.	-	-
+1798509191	coin	Astarti	23	40163	dungeon.are	+1	loot	autoloot	corpse of A githyanki warrior	16109148
+1798509191	coin	Astarti	23	40163	dungeon.are	+46	loot	(violence)	corpse of A githyanki warrior	16109194
+1798509196	cmd	Astarti	23	40163	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 23 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 192 experience, 0 quest points.	-	+
+1798509196	cmd	Astarti	23	40166	dungeon.are	standing	99	0	-	east		A shard of drifting rock //   Pale lines of frost trace patterns no hand made on every surface. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798509196	cmd	Astarti	23	40166	dungeon.are	standing	99	0	-	kill	foe	Your slash *** DEVASTATES *** a Githyanki! // Your slash ^^^ DESTROYS ^^^ a Githyanki! // Your slash === OBLITERATES === a Githyanki!	-	-
+1798509197	got	Astarti	23	40166	dungeon.are	39832	a Sound cuff	armor	23	234784	autoloot	corpse of a Githyanki
+1798509197	got	Astarti	23	40166	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of a Githyanki
+1798509197	coin	Astarti	23	40166	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	16109195
+1798509197	coin	Astarti	23	40166	dungeon.are	+46	loot	(violence)	corpse of a Githyanki	16109241
+1798509199	cmd	Astarti	23	40166	dungeon.are	standing	99	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 23 (2/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 384 experience, 0 quest points.	-	+
+1798509200	cmd	Astarti	23	40169	dungeon.are	standing	99	0	-	east		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798509200	cmd	Astarti	23	40169	dungeon.are	standing	99	0	-	east		Alas, you cannot go that way.	-	-
+1798509201	cmd	Astarti	23	40169	dungeon.are	standing	99	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1798509202	coin	Astarti	23	40169	dungeon.are	+1	loot	autoloot	corpse of a mysterious wraith	16109242
+1798509202	coin	Astarti	23	40169	dungeon.are	+38	loot	kill	corpse of a mysterious wraith	16109280
+1798509202	cmd	Astarti	23	40169	dungeon.are	standing	99	1	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a mysterious wraith! // Your slash *** DEVASTATES *** a mysterious wraith! // Your slash ^^^ DESTROYS ^^^ a mysterious wraith!	-	+
+1798509207	cmd	Astarti	23	40169	dungeon.are	standing	99	0	-	kill	foe	They aren't here.	-	-
+1798509207	cmd	Astarti	23	40173	dungeon.are	standing	99	0	-	south		A spiral of hanging stones //   The stone underfoot is cold and smooth, and holds no reflection.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798509208	cmd	Astarti	23	40176	dungeon.are	standing	99	0	-	south		A shard of drifting rock //   A whisper repeats your last words back to you, slightly wrong.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798509209	cmd	Astarti	23	40179	dungeon.are	standing	99	0	-	south		A chamber of silent bells //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798509211	cmd	Astarti	23	40179	dungeon.are	standing	99	0	-	kill	foe	Your slash === OBLITERATES === a Shadow Daemon! // A Shadow Daemon parries your attack. // A Shadow Daemon dodges your attack.	-	+
+1798509212	coin	Astarti	23	40179	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	16109281
+1798509212	coin	Astarti	23	40179	dungeon.are	+42	loot	(violence)	corpse of a Shadow Daemon	16109323
+1798509212	laid	-	0	0	-	1468	herb	46	a juniper berry	17238	highland.are	scatter
+1798509212	laid	-	0	0	-	1469	component	72	a minotaur's ear	4033	moria.are	scatter
+1798509213	cmd	Astarti	23	40179	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798509214	cmd	Astarti	23	40179	dungeon.are	standing	100	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 23 (4/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 684 experience, 0 quest points.	-	+
+1798509214	cmd	Astarti	23	40183	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798509214	cmd	Astarti	23	40184	dungeon.are	standing	100	0	-	east		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity // leans a little to one side, then rights itself.  Stepping stones hang in	-	+
+1798509215	cmd	Astarti	23	40184	dungeon.are	standing	100	0	-	kill	foe	Rhosk the Cold parries your attack. // Rhosk the Cold dodges your attack. // Rhosk the Cold parries your attack.	-	+
