@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798526612
+LogO 1798526652
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 26057
+Plyd 26097
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,7 +34,7 @@ NoteSeq 79
 SkillDamage 75 699 50
 MeleeRatio 1669 699
 Scro 22
-Room 2497
+Room 4421
 Dungeon 0 1798525931 0 0 459
 DRenown 524 524 0 20816 247 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -46,7 +46,7 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  441 791 1341 1405 248 400
+HMV  452 791 1346 1405 112 400
 NewGold 48
 NewPlat 159
 NewCopp 15
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798526612
+LastOut  1798526652
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -190,7 +190,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 728 1403 400
-Cond 0 42 42
+Cond 0 24 24
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  49   4 100  17         64          0
-AffD 'berserk'  49   4  10  19         64          0
-AffD 'berserk'  49   4  10  18         64          0
-AffD 'haste'  11  47   2   2    2097152          0
-AffD 'sanctuary'   0  47   0   0        128          0
-AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'berserk'  48   3 100  17         64          0
+AffD 'berserk'  49   3  10  19         64          0
+AffD 'berserk'  49   3  10  18         64          0
+AffD 'haste'  11  46   2   2    2097152          0
+AffD 'sanctuary'   0  46   0   0        128          0
+AffD 'sanctuary'   0  46   0   0        128          0
 End
 
 #O
