@@ -38496,3 +38496,38 @@
 1798531020	cmd	Astarti	52	40220	dungeon.are	standing	78	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798531022	cmd	Astarti	52	40241	dungeon.are	standing	78	0	-	north		A sunken mourning chapel //   Names were carved over the niches once; the damp has taken most of them. // Faded paintings of mourners walk in procession along the plaster.	-	+
 1798531023	cmd	Astarti	52	40241	dungeon.are	standing	78	0	-	shove	foe south	The lost soul resists your efforts to move it.	-	-
+1798531028	refused	Astarti	52	40241	dungeon.are	fighting	80	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798531028	cmd	Astarti	52	40241	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798531034	cmd	Astarti	52	40241	dungeon.are	fighting	80	0	fight	kick		Your kick maims the lost soul!	-	-
+1798531036	cmd	Astarti	52	40241	dungeon.are	fighting	80	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798531037	got	Astarti	52	40241	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of the lost soul
+1798531037	coin	Astarti	52	40241	dungeon.are	+1	loot	autoloot	corpse of the lost soul	499125460
+1798531037	coin	Astarti	52	40241	dungeon.are	+98	loot	(violence)	corpse of the lost soul	499125558
+1798531039	cmd	Astarti	52	40241	dungeon.are	fighting	80	0	fight	kick		Your kick MUTILATES The Demi-Lich!	-	-
+1798531042	cmd	Astarti	52	40241	dungeon.are	fighting	76	0	fight	kick		Your kick wounds The Demi-Lich.	-	-
+1798531045	cmd	Astarti	52	40241	dungeon.are	fighting	73	0	fight	dirt		The Demi-Lich is blinded by the dirt in its eyes! // Your kicked dirt scratches The Demi-Lich.	-	-
+1798531049	coin	Astarti	52	40241	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	499125559
+1798531049	coin	Astarti	52	40241	dungeon.are	+98	loot	(violence)	corpse of The Demi-Lich	499125657
+1798531050	cmd	Astarti	52	40241	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798531051	cmd	Astarti	52	40241	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798531051	cmd	Astarti	52	40241	dungeon.are	standing	73	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 52 (2/24 cleared), 222 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798531051	cmd	Astarti	52	40245	dungeon.are	standing	73	0	-	west		A crooked stair landing //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798531051	cmd	Astarti	52	40245	dungeon.are	standing	73	0	-	west		Alas, you cannot go that way.	-	-
+1798531053	cmd	Astarti	52	40245	dungeon.are	standing	73	0	-	kill	foe	An ominous mummy dodges your attack. // Your slash ^^^ DESTROYS ^^^ An ominous mummy! // Your slash maims An ominous mummy!	-	+
+1798531055	cmd	Astarti	52	40245	dungeon.are	fighting	73	0	fight	kick		Your kick wounds An ominous mummy.	-	-
+1798531058	cmd	Astarti	52	40245	dungeon.are	fighting	73	0	fight	kick		Your kick scratches An ominous mummy.	-	-
+1798531061	cmd	Astarti	52	40245	dungeon.are	fighting	73	0	fight	dirt		Your kicked dirt misses An ominous mummy.	-	-
+1798531067	cmd	Astarti	52	40245	dungeon.are	fighting	69	0	fight	kick		Your kick misses An ominous mummy.	-	-
+1798531069	cmd	Astarti	52	40245	dungeon.are	fighting	65	0	fight	kick		Your kick grazes An ominous mummy.	-	-
+1798531072	cmd	Astarti	52	40245	dungeon.are	fighting	65	0	fight	kick		Your kick scratches An ominous mummy.	-	-
+1798531075	got	Astarti	52	40245	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of An ominous mummy
+1798531075	coin	Astarti	52	40245	dungeon.are	+1	loot	autoloot	corpse of An ominous mummy	499125658
+1798531075	coin	Astarti	52	40245	dungeon.are	+96	loot	kick	corpse of An ominous mummy	499125754
+1798531075	cmd	Astarti	52	40245	dungeon.are	fighting	65	1	fight	kick		Your kick injures An ominous mummy. // An ominous mummy is DEAD!! // You receive 100 experience points.	-	+
+1798531078	cmd	Astarti	52	40245	dungeon.are	standing	65	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 52 (3/24 cleared), 221 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798531078	cmd	Astarti	52	40241	dungeon.are	standing	65	0	-	east		A sunken mourning chapel //   Names were carved over the niches once; the damp has taken most of them. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1798531078	cmd	Astarti	52	40241	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1798531080	cmd	Astarti	52	40220	dungeon.are	standing	65	0	-	south		The foot of the stair //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  The stair	-	+
+1798531081	cmd	Astarti	52	40221	dungeon.are	standing	65	0	-	south		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.  This is a healing	-	+
+1798531083	cmd	Astarti	52	40221	dungeon.are	standing	65	0	-	fill	skin spring	Your container is full.	-	-
+1798531084	cmd	Astarti	52	40222	dungeon.are	standing	65	0	-	south		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
