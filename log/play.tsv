@@ -58295,3 +58295,19 @@
 1798582501	cmd	Astarti	53	40000	dungeon.are	standing	95	0	-	west		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  The	-	+
 1798582502	cmd	Astarti	53	40000	dungeon.are	standing	95	0	-	recite	sight 'graveward kite shield'	You do not have that scroll.	-	-
 1798582502	cmd	Astarti	53	40000	dungeon.are	standing	95	0	-	west		Alas, you cannot go that way.	-	-
+1798582503	cmd	Astarti	53	40011	dungeon.are	standing	95	0	-	north		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798582504	cmd	Astarti	53	40011	dungeon.are	standing	95	0	-	backstab	foe	Your backstab misses a goblin captain. // Your backstab >>> ANNIHILATES <<< a goblin captain! // Your backstab <<< ERADICATES >>> a goblin captain!	-	-
+1798582510	cmd	Astarti	53	40011	dungeon.are	fighting	93	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798582516	cmd	Astarti	53	40011	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses a goblin captain.	-	-
+1798582522	cmd	Astarti	53	40011	dungeon.are	fighting	88	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798582527	cmd	Astarti	53	40011	dungeon.are	fighting	88	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798582529	got	Astarti	53	40011	dungeon.are	39826	Rusted boots	armor	53	14331306	autoloot	corpse of a goblin captain
+1798582529	coin	Astarti	53	40011	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	1831098359
+1798582529	coin	Astarti	53	40011	dungeon.are	+106	loot	(violence)	corpse of a goblin captain	1831098465
+1798582533	cmd	Astarti	53	40011	dungeon.are	standing	85	0	-	dirt		But you aren't in combat!	-	-
+1798582533	cmd	Astarti	53	40011	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798582534	cmd	Astarti	53	40011	dungeon.are	standing	85	0	-	dungeon		The Robbers' Roost, floor 1 of 4 at level 53 (2/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 259 experience, 0 quest points.	-	+
+1798582534	cmd	Astarti	53	40000	dungeon.are	standing	85	0	-	south		The foot of the hidden stair //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.  The	-	+
+1798582534	cmd	Astarti	53	40001	dungeon.are	standing	85	0	-	south		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Torches gutter // in iron brackets, filling the passage with greasy smoke.  This is a	-	+
+1798582535	cmd	Astarti	53	40001	dungeon.are	standing	85	0	-	fill	skin spring	Your container is full.	-	-
+1798582536	cmd	Astarti	53	40001	dungeon.are	standing	85	0	-	sleep		You go to sleep.	-	-
