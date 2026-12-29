@@ -49194,3 +49194,19 @@
 1798554271	cmd	Astarti	32	40176	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
 1798554273	cmd	Astarti	32	40180	dungeon.are	standing	100	0	-	west		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1798554274	cmd	Astarti	32	40180	dungeon.are	standing	100	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An evil night hag! // Your backstab maims An evil night hag! // Your backstab DISEMBOWELS An evil night hag!	-	-
+1798554280	cmd	Astarti	32	40180	dungeon.are	fighting	95	0	fight	trip		You trip An evil night hag and An evil night hag goes down! // Your trip scratches An evil night hag.	-	-
+1798554285	cmd	Astarti	32	40180	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses An evil night hag.	-	-
+1798554287	coin	Astarti	32	40180	dungeon.are	+1	loot	autoloot	corpse of An evil night hag	1209846631
+1798554287	coin	Astarti	32	40180	dungeon.are	+64	loot	(violence)	corpse of An evil night hag	1209846695
+1798554291	cmd	Astarti	32	40180	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798554291	cmd	Astarti	32	40180	dungeon.are	standing	86	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (14/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1456 experience, 0 quest points.	-	+
+1798554292	cmd	Astarti	32	40181	dungeon.are	standing	86	0	-	west		A hall of upside-down pillars //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798554292	cmd	Astarti	32	40181	dungeon.are	standing	86	0	-	west		Alas, you cannot go that way.	-	-
+1798554293	cmd	Astarti	32	40181	dungeon.are	standing	86	0	-	backstab	foe	Your backstab misses an Orgeem Imp. // Your backstab *** DEVASTATES *** an Orgeem Imp! // Your backstab DISMEMBERS an Orgeem Imp!	-	-
+1798554299	cmd	Astarti	32	40181	dungeon.are	fighting	82	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798554299	coin	Astarti	32	40181	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1209846696
+1798554299	coin	Astarti	32	40181	dungeon.are	+62	loot	(violence)	corpse of an Orgeem Imp	1209846758
+1798554304	cmd	Astarti	32	40181	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798554305	cmd	Astarti	32	40181	dungeon.are	standing	82	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (15/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1556 experience, 0 quest points.	-	+
+1798554305	cmd	Astarti	32	40182	dungeon.are	standing	82	0	-	north		A stair of floating stones //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.  Stepping	-	+
+1798554305	cmd	Astarti	32	40182	dungeon.are	standing	82	0	-	north		Alas, you cannot go that way.	-	-
