@@ -54090,3 +54090,32 @@
 1798568513	cmd	Astarti	51	40044	dungeon.are	fighting	57	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
 1798568519	cmd	Astarti	51	40044	dungeon.are	fighting	57	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
 1798568525	cmd	Astarti	51	40044	dungeon.are	fighting	56	0	fight	dirt		A lacedon is blinded by the dirt in its eyes! // Your kicked dirt scratches a lacedon.	-	-
+1798568531	cmd	Astarti	51	40044	dungeon.are	fighting	54	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798568536	cmd	Astarti	51	40044	dungeon.are	fighting	50	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798568538	coin	Astarti	51	40044	dungeon.are	+1	loot	autoloot	corpse of a lacedon	1267985037
+1798568538	coin	Astarti	51	40044	dungeon.are	+98	loot	(violence)	corpse of a lacedon	1267985135
+1798568542	cmd	Astarti	51	40044	dungeon.are	standing	49	0	-	dirt		But you aren't in combat!	-	-
+1798568542	cmd	Astarti	51	40044	dungeon.are	standing	49	0	-	trip		But you aren't fighting anyone!	-	-
+1798568543	cmd	Astarti	51	40044	dungeon.are	standing	49	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 51 (17/24 cleared), 215 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798568543	cmd	Astarti	51	40040	dungeon.are	standing	49	0	-	east		You sweat profusely, and your skin burns. // You hit yourself. // A cramped burial cell	-	+
+1798568543	cmd	Astarti	51	40037	dungeon.are	standing	48	0	-	east		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798568544	cmd	Astarti	51	40034	dungeon.are	standing	48	0	-	north		A dripping catacomb //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798568546	cmd	Astarti	51	40034	dungeon.are	standing	48	0	-	kill	foe	Your stab injures A Skeletal Warrior. // A Skeletal Warrior parries your attack. // A Skeletal Warrior parries your attack.	-	-
+1798568548	cmd	Astarti	51	40034	dungeon.are	fighting	45	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798568554	cmd	Astarti	51	40034	dungeon.are	fighting	43	0	fight	dirt		Your kicked dirt misses A Skeletal Warrior.	-	-
+1798568560	cmd	Astarti	51	40034	dungeon.are	fighting	43	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798568562	skill	Astarti	51	40034	dungeon.are	second attack	85	86	success	(violence)
+1798568566	cmd	Astarti	51	40034	dungeon.are	fighting	41	0	fight	trip		You trip A Skeletal Warrior and A Skeletal Warrior goes down! // Your trip scratches A Skeletal Warrior.	-	-
+1798568568	got	Astarti	51	40034	dungeon.are	39832	a Rusted cuff	armor	51	13790502	autoloot	corpse of A Skeletal Warrior
+1798568568	got	Astarti	51	40034	dungeon.are	39837	a draught of deep mana	potion	51	6895251	autoloot	corpse of A Skeletal Warrior
+1798568568	got	Astarti	51	40034	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of A Skeletal Warrior
+1798568568	coin	Astarti	51	40034	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	1267985136
+1798568568	coin	Astarti	51	40034	dungeon.are	+94	loot	(violence)	corpse of A Skeletal Warrior	1267985230
+1798568571	cmd	Astarti	51	40034	dungeon.are	standing	39	0	-	dirt		But you aren't in combat!	-	-
+1798568572	cmd	Astarti	51	40034	dungeon.are	standing	39	0	-	dungeon		Charnel Deep, floor 2 of 4 at level 51 (18/24 cleared), 215 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798568572	cmd	Astarti	51	40034	dungeon.are	standing	39	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798568572	cmd	Astarti	51	40031	dungeon.are	standing	78	0	-	north		A hall of stone coffins //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.  A faint draught	-	+
+1798568572	cmd	Astarti	51	40030	dungeon.are	standing	78	0	-	north		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Roots have // pushed through the ceiling and hang down like grey hair.  The stair you	-	+
+1798568573	cmd	Astarti	51	40032	dungeon.are	standing	78	0	-	west		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster. // Something has gnawed the edges of the burial shelves.	-	+
+1798568575	cmd	Astarti	51	40032	dungeon.are	standing	78	0	-	kill	foe	Your stab *** DEVASTATES *** the lost soul! // Your stab DISEMBOWELS the lost soul! // Your stab *** DEVASTATES *** the lost soul!	-	-
+1798568577	cmd	Astarti	51	40032	dungeon.are	fighting	79	0	fight	trip		You trip the lost soul and the lost soul goes down! // Your trip scratches the lost soul.	-	-
