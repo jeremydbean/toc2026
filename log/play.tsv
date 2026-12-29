@@ -45314,3 +45314,16 @@
 1798546019	cmd	Astarti	15	40229	dungeon.are	standing	59	0	-	south		Alas, you cannot go that way.	-	-
 1798546021	cmd	Astarti	15	40229	dungeon.are	standing	59	0	-	kill	foe	The zombie gnome dodges your attack. // The zombie gnome dodges your attack. // Your stab hits the zombie gnome.	-	-
 1798546023	cmd	Astarti	15	40229	dungeon.are	fighting	59	0	fight	trip		You trip the zombie gnome and the zombie gnome goes down! // Your trip scratches the zombie gnome.	-	-
+1798546029	got	Astarti	15	40229	dungeon.are	39833	a Warding signet	armor	15	153120	autoloot	corpse of the zombie gnome
+1798546029	coin	Astarti	15	40229	dungeon.are	+71400	loot	autoloot	corpse of the zombie gnome	1175855748
+1798546029	coin	Astarti	15	40229	dungeon.are	+1	loot	autoloot	corpse of the zombie gnome	1175855749
+1798546029	coin	Astarti	15	40229	dungeon.are	+26	loot	trip	corpse of the zombie gnome	1175855775
+1798546029	cmd	Astarti	15	40229	dungeon.are	fighting	57	2	fight	trip		You trip the zombie gnome and the zombie gnome goes down! // Your trip scratches the zombie gnome. // The zombie gnome is DEAD!!	-	+
+1798546030	item	Astarti	15	40229	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798546030	item	Astarti	15	40229	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=58 cond=100 inside=0	obj_update
+1798546030	item	Astarti	15	40229	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798546030	item	Astarti	15	40229	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798546035	cmd	Astarti	15	40229	dungeon.are	standing	59	0	-	dungeon		Sunken Crypt, floor 3 of 4 at level 14 (14/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4514 experience, 197 quest points.	-	+
+1798546035	cmd	Astarti	15	40236	dungeon.are	standing	59	0	-	west		A stair going down //   Faded paintings of mourners walk in procession along the plaster.  A lid // lies broken beside an open coffin, and the coffin is empty.  A narrow	-	+
+1798546036	cmd	Astarti	15	40236	dungeon.are	standing	59	0	-	west		Alas, you cannot go that way.	-	-
+1798546037	cmd	Astarti	15	40236	dungeon.are	standing	59	0	-	backstab	foe	Your backstab wounds Mirka the Pitiless. // Your backstab decimates Mirka the Pitiless! // Your backstab grazes Mirka the Pitiless.	-	-
