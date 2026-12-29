@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798505474
+LogO 1798505520
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 4919
+Plyd 4965
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 17 160 15
-MeleeRatio 1240 160
+SkillDamage 18 163 15
+MeleeRatio 1282 163
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
@@ -40,10 +40,10 @@ DRenown 298 298 0 20816 51 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  141 238 375 463 184 184
+HMV  182 238 378 463 184 184
 NewGold 3
 NewPlat 5
-NewCopp 368
+NewCopp 455
 NewSilv 73
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 186
+AchKills 189
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798505474
+LastOut  1798505520
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1968
-Exp  34243
+Exp  34569
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 212 463 184
-Cond 0 15 15
+Cond 0 14 14
 Alias / who~
 Alias ] recall~
 Sk 68 'axe'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  14   8   1   2    2097152          0
-AffD 'sanctuary'  13  58   0   0        128          0
+AffD 'haste'  14   7   1   2    2097152          0
+AffD 'sanctuary'  13  57   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 119 0 0
+Val  0 0 118 0 0
 End
 
 #O
@@ -1086,21 +1086,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  14
-Cost 35728
-Cond 100
-Repd 0
-Val  14 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39834
 Nest 0
 Name sound torc common~
@@ -1169,6 +1154,21 @@ ExDe buckler bear magic provenance~ a buckler of the Bear, item level 15.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505447000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  15
+Cost 38280
+Cond 100
+Repd 0
+Val  15 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END

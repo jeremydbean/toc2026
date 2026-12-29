@@ -54403,3 +54403,38 @@
 1798505472	cmd	Astarti	15	40037	dungeon.are	fighting	57	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash grazes a fire lizard.	-	-
 1798505474	laid	-	0	0	-	957	herb	34	an amaranth plant	4628	dresden_xmas.are	scatter
 1798505478	cmd	Astarti	15	40037	dungeon.are	fighting	59	0	fight	bash		You SLAM into a fire lizard, and send it flying! // Your bash grazes a fire lizard.	-	-
+1798505483	got	Astarti	15	40037	dungeon.are	39837	a mana draught	potion	15	38280	autoloot	corpse of a fire lizard
+1798505483	coin	Astarti	15	40037	dungeon.are	+1	loot	autoloot	corpse of a fire lizard	5037669
+1798505483	coin	Astarti	15	40037	dungeon.are	+26	loot	(violence)	corpse of a fire lizard	5037695
+1798505484	cmd	Astarti	15	40037	dungeon.are	standing	57	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (3/20 cleared), 235 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798505485	cmd	Astarti	15	40042	dungeon.are	standing	57	0	-	east		A cooling lava tube //   The air shimmers with heat, and every breath burns.  Red light pulses // dimly through cracks in the rock.	-	+
+1798505485	cmd	Astarti	15	40041	dungeon.are	standing	57	0	-	east		A cavern of ash //   The stone underfoot is warm, and in places hot to the touch.  The air // shimmers with heat, and every breath burns.	-	+
+1798505486	cmd	Astarti	15	40041	dungeon.are	standing	48	0	-	kill	foe	Your slash grazes a fire newt sergeant. // Your slash misses a fire newt sergeant. // A fire newt sergeant parries your attack.	-	-
+1798505489	cmd	Astarti	15	40041	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798505490	cmd	Astarti	15	40041	dungeon.are	fighting	76	0	fight	dirt		Your kicked dirt misses a fire newt sergeant.	-	-
+1798505496	cmd	Astarti	15	40041	dungeon.are	fighting	76	0	fight	bash		You SLAM into a fire newt sergeant, and send it flying! // Your bash grazes a fire newt sergeant.	-	-
+1798505498	coin	Astarti	15	40041	dungeon.are	+1	loot	autoloot	corpse of a fire newt sergeant	5037696
+1798505498	coin	Astarti	15	40041	dungeon.are	+30	loot	(violence)	corpse of a fire newt sergeant	5037726
+1798505502	cmd	Astarti	15	40041	dungeon.are	standing	75	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (4/20 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798505502	got	Astarti	15	40041	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798505502	cmd	Astarti	15	40041	dungeon.are	standing	75	0	-	get	key	You get a tarnished vault key.	-	-
+1798505503	cmd	Astarti	15	40040	dungeon.are	standing	75	0	-	south		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798505503	cmd	Astarti	15	40040	dungeon.are	standing	75	0	-	south		The door is closed.	-	-
+1798505504	cmd	Astarti	15	40040	dungeon.are	standing	75	0	-	kill	foe	Your slash scratches a fire newt sergeant. // Your slash hits a fire newt sergeant. // Your slash misses a fire newt sergeant.	-	-
+1798505507	cmd	Astarti	15	40040	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses a fire newt sergeant.	-	-
+1798505513	cmd	Astarti	15	40040	dungeon.are	fighting	75	0	fight	bash		You SLAM into a fire newt sergeant, and send it flying! // Your bash scratches a fire newt sergeant.	-	-
+1798505513	coin	Astarti	15	40040	dungeon.are	+1	loot	autoloot	corpse of a fire newt sergeant	5037727
+1798505513	coin	Astarti	15	40040	dungeon.are	+28	loot	(violence)	corpse of a fire newt sergeant	5037755
+1798505519	cmd	Astarti	15	40040	dungeon.are	standing	73	0	-	dungeon		Forge of the Ashen King, floor 2 of 4 at level 15 (5/20 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798505519	cmd	Astarti	15	40040	dungeon.are	standing	73	0	-	unlock	south	*Click*	-	-
+1798505519	cmd	Astarti	15	40040	dungeon.are	standing	73	0	-	open	south	Ok.	-	-
+1798505519	cmd	Astarti	15	40053	dungeon.are	standing	73	0	-	south		A sealed ember vault //   Every so often the floor trembles, and dust sifts down.  A broken anvil // lies half sunk in hardened slag.  An iron-bound chest sits here, its	-	+
+1798505520	cmd	Astarti	15	40053	dungeon.are	standing	73	0	-	south		Alas, you cannot go that way.	-	-
+1798505521	cmd	Astarti	15	40053	dungeon.are	standing	76	0	-	unlock	chest	*Click*	-	-
+1798505521	cmd	Astarti	15	40053	dungeon.are	standing	76	0	-	open	chest	Ok.	-	-
+1798505521	got	Astarti	15	40053	dungeon.are	39834	a torc	armor	15	153120	get	an iron-bound chest
+1798505521	coin	Astarti	15	40053	dungeon.are	+229600	loot	get	an iron-bound chest	5267355
+1798505521	cmd	Astarti	15	40053	dungeon.are	standing	76	0	-	get	all chest	You get a torc from an iron-bound chest. // Not an upgrade: -3% toughness over a Warding pendant of Breas. // You get 2296 silver coins from an iron-bound chest.	-	-
+1798505522	cmd	Astarti	15	40040	dungeon.are	standing	76	0	-	north		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798505523	cmd	Astarti	15	40039	dungeon.are	standing	76	0	-	west		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  The // walls are streaked with soot in the shape of reaching hands.  A faint	-	+
+1798505525	cmd	Astarti	15	40039	dungeon.are	standing	76	0	-	kill	foe	Your slash hits a fire newt leader. // A fire newt leader dodges your attack. // Your slash grazes a fire newt leader.	-	-
