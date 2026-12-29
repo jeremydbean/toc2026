@@ -55628,3 +55628,45 @@
 1798507993	cmd	Astarti	20	40015	dungeon.are	fighting	83	0	fight	bash		You SLAM into the master mindflayer, and send it flying! // Your bash hits the master mindflayer.	-	-
 1798507996	laid	-	0	0	-	1276	herb	45	a sarsaparilla vine	18093	icekeep.are	scatter
 1798507999	cmd	Astarti	20	40015	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses the master mindflayer.	-	-
+1798508002	coin	Astarti	20	40015	dungeon.are	+1	loot	autoloot	corpse of the master mindflayer	10069362
+1798508002	coin	Astarti	20	40015	dungeon.are	+36	loot	(violence)	corpse of the master mindflayer	10069398
+1798508005	cmd	Astarti	20	40015	dungeon.are	standing	79	0	-	bash		But you aren't fighting anyone!	-	-
+1798508005	cmd	Astarti	20	40015	dungeon.are	standing	79	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (4/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 410 experience, 0 quest points.	-	+
+1798508005	cmd	Astarti	20	40008	dungeon.are	standing	79	0	-	south		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798508005	cmd	Astarti	20	40014	dungeon.are	standing	79	0	-	south		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1798508006	cmd	Astarti	20	40014	dungeon.are	standing	79	0	-	kill	foe	A Lost Soul parries your attack. // Your slash decimates a Lost Soul! // A Lost Soul dodges your attack.	-	-
+1798508009	cmd	Astarti	20	40014	dungeon.are	fighting	79	0	fight	bash		You SLAM into a Lost Soul, and send it flying! // Your bash grazes a Lost Soul.	-	-
+1798508015	cmd	Astarti	20	40014	dungeon.are	fighting	77	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798508017	got	Astarti	20	40014	dungeon.are	39825	Frayed leggings	armor	20	204160	autoloot	corpse of a Lost Soul
+1798508017	coin	Astarti	20	40014	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	10069399
+1798508017	coin	Astarti	20	40014	dungeon.are	+40	loot	(violence)	corpse of a Lost Soul	10069439
+1798508018	cmd	Astarti	20	40014	dungeon.are	standing	90	0	-	dirt		But you aren't in combat!	-	-
+1798508018	cmd	Astarti	20	40014	dungeon.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798508018	cmd	Astarti	20	40014	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (5/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 538 experience, 0 quest points.	-	+
+1798508018	cmd	Astarti	20	40014	dungeon.are	standing	90	0	-	unlock	south	*Click*	-	-
+1798508019	cmd	Astarti	20	40014	dungeon.are	standing	90	0	-	open	south	Ok.	-	-
+1798508019	cmd	Astarti	20	40019	dungeon.are	standing	90	0	-	south		A sealed starvault //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.  An	-	+
+1798508020	cmd	Astarti	20	40019	dungeon.are	standing	90	0	-	unlock	chest	*Click*	-	-
+1798508020	cmd	Astarti	20	40019	dungeon.are	standing	90	0	-	open	chest	Ok.	-	-
+1798508021	got	Astarti	20	40019	dungeon.are	39903	a clear ruby	treasure	18	367488	get	an iron-bound chest
+1798508021	got	Astarti	20	40019	dungeon.are	39830	a Plain cloak	armor	20	204160	get	an iron-bound chest
+1798508021	coin	Astarti	20	40019	dungeon.are	+612400	loot	get	an iron-bound chest	10681839
+1798508021	cmd	Astarti	20	40019	dungeon.are	standing	90	0	-	get	all chest	You get a clear ruby from an iron-bound chest. // You get a Plain cloak from an iron-bound chest. // Not an upgrade: -3% toughness over a cloak of the Oak.	-	+
+1798508022	cmd	Astarti	20	40014	dungeon.are	standing	90	0	-	north		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Faint, dying // stars drift past far below, too slow to watch.	-	+
+1798508023	cmd	Astarti	20	40008	dungeon.are	standing	90	0	-	north		A spiral of hanging stones //   Shards of rock hang in the air, turning slowly, never falling.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798508024	cmd	Astarti	20	40006	dungeon.are	standing	90	0	-	west		A gallery of frozen light //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798508025	cmd	Astarti	20	40006	dungeon.are	standing	90	0	-	kill	foe	Your slash wounds a Githyanki. // Your slash wounds a Githyanki. // Your slash mauls a Githyanki.	-	-
+1798508028	cmd	Astarti	20	40006	dungeon.are	fighting	87	0	fight	bash		You SLAM into a Githyanki, and send it flying! // Your bash grazes a Githyanki.	-	-
+1798508034	cmd	Astarti	20	40006	dungeon.are	fighting	84	0	fight	dirt		Your kicked dirt misses a Githyanki.	-	-
+1798508035	got	Astarti	20	40006	dungeon.are	39829	a Cracked tower shield	armor	20	204160	autoloot	corpse of a Githyanki
+1798508035	got	Astarti	20	40006	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of a Githyanki
+1798508035	coin	Astarti	20	40006	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	10681840
+1798508035	coin	Astarti	20	40006	dungeon.are	+38	loot	(violence)	corpse of a Githyanki	10681878
+1798508040	cmd	Astarti	20	40006	dungeon.are	standing	84	0	-	bash		But you aren't fighting anyone!	-	-
+1798508040	cmd	Astarti	20	40006	dungeon.are	standing	84	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (6/19 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 648 experience, 0 quest points.	-	+
+1798508040	cmd	Astarti	20	40003	dungeon.are	standing	84	0	-	west		A gallery of frozen light //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798508040	cmd	Astarti	20	40000	dungeon.are	standing	84	0	-	west		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.  The way you came is	-	+
+1798508041	cmd	Astarti	20	40001	dungeon.are	standing	84	0	-	north		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.  This is	-	+
+1798508043	cmd	Astarti	20	40001	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
+1798508044	cmd	Astarti	20	40004	dungeon.are	standing	89	0	-	north		A corridor that goes on too long //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1798508045	cmd	Astarti	20	40004	dungeon.are	standing	89	0	-	kill	foe	A githyanki hunter parries your attack. // Your slash scratches A githyanki hunter. // Your slash injures A githyanki hunter.	-	-
