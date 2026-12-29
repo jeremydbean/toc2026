@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798511890
+LogO 1798511948
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 11335
+Plyd 11393
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -41,7 +41,7 @@ DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
-HMV  412 440 815 882 78 280
+HMV  370 440 817 882 93 280
 NewGold 27
 NewPlat 42
 NewCopp 345
@@ -105,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798511890
+LastOut  1798511948
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -164,7 +164,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 430 882 280
-Cond 0 46 46
+Cond 0 45 45
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -199,13 +199,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  31   3  60  17         64          0
-AffD 'berserk'  30   3   6  19         64          0
-AffD 'berserk'  31   3   6  18         64          0
-AffD 'haste'  14  58   4   2    2097152          0
-AffD 'sanctuary'  10  58   0   0        128          0
-AffD 'haste'   0  58   1   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  31   2  60  17         64          0
+AffD 'berserk'  30   2   6  19         64          0
+AffD 'berserk'  30   2   6  18         64          0
+AffD 'haste'  14  57   4   2    2097152          0
+AffD 'sanctuary'  10  57   0   0        128          0
+AffD 'haste'   0  57   1   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -215,7 +215,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 3
-Val  0 0 13 0 0
+Val  0 0 12 0 0
 End
 
 #O
@@ -380,7 +380,7 @@ ExtF 64
 Wear 1
 Lev  6
 Cost 1224
-Cond 100
+Cond 98
 Repd 0
 Affect -1 6 -1 1 19 0 0
 Affect -1 6 -1 1 13 0 0
