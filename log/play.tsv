@@ -43941,3 +43941,24 @@
 1798542847	cmd	Astarti	8	40213	dungeon.are	fighting	78	0	fight	trip		You trip Hadrik the Bitter and Hadrik the Bitter goes down! // Your trip scratches Hadrik the Bitter.	-	-
 1798542854	cmd	Astarti	8	40213	dungeon.are	fighting	79	0	fight	trip		You trip Hadrik the Bitter and Hadrik the Bitter goes down! // Your trip scratches Hadrik the Bitter.	-	-
 1798542860	cmd	Astarti	8	40213	dungeon.are	fighting	79	0	fight	dirt		Hadrik the Bitter is blinded by the dirt in its eyes! // Your kicked dirt scratches Hadrik the Bitter.	-	-
+1798542865	cmd	Astarti	8	40213	dungeon.are	fighting	79	0	fight	trip		You trip Hadrik the Bitter and Hadrik the Bitter goes down! // Your trip scratches Hadrik the Bitter.	-	-
+1798542869	got	Astarti	8	40213	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Hadrik the Bitter
+1798542869	got	Astarti	8	40213	dungeon.are	39833	a Rusted signet	armor	8	816	autoloot	corpse of Hadrik the Bitter
+1798542869	coin	Astarti	8	40213	dungeon.are	+1	loot	autoloot	corpse of Hadrik the Bitter	1173252459
+1798542869	coin	Astarti	8	40213	dungeon.are	+16	loot	(violence)	corpse of Hadrik the Bitter	1173252475
+1798542871	cmd	Astarti	8	40213	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798542871	cmd	Astarti	8	40213	dungeon.are	standing	79	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (17/20 cleared), 227 min left. // The stair down is right here: go DOWN. // This run: +1.8 levels (cap 0), 3626 experience, 238 quest points.	-	+
+1798542872	cmd	Astarti	8	40213	dungeon.are	standing	79	0	-	wear	'rusted signet'	You wear a Rusted signet on your left finger.	-	-
+1798542872	cmd	Astarti	8	40213	dungeon.are	standing	79	0	-	wear	'rusted signet'	You do not have that item.	-	-
+1798542872	cmd	Astarti	8	40220	dungeon.are	standing	79	0	-	down		Found for you: gauntlets of the Bear. // Upgrade: +7% damage per round over Plain gauntlets. // Found for you: a hood.	-	+
+1798542872	cmd	Astarti	8	40220	dungeon.are	standing	79	0	-	wear	'gauntlets bear'	You do not have that item.	-	-
+1798542874	cmd	Astarti	8	40220	dungeon.are	standing	79	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798542875	cmd	Astarti	8	40235	dungeon.are	standing	79	0	-	east		A torchlit tunnel //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542877	cmd	Astarti	8	40235	dungeon.are	standing	79	0	-	backstab	foe	Your backstab injures the goblin lieutenant. // Your backstab grazes the goblin lieutenant. // Your backstab scratches the goblin lieutenant.	-	-
+1798542878	level	Astarti	9	40235	dungeon.are	8	9	T	1	18035	448	(violence)
+1798542878	got	Astarti	9	40235	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the goblin lieutenant
+1798542878	coin	Astarti	9	40235	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	1173252476
+1798542878	coin	Astarti	9	40235	dungeon.are	+8	loot	(violence)	corpse of the goblin lieutenant	1173252484
+1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 8 (1/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3726 experience, 238 quest points.	-	+
+1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	spells		You know no spells.	-	-
+1798542883	cmd	Astarti	9	40235	dungeon.are	standing	76	0	-	practice		axe                  7%  dagger              87%  flail                5%   // mace                10%  whip                20%  backstab            78%   // dirt kicking        75%  dodge               76%  trip                78%  	-	+
