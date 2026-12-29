@@ -30608,3 +30608,14 @@
 1798514321	level	Astarti	34	40020	dungeon.are	33	34	W	0	76555	480	(violence)
 1798514321	coin	Astarti	34	40020	dungeon.are	+1	loot	autoloot	corpse of the captain	46966685
 1798514321	coin	Astarti	34	40020	dungeon.are	+66	loot	(violence)	corpse of the captain	46966751
+1798514323	cmd	Astarti	34	40020	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1798514323	cmd	Astarti	34	40020	dungeon.are	standing	97	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (14/20 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1496 experience, 0 quest points.	-	+
+1798514323	cmd	Astarti	34	40020	dungeon.are	standing	97	0	-	spells		You know no spells.	-	-
+1798514324	cmd	Astarti	34	40020	dungeon.are	standing	97	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        76%   // spear               75%  sword               96%  whip                75%  	-	+
+1798514324	cmd	Astarti	34	40021	dungeon.are	standing	97	0	-	west		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798514324	cmd	Astarti	34	40021	dungeon.are	standing	97	0	-	west		Alas, you cannot go that way.	-	-
+1798514325	cmd	Astarti	34	40021	dungeon.are	standing	97	0	-	shove	foe east	The gangster resists your efforts to move it.	-	-
+1798514329	refused	Astarti	34	40021	dungeon.are	fighting	97	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798514330	cmd	Astarti	34	40021	dungeon.are	fighting	97	0	fight	kill	foe	You do the best you can!	-	-
+1798514330	cmd	Astarti	34	40021	dungeon.are	fighting	97	0	fight	dirt		Your kicked dirt misses the gangster.	-	-
+1798514336	cmd	Astarti	34	40021	dungeon.are	fighting	93	0	fight	kick		Your kick scratches the gangster.	-	-
