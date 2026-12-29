@@ -43082,3 +43082,24 @@
 1798541160	cmd	Astarti	5	40071	dungeon.are	standing	68	1	-	backstab	foe	Your backstab misses the small troll. // Your backstab hits the small troll. // Your backstab hits the small troll.	-	+
 1798541163	cmd	Astarti	5	40073	dungeon.are	standing	68	0	-	south		A chamber of fallen rock //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
 1798541164	cmd	Astarti	5	40073	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses the goblin. // Your backstab hits the goblin. // Your backstab misses the goblin.	-	-
+1798541166	got	Astarti	5	40073	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of the goblin
+1798541166	coin	Astarti	5	40073	dungeon.are	+1	loot	autoloot	corpse of the goblin	1175477414
+1798541166	coin	Astarti	5	40073	dungeon.are	+4	loot	(violence)	corpse of the goblin	1175477418
+1798541170	cmd	Astarti	5	40073	dungeon.are	standing	68	0	-	trip		But you aren't fighting anyone!	-	-
+1798541170	cmd	Astarti	5	40073	dungeon.are	standing	68	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 4 (4/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4324 experience, 257 quest points.	-	+
+1798541170	cmd	Astarti	5	40075	dungeon.are	standing	68	0	-	south		A low winding tunnel //   A crude fire pit holds ashes that are not quite cold.  Old bones lie in a // heap, cracked open for the marrow.	-	+
+1798541171	cmd	Astarti	5	40077	dungeon.are	standing	68	0	-	south		A wide grotto //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1798541172	coin	Astarti	5	40077	dungeon.are	+1	loot	autoloot	corpse of the white bat	1175477419
+1798541172	coin	Astarti	5	40077	dungeon.are	+2	loot	backstab	corpse of the white bat	1175477421
+1798541172	cmd	Astarti	5	40077	dungeon.are	standing	68	1	-	backstab	foe	Your backstab grazes the white bat. // Your backstab grazes the white bat. // The white bat is DEAD!!	-	+
+1798541174	cmd	Astarti	5	40077	dungeon.are	standing	68	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798541176	cmd	Astarti	5	40079	dungeon.are	standing	68	0	-	west		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798541178	cmd	Astarti	5	40079	dungeon.are	standing	68	0	-	backstab	foe	Your backstab misses the young troll.	-	-
+1798541183	cmd	Astarti	5	40079	dungeon.are	fighting	67	0	fight	trip		You trip the young troll and the young troll goes down! // Your trip grazes the young troll.	-	-
+1798541189	cmd	Astarti	5	40079	dungeon.are	fighting	67	0	fight	trip		You trip the young troll and the young troll goes down! // Your trip scratches the young troll.	-	-
+1798541190	got	Astarti	5	40079	dungeon.are	39820	a Battleworn dagger	weapon	5	510	autoloot	corpse of the young troll
+1798541190	coin	Astarti	5	40079	dungeon.are	+1	loot	autoloot	corpse of the young troll	1175477422
+1798541190	coin	Astarti	5	40079	dungeon.are	+8	loot	(violence)	corpse of the young troll	1175477430
+1798541195	cmd	Astarti	5	40079	dungeon.are	standing	70	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 4 (6/16 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.3 levels (cap 0), 4541 experience, 257 quest points.	-	+
+1798541195	cmd	Astarti	5	40077	dungeon.are	standing	70	0	-	east		A wide grotto //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.	-	+
+1798541196	cmd	Astarti	5	40077	dungeon.are	standing	70	0	-	east		Alas, you cannot go that way.	-	-
