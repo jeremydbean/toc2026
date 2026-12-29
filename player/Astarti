@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798573188
+LogO 1798573235
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 72633
+Plyd 72680
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 636 708 52
-MeleeRatio 1816 708
+SkillDamage 517 710 52
+MeleeRatio 1815 710
 Scro 22
 Room 39800
 Dungeon 238 1798573601 20816 695 459
@@ -78,10 +78,10 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  836 1019 2038 2038 544 544
+HMV  745 1019 2038 2038 544 544
 NewGold 15
 NewPlat 1328
-NewCopp 2165
+NewCopp 2369
 NewSilv 4
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1999
+AchKills 2001
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798573188
+LastOut  1798573235
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2392
-Exp  115510
+Exp  115759
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -248,7 +248,7 @@ Sk 82 'dirt kicking'
 Sk 85 'dodge'
 Sk 75 'dual wield'
 Sk 75 'fatality'
-Sk 93 'parry'
+Sk 94 'parry'
 Sk 100 'trip'
 Sk 87 'second attack'
 Sk 1 'despair'
@@ -274,12 +274,12 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  51  56  -6  24          0          0
-AffD 'bless'  52  56   6  18          0          0
-AffD 'luck'  52   4   2  26          0          0
-AffD 'haste'  42  51   4   2    2097152          0
-AffD 'sanctuary'  18  51   0   0        128          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'bless'  51  55  -6  24          0          0
+AffD 'bless'  52  55   6  18          0          0
+AffD 'luck'  52   3   2  26          0          0
+AffD 'haste'  42  50   4   2    2097152          0
+AffD 'sanctuary'  18  50   0   0        128          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -3352,6 +3352,24 @@ Cond 100
 Repd 0
 Val  52 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy torc common~
+ShD  a Sturdy torc~
+Desc A Sturdy torc lies here.~
+Wear -1
+Lev  52
+Cost 14060904
+Cond 100
+Repd 0
+Val  13 13 13 13 0
+ExDe sturdy torc common provenance~ a Sturdy torc, item level 52.
+Quality: common; made for a thief.
+Found by Astarti on floor 2 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573234000.
+~
 End
 
 #STASH
