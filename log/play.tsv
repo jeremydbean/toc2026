@@ -53238,3 +53238,34 @@
 1798503107	cmd	Astarti	10	40106	dungeon.are	fighting	61	0	fight	bash		You SLAM into Nyzhal the Unborn Star, and send it flying! // Your bash scratches Nyzhal the Unborn Star.	-	-
 1798503113	cmd	Astarti	10	40106	dungeon.are	fighting	61	0	fight	bash		You SLAM into Nyzhal the Unborn Star, and send it flying! // Your bash scratches Nyzhal the Unborn Star.	-	-
 1798503118	cmd	Astarti	10	40106	dungeon.are	fighting	61	0	fight	bash		Your bash misses Nyzhal the Unborn Star. // You fall flat on your face!	-	-
+1798503126	level	Astarti	11	40106	dungeon.are	10	11	W	0	24941	339	(violence)
+1798503126	achieved	Astarti	11	40106	dungeon.are	theme-void	10	230	(violence)
+1798503126	got	Astarti	11	40106	dungeon.are	39901	a flawed ruby	treasure	6	1224	(violence)	-
+1798503126	got	Astarti	11	40106	dungeon.are	39829	Ashward, a buckler	armor	11	224576	autoloot	corpse of Nyzhal the Unborn Star
+1798503126	got	Astarti	11	40106	dungeon.are	39901	a flawed ruby	treasure	6	1224	autoloot	corpse of Nyzhal the Unborn Star
+1798503126	coin	Astarti	11	40106	dungeon.are	+1	loot	autoloot	corpse of Nyzhal the Unborn Star	2180883
+1798503126	coin	Astarti	11	40106	dungeon.are	+20	loot	(violence)	corpse of Nyzhal the Unborn Star	2180903
+1798503127	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	time		It is 8 o'clock pm, Day of Thunder, 3rd the Month of the Winter Wolf. // TOC started up at Mon Dec 28 23:47:37 2026 // The system time is Tue Dec 29 00:12:07 2026	-	+
+1798503127	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	bash		But you aren't fighting anyone!	-	-
+1798503128	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 10 (11/17 cleared), 223 min left. // This run: +3.5 levels (cap 0), 7777 experience, 639 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798503128	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	spells		You know no spells.	-	-
+1798503128	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	practice		axe                 66%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        25%   // spear               75%  sword               83%  whip                75%  	-	+
+1798503128	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	wear	'ashward buckler'	You stop using a sub issue shield. // You wear Ashward, a buckler as a shield.	-	-
+1798503129	cmd	Astarti	11	40106	dungeon.are	standing	51	0	-	wear	'ashward buckler'	You do not have that item.	-	-
+1798503129	item	Astarti	11	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=74 cond=100 inside=0	dungeon
+1798503129	item	Astarti	11	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798503129	item	Astarti	11	40106	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798503129	item	Astarti	11	40106	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=48 cond=100 inside=0	dungeon
+1798503129	cmd	Astarti	11	39800	dungeon.are	standing	51	6	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798503129	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798503133	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	compare	belt	A) a belt -- Magic, item level 10 // B) a belt -- Magic, item level 9 (worn) //                        A            B	-	+
+1798503134	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	compare	'cracked pendant'	A) a Cracked pendant -- Junk, item level 10 // B) a Warding pendant of Breas -- Magic, item level 6 (worn) //                        A            B	-	+
+1798503136	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	compare	'frayed lance'	A) a Frayed lance -- Junk, item level 10 // B) a sub issue sword, item level 0 (worn) //                        A            B	-	+
+1798503138	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798503138	item	Astarti	11	39800	dungeon.are	39831	a belt	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798503138	item	Astarti	11	39800	dungeon.are	39834	a Cracked pendant	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798503138	item	Astarti	11	39800	dungeon.are	39820	a Frayed lance	type=weapon level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798503138	coin	Astarti	11	39800	dungeon.are	+204160	other	salvage	-	2385063
+1798503138	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 20g 41s 60c.	-	-
+1798503139	cmd	Astarti	11	39800	dungeon.are	standing	51	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798503139	area	Astarti	11	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	321	walkto
