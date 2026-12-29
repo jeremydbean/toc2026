@@ -50359,3 +50359,16 @@
 1798557005	cmd	Astarti	37	40035	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
 1798557005	cmd	Astarti	37	40035	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (4/17 cleared), 222 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798557005	cmd	Astarti	37	40036	dungeon.are	standing	82	0	-	west		A kennel of iron cages //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798557005	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	west		A barracks of filthy cots //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798557007	skill	Astarti	37	40037	dungeon.are	backstab	85	86	success	backstab
+1798557007	skill	Astarti	37	40037	dungeon.are	dagger	99	100	success	backstab
+1798557007	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	backstab	foe	You have become better at backstab! // You have become better at dagger! // Your backstab ^^^ DESTROYS ^^^ the captain!	-	+
+1798557010	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=20 mobs_fought=17 secs=900
+1798557012	cmd	Astarti	37	40037	dungeon.are	fighting	82	0	fight	trip		You trip the captain and the captain goes down! // Your trip scratches the captain.	-	-
+1798557017	got	Astarti	37	40037	dungeon.are	39834	a Cracked pendant	armor	37	566322	autoloot	corpse of the captain
+1798557017	coin	Astarti	37	40037	dungeon.are	+1	loot	autoloot	corpse of the captain	1225271901
+1798557017	coin	Astarti	37	40037	dungeon.are	+74	loot	(violence)	corpse of the captain	1225271975
+1798557018	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798557018	cmd	Astarti	37	40037	dungeon.are	standing	82	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 37 (5/17 cleared), 222 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798557019	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	north		A forgotten shrine //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798557020	cmd	Astarti	37	40050	dungeon.are	standing	82	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
