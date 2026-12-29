@@ -53753,3 +53753,19 @@
 1798567639	cmd	Astarti	51	40007	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798567640	cmd	Astarti	51	40008	dungeon.are	standing	100	0	-	north		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.  Old pressure plates	-	+
 1798567642	cmd	Astarti	51	40008	dungeon.are	standing	99	0	-	backstab	foe	Your backstab misses an animated vampire.	-	-
+1798567647	cmd	Astarti	51	40008	dungeon.are	fighting	95	0	fight	trip		You trip an animated vampire and an animated vampire goes down! // Your trip scratches an animated vampire.	-	-
+1798567653	cmd	Astarti	51	40008	dungeon.are	fighting	95	0	fight	dirt		An animated vampire is blinded by the dirt in its eyes! // Your kicked dirt scratches an animated vampire.	-	-
+1798567659	cmd	Astarti	51	40008	dungeon.are	fighting	93	0	fight	trip		You trip an animated vampire and an animated vampire goes down! // Your trip scratches an animated vampire.	-	-
+1798567665	cmd	Astarti	51	40008	dungeon.are	fighting	93	0	fight	trip		You trip an animated vampire and an animated vampire goes down! // Your trip scratches an animated vampire.	-	-
+1798567670	cmd	Astarti	51	40008	dungeon.are	fighting	93	0	fight	dirt		He's already been blinded.	-	-
+1798567671	cmd	Astarti	51	40008	dungeon.are	fighting	93	0	fight	trip		You trip an animated vampire and an animated vampire goes down! // Your trip scratches an animated vampire.	-	-
+1798567672	got	Astarti	51	40008	dungeon.are	39837	a draught of deep healing	potion	51	6895251	autoloot	corpse of an animated vampire
+1798567672	coin	Astarti	51	40008	dungeon.are	+1	loot	autoloot	corpse of an animated vampire	1267982756
+1798567672	coin	Astarti	51	40008	dungeon.are	+100	loot	(violence)	corpse of an animated vampire	1267982856
+1798567677	cmd	Astarti	51	40008	dungeon.are	standing	93	0	-	dungeon		Charnel Deep, floor 1 of 4 at level 51 (15/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1684 experience, 0 quest points.	-	+
+1798567677	cmd	Astarti	51	40009	dungeon.are	standing	93	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A crooked stair landing	-	+
+1798567677	cmd	Astarti	51	40009	dungeon.are	standing	92	0	-	east		Alas, you cannot go that way.	-	-
+1798567678	cmd	Astarti	51	40006	dungeon.are	standing	92	0	-	south		A low vaulted crypt //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.	-	+
+1798567680	cmd	Astarti	51	40005	dungeon.are	standing	92	0	-	south		A row of empty niches //   Something has gnawed the edges of the burial shelves.  Rusted iron rings // are set into the walls at shoulder height.	-	+
+1798567681	cmd	Astarti	51	40005	dungeon.are	standing	92	0	-	kill	foe	An Ash Wraith dodges your attack. // An Ash Wraith parries your attack. // An Ash Wraith parries your attack.	-	-
+1798567684	cmd	Astarti	51	40005	dungeon.are	fighting	93	0	fight	trip		Your trip misses An Ash Wraith.	-	-
