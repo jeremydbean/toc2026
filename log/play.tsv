@@ -43245,3 +43245,44 @@
 1798541367	coin	Astarti	6	40104	dungeon.are	+1	loot	autoloot	corpse of a baby troll	1175481113
 1798541367	coin	Astarti	6	40104	dungeon.are	+2	loot	backstab	corpse of a baby troll	1175481115
 1798541367	cmd	Astarti	6	40104	dungeon.are	standing	65	1	-	backstab	foe	Your backstab scratches a baby troll. // Your backstab injures a baby troll. // A baby troll is DEAD!!	-	+
+1798541369	cmd	Astarti	6	40103	dungeon.are	standing	65	0	-	north		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
+1798541371	cmd	Astarti	6	40103	dungeon.are	standing	65	0	-	backstab	foe	Your backstab misses the troll.	-	-
+1798541376	coin	Astarti	6	40103	dungeon.are	+500	loot	autoloot	corpse of the troll	1175481615
+1798541376	coin	Astarti	6	40103	dungeon.are	+1	loot	autoloot	corpse of the troll	1175481616
+1798541376	coin	Astarti	6	40103	dungeon.are	+4	loot	(violence)	corpse of the troll	1175481620
+1798541377	cmd	Astarti	6	40103	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798541377	cmd	Astarti	6	40103	dungeon.are	standing	65	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (7/20 cleared), 230 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.1 levels (cap 0), 6268 experience, 366 quest points.	-	+
+1798541377	cmd	Astarti	6	40102	dungeon.are	standing	65	0	-	east		A den strewn with gnawed bones //   Stalactites hang from the ceiling like teeth, dripping slowly.  Old bones // lie in a heap, cracked open for the marrow.  A faint draught stirs along	-	+
+1798541379	cmd	Astarti	6	40102	dungeon.are	standing	65	0	-	kill	foe	Your stab misses the hobgoblin. // Your stab scratches the hobgoblin. // Your stab grazes the hobgoblin.	-	-
+1798541379	coin	Astarti	6	40102	dungeon.are	+500	loot	autoloot	corpse of the hobgoblin	1175482120
+1798541379	coin	Astarti	6	40102	dungeon.are	+1	loot	autoloot	corpse of the hobgoblin	1175482121
+1798541379	coin	Astarti	6	40102	dungeon.are	+2	loot	(violence)	corpse of the hobgoblin	1175482123
+1798541382	cmd	Astarti	6	40102	dungeon.are	standing	64	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (8/20 cleared), 230 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.2 levels (cap 0), 6368 experience, 366 quest points.	-	+
+1798541382	cmd	Astarti	6	40101	dungeon.are	standing	64	0	-	east		A cavern of broken columns //   Loose stones shift underfoot, and the sound echoes away.  A crude fire // pit holds ashes that are not quite cold.	-	+
+1798541383	cmd	Astarti	6	40101	dungeon.are	standing	64	0	-	kill	foe	Your stab scratches a baby troll. // Your stab scratches a baby troll. // Your stab scratches a baby troll.	-	-
+1798541385	coin	Astarti	6	40101	dungeon.are	+500	loot	autoloot	corpse of a baby troll	1175482623
+1798541385	coin	Astarti	6	40101	dungeon.are	+1	loot	autoloot	corpse of a baby troll	1175482624
+1798541385	coin	Astarti	6	40101	dungeon.are	+6	loot	(violence)	corpse of a baby troll	1175482630
+1798541386	cmd	Astarti	6	40101	dungeon.are	standing	64	0	-	trip		But you aren't fighting anyone!	-	-
+1798541386	cmd	Astarti	6	40101	dungeon.are	standing	64	0	-	dungeon		Rootdeep Caverns, floor 4 of 4 at level 5 (9/20 cleared), 230 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.2 levels (cap 0), 6468 experience, 366 quest points.	-	+
+1798541386	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
+1798541389	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	compare	'fine helm'	A) a Fine helm -- Common, item level 5 // B) a Sturdy helm -- Common, item level 4 (worn) //                        A            B	-	+
+1798541391	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	compare	'rusted dagger'	A) a Rusted dagger -- Junk, item level 5 // B) a Champion's knife of the Fox -- Magic, item level 4 (worn) //                        A            B	-	+
+1798541393	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	compare	'longsword hawk'	A) a longsword of the Hawk -- Magic, item level 4 // B) a Champion's knife of the Fox -- Magic, item level 4 (worn) //                        A            B	-	+
+1798541394	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	compare	'battleworn dagger'	A) a Battleworn dagger -- Junk, item level 5 // B) a Champion's knife of the Fox -- Magic, item level 4 (worn) //                        A            B	-	+
+1798541396	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	wear	upgrade	You stop using a Sturdy helm. // You wear Embercrown of Draga on your head.	-	-
+1798541396	item	Astarti	6	39800	dungeon.are	39834	a Cracked pendant	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39824	a Fine helm	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39834	a Fine amulet	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39830	a Plain cape	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39820	a Rusted dagger	type=weapon level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39834	a Plain amulet	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39820	a longsword of the Hawk	type=weapon level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39820	a Battleworn dagger	type=weapon level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	item	Astarti	6	39800	dungeon.are	39824	a Sturdy helm	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798541396	coin	Astarti	6	39800	dungeon.are	+3582	other	salvage	-	1175486212
+1798541396	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 35s 82c.	-	-
+1798541397	cmd	Astarti	6	39800	dungeon.are	standing	64	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798541397	area	Astarti	6	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	247	walkto
+1798541404	coin	Astarti	6	4208	dresden_xmas.are	-750000	spent	heal	-	1174736212
+1798541404	cmd	Astarti	6	4208	dresden_xmas.are	standing	64	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
