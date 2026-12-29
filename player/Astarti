@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798522727
+LogO 1798522780
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 22172
+Plyd 22225
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 59 611 47
-MeleeRatio 1914 611
+SkillDamage 69 613 47
+MeleeRatio 1842 613
 Scro 22
 Room 39800
 Dungeon 215 1798523282 0 0 459
@@ -45,10 +45,10 @@ DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
-HMV  602 728 1215 1302 166 376
+HMV  571 728 1218 1302 188 376
 NewGold 20
 NewPlat 116
-NewCopp 2039
+NewCopp 2219
 NewSilv 17
 BankCP 0
 IntTime 1798500574
@@ -57,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 698
+AchKills 700
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -125,7 +125,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798522727
+LastOut  1798522780
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -137,7 +137,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7113
-Exp  106550
+Exp  106776
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -185,7 +185,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 661 1300 376
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -202,10 +202,10 @@ Sk 79 'bash'
 Sk 76 'berserk'
 Sk 75 'danger sense'
 Sk 75 'destruction'
-Sk 86 'dirt kicking'
+Sk 87 'dirt kicking'
 Sk 75 'disarm'
 Sk 75 'heroic grip'
-Sk 81 'dodge'
+Sk 82 'dodge'
 Sk 96 'enhanced damage'
 Sk 75 'hand to hand'
 Sk 98 'kick'
@@ -223,15 +223,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  44   1  90  17         64          0
-AffD 'berserk'  46   1   9  19         64          0
-AffD 'berserk'  45   1   9  18         64          0
-AffD 'stone skin'  46   3 -56  17          0          0
-AffD 'bless'  44   1   4  19          0          0
-AffD 'bless'  42   1   6  18          0          0
-AffD 'haste'  25  53   2   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'berserk'  44   0  90  17         64          0
+AffD 'berserk'  46   0   9  19         64          0
+AffD 'berserk'  44   0   9  18         64          0
+AffD 'stone skin'  46   2 -56  17          0          0
+AffD 'bless'  44   0   4  19          0          0
+AffD 'bless'  42   0   6  18          0          0
+AffD 'haste'  25  52   2   2    2097152          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -2381,6 +2381,44 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound tower shield common provenance~ a Sound tower shield, item level 47.
 Quality: common; made for a warrior.
 Found by Astarti on floor 2 of The Anvil Deeps (run 215), 2026-12-29; serial 1798522721000.
+~
+End
+
+#O
+Vnum 39827
+Nest 0
+Name moth-eaten gloves junk~
+ShD  Moth-eaten gloves~
+Desc Moth-eaten gloves lie here.~
+Wear -1
+Lev  47
+Cost 719382
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe moth-eaten gloves junk provenance~ Moth-eaten gloves, item level 47.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of The Anvil Deeps (run 215), 2026-12-29; serial 1798522754000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name warding vambraces oak magic~
+ShD  Warding vambraces of the Oak~
+Desc Warding vambraces of the Oak lie here.~
+ExtF 64
+Wear -1
+Lev  47
+Cost 1438764
+Cond 100
+Repd 0
+Affect -1 47 -1 -10 17 0 0
+Affect -1 47 -1 12 13 0 0
+ExDe warding vambraces oak magic provenance~ Warding vambraces of the Oak, item level 47.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 2 of The Anvil Deeps (run 215), 2026-12-29; serial 1798522766000.
 ~
 End
 
