@@ -55581,3 +55581,23 @@
 1798573499	cmd	Astarti	52	40221	dungeon.are	standing	73	0	-	wear	'graveward kite shield'	You stop using a shield of Devota. // You wear Graveward, a kite shield as a shield.	-	-
 1798573499	cmd	Astarti	52	40222	dungeon.are	standing	73	0	-	north		A furnace-hot vault //   The air shimmers with heat, and every breath burns.  The stone underfoot // is warm, and in places hot to the touch.	-	+
 1798573501	cmd	Astarti	52	40222	dungeon.are	standing	73	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Great Red Dragon! // Your backstab does UNSPEAKABLE things to the Great Red Dragon! // Your backstab <<< ERADICATES >>> the Great Red Dragon!	-	-
+1798573506	cmd	Astarti	52	40222	dungeon.are	fighting	69	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798573510	got	Astarti	52	40222	dungeon.are	39837	a draught of deep mana	potion	52	7030452	autoloot	corpse of the Great Red Dragon
+1798573510	coin	Astarti	52	40222	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	1328153283
+1798573510	coin	Astarti	52	40222	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	1328153385
+1798573512	cmd	Astarti	52	40222	dungeon.are	standing	63	0	-	trip		But you aren't fighting anyone!	-	-
+1798573512	cmd	Astarti	52	40222	dungeon.are	standing	63	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (2/22 cleared), 222 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573513	cmd	Astarti	52	40223	dungeon.are	standing	63	0	-	north		A hall of black glass //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1798573513	cmd	Astarti	52	40223	dungeon.are	standing	63	0	-	kill	foe	Your stab *** DEVASTATES *** the Great Red Dragon! // The Great Red Dragon dodges your attack. // Your stab misses the Great Red Dragon.	-	+
+1798573516	cmd	Astarti	52	40223	dungeon.are	fighting	60	0	fight	dirt		Your kicked dirt misses the Great Red Dragon.	-	-
+1798573521	cmd	Astarti	52	40223	dungeon.are	fighting	57	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798573527	cmd	Astarti	52	40223	dungeon.are	fighting	52	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip grazes the Great Red Dragon.	-	-
+1798573533	cmd	Astarti	52	40223	dungeon.are	fighting	52	0	fight	dirt		The Great Red Dragon is blinded by the dirt in its eyes! // Your kicked dirt grazes the Great Red Dragon.	-	-
+1798573534	got	Astarti	52	40223	dungeon.are	39831	a Moth-eaten girdle	armor	52	14060904	autoloot	corpse of the Great Red Dragon
+1798573534	coin	Astarti	52	40223	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	1328153386
+1798573534	coin	Astarti	52	40223	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	1328153488
+1798573539	cmd	Astarti	52	40223	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
+1798573539	cmd	Astarti	52	40223	dungeon.are	standing	53	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (3/22 cleared), 222 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573539	cmd	Astarti	52	40224	dungeon.are	standing	53	0	-	north		A Healing Room //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.  This is a healing room.  Nothing is	-	+
+1798573539	cmd	Astarti	52	40224	dungeon.are	standing	53	0	-	fill	skin spring	Your container is full.	-	-
+1798573540	cmd	Astarti	52	40224	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
