@@ -55407,3 +55407,5 @@
 1798572880	cmd	Astarti	52	40192	dungeon.are	standing	31	0	-	south		A Healing Room //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.  This is a healing room.  Nothing is	-	+
 1798572881	cmd	Astarti	52	40192	dungeon.are	standing	31	0	-	sleep		You go to sleep.	-	-
 1798572903	item	Astarti	52	40192	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798573075	cmd	Astarti	52	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798573077	cmd	Astarti	52	40190	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   Black glass crunches underfoot where the rock once ran like water.  Red // light pulses dimly through cracks in the rock.  The stair you came down	-	+
