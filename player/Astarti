@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798549502
+LogO 1798549579
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 48947
+Plyd 49024
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 168 213 22
-MeleeRatio 1227 213
+SkillDamage 202 218 22
+MeleeRatio 1251 218
 Scro 22
 Room 39800
 Dungeon 229 1798550506 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  384 527 792 903 333 333
+HMV  333 527 796 903 333 333
 NewGold 52
 NewPlat 1180
-NewCopp 603
+NewCopp 863
 NewSilv 6822
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1444
+AchKills 1450
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798549502
+LastOut  1798549579
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3875
-Exp  44746
+QuestPnts 3917
+Exp  45362
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  22   8   2   2    2097152          0
-AffD 'sanctuary'   3  58   0   0        128          0
+AffD 'haste'  22   7   2   2    2097152          0
+AffD 'sanctuary'   3  57   0   0        128          0
 End
 
 #O
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 52 0 0
+Val  0 0 51 0 0
 End
 
 #O
@@ -2258,6 +2258,39 @@ Cond 100
 Repd 0
 Val  22 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name moth-eaten knife junk~
+ShD  a Moth-eaten knife~
+Desc A Moth-eaten knife lies here.~
+Wear -1
+Lev  22
+Cost 224576
+Cond 100
+Repd 0
+Val  2 2 11 2 0
+ExDe moth-eaten knife junk provenance~ a Moth-eaten knife, item level 22.
+Quality: junk; made for a thief.
+Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549511000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
