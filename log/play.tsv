@@ -55710,3 +55710,45 @@
 1798508102	cmd	Astarti	20	40010	dungeon.are	standing	82	0	-	west		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.  The stones here crumble	-	+
 1798508103	cmd	Astarti	20	40010	dungeon.are	standing	82	0	-	kill	foe	Your slash wounds An evil gish. // An evil gish dodges your attack. // Your slash scratches An evil gish.	-	-
 1798508104	skill	Astarti	20	40010	dungeon.are	sword	85	86	success	(violence)
+1798508106	cmd	Astarti	20	40010	dungeon.are	fighting	82	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
+1798508113	coin	Astarti	20	40010	dungeon.are	+1	loot	autoloot	corpse of An evil gish	10682031
+1798508113	coin	Astarti	20	40010	dungeon.are	+36	loot	(violence)	corpse of An evil gish	10682067
+1798508115	cmd	Astarti	20	40010	dungeon.are	standing	78	0	-	dirt		But you aren't in combat!	-	-
+1798508115	cmd	Astarti	20	40010	dungeon.are	standing	78	0	-	bash		But you aren't fighting anyone!	-	-
+1798508115	cmd	Astarti	20	40010	dungeon.are	standing	78	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (11/19 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1204 experience, 0 quest points.	-	+
+1798508116	cmd	Astarti	20	40011	dungeon.are	standing	78	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A cavern lit by dead stars	-	+
+1798508116	cmd	Astarti	20	40011	dungeon.are	standing	77	0	-	west		Alas, you cannot go that way.	-	-
+1798508117	cmd	Astarti	20	40011	dungeon.are	standing	77	0	-	kill	foe	Your slash MASSACRES a Githyanki! // Your slash grazes a Githyanki. // Your slash injures a Githyanki.	-	-
+1798508120	cmd	Astarti	20	40011	dungeon.are	fighting	77	0	fight	bash		You SLAM into a Githyanki, and send it flying! // Your bash scratches a Githyanki.	-	-
+1798508122	got	Astarti	20	40011	dungeon.are	39820	a Sturdy sabre	weapon	20	204160	autoloot	corpse of a Githyanki
+1798508122	coin	Astarti	20	40011	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	10682068
+1798508122	coin	Astarti	20	40011	dungeon.are	+32	loot	(violence)	corpse of a Githyanki	10682100
+1798508126	cmd	Astarti	20	40011	dungeon.are	standing	76	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (12/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1304 experience, 0 quest points.	-	+
+1798508126	cmd	Astarti	20	40011	dungeon.are	standing	76	0	-	wear	'sturdy sabre'	You stop using a longsword of the Oak. // You wield a Sturdy sabre. // You feel quite confident with a Sturdy sabre.	-	-
+1798508126	cmd	Astarti	20	40021	dungeon.are	standing	80	0	-	north		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Sound comes // a moment late, as if the air must think about carrying it.	-	+
+1798508126	cmd	Astarti	20	40021	dungeon.are	standing	80	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Grim band of the Oak	-	+
+1798508127	cmd	Astarti	20	40021	dungeon.are	standing	80	0	-	north		Alas, you cannot go that way.	-	-
+1798508127	cmd	Astarti	20	40021	dungeon.are	standing	80	0	-	kill	foe	Your slash misses A githyanki guardian. // Your slash decimates A githyanki guardian! // Your slash maims A githyanki guardian!	-	+
+1798508130	cmd	Astarti	20	40021	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses A githyanki guardian.	-	-
+1798508136	cmd	Astarti	20	40021	dungeon.are	fighting	78	0	fight	bash		You SLAM into A githyanki guardian, and send it flying! // Your bash scratches A githyanki guardian.	-	-
+1798508137	coin	Astarti	20	40021	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	10682101
+1798508137	coin	Astarti	20	40021	dungeon.are	+40	loot	(violence)	corpse of A githyanki guardian	10682141
+1798508142	cmd	Astarti	20	40021	dungeon.are	standing	75	0	-	berserk		Your pulse races as you are consumned by rage!	-	-
+1798508145	cmd	Astarti	20	40021	dungeon.are	standing	88	0	-	inventory		You are carrying: //      Fine sabatons // ( 2) a healing draught	-	+
+1798508145	cmd	Astarti	20	40021	dungeon.are	standing	88	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (13/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1432 experience, 0 quest points.	-	+
+1798508145	cmd	Astarti	20	40011	dungeon.are	standing	88	0	-	south		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798508145	cmd	Astarti	20	40022	dungeon.are	standing	88	0	-	south		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.	-	+
+1798508146	cmd	Astarti	20	40022	dungeon.are	standing	88	0	-	south		Alas, you cannot go that way.	-	-
+1798508146	cmd	Astarti	20	40011	dungeon.are	standing	88	0	-	north		A cavern lit by dead stars //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798508148	cmd	Astarti	20	40010	dungeon.are	standing	88	0	-	east		A crumbling causeway //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.  The stones here crumble	-	+
+1798508148	item	Astarti	20	40010	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798508148	item	Astarti	20	40010	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798508148	laid	-	0	0	-	1300	herb	45	a sarsaparilla vine	1013	uargo.are	scatter
+1798508148	laid	-	0	0	-	1301	herb	34	an amaranth plant	1016	uargo.are	scatter
+1798508148	laid	-	0	0	-	1302	component	82	a vial of purple worm stinger poison	9556	newthalo.are	scatter
+1798508149	cmd	Astarti	20	40004	dungeon.are	standing	91	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A corridor that goes on too long	-	+
+1798508150	cmd	Astarti	20	40001	dungeon.are	standing	89	0	-	south		A Healing Room //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.  This is	-	+
+1798508151	cmd	Astarti	20	40000	dungeon.are	standing	89	0	-	south		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  Your // shadow stretches the wrong way, toward nothing.  The way you came is	-	+
+1798508152	cmd	Astarti	20	40000	dungeon.are	standing	89	0	-	equipment		You are using: // <used as light>     (Glowing) a war banner // <worn on finger>    a Grim band of the Oak	-	+
+1798508153	cmd	Astarti	20	40002	dungeon.are	standing	89	0	-	south		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  A whisper // repeats your last words back to you, slightly wrong.	-	+
+1798508154	cmd	Astarti	20	40002	dungeon.are	standing	89	0	-	kill	foe	Your slash mauls a tentacle. // A tentacle parries your attack. // Your slash injures a tentacle.	-	-
