@@ -42270,3 +42270,32 @@
 1798539484	got	Astarti	53	40229	dungeon.are	39833	a Moth-eaten ring	armor	53	14331306	autoloot	corpse of Caedmon the Scarred
 1798539484	coin	Astarti	53	40229	dungeon.are	+1	loot	autoloot	corpse of Caedmon the Scarred	787248213
 1798539484	coin	Astarti	53	40229	dungeon.are	+106	loot	(violence)	corpse of Caedmon the Scarred	787248319
+1798539488	cmd	Astarti	53	40229	dungeon.are	standing	71	0	-	kick		You aren't fighting anyone.	-	-
+1798539489	cmd	Astarti	53	40229	dungeon.are	standing	71	0	-	kick		You aren't fighting anyone.	-	-
+1798539489	cmd	Astarti	53	40229	dungeon.are	standing	71	0	-	dungeon		The Starless Reach, floor 3 of 4 at level 53 (6/16 cleared), 231 min left. // The stair down is right here: go DOWN. // This run: +0.2 levels (cap 0), 3067 experience, 65 quest points.	-	+
+1798539489	cmd	Astarti	53	40250	dungeon.are	standing	71	1	-	down		Found for you: Bloodstride boots. // About the same as Grim boots of the Boar (+1 hidden). // Found for you: Grim gauntlets.	-	+
+1798539489	cmd	Astarti	53	40250	dungeon.are	standing	71	0	-	wear	'grim gauntlets'	You do not have that item.	-	-
+1798539491	cmd	Astarti	53	40250	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798539492	cmd	Astarti	53	40251	dungeon.are	standing	71	0	-	north		A forgotten shrine //   The air tastes of metal and of nothing, both at once.  Gravity leans a // little to one side, then rights itself.  A shrine of pale stone glows	-	+
+1798539494	cmd	Astarti	53	40251	dungeon.are	standing	71	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798539496	cmd	Astarti	53	40251	dungeon.are	standing	71	0	-	kill	foe	The Demi-Lich dodges your attack. // Your slash *** DEMOLISHES *** The Demi-Lich! // Your slash >>> ANNIHILATES <<< The Demi-Lich!	-	-
+1798539498	cmd	Astarti	53	40251	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798539504	cmd	Astarti	53	40251	dungeon.are	fighting	71	0	fight	kick		Your kick grazes The Demi-Lich.	-	-
+1798539507	cmd	Astarti	53	40251	dungeon.are	fighting	71	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798539510	cmd	Astarti	53	40251	dungeon.are	fighting	71	0	fight	kick		Your kick decimates The Demi-Lich!	-	-
+1798539512	cmd	Astarti	53	40251	dungeon.are	fighting	71	0	fight	kick		Your kick devastates The Demi-Lich!	-	-
+1798539515	cmd	Astarti	53	40251	dungeon.are	fighting	71	0	fight	dirt		The Demi-Lich is blinded by the dirt in its eyes! // Your kicked dirt scratches The Demi-Lich.	-	-
+1798539517	got	Astarti	53	40251	dungeon.are	39830	a Battleworn cape	armor	53	14331306	autoloot	corpse of The Demi-Lich
+1798539517	got	Astarti	53	40251	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The Demi-Lich
+1798539517	coin	Astarti	53	40251	dungeon.are	+14330000	loot	autoloot	corpse of The Demi-Lich	801578319
+1798539517	coin	Astarti	53	40251	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	801578320
+1798539517	coin	Astarti	53	40251	dungeon.are	+106	loot	(violence)	corpse of The Demi-Lich	801578426
+1798539521	cmd	Astarti	53	40251	dungeon.are	standing	71	0	-	kick		You aren't fighting anyone.	-	-
+1798539521	cmd	Astarti	53	40251	dungeon.are	standing	71	0	-	dungeon		The Starless Reach, floor 4 of 4 at level 53 (1/23 cleared), 230 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +0.2 levels (cap 0), 3187 experience, 65 quest points.	-	+
+1798539521	cmd	Astarti	53	40252	dungeon.are	standing	71	0	-	east		A room that folds in on itself //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1798539521	skill	Astarti	53	40252	dungeon.are	fast healing	83	84	success	(char)
+1798539521	item	Astarti	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798539521	item	Astarti	53	40252	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798539521	item	Astarti	53	40252	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798539523	cmd	Astarti	53	40252	dungeon.are	standing	72	0	-	kill	foe	The lost soul dodges your attack. // The lost soul dodges your attack. // Your slash *** DEVASTATES *** the lost soul!	-	+
+1798539525	cmd	Astarti	53	40252	dungeon.are	fighting	72	0	fight	kick		Your kick DISMEMBERS the lost soul!	-	-
