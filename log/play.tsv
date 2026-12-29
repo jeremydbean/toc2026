@@ -43816,3 +43816,14 @@
 1798542610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=32 mobs_fought=25 secs=900
 1798542612	cmd	Astarti	8	40202	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses the thief.	-	-
 1798542617	cmd	Astarti	8	40202	dungeon.are	fighting	81	0	fight	trip		You trip the thief and the thief goes down! // Your trip scratches the thief.	-	-
+1798542623	cmd	Astarti	8	40202	dungeon.are	fighting	81	0	fight	trip		Your trip misses the thief.	-	-
+1798542626	got	Astarti	8	40202	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of the thief
+1798542626	coin	Astarti	8	40202	dungeon.are	+1	loot	autoloot	corpse of the thief	1173998274
+1798542626	coin	Astarti	8	40202	dungeon.are	+16	loot	(violence)	corpse of the thief	1173998290
+1798542627	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798542627	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798542627	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (9/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2681 experience, 115 quest points.	-	+
+1798542628	cmd	Astarti	8	40203	dungeon.are	standing	81	0	-	east		A kennel of iron cages //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798542628	cmd	Astarti	8	40204	dungeon.are	standing	81	0	-	east		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798542629	cmd	Astarti	8	40204	dungeon.are	standing	81	0	-	kill	foe	Your stab scratches the warrior. // Your stab scratches the warrior. // Your stab misses the warrior.	-	-
+1798542632	cmd	Astarti	8	40204	dungeon.are	fighting	81	0	fight	trip		You trip the warrior and the warrior goes down! // Your trip scratches the warrior.	-	-
