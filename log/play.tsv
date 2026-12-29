@@ -53970,3 +53970,14 @@
 1798504502	cmd	Astarti	13	40251	dungeon.are	standing	56	0	-	east		A hall of shelf fungus //   Something has been dragged through here, leaving a trail of crushed caps. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
 1798504503	cmd	Astarti	13	40254	dungeon.are	standing	56	0	-	south		A damp, spore-filled cavern //   Something has been dragged through here, leaving a trail of crushed caps. // Pale threads of fungus web the walls and creak softly when touched.	-	+
 1798504505	cmd	Astarti	13	40254	dungeon.are	standing	56	0	-	kill	foe	Your slash hits the zombie gnome. // The zombie gnome dodges your attack. // Your slash misses the zombie gnome.	-	-
+1798504507	cmd	Astarti	13	40254	dungeon.are	fighting	56	0	fight	bash		You SLAM into the zombie gnome, and send it flying! // Your bash scratches the zombie gnome.	-	-
+1798504511	got	Astarti	13	40254	dungeon.are	39828	Moth-eaten sleeves	armor	13	66352	autoloot	corpse of the zombie gnome
+1798504511	coin	Astarti	13	40254	dungeon.are	+66300	loot	autoloot	corpse of the zombie gnome	4629587
+1798504511	coin	Astarti	13	40254	dungeon.are	+2	loot	autoloot	corpse of the zombie gnome	4629589
+1798504511	coin	Astarti	13	40254	dungeon.are	+20	loot	(violence)	corpse of the zombie gnome	4629609
+1798504513	laid	-	0	0	-	1343	component	58	some pixie dust	7542	astral.are	scatter
+1798504513	cmd	Astarti	13	40254	dungeon.are	standing	58	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 13 (13/20 cleared), 222 min left. // Below waits Old Puffcap Grandfather of the Bloom. // This run: +2.8 levels (cap 0), 6213 experience, 399 quest points.	-	+
+1798504514	cmd	Astarti	13	40258	dungeon.are	standing	58	0	-	east		A grotto of giant toadstools //   Old mining timbers have rotted to sponge, bearded with grey mould. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798504515	cmd	Astarti	13	40258	dungeon.are	standing	58	0	-	kill	foe	Your slash scratches the kobold. // The kobold dodges your attack. // Your slash misses the kobold.	-	-
+1798504517	skill	Astarti	13	40258	dungeon.are	axe	66	67	success	(violence)
+1798504518	cmd	Astarti	13	40258	dungeon.are	fighting	58	0	fight	bash		You SLAM into the kobold, and send it flying! // Your bash scratches the kobold.	-	-
