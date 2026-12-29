@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798516636
+LogO 1798516702
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 36
 Tru  70
-Plyd 16081
+Plyd 16147
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 35 422 36
-MeleeRatio 1714 422
+SkillDamage 32 425 36
+MeleeRatio 1676 425
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  520 533 951 1024 59 310
+HMV  392 533 953 1024 73 310
 NewGold 41
 NewPlat 58
-NewCopp 307
+NewCopp 510
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 508
+AchKills 511
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -116,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798516636
+LastOut  1798516702
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -128,7 +128,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5387
-Exp  82778
+Exp  83078
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -175,7 +175,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 502 1015 310
-Cond 0 13 13
+Cond 0 12 12
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -210,15 +210,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  36   4  70  17         64          0
-AffD 'berserk'  36   4   7  19         64          0
-AffD 'berserk'  36   4   7  18         64          0
-AffD 'bless'  30  17  -4  24          0          0
-AffD 'bless'  30  17   4  18          0          0
-AffD 'haste'   1  55   4   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'haste'   0  55   1   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'berserk'  36   3  70  17         64          0
+AffD 'berserk'  36   3   7  19         64          0
+AffD 'berserk'  36   3   7  18         64          0
+AffD 'bless'  30  16  -4  24          0          0
+AffD 'bless'  29  16   4  18          0          0
+AffD 'haste'   1  54   4   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   0  54   1   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -1866,6 +1866,48 @@ Cond 100
 Repd 0
 Val  36 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name raventread boots rare~
+ShD  Raventread boots~
+Desc Raventread boots lie here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 2204064
+Cond 100
+Repd 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 36 -1 -5 17 0 0
+Affect -1 36 -1 3 18 0 0
+Affect -1 36 -1 1 1 0 0
+ExDe raventread boots rare provenance~ Raventread boots, item level 36.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516652000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name warding vambraces magic~
+ShD  Warding vambraces~
+Desc Warding vambraces lie here.~
+ExtF 64
+Wear -1
+Lev  36
+Cost 1102032
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 36 -1 -5 17 0 0
+ExDe warding vambraces magic provenance~ Warding vambraces, item level 36.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516685000.
+~
 End
 
 #END
