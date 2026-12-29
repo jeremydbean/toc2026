@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798516702
+LogO 1798516715
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 36
+Levl 37
 Tru  70
-Plyd 16147
+Plyd 16160
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 32 425 36
-MeleeRatio 1676 425
+SkillDamage 30 427 36
+MeleeRatio 1880 427
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  392 533 953 1024 73 310
+HMV  348 546 953 1050 72 316
 NewGold 41
 NewPlat 58
-NewCopp 510
+NewCopp 583
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 511
+AchKills 512
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -116,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798516702
+LastOut  1798516715
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -128,7 +128,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5387
-Exp  83078
+Exp  83306
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -158,7 +158,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 24
+Prac 28
+Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -174,7 +175,7 @@ Titl  the Master Warrior~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 502 1015 310
+HMVP 515 1041 316
 Cond 0 12 12
 Alias / who~
 Alias ] recall~
@@ -1908,6 +1909,21 @@ ExDe warding vambraces magic provenance~ Warding vambraces, item level 36.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516685000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a strong mana draught~
+Desc A strong mana draught lies here.~
+Wear -1
+Lev  36
+Cost 275508
+Cond 100
+Repd 0
+Val  36 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
