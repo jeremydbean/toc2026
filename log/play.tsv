@@ -30048,3 +30048,38 @@
 1798513397	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	open	north	It's locked.	-	-
 1798513399	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	north		The door is closed.	-	-
 1798513399	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	open	north	It's locked.	-	-
+1798513400	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1798513400	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798513401	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	spells		You know no spells.	-	-
+1798513401	state	Astarti	32	40196	dungeon.are	lvl=32 hp=455/455 mana=909/909 mv=286/286 align=0 exp=72187 coin=42270587 bank=0 qp=4613 prac=20 train=1 stash=0/50 remorts=0
+1798513401	cmd	Astarti	32	40196	dungeon.are	standing	100	1	-	score		| Name:      Astarti | Level:         32 | Class:     Warrior | // | Played:    3 hours | Sex:         Male | Guild:     Warrior | // | Age:      17 years | Race:       Dwarf | Castle:       None |	-	+
+1798513401	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        76%   // spear               75%  sword               94%  whip                75%  	-	+
+1798513401	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 31 (3/20 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1136 experience, 68 quest points.	-	+
+1798513402	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798513404	cmd	Astarti	32	40199	dungeon.are	standing	100	0	-	west		A root-split chamber //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The stones here are carved with a calendar that ends in a picture	-	+
+1798513405	cmd	Astarti	32	40199	dungeon.are	standing	100	0	-	kill	foe	Your slash MUTILATES The acolyte! // Your slash wounds The acolyte. // Your slash *** DEVASTATES *** The acolyte!	-	-
+1798513408	cmd	Astarti	32	40199	dungeon.are	fighting	96	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798513411	cmd	Astarti	32	40199	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses The acolyte.	-	-
+1798513414	got	Astarti	32	40199	dungeon.are	39837	a strong mana draught	potion	32	244896	autoloot	corpse of The acolyte
+1798513414	coin	Astarti	32	40199	dungeon.are	+1	loot	autoloot	corpse of The acolyte	42270588
+1798513414	coin	Astarti	32	40199	dungeon.are	+62	loot	(violence)	corpse of The acolyte	42270650
+1798513416	cmd	Astarti	32	40199	dungeon.are	standing	96	0	-	kick		You aren't fighting anyone.	-	-
+1798513417	cmd	Astarti	32	40199	dungeon.are	standing	96	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 31 (4/20 cleared), 214 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1240 experience, 68 quest points.	-	+
+1798513417	cmd	Astarti	32	40198	dungeon.are	standing	96	0	-	west		A Healing Room //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Old offering bowls are stacked by the wall, stained dark at the	-	+
+1798513417	cmd	Astarti	32	40198	dungeon.are	standing	96	0	-	fill	skin spring	Your container is full.	-	-
+1798513418	cmd	Astarti	32	40194	dungeon.are	standing	96	0	-	west		A collapsed step-court //   Carved serpents coil along the walls, their eyes set with dull green // stone.  A snake's shed skin, longer than a rope, lies coiled in the	-	+
+1798513419	cmd	Astarti	32	40194	dungeon.are	standing	96	0	-	kill	foe	A chimera dodges your attack. // Your slash MASSACRES a chimera! // A chimera parries your attack.	-	-
+1798513422	cmd	Astarti	32	40194	dungeon.are	fighting	96	0	fight	kick		Your kick decimates a chimera!	-	-
+1798513425	cmd	Astarti	32	40194	dungeon.are	fighting	96	0	fight	kick		Your kick misses a chimera.	-	-
+1798513428	cmd	Astarti	32	40194	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses a chimera.	-	-
+1798513429	coin	Astarti	32	40194	dungeon.are	+1	loot	autoloot	corpse of a chimera	42270651
+1798513429	coin	Astarti	32	40194	dungeon.are	+58	loot	(violence)	corpse of a chimera	42270709
+1798513434	cmd	Astarti	32	40194	dungeon.are	standing	96	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 31 (5/20 cleared), 213 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1340 experience, 68 quest points.	-	+
+1798513434	cmd	Astarti	32	40205	dungeon.are	standing	96	0	-	north		A hall of painted pillars //   The air is hot, wet and loud with the drone of insects.  Water drips // everywhere and runs down the steps in little green streams.	-	+
+1798513434	cmd	Astarti	32	40207	dungeon.are	standing	96	0	-	north		A sunken offering pool //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Roots as thick as a man have split the floor stones apart.  A	-	+
+1798513435	cmd	Astarti	32	40207	dungeon.are	standing	96	0	-	shove	foe south	A champion acolyte resists your efforts to move it.	-	-
+1798513436	laid	-	0	0	-	1984	herb	37	a sprig of catnip	9415	mobfact.are	scatter
+1798513436	laid	-	0	0	-	1985	herb	40	a clove	9417	mobfact.are	scatter
+1798513439	refused	Astarti	32	40207	dungeon.are	fighting	93	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798513440	cmd	Astarti	32	40207	dungeon.are	fighting	93	0	fight	kill	foe	You do the best you can!	-	-
+1798513440	cmd	Astarti	32	40207	dungeon.are	fighting	93	0	fight	kick		Your kick misses a champion acolyte.	-	-
