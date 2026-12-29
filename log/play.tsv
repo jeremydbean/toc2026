@@ -40489,3 +40489,35 @@
 1798536025	cmd	Astarti	53	40160	dungeon.are	standing	48	0	-	north		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.  The way you	-	+
 1798536027	cmd	Astarti	53	40162	dungeon.are	standing	48	0	-	north		A Healing Room //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1798536028	cmd	Astarti	53	40162	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
+1798536186	cmd	Astarti	53	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798536187	cmd	Astarti	53	40160	dungeon.are	standing	100	0	-	south		The edge of the rift //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.  The way you	-	+
+1798536188	cmd	Astarti	53	40161	dungeon.are	standing	100	0	-	south		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798536190	cmd	Astarti	53	40164	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Shards of rock hang // in the air, turning slowly, never falling.	-	+
+1798536191	cmd	Astarti	53	40167	dungeon.are	standing	100	0	-	south		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798536193	cmd	Astarti	53	40172	dungeon.are	standing	100	0	-	east		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1798536194	cmd	Astarti	53	40176	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798536195	cmd	Astarti	53	40178	dungeon.are	standing	100	0	-	east		A stair of floating stones //   Something vast moves in the black beyond the edge, and is gone.  Light // bends around the corners of the room and pools on the ceiling.  Stepping	-	+
+1798536197	cmd	Astarti	53	40190	dungeon.are	standing	100	0	-	down		Found for you: a Champion's shortsword. // Upgrade: +20% damage per round over a Superior sabre of Mahn-Tor. // Found for you: a Sound tower shield.	-	+
+1798536197	cmd	Astarti	53	40190	dungeon.are	standing	100	0	-	wear	'champions shortsword'	You do not have that item.	-	-
+1798536199	cmd	Astarti	53	40190	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798536200	cmd	Astarti	53	40207	dungeon.are	standing	100	0	-	east		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798536202	skill	Astarti	53	40207	dungeon.are	shove	80	81	mistake	shove
+1798536202	cmd	Astarti	53	40207	dungeon.are	standing	100	0	-	shove	foe west	The lost soul resists your efforts to move it. // You learn from your mistakes, and your shove skill improves.	-	-
+1798536206	refused	Astarti	53	40207	dungeon.are	fighting	100	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798536206	cmd	Astarti	53	40207	dungeon.are	fighting	100	0	fight	kill	foe	You do the best you can!	-	-
+1798536207	cmd	Astarti	53	40207	dungeon.are	fighting	100	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798536210	cmd	Astarti	53	40207	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798536216	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798536218	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick hits The Demi-Lich.	-	-
+1798536221	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick MASSACRES The Demi-Lich!	-	-
+1798536222	skill	Astarti	53	40207	dungeon.are	parry	97	98	success	(violence)
+1798536224	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick injures The Demi-Lich.	-	-
+1798536225	got	Astarti	53	40207	dungeon.are	39837	a draught of deep healing	potion	53	7165653	autoloot	corpse of The Demi-Lich
+1798536225	coin	Astarti	53	40207	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	637788706
+1798536225	coin	Astarti	53	40207	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	637788808
+1798536227	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798536233	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick grazes the lost soul.	-	-
+1798536235	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798536238	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798536241	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	kick		Your kick maims the lost soul!	-	-
+1798536244	cmd	Astarti	53	40207	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
