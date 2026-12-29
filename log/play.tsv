@@ -46035,3 +46035,25 @@
 1798547432	item	Astarti	18	40100	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	dungeon
 1798547432	cmd	Astarti	18	39800	dungeon.are	standing	73	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798547433	cmd	Astarti	18	39800	dungeon.are	standing	73	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798547438	cmd	Astarti	18	39800	dungeon.are	standing	73	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 18 // B) a Superior armband -- Magic, item level 13 (worn) //                        A            B	-	+
+1798547439	cmd	Astarti	18	39800	dungeon.are	standing	73	0	-	compare	'wrathcrown circlet'	A) Wrathcrown, a circlet -- Rare, item level 18 (+1 hidden) // B) a Grim circlet of Breas -- Magic, item level 16 (worn) //                        A            B	-	+
+1798547441	cmd	Astarti	18	39800	dungeon.are	standing	75	0	-	compare	'sturdy circlet'	A) a Sturdy circlet -- Common, item level 18 // B) a Grim circlet of Breas -- Magic, item level 16 (worn) //                        A            B	-	+
+1798547443	cmd	Astarti	18	39800	dungeon.are	standing	75	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798547443	item	Astarti	18	39800	dungeon.are	39832	a Fine armband	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547443	item	Astarti	18	39800	dungeon.are	39830	a Plain cape	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547443	item	Astarti	18	39800	dungeon.are	39824	a Sturdy circlet	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547443	item	Astarti	18	39800	dungeon.are	39827	Sturdy gauntlets	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798547443	coin	Astarti	18	39800	dungeon.are	+367488	other	salvage	-	1178835764
+1798547443	cmd	Astarti	18	39800	dungeon.are	standing	75	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 4 pieces: 36g 74s 88c.	-	-
+1798547443	state	Astarti	18	39800	dungeon.are	lvl=18 hp=330/439 mana=546/757 mv=305/305 align=0 exp=37705 coin=1178835764 bank=0 qp=3499 prac=8 train=3 stash=1/50 remorts=1
+1798547443	cmd	Astarti	18	39800	dungeon.are	standing	75	0	-	score		| Name:      Astarti | Level:         18 | Class:      Thief | // | Played:   13 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Human | Castle:      None |	-	+
+1798547444	cmd	Astarti	18	39800	dungeon.are	standing	75	0	-	practice		axe                 29%  dagger              90%  flail               75%   // mace                10%  spear               73%  sword               15%   // whip                20%  aggrostab           75%  backstab            81%  	-	+
+1798547446	cmd	Astarti	18	39800	dungeon.are	standing	75	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798547446	area	Astarti	18	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	184	walkto
+1798547456	spotted	Astarti	18	4504	dresden_xmas.are	1627	herb	44	a sprig of aconite	37606	3	scatter	arrive
+1798547457	cmd	Astarti	18	4504	dresden_xmas.are	standing	75	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 8 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798547459	cmd	Astarti	18	4504	dresden_xmas.are	standing	75	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           75%   // You have 8 practice sessions left.	-	-
+1798547461	cmd	Astarti	18	4504	dresden_xmas.are	standing	75	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798547461	passed	Astarti	18	4503	dresden_xmas.are	1627	herb	44	a sprig of aconite	37611	5	3	scatter	4504	left
+1798547463	cmd	Astarti	18	4507	dresden_xmas.are	standing	75	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 8 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798547465	cmd	Astarti	18	4507	dresden_xmas.are	standing	75	0	-	practice		dirt kicking        79%  second attack       76%  trip                79%   // backstab            81%   // You have 8 practice sessions left.	-	-
