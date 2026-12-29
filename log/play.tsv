@@ -30428,3 +30428,17 @@
 1798586723	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	at	corpse get all corpse	I see no corpse here.	-	-
 1798586726	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	look		The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.  The ice stair you came down has	-	+
 1798586728	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	restore	self	Astarti restored.	-	-
+1798586800	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	wizinvis		You slowly fade back into existence.	-	-
+1798586800	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	(social)		They aren't here.	-	-
+1798586807	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	wizinvis		You slowly fade back into existence.	-	-
+1798586810	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	wake		You are already standing.	-	-
+1798586810	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798586810	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	spells		You know no spells.	-	-
+1798586810	state	Astarti	54	40098	dungeon.are	lvl=54 hp=961/1036 mana=2086/2101 mv=558/558 align=0 exp=142420 coin=2604856146 bank=0 qp=2810 prac=49 train=0 stash=1/50 remorts=1
+1798586810	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	score		| Name:      Astarti | Level:           54 | Class:     Thief | // | Played:   23 hours | Sex:           Male | Guild:     Thief | // | Age:      18 years | Race:         Human | Castle:     None |	-	+
+1798586811	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798586811	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	dungeon		The Hoarfrost Cellars, floor 4 of 4 at level 54 (6/18 cleared), 219 min left. // Below waits Yrsa Heart of the Glacier: Stoneskin. // This run: +0.2 levels (cap 0), 4586 experience, 32 quest points.	-	+
+1798586812	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798586813	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	shove	foe south	You shove a Giant out of the room!	-	-
+1798586817	cmd	Astarti	54	40098	dungeon.are	standing	92	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a Giant! // Your backstab does UNSPEAKABLE things to a Giant!	-	-
+1798586823	cmd	Astarti	54	40098	dungeon.are	fighting	93	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
