@@ -33329,3 +33329,21 @@
 1798520076	cmd	Astarti	42	40110	dungeon.are	fighting	79	0	fight	kick		Your kick scratches Nereth the Drowned Prophet.	-	-
 1798520076	skill	Astarti	42	40110	dungeon.are	fast healing	78	79	success	(char)
 1798520078	cmd	Astarti	42	40110	dungeon.are	fighting	75	0	fight	kick		Your kick grazes Nereth the Drowned Prophet.	-	-
+1798520081	cmd	Astarti	42	40110	dungeon.are	fighting	71	0	fight	kick		Your kick wounds Nereth the Drowned Prophet.	-	-
+1798520084	cmd	Astarti	42	40110	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses Nereth the Drowned Prophet.	-	-
+1798520090	cmd	Astarti	42	40110	dungeon.are	fighting	71	0	fight	kick		Your kick grazes Nereth the Drowned Prophet.	-	-
+1798520092	skill	Astarti	42	40110	dungeon.are	kick	93	94	success	kick
+1798520092	cmd	Astarti	42	40110	dungeon.are	fighting	71	0	fight	kick		Your kick grazes Nereth the Drowned Prophet. // You have become better at kick!	-	-
+1798520095	cmd	Astarti	42	40110	dungeon.are	fighting	67	0	fight	kick		Your kick hits Nereth the Drowned Prophet.	-	-
+1798520096	achieved	Astarti	42	40110	dungeon.are	theme-drowned	10	515	(violence)
+1798520096	got	Astarti	42	40110	dungeon.are	39820	a whip of the Bear	weapon	42	1285704	autoloot	corpse of Nereth the Drowned Prophet
+1798520096	got	Astarti	42	40110	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Nereth the Drowned Prophet
+1798520096	coin	Astarti	42	40110	dungeon.are	+2	loot	autoloot	corpse of Nereth the Drowned Prophet	88669720
+1798520096	coin	Astarti	42	40110	dungeon.are	+82	loot	(violence)	corpse of Nereth the Drowned Prophet	88669802
+1798520098	cmd	Astarti	42	40110	dungeon.are	standing	63	0	-	kick		You aren't fighting anyone.	-	-
+1798520098	cmd	Astarti	42	40110	dungeon.are	standing	63	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 41 (19/19 cleared), 206 min left. // This run: +3.4 levels (cap 0), 7712 experience, 574 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798520098	item	Astarti	42	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798520098	item	Astarti	42	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=35 cond=100 inside=0	dungeon
+1798520098	item	Astarti	42	40110	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=25 cond=100 inside=0	dungeon
+1798520098	cmd	Astarti	42	39800	dungeon.are	standing	63	6	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798520099	cmd	Astarti	42	39800	dungeon.are	standing	63	0	-	dungeon	leave	You are not in a dungeon.	-	-

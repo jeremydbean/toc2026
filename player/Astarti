@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798520076
+LogO 1798520098
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 19521
+Plyd 19543
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 51 531 42
-MeleeRatio 1682 531
+SkillDamage 52 532 42
+MeleeRatio 1658 532
 Scro 22
 Room 39800
-Dungeon 213 1798519204 0 0 459
-DRenown 452 452 0 20816 175 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+Dungeon 0 1798519204 0 0 459
+DRenown 462 462 0 20816 185 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
@@ -44,10 +44,11 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  546 681 1125 1172 130 346
+DMastery drowned 1
+HMV  433 681 1125 1172 130 346
 NewGold 564
 NewPlat 83
-NewCopp 4918
+NewCopp 5002
 NewSilv 248
 BankCP 0
 IntTime 1798500574
@@ -56,7 +57,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 618
+AchKills 619
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -101,6 +102,7 @@ Achv full-sockets 1798502593
 Achv theme-cave 1798511399
 Achv theme-frost 1798517874
 Achv theme-ember 1798501566
+Achv theme-drowned 1798520096
 Achv theme-fungal 1798504683
 Achv theme-jungle 1798513934
 Achv theme-bandit 1798515946
@@ -110,9 +112,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 14
-AchCount dungeon-runs 11
+AchCount dungeon-runs 12
 AchCount dungeon-floors 18
-AchCount dungeon-bosses 11
+AchCount dungeon-bosses 12
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
 AchCount gems-combined 7
@@ -121,7 +123,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798520076
+LastOut  1798520098
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -133,7 +135,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 6477
-Exp  95915
+Exp  96552
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -203,7 +205,7 @@ Sk 75 'heroic grip'
 Sk 80 'dodge'
 Sk 93 'enhanced damage'
 Sk 75 'hand to hand'
-Sk 93 'kick'
+Sk 94 'kick'
 Sk 88 'parry'
 Sk 75 'rescue'
 Sk 80 'second attack'
@@ -2469,6 +2471,36 @@ Cond 100
 Repd 0
 Val  42 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name whip bear magic~
+ShD  a whip of the Bear~
+Desc A whip of the Bear lies here.~
+ExtF 64
+Wear -1
+Lev  42
+Cost 1285704
+Cond 100
+Repd 0
+Val  7 4 10 4 0
+Affect -1 42 -1 1 1 0 0
+ExDe whip bear magic provenance~ a whip of the Bear, item level 42.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798520096000.
+~
+End
+
+#O
+Vnum 39904
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #END
