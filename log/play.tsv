@@ -36651,3 +36651,17 @@
 1798527174	cmd	Astarti	51	40012	dungeon.are	standing	75	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a giant spider! // Your slash ^^^ DESTROYS ^^^ a giant spider! // A giant spider parries your attack.	-	-
 1798527177	cmd	Astarti	51	40012	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
 1798527183	cmd	Astarti	51	40012	dungeon.are	fighting	75	0	fight	kick		Your kick injures a giant spider.	-	-
+1798527186	cmd	Astarti	51	40012	dungeon.are	fighting	75	0	fight	kick		Your kick devastates a giant spider!	-	-
+1798527188	cmd	Astarti	51	40012	dungeon.are	fighting	75	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798527191	cmd	Astarti	51	40012	dungeon.are	fighting	75	0	fight	kick		Your kick injures a giant spider.	-	-
+1798527192	coin	Astarti	51	40012	dungeon.are	+1	loot	autoloot	corpse of a giant spider	187070311
+1798527192	coin	Astarti	51	40012	dungeon.are	+100	loot	(violence)	corpse of a giant spider	187070411
+1798527194	cmd	Astarti	51	40012	dungeon.are	standing	75	0	-	dungeon		Gloomwater Caverns, floor 1 of 4 at level 51 (12/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 1553 experience, 0 quest points.	-	+
+1798527194	got	Astarti	51	40012	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798527194	cmd	Astarti	51	40012	dungeon.are	standing	75	0	-	get	key	You get a tarnished vault key.	-	-
+1798527195	cmd	Astarti	51	40019	dungeon.are	standing	75	0	-	east		A chamber of fallen rock //   A crude fire pit holds ashes that are not quite cold.  The ceiling drops // so low here that you must stoop.	-	+
+1798527196	cmd	Astarti	51	40020	dungeon.are	standing	75	0	-	east		A cramped side passage //   The floor is slick with mud and the droppings of bats.  A cold wind // breathes out of a crack too narrow to follow.	-	+
+1798527198	cmd	Astarti	51	40020	dungeon.are	standing	75	0	-	kill	foe	Your slash injures a goblin captain. // Your slash devastates a goblin captain! // A goblin captain parries your attack.	-	-
+1798527200	cmd	Astarti	51	40020	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses a goblin captain.	-	-
+1798527200	item	Astarti	51	40020	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798527200	item	Astarti	51	40020	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
