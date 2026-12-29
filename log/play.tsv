@@ -34201,3 +34201,25 @@
 1798521633	cmd	Astarti	45	40263	dungeon.are	standing	82	0	-	open	east	Ok.	-	-
 1798521633	cmd	Astarti	45	40267	dungeon.are	standing	82	0	-	east		A sealed tide vault //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.  An iron-bound chest sits on a dry ledge above the	-	+
 1798521634	cmd	Astarti	45	40267	dungeon.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1798521634	cmd	Astarti	45	40267	dungeon.are	standing	82	0	-	open	chest	Ok.	-	-
+1798521635	got	Astarti	45	40267	dungeon.are	39906	a radiant ruby	treasure	36	3857112	get	an iron-bound chest
+1798521635	got	Astarti	45	40267	dungeon.are	39824	a Superior circlet of the Bear	armor	45	1377540	get	an iron-bound chest
+1798521635	coin	Astarti	45	40267	dungeon.are	+2060000	loot	get	an iron-bound chest	109313639
+1798521635	cmd	Astarti	45	40267	dungeon.are	standing	82	0	-	get	all chest	You get a radiant ruby from an iron-bound chest. // You get a Superior circlet of the Bear from an iron-bound chest. // Not an upgrade: -4% damage per round over Ravencrown, a circlet.	-	+
+1798521636	cmd	Astarti	45	40263	dungeon.are	standing	82	0	-	west		A flooded passage //   Cold water swirls about your knees, smelling of salt and rot.  The air is // damp and heavy, and every sound echoes.  A faint draught stirs along one	-	+
+1798521637	cmd	Astarti	45	40257	dungeon.are	standing	82	0	-	west		A dripping grotto //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1798521639	cmd	Astarti	45	40264	dungeon.are	standing	82	0	-	west		A half-sunken colonnade //   Carvings of fish-headed figures line the walls, worn smooth by the water. // A tide line runs along the wall well above your head.	-	+
+1798521640	cmd	Astarti	45	40264	dungeon.are	standing	82	0	-	kill	foe	The sirene parries your attack. // The sirene dodges your attack. // The sirene parries your attack.	-	-
+1798521643	cmd	Astarti	45	40264	dungeon.are	fighting	82	0	fight	dirt		Your kicked dirt misses the sirene.	-	-
+1798521649	cmd	Astarti	45	40264	dungeon.are	fighting	82	0	fight	kick		Your kick injures the sirene.	-	-
+1798521651	cmd	Astarti	45	40264	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the sirene.	-	-
+1798521654	cmd	Astarti	45	40264	dungeon.are	fighting	82	0	fight	kick		Your kick grazes the sirene.	-	-
+1798521657	cmd	Astarti	45	40264	dungeon.are	fighting	82	0	fight	kick		Your kick devastates the sirene!	-	-
+1798521657	got	Astarti	45	40264	dungeon.are	39834	a Frayed pendant	armor	45	688770	autoloot	corpse of the sirene
+1798521657	coin	Astarti	45	40264	dungeon.are	+1	loot	autoloot	corpse of the sirene	109313640
+1798521657	coin	Astarti	45	40264	dungeon.are	+90	loot	(violence)	corpse of the sirene	109313730
+1798521660	cmd	Astarti	45	40264	dungeon.are	standing	82	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 45 (9/17 cleared), 216 min left. // Below waits Oszrel Voice of the Deep Tide: Stoneskin. // This run: +2.6 levels (cap 0), 5854 experience, 394 quest points.	-	+
+1798521660	cmd	Astarti	45	40257	dungeon.are	standing	82	0	-	east		A dripping grotto //   Cold water swirls about your knees, smelling of salt and rot.  Small // things dart away through the water at your feet.	-	+
+1798521661	cmd	Astarti	45	40255	dungeon.are	standing	82	0	-	south		A temple hall knee-deep in water //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798521663	cmd	Astarti	45	40252	dungeon.are	standing	82	0	-	south		A collapsed sea cave //   Somewhere the tide booms against stone, far off and deep.  The water here // is very still and very black.	-	+
+1798521664	cmd	Astarti	45	40250	dungeon.are	standing	82	0	-	south		The foot of the flooded stair //   A broken statue lies on its side, half sunk in silt.  The air is damp and // heavy, and every sound echoes.  The stair you came down has vanished	-	+
