@@ -52551,3 +52551,74 @@
 1798564846	got	Astarti	45	40069	dungeon.are	39823	a Rusted breastplate	armor	45	688770	autoloot	corpse of Galdur Keeper of the Deep Stair
 1798564846	coin	Astarti	45	40069	dungeon.are	+1	loot	autoloot	corpse of Galdur Keeper of the Deep Stair	1246109151
 1798564846	coin	Astarti	45	40069	dungeon.are	+88	loot	(violence)	corpse of Galdur Keeper of the Deep Stair	1246109239
+1798564852	cmd	Astarti	45	40069	dungeon.are	standing	46	0	-	trip		But you aren't fighting anyone!	-	-
+1798564852	cmd	Astarti	45	40069	dungeon.are	standing	46	0	-	trip		But you aren't fighting anyone!	-	-
+1798564852	cmd	Astarti	45	40069	dungeon.are	standing	46	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 44 (12/18 cleared), 215 min left. // The stair down is right here: go DOWN. // This run: +2.5 levels (cap 0), 5038 experience, 312 quest points.	-	+
+1798564852	cmd	Astarti	45	40069	dungeon.are	standing	46	0	-	spells		You know no spells.	-	-
+1798564853	cmd	Astarti	45	40069	dungeon.are	standing	46	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798564853	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798564853	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	south		Alas, you cannot go that way.	-	-
+1798564855	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'rusted breastplate'	A) a Rusted breastplate -- Junk, item level 45 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798564856	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'sound helm'	A) a Sound helm -- Common, item level 44 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798564858	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 44 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798564859	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'warding pendant bear'	A) a Warding pendant of the Bear -- Magic, item level 43 // B) a Grim torc -- Magic, item level 15 (worn) //                        A            B	-	+
+1798564861	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'cracked greaves'	A) Cracked greaves -- Junk, item level 43 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798564862	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 43 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798564864	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'grim greaves valhalla'	A) Grim greaves of Valhalla -- Magic, item level 43 // B) the Deepdelver's leggings -- Epic, item level 30 (worn) (+1 hidden) //                        A            B	-	+
+1798564865	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'keen hauberk'	A) a Keen hauberk -- Magic, item level 42 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798564867	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'rusted girdle'	A) a Rusted girdle -- Junk, item level 42 // B) a Stout sash -- Magic, item level 39 (worn) //                        A            B	-	+
+1798564868	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	compare	'stout signet breas'	A) a Stout signet of Breas -- Magic, item level 27 // B) Ravencoil, a signet -- Rare, item level 43 (worn) (+1 hidden) //                        A            B	-	+
+1798564870	cmd	Astarti	45	39800	dungeon.are	standing	46	2	-	wear	upgrade	You stop using Wrathcuff, an armband. // You wear Bloodcuff, a cuff around your left wrist. // You stop using Bloodcuff, a cuff.	-	+
+1798564870	item	Astarti	45	39800	dungeon.are	39823	a Rusted breastplate	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39824	a Sound helm	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39824	a Sound circlet	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39834	a Warding pendant of the Bear	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39825	Cracked greaves	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39830	a Fine cloak	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39825	Grim greaves of Valhalla	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39823	a Keen hauberk	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39831	a Rusted girdle	type=armor level=42 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	item	Astarti	45	39800	dungeon.are	39833	a Stout signet of Breas	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798564870	coin	Astarti	45	39800	dungeon.are	+8464434	other	salvage	-	1254573673
+1798564870	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 8p 46g 44s 34c.	-	-
+1798564871	cmd	Astarti	45	39800	dungeon.are	standing	46	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798564871	area	Astarti	45	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1558	walkto
+1798564871	rare-seen	Astarti	45	2401	dresden_xmas.are	hermie	98	6575	arrive
+1798564874	cmd	Astarti	45	2401	dresden_xmas.are	standing	46	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1798564876	rare-passed	Astarti	45	4649	dresden_xmas.are	hermie	98	6575	5	left
+1798564876	cmd	Astarti	45	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798564877	area	Astarti	45	39800	dungeon.are	dresden_xmas.are	dungeon.are	6	east
+1798564877	cmd	Astarti	45	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798564878	cmd	Astarti	45	40069	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A priests' stair going down //   Old offering bowls are stacked by the wall, stained dark at the bottom.  A	-	+
+1798564881	cmd	Astarti	45	40069	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798564883	got	Astarti	45	40069	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798564883	cmd	Astarti	45	40069	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1798564884	cmd	Astarti	45	40070	dungeon.are	standing	100	0	-	east		A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  Light falls in // green shafts through holes in the broken roof.	-	+
+1798564885	cmd	Astarti	45	40070	dungeon.are	standing	100	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a chimera! // Your backstab misses a chimera. // Your backstab <<< ERADICATES >>> a chimera!	-	-
+1798564891	cmd	Astarti	45	40070	dungeon.are	fighting	100	0	fight	trip		You trip a chimera and a chimera goes down! // Your trip scratches a chimera.	-	-
+1798564891	skill	Astarti	45	40070	dungeon.are	parry	85	86	success	(violence)
+1798564894	got	Astarti	45	40070	dungeon.are	39837	a draught of deep mana	potion	45	344385	autoloot	corpse of a chimera
+1798564894	coin	Astarti	45	40070	dungeon.are	+1	loot	autoloot	corpse of a chimera	1254573674
+1798564894	coin	Astarti	45	40070	dungeon.are	+84	loot	(violence)	corpse of a chimera	1254573758
+1798564896	cmd	Astarti	45	40070	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798564897	cmd	Astarti	45	40070	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1798564897	cmd	Astarti	45	40070	dungeon.are	standing	100	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 44 (13/18 cleared), 214 min left. // The stair down is in A priests' stair going down, 1 room away: head west from here, then go DOWN. // This run: +2.6 levels (cap 0), 5188 experience, 312 	-	+
+1798564897	cmd	Astarti	45	40069	dungeon.are	standing	100	0	-	west		A priests' stair going down //   Old offering bowls are stacked by the wall, stained dark at the bottom.  A // snake's shed skin, longer than a rope, lies coiled in the corner.  Steep,	-	+
+1798564898	cmd	Astarti	45	40068	dungeon.are	standing	100	0	-	south		A courtyard swallowed by trees //   A snake's shed skin, longer than a rope, lies coiled in the corner. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1798564900	got	Astarti	45	40068	dungeon.are	39834	a Sturdy torc	armor	45	688770	autoloot	corpse of the Hydra
+1798564900	got	Astarti	45	40068	dungeon.are	39913	a clear emerald	treasure	18	367488	autoloot	corpse of the Hydra
+1798564900	coin	Astarti	45	40068	dungeon.are	+1	loot	autoloot	corpse of the Hydra	1254573759
+1798564900	coin	Astarti	45	40068	dungeon.are	+82	loot	backstab	corpse of the Hydra	1254573841
+1798564900	cmd	Astarti	45	40068	dungeon.are	standing	100	2	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the Hydra! // Your backstab >>> ANNIHILATES <<< the Hydra! // Your backstab does UNSPEAKABLE things to the Hydra!	-	+
+1798564902	cmd	Astarti	45	40067	dungeon.are	standing	100	0	-	south		A chamber of fallen idols //   Bright birds scatter from the shadows, shrieking, and settle again.  Roots // as thick as a man have split the floor stones apart.	-	+
+1798564903	cmd	Astarti	45	40066	dungeon.are	standing	100	0	-	south		A corridor of loose flagstones //   The air is hot, wet and loud with the drone of insects.  Old offering // bowls are stacked by the wall, stained dark at the bottom.  Some of the	-	+
+1798564905	cmd	Astarti	45	40065	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A hall of carved serpents //   Roots as thick as a man have split the floor stones apart.  Flowers the	-	+
+1798564906	got	Astarti	45	40065	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798564906	cmd	Astarti	45	40065	dungeon.are	standing	100	0	-	get	key	You get a tarnished vault key.	-	-
+1798564907	cmd	Astarti	45	40064	dungeon.are	standing	100	0	-	east		A root-split chamber //   Bright birds scatter from the shadows, shrieking, and settle again.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1798564908	cmd	Astarti	45	40064	dungeon.are	standing	100	0	-	shove	foe west	A champion giant spider resists your efforts to move it.	-	-
+1798564912	refused	Astarti	45	40064	dungeon.are	fighting	98	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798564913	refused	Astarti	45	40064	dungeon.are	fighting	98	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798564913	cmd	Astarti	45	40064	dungeon.are	fighting	98	0	fight	trip		You trip a champion giant spider and a champion giant spider goes down! // Your trip scratches a champion giant spider.	-	-
+1798564919	cmd	Astarti	45	40064	dungeon.are	fighting	97	0	fight	dirt		A champion giant spider is blinded by the dirt in its eyes! // Your kicked dirt scratches a champion giant spider.	-	-
+1798564924	cmd	Astarti	45	40064	dungeon.are	fighting	97	0	fight	trip		You trip a champion giant spider and a champion giant spider goes down! // Your trip grazes a champion giant spider.	-	-
