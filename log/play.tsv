@@ -39102,3 +39102,44 @@
 1798532489	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'champions sabatons'	A) Champion's sabatons -- Magic, item level 52 // B) Mirestride sabatons -- Rare, item level 22 (worn) //                        A            B	-	+
 1798532491	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sound amulet'	A) a Sound amulet -- Common, item level 52 // B) a Grim pendant -- Magic, item level 49 (worn) //                        A            B	-	+
 1798532493	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sturdy chain flail'	A) a Sturdy chain flail -- Common, item level 52 // B) a Superior sabre of Mahn-Tor -- Magic, item level 25 (worn) //                        A            B	-	+
+1798532495	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sturdy girdle'	A) a Sturdy girdle -- Common, item level 52 // B) a girdle of Draga -- Magic, item level 30 (worn) //                        A            B	-	+
+1798532496	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'sturdy vambraces'	A) Sturdy vambraces -- Common, item level 52 // B) Grim sleeves -- Magic, item level 51 (worn) //                        A            B	-	+
+1798532498	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'bloodmantle mantle'	A) Bloodmantle, a mantle -- Rare, item level 52 (+1 hidden) // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798532500	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 52 // B) Duskgrip gauntlets -- Rare, item level 37 (worn) //                        A            B	-	+
+1798532501	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798532502	item	Astarti	52	39800	dungeon.are	39824	a Keen coif of Breas	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39829	a Moth-eaten shield	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39826	Sound sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39831	a Plain sash	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39827	Keen gloves	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39824	a Plain hood	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39834	a Plain amulet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39826	Champion's sabatons	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39834	a Sound amulet	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39820	a Sturdy chain flail	type=weapon level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39827	Fine gauntlets	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	item	Astarti	52	39800	dungeon.are	39824	a Moth-eaten hood	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798532502	coin	Astarti	52	39800	dungeon.are	+11709090	other	salvage	-	553017907
+1798532502	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 11p 70g 90s 90c.	-	-
+1798532502	cmd	Astarti	52	39800	dungeon.are	standing	63	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 568 (291 of the 300 a day allows earned today).  Bount	-	+
+1798532502	cmd	Astarti	52	40000	dungeon.are	standing	63	8	-	dungeon	start	Found for you: a ring of Draga. // Upgrade: +2% damage per round over a Grim band of the Oak. // Found for you: Embermantle, a cloak.	-	+
+1798532503	cmd	Astarti	52	40000	dungeon.are	standing	63	0	-	wear	'ring draga'	You do not have that item.	-	-
+1798532506	cmd	Astarti	52	40000	dungeon.are	standing	63	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798532507	cmd	Astarti	52	40001	dungeon.are	standing	63	0	-	north		A Healing Room //   Cold water swirls about your knees, smelling of salt and rot.  A tide // line runs along the wall well above your head.  This is a healing room.	-	+
+1798532509	cmd	Astarti	52	40001	dungeon.are	standing	63	0	-	fill	skin spring	Your container is full.	-	-
+1798532510	cmd	Astarti	52	40002	dungeon.are	standing	63	0	-	west		A coral-crusted gallery //   A tide line runs along the wall well above your head.  The floor is slick // with green slime.	-	+
+1798532511	cmd	Astarti	52	40002	dungeon.are	standing	63	0	-	kill	foe	A hopoacinth dodges your attack. // A hopoacinth dodges your attack. // Your slash injures a hopoacinth.	-	+
+1798532514	cmd	Astarti	52	40002	dungeon.are	fighting	63	0	fight	dirt		A hopoacinth is blinded by the dirt in its eyes! // Your kicked dirt scratches a hopoacinth.	-	-
+1798532520	cmd	Astarti	52	40002	dungeon.are	fighting	63	0	fight	kick		Your kick grazes a hopoacinth.	-	-
+1798532522	cmd	Astarti	52	40002	dungeon.are	fighting	63	0	fight	kick		Your kick grazes a hopoacinth.	-	-
+1798532525	cmd	Astarti	52	40002	dungeon.are	fighting	65	0	fight	kick		Your kick injures a hopoacinth.	-	-
+1798532526	got	Astarti	52	40002	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of a hopoacinth
+1798532526	coin	Astarti	52	40002	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	553017908
+1798532526	coin	Astarti	52	40002	dungeon.are	+96	loot	(violence)	corpse of a hopoacinth	553018004
+1798532528	cmd	Astarti	52	40002	dungeon.are	standing	61	0	-	kick		You aren't fighting anyone.	-	-
+1798532528	cmd	Astarti	52	40002	dungeon.are	standing	61	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 52 (1/23 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798532528	cmd	Astarti	52	40003	dungeon.are	standing	61	0	-	west		A flooded passage //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.	-	+
+1798532529	cmd	Astarti	52	40003	dungeon.are	standing	61	0	-	kill	foe	The carnivorous whale parries your attack. // Your slash MANGLES the carnivorous whale! // The carnivorous whale parries your attack.	-	+
+1798532531	cmd	Astarti	52	40003	dungeon.are	fighting	61	0	fight	dirt		Your kicked dirt misses the carnivorous whale.	-	-
