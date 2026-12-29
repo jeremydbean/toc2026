@@ -53805,3 +53805,32 @@
 1798504217	cmd	Astarti	13	40239	dungeon.are	standing	88	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (15/20 cleared), 227 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
 1798504217	cmd	Astarti	13	40240	dungeon.are	standing	88	0	-	south		A hall of shelf fungus //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
 1798504218	cmd	Astarti	13	40240	dungeon.are	standing	88	0	-	south		Alas, you cannot go that way.	-	-
+1798504219	cmd	Astarti	13	40240	dungeon.are	standing	88	0	-	kill	foe	Your slash scratches A drow cleric. // Your slash grazes A drow cleric. // Your slash hits A drow cleric.	-	-
+1798504221	skill	Astarti	13	40240	dungeon.are	bash	76	77	success	bash
+1798504221	cmd	Astarti	13	40240	dungeon.are	fighting	88	0	fight	bash		You SLAM into A drow cleric, and send it flying! // You have become better at bash! // Your bash scratches A drow cleric.	-	-
+1798504223	got	Astarti	13	40240	dungeon.are	39827	Fine gloves	armor	13	66352	autoloot	corpse of A drow cleric
+1798504223	coin	Astarti	13	40240	dungeon.are	+61200	loot	autoloot	corpse of A drow cleric	3644927
+1798504223	coin	Astarti	13	40240	dungeon.are	+2	loot	autoloot	corpse of A drow cleric	3644929
+1798504223	coin	Astarti	13	40240	dungeon.are	+16	loot	(violence)	corpse of A drow cleric	3644945
+1798504227	cmd	Astarti	13	40240	dungeon.are	standing	88	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (16/20 cleared), 227 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504228	cmd	Astarti	13	40241	dungeon.are	standing	88	0	-	west		A tunnel furred with mould //   A bone pokes out of a mound of fungus, half eaten away by the growth.  A // slow drip feeds a pool skinned over with a scum of yellow slime.	-	+
+1798504228	cmd	Astarti	13	40241	dungeon.are	standing	88	0	-	west		Alas, you cannot go that way.	-	-
+1798504229	cmd	Astarti	13	40241	dungeon.are	standing	88	0	-	kill	foe	Your slash grazes A drow guard. // Your slash scratches A drow guard. // Your slash scratches A drow guard.	-	-
+1798504232	cmd	Astarti	13	40241	dungeon.are	fighting	88	0	fight	bash		You SLAM into A drow guard, and send it flying! // Your bash grazes A drow guard.	-	-
+1798504237	cmd	Astarti	13	40241	dungeon.are	fighting	88	0	fight	bash		You SLAM into A drow guard, and send it flying! // Your bash scratches A drow guard.	-	-
+1798504241	got	Astarti	13	40241	dungeon.are	39901	a flawed ruby	treasure	6	1224	(violence)	-
+1798504241	got	Astarti	13	40241	dungeon.are	39900	a chipped ruby	treasure	1	1	(violence)	-
+1798504241	got	Astarti	13	40241	dungeon.are	39900	a chipped ruby	treasure	1	1	(violence)	-
+1798504241	got	Astarti	13	40241	dungeon.are	39820	a Stout axe of the Hawk	weapon	13	132704	autoloot	corpse of A drow guard
+1798504241	got	Astarti	13	40241	dungeon.are	39837	a pale mana draught	potion	13	33176	autoloot	corpse of A drow guard
+1798504241	coin	Astarti	13	40241	dungeon.are	+61200	loot	autoloot	corpse of A drow guard	3706145
+1798504241	coin	Astarti	13	40241	dungeon.are	+2	loot	autoloot	corpse of A drow guard	3706147
+1798504241	coin	Astarti	13	40241	dungeon.are	+24	loot	(violence)	corpse of A drow guard	3706171
+1798504243	cmd	Astarti	13	40241	dungeon.are	standing	83	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (17/20 cleared), 226 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798504244	cmd	Astarti	13	40241	dungeon.are	standing	83	0	-	wear	'stout axe hawk'	You stop using a sub issue sword. // You wield a Stout axe of the Hawk. // Your skill with a Stout axe of the Hawk is adequate.	-	-
+1798504244	cmd	Astarti	13	40242	dungeon.are	standing	79	0	-	north		A spore-choked shaft going down //   Puffballs the size of barrels lean against each other, ready to burst. // Every step raises a puff of drifting spores that glitter in the dark.  A	-	+
+1798504244	cmd	Astarti	13	40242	dungeon.are	standing	79	0	-	north		Alas, you cannot go that way.	-	-
+1798504245	cmd	Astarti	13	40242	dungeon.are	standing	79	0	-	kill	foe	Nerys the Unbroken dodges your attack. // Your slash wounds Nerys the Unbroken. // Your slash grazes Nerys the Unbroken.	-	-
+1798504248	cmd	Astarti	13	40242	dungeon.are	fighting	79	0	fight	bash		You SLAM into Nerys the Unbroken, and send it flying! // Your bash scratches Nerys the Unbroken.	-	-
+1798504254	cmd	Astarti	13	40242	dungeon.are	fighting	76	0	fight	bash		You SLAM into Nerys the Unbroken, and send it flying! // Your bash scratches Nerys the Unbroken.	-	-
+1798504259	cmd	Astarti	13	40242	dungeon.are	fighting	75	0	fight	bash		Your bash misses Nerys the Unbroken. // You fall flat on your face!	-	-
