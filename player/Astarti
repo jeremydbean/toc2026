@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798503019
+LogO 1798503086
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,22 +26,22 @@ AbilRel 30
 Cast none
 Levl 10
 Tru  70
-Plyd 2475
+Plyd 2542
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 16 82 10
-MeleeRatio 1166 82
+SkillDamage 16 83 10
+MeleeRatio 1156 83
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
-DRenown 75 75 0 20816 8 20815 1 0 0 20816 2974 0 3 4 2 4 1 0 9 3 0 2 150 107 -
+DRenown 75 75 0 20816 8 20815 1 0 0 20816 2974 0 3 4 3 4 1 0 9 3 0 2 150 108 -
 DMastery ember 1
-HMV  115 153 267 332 144 154
+HMV  105 153 268 332 154 154
 NewGold 2
 NewPlat 2
-NewCopp 260
+NewCopp 282
 NewSilv 1606
 BankCP 0
 IntTime 1798500574
@@ -50,7 +50,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 108
+AchKills 109
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -88,7 +88,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798503019
+LastOut  1798503086
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -100,7 +100,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1001
-Exp  23929
+Exp  24205
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -148,7 +148,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 143 332 154
-Cond 0 6 6
+Cond 0 5 5
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -176,10 +176,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'poison'  10   1   0   0          0          0
-AffD 'stone skin'   9   4 -19  17          0          0
-AffD 'haste'  20  56   3   2    2097152          0
-AffD 'sanctuary'  20  56   0   0        128          0
+AffD 'poison'  10   0   0   0          0          0
+AffD 'stone skin'   9   3 -19  17          0          0
+AffD 'haste'  20  55   3   2    2097152          0
+AffD 'sanctuary'  20  55   0   0        128          0
 End
 
 #O
@@ -189,7 +189,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 158 0 0
+Val  0 0 157 0 0
 End
 
 #O
@@ -895,6 +895,25 @@ Cond 100
 Repd 0
 Val  10 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name belt magic~
+ShD  a belt~
+Desc A belt lies here.~
+ExtF 64
+Wear -1
+Lev  10
+Cost 102080
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe belt magic provenance~ a belt, item level 10.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798503053000.
+~
 End
 
 #END
