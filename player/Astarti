@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798570999
+LogO 1798571049
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 70444
+Plyd 70494
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 160 677 51
-MeleeRatio 1463 677
+SkillDamage 235 678 51
+MeleeRatio 1473 678
 Scro 22
 Room 39800
 Dungeon 237 1798568219 20816 647 459
@@ -78,11 +78,11 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  887 1061 1997 1997 537 537
-NewGold 96
-NewPlat 1267
-NewCopp 7047
-NewSilv 319
+HMV  897 1034 2003 2005 537 537
+NewGold 29
+NewPlat 1289
+NewCopp 102
+NewSilv 4
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1966
+AchKills 1967
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798570999
+LastOut  1798571049
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -184,7 +184,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2344
-Exp  110730
+Exp  110848
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -219,13 +219,13 @@ Trai 4
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -8
+Save  -9
 Alig  0
-Hit   21
-Dam   36
-ACs 19 19 19 19
+Hit   22
+Dam   37
+ACs 49 49 49 49
 Attr 13 13 13 17 13 9
-AMod 4 10 12 12 10 0
+AMod 4 10 13 11 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Hero of the Fifth Order~
 Pnts 2540
@@ -275,12 +275,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  50   0   0   0          0          0
-AffD 'bless'  51   2   4  19          0          0
-AffD 'bless'  50   2   7  18          0          0
-AffD 'haste'  51  52   4   2    2097152          0
-AffD 'sanctuary'  21  52   0   0        128          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'bless'  50   1   4  19          0          0
+AffD 'bless'  50   1   7  18          0          0
+AffD 'haste'  51  51   4   2    2097152          0
+AffD 'sanctuary'  21  51   0   0        128          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -752,7 +751,7 @@ Name deepdelvers harness set epic~
 ShD  the Deepdelver's harness~
 Desc The Deepdelver's harness lies here.~
 ExtF 192
-Wear -1
+Wear 5
 Lev  4
 Cost 24
 Cond 100
@@ -853,24 +852,6 @@ Cond 100
 Repd 0
 Val  7 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound shield common~
-ShD  a Sound shield~
-Desc A Sound shield lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 98
-Repd 2
-Val  3 3 3 3 0
-ExDe sound shield common provenance~ a Sound shield, item level 8.
-Quality: common; made for a warrior.
-Found by Astarti on floor 1 of Blackrook Hold (run 224), 2026-12-29; serial 1798542430000.
-~
 End
 
 #O
@@ -2636,27 +2617,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name robe oak magic~
-ShD  a robe of the Oak~
-Desc A robe of the Oak lies here.~
-ExtF 64
-Wear 5
-Lev  45
-Cost 1377540
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 25 -1 1 2 0 0
-Affect -1 45 -1 28 13 0 0
-ExDe robe oak magic provenance~ a robe of the Oak, item level 45.
-Quality: magic; made for a thief.
-Found by Astarti on floor 4 of Vault of the Jade Serpent (run 235), 2026-12-29; serial 1798564998000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name stout armband magic~
@@ -2891,25 +2851,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name plain knife common~
-ShD  a Plain knife~
-Desc A Plain knife lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  2 5 8 2 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain knife common provenance~ a Plain knife, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567131000.
-~
-End
-
-#O
 Vnum 29933
 Nest 0
 Wear -1
@@ -2949,123 +2890,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name keen pendant hawk magic~
-ShD  a Keen pendant of the Hawk~
-Desc A Keen pendant of the Hawk lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 2 18 0 0
-Affect -1 51 -1 1 2 0 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen pendant hawk magic provenance~ a Keen pendant of the Hawk, item level 51.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567380000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe fine boots common provenance~ Fine boots, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567380001.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy greaves common~
-ShD  Sturdy greaves~
-Desc Sturdy greaves lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy greaves common provenance~ Sturdy greaves, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567401000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name frayed gauntlets junk~
-ShD  Frayed gauntlets~
-Desc Frayed gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed gauntlets junk provenance~ Frayed gauntlets, item level 51.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798567840000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy robe common~
-ShD  a Sturdy robe~
-Desc A Sturdy robe lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy robe common provenance~ a Sturdy robe, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Charnel Deep (run 237), 2026-12-29; serial 1798568068000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name keen vambraces magic~
-ShD  Keen vambraces~
-Desc Keen vambraces lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen vambraces magic provenance~ Keen vambraces, item level 51.
-Quality: magic; made for a mage.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568110000.
-~
-End
-
-#O
 Vnum 39830
 Nest 0
 Name doommantle mantle rare~
@@ -3087,42 +2911,6 @@ ExDe doommantle mantle rare provenance~ Doommantle, a mantle, item level 51.
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568134001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy cudgel common~
-ShD  a Sturdy cudgel~
-Desc A Sturdy cudgel lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  4 5 7 7 0
-ExDe sturdy cudgel common provenance~ a Sturdy cudgel, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568167000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -3138,42 +2926,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name fine coif common~
-ShD  a Fine coif~
-Desc A Fine coif lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine coif common provenance~ a Fine coif, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568233000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name rusted ring junk~
-ShD  a Rusted ring~
-Desc A Rusted ring lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-ExDe rusted ring junk provenance~ a Rusted ring, item level 51.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568278000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3189,25 +2941,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name plain gloves common~
-ShD  Plain gloves~
-Desc Plain gloves lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain gloves common provenance~ Plain gloves, item level 51.
-Quality: common; made for a warrior.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568396000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3220,28 +2953,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name keen gauntlets hawk magic~
-ShD  Keen gauntlets of the Hawk~
-Desc Keen gauntlets of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-Affect -1 51 -1 3 18 0 0
-Affect -1 51 -1 2 18 0 0
-Affect -1 51 -1 1 2 0 0
-ExDe keen gauntlets hawk magic provenance~ Keen gauntlets of the Hawk, item level 51.
-Quality: magic; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568412000.
-~
 End
 
 #O
@@ -3275,43 +2986,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name plain bracer common~
-ShD  a Plain bracer~
-Desc A Plain bracer lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain bracer common provenance~ a Plain bracer, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568484000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name rusted cuff junk~
-ShD  a Rusted cuff~
-Desc A Rusted cuff lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-ExDe rusted cuff junk provenance~ a Rusted cuff, item level 51.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568568000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3339,42 +3013,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name plain sabatons common~
-ShD  Plain sabatons~
-Desc Plain sabatons lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain sabatons common provenance~ Plain sabatons, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568967000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name moth-eaten gauntlets junk~
-ShD  Moth-eaten gauntlets~
-Desc Moth-eaten gauntlets lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe moth-eaten gauntlets junk provenance~ Moth-eaten gauntlets, item level 51.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568967001.
-~
 End
 
 #O
@@ -3419,7 +3057,8 @@ Lev  51
 Cost 27581004
 Cond 100
 Repd 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
 Affect -1 51 -1 20 12 0 0
 Affect -1 51 -1 1 4 0 0
 ExDe shield devota magic provenance~ a shield of Devota, item level 51.
@@ -3454,25 +3093,6 @@ ExDe gravewardens grips set epic provenance~ the Gravewarden's grips, item level
 End
 
 #O
-Vnum 39828
-Nest 0
-Name fine armguards common~
-ShD  Fine armguards~
-Desc Fine armguards lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine armguards common provenance~ Fine armguards, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798569835000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3500,99 +3120,6 @@ Cond 100
 Repd 0
 Val  51 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name keen dagger magic~
-ShD  a Keen dagger~
-Desc A Keen dagger lies here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  2 5 9 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 51 -1 3 18 0 0
-ExDe keen dagger magic provenance~ a Keen dagger, item level 51.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798570003000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name frayed band junk~
-ShD  a Frayed band~
-Desc A Frayed band lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-ExDe frayed band junk provenance~ a Frayed band, item level 51.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798570041000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine greaves common~
-ShD  Fine greaves~
-Desc Fine greaves lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine greaves common provenance~ Fine greaves, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798570110000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798570203000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain greaves common~
-ShD  Plain greaves~
-Desc Plain greaves lie here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  10 10 10 10 0
-ExDe plain greaves common provenance~ Plain greaves, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798570240000.
-~
 End
 
 #O
@@ -3603,57 +3130,6 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name keen leggings hawk magic~
-ShD  Keen leggings of the Hawk~
-Desc Keen leggings of the Hawk lie here.~
-ExtF 64
-Wear -1
-Lev  51
-Cost 27581004
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-Affect -1 51 -1 3 18 0 0
-Affect -1 51 -1 2 18 0 0
-Affect -1 51 -1 1 2 0 0
-ExDe keen leggings hawk magic provenance~ Keen leggings of the Hawk, item level 51.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798570555000.
-~
-End
-
-#O
-Vnum 39935
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name sound armband common~
-ShD  a Sound armband~
-Desc A Sound armband lies here.~
-Wear -1
-Lev  51
-Cost 13790502
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound armband common provenance~ a Sound armband, item level 51.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Charnel Deep (run 237), 2026-12-29; serial 1798570591000.
-~
 End
 
 #O
@@ -3669,6 +3145,16 @@ Cond 100
 Repd 0
 Val  51 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #STASH
