@@ -37298,3 +37298,30 @@
 1798528555	cmd	Astarti	51	40074	dungeon.are	standing	50	0	-	west		A low winding tunnel //   Somewhere water runs, loud in the dark and never seen.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1798528556	cmd	Astarti	51	40073	dungeon.are	standing	50	0	-	south		A bat-haunted gallery //   The rock sweats, and the air tastes of iron and earth.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
 1798528557	cmd	Astarti	51	40072	dungeon.are	standing	50	0	-	south		A bat-haunted gallery //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1798528559	cmd	Astarti	51	40071	dungeon.are	standing	50	0	-	south		A muddy stream bank //   A crude fire pit holds ashes that are not quite cold.  Loose stones shift // underfoot, and the sound echoes away.	-	+
+1798528560	cmd	Astarti	51	40071	dungeon.are	standing	50	0	-	kill	foe	A giant spider parries your attack. // A giant spider dodges your attack. // Your slash DISMEMBERS a giant spider!	-	-
+1798528563	cmd	Astarti	51	40071	dungeon.are	fighting	50	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798528566	cmd	Astarti	51	40071	dungeon.are	fighting	50	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798528571	cmd	Astarti	51	40071	dungeon.are	fighting	50	0	fight	kick		Your kick maims a giant spider!	-	-
+1798528574	cmd	Astarti	51	40071	dungeon.are	fighting	50	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798528574	got	Astarti	51	40071	dungeon.are	39828	Plain vambraces	armor	51	13790502	autoloot	corpse of a giant spider
+1798528574	coin	Astarti	51	40071	dungeon.are	+1	loot	autoloot	corpse of a giant spider	363512977
+1798528574	coin	Astarti	51	40071	dungeon.are	+100	loot	(violence)	corpse of a giant spider	363513077
+1798528577	cmd	Astarti	51	40071	dungeon.are	standing	50	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (12/18 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6058 experience, 38 quest points.	-	+
+1798528577	cmd	Astarti	51	40070	dungeon.are	standing	50	0	-	south		A chamber of fallen rock //   The floor is slick with mud and the droppings of bats.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798528578	cmd	Astarti	51	40069	dungeon.are	standing	50	0	-	south		A muddy stream bank //   Somewhere water runs, loud in the dark and never seen.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798528579	cmd	Astarti	51	40068	dungeon.are	standing	50	0	-	south		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  Somewhere water // runs, loud in the dark and never seen.	-	+
+1798528581	cmd	Astarti	51	40068	dungeon.are	standing	50	0	-	kill	foe	A giant spider parries your attack. // A giant spider parries your attack. // Your slash *** DEMOLISHES *** a giant spider!	-	-
+1798528583	cmd	Astarti	51	40068	dungeon.are	fighting	50	0	fight	dirt		A giant spider is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant spider.	-	-
+1798528589	cmd	Astarti	51	40068	dungeon.are	fighting	50	0	fight	kick		Your kick scratches a giant spider.	-	-
+1798528592	cmd	Astarti	51	40068	dungeon.are	fighting	50	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798528595	cmd	Astarti	51	40068	dungeon.are	fighting	50	0	fight	kick		Your kick hits a giant spider.	-	-
+1798528597	cmd	Astarti	51	40068	dungeon.are	fighting	50	0	fight	kick		Your kick hits a giant spider.	-	-
+1798528600	cmd	Astarti	51	40068	dungeon.are	fighting	47	0	fight	dirt		He's already been blinded.	-	-
+1798528601	coin	Astarti	51	40068	dungeon.are	+1	loot	autoloot	corpse of a giant spider	363513078
+1798528601	coin	Astarti	51	40068	dungeon.are	+98	loot	(violence)	corpse of a giant spider	363513176
+1798528601	cmd	Astarti	51	40068	dungeon.are	standing	47	0	-	dungeon		Gloomwater Caverns, floor 3 of 4 at level 51 (13/18 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 6169 experience, 38 quest points.	-	+
+1798528603	cmd	Astarti	51	40067	dungeon.are	standing	47	0	-	south		A cavern of broken columns //   Veins of pale quartz catch what little light there is.  Pale fungus glows // faintly in the seams of the rock.	-	+
+1798528604	cmd	Astarti	51	40064	dungeon.are	standing	47	0	-	east		A cramped side passage //   Pale fungus glows faintly in the seams of the rock.  The floor is slick // with mud and the droppings of bats.	-	+
+1798528605	cmd	Astarti	51	40063	dungeon.are	standing	47	0	-	north		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  Veins of // pale quartz catch what little light there is.  This is a healing room.	-	+
+1798528607	cmd	Astarti	51	40063	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
