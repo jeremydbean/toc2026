@@ -33052,3 +33052,24 @@
 1798519157	cmd	Astarti	42	40099	dungeon.are	standing	75	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             75%  shield block        77%   // spear               75%  sword              100%  whip                75%  	-	+
 1798519157	cmd	Astarti	42	40100	dungeon.are	standing	75	0	-	east		A flooded corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Strands of black weed hang from the ceiling, dripping.  The water here	-	+
 1798519159	cmd	Astarti	42	40100	dungeon.are	standing	74	0	-	kill	foe	The kraken parries your attack. // Your slash ^^^ DESTROYS ^^^ the kraken! // Your slash ^^^ DESTROYS ^^^ the kraken!	-	+
+1798519161	cmd	Astarti	42	40100	dungeon.are	fighting	74	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
+1798519166	coin	Astarti	42	40100	dungeon.are	+1	loot	autoloot	corpse of the kraken	88653449
+1798519166	coin	Astarti	42	40100	dungeon.are	+82	loot	(violence)	corpse of the kraken	88653531
+1798519167	cmd	Astarti	42	40100	dungeon.are	standing	74	0	-	kick		You aren't fighting anyone.	-	-
+1798519167	cmd	Astarti	42	40100	dungeon.are	standing	74	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 41 (8/18 cleared), 221 min left. // Below waits Nereth the Drowned Prophet: Summoner. // This run: +2.6 levels (cap 0), 5802 experience, 409 quest points.	-	+
+1798519168	cmd	Astarti	42	40101	dungeon.are	standing	74	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. // A half-sunken colonnade	-	+
+1798519169	cmd	Astarti	42	40101	dungeon.are	standing	73	0	-	shove	foe west	The carnivorous whale resists your efforts to move it.	-	-
+1798519173	refused	Astarti	42	40101	dungeon.are	fighting	73	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798519174	cmd	Astarti	42	40101	dungeon.are	fighting	73	0	fight	kick		Your kick mauls the carnivorous whale.	-	-
+1798519176	cmd	Astarti	42	40101	dungeon.are	fighting	69	0	fight	dirt		Your kicked dirt misses the carnivorous whale.	-	-
+1798519182	cmd	Astarti	42	40101	dungeon.are	fighting	60	0	fight	kick		Your kick wounds the carnivorous whale.	-	-
+1798519185	cmd	Astarti	42	40101	dungeon.are	fighting	56	0	fight	kick		Your kick wounds the carnivorous whale.	-	-
+1798519188	cmd	Astarti	42	40101	dungeon.are	fighting	51	0	fight	kick		Your kick scratches the carnivorous whale.	-	-
+1798519190	cmd	Astarti	42	40101	dungeon.are	fighting	47	0	fight	kick		Your kick hits the carnivorous whale.	-	-
+1798519193	coin	Astarti	42	40101	dungeon.are	+1	loot	autoloot	corpse of the carnivorous whale	88653532
+1798519193	coin	Astarti	42	40101	dungeon.are	+82	loot	(violence)	corpse of the carnivorous whale	88653614
+1798519193	cmd	Astarti	42	40101	dungeon.are	standing	43	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798519193	cmd	Astarti	42	40101	dungeon.are	standing	78	0	-	dungeon		The Flooded Deep, floor 4 of 4 at level 41 (9/18 cleared), 221 min left. // Below waits Nereth the Drowned Prophet: Summoner. // This run: +2.6 levels (cap 0), 5918 experience, 409 quest points.	-	+
+1798519194	cmd	Astarti	42	40101	dungeon.are	standing	78	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the carnivorous whale! // Your slash mauls the carnivorous whale. // The carnivorous whale dodges your attack.	-	-
+1798519197	cmd	Astarti	42	40101	dungeon.are	fighting	78	0	fight	dirt		Your kicked dirt misses the carnivorous whale.	-	-
+1798519202	cmd	Astarti	42	40101	dungeon.are	fighting	79	0	fight	kick		Your kick hits the carnivorous whale.	-	-
