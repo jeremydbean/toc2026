@@ -31794,3 +31794,17 @@
 1798516922	cmd	Astarti	37	40200	dungeon.are	standing	73	0	-	west		A wind-scoured passage //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
 1798516924	cmd	Astarti	37	40201	dungeon.are	standing	73	0	-	north		A frozen gallery //   Frozen footprints, far too large, lead off into the dark.  A low wind // moans through the passages, bitterly cold.	-	+
 1798516925	cmd	Astarti	37	40201	dungeon.are	standing	73	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a Storm Giant! // Your slash MANGLES a Storm Giant! // Your slash *** DEMOLISHES *** a Storm Giant!	-	-
+1798516928	cmd	Astarti	37	40201	dungeon.are	fighting	69	0	fight	dirt		Your kicked dirt misses a Storm Giant.	-	-
+1798516931	got	Astarti	37	40201	dungeon.are	39830	a Cracked mantle	armor	37	566322	autoloot	corpse of a Storm Giant
+1798516931	coin	Astarti	37	40201	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	60109807
+1798516931	coin	Astarti	37	40201	dungeon.are	+74	loot	(violence)	corpse of a Storm Giant	60109881
+1798516933	cmd	Astarti	37	40201	dungeon.are	standing	69	0	-	kick		You aren't fighting anyone.	-	-
+1798516934	cmd	Astarti	37	40201	dungeon.are	standing	69	0	-	dungeon		The Icebound Warrens, floor 2 of 4 at level 37 (6/18 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2223 experience, 119 quest points.	-	+
+1798516934	cmd	Astarti	37	40200	dungeon.are	standing	69	0	-	south		A wind-scoured passage //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798516934	cmd	Astarti	37	40205	dungeon.are	standing	69	0	-	south		A cracked ice corridor //   Your breath smokes in the air and freezes on your collar.  Old furs lie // frozen stiff in a corner, their owner long gone.  The ice underfoot is	-	+
+1798516936	cmd	Astarti	37	40205	dungeon.are	standing	68	0	-	kill	foe	The giant parries your attack. // Your slash MUTILATES the giant! // Your slash *** DEVASTATES *** the giant!	-	-
+1798516938	cmd	Astarti	37	40205	dungeon.are	fighting	68	0	fight	kick		Your kick scratches the giant.	-	-
+1798516941	cmd	Astarti	37	40205	dungeon.are	fighting	69	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798516943	got	Astarti	37	40205	dungeon.are	39834	a Fine torc	armor	37	566322	autoloot	corpse of the giant
+1798516943	coin	Astarti	37	40205	dungeon.are	+1	loot	autoloot	corpse of the giant	60109882
+1798516943	coin	Astarti	37	40205	dungeon.are	+66	loot	(violence)	corpse of the giant	60109948
