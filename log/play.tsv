@@ -30684,3 +30684,20 @@
 1798587641	cmd	Astarti	54	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
 1798587642	area	Astarti	54	40090	dungeon.are	dresden_xmas.are	dungeon.are	4	dungeon
 1798587642	cmd	Astarti	54	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes	-	+
+1798587646	cmd	Astarti	54	40102	dungeon.are	standing	0	0	-	east		A Healing Room //   A low wind moans through the passages, bitterly cold.  Frozen footprints, // far too large, lead off into the dark.  This is a healing room.  Nothing	-	+
+1798587648	got	Astarti	54	40102	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798587648	cmd	Astarti	54	40102	dungeon.are	standing	0	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798587648	got	Astarti	54	40102	dungeon.are	39808	a loaf of hearth bread	food	1	0	get	a wicker basket
+1798587648	cmd	Astarti	54	40102	dungeon.are	standing	0	0	-	get	bread basket	You get a loaf of hearth bread from a wicker basket.	-	-
+1798587649	cmd	Astarti	54	40102	dungeon.are	standing	0	0	-	sleep		You go to sleep.	-	-
+1798587651	cmd	Astarti	54	40102	dungeon.are	standing	100	0	-	wake		You are already standing.	-	-
+1798587652	cmd	Astarti	54	40090	dungeon.are	standing	100	0	-	west		The foot of the ice stair //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.  The ice stair you came down has	-	+
+1798587653	cmd	Astarti	54	40099	dungeon.are	standing	100	0	-	north		A frozen gallery //   Icicles as long as spears hang from the ceiling.  Somewhere ice cracks // with a sound like a breaking bone.	-	+
+1798587654	cmd	Astarti	54	40098	dungeon.are	standing	100	0	-	north		A cave of packed snow //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798587656	cmd	Astarti	54	40097	dungeon.are	standing	100	0	-	west		A cave of black ice //   A low wind moans through the passages, bitterly cold.  Your breath smokes // in the air and freezes on your collar.	-	+
+1798587657	cmd	Astarti	54	40096	dungeon.are	standing	100	0	-	west		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Blue light // seeps through the ice from somewhere far above.	-	+
+1798587658	cmd	Astarti	54	40095	dungeon.are	standing	100	0	-	south		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  Your breath smokes // in the air and freezes on your collar.	-	+
+1798587659	cmd	Astarti	54	40101	dungeon.are	standing	100	0	-	west		A cold vaulted hall //   Your breath smokes in the air and freezes on your collar.  Icicles as // long as spears hang from the ceiling.	-	+
+1798587661	cmd	Astarti	54	40108	dungeon.are	standing	100	0	-	south		An antechamber of black ice //   Somewhere ice cracks with a sound like a breaking bone.  Snow has drifted // in through cracks above and lies knee deep.  A great arch of ice opens on	-	+
+1798587662	cmd	Astarti	54	40108	dungeon.are	standing	100	0	-	kill	foe	Your punch misses Ishmar the Ashen. // Your punch scratches Ishmar the Ashen. // Ishmar the Ashen parries your attack.	-	-
+1798587665	cmd	Astarti	54	40108	dungeon.are	fighting	90	0	fight	trip		Your trip misses Ishmar the Ashen.	-	-
