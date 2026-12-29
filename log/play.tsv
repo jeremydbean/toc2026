@@ -46623,3 +46623,13 @@
 1798549303	cmd	Astarti	21	39800	dungeon.are	sleeping	96	0	-	wake		You wake and stand up.	-	-
 1798549304	cmd	Astarti	21	39800	dungeon.are	standing	96	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
 1798549306	cmd	Astarti	21	40000	dungeon.are	standing	96	9	-	dungeon	start	Found for you: a Sound amulet. // About the same as Grimcharm, a torc. // Found for you: a Sturdy ring.	-	+
+1798549309	cmd	Astarti	21	40000	dungeon.are	standing	96	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798549311	cmd	Astarti	21	40001	dungeon.are	standing	96	0	-	east		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798549312	cmd	Astarti	21	40001	dungeon.are	standing	96	0	-	backstab	foe	Your backstab misses a bear.	-	-
+1798549318	cmd	Astarti	21	40001	dungeon.are	fighting	94	0	fight	trip		You trip a bear and a bear goes down! // Your trip grazes a bear.	-	-
+1798549323	coin	Astarti	21	40001	dungeon.are	+1	loot	autoloot	corpse of a bear	1180528540
+1798549323	coin	Astarti	21	40001	dungeon.are	+42	loot	(violence)	corpse of a bear	1180528582
+1798549323	cmd	Astarti	21	40001	dungeon.are	standing	94	0	-	dirt		But you aren't in combat!	-	-
+1798549324	cmd	Astarti	21	40001	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798549324	cmd	Astarti	21	40001	dungeon.are	standing	94	0	-	dungeon		Rootdeep Caverns, floor 1 of 4 at level 21 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 121 experience, 0 quest points.	-	+
+1798549325	cmd	Astarti	21	40002	dungeon.are	standing	94	0	-	east		A Healing Room //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.  This is a healing room.  Nothing is	-	+
