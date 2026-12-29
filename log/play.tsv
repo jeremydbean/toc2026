@@ -49073,3 +49073,28 @@
 1798554061	cmd	Astarti	32	40170	dungeon.are	standing	77	0	-	east		A hall of upside-down pillars //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
 1798554061	cmd	Astarti	32	40170	dungeon.are	standing	77	0	-	east		Alas, you cannot go that way.	-	-
 1798554062	cmd	Astarti	32	40170	dungeon.are	standing	77	0	-	backstab	foe	Your backstab misses an Orgeem Imp.	-	-
+1798554068	cmd	Astarti	32	40170	dungeon.are	fighting	76	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798554074	cmd	Astarti	32	40170	dungeon.are	fighting	76	0	fight	dirt		An Orgeem Imp is blinded by the dirt in its eyes! // Your kicked dirt scratches an Orgeem Imp.	-	-
+1798554077	coin	Astarti	32	40170	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1211658208
+1798554077	coin	Astarti	32	40170	dungeon.are	+56	loot	(violence)	corpse of an Orgeem Imp	1211658264
+1798554080	cmd	Astarti	32	40170	dungeon.are	standing	76	0	-	trip		But you aren't fighting anyone!	-	-
+1798554080	cmd	Astarti	32	40170	dungeon.are	standing	76	0	-	trip		But you aren't fighting anyone!	-	-
+1798554080	cmd	Astarti	32	40170	dungeon.are	standing	76	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (7/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 714 experience, 0 quest points.	-	+
+1798554080	cmd	Astarti	32	40172	dungeon.are	standing	76	0	-	south		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
+1798554081	cmd	Astarti	32	40172	dungeon.are	standing	76	0	-	south		Alas, you cannot go that way.	-	-
+1798554082	cmd	Astarti	32	40172	dungeon.are	standing	76	0	-	kill	foe	An Orgeem Imp parries your attack. // An Orgeem Imp parries your attack. // Your stab MANGLES an Orgeem Imp!	-	+
+1798554084	cmd	Astarti	32	40172	dungeon.are	fighting	76	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798554090	cmd	Astarti	32	40172	dungeon.are	fighting	76	0	fight	dirt		An Orgeem Imp is blinded by the dirt in its eyes! // Your kicked dirt scratches an Orgeem Imp.	-	-
+1798554096	cmd	Astarti	32	40172	dungeon.are	fighting	76	0	fight	trip		You trip an Orgeem Imp and an Orgeem Imp goes down! // Your trip scratches an Orgeem Imp.	-	-
+1798554101	got	Astarti	32	40172	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of an Orgeem Imp
+1798554101	got	Astarti	32	40172	dungeon.are	39829	a Sturdy kite shield	armor	32	489792	autoloot	corpse of an Orgeem Imp
+1798554101	coin	Astarti	32	40172	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	1211658265
+1798554101	coin	Astarti	32	40172	dungeon.are	+62	loot	(violence)	corpse of an Orgeem Imp	1211658327
+1798554102	cmd	Astarti	32	40172	dungeon.are	standing	74	0	-	trip		But you aren't fighting anyone!	-	-
+1798554102	cmd	Astarti	32	40172	dungeon.are	standing	74	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (8/19 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 814 experience, 0 quest points.	-	+
+1798554102	item	Astarti	32	40172	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798554102	got	Astarti	32	40172	dungeon.are	39820	Ashedge, a dagger	weapon	32	1959168	open	-
+1798554102	cmd	Astarti	32	40172	dungeon.are	standing	74	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // A Winter Veil marvel!  Inside you find Ashedge, a dagger! // Upgrade: +11% damage per round over a dagger of the Fox (+1 hidden).	-	-
+1798554102	cmd	Astarti	32	40172	dungeon.are	standing	74	0	-	wear	'copper coin'	You do not have that item.	-	-
+1798554103	cmd	Astarti	32	40173	dungeon.are	standing	74	0	-	west		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798554104	cmd	Astarti	32	40173	dungeon.are	standing	74	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a tortured soul! // Your backstab misses a tortured soul. // Your backstab MUTILATES a tortured soul!	-	-
