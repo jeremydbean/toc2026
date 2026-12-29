@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798545172
+LogO 1798545212
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 44617
+Plyd 44657
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 111 12
-MeleeRatio 894 111
+SkillDamage 31 113 12
+MeleeRatio 900 113
 Scro 22
 Room 39800
 Dungeon 225 1798544875 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  230 348 401 538 263 263
+HMV  251 348 404 538 263 263
 NewGold 6
 NewPlat 1173
-NewCopp 154
+NewCopp 242
 NewSilv 92
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1288
+AchKills 1292
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798545172
+LastOut  1798545212
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -181,7 +181,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2654
-Exp  24900
+Exp  25316
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -216,9 +216,9 @@ Trai 2
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -3
 Alig  0
-Hit   4
+Hit   5
 Dam   4
 ACs 71 71 71 71
 Attr 13 13 13 13 13 9
@@ -261,8 +261,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   0  59   1   2    2097152          0
-AffD 'sanctuary'  18  59   0   0        128          0
+AffD 'bless'  15  20  -1  24          0          0
+AffD 'bless'  15  20   1  18          0          0
+AffD 'haste'   0  58   1   2    2097152          0
+AffD 'sanctuary'  17  58   0   0        128          0
 End
 
 #O
@@ -575,7 +577,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 124 0 0
+Val  0 0 123 0 0
 End
 
 #O
@@ -1606,7 +1608,7 @@ ShD  a pale healing draught~
 Desc A pale healing draught lies here.~
 Wear -1
 Lev  12
-Time 261
+Time 260
 Cost 30624
 Cond 100
 Repd 0
@@ -1668,6 +1670,42 @@ Affect -1 12 -1 1 2 0 0
 ExDe gloves hawk magic provenance~ gloves of the Hawk, item level 12.
 Quality: magic; made for a thief.
 Found by Astarti on floor 3 of The Gloamcap Hollows (run 225), 2026-12-29; serial 1798545161000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound boots common~
+ShD  Sound boots~
+Desc Sound boots lie here.~
+Wear -1
+Lev  12
+Cost 61248
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe sound boots common provenance~ Sound boots, item level 12.
+Quality: common; made for a thief.
+Found by Astarti on floor 4 of The Gloamcap Hollows (run 225), 2026-12-29; serial 1798545175000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name battleworn robe junk~
+ShD  a Battleworn robe~
+Desc A Battleworn robe lies here.~
+Wear -1
+Lev  12
+Cost 61248
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe battleworn robe junk provenance~ a Battleworn robe, item level 12.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 4 of The Gloamcap Hollows (run 225), 2026-12-29; serial 1798545209000.
 ~
 End
 
