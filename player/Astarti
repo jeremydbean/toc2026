@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798514053
+LogO 1798514089
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 33
 Tru  70
-Plyd 13498
+Plyd 13534
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 42 363 33
-MeleeRatio 1694 363
+SkillDamage 35 365 33
+MeleeRatio 1748 365
 Scro 22
 Room 39800
 Dungeon 211 1798515253 0 0 459
@@ -42,10 +42,10 @@ DMastery void 3
 DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
-HMV  301 470 839 935 102 292
+HMV  272 469 841 935 114 292
 NewGold 18
 NewPlat 46
-NewCopp 69
+NewCopp 193
 NewSilv 99
 BankCP 0
 IntTime 1798500574
@@ -54,7 +54,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 449
+AchKills 451
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -110,7 +110,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798514053
+LastOut  1798514089
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -122,7 +122,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4868
-Exp  75033
+Exp  75243
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -159,16 +159,16 @@ HeraldPamphlet 1
 Alig  0
 Hit   5
 Dam   25
-ACs 54 54 54 54
+ACs 53 53 53 53
 Attr 22 13 12 12 18 9
-AMod 10 10 10 7 11 0
+AMod 8 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Tornadoes~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 460 935 292
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -188,7 +188,7 @@ Sk 78 'dirt kicking'
 Sk 75 'disarm'
 Sk 1 'heroic grip'
 Sk 77 'dodge'
-Sk 85 'enhanced damage'
+Sk 86 'enhanced damage'
 Sk 78 'kick'
 Sk 82 'parry'
 Sk 75 'rescue'
@@ -203,10 +203,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'   9  54   4   2    2097152          0
-AffD 'sanctuary'   3  54   0   0        128          0
-AffD 'haste'   0  54   1   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   9  59   4   2    2097152          0
+AffD 'sanctuary'   2  59   0   0        128          0
+AffD 'haste'   0  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1502,7 +1502,7 @@ Name grim armguards bear magic~
 ShD  Grim armguards of the Bear~
 Desc Grim armguards of the Bear lie here.~
 ExtF 64
-Wear 10
+Wear -1
 Lev  26
 Cost 530816
 Cond 100
@@ -1924,6 +1924,27 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39828
+Nest 0
+Name gloombrace sleeves rare~
+ShD  Gloombrace sleeves~
+Desc Gloombrace sleeves lie here.~
+ExtF 64
+Wear 10
+Lev  33
+Cost 2020392
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 305 -1 1 0 0 0
+Affect -1 33 -1 2 19 0 0
+ExDe gloombrace sleeves rare provenance~ Gloombrace sleeves, item level 33.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514069000.
+~
 End
 
 #END

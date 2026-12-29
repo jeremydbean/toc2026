@@ -30426,3 +30426,30 @@
 1798514052	cmd	Astarti	33	39800	dungeon.are	standing	64	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 412 (135 of the 300 a day allows earned today).  Bount	-	+
 1798514053	cmd	Astarti	33	40000	dungeon.are	standing	64	9	-	dungeon	start	Found for you: a Sound jerkin. // Not an upgrade: -6% damage per round over a Grim hauberk of Valhalla. // Hollis Vane unlocks the grille.  "Fort Ransom," he says.	-	+
 1798514056	cmd	Astarti	33	40000	dungeon.are	standing	64	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798514058	cmd	Astarti	33	40001	dungeon.are	standing	64	0	-	north		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798514059	cmd	Astarti	33	40001	dungeon.are	standing	64	0	-	fill	skin spring	Your container is full.	-	-
+1798514060	cmd	Astarti	33	40002	dungeon.are	standing	64	0	-	north		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798514062	cmd	Astarti	33	40002	dungeon.are	standing	64	0	-	kill	foe	The drunk pirate parries your attack. // Your slash MANGLES The drunk pirate! // The drunk pirate parries your attack.	-	-
+1798514065	cmd	Astarti	33	40002	dungeon.are	fighting	64	0	fight	dirt		Your kicked dirt misses The drunk pirate.	-	-
+1798514069	got	Astarti	33	40002	dungeon.are	39828	Gloombrace sleeves	armor	33	2020392	autoloot	corpse of The drunk pirate
+1798514069	coin	Astarti	33	40002	dungeon.are	+1	loot	autoloot	corpse of The drunk pirate	46189970
+1798514069	coin	Astarti	33	40002	dungeon.are	+58	loot	(violence)	corpse of The drunk pirate	46190028
+1798514070	cmd	Astarti	33	40002	dungeon.are	standing	60	0	-	kick		You aren't fighting anyone.	-	-
+1798514071	cmd	Astarti	33	40002	dungeon.are	standing	60	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798514071	cmd	Astarti	33	40002	dungeon.are	standing	60	0	-	wear	'gloombrace sleeves'	You stop using Grim armguards of the Bear. // You wear Gloombrace sleeves on your arms.	-	-
+1798514071	cmd	Astarti	33	40003	dungeon.are	standing	60	0	-	west		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514071	cmd	Astarti	33	40003	dungeon.are	standing	60	0	-	west		The midshipman lunges into your path before you can get away! // You block The midshipman's attack with your shield.	-	-
+1798514072	cmd	Astarti	33	40003	dungeon.are	fighting	56	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798514076	cmd	Astarti	33	40003	dungeon.are	fighting	56	0	fight	kick		Your kick misses The midshipman.	-	-
+1798514079	cmd	Astarti	33	40003	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses The midshipman.	-	-
+1798514084	coin	Astarti	33	40003	dungeon.are	+1	loot	autoloot	corpse of The midshipman	46190029
+1798514084	coin	Astarti	33	40003	dungeon.are	+64	loot	(violence)	corpse of The midshipman	46190093
+1798514085	cmd	Astarti	33	40003	dungeon.are	standing	56	0	-	kick		You aren't fighting anyone.	-	-
+1798514085	cmd	Astarti	33	40003	dungeon.are	standing	56	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 33 (2/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 204 experience, 0 quest points.	-	+
+1798514085	cmd	Astarti	33	40004	dungeon.are	standing	56	0	-	west		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Torches gutter // in iron brackets, filling the passage with greasy smoke.	-	+
+1798514087	cmd	Astarti	33	40004	dungeon.are	standing	56	0	-	kill	foe	Your slash *** DEMOLISHES *** a rogue noble! // A rogue noble dodges your attack. // A rogue noble parries your attack.	-	-
+1798514087	skill	Astarti	33	40004	dungeon.are	enhanced damage	85	86	success	(violence)
+1798514089	laid	-	0	0	-	2056	herb	49	a pomegranate	7610	ultima.are	scatter
+1798514089	laid	-	0	0	-	2057	component	71	a goblin's finger	20593	emerald.are	scatter
+1798514089	cmd	Astarti	33	40004	dungeon.are	fighting	57	0	fight	kick		Your kick scratches a rogue noble.	-	-
+1798514092	cmd	Astarti	33	40004	dungeon.are	fighting	55	0	fight	kick		Your kick hits a rogue noble.	-	-
