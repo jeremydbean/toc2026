@@ -31019,3 +31019,14 @@
 1798514988	cmd	Astarti	35	40102	dungeon.are	standing	61	0	-	west		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798514990	cmd	Astarti	35	40103	dungeon.are	standing	61	0	-	west		A torchlit tunnel //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1798514991	cmd	Astarti	35	40103	dungeon.are	standing	51	0	-	kill	foe	Your slash MANGLES the gangster! // The gangster parries your attack. // The gangster dodges your attack.	-	+
+1798514994	cmd	Astarti	35	40103	dungeon.are	fighting	46	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798514996	cmd	Astarti	35	40103	dungeon.are	fighting	82	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798514999	cmd	Astarti	35	40103	dungeon.are	fighting	96	0	fight	dirt		Your kicked dirt misses the gangster.	-	-
+1798515000	coin	Astarti	35	40103	dungeon.are	+1	loot	autoloot	corpse of the gangster	50128515
+1798515000	coin	Astarti	35	40103	dungeon.are	+66	loot	(violence)	corpse of the gangster	50128581
+1798515005	cmd	Astarti	35	40103	dungeon.are	standing	93	0	-	dungeon		Fort Ransom, floor 4 of 4 at level 35 (10/21 cleared), 225 min left. // Floor 4 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // Below waits Mag Redhand Queen of Thieves: Vampiric.	-	+
+1798515005	cmd	Astarti	35	40104	dungeon.are	standing	93	0	-	west		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798515007	cmd	Astarti	35	40104	dungeon.are	standing	93	0	-	kill	foe	Your slash *** DEVASTATES *** The midshipman! // The midshipman parries your attack. // The midshipman parries your attack.	-	-
+1798515009	cmd	Astarti	35	40104	dungeon.are	fighting	88	0	fight	kick		Your kick grazes The midshipman.	-	-
+1798515012	cmd	Astarti	35	40104	dungeon.are	fighting	88	0	fight	kick		Your kick scratches The midshipman.	-	-
+1798515015	cmd	Astarti	35	40104	dungeon.are	fighting	88	0	fight	dirt		Your kicked dirt misses The midshipman.	-	-
