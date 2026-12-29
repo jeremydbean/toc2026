@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798574185
+LogO 1798574232
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 73630
+Plyd 73677
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,8 +78,8 @@ DMastery frost 5
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 3
-HMV  973 1019 2014 2014 544 544
-NewGold 5639
+HMV  969 998 2014 2014 544 544
+NewGold 14075
 NewPlat 1328
 NewCopp 4799
 NewSilv 4
@@ -172,7 +172,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798574185
+LastOut  1798574232
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -213,16 +213,16 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  4
+Pos  8
 Prac 45
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Save  -12
 Alig  0
-Hit   29
-Dam   35
-ACs 43 43 43 43
+Hit   31
+Dam   37
+ACs 32 32 32 32
 Attr 14 13 13 21 13 9
 AMod 5 10 10 13 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -274,11 +274,11 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  49  39  -6  24          0          0
-AffD 'bless'  49  39   6  18          0          0
-AffD 'haste'  35  47   4   2    2097152          0
-AffD 'sanctuary'  16  47   0   0        128          0
-AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'bless'  48  38  -6  24          0          0
+AffD 'bless'  49  38   6  18          0          0
+AffD 'haste'  35  46   4   2    2097152          0
+AffD 'sanctuary'  16  46   0   0        128          0
+AffD 'sanctuary'   0  46   0   0        128          0
 End
 
 #O
@@ -2253,7 +2253,7 @@ Name stout sash magic~
 ShD  a Stout sash~
 Desc A Stout sash lies here.~
 ExtF 64
-Wear 13
+Wear -1
 Lev  39
 Cost 1193868
 Cond 100
@@ -3588,6 +3588,57 @@ Affect -1 52 -1 3 18 0 0
 ExDe keen legguards magic provenance~ Keen legguards, item level 52.
 Quality: magic; made for a thief.
 Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798574006000.
+~
+End
+
+#O
+Vnum 39913
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name warding belt valhalla magic~
+ShD  a Warding belt of Valhalla~
+Desc A Warding belt of Valhalla lies here.~
+ExtF 64
+Wear 13
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 -11 17 0 0
+Affect -1 52 -1 2 19 0 0
+Affect -1 52 -1 2 18 0 0
+ExDe warding belt valhalla magic provenance~ a Warding belt of Valhalla, item level 52.
+Quality: magic; made for a thief.
+Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573454001.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name champions knife magic~
+ShD  a Champion's knife~
+Desc A Champion's knife lies here.~
+ExtF 64
+Wear -1
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  2 5 11 2 0
+ExDe champions knife magic provenance~ a Champion's knife, item level 52.
+Quality: magic; made for a thief.
+Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573454000.
 ~
 End
 
