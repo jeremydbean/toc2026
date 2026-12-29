@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798534227
+LogO 1798534271
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,16 +26,16 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 33672
+Plyd 33716
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 63 878 52
-MeleeRatio 2143 878
+SkillDamage 70 880 52
+MeleeRatio 1998 880
 Scro 22
 Room 39800
-Dungeon 219 1798533702 20816 232 459
+Dungeon 219 1798533702 20816 259 459
 DRenown 572 572 0 20816 295 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
 DMastery crypt 1
-HMV  453 837 1397 1429 254 406
+HMV  814 837 1400 1429 275 406
 NewGold 2813
 NewPlat 553
-NewCopp 3952
+NewCopp 4158
 NewSilv 79
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 965
+AchKills 967
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798534227
+LastOut  1798534271
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -144,10 +144,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1061
-Exp  138348
+QuestPnts 1088
+Exp  138765
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -181,9 +181,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   23
-Dam   51
-ACs 157 157 157 157
+Hit   13
+Dam   41
+ACs 57 57 57 57
 Attr 22 13 12 16 19 9
 AMod 10 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -231,12 +231,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   0 100  17         64          0
-AffD 'berserk'  50   0  10  19         64          0
-AffD 'berserk'  51   0  10  18         64          0
-AffD 'haste'  39  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'  39  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -3038,18 +3035,21 @@ ExDe rusted ring junk provenance~ a Rusted ring, item level 52.
 End
 
 #O
-Vnum 39837
+Vnum 39824
 Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
+Name fine coif common~
+ShD  a Fine coif~
+Desc A Fine coif lies here.~
 Wear -1
 Lev  52
-Cost 7030452
+Cost 14060904
 Cond 100
 Repd 0
-Val  52 77 -1 -1 1
-Spell 1 'heal'
+Val  16 16 16 16 0
+ExDe fine coif common provenance~ a Fine coif, item level 52.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of Halls beneath the Tide (run 219), 2026-12-29; serial 1798534234000.
+~
 End
 
 #END
