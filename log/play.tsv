@@ -48444,3 +48444,27 @@
 1798552793	cmd	Astarti	30	40037	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses the Great White Dragon.	-	-
 1798552798	cmd	Astarti	30	40037	dungeon.are	fighting	75	0	fight	trip		You trip the Great White Dragon and the Great White Dragon goes down! // Your trip scratches the Great White Dragon.	-	-
 1798552804	cmd	Astarti	30	40037	dungeon.are	fighting	74	0	fight	trip		Your trip misses the Great White Dragon.	-	-
+1798552806	coin	Astarti	30	40037	dungeon.are	+1	loot	autoloot	corpse of the Great White Dragon	1196953206
+1798552806	coin	Astarti	30	40037	dungeon.are	+60	loot	(violence)	corpse of the Great White Dragon	1196953266
+1798552808	cmd	Astarti	30	40037	dungeon.are	standing	72	0	-	trip		But you aren't fighting anyone!	-	-
+1798552808	cmd	Astarti	30	40037	dungeon.are	standing	72	0	-	dirt		But you aren't in combat!	-	-
+1798552808	cmd	Astarti	30	40037	dungeon.are	standing	72	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 30 (2/17 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1511 experience, 84 quest points.	-	+
+1798552809	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	north		A drift-choked corridor //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798552809	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	north		The door is closed.	-	-
+1798552810	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ an undead giant! // Your backstab *** DEVASTATES *** an undead giant! // Your backstab ^^^ DESTROYS ^^^ an undead giant!	-	-
+1798552812	coin	Astarti	30	40043	dungeon.are	+1	loot	autoloot	corpse of an undead giant	1196953267
+1798552812	coin	Astarti	30	40043	dungeon.are	+54	loot	(violence)	corpse of an undead giant	1196953321
+1798552816	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	trip		But you aren't fighting anyone!	-	-
+1798552816	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 30 (3/17 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1611 experience, 84 quest points.	-	+
+1798552816	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	unlock	north	*Click*	-	-
+1798552816	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	open	north	Ok.	-	-
+1798552817	cmd	Astarti	30	40048	dungeon.are	standing	72	0	-	north		A sealed ice vault //   Frost feathers every surface in delicate white ferns.  Old furs lie // frozen stiff in a corner, their owner long gone.  An iron-bound chest	-	+
+1798552817	cmd	Astarti	30	40048	dungeon.are	standing	72	0	-	north		Alas, you cannot go that way.	-	-
+1798552818	cmd	Astarti	30	40048	dungeon.are	standing	72	0	-	unlock	chest	*Click*	-	-
+1798552818	cmd	Astarti	30	40048	dungeon.are	standing	72	0	-	open	chest	Ok.	-	-
+1798552819	got	Astarti	30	40048	dungeon.are	39903	a clear ruby	treasure	18	367488	get	an iron-bound chest
+1798552819	got	Astarti	30	40048	dungeon.are	39823	a Moth-eaten jerkin	armor	30	459180	get	an iron-bound chest
+1798552819	coin	Astarti	30	40048	dungeon.are	+1370000	loot	get	an iron-bound chest	1198323321
+1798552819	cmd	Astarti	30	40048	dungeon.are	standing	72	0	-	get	all chest	You get a clear ruby from an iron-bound chest. // You get a Moth-eaten jerkin from an iron-bound chest. // Not an upgrade: -2% damage per round over a hauberk of Valhalla.	-	+
+1798552820	cmd	Astarti	30	40043	dungeon.are	standing	72	0	-	south		A drift-choked corridor //   A low wind moans through the passages, bitterly cold.  Somewhere ice // cracks with a sound like a breaking bone.	-	+
+1798552821	cmd	Astarti	30	40037	dungeon.are	standing	72	0	-	south		The shore of a frozen lake //   The floor is a sheet of black ice, treacherous underfoot.  Snow has // drifted in through cracks above and lies knee deep.	-	+
