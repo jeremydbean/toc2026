@@ -41930,3 +41930,46 @@
 1798538864	item	Astarti	53	40117	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=60 cond=100 inside=0	dungeon
 1798538864	cmd	Astarti	53	39800	dungeon.are	standing	91	8	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798538864	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798538869	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'duskmantle wastes'	A) Duskmantle of the Wastes -- Epic, item level 53 (+1 hidden) // B) Bloodmantle, a mantle -- Rare, item level 52 (worn) //                        A            B	-	+
+1798538871	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'grim mantle breas'	A) a Grim mantle of Breas -- Magic, item level 53 // B) Bloodmantle, a mantle -- Rare, item level 52 (worn) //                        A            B	-	+
+1798538873	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'lucky torc sage'	A) a Lucky torc of the Sage -- Magic, item level 53 // B) a Grim pendant -- Magic, item level 49 (worn) //                        A            B	-	+
+1798538874	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'sturdy war axe'	A) a Sturdy war axe -- Common, item level 53 // B) a Champion's shortsword -- Magic, item level 53 (worn) //                        A            B	-	+
+1798538876	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'sleeves bear'	A) sleeves of the Bear -- Magic, item level 53 // B) Grim sleeves -- Magic, item level 51 (worn) //                        A            B	-	+
+1798538878	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'sound scourge'	A) a Sound scourge -- Common, item level 53 // B) a Champion's shortsword -- Magic, item level 53 (worn) //                        A            B	-	+
+1798538880	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'boots branani'	A) boots of Branani -- Magic, item level 53 // B) Grim boots of the Boar -- Magic, item level 53 (worn) //                        A            B	-	+
+1798538881	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'frayed sash'	A) a Frayed sash -- Junk, item level 53 // B) Nightbinding, a belt -- Rare, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798538883	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'sleeves devota'	A) sleeves of Devota -- Magic, item level 53 // B) Grim sleeves -- Magic, item level 51 (worn) //                        A            B	-	+
+1798538885	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	compare	'cracked broadsword'	A) a Cracked broadsword -- Junk, item level 53 // B) a Champion's shortsword -- Magic, item level 53 (worn) //                        A            B	-	+
+1798538886	cmd	Astarti	53	39800	dungeon.are	standing	91	2	-	wear	upgrade	You stop using Embercharm, an amulet. // You wear a Grim pendant of Breas around your neck. // You stop using a Grim pendant of Breas.	-	+
+1798538887	item	Astarti	53	39800	dungeon.are	39830	a Grim mantle of Breas	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39825	Fine leggings	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39834	a Lucky torc of the Sage	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39820	a Sturdy war axe	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39826	Cracked boots	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39828	Frayed sleeves	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39828	sleeves of the Bear	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39820	a Sound scourge	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39831	a Fine sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39832	a Rusted bracer	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39826	boots of Branani	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39831	a Frayed sash	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39828	sleeves of Devota	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	item	Astarti	53	39800	dungeon.are	39820	a Cracked broadsword	type=weapon level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	got	Astarti	53	39800	dungeon.are	39906	a radiant ruby	treasure	36	3857112	salvage	-
+1798538887	item	Astarti	53	39800	dungeon.are	39834	a Grim pendant of Breas	type=armor level=52 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798538887	coin	Astarti	53	39800	dungeon.are	+14464170	other	salvage	-	794133925
+1798538887	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a radiant ruby. // 15 pieces: 14p 46g 41s 70c.	-	-
+1798538887	coin	Astarti	53	39800	dungeon.are	-6887700	spent	combine	-	787246225
+1798538887	item	Astarti	53	39800	dungeon.are	39954	a flawless gloomstone	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798538887	item	Astarti	53	39800	dungeon.are	39954	a flawless gloomstone	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798538887	item	Astarti	53	39800	dungeon.are	39954	a flawless gloomstone	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798538887	got	Astarti	53	39800	dungeon.are	39955	a perfect gloomstone	treasure	30	2755080	combine	-
+1798538887	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	combine	all gloomstone	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless gloomstones into a perfect gloomstone	-	-
+1798538888	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	remove	'grim boots boar'	You stop using Grim boots of the Boar.	-	-
+1798538888	item	Astarti	53	39800	dungeon.are	39906	a radiant ruby	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798538888	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	socket	'radiant ruby' 'grim boots boar'	Mirabel sets a radiant ruby with a few quick turns of her pliers. // Grim boots of the Boar has 1 socket: //   1) a radiant ruby	-	-
+1798538889	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	wear	'grim boots boar'	You wear Grim boots of the Boar on your feet.	-	-
+1798538890	cmd	Astarti	53	39800	dungeon.are	standing	91	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798538892	cmd	Astarti	53	40160	dungeon.are	standing	91	9	-	dungeon	start	Found for you: Wrathmantle, a mantle. // Not an upgrade: -3% damage per round over Bloodmantle, a mantle (+1 hidden). // Hollis Vane unlocks the grille.  "The Starless Reach," he says.	-	+
+1798538895	cmd	Astarti	53	40160	dungeon.are	standing	91	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798538896	cmd	Astarti	53	40161	dungeon.are	standing	91	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+

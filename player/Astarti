@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798538864
+LogO 1798538892
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 38309
+Plyd 38337
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,7 +35,7 @@ SkillDamage 66 995 53
 MeleeRatio 2100 995
 Scro 22
 Room 39800
-Dungeon 0 1798538635 20816 485 459
+Dungeon 222 1798540092 20816 485 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 4
@@ -47,11 +47,11 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  773 846 1298 1454 292 412
-NewGold 8663
-NewPlat 693
-NewCopp 5555
-NewSilv 342
+HMV  773 848 1298 1454 292 412
+NewGold 24
+NewPlat 787
+NewCopp 25
+NewSilv 62
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -129,13 +129,13 @@ AchCount dungeon-floors 37
 AchCount dungeon-bosses 20
 AchCount dungeon-epics 5
 AchCount dungeon-legendaries 1
-AchCount gems-combined 13
+AchCount gems-combined 14
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798538864
+LastOut  1798538892
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -187,7 +187,7 @@ Hit   36
 Dam   59
 ACs 152 152 152 152
 Attr 22 13 12 16 19 9
-AMod 9 10 10 4 13 0
+AMod 11 10 10 4 13 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Knight of the Castle~
 Pnts 0
@@ -2574,29 +2574,6 @@ Repd 0
 End
 
 #O
-Vnum 39834
-Nest 0
-Name grim pendant breas magic~
-ShD  a Grim pendant of Breas~
-Desc A Grim pendant of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 16 -1 2 1 0 0
-Affect -1 52 -1 -8 17 0 0
-Affect -1 52 -1 24 13 0 0
-Affect -1 52 -1 3 19 0 0
-ExDe grim pendant breas magic provenance~ a Grim pendant of Breas, item level 52.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530730000.
-~
-End
-
-#O
 Vnum 39965
 Nest 0
 Wear -1
@@ -2683,16 +2660,6 @@ Cond 100
 Repd 0
 Val  52 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39954
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
 End
 
 #O
@@ -2855,16 +2822,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39954
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2939,24 +2896,6 @@ Repd 0
 End
 
 #O
-Vnum 39820
-Nest 0
-Name cracked broadsword junk~
-ShD  a Cracked broadsword~
-Desc A Cracked broadsword lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  1 5 8 3 0
-ExDe cracked broadsword junk provenance~ a Cracked broadsword, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of The Frozen Deep (run 221), 2026-12-29; serial 1798537619000.
-~
-End
-
-#O
 Vnum 39914
 Nest 0
 Wear -1
@@ -2982,27 +2921,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sleeves devota magic~
-ShD  sleeves of Devota~
-Desc Sleeves of Devota lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-Affect -1 53 -1 24 12 0 0
-Affect -1 53 -1 1 4 0 0
-ExDe sleeves devota magic provenance~ sleeves of Devota, item level 53.
-Quality: magic; made for a cleric.
-Found by Astarti on floor 2 of The Frozen Deep (run 221), 2026-12-29; serial 1798537724000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3015,44 +2933,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Frozen Deep (run 221), 2026-12-29; serial 1798537621000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name boots branani magic~
-ShD  boots of Branani~
-Desc Boots of Branani lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 -3 24 0 0
-ExDe boots branani magic provenance~ boots of Branani, item level 53.
-Quality: magic; made for a mage.
-Found by Astarti on floor 2 of The Frozen Deep (run 221), 2026-12-29; serial 1798537976000.
-~
 End
 
 #O
@@ -3068,7 +2948,8 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 Affect -1 53 -1 3 19 0 0
 Affect -1 53 -1 1 5 0 0
 Affect -1 53 -1 1 1 0 0
@@ -3079,42 +2960,6 @@ ExDe grim boots boar magic provenance~ Grim boots of the Boar, item level 53.
 End
 
 #O
-Vnum 39832
-Nest 0
-Name rusted bracer junk~
-ShD  a Rusted bracer~
-Desc A Rusted bracer lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe rusted bracer junk provenance~ a Rusted bracer, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538021000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-ExDe fine sash common provenance~ a Fine sash, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538072000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3130,35 +2975,6 @@ Spell 1 'heal'
 End
 
 #O
-Vnum 39820
-Nest 0
-Name sound scourge common~
-ShD  a Sound scourge~
-Desc A Sound scourge lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  7 5 7 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound scourge common provenance~ a Sound scourge, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538136000.
-~
-End
-
-#O
-Vnum 39954
-Nest 0
-Wear -1
-Lev  24
-Cost 1224960
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -3171,27 +2987,6 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sleeves bear magic~
-ShD  sleeves of the Bear~
-Desc Sleeves of the Bear lie here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  8 8 8 8 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 2 1 0 0
-ExDe sleeves bear magic provenance~ sleeves of the Bear, item level 53.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538166000.
-~
 End
 
 #O
@@ -3222,24 +3017,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name frayed sleeves junk~
-ShD  Frayed sleeves~
-Desc Frayed sleeves lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538190000.
-~
 End
 
 #O
@@ -3278,43 +3055,6 @@ Cond 100
 Repd 0
 Val  53 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 53.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538436000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name sturdy war axe common~
-ShD  a Sturdy war axe~
-Desc A Sturdy war axe lies here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  5 5 9 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy war axe common provenance~ a Sturdy war axe, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538436001.
-~
 End
 
 #O
@@ -3363,67 +3103,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name lucky torc sage magic~
-ShD  a Lucky torc of the Sage~
-Desc A Lucky torc of the Sage lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-Affect -1 53 -1 2 3 0 0
-Affect -1 53 -1 -3 24 0 0
-ExDe lucky torc sage magic provenance~ a Lucky torc of the Sage, item level 53.
-Quality: magic; made for a mage.
-Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538315001.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  53
-Cost 14331306
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 53.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538649000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name grim mantle breas magic~
-ShD  a Grim mantle of Breas~
-Desc A Grim mantle of Breas lies here.~
-ExtF 64
-Wear -1
-Lev  53
-Cost 28662612
-Cond 100
-Repd 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 53 -1 -4 17 0 0
-Affect -1 53 -1 3 19 0 0
-ExDe grim mantle breas magic provenance~ a Grim mantle of Breas, item level 53.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538733000.
-~
-End
-
-#O
 Vnum 39933
 Nest 0
 Wear -1
@@ -3461,6 +3140,16 @@ Nest 0
 Wear -1
 Lev  36
 Cost 3857112
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39955
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
 Cond 100
 Repd 0
 End
