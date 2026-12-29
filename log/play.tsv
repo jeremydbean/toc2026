@@ -33549,3 +33549,13 @@
 1798520420	cmd	Astarti	43	40169	dungeon.are	standing	77	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 42 (7/17 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 747 experience, 0 quest points.	-	+
 1798520420	cmd	Astarti	43	40171	dungeon.are	standing	77	0	-	east		A narrow water tunnel //   The water here is very still and very black.  The walls are crusted with // barnacles and pale coral.  A faint draught stirs along one wall.	-	+
 1798520420	cmd	Astarti	43	40171	dungeon.are	standing	77	0	-	kill	foe	Your slash scratches a scrag. // A scrag parries your attack. // A scrag parries your attack.	-	+
+1798520423	cmd	Astarti	43	40171	dungeon.are	fighting	77	0	fight	dirt		Your kicked dirt misses a scrag.	-	-
+1798520429	cmd	Astarti	43	40171	dungeon.are	fighting	77	0	fight	kick		Your kick scratches a scrag.	-	-
+1798520431	cmd	Astarti	43	40171	dungeon.are	fighting	73	0	fight	kick		Your kick misses a scrag.	-	-
+1798520432	got	Astarti	43	40171	dungeon.are	39824	a Battleworn helm	armor	43	658158	autoloot	corpse of a scrag
+1798520432	coin	Astarti	43	40171	dungeon.are	+1	loot	autoloot	corpse of a scrag	94164258
+1798520432	coin	Astarti	43	40171	dungeon.are	+84	loot	(violence)	corpse of a scrag	94164342
+1798520434	cmd	Astarti	43	40171	dungeon.are	standing	73	0	-	kick		You aren't fighting anyone.	-	-
+1798520434	cmd	Astarti	43	40171	dungeon.are	standing	73	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 42 (8/17 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 871 experience, 0 quest points.	-	+
+1798520435	cmd	Astarti	43	40172	dungeon.are	standing	73	0	-	east		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798520435	cmd	Astarti	43	40172	dungeon.are	standing	73	0	-	kill	foe	A champion shark parries your attack. // Your slash *** DEVASTATES *** a champion shark! // Your slash MASSACRES a champion shark!	-	-
