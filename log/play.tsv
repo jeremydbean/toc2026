@@ -45932,3 +45932,30 @@
 1798547238	item	Astarti	18	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
 1798547238	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	socket	'flawed emerald' 'hauberk valhalla'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A hauberk of Valhalla has 1 socket: //   1) a flawed emerald	-	-
 1798547239	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	wear	'hauberk valhalla'	You wear a hauberk of Valhalla on your body.	-	-
+1798547242	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798547242	area	Astarti	18	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	877	walkto
+1798547247	coin	Astarti	18	4208	dresden_xmas.are	-750000	spent	heal	-	1178467955
+1798547247	cmd	Astarti	18	4208	dresden_xmas.are	standing	83	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798547252	cmd	Astarti	18	4207	dresden_xmas.are	standing	83	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798547253	cmd	Astarti	18	4202	dresden_xmas.are	standing	83	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798547254	cmd	Astarti	18	4201	dresden_xmas.are	standing	83	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798547256	cmd	Astarti	18	2427	dresden_xmas.are	standing	83	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798547257	cmd	Astarti	18	2404	dresden_xmas.are	standing	83	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798547259	cmd	Astarti	18	2401	dresden_xmas.are	standing	83	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798547260	cmd	Astarti	18	4649	dresden_xmas.are	standing	83	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798547262	area	Astarti	18	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798547262	cmd	Astarti	18	39800	dungeon.are	standing	83	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798547263	cmd	Astarti	18	40110	dungeon.are	standing	83	0	-	dungeon	return	You step back through your portal. // A cracked ice corridor //   Icicles as long as spears hang from the ceiling.  The floor is a sheet of	-	+
+1798547267	cmd	Astarti	18	40110	dungeon.are	standing	83	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798547268	cmd	Astarti	18	40110	dungeon.are	standing	83	0	-	backstab	foe	Your backstab maims the ferocious warg! // Your backstab DISMEMBERS the ferocious warg! // Your backstab grazes the ferocious warg.	-	-
+1798547269	coin	Astarti	18	40110	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	1178467956
+1798547269	coin	Astarti	18	40110	dungeon.are	+26	loot	(violence)	corpse of the ferocious warg	1178467982
+1798547274	cmd	Astarti	18	40110	dungeon.are	standing	84	0	-	dungeon		Rimevault of Mahn-Tor, floor 4 of 4 at level 17 (5/20 cleared), 231 min left. // Below waits Vethra the White Wolf-Mother. // This run: +1.8 levels (cap 0), 3606 experience, 204 quest points.	-	+
+1798547274	got	Astarti	18	40110	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798547274	cmd	Astarti	18	40110	dungeon.are	standing	84	0	-	get	key	You get a tarnished vault key.	-	-
+1798547275	cmd	Astarti	18	40107	dungeon.are	standing	84	0	-	north		You choke and gag on noxious fumes that fill the air. // A chamber of frozen pillars //   Old furs lie frozen stiff in a corner, their owner long gone.  Frost	-	+
+1798547276	cmd	Astarti	18	40107	dungeon.are	standing	84	0	-	backstab	foe	Your backstab mauls an ice viper. // Your backstab MANGLES an ice viper! // Your backstab DISEMBOWELS an ice viper!	-	-
+1798547278	got	Astarti	18	40107	dungeon.are	39837	a mana draught	potion	18	45936	autoloot	corpse of an ice viper
+1798547278	coin	Astarti	18	40107	dungeon.are	+1	loot	autoloot	corpse of an ice viper	1178467983
+1798547278	coin	Astarti	18	40107	dungeon.are	+32	loot	(violence)	corpse of an ice viper	1178468015
+1798547282	cmd	Astarti	18	40107	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
