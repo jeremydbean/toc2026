@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798508457
+LogO 1798508513
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 7902
+Plyd 7958
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 10 261 21
-MeleeRatio 1388 261
+SkillDamage 10 263 21
+MeleeRatio 1465 263
 Scro 22
 Room 39800
 Dungeon 207 1798509138 0 0 814
@@ -40,10 +40,10 @@ DRenown 360 360 0 20816 83 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 3
 DMastery void 1
 DMastery fungal 1
-HMV  242 313 378 627 23 220
+HMV  259 313 306 627 15 220
 NewGold 6
 NewPlat 10
-NewCopp 1108
+NewCopp 1192
 NewSilv 10400
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 290
+AchKills 292
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -98,7 +98,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798508457
+LastOut  1798508513
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -109,10 +109,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3096
-Exp  48344
+QuestPnts 3208
+Exp  48729
 Act  65788
-AfBy 2097792
+AfBy 2097856
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -147,9 +147,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   8
-Dam   7
-ACs 32 32 32 32
+Hit   12
+Dam   11
+ACs 72 72 72 72
 Attr 18 13 12 12 15 9
 AMod 6 10 10 2 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -158,7 +158,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 297 620 220
-Cond 0 14 14
+Cond 0 13 13
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -168,7 +168,7 @@ Sk 75 'mace'
 Sk 35 'polearm'
 Sk 75 'shield block'
 Sk 75 'spear'
-Sk 88 'sword'
+Sk 89 'sword'
 Sk 75 'whip'
 Sk 1 'archery'
 Sk 79 'bash'
@@ -191,10 +191,13 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'bless'  20   6   2  19          0          0
-AffD 'bless'  19   6   4  18          0          0
-AffD 'haste'   3  56   1   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'berserk'  21   0  40  17         64          0
+AffD 'berserk'  21   0   4  19         64          0
+AffD 'berserk'  21   0   4  18         64          0
+AffD 'bless'  20   5   2  19          0          0
+AffD 'bless'  18   5   4  18          0          0
+AffD 'haste'   3  59   1   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -204,7 +207,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 2
-Val  0 0 70 0 0
+Val  0 0 69 0 0
 End
 
 #O
@@ -1529,6 +1532,58 @@ ExDe sturdy band common provenance~ a Sturdy band, item level 21.
 Quality: common; made for a mage.
 Found by Astarti on floor 2 of The Hollow Between (run 207), 2026-12-29; serial 1798508428000.
 ~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sturdy vambraces common~
+ShD  Sturdy vambraces~
+Desc Sturdy vambraces lie here.~
+Wear -1
+Lev  21
+Cost 214368
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy vambraces common provenance~ Sturdy vambraces, item level 21.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of The Hollow Between (run 207), 2026-12-29; serial 1798508482000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine pendant common~
+ShD  a Fine pendant~
+Desc A Fine pendant lies here.~
+Wear -1
+Lev  21
+Cost 214368
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+ExDe fine pendant common provenance~ a Fine pendant, item level 21.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Hollow Between (run 207), 2026-12-29; serial 1798508506000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  21
+Cost 107184
+Cond 100
+Repd 0
+Val  21 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #END
