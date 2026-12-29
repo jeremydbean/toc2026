@@ -47255,3 +47255,76 @@
 1798550449	cmd	Astarti	25	39800	dungeon.are	standing	82	0	-	compare	girdle	A) a Frayed girdle -- Junk, item level 24 // B) a Superior girdle -- Magic, item level 19 (worn) //                        A            B	-	+
 1798550451	cmd	Astarti	25	39800	dungeon.are	standing	82	0	-	compare	'plain signet'	A) a Plain signet -- Common, item level 22 // B) a Warding signet -- Magic, item level 11 (worn) //                        A            B	-	+
 1798550452	cmd	Astarti	25	39800	dungeon.are	standing	82	0	-	compare	'robe valhalla'	A) a robe of Valhalla -- Magic, item level 21 // B) a hauberk of Valhalla -- Magic, item level 17 (worn) //                        A            B	-	+
+1798550454	cmd	Astarti	25	39800	dungeon.are	standing	82	0	-	compare	'battleworn legguards'	A) Battleworn legguards -- Junk, item level 21 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798550455	cmd	Astarti	25	39800	dungeon.are	standing	82	2	-	wear	upgrade	You stop using a Sound cape. // You wear Wrathmantle of the Wastes about your body. // You stop using an armband.	-	+
+1798550455	item	Astarti	25	39800	dungeon.are	39825	Sound legguards	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39828	Rusted armguards	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39825	Fine leggings	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39834	a Rusted torc	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39824	a Sound coif	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39831	a Frayed girdle	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39830	a Rusted cape	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39826	Grim boots of Breas	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39826	Moth-eaten sandals	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39825	Battleworn leggings	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39820	a Moth-eaten knife	type=weapon level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39831	a girdle	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39826	Rusted boots	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39826	Cracked boots	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39833	a Plain signet	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39823	a robe of Valhalla	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39825	Battleworn legguards	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	item	Astarti	25	39800	dungeon.are	39824	a Grim circlet of Breas	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	got	Astarti	25	39800	dungeon.are	39901	a flawed ruby	treasure	6	1224	salvage	-
+1798550455	item	Astarti	25	39800	dungeon.are	39830	a Sound cape	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	got	Astarti	25	39800	dungeon.are	39911	a flawed emerald	treasure	6	1224	salvage	-
+1798550455	item	Astarti	25	39800	dungeon.are	39832	an armband	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798550455	coin	Astarti	25	39800	dungeon.are	+4875748	other	salvage	-	1187254557
+1798550455	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed ruby, a flawed emerald. // 20 pieces: 4p 87g 57s 48c.	-	-
+1798550456	state	Astarti	25	39800	dungeon.are	lvl=25 hp=470/562 mana=838/1013 mv=354/354 align=0 exp=50663 coin=1187254557 bank=0 qp=4320 prac=26 train=4 stash=1/50 remorts=1
+1798550456	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	score		| Name:      Astarti | Level:          25 | Class:     Thief | // | Played:   13 hours | Sex:          Male | Guild:     Thief | // | Age:      17 years | Race:        Human | Castle:     None |	-	+
+1798550456	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	practice		axe                 29%  dagger              92%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798550457	coin	Astarti	25	39800	dungeon.are	-244992	spent	combine	-	1187009565
+1798550457	item	Astarti	25	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798550457	item	Astarti	25	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798550457	item	Astarti	25	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798550457	got	Astarti	25	39800	dungeon.are	39912	a cut emerald	treasure	12	183744	combine	-
+1798550457	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	combine	all emerald	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed emeralds into a cut emerald	-	-
+1798550458	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	remove	'wrathcuff armband'	You stop using Wrathcuff, an armband.	-	-
+1798550458	item	Astarti	25	39800	dungeon.are	39912	a cut emerald	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798550458	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	socket	'cut emerald' 'wrathcuff armband'	Mirabel sets a cut emerald with a few quick turns of her pliers. // Wrathcuff, an armband has 1 socket: //   1) a cut emerald	-	-
+1798550459	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	wear	'wrathcuff armband'	You wear Wrathcuff, an armband around your left wrist.	-	-
+1798550461	area	Astarti	25	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1612	west
+1798550461	cmd	Astarti	25	4649	dresden_xmas.are	standing	83	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798550463	cmd	Astarti	25	2401	dresden_xmas.are	standing	83	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798550464	cmd	Astarti	25	2402	dresden_xmas.are	standing	83	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798550466	cmd	Astarti	25	2415	dresden_xmas.are	standing	83	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798550467	cmd	Astarti	25	2485	dresden_xmas.are	standing	83	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798550468	cmd	Astarti	25	2494	dresden_xmas.are	standing	83	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798550470	coin	Astarti	25	2494	dresden_xmas.are	-10	spent	repair	-	1187009555
+1798550470	outcome	Astarti	25	2494	dresden_xmas.are	repair	success	-	-	vnum=3716 cond=98 ac=0/0/35/0 -> cond=100 ac=0/0/35/0 cost=10
+1798550470	coin	Astarti	25	2494	dresden_xmas.are	-10	spent	repair	-	1187009545
+1798550470	outcome	Astarti	25	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=97 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798550470	cmd	Astarti	25	2494	dresden_xmas.are	standing	83	0	-	repair	all	The weaponsmith repairs your a war banner. // It cost you 10c to repair a war banner.  It's been repaired 2 times now. // The weaponsmith repairs your a mud school diploma.	success:-	+
+1798550470	cmd	Astarti	25	2494	dresden_xmas.are	standing	83	0	-	wear	upgrade	You stop using Wrathcuff, an armband. // You wear Bloodcuff, a cuff around your left wrist. // You stop using Bloodcuff, a cuff.	-	+
+1798550471	cmd	Astarti	25	2485	dresden_xmas.are	standing	83	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798550472	cmd	Astarti	25	2415	dresden_xmas.are	standing	83	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798550474	cmd	Astarti	25	2402	dresden_xmas.are	standing	83	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798550475	cmd	Astarti	25	2401	dresden_xmas.are	standing	83	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798550476	cmd	Astarti	25	4649	dresden_xmas.are	standing	83	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798550477	area	Astarti	25	39800	dungeon.are	dresden_xmas.are	dungeon.are	16	east
+1798550477	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798550480	cmd	Astarti	25	39800	dungeon.are	standing	83	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550480	area	Astarti	25	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1798550490	spotted	Astarti	25	4504	dresden_xmas.are	1627	herb	44	a sprig of aconite	40640	4	scatter	arrive
+1798550491	cmd	Astarti	25	4504	dresden_xmas.are	standing	83	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 26 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798550492	cmd	Astarti	25	4504	dresden_xmas.are	standing	83	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           75%   // You have 26 practice sessions left.	-	-
+1798550494	cmd	Astarti	25	4504	dresden_xmas.are	standing	83	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550494	passed	Astarti	25	4503	dresden_xmas.are	1627	herb	44	a sprig of aconite	40644	4	4	scatter	4504	left
+1798550497	cmd	Astarti	25	4507	dresden_xmas.are	standing	83	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 26 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798550498	cmd	Astarti	25	4507	dresden_xmas.are	standing	83	0	-	practice		dirt kicking        81%  second attack       76%  trip                86%   // backstab            82%   // You have 26 practice sessions left.	-	-
+1798550500	cmd	Astarti	25	4507	dresden_xmas.are	standing	83	0	-	walkto	suma	You set off for Suma the chef (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550502	cmd	Astarti	25	4509	dresden_xmas.are	standing	83	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 26 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798550503	cmd	Astarti	25	4509	dresden_xmas.are	standing	83	0	-	practice		haggle              75%  sleight of hand     84%  dodge               78%   // You have 26 practice sessions left.	-	-
+1798550505	cmd	Astarti	25	4509	dresden_xmas.are	standing	85	0	-	walkto	picky	You set off for Picky the locksmith (House of Thieves), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550509	cmd	Astarti	25	4505	dresden_xmas.are	standing	85	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 26 practices (GAIN CONVERT: 10 practices for one s	-	+

@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798550448
+LogO 1798550504
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 49893
+Plyd 49949
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -65,7 +65,7 @@ NoteSeq 79
 SkillDamage 206 252 25
 MeleeRatio 1372 252
 Scro 22
-Room 39800
+Room 4509
 Dungeon 0 1798550506 20816 582 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
@@ -78,11 +78,11 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  470 570 838 1013 354 354
-NewGold 52
-NewPlat 1180
-NewCopp 2809
-NewSilv 18560
+HMV  478 562 842 1013 320 354
+NewGold 0
+NewPlat 1187
+NewCopp 45
+NewSilv 95
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -159,19 +159,19 @@ Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
-AchCount repairs 28
+AchCount repairs 30
 AchCount dungeon-runs 28
 AchCount dungeon-floors 50
 AchCount dungeon-bosses 28
 AchCount dungeon-epics 6
 AchCount dungeon-legendaries 3
-AchCount gems-combined 17
+AchCount gems-combined 18
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798550448
+LastOut  1798550504
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -218,13 +218,13 @@ Trai 4
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -2
+Save  -3
 Alig  0
 Hit   8
-Dam   8
-ACs 38 38 38 38
+Dam   12
+ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 4 10 10 8 10 0
+AMod 7 10 10 9 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Greater Assassin~
 Pnts 2540
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  20  52   2   2    2097152          0
-AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'haste'  19  51   2   2    2097152          0
+AffD 'sanctuary'   0  51   0   0        128          0
 End
 
 #O
@@ -303,8 +303,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 97
-Repd 7
+Cond 100
+Repd 8
 End
 
 #O
@@ -342,7 +342,7 @@ Name embercrown draga helm epic~
 ShD  Embercrown of Draga~
 Desc Embercrown of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 6
 Lev  6
 Cost 3672
 Cond 100
@@ -426,7 +426,7 @@ Name wrathmantle wastes cape epic~
 ShD  Wrathmantle of the Wastes~
 Desc Wrathmantle of the Wastes lies here.~
 ExtF 192
-Wear -1
+Wear 12
 Lev  22
 Cost 1347456
 Cond 100
@@ -579,9 +579,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 98
-Repd 1
-Val  0 0 35 0 0
+Cond 100
+Repd 2
+Val  0 0 34 0 0
 End
 
 #O
@@ -1031,26 +1031,6 @@ Cond 100
 Repd 0
 Val  6 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39832
-Nest 0
-Name armband magic~
-ShD  an armband~
-Desc An armband lies here.~
-ExtF 64
-Wear 14
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 21 -1 1 2 0 0
-ExDe armband magic provenance~ an armband, item level 7.
-Quality: magic; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798541676000.
-~
 End
 
 #O
@@ -1572,25 +1552,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound cape common~
-ShD  a Sound cape~
-Desc A Sound cape lies here.~
-Wear 12
-Lev  15
-Cost 76560
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 11 -1 1 1 0 0
-ExDe sound cape common provenance~ a Sound cape, item level 15.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of Sunken Crypt (run 226), 2026-12-29; serial 1798545938000.
-~
-End
-
-#O
 Vnum 39930
 Nest 0
 Wear -1
@@ -1649,28 +1610,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39824
-Nest 0
-Name grim circlet breas magic~
-ShD  a Grim circlet of Breas~
-Desc A Grim circlet of Breas lies here.~
-ExtF 64
-Wear 6
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 16 -1 -3 17 0 0
-Affect -1 16 -1 9 13 0 0
-Affect -1 16 -1 1 19 0 0
-ExDe grim circlet breas magic provenance~ a Grim circlet of Breas, item level 16.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798546860000.
-~
 End
 
 #O
@@ -1989,55 +1928,6 @@ ExDe grimcharm torc rare provenance~ Grimcharm, a torc, item level 21.
 End
 
 #O
-Vnum 39911
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name battleworn legguards junk~
-ShD  Battleworn legguards~
-Desc Battleworn legguards lie here.~
-Wear -1
-Lev  21
-Cost 214368
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn legguards junk provenance~ Battleworn legguards, item level 21.
-Quality: junk; made for a thief.
-Found by Astarti on floor 1 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549356000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name robe valhalla magic~
-ShD  a robe of Valhalla~
-Desc A robe of Valhalla lies here.~
-ExtF 64
-Wear -1
-Lev  21
-Cost 428736
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 21 -1 1 19 0 0
-Affect -1 21 -1 1 18 0 0
-ExDe robe valhalla magic provenance~ a robe of Valhalla, item level 21.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549376000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2050,97 +1940,6 @@ Cond 100
 Repd 0
 Val  21 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain signet common~
-ShD  a Plain signet~
-Desc A Plain signet lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe plain signet common provenance~ a Plain signet, item level 22.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549419000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name cracked boots junk~
-ShD  Cracked boots~
-Desc Cracked boots lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe cracked boots junk provenance~ Cracked boots, item level 22.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549431000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name rusted boots junk~
-ShD  Rusted boots~
-Desc Rusted boots lie here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted boots junk provenance~ Rusted boots, item level 22.
-Quality: junk; made for a cleric.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549437000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name girdle magic~
-ShD  a girdle~
-Desc A girdle lies here.~
-ExtF 64
-Wear -1
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe girdle magic provenance~ a girdle, item level 22.
-Quality: magic; made for a thief.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549425001.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name moth-eaten knife junk~
-ShD  a Moth-eaten knife~
-Desc A Moth-eaten knife lies here.~
-Wear -1
-Lev  22
-Cost 224576
-Cond 100
-Repd 0
-Val  2 2 11 2 0
-ExDe moth-eaten knife junk provenance~ a Moth-eaten knife, item level 22.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549511000.
-~
 End
 
 #O
@@ -2189,62 +1988,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39825
-Nest 0
-Name battleworn leggings junk~
-ShD  Battleworn leggings~
-Desc Battleworn leggings lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn leggings junk provenance~ Battleworn leggings, item level 23.
-Quality: junk; made for a thief.
-Found by Astarti on floor 2 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549675000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name moth-eaten sandals junk~
-ShD  Moth-eaten sandals~
-Desc Moth-eaten sandals lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten sandals junk provenance~ Moth-eaten sandals, item level 23.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549693000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name grim boots breas magic~
-ShD  Grim boots of Breas~
-Desc Grim boots of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Affect -1 23 -1 -2 17 0 0
-Affect -1 23 -1 2 19 0 0
-ExDe grim boots breas magic provenance~ Grim boots of Breas, item level 23.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549714000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2272,24 +2015,6 @@ Cond 100
 Repd 0
 Val  23 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39830
-Nest 0
-Name rusted cape junk~
-ShD  a Rusted cape~
-Desc A Rusted cape lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe rusted cape junk provenance~ a Rusted cape, item level 23.
-Quality: junk; made for a thief.
-Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549906000.
-~
 End
 
 #O
@@ -2316,24 +2041,6 @@ ExDe bloodcuff cuff rare provenance~ Bloodcuff, a cuff, item level 23.
 End
 
 #O
-Vnum 39831
-Nest 0
-Name frayed girdle junk~
-ShD  a Frayed girdle~
-Desc A Frayed girdle lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe frayed girdle junk provenance~ a Frayed girdle, item level 24.
-Quality: junk; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550083000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2349,61 +2056,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name sound coif common~
-ShD  a Sound coif~
-Desc A Sound coif lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound coif common provenance~ a Sound coif, item level 24.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550095000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name rusted torc junk~
-ShD  a Rusted torc~
-Desc A Rusted torc lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted torc junk provenance~ a Rusted torc, item level 23.
-Quality: junk; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550043000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine leggings common~
-ShD  Fine leggings~
-Desc Fine leggings lie here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine leggings common provenance~ Fine leggings, item level 24.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550227000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -2416,42 +2068,6 @@ Cond 100
 Repd 0
 Val  24 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39828
-Nest 0
-Name rusted armguards junk~
-ShD  Rusted armguards~
-Desc Rusted armguards lie here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted armguards junk provenance~ Rusted armguards, item level 24.
-Quality: junk; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550278000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sound legguards common~
-ShD  Sound legguards~
-Desc Sound legguards lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sound legguards common provenance~ Sound legguards, item level 25.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550338000.
-~
 End
 
 #O
@@ -2461,14 +2077,14 @@ Name wrathcuff armband rare~
 ShD  Wrathcuff, an armband~
 Desc Wrathcuff, an armband lies here.~
 ExtF 64
-Wear -1
+Wear 14
 Lev  25
 Cost 1020800
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 22 -1 1 2 0 0
 AffD 'socket' 319 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 25 -1 1 2 0 0
 Affect -1 25 -1 1 1 0 0
 ExDe wrathcuff armband rare provenance~ Wrathcuff, an armband, item level 25.
@@ -2478,7 +2094,7 @@ ExDe wrathcuff armband rare provenance~ Wrathcuff, an armband, item level 25.
 End
 
 #O
-Vnum 39911
+Vnum 39901
 Nest 0
 Wear -1
 Lev  6
