@@ -47336,3 +47336,19 @@
 1798550519	cmd	Astarti	25	4521	dresden_xmas.are	standing	85	0	-	practice		parry                1%   // You have 16 practice sessions left.	-	-
 1798550520	cmd	Astarti	25	4521	dresden_xmas.are	standing	85	0	-	practice	parry max	You are now learned at parry.	-	-
 1798550522	cmd	Astarti	25	4521	dresden_xmas.are	standing	85	0	-	walkto	mizry	You set off for Mizry the assassin (House of Thieves), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550529	cmd	Astarti	25	4532	dresden_xmas.are	standing	85	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // fatality           5     stealth            5     	-	+
+1798550530	cmd	Astarti	25	4532	dresden_xmas.are	standing	85	0	-	practice		dual wield          75%  track                1%   // You have 10 practice sessions left.	-	-
+1798550531	cmd	Astarti	25	4532	dresden_xmas.are	standing	85	0	-	practice	track max	You are now learned at track.	-	-
+1798550533	cmd	Astarti	25	4532	dresden_xmas.are	standing	85	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550537	cmd	Astarti	25	4519	dresden_xmas.are	standing	85	0	-	practice		hide                75%  sneak               75%  listen at door      75%   // You have 8 practice sessions left.	-	-
+1798550539	cmd	Astarti	25	4519	dresden_xmas.are	standing	85	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798550551	cmd	Astarti	25	2405	dresden_xmas.are	standing	86	0	-	practice		axe                 29%  dagger              92%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798550553	cmd	Astarti	25	2405	dresden_xmas.are	standing	86	0	-	practice	despair max	But there is no one here to teach you!	-	-
+1798550554	cmd	Astarti	25	2405	dresden_xmas.are	standing	86	0	-	spells		You know no spells.	-	-
+1798550555	cmd	Astarti	25	2405	dresden_xmas.are	standing	86	0	-	practice		axe                 29%  dagger              92%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798550555	cmd	Astarti	25	2401	dresden_xmas.are	standing	86	0	-	east		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798550556	cmd	Astarti	25	4649	dresden_xmas.are	standing	86	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798550557	area	Astarti	25	39800	dungeon.are	dresden_xmas.are	dungeon.are	77	east
+1798550557	cmd	Astarti	25	39800	dungeon.are	standing	86	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798550559	cmd	Astarti	25	39800	dungeon.are	standing	86	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 577 (300 of the 300 a day allows earned today).  Bount	-	+
+1798550560	cmd	Astarti	25	40160	dungeon.are	standing	86	11	-	dungeon	start	Found for you: a Frayed cloak. // Not an upgrade: -16% damage per round over Wrathmantle of the Wastes. // Hollis Vane unlocks the grille.  "The Hollow Between," he says.	-	+
