@@ -52950,3 +52950,32 @@
 1798502608	cmd	Astarti	9	4201	dresden_xmas.are	standing	60	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
 1798502609	cmd	Astarti	9	2427	dresden_xmas.are	standing	60	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1798502610	cmd	Astarti	9	2404	dresden_xmas.are	standing	60	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798502612	cmd	Astarti	9	2401	dresden_xmas.are	standing	60	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798502613	cmd	Astarti	9	4649	dresden_xmas.are	standing	60	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798502614	area	Astarti	9	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798502614	cmd	Astarti	9	39800	dungeon.are	standing	60	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798502615	cmd	Astarti	9	40063	dungeon.are	standing	60	0	-	dungeon	return	You step back through your portal. // A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1798502618	cmd	Astarti	9	40063	dungeon.are	standing	60	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798502620	cmd	Astarti	9	40063	dungeon.are	fighting	60	0	fight	bash		You SLAM into a tentacle, and send it flying! // Your bash hits a tentacle.	-	-
+1798502625	got	Astarti	9	40063	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of a tentacle
+1798502625	coin	Astarti	9	40063	dungeon.are	+2	loot	autoloot	corpse of a tentacle	2772876
+1798502625	coin	Astarti	9	40063	dungeon.are	+10	loot	(violence)	corpse of a tentacle	2772886
+1798502626	cmd	Astarti	9	40063	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (6/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4312 experience, 300 quest points.	-	+
+1798502626	got	Astarti	9	40063	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798502626	cmd	Astarti	9	40063	dungeon.are	standing	57	0	-	get	key	You get a tarnished vault key.	-	-
+1798502627	got	Astarti	9	40063	dungeon.are	14	the arm of a tentacle	food	0	0	get	the floor
+1798502627	got	Astarti	9	40063	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798502627	got	Astarti	9	40063	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798502627	cmd	Astarti	9	40063	dungeon.are	standing	57	0	-	get	all	You get the arm of a tentacle. // You get a tattered dungeon map. // You get a tarnished vault key.	-	-
+1798502628	cmd	Astarti	9	40066	dungeon.are	standing	57	0	-	south		You choke and gag on noxious fumes that fill the air. // A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1798502629	cmd	Astarti	9	40066	dungeon.are	standing	57	0	-	kill	foe	Your slash misses a beautiful star. // Your slash hits a beautiful star. // Your slash scratches a beautiful star.	-	-
+1798502632	cmd	Astarti	9	40066	dungeon.are	fighting	57	0	fight	bash		You SLAM into a beautiful star, and send it flying! // Your bash scratches a beautiful star.	-	-
+1798502634	coin	Astarti	9	40066	dungeon.are	+2	loot	autoloot	corpse of a beautiful star	2772888
+1798502634	coin	Astarti	9	40066	dungeon.are	+12	loot	(violence)	corpse of a beautiful star	2772900
+1798502638	cmd	Astarti	9	40066	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (7/16 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4412 experience, 300 quest points.	-	+
+1798502639	cmd	Astarti	9	40074	dungeon.are	standing	57	0	-	south		A spiral of hanging stones //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798502639	cmd	Astarti	9	40074	dungeon.are	standing	57	0	-	south		Alas, you cannot go that way.	-	-
+1798502640	cmd	Astarti	9	40074	dungeon.are	standing	57	0	-	kill	foe	Your slash hits the nightmare. // Your slash misses the nightmare. // Your slash scratches the nightmare.	-	-
+1798502643	cmd	Astarti	9	40074	dungeon.are	fighting	56	0	fight	bash		You SLAM into the nightmare, and send it flying! // Your bash grazes the nightmare.	-	-
+1798502643	coin	Astarti	9	40074	dungeon.are	+2	loot	autoloot	corpse of the nightmare	2772902
+1798502643	coin	Astarti	9	40074	dungeon.are	+10	loot	(violence)	corpse of the nightmare	2772912
