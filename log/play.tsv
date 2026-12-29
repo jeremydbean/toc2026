@@ -38611,3 +38611,35 @@
 1798531251	cmd	Astarti	52	40226	dungeon.are	fighting	90	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
 1798531254	cmd	Astarti	52	40226	dungeon.are	fighting	91	0	fight	kick		Your kick wounds An Ash Wraith.	-	-
 1798531257	cmd	Astarti	52	40226	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798531263	cmd	Astarti	52	40226	dungeon.are	fighting	88	0	fight	kick		Your kick grazes An Ash Wraith.	-	-
+1798531265	coin	Astarti	52	40226	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	499126274
+1798531265	coin	Astarti	52	40226	dungeon.are	+102	loot	(violence)	corpse of An Ash Wraith	499126376
+1798531266	cmd	Astarti	52	40226	dungeon.are	standing	88	0	-	kick		You aren't fighting anyone.	-	-
+1798531266	cmd	Astarti	52	40226	dungeon.are	standing	88	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 52 (9/24 cleared), 218 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798531267	cmd	Astarti	52	40243	dungeon.are	standing	88	0	-	south		A sunken mourning chapel //   The floor slopes gently downward, worn smooth by a thousand funerals. // Something has gnawed the edges of the burial shelves.	-	+
+1798531268	cmd	Astarti	52	40226	dungeon.are	standing	88	0	-	north		A bone-lined gallery //   Water drips from the ceiling and pools between the flagstones.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798531269	cmd	Astarti	52	40227	dungeon.are	standing	88	0	-	west		A collapsed ossuary //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798531271	cmd	Astarti	52	40227	dungeon.are	standing	88	0	-	kill	foe	Your slash *** DEVASTATES *** A Death Knight! // Your slash ^^^ DESTROYS ^^^ A Death Knight! // Your slash misses A Death Knight.	-	-
+1798531274	cmd	Astarti	52	40227	dungeon.are	fighting	88	0	fight	dirt		A Death Knight is blinded by the dirt in its eyes! // Your kicked dirt scratches A Death Knight.	-	-
+1798531279	cmd	Astarti	52	40227	dungeon.are	fighting	86	0	fight	kick		Your kick DISEMBOWELS A Death Knight!	-	-
+1798531282	cmd	Astarti	52	40227	dungeon.are	fighting	86	0	fight	kick		Your kick mauls A Death Knight.	-	-
+1798531285	got	Astarti	52	40227	dungeon.are	39820	a Sturdy chain flail	weapon	52	14060904	autoloot	corpse of A Death Knight
+1798531285	got	Astarti	52	40227	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of A Death Knight
+1798531285	coin	Astarti	52	40227	dungeon.are	+1	loot	autoloot	corpse of A Death Knight	499126377
+1798531285	coin	Astarti	52	40227	dungeon.are	+98	loot	kick	corpse of A Death Knight	499126475
+1798531285	cmd	Astarti	52	40227	dungeon.are	fighting	86	2	fight	kick		Your kick devastates A Death Knight! // A Death Knight is DEAD!! // You receive 100 experience points.	-	+
+1798531288	cmd	Astarti	52	40227	dungeon.are	standing	86	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 52 (10/24 cleared), 218 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798531288	cmd	Astarti	52	40228	dungeon.are	standing	86	0	-	west		A hall of stone coffins //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798531288	cmd	Astarti	52	40228	dungeon.are	standing	86	0	-	west		A Skeletal Warrior lunges into your path before you can get away! // You block A Skeletal Warrior's attack with your shield.	-	-
+1798531290	cmd	Astarti	52	40228	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses A Skeletal Warrior.	-	-
+1798531295	cmd	Astarti	52	40228	dungeon.are	fighting	86	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
+1798531298	cmd	Astarti	52	40228	dungeon.are	fighting	86	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
+1798531301	cmd	Astarti	52	40228	dungeon.are	fighting	86	0	fight	kick		Your kick injures A Skeletal Warrior.	-	-
+1798531301	got	Astarti	52	40228	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Skeletal Warrior
+1798531301	coin	Astarti	52	40228	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	499126476
+1798531301	coin	Astarti	52	40228	dungeon.are	+96	loot	(violence)	corpse of A Skeletal Warrior	499126572
+1798531304	cmd	Astarti	52	40228	dungeon.are	standing	86	0	-	dungeon		Ossuary of the Drowned Kings, floor 3 of 4 at level 52 (11/24 cleared), 218 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798531304	cmd	Astarti	52	40229	dungeon.are	standing	86	0	-	west		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798531304	cmd	Astarti	52	40229	dungeon.are	standing	86	0	-	west		The lost soul lunges into your path before you can get away! // You parry the lost soul's attack.	-	-
+1798531305	cmd	Astarti	52	40229	dungeon.are	fighting	86	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798531311	cmd	Astarti	52	40229	dungeon.are	fighting	85	0	fight	kick		Your kick injures the lost soul.	-	-
