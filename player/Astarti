@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798506064
+LogO 1798506109
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,25 +26,25 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 5509
+Plyd 5554
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 14 189 16
-MeleeRatio 1346 189
+SkillDamage 14 190 16
+MeleeRatio 1377 190
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
-DRenown 332 332 0 20816 55 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 336 336 0 20816 59 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  193 253 400 488 190 190
+HMV  167 253 403 488 190 190
 NewGold 3
 NewPlat 5
-NewCopp 1216
-NewSilv 16039
+NewCopp 1249
+NewSilv 16855
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 216
+AchKills 217
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -87,7 +87,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 7
 AchCount dungeon-runs 3
-AchCount dungeon-floors 8
+AchCount dungeon-floors 9
 AchCount dungeon-bosses 3
 AchCount dungeon-epics 2
 AchCount gems-combined 3
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798506064
+LastOut  1798506109
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -107,8 +107,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 2161
-Exp  37869
+QuestPnts 2316
+Exp  38145
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -149,14 +149,14 @@ Hit   2
 Dam   3
 ACs 43 43 43 43
 Attr 17 13 12 12 15 9
-AMod 7 10 10 2 11 0
+AMod 6 10 10 2 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Lieutenant~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 227 488 190
-Cond 0 5 5
+Cond 0 4 4
 Alias / who~
 Alias ] recall~
 Sk 72 'axe'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  11  56   1   2    2097152          0
-AffD 'sanctuary'   9  56   0   0        128          0
+AffD 'haste'  11  55   1   2    2097152          0
+AffD 'sanctuary'   9  55   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 109 0 0
+Val  0 0 108 0 0
 End
 
 #O
@@ -1113,12 +1113,14 @@ Nest 0
 Name buckler bear magic~
 ShD  a buckler of the Bear~
 Desc A buckler of the Bear lies here.~
-ExtF 64
-Wear 11
+ExtF 67108928
+Wear -1
 Lev  15
 Cost 153120
-Cond 100
+Cond 0
 Repd 0
+ArmorLost 1 1 1 1
+Val  -1 -1 -1 -1 0
 Affect -1 15 -1 1 1 0 0
 ExDe buckler bear magic provenance~ a buckler of the Bear, item level 15.
 Quality: magic; made for a warrior.
@@ -1408,6 +1410,26 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sound boots common provenance~ Sound boots, item level 16.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798506027000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name superior coif magic~
+ShD  a Superior coif~
+Desc A Superior coif lies here.~
+ExtF 64
+Wear -1
+Lev  16
+Cost 163328
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe superior coif magic provenance~ a Superior coif, item level 16.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798506105000.
 ~
 End
 
