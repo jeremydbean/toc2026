@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798536324
+LogO 1798536387
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 35769
+Plyd 35832
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 99 908 53
-MeleeRatio 1449 908
+SkillDamage 103 910 53
+MeleeRatio 1637 910
 Scro 22
 Room 39800
 Dungeon 220 1798536664 20816 307 459
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  792 870 1412 1454 236 412
-NewGold 78
+HMV  608 869 1415 1454 256 412
+NewGold 4377
 NewPlat 637
-NewCopp 1515
+NewCopp 1725
 NewSilv 76
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 995
+AchKills 997
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -133,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798536324
+LastOut  1798536387
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,7 +145,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1161
-Exp  143443
+Exp  143727
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -182,7 +182,7 @@ HeraldPamphlet 1
 Save  -5
 Alig  0
 Hit   23
-Dam   52
+Dam   51
 ACs 157 157 157 157
 Attr 22 13 12 16 19 9
 AMod 10 10 10 4 12 0
@@ -231,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  53   4 100  17         64          0
-AffD 'berserk'  52   4  10  19         64          0
-AffD 'berserk'  53   4  10  18         64          0
-AffD 'haste'  36  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'berserk'  53   3 100  17         64          0
+AffD 'berserk'  52   3  10  19         64          0
+AffD 'berserk'  53   3  10  18         64          0
+AffD 'haste'  36  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -1218,10 +1218,10 @@ Name superior sabre mahn-tor magic~
 ShD  a Superior sabre of Mahn-Tor~
 Desc A Superior sabre of Mahn-Tor lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  25
 Cost 510400
-Cond 99
+Cond 98
 Repd 0
 Val  1 3 12 3 2
 AffD 'socket' 111 -1 1 13 0 0
@@ -3000,6 +3000,58 @@ Cond 100
 Repd 0
 Val  53 77 -1 -1 1
 Spell 1 'heal'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name champions shortsword magic~
+ShD  a Champion's shortsword~
+Desc A Champion's shortsword lies here.~
+ExtF 64
+Wear 16
+Lev  53
+Cost 28662612
+Cond 100
+Repd 0
+Val  1 5 12 3 0
+ExDe champions shortsword magic provenance~ a Champion's shortsword, item level 53.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 2 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536197000.
+~
+End
+
+#O
+Vnum 39828
+Nest 0
+Name rusted sleeves junk~
+ShD  Rusted sleeves~
+Desc Rusted sleeves lie here.~
+Wear -1
+Lev  53
+Cost 14331306
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe rusted sleeves junk provenance~ Rusted sleeves, item level 53.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 2 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798536367000.
+~
 End
 
 #END
