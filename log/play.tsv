@@ -32393,3 +32393,20 @@
 1798518032	cmd	Astarti	39	40002	dungeon.are	standing	65	0	-	fill	skin spring	Your container is full.	-	-
 1798518033	cmd	Astarti	39	40003	dungeon.are	standing	65	0	-	north		A coral-crusted gallery //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.	-	+
 1798518035	cmd	Astarti	39	40003	dungeon.are	standing	65	0	-	kill	foe	Your slash DISEMBOWELS a scrag! // A scrag dodges your attack. // Your slash ^^^ DESTROYS ^^^ a scrag!	-	-
+1798518038	cmd	Astarti	39	40003	dungeon.are	fighting	65	0	fight	kick		Your kick grazes a scrag.	-	-
+1798518040	cmd	Astarti	39	40003	dungeon.are	fighting	65	0	fight	kick		Your kick scratches a scrag.	-	-
+1798518043	cmd	Astarti	39	40003	dungeon.are	fighting	65	0	fight	kick		Your kick misses a scrag.	-	-
+1798518046	cmd	Astarti	39	40003	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses a scrag.	-	-
+1798518048	coin	Astarti	39	40003	dungeon.are	+1	loot	autoloot	corpse of a scrag	83149599
+1798518048	coin	Astarti	39	40003	dungeon.are	+74	loot	(violence)	corpse of a scrag	83149673
+1798518052	cmd	Astarti	39	40003	dungeon.are	standing	61	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 39 (2/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798518053	cmd	Astarti	39	40004	dungeon.are	standing	61	0	-	west		A flooded corridor //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.  The water here hides sudden	-	+
+1798518053	cmd	Astarti	39	40004	dungeon.are	standing	60	0	-	kill	foe	Your slash *** DEVASTATES *** a koalinth! // Your slash ^^^ DESTROYS ^^^ a koalinth! // A koalinth parries your attack.	-	-
+1798518056	cmd	Astarti	39	40004	dungeon.are	fighting	60	0	fight	kick		Your kick injures a koalinth.	-	-
+1798518058	cmd	Astarti	39	40004	dungeon.are	fighting	60	0	fight	kick		Your kick mauls a koalinth.	-	-
+1798518060	got	Astarti	39	40004	dungeon.are	39837	a strong healing draught	potion	39	298467	autoloot	corpse of a koalinth
+1798518060	coin	Astarti	39	40004	dungeon.are	+1	loot	autoloot	corpse of a koalinth	83149674
+1798518060	coin	Astarti	39	40004	dungeon.are	+76	loot	(violence)	corpse of a koalinth	83149750
+1798518061	cmd	Astarti	39	40004	dungeon.are	standing	60	0	-	dungeon		The Flooded Deep, floor 1 of 4 at level 39 (3/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 304 experience, 0 quest points.	-	+
+1798518062	cmd	Astarti	39	40005	dungeon.are	standing	60	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A temple hall knee-deep in water	-	+
+1798518063	cmd	Astarti	39	40005	dungeon.are	standing	59	0	-	kill	foe	Your slash *** DEVASTATES *** the sea-wolf! // Your slash wounds the sea-wolf. // Your slash ^^^ DESTROYS ^^^ the sea-wolf!	-	-
