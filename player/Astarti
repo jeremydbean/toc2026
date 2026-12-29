@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798530717
+LogO 1798530764
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 30162
+Plyd 30209
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 87 801 52
-MeleeRatio 2007 801
+SkillDamage 84 803 52
+MeleeRatio 1948 803
 Scro 22
 Room 39800
 Dungeon 218 1798531130 20816 113 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  582 835 1374 1431 303 406
+HMV  534 859 1352 1431 176 406
 NewGold 8493
 NewPlat 415
-NewCopp 2402
+NewCopp 2610
 NewSilv 96
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 888
+AchKills 890
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798530717
+LastOut  1798530764
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 942
-Exp  128026
+Exp  128485
 Act  65788
 AfBy 18875008
 Comm 24576
@@ -179,10 +179,10 @@ HeraldPamphlet 1
 Save  -2
 Alig  0
 Hit   13
-Dam   41
-ACs 70 70 70 70
+Dam   42
+ACs 56 56 56 56
 Attr 22 13 12 16 19 9
-AMod -3 10 10 4 11 0
+AMod -4 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Hero of the Third Order~
 Pnts 0
@@ -228,10 +228,11 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'weaken'  52  24 -10   1   16777216          0
-AffD 'haste'  48  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'poison'  52   1   0   0          0          0
+AffD 'weaken'  52  23 -10   1   16777216          0
+AffD 'haste'  48  54   3   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -266,7 +267,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 100
+Cond 96
 Repd 4
 End
 
@@ -1309,7 +1310,7 @@ Name grim pendant boar magic~
 ShD  a Grim pendant of the Boar~
 Desc A Grim pendant of the Boar lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  29
 Cost 592064
 Cond 100
@@ -2928,6 +2929,29 @@ Lev  30
 Cost 2755080
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39834
+Nest 0
+Name grim pendant breas magic~
+ShD  a Grim pendant of Breas~
+Desc A Grim pendant of Breas lies here.~
+ExtF 64
+Wear 3
+Lev  52
+Cost 28121808
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 52 -1 -8 17 0 0
+Affect -1 52 -1 24 13 0 0
+Affect -1 52 -1 3 19 0 0
+ExDe grim pendant breas magic provenance~ a Grim pendant of Breas, item level 52.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 2 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530730000.
+~
 End
 
 #END
