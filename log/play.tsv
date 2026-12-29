@@ -53019,3 +53019,52 @@
 1798565637	cmd	Astarti	48	40206	dungeon.are	fighting	56	0	fight	dungeon		Halls of the Long Winter, floor 2 of 4 at level 47 (4/20 cleared), 237 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
 1798565638	refused	Astarti	48	40206	dungeon.are	fighting	56	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1798565638	cmd	Astarti	48	40206	dungeon.are	fighting	56	0	fight	trip		You trip a Giant and a Giant goes down! // Your trip scratches a Giant.	-	-
+1798565641	got	Astarti	48	40206	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of a Giant
+1798565641	coin	Astarti	48	40206	dungeon.are	+1	loot	autoloot	corpse of a Giant	1256959043
+1798565641	coin	Astarti	48	40206	dungeon.are	+94	loot	(violence)	corpse of a Giant	1256959137
+1798565644	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	dirt		But you aren't in combat!	-	-
+1798565644	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	trip		But you aren't fighting anyone!	-	-
+1798565644	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 47 (5/20 cleared), 237 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798565644	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	kill	foe	A Storm Giant dodges your attack. // Your stab ^^^ DESTROYS ^^^ a Storm Giant! // Your stab *** DEVASTATES *** a Storm Giant!	-	-
+1798565647	cmd	Astarti	48	40206	dungeon.are	fighting	56	0	fight	trip		Your trip misses a Storm Giant.	-	-
+1798565651	cmd	Astarti	48	40206	dungeon.are	fighting	56	0	fight	dirt		A Storm Giant is blinded by the dirt in its eyes! // Your kicked dirt scratches a Storm Giant.	-	-
+1798565653	got	Astarti	48	40206	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a Storm Giant
+1798565653	got	Astarti	48	40206	dungeon.are	39837	a draught of deep mana	potion	48	367344	autoloot	corpse of a Storm Giant
+1798565653	coin	Astarti	48	40206	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	1256959138
+1798565653	coin	Astarti	48	40206	dungeon.are	+90	loot	(violence)	corpse of a Storm Giant	1256959228
+1798565657	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	trip		But you aren't fighting anyone!	-	-
+1798565657	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 47 (6/20 cleared), 237 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798565657	item	Astarti	48	40206	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798565657	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 215 silver coins!	-	-
+1798565657	cmd	Astarti	48	40206	dungeon.are	standing	56	0	-	open	gift	I see no gift here.	-	-
+1798565658	cmd	Astarti	48	40205	dungeon.are	standing	56	0	-	north		A tunnel of blue ice //   Somewhere ice cracks with a sound like a breaking bone.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798565659	cmd	Astarti	48	40204	dungeon.are	standing	56	0	-	north		A tunnel of blue ice //   Your breath smokes in the air and freezes on your collar.  Blue light // seeps through the ice from somewhere far above.	-	+
+1798565661	cmd	Astarti	48	40204	dungeon.are	standing	56	0	-	kill	foe	Your stab *** DEVASTATES *** a Storm Giant! // A Storm Giant parries your attack. // Your stab === OBLITERATES === a Storm Giant!	-	+
+1798565663	cmd	Astarti	48	40204	dungeon.are	fighting	56	0	fight	trip		You trip a Storm Giant and a Storm Giant goes down! // Your trip scratches a Storm Giant.	-	-
+1798565669	cmd	Astarti	48	40204	dungeon.are	fighting	56	0	fight	dirt		Your kicked dirt misses a Storm Giant.	-	-
+1798565674	coin	Astarti	48	40204	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	1256980729
+1798565674	coin	Astarti	48	40204	dungeon.are	+90	loot	(violence)	corpse of a Storm Giant	1256980819
+1798565675	cmd	Astarti	48	40204	dungeon.are	standing	55	0	-	trip		But you aren't fighting anyone!	-	-
+1798565675	cmd	Astarti	48	40204	dungeon.are	standing	55	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 47 (7/20 cleared), 236 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798565676	cmd	Astarti	48	40204	dungeon.are	standing	55	0	-	backstab	foe	Your backstab === OBLITERATES === a Whitish Troll! // Your backstab ^^^ DESTROYS ^^^ a Whitish Troll! // Your backstab <<< ERADICATES >>> a Whitish Troll!	-	-
+1798565680	got	Astarti	48	40204	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of a Whitish Troll
+1798565680	coin	Astarti	48	40204	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	1256980820
+1798565680	coin	Astarti	48	40204	dungeon.are	+88	loot	(violence)	corpse of a Whitish Troll	1256980908
+1798565681	cmd	Astarti	48	40204	dungeon.are	standing	55	0	-	trip		But you aren't fighting anyone!	-	-
+1798565682	cmd	Astarti	48	40204	dungeon.are	standing	55	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 47 (8/20 cleared), 236 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798565682	cmd	Astarti	48	40203	dungeon.are	standing	55	0	-	north		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798565682	cmd	Astarti	48	40202	dungeon.are	standing	55	0	-	north		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.	-	+
+1798565683	coin	Astarti	48	40202	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	1256980909
+1798565683	coin	Astarti	48	40202	dungeon.are	+92	loot	backstab	corpse of A Blizzard Demon	1256981001
+1798565683	cmd	Astarti	48	40202	dungeon.are	standing	55	2	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Blizzard Demon instantly!  *FATALITY* // You receive 100 experience points. // A Storm Giant rushes in, drawn by the death cry!	-	+
+1798565685	cmd	Astarti	48	40202	dungeon.are	fighting	53	0	fight	trip		You trip a Storm Giant and a Storm Giant goes down! // Your trip scratches a Storm Giant.	-	-
+1798565691	cmd	Astarti	48	40202	dungeon.are	fighting	53	0	fight	dirt		Your kicked dirt misses a Storm Giant.	-	-
+1798565696	cmd	Astarti	48	40202	dungeon.are	fighting	51	0	fight	trip		You trip a Storm Giant and a Storm Giant goes down! // Your trip scratches a Storm Giant.	-	-
+1798565698	coin	Astarti	48	40202	dungeon.are	+1	loot	autoloot	corpse of a Storm Giant	1256981002
+1798565698	coin	Astarti	48	40202	dungeon.are	+94	loot	(violence)	corpse of a Storm Giant	1256981096
+1798565702	cmd	Astarti	48	40202	dungeon.are	standing	51	0	-	trip		But you aren't fighting anyone!	-	-
+1798565703	cmd	Astarti	48	40202	dungeon.are	standing	51	0	-	dungeon		Halls of the Long Winter, floor 2 of 4 at level 47 (10/20 cleared), 236 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798565703	cmd	Astarti	48	40202	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798565703	cmd	Astarti	48	40202	dungeon.are	standing	90	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798565703	cmd	Astarti	48	40203	dungeon.are	standing	100	0	-	south		A wind-scoured passage //   Frozen footprints, far too large, lead off into the dark.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798565705	cmd	Astarti	48	40202	dungeon.are	standing	100	0	-	north		A cave of packed snow //   Old furs lie frozen stiff in a corner, their owner long gone.  Icicles as // long as spears hang from the ceiling.	-	+
