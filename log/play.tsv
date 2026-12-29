@@ -42018,3 +42018,25 @@
 1798538965	cmd	Astarti	53	40174	dungeon.are	standing	95	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Black Guardian! // Your slash *** DEVASTATES *** A Black Guardian! // A Black Guardian parries your attack.	-	-
 1798538968	cmd	Astarti	53	40174	dungeon.are	fighting	97	0	fight	kick		Your kick grazes A Black Guardian.	-	-
 1798538970	cmd	Astarti	53	40174	dungeon.are	fighting	97	0	fight	kick		Your kick maims A Black Guardian!	-	-
+1798538973	cmd	Astarti	53	40174	dungeon.are	fighting	97	0	fight	dirt		A Black Guardian is blinded by the dirt in its eyes! // Your kicked dirt scratches A Black Guardian.	-	-
+1798538979	cmd	Astarti	53	40174	dungeon.are	fighting	97	0	fight	kick		Your kick devastates A Black Guardian!	-	-
+1798538979	coin	Astarti	53	40174	dungeon.are	+1	loot	autoloot	corpse of A Black Guardian	787246640
+1798538979	coin	Astarti	53	40174	dungeon.are	+102	loot	(violence)	corpse of A Black Guardian	787246742
+1798538982	cmd	Astarti	53	40174	dungeon.are	standing	97	0	-	kick		You aren't fighting anyone.	-	-
+1798538982	cmd	Astarti	53	40174	dungeon.are	standing	97	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 53 (5/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 578 experience, 0 quest points.	-	+
+1798538982	got	Astarti	53	40174	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798538982	cmd	Astarti	53	40174	dungeon.are	standing	97	0	-	get	key	You get a tarnished vault key.	-	-
+1798538982	cmd	Astarti	53	40173	dungeon.are	standing	97	0	-	west		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Something // vast moves in the black beyond the edge, and is gone.	-	+
+1798538983	cmd	Astarti	53	40172	dungeon.are	standing	97	0	-	west		A narrow bridge over nothing //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1798538984	cmd	Astarti	53	40172	dungeon.are	standing	97	0	-	kill	foe	The lost soul parries your attack. // The lost soul parries your attack. // The lost soul parries your attack.	-	-
+1798538986	cmd	Astarti	53	40172	dungeon.are	fighting	97	0	fight	kick		Your kick injures the lost soul.	-	-
+1798538989	cmd	Astarti	53	40172	dungeon.are	fighting	97	0	fight	dirt		Your kicked dirt misses the lost soul.	-	-
+1798538995	cmd	Astarti	53	40172	dungeon.are	fighting	97	0	fight	kick		Your kick devastates the lost soul!	-	-
+1798538998	cmd	Astarti	53	40172	dungeon.are	fighting	97	0	fight	kick		Your kick scratches the lost soul.	-	-
+1798539001	cmd	Astarti	53	40172	dungeon.are	fighting	97	0	fight	kick		Your kick hits the lost soul.	-	-
+1798539001	coin	Astarti	53	40172	dungeon.are	+1	loot	autoloot	corpse of the lost soul	787246743
+1798539001	coin	Astarti	53	40172	dungeon.are	+102	loot	(violence)	corpse of the lost soul	787246845
+1798539004	cmd	Astarti	53	40172	dungeon.are	standing	97	0	-	dungeon		The Starless Reach, floor 1 of 4 at level 53 (6/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 678 experience, 0 quest points.	-	+
+1798539004	cmd	Astarti	53	40170	dungeon.are	standing	97	0	-	west		A room that folds in on itself //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798539004	cmd	Astarti	53	40170	dungeon.are	standing	97	0	-	west		The door is closed.	-	-
+1798539005	cmd	Astarti	53	40170	dungeon.are	standing	97	0	-	kill	foe	The Demi-Lich parries your attack. // The Demi-Lich dodges your attack. // Your slash *** DEVASTATES *** The Demi-Lich!	-	-
