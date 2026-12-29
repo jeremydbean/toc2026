@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798504810
+LogO 1798504870
 Vers 4
 Prom ~
 Race dwarf~
@@ -17,7 +17,7 @@ FeatUsed 370
 FeatHint 936
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
-WebNotice 2
+WebNotice 3
 Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 4266
+Plyd 4315
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -35,12 +35,12 @@ SkillDamage 18 148 14
 MeleeRatio 1389 148
 Scro 22
 Room 39800
-Dungeon 204 1798505973 0 0 814
+Dungeon 0 0 0 0 814
 DRenown 298 298 0 20816 51 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150 -
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  185 224 351 438 123 178
+HMV  192 224 354 438 135 178
 NewGold 3
 NewPlat 5
 NewCopp 138
@@ -95,7 +95,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798504810
+LastOut  1798504870
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -153,7 +153,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 198 438 178
-Cond 0 25 25
+Cond 0 24 24
 Alias / who~
 Alias ] recall~
 Sk 67 'axe'
@@ -184,8 +184,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  18  60   3   2    2097152          0
-AffD 'sanctuary'  16  60   0   0        128          0
+AffD 'sanctuary'  16  59   0   0        128          0
+AffD 'haste'  18  59   3   2    2097152          0
 End
 
 #O
@@ -195,7 +195,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 1
-Val  0 0 129 0 0
+Val  0 0 128 0 0
 End
 
 #O
@@ -304,9 +304,9 @@ Lev  5
 Cost 1020
 Cond 100
 Repd 0
-Affect -1 5 -1 5 13 0 0
-Affect -1 5 -1 -1 17 0 0
 AffD 'socket' 10 -1 1 1 0 0
+Affect -1 5 -1 -1 17 0 0
+Affect -1 5 -1 5 13 0 0
 ExDe stout circlet breas magic provenance~ a Stout circlet of Breas, item level 5.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of The Ember Deep (run 201), 2026-12-28; serial 1798501091000.
@@ -371,8 +371,8 @@ Cost 2448
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 1 0 0 0
 AffD 'socket' 10 -1 1 1 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe gloombrace armguards rare provenance~ Gloombrace armguards, item level 6.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501308000.
@@ -413,8 +413,8 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
-Affect -1 6 -1 1 13 0 0
 Affect -1 6 -1 1 19 0 0
+Affect -1 6 -1 1 13 0 0
 ExDe grim band oak magic provenance~ a Grim band of the Oak, item level 6.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501332000.
@@ -434,8 +434,8 @@ Cost 3672
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 11 -1 1 1 0 0
 AffD 'socket' 324 -1 -1 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 ExDe embercrown draga helm epic provenance~ Embercrown of Draga, item level 6.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501392000.
@@ -455,9 +455,9 @@ Cost 1428
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-Affect -1 7 -1 1 1 0 0
-Affect -1 7 -1 1 5 0 0
 AffD 'socket' 11 -1 1 1 0 0
+Affect -1 7 -1 1 5 0 0
+Affect -1 7 -1 1 1 0 0
 ExDe champions pendant boar magic provenance~ a Champion's pendant of the Boar, item level 7.
 Quality: magic; made for a monk.
 Found by Astarti on floor 4 of The Ember Deep (run 201), 2026-12-28; serial 1798501413000.
@@ -616,8 +616,8 @@ Lev  8
 Cost 3264
 Cond 100
 Repd 0
-AffD 'socket' 301 -1 1 0 0 0
 Affect -1 8 -1 1 19 0 0
+AffD 'socket' 301 -1 1 0 0 0
 ExDe stormbrace vambraces rare provenance~ Stormbrace vambraces, item level 8.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of The Hollow Between (run 202), 2026-12-28; serial 1798502264000.
@@ -677,9 +677,9 @@ Cost 5508
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 11 -1 1 1 0 0
-AffD 'set bonus' 19 -1 0 0 0 0
 Affect -1 9 -1 1 18 0 0
+AffD 'set bonus' 19 -1 0 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 ExDe starless greaves set epic provenance~ the Starless greaves, item level 9.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 2 of The Hollow Between (run 202), 2026-12-29; serial 1798502490000.
@@ -816,8 +816,8 @@ Lev  11
 Cost 224576
 Cond 100
 Repd 1
-AffD 'socket' 312 -1 7 0 0 0
 Affect -1 11 -1 -3 17 0 0
+AffD 'socket' 312 -1 7 0 0 0
 ExDe ashward buckler rare provenance~ Ashward, a buckler, item level 11.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798503126000.
@@ -927,9 +927,9 @@ Cost 244992
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe doomcrown coif rare provenance~ Doomcrown, a coif, item level 12.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503763000.
@@ -979,9 +979,9 @@ Cost 132704
 Cond 100
 Repd 0
 Val  5 2 11 3 0
-Affect -1 13 -1 10 13 0 0
-Affect -1 13 -1 1 18 0 0
 Affect -1 13 -1 1 2 0 0
+Affect -1 13 -1 1 18 0 0
+Affect -1 13 -1 10 13 0 0
 ExDe stout axe hawk magic provenance~ a Stout axe of the Hawk, item level 13.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504241000.
@@ -1015,8 +1015,8 @@ Cost 66352
 Cond 100
 Repd 0
 Val  5 5 5 5 0
-AffD 'socket' 112 -1 1 13 0 0
 AffD 'socket' 12 -1 1 1 0 0
+AffD 'socket' 112 -1 1 13 0 0
 ExDe plain sandals common provenance~ Plain sandals, item level 13.
 Quality: common; made for a warrior.
 Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504313000.
