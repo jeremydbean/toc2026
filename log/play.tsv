@@ -56426,3 +56426,32 @@
 1798509265	cmd	Astarti	24	40193	dungeon.are	standing	92	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               91%  whip                75%  	-	+
 1798509265	cmd	Astarti	24	40194	dungeon.are	standing	92	0	-	east		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling. // Sound comes a moment late, as if the air must think about carrying it.	-	+
 1798509266	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	east		A pocket of whispering dark //   Faint, dying stars drift past far below, too slow to watch.  The air // tastes of metal and of nothing, both at once.	-	+
+1798509267	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	kill	foe	Your slash *** DEVASTATES *** An invisible stalker! // Your slash ^^^ DESTROYS ^^^ An invisible stalker! // Your slash ^^^ DESTROYS ^^^ An invisible stalker!	-	-
+1798509269	coin	Astarti	24	40195	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	16109627
+1798509269	coin	Astarti	24	40195	dungeon.are	+46	loot	(violence)	corpse of An invisible stalker	16109673
+1798509270	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798509270	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 23 (7/18 cleared), 239 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798509271	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A githyanki guardian! // Your slash misses A githyanki guardian. // Your slash misses A githyanki guardian.	-	-
+1798509272	coin	Astarti	24	40195	dungeon.are	+1	loot	autoloot	corpse of A githyanki guardian	16109674
+1798509272	coin	Astarti	24	40195	dungeon.are	+42	loot	(violence)	corpse of A githyanki guardian	16109716
+1798509273	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1798509274	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 23 (8/18 cleared), 239 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798509274	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	kill	foe	The nightmare dodges your attack. // Your slash === OBLITERATES === the nightmare! // The nightmare parries your attack.	-	+
+1798509275	coin	Astarti	24	40195	dungeon.are	+1	loot	autoloot	corpse of the nightmare	16109717
+1798509275	coin	Astarti	24	40195	dungeon.are	+42	loot	(violence)	corpse of the nightmare	16109759
+1798509277	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	kick		You aren't fighting anyone.	-	-
+1798509277	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 23 (9/18 cleared), 239 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798509277	cmd	Astarti	24	40195	dungeon.are	standing	92	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ the shadow! // The shadow parries your attack. // The shadow dodges your attack.	-	-
+1798509278	coin	Astarti	24	40195	dungeon.are	+1	loot	autoloot	corpse of the shadow	16109760
+1798509278	coin	Astarti	24	40195	dungeon.are	+44	loot	(violence)	corpse of the shadow	16109804
+1798509280	cmd	Astarti	24	40195	dungeon.are	standing	91	0	-	kick		You aren't fighting anyone.	-	-
+1798509280	cmd	Astarti	24	40195	dungeon.are	standing	91	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 23 (10/18 cleared), 239 min left. // Floor 2 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // This floor's (Guardian) still holds the stair down.	-	+
+1798509280	laid	-	0	0	-	1508	herb	48	an alfalfa sprout	5632	tarin.are	scatter
+1798509280	got	Astarti	24	40195	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798509280	cmd	Astarti	24	40195	dungeon.are	standing	93	0	-	get	key	You get a tarnished vault key.	-	-
+1798509281	cmd	Astarti	24	40196	dungeon.are	standing	93	0	-	east		A hall of upside-down pillars //   Gravity leans a little to one side, then rights itself.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798509282	cmd	Astarti	24	40197	dungeon.are	standing	93	0	-	east		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1798509284	got	Astarti	24	40197	dungeon.are	39832	a Keen bracer	armor	24	489984	autoloot	corpse of the mindflayer
+1798509284	coin	Astarti	24	40197	dungeon.are	+1	loot	autoloot	corpse of the mindflayer	16109805
+1798509284	coin	Astarti	24	40197	dungeon.are	+38	loot	kill	corpse of the mindflayer	16109843
+1798509284	cmd	Astarti	24	40197	dungeon.are	standing	93	2	-	kill	foe	Your slash === OBLITERATES === the mindflayer! // The mindflayer dodges your attack. // Your slash ^^^ DESTROYS ^^^ the mindflayer!	-	+
