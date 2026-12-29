@@ -55265,3 +55265,13 @@
 1798507082	cmd	Astarti	18	40220	dungeon.are	standing	65	0	-	down		Found for you: a Rusted ring. // Not an upgrade: -4% damage per round over a Grim band of the Oak. // Found for you: a Fine girdle.	-	+
 1798507083	cmd	Astarti	18	40220	dungeon.are	standing	65	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798507085	cmd	Astarti	18	40221	dungeon.are	standing	65	0	-	east		A cavern of ash //   Black glass crunches underfoot where the rock once ran like water.  The // air shimmers with heat, and every breath burns.	-	+
+1798507086	laid	-	0	0	-	1195	herb	41	a sprig of mistletoe	29105	korzath1.are	scatter
+1798507086	laid	-	0	0	-	1196	herb	36	a belladonna plant	29056	korzath1.are	scatter
+1798507086	cmd	Astarti	18	40221	dungeon.are	standing	68	0	-	kill	foe	Your slash wounds a fire newt leader. // Your slash grazes a fire newt leader. // Your slash mauls a fire newt leader.	-	-
+1798507089	cmd	Astarti	18	40221	dungeon.are	fighting	68	0	fight	dirt		Your kicked dirt misses a fire newt leader.	-	-
+1798507095	cmd	Astarti	18	40221	dungeon.are	fighting	68	0	fight	bash		You SLAM into a fire newt leader, and send it flying! // Your bash scratches a fire newt leader.	-	-
+1798507099	got	Astarti	18	40221	dungeon.are	39837	a healing draught	potion	18	45936	autoloot	corpse of a fire newt leader
+1798507099	coin	Astarti	18	40221	dungeon.are	+1	loot	autoloot	corpse of a fire newt leader	9129492
+1798507099	coin	Astarti	18	40221	dungeon.are	+36	loot	(violence)	corpse of a fire newt leader	9129528
+1798507100	cmd	Astarti	18	40221	dungeon.are	standing	65	0	-	bash		But you aren't fighting anyone!	-	-
+1798507101	cmd	Astarti	18	40221	dungeon.are	standing	65	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 18 (1/17 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2069 experience, 158 quest points.	-	+
