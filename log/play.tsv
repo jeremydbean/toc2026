@@ -55647,3 +55647,17 @@
 1798573808	cmd	Astarti	52	40230	dungeon.are	fighting	80	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
 1798573814	cmd	Astarti	52	40230	dungeon.are	fighting	77	0	fight	dirt		The hellhound is blinded by the dirt in its eyes! // Your kicked dirt scratches the hellhound.	-	-
 1798573819	cmd	Astarti	52	40230	dungeon.are	fighting	77	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798573825	cmd	Astarti	52	40230	dungeon.are	fighting	77	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798573825	got	Astarti	52	40230	dungeon.are	39825	Fine legguards	armor	52	14060904	autoloot	corpse of the hellhound
+1798573825	coin	Astarti	52	40230	dungeon.are	+1	loot	autoloot	corpse of the hellhound	1328154089
+1798573825	coin	Astarti	52	40230	dungeon.are	+100	loot	(violence)	corpse of the hellhound	1328154189
+1798573831	cmd	Astarti	52	40230	dungeon.are	standing	74	0	-	dirt		But you aren't in combat!	-	-
+1798573831	cmd	Astarti	52	40230	dungeon.are	standing	74	0	-	dungeon		Slag-Pits of the Wastes, floor 3 of 4 at level 52 (10/22 cleared), 217 min left. // Floor 3 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798573831	cmd	Astarti	52	40230	dungeon.are	standing	74	0	-	unlock	chest	*Click*	-	-
+1798573832	cmd	Astarti	52	40230	dungeon.are	standing	74	0	-	open	chest	Ok.	-	-
+1798573832	got	Astarti	52	40230	dungeon.are	39837	a draught of deep mana	potion	52	7030452	get	an iron-bound chest
+1798573832	coin	Astarti	52	40230	dungeon.are	+28120000	loot	get	an iron-bound chest	1356274189
+1798573832	cmd	Astarti	52	40230	dungeon.are	standing	74	0	-	get	all chest	You get a draught of deep mana from an iron-bound chest. // You get 2812 gold coins from an iron-bound chest.	-	-
+1798573832	cmd	Astarti	52	40231	dungeon.are	standing	74	0	-	east		A chamber of cracked basalt //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
+1798573832	cmd	Astarti	52	40231	dungeon.are	standing	74	0	-	east		An Ash Wraith lunges into your path before you can get away! // You parry An Ash Wraith's attack.	-	-
+1798573833	cmd	Astarti	52	40231	dungeon.are	fighting	74	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip grazes An Ash Wraith.	-	-
