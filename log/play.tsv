@@ -52179,3 +52179,17 @@
 1798563825	item	Astarti	43	40010	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798563826	cmd	Astarti	43	40010	dungeon.are	standing	29	0	-	kill	foe	Your stab maims a giant spider! // Your stab misses a giant spider. // Your stab *** DEVASTATES *** a giant spider!	-	-
 1798563829	cmd	Astarti	43	40010	dungeon.are	fighting	29	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798563835	cmd	Astarti	43	40010	dungeon.are	fighting	25	0	fight	dirt		A giant spider is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant spider.	-	-
+1798563841	cmd	Astarti	43	40010	dungeon.are	fighting	25	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798563845	coin	Astarti	43	40010	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1244136864
+1798563845	coin	Astarti	43	40010	dungeon.are	+76	loot	(violence)	corpse of a giant spider	1244136940
+1798563846	cmd	Astarti	43	40010	dungeon.are	standing	25	0	-	trip		But you aren't fighting anyone!	-	-
+1798563847	cmd	Astarti	43	40010	dungeon.are	standing	25	0	-	dungeon		Vault of the Jade Serpent, floor 1 of 4 at level 42 (19/21 cleared), 232 min left. // The stair down is in A priests' stair going down, 7 rooms away: head south from here, then go DOWN. // This run: +1.0 levels (cap 0), 2016 experience, 11	-	+
+1798563847	cmd	Astarti	43	40009	dungeon.are	standing	25	0	-	west		A vine-choked corridor //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
+1798563848	cmd	Astarti	43	40008	dungeon.are	standing	25	0	-	west		A hall of carved serpents //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Roots // as thick as a man have split the floor stones apart.	-	+
+1798563849	cmd	Astarti	43	40007	dungeon.are	standing	25	0	-	north		A gallery of jade masks //   Faded paintings show priests feeding something in a pit.  Carved serpents // coil along the walls, their eyes set with dull green stone.	-	+
+1798563851	cmd	Astarti	43	40006	dungeon.are	standing	25	0	-	north		A steaming, overgrown passage //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Faded paintings show priests feeding something in a pit.	-	+
+1798563852	cmd	Astarti	43	40005	dungeon.are	standing	25	0	-	north		A root-split chamber //   Light falls in green shafts through holes in the broken roof.  Roots as // thick as a man have split the floor stones apart.	-	+
+1798563853	cmd	Astarti	43	40004	dungeon.are	standing	25	0	-	north		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798563855	cmd	Astarti	43	40003	dungeon.are	standing	25	0	-	east		A Healing Room //   Carved serpents coil along the walls, their eyes set with dull green // stone.  Water drips everywhere and runs down the steps in little green	-	+
+1798563856	cmd	Astarti	43	40003	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
