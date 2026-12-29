@@ -52899,3 +52899,28 @@
 1798502545	cmd	Astarti	9	40070	dungeon.are	standing	61	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (3/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 3958 experience, 300 quest points.	-	+
 1798502545	cmd	Astarti	9	40075	dungeon.are	standing	61	0	-	west		You sweat profusely, and your skin burns. // You scratch yourself. // A hall of upside-down pillars	-	+
 1798502546	cmd	Astarti	9	40075	dungeon.are	standing	60	0	-	kill	foe	Your slash grazes A githyanki guardian. // A githyanki guardian dodges your attack. // Your slash grazes A githyanki guardian.	-	-
+1798502550	cmd	Astarti	9	40075	dungeon.are	fighting	60	0	fight	bash		You SLAM into A githyanki guardian, and send it flying! // Your bash scratches A githyanki guardian.	-	-
+1798502556	cmd	Astarti	9	40075	dungeon.are	fighting	59	0	fight	bash		You SLAM into A githyanki guardian, and send it flying! // Your bash scratches A githyanki guardian.	-	-
+1798502556	got	Astarti	9	40075	dungeon.are	39837	a draught of second wind	potion	9	459	autoloot	corpse of A githyanki guardian
+1798502556	coin	Astarti	9	40075	dungeon.are	+2	loot	autoloot	corpse of A githyanki guardian	3517742
+1798502556	coin	Astarti	9	40075	dungeon.are	+18	loot	(violence)	corpse of A githyanki guardian	3517760
+1798502558	census	-	0	0	-	herbs=18/150 components=6/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=24 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=54 mobs_fought=36 secs=900
+1798502562	cmd	Astarti	9	40075	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (4/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.8 levels (cap 0), 4112 experience, 300 quest points.	-	+
+1798502562	cmd	Astarti	9	40070	dungeon.are	standing	57	0	-	east		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  A whisper // repeats your last words back to you, slightly wrong.  The stones here	-	+
+1798502562	cmd	Astarti	9	40070	dungeon.are	standing	56	0	-	east		Alas, you cannot go that way.	-	-
+1798502563	cmd	Astarti	9	40068	dungeon.are	standing	56	0	-	south		You sweat profusely, and your skin burns. // You miss yourself. // A floating causeway of black stone	-	+
+1798502565	cmd	Astarti	9	40065	dungeon.are	standing	56	0	-	south		A floating causeway of black stone //   Gravity leans a little to one side, then rights itself.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1798502566	cmd	Astarti	9	40062	dungeon.are	standing	56	0	-	west		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.  This is a healing	-	+
+1798502567	cmd	Astarti	9	40073	dungeon.are	standing	56	0	-	north		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  The air // tastes of metal and of nothing, both at once.	-	+
+1798502569	cmd	Astarti	9	40073	dungeon.are	standing	56	0	-	kill	foe	Your slash grazes the senior mindflayer. // Your slash grazes the senior mindflayer. // Your slash scratches the senior mindflayer.	-	-
+1798502571	cmd	Astarti	9	40073	dungeon.are	fighting	56	0	fight	bash		You SLAM into the senior mindflayer, and send it flying! // Your bash grazes the senior mindflayer.	-	-
+1798502574	got	Astarti	9	40073	dungeon.are	39830	a cape	armor	9	1836	autoloot	corpse of the senior mindflayer
+1798502574	coin	Astarti	9	40073	dungeon.are	+2	loot	autoloot	corpse of the senior mindflayer	3517762
+1798502574	coin	Astarti	9	40073	dungeon.are	+12	loot	(violence)	corpse of the senior mindflayer	3517774
+1798502577	cmd	Astarti	9	40073	dungeon.are	standing	56	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 9 (5/16 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4212 experience, 300 quest points.	-	+
+1798502578	cmd	Astarti	9	40062	dungeon.are	standing	56	0	-	south		A Healing Room //   Shards of rock hang in the air, turning slowly, never falling.  Something // vast moves in the black beyond the edge, and is gone.  This is a healing	-	+
+1798502578	cmd	Astarti	9	40062	dungeon.are	standing	56	0	-	south		Alas, you cannot go that way.	-	-
+1798502579	cmd	Astarti	9	40060	dungeon.are	standing	56	0	-	west		The edge of the rift //   Your shadow stretches the wrong way, toward nothing.  Light bends around // the corners of the room and pools on the ceiling.  The way you came is	-	+
+1798502580	cmd	Astarti	9	40063	dungeon.are	standing	56	0	-	south		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // Something vast moves in the black beyond the edge, and is gone.  The	-	+
+1798502581	cmd	Astarti	9	39800	dungeon.are	standing	55	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it.	-	+
+1798502584	cmd	Astarti	9	39800	dungeon.are	standing	55	0	-	compare	cape	A) a cape -- Magic, item level 9 // B) a cloak -- Magic, item level 5 (worn) //                        A            B	-	+
