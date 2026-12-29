@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798519804
+LogO 1798519872
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 19249
+Plyd 19317
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -44,7 +44,7 @@ DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
 DMastery frost 1
-HMV  250 681 1148 1172 154 346
+HMV  430 681 1172 1172 184 346
 NewGold 564
 NewPlat 83
 NewCopp 4837
@@ -121,7 +121,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798519804
+LastOut  1798519872
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -135,7 +135,7 @@ SesQuest 0
 QuestPnts 6477
 Exp  95797
 Act  65788
-AfBy 2097856
+AfBy 2097792
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -170,9 +170,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -2
 Alig  0
-Hit   15
-Dam   43
-ACs 146 146 146 146
+Hit   7
+Dam   35
+ACs 66 66 66 66
 Attr 22 13 12 14 19 9
 AMod 3 10 10 4 12 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -181,7 +181,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 591 1170 346
-Cond 0 9 9
+Cond 0 8 8
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -217,12 +217,9 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  42   0  80  17         64          0
-AffD 'berserk'  42   0   8  19         64          0
-AffD 'berserk'  40   0   8  18         64          0
-AffD 'haste'  33  48   2   2    2097152          0
-AffD 'sanctuary'   0  48   0   0        128          0
-AffD 'sanctuary'   0  48   0   0        128          0
+AffD 'haste'  32  47   2   2    2097152          0
+AffD 'sanctuary'   0  47   0   0        128          0
+AffD 'sanctuary'   0  47   0   0        128          0
 End
 
 #O
