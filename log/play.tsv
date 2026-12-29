@@ -40784,3 +40784,13 @@
 1798536703	cmd	Astarti	53	40235	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   A whisper repeats your last words back to you, slightly wrong.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1798536703	cmd	Astarti	53	40236	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  Gravity leans a // little to one side, then rights itself.	-	+
 1798536704	cmd	Astarti	53	40237	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Faint, dying stars drift past far below, too slow to watch.  Pale lines // of frost trace patterns no hand made on every surface.	-	+
+1798536706	cmd	Astarti	53	40238	dungeon.are	standing	100	0	-	south		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1798536707	cmd	Astarti	53	40238	dungeon.are	standing	100	0	-	kill	foe	The Demi-Lich dodges your attack. // The Demi-Lich parries your attack. // Your slash ^^^ DESTROYS ^^^ The Demi-Lich!	-	-
+1798536710	cmd	Astarti	53	40238	dungeon.are	fighting	100	0	fight	kick		Your kick grazes The Demi-Lich.	-	-
+1798536713	cmd	Astarti	53	40238	dungeon.are	fighting	100	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798536719	cmd	Astarti	53	40238	dungeon.are	fighting	100	0	fight	kick		Your kick hits The Demi-Lich.	-	-
+1798536721	cmd	Astarti	53	40238	dungeon.are	fighting	100	0	fight	kick		Your kick scratches The Demi-Lich.	-	-
+1798536724	cmd	Astarti	53	40238	dungeon.are	fighting	100	0	fight	kick		Your kick wounds The Demi-Lich.	-	-
+1798536724	got	Astarti	53	40238	dungeon.are	39833	a Frayed ring	armor	53	14331306	autoloot	corpse of The Demi-Lich
+1798536724	coin	Astarti	53	40238	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	680780865
+1798536724	coin	Astarti	53	40238	dungeon.are	+106	loot	(violence)	corpse of The Demi-Lich	680780971
