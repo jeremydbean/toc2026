@@ -41346,3 +41346,28 @@
 1798537769	cmd	Astarti	53	40036	dungeon.are	standing	79	0	-	west		A tunnel of blue ice //   Old furs lie frozen stiff in a corner, their owner long gone.  Your // breath smokes in the air and freezes on your collar.	-	+
 1798537771	cmd	Astarti	53	40036	dungeon.are	standing	70	0	-	kill	foe	A Blizzard Demon dodges your attack. // Your slash ^^^ DESTROYS ^^^ A Blizzard Demon! // A Blizzard Demon parries your attack.	-	+
 1798537773	cmd	Astarti	53	40036	dungeon.are	fighting	70	0	fight	kick		Your kick devastates A Blizzard Demon!	-	-
+1798537776	cmd	Astarti	53	40036	dungeon.are	fighting	70	0	fight	kick		Your kick hits A Blizzard Demon.	-	-
+1798537779	cmd	Astarti	53	40036	dungeon.are	fighting	66	0	fight	dirt		Your kicked dirt misses A Blizzard Demon.	-	-
+1798537781	coin	Astarti	53	40036	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	693654827
+1798537781	coin	Astarti	53	40036	dungeon.are	+102	loot	(violence)	corpse of A Blizzard Demon	693654929
+1798537785	cmd	Astarti	53	40036	dungeon.are	standing	66	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 53 (9/16 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1891 experience, 16 quest points.	-	+
+1798537785	cmd	Astarti	53	40035	dungeon.are	standing	66	0	-	north		A drift-choked corridor //   Every sound is muffled, as if the cold swallows it.  Your breath smokes // in the air and freezes on your collar.	-	+
+1798537785	cmd	Astarti	53	40034	dungeon.are	standing	66	0	-	north		A cave of packed snow //   The floor is a sheet of black ice, treacherous underfoot.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
+1798537787	cmd	Astarti	53	40034	dungeon.are	standing	66	0	-	kill	foe	Your slash <<< ERADICATES >>> a Whitish Troll! // Your slash *** DEVASTATES *** a Whitish Troll! // Your slash ^^^ DESTROYS ^^^ a Whitish Troll!	-	+
+1798537789	cmd	Astarti	53	40034	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1798537792	cmd	Astarti	53	40034	dungeon.are	fighting	66	0	fight	kick		Your kick scratches a Whitish Troll.	-	-
+1798537793	coin	Astarti	53	40034	dungeon.are	+1	loot	autoloot	corpse of a Whitish Troll	693654930
+1798537793	coin	Astarti	53	40034	dungeon.are	+98	loot	(violence)	corpse of a Whitish Troll	693655028
+1798537795	cmd	Astarti	53	40034	dungeon.are	standing	63	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 53 (10/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1991 experience, 16 quest points.	-	+
+1798537795	cmd	Astarti	53	40033	dungeon.are	standing	63	0	-	north		A cracked ice corridor //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.  The ice underfoot is cracked and	-	+
+1798537796	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	kill	foe	A Blizzard Demon parries your attack. // Your slash === OBLITERATES === A Blizzard Demon! // Your slash === OBLITERATES === A Blizzard Demon!	-	-
+1798537799	cmd	Astarti	53	40033	dungeon.are	fighting	62	0	fight	dirt		A Blizzard Demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A Blizzard Demon.	-	-
+1798537802	got	Astarti	53	40033	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A Blizzard Demon
+1798537802	got	Astarti	53	40033	dungeon.are	39837	a draught of deep mana	potion	53	7165653	autoloot	corpse of A Blizzard Demon
+1798537802	coin	Astarti	53	40033	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	693655029
+1798537802	coin	Astarti	53	40033	dungeon.are	+98	loot	(violence)	corpse of A Blizzard Demon	693655127
+1798537804	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
+1798537805	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	dungeon		The Frozen Deep, floor 2 of 4 at level 53 (11/16 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2091 experience, 16 quest points.	-	+
+1798537805	item	Astarti	53	40033	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798537805	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 194 silver coins!	-	-
+1798537805	cmd	Astarti	53	40033	dungeon.are	standing	62	0	-	open	1.gift	I see no 1.gift here.	-	-
