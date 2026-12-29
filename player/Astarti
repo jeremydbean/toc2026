@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798510827
+LogO 1798510858
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,15 +24,15 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 29
+Levl 30
 Tru  70
-Plyd 10272
+Plyd 10303
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 11 312 29
-MeleeRatio 1047 312
+SkillDamage 12 315 29
+MeleeRatio 1055 315
 Scro 22
 Room 39800
 Dungeon 209 1798511614 0 0 459
@@ -40,11 +40,11 @@ DRenown 388 388 0 20816 111 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 15
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  373 410 803 828 268 268
+HMV  373 426 803 855 262 274
 NewGold 61
 NewPlat 34
-NewCopp 128
-NewSilv 39
+NewCopp 299
+NewSilv 8919
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 394
+AchKills 397
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -64,6 +64,7 @@ Achv level-10 1798502787
 Achv level-15 1798505404
 Achv level-20 1798507536
 Achv level-25 1798509356
+Achv level-30 1798510858
 Achv first-kill 1798500764
 Achv hundred-kills 1798502859
 Achv visit-mud-school 1798500551
@@ -101,7 +102,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798510827
+LastOut  1798510858
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -113,7 +114,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4270
-Exp  66790
+Exp  67526
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -144,24 +145,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 8
-Trai 2
+Prac 12
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
 Save  -9
 Alig  0
 Hit   42
-Dam   92
-ACs -63 -63 -63 -63
+Dam   94
+ACs -59 -59 -59 -59
 Attr 19 13 12 12 15 9
-AMod 13 25 25 17 26 0
+AMod 12 25 25 17 26 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Underlord~
+Titl  the Overlord~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 401 828 268
+HMVP 417 855 274
 Cond 0 17 17
 Alias / who~
 Alias ] recall~
@@ -449,7 +450,7 @@ Name champions pendant boar magic~
 ShD  a Champion's pendant of the Boar~
 Desc A Champion's pendant of the Boar lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  7
 Cost 1428
 Cond 99
@@ -1740,6 +1741,75 @@ ExDe frayed gloves junk provenance~ Frayed gloves, item level 29.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 2 of The Grey Warrens (run 209), 2026-12-29; serial 1798510813000.
 ~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name grim pendant boar magic~
+ShD  a Grim pendant of the Boar~
+Desc A Grim pendant of the Boar lies here.~
+ExtF 64
+Wear 3
+Lev  29
+Cost 592064
+Cond 100
+Repd 0
+Affect -1 29 -1 1 5 0 0
+Affect -1 29 -1 1 1 0 0
+Affect -1 29 -1 2 19 0 0
+ExDe grim pendant boar magic provenance~ a Grim pendant of the Boar, item level 29.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510815001.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39828
+Nest 0
+Name sound vambraces common~
+ShD  Sound vambraces~
+Desc Sound vambraces lie here.~
+Wear -1
+Lev  29
+Cost 296032
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe sound vambraces common provenance~ Sound vambraces, item level 29.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510843000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  29
+Cost 148016
+Cond 100
+Repd 0
+Val  29 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
