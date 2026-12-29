@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798549998
+LogO 1798550058
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 49443
+Plyd 49503
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 166 234 23
-MeleeRatio 1169 234
+SkillDamage 192 236 23
+MeleeRatio 1175 236
 Scro 22
 Room 39800
 Dungeon 229 1798550506 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 3
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  420 541 814 941 340 340
+HMV  540 541 818 941 340 340
 NewGold 52
 NewPlat 1180
-NewCopp 1764
+NewCopp 1852
 NewSilv 11517
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1471
+AchKills 1473
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798549998
+LastOut  1798550058
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4047
-Exp  47623
+QuestPnts 4168
+Exp  47968
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -267,8 +267,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  22  53   2   2    2097152          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'  22  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -303,7 +303,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 99
+Cond 98
 Repd 7
 End
 
@@ -581,7 +581,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 43 0 0
+Val  0 0 42 0 0
 End
 
 #O
@@ -1475,21 +1475,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  13
-Cost 33176
-Cond 100
-Repd 0
-Val  13 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39827
 Nest 0
 Name gauntlets iron choir gloves legendary~
@@ -1549,21 +1534,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  14
-Cost 35728
-Cond 100
-Repd 0
-Val  14 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39820
 Nest 0
 Name wrathfang dagger rare~
@@ -1614,21 +1584,6 @@ Cond 100
 Repd 0
 Val  14 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  15
-Cost 38280
-Cond 100
-Repd 0
-Val  15 38 -1 -1 1
-Spell 1 'cure serious'
 End
 
 #O
@@ -2349,6 +2304,29 @@ Val  4 4 4 4 0
 ExDe rusted cape junk provenance~ a Rusted cape, item level 23.
 Quality: junk; made for a thief.
 Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798549906000.
+~
+End
+
+#O
+Vnum 39832
+Nest 0
+Name bloodcuff cuff rare~
+ShD  Bloodcuff, a cuff~
+Desc Bloodcuff, a cuff lies here.~
+ExtF 64
+Wear -1
+Lev  23
+Cost 939136
+Cond 100
+Repd 0
+AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 23 -1 1 2 0 0
+Affect -1 23 -1 8 13 0 0
+Affect -1 23 -1 1 1 0 0
+ExDe bloodcuff cuff rare provenance~ Bloodcuff, a cuff, item level 23.
+Quality: rare; made for a thief.
+Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550038000.
 ~
 End
 
