@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798516715
+LogO 1798516755
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 37
 Tru  70
-Plyd 16160
+Plyd 16200
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 30 427 36
-MeleeRatio 1880 427
+SkillDamage 28 428 37
+MeleeRatio 1880 428
 Scro 22
 Room 39800
 Dungeon 212 1798517589 0 0 459
@@ -43,10 +43,10 @@ DMastery fungal 1
 DMastery cave 1
 DMastery jungle 1
 DMastery bandit 1
-HMV  348 546 953 1050 72 316
+HMV  336 546 955 1050 87 316
 NewGold 41
 NewPlat 58
-NewCopp 583
+NewCopp 717
 NewSilv 86
 BankCP 0
 IntTime 1798500574
@@ -55,7 +55,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 512
+AchKills 514
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -116,7 +116,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798516715
+LastOut  1798516755
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -128,7 +128,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5387
-Exp  83306
+Exp  83406
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -176,7 +176,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 515 1041 316
-Cond 0 12 12
+Cond 0 11 11
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -211,15 +211,15 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  36   3  70  17         64          0
-AffD 'berserk'  36   3   7  19         64          0
-AffD 'berserk'  36   3   7  18         64          0
-AffD 'bless'  30  16  -4  24          0          0
-AffD 'bless'  29  16   4  18          0          0
-AffD 'haste'   1  54   4   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'haste'   0  54   1   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  36   2  70  17         64          0
+AffD 'berserk'  36   2   7  19         64          0
+AffD 'berserk'  36   2   7  18         64          0
+AffD 'bless'  29  15  -4  24          0          0
+AffD 'bless'  29  15   4  18          0          0
+AffD 'haste'   0  53   4   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'haste'   0  53   1   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -1924,6 +1924,28 @@ Cond 100
 Repd 0
 Val  36 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name morning star devota magic~
+ShD  a morning star of Devota~
+Desc A morning star of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  37
+Cost 1132644
+Cond 100
+Repd 0
+Val  4 4 5 7 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 37 -1 14 12 0 0
+Affect -1 37 -1 1 4 0 0
+ExDe morning star devota magic provenance~ a morning star of Devota, item level 37.
+Quality: magic; made for a cleric.
+Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516715000.
+~
 End
 
 #END
