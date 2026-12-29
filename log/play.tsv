@@ -31857,3 +31857,47 @@
 1798517036	cmd	Astarti	37	40221	dungeon.are	standing	78	0	-	north		A cold vaulted hall //   A low wind moans through the passages, bitterly cold.  Every sound is // muffled, as if the cold swallows it.	-	+
 1798517038	cmd	Astarti	37	40221	dungeon.are	standing	78	0	-	kill	foe	Your slash *** DEVASTATES *** A Blizzard Demon! // A Blizzard Demon dodges your attack. // Your slash *** DEVASTATES *** A Blizzard Demon!	-	-
 1798517040	cmd	Astarti	37	40221	dungeon.are	fighting	78	0	fight	dirt		Your kicked dirt misses A Blizzard Demon.	-	-
+1798517046	cmd	Astarti	37	40221	dungeon.are	fighting	79	0	fight	kick		Your kick scratches A Blizzard Demon.	-	-
+1798517048	got	Astarti	37	40221	dungeon.are	39830	a Battleworn cape	armor	37	566322	autoloot	corpse of A Blizzard Demon
+1798517048	coin	Astarti	37	40221	dungeon.are	+1	loot	autoloot	corpse of A Blizzard Demon	60110097
+1798517048	coin	Astarti	37	40221	dungeon.are	+74	loot	(violence)	corpse of A Blizzard Demon	60110171
+1798517049	cmd	Astarti	37	40221	dungeon.are	standing	79	0	-	kick		You aren't fighting anyone.	-	-
+1798517049	cmd	Astarti	37	40221	dungeon.are	standing	79	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (1/21 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2830 experience, 215 quest points.	-	+
+1798517050	cmd	Astarti	37	40222	dungeon.are	standing	79	0	-	north		A cave of black ice //   A low wind moans through the passages, bitterly cold.  Snow has drifted // in through cracks above and lies knee deep.	-	+
+1798517051	cmd	Astarti	37	40222	dungeon.are	standing	79	0	-	kill	foe	Your slash maims the giant! // The giant parries your attack. // The giant dodges your attack.	-	-
+1798517054	cmd	Astarti	37	40222	dungeon.are	fighting	79	0	fight	kick		Your kick hits the giant.	-	-
+1798517057	cmd	Astarti	37	40222	dungeon.are	fighting	79	0	fight	dirt		Your kicked dirt misses the giant.	-	-
+1798517062	skill	Astarti	37	40222	dungeon.are	kick	90	91	success	kick
+1798517062	cmd	Astarti	37	40222	dungeon.are	fighting	79	0	fight	kick		Your kick injures the giant. // You have become better at kick!	-	-
+1798517065	cmd	Astarti	37	40222	dungeon.are	fighting	79	0	fight	kick		Your kick scratches the giant.	-	-
+1798517068	cmd	Astarti	37	40222	dungeon.are	fighting	76	0	fight	kick		Your kick hits the giant.	-	-
+1798517069	coin	Astarti	37	40222	dungeon.are	+1	loot	autoloot	corpse of the giant	60110172
+1798517069	coin	Astarti	37	40222	dungeon.are	+72	loot	(violence)	corpse of the giant	60110244
+1798517071	cmd	Astarti	37	40222	dungeon.are	standing	76	0	-	kick		You aren't fighting anyone.	-	-
+1798517071	cmd	Astarti	37	40222	dungeon.are	standing	76	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (2/21 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2930 experience, 215 quest points.	-	+
+1798517071	cmd	Astarti	37	40223	dungeon.are	standing	76	0	-	north		A narrow ice crevasse //   Your breath smokes in the air and freezes on your collar.  The walls are // sheathed in clear ice; dark shapes are frozen inside it.	-	+
+1798517071	cmd	Astarti	37	40223	dungeon.are	standing	76	0	-	north		The white dragon lunges into your path before you can get away! // You parry the white dragon's attack.	-	-
+1798517072	cmd	Astarti	37	40223	dungeon.are	fighting	76	0	fight	dirt		Your kicked dirt misses the white dragon.	-	-
+1798517078	cmd	Astarti	37	40223	dungeon.are	fighting	76	0	fight	kick		Your kick scratches the white dragon.	-	-
+1798517081	cmd	Astarti	37	40223	dungeon.are	fighting	76	0	fight	kick		Your kick scratches the white dragon.	-	-
+1798517084	cmd	Astarti	37	40223	dungeon.are	fighting	76	0	fight	kick		Your kick mauls the white dragon.	-	-
+1798517086	cmd	Astarti	37	40223	dungeon.are	fighting	72	0	fight	kick		Your kick scratches the white dragon.	-	-
+1798517089	cmd	Astarti	37	40223	dungeon.are	fighting	72	0	fight	dirt		The white dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the white dragon.	-	-
+1798517090	coin	Astarti	37	40223	dungeon.are	+1	loot	autoloot	corpse of the white dragon	60110245
+1798517090	coin	Astarti	37	40223	dungeon.are	+72	loot	(violence)	corpse of the white dragon	60110317
+1798517095	cmd	Astarti	37	40223	dungeon.are	standing	72	0	-	dungeon		The Icebound Warrens, floor 3 of 4 at level 37 (3/21 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 3030 experience, 215 quest points.	-	+
+1798517095	cmd	Astarti	37	40243	dungeon.are	standing	72	0	-	north		A Healing Room //   Snow has drifted in through cracks above and lies knee deep.  Your breath // smokes in the air and freezes on your collar.  This is a healing room.	-	+
+1798517096	cmd	Astarti	37	40243	dungeon.are	standing	72	0	-	fill	skin spring	Your container is full.	-	-
+1798517097	cmd	Astarti	37	40241	dungeon.are	standing	72	0	-	north		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1798517098	cmd	Astarti	37	40241	dungeon.are	standing	72	0	-	unlock	north	*Click*	-	-
+1798517098	cmd	Astarti	37	40241	dungeon.are	standing	72	0	-	open	north	Ok.	-	-
+1798517099	cmd	Astarti	37	40242	dungeon.are	standing	72	0	-	north		A sealed ice vault //   Blue light seeps through the ice from somewhere far above.  Frost // feathers every surface in delicate white ferns.  An iron-bound chest sits	-	+
+1798517100	cmd	Astarti	37	40242	dungeon.are	standing	72	0	-	unlock	chest	*Click*	-	-
+1798517100	cmd	Astarti	37	40242	dungeon.are	standing	72	0	-	open	chest	Ok.	-	-
+1798517101	got	Astarti	37	40242	dungeon.are	39925	a perfect amethyst	treasure	30	2755080	get	an iron-bound chest
+1798517101	got	Astarti	37	40242	dungeon.are	39825	Fine leggings	armor	37	566322	get	an iron-bound chest
+1798517101	coin	Astarti	37	40242	dungeon.are	+1690000	loot	get	an iron-bound chest	61800317
+1798517101	cmd	Astarti	37	40242	dungeon.are	standing	72	0	-	get	all chest	You get a perfect amethyst from an iron-bound chest. // You get Fine leggings from an iron-bound chest. // Not an upgrade: -3% damage per round over the Deepdelver's leggings.	-	+
+1798517102	cmd	Astarti	37	40241	dungeon.are	standing	72	0	-	south		A cave of packed snow //   Icicles as long as spears hang from the ceiling.  The walls are sheathed // in clear ice; dark shapes are frozen inside it.	-	+
+1798517103	cmd	Astarti	37	40240	dungeon.are	standing	74	0	-	west		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Every sound // is muffled, as if the cold swallows it.	-	+
+1798517105	cmd	Astarti	37	40239	dungeon.are	standing	74	0	-	north		A narrow ice crevasse //   Blue light seeps through the ice from somewhere far above.  Old furs lie // frozen stiff in a corner, their owner long gone.	-	+
