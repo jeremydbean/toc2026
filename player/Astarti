@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798505743
+LogO 1798505787
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 15
 Tru  70
-Plyd 5188
+Plyd 5232
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 174 15
-MeleeRatio 1179 174
+SkillDamage 15 175 15
+MeleeRatio 1241 175
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
@@ -40,10 +40,10 @@ DRenown 328 328 0 20816 51 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  147 249 388 463 184 184
+HMV  133 249 390 463 184 184
 NewGold 3
 NewPlat 5
-NewCopp 785
+NewCopp 816
 NewSilv 5431
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 201
+AchKills 202
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798505743
+LastOut  1798505787
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 1978
-Exp  35853
+Exp  35975
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 212 463 184
-Cond 0 10 10
+Cond 0 9 9
 Alias / who~
 Alias ] recall~
 Sk 71 'axe'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  13   3   1   2    2097152          0
-AffD 'sanctuary'  11  53   0   0        128          0
+AffD 'haste'  13   2   1   2    2097152          0
+AffD 'sanctuary'  11  52   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 114 0 0
+Val  0 0 113 0 0
 End
 
 #O
