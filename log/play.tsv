@@ -55813,3 +55813,38 @@
 1798508270	cmd	Astarti	21	40031	dungeon.are	standing	60	0	-	bash		But you aren't fighting anyone!	-	-
 1798508271	cmd	Astarti	21	40031	dungeon.are	standing	60	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 20 (1/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 2118 experience, 166 quest points.	-	+
 1798508271	cmd	Astarti	21	40031	dungeon.are	standing	60	0	-	spells		You know no spells.	-	-
+1798508271	cmd	Astarti	21	40031	dungeon.are	standing	60	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        75%   // spear               75%  sword               87%  whip                75%  	-	+
+1798508271	cmd	Astarti	21	40032	dungeon.are	standing	60	0	-	north		A chamber with no walls //   Your shadow stretches the wrong way, toward nothing.  Light bends around // the corners of the room and pools on the ceiling.	-	+
+1798508272	cmd	Astarti	21	40032	dungeon.are	standing	60	0	-	north		Alas, you cannot go that way.	-	-
+1798508273	cmd	Astarti	21	40032	dungeon.are	standing	60	0	-	kill	foe	Your slash grazes a tentacle. // Your slash wounds a tentacle. // Your slash hits a tentacle.	-	-
+1798508276	cmd	Astarti	21	40032	dungeon.are	fighting	60	0	fight	bash		You SLAM into a tentacle, and send it flying! // Your bash grazes a tentacle.	-	-
+1798508281	coin	Astarti	21	40032	dungeon.are	+1	loot	autoloot	corpse of a tentacle	10682327
+1798508281	coin	Astarti	21	40032	dungeon.are	+40	loot	(violence)	corpse of a tentacle	10682367
+1798508281	cmd	Astarti	21	40032	dungeon.are	standing	60	0	-	dirt		But you aren't in combat!	-	-
+1798508282	cmd	Astarti	21	40032	dungeon.are	standing	60	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 20 (2/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2228 experience, 166 quest points.	-	+
+1798508282	cmd	Astarti	21	40033	dungeon.are	standing	60	0	-	west		A Healing Room //   Gravity leans a little to one side, then rights itself.  Shards of rock // hang in the air, turning slowly, never falling.  This is a healing room.	-	+
+1798508284	cmd	Astarti	21	40033	dungeon.are	standing	60	0	-	fill	skin spring	Your container is full.	-	-
+1798508285	cmd	Astarti	21	40034	dungeon.are	standing	60	0	-	west		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  The // stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798508286	cmd	Astarti	21	40034	dungeon.are	standing	60	0	-	kill	foe	Your slash MUTILATES a Githyanki! // A Githyanki parries your attack. // A Githyanki parries your attack.	-	-
+1798508289	cmd	Astarti	21	40034	dungeon.are	fighting	60	0	fight	bash		You SLAM into a Githyanki, and send it flying! // Your bash scratches a Githyanki.	-	-
+1798508293	coin	Astarti	21	40034	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	10682368
+1798508293	coin	Astarti	21	40034	dungeon.are	+36	loot	(violence)	corpse of a Githyanki	10682404
+1798508295	cmd	Astarti	21	40034	dungeon.are	standing	60	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 20 (3/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2328 experience, 166 quest points.	-	+
+1798508295	cmd	Astarti	21	40035	dungeon.are	standing	60	0	-	west		A chamber with no walls //   Light bends around the corners of the room and pools on the ceiling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798508295	cmd	Astarti	21	40035	dungeon.are	standing	60	0	-	west		Alas, you cannot go that way.	-	-
+1798508296	cmd	Astarti	21	40035	dungeon.are	standing	60	0	-	kill	foe	A Githyanki parries your attack. // A Githyanki dodges your attack. // Your slash scratches a Githyanki.	-	-
+1798508299	cmd	Astarti	21	40035	dungeon.are	fighting	57	0	fight	dirt		A Githyanki is blinded by the dirt in its eyes! // Your kicked dirt scratches a Githyanki.	-	-
+1798508305	cmd	Astarti	21	40035	dungeon.are	fighting	57	0	fight	bash		You SLAM into a Githyanki, and send it flying! // Your bash scratches a Githyanki.	-	-
+1798508305	coin	Astarti	21	40035	dungeon.are	+1	loot	autoloot	corpse of a Githyanki	10682405
+1798508305	coin	Astarti	21	40035	dungeon.are	+40	loot	(violence)	corpse of a Githyanki	10682445
+1798508311	cmd	Astarti	21	40035	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 20 (4/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2438 experience, 166 quest points.	-	+
+1798508311	cmd	Astarti	21	40036	dungeon.are	standing	57	0	-	north		A chamber with no walls //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798508311	cmd	Astarti	21	40036	dungeon.are	standing	57	0	-	north		Alas, you cannot go that way.	-	-
+1798508312	cmd	Astarti	21	40036	dungeon.are	standing	57	0	-	kill	foe	Garrow the Ironhide parries your attack. // Garrow the Ironhide parries your attack. // Your slash wounds Garrow the Ironhide.	-	-
+1798508315	cmd	Astarti	21	40036	dungeon.are	fighting	53	0	fight	dirt		Garrow the Ironhide is blinded by the dirt in its eyes! // Your kicked dirt scratches Garrow the Ironhide.	-	-
+1798508321	cmd	Astarti	21	40036	dungeon.are	fighting	45	0	fight	bash		You SLAM into Garrow the Ironhide, and send it flying! // Your bash scratches Garrow the Ironhide.	-	-
+1798508326	cmd	Astarti	21	40036	dungeon.are	fighting	29	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798508327	cmd	Astarti	21	40036	dungeon.are	fighting	64	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798508327	cmd	Astarti	21	40036	dungeon.are	fighting	98	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798508329	cmd	Astarti	21	40036	dungeon.are	fighting	100	0	fight	dirt		He's already been blinded.	-	-
+1798508332	cmd	Astarti	21	40036	dungeon.are	fighting	97	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
