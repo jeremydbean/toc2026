@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798502769
+LogO 1798502787
 Vers 4
 Prom ~
 Race dwarf~
@@ -24,21 +24,21 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 9
+Levl 10
 Tru  70
-Plyd 2225
+Plyd 2243
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 18 71 9
-MeleeRatio 1103 71
+SkillDamage 18 72 9
+MeleeRatio 1100 72
 Scro 22
 Room 39800
 Dungeon 202 1798503256 0 0 814
 DRenown 71 71 0 20816 4 20815 1 0 0 20816 2974 0 3 4 1 4 1 0 9 3 0 2 150 96 -
 DMastery ember 1
-HMV  74 138 263 306 141 148
+HMV  138 153 263 332 141 154
 NewGold 77
 NewPlat 2
 NewCopp 212
@@ -58,6 +58,7 @@ AchMaps 0
 AchCompass 0
 AchTriforce 0
 Achv level-5 1798500618
+Achv level-10 1798502787
 Achv first-kill 1798500764
 Achv visit-mud-school 1798500551
 Achv carry-one-platinum 1798500906
@@ -86,7 +87,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204449 204451 204458 204468 ~
-LastOut  1798502769
+LastOut  1798502787
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -98,7 +99,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 846
-Exp  22422
+Exp  22702
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -128,8 +129,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 8
-Trai 2
+Prac 12
+Trai 4
 Tutorial 1 1787711
 TutSchool 1
 HeraldPamphlet 1
@@ -141,11 +142,11 @@ ACs 55 55 55 56
 Attr 17 13 12 12 15 9
 AMod 5 10 10 3 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Fencer~
+Titl  the Combatant~
 Pnts 0
 TSex 1
 LLev 0
-HMVP 128 306 148
+HMVP 143 332 154
 Cond 0 10 10
 Alias / who~
 Alias ] recall~
@@ -156,7 +157,7 @@ Sk 75 'mace'
 Sk 35 'polearm'
 Sk 25 'shield block'
 Sk 75 'spear'
-Sk 82 'sword'
+Sk 83 'sword'
 Sk 75 'whip'
 Sk 1 'archery'
 Sk 75 'bash'
@@ -665,36 +666,6 @@ End
 #O
 Vnum 39837
 Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  8
-Cost 408
-Cond 100
-Repd 0
-Val  8 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
 Name draught potion second wind~
 ShD  a draught of second wind~
 Desc A draught of second wind lies here.~
@@ -819,7 +790,7 @@ Nest 0
 ShD  the arm of a tentacle~
 Desc The sliced-off arm of a tentacle is lying here.~
 Wear -1
-Time 2
+Time 1
 Cost 0
 Cond 25
 Repd 0
