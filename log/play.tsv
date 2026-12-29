@@ -48629,3 +48629,17 @@
 1798553142	cmd	Astarti	30	40062	dungeon.are	standing	51	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798553142	cmd	Astarti	30	40063	dungeon.are	standing	85	0	-	east		A wind-scoured passage //   Frost feathers every surface in delicate white ferns.  Frozen footprints, // far too large, lead off into the dark.	-	+
 1798553144	cmd	Astarti	30	40063	dungeon.are	standing	85	0	-	shove	foe west	You shove a champion ice viper out of the room!	-	-
+1798553148	cmd	Astarti	30	40063	dungeon.are	standing	85	0	-	backstab	foe	Your backstab *** DEVASTATES *** an ice viper! // Your backstab MUTILATES an ice viper! // Your backstab misses an ice viper.	-	-
+1798553154	cmd	Astarti	30	40063	dungeon.are	fighting	85	0	fight	trip		You trip an ice viper and an ice viper goes down! // Your trip scratches an ice viper.	-	-
+1798553158	level	Astarti	31	40063	dungeon.are	30	31	T	1	62000	388	(violence)
+1798553158	got	Astarti	31	40063	dungeon.are	39837	a strong healing draught	potion	31	237243	autoloot	corpse of an ice viper
+1798553158	coin	Astarti	31	40063	dungeon.are	+1	loot	autoloot	corpse of an ice viper	1198323957
+1798553158	coin	Astarti	31	40063	dungeon.are	+58	loot	(violence)	corpse of an ice viper	1198324015
+1798553159	cmd	Astarti	31	40063	dungeon.are	standing	83	0	-	dirt		But you aren't in combat!	-	-
+1798553160	cmd	Astarti	31	40063	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798553160	cmd	Astarti	31	40063	dungeon.are	standing	83	0	-	dungeon		Rimevault of Mahn-Tor, floor 3 of 4 at level 30 (3/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 3060 experience, 181 quest points.	-	+
+1798553160	cmd	Astarti	31	40063	dungeon.are	standing	83	0	-	spells		You know no spells.	-	-
+1798553160	cmd	Astarti	31	40063	dungeon.are	standing	83	0	-	practice		axe                 29%  dagger              96%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           75%  	-	+
+1798553161	cmd	Astarti	31	40064	dungeon.are	standing	83	0	-	east		A chamber of frozen pillars //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
+1798553161	cmd	Astarti	31	40065	dungeon.are	standing	83	0	-	east		A cave of packed snow //   A low wind moans through the passages, bitterly cold.  Frost feathers // every surface in delicate white ferns.	-	+
+1798553162	cmd	Astarti	31	40065	dungeon.are	standing	83	0	-	backstab	foe	Your backstab misses the white dragon.	-	-
