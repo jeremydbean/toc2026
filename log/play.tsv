@@ -57675,3 +57675,24 @@
 1798511709	laid	-	0	0	-	1862	herb	50	a head of cabbage	7536	astral.are	scatter
 1798511709	laid	-	0	0	-	1863	component	55	a unicorn horn	29063	korzath1.are	scatter
 1798511761	refused	Astarti	31	4417	dresden_xmas.are	sleeping	100	0	-	look		In your dreams, or what?  (Type WAKE to wake up.)	refusal:position	-
+1798511766	cmd	Astarti	31	4417	dresden_xmas.are	sleeping	100	0	-	restore	self		-	-
+1798511768	cmd	Astarti	31	4417	dresden_xmas.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798511769	cmd	Astarti	31	4410	dresden_xmas.are	standing	100	0	-	east		Southwestern Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798511770	cmd	Astarti	31	4403	dresden_xmas.are	standing	100	0	-	east		Courtyard. //   The courtyard you are in is about 100 yards on a side and has a packed dirt // floor.  There is a lot of activity here.  Soldiers are sparring and practicing	-	+
+1798511771	cmd	Astarti	31	4402	dresden_xmas.are	standing	100	0	-	south		Tunnel to courtyard. //   You are in a 30 foot long tunnel that leads to the courtyard of the citadel. // As you pass under the porticulis and look up you see small openings in the	-	+
+1798511772	cmd	Astarti	31	4401	dresden_xmas.are	standing	100	0	-	south		Before Gates to the Citadel of War. //   Before you are the enormous gates of the citadel.  They are over 10 feet tall // and made of solid oak banded with iron.  The gates are part of a tall granite	-	+
+1798511774	cmd	Astarti	31	2425	dresden_xmas.are	standing	100	0	-	south		Gate to Citadel of War on Battle Road //   You are on a very well made stone road that goes from the East Gates to Oak // Tree Square.  To the north is the Citadel of War.	-	+
+1798511775	cmd	Astarti	31	2424	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north you see the wall of a large citadel.	-	+
+1798511776	cmd	Astarti	31	2423	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north is a door with a sign hanging over	-	+
+1798511777	cmd	Astarti	31	2422	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798511779	cmd	Astarti	31	2421	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the south you see River Road.  To the northeast	-	+
+1798511780	cmd	Astarti	31	2420	dresden_xmas.are	standing	100	0	-	west		Battle Road //   You are on a very well made stone road that goes from the East Gates to // Christmas Tree Square.  To the north east you see a large citadel.	-	+
+1798511781	cmd	Astarti	31	2403	dresden_xmas.are	standing	100	0	-	west		Eastern Christmas Tree Square. //   This is the eastern side of Christmas Tree Square.  To the east you see // Battle Road which leads to the Citadel of War and the east gate of Dresden.	-	+
+1798511782	cmd	Astarti	31	2401	dresden_xmas.are	standing	100	0	-	west		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798511782	laid	-	0	0	-	1864	herb	44	a sprig of aconite	5029	eastern.are	scatter
+1798511782	laid	-	0	0	-	1865	component	76	a vial of dragons blood	5281	oldthalo.are	scatter
+1798511784	cmd	Astarti	31	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798511785	area	Astarti	31	39800	dungeon.are	dresden_xmas.are	dungeon.are	328	east
+1798511785	cmd	Astarti	31	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798511787	area	Astarti	31	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2	west
+1798511787	cmd	Astarti	31	4649	dresden_xmas.are	standing	100	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
