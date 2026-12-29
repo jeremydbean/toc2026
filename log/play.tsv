@@ -48554,3 +48554,14 @@
 1798552962	cmd	Astarti	30	40039	dungeon.are	standing	94	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 30 (9/17 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2287 experience, 84 quest points.	-	+
 1798552962	cmd	Astarti	30	40045	dungeon.are	standing	94	0	-	east		A cold vaulted hall //   Somewhere ice cracks with a sound like a breaking bone.  Your breath // smokes in the air and freezes on your collar.	-	+
 1798552962	cmd	Astarti	30	40045	dungeon.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1798552963	cmd	Astarti	30	40045	dungeon.are	standing	94	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ an ice viper! // Your backstab decimates an ice viper! // Your backstab ^^^ DESTROYS ^^^ an ice viper!	-	-
+1798552968	coin	Astarti	30	40045	dungeon.are	+1	loot	autoloot	corpse of an ice viper	1198323672
+1798552968	coin	Astarti	30	40045	dungeon.are	+52	loot	(violence)	corpse of an ice viper	1198323724
+1798552969	cmd	Astarti	30	40045	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1798552969	cmd	Astarti	30	40045	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798552970	cmd	Astarti	30	40045	dungeon.are	standing	92	0	-	dungeon		Rimevault of Mahn-Tor, floor 2 of 4 at level 30 (10/17 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2387 experience, 84 quest points.	-	+
+1798552970	cmd	Astarti	30	40039	dungeon.are	standing	92	0	-	west		A cave of black ice //   Frozen footprints, far too large, lead off into the dark.  Icicles as // long as spears hang from the ceiling.	-	+
+1798552970	cmd	Astarti	30	40044	dungeon.are	standing	92	0	-	west		A narrow ice crevasse //   Frost feathers every surface in delicate white ferns.  The floor is a // sheet of black ice, treacherous underfoot.	-	+
+1798552971	cmd	Astarti	30	40044	dungeon.are	standing	92	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ the giant! // Your backstab DISEMBOWELS the giant! // Your backstab grazes the giant.	-	-
+1798552977	cmd	Astarti	30	40044	dungeon.are	fighting	90	0	fight	trip		Your trip misses the giant.	-	-
+1798552981	cmd	Astarti	30	40044	dungeon.are	fighting	85	0	fight	trip		You trip the giant and the giant goes down! // Your trip scratches the giant.	-	-
