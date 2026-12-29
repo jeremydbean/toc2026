@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798508803
+LogO 1798508865
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 8248
+Plyd 8310
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 9 281 22
-MeleeRatio 1499 281
+SkillDamage 9 282 22
+MeleeRatio 1504 282
 Scro 22
 Room 39800
 Dungeon 207 1798509138 0 0 814
-DRenown 360 360 0 20816 83 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+DRenown 364 364 0 20816 87 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 1
 DMastery fungal 1
-HMV  262 314 274 652 41 226
+HMV  203 314 226 652 21 226
 NewGold 6
 NewPlat 10
-NewCopp 2036
+NewCopp 2079
 NewSilv 10400
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 314
+AchKills 315
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -89,7 +89,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 8
 AchCount dungeon-runs 5
-AchCount dungeon-floors 10
+AchCount dungeon-floors 11
 AchCount dungeon-bosses 5
 AchCount dungeon-epics 3
 AchCount gems-combined 4
@@ -98,7 +98,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798508803
+LastOut  1798508865
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -109,8 +109,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3263
-Exp  51159
+QuestPnts 3439
+Exp  51396
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -147,9 +147,9 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   8
-Dam   14
-ACs 40 40 40 40
+Hit   4
+Dam   13
+ACs 43 43 43 43
 Attr 18 13 12 12 15 9
 AMod 7 10 10 2 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -158,7 +158,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 309 645 226
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -191,12 +191,10 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  21   6   2  19          0          0
-AffD 'giant strength'  20   6   2   1          0          0
-AffD 'bless'  20   0   2  19          0          0
-AffD 'bless'  17   0   4  18          0          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'giant strength'  21   5   2  19          0          0
+AffD 'giant strength'  19   5   2   1          0          0
+AffD 'haste'   0  55   1   2    2097152          0
+AffD 'sanctuary'   0  55   0   0        128          0
 End
 
 #O
@@ -204,9 +202,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 100
+Cond 98
 Repd 2
-Val  0 0 64 0 0
+Val  0 0 63 0 0
 End
 
 #O
@@ -1713,7 +1711,7 @@ Name sabatons magic~
 ShD  sabatons~
 Desc Sabatons lie here.~
 ExtF 64
-Wear 8
+Wear -1
 Lev  22
 Cost 449152
 Cond 100
@@ -1777,6 +1775,27 @@ Cond 100
 Repd 0
 Val  22 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name mirestride sabatons rare~
+ShD  Mirestride sabatons~
+Desc Mirestride sabatons lie here.~
+ExtF 64
+Wear 8
+Lev  22
+Cost 898304
+Cond 100
+Repd 0
+AffD 'socket' 301 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 22 -1 1 19 0 0
+ExDe mirestride sabatons rare provenance~ Mirestride sabatons, item level 22.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508840000.
+~
 End
 
 #END
