@@ -55620,3 +55620,11 @@
 1798507982	cmd	Astarti	20	40020	dungeon.are	fighting	85	0	fight	berserk		Your pulse speeds up, but nothing happens.	-	-
 1798507984	coin	Astarti	20	40020	dungeon.are	+1	loot	autoloot	corpse of a horsehead nebula	10069323
 1798507984	coin	Astarti	20	40020	dungeon.are	+38	loot	(violence)	corpse of a horsehead nebula	10069361
+1798507991	cmd	Astarti	20	40020	dungeon.are	standing	85	0	-	dirt		But you aren't in combat!	-	-
+1798507992	cmd	Astarti	20	40020	dungeon.are	standing	85	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 20 (3/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 310 experience, 0 quest points.	-	+
+1798507992	cmd	Astarti	20	40015	dungeon.are	standing	85	0	-	south		A chamber with no walls //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798507992	cmd	Astarti	20	40015	dungeon.are	standing	85	0	-	south		The master mindflayer lunges into your path before you can get away! // The master mindflayer's whip grazes you.	-	-
+1798507992	refused	Astarti	20	40015	dungeon.are	fighting	83	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798507993	cmd	Astarti	20	40015	dungeon.are	fighting	83	0	fight	bash		You SLAM into the master mindflayer, and send it flying! // Your bash hits the master mindflayer.	-	-
+1798507996	laid	-	0	0	-	1276	herb	45	a sarsaparilla vine	18093	icekeep.are	scatter
+1798507999	cmd	Astarti	20	40015	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses the master mindflayer.	-	-
