@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798538290
+LogO 1798538361
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,16 +26,16 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 37735
+Plyd 37806
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 68 974 53
-MeleeRatio 2585 974
+SkillDamage 72 977 53
+MeleeRatio 2497 977
 Scro 22
 Room 39800
-Dungeon 221 1798538635 20816 426 459
+Dungeon 221 1798538635 20816 453 459
 DRenown 577 577 0 20816 300 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 4
@@ -47,10 +47,10 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  590 870 1319 1454 248 412
+HMV  524 846 1322 1454 268 412
 NewGold 4364
 NewPlat 693
-NewCopp 3373
+NewCopp 3690
 NewSilv 342
 BankCP 0
 IntTime 1798500574
@@ -59,7 +59,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1061
+AchKills 1064
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -124,7 +124,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 24
 AchCount dungeon-runs 19
-AchCount dungeon-floors 35
+AchCount dungeon-floors 36
 AchCount dungeon-bosses 19
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798538290
+LastOut  1798538361
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -145,8 +145,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1306
-Exp  152765
+QuestPnts 1333
+Exp  153297
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -182,11 +182,11 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -11
 Alig  0
-Hit   33
-Dam   55
-ACs 139 139 139 139
+Hit   36
+Dam   59
+ACs 152 152 152 152
 Attr 22 13 12 16 19 9
-AMod 11 10 10 4 13 0
+AMod 9 10 10 4 13 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Knight of the Castle~
 Pnts 0
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   3 100  17         64          0
-AffD 'berserk'  53   3  10  19         64          0
-AffD 'berserk'  53   3  10  18         64          0
-AffD 'haste'  53   4   3   2    2097152          0
-AffD 'bless'  47  30  -6  24          0          0
-AffD 'bless'  48  30   6  18          0          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  52   2 100  17         64          0
+AffD 'berserk'  53   2  10  19         64          0
+AffD 'berserk'  53   2  10  18         64          0
+AffD 'haste'  53  59   3   2    2097152          0
+AffD 'bless'  47  29  -6  24          0          0
+AffD 'bless'  48  29   6  18          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -2579,7 +2579,7 @@ Name grim pendant breas magic~
 ShD  a Grim pendant of Breas~
 Desc A Grim pendant of Breas lies here.~
 ExtF 64
-Wear 3
+Wear -1
 Lev  52
 Cost 28121808
 Cond 100
@@ -3238,6 +3238,44 @@ Val  13 13 13 13 0
 ExDe frayed sleeves junk provenance~ Frayed sleeves, item level 53.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538190000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  53
+Cost 7165653
+Cond 100
+Repd 0
+Val  53 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name embercharm amulet rare~
+ShD  Embercharm, an amulet~
+Desc Embercharm, an amulet lies here.~
+ExtF 64
+Wear 3
+Lev  53
+Cost 57325224
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 4 19 0 0
+ExDe embercharm amulet rare provenance~ Embercharm, an amulet, item level 53.
+Quality: rare; made for a warrior.
+Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538313000.
 ~
 End
 
