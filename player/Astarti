@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798510725
+LogO 1798510771
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 29
 Tru  70
-Plyd 10170
+Plyd 10216
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -40,7 +40,7 @@ DRenown 384 384 0 20816 107 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 15
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  360 410 795 828 268 268
+HMV  370 410 799 828 268 268
 NewGold 61
 NewPlat 34
 NewCopp 12
@@ -101,7 +101,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798510725
+LastOut  1798510771
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -162,7 +162,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 401 828 268
-Cond 0 19 19
+Cond 0 18 18
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -197,46 +197,46 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'giant strength'  25   7   3  19          0          0
-AffD 'giant strength'  28   7   2   1          0          0
-AffD 'empower'  18   2  50  16          0          0
-AffD 'empower'  19   2 -100  17          0          0
-AffD 'empower'  17   2  20  19          0          0
-AffD 'empower'  17   2  20  18          0          0
-AffD 'empower'  19   2  15   5          0          0
-AffD 'empower'  16   2  11   2          0          0
-AffD 'empower'  18   2  15   4          0          0
-AffD 'empower'  22   2  15   3          0          0
-AffD 'divine protection'  19   2   0   0          0       4096
-AffD 'fire shield'  15   2   0   0          0          8
-AffD 'protection evil'  18   2   0   0       8192          0
-AffD 'pass door'  16   2   0   0    1048576          0
-AffD 'fly'  20   2   0   0     524288          0
-AffD 'haste'  17  55   4   2    2097152          0
-AffD 'sanctuary'  13  55   0   0        128          0
-AffD 'empower'  16   2   0   0          0          0
-AffD 'shroud'  63   2 -35  17          0          0
-AffD 'power gloves'  66   2  42  19          0          0
-AffD 'detect evil'  66   2   0   0          4          0
-AffD 'detect good'  63   2   0   0          0          2
-AffD 'detect magic'  61   2   0   0         16          0
-AffD 'detect hidden'  65   2   0   0         32          0
-AffD 'detect invis'  62   2   0   0          8          0
-AffD 'frenzy'  67   2 110  17          0          0
-AffD 'frenzy'  66   2  11  19          0          0
-AffD 'frenzy'  61   2  11  18          0          0
-AffD 'divine protection'  63   2   0   0          0       4096
-AffD 'fire shield'  66   2   0   0          0          8
-AffD 'protection evil'  64   2   0   0       8192          0
-AffD 'pass door'  60   2   0   0    1048576          0
-AffD 'fly'  65   2   0   0     524288          0
-AffD 'stone skin'  63   2 -40  17          0          0
-AffD 'shield'  61   2 -20  17          0          0
-AffD 'bless'  62   2  -8  24          0          0
-AffD 'bless'  63   2   8  18          0          0
-AffD 'armor'  63   2 -20  17          0          0
-AffD 'haste'   0  55   1   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'giant strength'  25   6   3  19          0          0
+AffD 'giant strength'  28   6   2   1          0          0
+AffD 'empower'  18   1  50  16          0          0
+AffD 'empower'  19   1 -100  17          0          0
+AffD 'empower'  17   1  20  19          0          0
+AffD 'empower'  16   1  20  18          0          0
+AffD 'empower'  19   1  15   5          0          0
+AffD 'empower'  16   1  11   2          0          0
+AffD 'empower'  18   1  15   4          0          0
+AffD 'empower'  22   1  15   3          0          0
+AffD 'divine protection'  18   1   0   0          0       4096
+AffD 'fire shield'  15   1   0   0          0          8
+AffD 'protection evil'  18   1   0   0       8192          0
+AffD 'pass door'  16   1   0   0    1048576          0
+AffD 'fly'  20   1   0   0     524288          0
+AffD 'haste'  17  54   4   2    2097152          0
+AffD 'sanctuary'  12  54   0   0        128          0
+AffD 'empower'  16   1   0   0          0          0
+AffD 'shroud'  63   1 -35  17          0          0
+AffD 'power gloves'  66   1  42  19          0          0
+AffD 'detect evil'  66   1   0   0          4          0
+AffD 'detect good'  62   1   0   0          0          2
+AffD 'detect magic'  61   1   0   0         16          0
+AffD 'detect hidden'  65   1   0   0         32          0
+AffD 'detect invis'  62   1   0   0          8          0
+AffD 'frenzy'  67   1 110  17          0          0
+AffD 'frenzy'  66   1  11  19          0          0
+AffD 'frenzy'  61   1  11  18          0          0
+AffD 'divine protection'  62   1   0   0          0       4096
+AffD 'fire shield'  66   1   0   0          0          8
+AffD 'protection evil'  64   1   0   0       8192          0
+AffD 'pass door'  60   1   0   0    1048576          0
+AffD 'fly'  64   1   0   0     524288          0
+AffD 'stone skin'  63   1 -40  17          0          0
+AffD 'shield'  60   1 -20  17          0          0
+AffD 'bless'  61   1  -8  24          0          0
+AffD 'bless'  63   1   8  18          0          0
+AffD 'armor'  62   1 -20  17          0          0
+AffD 'haste'   0  54   1   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -246,7 +246,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 32 0 0
+Val  0 0 31 0 0
 End
 
 #O
@@ -1730,7 +1730,7 @@ Nest 0
 ShD  the guts of The giant rock snake~
 Desc A steaming pile of The giant rock snake's entrails is lying here.~
 Wear -1
-Time 2
+Time 1
 Cost 0
 Cond 25
 Repd 0
