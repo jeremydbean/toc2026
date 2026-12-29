@@ -44631,3 +44631,33 @@
 1798545044	got	Astarti	12	40076	dungeon.are	39837	a pale healing draught	potion	12	30624	get	the floor
 1798545044	cmd	Astarti	12	40076	dungeon.are	standing	69	0	-	get	all	You get a copper coin. // You get Cracked gauntlets. // About the same as Plain gauntlets.	-	+
 1798545045	cmd	Astarti	12	40077	dungeon.are	standing	69	0	-	south		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Old // mining timbers have rotted to sponge, bearded with grey mould.	-	+
+1798545046	cmd	Astarti	12	40078	dungeon.are	standing	69	0	-	south		A cavern of ripe puffballs //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  The	-	+
+1798545048	coin	Astarti	12	40078	dungeon.are	+1	loot	autoloot	corpse of the kobold	1173332515
+1798545048	coin	Astarti	12	40078	dungeon.are	+16	loot	backstab	corpse of the kobold	1173332531
+1798545048	cmd	Astarti	12	40078	dungeon.are	standing	69	1	-	backstab	foe	Your backstab decimates the kobold! // Your backstab DISMEMBERS the kobold! // The kobold is DEAD!!	-	+
+1798545050	cmd	Astarti	12	40079	dungeon.are	standing	69	0	-	east		Poison gas! <cough> <cough> <choke> // Your poison misses you. // A grotto of giant toadstools	-	+
+1798545051	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798545055	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	compare	'cracked gauntlets'	A) Cracked gauntlets -- Junk, item level 11 // B) Plain gauntlets -- Common, item level 4 (worn) //                        A            B	-	+
+1798545056	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	compare	'plain helm'	A) a Plain helm -- Common, item level 11 // B) a coif of Draga -- Magic, item level 9 (worn) //                        A            B	-	+
+1798545058	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	compare	'champions armguards'	A) Champion's armguards -- Magic, item level 11 // B) vambraces -- Magic, item level 8 (worn) //                        A            B	-	+
+1798545060	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	compare	'sound vambraces'	A) Sound vambraces -- Common, item level 11 // B) vambraces -- Magic, item level 8 (worn) //                        A            B	-	+
+1798545061	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	compare	'superior breastplate draga'	A) a Superior breastplate of Draga -- Magic, item level 10 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798545063	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	compare	'cracked sleeves'	A) Cracked sleeves -- Junk, item level 10 // B) vambraces -- Magic, item level 8 (worn) //                        A            B	-	+
+1798545065	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	wear	upgrade	You stop using a coif of Draga. // You wear Embercrown of Draga on your head.	-	-
+1798545065	item	Astarti	12	39800	dungeon.are	39827	Cracked gauntlets	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	item	Astarti	12	39800	dungeon.are	39824	a Plain helm	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	item	Astarti	12	39800	dungeon.are	39828	Champion's armguards	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	item	Astarti	12	39800	dungeon.are	39828	Sound vambraces	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	item	Astarti	12	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	item	Astarti	12	39800	dungeon.are	39823	a Superior breastplate of Draga	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	item	Astarti	12	39800	dungeon.are	39828	Cracked sleeves	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	got	Astarti	12	39800	dungeon.are	39921	a flawed amethyst	treasure	6	1224	salvage	-
+1798545065	item	Astarti	12	39800	dungeon.are	39824	a coif of Draga	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	got	Astarti	12	39800	dungeon.are	39930	a chipped topaz	treasure	1	1	salvage	-
+1798545065	item	Astarti	12	39800	dungeon.are	39820	a Champion's knife of the Fox	type=weapon level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545065	coin	Astarti	12	39800	dungeon.are	+486724	other	salvage	-	1173819255
+1798545065	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed amethyst, a chipped topaz. // 9 pieces: 48g 67s 24c.	-	-
+1798545065	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	remove	'grim dagger draga'	You stop using a Grim dagger of Draga.	-	-
+1798545066	item	Astarti	12	39800	dungeon.are	39911	a flawed emerald	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798545066	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	socket	'flawed emerald' 'grim dagger draga'	Mirabel sets a flawed emerald with a few quick turns of her pliers. // A Grim dagger of Draga has 1 socket: //   1) a flawed emerald	-	-
+1798545066	cmd	Astarti	12	39800	dungeon.are	standing	69	0	-	wear	'grim dagger draga'	You wield a Grim dagger of Draga. // You feel quite confident with a Grim dagger of Draga.	-	-
