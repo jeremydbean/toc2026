@@ -30796,3 +30796,31 @@
 1798514664	cmd	Astarti	34	40073	dungeon.are	standing	59	0	-	east		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
 1798514665	cmd	Astarti	34	40073	dungeon.are	standing	62	0	-	kill	foe	Your slash wounds The sailor. // The sailor parries your attack. // Your slash *** DEVASTATES *** The sailor!	-	-
 1798514668	cmd	Astarti	34	40073	dungeon.are	fighting	62	0	fight	dirt		The sailor is blinded by the dirt in its eyes! // Your kicked dirt scratches The sailor.	-	-
+1798514674	cmd	Astarti	34	40073	dungeon.are	fighting	62	0	fight	kick		Your kick grazes The sailor.	-	-
+1798514676	coin	Astarti	34	40073	dungeon.are	+1	loot	autoloot	corpse of The sailor	46967469
+1798514676	coin	Astarti	34	40073	dungeon.are	+62	loot	(violence)	corpse of The sailor	46967531
+1798514676	cmd	Astarti	34	40073	dungeon.are	standing	62	0	-	kick		You aren't fighting anyone.	-	-
+1798514677	cmd	Astarti	34	40073	dungeon.are	standing	62	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 34 (1/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3107 experience, 238 quest points.	-	+
+1798514677	cmd	Astarti	34	40072	dungeon.are	standing	62	0	-	north		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514678	cmd	Astarti	34	40072	dungeon.are	standing	62	0	-	kill	foe	The angry pirate dodges your attack. // Your slash DISEMBOWELS The angry pirate! // Your slash mauls The angry pirate.	-	+
+1798514681	cmd	Astarti	34	40072	dungeon.are	fighting	62	0	fight	kick		Your kick misses The angry pirate.	-	-
+1798514684	cmd	Astarti	34	40072	dungeon.are	fighting	62	0	fight	dirt		Your kicked dirt misses The angry pirate.	-	-
+1798514690	cmd	Astarti	34	40072	dungeon.are	fighting	58	0	fight	kick		Your kick scratches The angry pirate.	-	-
+1798514692	got	Astarti	34	40072	dungeon.are	39824	a Moth-eaten hood	armor	34	520404	autoloot	corpse of The angry pirate
+1798514692	coin	Astarti	34	40072	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	46967532
+1798514692	coin	Astarti	34	40072	dungeon.are	+64	loot	kick	corpse of The angry pirate	46967596
+1798514692	cmd	Astarti	34	40072	dungeon.are	fighting	58	1	fight	kick		Your kick hits The angry pirate. // The angry pirate is DEAD!! // You receive 100 experience points.	-	+
+1798514695	cmd	Astarti	34	40072	dungeon.are	standing	58	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 34 (2/18 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3207 experience, 238 quest points.	-	+
+1798514696	cmd	Astarti	34	40072	dungeon.are	standing	58	0	-	unlock	east	*Click*	-	-
+1798514696	cmd	Astarti	34	40072	dungeon.are	standing	58	0	-	open	east	Ok.	-	-
+1798514696	cmd	Astarti	34	40075	dungeon.are	standing	58	0	-	east		A locked strongroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.  An iron-bound	-	+
+1798514696	cmd	Astarti	34	40075	dungeon.are	standing	58	0	-	east		Alas, you cannot go that way.	-	-
+1798514697	cmd	Astarti	34	40075	dungeon.are	standing	58	0	-	unlock	chest	*Click*	-	-
+1798514698	cmd	Astarti	34	40075	dungeon.are	standing	58	0	-	open	chest	Ok.	-	-
+1798514698	got	Astarti	34	40075	dungeon.are	39828	Sound sleeves	armor	34	520404	get	an iron-bound chest
+1798514698	coin	Astarti	34	40075	dungeon.are	+1560000	loot	get	an iron-bound chest	48527596
+1798514698	cmd	Astarti	34	40075	dungeon.are	standing	58	0	-	get	all chest	You get Sound sleeves from an iron-bound chest. // Not an upgrade: -3% damage per round over Gloombrace sleeves. // You get 156 gold coins from an iron-bound chest.	-	-
+1798514699	cmd	Astarti	34	40072	dungeon.are	standing	58	0	-	west		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798514700	cmd	Astarti	34	40071	dungeon.are	standing	58	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798514701	cmd	Astarti	34	40070	dungeon.are	standing	57	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A watch post	-	+
+1798514703	cmd	Astarti	34	40070	dungeon.are	standing	56	0	-	kill	foe	The thief parries your attack. // Your slash ^^^ DESTROYS ^^^ the thief! // The thief dodges your attack.	-	+
