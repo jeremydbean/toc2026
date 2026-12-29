@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798554210
+LogO 1798554269
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 53655
+Plyd 53714
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 150 354 32
-MeleeRatio 1338 354
+SkillDamage 124 356 32
+MeleeRatio 1293 356
 Scro 22
 Room 39800
 Dungeon 232 1798555087 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  407 688 1016 1275 397 404
+HMV  335 688 1020 1275 404 404
 NewGold 84
 NewPlat 1209
-NewCopp 102
+NewCopp 230
 NewSilv 64
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1620
+AchKills 1622
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798554210
+LastOut  1798554269
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5243
-Exp  65253
+Exp  65467
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -269,8 +269,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'   6  54   2   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'haste'   6  53   2   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -2305,7 +2305,7 @@ Nest 0
 ShD  the brains of A tortured mindflayer prisoner~
 Desc The splattered brains of A tortured mindflayer prisoner are lying here.~
 Wear -1
-Time 3
+Time 2
 Cost 0
 Cond 25
 Repd 0
@@ -2358,6 +2358,24 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name cracked sash junk~
+ShD  a Cracked sash~
+Desc A Cracked sash lies here.~
+Wear -1
+Lev  32
+Cost 489792
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe cracked sash junk provenance~ a Cracked sash, item level 32.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of The Rift Below (run 232), 2026-12-29; serial 1798554266000.
+~
 End
 
 #STASH
