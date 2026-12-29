@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798554154
+LogO 1798554210
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 32
 Tru  70
-Plyd 53599
+Plyd 53655
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 139 353 32
-MeleeRatio 1311 353
+SkillDamage 150 354 32
+MeleeRatio 1338 354
 Scro 22
 Room 39800
 Dungeon 232 1798555087 20816 582 459
@@ -78,11 +78,11 @@ DMastery frost 4
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  509 688 1014 1275 404 404
-NewGold 65
-NewPlat 1211
-NewCopp 653
-NewSilv 78
+HMV  407 688 1016 1275 397 404
+NewGold 84
+NewPlat 1209
+NewCopp 102
+NewSilv 64
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1619
+AchKills 1620
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -165,13 +165,13 @@ AchCount dungeon-floors 53
 AchCount dungeon-bosses 30
 AchCount dungeon-epics 7
 AchCount dungeon-legendaries 3
-AchCount gems-combined 18
+AchCount gems-combined 19
 AchCount dungeon-bounties 5
 AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798554154
+LastOut  1798554210
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -183,7 +183,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5243
-Exp  65139
+Exp  65253
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -218,13 +218,13 @@ Trai 1
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
-Save  -3
+Save  -6
 Alig  0
-Hit   5
-Dam   17
+Hit   6
+Dam   19
 ACs 68 68 68 68
 Attr 13 13 13 17 13 9
-AMod 8 10 10 9 10 0
+AMod 8 10 10 10 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Infamous Crime Lord~
 Pnts 2540
@@ -269,9 +269,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'poison'  32   1   0   0          0          0
-AffD 'haste'   6  55   2   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'haste'   6  54   2   2    2097152          0
+AffD 'sanctuary'   0  54   0   0        128          0
 End
 
 #O
@@ -1708,27 +1707,6 @@ ExDe ravencuff bracer rare provenance~ Ravencuff, a bracer, item level 19.
 End
 
 #O
-Vnum 39820
-Nest 0
-Name dagger fox magic~
-ShD  a dagger of the Fox~
-Desc A dagger of the Fox lies here.~
-ExtF 64
-Wear 16
-Lev  20
-Cost 408320
-Cond 100
-Repd 0
-Val  2 2 19 2 0
-AffD 'socket' 23 -1 1 18 0 0
-Affect -1 20 -1 1 2 0 0
-ExDe dagger fox magic provenance~ a dagger of the Fox, item level 20.
-Quality: magic; made for a thief.
-Found by Astarti on floor 3 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548443000.
-~
-End
-
-#O
 Vnum 39912
 Nest 0
 Wear -1
@@ -2034,16 +2012,6 @@ Spell 1 'refresh'
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39833
 Nest 0
 Name stout signet breas magic~
@@ -2322,16 +2290,6 @@ Repd 0
 End
 
 #O
-Vnum 39913
-Nest 0
-Wear -1
-Lev  18
-Cost 367488
-Cond 100
-Repd 0
-End
-
-#O
 Vnum 39911
 Nest 0
 Wear -1
@@ -2347,46 +2305,10 @@ Nest 0
 ShD  the brains of A tortured mindflayer prisoner~
 Desc The splattered brains of A tortured mindflayer prisoner are lying here.~
 Wear -1
-Time 4
+Time 3
 Cost 0
 Cond 25
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound jerkin common~
-ShD  a Sound jerkin~
-Desc A Sound jerkin lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  11 11 11 11 0
-ExDe sound jerkin common provenance~ a Sound jerkin, item level 32.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Rift Below (run 232), 2026-12-29; serial 1798553929000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy kite shield common~
-ShD  a Sturdy kite shield~
-Desc A Sturdy kite shield lies here.~
-Wear -1
-Lev  32
-Cost 489792
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 32.
-Quality: common; made for a cleric.
-Found by Astarti on floor 1 of The Rift Below (run 232), 2026-12-29; serial 1798554101000.
-~
 End
 
 #O
@@ -2396,7 +2318,7 @@ Name ashedge dagger rare~
 ShD  Ashedge, a dagger~
 Desc Ashedge, a dagger lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  32
 Cost 1959168
 Cond 100
@@ -2426,6 +2348,16 @@ Cond 100
 Repd 0
 Val  32 33 -1 -1 1
 Spell 1 'cure critical'
+End
+
+#O
+Vnum 39914
+Nest 0
+Wear -1
+Lev  24
+Cost 1224960
+Cond 100
+Repd 0
 End
 
 #STASH

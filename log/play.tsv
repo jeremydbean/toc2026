@@ -49152,3 +49152,16 @@
 1798554181	cmd	Astarti	32	40176	dungeon.are	standing	73	0	-	dungeon	return	You step back through your portal. // A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1798554184	cmd	Astarti	32	40176	dungeon.are	standing	73	0	-	dungeon	shrine	There is no shrine here.	-	-
 1798554185	cmd	Astarti	32	40176	dungeon.are	standing	73	0	-	backstab	foe	Your backstab decimates the spectre! // Your backstab ^^^ DESTROYS ^^^ the spectre! // Your backstab misses the spectre.	-	-
+1798554191	cmd	Astarti	32	40176	dungeon.are	fighting	73	0	fight	trip		You trip the spectre and the spectre goes down! // Your trip scratches the spectre.	-	-
+1798554197	cmd	Astarti	32	40176	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses the spectre.	-	-
+1798554200	coin	Astarti	32	40176	dungeon.are	+1	loot	autoloot	corpse of the spectre	1209846438
+1798554200	coin	Astarti	32	40176	dungeon.are	+64	loot	(violence)	corpse of the spectre	1209846502
+1798554202	cmd	Astarti	32	40176	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1798554203	cmd	Astarti	32	40176	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1798554203	cmd	Astarti	32	40176	dungeon.are	standing	71	0	-	dungeon		The Rift Below, floor 1 of 4 at level 32 (11/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1128 experience, 0 quest points.	-	+
+1798554203	got	Astarti	32	40176	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798554203	cmd	Astarti	32	40176	dungeon.are	standing	71	0	-	get	all	You get a tattered dungeon map.	-	-
+1798554203	cmd	Astarti	32	40177	dungeon.are	standing	71	0	-	east		A shard of drifting rock //   Beyond the edge of the floor there is nothing at all, not even darkness. // The air tastes of metal and of nothing, both at once.	-	+
+1798554204	cmd	Astarti	32	40177	dungeon.are	standing	61	0	-	east		Alas, you cannot go that way.	-	-
+1798554205	cmd	Astarti	32	40177	dungeon.are	standing	61	0	-	backstab	foe	Your backstab misses a tortured soul.	-	-
+1798554210	cmd	Astarti	32	40177	dungeon.are	fighting	58	0	fight	trip		You trip a tortured soul and a tortured soul goes down! // Your trip scratches a tortured soul.	-	-
