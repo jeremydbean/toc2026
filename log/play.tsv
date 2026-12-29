@@ -57196,3 +57196,26 @@
 1798578132	cmd	Astarti	53	40115	dungeon.are	fighting	67	0	fight	trip		You trip Lichenmaw Eater of the Fallen and Lichenmaw Eater of the Fallen goes down! // Your trip scratches Lichenmaw Eater of the Fallen.	-	-
 1798578138	cmd	Astarti	53	40115	dungeon.are	fighting	67	0	fight	dirt		He's already been blinded.	-	-
 1798578141	cmd	Astarti	53	40115	dungeon.are	fighting	66	0	fight	trip		You trip Lichenmaw Eater of the Fallen and Lichenmaw Eater of the Fallen goes down! // Your trip scratches Lichenmaw Eater of the Fallen.	-	-
+1798578147	cmd	Astarti	53	40115	dungeon.are	fighting	66	0	fight	trip		You trip Lichenmaw Eater of the Fallen and Lichenmaw Eater of the Fallen goes down! // Your trip scratches Lichenmaw Eater of the Fallen.	-	-
+1798578153	cmd	Astarti	53	40115	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses Lichenmaw Eater of the Fallen.	-	-
+1798578159	cmd	Astarti	53	40115	dungeon.are	fighting	56	0	fight	trip		You trip Lichenmaw Eater of the Fallen and Lichenmaw Eater of the Fallen goes down! // Your trip scratches Lichenmaw Eater of the Fallen.	-	-
+1798578165	cmd	Astarti	53	40115	dungeon.are	fighting	53	0	fight	trip		Your trip misses Lichenmaw Eater of the Fallen.	-	-
+1798578168	cmd	Astarti	53	40115	dungeon.are	fighting	53	0	fight	dirt		Lichenmaw Eater of the Fallen is blinded by the dirt in its eyes! // Your kicked dirt scratches Lichenmaw Eater of the Fallen.	-	-
+1798578174	cmd	Astarti	53	40115	dungeon.are	fighting	53	0	fight	trip		You trip Lichenmaw Eater of the Fallen and Lichenmaw Eater of the Fallen goes down! // Your trip scratches Lichenmaw Eater of the Fallen.	-	-
+1798578180	cmd	Astarti	53	40115	dungeon.are	fighting	48	0	fight	trip		You trip Lichenmaw Eater of the Fallen and Lichenmaw Eater of the Fallen goes down! // Your trip scratches Lichenmaw Eater of the Fallen.	-	-
+1798578184	got	Astarti	53	40115	dungeon.are	39829	Ravenwall, a shield	armor	53	57325224	autoloot	corpse of Lichenmaw Eater of the Fallen
+1798578184	got	Astarti	53	40115	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Lichenmaw Eater of the Fallen
+1798578184	coin	Astarti	53	40115	dungeon.are	+2	loot	autoloot	corpse of Lichenmaw Eater of the Fallen	1819776820
+1798578184	coin	Astarti	53	40115	dungeon.are	+106	loot	(violence)	corpse of Lichenmaw Eater of the Fallen	1819776926
+1798578186	cmd	Astarti	53	40115	dungeon.are	standing	43	0	-	dirt		But you aren't in combat!	-	-
+1798578186	cmd	Astarti	53	40115	dungeon.are	standing	43	0	-	dungeon		The Mycelial Deep, floor 4 of 4 at level 53 (19/20 cleared), 192 min left. // Floor 4 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This run: +0.5 levels (cap 0), 9327	-	+
+1798578186	item	Astarti	53	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=65 cond=100 inside=0	dungeon
+1798578186	item	Astarti	53	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=61 cond=100 inside=0	dungeon
+1798578186	item	Astarti	53	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=32 cond=100 inside=0	dungeon
+1798578186	item	Astarti	53	40115	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798578186	item	Astarti	53	40115	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=31 cond=100 inside=0	dungeon
+1798578186	cmd	Astarti	53	39800	dungeon.are	standing	43	12	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798578186	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'ravenwall shield'	A) Ravenwall, a shield -- Rare, item level 53 (+1 hidden) // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798578188	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'vambraces sage'	A) vambraces of the Sage -- Magic, item level 53 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798578189	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'breastplate fox'	A) a breastplate of the Fox -- Magic, item level 53 // B) Ashhide of Breas -- Epic, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798578191	cmd	Astarti	53	39800	dungeon.are	standing	43	0	-	compare	'plain coif'	A) a Plain coif -- Common, item level 53 // B) a Grim hood of Branani -- Magic, item level 53 (worn) //                        A            B	-	+
