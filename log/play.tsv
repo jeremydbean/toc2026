@@ -47517,3 +47517,22 @@
 1798551276	cmd	Astarti	25	40191	dungeon.are	standing	80	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ An insubstantial ghost! // Your backstab ^^^ DESTROYS ^^^ An insubstantial ghost! // Your backstab *** DEVASTATES *** An insubstantial ghost!	-	-
 1798551277	coin	Astarti	25	40191	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	1187010022
 1798551277	coin	Astarti	25	40191	dungeon.are	+46	loot	(violence)	corpse of An insubstantial ghost	1187010068
+1798551281	cmd	Astarti	25	40191	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798551282	cmd	Astarti	25	40191	dungeon.are	standing	81	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 25 (1/19 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1245 experience, 75 quest points.	-	+
+1798551282	cmd	Astarti	25	40192	dungeon.are	standing	81	0	-	south		A Healing Room //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.  This is a healing	-	+
+1798551282	cmd	Astarti	25	40192	dungeon.are	standing	81	0	-	fill	skin spring	Your container is full.	-	-
+1798551283	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798551286	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	compare	'champions greaves'	A) Champion's greaves -- Magic, item level 25 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798551288	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798551288	item	Astarti	25	39800	dungeon.are	39825	Champion's greaves	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798551288	coin	Astarti	25	39800	dungeon.are	+510400	other	salvage	-	1187520468
+1798551288	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	salvage	magic all	Mirabel breaks Champion's greaves down at her bench. // 1 piece: 51g 4s.	-	-
+1798551289	cmd	Astarti	25	39800	dungeon.are	standing	81	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798551289	area	Astarti	25	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	76	walkto
+1798551295	coin	Astarti	25	4208	dresden_xmas.are	-750000	spent	heal	-	1186770468
+1798551295	cmd	Astarti	25	4208	dresden_xmas.are	standing	81	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798551299	cmd	Astarti	25	4207	dresden_xmas.are	standing	81	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798551301	cmd	Astarti	25	4202	dresden_xmas.are	standing	81	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798551302	cmd	Astarti	25	4201	dresden_xmas.are	standing	81	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798551303	cmd	Astarti	25	2427	dresden_xmas.are	standing	81	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798551305	cmd	Astarti	25	2404	dresden_xmas.are	standing	81	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
