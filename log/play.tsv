@@ -32696,3 +32696,30 @@
 1798518496	cmd	Astarti	40	40044	dungeon.are	standing	69	0	-	north		A coral-crusted gallery //   Small things dart away through the water at your feet.  A broken statue // lies on its side, half sunk in silt.	-	+
 1798518497	cmd	Astarti	40	40045	dungeon.are	standing	59	0	-	west		A temple hall knee-deep in water //   The floor is slick with green slime.  A tide line runs along the wall // well above your head.	-	+
 1798518499	cmd	Astarti	40	40045	dungeon.are	standing	59	0	-	kill	foe	A giant eel dodges your attack. // Your slash ^^^ DESTROYS ^^^ a giant eel! // Your slash *** DEVASTATES *** a giant eel!	-	+
+1798518502	cmd	Astarti	40	40045	dungeon.are	fighting	59	0	fight	dirt		A giant eel is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant eel.	-	-
+1798518505	coin	Astarti	40	40045	dungeon.are	+1	loot	autoloot	corpse of a giant eel	86771508
+1798518505	coin	Astarti	40	40045	dungeon.are	+76	loot	(violence)	corpse of a giant eel	86771584
+1798518507	cmd	Astarti	40	40045	dungeon.are	standing	59	0	-	kick		You aren't fighting anyone.	-	-
+1798518508	cmd	Astarti	40	40045	dungeon.are	standing	59	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 40 (12/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2938 experience, 142 quest points.	-	+
+1798518508	cmd	Astarti	40	40046	dungeon.are	standing	59	0	-	north		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
+1798518508	cmd	Astarti	40	40047	dungeon.are	standing	59	0	-	north		A collapsed sea cave //   The water here is very still and very black.  Small things dart away // through the water at your feet.	-	+
+1798518510	cmd	Astarti	40	40047	dungeon.are	standing	59	0	-	kill	foe	Your slash MUTILATES a lacedon! // A lacedon dodges your attack. // A lacedon parries your attack.	-	+
+1798518512	cmd	Astarti	40	40047	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a lacedon.	-	-
+1798518515	cmd	Astarti	40	40047	dungeon.are	fighting	59	0	fight	kick		Your kick grazes a lacedon.	-	-
+1798518517	coin	Astarti	40	40047	dungeon.are	+1	loot	autoloot	corpse of a lacedon	86771585
+1798518517	coin	Astarti	40	40047	dungeon.are	+78	loot	(violence)	corpse of a lacedon	86771663
+1798518518	cmd	Astarti	40	40047	dungeon.are	standing	59	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 40 (13/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3038 experience, 142 quest points.	-	+
+1798518518	cmd	Astarti	40	40048	dungeon.are	standing	59	0	-	east		A dripping grotto //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Cold water swirls about your knees, smelling of salt and rot.	-	+
+1798518524	refused	Astarti	40	40048	dungeon.are	fighting	45	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798518525	cmd	Astarti	40	40048	dungeon.are	fighting	45	0	fight	kill	foe	You do the best you can!	-	-
+1798518525	cmd	Astarti	40	40048	dungeon.are	fighting	45	0	fight	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798518527	cmd	Astarti	40	40048	dungeon.are	fighting	80	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798518530	cmd	Astarti	40	40048	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798518536	cmd	Astarti	40	40048	dungeon.are	fighting	89	0	fight	kick		Your kick grazes a koalinth.	-	-
+1798518538	coin	Astarti	40	40048	dungeon.are	+1	loot	autoloot	corpse of a koalinth	86771664
+1798518538	coin	Astarti	40	40048	dungeon.are	+76	loot	(violence)	corpse of a koalinth	86771740
+1798518539	cmd	Astarti	40	40048	dungeon.are	standing	89	0	-	kick		You aren't fighting anyone.	-	-
+1798518539	cmd	Astarti	40	40048	dungeon.are	standing	89	0	-	dungeon		The Flooded Deep, floor 2 of 4 at level 40 (14/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 3138 experience, 142 quest points.	-	+
+1798518539	cmd	Astarti	40	40049	dungeon.are	standing	89	0	-	north		A flooded corridor //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.  The water here hides sudden drops	-	+
+1798518541	cmd	Astarti	40	40049	dungeon.are	standing	89	0	-	kill	foe	Your slash decimates a giant eel! // A giant eel parries your attack. // A giant eel dodges your attack.	-	-
+1798518543	cmd	Astarti	40	40049	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a giant eel.	-	-
