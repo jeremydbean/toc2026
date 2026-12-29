@@ -51623,3 +51623,28 @@
 1798561940	cmd	Astarti	41	40223	dungeon.are	standing	42	0	-	north		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  This is a	-	+
 1798561942	cmd	Astarti	41	40223	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1798562042	cmd	Astarti	41	40223	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798562043	cmd	Astarti	41	40227	dungeon.are	standing	100	0	-	south		A guardroom //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798562045	cmd	Astarti	41	40226	dungeon.are	standing	100	0	-	south		A torchlit tunnel //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798562046	cmd	Astarti	41	40230	dungeon.are	standing	100	0	-	south		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798562047	cmd	Astarti	41	40243	dungeon.are	standing	100	0	-	east		A rigged corridor //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798562048	cmd	Astarti	41	40241	dungeon.are	standing	98	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A smugglers' stair going down	-	+
+1798562050	cmd	Astarti	41	40250	dungeon.are	standing	98	1	-	down		Found for you: Champion's boots of the Hawk. // Not an upgrade: -4% damage per round over Grim sabatons of Valhalla. // Found for you: Gravebrow of Mahn-Tor.	-	+
+1798562051	cmd	Astarti	41	40250	dungeon.are	standing	98	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
+1798562052	cmd	Astarti	41	40253	dungeon.are	standing	98	0	-	east		A hall of dice tables //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798562054	cmd	Astarti	41	40253	dungeon.are	standing	98	0	-	backstab	foe	Your backstab misses the Captain.	-	-
+1798562059	cmd	Astarti	41	40253	dungeon.are	fighting	98	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip grazes the Captain.	-	-
+1798562065	cmd	Astarti	41	40253	dungeon.are	fighting	98	0	fight	dirt		Your kicked dirt misses the Captain.	-	-
+1798562071	cmd	Astarti	41	40253	dungeon.are	fighting	98	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798562077	cmd	Astarti	41	40253	dungeon.are	fighting	93	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip grazes the Captain.	-	-
+1798562077	coin	Astarti	41	40253	dungeon.are	+1	loot	autoloot	corpse of the Captain	1238770167
+1798562077	coin	Astarti	41	40253	dungeon.are	+78	loot	(violence)	corpse of the Captain	1238770245
+1798562082	cmd	Astarti	41	40253	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798562083	cmd	Astarti	41	40253	dungeon.are	standing	93	0	-	dirt		But you aren't in combat!	-	-
+1798562083	cmd	Astarti	41	40253	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 4 of 4 at level 41 (1/25 cleared), 179 min left. // Below waits Sly Tobiah King of the Low Road: Vampiric. // This run: +2.4 levels (cap 0), 4755 experience, 305 quest points.	-	+
+1798562083	cmd	Astarti	41	40257	dungeon.are	standing	93	0	-	east		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798562084	cmd	Astarti	41	40257	dungeon.are	standing	93	0	-	kill	foe	The Captain parries your attack. // Your stab *** DEVASTATES *** the Captain! // Your stab MASSACRES the Captain!	-	-
+1798562087	cmd	Astarti	41	40257	dungeon.are	fighting	90	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip grazes the Captain.	-	-
+1798562093	cmd	Astarti	41	40257	dungeon.are	fighting	87	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798562098	skill	Astarti	41	40257	dungeon.are	second attack	81	82	success	(violence)
+1798562099	cmd	Astarti	41	40257	dungeon.are	fighting	87	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches the Captain.	-	-
+1798562104	cmd	Astarti	41	40257	dungeon.are	fighting	87	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
