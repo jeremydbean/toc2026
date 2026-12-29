@@ -55498,3 +55498,13 @@
 1798573237	cmd	Astarti	52	40205	dungeon.are	standing	73	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A ledge above glowing rock	-	+
 1798573238	cmd	Astarti	52	40205	dungeon.are	standing	72	0	-	kill	foe	Your stab scratches the hellhound. // Your stab *** DEVASTATES *** the hellhound! // The hellhound dodges your attack.	-	+
 1798573240	cmd	Astarti	52	40205	dungeon.are	fighting	69	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip grazes the hellhound.	-	-
+1798573246	cmd	Astarti	52	40205	dungeon.are	fighting	66	0	fight	dirt		The hellhound is blinded by the dirt in its eyes! // Your kicked dirt scratches the hellhound.	-	-
+1798573252	cmd	Astarti	52	40205	dungeon.are	fighting	66	0	fight	trip		Your trip misses the hellhound.	-	-
+1798573256	cmd	Astarti	52	40205	dungeon.are	fighting	66	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798573261	coin	Astarti	52	40205	dungeon.are	+1	loot	autoloot	corpse of the hellhound	1328152770
+1798573261	coin	Astarti	52	40205	dungeon.are	+102	loot	(violence)	corpse of the hellhound	1328152872
+1798573261	cmd	Astarti	52	40205	dungeon.are	standing	65	0	-	dirt		But you aren't in combat!	-	-
+1798573262	cmd	Astarti	52	40205	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798573262	cmd	Astarti	52	40205	dungeon.are	standing	65	0	-	dungeon		Slag-Pits of the Wastes, floor 2 of 4 at level 52 (14/20 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 2834 experience, 16 quest points.	-	+
+1798573262	cmd	Astarti	52	40207	dungeon.are	standing	65	0	-	east		A cavern of ash //   A broken anvil lies half sunk in hardened slag.  Red light pulses dimly // through cracks in the rock.	-	+
+1798573264	cmd	Astarti	52	40207	dungeon.are	standing	65	0	-	kill	foe	An Ash Wraith parries your attack. // Your stab MUTILATES An Ash Wraith! // Your stab injures An Ash Wraith.	-	-
