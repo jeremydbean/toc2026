@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798510500
+LogO 1798510516
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 28
 Tru  70
-Plyd 9945
+Plyd 9961
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 13 307 27
-MeleeRatio 978 307
+SkillDamage 13 308 28
+MeleeRatio 970 308
 Scro 22
 Room 39800
 Dungeon 209 1798511614 0 0 459
@@ -40,10 +40,10 @@ DRenown 384 384 0 20816 107 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 15
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
-HMV  376 398 775 802 250 262
+HMV  384 398 779 802 261 262
 NewGold 65
 NewPlat 33
-NewCopp 506
+NewCopp 614
 NewSilv 78
 BankCP 0
 IntTime 1798500574
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 376
+AchKills 378
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -101,7 +101,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798510500
+LastOut  1798510516
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -112,8 +112,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4001
-Exp  63372
+QuestPnts 4096
+Exp  63537
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -162,7 +162,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 389 802 262
-Cond 0 24 24
+Cond 0 23 23
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -197,45 +197,45 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'empower'  19   7  50  16          0          0
-AffD 'empower'  20   7 -100  17          0          0
-AffD 'empower'  19   7  20  19          0          0
-AffD 'empower'  20   7  20  18          0          0
-AffD 'empower'  21   7  15   5          0          0
-AffD 'empower'  17   7  11   2          0          0
-AffD 'empower'  20   7  15   4          0          0
-AffD 'empower'  22   7  15   3          0          0
-AffD 'giant strength'  17   7  15   1          0          0
-AffD 'divine protection'  21   7   0   0          0       4096
-AffD 'fire shield'  16   7   0   0          0          8
-AffD 'protection evil'  19   7   0   0       8192          0
-AffD 'pass door'  17   7   0   0    1048576          0
-AffD 'fly'  21   7   0   0     524288          0
+AffD 'empower'  18   6  50  16          0          0
+AffD 'empower'  20   6 -100  17          0          0
+AffD 'empower'  18   6  20  19          0          0
+AffD 'empower'  19   6  20  18          0          0
+AffD 'empower'  20   6  15   5          0          0
+AffD 'empower'  17   6  11   2          0          0
+AffD 'empower'  19   6  15   4          0          0
+AffD 'empower'  22   6  15   3          0          0
+AffD 'giant strength'  16   6  15   1          0          0
+AffD 'divine protection'  21   6   0   0          0       4096
+AffD 'fire shield'  16   6   0   0          0          8
+AffD 'protection evil'  19   6   0   0       8192          0
+AffD 'pass door'  17   6   0   0    1048576          0
+AffD 'fly'  21   6   0   0     524288          0
 AffD 'haste'  19  59   4   2    2097152          0
-AffD 'sanctuary'  16  59   0   0        128          0
-AffD 'empower'  18   7   0   0          0          0
-AffD 'shroud'  65   7 -35  17          0          0
-AffD 'power gloves'  66   7  42  19          0          0
-AffD 'detect evil'  66   7   0   0          4          0
-AffD 'detect good'  64   7   0   0          0          2
-AffD 'detect magic'  64   7   0   0         16          0
-AffD 'detect hidden'  65   7   0   0         32          0
-AffD 'detect invis'  64   7   0   0          8          0
-AffD 'frenzy'  67   7 110  17          0          0
-AffD 'frenzy'  67   7  11  19          0          0
-AffD 'frenzy'  63   7  11  18          0          0
-AffD 'divine protection'  66   7   0   0          0       4096
-AffD 'fire shield'  67   7   0   0          0          8
-AffD 'protection evil'  65   7   0   0       8192          0
-AffD 'pass door'  61   7   0   0    1048576          0
-AffD 'fly'  65   7   0   0     524288          0
-AffD 'stone skin'  63   7 -40  17          0          0
-AffD 'shield'  63   7 -20  17          0          0
-AffD 'bless'  64   7  -8  24          0          0
-AffD 'bless'  65   7   8  18          0          0
-AffD 'armor'  66   7 -20  17          0          0
-AffD 'giant strength'  11   7   2  19          0          0
-AffD 'giant strength'  15   7   2   1          0          0
+AffD 'sanctuary'  15  59   0   0        128          0
+AffD 'empower'  18   6   0   0          0          0
+AffD 'shroud'  65   6 -35  17          0          0
+AffD 'power gloves'  66   6  42  19          0          0
+AffD 'detect evil'  66   6   0   0          4          0
+AffD 'detect good'  64   6   0   0          0          2
+AffD 'detect magic'  64   6   0   0         16          0
+AffD 'detect hidden'  65   6   0   0         32          0
+AffD 'detect invis'  63   6   0   0          8          0
+AffD 'frenzy'  67   6 110  17          0          0
+AffD 'frenzy'  66   6  11  19          0          0
+AffD 'frenzy'  63   6  11  18          0          0
+AffD 'divine protection'  65   6   0   0          0       4096
+AffD 'fire shield'  66   6   0   0          0          8
+AffD 'protection evil'  65   6   0   0       8192          0
+AffD 'pass door'  61   6   0   0    1048576          0
+AffD 'fly'  65   6   0   0     524288          0
+AffD 'stone skin'  63   6 -40  17          0          0
+AffD 'shield'  63   6 -20  17          0          0
+AffD 'bless'  63   6  -8  24          0          0
+AffD 'bless'  65   6   8  18          0          0
+AffD 'armor'  65   6 -20  17          0          0
+AffD 'giant strength'  11   6   2  19          0          0
+AffD 'giant strength'  15   6   2   1          0          0
 AffD 'haste'   0  59   1   2    2097152          0
 AffD 'sanctuary'   0  59   0   0        128          0
 End
@@ -247,7 +247,7 @@ Wear 0
 Cost 0
 Cond 97
 Repd 2
-Val  0 0 37 0 0
+Val  0 0 36 0 0
 End
 
 #O
@@ -1698,6 +1698,36 @@ Cond 100
 Repd 0
 Val  27 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name keen helm magic~
+ShD  a Keen helm~
+Desc A Keen helm lies here.~
+ExtF 64
+Wear -1
+Lev  28
+Cost 571648
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 28 -1 2 18 0 0
+ExDe keen helm magic provenance~ a Keen helm, item level 28.
+Quality: magic; made for a warrior.
+Found by Astarti on floor 1 of The Grey Warrens (run 209), 2026-12-29; serial 1798510500000.
+~
+End
+
+#O
+Vnum 29901
+Nest 0
+Wear -1
+Cost 10000
+Cond 75
+Repd 0
 End
 
 #END
