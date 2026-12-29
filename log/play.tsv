@@ -52448,3 +52448,21 @@
 1798564583	cmd	Astarti	44	40071	dungeon.are	fighting	58	0	fight	dirt		Your kicked dirt misses the guardian demon.	-	-
 1798564589	cmd	Astarti	44	40071	dungeon.are	fighting	58	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
 1798564595	cmd	Astarti	44	40071	dungeon.are	fighting	55	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798564600	cmd	Astarti	44	40071	dungeon.are	fighting	55	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798564602	got	Astarti	44	40071	dungeon.are	39837	a strong mana draught	potion	44	336732	autoloot	corpse of the guardian demon
+1798564602	coin	Astarti	44	40071	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	1246108556
+1798564602	coin	Astarti	44	40071	dungeon.are	+84	loot	(violence)	corpse of the guardian demon	1246108640
+1798564606	cmd	Astarti	44	40071	dungeon.are	standing	53	0	-	dirt		But you aren't in combat!	-	-
+1798564606	cmd	Astarti	44	40071	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
+1798564607	cmd	Astarti	44	40071	dungeon.are	standing	53	0	-	dungeon		Vault of the Jade Serpent, floor 3 of 4 at level 44 (5/18 cleared), 219 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 4172 experience, 219 quest points.	-	+
+1798564607	cmd	Astarti	44	40071	dungeon.are	standing	53	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798564607	cmd	Astarti	44	40071	dungeon.are	standing	87	0	-	quaff	healing	You quaff a strong healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798564607	cmd	Astarti	44	40079	dungeon.are	standing	100	0	-	east		A hall of painted pillars //   Light falls in green shafts through holes in the broken roof.  Water // drips everywhere and runs down the steps in little green streams.	-	+
+1798564608	cmd	Astarti	44	40079	dungeon.are	standing	100	0	-	east		Alas, you cannot go that way.	-	-
+1798564609	cmd	Astarti	44	40071	dungeon.are	standing	100	0	-	west		A hall of painted pillars //   Carved serpents coil along the walls, their eyes set with dull green // stone.  The stones here are carved with a calendar that ends in a picture	-	+
+1798564610	cmd	Astarti	44	40072	dungeon.are	standing	100	0	-	south		A vine-choked corridor //   A snake's shed skin, longer than a rope, lies coiled in the corner.  Light // falls in green shafts through holes in the broken roof.	-	+
+1798564611	cmd	Astarti	44	40072	dungeon.are	standing	90	0	-	shove	foe north	An ominous mummy resists your efforts to move it.	-	-
+1798564614	skill	Astarti	44	40072	dungeon.are	aggrostab	75	76	success	(aggr)
+1798564620	refused	Astarti	44	40072	dungeon.are	fighting	88	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798564621	refused	Astarti	44	40072	dungeon.are	fighting	88	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798564621	cmd	Astarti	44	40072	dungeon.are	fighting	88	0	fight	trip		You trip An ominous mummy and An ominous mummy goes down! // Your trip grazes An ominous mummy.	-	-
