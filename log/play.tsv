@@ -56756,3 +56756,35 @@
 1798577152	cmd	Astarti	53	40074	dungeon.are	standing	65	0	-	south		A sunken mushroom grove //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Puffballs the size of barrels lean against each other, ready to burst.	-	+
 1798577152	cmd	Astarti	53	40074	dungeon.are	standing	65	0	-	south		A giant spider lunges into your path before you can get away! // A giant spider's slash decimates you!	-	-
 1798577154	cmd	Astarti	53	40074	dungeon.are	fighting	63	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798577159	cmd	Astarti	53	40074	dungeon.are	fighting	63	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798577165	cmd	Astarti	53	40074	dungeon.are	fighting	63	0	fight	trip		You trip a giant spider and a giant spider goes down! // Your trip scratches a giant spider.	-	-
+1798577165	coin	Astarti	53	40074	dungeon.are	+1	loot	autoloot	corpse of a giant spider	1769024961
+1798577165	coin	Astarti	53	40074	dungeon.are	+96	loot	(violence)	corpse of a giant spider	1769025057
+1798577171	cmd	Astarti	53	40074	dungeon.are	standing	63	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (11/21 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5243 experience, 38 quest points.	-	+
+1798577171	cmd	Astarti	53	40075	dungeon.are	standing	63	0	-	south		A grotto of giant toadstools //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1798577172	cmd	Astarti	53	40075	dungeon.are	standing	63	0	-	kill	foe	Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab *** DEVASTATES *** A Dwarven Miner! // Your stab === OBLITERATES === A Dwarven Miner!	-	+
+1798577174	cmd	Astarti	53	40075	dungeon.are	fighting	63	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798577180	cmd	Astarti	53	40075	dungeon.are	fighting	63	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
+1798577180	coin	Astarti	53	40075	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	1769025058
+1798577180	coin	Astarti	53	40075	dungeon.are	+100	loot	(violence)	corpse of A Dwarven Miner	1769025158
+1798577186	cmd	Astarti	53	40075	dungeon.are	standing	63	0	-	trip		But you aren't fighting anyone!	-	-
+1798577186	cmd	Astarti	53	40075	dungeon.are	standing	63	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (12/21 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5343 experience, 38 quest points.	-	+
+1798577186	cmd	Astarti	53	40076	dungeon.are	standing	63	0	-	south		A forest of pale stalks //   Something has been dragged through here, leaving a trail of crushed caps. // The floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1798577187	cmd	Astarti	53	40077	dungeon.are	standing	63	0	-	south		A cavern of ripe puffballs //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The floor is soft and gives underfoot, like walking on a wet	-	+
+1798577188	cmd	Astarti	53	40077	dungeon.are	standing	63	0	-	kill	foe	The nasty, old troll parries your attack. // The nasty, old troll dodges your attack. // The nasty, old troll parries your attack.	-	-
+1798577189	skill	Astarti	53	40077	dungeon.are	second attack	90	91	success	(violence)
+1798577191	cmd	Astarti	53	40077	dungeon.are	fighting	63	0	fight	trip		You trip The nasty, old troll and The nasty, old troll goes down! // Your trip scratches The nasty, old troll.	-	-
+1798577192	skill	Astarti	53	40077	dungeon.are	second attack	91	92	success	(violence)
+1798577196	cmd	Astarti	53	40077	dungeon.are	fighting	63	0	fight	dirt		The nasty, old troll is blinded by the dirt in its eyes! // Your kicked dirt scratches The nasty, old troll.	-	-
+1798577198	coin	Astarti	53	40077	dungeon.are	+1	loot	autoloot	corpse of The nasty, old troll	1769025159
+1798577198	coin	Astarti	53	40077	dungeon.are	+98	loot	(violence)	corpse of The nasty, old troll	1769025257
+1798577202	cmd	Astarti	53	40077	dungeon.are	standing	63	0	-	trip		But you aren't fighting anyone!	-	-
+1798577202	cmd	Astarti	53	40077	dungeon.are	standing	63	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 52 (13/21 cleared), 209 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 5443 experience, 38 quest points.	-	+
+1798577203	cmd	Astarti	53	40078	dungeon.are	standing	63	0	-	south		Poison gas! <cough> <cough> <choke> // Your poison injures you. // A sunken mushroom grove	-	+
+1798577203	cmd	Astarti	53	39800	dungeon.are	standing	61	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
+1798577206	cmd	Astarti	53	39800	dungeon.are	standing	61	0	-	compare	'frayed legguards'	A) Frayed legguards -- Junk, item level 53 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798577207	cmd	Astarti	53	39800	dungeon.are	standing	61	0	-	compare	'circlet oak'	A) a circlet of the Oak -- Magic, item level 52 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
+1798577209	cmd	Astarti	53	39800	dungeon.are	standing	61	0	-	compare	'ashhide breas'	A) Ashhide of Breas -- Epic, item level 52 (+1 hidden) // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798577211	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'sturdy coif'	A) a Sturdy coif -- Common, item level 52 // B) a Warding coif of Valhalla -- Magic, item level 50 (worn) //                        A            B	-	+
+1798577213	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'sturdy sleeves'	A) Sturdy sleeves -- Common, item level 52 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798577214	cmd	Astarti	53	39800	dungeon.are	standing	62	0	-	compare	'frayed armband'	A) a Frayed armband -- Junk, item level 52 // B) Wrathcuff, an armband -- Rare, item level 25 (worn) (+1 hidden) //                        A            B	-	+
