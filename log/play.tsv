@@ -38531,3 +38531,13 @@
 1798531081	cmd	Astarti	52	40221	dungeon.are	standing	65	0	-	south		A Healing Room //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.  This is a healing	-	+
 1798531083	cmd	Astarti	52	40221	dungeon.are	standing	65	0	-	fill	skin spring	Your container is full.	-	-
 1798531084	cmd	Astarti	52	40222	dungeon.are	standing	65	0	-	south		A hall of stone coffins //   Faded paintings of mourners walk in procession along the plaster.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798531085	cmd	Astarti	52	40222	dungeon.are	standing	65	0	-	kill	foe	An Ash Wraith parries your attack. // An Ash Wraith parries your attack. // Your slash === OBLITERATES === An Ash Wraith!	-	-
+1798531088	cmd	Astarti	52	40222	dungeon.are	fighting	65	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798531094	cmd	Astarti	52	40222	dungeon.are	fighting	65	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
+1798531097	cmd	Astarti	52	40222	dungeon.are	fighting	65	0	fight	kick		Your kick decimates An Ash Wraith!	-	-
+1798531099	cmd	Astarti	52	40222	dungeon.are	fighting	65	0	fight	kick		Your kick scratches An Ash Wraith.	-	-
+1798531102	cmd	Astarti	52	40222	dungeon.are	fighting	65	0	fight	kick		Your kick grazes An Ash Wraith.	-	-
+1798531105	cmd	Astarti	52	40222	dungeon.are	fighting	66	0	fight	dirt		Your kicked dirt misses An Ash Wraith.	-	-
+1798531106	got	Astarti	52	40222	dungeon.are	39830	Bloodmantle, a mantle	armor	52	56243616	autoloot	corpse of An Ash Wraith
+1798531106	coin	Astarti	52	40222	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	499125755
+1798531106	coin	Astarti	52	40222	dungeon.are	+100	loot	(violence)	corpse of An Ash Wraith	499125855
