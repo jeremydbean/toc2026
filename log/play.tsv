@@ -43793,3 +43793,22 @@
 1798542558	cmd	Astarti	8	40200	dungeon.are	standing	82	0	-	south		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1798542559	cmd	Astarti	8	40200	dungeon.are	standing	82	0	-	backstab	foe	Your backstab grazes the warrior. // Your backstab hits the warrior. // Your backstab misses the warrior.	-	-
 1798542565	cmd	Astarti	8	40200	dungeon.are	fighting	82	0	fight	trip		You trip the warrior and the warrior goes down! // Your trip scratches the warrior.	-	-
+1798542570	cmd	Astarti	8	40200	dungeon.are	fighting	82	0	fight	dirt		The warrior is blinded by the dirt in its eyes! // Your kicked dirt scratches the warrior.	-	-
+1798542576	cmd	Astarti	8	40200	dungeon.are	fighting	81	0	fight	trip		You trip the warrior and the warrior goes down! // Your trip grazes the warrior.	-	-
+1798542577	got	Astarti	8	40200	dungeon.are	39837	a pale mana draught	potion	8	408	autoloot	corpse of the warrior
+1798542577	coin	Astarti	8	40200	dungeon.are	+1	loot	autoloot	corpse of the warrior	1173998242
+1798542577	coin	Astarti	8	40200	dungeon.are	+16	loot	(violence)	corpse of the warrior	1173998258
+1798542582	cmd	Astarti	8	40200	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798542582	cmd	Astarti	8	40200	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (7/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2473 experience, 115 quest points.	-	+
+1798542582	cmd	Astarti	8	40201	dungeon.are	standing	81	0	-	south		A barracks of filthy cots //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798542583	cmd	Astarti	8	40201	dungeon.are	standing	81	0	-	south		Alas, you cannot go that way.	-	-
+1798542584	cmd	Astarti	8	40201	dungeon.are	standing	81	0	-	backstab	foe	Your backstab grazes a sailor. // Your backstab scratches a sailor. // Your backstab hits a sailor.	-	-
+1798542590	cmd	Astarti	8	40201	dungeon.are	fighting	81	0	fight	trip		You trip a sailor and a sailor goes down! // Your trip grazes a sailor.	-	-
+1798542595	got	Astarti	8	40201	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of a sailor
+1798542595	coin	Astarti	8	40201	dungeon.are	+1	loot	autoloot	corpse of a sailor	1173998259
+1798542595	coin	Astarti	8	40201	dungeon.are	+14	loot	dirt	corpse of a sailor	1173998273
+1798542595	cmd	Astarti	8	40201	dungeon.are	fighting	81	1	fight	dirt		A sailor is blinded by the dirt in its eyes! // Your kicked dirt scratches a sailor. // A sailor is DEAD!!	-	+
+1798542601	cmd	Astarti	8	40201	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798542602	cmd	Astarti	8	40201	dungeon.are	standing	81	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 8 (8/20 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2573 experience, 115 quest points.	-	+
+1798542602	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	east		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1798542602	cmd	Astarti	8	40202	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses the thief.	-	-
