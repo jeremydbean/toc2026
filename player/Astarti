@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798532413
+LogO 1798532475
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,17 +26,17 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 31858
+Plyd 31920
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 70 838 52
-MeleeRatio 1633 838
+SkillDamage 75 839 52
+MeleeRatio 1615 839
 Scro 22
 Room 39800
-Dungeon 218 1798531130 20816 162 459
-DRenown 558 558 0 20816 281 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
+Dungeon 218 1798531130 20816 194 459
+DRenown 568 568 0 20816 291 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 2
@@ -46,7 +46,8 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  693 837 1384 1429 224 406
+DMastery crypt 1
+HMV  535 837 1387 1429 242 406
 NewGold 4230
 NewPlat 499
 NewCopp 3511
@@ -94,6 +95,7 @@ Achv dungeon-first 1798501566
 Achv dungeon-10 1798515946
 Achv floors-25 1798525412
 Achv boss-first 1798501566
+Achv theme-crypt 1798532475
 Achv deathless 1798501566
 Achv solo 1798501566
 Achv no-shrine 1798513934
@@ -109,6 +111,7 @@ Achv theme-cave 1798511399
 Achv theme-frost 1798517874
 Achv theme-ember 1798501566
 Achv theme-drowned 1798520096
+Achv theme-all 1798532475
 Achv theme-fungal 1798504683
 Achv theme-forge 1798524631
 Achv theme-jungle 1798513934
@@ -119,9 +122,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 20
-AchCount dungeon-runs 16
+AchCount dungeon-runs 17
 AchCount dungeon-floors 32
-AchCount dungeon-bosses 16
+AchCount dungeon-bosses 17
 AchCount dungeon-epics 4
 AchCount dungeon-legendaries 1
 AchCount gems-combined 11
@@ -130,7 +133,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798532413
+LastOut  1798532475
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -141,8 +144,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 991
-Exp  133022
+QuestPnts 1023
+Exp  133866
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,12 +231,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   4 100  17         64          0
-AffD 'berserk'  52   4  10  19         64          0
-AffD 'berserk'  52   4  10  18         64          0
-AffD 'haste'  44  44   3   2    2097152          0
-AffD 'sanctuary'   0  44   0   0        128          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'berserk'  52   3 100  17         64          0
+AffD 'berserk'  52   3  10  19         64          0
+AffD 'berserk'  52   3  10  18         64          0
+AffD 'haste'  44  43   3   2    2097152          0
+AffD 'sanctuary'   0  43   0   0        128          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
