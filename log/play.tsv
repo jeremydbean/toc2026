@@ -46994,3 +46994,17 @@
 1798549943	coin	Astarti	23	40083	dungeon.are	+42	loot	backstab	corpse of the rock wolf	1181673423
 1798549943	cmd	Astarti	23	40083	dungeon.are	standing	100	1	-	backstab	foe	Your backstab *** DEVASTATES *** the rock wolf! // Your backstab ^^^ DESTROYS ^^^ the rock wolf! // Your backstab ^^^ DESTROYS ^^^ the rock wolf!	-	+
 1798549945	cmd	Astarti	23	40084	dungeon.are	standing	100	0	-	south		A cave of dripping stone //   Loose stones shift underfoot, and the sound echoes away.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1798549947	cmd	Astarti	23	40084	dungeon.are	standing	100	0	-	kill	foe	Your stab decimates the giant troll! // Your stab wounds the giant troll. // Your stab grazes the giant troll.	-	+
+1798549949	cmd	Astarti	23	40084	dungeon.are	fighting	98	0	fight	trip		Your trip misses the giant troll.	-	-
+1798549953	cmd	Astarti	23	40084	dungeon.are	fighting	97	0	fight	dirt		The giant troll is blinded by the dirt in its eyes! // Your kicked dirt scratches the giant troll.	-	-
+1798549959	cmd	Astarti	23	40084	dungeon.are	fighting	97	0	fight	trip		Your trip misses the giant troll.	-	-
+1798549960	coin	Astarti	23	40084	dungeon.are	+1	loot	autoloot	corpse of the giant troll	1181673424
+1798549960	coin	Astarti	23	40084	dungeon.are	+40	loot	(violence)	corpse of the giant troll	1181673464
+1798549963	cmd	Astarti	23	40084	dungeon.are	standing	96	0	-	dungeon		Rootdeep Caverns, floor 3 of 4 at level 23 (16/23 cleared), 230 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798549963	cmd	Astarti	23	40085	dungeon.are	standing	96	0	-	west		A shaft going down //   The floor is slick with mud and the droppings of bats.  A crude fire pit // holds ashes that are not quite cold.  A black shaft drops away into	-	+
+1798549963	cmd	Astarti	23	40085	dungeon.are	standing	96	0	-	backstab	foe	Your backstab devastates Tybalt the Gaunt! // Your backstab decimates Tybalt the Gaunt! // Your backstab scratches Tybalt the Gaunt.	-	-
+1798549969	cmd	Astarti	23	40085	dungeon.are	fighting	93	0	fight	trip		Your trip misses Tybalt the Gaunt.	-	-
+1798549973	skill	Astarti	23	40085	dungeon.are	dirt kicking	79	81	mistake	dirt
+1798549973	cmd	Astarti	23	40085	dungeon.are	fighting	92	0	fight	dirt		Your kicked dirt misses Tybalt the Gaunt. // You learn from your mistakes, and your dirt kicking skill improves.	-	-
+1798549979	cmd	Astarti	23	40085	dungeon.are	fighting	88	0	fight	trip		Your trip misses Tybalt the Gaunt.	-	-
+1798549982	cmd	Astarti	23	40085	dungeon.are	fighting	83	0	fight	trip		You trip Tybalt the Gaunt and Tybalt the Gaunt goes down! // Your trip scratches Tybalt the Gaunt.	-	-
