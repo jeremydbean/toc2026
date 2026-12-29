@@ -54664,3 +54664,46 @@
 1798505934	laid	-	0	0	-	1022	herb	42	a marjoram plant	6124	haon.are	scatter
 1798505934	laid	-	0	0	-	1023	herb	45	a sarsaparilla vine	6106	haon.are	scatter
 1798505938	cmd	Astarti	16	40066	dungeon.are	fighting	90	0	fight	dirt		A fire newt worker is blinded by the dirt in its eyes! // Your kicked dirt scratches a fire newt worker.	-	-
+1798505943	got	Astarti	16	40066	dungeon.are	39900	a chipped ruby	treasure	1	1	autoloot	corpse of a fire newt worker
+1798505943	coin	Astarti	16	40066	dungeon.are	+81600	loot	autoloot	corpse of a fire newt worker	5982071
+1798505943	coin	Astarti	16	40066	dungeon.are	+1	loot	autoloot	corpse of a fire newt worker	5982072
+1798505943	coin	Astarti	16	40066	dungeon.are	+24	loot	(violence)	corpse of a fire newt worker	5982096
+1798505943	cmd	Astarti	16	40066	dungeon.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798505944	cmd	Astarti	16	40066	dungeon.are	standing	90	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (4/16 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4286 experience, 291 quest points.	-	+
+1798505944	cmd	Astarti	16	40067	dungeon.are	standing	90	0	-	north		A ruined forge //   The stink of sulphur hangs heavy here.  Ash drifts down from cracks in // the ceiling like grey snow.	-	+
+1798505946	cmd	Astarti	16	40067	dungeon.are	standing	90	0	-	kill	foe	Your slash scratches the fire bat. // The fire bat dodges your attack. // Your slash hits the fire bat.	-	-
+1798505948	cmd	Astarti	16	40067	dungeon.are	fighting	90	0	fight	bash		You SLAM into the fire bat, and send it flying! // Your bash scratches the fire bat.	-	-
+1798505954	cmd	Astarti	16	40067	dungeon.are	fighting	90	0	fight	dirt		The fire bat is blinded by the dirt in its eyes! // Your kicked dirt scratches the fire bat.	-	-
+1798505958	coin	Astarti	16	40067	dungeon.are	+81600	loot	autoloot	corpse of the fire bat	6063696
+1798505958	coin	Astarti	16	40067	dungeon.are	+1	loot	autoloot	corpse of the fire bat	6063697
+1798505958	coin	Astarti	16	40067	dungeon.are	+26	loot	(violence)	corpse of the fire bat	6063723
+1798505960	cmd	Astarti	16	40067	dungeon.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798505960	cmd	Astarti	16	40067	dungeon.are	standing	90	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (5/16 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 4386 experience, 291 quest points.	-	+
+1798505960	cmd	Astarti	16	40068	dungeon.are	standing	90	0	-	west		A cinder-strewn gallery //   The stone underfoot is warm, and in places hot to the touch.  Black glass // crunches underfoot where the rock once ran like water.	-	+
+1798505961	cmd	Astarti	16	40069	dungeon.are	standing	90	0	-	west		A hall of black glass //   Red light pulses dimly through cracks in the rock.  The stink of sulphur // hangs heavy here.	-	+
+1798505962	cmd	Astarti	16	40069	dungeon.are	standing	90	0	-	kill	foe	Your slash hits a fire newt general. // Your slash grazes a fire newt general. // Your slash injures a fire newt general.	-	-
+1798505964	cmd	Astarti	16	40069	dungeon.are	fighting	90	0	fight	bash		You SLAM into a fire newt general, and send it flying! // Your bash hits a fire newt general.	-	-
+1798505970	cmd	Astarti	16	40069	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses a fire newt general.	-	-
+1798505973	got	Astarti	16	40069	dungeon.are	39837	a draught of second wind	potion	16	40832	autoloot	corpse of a fire newt general
+1798505973	coin	Astarti	16	40069	dungeon.are	+81600	loot	autoloot	corpse of a fire newt general	6145323
+1798505973	coin	Astarti	16	40069	dungeon.are	+1	loot	autoloot	corpse of a fire newt general	6145324
+1798505973	coin	Astarti	16	40069	dungeon.are	+26	loot	(violence)	corpse of a fire newt general	6145350
+1798505976	cmd	Astarti	16	40069	dungeon.are	standing	90	0	-	bash		But you aren't fighting anyone!	-	-
+1798505976	cmd	Astarti	16	40069	dungeon.are	standing	90	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (6/16 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4486 experience, 291 quest points.	-	+
+1798505976	cmd	Astarti	16	40070	dungeon.are	standing	90	0	-	south		A hall of fused stone pillars //   Every so often the floor trembles, and dust sifts down.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798505982	refused	Astarti	16	40070	dungeon.are	fighting	80	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798505983	cmd	Astarti	16	40070	dungeon.are	fighting	80	0	fight	kill	foe	You do the best you can!	-	-
+1798505983	cmd	Astarti	16	40070	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses the pyrohydra.	-	-
+1798505989	cmd	Astarti	16	40070	dungeon.are	fighting	80	0	fight	bash		You SLAM into the pyrohydra, and send it flying! // Your bash grazes the pyrohydra.	-	-
+1798505994	got	Astarti	16	40070	dungeon.are	39834	a Battleworn pendant	armor	16	81664	autoloot	corpse of the pyrohydra
+1798505994	got	Astarti	16	40070	dungeon.are	39837	a mana draught	potion	16	40832	autoloot	corpse of the pyrohydra
+1798505994	coin	Astarti	16	40070	dungeon.are	+81600	loot	autoloot	corpse of the pyrohydra	6226950
+1798505994	coin	Astarti	16	40070	dungeon.are	+1	loot	autoloot	corpse of the pyrohydra	6226951
+1798505994	coin	Astarti	16	40070	dungeon.are	+26	loot	(violence)	corpse of the pyrohydra	6226977
+1798505994	cmd	Astarti	16	40070	dungeon.are	standing	77	0	-	bash		But you aren't fighting anyone!	-	-
+1798505995	cmd	Astarti	16	40070	dungeon.are	standing	77	0	-	dungeon		Forge of the Ashen King, floor 3 of 4 at level 16 (7/16 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4586 experience, 291 quest points.	-	+
+1798505995	cmd	Astarti	16	40071	dungeon.are	standing	77	0	-	south		A smoking corridor //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.  Vents in the floor	-	+
+1798505995	laid	-	0	0	-	1033	herb	50	a head of cabbage	24209	crypt.are	scatter
+1798505995	laid	-	0	0	-	1034	herb	48	an alfalfa sprout	24230	crypt.are	scatter
+1798505996	cmd	Astarti	16	40071	dungeon.are	standing	79	0	-	kill	foe	Your slash injures the pyrohydra. // Your slash scratches the pyrohydra. // Your slash grazes the pyrohydra.	-	-
+1798505999	cmd	Astarti	16	40071	dungeon.are	fighting	78	0	fight	dirt		The pyrohydra is blinded by the dirt in its eyes! // Your kicked dirt scratches the pyrohydra.	-	-

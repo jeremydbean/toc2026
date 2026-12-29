@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798505934
+LogO 1798505995
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 5379
+Plyd 5440
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 14 180 16
-MeleeRatio 1278 180
+SkillDamage 15 184 16
+MeleeRatio 1173 184
 Scro 22
 Room 39800
 Dungeon 205 1798506336 0 0 814
@@ -40,11 +40,11 @@ DRenown 332 332 0 20816 55 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150
 DMastery ember 1
 DMastery void 1
 DMastery fungal 1
-HMV  228 253 395 488 190 190
+HMV  201 253 398 488 190 190
 NewGold 3
 NewPlat 5
-NewCopp 971
-NewSilv 8695
+NewCopp 1077
+NewSilv 11959
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -52,7 +52,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 207
+AchKills 211
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -96,7 +96,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798505934
+LastOut  1798505995
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -108,7 +108,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2161
-Exp  36907
+Exp  37307
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -156,7 +156,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 227 488 190
-Cond 0 7 7
+Cond 0 6 6
 Alias / who~
 Alias ] recall~
 Sk 71 'axe'
@@ -187,8 +187,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  12  58   1   2    2097152          0
-AffD 'sanctuary'   9  58   0   0        128          0
+AffD 'haste'  12  57   1   2    2097152          0
+AffD 'sanctuary'   9  57   0   0        128          0
 End
 
 #O
@@ -198,7 +198,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 1
-Val  0 0 111 0 0
+Val  0 0 110 0 0
 End
 
 #O
@@ -1332,6 +1332,64 @@ ExDe battleworn signet junk provenance~ a Battleworn signet, item level 16.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 3 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505931000.
 ~
+End
+
+#O
+Vnum 39900
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn pendant junk~
+ShD  a Battleworn pendant~
+Desc A Battleworn pendant lies here.~
+Wear -1
+Lev  16
+Cost 81664
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 16.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 3 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505994000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  16
+Cost 40832
+Cond 100
+Repd 0
+Val  16 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #END
