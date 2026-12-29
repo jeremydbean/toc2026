@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798503898
+LogO 1798503961
 Vers 4
 Prom ~
 Race dwarf~
@@ -13,7 +13,7 @@ Psionic  0
 PsiGrant 0
 PsiSpec ~
 PsiKnown ~
-FeatUsed 114
+FeatUsed 370
 FeatHint 808
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 12
 Tru  70
-Plyd 3354
+Plyd 3417
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 14 107 12
-MeleeRatio 1186 107
+SkillDamage 17 110 12
+MeleeRatio 1204 110
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 164 164 0 20816 37 20816 3 0 0 20816 2974 3 3 4 4 4 1 1 9 3 1 2 150 132 -
+DRenown 164 164 0 20816 37 20816 3 0 0 20816 2974 3 3 4 4 4 1 1 9 3 1 2 150 135 -
 DMastery ember 1
 DMastery void 1
-HMV  154 180 314 385 166 166
+HMV  137 180 316 385 166 166
 NewGold 63
 NewPlat 1
-NewCopp 523
-NewSilv 14330
+NewCopp 589
+NewSilv 16166
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 133
+AchKills 136
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -90,7 +90,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798503898
+LastOut  1798503961
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -101,8 +101,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1377
-Exp  27545
+QuestPnts 1441
+Exp  28029
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -139,7 +139,7 @@ TutSchool 1
 HeraldPamphlet 1
 Save  -1
 Alig  0
-Hit   2
+Hit   3
 Dam   4
 ACs 71 71 71 71
 Attr 17 13 12 12 15 9
@@ -150,7 +150,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 170 385 166
-Cond 0 39 39
+Cond 0 38 38
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -163,7 +163,7 @@ Sk 75 'spear'
 Sk 84 'sword'
 Sk 75 'whip'
 Sk 1 'archery'
-Sk 75 'bash'
+Sk 76 'bash'
 Sk 1 'berserk'
 Sk 1 'disarm'
 Sk 1 'heroic grip'
@@ -180,8 +180,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  19  57   3   2    2097152          0
-AffD 'sanctuary'  19  57   0   0        128          0
+AffD 'haste'  19  59   3   2    2097152          0
+AffD 'sanctuary'  18  59   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 143 0 0
+Val  0 0 142 0 0
 End
 
 #O
@@ -711,7 +711,7 @@ Repd 0
 Val  1 1 1 1 0
 AffD 'socket' 11 -1 1 1 0 0
 AffD 'set bonus' 19 -1 0 0 0 0
-AffD 'socket' 318 -1 1 0 0 0
+Affect -1 9 -1 1 18 0 0
 ExDe starless greaves set epic provenance~ the Starless greaves, item level 9.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 2 of The Hollow Between (run 202), 2026-12-29; serial 1798502490000.
@@ -1110,6 +1110,24 @@ Val  2 2 2 2 0
 ExDe cracked cloak junk provenance~ a Cracked cloak, item level 12.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 2 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503793000.
+~
+End
+
+#O
+Vnum 39833
+Nest 0
+Name plain ring common~
+ShD  a Plain ring~
+Desc A Plain ring lies here.~
+Wear -1
+Lev  12
+Cost 61248
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+ExDe plain ring common provenance~ a Plain ring, item level 12.
+Quality: common; made for a warrior.
+Found by Astarti on floor 2 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503914000.
 ~
 End
 

@@ -53609,3 +53609,40 @@
 1798503898	laid	-	0	0	-	1235	herb	39	a chervil leaf	9164	dylan.are	scatter
 1798503898	laid	-	0	0	-	1236	herb	49	a pomegranate	9141	dylan.are	scatter
 1798503900	cmd	Astarti	12	40198	dungeon.are	fighting	83	0	fight	bash		Your bash misses Hadrik the Stair-Bound. // You fall flat on your face!	-	-
+1798503909	cmd	Astarti	12	40198	dungeon.are	fighting	76	0	fight	bash		You SLAM into Hadrik the Stair-Bound, and send it flying! // Your bash scratches Hadrik the Stair-Bound.	-	-
+1798503914	got	Astarti	12	40198	dungeon.are	39833	a Plain ring	armor	12	61248	autoloot	corpse of Hadrik the Stair-Bound
+1798503914	coin	Astarti	12	40198	dungeon.are	+61200	loot	autoloot	corpse of Hadrik the Stair-Bound	3124723
+1798503914	coin	Astarti	12	40198	dungeon.are	+2	loot	autoloot	corpse of Hadrik the Stair-Bound	3124725
+1798503914	coin	Astarti	12	40198	dungeon.are	+24	loot	(violence)	corpse of Hadrik the Stair-Bound	3124749
+1798503915	cmd	Astarti	12	40198	dungeon.are	standing	73	0	-	bash		But you aren't fighting anyone!	-	-
+1798503915	cmd	Astarti	12	40198	dungeon.are	standing	73	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 12 (6/20 cleared), 232 min left. // The stair down is right here: go DOWN. // This run: +1.3 levels (cap 0), 2870 experience, 236 quest points.	-	+
+1798503916	cmd	Astarti	12	40220	dungeon.are	standing	73	0	-	down		Found for you: Fine leggings. // Not an upgrade: -12% damage per round over the Starless greaves. // Found for you: a Sound shield.	-	+
+1798503916	cmd	Astarti	12	40220	dungeon.are	standing	73	0	-	wear	'sound shield'	You do not have that item.	-	-
+1798503917	cmd	Astarti	12	40220	dungeon.are	standing	73	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798503918	cmd	Astarti	12	40221	dungeon.are	standing	73	0	-	south		A forgotten shrine //   A slow drip feeds a pool skinned over with a scum of yellow slime.  Pale // threads of fungus web the walls and creak softly when touched.  A shrine	-	+
+1798503920	cmd	Astarti	12	40221	dungeon.are	standing	73	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // Gold light settles on you: fortune favours your kills.	-	-
+1798503921	cmd	Astarti	12	40221	dungeon.are	standing	73	0	-	kill	foe	Your slash hits a drow taskmaster. // Your slash hits a drow taskmaster. // Your slash grazes a drow taskmaster.	-	-
+1798503924	cmd	Astarti	12	40221	dungeon.are	fighting	73	0	fight	bash		You SLAM into a drow taskmaster, and send it flying! // Your bash scratches a drow taskmaster.	-	-
+1798503929	got	Astarti	12	40221	dungeon.are	39838	a scroll of plain sight	scroll	12	30624	autoloot	corpse of a drow taskmaster
+1798503929	coin	Astarti	12	40221	dungeon.are	+61200	loot	autoloot	corpse of a drow taskmaster	3185949
+1798503929	coin	Astarti	12	40221	dungeon.are	+2	loot	autoloot	corpse of a drow taskmaster	3185951
+1798503929	coin	Astarti	12	40221	dungeon.are	+20	loot	(violence)	corpse of a drow taskmaster	3185971
+1798503930	cmd	Astarti	12	40221	dungeon.are	standing	73	0	-	bash		But you aren't fighting anyone!	-	-
+1798503930	cmd	Astarti	12	40221	dungeon.are	standing	73	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (1/20 cleared), 232 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798503930	cmd	Astarti	12	40221	dungeon.are	standing	73	0	-	recite	sight 'starless greaves'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +1 hit roll. // the Starless greaves	-	+
+1798503937	cmd	Astarti	12	40222	dungeon.are	standing	73	0	-	south		A Healing Room //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  A bone pokes out of a mound of fungus, half eaten away by the	-	+
+1798503939	cmd	Astarti	12	40222	dungeon.are	standing	73	0	-	fill	skin spring	Your container is full.	-	-
+1798503940	cmd	Astarti	12	40223	dungeon.are	standing	73	0	-	west		A sunken mushroom grove //   A bone pokes out of a mound of fungus, half eaten away by the growth.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798503941	cmd	Astarti	12	40223	dungeon.are	standing	73	0	-	kill	foe	Your slash grazes a roth. // A roth parries your attack. // A roth parries your attack.	-	-
+1798503944	skill	Astarti	12	40223	dungeon.are	bash	75	76	success	bash
+1798503944	cmd	Astarti	12	40223	dungeon.are	fighting	73	0	fight	bash		You SLAM into a roth, and send it flying! // You have become better at bash! // Your bash scratches a roth.	-	-
+1798503950	coin	Astarti	12	40223	dungeon.are	+61200	loot	autoloot	corpse of a roth	3247171
+1798503950	coin	Astarti	12	40223	dungeon.are	+2	loot	autoloot	corpse of a roth	3247173
+1798503950	coin	Astarti	12	40223	dungeon.are	+16	loot	bash	corpse of a roth	3247189
+1798503950	cmd	Astarti	12	40223	dungeon.are	fighting	73	1	fight	bash		You SLAM into a roth, and send it flying! // Your bash hits a roth. // A roth is DEAD!!	-	+
+1798503956	cmd	Astarti	12	40223	dungeon.are	standing	73	0	-	dungeon		The Mycelial Deep, floor 3 of 4 at level 12 (2/20 cleared), 231 min left. // Floor 3 is Darkness: Darkness swallows this floor: without a light or infravision you will see little. // This floor's (Guardian) still holds the stair down.	-	+
+1798503956	cmd	Astarti	12	40224	dungeon.are	standing	73	0	-	west		A sunken mushroom grove //   Shelf fungus juts from the rock in tiers like the steps of a stair. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798503956	cmd	Astarti	12	40224	dungeon.are	standing	73	0	-	west		A drow cleric lunges into your path before you can get away! // A drow cleric misses you.	-	-
+1798503957	cmd	Astarti	12	40224	dungeon.are	fighting	73	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash hits A drow cleric.	-	-
+1798503961	laid	-	0	0	-	1251	component	67	a beholder's eye	5755	mid_ruin.are	scatter
+1798503963	cmd	Astarti	12	40224	dungeon.are	fighting	76	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash scratches A drow cleric.	-	-
