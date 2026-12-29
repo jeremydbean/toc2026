@@ -53575,3 +53575,24 @@
 1798503807	skill	Astarti	12	40195	dungeon.are	parry	75	76	success	south
 1798503807	cmd	Astarti	12	40195	dungeon.are	standing	56	0	-	south		The kobold lunges into your path before you can get away! // You parry the kobold's attack. // You have become better at parry!	-	-
 1798503808	cmd	Astarti	12	40195	dungeon.are	fighting	56	0	fight	bash		Your bash misses the kobold. // You fall flat on your face!	-	-
+1798503817	cmd	Astarti	12	40195	dungeon.are	fighting	55	0	fight	bash		You SLAM into the kobold, and send it flying! // Your bash scratches the kobold.	-	-
+1798503821	coin	Astarti	12	40195	dungeon.are	+61200	loot	autoloot	corpse of the kobold	3002281
+1798503821	coin	Astarti	12	40195	dungeon.are	+2	loot	autoloot	corpse of the kobold	3002283
+1798503821	coin	Astarti	12	40195	dungeon.are	+22	loot	(violence)	corpse of the kobold	3002305
+1798503823	cmd	Astarti	12	40195	dungeon.are	standing	55	0	-	bash		But you aren't fighting anyone!	-	-
+1798503823	cmd	Astarti	12	40195	dungeon.are	standing	55	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 12 (4/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.1 levels (cap 0), 2494 experience, 172 quest points.	-	+
+1798503823	cmd	Astarti	12	40196	dungeon.are	standing	55	0	-	south		A cave of glowing caps //   Old mining timbers have rotted to sponge, bearded with grey mould.  Shelf // fungus juts from the rock in tiers like the steps of a stair.	-	+
+1798503824	cmd	Astarti	12	40197	dungeon.are	standing	55	0	-	south		A cavern of ripe puffballs //   Pale threads of fungus web the walls and creak softly when touched. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798503825	cmd	Astarti	12	40197	dungeon.are	standing	55	0	-	kill	foe	Your slash scratches A drow cleric. // Your slash grazes A drow cleric. // Your slash grazes A drow cleric.	-	-
+1798503827	cmd	Astarti	12	40197	dungeon.are	fighting	54	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash grazes A drow cleric.	-	-
+1798503833	cmd	Astarti	12	40197	dungeon.are	fighting	54	0	fight	bash		You SLAM into A drow cleric, and send it flying! // Your bash scratches A drow cleric.	-	-
+1798503836	coin	Astarti	12	40197	dungeon.are	+61200	loot	autoloot	corpse of A drow cleric	3063505
+1798503836	coin	Astarti	12	40197	dungeon.are	+2	loot	autoloot	corpse of A drow cleric	3063507
+1798503836	coin	Astarti	12	40197	dungeon.are	+16	loot	(violence)	corpse of A drow cleric	3063523
+1798503836	laid	-	0	0	-	1231	herb	39	a chervil leaf	5344	mirror.are	scatter
+1798503836	laid	-	0	0	-	1232	herb	38	a foxglove flower	5303	mirror.are	scatter
+1798503836	laid	-	0	0	-	1233	component	86	an inert gelatinous cube	17161	highland.are	scatter
+1798503839	cmd	Astarti	12	40197	dungeon.are	standing	57	0	-	dungeon		The Mycelial Deep, floor 2 of 4 at level 12 (5/20 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.2 levels (cap 0), 2594 experience, 172 quest points.	-	+
+1798503839	cmd	Astarti	12	40198	dungeon.are	standing	57	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A spore-choked shaft going down	-	+
+1798503840	cmd	Astarti	12	40198	dungeon.are	standing	57	0	-	south		Hadrik the Stair-Bound lunges into your path before you can get away! // You parry Hadrik the Stair-Bound's attack.	-	-
+1798503841	cmd	Astarti	12	40198	dungeon.are	fighting	57	0	fight	bash		You SLAM into Hadrik the Stair-Bound, and send it flying! // Your bash hits Hadrik the Stair-Bound.	-	-
