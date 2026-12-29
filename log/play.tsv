@@ -57638,3 +57638,24 @@
 1798511433	cmd	Astarti	31	39800	dungeon.are	standing	77	0	-	practice		axe                 78%  dagger              75%  flail               75%   // mace                75%  polearm             35%  shield block        76%   // spear               75%  sword               94%  whip                75%  	-	+
 1798511436	area	Astarti	31	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	768	west
 1798511436	cmd	Astarti	31	4649	dresden_xmas.are	standing	77	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798511437	cmd	Astarti	31	2401	dresden_xmas.are	standing	77	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798511439	cmd	Astarti	31	2402	dresden_xmas.are	standing	77	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798511440	cmd	Astarti	31	2415	dresden_xmas.are	standing	77	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798511442	cmd	Astarti	31	2485	dresden_xmas.are	standing	77	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798511443	cmd	Astarti	31	2494	dresden_xmas.are	standing	77	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798511445	coin	Astarti	31	2494	dresden_xmas.are	-10	spent	repair	-	42270058
+1798511445	outcome	Astarti	31	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=97 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798511445	coin	Astarti	31	2494	dresden_xmas.are	-10	spent	repair	-	42270048
+1798511445	outcome	Astarti	31	2494	dresden_xmas.are	repair	success	-	-	vnum=3716 cond=93 ac=0/0/21/0 -> cond=100 ac=0/0/21/0 cost=10
+1798511445	cmd	Astarti	31	2494	dresden_xmas.are	standing	77	0	-	repair	all	The weaponsmith repairs your a mud school diploma. // It cost you 10c to repair a mud school diploma.  It's been repaired 2 times now. // The weaponsmith repairs your a war banner.	success:-	+
+1798511445	cmd	Astarti	31	2494	dresden_xmas.are	standing	77	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798511446	cmd	Astarti	31	2485	dresden_xmas.are	standing	77	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798511448	cmd	Astarti	31	2415	dresden_xmas.are	standing	77	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798511449	cmd	Astarti	31	2402	dresden_xmas.are	standing	77	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798511451	cmd	Astarti	31	2401	dresden_xmas.are	standing	77	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798511451	laid	-	0	0	-	1855	component	62	a nightmare's hoof clipping	7871	valley.are	scatter
+1798511452	cmd	Astarti	31	4649	dresden_xmas.are	standing	80	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798511454	area	Astarti	31	39800	dungeon.are	dresden_xmas.are	dungeon.are	18	east
+1798511454	cmd	Astarti	31	39800	dungeon.are	standing	80	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798511457	cmd	Astarti	31	39800	dungeon.are	standing	80	0	-	walkto	geko	You set off for Geko the gladiator (Citadel of War), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798511457	area	Astarti	31	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto

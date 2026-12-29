@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798511401
+LogO 1798511451
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 31
 Tru  70
-Plyd 10846
+Plyd 10896
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -34,18 +34,18 @@ NoteSeq 79
 SkillDamage 26 337 31
 MeleeRatio 1679 337
 Scro 22
-Room 39800
+Room 2401
 Dungeon 0 1798511614 0 0 459
 DRenown 402 402 0 20816 125 20816 5 0 0 20816 2974 15 3 4 4 4 1 1 9 3 3 2 150 150 -
 DMastery ember 3
 DMastery void 3
 DMastery fungal 1
 DMastery cave 1
-HMV  343 439 677 882 56 280
-NewGold 198
-NewPlat 34
-NewCopp 1794
-NewSilv 8919
+HMV  355 440 681 882 55 280
+NewGold 27
+NewPlat 42
+NewCopp 48
+NewSilv 0
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -94,7 +94,7 @@ Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
-AchCount repairs 8
+AchCount repairs 10
 AchCount dungeon-runs 8
 AchCount dungeon-floors 13
 AchCount dungeon-bosses 8
@@ -105,7 +105,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798511401
+LastOut  1798511451
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -158,14 +158,14 @@ Hit   11
 Dam   31
 ACs 72 72 72 72
 Attr 19 13 12 12 15 9
-AMod 9 10 10 6 11 0
+AMod 10 10 10 7 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Baron of Thunder~
 Pnts 0
 TSex 1
 LLev 0
 HMVP 430 882 280
-Cond 0 8 8
+Cond 0 7 7
 Alias / who~
 Alias ] recall~
 Sk 78 'axe'
@@ -200,14 +200,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  31   1  60  17         64          0
-AffD 'berserk'  30   1   6  19         64          0
-AffD 'berserk'  30   1   6  18         64          0
-AffD 'stone skin'  29   6 -41  17          0          0
-AffD 'haste'  14  51   4   2    2097152          0
-AffD 'sanctuary'  10  51   0   0        128          0
-AffD 'haste'   0  51   1   2    2097152          0
-AffD 'sanctuary'   0  51   0   0        128          0
+AffD 'berserk'  31   0  60  17         64          0
+AffD 'berserk'  29   0   6  19         64          0
+AffD 'berserk'  29   0   6  18         64          0
+AffD 'stone skin'  28   5 -41  17          0          0
+AffD 'haste'  14  50   4   2    2097152          0
+AffD 'sanctuary'  10  50   0   0        128          0
+AffD 'haste'   0  50   1   2    2097152          0
+AffD 'sanctuary'   0  50   0   0        128          0
 End
 
 #O
@@ -215,9 +215,9 @@ Vnum 3716
 Nest 0
 Wear 0
 Cost 0
-Cond 93
-Repd 2
-Val  0 0 21 0 0
+Cond 100
+Repd 3
+Val  0 0 20 0 0
 End
 
 #O
@@ -252,8 +252,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 97
-Repd 1
+Cond 100
+Repd 2
 End
 
 #O
@@ -410,28 +410,6 @@ AffD 'socket' 11 -1 1 1 0 0
 ExDe embercrown draga helm epic provenance~ Embercrown of Draga, item level 6.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501392000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name champions pendant boar magic~
-ShD  a Champion's pendant of the Boar~
-Desc A Champion's pendant of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 99
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 11 -1 1 1 0 0
-Affect -1 7 -1 1 5 0 0
-Affect -1 7 -1 1 1 0 0
-ExDe champions pendant boar magic provenance~ a Champion's pendant of the Boar, item level 7.
-Quality: magic; made for a monk.
-Found by Astarti on floor 4 of The Ember Deep (run 201), 2026-12-28; serial 1798501413000.
 ~
 End
 
@@ -611,25 +589,6 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name belt magic~
-ShD  a belt~
-Desc A belt lies here.~
-ExtF 64
-Wear -1
-Lev  9
-Cost 1836
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe belt magic provenance~ a belt, item level 9.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 3 of The Hollow Between (run 202), 2026-12-29; serial 1798502730000.
-~
 End
 
 #O
@@ -887,26 +846,6 @@ Lev  1
 Cost 1
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39823
-Nest 0
-Name jerkin draga magic~
-ShD  a jerkin of Draga~
-Desc A jerkin of Draga lies here.~
-ExtF 64
-Wear -1
-Lev  16
-Cost 163328
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 16 -1 1 19 0 0
-ExDe jerkin draga magic provenance~ a jerkin of Draga, item level 16.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 2 of Forge of the Ashen King (run 205), 2026-12-29; serial 1798505807000.
-~
 End
 
 #O
@@ -1681,24 +1620,6 @@ Spell 1 'cure serious'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name frayed gloves junk~
-ShD  Frayed gloves~
-Desc Frayed gloves lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe frayed gloves junk provenance~ Frayed gloves, item level 29.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 2 of The Grey Warrens (run 209), 2026-12-29; serial 1798510813000.
-~
-End
-
-#O
 Vnum 39834
 Nest 0
 Name grim pendant boar magic~
@@ -1735,24 +1656,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sound vambraces common~
-ShD  Sound vambraces~
-Desc Sound vambraces lie here.~
-Wear -1
-Lev  29
-Cost 296032
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sound vambraces common provenance~ Sound vambraces, item level 29.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510843000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1780,34 +1683,16 @@ Cost 2755080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
 AffD 'set bonus' 3 -1 0 0 0 0
 AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 Affect -1 30 -1 1 18 0 0
 Affect -1 30 -1 2 19 0 0
 ExDe deepdelvers leggings set epic provenance~ the Deepdelver's leggings, item level 30.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510858000.
 One of The Deepdelver's Harness.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name fine vambraces common~
-ShD  Fine vambraces~
-Desc Fine vambraces lie here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine vambraces common provenance~ Fine vambraces, item level 30.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510888000.
 ~
 End
 
@@ -1824,26 +1709,6 @@ Cond 100
 Repd 0
 Val  30 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39831
-Nest 0
-Name keen sash branani magic~
-ShD  a Keen sash of Branani~
-Desc A Keen sash of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  30
-Cost 918360
-Cond 100
-Repd 0
-Affect -1 30 -1 -2 24 0 0
-Affect -1 30 -1 2 18 0 0
-ExDe keen sash branani magic provenance~ a Keen sash of Branani, item level 30.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798510922000.
-~
 End
 
 #O
@@ -1867,24 +1732,6 @@ ExDe girdle draga magic provenance~ a girdle of Draga, item level 30.
 End
 
 #O
-Vnum 39826
-Nest 0
-Name frayed sandals junk~
-ShD  Frayed sandals~
-Desc Frayed sandals lie here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe frayed sandals junk provenance~ Frayed sandals, item level 30.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798510973000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1915,44 +1762,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name cracked pendant junk~
-ShD  a Cracked pendant~
-Desc A Cracked pendant lies here.~
-Wear -1
-Lev  30
-Cost 459180
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe cracked pendant junk provenance~ a Cracked pendant, item level 30.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511042000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name stout cloak magic~
-ShD  a Stout cloak~
-Desc A Stout cloak lies here.~
-ExtF 64
-Wear -1
-Lev  30
-Cost 918360
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-Affect -1 30 -1 20 13 0 0
-ExDe stout cloak magic provenance~ a Stout cloak, item level 30.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511117000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1965,54 +1774,6 @@ Cond 100
 Repd 0
 Val  30 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39915
-Nest 0
-Wear -1
-Lev  30
-Cost 2755080
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain ring common~
-ShD  a Plain ring~
-Desc A Plain ring lies here.~
-Wear -1
-Lev  31
-Cost 474486
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe plain ring common provenance~ a Plain ring, item level 31.
-Quality: common; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511207000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name stout helm magic~
-ShD  a Stout helm~
-Desc A Stout helm lies here.~
-ExtF 64
-Wear -1
-Lev  31
-Cost 948972
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-Affect -1 31 -1 20 13 0 0
-ExDe stout helm magic provenance~ a Stout helm, item level 31.
-Quality: magic; made for a warrior.
-Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511315000.
-~
 End
 
 #O
@@ -2028,7 +1789,7 @@ Cost 948972
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 25 -1 1 2 0 0
 Affect -1 31 -1 2 19 0 0
 Affect -1 31 -1 2 19 0 0
 Affect -1 31 -1 2 18 0 0
@@ -2039,11 +1800,11 @@ ExDe grim hauberk valhalla magic provenance~ a Grim hauberk of Valhalla, item le
 End
 
 #O
-Vnum 39903
+Vnum 39901
 Nest 0
 Wear -1
-Lev  18
-Cost 367488
+Lev  6
+Cost 1224
 Cond 100
 Repd 0
 End
