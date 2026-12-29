@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798547162
+LogO 1798547191
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 17
+Levl 18
 Tru  70
-Plyd 46607
+Plyd 46636
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 79 171 17
-MeleeRatio 1011 171
+SkillDamage 77 172 17
+MeleeRatio 1017 172
 Scro 22
 Room 39800
 Dungeon 227 1798547931 20816 582 459
@@ -78,10 +78,10 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 2
-HMV  344 426 532 719 298 298
+HMV  351 439 532 757 294 305
 NewGold 44
 NewPlat 1178
-NewCopp 809
+NewCopp 871
 NewSilv 24
 BankCP 0
 IntTime 1798500574
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 1373
+AchKills 1375
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -171,7 +171,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798547162
+LastOut  1798547191
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -182,8 +182,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3307
-Exp  35599
+QuestPnts 3377
+Exp  36044
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -213,8 +213,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 4
-Trai 1
+Prac 8
+Trai 3
 Tutorial 1 1828671
 TutSchool 1
 HeraldPamphlet 1
@@ -226,11 +226,11 @@ ACs 38 38 38 38
 Attr 13 13 13 13 13 9
 AMod 5 10 10 4 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Quick-Blade~
+Titl  the Killer~
 Pnts 2540
 TSex 1
 LLev 0
-HMVP 417 719 298
+HMVP 430 757 305
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -266,10 +266,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'giant strength'  17   8   2  19          0          0
-AffD 'giant strength'  17   8   1   1          0          0
-AffD 'haste'   0  57   1   2    2097152          0
-AffD 'sanctuary'  11  57   0   0        128          0
+AffD 'giant strength'  17  10   2  19          0          0
+AffD 'giant strength'  17  10   1   1          0          0
+AffD 'haste'   0  60   1   2    2097152          0
+AffD 'sanctuary'  11  60   0   0        128          0
 End
 
 #O
@@ -2033,6 +2033,24 @@ Cond 100
 Repd 0
 Val  17 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name cracked pendant junk~
+ShD  a Cracked pendant~
+Desc A Cracked pendant lies here.~
+Wear -1
+Lev  17
+Cost 86768
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe cracked pendant junk provenance~ a Cracked pendant, item level 17.
+Quality: junk; made for a thief.
+Found by Astarti on floor 3 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798547170000.
+~
 End
 
 #STASH
