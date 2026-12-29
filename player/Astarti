@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798537314
+LogO 1798537368
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 53
 Tru  70
-Plyd 36759
+Plyd 36813
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
@@ -47,7 +47,7 @@ DMastery frost 1
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  541 869 1359 1454 229 412
+HMV  500 869 1362 1454 255 412
 NewGold 4377
 NewPlat 637
 NewCopp 4928
@@ -134,7 +134,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798537314
+LastOut  1798537368
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -232,14 +232,14 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  53   6 100  17         64          0
-AffD 'berserk'  53   6  10  19         64          0
-AffD 'berserk'  53   6  10  18         64          0
-AffD 'bless'  52  48  -6  24          0          0
-AffD 'bless'  52  48   6  18          0          0
-AffD 'haste'  30  54   3   2    2097152          0
-AffD 'sanctuary'   0  54   0   0        128          0
-AffD 'sanctuary'   0  54   0   0        128          0
+AffD 'berserk'  53   5 100  17         64          0
+AffD 'berserk'  53   5  10  19         64          0
+AffD 'berserk'  53   5  10  18         64          0
+AffD 'bless'  51  47  -6  24          0          0
+AffD 'bless'  52  47   6  18          0          0
+AffD 'haste'  30  53   3   2    2097152          0
+AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'sanctuary'   0  53   0   0        128          0
 End
 
 #O
@@ -3138,21 +3138,6 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  53
-Cost 7165653
-Cond 100
-Repd 0
-Val  53 77 -1 -1 1
-Spell 1 'heal'
 End
 
 #O
