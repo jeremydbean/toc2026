@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798504274
+LogO 1798504323
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,24 +26,24 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 3730
+Plyd 3779
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 15 125 13
-MeleeRatio 1146 125
+SkillDamage 15 126 13
+MeleeRatio 1128 126
 Scro 22
 Room 39800
 Dungeon 203 1798504602 0 0 814
-DRenown 284 284 0 20816 37 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150 -
+DRenown 288 288 0 20816 41 20816 4 0 0 20816 2974 11 3 4 4 4 1 1 9 3 2 2 150 150 -
 DMastery ember 1
 DMastery void 1
-HMV  149 205 330 411 172 172
+HMV  146 205 332 411 172 172
 NewGold 97
 NewPlat 2
-NewCopp 371
-NewSilv 7358
+NewCopp 397
+NewSilv 7970
 BankCP 0
 IntTime 1798500574
 IntTotal 0
@@ -51,7 +51,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 151
+AchKills 152
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -82,7 +82,7 @@ Achv bounty-first 1798501131
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount dungeon-runs 2
-AchCount dungeon-floors 6
+AchCount dungeon-floors 7
 AchCount dungeon-bosses 2
 AchCount dungeon-epics 2
 AchCount dungeon-bounties 4
@@ -90,7 +90,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2415 2420-2425 2427 2470-2474 2485-2486 2493 3700 4201-4202 4207-4208 4319 4401-4403 4409-4412 4417 4421-4426 4468 4470 4649 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 ~
-LastOut  1798504274
+LastOut  1798504323
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -101,8 +101,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 1481
-Exp  29587
+QuestPnts 1644
+Exp  29832
 Act  65788
 AfBy 2097792
 Comm 24576
@@ -141,7 +141,7 @@ Save  -1
 Alig  0
 Hit   2
 Dam   2
-ACs 66 66 66 67
+ACs 62 62 62 63
 Attr 17 13 12 12 15 9
 AMod 4 10 10 4 11 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -150,7 +150,7 @@ Pnts 0
 TSex 1
 LLev 0
 HMVP 185 411 172
-Cond 0 33 33
+Cond 0 32 32
 Alias / who~
 Alias ] recall~
 Sk 66 'axe'
@@ -163,7 +163,7 @@ Sk 75 'spear'
 Sk 84 'sword'
 Sk 75 'whip'
 Sk 1 'archery'
-Sk 77 'bash'
+Sk 78 'bash'
 Sk 1 'berserk'
 Sk 1 'disarm'
 Sk 1 'heroic grip'
@@ -180,8 +180,8 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'haste'  19  54   3   2    2097152          0
-AffD 'sanctuary'  18  54   0   0        128          0
+AffD 'haste'  19  59   3   2    2097152          0
+AffD 'sanctuary'  18  59   0   0        128          0
 End
 
 #O
@@ -191,7 +191,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 137 0 0
+Val  0 0 136 0 0
 End
 
 #O
@@ -330,7 +330,7 @@ Nest 0
 Name sound boots common~
 ShD  Sound boots~
 Desc Sound boots lie here.~
-Wear 8
+Wear -1
 Lev  5
 Cost 510
 Cond 100
@@ -1172,6 +1172,25 @@ Cond 100
 Repd 0
 Val  13 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39826
+Nest 0
+Name plain sandals common~
+ShD  Plain sandals~
+Desc Plain sandals lie here.~
+Wear 8
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe plain sandals common provenance~ Plain sandals, item level 13.
+Quality: common; made for a warrior.
+Found by Astarti on floor 3 of The Mycelial Deep (run 203), 2026-12-29; serial 1798504313000.
+~
 End
 
 #END
