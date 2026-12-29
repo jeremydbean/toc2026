@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798530501
+LogO 1798530564
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 52
 Tru  70
-Plyd 29946
+Plyd 30009
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 77 796 52
-MeleeRatio 1749 796
+SkillDamage 95 800 52
+MeleeRatio 1964 800
 Scro 22
 Room 39800
 Dungeon 218 1798531130 20816 113 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  718 835 1360 1431 206 406
+HMV  644 835 1365 1431 227 406
 NewGold 8493
 NewPlat 415
-NewCopp 1903
+NewCopp 2303
 NewSilv 96
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 883
+AchKills 887
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798530501
+LastOut  1798530564
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 942
-Exp  127466
+Exp  127926
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  52   3 100  17         64          0
-AffD 'berserk'  52   3  10  19         64          0
-AffD 'berserk'  52   3  10  18         64          0
-AffD 'haste'  49  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'berserk'  52   2 100  17         64          0
+AffD 'berserk'  52   2  10  19         64          0
+AffD 'berserk'  51   2  10  18         64          0
+AffD 'haste'  49  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2920,6 +2920,31 @@ ExDe plain amulet common provenance~ a Plain amulet, item level 52.
 Quality: common; made for a warrior.
 Found by Astarti on floor 1 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798530487000.
 ~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a draught of deep mana~
+Desc A draught of deep mana lies here.~
+Wear -1
+Lev  52
+Cost 7030452
+Cond 100
+Repd 0
+Val  52 107 -1 -1 2
+Spell 1 'restore mana'
+End
+
+#O
+Vnum 39955
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #END
