@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798545375
+LogO 1798545386
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 44820
+Plyd 44831
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,7 +78,7 @@ DMastery frost 2
 DMastery drowned 3
 DMastery forge 1
 DMastery crypt 1
-HMV  196 364 408 574 262 270
+HMV  203 364 411 574 270 270
 NewGold 6
 NewPlat 1173
 NewCopp 396
@@ -169,7 +169,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2430 2432-2435 4400 4445 4447-4449 4451 4458-4459 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798545375
+LastOut  1798545386
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -261,10 +261,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  14  18  -1  24          0          0
-AffD 'bless'  15  18   1  18          0          0
-AffD 'haste'   0  56   1   2    2097152          0
-AffD 'sanctuary'  17  56   0   0        128          0
+AffD 'bless'  14  17  -1  24          0          0
+AffD 'bless'  15  17   1  18          0          0
+AffD 'haste'   0  55   1   2    2097152          0
+AffD 'sanctuary'  17  55   0   0        128          0
 End
 
 #O
@@ -577,7 +577,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 121 0 0
+Val  0 0 120 0 0
 End
 
 #O

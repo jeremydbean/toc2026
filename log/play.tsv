@@ -44833,3 +44833,25 @@
 1798545375	item	Astarti	13	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=56 cond=100 inside=0	dungeon
 1798545375	cmd	Astarti	13	39800	dungeon.are	standing	53	18	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798545376	cmd	Astarti	13	39800	dungeon.are	standing	53	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798545381	cmd	Astarti	13	39800	dungeon.are	standing	53	0	-	compare	'battleworn hood'	A) a Battleworn hood -- Junk, item level 12 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798545382	cmd	Astarti	13	39800	dungeon.are	standing	53	0	-	compare	'battleworn robe'	A) a Battleworn robe -- Junk, item level 12 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798545384	cmd	Astarti	13	39800	dungeon.are	standing	53	0	-	compare	'sound boots'	A) Sound boots -- Common, item level 12 // B) Grim boots -- Magic, item level 7 (worn) //                        A            B	-	+
+1798545386	cmd	Astarti	13	39800	dungeon.are	standing	53	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 4 // B) gloves of the Hawk -- Magic, item level 12 (worn) //                        A            B	-	+
+1798545388	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798545388	item	Astarti	13	39800	dungeon.are	39831	a Sturdy girdle	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545388	item	Astarti	13	39800	dungeon.are	39832	a Plain bracer	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545388	item	Astarti	13	39800	dungeon.are	39824	a Battleworn hood	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545388	item	Astarti	13	39800	dungeon.are	39823	a Battleworn robe	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545388	item	Astarti	13	39800	dungeon.are	39826	Sound boots	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545388	item	Astarti	13	39800	dungeon.are	39827	Plain gauntlets	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798545388	coin	Astarti	13	39800	dungeon.are	+316452	other	salvage	-	1173386048
+1798545388	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 6 pieces: 31g 64s 52c.	-	-
+1798545388	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	remove	'gloves hawk'	You stop using gloves of the Hawk.	-	-
+1798545388	item	Astarti	13	39800	dungeon.are	39901	a flawed ruby	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798545388	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	socket	'flawed ruby' 'gloves hawk'	Mirabel sets a flawed ruby with a few quick turns of her pliers. // Gloves of the Hawk has 1 socket: //   1) a flawed ruby	-	-
+1798545389	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	wear	'gloves hawk'	You wear gloves of the Hawk on your hands.	-	-
+1798545390	state	Astarti	13	39800	dungeon.are	lvl=13 hp=203/364 mana=411/574 mv=270/270 align=0 exp=26642 coin=1173386048 bank=0 qp=2774 prac=13 train=3 stash=1/50 remorts=1
+1798545390	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	score		| Name:      Astarti | Level:         13 | Class:      Thief | // | Played:   12 hours | Sex:         Male | Guild:      Thief | // | Age:      17 years | Race:       Human | Castle:      None |	-	+
+1798545390	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	practice		axe                  7%  dagger              89%  flail                5%   // mace                10%  sword               15%  whip                20%   // backstab            78%  dirt kicking        78%  dodge               76%  	-	+
+1798545392	cmd	Astarti	13	39800	dungeon.are	standing	55	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 14 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798545392	area	Astarti	13	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	304	walkto
