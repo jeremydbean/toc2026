@@ -38123,3 +38123,28 @@
 1798530245	got	Astarti	52	40180	dungeon.are	39823	a Plain breastplate	armor	52	14060904	get	an iron-bound chest
 1798530245	coin	Astarti	52	40180	dungeon.are	+42180000	loot	get	an iron-bound chest	499940897
 1798530245	cmd	Astarti	52	40180	dungeon.are	standing	71	0	-	get	all chest	You get a radiant ruby from an iron-bound chest. // You get a Plain breastplate from an iron-bound chest. // Not an upgrade: -5% damage per round over a Grim hauberk of Valhalla.	-	+
+1798530246	cmd	Astarti	52	40173	dungeon.are	standing	71	0	-	north		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798530247	cmd	Astarti	52	40170	dungeon.are	standing	71	0	-	east		A crooked stair landing //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.  A	-	+
+1798530248	cmd	Astarti	52	40165	dungeon.are	standing	71	0	-	east		A crooked stair landing //   A draught moves along the floor, though there is no door to let it in. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798530250	cmd	Astarti	52	40161	dungeon.are	standing	71	0	-	north		A dripping catacomb //   A draught moves along the floor, though there is no door to let it in. // The air is cold and smells of wet stone and old incense.	-	+
+1798530251	cmd	Astarti	52	40161	dungeon.are	standing	71	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Skeletal Warrior! // Your slash DISEMBOWELS A Skeletal Warrior! // Your slash *** DEVASTATES *** A Skeletal Warrior!	-	+
+1798530254	cmd	Astarti	52	40161	dungeon.are	fighting	71	0	fight	dirt		A Skeletal Warrior is blinded by the dirt in its eyes! // Your kicked dirt scratches A Skeletal Warrior.	-	-
+1798530260	cmd	Astarti	52	40161	dungeon.are	fighting	71	0	fight	kick		Your kick mauls A Skeletal Warrior.	-	-
+1798530263	cmd	Astarti	52	40161	dungeon.are	fighting	71	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
+1798530265	cmd	Astarti	52	40161	dungeon.are	fighting	71	0	fight	kick		Your kick scratches A Skeletal Warrior.	-	-
+1798530268	got	Astarti	52	40161	dungeon.are	39837	a draught of deep healing	potion	52	7030452	autoloot	corpse of A Skeletal Warrior
+1798530268	coin	Astarti	52	40161	dungeon.are	+1	loot	autoloot	corpse of A Skeletal Warrior	499940898
+1798530268	coin	Astarti	52	40161	dungeon.are	+96	loot	(violence)	corpse of A Skeletal Warrior	499940994
+1798530268	cmd	Astarti	52	40161	dungeon.are	standing	71	0	-	kick		You aren't fighting anyone.	-	-
+1798530268	cmd	Astarti	52	40161	dungeon.are	standing	71	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 52 (13/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1400 experience, 0 quest points.	-	+
+1798530269	cmd	Astarti	52	40160	dungeon.are	standing	71	0	-	north		The foot of the stair //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  The stair you	-	+
+1798530271	cmd	Astarti	52	40163	dungeon.are	standing	71	0	-	west		A cold embalming room //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798530272	cmd	Astarti	52	40163	dungeon.are	standing	71	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ a lacedon! // A lacedon parries your attack. // A lacedon parries your attack.	-	-
+1798530274	skill	Astarti	52	40163	dungeon.are	parry	93	94	success	(violence)
+1798530275	cmd	Astarti	52	40163	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses a lacedon.	-	-
+1798530280	cmd	Astarti	52	40163	dungeon.are	fighting	72	0	fight	kick		Your kick MUTILATES a lacedon!	-	-
+1798530283	coin	Astarti	52	40163	dungeon.are	+1	loot	autoloot	corpse of a lacedon	499940995
+1798530283	coin	Astarti	52	40163	dungeon.are	+98	loot	(violence)	corpse of a lacedon	499941093
+1798530283	cmd	Astarti	52	40163	dungeon.are	standing	69	0	-	kick		You aren't fighting anyone.	-	-
+1798530283	cmd	Astarti	52	40163	dungeon.are	standing	69	0	-	dungeon		Ossuary of the Drowned Kings, floor 1 of 4 at level 52 (14/20 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1500 experience, 0 quest points.	-	+
+1798530284	cmd	Astarti	52	40167	dungeon.are	standing	69	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  The // floor slopes gently downward, worn smooth by a thousand funerals.  A	-	+
