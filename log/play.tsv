@@ -32247,3 +32247,27 @@
 1798517834	cmd	Astarti	39	40274	dungeon.are	fighting	82	0	fight	kick		Your kick injures Kaldr Lord of Rime.	-	-
 1798517837	cmd	Astarti	39	40274	dungeon.are	fighting	82	0	fight	kick		Your kick hits Kaldr Lord of Rime.	-	-
 1798517840	cmd	Astarti	39	40274	dungeon.are	fighting	82	0	fight	dirt		Kaldr Lord of Rime is blinded by the dirt in its eyes! // Your kicked dirt scratches Kaldr Lord of Rime.	-	-
+1798517846	cmd	Astarti	39	40274	dungeon.are	fighting	82	0	fight	kick		Your kick grazes Kaldr Lord of Rime.	-	-
+1798517849	cmd	Astarti	39	40274	dungeon.are	fighting	72	0	fight	kick		Your kick misses Kaldr Lord of Rime.	-	-
+1798517851	cmd	Astarti	39	40274	dungeon.are	fighting	72	0	fight	kick		Your kick devastates Kaldr Lord of Rime!	-	-
+1798517854	cmd	Astarti	39	40274	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Kaldr Lord of Rime.	-	-
+1798517857	cmd	Astarti	39	40274	dungeon.are	fighting	66	0	fight	dirt		He's already been blinded.	-	-
+1798517858	cmd	Astarti	39	40274	dungeon.are	fighting	66	0	fight	kick		Your kick scratches Kaldr Lord of Rime.	-	-
+1798517861	skill	Astarti	39	40274	dungeon.are	kick	92	93	success	kick
+1798517861	cmd	Astarti	39	40274	dungeon.are	fighting	66	0	fight	kick		Your kick decimates Kaldr Lord of Rime! // You have become better at kick!	-	-
+1798517864	cmd	Astarti	39	40274	dungeon.are	fighting	66	0	fight	kick		Your kick misses Kaldr Lord of Rime.	-	-
+1798517868	cmd	Astarti	39	40274	dungeon.are	fighting	61	0	fight	kick		Your kick devastates Kaldr Lord of Rime!	-	-
+1798517871	cmd	Astarti	39	40274	dungeon.are	fighting	61	0	fight	dirt		He's already been blinded.	-	-
+1798517874	cmd	Astarti	39	40274	dungeon.are	fighting	61	0	fight	kick		Your kick injures Kaldr Lord of Rime.	-	-
+1798517874	achieved	Astarti	39	40274	dungeon.are	theme-frost	10	490	(violence)
+1798517874	got	Astarti	39	40274	dungeon.are	39820	Hollowedge, a mace	weapon	39	2387736	autoloot	corpse of Kaldr Lord of Rime
+1798517874	got	Astarti	39	40274	dungeon.are	39903	a clear ruby	treasure	18	367488	autoloot	corpse of Kaldr Lord of Rime
+1798517874	coin	Astarti	39	40274	dungeon.are	+2	loot	autoloot	corpse of Kaldr Lord of Rime	65282175
+1798517874	coin	Astarti	39	40274	dungeon.are	+76	loot	(violence)	corpse of Kaldr Lord of Rime	65282251
+1798517877	cmd	Astarti	39	40274	dungeon.are	standing	61	0	-	dungeon		The Icebound Warrens, floor 4 of 4 at level 38 (21/21 cleared), 216 min left. // This run: +2.9 levels (cap 0), 6550 experience, 479 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798517877	item	Astarti	39	40274	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798517877	item	Astarti	39	40274	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=50 cond=100 inside=0	dungeon
+1798517877	item	Astarti	39	40274	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
+1798517877	item	Astarti	39	40274	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798517877	cmd	Astarti	39	39800	dungeon.are	standing	61	7	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798517877	cmd	Astarti	39	39800	dungeon.are	standing	61	0	-	dungeon	leave	You are not in a dungeon.	-	-
