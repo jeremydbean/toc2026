@@ -45413,3 +45413,21 @@
 1798546195	cmd	Astarti	16	40267	dungeon.are	fighting	93	0	fight	dirt		He's already been blinded.	-	-
 1798546197	cmd	Astarti	16	40267	dungeon.are	fighting	93	0	fight	trip		You trip Vessiane the Last Mourner and Vessiane the Last Mourner goes down! // Your trip scratches Vessiane the Last Mourner.	-	-
 1798546204	cmd	Astarti	16	40267	dungeon.are	fighting	89	0	fight	trip		Your trip misses Vessiane the Last Mourner.	-	-
+1798546206	achieved	Astarti	16	40267	dungeon.are	boss-25	20	795	(violence)
+1798546206	got	Astarti	16	40267	dungeon.are	39826	Grim sabatons of the Bear	armor	16	163328	autoloot	corpse of Vessiane the Last Mourner
+1798546206	got	Astarti	16	40267	dungeon.are	39911	a flawed emerald	treasure	6	1224	autoloot	corpse of Vessiane the Last Mourner
+1798546206	coin	Astarti	16	40267	dungeon.are	+76500	loot	autoloot	corpse of Vessiane the Last Mourner	1176462878
+1798546206	coin	Astarti	16	40267	dungeon.are	+2	loot	autoloot	corpse of Vessiane the Last Mourner	1176462880
+1798546206	coin	Astarti	16	40267	dungeon.are	+30	loot	(violence)	corpse of Vessiane the Last Mourner	1176462910
+1798546208	cmd	Astarti	16	40267	dungeon.are	standing	89	0	-	dungeon		Sunken Crypt, floor 4 of 4 at level 15 (6/19 cleared), 228 min left. // This run: +3.0 levels (cap 0), 6072 experience, 399 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798546208	cmd	Astarti	16	40267	dungeon.are	standing	89	0	-	wear	'grim sabatons bear'	You stop using Grim boots of the Hawk. // You wear Grim sabatons of the Bear on your feet.	-	-
+1798546208	cmd	Astarti	16	40267	dungeon.are	standing	89	0	-	wear	'grim sabatons bear'	You do not have that item.	-	-
+1798546208	item	Astarti	16	40267	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=53 cond=100 inside=0	dungeon
+1798546208	cmd	Astarti	16	39800	dungeon.are	standing	89	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798546209	cmd	Astarti	16	39800	dungeon.are	standing	89	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798546210	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=59 mobs_fought=50 secs=900
+1798546213	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'sound pendant'	A) a Sound pendant -- Common, item level 16 // B) a Sturdy torc -- Common, item level 3 (worn) //                        A            B	-	+
+1798546215	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'plain armband'	A) a Plain armband -- Common, item level 15 // B) a Superior armband -- Magic, item level 13 (worn) //                        A            B	-	+
+1798546217	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'warding signet'	A) a Warding signet -- Magic, item level 15 // B) a Warding signet -- Magic, item level 11 (worn) //                        A            B	-	+
+1798546218	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'moth-eaten cuff'	A) a Moth-eaten cuff -- Junk, item level 14 // B) a Superior armband -- Magic, item level 13 (worn) //                        A            B	-	+
+1798546220	cmd	Astarti	16	39800	dungeon.are	standing	91	0	-	compare	'rusted leggings'	A) Rusted leggings -- Junk, item level 14 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
