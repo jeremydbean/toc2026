@@ -35799,3 +35799,46 @@
 1798525246	cmd	Astarti	50	40196	dungeon.are	fighting	87	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
 1798525248	item	Astarti	50	40196	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=59 cond=100 inside=0	obj_update
 1798525252	cmd	Astarti	50	40196	dungeon.are	fighting	85	0	fight	kick		Your kick devastates A Dwarven Miner!	-	-
+1798525255	cmd	Astarti	50	40196	dungeon.are	fighting	85	0	fight	kick		Your kick grazes A Dwarven Miner.	-	-
+1798525258	cmd	Astarti	50	40196	dungeon.are	fighting	85	0	fight	berserk		Your pulse races as you are consumned by rage!	-	-
+1798525258	coin	Astarti	50	40196	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	147775407
+1798525258	coin	Astarti	50	40196	dungeon.are	+98	loot	(violence)	corpse of A Dwarven Miner	147775505
+1798525261	cmd	Astarti	50	40196	dungeon.are	standing	93	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (12/22 cleared), 232 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525261	cmd	Astarti	50	40199	dungeon.are	standing	93	0	-	north		A forgotten shrine //   A slow drip feeds a pool skinned over with a scum of yellow slime.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  A	-	+
+1798525261	cmd	Astarti	50	40199	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798525263	cmd	Astarti	50	40199	dungeon.are	standing	93	0	-	kill	foe	A Black Troll dodges your attack. // A Black Troll parries your attack. // A Black Troll dodges your attack.	-	-
+1798525266	cmd	Astarti	50	40199	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses a Black Troll.	-	-
+1798525271	cmd	Astarti	50	40199	dungeon.are	fighting	93	0	fight	kick		Your kick hits a Black Troll.	-	-
+1798525274	cmd	Astarti	50	40199	dungeon.are	fighting	89	0	fight	kick		Your kick scratches a Black Troll.	-	-
+1798525277	cmd	Astarti	50	40199	dungeon.are	fighting	89	0	fight	kick		Your kick grazes a Black Troll.	-	-
+1798525280	got	Astarti	50	40199	dungeon.are	39837	a draught of deep mana	potion	50	6760050	autoloot	corpse of a Black Troll
+1798525280	got	Astarti	50	40199	dungeon.are	39830	a cloak of Valhalla	armor	50	27040200	autoloot	corpse of a Black Troll
+1798525280	coin	Astarti	50	40199	dungeon.are	+1	loot	autoloot	corpse of a Black Troll	147775506
+1798525280	coin	Astarti	50	40199	dungeon.are	+96	loot	kick	corpse of a Black Troll	147775602
+1798525280	cmd	Astarti	50	40199	dungeon.are	fighting	89	2	fight	kick		Your kick wounds a Black Troll. // A Black Troll is DEAD!! // A Black Troll hits the ground ... DEAD.	-	+
+1798525283	cmd	Astarti	50	40199	dungeon.are	standing	89	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (13/22 cleared), 231 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525283	cmd	Astarti	50	40196	dungeon.are	standing	89	0	-	south		A sunken mushroom grove //   The air is warm and wet, thick with a sweet, rotten smell.  A slow drip // feeds a pool skinned over with a scum of yellow slime.	-	+
+1798525283	cmd	Astarti	50	40197	dungeon.are	standing	89	0	-	west		A dripping fungal gallery //   Shelf fungus juts from the rock in tiers like the steps of a stair.  Pale // threads of fungus web the walls and creak softly when touched.	-	+
+1798525285	cmd	Astarti	50	40197	dungeon.are	standing	89	0	-	kill	foe	A Dwarven Miner parries your attack. // Your slash hits A Dwarven Miner. // Your slash grazes A Dwarven Miner.	-	-
+1798525287	cmd	Astarti	50	40197	dungeon.are	fighting	89	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
+1798525293	cmd	Astarti	50	40197	dungeon.are	fighting	85	0	fight	kick		Your kick scratches A Dwarven Miner.	-	-
+1798525296	cmd	Astarti	50	40197	dungeon.are	fighting	85	0	fight	kick		Your kick wounds A Dwarven Miner.	-	-
+1798525299	cmd	Astarti	50	40197	dungeon.are	fighting	85	0	fight	kick		Your kick hits A Dwarven Miner.	-	-
+1798525301	got	Astarti	50	40197	dungeon.are	39837	a draught of deep healing	potion	50	6760050	autoloot	corpse of A Dwarven Miner
+1798525301	coin	Astarti	50	40197	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	147775603
+1798525301	coin	Astarti	50	40197	dungeon.are	+94	loot	(violence)	corpse of A Dwarven Miner	147775697
+1798525302	cmd	Astarti	50	40197	dungeon.are	standing	85	0	-	kick		You aren't fighting anyone.	-	-
+1798525302	cmd	Astarti	50	40197	dungeon.are	standing	85	0	-	dungeon		The Gloamcap Hollows, floor 2 of 4 at level 49 (14/22 cleared), 231 min left. // Floor 2 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798525302	cmd	Astarti	50	40198	dungeon.are	standing	85	0	-	north		A damp, spore-filled cavern //   Puffballs the size of barrels lean against each other, ready to burst. // Clusters of tiny luminous mushrooms make a field of faint green stars.	-	+
+1798525302	cmd	Astarti	50	40201	dungeon.are	standing	85	0	-	north		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  The	-	+
+1798525304	cmd	Astarti	50	40201	dungeon.are	standing	83	0	-	shove	foe south	A giant spider resists your efforts to move it.	-	-
+1798525308	refused	Astarti	50	40201	dungeon.are	fighting	80	0	fight	shove	foe south	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798525308	cmd	Astarti	50	40201	dungeon.are	fighting	80	0	fight	dirt		Your kicked dirt misses a giant spider.	-	-
+1798525314	cmd	Astarti	50	40201	dungeon.are	fighting	80	0	fight	kick		Your kick grazes a giant spider.	-	-
+1798525317	cmd	Astarti	50	40201	dungeon.are	fighting	80	0	fight	kick		Your kick decimates a giant spider!	-	-
+1798525319	cmd	Astarti	50	40201	dungeon.are	fighting	80	0	fight	kick		Your kick injures a giant spider.	-	-
+1798525322	got	Astarti	50	40201	dungeon.are	39833	a Sturdy signet	armor	50	13520100	autoloot	corpse of a giant spider
+1798525322	coin	Astarti	50	40201	dungeon.are	+1	loot	autoloot	corpse of a giant spider	147775698
+1798525322	coin	Astarti	50	40201	dungeon.are	+98	loot	(violence)	corpse of a giant spider	147775796
+1798525322	cmd	Astarti	50	40201	dungeon.are	fighting	79	0	fight	kick		Your kick wounds The nasty, old troll.	-	-
+1798525325	cmd	Astarti	50	40201	dungeon.are	fighting	79	0	fight	dirt		Your kicked dirt misses The nasty, old troll.	-	-
