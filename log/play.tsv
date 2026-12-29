@@ -33687,3 +33687,5 @@
 1798520702	cmd	Astarti	43	40192	dungeon.are	standing	49	0	-	west		A tidal cistern //   Strands of black weed hang from the ceiling, dripping.  Small things dart // away through the water at your feet.	-	+
 1798520702	cmd	Astarti	43	40191	dungeon.are	standing	49	0	-	west		A Healing Room //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.  This is a healing room.	-	+
 1798520703	cmd	Astarti	43	40191	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1798520714	item	Astarti	43	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798520714	item	Astarti	43	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
