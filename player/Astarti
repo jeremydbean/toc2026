@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798526727
+LogO 1798526766
 Vers 4
 Prom ~
 Race dwarf~
@@ -26,13 +26,13 @@ AbilRel 30
 Cast none
 Levl 51
 Tru  70
-Plyd 26172
+Plyd 26211
 ListRemorts ~
 NumRemorts 0
 Note 1795983333
 NoteSeq 79
-SkillDamage 75 699 50
-MeleeRatio 1669 699
+SkillDamage 68 700 51
+MeleeRatio 1822 700
 Scro 22
 Room 39800
 Dungeon 217 1798527927 0 0 459
@@ -46,10 +46,10 @@ DMastery bandit 1
 DMastery frost 1
 DMastery drowned 2
 DMastery forge 1
-HMV  487 811 1351 1405 69 400
+HMV  725 811 1354 1405 91 400
 NewGold 48
 NewPlat 159
-NewCopp 15
+NewCopp 110
 NewSilv 92
 BankCP 0
 IntTime 1798500574
@@ -58,7 +58,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 786
+AchKills 787
 AchQuests 0
 AchDeaths 0
 AchExplore 0
@@ -130,7 +130,7 @@ AchSet areas 246530360 1103516333 1674073230 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4649-4650 4652 29304 ~
 AchSet bestiary-seen 2433-2435 4400 4445 4449 4451 4458 4468 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204449 204451 204458 204468 229911 ~
-LastOut  1798526727
+LastOut  1798526766
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -142,7 +142,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 793
-Exp  114750
+Exp  114850
 Act  65788
 AfBy 2097856
 Comm 24576
@@ -228,12 +228,12 @@ Gr 'rom basics'
 Gr 'warrior basics'
 Gr 'warrior default'
 Gr 'warrior guild'
-AffD 'berserk'  48   2 100  17         64          0
-AffD 'berserk'  49   2  10  19         64          0
-AffD 'berserk'  48   2  10  18         64          0
-AffD 'haste'  11  45   2   2    2097152          0
-AffD 'sanctuary'   0  45   0   0        128          0
-AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'berserk'  47   1 100  17         64          0
+AffD 'berserk'  49   1  10  19         64          0
+AffD 'berserk'  48   1  10  18         64          0
+AffD 'haste'  11  59   2   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -288,7 +288,6 @@ Wear -1
 Cost 48
 Cond 100
 Repd 1
-Val  20 10 0 0 0
 End
 
 #O
@@ -2525,21 +2524,6 @@ Repd 0
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  50
-Cost 6760050
-Cond 100
-Repd 0
-Val  50 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39904
 Nest 0
 Wear -1
@@ -2547,6 +2531,21 @@ Lev  24
 Cost 1224960
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  51
+Cost 6895251
+Cond 100
+Repd 0
+Val  51 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #END
