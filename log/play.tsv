@@ -53298,3 +53298,26 @@
 1798503182	cmd	Astarti	11	4412	dresden_xmas.are	standing	55	0	-	practice	parry max	You are now learned at parry.	-	-
 1798503183	cmd	Astarti	11	4412	dresden_xmas.are	standing	55	0	-	practice	rescue max	You are now learned at rescue.	-	-
 1798503185	cmd	Astarti	11	4412	dresden_xmas.are	standing	55	0	-	walkto	breark	You set off for Breark the troll (Citadel of War), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798503189	cmd	Astarti	11	4421	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // hand to hand       4     fast healing       3     danger sense       2     	-	+
+1798503190	cmd	Astarti	11	4421	dresden_xmas.are	standing	55	0	-	practice		kick                 1%  second attack        1%   // You have 1 practice sessions left.	-	-
+1798503192	cmd	Astarti	11	4421	dresden_xmas.are	standing	55	0	-	practice	kick max	You practice kick.	-	-
+1798503193	cmd	Astarti	11	4421	dresden_xmas.are	standing	55	0	-	walkto	vladamir	You set off for Vladamir the veteran (Citadel of War), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798503199	cmd	Astarti	11	4468	dresden_xmas.are	standing	55	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // destruction        4     third attack       4     door bash          1     	-	+
+1798503200	cmd	Astarti	11	4468	dresden_xmas.are	standing	55	0	-	gain	door bash	Vladamir the veteran trains you in the art of door bash.	-	-
+1798503201	cmd	Astarti	11	4468	dresden_xmas.are	standing	55	0	-	spells		You know no spells.	-	-
+1798503201	cmd	Astarti	11	4468	dresden_xmas.are	standing	55	0	-	practice		door bash            1%   // You have 0 practice sessions left.	-	-
+1798503202	cmd	Astarti	11	4468	dresden_xmas.are	standing	55	0	-	recall		Your prayer goes up and comes back unanswered.	-	-
+1798503206	cmd	Astarti	11	4207	dresden_xmas.are	standing	55	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798503209	cmd	Astarti	11	4202	dresden_xmas.are	standing	55	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798503214	cmd	Astarti	11	4201	dresden_xmas.are	standing	55	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798503215	cmd	Astarti	11	2427	dresden_xmas.are	standing	55	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798503217	cmd	Astarti	11	2404	dresden_xmas.are	standing	55	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798503218	cmd	Astarti	11	2401	dresden_xmas.are	standing	55	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798503220	cmd	Astarti	11	4649	dresden_xmas.are	standing	55	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798503221	area	Astarti	11	39800	dungeon.are	dresden_xmas.are	dungeon.are	60	east
+1798503221	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798503222	laid	-	0	0	-	1138	herb	50	a head of cabbage	28114	azeroth.are	scatter
+1798503222	laid	-	0	0	-	1139	herb	45	a sarsaparilla vine	28155	azeroth.are	scatter
+1798503222	laid	-	0	0	-	1140	component	70	a dragon tooth	7424	sewer.are	scatter
+1798503222	cmd	Astarti	11	39800	dungeon.are	standing	59	0	-	dungeon		You are not in a dungeon.  You may start another in 1 minute. // Best Normal clear: 14 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 130 (33 of the 300 a day allows earned today).  Bounties: 1 of 3 done today, the 	-	+
+1798503223	cmd	Astarti	11	39800	dungeon.are	standing	59	0	-	sleep		You go to sleep.	-	-
