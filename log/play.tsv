@@ -34904,3 +34904,26 @@
 1798523091	got	Astarti	48	40091	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
 1798523091	cmd	Astarti	48	40091	dungeon.are	standing	62	0	-	get	key	You get a tarnished vault key.	-	-
 1798523091	cmd	Astarti	48	40092	dungeon.are	standing	62	0	-	east		A cart-track tunnel //   Rows of anvils stand in the gloom, every one worn into a shallow bowl. // Half-finished armour hangs on racks, waiting for hands that never came	-	+
+1798523093	cmd	Astarti	48	40092	dungeon.are	standing	52	0	-	kill	foe	Your slash === OBLITERATES === A Slag Demon! // A Slag Demon parries your attack. // A Slag Demon parries your attack.	-	-
+1798523095	cmd	Astarti	48	40092	dungeon.are	fighting	52	0	fight	kick		Your kick scratches A Slag Demon.	-	-
+1798523098	cmd	Astarti	48	40092	dungeon.are	fighting	52	0	fight	kick		Your kick injures A Slag Demon.	-	-
+1798523101	cmd	Astarti	48	40092	dungeon.are	fighting	48	0	fight	dirt		A Slag Demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A Slag Demon.	-	-
+1798523102	coin	Astarti	48	40092	dungeon.are	+719300	loot	autoloot	corpse of A Slag Demon	119801248
+1798523102	coin	Astarti	48	40092	dungeon.are	+1	loot	autoloot	corpse of A Slag Demon	119801249
+1798523102	coin	Astarti	48	40092	dungeon.are	+94	loot	(violence)	corpse of A Slag Demon	119801343
+1798523107	cmd	Astarti	48	40092	dungeon.are	standing	48	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (2/23 cleared), 223 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +1.8 levels (cap 0), 4071 experience, 318 quest points.	-	+
+1798523107	cmd	Astarti	48	40093	dungeon.are	standing	48	0	-	south		A forge-lit corridor //   A great chain hangs from the ceiling, its hook big enough to lift a // wagon.  Heat breathes up through grates in the floor from fires far	-	+
+1798523109	cmd	Astarti	48	40093	dungeon.are	standing	48	0	-	kill	foe	Your slash ^^^ DESTROYS ^^^ A Magma Troll! // A Magma Troll parries your attack. // Your slash MASSACRES A Magma Troll!	-	-
+1798523112	cmd	Astarti	48	40093	dungeon.are	fighting	48	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1798523114	cmd	Astarti	48	40093	dungeon.are	fighting	48	0	fight	kick		Your kick scratches A Magma Troll.	-	-
+1798523117	cmd	Astarti	48	40093	dungeon.are	fighting	48	0	fight	dirt		Your kicked dirt misses A Magma Troll.	-	-
+1798523123	cmd	Astarti	48	40093	dungeon.are	fighting	48	0	fight	kick		Your kick grazes A Magma Troll.	-	-
+1798523123	got	Astarti	48	40093	dungeon.are	39830	a Battleworn cape	armor	48	734688	autoloot	corpse of A Magma Troll
+1798523123	got	Astarti	48	40093	dungeon.are	39837	a draught of deep mana	potion	48	367344	autoloot	corpse of A Magma Troll
+1798523123	coin	Astarti	48	40093	dungeon.are	+719300	loot	autoloot	corpse of A Magma Troll	120520643
+1798523123	coin	Astarti	48	40093	dungeon.are	+1	loot	autoloot	corpse of A Magma Troll	120520644
+1798523123	coin	Astarti	48	40093	dungeon.are	+88	loot	(violence)	corpse of A Magma Troll	120520732
+1798523126	cmd	Astarti	48	40093	dungeon.are	standing	48	0	-	dungeon		The Anvil Deeps, floor 4 of 4 at level 47 (3/23 cleared), 223 min left. // Below waits Mother Slag the Unfinished Golem: Extra Strong. // This run: +1.9 levels (cap 0), 4171 experience, 318 quest points.	-	+
+1798523126	cmd	Astarti	48	40094	dungeon.are	standing	48	0	-	west		A Healing Room //   Runes of oath and warning are cut deep into the stone above the doors. // Coal dust lies thick on every ledge, printed with heavy boots.  This is a	-	+
+1798523127	cmd	Astarti	48	40094	dungeon.are	standing	48	0	-	fill	skin spring	Your container is full.	-	-
+1798523129	cmd	Astarti	48	40094	dungeon.are	standing	48	0	-	sleep		You go to sleep.	-	-
