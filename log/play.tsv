@@ -40008,3 +40008,29 @@
 1798655090	cmd	Astarti	15	40105	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch grazes the sea-horse.	-	-
 1798655093	cmd	Astarti	15	40105	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch hits the sea-horse.	-	-
 1798655096	cmd	Astarti	15	40105	dungeon.are	fighting	93	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch hits the sea-horse.	-	-
+1798655099	cmd	Astarti	15	40105	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch hits the sea-horse.	-	-
+1798655102	cmd	Astarti	15	40105	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch grazes the sea-horse.	-	-
+1798655105	cmd	Astarti	15	40105	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch scratches the sea-horse.	-	-
+1798655106	skill	Astarti	15	40105	dungeon.are	dagger	84	85	success	(violence)
+1798655108	got	Astarti	15	40105	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the sea-horse
+1798655108	coin	Astarti	15	40105	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	3268336831
+1798655108	coin	Astarti	15	40105	dungeon.are	+24	loot	cast	corpse of the sea-horse	3268336855
+1798655108	cmd	Astarti	15	40105	dungeon.are	fighting	91	1	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch hits the sea-horse. // The sea-horse is DEAD!!	-	+
+1798655111	cmd	Astarti	15	40105	dungeon.are	fighting	91	0	fight	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (14/18 cleared), 218 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.8 levels (cap 0), 3579 experience, 142 quest points.	-	+
+1798655112	cmd	Astarti	15	40105	dungeon.are	fighting	91	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798655114	cmd	Astarti	15	40105	dungeon.are	fighting	90	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798655117	cmd	Astarti	15	40105	dungeon.are	fighting	90	0	fight	cast	'chill touch'	The triton archer turns blue and shivers. // Your chilling touch wounds the triton archer.	-	-
+1798655120	cmd	Astarti	15	40105	dungeon.are	fighting	89	0	fight	cast	'chill touch'	The triton archer turns blue and shivers. // Your chilling touch hits the triton archer.	-	-
+1798655123	got	Astarti	15	40105	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the triton archer
+1798655123	coin	Astarti	15	40105	dungeon.are	+1	loot	autoloot	corpse of the triton archer	3268336856
+1798655123	coin	Astarti	15	40105	dungeon.are	+20	loot	cast	corpse of the triton archer	3268336876
+1798655123	cmd	Astarti	15	40105	dungeon.are	fighting	88	1	fight	cast	'chill touch'	The triton archer turns blue and shivers. // Your chilling touch hits the triton archer. // The triton archer is DEAD!!	-	+
+1798655126	cmd	Astarti	15	40105	dungeon.are	standing	88	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (15/18 cleared), 218 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.8 levels (cap 0), 3679 experience, 142 quest points.	-	+
+1798655126	cmd	Astarti	15	40106	dungeon.are	standing	88	0	-	south		A pool-filled chamber //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1798655127	cmd	Astarti	15	40106	dungeon.are	standing	88	0	-	kill	foe	Your pierce scratches the triton sergeant. // Your pierce grazes the triton sergeant. // Your pierce grazes the triton sergeant.	-	-
+1798655130	cmd	Astarti	15	40106	dungeon.are	fighting	88	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch scratches the triton sergeant.	-	-
+1798655133	cmd	Astarti	15	40106	dungeon.are	fighting	88	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch grazes the triton sergeant.	-	-
+1798655135	cmd	Astarti	15	40106	dungeon.are	fighting	88	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch scratches the triton sergeant.	-	-
+1798655138	cmd	Astarti	15	40106	dungeon.are	fighting	88	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch hits the triton sergeant.	-	-
+1798655139	coin	Astarti	15	40106	dungeon.are	+1	loot	autoloot	corpse of the triton sergeant	3268336877
+1798655139	coin	Astarti	15	40106	dungeon.are	+20	loot	(violence)	corpse of the triton sergeant	3268336897
