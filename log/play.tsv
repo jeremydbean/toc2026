@@ -42693,3 +42693,26 @@
 1798663695	cmd	Astarti	23	40181	dungeon.are	standing	64	0	-	west		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
 1798663696	cmd	Astarti	23	40181	dungeon.are	standing	64	0	-	cast	'cause serious' foe	You lost your concentration. // The banshee's divine power hits you.	-	-
 1798663699	cmd	Astarti	23	40181	dungeon.are	fighting	63	0	fight	cast	'cause serious'	Your spell injures the banshee.	-	-
+1798663701	cmd	Astarti	23	40181	dungeon.are	fighting	61	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663704	cmd	Astarti	23	40181	dungeon.are	fighting	60	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663707	cmd	Astarti	23	40181	dungeon.are	fighting	60	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663710	cmd	Astarti	23	40181	dungeon.are	fighting	59	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663713	cmd	Astarti	23	40181	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your spell hits the banshee.	-	-
+1798663716	skill	Astarti	23	40181	dungeon.are	cause serious	75	76	success	cast
+1798663716	cmd	Astarti	23	40181	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your spell wounds the banshee. // You have become better at cause serious!	-	-
+1798663717	got	Astarti	23	40181	dungeon.are	39824	a Frayed helm	armor	23	234784	autoloot	corpse of the banshee
+1798663717	got	Astarti	23	40181	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of the banshee
+1798663717	coin	Astarti	23	40181	dungeon.are	+1	loot	autoloot	corpse of the banshee	3276499051
+1798663717	coin	Astarti	23	40181	dungeon.are	+42	loot	(violence)	corpse of the banshee	3276499093
+1798663719	cmd	Astarti	23	40181	dungeon.are	standing	56	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (19/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1900 experience, 0 quest points.	-	+
+1798663719	cmd	Astarti	23	40182	dungeon.are	standing	56	0	-	west		A narrow burial passage //   A draught moves along the floor, though there is no door to let it in. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798663719	cmd	Astarti	23	40182	dungeon.are	standing	56	0	-	west		Alas, you cannot go that way.	-	-
+1798663721	cmd	Astarti	23	40182	dungeon.are	standing	56	0	-	cast	'cause serious' foe	Your spell injures Selune the Deathless.	-	-
+1798663723	cmd	Astarti	23	40182	dungeon.are	fighting	51	0	fight	cast	'cause serious'	Your spell hits Selune the Deathless.	-	-
+1798663726	cmd	Astarti	23	40182	dungeon.are	fighting	48	0	fight	cast	'cause serious'	Your spell hits Selune the Deathless.	-	-
+1798663729	cmd	Astarti	23	40182	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798663731	cmd	Astarti	23	40182	dungeon.are	fighting	76	0	fight	cast	'cause serious'	Your spell injures Selune the Deathless.	-	-
+1798663735	cmd	Astarti	23	40182	dungeon.are	fighting	74	0	fight	cast	'cause serious'	Your spell grazes Selune the Deathless.	-	-
+1798663738	cmd	Astarti	23	40182	dungeon.are	fighting	70	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663741	cmd	Astarti	23	40182	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell scratches Selune the Deathless.	-	-
+1798663744	cmd	Astarti	23	40182	dungeon.are	fighting	59	0	fight	cast	'cause serious'	Your spell scratches Selune the Deathless.	-	-
