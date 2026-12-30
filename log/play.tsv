@@ -33760,3 +33760,15 @@
 1798595176	cmd	Astarti	54	40037	dungeon.are	standing	48	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
 1798595176	cmd	Astarti	54	40038	dungeon.are	standing	87	0	-	west		A collapsed sea cave //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.	-	+
 1798595177	cmd	Astarti	54	40038	dungeon.are	standing	87	0	-	kill	foe	A koalinth dodges your attack. // Your stab ^^^ DESTROYS ^^^ a koalinth! // Your stab misses a koalinth.	-	-
+1798595180	cmd	Astarti	54	40038	dungeon.are	fighting	87	0	fight	trip		You trip a koalinth and a koalinth goes down! // Your trip scratches a koalinth.	-	-
+1798595186	cmd	Astarti	54	40038	dungeon.are	fighting	87	0	fight	dirt		A koalinth is blinded by the dirt in its eyes! // Your kicked dirt scratches a koalinth.	-	-
+1798595192	cmd	Astarti	54	40038	dungeon.are	fighting	87	0	fight	trip		You trip a koalinth and a koalinth goes down! // Your trip grazes a koalinth.	-	-
+1798595194	coin	Astarti	54	40038	dungeon.are	+1	loot	autoloot	corpse of a koalinth	2985132206
+1798595194	coin	Astarti	54	40038	dungeon.are	+102	loot	(violence)	corpse of a koalinth	2985132308
+1798595198	cmd	Astarti	54	40038	dungeon.are	standing	86	0	-	dungeon		Tidecaller's Grotto, floor 2 of 4 at level 54 (13/18 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3805 experience, 16 quest points.	-	+
+1798595198	cmd	Astarti	54	40039	dungeon.are	standing	86	0	-	north		A stair going down //   Somewhere the tide booms against stone, far off and deep.  Strands of // black weed hang from the ceiling, dripping.  Worn steps lead down into	-	+
+1798595198	cmd	Astarti	54	40039	dungeon.are	standing	86	0	-	backstab	foe	Your backstab misses Grisel the Barred Way. // Your backstab <<< ERADICATES >>> Grisel the Barred Way! // Your backstab does UNSPEAKABLE things to Grisel the Barred Way!	-	-
+1798595204	cmd	Astarti	54	40039	dungeon.are	fighting	84	0	fight	trip		You trip Grisel the Barred Way and Grisel the Barred Way goes down! // Your trip scratches Grisel the Barred Way.	-	-
+1798595210	cmd	Astarti	54	40039	dungeon.are	fighting	84	0	fight	dirt		Grisel the Barred Way is blinded by the dirt in its eyes! // Your kicked dirt scratches Grisel the Barred Way.	-	-
+1798595215	cmd	Astarti	54	40039	dungeon.are	fighting	84	0	fight	trip		You trip Grisel the Barred Way and Grisel the Barred Way goes down! // Your trip scratches Grisel the Barred Way.	-	-
+1798595221	cmd	Astarti	54	40039	dungeon.are	fighting	80	0	fight	trip		You trip Grisel the Barred Way and Grisel the Barred Way goes down! // Your trip scratches Grisel the Barred Way.	-	-
