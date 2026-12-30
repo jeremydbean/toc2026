@@ -39339,3 +39339,8 @@
 1798652784	cmd	Astarti	13	39800	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1798653084	cmd	Astarti	13	39800	dungeon.are	sleeping	100	0	-	time		It is 2 o'clock am, Day of Thunder, 3rd the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 17:51:24 2026	-	+
 1798653665	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=1 mobs_fought=0 secs=900
+1798653759	cmd	Astarti	13	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798653761	cmd	Astarti	13	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 870 (203 of the 300 a day allows earned today).  Bount	-	+
+1798653762	cmd	Astarti	13	40000	dungeon.are	standing	100	26	-	dungeon	start	Found for you: Superior leggings of Devota. // Not an upgrade: -1% damage per round over the Starless greaves. // Found for you: a cuff.	-	+
+1798653765	cmd	Astarti	13	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
+1798653767	cmd	Astarti	13	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
