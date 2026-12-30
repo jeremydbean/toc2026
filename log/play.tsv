@@ -43006,3 +43006,15 @@
 1798664609	cmd	Astarti	24	40198	dungeon.are	standing	82	0	-	get	all chest	You get 4899 silver coins from an iron-bound chest.	-	-
 1798664610	cmd	Astarti	24	40199	dungeon.are	standing	82	0	-	east		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1798664611	cmd	Astarti	24	40199	dungeon.are	standing	82	0	-	kill	foe	Your stab scratches A Smokey Wraith. // Your stab injures A Smokey Wraith. // A Smokey Wraith parries your attack.	-	-
+1798664651	coin	Astarti	24	40199	dungeon.are	+1	loot	autoloot	corpse of A Smokey Wraith	3277928430
+1798664651	coin	Astarti	24	40199	dungeon.are	+44	loot	(violence)	corpse of A Smokey Wraith	3277928474
+1798664651	cmd	Astarti	24	40199	dungeon.are	standing	62	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (7/20 cleared), 214 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664652	cmd	Astarti	24	40199	dungeon.are	standing	62	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664654	cmd	Astarti	24	40200	dungeon.are	standing	62	0	-	north		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798664655	cmd	Astarti	24	40200	dungeon.are	standing	62	0	-	kill	foe	Your stab mauls a Lost Soul. // Your stab grazes a Lost Soul. // Your stab misses a Lost Soul.	-	-
+1798664675	skill	Astarti	24	40200	dungeon.are	dodge	1	2	success	(violence)
+1798664675	coin	Astarti	24	40200	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	3277928475
+1798664675	coin	Astarti	24	40200	dungeon.are	+42	loot	(violence)	corpse of a Lost Soul	3277928517
+1798664675	cmd	Astarti	24	40200	dungeon.are	standing	58	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (8/20 cleared), 214 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664676	cmd	Astarti	24	40201	dungeon.are	standing	58	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798664677	cmd	Astarti	24	40201	dungeon.are	standing	58	0	-	kill	foe	Your stab decimates the ghost! // Your stab misses the ghost. // The ghost parries your attack.	-	-
