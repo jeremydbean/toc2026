@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798599493
+LogO 1798599506
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 98926
+Plyd 98939
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -63,12 +63,12 @@ LegacyPct 1 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 439 1000 55
-MeleeRatio 1814 1000
+SkillDamage 397 1000 55
+MeleeRatio 1759 1000
 Scro 22
 Room 39800
-Dungeon 248 1798598273 20817 515 459
-DRenown 772 772 0 20817 105 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
+Dungeon 0 1798598273 20817 547 459
+DRenown 782 782 0 20817 115 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 5
 DMastery void 9
 DMastery fungal 4
@@ -76,13 +76,13 @@ DMastery cave 4
 DMastery jungle 2
 DMastery bandit 6
 DMastery frost 7
-DMastery drowned 5
+DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  626 1146 2105 2105 565 565
+HMV  579 1146 2105 2105 565 565
 NewGold 8945
 NewPlat 3073
-NewCopp 3304
+NewCopp 3416
 NewSilv 174
 BankCP 0
 IntTime 1798586974
@@ -91,7 +91,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2607
+AchKills 2608
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -169,9 +169,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 51
-AchCount dungeon-runs 46
+AchCount dungeon-runs 47
 AchCount dungeon-floors 90
-AchCount dungeon-bosses 46
+AchCount dungeon-bosses 47
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 5
 AchCount gems-combined 36
@@ -180,7 +180,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798599493
+LastOut  1798599506
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798504821
@@ -191,7 +191,7 @@ SesKill  2371
 SesPK    0
 SesDead  9
 SesQuest 0
-QuestPnts 3380
+QuestPnts 3412
 Exp  172042
 Act  65788
 AfBy 2621568
@@ -5320,6 +5320,40 @@ ExDe armguards fox magic provenance~ armguards of the Fox, item level 55.
 Quality: magic; made for a thief.
 Found by Astarti on floor 4 of Halls beneath the Tide (run 248), 2026-12-30; serial 1798598456000.
 ~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name ravenmarch leggings rare~
+ShD  Ravenmarch leggings~
+Desc Ravenmarch leggings lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 59488440
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 25 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 55 -1 2 2 0 0
+Affect -1 55 -1 2 19 0 0
+Affect -1 55 -1 3 18 0 0
+ExDe ravenmarch leggings rare provenance~ Ravenmarch leggings, item level 55.
+Quality: rare; made for a thief.
+Found by Astarti on floor 4 of Halls beneath the Tide (run 248), 2026-12-30; serial 1798599501000.
+~
+End
+
+#O
+Vnum 39915
+Nest 0
+Wear -1
+Lev  30
+Cost 2755080
+Cond 100
+Repd 0
 End
 
 #STASH

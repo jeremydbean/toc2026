@@ -35395,3 +35395,15 @@
 1798599493	moved	-	0	0	-	1964	herb	35	a sprig of angelica	86404	0	5316	mirror.are	5686	tarin.are
 1798599493	moved	-	0	0	-	1962	herb	36	a belladonna plant	86474	0	5015	eastern.are	17719	landoz.are
 1798599494	cmd	Astarti	55	40276	dungeon.are	fighting	54	0	fight	trip		You trip Mother Brine the Sunken Queen and Mother Brine the Sunken Queen goes down! // Your trip scratches Mother Brine the Sunken Queen.	-	-
+1798599499	cmd	Astarti	55	40276	dungeon.are	fighting	50	0	fight	dirt		Mother Brine the Sunken Queen is blinded by the dirt in its eyes! // Your kicked dirt scratches Mother Brine the Sunken Queen.	-	-
+1798599501	got	Astarti	55	40276	dungeon.are	39825	Ravenmarch leggings	armor	55	59488440	autoloot	corpse of Mother Brine the Sunken Queen
+1798599501	got	Astarti	55	40276	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Mother Brine the Sunken Queen
+1798599501	coin	Astarti	55	40276	dungeon.are	+2	loot	autoloot	corpse of Mother Brine the Sunken Queen	3162470706
+1798599501	coin	Astarti	55	40276	dungeon.are	+110	loot	(violence)	corpse of Mother Brine the Sunken Queen	3162470816
+1798599506	cmd	Astarti	55	40276	dungeon.are	standing	50	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (22/22 cleared), 200 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798599506	item	Astarti	55	40276	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798599506	item	Astarti	55	40276	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=31 cond=100 inside=0	dungeon
+1798599506	item	Astarti	55	40276	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=26 cond=100 inside=0	dungeon
+1798599506	cmd	Astarti	55	39800	dungeon.are	standing	50	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798599506	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798599511	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'ravenmarch leggings'	A) Ravenmarch leggings -- Rare, item level 55 (+1 hidden) // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
