@@ -35347,3 +35347,44 @@
 1798599417	cmd	Astarti	55	40269	dungeon.are	fighting	72	0	fight	trip		You trip a giant crab and a giant crab goes down! // Your trip scratches a giant crab.	-	-
 1798599418	moved	-	0	0	-	1961	component	79	a glass container of cobwebs	86449	0	13226	solace.are	3556	midennir_xmas.are
 1798599422	cmd	Astarti	55	40269	dungeon.are	fighting	71	0	fight	dirt		Your kicked dirt misses a giant crab.	-	-
+1798599426	coin	Astarti	55	40269	dungeon.are	+1	loot	autoloot	corpse of a giant crab	3117844597
+1798599426	coin	Astarti	55	40269	dungeon.are	+104	loot	(violence)	corpse of a giant crab	3117844701
+1798599428	cmd	Astarti	55	40269	dungeon.are	standing	70	0	-	trip		But you aren't fighting anyone!	-	-
+1798599428	cmd	Astarti	55	40269	dungeon.are	standing	70	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (21/22 cleared), 201 min left. // Below waits Mother Brine the Sunken Queen: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798599429	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	south		A barnacled stair landing //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798599430	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	kill	foe	Your stab DISEMBOWELS a koalinth! // Your stab === OBLITERATES === a koalinth! // Your stab *** DEVASTATES *** a koalinth!	-	+
+1798599433	cmd	Astarti	55	40270	dungeon.are	fighting	70	0	fight	trip		You trip a koalinth and a koalinth goes down! // Your trip scratches a koalinth.	-	-
+1798599438	cmd	Astarti	55	40270	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses a koalinth.	-	-
+1798599441	got	Astarti	55	40270	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a koalinth
+1798599441	got	Astarti	55	40270	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a koalinth
+1798599441	coin	Astarti	55	40270	dungeon.are	+1	loot	autoloot	corpse of a koalinth	3117844702
+1798599441	coin	Astarti	55	40270	dungeon.are	+102	loot	(violence)	corpse of a koalinth	3117844804
+1798599444	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	trip		But you aren't fighting anyone!	-	-
+1798599444	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (22/22 cleared), 201 min left. // Below waits Mother Brine the Sunken Queen: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798599445	item	Astarti	55	40270	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798599445	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 159 silver coins!	-	-
+1798599445	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798599445	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	unlock	south	*Click*	-	-
+1798599445	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	open	south	Ok.	-	-
+1798599446	cmd	Astarti	55	40271	dungeon.are	standing	70	0	-	south		A sealed tide vault //   The floor is slick with green slime.  Cold water swirls about your knees, // smelling of salt and rot.  An iron-bound chest sits on a dry ledge above	-	+
+1798599447	cmd	Astarti	55	40271	dungeon.are	standing	70	0	-	unlock	chest	*Click*	-	-
+1798599447	cmd	Astarti	55	40271	dungeon.are	standing	70	0	-	open	chest	Ok.	-	-
+1798599448	got	Astarti	55	40271	dungeon.are	39828	armguards of the Fox	armor	55	29744220	get	an iron-bound chest
+1798599448	coin	Astarti	55	40271	dungeon.are	+44610000	loot	get	an iron-bound chest	3162470704
+1798599448	cmd	Astarti	55	40271	dungeon.are	standing	70	0	-	get	all chest	You get armguards of the Fox from an iron-bound chest. // Not an upgrade: -2% damage per round over Nightbrace vambraces. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798599449	cmd	Astarti	55	40270	dungeon.are	standing	70	0	-	north		A barnacled stair landing //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798599450	cmd	Astarti	55	40269	dungeon.are	standing	70	0	-	north		A half-sunken colonnade //   The floor is slick with green slime.  Somewhere the tide booms against // stone, far off and deep.	-	+
+1798599452	cmd	Astarti	55	40268	dungeon.are	standing	70	0	-	east		A collapsed sea cave //   The walls are crusted with barnacles and pale coral.  A tide line runs // along the wall well above your head.	-	+
+1798599453	cmd	Astarti	55	40267	dungeon.are	standing	70	0	-	east		A coral-crusted gallery //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1798599454	cmd	Astarti	55	40266	dungeon.are	standing	70	0	-	south		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  The water here is // very still and very black.	-	+
+1798599456	cmd	Astarti	55	40263	dungeon.are	standing	70	0	-	south		A weed-choked corridor //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1798599457	cmd	Astarti	55	40262	dungeon.are	standing	70	0	-	east		A half-sunken colonnade //   A broken statue lies on its side, half sunk in silt.  Cold water swirls // about your knees, smelling of salt and rot.	-	+
+1798599458	cmd	Astarti	55	40272	dungeon.are	standing	70	0	-	east		A flooded corridor //   A tide line runs along the wall well above your head.  Cold water swirls // about your knees, smelling of salt and rot.  The water here hides sudden	-	+
+1798599460	cmd	Astarti	55	40273	dungeon.are	standing	69	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A weed-choked corridor	-	+
+1798599461	cmd	Astarti	55	40274	dungeon.are	standing	69	0	-	east		A pool-filled chamber //   A broken statue lies on its side, half sunk in silt.  The floor is slick // with green slime.	-	+
+1798599462	cmd	Astarti	55	40275	dungeon.are	standing	69	0	-	east		A flooded antechamber //   The floor is slick with green slime.  Strands of black weed hang from the // ceiling, dripping.  A great carved arch opens on a deeper hall beyond the	-	+
+1798599463	cmd	Astarti	55	40276	dungeon.are	standing	69	0	-	north		The drowned sanctum //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.  A throne of coral and bone rises	-	+
+1798599465	cmd	Astarti	55	40276	dungeon.are	fighting	65	0	fight	trip		You trip Mother Brine the Sunken Queen and Mother Brine the Sunken Queen goes down! // Your trip scratches Mother Brine the Sunken Queen.	-	-
+1798599470	cmd	Astarti	55	40276	dungeon.are	fighting	62	0	fight	dirt		Mother Brine the Sunken Queen is blinded by the dirt in its eyes! // Your kicked dirt scratches Mother Brine the Sunken Queen.	-	-
+1798599476	cmd	Astarti	55	40276	dungeon.are	fighting	61	0	fight	trip		You trip Mother Brine the Sunken Queen and Mother Brine the Sunken Queen goes down! // Your trip scratches Mother Brine the Sunken Queen.	-	-
+1798599482	cmd	Astarti	55	40276	dungeon.are	fighting	60	0	fight	trip		You trip Mother Brine the Sunken Queen and Mother Brine the Sunken Queen goes down! // Your trip scratches Mother Brine the Sunken Queen.	-	-
