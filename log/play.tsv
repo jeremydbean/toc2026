@@ -31376,3 +31376,18 @@
 1798589376	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	compare	'rimemantle cloak'	A) Rimemantle, a cloak -- Rare, item level 54 (+1 hidden) // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
 1798589377	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	compare	'ravenwall shield'	A) Ravenwall, a shield -- Rare, item level 53 (+1 hidden) // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
 1798589379	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	compare	'rimeguards armguards'	A) the Rimeguard's armguards -- Epic, item level 49 (+1 hidden) // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798589381	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	remove	'stormcoil band'	You stop using Stormcoil, a band.	-	-
+1798589381	item	Astarti	54	39800	dungeon.are	39917	a brilliant emerald	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798589381	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	socket	'brilliant emerald' 'stormcoil band'	Mirabel sets a brilliant emerald with a few quick turns of her pliers. // Stormcoil, a band has 1 socket: //   1) a brilliant emerald	-	-
+1798589381	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	wear	'stormcoil band'	You wear Stormcoil, a band on your right finger.	-	-
+1798589383	cmd	Astarti	54	39800	dungeon.are	standing	41	3	-	remort		(withheld)	-	-
+1798589384	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	equipment		You are using: // <worn on finger>    a band of Draga // <worn on finger>    Stormcoil, a band	-	+
+1798589388	cmd	Astarti	54	39800	dungeon.are	standing	41	0	-	walkto	tia	You set off for Ninja master (City of Dresden), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798589388	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1746	walkto
+1798589393	cmd	Astarti	54	2442	dresden_xmas.are	standing	41	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798589395	cmd	Astarti	54	2442	dresden_xmas.are	standing	41	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798589399	spotted	Astarti	54	4504	dresden_xmas.are	1627	herb	44	a sprig of aconite	79549	11	scatter	arrive
+1798589400	cmd	Astarti	54	4504	dresden_xmas.are	standing	41	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 49 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798589401	cmd	Astarti	54	4504	dresden_xmas.are	standing	41	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           76%   // You have 49 practice sessions left.	-	-
+1798589403	cmd	Astarti	54	4504	dresden_xmas.are	standing	41	0	-	walkto	nihi	You set off for Ni Hi the ninja master (House of Thieves), about 3 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798589405	passed	Astarti	54	4507	dresden_xmas.are	1627	herb	44	a sprig of aconite	79555	6	11	scatter	4504	left
