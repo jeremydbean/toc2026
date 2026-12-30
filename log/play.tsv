@@ -35929,3 +35929,30 @@
 1798600739	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798600741	cmd	Astarti	55	40081	dungeon.are	standing	62	0	-	dungeon	return	You step back through your portal. // A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Rusty	-	+
 1798600744	cmd	Astarti	55	40081	dungeon.are	standing	62	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798600751	cmd	Astarti	55	40081	dungeon.are	fighting	60	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798600753	got	Astarti	55	40081	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the Captain
+1798600753	coin	Astarti	55	40081	dungeon.are	+1	loot	autoloot	corpse of the Captain	3257448037
+1798600753	coin	Astarti	55	40081	dungeon.are	+108	loot	(violence)	corpse of the Captain	3257448145
+1798600757	cmd	Astarti	55	40081	dungeon.are	standing	60	0	-	dirt		But you aren't in combat!	-	-
+1798600757	cmd	Astarti	55	40081	dungeon.are	standing	60	0	-	trip		But you aren't fighting anyone!	-	-
+1798600757	cmd	Astarti	55	40081	dungeon.are	standing	60	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (7/21 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600758	got	Astarti	55	40081	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798600758	cmd	Astarti	55	40081	dungeon.are	standing	60	0	-	get	key	You get a tarnished vault key.	-	-
+1798600758	cmd	Astarti	55	40080	dungeon.are	standing	60	0	-	west		You choke and gag on noxious fumes that fill the air. // A storeroom of plunder //   A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798600758	cmd	Astarti	55	40080	dungeon.are	standing	60	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798600761	cmd	Astarti	55	40080	dungeon.are	standing	60	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a goblin captain! // Your backstab <<< ERADICATES >>> a goblin captain! // Your backstab >>> ANNIHILATES <<< a goblin captain!	-	-
+1798600767	cmd	Astarti	55	40080	dungeon.are	fighting	60	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798600773	cmd	Astarti	55	40080	dungeon.are	fighting	58	0	fight	dirt		A goblin captain is blinded by the dirt in its eyes! // Your kicked dirt scratches a goblin captain.	-	-
+1798600774	got	Astarti	55	40080	dungeon.are	39828	Sturdy sleeves	armor	55	14872110	autoloot	corpse of a goblin captain
+1798600774	coin	Astarti	55	40080	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	3257448146
+1798600774	coin	Astarti	55	40080	dungeon.are	+110	loot	(violence)	corpse of a goblin captain	3257448256
+1798600778	cmd	Astarti	55	40080	dungeon.are	standing	58	0	-	trip		But you aren't fighting anyone!	-	-
+1798600779	cmd	Astarti	55	40080	dungeon.are	standing	58	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (8/21 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600779	got	Astarti	55	40080	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798600779	cmd	Astarti	55	40080	dungeon.are	standing	58	0	-	get	key	You get a tarnished vault key.	-	-
+1798600779	cmd	Astarti	55	40079	dungeon.are	standing	58	0	-	south		A kennel of iron cages //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798600779	cmd	Astarti	55	40079	dungeon.are	standing	58	0	-	south		Alas, you cannot go that way.	-	-
+1798600780	cmd	Astarti	55	40079	dungeon.are	standing	58	0	-	backstab	foe	Your backstab MANGLES The swashbuckler! // Your backstab >>> ANNIHILATES <<< The swashbuckler! // Your backstab === OBLITERATES === The swashbuckler!	-	-
+1798600786	cmd	Astarti	55	40079	dungeon.are	fighting	58	0	fight	trip		You trip The swashbuckler and The swashbuckler goes down! // Your trip scratches The swashbuckler.	-	-
+1798600789	coin	Astarti	55	40079	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	3257448257
+1798600789	coin	Astarti	55	40079	dungeon.are	+106	loot	(violence)	corpse of The swashbuckler	3257448363
