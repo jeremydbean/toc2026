@@ -41470,3 +41470,31 @@
 1798659361	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	compare	'moth-eaten band'	A) a Moth-eaten band -- Junk, item level 17 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
 1798659363	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	compare	'superior gauntlets ox'	A) Superior gauntlets of the Ox -- Magic, item level 17 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
 1798659364	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	compare	'sound gauntlets'	A) Sound gauntlets -- Common, item level 17 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798659366	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	compare	dagger	A) a dagger -- Magic, item level 17 // B) a Champion's stiletto of Devota -- Magic, item level 18 (worn) //                        A            B	-	+
+1798659368	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798659368	item	Astarti	19	39800	dungeon.are	39834	a torc of Branani	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39829	a Plain buckler	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39824	a Champion's coif of the Sage	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39833	a Plain ring	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39832	a Sound cuff	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39826	Sound sandals	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39825	Plain greaves	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39827	Warding gauntlets	type=armor level=19 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39834	a Battleworn pendant	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39831	a Battleworn sash	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39823	a Moth-eaten robe	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39833	a Battleworn band	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39823	a Cracked breastplate	type=armor level=18 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39833	a Moth-eaten band	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39827	Superior gauntlets of the Ox	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39827	Sound gauntlets	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	item	Astarti	19	39800	dungeon.are	39820	a dagger	type=weapon level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798659368	coin	Astarti	19	39800	dungeon.are	+2128368	other	salvage	-	3272466869
+1798659368	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 2p 12g 83s 68c.	-	-
+1798659368	state	Astarti	19	39800	dungeon.are	lvl=19 hp=259/614 mana=912/1759 mv=528/528 align=0 exp=39798 coin=3272466869 bank=0 qp=5277 prac=18 train=3 stash=2/50 remorts=2
+1798659368	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	score		| Name:      Astarti | Level:          19 | Class:     Necromancer | // | Played:   43 hours | Sex:          Male | Guild:           Necro | // | Age:      19 years | Race:        Human | Castle:           None |	-	+
+1798659368	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cause light         76%  cause serious        1%  chill touch        100%   // butcher             75%  dust devil           1%  embalm              75%  	-	+
+1798659371	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798659371	area	Astarti	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2245	walkto
+1798659377	area	Astarti	19	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
