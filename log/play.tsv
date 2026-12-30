@@ -38091,3 +38091,39 @@
 1798650720	area	Astarti	3	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
 1798650721	area	Astarti	3	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
 1798650724	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              5     meditation         4     staves             2     	-	+
+1798650726	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	gain	staves	The Necromantic Warrior trains you in the art of staves.	-	-
+1798650727	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	gain	meditation	The Necromantic Warrior trains you in the art of meditation.	-	-
+1798650728	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	gain	dodge	The Necromantic Warrior trains you in the art of dodge.	-	-
+1798650729	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	practice		You have 70 practice sessions left.	-	-
+1798650732	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798650734	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7     necro protective   5      // skill              cost  skill              cost  skill              cost 	-	+
+1798650735	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798650737	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798650738	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798650739	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	necro protective	The Soul Trapper trains you in the art of necro protective	-	-
+1798650740	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798650742	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798650743	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798650744	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	practice		You have 10 practice sessions left.	-	-
+1798650747	cmd	Astarti	3	4710	dresden_xmas.are	standing	100	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798650749	cmd	Astarti	3	4721	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // necro maladictions 2     corpse craft       2      // skill              cost  skill              cost  skill              cost 	-	+
+1798650750	cmd	Astarti	3	4721	dresden_xmas.are	standing	100	0	-	gain	necro maladictions	The Necro Guild Master trains you in the art of necro maladictions	-	-
+1798650752	cmd	Astarti	3	4721	dresden_xmas.are	standing	100	0	-	practice		armor                1%   // You have 10 practice sessions left.	-	-
+1798650754	cmd	Astarti	3	4721	dresden_xmas.are	standing	100	0	-	practice	armor max	You are now learned at armor.	-	-
+1798650755	cmd	Astarti	3	4721	dresden_xmas.are	standing	100	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798650763	cmd	Astarti	3	4720	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // necro transportation 4      // skill              cost  skill              cost  skill              cost 	-	+
+1798650764	cmd	Astarti	3	4720	dresden_xmas.are	standing	100	0	-	practice		scrolls              1%   // You have 8 practice sessions left.	-	-
+1798650766	cmd	Astarti	3	4720	dresden_xmas.are	standing	100	0	-	practice	scrolls max	You are now learned at scrolls.	-	-
+1798650768	cmd	Astarti	3	4720	dresden_xmas.are	standing	100	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798650772	cmd	Astarti	3	4717	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // necro elemental    4     necro enhancement  5      // skill              cost  skill              cost  skill              cost 	-	+
+1798650773	cmd	Astarti	3	4717	dresden_xmas.are	standing	100	0	-	practice		You have 5 practice sessions left.	-	-
+1798650775	cmd	Astarti	3	4717	dresden_xmas.are	standing	100	0	-	spells		Level  3: armor                50 mana   // Level  4: cause light         n/a       // Level  5: animate parts       n/a      	-	+
+1798650776	cmd	Astarti	3	4717	dresden_xmas.are	standing	100	0	-	practice		You have 5 practice sessions left.	-	-
+1798650776	cmd	Astarti	3	4715	dresden_xmas.are	standing	100	0	-	south		End of the Hallway //   You are standing before 3 stone doors, north, east and west. You can hear a strange hissing sort of language coming from the north, and this is where the trail ends. // [Exits: north (east) south (west)]	-	-
+1798650777	cmd	Astarti	3	4714	dresden_xmas.are	standing	100	0	-	south		Narrow Hallway //   You are beginning to feel claustrophobic. The walls seem to be getting closer together... are you sure you want to continue this way? The reptilian trail continues to wind its way north. // [Exits: north south]	-	-
+1798650778	cmd	Astarti	3	4713	dresden_xmas.are	standing	100	0	-	south		Hallway //   You are standing in a dark and putridly stale smelling hallway. The snakelike trail continues to the north. // [Exits: north west down]	-	-
+1798650780	cmd	Astarti	3	4712	dresden_xmas.are	standing	100	0	-	west		Crypt Entrance. //   You are standing in a cobweb filled corridor. It is dark, dank and cold down here. There appears to have been a large serpentlike creature here recently, as it has left a trail to the east. // [Exits: east up]	-	-
+1798650781	cmd	Astarti	3	4708	dresden_xmas.are	standing	100	0	-	up		Abandoned Storeroom //   You are standing in a now unused storeroom. Creates, sacks, and unfamiliar objects are stacked haphazardly in every corner. In the center of the room there is a huge iron ring attached to a thick wooden door. // [E	-	+
+1798650782	cmd	Astarti	3	4707	dresden_xmas.are	standing	100	0	-	west		Southeastern Courtyard //   You are standing in the southeastern part of the courtyard. You hear the eerily thick sounding gurgling of a fountain to the west. // [Exits: north east west]	-	-
+1798650783	cmd	Astarti	3	4701	dresden_xmas.are	standing	100	0	-	west		Southern Courtyard //   You are standing in the southern section of the courtyard. From the north, // you can hear the sound of something thickly bubbling.	-	+
+1798650785	cmd	Astarti	3	4700	dresden_xmas.are	standing	100	0	-	south		Entrance to Dresden Morgue //   You stand before the entrance to Dresden's Morgue. The favorite hangout of // the area's Necromancy class.	-	+
