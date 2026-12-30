@@ -34778,3 +34778,17 @@
 1798597876	cmd	Astarti	55	40225	dungeon.are	standing	74	0	-	south		The door is closed.	-	-
 1798597877	cmd	Astarti	55	40224	dungeon.are	standing	74	0	-	east		A collapsed sea cave //   A broken statue lies on its side, half sunk in silt.  A tide line runs // along the wall well above your head.	-	+
 1798597879	cmd	Astarti	55	40224	dungeon.are	standing	74	0	-	backstab	foe	Your backstab misses a lacedon.	-	-
+1798597884	cmd	Astarti	55	40224	dungeon.are	fighting	74	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798597890	cmd	Astarti	55	40224	dungeon.are	fighting	71	0	fight	dirt		A lacedon is blinded by the dirt in its eyes! // Your kicked dirt scratches a lacedon.	-	-
+1798597896	cmd	Astarti	55	40224	dungeon.are	fighting	71	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798597897	got	Astarti	55	40224	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a lacedon
+1798597897	coin	Astarti	55	40224	dungeon.are	+1	loot	autoloot	corpse of a lacedon	3038041805
+1798597897	coin	Astarti	55	40224	dungeon.are	+102	loot	(violence)	corpse of a lacedon	3038041907
+1798597902	cmd	Astarti	55	40224	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1798597902	cmd	Astarti	55	40224	dungeon.are	standing	71	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (7/24 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798597902	cmd	Astarti	55	40223	dungeon.are	standing	71	0	-	east		A drowned chapel //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.	-	+
+1798597902	cmd	Astarti	55	40223	dungeon.are	standing	71	0	-	east		Alas, you cannot go that way.	-	-
+1798597904	cmd	Astarti	55	40223	dungeon.are	standing	71	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a giant squid! // Your backstab >>> ANNIHILATES <<< a giant squid! // Your backstab <<< ERADICATES >>> a giant squid!	-	-
+1798597909	cmd	Astarti	55	40223	dungeon.are	fighting	69	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip scratches a giant squid.	-	-
+1798597915	cmd	Astarti	55	40223	dungeon.are	fighting	69	0	fight	dirt		A giant squid is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant squid.	-	-
+1798597921	cmd	Astarti	55	40223	dungeon.are	fighting	69	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip scratches a giant squid.	-	-
