@@ -43051,3 +43051,31 @@
 1798664943	cmd	Astarti	24	40202	dungeon.are	standing	96	0	-	north		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
 1798664943	cmd	Astarti	24	40202	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
 1798664944	cmd	Astarti	24	40202	dungeon.are	standing	96	0	-	kill	foe	Your stab hits the giant zombie. // Your stab misses the giant zombie. // The giant zombie dodges your attack.	-	-
+1798664947	cmd	Astarti	24	40202	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES the giant zombie!	-	-
+1798664950	cmd	Astarti	24	40202	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the giant zombie!	-	-
+1798664953	cmd	Astarti	24	40202	dungeon.are	fighting	92	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798664955	cmd	Astarti	24	40202	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind grazes the giant zombie.	-	-
+1798664959	cmd	Astarti	24	40202	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind grazes the giant zombie.	-	-
+1798664962	cmd	Astarti	24	40202	dungeon.are	fighting	87	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798664965	cmd	Astarti	24	40202	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind hits the giant zombie.	-	-
+1798664968	cmd	Astarti	24	40202	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind grazes the giant zombie.	-	-
+1798664971	cmd	Astarti	24	40202	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind wounds the giant zombie.	-	-
+1798664972	got	Astarti	24	40202	dungeon.are	39834	a Plain pendant	armor	24	244992	autoloot	corpse of the giant zombie
+1798664972	coin	Astarti	24	40202	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	3277928608
+1798664972	coin	Astarti	24	40202	dungeon.are	+48	loot	(violence)	corpse of the giant zombie	3277928656
+1798664974	cmd	Astarti	24	40202	dungeon.are	standing	82	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (11/20 cleared), 209 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664975	cmd	Astarti	24	40202	dungeon.are	standing	82	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664975	cmd	Astarti	24	40203	dungeon.are	standing	82	0	-	south		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798664977	cmd	Astarti	24	40204	dungeon.are	standing	82	0	-	west		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798664978	cmd	Astarti	24	40204	dungeon.are	standing	82	0	-	cast	'vampiric touch' foe	You touch the carrion crawler and devour his life force. // Your touch wounds the carrion crawler.	-	-
+1798664981	cmd	Astarti	24	40204	dungeon.are	fighting	84	0	fight	cast	'vampiric touch'	You touch the carrion crawler and devour his life force. // Your touch grazes the carrion crawler.	-	-
+1798664983	cmd	Astarti	24	40204	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'		-	-
+1798664986	cmd	Astarti	24	40204	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch the carrion crawler and devour his life force. // Your touch scratches the carrion crawler.	-	-
+1798664989	cmd	Astarti	24	40204	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch the carrion crawler and devour his life force. // Your touch hits the carrion crawler.	-	-
+1798664992	cmd	Astarti	24	40204	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch the carrion crawler and devour his life force. // Your touch injures the carrion crawler.	-	-
+1798664995	cmd	Astarti	24	40204	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'		-	-
+1798664999	cmd	Astarti	24	40204	dungeon.are	fighting	78	0	fight	cast	'vampiric touch'		-	-
+1798664999	coin	Astarti	24	40204	dungeon.are	+1	loot	autoloot	corpse of the carrion crawler	3277928657
+1798664999	coin	Astarti	24	40204	dungeon.are	+40	loot	(violence)	corpse of the carrion crawler	3277928697
+1798665002	cmd	Astarti	24	40204	dungeon.are	standing	79	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (12/20 cleared), 208 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798665002	cmd	Astarti	24	40205	dungeon.are	standing	79	0	-	west		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
