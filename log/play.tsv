@@ -38341,3 +38341,25 @@
 1798651064	cmd	Astarti	5	40051	dungeon.are	standing	95	0	-	wear	'embermail breastplate'	You do not have that item.	-	-
 1798651064	cmd	Astarti	5	40060	dungeon.are	standing	95	1	-	down		Found for you: greaves of Branani. // About the same as an empty slot. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1798651065	cmd	Astarti	5	40060	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798651067	cmd	Astarti	5	40080	dungeon.are	standing	95	0	-	east		A hall of dice tables //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798651068	cmd	Astarti	5	40080	dungeon.are	standing	95	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798651068	got	Astarti	5	40080	dungeon.are	39831	a Fine sash	armor	5	510	autoloot	corpse of the vicious warg
+1798651068	coin	Astarti	5	40080	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	3629654119
+1798651068	coin	Astarti	5	40080	dungeon.are	+4	loot	kill	corpse of the vicious warg	3629654123
+1798651068	cmd	Astarti	5	40080	dungeon.are	standing	95	2	-	kill	foe	Your stab MUTILATES the vicious warg! // The vicious warg is DEAD!! // You receive 100 experience points.	-	+
+1798651071	cmd	Astarti	5	40080	dungeon.are	standing	95	0	-	wear	'fine sash'	You stop using a Frayed girdle. // You wear a Fine sash about your waist.	-	-
+1798651071	cmd	Astarti	5	40072	dungeon.are	standing	95	0	-	east		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798651073	got	Astarti	5	40072	dungeon.are	39837	a pale healing draught	potion	5	255	autoloot	corpse of A dog faced warrior
+1798651073	coin	Astarti	5	40072	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	3629654124
+1798651073	coin	Astarti	5	40072	dungeon.are	+8	loot	kill	corpse of A dog faced warrior	3629654132
+1798651073	cmd	Astarti	5	40072	dungeon.are	standing	95	1	-	kill	foe	Your stab MUTILATES A dog faced warrior! // A dog faced warrior is DEAD!! // You receive 100 experience points.	-	+
+1798651077	cmd	Astarti	5	40069	dungeon.are	standing	95	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A torchlit tunnel	-	+
+1798651078	got	Astarti	5	40069	dungeon.are	39834	a Fine pendant	armor	5	510	autoloot	corpse of the hoodlum
+1798651078	coin	Astarti	5	40069	dungeon.are	+1	loot	autoloot	corpse of the hoodlum	3629654133
+1798651078	coin	Astarti	5	40069	dungeon.are	+6	loot	kill	corpse of the hoodlum	3629654139
+1798651078	cmd	Astarti	5	40069	dungeon.are	standing	94	2	-	kill	foe	Your stab DISEMBOWELS the hoodlum! // The hoodlum is DEAD!! // You receive 100 experience points.	-	+
+1798651081	cmd	Astarti	5	40069	dungeon.are	standing	94	0	-	wear	'fine pendant'	You wear a Fine pendant around your neck.	-	-
+1798651082	skill	Astarti	5	40069	dungeon.are	dagger	80	81	success	kill
+1798651082	coin	Astarti	5	40069	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	3629654140
+1798651082	coin	Astarti	5	40069	dungeon.are	+8	loot	kill	corpse of A dog faced warrior	3629654148
+1798651082	cmd	Astarti	5	40069	dungeon.are	standing	94	1	-	kill	foe	Your stab misses A dog faced warrior. // You have become better at dagger! // Your stab MUTILATES A dog faced warrior!	-	+
