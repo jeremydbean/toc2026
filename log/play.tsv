@@ -41521,3 +41521,21 @@
 1798659422	cmd	Astarti	19	4717	dresden_xmas.are	standing	100	3	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 49 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798659428	area	Astarti	19	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	50	walkto
 1798659436	area	Astarti	19	2438	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	8	walkto
+1798659442	area	Astarti	19	300	plains.are	dresden_xmas.are	plains.are	6	walkto
+1798659443	area	Astarti	19	61	connect.are	plains.are	connect.are	1	walkto
+1798659444	area	Astarti	19	7500	astral.are	connect.are	astral.are	1	walkto
+1798659444	achieved	Astarti	19	7500	astral.are	visit-astral	15	1115	walkto
+1798659448	area	Astarti	19	4207	dresden_xmas.are	astral.are	dresden_xmas.are	4	recall
+1798659448	cmd	Astarti	19	4207	dresden_xmas.are	standing	100	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798659452	cmd	Astarti	19	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798659454	cmd	Astarti	19	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798659455	cmd	Astarti	19	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798659456	cmd	Astarti	19	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798659458	cmd	Astarti	19	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798659459	cmd	Astarti	19	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798659460	area	Astarti	19	39800	dungeon.are	dresden_xmas.are	dungeon.are	12	east
+1798659460	cmd	Astarti	19	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798659461	cmd	Astarti	19	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 906 (239 of the 300 a day allows earned today).  Bount	-	+
+1798659463	cmd	Astarti	19	40000	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Lucky sash of Branani. // About the same as a Fine sash. // Hollis Vane unlocks the grille.  "Shrine of a Thousand Fangs," he says.	-	+
+1798659466	cmd	Astarti	19	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798659467	cmd	Astarti	19	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
