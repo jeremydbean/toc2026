@@ -39543,3 +39543,16 @@
 1798654199	cmd	Astarti	14	40047	dungeon.are	fighting	53	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798654202	cmd	Astarti	14	40047	dungeon.are	fighting	53	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798654205	cmd	Astarti	14	40047	dungeon.are	fighting	52	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch hits the sea-lion.	-	-
+1798654208	cmd	Astarti	14	40047	dungeon.are	fighting	52	0	fight	cast	'chill touch'	Your chilling touch scratches the sea-lion.	-	-
+1798654211	got	Astarti	14	40047	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the sea-lion
+1798654211	coin	Astarti	14	40047	dungeon.are	+1	loot	autoloot	corpse of the sea-lion	3268330161
+1798654211	coin	Astarti	14	40047	dungeon.are	+26	loot	cast	corpse of the sea-lion	3268330187
+1798654211	cmd	Astarti	14	40047	dungeon.are	fighting	52	1	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch grazes the sea-lion. // The sea-lion is DEAD!!	-	+
+1798654214	cmd	Astarti	14	40047	dungeon.are	standing	52	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 14 (3/21 cleared), 233 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798654214	cmd	Astarti	14	40047	dungeon.are	standing	52	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798654214	cmd	Astarti	14	40047	dungeon.are	standing	84	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798654216	cmd	Astarti	14	40053	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A flooded passage //   The floor is slick with green slime.  A tide line runs along the wall	-	+
+1798654217	cmd	Astarti	14	40053	dungeon.are	standing	100	0	-	cast	'chill touch' foe	The triton sergeant turns blue and shivers. // Your chilling touch grazes the triton sergeant.	-	-
+1798654220	cmd	Astarti	14	40053	dungeon.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654223	cmd	Astarti	14	40053	dungeon.are	fighting	100	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch wounds the triton sergeant.	-	-
+1798654225	cmd	Astarti	14	40053	dungeon.are	fighting	99	0	fight	cast	'chill touch'	Your chilling touch scratches the triton sergeant.	-	-
