@@ -33590,3 +33590,20 @@
 1798594851	cmd	Astarti	54	40011	dungeon.are	standing	77	0	-	kill	foe	The undead captain dodges your attack. // The undead captain parries your attack. // The undead captain parries your attack.	-	-
 1798594854	cmd	Astarti	54	40011	dungeon.are	fighting	77	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
 1798594860	cmd	Astarti	54	40011	dungeon.are	fighting	77	0	fight	dirt		Your kicked dirt misses the undead captain.	-	-
+1798594866	cmd	Astarti	54	40011	dungeon.are	fighting	77	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
+1798594871	cmd	Astarti	54	40011	dungeon.are	fighting	77	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
+1798594873	got	Astarti	54	40011	dungeon.are	39827	Battleworn gloves	armor	54	14601708	autoloot	corpse of the undead captain
+1798594873	got	Astarti	54	40011	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of the undead captain
+1798594873	coin	Astarti	54	40011	dungeon.are	+1	loot	autoloot	corpse of the undead captain	2941330734
+1798594873	coin	Astarti	54	40011	dungeon.are	+102	loot	(violence)	corpse of the undead captain	2941330836
+1798594877	cmd	Astarti	54	40011	dungeon.are	standing	77	0	-	dirt		But you aren't in combat!	-	-
+1798594877	cmd	Astarti	54	40011	dungeon.are	standing	77	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (17/19 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1986 experience, 0 quest points.	-	+
+1798594878	cmd	Astarti	54	40012	dungeon.are	standing	77	0	-	north		A stair going down //   The floor is slick with green slime.  A broken statue lies on its side, // half sunk in silt.  Worn steps lead down into deeper, colder water.	-	+
+1798594878	cmd	Astarti	54	40012	dungeon.are	standing	77	0	-	north		Alas, you cannot go that way.	-	-
+1798594879	cmd	Astarti	54	40012	dungeon.are	standing	77	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Ashka Keeper of Keys! // Your backstab ^^^ DESTROYS ^^^ Ashka Keeper of Keys! // Your backstab does UNSPEAKABLE things to Ashka Keeper of Keys!	-	-
+1798594885	cmd	Astarti	54	40012	dungeon.are	fighting	77	0	fight	trip		Your trip misses Ashka Keeper of Keys.	-	-
+1798594889	cmd	Astarti	54	40012	dungeon.are	fighting	74	0	fight	trip		You trip Ashka Keeper of Keys and Ashka Keeper of Keys goes down! // Your trip scratches Ashka Keeper of Keys.	-	-
+1798594895	cmd	Astarti	54	40012	dungeon.are	fighting	74	0	fight	dirt		Ashka Keeper of Keys is blinded by the dirt in its eyes! // Your kicked dirt scratches Ashka Keeper of Keys.	-	-
+1798594900	cmd	Astarti	54	40012	dungeon.are	fighting	71	0	fight	trip		You trip Ashka Keeper of Keys and Ashka Keeper of Keys goes down! // Your trip scratches Ashka Keeper of Keys.	-	-
+1798594901	item	Astarti	54	40012	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798594906	cmd	Astarti	54	40012	dungeon.are	fighting	68	0	fight	trip		You trip Ashka Keeper of Keys and Ashka Keeper of Keys goes down! // Your trip scratches Ashka Keeper of Keys.	-	-
