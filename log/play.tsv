@@ -36561,3 +36561,27 @@
 1798602828	cmd	Astarti	55	40171	dungeon.are	standing	68	0	-	north		A stair going down //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.  Steps of black glass lead down toward a	-	+
 1798602828	cmd	Astarti	55	40171	dungeon.are	standing	68	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Dravna the Faithful! // Your backstab >>> ANNIHILATES <<< Dravna the Faithful! // Your backstab does UNSPEAKABLE things to Dravna the Faithful!	-	-
 1798602834	cmd	Astarti	55	40171	dungeon.are	fighting	67	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip grazes Dravna the Faithful.	-	-
+1798602840	cmd	Astarti	55	40171	dungeon.are	fighting	64	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602846	cmd	Astarti	55	40171	dungeon.are	fighting	63	0	fight	dirt		Your kicked dirt misses Dravna the Faithful.	-	-
+1798602851	cmd	Astarti	55	40171	dungeon.are	fighting	60	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602857	cmd	Astarti	55	40171	dungeon.are	fighting	57	0	fight	trip		Your trip misses Dravna the Faithful.	-	-
+1798602861	cmd	Astarti	55	40171	dungeon.are	fighting	57	0	fight	dirt		Dravna the Faithful is blinded by the dirt in its eyes! // Your kicked dirt scratches Dravna the Faithful.	-	-
+1798602867	cmd	Astarti	55	40171	dungeon.are	fighting	54	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602872	cmd	Astarti	55	40171	dungeon.are	fighting	51	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602878	cmd	Astarti	55	40171	dungeon.are	fighting	49	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602884	cmd	Astarti	55	40171	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798602884	cmd	Astarti	55	40171	dungeon.are	fighting	88	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602890	cmd	Astarti	55	40171	dungeon.are	fighting	88	0	fight	dirt		He's already been blinded.	-	-
+1798602890	cmd	Astarti	55	40171	dungeon.are	fighting	88	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip scratches Dravna the Faithful.	-	-
+1798602891	got	Astarti	55	40171	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Dravna the Faithful
+1798602891	got	Astarti	55	40171	dungeon.are	39826	Fine boots	armor	55	14872110	autoloot	corpse of Dravna the Faithful
+1798602891	got	Astarti	55	40171	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Dravna the Faithful
+1798602891	coin	Astarti	55	40171	dungeon.are	+1	loot	autoloot	corpse of Dravna the Faithful	3356254035
+1798602891	coin	Astarti	55	40171	dungeon.are	+110	loot	(violence)	corpse of Dravna the Faithful	3356254145
+1798602896	cmd	Astarti	55	40171	dungeon.are	standing	88	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 55 (10/23 cleared), 237 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798602897	cmd	Astarti	55	40190	dungeon.are	standing	88	0	-	down		Found for you: Warding sleeves of the Hawk. // Not an upgrade: -2% damage per round over Nightbrace vambraces. // Found for you: a Grim hauberk of Draga.	-	+
+1798602897	cmd	Astarti	55	40190	dungeon.are	standing	88	0	-	wear	'grim hauberk draga'	You do not have that item.	-	-
+1798602898	cmd	Astarti	55	40190	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798602900	cmd	Astarti	55	40191	dungeon.are	standing	88	0	-	south		A forgotten fire shrine //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.  A shrine of pale stone	-	+
+1798602901	cmd	Astarti	55	40191	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798602903	cmd	Astarti	55	40191	dungeon.are	standing	88	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab <<< ERADICATES >>> An Ash Wraith!	-	-
