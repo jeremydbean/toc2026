@@ -43905,3 +43905,17 @@
 1798668328	cmd	Astarti	26	40263	dungeon.are	standing	56	0	-	cast	'vampiric touch' foe	You lost your concentration.	-	-
 1798668330	item	Astarti	26	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798668332	cmd	Astarti	26	40263	dungeon.are	fighting	55	0	fight	cast	'vampiric touch' foe	You touch a Lost Soul and devour his life force. // Your touch hits a Lost Soul.	-	-
+1798668335	cmd	Astarti	26	40263	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch mauls a Lost Soul.	-	-
+1798668338	cmd	Astarti	26	40263	dungeon.are	fighting	52	0	fight	cast	'vampiric touch'		-	-
+1798668341	cmd	Astarti	26	40263	dungeon.are	fighting	49	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch scratches a Lost Soul.	-	-
+1798668343	cmd	Astarti	26	40263	dungeon.are	fighting	45	0	fight	cast	'vampiric touch'		-	-
+1798668346	cmd	Astarti	26	40263	dungeon.are	fighting	44	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798668349	cmd	Astarti	26	40263	dungeon.are	fighting	41	0	fight	cast	'vampiric touch'		-	-
+1798668352	cmd	Astarti	26	40263	dungeon.are	fighting	37	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a Lost Soul!	-	-
+1798668354	cmd	Astarti	26	40263	dungeon.are	fighting	33	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a Lost Soul!	-	-
+1798668357	cmd	Astarti	26	40262	dungeon.are	fighting	29	0	fight	flee		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798668357	cmd	Astarti	26	40262	dungeon.are	standing	29	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (3/18 cleared), 153 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +3.4 levels (cap 0), 6771 experience, 418 quest points.	-	+
+1798668359	skill	Astarti	26	40262	dungeon.are	dust devil	86	87	success	cast
+1798668359	cmd	Astarti	26	40262	dungeon.are	standing	29	0	-	cast	'dust devil' foe	Your shrieking wind devastates the ghost! // You have become better at dust devil!	-	-
+1798668361	cmd	Astarti	26	40262	dungeon.are	fighting	29	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798668364	cmd	Astarti	26	40262	dungeon.are	fighting	27	0	fight	cast	'dust devil'	Your shrieking wind devastates the ghost!	-	-
