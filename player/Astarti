@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798600559
+LogO 1798600611
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 99992
+Plyd 100044
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -63,12 +63,12 @@ LegacyPct 1 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 831 1000 55
-MeleeRatio 1435 1000
+SkillDamage 925 1000 55
+MeleeRatio 1395 1000
 Scro 22
 Room 39800
-Dungeon 249 1798600736 20817 563 459
-DRenown 782 782 0 20817 115 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
+Dungeon 249 1798600736 20817 585 459
+DRenown 786 786 0 20817 119 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 5
 DMastery void 9
 DMastery fungal 4
@@ -79,10 +79,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  960 1146 2105 2105 565 565
+HMV  897 1146 2105 2105 565 565
 NewGold 7515
 NewPlat 3172
-NewCopp 2755
+NewCopp 3082
 NewSilv 242
 BankCP 0
 IntTime 1798586974
@@ -91,7 +91,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2633
+AchKills 2636
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -170,7 +170,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 51
 AchCount dungeon-runs 47
-AchCount dungeon-floors 90
+AchCount dungeon-floors 91
 AchCount dungeon-bosses 47
 AchCount dungeon-epics 11
 AchCount dungeon-legendaries 5
@@ -180,7 +180,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798600559
+LastOut  1798600611
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798504821
@@ -191,7 +191,7 @@ SesKill  2371
 SesPK    0
 SesDead  9
 SesQuest 0
-QuestPnts 3428
+QuestPnts 3450
 Exp  172042
 Act  65788
 AfBy 2621568
@@ -283,9 +283,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'stone skin'  54   6 -65  17          0          0
-AffD 'sanctuary'  28  56   0   0        128          0
-AffD 'haste'  23  56   3   2    2097152          0
+AffD 'haste'  55   9   3   2    2097152          0
+AffD 'stone skin'  54   5 -65  17          0          0
+AffD 'sanctuary'  27  59   0   0        128          0
 End
 
 #O
@@ -5419,6 +5419,25 @@ Cond 100
 Repd 0
 Val  55 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39820
+Nest 0
+Name fine scourge common~
+ShD  a Fine scourge~
+Desc A Fine scourge lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  7 5 9 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine scourge common provenance~ a Fine scourge, item level 55.
+Quality: common; made for a thief.
+Found by Astarti on floor 2 of The Cutthroat Keep (run 249), 2026-12-30; serial 1798600560000.
+~
 End
 
 #STASH

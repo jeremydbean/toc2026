@@ -35816,3 +35816,31 @@
 1798600560	coin	Astarti	55	40049	dungeon.are	+110	loot	backstab	corpse of Maugrim Keeper of the Deep Stair	3247177066
 1798600560	cmd	Astarti	55	40049	dungeon.are	standing	83	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing Maugrim Keeper of the Deep Stair instantly!  *FATALITY* // Found for you: a Fine scourge. // Not an upgrade: -83% damage per round over a Grim dagger of the Oak.	-	+
 1798600563	cmd	Astarti	55	40060	dungeon.are	standing	83	0	-	down		Found for you: Warding gloves of the Bear. // Not an upgrade: -3% damage per round over Grimgrip gauntlets. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to 	-	+
+1798600564	cmd	Astarti	55	40060	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798600566	cmd	Astarti	55	40061	dungeon.are	standing	83	0	-	west		A forgotten shrine //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.  A shrine of pale stone	-	+
+1798600568	cmd	Astarti	55	40061	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798600569	cmd	Astarti	55	40061	dungeon.are	standing	83	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< An Assassin! // Your backstab does UNSPEAKABLE things to An Assassin! // Your backstab <<< ERADICATES >>> An Assassin!	-	-
+1798600575	cmd	Astarti	55	40061	dungeon.are	fighting	83	0	fight	trip		You trip An Assassin and An Assassin goes down! // Your trip scratches An Assassin.	-	-
+1798600581	cmd	Astarti	55	40061	dungeon.are	fighting	83	0	fight	dirt		Your kicked dirt misses An Assassin.	-	-
+1798600582	coin	Astarti	55	40061	dungeon.are	+1	loot	autoloot	corpse of An Assassin	3247177067
+1798600582	coin	Astarti	55	40061	dungeon.are	+106	loot	(violence)	corpse of An Assassin	3247177173
+1798600586	cmd	Astarti	55	40061	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798600587	cmd	Astarti	55	40061	dungeon.are	standing	83	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (1/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600587	cmd	Astarti	55	40062	dungeon.are	standing	83	0	-	south		A guardroom //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798600587	cmd	Astarti	55	40062	dungeon.are	standing	83	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a goblin captain! // Your backstab <<< ERADICATES >>> a goblin captain! // Your backstab ^^^ DESTROYS ^^^ a goblin captain!	-	-
+1798600593	cmd	Astarti	55	40062	dungeon.are	fighting	82	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798600597	coin	Astarti	55	40062	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	3247177174
+1798600597	coin	Astarti	55	40062	dungeon.are	+108	loot	(violence)	corpse of a goblin captain	3247177282
+1798600599	cmd	Astarti	55	40062	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798600599	cmd	Astarti	55	40062	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798600599	cmd	Astarti	55	40062	dungeon.are	standing	82	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (2/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600600	cmd	Astarti	55	40063	dungeon.are	standing	82	0	-	east		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798600600	cmd	Astarti	55	40064	dungeon.are	standing	82	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.  This is a	-	+
+1798600601	cmd	Astarti	55	40064	dungeon.are	standing	82	0	-	fill	skin spring	Your container is full.	-	-
+1798600602	cmd	Astarti	55	40065	dungeon.are	standing	82	0	-	south		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798600603	cmd	Astarti	55	40065	dungeon.are	standing	81	0	-	backstab	foe	Your backstab misses a stealthy thief. // Your backstab misses a stealthy thief. // Your backstab <<< ERADICATES >>> a stealthy thief!	-	-
+1798600609	cmd	Astarti	55	40065	dungeon.are	fighting	81	0	fight	trip		You trip a stealthy thief and a stealthy thief goes down! // Your trip scratches a stealthy thief.	-	-
+1798600611	moved	-	0	0	-	2072	component	88	a vial of green slime	86451	0	25158	underdrk.are	5631	tarin.are
+1798600611	moved	-	0	0	-	2071	herb	39	a chervil leaf	86451	0	4484	dresden_xmas.are	15143	campus.are
+1798600611	moved	-	0	0	-	2070	herb	53	a huckleberry	86451	0	4712	dresden_xmas.are	6116	haon.are
+1798600615	cmd	Astarti	55	40065	dungeon.are	fighting	75	0	fight	dirt		Your kicked dirt misses a stealthy thief.	-	-
