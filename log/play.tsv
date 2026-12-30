@@ -32837,3 +32837,7 @@
 1798593244	cmd	Astarti	54	40171	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 54 (12/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1324 experience, 0 quest points.	-	+
 1798593244	cmd	Astarti	54	40174	dungeon.are	standing	85	0	-	east		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1798593245	cmd	Astarti	54	40174	dungeon.are	standing	85	0	-	east		Alas, you cannot go that way.	-	-
+1798593246	cmd	Astarti	54	40174	dungeon.are	standing	85	0	-	kill	foe	Your stab === OBLITERATES === The Captain! // Your stab ^^^ DESTROYS ^^^ The Captain! // The Captain parries your attack.	-	+
+1798593249	cmd	Astarti	54	40174	dungeon.are	fighting	82	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798593254	moved	-	0	0	-	1150	component	56	a dragons claw	86426	0	17256	highland.are	9121	dylan.are
+1798593255	cmd	Astarti	54	40174	dungeon.are	fighting	79	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches The Captain.	-	-
