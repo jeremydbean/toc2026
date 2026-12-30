@@ -40479,3 +40479,12 @@
 1798656362	cmd	Astarti	16	40177	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch scratches the troll.	-	-
 1798656365	cmd	Astarti	16	40177	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Your chilling touch grazes the troll.	-	-
 1798656365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=17 mobs_fought=16 secs=900
+1798656368	cmd	Astarti	16	40177	dungeon.are	fighting	75	0	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch grazes the troll.	-	-
+1798656371	got	Astarti	16	40177	dungeon.are	39837	a draught of second wind	potion	16	40832	autoloot	corpse of the troll
+1798656371	coin	Astarti	16	40177	dungeon.are	+1	loot	autoloot	corpse of the troll	3269327920
+1798656371	coin	Astarti	16	40177	dungeon.are	+32	loot	cast	corpse of the troll	3269327952
+1798656371	cmd	Astarti	16	40177	dungeon.are	fighting	73	1	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch injures the troll. // The troll is DEAD!!	-	+
+1798656374	cmd	Astarti	16	40177	dungeon.are	standing	73	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 16 (16/19 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1642 experience, 0 quest points.	-	+
+1798656375	cmd	Astarti	16	40178	dungeon.are	standing	73	0	-	south		A den strewn with gnawed bones //   Veins of pale quartz catch what little light there is.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1798656375	cmd	Astarti	16	40178	dungeon.are	standing	73	0	-	south		Alas, you cannot go that way.	-	-
+1798656376	cmd	Astarti	16	40178	dungeon.are	standing	73	0	-	kill	foe	Your pierce grazes the carrion crawler. // The carrion crawler parries your attack. // The carrion crawler parries your attack.	-	-
