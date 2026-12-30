@@ -38766,3 +38766,14 @@
 1798652220	cmd	Astarti	9	40016	dungeon.are	standing	85	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1798652220	cmd	Astarti	9	40012	dungeon.are	standing	85	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A watch post	-	+
 1798652221	cmd	Astarti	9	40009	dungeon.are	standing	85	0	-	south		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798652222	cmd	Astarti	9	40009	dungeon.are	standing	85	0	-	cast	'chill touch' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798652223	got	Astarti	9	40009	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of the gang leader
+1798652223	coin	Astarti	9	40009	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3267667716
+1798652223	coin	Astarti	9	40009	dungeon.are	+12	loot	kill	corpse of the gang leader	3267667728
+1798652223	cmd	Astarti	9	40009	dungeon.are	standing	85	1	-	kill	foe	Your stab devastates the gang leader! // Your stab maims the gang leader! // The gang leader is DEAD!!	-	+
+1798652227	cmd	Astarti	9	40009	dungeon.are	standing	85	0	-	cast	'cause light' foe	They aren't here.	-	-
+1798652228	cmd	Astarti	9	40008	dungeon.are	standing	85	0	-	east		A drinking den //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798652229	cmd	Astarti	9	40014	dungeon.are	standing	85	0	-	south		A watch post //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798652231	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	south		A smugglers' stair going down //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.  A	-	+
+1798652232	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	cast	'cause light' foe	Your spell scratches Drogo the Ever-Watching.	-	-
+1798652235	cmd	Astarti	9	40018	dungeon.are	fighting	86	0	fight	cast	'cause light'	Your spell scratches Drogo the Ever-Watching.	-	-
