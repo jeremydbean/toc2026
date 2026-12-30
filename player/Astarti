@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798651060
+LogO 1798651107
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 5
 Tru  70
-Plyd 149291
+Plyd 149338
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  405 425 406 566 398 416
+HMV  406 425 409 567 399 416
 NewGold 65
 NewPlat 3629
-NewCopp 211
-NewSilv 39
+NewCopp 268
+NewSilv 54
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2783
+AchKills 2790
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -216,7 +216,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798651060
+LastOut  1798651107
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -227,8 +227,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3761
-Exp  10189
+QuestPnts 3861
+Exp  11107
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -264,11 +264,11 @@ Trai 3
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -11
+Save  -14
 Alig  0
 Hit   39
 Dam   45
-ACs 19 19 19 22
+ACs 11 11 11 11
 Attr 13 13 13 13 13 9
 AMod 19 25 26 18 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -312,7 +312,7 @@ Sk 1 'psionic armor'
 Sk 1 'telekinesis'
 Sk 1 'torment'
 Sk 8 'axe'
-Sk 80 'dagger'
+Sk 81 'dagger'
 Sk 6 'flail'
 Sk 5 'mace'
 Sk 3 'polearm'
@@ -331,44 +331,44 @@ Gr 'necro default'
 Gr 'necro maladictions'
 Gr 'necromancy'
 Gr 'necro protective'
-AffD 'empower'   2  28  50  16          0          0
-AffD 'empower'   3  28 -100  17          0          0
-AffD 'empower'   3  28  20  19          0          0
-AffD 'empower'   2  28  20  18          0          0
-AffD 'empower'   3  28  15   5          0          0
-AffD 'empower'   3  28  11   2          0          0
-AffD 'empower'   3  28  15   4          0          0
-AffD 'empower'   3  28  15   3          0          0
-AffD 'giant strength'   2  28  15   1          0          0
-AffD 'divine protection'   3  28   0   0          0       4096
-AffD 'fire shield'   3  28   0   0          0          8
-AffD 'protection evil'   3  28   0   0       8192          0
-AffD 'pass door'   3  28   0   0    1048576          0
-AffD 'fly'   3  28   0   0     524288          0
-AffD 'haste'   3  59   4   2    2097152          0
+AffD 'empower'   2  27  50  16          0          0
+AffD 'empower'   3  27 -100  17          0          0
+AffD 'empower'   3  27  20  19          0          0
+AffD 'empower'   2  27  20  18          0          0
+AffD 'empower'   3  27  15   5          0          0
+AffD 'empower'   3  27  11   2          0          0
+AffD 'empower'   3  27  15   4          0          0
+AffD 'empower'   2  27  15   3          0          0
+AffD 'giant strength'   2  27  15   1          0          0
+AffD 'divine protection'   3  27   0   0          0       4096
+AffD 'fire shield'   2  27   0   0          0          8
+AffD 'protection evil'   3  27   0   0       8192          0
+AffD 'pass door'   3  27   0   0    1048576          0
+AffD 'fly'   3  27   0   0     524288          0
+AffD 'haste'   2  59   4   2    2097152          0
 AffD 'sanctuary'   3  59   0   0        128          0
-AffD 'empower'   2  28   0   0          0          0
-AffD 'shroud'  70  28 -35  17          0          0
-AffD 'power gloves'  70  28  14  19          0          0
-AffD 'detect evil'  70  28   0   0          4          0
-AffD 'detect good'  69  28   0   0          0          2
-AffD 'detect magic'  70  28   0   0         16          0
-AffD 'detect hidden'  69  28   0   0         32          0
-AffD 'detect invis'  70  28   0   0          8          0
-AffD 'infravision'  69  28   0   0        512          0
-AffD 'frenzy'  70  28 110  17          0          0
-AffD 'frenzy'  70  28  11  19          0          0
-AffD 'frenzy'  70  28  11  18          0          0
-AffD 'giant strength'  69  28   4   1          0          0
-AffD 'divine protection'  70  28   0   0          0       4096
-AffD 'fire shield'  70  28   0   0          0          8
-AffD 'protection evil'  70  28   0   0       8192          0
-AffD 'pass door'  70  28   0   0    1048576          0
-AffD 'fly'  70  28   0   0     524288          0
-AffD 'shield'  70  28 -20  17          0          0
-AffD 'bless'  69  28  -8  24          0          0
-AffD 'bless'  69  28   8  18          0          0
-AffD 'armor'   2  28 -20  17          0          0
+AffD 'empower'   2  27   0   0          0          0
+AffD 'shroud'  70  27 -35  17          0          0
+AffD 'power gloves'  70  27  14  19          0          0
+AffD 'detect evil'  70  27   0   0          4          0
+AffD 'detect good'  69  27   0   0          0          2
+AffD 'detect magic'  70  27   0   0         16          0
+AffD 'detect hidden'  69  27   0   0         32          0
+AffD 'detect invis'  70  27   0   0          8          0
+AffD 'infravision'  68  27   0   0        512          0
+AffD 'frenzy'  70  27 110  17          0          0
+AffD 'frenzy'  69  27  11  19          0          0
+AffD 'frenzy'  70  27  11  18          0          0
+AffD 'giant strength'  69  27   4   1          0          0
+AffD 'divine protection'  70  27   0   0          0       4096
+AffD 'fire shield'  70  27   0   0          0          8
+AffD 'protection evil'  70  27   0   0       8192          0
+AffD 'pass door'  70  27   0   0    1048576          0
+AffD 'fly'  70  27   0   0     524288          0
+AffD 'shield'  70  27 -20  17          0          0
+AffD 'bless'  69  27  -8  24          0          0
+AffD 'bless'  69  27   8  18          0          0
+AffD 'armor'   2  27 -20  17          0          0
 AffD 'sanctuary'  29  59   0   0        128          0
 AffD 'haste'  30  59   3   2    2097152          0
 End
@@ -396,7 +396,7 @@ End
 #O
 Vnum 3703
 Nest 0
-Wear 5
+Wear -1
 Cost 0
 Cond 100
 Repd 1
@@ -1165,7 +1165,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 194 0 0
+Val  0 0 193 0 0
 End
 
 #O
@@ -1414,7 +1414,7 @@ Nest 0
 Name frayed girdle junk~
 ShD  a Frayed girdle~
 Desc A Frayed girdle lies here.~
-Wear 13
+Wear -1
 Lev  4
 Cost 4
 Cond 100
@@ -1537,6 +1537,127 @@ Cost 2
 Cond 100
 Repd 0
 Val  4 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39823
+Nest 0
+Name embermail breastplate rare~
+ShD  Embermail, a breastplate~
+Desc Embermail, a breastplate lies here.~
+ExtF 64
+Wear 5
+Lev  5
+Cost 2040
+Cond 100
+Repd 0
+AffD 'socket' 312 -1 4 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 5 -1 -1 24 0 0
+Affect -1 5 -1 1 12 0 0
+Affect -1 5 -1 -1 24 0 0
+Affect -1 5 -1 -3 17 0 0
+ExDe embermail breastplate rare provenance~ Embermail, a breastplate, item level 5.
+Quality: rare; made for a necromancer.
+Found by Astarti on floor 2 of Blackrook Hold (run 252), 2026-12-30; serial 1798651060000.
+~
+End
+
+#O
+Vnum 39940
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39831
+Nest 0
+Name fine sash common~
+ShD  a Fine sash~
+Desc A Fine sash lies here.~
+Wear 13
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine sash common provenance~ a Fine sash, item level 5.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651068000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine pendant common~
+ShD  a Fine pendant~
+Desc A Fine pendant lies here.~
+Wear 4
+Lev  5
+Cost 510
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe fine pendant common provenance~ a Fine pendant, item level 5.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651078000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name greaves branani magic~
+ShD  greaves of Branani~
+Desc Greaves of Branani lie here.~
+ExtF 64
+Wear 7
+Lev  5
+Cost 1020
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+Affect -1 5 -1 -1 24 0 0
+ExDe greaves branani magic provenance~ greaves of Branani, item level 5.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651064000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  5
+Cost 255
+Cond 100
+Repd 0
+Val  5 35 -1 -1 1
 Spell 1 'cure light'
 End
 
