@@ -32899,3 +32899,25 @@
 1798593324	coin	Astarti	54	40186	dungeon.are	+43800000	loot	get	an iron-bound chest	2832373588
 1798593324	cmd	Astarti	54	40186	dungeon.are	standing	58	0	-	get	all chest	You get a Fine hauberk from an iron-bound chest. // Not an upgrade: -4% damage per round over Ashhide of Breas. // You get 4380 gold coins from an iron-bound chest.	-	-
 1798593325	cmd	Astarti	54	40182	dungeon.are	standing	58	0	-	north		A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.  Tripwires are strung low	-	+
+1798593326	cmd	Astarti	54	40171	dungeon.are	standing	58	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A guardroom	-	+
+1798593327	cmd	Astarti	54	40181	dungeon.are	standing	58	0	-	west		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798593328	cmd	Astarti	54	40162	dungeon.are	standing	58	0	-	north		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798593330	cmd	Astarti	54	40166	dungeon.are	standing	58	0	-	west		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798593331	cmd	Astarti	54	40176	dungeon.are	standing	58	0	-	south		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798593332	coin	Astarti	54	40176	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	2832373589
+1798593332	coin	Astarti	54	40176	dungeon.are	+108	loot	backstab	corpse of The bucaneer	2832373697
+1798593332	cmd	Astarti	54	40176	dungeon.are	standing	58	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing The bucaneer instantly!  *FATALITY* // You receive 132 experience points. // You hear The bucaneer's death cry.	-	+
+1798593334	cmd	Astarti	54	40166	dungeon.are	standing	58	0	-	north		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798593336	cmd	Astarti	54	40169	dungeon.are	standing	58	0	-	west		A kennel of iron cages //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798593337	cmd	Astarti	54	40169	dungeon.are	standing	58	0	-	kill	foe	Your stab wounds a goblin captain. // Your stab *** DEVASTATES *** a goblin captain! // Your stab >>> ANNIHILATES <<< a goblin captain!	-	-
+1798593340	cmd	Astarti	54	40169	dungeon.are	fighting	58	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798593344	coin	Astarti	54	40169	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	2832373698
+1798593344	coin	Astarti	54	40169	dungeon.are	+100	loot	(violence)	corpse of a goblin captain	2832373798
+1798593345	cmd	Astarti	54	40169	dungeon.are	standing	55	0	-	dirt		But you aren't in combat!	-	-
+1798593346	cmd	Astarti	54	40169	dungeon.are	standing	55	0	-	dungeon		Fort Ransom, floor 1 of 4 at level 54 (19/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2102 experience, 0 quest points.	-	+
+1798593346	cmd	Astarti	54	40175	dungeon.are	standing	55	0	-	north		A smugglers' stair going down //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.  A narrow stair	-	+
+1798593346	cmd	Astarti	54	40175	dungeon.are	standing	55	0	-	north		Alas, you cannot go that way.	-	-
+1798593347	cmd	Astarti	54	40175	dungeon.are	standing	55	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Jago the Unbending! // Your backstab does UNSPEAKABLE things to Jago the Unbending! // Your backstab <<< ERADICATES >>> Jago the Unbending!	-	-
+1798593353	cmd	Astarti	54	40175	dungeon.are	fighting	55	0	fight	trip		You trip Jago the Unbending and Jago the Unbending goes down! // Your trip scratches Jago the Unbending.	-	-
+1798593359	cmd	Astarti	54	40175	dungeon.are	fighting	55	0	fight	trip		You trip Jago the Unbending and Jago the Unbending goes down! // Your trip scratches Jago the Unbending.	-	-
+1798593364	cmd	Astarti	54	40175	dungeon.are	fighting	55	0	fight	dirt		Jago the Unbending is blinded by the dirt in its eyes! // Your kicked dirt scratches Jago the Unbending.	-	-
