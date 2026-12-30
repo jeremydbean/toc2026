@@ -39424,3 +39424,21 @@
 1798653924	cmd	Astarti	13	40021	dungeon.are	fighting	81	0	fight	cast	'chill touch'	The septopus turns blue and shivers. // Your chilling touch hits the septopus.	-	-
 1798653927	cmd	Astarti	13	40021	dungeon.are	fighting	82	0	fight	cast	'chill touch'	The septopus turns blue and shivers. // Your chilling touch wounds the septopus.	-	-
 1798653931	cmd	Astarti	13	40021	dungeon.are	fighting	81	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798653934	got	Astarti	13	40021	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the septopus
+1798653934	coin	Astarti	13	40021	dungeon.are	+1	loot	autoloot	corpse of the septopus	3268330071
+1798653934	coin	Astarti	13	40021	dungeon.are	+20	loot	cast	corpse of the septopus	3268330091
+1798653934	cmd	Astarti	13	40021	dungeon.are	fighting	80	1	fight	cast	'chill touch'	The septopus turns blue and shivers. // Your chilling touch mauls the septopus. // The septopus is DEAD!!	-	+
+1798653937	cmd	Astarti	13	40021	dungeon.are	standing	80	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 13 (5/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 500 experience, 0 quest points.	-	+
+1798653937	got	Astarti	13	40021	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798653937	cmd	Astarti	13	40021	dungeon.are	standing	80	0	-	get	key	You get a tarnished vault key.	-	-
+1798653937	cmd	Astarti	13	40013	dungeon.are	standing	80	0	-	north		A tidal cistern //   A tide line runs along the wall well above your head.  The walls are // crusted with barnacles and pale coral.	-	+
+1798653937	cmd	Astarti	13	40014	dungeon.are	standing	80	0	-	north		A stair going down //   The water here is very still and very black.  A tide line runs along the // wall well above your head.  Worn steps lead down into deeper, colder	-	+
+1798653939	cmd	Astarti	13	40014	dungeon.are	standing	80	0	-	cast	'chill touch' foe	Kesh the Stair-Bound turns blue and shivers. // Your chilling touch grazes Kesh the Stair-Bound.	-	-
+1798653941	cmd	Astarti	13	40014	dungeon.are	fighting	79	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798653944	cmd	Astarti	13	40014	dungeon.are	fighting	79	0	fight	cast	'chill touch'	Kesh the Stair-Bound turns blue and shivers. // Your chilling touch grazes Kesh the Stair-Bound.	-	-
+1798653947	cmd	Astarti	13	40014	dungeon.are	fighting	78	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798653950	cmd	Astarti	13	40014	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Kesh the Stair-Bound turns blue and shivers. // Your chilling touch hits Kesh the Stair-Bound.	-	-
+1798653953	cmd	Astarti	13	40014	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Kesh the Stair-Bound turns blue and shivers. // Your chilling touch decimates Kesh the Stair-Bound!	-	-
+1798653956	cmd	Astarti	13	40014	dungeon.are	fighting	76	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798653959	cmd	Astarti	13	40014	dungeon.are	fighting	75	0	fight	cast	'chill touch'	Your chilling touch grazes Kesh the Stair-Bound.	-	-
+1798653962	cmd	Astarti	13	40014	dungeon.are	fighting	75	0	fight	cast	'chill touch'	Your chilling touch grazes Kesh the Stair-Bound.	-	-
