@@ -42474,3 +42474,41 @@
 1798663107	cmd	Astarti	23	40162	dungeon.are	standing	41	0	-	fill	skin spring	Your container is full.	-	-
 1798663108	cmd	Astarti	23	40162	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
 1798663264	cmd	Astarti	23	40162	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798663266	cmd	Astarti	23	40162	dungeon.are	standing	100	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663268	cmd	Astarti	23	40163	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798663269	cmd	Astarti	23	40163	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798663269	cmd	Astarti	23	40163	dungeon.are	standing	100	0	-	kill	foe	A wraith dodges your attack. // Your stab grazes a wraith. // A wraith parries your attack.	-	-
+1798663272	cmd	Astarti	23	40163	dungeon.are	fighting	99	0	fight	cast	'chill touch'	A wraith turns blue and shivers. // Your chilling touch hits a wraith.	-	-
+1798663275	cmd	Astarti	23	40163	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch grazes a wraith.	-	-
+1798663277	cmd	Astarti	23	40163	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch scratches a wraith.	-	-
+1798663278	got	Astarti	23	40163	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a wraith
+1798663278	got	Astarti	23	40163	dungeon.are	39825	leggings of Devota	armor	23	469568	autoloot	corpse of a wraith
+1798663278	got	Astarti	23	40163	dungeon.are	39837	a mana draught	potion	23	117392	autoloot	corpse of a wraith
+1798663278	coin	Astarti	23	40163	dungeon.are	+1	loot	autoloot	corpse of a wraith	3276778790
+1798663278	coin	Astarti	23	40163	dungeon.are	+38	loot	(violence)	corpse of a wraith	3276778828
+1798663280	cmd	Astarti	23	40163	dungeon.are	standing	95	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (2/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798663281	item	Astarti	23	40163	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798663281	cmd	Astarti	23	40163	dungeon.are	standing	95	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 38 quest points!	-	-
+1798663281	cmd	Astarti	23	40164	dungeon.are	standing	95	0	-	south		A cold embalming room //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798663282	cmd	Astarti	23	40164	dungeon.are	standing	95	0	-	cast	'chill touch' foe	A shadow turns blue and shivers. // Your chilling touch devastates a shadow!	-	-
+1798663285	cmd	Astarti	23	40164	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch hits a shadow.	-	-
+1798663288	cmd	Astarti	23	40164	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch grazes a shadow.	-	-
+1798663290	cmd	Astarti	23	40164	dungeon.are	fighting	92	0	fight	cast	'chill touch'	A shadow turns blue and shivers. // Your chilling touch grazes a shadow.	-	-
+1798663293	cmd	Astarti	23	40164	dungeon.are	fighting	91	0	fight	cast	'chill touch'	A shadow turns blue and shivers. // Your chilling touch wounds a shadow.	-	-
+1798663297	got	Astarti	23	40164	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a shadow
+1798663297	got	Astarti	23	40164	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of a shadow
+1798663297	coin	Astarti	23	40164	dungeon.are	+1	loot	autoloot	corpse of a shadow	3276778829
+1798663297	coin	Astarti	23	40164	dungeon.are	+40	loot	cast	corpse of a shadow	3276778869
+1798663297	cmd	Astarti	23	40164	dungeon.are	fighting	89	1	fight	cast	'chill touch'	A shadow turns blue and shivers. // Your chilling touch grazes a shadow. // A shadow is DEAD!!	-	+
+1798663300	cmd	Astarti	23	40164	dungeon.are	standing	89	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (3/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798663300	cmd	Astarti	23	40164	dungeon.are	standing	89	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663300	cmd	Astarti	23	40165	dungeon.are	standing	89	0	-	south		A crooked stair landing //   A lid lies broken beside an open coffin, and the coffin is empty.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798663301	cmd	Astarti	23	40165	dungeon.are	standing	89	0	-	cast	'vampiric touch' foe	You touch the zombie and devour his life force. // Your touch grazes the zombie.	-	-
+1798663304	cmd	Astarti	23	40165	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch decimates the zombie!	-	-
+1798663307	cmd	Astarti	23	40165	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'		-	-
+1798663310	cmd	Astarti	23	40165	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'		-	-
+1798663313	cmd	Astarti	23	40165	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch scratches the zombie.	-	-
+1798663316	cmd	Astarti	23	40165	dungeon.are	fighting	84	2	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch scratches the zombie.	-	-
+1798663319	cmd	Astarti	23	40165	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch wounds the zombie.	-	-
+1798663322	skill	Astarti	23	40165	dungeon.are	vampiric touch	75	76	success	cast
+1798663322	cmd	Astarti	23	40165	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You have become better at vampiric touch!	-	-
