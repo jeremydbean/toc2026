@@ -38662,3 +38662,33 @@
 1798652141	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	east		A kennel of iron cages //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
 1798652142	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	east		Alas, you cannot go that way.	-	-
 1798652143	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell scratches the Warrior.	-	-
+1798652145	got	Astarti	8	40020	dungeon.are	39831	a Fine sash	armor	8	816	autoloot	corpse of the Warrior
+1798652145	got	Astarti	8	40020	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of the Warrior
+1798652145	coin	Astarti	8	40020	dungeon.are	+1	loot	autoloot	corpse of the Warrior	3267663852
+1798652145	coin	Astarti	8	40020	dungeon.are	+6	loot	(violence)	corpse of the Warrior	3267663858
+1798652145	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652146	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (4/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 604 experience, 0 quest points.	-	+
+1798652146	cmd	Astarti	8	40017	dungeon.are	standing	87	0	-	west		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798652147	cmd	Astarti	8	40011	dungeon.are	standing	87	0	-	west		A watch post //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798652149	cmd	Astarti	8	40011	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell grazes a bruiser.	-	-
+1798652151	got	Astarti	8	40011	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a bruiser
+1798652151	got	Astarti	8	40011	dungeon.are	39820	a Moth-eaten knife	weapon	8	816	autoloot	corpse of a bruiser
+1798652151	coin	Astarti	8	40011	dungeon.are	+1	loot	autoloot	corpse of a bruiser	3267663859
+1798652151	coin	Astarti	8	40011	dungeon.are	+12	loot	(violence)	corpse of a bruiser	3267663871
+1798652151	cmd	Astarti	8	40011	dungeon.are	standing	87	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652152	cmd	Astarti	8	40011	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (5/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 754 experience, 0 quest points.	-	+
+1798652152	item	Astarti	8	40011	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798652152	cmd	Astarti	8	40011	dungeon.are	standing	87	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 37 silver coins!	-	-
+1798652153	cmd	Astarti	8	40001	dungeon.are	standing	87	0	-	south		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Rusty manacles hang from a ring in the wall above a pile of	-	+
+1798652154	cmd	Astarti	8	40001	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell scratches the gang leader.	-	-
+1798652157	got	Astarti	8	40001	dungeon.are	39834	a Frayed pendant	armor	8	816	autoloot	corpse of the gang leader
+1798652157	coin	Astarti	8	40001	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3267667572
+1798652157	coin	Astarti	8	40001	dungeon.are	+10	loot	(violence)	corpse of the gang leader	3267667582
+1798652157	cmd	Astarti	8	40001	dungeon.are	standing	87	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652157	cmd	Astarti	8	40001	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (6/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 904 experience, 0 quest points.	-	+
+1798652158	cmd	Astarti	8	40003	dungeon.are	standing	87	0	-	west		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798652159	coin	Astarti	8	40003	dungeon.are	+1	loot	autoloot	corpse of the Warrior	3267667583
+1798652159	coin	Astarti	8	40003	dungeon.are	+14	loot	kill	corpse of the Warrior	3267667597
+1798652159	cmd	Astarti	8	40003	dungeon.are	standing	87	1	-	kill	foe	Your stab MUTILATES the Warrior! // Your stab DISEMBOWELS the Warrior! // The Warrior is DEAD!!	-	+
+1798652163	cmd	Astarti	8	40007	dungeon.are	standing	87	0	-	north		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798652165	cmd	Astarti	8	40007	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell scratches the goblin lieutenant.	-	-
