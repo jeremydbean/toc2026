@@ -38396,3 +38396,37 @@
 1798651112	coin	Astarti	5	40062	dungeon.are	+1	loot	autoloot	corpse of a pitbull	3629655676
 1798651112	coin	Astarti	5	40062	dungeon.are	+4	loot	kill	corpse of a pitbull	3629655680
 1798651112	cmd	Astarti	5	40062	dungeon.are	standing	95	2	-	kill	foe	Your stab DISEMBOWELS a pitbull! // A pitbull is DEAD!! // You receive 100 experience points.	-	+
+1798651116	cmd	Astarti	5	40063	dungeon.are	standing	95	0	-	north		A barracks of filthy cots //   Stolen crates are stacked to the ceiling, their markings scraped off. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798651118	got	Astarti	5	40063	dungeon.are	39823	a Sturdy jerkin	armor	5	510	autoloot	corpse of A tomb thief
+1798651118	coin	Astarti	5	40063	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	3629655681
+1798651118	coin	Astarti	5	40063	dungeon.are	+8	loot	kill	corpse of A tomb thief	3629655689
+1798651118	cmd	Astarti	5	40063	dungeon.are	standing	95	2	-	kill	foe	Your stab DISEMBOWELS A tomb thief! // A tomb thief is DEAD!! // You receive 100 experience points.	-	+
+1798651122	cmd	Astarti	5	40061	dungeon.are	standing	95	0	-	east		A rough-cut stair landing //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798651123	coin	Astarti	5	40061	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3629655690
+1798651123	coin	Astarti	5	40061	dungeon.are	+6	loot	kill	corpse of the gang leader	3629655696
+1798651123	cmd	Astarti	5	40061	dungeon.are	standing	95	1	-	kill	foe	Your stab DISEMBOWELS the gang leader! // The gang leader is DEAD!! // You receive 100 experience points.	-	+
+1798651127	cmd	Astarti	5	40067	dungeon.are	standing	95	0	-	east		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798651129	coin	Astarti	5	40067	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3629655697
+1798651129	coin	Astarti	5	40067	dungeon.are	+6	loot	kill	corpse of the gang leader	3629655703
+1798651129	cmd	Astarti	5	40067	dungeon.are	standing	95	1	-	kill	foe	Your stab DISMEMBERS the gang leader! // The gang leader is DEAD!! // You receive 100 experience points.	-	+
+1798651133	cmd	Astarti	5	40061	dungeon.are	standing	95	0	-	west		A rough-cut stair landing //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798651134	cmd	Astarti	5	40061	dungeon.are	standing	95	0	-	kill	foe	They aren't here.	-	-
+1798651136	cmd	Astarti	5	40077	dungeon.are	standing	95	0	-	north		A storeroom of plunder //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798651137	level	Astarti	6	40077	dungeon.are	5	6	Necro	2	12007	77	kill
+1798651137	coin	Astarti	6	40077	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	3629655704
+1798651137	coin	Astarti	6	40077	dungeon.are	+8	loot	kill	corpse of the vicious warg	3629655712
+1798651137	cmd	Astarti	6	40077	dungeon.are	standing	95	6322	-	kill	foe	Your stab DISEMBOWELS the vicious warg! // The vicious warg is DEAD!! // You receive 100 experience points.	-	+
+1798651137	stall	-	0	0	-	6323ms	slowest input 6322ms	command kill 6322ms	1 players	0 more since
+1798651146	cmd	Astarti	6	40077	dungeon.are	standing	92	0	-	kill	foe	They aren't here.	-	-
+1798651146	cmd	Astarti	6	40077	dungeon.are	standing	92	0	-	spells		Level  3: armor                20 mana   // Level  4: cause light          25 mana   // Level  5: animate parts        33 mana  	-	+
+1798651147	cmd	Astarti	6	40077	dungeon.are	standing	92	0	-	practice		animate parts        1%  armor               75%  cause light          1%   // dagger              81%  whip                15%  scrolls             75%   // wands                1%  recall             100%  	-	+
+1798651147	cmd	Astarti	6	40065	dungeon.are	standing	92	0	-	west		A drinking den //   A crude map of the trade roads is pinned up, the ambush spots circled. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798651148	cmd	Astarti	6	40065	dungeon.are	standing	92	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798651149	coin	Astarti	6	40065	dungeon.are	+1	loot	autoloot	corpse of the thief	3629655713
+1798651149	coin	Astarti	6	40065	dungeon.are	+6	loot	kill	corpse of the thief	3629655719
+1798651149	cmd	Astarti	6	40065	dungeon.are	standing	92	1	-	kill	foe	Your stab DISEMBOWELS the thief! // The thief is DEAD!! // You receive 100 experience points.	-	+
+1798651153	cmd	Astarti	6	40071	dungeon.are	standing	92	0	-	north		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798651154	coin	Astarti	6	40071	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	3629655720
+1798651154	coin	Astarti	6	40071	dungeon.are	+4	loot	kill	corpse of the vicious warg	3629655724
+1798651154	cmd	Astarti	6	40071	dungeon.are	standing	92	1	-	kill	foe	Your stab MUTILATES the vicious warg! // The vicious warg is DEAD!! // You receive 100 experience points.	-	+
+1798651158	cmd	Astarti	6	40073	dungeon.are	standing	94	0	-	north		A torchlit tunnel //   Rusty manacles hang from a ring in the wall above a pile of straw. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
