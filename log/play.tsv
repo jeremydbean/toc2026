@@ -36707,3 +36707,33 @@
 1798603228	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
 1798603229	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the Great Red Dragon! // Your stab misses the Great Red Dragon. // Your stab *** DEVASTATES *** the Great Red Dragon!	-	+
 1798603232	cmd	Astarti	55	40205	dungeon.are	fighting	84	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798603234	skill	Astarti	55	40205	dungeon.are	second attack	99	100	success	(violence)
+1798603238	cmd	Astarti	55	40205	dungeon.are	fighting	84	0	fight	dirt		The Great Red Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great Red Dragon.	-	-
+1798603240	got	Astarti	55	40205	dungeon.are	39830	a Frayed mantle	armor	55	14872110	autoloot	corpse of the Great Red Dragon
+1798603240	got	Astarti	55	40205	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the Great Red Dragon
+1798603240	coin	Astarti	55	40205	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	3430605444
+1798603240	coin	Astarti	55	40205	dungeon.are	+110	loot	(violence)	corpse of the Great Red Dragon	3430605554
+1798603243	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
+1798603244	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (12/21 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603244	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	unlock	east	*Click*	-	-
+1798603244	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	open	east	Ok.	-	-
+1798603244	cmd	Astarti	55	40215	dungeon.are	standing	84	0	-	east		A sealed ember vault //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.  An iron-bound chest	-	+
+1798603245	cmd	Astarti	55	40215	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
+1798603246	cmd	Astarti	55	40215	dungeon.are	standing	84	0	-	unlock	chest	*Click*	-	-
+1798603246	cmd	Astarti	55	40215	dungeon.are	standing	84	0	-	open	chest	Ok.	-	-
+1798603246	got	Astarti	55	40215	dungeon.are	39823	a Grim hauberk of Draga	armor	55	29744220	get	an iron-bound chest
+1798603246	coin	Astarti	55	40215	dungeon.are	+44610000	loot	get	an iron-bound chest	3475215554
+1798603246	cmd	Astarti	55	40215	dungeon.are	standing	84	0	-	get	all chest	You get a Grim hauberk of Draga from an iron-bound chest. // Upgrade: +1% toughness over Ashhide of Breas. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798603246	cmd	Astarti	55	40215	dungeon.are	standing	84	0	-	wear	'grim hauberk draga'	You stop using Ashhide of Breas. // You wear a Grim hauberk of Draga on your body.	-	-
+1798603247	cmd	Astarti	55	40205	dungeon.are	standing	84	0	-	west		A chamber of cracked basalt //   The walls are streaked with soot in the shape of reaching hands.  Black // glass crunches underfoot where the rock once ran like water.	-	+
+1798603248	cmd	Astarti	55	40206	dungeon.are	standing	84	0	-	west		A furnace-hot vault //   Black glass crunches underfoot where the rock once ran like water.  A // channel of molten rock glows sullen red along one wall.	-	+
+1798603250	coin	Astarti	55	40206	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	3475215555
+1798603250	coin	Astarti	55	40206	dungeon.are	+102	loot	backstab	corpse of A Scorched Giant	3475215657
+1798603250	cmd	Astarti	55	40206	dungeon.are	standing	84	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Scorched Giant instantly!  *FATALITY* // You hear A Scorched Giant's death cry. // You get a copper coin from corpse of A Scorched Giant.	-	+
+1798603252	cmd	Astarti	55	40207	dungeon.are	standing	84	0	-	west		A scorched tunnel //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798603253	cmd	Astarti	55	40207	dungeon.are	standing	84	0	-	shove	foe east	An Ash Wraith resists your efforts to move it.	-	-
+1798603262	refused	Astarti	55	40207	dungeon.are	fighting	84	0	fight	shove	foe east	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798603262	cmd	Astarti	55	40207	dungeon.are	fighting	84	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798603264	got	Astarti	55	40207	dungeon.are	39834	a torc of Valhalla	armor	55	29744220	autoloot	corpse of An Ash Wraith
+1798603264	coin	Astarti	55	40207	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	3475215658
+1798603264	coin	Astarti	55	40207	dungeon.are	+110	loot	(violence)	corpse of An Ash Wraith	3475215768
