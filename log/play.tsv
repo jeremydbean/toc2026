@@ -36626,3 +36626,50 @@
 1798602979	cmd	Astarti	55	40192	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
 1798603008	moved	-	0	0	-	2291	component	55	a unicorn horn	86419	0	24598	abyss.are	909	olympus.are
 1798603062	moved	-	0	0	-	2297	component	77	a vial of medusa eye fluid	86426	0	5679	tarin.are	25184	underdrk.are
+1798603140	cmd	Astarti	55	40192	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798603141	cmd	Astarti	55	40193	dungeon.are	standing	100	0	-	west		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1798603142	cmd	Astarti	55	40194	dungeon.are	standing	100	0	-	west		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.	-	+
+1798603143	coin	Astarti	55	40194	dungeon.are	+1	loot	autoloot	corpse of the hellhound	3385994469
+1798603143	coin	Astarti	55	40194	dungeon.are	+106	loot	(aggr)	corpse of the hellhound	3385994575
+1798603144	cmd	Astarti	55	40194	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the Great Red Dragon! // Your backstab does UNSPEAKABLE things to the Great Red Dragon! // Your backstab >>> ANNIHILATES <<< the Great Red Dragon!	-	-
+1798603150	coin	Astarti	55	40194	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	3385994576
+1798603150	coin	Astarti	55	40194	dungeon.are	+108	loot	(violence)	corpse of the Great Red Dragon	3385994684
+1798603150	cmd	Astarti	55	40194	dungeon.are	standing	100	0	-	trip		But you aren't fighting anyone!	-	-
+1798603150	cmd	Astarti	55	40194	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798603151	cmd	Astarti	55	40194	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (4/21 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603151	cmd	Astarti	55	40195	dungeon.are	standing	100	0	-	west		A ruined forge //   Every so often the floor trembles, and dust sifts down.  The air shimmers // with heat, and every breath burns.	-	+
+1798603152	cmd	Astarti	55	40195	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the hellhound! // Your backstab <<< ERADICATES >>> the hellhound! // Your backstab does UNSPEAKABLE things to the hellhound!	-	-
+1798603153	got	Astarti	55	40195	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the hellhound
+1798603153	coin	Astarti	55	40195	dungeon.are	+1	loot	autoloot	corpse of the hellhound	3385994685
+1798603153	coin	Astarti	55	40195	dungeon.are	+102	loot	(violence)	corpse of the hellhound	3385994787
+1798603158	cmd	Astarti	55	40195	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (5/21 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603159	cmd	Astarti	55	40196	dungeon.are	standing	100	0	-	west		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798603159	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	west		A furnace-hot vault //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1798603160	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	kill	foe	Your stab >>> ANNIHILATES <<< the hellhound! // Your stab >>> ANNIHILATES <<< the hellhound! // Your stab >>> ANNIHILATES <<< the hellhound!	-	-
+1798603163	cmd	Astarti	55	40197	dungeon.are	fighting	100	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798603165	coin	Astarti	55	40197	dungeon.are	+1	loot	autoloot	corpse of the hellhound	3385994788
+1798603165	coin	Astarti	55	40197	dungeon.are	+110	loot	(violence)	corpse of the hellhound	3385994898
+1798603168	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	dirt		But you aren't in combat!	-	-
+1798603169	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (6/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603169	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1798603169	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1798603169	cmd	Astarti	55	40214	dungeon.are	standing	100	0	-	north		A sealed ember vault //   Ash drifts down from cracks in the ceiling like grey snow.  Red light // pulses dimly through cracks in the rock.  An iron-bound chest sits here,	-	+
+1798603170	cmd	Astarti	55	40214	dungeon.are	standing	100	0	-	north		Alas, you cannot go that way.	-	-
+1798603171	cmd	Astarti	55	40214	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798603171	cmd	Astarti	55	40214	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798603171	got	Astarti	55	40214	dungeon.are	39828	Warding sleeves of the Hawk	armor	55	29744220	get	an iron-bound chest
+1798603171	coin	Astarti	55	40214	dungeon.are	+44610000	loot	get	an iron-bound chest	3430604898
+1798603171	cmd	Astarti	55	40214	dungeon.are	standing	100	0	-	get	all chest	You get Warding sleeves of the Hawk from an iron-bound chest. // Not an upgrade: -2% damage per round over Nightbrace vambraces. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798603172	cmd	Astarti	55	40197	dungeon.are	standing	100	0	-	south		A furnace-hot vault //   A broken anvil lies half sunk in hardened slag.  Every so often the floor // trembles, and dust sifts down.	-	+
+1798603173	cmd	Astarti	55	40198	dungeon.are	standing	100	0	-	west		A smoking corridor //   The stink of sulphur hangs heavy here.  Black glass crunches underfoot // where the rock once ran like water.  Vents in the floor hiss with	-	+
+1798603175	cmd	Astarti	55	40198	dungeon.are	standing	99	2	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Lava Horror! // Your backstab does UNSPEAKABLE things to A Lava Horror! // Your backstab does UNSPEAKABLE things to A Lava Horror!	-	-
+1798603177	coin	Astarti	55	40198	dungeon.are	+1	loot	autoloot	corpse of A Lava Horror	3430604899
+1798603177	coin	Astarti	55	40198	dungeon.are	+106	loot	(violence)	corpse of A Lava Horror	3430605005
+1798603180	cmd	Astarti	55	40198	dungeon.are	standing	99	0	-	trip		But you aren't fighting anyone!	-	-
+1798603181	cmd	Astarti	55	40198	dungeon.are	standing	99	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (7/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603181	cmd	Astarti	55	40199	dungeon.are	standing	99	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // A cavern of ash	-	+
+1798603181	cmd	Astarti	55	40200	dungeon.are	standing	99	0	-	north		A cinder-strewn gallery //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1798603181	item	Astarti	55	40200	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=51 cond=100 inside=0	obj_update
+1798603182	cmd	Astarti	55	40200	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake!	-	-
+1798603186	coin	Astarti	55	40200	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	3430605006
+1798603186	coin	Astarti	55	40200	dungeon.are	+110	loot	(violence)	corpse of An Ember Drake	3430605116
