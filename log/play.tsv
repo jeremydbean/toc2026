@@ -35971,3 +35971,18 @@
 1798600808	cmd	Astarti	55	40074	dungeon.are	fighting	58	0	fight	trip		Your trip misses the Captain.	-	-
 1798600811	cmd	Astarti	55	40074	dungeon.are	fighting	59	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches the Captain.	-	-
 1798600817	cmd	Astarti	55	40074	dungeon.are	fighting	59	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798600819	coin	Astarti	55	40074	dungeon.are	+1	loot	autoloot	corpse of the Captain	3257448471
+1798600819	coin	Astarti	55	40074	dungeon.are	+102	loot	(violence)	corpse of the Captain	3257448573
+1798600823	cmd	Astarti	55	40074	dungeon.are	standing	59	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (11/21 cleared), 219 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600823	cmd	Astarti	55	40074	dungeon.are	standing	59	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798600824	cmd	Astarti	55	40073	dungeon.are	standing	59	0	-	south		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798600825	cmd	Astarti	55	40073	dungeon.are	standing	59	0	-	unlock	south	*Click*	-	-
+1798600825	cmd	Astarti	55	40073	dungeon.are	standing	59	0	-	open	south	Ok.	-	-
+1798600825	cmd	Astarti	55	40088	dungeon.are	standing	59	0	-	south		A locked strongroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.  An	-	+
+1798600827	cmd	Astarti	55	40088	dungeon.are	standing	59	0	-	unlock	chest	*Click*	-	-
+1798600827	cmd	Astarti	55	40088	dungeon.are	standing	59	0	-	open	chest	Ok.	-	-
+1798600828	got	Astarti	55	40088	dungeon.are	39827	Warding gloves of the Bear	armor	55	29744220	get	an iron-bound chest
+1798600828	coin	Astarti	55	40088	dungeon.are	+44610000	loot	get	an iron-bound chest	3302058573
+1798600828	cmd	Astarti	55	40088	dungeon.are	standing	59	0	-	get	all chest	You get Warding gloves of the Bear from an iron-bound chest. // Not an upgrade: -3% damage per round over Grimgrip gauntlets. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798600829	cmd	Astarti	55	40073	dungeon.are	standing	59	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798600830	cmd	Astarti	55	40072	dungeon.are	standing	59	0	-	west		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.	-	+
