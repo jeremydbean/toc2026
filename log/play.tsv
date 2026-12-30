@@ -43565,3 +43565,5 @@
 1798666800	cmd	Astarti	25	40222	dungeon.are	standing	42	0	-	north		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.  Old pressure	-	+
 1798666801	cmd	Astarti	25	40221	dungeon.are	standing	42	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A Healing Room	-	+
 1798666802	cmd	Astarti	25	40221	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
+1798666964	cmd	Astarti	25	40221	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798666965	cmd	Astarti	25	40221	dungeon.are	standing	99	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
