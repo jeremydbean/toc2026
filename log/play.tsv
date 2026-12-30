@@ -39518,3 +39518,14 @@
 1798654138	cmd	Astarti	14	40041	dungeon.are	standing	59	0	-	cast	'chill touch' foe	You lost your concentration. // The triton lieutenant's bite misses you.	-	-
 1798654141	cmd	Astarti	14	40041	dungeon.are	fighting	59	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798654144	cmd	Astarti	14	40041	dungeon.are	fighting	59	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654147	cmd	Astarti	14	40041	dungeon.are	fighting	58	0	fight	cast	'chill touch'	The triton lieutenant turns blue and shivers. // Your chilling touch mauls the triton lieutenant.	-	-
+1798654150	cmd	Astarti	14	40041	dungeon.are	fighting	57	0	fight	cast	'chill touch'	Your chilling touch scratches the triton lieutenant.	-	-
+1798654153	cmd	Astarti	14	40041	dungeon.are	fighting	57	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654156	cmd	Astarti	14	40041	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The triton lieutenant turns blue and shivers. // Your chilling touch hits the triton lieutenant.	-	-
+1798654159	cmd	Astarti	14	40041	dungeon.are	fighting	56	0	fight	cast	'chill touch'	Your chilling touch grazes the triton lieutenant.	-	-
+1798654162	coin	Astarti	14	40041	dungeon.are	+1	loot	autoloot	corpse of the triton lieutenant	3268330140
+1798654162	coin	Astarti	14	40041	dungeon.are	+20	loot	cast	corpse of the triton lieutenant	3268330160
+1798654162	cmd	Astarti	14	40041	dungeon.are	fighting	56	1	fight	cast	'chill touch'	The triton lieutenant turns blue and shivers. // Your chilling touch injures the triton lieutenant. // The triton lieutenant is DEAD!!	-	+
+1798654165	cmd	Astarti	14	40041	dungeon.are	standing	57	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 14 (2/21 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798654165	cmd	Astarti	14	40047	dungeon.are	standing	57	0	-	east		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.  The water here hides sudden drops	-	+
+1798654165	cmd	Astarti	14	40047	dungeon.are	standing	57	0	-	cast	'chill touch' foe	You lost your concentration. // The sea-lion's bite misses you.	-	-
