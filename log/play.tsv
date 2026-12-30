@@ -39899,3 +39899,15 @@
 1798654897	cmd	Astarti	15	40096	dungeon.are	standing	76	0	-	north		A temple hall knee-deep in water //   The walls are crusted with barnacles and pale coral.  Somewhere the tide // booms against stone, far off and deep.	-	+
 1798654898	cmd	Astarti	15	40096	dungeon.are	standing	76	0	-	cast	'chill touch' foe	You lost your concentration. // The triton captain's bite scratches you.	-	-
 1798654901	cmd	Astarti	15	40096	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The triton captain turns blue and shivers. // Your chilling touch mauls the triton captain.	-	-
+1798654903	cmd	Astarti	15	40096	dungeon.are	fighting	74	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654906	cmd	Astarti	15	40096	dungeon.are	fighting	73	0	fight	cast	'chill touch'	Your chilling touch scratches the triton captain.	-	-
+1798654909	cmd	Astarti	15	40096	dungeon.are	fighting	72	0	fight	cast	'chill touch'	The triton captain turns blue and shivers. // Your chilling touch scratches the triton captain.	-	-
+1798654912	cmd	Astarti	15	40096	dungeon.are	fighting	72	0	fight	cast	'chill touch'	The triton captain turns blue and shivers. // Your chilling touch grazes the triton captain.	-	-
+1798654915	cmd	Astarti	15	40096	dungeon.are	fighting	71	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654918	got	Astarti	15	40096	dungeon.are	39826	Cracked boots	armor	15	76560	autoloot	corpse of the triton captain
+1798654918	coin	Astarti	15	40096	dungeon.are	+1	loot	autoloot	corpse of the triton captain	3268336598
+1798654918	coin	Astarti	15	40096	dungeon.are	+24	loot	cast	corpse of the triton captain	3268336622
+1798654918	cmd	Astarti	15	40096	dungeon.are	fighting	71	2	fight	cast	'chill touch'	The triton captain turns blue and shivers. // Your chilling touch grazes the triton captain. // The triton captain is DEAD!!	-	+
+1798654921	cmd	Astarti	15	40096	dungeon.are	standing	71	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (5/18 cleared), 221 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.3 levels (cap 0), 2667 experience, 142 quest points.	-	+
+1798654921	cmd	Astarti	15	40097	dungeon.are	standing	71	0	-	north		A coral-crusted gallery //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.	-	+
+1798654923	cmd	Astarti	15	40097	dungeon.are	standing	71	0	-	cast	'chill touch' foe	Your chilling touch scratches the triton sergeant.	-	-
