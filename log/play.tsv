@@ -39575,3 +39575,23 @@
 1798654257	cmd	Astarti	14	40054	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch grazes the triton soldier.	-	-
 1798654259	cmd	Astarti	14	40054	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch scratches the triton soldier.	-	-
 1798654262	cmd	Astarti	14	40054	dungeon.are	fighting	94	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654266	cmd	Astarti	14	40054	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch decimates the triton soldier!	-	-
+1798654269	cmd	Astarti	14	40054	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch grazes the triton soldier.	-	-
+1798654272	coin	Astarti	14	40054	dungeon.are	+1	loot	autoloot	corpse of the triton soldier	3268330215
+1798654272	coin	Astarti	14	40054	dungeon.are	+22	loot	cast	corpse of the triton soldier	3268330237
+1798654272	cmd	Astarti	14	40054	dungeon.are	fighting	93	1	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch devastates the triton soldier! // The triton soldier is DEAD!!	-	+
+1798654275	cmd	Astarti	14	40054	dungeon.are	standing	93	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 14 (5/21 cleared), 232 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798654275	cmd	Astarti	14	40054	dungeon.are	standing	93	0	-	unlock	chest	*Click*	-	-
+1798654275	cmd	Astarti	14	40054	dungeon.are	standing	93	0	-	open	chest	Ok.	-	-
+1798654276	coin	Astarti	14	40054	dungeon.are	+142900	loot	get	an iron-bound chest	3268473137
+1798654276	cmd	Astarti	14	40054	dungeon.are	standing	93	0	-	get	all chest	You get 1429 silver coins from an iron-bound chest.	-	-
+1798654276	cmd	Astarti	14	40055	dungeon.are	standing	93	0	-	south		A stair going down //   The water here is very still and very black.  A tide line runs along the // wall well above your head.  Worn steps lead down into deeper, colder	-	+
+1798654276	cmd	Astarti	14	40055	dungeon.are	standing	93	0	-	south		Alas, you cannot go that way.	-	-
+1798654277	cmd	Astarti	14	40055	dungeon.are	standing	93	0	-	cast	'chill touch' foe	Ragnor the Unbroken turns blue and shivers. // Your chilling touch hits Ragnor the Unbroken.	-	-
+1798654280	cmd	Astarti	14	40055	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch scratches Ragnor the Unbroken.	-	-
+1798654283	skill	Astarti	14	40055	dungeon.are	chill touch	78	80	mistake	cast
+1798654283	cmd	Astarti	14	40055	dungeon.are	fighting	92	0	fight	cast	'chill touch'	You lost your concentration. // You learn from your mistakes, and your chill touch skill improves.	-	-
+1798654286	cmd	Astarti	14	40055	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch grazes Ragnor the Unbroken.	-	-
+1798654289	cmd	Astarti	14	40055	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch grazes Ragnor the Unbroken.	-	-
+1798654292	cmd	Astarti	14	40055	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch grazes Ragnor the Unbroken.	-	-
+1798654295	cmd	Astarti	14	40055	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Ragnor the Unbroken turns blue and shivers. // Your chilling touch injures Ragnor the Unbroken.	-	-
