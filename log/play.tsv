@@ -41848,3 +41848,39 @@
 1798660984	cmd	Astarti	21	40063	dungeon.are	standing	66	0	-	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (5/21 cleared), 215 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1798660984	cmd	Astarti	21	40064	dungeon.are	standing	66	0	-	east		A narrow priests' stair //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.  A faint	-	+
 1798660984	cmd	Astarti	21	40064	dungeon.are	standing	66	0	-	cast	'dust devil' foe	Your shrieking wind hits The acolyte.	-	-
+1798660987	cmd	Astarti	21	40064	dungeon.are	fighting	65	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1798660989	cmd	Astarti	21	40064	dungeon.are	fighting	65	0	fight	cast	'dust devil'	Your shrieking wind maims The acolyte!	-	-
+1798660992	cmd	Astarti	21	40064	dungeon.are	fighting	65	0	fight	cast	'dust devil'	Your shrieking wind injures The acolyte.	-	-
+1798660995	cmd	Astarti	21	40064	dungeon.are	fighting	64	0	fight	cast	'dust devil'	Your shrieking wind decimates The acolyte!	-	-
+1798660998	cmd	Astarti	21	40064	dungeon.are	fighting	62	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798660999	got	Astarti	21	40064	dungeon.are	39831	a Superior belt of Branani	armor	21	428736	autoloot	corpse of The acolyte
+1798660999	got	Astarti	21	40064	dungeon.are	39963	a clear diamond	treasure	18	367488	autoloot	corpse of The acolyte
+1798660999	got	Astarti	21	40064	dungeon.are	39837	a healing draught	potion	21	107184	autoloot	corpse of The acolyte
+1798660999	coin	Astarti	21	40064	dungeon.are	+1	loot	autoloot	corpse of The acolyte	3272467706
+1798660999	coin	Astarti	21	40064	dungeon.are	+34	loot	(violence)	corpse of The acolyte	3272467740
+1798661001	cmd	Astarti	21	40064	dungeon.are	standing	61	0	-	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (6/21 cleared), 215 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798661002	cmd	Astarti	21	40064	dungeon.are	standing	61	0	-	wear	'superior belt branani'	You stop using a Fine sash. // You wear a Superior belt of Branani about your waist.	-	-
+1798661002	cmd	Astarti	21	40064	dungeon.are	standing	61	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798661005	cmd	Astarti	21	40065	dungeon.are	standing	61	0	-	east		A corridor of loose flagstones //   Thick vines hang from the ceiling, and some of them are moving.  Old // offering bowls are stacked by the wall, stained dark at the bottom.  Some	-	+
+1798661006	cmd	Astarti	21	40065	dungeon.are	standing	61	0	-	cast	'dust devil' foe	Your shrieking wind decimates a baby Roc!	-	-
+1798661009	cmd	Astarti	21	40065	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind scratches a baby Roc.	-	-
+1798661012	cmd	Astarti	21	40065	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a baby Roc!	-	-
+1798661015	skill	Astarti	21	40065	dungeon.are	dust devil	80	81	success	cast
+1798661015	cmd	Astarti	21	40065	dungeon.are	fighting	57	0	fight	cast	'dust devil'	Your shrieking wind maims a baby Roc! // You have become better at dust devil!	-	-
+1798661017	cmd	Astarti	21	40065	dungeon.are	fighting	56	0	fight	cast	'dust devil'	Your shrieking wind grazes a baby Roc.	-	-
+1798661021	got	Astarti	21	40065	dungeon.are	39837	a healing draught	potion	21	107184	autoloot	corpse of a baby Roc
+1798661021	coin	Astarti	21	40065	dungeon.are	+1	loot	autoloot	corpse of a baby Roc	3272467741
+1798661021	coin	Astarti	21	40065	dungeon.are	+40	loot	cast	corpse of a baby Roc	3272467781
+1798661021	skill	Astarti	21	40065	dungeon.are	dust devil	81	82	success	cast
+1798661021	cmd	Astarti	21	40065	dungeon.are	fighting	54	2	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a baby Roc! // A baby Roc is DEAD!! // You receive 100 experience points.	-	+
+1798661024	cmd	Astarti	21	40065	dungeon.are	standing	54	0	-	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (7/21 cleared), 214 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798661024	cmd	Astarti	21	40065	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798661024	cmd	Astarti	21	40065	dungeon.are	standing	86	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798661025	cmd	Astarti	21	40066	dungeon.are	standing	100	0	-	east		You choke and gag on noxious fumes that fill the air. // A hall of painted pillars //   Faded paintings show priests feeding something in a pit.  The air is hot,	-	+
+1798661026	cmd	Astarti	21	40066	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind wounds a killer frog.	-	-
+1798661029	cmd	Astarti	21	40066	dungeon.are	fighting	99	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798661032	cmd	Astarti	21	40066	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind mauls a killer frog.	-	-
+1798661035	cmd	Astarti	21	40066	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES a killer frog!	-	-
+1798661035	got	Astarti	21	40066	dungeon.are	39961	a flawed diamond	treasure	6	1224	autoloot	corpse of a killer frog
+1798661035	coin	Astarti	21	40066	dungeon.are	+1	loot	autoloot	corpse of a killer frog	3272467782
+1798661035	coin	Astarti	21	40066	dungeon.are	+32	loot	(violence)	corpse of a killer frog	3272467814
