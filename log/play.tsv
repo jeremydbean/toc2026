@@ -43018,3 +43018,21 @@
 1798664675	cmd	Astarti	24	40200	dungeon.are	standing	58	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (8/20 cleared), 214 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798664676	cmd	Astarti	24	40201	dungeon.are	standing	58	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1798664677	cmd	Astarti	24	40201	dungeon.are	standing	58	0	-	kill	foe	Your stab decimates the ghost! // Your stab misses the ghost. // The ghost parries your attack.	-	-
+1798664728	cmd	Astarti	24	40201	dungeon.are	fighting	41	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch grazes the ghost.	-	-
+1798664731	cmd	Astarti	24	40201	dungeon.are	fighting	39	0	fight	cast	'chill touch'	Your chilling touch grazes the ghost.	-	-
+1798664734	cmd	Astarti	24	40201	dungeon.are	fighting	39	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798664735	cmd	Astarti	24	40201	dungeon.are	fighting	39	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch wounds the ghost.	-	-
+1798664738	cmd	Astarti	24	40201	dungeon.are	fighting	37	0	fight	cast	'chill touch'	Your chilling touch grazes the ghost.	-	-
+1798664741	cmd	Astarti	24	40201	dungeon.are	fighting	37	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch scratches the ghost.	-	-
+1798664744	cmd	Astarti	24	40201	dungeon.are	fighting	36	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch scratches the ghost.	-	-
+1798664747	got	Astarti	24	40201	dungeon.are	39837	a mana draught	potion	24	122496	autoloot	corpse of the ghost
+1798664747	coin	Astarti	24	40201	dungeon.are	+1	loot	autoloot	corpse of the ghost	3277928518
+1798664747	coin	Astarti	24	40201	dungeon.are	+46	loot	cast	corpse of the ghost	3277928564
+1798664747	cmd	Astarti	24	40201	dungeon.are	fighting	35	2	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch injures the ghost. // The ghost is DEAD!!	-	+
+1798664750	cmd	Astarti	24	40201	dungeon.are	standing	35	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (9/20 cleared), 213 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664750	cmd	Astarti	24	40200	dungeon.are	standing	35	0	-	south		A cramped burial cell //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798664751	cmd	Astarti	24	40199	dungeon.are	standing	35	0	-	south		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798664752	cmd	Astarti	24	40198	dungeon.are	standing	35	0	-	west		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798664753	cmd	Astarti	24	40197	dungeon.are	standing	35	0	-	south		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1798664754	cmd	Astarti	24	40196	dungeon.are	standing	35	0	-	south		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  This is a	-	+
+1798664755	cmd	Astarti	24	40196	dungeon.are	standing	35	0	-	sleep		You go to sleep.	-	-
