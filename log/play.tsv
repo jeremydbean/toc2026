@@ -34579,3 +34579,7 @@
 1798597320	cmd	Astarti	55	40192	dungeon.are	standing	54	0	-	north		Alas, you cannot go that way.	-	-
 1798597322	cmd	Astarti	55	40191	dungeon.are	standing	54	0	-	west		A Healing Room //   Somewhere the tide booms against stone, far off and deep.  A broken // statue lies on its side, half sunk in silt.  This is a healing room.	-	+
 1798597323	cmd	Astarti	55	40191	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1798597426	item	Astarti	55	40191	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798597426	item	Astarti	55	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798597426	moved	-	0	0	-	1807	herb	38	a foxglove flower	86406	0	2244	draconia.are	10040	glitter.are
+1798597426	moved	-	0	0	-	1806	herb	50	a head of cabbage	86406	0	2204	draconia.are	24202	crypt.are
