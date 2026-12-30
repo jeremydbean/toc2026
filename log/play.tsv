@@ -33565,3 +33565,14 @@
 1798594813	cmd	Astarti	54	40007	dungeon.are	standing	76	0	-	east		A pool-filled chamber //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.	-	+
 1798594814	cmd	Astarti	54	40008	dungeon.are	standing	76	0	-	east		A collapsed sea cave //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
 1798594815	cmd	Astarti	54	40008	dungeon.are	standing	76	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant eel! // Your backstab <<< ERADICATES >>> a giant eel! // Your backstab >>> ANNIHILATES <<< a giant eel!	-	-
+1798594821	cmd	Astarti	54	40008	dungeon.are	fighting	76	0	fight	trip		You trip a giant eel and a giant eel goes down! // Your trip scratches a giant eel.	-	-
+1798594821	moved	-	0	0	-	1349	component	71	a goblin's finger	86412	0	17031	ag.are	19103	rome.are
+1798594821	moved	-	0	0	-	1348	herb	37	a sprig of catnip	86412	0	5767	mid_ruin.are	24145	coven.are
+1798594822	got	Astarti	54	40008	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a giant eel
+1798594822	coin	Astarti	54	40008	dungeon.are	+1	loot	autoloot	corpse of a giant eel	2941330520
+1798594822	coin	Astarti	54	40008	dungeon.are	+106	loot	(violence)	corpse of a giant eel	2941330626
+1798594827	cmd	Astarti	54	40008	dungeon.are	standing	77	0	-	dirt		But you aren't in combat!	-	-
+1798594827	cmd	Astarti	54	40008	dungeon.are	standing	77	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (15/19 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1760 experience, 0 quest points.	-	+
+1798594827	cmd	Astarti	54	40018	dungeon.are	standing	77	0	-	north		A half-sunken colonnade //   Shells crunch underfoot among the bones of drowned things.  Cold water // swirls about your knees, smelling of salt and rot.	-	+
+1798594827	cmd	Astarti	54	40018	dungeon.are	standing	77	0	-	kill	foe	Your stab === OBLITERATES === a giant eel! // A giant eel dodges your attack. // Your stab === OBLITERATES === a giant eel!	-	+
+1798594830	cmd	Astarti	54	40018	dungeon.are	fighting	77	0	fight	trip		Your trip misses a giant eel.	-	-
