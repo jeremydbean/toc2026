@@ -32020,3 +32020,19 @@
 1798591470	cmd	Astarti	54	40015	dungeon.are	standing	73	0	-	south		A ruined forge //   Red light pulses dimly through cracks in the rock.  The walls are // streaked with soot in the shape of reaching hands.	-	+
 1798591470	cmd	Astarti	54	40015	dungeon.are	standing	73	0	-	south		Alas, you cannot go that way.	-	-
 1798591471	cmd	Astarti	54	40015	dungeon.are	standing	73	0	-	shove	foe north	You shove An Ember Drake out of the room!	-	-
+1798591476	cmd	Astarti	54	40015	dungeon.are	standing	73	0	-	backstab	foe	They aren't here.	-	-
+1798591476	cmd	Astarti	54	40016	dungeon.are	standing	73	0	-	west		A hall of fused stone pillars //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1798591477	cmd	Astarti	54	40016	dungeon.are	standing	73	0	-	kill	foe	The Great Red Dragon parries your attack. // Your stab MASSACRES the Great Red Dragon! // Your stab === OBLITERATES === the Great Red Dragon!	-	+
+1798591480	cmd	Astarti	54	40016	dungeon.are	fighting	73	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798591486	cmd	Astarti	54	40016	dungeon.are	fighting	73	0	fight	dirt		The Great Red Dragon is blinded by the dirt in its eyes! // Your kicked dirt scratches the Great Red Dragon.	-	-
+1798591491	coin	Astarti	54	40016	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	2737568168
+1798591491	coin	Astarti	54	40016	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	2737568270
+1798591492	cmd	Astarti	54	40016	dungeon.are	standing	73	0	-	trip		But you aren't fighting anyone!	-	-
+1798591492	cmd	Astarti	54	40016	dungeon.are	standing	73	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 54 (10/17 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1276 experience, 0 quest points.	-	+
+1798591492	cmd	Astarti	54	40017	dungeon.are	standing	73	0	-	west		A smoking corridor //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.  Vents in the	-	+
+1798591494	cmd	Astarti	54	40017	dungeon.are	standing	73	0	-	kill	foe	Your stab injures A Lava Horror. // Your stab <<< ERADICATES >>> A Lava Horror! // Your stab *** DEVASTATES *** A Lava Horror!	-	-
+1798591496	cmd	Astarti	54	40017	dungeon.are	fighting	73	0	fight	trip		You trip A Lava Horror and A Lava Horror goes down! // Your trip scratches A Lava Horror.	-	-
+1798591502	cmd	Astarti	54	40017	dungeon.are	fighting	71	0	fight	dirt		A Lava Horror is blinded by the dirt in its eyes! // Your kicked dirt scratches A Lava Horror.	-	-
+1798591503	got	Astarti	54	40017	dungeon.are	39826	Moth-eaten sandals	armor	54	14601708	autoloot	corpse of A Lava Horror
+1798591503	coin	Astarti	54	40017	dungeon.are	+1	loot	autoloot	corpse of A Lava Horror	2737568271
+1798591503	coin	Astarti	54	40017	dungeon.are	+100	loot	(violence)	corpse of A Lava Horror	2737568371
