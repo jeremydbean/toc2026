@@ -39501,3 +39501,20 @@
 1798654112	cmd	Astarti	14	40014	dungeon.are	standing	60	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // chill touch         76%  butcher             75%  embalm              75%   // fly                 75%  skeletal hands      75%  axe                  8%  	-	+
 1798654112	cmd	Astarti	14	40030	dungeon.are	standing	60	0	-	down		Found for you: a bracer. // About the same as an Arcane cuff. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
 1798654113	cmd	Astarti	14	40030	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798654115	cmd	Astarti	14	40034	dungeon.are	standing	60	0	-	east		A barnacled stair landing //   Shells crunch underfoot among the bones of drowned things.  A tide line // runs along the wall well above your head.	-	+
+1798654116	cmd	Astarti	14	40034	dungeon.are	standing	60	0	-	cast	'chill touch' foe	Your chilling touch scratches the sea-horse.	-	-
+1798654119	cmd	Astarti	14	40034	dungeon.are	fighting	60	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654122	cmd	Astarti	14	40034	dungeon.are	fighting	60	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654124	cmd	Astarti	14	40034	dungeon.are	fighting	60	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch wounds the sea-horse.	-	-
+1798654127	cmd	Astarti	14	40034	dungeon.are	fighting	59	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch mauls the sea-horse.	-	-
+1798654131	cmd	Astarti	14	40034	dungeon.are	fighting	59	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch grazes the sea-horse.	-	-
+1798654134	cmd	Astarti	14	40034	dungeon.are	fighting	59	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch grazes the sea-horse.	-	-
+1798654136	got	Astarti	14	40034	dungeon.are	39827	Battleworn gauntlets	armor	14	71456	autoloot	corpse of the sea-horse
+1798654136	got	Astarti	14	40034	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the sea-horse
+1798654136	coin	Astarti	14	40034	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	3268330119
+1798654136	coin	Astarti	14	40034	dungeon.are	+20	loot	(violence)	corpse of the sea-horse	3268330139
+1798654137	cmd	Astarti	14	40034	dungeon.are	standing	59	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 14 (1/21 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798654137	cmd	Astarti	14	40041	dungeon.are	standing	59	0	-	north		A half-sunken colonnade //   A broken statue lies on its side, half sunk in silt.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1798654138	cmd	Astarti	14	40041	dungeon.are	standing	59	0	-	cast	'chill touch' foe	You lost your concentration. // The triton lieutenant's bite misses you.	-	-
+1798654141	cmd	Astarti	14	40041	dungeon.are	fighting	59	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654144	cmd	Astarti	14	40041	dungeon.are	fighting	59	0	fight	cast	'chill touch'	You lost your concentration.	-	-
