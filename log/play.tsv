@@ -34583,3 +34583,26 @@
 1798597426	item	Astarti	55	40191	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798597426	moved	-	0	0	-	1807	herb	38	a foxglove flower	86406	0	2244	draconia.are	10040	glitter.are
 1798597426	moved	-	0	0	-	1806	herb	50	a head of cabbage	86406	0	2204	draconia.are	24202	crypt.are
+1798597479	cmd	Astarti	55	40191	dungeon.are	sleeping	97	0	-	wake		You wake and stand up.	-	-
+1798597480	cmd	Astarti	55	40205	dungeon.are	standing	97	0	-	west		A pool-filled chamber //   A tide line runs along the wall well above your head.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798597481	got	Astarti	55	40205	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a giant squid
+1798597481	coin	Astarti	55	40205	dungeon.are	+1	loot	autoloot	corpse of a giant squid	3038039962
+1798597481	coin	Astarti	55	40205	dungeon.are	+108	loot	backstab	corpse of a giant squid	3038040070
+1798597481	cmd	Astarti	55	40205	dungeon.are	standing	97	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing a giant squid instantly!  *FATALITY* // You hear a giant squid's death cry. // You get a draught of deep mana from corpse of a giant squid.	-	+
+1798597484	cmd	Astarti	55	40206	dungeon.are	standing	97	0	-	north		A coral-crusted gallery //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.	-	+
+1798597485	cmd	Astarti	55	40206	dungeon.are	standing	97	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a hopoacinth! // Your backstab <<< ERADICATES >>> a hopoacinth! // Your backstab misses a hopoacinth.	-	-
+1798597491	cmd	Astarti	55	40206	dungeon.are	fighting	97	0	fight	trip		You trip a hopoacinth and a hopoacinth goes down! // Your trip scratches a hopoacinth.	-	-
+1798597495	coin	Astarti	55	40206	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	3038040071
+1798597495	coin	Astarti	55	40206	dungeon.are	+102	loot	(violence)	corpse of a hopoacinth	3038040173
+1798597496	cmd	Astarti	55	40206	dungeon.are	standing	97	0	-	dirt		But you aren't in combat!	-	-
+1798597497	cmd	Astarti	55	40206	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798597497	cmd	Astarti	55	40206	dungeon.are	standing	97	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (4/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798597497	cmd	Astarti	55	40207	dungeon.are	standing	97	0	-	north		A weed-choked corridor //   The water here is very still and very black.  The air is damp and heavy, // and every sound echoes.	-	+
+1798597497	cmd	Astarti	55	40207	dungeon.are	standing	97	0	-	north		Alas, you cannot go that way.	-	-
+1798597498	cmd	Astarti	55	40207	dungeon.are	standing	97	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a morkoth! // Your backstab >>> ANNIHILATES <<< a morkoth! // Your backstab does UNSPEAKABLE things to a morkoth!	-	-
+1798597504	got	Astarti	55	40207	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a morkoth
+1798597504	coin	Astarti	55	40207	dungeon.are	+1	loot	autoloot	corpse of a morkoth	3038040174
+1798597504	coin	Astarti	55	40207	dungeon.are	+104	loot	(violence)	corpse of a morkoth	3038040278
+1798597504	cmd	Astarti	55	40207	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
+1798597504	cmd	Astarti	55	40207	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (5/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798597505	cmd	Astarti	55	40208	dungeon.are	standing	94	0	-	east		A flooded corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.  The water here hides sudden drops	-	+
