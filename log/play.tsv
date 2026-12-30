@@ -34606,3 +34606,20 @@
 1798597504	cmd	Astarti	55	40207	dungeon.are	standing	94	0	-	trip		But you aren't fighting anyone!	-	-
 1798597504	cmd	Astarti	55	40207	dungeon.are	standing	94	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (5/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1798597505	cmd	Astarti	55	40208	dungeon.are	standing	94	0	-	east		A flooded corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // The floor is slick with green slime.  The water here hides sudden drops	-	+
+1798597507	cmd	Astarti	55	40208	dungeon.are	standing	93	0	-	kill	foe	Your stab <<< ERADICATES >>> a giant squid! // A giant squid dodges your attack. // A giant squid dodges your attack.	-	-
+1798597509	cmd	Astarti	55	40208	dungeon.are	fighting	93	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip scratches a giant squid.	-	-
+1798597510	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=2 picked=0 passed=2 cleared=0 rare=0 mobs_seen=38 mobs_fought=14 secs=900
+1798597515	cmd	Astarti	55	40208	dungeon.are	fighting	93	0	fight	dirt		A giant squid is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant squid.	-	-
+1798597519	coin	Astarti	55	40208	dungeon.are	+1	loot	autoloot	corpse of a giant squid	3038040279
+1798597519	coin	Astarti	55	40208	dungeon.are	+106	loot	(violence)	corpse of a giant squid	3038040385
+1798597521	cmd	Astarti	55	40208	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798597521	cmd	Astarti	55	40208	dungeon.are	standing	90	0	-	dungeon		Halls beneath the Tide, floor 2 of 4 at level 55 (6/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798597521	cmd	Astarti	55	40209	dungeon.are	standing	90	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A flooded corridor	-	+
+1798597522	cmd	Astarti	55	40209	dungeon.are	standing	89	0	-	north		Alas, you cannot go that way.	-	-
+1798597523	cmd	Astarti	55	40209	dungeon.are	standing	89	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the undead captain! // Your backstab misses the undead captain. // Your backstab ^^^ DESTROYS ^^^ the undead captain!	-	-
+1798597528	cmd	Astarti	55	40209	dungeon.are	fighting	89	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
+1798597534	cmd	Astarti	55	40209	dungeon.are	fighting	89	0	fight	dirt		The undead captain is blinded by the dirt in its eyes! // Your kicked dirt scratches the undead captain.	-	-
+1798597540	cmd	Astarti	55	40209	dungeon.are	fighting	87	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
+1798597541	moved	-	0	0	-	1825	herb	50	a head of cabbage	86416	0	2216	draconia.are	1483	htower.are
+1798597541	moved	-	0	0	-	1817	herb	41	a sprig of mistletoe	86458	0	20536	emerald.are	24378	chess.are
+1798597546	cmd	Astarti	55	40209	dungeon.are	fighting	85	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
