@@ -38226,3 +38226,19 @@
 1798650956	cmd	Astarti	3	40016	dungeon.are	standing	99	0	-	wear	'sound hood'	You wear a Sound hood on your head.	-	-
 1798650957	cmd	Astarti	3	40017	dungeon.are	standing	99	0	-	east		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
 1798650958	cmd	Astarti	3	40017	dungeon.are	standing	99	0	-	kill	foe	Your pierce misses a gang member. // Your pierce misses a gang member. // Your pierce misses a gang member.	-	-
+1798650965	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=1 mobs_seen=31 mobs_fought=13 secs=900
+1798650967	got	Astarti	3	40017	dungeon.are	39837	a pale healing draught	potion	3	1	autoloot	corpse of a gang member
+1798650967	coin	Astarti	3	40017	dungeon.are	+1	loot	autoloot	corpse of a gang member	3629654045
+1798650967	coin	Astarti	3	40017	dungeon.are	+2	loot	(violence)	corpse of a gang member	3629654047
+1798650968	cmd	Astarti	3	40017	dungeon.are	standing	99	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 3 (13/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1442 experience, 0 quest points.	-	+
+1798650969	cmd	Astarti	3	40018	dungeon.are	standing	99	0	-	east		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798650970	cmd	Astarti	3	40018	dungeon.are	standing	99	0	-	kill	foe	Your pierce scratches a bruiser. // Your pierce scratches a bruiser. // Your pierce scratches a bruiser.	-	-
+1798650970	coin	Astarti	3	40018	dungeon.are	+1	loot	autoloot	corpse of a bruiser	3629654048
+1798650970	coin	Astarti	3	40018	dungeon.are	+2	loot	(violence)	corpse of a bruiser	3629654050
+1798650973	cmd	Astarti	3	40018	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 3 (14/17 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1542 experience, 0 quest points.	-	+
+1798650973	cmd	Astarti	3	39800	dungeon.are	standing	98	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798650975	cmd	Astarti	3	39800	dungeon.are	standing	98	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798650975	cmd	Astarti	3	39800	dungeon.are	standing	98	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798650976	cmd	Astarti	3	39800	dungeon.are	standing	98	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798650976	area	Astarti	3	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	178	walkto
+1798650977	rare-seen	Astarti	3	2401	dresden_xmas.are	hermie	98	1200	arrive
