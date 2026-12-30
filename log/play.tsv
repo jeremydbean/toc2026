@@ -38242,3 +38242,19 @@
 1798650976	cmd	Astarti	3	39800	dungeon.are	standing	98	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798650976	area	Astarti	3	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	178	walkto
 1798650977	rare-seen	Astarti	3	2401	dresden_xmas.are	hermie	98	1200	arrive
+1798650979	cmd	Astarti	3	2401	dresden_xmas.are	standing	98	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are already protected. // You feel righteous.	-	+
+1798650981	rare-passed	Astarti	3	4649	dresden_xmas.are	hermie	98	1200	4	left
+1798650981	cmd	Astarti	3	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798650983	area	Astarti	3	39800	dungeon.are	dresden_xmas.are	dungeon.are	7	east
+1798650983	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798650984	cmd	Astarti	3	40018	dungeon.are	standing	100	0	-	dungeon	return	You step back through your portal. // A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798650987	cmd	Astarti	3	40018	dungeon.are	standing	100	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798650989	got	Astarti	3	40018	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798650989	cmd	Astarti	3	40018	dungeon.are	standing	100	0	-	get	all	You get a tattered dungeon map.	-	-
+1798650990	cmd	Astarti	3	40019	dungeon.are	standing	100	0	-	south		A smugglers' stair going down //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A narrow	-	+
+1798650991	got	Astarti	3	40019	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Ursel Warden of the Dark
+1798650991	got	Astarti	3	40019	dungeon.are	39834	a Cracked amulet	armor	3	3	autoloot	corpse of Ursel Warden of the Dark
+1798650991	got	Astarti	3	40019	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	autoloot	corpse of Ursel Warden of the Dark
+1798650991	coin	Astarti	3	40019	dungeon.are	+1	loot	autoloot	corpse of Ursel Warden of the Dark	3629654051
+1798650991	coin	Astarti	3	40019	dungeon.are	+6	loot	kill	corpse of Ursel Warden of the Dark	3629654057
+1798650991	cmd	Astarti	3	40019	dungeon.are	standing	100	2	-	kill	foe	Your pierce DISEMBOWELS Ursel Warden of the Dark! // Your pierce DISEMBOWELS Ursel Warden of the Dark! // Ursel Warden of the Dark is DEAD!!	-	+
