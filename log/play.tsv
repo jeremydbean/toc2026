@@ -42651,3 +42651,36 @@
 1798663621	cmd	Astarti	23	40177	dungeon.are	standing	81	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
 1798663622	cmd	Astarti	23	40177	dungeon.are	standing	81	0	-	cast	'chill touch' foe	The shadow turns blue and shivers. // Your chilling touch decimates the shadow!	-	-
 1798663625	cmd	Astarti	23	40177	dungeon.are	fighting	80	0	fight	cast	'chill touch'	The shadow turns blue and shivers. // Your chilling touch scratches the shadow.	-	-
+1798663627	cmd	Astarti	23	40177	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The shadow turns blue and shivers. // Your chilling touch scratches the shadow.	-	-
+1798663630	cmd	Astarti	23	40177	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch scratches the shadow.	-	-
+1798663633	cmd	Astarti	23	40177	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Your chilling touch grazes the shadow.	-	-
+1798663636	cmd	Astarti	23	40177	dungeon.are	fighting	77	0	fight	cast	'chill touch'	The shadow turns blue and shivers. // Your chilling touch injures the shadow.	-	-
+1798663639	got	Astarti	23	40177	dungeon.are	39824	a Rusted coif	armor	23	234784	autoloot	corpse of the shadow
+1798663639	coin	Astarti	23	40177	dungeon.are	+1	loot	autoloot	corpse of the shadow	3276498922
+1798663639	coin	Astarti	23	40177	dungeon.are	+40	loot	cast	corpse of the shadow	3276498962
+1798663639	cmd	Astarti	23	40177	dungeon.are	fighting	75	2	fight	cast	'chill touch'	The shadow turns blue and shivers. // Your chilling touch mauls the shadow. // The shadow is DEAD!!	-	+
+1798663642	cmd	Astarti	23	40177	dungeon.are	standing	75	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (16/22 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1600 experience, 0 quest points.	-	+
+1798663642	cmd	Astarti	23	40177	dungeon.are	standing	75	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663643	cmd	Astarti	23	40178	dungeon.are	standing	75	0	-	west		A cramped burial cell //   A draught moves along the floor, though there is no door to let it in. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798663644	cmd	Astarti	23	40178	dungeon.are	standing	75	0	-	cast	'vampiric touch' foe	You touch the Skeleton Warrior and devour his life force. // Your touch injures the Skeleton Warrior.	-	-
+1798663647	cmd	Astarti	23	40178	dungeon.are	fighting	74	0	fight	cast	'vampiric touch'		-	-
+1798663649	cmd	Astarti	23	40178	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798663652	skill	Astarti	23	40178	dungeon.are	vampiric touch	76	77	success	cast
+1798663652	cmd	Astarti	23	40178	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch injures the Skeleton Warrior. // You have become better at vampiric touch!	-	-
+1798663655	cmd	Astarti	23	40178	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch decimates the Skeleton Warrior!	-	-
+1798663658	cmd	Astarti	23	40178	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798663661	cmd	Astarti	23	40178	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch wounds the Skeleton Warrior.	-	-
+1798663664	cmd	Astarti	23	40178	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'		-	-
+1798663666	got	Astarti	23	40178	dungeon.are	39830	a Grim mantle	armor	23	469568	autoloot	corpse of the Skeleton Warrior
+1798663666	got	Astarti	23	40178	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of the Skeleton Warrior
+1798663666	coin	Astarti	23	40178	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	3276498963
+1798663666	coin	Astarti	23	40178	dungeon.are	+44	loot	(violence)	corpse of the Skeleton Warrior	3276499007
+1798663667	cmd	Astarti	23	40178	dungeon.are	standing	68	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (17/22 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1700 experience, 0 quest points.	-	+
+1798663668	cmd	Astarti	23	40179	dungeon.are	standing	68	0	-	west		A sunken mourning chapel //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.	-	+
+1798663668	cmd	Astarti	23	40179	dungeon.are	standing	68	0	-	cast	'vampiric touch' foe	You touch An insubstantial ghost and devour his life force. // Your touch hits An insubstantial ghost.	-	-
+1798663671	cmd	Astarti	23	40179	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'		-	-
+1798663673	cmd	Astarti	23	40179	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'	You touch An insubstantial ghost and devour his life force. // Your touch injures An insubstantial ghost.	-	-
+1798663676	cmd	Astarti	23	40179	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'		-	-
+1798663679	cmd	Astarti	23	40179	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'		-	-
+1798663682	cmd	Astarti	23	40179	dungeon.are	fighting	64	0	fight	cast	'vampiric touch'	You touch An insubstantial ghost and devour his life force. // Your touch decimates An insubstantial ghost!	-	-
+1798663685	cmd	Astarti	23	40179	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'	You touch An insubstantial ghost and devour his life force. // Your touch hits An insubstantial ghost.	-	-
