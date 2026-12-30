@@ -44711,3 +44711,17 @@
 1798671267	cmd	Astarti	27	40009	dungeon.are	fighting	35	0	fight	cast	'cause serious'	Your spell hits the wraith.	-	-
 1798671268	item	Astarti	27	40009	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798671271	cmd	Astarti	27	40009	dungeon.are	fighting	35	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798671274	coin	Astarti	27	40009	dungeon.are	+1	loot	autoloot	corpse of the wraith	3288722267
+1798671274	coin	Astarti	27	40009	dungeon.are	+54	loot	cast	corpse of the wraith	3288722321
+1798671274	cmd	Astarti	27	40009	dungeon.are	fighting	35	1	fight	cast	'cause serious'	Your spell hits the wraith. // The wraith is DEAD!! // You receive 103 experience points.	-	+
+1798671277	cmd	Astarti	27	40009	dungeon.are	standing	35	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (6/21 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 603 experience, 0 quest points.	-	+
+1798671277	cmd	Astarti	27	40008	dungeon.are	standing	35	0	-	north		You choke and gag on noxious fumes that fill the air. // A spiral of hanging stones //   The stone underfoot is cold and smooth, and holds no reflection.  Shards	-	+
+1798671277	cmd	Astarti	27	40008	dungeon.are	standing	35	0	-	north		Alas, you cannot go that way.	-	-
+1798671278	cmd	Astarti	27	40007	dungeon.are	standing	35	0	-	east		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
+1798671280	cmd	Astarti	27	40006	dungeon.are	standing	35	0	-	east		A room that folds in on itself //   Beyond the edge of the floor there is nothing at all, not even darkness. // A whisper repeats your last words back to you, slightly wrong.	-	+
+1798671281	cmd	Astarti	27	40005	dungeon.are	standing	35	0	-	south		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798671282	cmd	Astarti	27	40004	dungeon.are	standing	35	0	-	east		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798671283	cmd	Astarti	27	40003	dungeon.are	standing	35	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798671285	cmd	Astarti	27	40002	dungeon.are	standing	35	0	-	north		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.  The	-	+
+1798671286	cmd	Astarti	27	40001	dungeon.are	standing	35	0	-	north		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Gravity leans a little to one side, then rights itself.  Beyond the edge	-	+
+1798671287	cmd	Astarti	27	40001	dungeon.are	standing	35	0	-	sleep		You go to sleep.	-	-
