@@ -40349,3 +40349,38 @@
 1798656133	cmd	Astarti	16	40168	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch scratches the blue bat.	-	-
 1798656136	cmd	Astarti	16	40168	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The blue bat turns blue and shivers. // Your chilling touch hits the blue bat.	-	-
 1798656140	cmd	Astarti	16	40168	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch scratches the blue bat.	-	-
+1798656143	cmd	Astarti	16	40168	dungeon.are	fighting	90	0	fight	cast	'chill touch'	The blue bat turns blue and shivers. // Your chilling touch wounds the blue bat.	-	-
+1798656146	coin	Astarti	16	40168	dungeon.are	+1	loot	autoloot	corpse of the blue bat	3269082757
+1798656146	coin	Astarti	16	40168	dungeon.are	+28	loot	(violence)	corpse of the blue bat	3269082785
+1798656146	cmd	Astarti	16	40168	dungeon.are	standing	90	0	-	cast	'chill touch'	Cast the spell on whom?	-	-
+1798656146	cmd	Astarti	16	40168	dungeon.are	standing	90	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 16 (7/19 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 728 experience, 0 quest points.	-	+
+1798656147	got	Astarti	16	40168	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798656147	cmd	Astarti	16	40168	dungeon.are	standing	90	0	-	get	key	You get a tarnished vault key.	-	-
+1798656148	cmd	Astarti	16	40169	dungeon.are	standing	90	0	-	west		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798656149	cmd	Astarti	16	40169	dungeon.are	standing	90	0	-	cast	'chill touch' foe	You lost your concentration. // A baby troll's pound scratches you.	-	-
+1798656152	cmd	Astarti	16	40169	dungeon.are	fighting	89	0	fight	cast	'chill touch'	A baby troll turns blue and shivers. // Your chilling touch wounds a baby troll.	-	-
+1798656155	cmd	Astarti	16	40169	dungeon.are	fighting	88	0	fight	cast	'chill touch'	Your chilling touch grazes a baby troll.	-	-
+1798656158	cmd	Astarti	16	40169	dungeon.are	fighting	88	0	fight	cast	'chill touch'	Your chilling touch scratches a baby troll.	-	-
+1798656160	cmd	Astarti	16	40169	dungeon.are	fighting	88	0	fight	cast	'chill touch'	Your chilling touch grazes a baby troll.	-	-
+1798656163	cmd	Astarti	16	40169	dungeon.are	fighting	88	0	fight	cast	'chill touch'	A baby troll turns blue and shivers. // Your chilling touch grazes a baby troll.	-	-
+1798656167	cmd	Astarti	16	40169	dungeon.are	fighting	86	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798656170	cmd	Astarti	16	40169	dungeon.are	fighting	86	0	fight	cast	'chill touch'	A baby troll turns blue and shivers. // Your chilling touch mauls a baby troll.	-	-
+1798656173	cmd	Astarti	16	40169	dungeon.are	fighting	85	0	fight	cast	'chill touch'	A baby troll turns blue and shivers. // Your chilling touch scratches a baby troll.	-	-
+1798656176	coin	Astarti	16	40169	dungeon.are	+1	loot	autoloot	corpse of a baby troll	3269082786
+1798656176	coin	Astarti	16	40169	dungeon.are	+30	loot	cast	corpse of a baby troll	3269082816
+1798656176	cmd	Astarti	16	40169	dungeon.are	fighting	84	1	fight	cast	'chill touch'	A baby troll turns blue and shivers. // Your chilling touch scratches a baby troll. // A baby troll is DEAD!!	-	+
+1798656179	cmd	Astarti	16	40169	dungeon.are	standing	84	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 16 (8/19 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 828 experience, 0 quest points.	-	+
+1798656180	cmd	Astarti	16	40169	dungeon.are	standing	84	0	-	unlock	south	*Click*	-	-
+1798656180	cmd	Astarti	16	40169	dungeon.are	standing	84	0	-	open	south	Ok.	-	-
+1798656180	cmd	Astarti	16	40181	dungeon.are	standing	84	0	-	south		A sealed hoard-hole //   The ceiling drops so low here that you must stoop.  The floor is slick // with mud and the droppings of bats.  A chest sits on a ledge, half buried	-	+
+1798656180	cmd	Astarti	16	40181	dungeon.are	standing	84	0	-	south		Alas, you cannot go that way.	-	-
+1798656182	cmd	Astarti	16	40181	dungeon.are	standing	84	0	-	unlock	chest	*Click*	-	-
+1798656182	cmd	Astarti	16	40181	dungeon.are	standing	84	0	-	open	chest	Ok.	-	-
+1798656182	got	Astarti	16	40181	dungeon.are	39960	a chipped diamond	treasure	1	1	get	an iron-bound chest
+1798656182	got	Astarti	16	40181	dungeon.are	39830	Nightmantle of Mahn-Tor	armor	16	489984	get	an iron-bound chest
+1798656182	coin	Astarti	16	40181	dungeon.are	+244900	loot	get	an iron-bound chest	3269327716
+1798656182	cmd	Astarti	16	40181	dungeon.are	standing	84	0	-	get	all chest	You get a chipped diamond from an iron-bound chest. // You get Nightmantle of Mahn-Tor from an iron-bound chest. // Nightmantle of Mahn-Tor binds itself to you.	-	+
+1798656182	cmd	Astarti	16	40181	dungeon.are	standing	84	0	-	wear	'nightmantle mahn-tor'	You stop using an Arcane cape. // You wear Nightmantle of Mahn-Tor about your body.	-	-
+1798656183	cmd	Astarti	16	40169	dungeon.are	standing	84	0	-	north		A cave of dripping stone //   Veins of pale quartz catch what little light there is.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798656185	cmd	Astarti	16	40170	dungeon.are	standing	84	0	-	west		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  The rock // sweats, and the air tastes of iron and earth.	-	+
+1798656186	cmd	Astarti	16	40170	dungeon.are	standing	84	0	-	cast	'chill touch' foe	Your chilling touch scratches the african pit adder.	-	-
