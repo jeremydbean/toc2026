@@ -34238,3 +34238,16 @@
 1798596472	cmd	Astarti	55	40092	dungeon.are	standing	46	0	-	sleep		You go to sleep.	-	-
 1798596480	moved	-	0	0	-	1632	component	59	a patch of lycanthrope fur	86419	0	6390	arac.are	29062	korzath1.are
 1798596610	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=14 mobs_fought=14 secs=900
+1798596639	cmd	Astarti	55	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798596641	cmd	Astarti	55	40091	dungeon.are	standing	100	0	-	west		A narrow water tunnel //   A tide line runs along the wall well above your head.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798596642	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	north		A narrow water tunnel //   Somewhere the tide booms against stone, far off and deep.  The walls are // crusted with barnacles and pale coral.	-	+
+1798596643	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses a lacedon.	-	-
+1798596649	cmd	Astarti	55	40110	dungeon.are	fighting	100	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798596655	cmd	Astarti	55	40110	dungeon.are	fighting	97	0	fight	dirt		Your kicked dirt misses a lacedon.	-	-
+1798596657	coin	Astarti	55	40110	dungeon.are	+1	loot	autoloot	corpse of a lacedon	3062145427
+1798596657	coin	Astarti	55	40110	dungeon.are	+102	loot	(violence)	corpse of a lacedon	3062145529
+1798596660	cmd	Astarti	55	40110	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798596661	cmd	Astarti	55	40110	dungeon.are	standing	97	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (16/20 cleared), 201 min left. // Below waits Corlagh the Pale Leviathan: Summoner. // This run: +0.3 levels (cap 0), 7680 experience, 65 quest points.	-	+
+1798596661	cmd	Astarti	55	40111	dungeon.are	standing	97	0	-	north		A collapsed sea cave //   Strands of black weed hang from the ceiling, dripping.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798596662	cmd	Astarti	55	40111	dungeon.are	standing	97	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the carnivorous whale! // The carnivorous whale dodges your attack. // The carnivorous whale dodges your attack.	-	-
+1798596665	cmd	Astarti	55	40111	dungeon.are	fighting	94	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip scratches the carnivorous whale.	-	-
