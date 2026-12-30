@@ -36410,3 +36410,31 @@
 1798602235	cmd	Astarti	55	40094	dungeon.are	standing	100	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1798602239	cmd	Astarti	55	40094	dungeon.are	standing	100	0	-	sleep		You go to sleep.	-	-
 1798602248	moved	-	0	0	-	2271	component	67	a beholder's eye	86428	0	1415	htower.are	24542	abyss.are
+1798602261	cmd	Astarti	55	40094	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798602262	cmd	Astarti	55	40095	dungeon.are	standing	100	0	-	east		A watch post //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.	-	+
+1798602263	cmd	Astarti	55	40096	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798602264	cmd	Astarti	55	40096	dungeon.are	standing	100	0	-	unlock	north	*Click*	-	-
+1798602265	cmd	Astarti	55	40096	dungeon.are	standing	100	0	-	open	north	Ok.	-	-
+1798602265	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	north		A locked strongroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Bedrolls and dirty blankets lie in heaps along the walls.  An iron-bound	-	+
+1798602266	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798602269	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798602270	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798602270	got	Astarti	55	40110	dungeon.are	39833	a Sound band	armor	55	14872110	get	an iron-bound chest
+1798602270	coin	Astarti	55	40110	dungeon.are	+44610000	loot	get	an iron-bound chest	3353497869
+1798602270	cmd	Astarti	55	40110	dungeon.are	standing	100	0	-	get	all chest	You get a Sound band from an iron-bound chest. // Not an upgrade: -2% damage per round over a band of Draga. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798602271	cmd	Astarti	55	40096	dungeon.are	standing	100	0	-	south		A cramped holding cell //   Dice, bones and empty bottles litter a table scarred with knife marks. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798602272	cmd	Astarti	55	40097	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798602274	cmd	Astarti	55	40098	dungeon.are	standing	100	0	-	east		A narrow smugglers' passage //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798602275	cmd	Astarti	55	40099	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798602276	cmd	Astarti	55	40100	dungeon.are	standing	100	0	-	north		A watch post //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798602278	cmd	Astarti	55	40101	dungeon.are	standing	100	0	-	east		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798602279	cmd	Astarti	55	40102	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798602281	cmd	Astarti	55	40103	dungeon.are	standing	100	0	-	east		A rigged corridor //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has // chalked a tally of shares on the wall, crossed out many times.  Tripwires	-	+
+1798602282	cmd	Astarti	55	40104	dungeon.are	standing	98	0	-	east		You choke and gag on noxious fumes that fill the air. // A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  Stolen	-	+
+1798602283	cmd	Astarti	55	40105	dungeon.are	standing	98	0	-	north		A storeroom of plunder //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798602285	cmd	Astarti	55	40106	dungeon.are	standing	98	0	-	west		A kennel of iron cages //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.	-	+
+1798602286	cmd	Astarti	55	40107	dungeon.are	standing	98	0	-	west		A cellar of stolen crates //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798602288	cmd	Astarti	55	40108	dungeon.are	standing	98	0	-	west		A fortified gate //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798602289	cmd	Astarti	55	40109	dungeon.are	standing	98	0	-	west		The bandit lord's hall //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798602291	cmd	Astarti	55	40109	dungeon.are	standing	98	0	-	backstab	corvin	Your backstab === OBLITERATES === Corvin Blackrook the Bandit Lord! // Your backstab mauls Corvin Blackrook the Bandit Lord. // Your backstab *** DEMOLISHES *** Corvin Blackrook the Bandit Lord!	-	-
+1798602296	cmd	Astarti	55	40109	dungeon.are	fighting	99	0	fight	trip		You trip Corvin Blackrook the Bandit Lord and Corvin Blackrook the Bandit Lord goes down! // Your trip scratches Corvin Blackrook the Bandit Lord.	-	-
