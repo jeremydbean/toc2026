@@ -44888,3 +44888,22 @@
 1798671837	cmd	Astarti	28	40017	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell grazes A githyanki protector.	-	-
 1798671840	cmd	Astarti	28	40017	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell hits A githyanki protector.	-	-
 1798671843	cmd	Astarti	28	40017	dungeon.are	fighting	55	0	fight	cast	'cause light'	Your spell hits A githyanki protector.	-	-
+1798671846	cmd	Astarti	28	40017	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell grazes A githyanki protector.	-	-
+1798671849	cmd	Astarti	28	40017	dungeon.are	fighting	53	0	fight	time		It is 1 o'clock am, Day of Deception, 16th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 23:04:09 2026	-	+
+1798671850	cmd	Astarti	28	40017	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell scratches A githyanki protector.	-	-
+1798671853	skill	Astarti	28	40017	dungeon.are	cause light	81	82	success	cast
+1798671853	cmd	Astarti	28	40017	dungeon.are	fighting	53	0	fight	cast	'cause light'	Your spell scratches A githyanki protector. // You have become better at cause light!	-	-
+1798671856	cmd	Astarti	28	40017	dungeon.are	fighting	53	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798671856	got	Astarti	28	40017	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of A githyanki protector
+1798671856	got	Astarti	28	40017	dungeon.are	39831	a Moth-eaten sash	armor	28	285824	autoloot	corpse of A githyanki protector
+1798671856	got	Astarti	28	40017	dungeon.are	39837	a draught of second wind	potion	28	142912	autoloot	corpse of A githyanki protector
+1798671856	coin	Astarti	28	40017	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	3288722726
+1798671856	coin	Astarti	28	40017	dungeon.are	+54	loot	(violence)	corpse of A githyanki protector	3288722780
+1798671859	cmd	Astarti	28	40017	dungeon.are	standing	53	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (15/21 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1503 experience, 0 quest points.	-	+
+1798671859	item	Astarti	28	40017	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798671859	cmd	Astarti	28	40017	dungeon.are	standing	53	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1798671859	cmd	Astarti	28	40017	dungeon.are	standing	56	0	-	open	gift	I see no gift here.	-	-
+1798671860	cmd	Astarti	28	40017	dungeon.are	standing	56	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798671862	cmd	Astarti	28	40018	dungeon.are	standing	56	0	-	east		A narrow bridge over nothing //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1798671863	cmd	Astarti	28	40019	dungeon.are	standing	56	0	-	east		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798671865	cmd	Astarti	28	40019	dungeon.are	standing	56	0	-	kill	foe	Ishkar the Ironhide dodges your attack. // Ishkar the Ironhide parries your attack. // Your stab scratches Ishkar the Ironhide.	-	-
