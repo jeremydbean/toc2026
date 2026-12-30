@@ -39286,3 +39286,30 @@
 1798652702	cmd	Astarti	13	39800	dungeon.are	standing	98	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798652702	area	Astarti	13	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	207	walkto
 1798652705	spotted	Astarti	13	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	5085	2	scatter	arrive
+1798652706	passed	Astarti	13	2429	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	5086	1	2	scatter	2428	left
+1798652708	area	Astarti	13	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798652710	area	Astarti	13	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
+1798652713	cmd	Astarti	13	4702	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 7 training sessions and 29 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798652714	cmd	Astarti	13	4702	dresden_xmas.are	standing	98	0	-	practice		meditation           1%  staves              75%   // You have 29 practice sessions left.	-	-
+1798652715	cmd	Astarti	13	4702	dresden_xmas.are	standing	98	0	-	practice	meditation max	You are now learned at meditation.	-	-
+1798652717	cmd	Astarti	13	4702	dresden_xmas.are	standing	98	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798652720	cmd	Astarti	13	4710	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798652721	cmd	Astarti	13	4710	dresden_xmas.are	standing	98	0	-	gain	undeath	The Soul Trapper tells you 'I do not know that skill.'	-	-
+1798652723	cmd	Astarti	13	4710	dresden_xmas.are	standing	98	0	-	practice		wands               75%   // You have 25 practice sessions left.	-	-
+1798652725	cmd	Astarti	13	4710	dresden_xmas.are	standing	98	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798652727	cmd	Astarti	13	4721	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 7 training sessions and 25 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798652729	cmd	Astarti	13	4721	dresden_xmas.are	standing	98	0	-	practice		armor               75%  embalm              75%  skeletal hands       1%   // animate parts       75%  cause light         76%  chill touch          1%   // butcher              1%  	-	+
+1798652730	cmd	Astarti	13	4721	dresden_xmas.are	standing	98	0	-	practice	butcher max	You are now learned at butcher.	-	-
+1798652732	cmd	Astarti	13	4721	dresden_xmas.are	standing	98	0	-	practice	skeletal hands max	You are now learned at skeletal hands.	-	-
+1798652733	cmd	Astarti	13	4721	dresden_xmas.are	standing	98	0	-	practice	chill touch max	You are now learned at chill touch.	-	-
+1798652735	cmd	Astarti	13	4721	dresden_xmas.are	standing	98	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798652742	cmd	Astarti	13	4720	dresden_xmas.are	standing	98	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // scribe             8     	-	+
+1798652744	cmd	Astarti	13	4720	dresden_xmas.are	standing	98	0	-	gain	convert	The Undead Spirit helps you apply your practice to training	-	-
+1798652745	cmd	Astarti	13	4720	dresden_xmas.are	standing	98	0	-	gain	scribe	The Undead Spirit trains you in the art of scribe.	-	-
+1798652747	cmd	Astarti	13	4720	dresden_xmas.are	standing	98	0	-	practice		fly                  1%  scrolls             75%   // You have 10 practice sessions left.	-	-
+1798652749	cmd	Astarti	13	4720	dresden_xmas.are	standing	98	0	-	practice	fly max	You are now learned at fly.	-	-
+1798652751	cmd	Astarti	13	4720	dresden_xmas.are	standing	98	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798652755	cmd	Astarti	13	4717	dresden_xmas.are	standing	100	0	-	practice		You have 8 practice sessions left.	-	-
+1798652757	cmd	Astarti	13	4717	dresden_xmas.are	standing	100	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798652757	cmd	Astarti	13	4717	dresden_xmas.are	standing	100	0	-	practice		You have 8 practice sessions left.	-	-
+1798652758	cmd	Astarti	13	4715	dresden_xmas.are	standing	100	0	-	south		End of the Hallway //   You are standing before 3 stone doors, north, east and west. You can hear a strange hissing sort of language coming from the north, and this is where the trail ends. // [Exits: north (east) south (west)]	-	-
