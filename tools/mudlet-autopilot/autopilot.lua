@@ -15,7 +15,7 @@
 
 local AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-29.2"
+AP.VERSION = "2026-12-30.1"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -945,6 +945,7 @@ function AP:gmcp(name, data)
     end
     local prev_cls = self.class
     if type(data.class) == "string" then self.class = data.class:lower() end
+    if type(data.race) == "string" and data.race ~= "" then self.race = data.race:lower() end
     if tonumber(data.level) then
       local prev_lv = self.level
       local lv = tonumber(data.level)
@@ -2354,11 +2355,19 @@ function AP:line(text)
   elseif string.match(text, "You have already lived as a (%a+)%.") then
     local prev_cls = string.match(text, "You have already lived as a (%a+)%.")
     if prev_cls then
-      self.remort_used[prev_cls:lower()] = true
+      local lc = prev_cls:lower()
+      self.remort_used[lc] = true
       self.cfg.remort_cmd = nil
       self.remort_tried_at = 0
       self.last_said = nil
-      self:say("already lived as " .. prev_cls:lower() .. "; trying next class.")
+      if self.remort_plan and #self.remort_plan > 0 and self.remort_plan[1].cls == lc then
+        table.remove(self.remort_plan, 1)
+        self:save_remort_plan()
+        if #self.remort_plan == 0 then
+          self.remort_plan = nil
+        end
+      end
+      self:say("already lived as " .. lc .. "; trying next class.")
     end
   elseif string.match(text, "You need to advance till level (%d+)%.") then
     self.remort_at_level = tonumber(string.match(text, "You need to advance till level (%d+)%."))
@@ -3800,7 +3809,7 @@ function AP:parse_remort_plan(spec)
       local guild, race
       if cls == "monk" or cls == "necromancer" then
         guild = "none"
-        race = parts[2] and (parts[2] == "none" and parts[3] or parts[2]) or "human"
+        race = parts[2] and (parts[2] == "none" and parts[3] or parts[2]) or nil
       else
         local g_raw = parts[2]
         if not g_raw then return nil, "missing guild in '" .. tok .. "' (e.g. w/c, t/t)" end
@@ -3808,7 +3817,7 @@ function AP:parse_remort_plan(spec)
         if not guild or guild == "monk" or guild == "necromancer" then
           return nil, "invalid guild '" .. g_raw .. "' in '" .. tok .. "'"
         end
-        race = parts[3] or "human"
+        race = parts[3] or nil
       end
       out[#out + 1] = { cls = cls, guild = guild, race = race }
     end
@@ -3821,7 +3830,8 @@ function AP:format_remort_plan(plan)
   if not plan or #plan == 0 then return "(none)" end
   local parts = {}
   for _, e in ipairs(plan) do
-    parts[#parts + 1] = e.cls .. "/" .. e.guild .. "/" .. (e.race or "human")
+    local r = e.race or self.race
+    parts[#parts + 1] = e.cls .. "/" .. e.guild .. (r and ("/" .. r) or "")
   end
   return table.concat(parts, " -> ")
 end
@@ -3834,7 +3844,7 @@ function AP:save_remort_plan()
   end
   local parts = {}
   for _, e in ipairs(self.remort_plan) do
-    parts[#parts + 1] = e.cls .. "/" .. e.guild .. "/" .. (e.race or "human")
+    parts[#parts + 1] = e.cls .. "/" .. e.guild .. (e.race and ("/" .. e.race) or "")
   end
   self.io.save_remort_plan(table.concat(parts, " "))
 end
@@ -3936,11 +3946,17 @@ function AP:next_remort_cmd()
   if not self.cfg.auto_remort then return nil, nil end
   local pw = self.remort_pw or self.relogin_pw
   if not pw or pw == "" then return nil, nil end
+  local function fmt_race(r)
+    local rv = r or self.race or "human"
+    if rv:find("%s") then return "'" .. rv .. "'", rv end
+    return rv, rv
+  end
   if self.remort_plan then
     local entry = self.remort_plan[1]
     if not entry then return nil, nil end
-    return "remort " .. pw .. " " .. entry.cls .. " " .. entry.guild .. " " .. (entry.race or "human"),
-           entry.cls .. "/" .. entry.guild .. "/" .. (entry.race or "human")
+    local rarg, rdisp = fmt_race(entry.race)
+    return "remort " .. pw .. " " .. entry.cls .. " " .. entry.guild .. " " .. rarg,
+           entry.cls .. "/" .. entry.guild .. "/" .. rdisp
   end
   local used = {}
   for k, v in pairs(self.remort_used or {}) do if v then used[k] = true end end
@@ -3953,8 +3969,9 @@ function AP:next_remort_cmd()
     end
   end
   if not pick then pick = REMORT_LADDER[1] end
-  return "remort " .. pw .. " " .. pick.cls .. " " .. pick.guild .. " " .. pick.race,
-         pick.cls .. "/" .. pick.guild .. "/" .. pick.race
+  local rarg, rdisp = fmt_race(self.race or pick.race)
+  return "remort " .. pw .. " " .. pick.cls .. " " .. pick.guild .. " " .. rarg,
+         pick.cls .. "/" .. pick.guild .. "/" .. rdisp
 end
 
 function AP:decide_outside(now)

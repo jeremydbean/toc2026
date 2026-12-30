@@ -2373,27 +2373,34 @@ test("ordered remort plan and Mud School Diploma protection", function()
   b.ap.io.load_remort_plan = function() return saved_plan end
   b.ap.io.save_remort_plan = function(s) saved_plan = s end
   b.ap.remort_pw = "secret"
-  b.ap:command("remort plan t/t w/m necro monk w/c")
+  b.ap:gmcp("Char.Status", { level = 54, class = "warrior", race = "elf" })
+  b.ap:command("remort plan t/t m/w necro monk w/c/dwarf")
   eq(#b.ap.remort_plan, 5, "parses all 5 planned remorts")
-  yes(saved_plan and saved_plan:find("thief/thief/human", 1, true), "persists remort plan")
+  yes(saved_plan and saved_plan:find("thief/thief", 1, true), "persists remort plan without forcing human")
 
   local expected = {
-    "remort secret thief thief human",
-    "remort secret warrior mage human",
-    "remort secret necromancer none human",
-    "remort secret monk none human",
-    "remort secret warrior cleric human",
+    "remort secret thief thief elf",
+    "remort secret mage warrior elf",
+    "remort secret necromancer none elf",
+    "remort secret monk none elf",
+    "remort secret warrior cleric dwarf",
   }
   for i, want in ipairs(expected) do
     local cmd = b.ap:next_remort_cmd()
     eq(cmd, want, "remort step " .. i)
     -- Simulate completing that remort (level drops from 54+ to 3).
-    b.ap:gmcp("Char.Status", { level = 53 + i, class = "warrior" })
-    b.ap:gmcp("Char.Status", { level = 3, class = "thief" })
+    b.ap:gmcp("Char.Status", { level = 53 + i, class = "warrior", race = "elf" })
+    b.ap:gmcp("Char.Status", { level = 3, class = "thief", race = "elf" })
   end
   eq(b.ap:next_remort_cmd(), nil, "stops remorting after final planned life (W/C)")
   eq(b.ap.cfg.auto_remort, false, "disables auto-remort on final planned life")
   eq(saved_plan, "", "clears saved plan after final remort")
+
+  -- If the server rejects a planned class ("already lived as a warrior"), skip it instead of looping!
+  b.ap.cfg.auto_remort = true
+  b.ap:command("remort plan w/m necro")
+  b.ap:line("You have already lived as a warrior.  Every life before the last must be a new one.")
+  eq(b.ap:next_remort_cmd(), "remort secret necromancer none elf", "skips already-lived planned class and advances to necro")
 
   -- Mud School Diploma: never vendor junk, auto-held below level 59, not forced at 59.
   b.ap:gmcp("Char.Status", { level = 10, class = "warrior" })
