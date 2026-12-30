@@ -35869,3 +35869,12 @@
 1798600662	cmd	Astarti	55	40075	dungeon.are	standing	66	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (4/21 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
 1798600662	cmd	Astarti	55	40076	dungeon.are	standing	66	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
 1798600662	cmd	Astarti	55	40076	dungeon.are	standing	66	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The pirate! // Your backstab >>> ANNIHILATES <<< The pirate! // Your backstab does UNSPEAKABLE things to The pirate!	-	-
+1798600666	skill	Astarti	55	40076	dungeon.are	second attack	98	99	success	(violence)
+1798600668	cmd	Astarti	55	40076	dungeon.are	fighting	61	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798600669	coin	Astarti	55	40076	dungeon.are	+1	loot	autoloot	corpse of The pirate	3247177497
+1798600669	coin	Astarti	55	40076	dungeon.are	+108	loot	(violence)	corpse of The pirate	3247177605
+1798600674	cmd	Astarti	55	40076	dungeon.are	standing	61	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (5/21 cleared), 222 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600674	cmd	Astarti	55	40083	dungeon.are	standing	61	0	-	east		A rough-cut stair landing //   The smell of stale ale and old sweat hangs heavy in the air.  Wagon // wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798600674	cmd	Astarti	55	40082	dungeon.are	standing	61	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798600676	cmd	Astarti	55	40082	dungeon.are	standing	61	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Captain! // Your backstab <<< ERADICATES >>> the Captain! // Your backstab does UNSPEAKABLE things to the Captain!	-	-
+1798600681	cmd	Astarti	55	40082	dungeon.are	fighting	61	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
