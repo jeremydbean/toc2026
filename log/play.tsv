@@ -40123,3 +40123,33 @@
 1798655338	cmd	Astarti	15	40109	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch hits Oszrel Voice of the Deep Tide.	-	-
 1798655341	cmd	Astarti	15	40109	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch scratches Oszrel Voice of the Deep Tide.	-	-
 1798655344	cmd	Astarti	15	40109	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch hits Oszrel Voice of the Deep Tide.	-	-
+1798655347	cmd	Astarti	15	40109	dungeon.are	fighting	61	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch hits Oszrel Voice of the Deep Tide.	-	-
+1798655350	cmd	Astarti	15	40109	dungeon.are	fighting	61	0	fight	time		It is 3 o'clock pm, Day of Freedom, 4th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 18:29:10 2026	-	+
+1798655351	cmd	Astarti	15	40109	dungeon.are	fighting	61	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch mauls Oszrel Voice of the Deep Tide.	-	-
+1798655354	cmd	Astarti	15	40109	dungeon.are	fighting	60	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch grazes Oszrel Voice of the Deep Tide.	-	-
+1798655357	cmd	Astarti	15	40109	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch grazes Oszrel Voice of the Deep Tide.	-	-
+1798655360	cmd	Astarti	15	40109	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch hits Oszrel Voice of the Deep Tide.	-	-
+1798655363	cmd	Astarti	15	40109	dungeon.are	fighting	57	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch grazes Oszrel Voice of the Deep Tide.	-	-
+1798655366	cmd	Astarti	15	40109	dungeon.are	fighting	55	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch grazes Oszrel Voice of the Deep Tide.	-	-
+1798655370	cmd	Astarti	15	40109	dungeon.are	fighting	55	0	fight	cast	'chill touch'	Oszrel Voice of the Deep Tide turns blue and shivers. // Your chilling touch hits Oszrel Voice of the Deep Tide.	-	-
+1798655373	skill	Astarti	15	40109	dungeon.are	chill touch	89	90	success	cast
+1798655373	cmd	Astarti	15	40109	dungeon.are	fighting	54	0	fight	cast	'chill touch'	Your chilling touch hits Oszrel Voice of the Deep Tide. // You have become better at chill touch!	-	-
+1798655374	level	Astarti	16	40109	dungeon.are	15	16	Necro	2	32123	482	(violence)
+1798655374	got	Astarti	16	40109	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of Oszrel Voice of the Deep Tide
+1798655374	got	Astarti	16	40109	dungeon.are	39832	Ironcuff, a bracer	armor	16	326656	autoloot	corpse of Oszrel Voice of the Deep Tide
+1798655374	got	Astarti	16	40109	dungeon.are	39941	a flawed sapphire	treasure	6	1224	autoloot	corpse of Oszrel Voice of the Deep Tide
+1798655374	coin	Astarti	16	40109	dungeon.are	+1	loot	autoloot	corpse of Oszrel Voice of the Deep Tide	3268551256
+1798655374	coin	Astarti	16	40109	dungeon.are	+28	loot	(violence)	corpse of Oszrel Voice of the Deep Tide	3268551284
+1798655376	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (18/18 cleared), 214 min left. // This run: +2.3 levels (cap 0), 4654 experience, 269 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798655376	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798655376	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	practice		animate parts       75%  armor               75%  blindness            1%   // cause light         76%  chill touch         90%  butcher             75%   // embalm              75%  fly                 75%  shock sphere         1%  	-	+
+1798655376	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	wear	'ironcuff bracer'	You wear Ironcuff, a bracer around your right wrist.	-	-
+1798655377	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	wear	'ironcuff bracer'	You do not have that item.	-	-
+1798655377	item	Astarti	16	40109	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798655377	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 50 silver coins!	-	-
+1798655377	cmd	Astarti	16	40109	dungeon.are	standing	52	0	-	open	gift	I see no gift here.	-	-
+1798655377	item	Astarti	16	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=46 cond=100 inside=0	dungeon
+1798655377	item	Astarti	16	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=40 cond=100 inside=0	dungeon
+1798655377	item	Astarti	16	40109	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798655377	item	Astarti	16	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798655377	cmd	Astarti	16	39800	dungeon.are	standing	52	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
