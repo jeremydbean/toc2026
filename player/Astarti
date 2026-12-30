@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798603982
+LogO 1798604051
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 103415
+Plyd 103484
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -63,8 +63,8 @@ LegacyPct 1 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 1037 1000 55
-MeleeRatio 1726 1000
+SkillDamage 934 1000 55
+MeleeRatio 1695 1000
 Scro 22
 Room 39800
 Dungeon 250 1798603881 20817 709 459
@@ -79,10 +79,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  822 1146 2101 2101 565 565
+HMV  866 1146 2101 2101 565 565
 NewGold 20843
 NewPlat 3356
-NewCopp 5560
+NewCopp 5667
 NewSilv 30
 BankCP 0
 IntTime 1798586974
@@ -91,7 +91,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2723
+AchKills 2724
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -180,7 +180,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798603982
+LastOut  1798604051
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798504821
@@ -284,45 +284,45 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  53  54   3   2    2097152          0
-AffD 'empower'  49   8  50  16          0          0
-AffD 'empower'  51   8 -100  17          0          0
-AffD 'empower'  49   8  20  19          0          0
-AffD 'empower'  47   8  20  18          0          0
-AffD 'empower'  51   8  15   5          0          0
-AffD 'empower'  51   8  11   2          0          0
-AffD 'empower'  48   8  15   4          0          0
-AffD 'empower'  51   8  15   3          0          0
-AffD 'giant strength'  47   8  15   1          0          0
-AffD 'divine protection'  52   8   0   0          0       4096
-AffD 'fire shield'  51   8   0   0          0          8
-AffD 'protection evil'  52   8   0   0       8192          0
-AffD 'pass door'  51   8   0   0    1048576          0
-AffD 'fly'  51   8   0   0     524288          0
-AffD 'sanctuary'  54  54   0   0        128          0
-AffD 'empower'  52   8   0   0          0          0
-AffD 'shroud'  68   8 -35  17          0          0
-AffD 'power gloves'  66   8  21  19          0          0
-AffD 'detect evil'  63   8   0   0          4          0
-AffD 'detect good'  64   8   0   0          0          2
-AffD 'detect magic'  68   8   0   0         16          0
-AffD 'detect hidden'  65   8   0   0         32          0
-AffD 'detect invis'  67   8   0   0          8          0
-AffD 'infravision'  66   8   0   0        512          0
-AffD 'frenzy'  65   8 110  17          0          0
-AffD 'frenzy'  66   8  11  19          0          0
-AffD 'frenzy'  69   8  11  18          0          0
-AffD 'giant strength'  67   8   4   1          0          0
-AffD 'divine protection'  66   8   0   0          0       4096
-AffD 'fire shield'  65   8   0   0          0          8
-AffD 'protection evil'  64   8   0   0       8192          0
-AffD 'pass door'  67   8   0   0    1048576          0
-AffD 'stone skin'  66   8 -40  17          0          0
-AffD 'shield'  64   8 -20  17          0          0
-AffD 'bless'  68   8  -8  24          0          0
-AffD 'bless'  66   8   8  18          0          0
-AffD 'armor'  65   8 -20  17          0          0
-AffD 'sanctuary'  17  54   0   0        128          0
+AffD 'haste'  53  53   3   2    2097152          0
+AffD 'empower'  48   7  50  16          0          0
+AffD 'empower'  51   7 -100  17          0          0
+AffD 'empower'  49   7  20  19          0          0
+AffD 'empower'  47   7  20  18          0          0
+AffD 'empower'  51   7  15   5          0          0
+AffD 'empower'  50   7  11   2          0          0
+AffD 'empower'  48   7  15   4          0          0
+AffD 'empower'  51   7  15   3          0          0
+AffD 'giant strength'  47   7  15   1          0          0
+AffD 'divine protection'  52   7   0   0          0       4096
+AffD 'fire shield'  51   7   0   0          0          8
+AffD 'protection evil'  51   7   0   0       8192          0
+AffD 'pass door'  51   7   0   0    1048576          0
+AffD 'fly'  51   7   0   0     524288          0
+AffD 'sanctuary'  54  53   0   0        128          0
+AffD 'empower'  52   7   0   0          0          0
+AffD 'shroud'  68   7 -35  17          0          0
+AffD 'power gloves'  66   7  21  19          0          0
+AffD 'detect evil'  63   7   0   0          4          0
+AffD 'detect good'  63   7   0   0          0          2
+AffD 'detect magic'  68   7   0   0         16          0
+AffD 'detect hidden'  65   7   0   0         32          0
+AffD 'detect invis'  67   7   0   0          8          0
+AffD 'infravision'  66   7   0   0        512          0
+AffD 'frenzy'  65   7 110  17          0          0
+AffD 'frenzy'  66   7  11  19          0          0
+AffD 'frenzy'  69   7  11  18          0          0
+AffD 'giant strength'  67   7   4   1          0          0
+AffD 'divine protection'  65   7   0   0          0       4096
+AffD 'fire shield'  65   7   0   0          0          8
+AffD 'protection evil'  64   7   0   0       8192          0
+AffD 'pass door'  67   7   0   0    1048576          0
+AffD 'stone skin'  66   7 -40  17          0          0
+AffD 'shield'  64   7 -20  17          0          0
+AffD 'bless'  68   7  -8  24          0          0
+AffD 'bless'  66   7   8  18          0          0
+AffD 'armor'  65   7 -20  17          0          0
+AffD 'sanctuary'  17  53   0   0        128          0
 End
 
 #O
@@ -5928,21 +5928,6 @@ ExDe champions amulet bear magic provenance~ a Champion's amulet of the Bear, it
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a draught of deep healing~
-Desc A draught of deep healing lies here.~
-Wear -1
-Lev  55
-Cost 7436055
-Cond 100
-Repd 0
-Val  55 77 -1 -1 1
-Spell 1 'heal'
-End
-
-#O
 Vnum 39820
 Nest 0
 Name sound knife common~
@@ -5958,6 +5943,39 @@ ExDe sound knife common provenance~ a Sound knife, item level 55.
 Quality: common; made for a thief.
 Found by Astarti on floor 4 of The Ember Deep (run 250), 2026-12-30; serial 1798603980000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed jerkin junk~
+ShD  a Frayed jerkin~
+Desc A Frayed jerkin lies here.~
+Wear -1
+Lev  55
+Cost 14872110
+Cond 100
+Repd 0
+Val  10 10 10 10 0
+ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 55.
+Quality: junk; made for a thief.
+Found by Astarti on floor 4 of The Ember Deep (run 250), 2026-12-30; serial 1798603995000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  55
+Cost 7436055
+Cond 100
+Repd 0
+Val  55 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
