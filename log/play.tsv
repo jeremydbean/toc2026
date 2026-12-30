@@ -40765,3 +40765,31 @@
 1798657156	cmd	Astarti	17	40202	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798657159	cmd	Astarti	17	40202	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The goblin turns blue and shivers. // Your chilling touch scratches the goblin.	-	-
 1798657162	cmd	Astarti	17	40202	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch hits the goblin.	-	-
+1798657165	cmd	Astarti	17	40202	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The goblin turns blue and shivers. // Your chilling touch injures the goblin.	-	-
+1798657167	got	Astarti	17	40202	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the goblin
+1798657167	coin	Astarti	17	40202	dungeon.are	+1	loot	autoloot	corpse of the goblin	3269159465
+1798657167	coin	Astarti	17	40202	dungeon.are	+32	loot	(violence)	corpse of the goblin	3269159497
+1798657168	cmd	Astarti	17	40202	dungeon.are	standing	74	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (11/17 cleared), 213 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798657168	cmd	Astarti	17	40207	dungeon.are	standing	74	0	-	south		A wide grotto //   A cold wind breathes out of a crack too narrow to follow.  Veins of pale // quartz catch what little light there is.	-	+
+1798657169	cmd	Astarti	17	40207	dungeon.are	standing	74	0	-	cast	'chill touch' foe	Your chilling touch scratches the white bat.	-	-
+1798657172	cmd	Astarti	17	40207	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The white bat turns blue and shivers. // Your chilling touch scratches the white bat.	-	-
+1798657175	skill	Astarti	17	40207	dungeon.are	chill touch	91	92	success	cast
+1798657175	cmd	Astarti	17	40207	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The white bat turns blue and shivers. // Your chilling touch hits the white bat. // You have become better at chill touch!	-	-
+1798657178	got	Astarti	17	40207	dungeon.are	39837	a draught of second wind	potion	17	43384	autoloot	corpse of the white bat
+1798657178	coin	Astarti	17	40207	dungeon.are	+1	loot	autoloot	corpse of the white bat	3269159498
+1798657178	coin	Astarti	17	40207	dungeon.are	+26	loot	cast	corpse of the white bat	3269159524
+1798657178	cmd	Astarti	17	40207	dungeon.are	fighting	72	1	fight	cast	'chill touch'	The white bat turns blue and shivers. // Your chilling touch mauls the white bat. // The white bat is DEAD!!	-	+
+1798657181	cmd	Astarti	17	40207	dungeon.are	standing	72	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (12/17 cleared), 212 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798657181	cmd	Astarti	17	40202	dungeon.are	standing	72	0	-	north		A den strewn with gnawed bones //   The walls are scored with claw marks, some of them fresh.  Old bones lie // in a heap, cracked open for the marrow.	-	+
+1798657181	cmd	Astarti	17	40199	dungeon.are	standing	72	0	-	north		A treacherous passage //   Somewhere water runs, loud in the dark and never seen.  The ceiling drops // so low here that you must stoop.  The ledge here is undercut and the	-	+
+1798657182	cmd	Astarti	17	40195	dungeon.are	standing	72	0	-	north		You choke and gag on noxious fumes that fill the air. // A muddy stream bank //   The ceiling drops so low here that you must stoop.  Pale fungus glows	-	+
+1798657184	cmd	Astarti	17	40192	dungeon.are	standing	72	0	-	west		A sloping shaft of loose scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
+1798657185	cmd	Astarti	17	40190	dungeon.are	standing	72	0	-	west		The foot of the scree //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1798657186	cmd	Astarti	17	40193	dungeon.are	standing	72	0	-	north		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1798657187	cmd	Astarti	17	40196	dungeon.are	standing	72	0	-	north		A glittering crystal pocket //   A cold wind breathes out of a crack too narrow to follow.  Stalactites // hang from the ceiling like teeth, dripping slowly.	-	+
+1798657189	cmd	Astarti	17	40196	dungeon.are	standing	72	0	-	cast	'chill touch' foe	A kobold slave turns blue and shivers. // Your chilling touch grazes a kobold slave.	-	-
+1798657191	cmd	Astarti	17	40196	dungeon.are	fighting	70	0	fight	cast	'chill touch'	A kobold slave turns blue and shivers. // Your chilling touch scratches a kobold slave.	-	-
+1798657194	cmd	Astarti	17	40196	dungeon.are	fighting	68	0	fight	cast	'chill touch'	Your chilling touch scratches a kobold slave.	-	-
+1798657197	cmd	Astarti	17	40196	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches a kobold slave.	-	-
+1798657200	cmd	Astarti	17	40196	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches a kobold slave.	-	-
+1798657203	cmd	Astarti	17	40196	dungeon.are	fighting	63	0	fight	cast	'chill touch'	A kobold slave turns blue and shivers. // Your chilling touch injures a kobold slave.	-	-
