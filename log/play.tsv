@@ -37450,3 +37450,23 @@
 1798604686	cmd	Astarti	55	40043	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
 1798604710	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=45 mobs_fought=35 secs=900
 1798604894	cmd	Astarti	55	40043	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798604895	cmd	Astarti	55	40042	dungeon.are	standing	100	0	-	south		A narrow root-choked crawl //   The air is warm and wet, thick with a sweet, rotten smell.  Old mining // timbers have rotted to sponge, bearded with grey mould.	-	+
+1798604896	cmd	Astarti	55	40042	dungeon.are	standing	100	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab <<< ERADICATES >>> A Dwarven Miner!	-	-
+1798604902	cmd	Astarti	55	40042	dungeon.are	fighting	100	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604902	got	Astarti	55	40042	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Dwarven Miner
+1798604902	coin	Astarti	55	40042	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3627586803
+1798604902	coin	Astarti	55	40042	dungeon.are	+108	loot	(violence)	corpse of A Dwarven Miner	3627586911
+1798604908	cmd	Astarti	55	40042	dungeon.are	standing	97	0	-	dirt		But you aren't in combat!	-	-
+1798604908	cmd	Astarti	55	40042	dungeon.are	standing	97	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 55 (9/19 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798604909	cmd	Astarti	55	40041	dungeon.are	standing	97	0	-	south		A cavern of ripe puffballs //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.  The	-	+
+1798604909	cmd	Astarti	55	40041	dungeon.are	standing	96	0	-	south		A Dwarven Miner lunges into your path before you can get away! // You dodge A Dwarven Miner's attack.	-	-
+1798604910	cmd	Astarti	55	40041	dungeon.are	fighting	96	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604917	cmd	Astarti	55	40041	dungeon.are	fighting	94	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604922	cmd	Astarti	55	40041	dungeon.are	fighting	94	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798604928	cmd	Astarti	55	40041	dungeon.are	fighting	94	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip grazes A Dwarven Miner.	-	-
+1798604929	coin	Astarti	55	40041	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3627586912
+1798604929	coin	Astarti	55	40041	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	3627587014
+1798604934	cmd	Astarti	55	40041	dungeon.are	standing	94	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 55 (10/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798604935	cmd	Astarti	55	40040	dungeon.are	standing	94	0	-	south		You sweat profusely, and your skin burns. // You injure yourself. // A hall of shelf fungus	-	+
+1798604935	cmd	Astarti	55	40040	dungeon.are	standing	93	0	-	south		A Dwarven Miner lunges into your path before you can get away! // You parry A Dwarven Miner's attack.	-	-
+1798604936	cmd	Astarti	55	40040	dungeon.are	fighting	93	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
