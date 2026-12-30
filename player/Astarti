@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798659018
+LogO 1798659088
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 19
 Tru  70
-Plyd 157249
+Plyd 157319
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,12 +98,12 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 70 115 19
-MeleeRatio 787 115
+SkillDamage 70 118 19
+MeleeRatio 941 118
 Scro 22
 Room 39800
 Dungeon 255 1798656692 20817 779 455
-DRenown 892 892 0 20817 225 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
+DRenown 896 896 0 20817 229 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  431 614 1374 1759 528 528
+HMV  502 614 1165 1759 528 528
 NewGold 15
 NewPlat 3269
-NewCopp 1002
+NewCopp 1099
 NewSilv 6269
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2974
+AchKills 2977
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -208,7 +208,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 55
 AchCount dungeon-runs 52
-AchCount dungeon-floors 105
+AchCount dungeon-floors 106
 AchCount dungeon-bosses 52
 AchCount dungeon-epics 14
 AchCount dungeon-legendaries 5
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798659018
+LastOut  1798659088
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -229,8 +229,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5174
-Exp  38315
+QuestPnts 5277
+Exp  38725
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -345,10 +345,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  13   6 -20  17          0          0
-AffD 'haste'  17  45   3   2    2097152          0
-AffD 'sanctuary'   0  45   0   0        128          0
-AffD 'sanctuary'   0  45   0   0        128          0
+AffD 'armor'  12   5 -20  17          0          0
+AffD 'haste'  16  44   3   2    2097152          0
+AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'sanctuary'   0  44   0   0        128          0
 End
 
 #O
@@ -1063,7 +1063,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 61 0 0
+Val  0 0 60 0 0
 End
 
 #O
@@ -1121,21 +1121,6 @@ ExDe lucky armguards owl magic provenance~ Lucky armguards of the Owl, item leve
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  3
-Cost 1
-Cond 100
-Repd 0
-Val  3 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39901
 Nest 0
 Wear -1
@@ -1155,7 +1140,7 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 99
+Cond 98
 Repd 0
 Val  1 1 1 1 0
 ExDe superior ring magic provenance~ a Superior ring, item level 4.
@@ -1770,6 +1755,42 @@ Cond 100
 Repd 0
 Val  19 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name rimeward kite shield rare~
+ShD  Rimeward, a kite shield~
+Desc Rimeward, a kite shield lies here.~
+ExtF 64
+Wear -1
+Lev  19
+Cost 387904
+Cond 100
+Repd 0
+AffD 'socket' 305 -1 1 0 0 0
+Affect -1 19 -1 -3 17 0 0
+Affect -1 19 -1 1 3 0 0
+ExDe rimeward kite shield rare provenance~ Rimeward, a kite shield, item level 19.
+Quality: rare; made for a necromancer.
+Found by Astarti on floor 4 of The Echoing Deep (run 255), 2026-12-30; serial 1798659053000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  19
+Cost 48488
+Cond 100
+Repd 0
+Val  19 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
