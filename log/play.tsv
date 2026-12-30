@@ -42684,3 +42684,12 @@
 1798663679	cmd	Astarti	23	40179	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'		-	-
 1798663682	cmd	Astarti	23	40179	dungeon.are	fighting	64	0	fight	cast	'vampiric touch'	You touch An insubstantial ghost and devour his life force. // Your touch decimates An insubstantial ghost!	-	-
 1798663685	cmd	Astarti	23	40179	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'	You touch An insubstantial ghost and devour his life force. // Your touch hits An insubstantial ghost.	-	-
+1798663688	cmd	Astarti	23	40179	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798663690	coin	Astarti	23	40179	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	3276499008
+1798663690	coin	Astarti	23	40179	dungeon.are	+42	loot	(violence)	corpse of An insubstantial ghost	3276499050
+1798663691	cmd	Astarti	23	40179	dungeon.are	standing	64	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (18/22 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1800 experience, 0 quest points.	-	+
+1798663691	cmd	Astarti	23	40179	dungeon.are	standing	64	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663693	cmd	Astarti	23	40180	dungeon.are	standing	64	0	-	west		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1798663695	cmd	Astarti	23	40181	dungeon.are	standing	64	0	-	west		A choked tomb corridor //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798663696	cmd	Astarti	23	40181	dungeon.are	standing	64	0	-	cast	'cause serious' foe	You lost your concentration. // The banshee's divine power hits you.	-	-
+1798663699	cmd	Astarti	23	40181	dungeon.are	fighting	63	0	fight	cast	'cause serious'	Your spell injures the banshee.	-	-
