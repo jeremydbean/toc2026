@@ -37222,3 +37222,39 @@
 1798604275	got	Astarti	55	40011	dungeon.are	39826	Moth-eaten sandals	armor	55	14872110	autoloot	corpse of A Dwarven Miner
 1798604275	coin	Astarti	55	40011	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3577526151
 1798604275	coin	Astarti	55	40011	dungeon.are	+102	loot	(violence)	corpse of A Dwarven Miner	3577526253
+1798604278	cmd	Astarti	55	40011	dungeon.are	standing	62	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 55 (8/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798604279	cmd	Astarti	55	40012	dungeon.are	standing	62	0	-	north		A Healing Room //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1798604279	cmd	Astarti	55	40001	dungeon.are	standing	62	0	-	north		A forgotten shrine //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798604280	cmd	Astarti	55	40002	dungeon.are	standing	62	0	-	east		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798604281	cmd	Astarti	55	40013	dungeon.are	standing	62	0	-	south		A dripping fungal gallery //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798604283	cmd	Astarti	55	40013	dungeon.are	standing	62	0	-	kill	foe	Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab >>> ANNIHILATES <<< A Dwarven Miner!	-	-
+1798604285	cmd	Astarti	55	40013	dungeon.are	fighting	62	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604291	cmd	Astarti	55	40013	dungeon.are	fighting	62	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
+1798604293	coin	Astarti	55	40013	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3577526254
+1798604293	coin	Astarti	55	40013	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	3577526360
+1798604297	cmd	Astarti	55	40013	dungeon.are	standing	59	0	-	trip		But you aren't fighting anyone!	-	-
+1798604297	cmd	Astarti	55	40013	dungeon.are	standing	59	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 55 (9/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798604297	cmd	Astarti	55	40013	dungeon.are	standing	59	0	-	unlock	south	*Click*	-	-
+1798604298	cmd	Astarti	55	40013	dungeon.are	standing	59	0	-	open	south	Ok.	-	-
+1798604298	cmd	Astarti	55	40014	dungeon.are	standing	59	0	-	south		A sealed spore cellar //   Old mining timbers have rotted to sponge, bearded with grey mould.  A // slow drip feeds a pool skinned over with a scum of yellow slime.  An	-	+
+1798604298	cmd	Astarti	55	40014	dungeon.are	standing	59	0	-	south		Alas, you cannot go that way.	-	-
+1798604299	cmd	Astarti	55	40014	dungeon.are	standing	59	0	-	unlock	chest	*Click*	-	-
+1798604299	cmd	Astarti	55	40014	dungeon.are	standing	59	0	-	open	chest	Ok.	-	-
+1798604300	got	Astarti	55	40014	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	get	an iron-bound chest
+1798604300	got	Astarti	55	40014	dungeon.are	39834	a Fine torc	armor	55	14872110	get	an iron-bound chest
+1798604300	coin	Astarti	55	40014	dungeon.are	+44610000	loot	get	an iron-bound chest	3622136360
+1798604300	cmd	Astarti	55	40014	dungeon.are	standing	59	0	-	get	all chest	You get a brilliant emerald from an iron-bound chest. // You get a Fine torc from an iron-bound chest. // Not an upgrade: -3% damage per round over Ironcharm of Breas.	-	+
+1798604301	cmd	Astarti	55	40013	dungeon.are	standing	59	0	-	north		A dripping fungal gallery //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798604302	cmd	Astarti	55	40012	dungeon.are	standing	59	0	-	west		A Healing Room //   Clusters of tiny luminous mushrooms make a field of faint green stars. // Every step raises a puff of drifting spores that glitter in the dark.	-	+
+1798604303	cmd	Astarti	55	40012	dungeon.are	standing	59	0	-	fill	skin spring	Your container is full.	-	-
+1798604305	cmd	Astarti	55	40015	dungeon.are	standing	59	0	-	west		A dripping fungal gallery //   Old mining timbers have rotted to sponge, bearded with grey mould.  The // floor is soft and gives underfoot, like walking on a wet sponge.	-	+
+1798604306	cmd	Astarti	55	40015	dungeon.are	standing	59	0	-	kill	foe	Your stab >>> ANNIHILATES <<< A Dwarven Miner! // A Dwarven Miner dodges your attack. // Your stab <<< ERADICATES >>> A Dwarven Miner!	-	-
+1798604309	cmd	Astarti	55	40015	dungeon.are	fighting	57	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604314	coin	Astarti	55	40015	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3622136361
+1798604314	coin	Astarti	55	40015	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	3622136471
+1798604314	cmd	Astarti	55	40015	dungeon.are	standing	57	0	-	dirt		But you aren't in combat!	-	-
+1798604315	cmd	Astarti	55	40015	dungeon.are	standing	57	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 55 (10/16 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798604315	cmd	Astarti	55	40016	dungeon.are	standing	57	0	-	west		A cavern of ripe puffballs //   Puffballs the size of barrels lean against each other, ready to burst.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
+1798604316	cmd	Astarti	55	40016	dungeon.are	standing	57	0	-	kill	foe	Your stab <<< ERADICATES >>> A Dwarven Miner! // A Dwarven Miner dodges your attack. // A Dwarven Miner parries your attack.	-	-
+1798604319	cmd	Astarti	55	40016	dungeon.are	fighting	57	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604325	cmd	Astarti	55	40016	dungeon.are	fighting	54	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
