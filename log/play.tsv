@@ -44167,3 +44167,13 @@
 1798669384	cmd	Astarti	27	40261	dungeon.are	standing	42	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
 1798669384	cmd	Astarti	27	40261	dungeon.are	standing	42	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         81%  cause serious       80%   // chill touch        100%  butcher             75%  bewitch weapon       1%  	-	+
 1798669384	refused	Astarti	27	40261	dungeon.are	fighting	41	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798669389	cmd	Astarti	27	40261	dungeon.are	fighting	38	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798669389	cmd	Astarti	27	40261	dungeon.are	fighting	38	0	fight	cast	'dust devil'	Your shrieking wind grazes the giant zombie.	-	-
+1798669392	cmd	Astarti	27	40261	dungeon.are	fighting	35	0	fight	cast	'dust devil'	Your shrieking wind scratches the giant zombie.	-	-
+1798669396	cmd	Astarti	27	40262	dungeon.are	fighting	33	0	fight	flee		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798669396	cmd	Astarti	27	40262	dungeon.are	standing	33	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (16/20 cleared), 135 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +4.1 levels (cap 0), 8108 experience, 418 quest points.	-	+
+1798669397	cmd	Astarti	27	40262	dungeon.are	standing	33	0	-	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1798669399	cmd	Astarti	27	40263	dungeon.are	standing	33	0	-	east		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1798669400	cmd	Astarti	27	40264	dungeon.are	standing	33	0	-	east		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1798669401	cmd	Astarti	27	40265	dungeon.are	standing	33	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
+1798669402	cmd	Astarti	27	40265	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
