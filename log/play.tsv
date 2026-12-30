@@ -44620,3 +44620,25 @@
 1798670950	laid	-	0	0	-	2272	herb	34	an amaranth plant	4525	dresden_xmas.are	scatter
 1798671072	cmd	Astarti	27	40001	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798671073	cmd	Astarti	27	40001	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798671078	cmd	Astarti	27	40001	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798671083	cmd	Astarti	27	40002	dungeon.are	standing	100	0	-	south		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.  The	-	+
+1798671084	cmd	Astarti	27	40003	dungeon.are	standing	100	0	-	south		You choke and gag on noxious fumes that fill the air. // A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it.	-	+
+1798671085	cmd	Astarti	27	40004	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798671087	cmd	Astarti	27	40004	dungeon.are	standing	90	0	-	cast	'dust devil' foe	Your shrieking wind hits The guardian.	-	-
+1798671090	cmd	Astarti	27	40004	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind decimates The guardian!	-	-
+1798671092	cmd	Astarti	27	40004	dungeon.are	fighting	86	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798671095	cmd	Astarti	27	40004	dungeon.are	fighting	85	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798671098	cmd	Astarti	27	40004	dungeon.are	fighting	83	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798671101	cmd	Astarti	27	40004	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind mauls The guardian.	-	-
+1798671104	cmd	Astarti	27	40004	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind devastates The guardian!	-	-
+1798671107	cmd	Astarti	27	40004	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind wounds The guardian.	-	-
+1798671110	cmd	Astarti	27	40004	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind grazes The guardian.	-	-
+1798671113	coin	Astarti	27	40004	dungeon.are	+1	loot	autoloot	corpse of The guardian	3288722073
+1798671113	coin	Astarti	27	40004	dungeon.are	+50	loot	cast	corpse of The guardian	3288722123
+1798671113	cmd	Astarti	27	40004	dungeon.are	fighting	80	1	fight	cast	'dust devil'	Your shrieking wind MANGLES The guardian! // The guardian is DEAD!! // You receive 100 experience points.	-	+
+1798671116	cmd	Astarti	27	40004	dungeon.are	standing	80	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (2/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 200 experience, 0 quest points.	-	+
+1798671117	cmd	Astarti	27	40005	dungeon.are	standing	80	0	-	west		A cavern lit by dead stars //   Shards of rock hang in the air, turning slowly, never falling.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798671117	cmd	Astarti	27	40005	dungeon.are	standing	80	0	-	west		Alas, you cannot go that way.	-	-
+1798671118	cmd	Astarti	27	40005	dungeon.are	standing	80	0	-	cast	'dust devil' foe	Your shrieking wind MUTILATES the guardian!	-	-
+1798671121	cmd	Astarti	27	40005	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind wounds the guardian.	-	-
+1798671123	cmd	Astarti	27	40005	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind grazes the guardian.	-	-
