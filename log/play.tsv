@@ -38917,3 +38917,44 @@
 1798652364	cmd	Astarti	10	40033	dungeon.are	standing	66	0	-	east		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
 1798652365	cmd	Astarti	10	40037	dungeon.are	standing	66	0	-	north		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1798652366	cmd	Astarti	10	40033	dungeon.are	standing	66	0	-	south		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798652367	cmd	Astarti	10	40036	dungeon.are	standing	66	0	-	south		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798652369	cmd	Astarti	10	40032	dungeon.are	standing	66	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
+1798652370	cmd	Astarti	10	40044	dungeon.are	standing	66	0	-	west		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798652371	cmd	Astarti	10	40050	dungeon.are	standing	66	0	-	south		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798652373	cmd	Astarti	10	40040	dungeon.are	standing	66	0	-	west		You choke and gag on noxious fumes that fill the air. // A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits	-	+
+1798652374	cmd	Astarti	10	40049	dungeon.are	standing	66	0	-	west		A smugglers' stair going down //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.  A narrow stair	-	+
+1798652375	cmd	Astarti	10	40049	dungeon.are	standing	66	0	-	cast	'cause light' foe	Your spell scratches Jorund the Stair-Sworn.	-	-
+1798652378	cmd	Astarti	10	40049	dungeon.are	fighting	66	0	fight	cast	'cause light'	Your spell grazes Jorund the Stair-Sworn.	-	-
+1798652381	cmd	Astarti	10	40049	dungeon.are	fighting	66	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798652384	cmd	Astarti	10	40049	dungeon.are	fighting	66	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798652385	achieved	Astarti	10	40049	dungeon.are	floors-100	25	1100	(violence)
+1798652385	got	Astarti	10	40049	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Jorund the Stair-Sworn
+1798652385	got	Astarti	10	40049	dungeon.are	39823	a Sturdy robe	armor	10	51040	autoloot	corpse of Jorund the Stair-Sworn
+1798652385	coin	Astarti	10	40049	dungeon.are	+1	loot	autoloot	corpse of Jorund the Stair-Sworn	3267673481
+1798652385	coin	Astarti	10	40049	dungeon.are	+18	loot	(violence)	corpse of Jorund the Stair-Sworn	3267673499
+1798652387	cmd	Astarti	10	40049	dungeon.are	standing	66	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 9 (18/18 cleared), 236 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // The stair down is right here: go DOWN.	-	+
+1798652387	cmd	Astarti	10	40049	dungeon.are	standing	66	0	-	wear	'sturdy robe'	You stop using the Deepdelver's harness. // You wear a Sturdy robe on your body.	-	-
+1798652387	cmd	Astarti	10	40049	dungeon.are	standing	66	0	-	wear	'sturdy robe'	You do not have that item.	-	-
+1798652387	cmd	Astarti	10	40049	dungeon.are	standing	66	0	-	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1798652388	cmd	Astarti	10	40060	dungeon.are	standing	66	0	-	down		Found for you: a Sound robe. // Not an upgrade: -50% toughness over a Sturdy robe. // Floor 3 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798652389	cmd	Astarti	10	40060	dungeon.are	standing	66	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798652391	cmd	Astarti	10	40061	dungeon.are	standing	66	0	-	south		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.  This is a healing room.	-	+
+1798652392	cmd	Astarti	10	40061	dungeon.are	standing	66	0	-	fill	skin spring	Your container is full.	-	-
+1798652393	cmd	Astarti	10	40062	dungeon.are	standing	66	0	-	south		A watch post //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798652395	cmd	Astarti	10	40062	dungeon.are	standing	66	0	-	cast	'cause light' foe	Your spell scratches the gang leader.	-	-
+1798652397	got	Astarti	10	40062	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of the gang leader
+1798652397	coin	Astarti	10	40062	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3267673500
+1798652397	coin	Astarti	10	40062	dungeon.are	+12	loot	(violence)	corpse of the gang leader	3267673512
+1798652397	cmd	Astarti	10	40062	dungeon.are	standing	66	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652398	cmd	Astarti	10	40062	dungeon.are	standing	66	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (1/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 6024 experience, 257 quest points.	-	+
+1798652398	cmd	Astarti	10	40063	dungeon.are	standing	66	0	-	south		A hall of dice tables //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798652400	cmd	Astarti	10	40063	dungeon.are	standing	66	0	-	cast	'cause light' foe	Your spell grazes the vicious warg.	-	-
+1798652400	got	Astarti	10	40063	dungeon.are	39826	Arcane sabatons	armor	10	102080	autoloot	corpse of the vicious warg
+1798652400	coin	Astarti	10	40063	dungeon.are	+1	loot	autoloot	corpse of the vicious warg	3267673513
+1798652400	coin	Astarti	10	40063	dungeon.are	+12	loot	(violence)	corpse of the vicious warg	3267673525
+1798652403	cmd	Astarti	10	40063	dungeon.are	standing	66	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (2/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 6174 experience, 257 quest points.	-	+
+1798652403	got	Astarti	10	40063	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798652403	cmd	Astarti	10	40063	dungeon.are	standing	66	0	-	get	key	You get a tarnished vault key.	-	-
+1798652403	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	south		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798652403	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	south		Alas, you cannot go that way.	-	-
+1798652404	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	cast	'cause light' foe	Your spell scratches a sailor.	-	-
