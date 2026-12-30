@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798589328
+LogO 1798589374
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 88773
+Plyd 88819
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -78,11 +78,11 @@ DMastery frost 7
 DMastery drowned 4
 DMastery forge 1
 DMastery crypt 3
-HMV  441 985 2086 2086 558 558
-NewGold 11745
-NewPlat 2575
-NewCopp 6229
-NewSilv 14
+HMV  459 1101 2094 2094 558 558
+NewGold 92
+NewPlat 2706
+NewCopp 99
+NewSilv 17
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -176,7 +176,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798589328
+LastOut  1798589374
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -190,6 +190,7 @@ SesQuest 0
 QuestPnts 2842
 Exp  142590
 Act  65788
+AfBy 524288
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -221,13 +222,13 @@ Prac 49
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -4
+Save  -2
 Alig  0
-Hit   32
-Dam   22
-ACs -93 -93 -93 -93
+Hit   41
+Dam   58
+ACs -31 -31 -31 -31
 Attr 16 13 13 21 13 9
-AMod 7 0 0 10 0 0
+AMod 11 0 2 11 2 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Knight of the Order~
 Pnts 2540
@@ -297,44 +298,6 @@ Lev  1
 Cost 0
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39830
-Nest 0
-Name sturdy cape common~
-ShD  a Sturdy cape~
-Desc A Sturdy cape lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-ExDe sturdy cape common provenance~ a Sturdy cape, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586604000.
-~
-End
-
-#O
-Vnum 39820
-Nest 0
-Name stiletto bear magic~
-ShD  a stiletto of the Bear~
-Desc A stiletto of the Bear lies here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  2 5 12 2 0
-Affect -1 54 -1 2 1 0 0
-ExDe stiletto bear magic provenance~ a stiletto of the Bear, item level 54.
-Quality: magic; made for a thief.
-Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586627000.
-~
 End
 
 #O
@@ -608,7 +571,7 @@ Name duskmantle wastes mantle epic~
 ShD  Duskmantle of the Wastes~
 Desc Duskmantle of the Wastes lies here.~
 ExtF 192
-Wear -1
+Wear 12
 Lev  53
 Cost 85987836
 Cond 100
@@ -630,7 +593,7 @@ Name girdle oaks root legendary~
 ShD  Girdle of the Oak's Root~
 Desc Girdle of the Oak's Root lies here.~
 ExtF 192
-Wear -1
+Wear 13
 Lev  53
 Cost 85987836
 Cond 100
@@ -1961,7 +1924,7 @@ Name nightbrace vambraces rare~
 ShD  Nightbrace vambraces~
 Desc Nightbrace vambraces lie here.~
 ExtF 64
-Wear -1
+Wear 10
 Lev  31
 Cost 1897944
 Cond 100
@@ -2360,7 +2323,7 @@ Name grim sabatons valhalla magic~
 ShD  Grim sabatons of Valhalla~
 Desc Grim sabatons of Valhalla lie here.~
 ExtF 64
-Wear -1
+Wear 8
 Lev  41
 Cost 1255092
 Cond 100
@@ -2600,7 +2563,7 @@ Name grimgrip gauntlets rare~
 ShD  Grimgrip gauntlets~
 Desc Grimgrip gauntlets lie here.~
 ExtF 64
-Wear -1
+Wear 9
 Lev  47
 Cost 2877528
 Cond 100
@@ -2682,7 +2645,7 @@ Name rimeguards armguards set epic~
 ShD  the Rimeguard's armguards~
 Desc The Rimeguard's armguards lie here.~
 ExtF 192
-Wear 10
+Wear -1
 Lev  49
 Cost 4499964
 Cond 100
@@ -2706,7 +2669,7 @@ Name thorncharm pendant rare~
 ShD  Thorncharm, a pendant~
 Desc Thorncharm, a pendant lies here.~
 ExtF 64
-Wear -1
+Wear 3
 Lev  50
 Cost 54080400
 Cond 100
@@ -3025,7 +2988,7 @@ Name knife mahn-tor magic~
 ShD  a knife of Mahn-Tor~
 Desc A knife of Mahn-Tor lies here.~
 ExtF 64
-Wear -1
+Wear 16
 Lev  52
 Cost 28121808
 Cond 100
@@ -3092,27 +3055,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39832
-Nest 0
-Name bracer boar magic~
-ShD  a bracer of the Boar~
-Desc A bracer of the Boar lies here.~
-ExtF 64
-Wear -1
-Lev  52
-Cost 28121808
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-Affect -1 52 -1 1 5 0 0
-Affect -1 52 -1 1 1 0 0
-ExDe bracer boar magic provenance~ a bracer of the Boar, item level 52.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798572681000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -3149,7 +3091,7 @@ Name graveward kite shield rare~
 ShD  Graveward, a kite shield~
 Desc Graveward, a kite shield lies here.~
 ExtF 64
-Wear -1
+Wear 11
 Lev  52
 Cost 56243616
 Cond 100
@@ -3397,7 +3339,7 @@ Name ashhide breas robe epic~
 ShD  Ashhide of Breas~
 Desc Ashhide of Breas lies here.~
 ExtF 192
-Wear -1
+Wear 5
 Lev  52
 Cost 84365424
 Cond 100
@@ -3532,7 +3474,7 @@ Name ravenwall shield rare~
 ShD  Ravenwall, a shield~
 Desc Ravenwall, a shield lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  53
 Cost 57325224
 Cond 100
@@ -3728,7 +3670,7 @@ Name gloomcrown hood rare~
 ShD  Gloomcrown, a hood~
 Desc Gloomcrown, a hood lies here.~
 ExtF 64
-Wear -1
+Wear 6
 Lev  53
 Cost 57325224
 Cond 100
@@ -4067,24 +4009,6 @@ Repd 0
 End
 
 #O
-Vnum 39826
-Nest 0
-Name fine boots common~
-ShD  Fine boots~
-Desc Fine boots lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine boots common provenance~ Fine boots, item level 54.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798585591000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4100,25 +4024,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39827
-Nest 0
-Name sound gauntlets common~
-ShD  Sound gauntlets~
-Desc Sound gauntlets lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound gauntlets common provenance~ Sound gauntlets, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798585723000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -4131,82 +4036,6 @@ Cond 100
 Repd 0
 Val  54 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39827
-Nest 0
-Name cracked gauntlets junk~
-ShD  Cracked gauntlets~
-Desc Cracked gauntlets lie here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe cracked gauntlets junk provenance~ Cracked gauntlets, item level 54.
-Quality: junk; made for a thief.
-Found by Astarti on floor 1 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798585879000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine bracer common~
-ShD  a Fine bracer~
-Desc A Fine bracer lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine bracer common provenance~ a Fine bracer, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798585958000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name stout boots magic~
-ShD  Stout boots~
-Desc Stout boots lie here.~
-ExtF 64
-Wear -1
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 33 13 0 0
-ExDe stout boots magic provenance~ Stout boots, item level 54.
-Quality: magic; made for a thief.
-Found by Astarti on floor 1 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798585985000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name fine sandals common~
-ShD  Fine sandals~
-Desc Fine sandals lie here.~
-Wear 8
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  13 13 13 13 0
-ExDe fine sandals common provenance~ Fine sandals, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 1 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586075000.
-~
 End
 
 #O
@@ -4217,122 +4046,6 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39820
-Nest 0
-Name plain dirk common~
-ShD  a Plain dirk~
-Desc A Plain dirk lies here.~
-Wear 16
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  2 5 10 2 0
-ExDe plain dirk common provenance~ a Plain dirk, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 2 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586093000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name keen amulet fox magic~
-ShD  a Keen amulet of the Fox~
-Desc A Keen amulet of the Fox lies here.~
-ExtF 64
-Wear 3
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  9 9 9 9 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 2 2 0 0
-Affect -1 54 -1 3 18 0 0
-ExDe keen amulet fox magic provenance~ a Keen amulet of the Fox, item level 54.
-Quality: magic; made for a thief.
-Found by Astarti on floor 2 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586129000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name grim sash bear magic~
-ShD  a Grim sash of the Bear~
-Desc A Grim sash of the Bear lies here.~
-ExtF 64
-Wear 13
-Lev  54
-Cost 29203416
-Cond 100
-Repd 0
-Val  15 15 15 15 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 2 1 0 0
-ExDe grim sash bear magic provenance~ a Grim sash of the Bear, item level 54.
-Quality: magic; made for a thief.
-Found by Astarti on floor 2 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586231000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name sturdy gloves common~
-ShD  Sturdy gloves~
-Desc Sturdy gloves lie here.~
-Wear 9
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  14 14 14 14 0
-ExDe sturdy gloves common provenance~ Sturdy gloves, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586255000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sound breastplate common~
-ShD  a Sound breastplate~
-Desc A Sound breastplate lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  16 16 16 16 0
-ExDe sound breastplate common provenance~ a Sound breastplate, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 3 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586402000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name cracked hauberk junk~
-ShD  a Cracked hauberk~
-Desc A Cracked hauberk lies here.~
-Wear -1
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  12 12 12 12 0
-ExDe cracked hauberk junk provenance~ a Cracked hauberk, item level 54.
-Quality: junk; made for a thief.
-Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586838000.
-~
 End
 
 #O
@@ -4363,7 +4076,7 @@ Name rimemantle cloak rare~
 ShD  Rimemantle, a cloak~
 Desc Rimemantle, a cloak lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  54
 Cost 58406832
 Cond 100
@@ -4375,25 +4088,6 @@ Affect -1 54 -1 1 18 0 0
 ExDe rimemantle cloak rare provenance~ Rimemantle, a cloak, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798587222000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound helm common~
-ShD  a Sound helm~
-Desc A Sound helm lies here.~
-Wear 6
-Lev  54
-Cost 14601708
-Cond 100
-Repd 0
-Val  18 18 18 18 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sound helm common provenance~ a Sound helm, item level 54.
-Quality: common; made for a thief.
-Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798587295000.
 ~
 End
 
@@ -4472,7 +4166,7 @@ Name gloommail hauberk rare~
 ShD  Gloommail, a hauberk~
 Desc Gloommail, a hauberk lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  54
 Cost 58406832
 Cond 100
