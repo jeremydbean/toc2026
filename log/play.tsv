@@ -31893,3 +31893,35 @@
 1798590379	item	Astarti	54	40268	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798590379	cmd	Astarti	54	39800	dungeon.are	standing	56	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798590379	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 54 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798590381	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'sabatons breas'	A) sabatons of Breas -- Magic, item level 54 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798590382	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 54 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798590384	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'moth-eaten signet'	A) a Moth-eaten signet -- Junk, item level 54 // B) Stormcoil, a band -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798590386	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'grim legguards'	A) Grim legguards -- Magic, item level 54 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798590388	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'grim jerkin bear'	A) a Grim jerkin of the Bear -- Magic, item level 54 // B) Ashhide of Breas -- Epic, item level 52 (worn) //                        A            B	-	+
+1798590389	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'stormcharm pendant'	A) Stormcharm, a pendant -- Rare, item level 54 (+1 hidden) // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798590391	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'sound leggings'	A) Sound leggings -- Common, item level 54 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798590393	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	compare	'cracked dagger'	A) a Cracked dagger -- Junk, item level 54 // B) a knife of Mahn-Tor -- Magic, item level 52 (worn) //                        A            B	-	+
+1798590394	cmd	Astarti	54	39800	dungeon.are	standing	56	4	-	wear	upgrade	You stop using a band of Draga. // You wear Ravencoil, a signet on your left finger. // You stop using Ravencoil, a signet.	-	+
+1798590395	item	Astarti	54	39800	dungeon.are	39828	Sound sleeves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39826	sabatons of Breas	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39827	Fine gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39833	a Moth-eaten signet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39825	Grim legguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39823	a Grim jerkin of the Bear	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39825	Sound leggings	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	item	Astarti	54	39800	dungeon.are	39820	a Cracked dagger	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798590395	coin	Astarti	54	39800	dungeon.are	+7576470	other	salvage	-	2762362934
+1798590395	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 7p 57g 64s 70c.	-	-
+1798590395	coin	Astarti	54	39800	dungeon.are	-24795720	spent	combine	-	2737567214
+1798590395	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	item	Astarti	54	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798590395	got	Astarti	54	39800	dungeon.are	39916	a radiant emerald	treasure	36	3857112	combine	-
+1798590395	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	combine	all emerald	You pay Mirabel 24p 79g 57s 20c, and she works down the tray: //   6 flawless emeralds into 2 perfect emeralds //   3 perfect emeralds into a radiant emerald	-	-
+1798590396	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	dungeon	return	You are not in a dungeon.	-	-
+1798590400	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	dungeon		You are not in a dungeon.  You may start another in 5 minutes. // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 676 (39 of the 300 a day allows earned today).  Bounties: 2 of 3 done today, the 	-	+
+1798590401	cmd	Astarti	54	39800	dungeon.are	standing	56	0	-	sleep		You go to sleep.	-	-
