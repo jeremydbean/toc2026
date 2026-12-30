@@ -42408,3 +42408,20 @@
 1798662985	area	Astarti	22	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3525	walkto
 1798662988	spotted	Astarti	22	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	15368	3	scatter	arrive
 1798662989	passed	Astarti	22	2429	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	15369	1	3	scatter	2428	left
+1798662991	area	Astarti	22	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798662993	area	Astarti	22	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
+1798662996	cmd	Astarti	22	4702	dresden_xmas.are	standing	47	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 7 training sessions and 13 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798662997	cmd	Astarti	22	4702	dresden_xmas.are	standing	47	0	-	practice		meditation          75%  staves              75%   // You have 13 practice sessions left.	-	-
+1798663000	cmd	Astarti	22	4702	dresden_xmas.are	standing	47	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798663002	cmd	Astarti	22	4710	dresden_xmas.are	standing	47	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798663003	cmd	Astarti	22	4710	dresden_xmas.are	standing	47	0	-	gain	undeath	The Soul Trapper tells you 'I do not know that skill.'	-	-
+1798663005	cmd	Astarti	22	4710	dresden_xmas.are	standing	47	0	-	practice		cancellation         1%  wands               75%   // You have 13 practice sessions left.	-	-
+1798663006	cmd	Astarti	22	4710	dresden_xmas.are	standing	47	0	-	practice	cancellation max	You are now learned at cancellation.	-	-
+1798663008	cmd	Astarti	22	4710	dresden_xmas.are	standing	47	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798663011	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	practice		armor               75%  embalm              75%  skeletal hands      75%   // vampiric touch      75%  evil eye            75%  animate parts       75%   // curse                1%  poison               1%  cause light         76%  	-	+
+1798663012	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	practice	poison max	You are now learned at poison.	-	-
+1798663013	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	practice	remove curse max	You are now learned at remove curse.	-	-
+1798663014	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	practice	plague max	You are now learned at plague.	-	-
+1798663016	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	practice	curse max	You are now learned at curse.	-	-
+1798663018	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798663025	cmd	Astarti	22	4720	dresden_xmas.are	standing	47	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse               75%  	-	+
