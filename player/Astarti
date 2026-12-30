@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798662068
+LogO 1798662111
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 160299
+Plyd 160342
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 216 165 22
-MeleeRatio 850 165
+SkillDamage 209 167 22
+MeleeRatio 874 167
 Scro 22
 Room 39800
 Dungeon 256 1798660663 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  384 653 1513 2003 552 552
+HMV  439 653 1529 2003 552 552
 NewGold 46
 NewPlat 3272
-NewCopp 1636
+NewCopp 1714
 NewSilv 6499
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3024
+AchKills 3026
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7505 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798662068
+LastOut  1798662111
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5506
-Exp  44406
+Exp  44606
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -260,7 +260,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  8
+Pos  4
 Prac 13
 Trai 7
 Tutorial 1 1828799
@@ -346,10 +346,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'haste'  22   9   2   2    2097152          0
-AffD 'armor'  17   5 -20  17          0          0
-AffD 'sanctuary'   0  44   0   0        128          0
-AffD 'sanctuary'   0  44   0   0        128          0
+AffD 'haste'  22   8   2   2    2097152          0
+AffD 'armor'  17   4 -20  17          0          0
+AffD 'sanctuary'   0  43   0   0        128          0
+AffD 'sanctuary'   0  43   0   0        128          0
 End
 
 #O
@@ -1064,7 +1064,7 @@ Wear 0
 Cost 0
 Cond 98
 Repd 0
-Val  0 0 9 0 0
+Val  0 0 8 0 0
 End
 
 #O
@@ -1877,6 +1877,65 @@ Cond 100
 Repd 0
 Val  22 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39831
+Nest 0
+Name lucky girdle devota magic~
+ShD  a Lucky girdle of Devota~
+Desc A Lucky girdle of Devota lies here.~
+ExtF 64
+Wear -1
+Lev  22
+Cost 449152
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 22 -1 11 12 0 0
+Affect -1 22 -1 1 4 0 0
+Affect -1 22 -1 -2 24 0 0
+ExDe lucky girdle devota magic provenance~ a Lucky girdle of Devota, item level 22.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 4 of Shrine of a Thousand Fangs (run 256), 2026-12-30; serial 1798662074000.
+~
+End
+
+#O
+Vnum 39825
+Nest 0
+Name arcane leggings devota magic~
+ShD  Arcane leggings of Devota~
+Desc Arcane leggings of Devota lie here.~
+ExtF 64
+Wear -1
+Lev  22
+Cost 449152
+Cond 100
+Repd 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 22 -1 9 12 0 0
+Affect -1 22 -1 1 4 0 0
+ExDe arcane leggings devota magic provenance~ Arcane leggings of Devota, item level 22.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 4 of Shrine of a Thousand Fangs (run 256), 2026-12-30; serial 1798662098000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion mana~
+ShD  a mana draught~
+Desc A mana draught lies here.~
+Wear -1
+Lev  22
+Cost 112288
+Cond 100
+Repd 0
+Val  22 107 -1 -1 2
+Spell 1 'restore mana'
 End
 
 #STASH
