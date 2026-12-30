@@ -42040,3 +42040,28 @@
 1798661747	cmd	Astarti	22	40109	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
 1798661765	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=22 mobs_fought=22 secs=900
 1798661960	cmd	Astarti	22	40109	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798661961	cmd	Astarti	22	40110	dungeon.are	standing	100	0	-	north		A corridor of loose flagstones //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1798661963	cmd	Astarti	22	40110	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind maims a white cat!	-	-
+1798661966	cmd	Astarti	22	40110	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind devastates a white cat!	-	-
+1798661969	cmd	Astarti	22	40110	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind hits a white cat.	-	-
+1798661972	cmd	Astarti	22	40110	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind mauls a white cat.	-	-
+1798661975	coin	Astarti	22	40110	dungeon.are	+1	loot	autoloot	corpse of a white cat	3272468271
+1798661975	coin	Astarti	22	40110	dungeon.are	+38	loot	(violence)	corpse of a white cat	3272468309
+1798661975	cmd	Astarti	22	40110	dungeon.are	standing	87	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 21 (8/20 cleared), 199 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Old Xochi Keeper of the Jade Idol: Vam	-	+
+1798661976	cmd	Astarti	22	40110	dungeon.are	standing	87	0	-	cast	'dust devil' foe	Your shrieking wind mauls the giant pygmy rattlesnake.	-	-
+1798661979	cmd	Astarti	22	40110	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind devastates the giant pygmy rattlesnake!	-	-
+1798661982	cmd	Astarti	22	40110	dungeon.are	fighting	84	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798661984	cmd	Astarti	22	40110	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the giant pygmy rattlesnake!	-	-
+1798661987	cmd	Astarti	22	40110	dungeon.are	fighting	81	0	fight	cast	'dust devil'	Your shrieking wind hits the giant pygmy rattlesnake.	-	-
+1798661990	coin	Astarti	22	40110	dungeon.are	+1	loot	autoloot	corpse of the giant pygmy rattlesnake	3272468310
+1798661990	coin	Astarti	22	40110	dungeon.are	+40	loot	cast	corpse of the giant pygmy rattlesnake	3272468350
+1798661990	cmd	Astarti	22	40110	dungeon.are	fighting	79	1	fight	cast	'dust devil'	Your shrieking wind MANGLES the giant pygmy rattlesnake! // The giant pygmy rattlesnake is DEAD!! // You receive 100 experience points.	-	+
+1798661993	cmd	Astarti	22	40110	dungeon.are	standing	79	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 21 (9/20 cleared), 198 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Old Xochi Keeper of the Jade Idol: Vam	-	+
+1798661993	cmd	Astarti	22	40111	dungeon.are	standing	79	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A moss-slick tunnel	-	+
+1798661995	cmd	Astarti	22	40110	dungeon.are	standing	79	0	-	east		A corridor of loose flagstones //   Water drips everywhere and runs down the steps in little green streams. // Old offering bowls are stacked by the wall, stained dark at the bottom.	-	+
+1798661996	cmd	Astarti	22	40109	dungeon.are	standing	78	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A Healing Room	-	+
+1798661997	cmd	Astarti	22	40091	dungeon.are	standing	77	0	-	south		A gallery of jade masks //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1798661999	cmd	Astarti	22	40101	dungeon.are	standing	77	0	-	south		A courtyard swallowed by trees //   Light falls in green shafts through holes in the broken roof.  Thick // vines hang from the ceiling, and some of them are moving.	-	+
+1798662000	cmd	Astarti	22	40102	dungeon.are	standing	77	0	-	south		A moss-slick tunnel //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798662001	cmd	Astarti	22	40102	dungeon.are	standing	77	0	-	kill	foe	The guardian naga parries your attack. // Your stab misses the guardian naga. // The guardian naga dodges your attack.	-	-
+1798662004	cmd	Astarti	22	40102	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind wounds the guardian naga.	-	-
