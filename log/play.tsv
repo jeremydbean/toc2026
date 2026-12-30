@@ -33080,3 +33080,22 @@
 1798593680	cmd	Astarti	54	40231	dungeon.are	standing	82	0	-	north		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798593680	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	north		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1798593681	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The pirate! // Your backstab >>> ANNIHILATES <<< The pirate! // Your backstab === OBLITERATES === The pirate!	-	-
+1798593687	cmd	Astarti	54	40232	dungeon.are	fighting	82	0	fight	trip		You trip The pirate and The pirate goes down! // Your trip scratches The pirate.	-	-
+1798593689	coin	Astarti	54	40232	dungeon.are	+1	loot	autoloot	corpse of The pirate	2832375174
+1798593689	coin	Astarti	54	40232	dungeon.are	+104	loot	(violence)	corpse of The pirate	2832375278
+1798593693	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	dirt		But you aren't in combat!	-	-
+1798593693	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798593693	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 54 (6/19 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4140 experience, 38 quest points.	-	+
+1798593694	cmd	Astarti	54	40233	dungeon.are	standing	82	0	-	north		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798593694	cmd	Astarti	54	40240	dungeon.are	standing	82	0	-	north		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798593695	cmd	Astarti	54	40240	dungeon.are	standing	82	0	-	shove	foe south	A goblin captain resists your efforts to move it.	-	-
+1798593699	cmd	Astarti	54	40240	dungeon.are	standing	82	0	-	shove	foe south	You shove a goblin captain out of the room!	-	-
+1798593702	refused	Astarti	54	40240	dungeon.are	fighting	82	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798593703	cmd	Astarti	54	40240	dungeon.are	fighting	82	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798593708	cmd	Astarti	54	40240	dungeon.are	fighting	82	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches the Captain.	-	-
+1798593710	coin	Astarti	54	40240	dungeon.are	+1	loot	autoloot	corpse of the Captain	2832375279
+1798593710	coin	Astarti	54	40240	dungeon.are	+102	loot	(violence)	corpse of the Captain	2832375381
+1798593714	cmd	Astarti	54	40240	dungeon.are	fighting	80	0	fight	trip		Your trip misses a goblin captain.	-	-
+1798593718	cmd	Astarti	54	40240	dungeon.are	fighting	80	0	fight	dungeon		Fort Ransom, floor 3 of 4 at level 54 (7/19 cleared), 229 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4240 experience, 38 quest points.	-	+
+1798593718	cmd	Astarti	54	40240	dungeon.are	fighting	80	0	fight	trip		You trip a goblin captain and a goblin captain goes down! // Your trip scratches a goblin captain.	-	-
+1798593724	cmd	Astarti	54	40240	dungeon.are	fighting	80	0	fight	dirt		A goblin captain is blinded by the dirt in its eyes! // Your kicked dirt grazes a goblin captain.	-	-
