@@ -32078,3 +32078,41 @@
 1798591624	cmd	Astarti	54	40019	dungeon.are	standing	83	0	-	dirt		But you aren't in combat!	-	-
 1798591624	cmd	Astarti	54	40019	dungeon.are	standing	83	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 54 (13/17 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +0.1 levels (cap 0), 1835 experience, 16 quest points.	-	+
 1798591625	cmd	Astarti	54	40030	dungeon.are	standing	83	0	-	down		Found for you: a Plain amulet. // Not an upgrade: -2% damage per round over a torc of Valhalla. // Found for you: a Plain signet.	-	+
+1798591626	cmd	Astarti	54	40030	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798591628	cmd	Astarti	54	40031	dungeon.are	standing	83	0	-	north		A forgotten fire shrine //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.  A shrine of pale stone glows	-	+
+1798591629	cmd	Astarti	54	40031	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798591631	cmd	Astarti	54	40031	dungeon.are	standing	83	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a hellhound! // Your backstab does UNSPEAKABLE things to a hellhound! // Your backstab does UNSPEAKABLE things to a hellhound!	-	-
+1798591635	got	Astarti	54	40031	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of a hellhound
+1798591635	coin	Astarti	54	40031	dungeon.are	+1	loot	autoloot	corpse of a hellhound	2737568588
+1798591635	coin	Astarti	54	40031	dungeon.are	+102	loot	(violence)	corpse of a hellhound	2737568690
+1798591636	cmd	Astarti	54	40031	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798591637	cmd	Astarti	54	40031	dungeon.are	standing	80	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 54 (1/17 cleared), 235 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798591637	cmd	Astarti	54	40032	dungeon.are	standing	80	0	-	north		A Healing Room //   A broken anvil lies half sunk in hardened slag.  Red light pulses dimly // through cracks in the rock.  This is a healing room.  Nothing is placed	-	+
+1798591637	cmd	Astarti	54	40032	dungeon.are	standing	80	0	-	north		Alas, you cannot go that way.	-	-
+1798591638	cmd	Astarti	54	40032	dungeon.are	standing	80	0	-	fill	skin spring	Your container is full.	-	-
+1798591639	cmd	Astarti	54	40033	dungeon.are	standing	80	0	-	west		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  Every so // often the floor trembles, and dust sifts down.	-	+
+1798591641	cmd	Astarti	54	40033	dungeon.are	standing	80	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith!	-	-
+1798591646	cmd	Astarti	54	40033	dungeon.are	fighting	73	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798591647	got	Astarti	54	40033	dungeon.are	39830	a Sound cloak	armor	54	14601708	autoloot	corpse of An Ash Wraith
+1798591647	got	Astarti	54	40033	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of An Ash Wraith
+1798591647	coin	Astarti	54	40033	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	2737568691
+1798591647	coin	Astarti	54	40033	dungeon.are	+106	loot	(violence)	corpse of An Ash Wraith	2737568797
+1798591652	cmd	Astarti	54	40033	dungeon.are	standing	73	0	-	dirt		But you aren't in combat!	-	-
+1798591652	cmd	Astarti	54	40033	dungeon.are	standing	73	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 54 (2/17 cleared), 235 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798591653	cmd	Astarti	54	40034	dungeon.are	standing	73	0	-	south		A scorched tunnel //   Every so often the floor trembles, and dust sifts down.  Red light pulses // dimly through cracks in the rock.	-	+
+1798591653	cmd	Astarti	54	40034	dungeon.are	standing	73	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Scorched Giant! // Your backstab >>> ANNIHILATES <<< A Scorched Giant! // Your backstab does UNSPEAKABLE things to A Scorched Giant!	-	-
+1798591659	cmd	Astarti	54	40034	dungeon.are	fighting	67	0	fight	trip		Your trip misses A Scorched Giant.	-	-
+1798591662	coin	Astarti	54	40034	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	2737568798
+1798591662	coin	Astarti	54	40034	dungeon.are	+106	loot	(violence)	corpse of A Scorched Giant	2737568904
+1798591662	cmd	Astarti	54	40034	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798591663	cmd	Astarti	54	40034	dungeon.are	standing	67	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 54 (3/17 cleared), 235 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798591663	cmd	Astarti	54	40035	dungeon.are	standing	67	0	-	south		A smoking fissure //   Red light pulses dimly through cracks in the rock.  Embers drift past on // a hot wind from somewhere deeper.	-	+
+1798591665	got	Astarti	54	40035	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Lava Horror
+1798591665	coin	Astarti	54	40035	dungeon.are	+1	loot	autoloot	corpse of A Lava Horror	2737568905
+1798591665	coin	Astarti	54	40035	dungeon.are	+106	loot	backstab	corpse of A Lava Horror	2737569011
+1798591665	cmd	Astarti	54	40035	dungeon.are	standing	67	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing A Lava Horror instantly!  *FATALITY* // You receive 142 experience points. // A Lava Horror's severed head plops on the ground.	-	+
+1798591667	cmd	Astarti	54	40036	dungeon.are	standing	67	0	-	west		A hall of black glass //   The stink of sulphur hangs heavy here.  Red light pulses dimly through // cracks in the rock.  A faint draught stirs along one wall.	-	+
+1798591668	moved	-	0	0	-	914	component	68	a gorgon's horn	86427	0	2576	limbo_xmas.are	10284	tritia.are
+1798591668	moved	-	0	0	-	913	herb	52	an asparagus shoot	86427	0	29071	korzath1.are	4508	dresden_xmas.are
+1798591668	cmd	Astarti	54	40036	dungeon.are	standing	68	0	-	kill	foe	A Scorched Giant parries your attack. // A Scorched Giant dodges your attack. // A Scorched Giant dodges your attack.	-	+
+1798591671	cmd	Astarti	54	40036	dungeon.are	fighting	68	0	fight	trip		Your trip misses A Scorched Giant.	-	-
