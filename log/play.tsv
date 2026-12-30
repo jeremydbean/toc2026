@@ -39259,3 +39259,30 @@
 1798652679	item	Astarti	13	40105	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=39 cond=100 inside=0	dungeon
 1798652679	cmd	Astarti	13	39800	dungeon.are	standing	97	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1798652679	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798652684	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'sturdy hood'	A) a Sturdy hood -- Common, item level 13 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798652686	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'warding armguards'	A) Warding armguards -- Magic, item level 13 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798652688	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'fine coif'	A) a Fine coif -- Common, item level 12 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798652689	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'battleworn shield'	A) a Battleworn shield -- Junk, item level 12 // B) Runeward, a tower shield -- Rare, item level 9 (worn) (+1 hidden) //                        A            B	-	+
+1798652691	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'champions band'	A) a Champion's band -- Magic, item level 12 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1798652693	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'rusted sash'	A) a Rusted sash -- Junk, item level 12 // B) a Fine sash -- Common, item level 5 (worn) //                        A            B	-	+
+1798652694	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'frayed armguards'	A) Frayed armguards -- Junk, item level 12 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798652696	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'stout kite shield'	A) a Stout kite shield -- Magic, item level 12 // B) Runeward, a tower shield -- Rare, item level 9 (worn) (+1 hidden) //                        A            B	-	+
+1798652698	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	compare	'sound robe'	A) a Sound robe -- Common, item level 10 // B) a Sturdy robe -- Common, item level 10 (worn) //                        A            B	-	+
+1798652699	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798652700	item	Astarti	13	39800	dungeon.are	39824	a Sturdy hood	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39828	Warding armguards	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39824	a Fine coif	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39829	a Battleworn shield	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39833	a Champion's band	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39831	a Rusted sash	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39828	Frayed armguards	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39829	a Stout kite shield	type=armor level=12 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	item	Astarti	13	39800	dungeon.are	39823	a Sound robe	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652700	coin	Astarti	13	39800	dungeon.are	+740080	other	salvage	-	3268329984
+1798652700	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 9 pieces: 74g 80c.	-	-
+1798652700	state	Astarti	13	39800	dungeon.are	lvl=13 hp=514/526 mana=543/1240 mv=412/480 align=0 exp=27405 coin=3268329984 bank=0 qp=4577 prac=29 train=7 stash=2/50 remorts=2
+1798652700	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	score		| Name:      Astarti | Level:          13 | Class:     Necromancer | // | Played:   41 hours | Sex:          Male | Guild:           Necro | // | Age:      19 years | Race:        Human | Castle:           None |	-	+
+1798652700	cmd	Astarti	13	39800	dungeon.are	standing	97	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // chill touch          1%  butcher              1%  embalm              75%   // fly                  1%  skeletal hands       1%  axe                  8%  	-	+
+1798652702	cmd	Astarti	13	39800	dungeon.are	standing	98	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798652702	area	Astarti	13	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	207	walkto
+1798652705	spotted	Astarti	13	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	5085	2	scatter	arrive
