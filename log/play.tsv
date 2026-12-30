@@ -44143,3 +44143,27 @@
 1798669348	coin	Astarti	26	40263	dungeon.are	+1	loot	autoloot	corpse of A Smokey Wraith	3278665543
 1798669348	coin	Astarti	26	40263	dungeon.are	+50	loot	cast	corpse of A Smokey Wraith	3278665593
 1798669348	cmd	Astarti	26	40263	dungeon.are	fighting	72	1	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** A Smokey Wraith! // A Smokey Wraith is DEAD!! // You receive 104 experience points.	-	+
+1798669351	cmd	Astarti	26	40263	dungeon.are	standing	72	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (15/18 cleared), 136 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +4.0 levels (cap 0), 8008 experience, 418 quest points.	-	+
+1798669351	item	Astarti	26	40263	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798669351	cmd	Astarti	26	40263	dungeon.are	standing	72	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 68 silver coins!	-	-
+1798669351	cmd	Astarti	26	40263	dungeon.are	standing	72	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798669351	cmd	Astarti	26	40263	dungeon.are	standing	72	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798669354	cmd	Astarti	26	40262	dungeon.are	standing	72	0	-	west		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798669355	cmd	Astarti	26	40261	dungeon.are	standing	72	0	-	south		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798669356	cmd	Astarti	26	40261	dungeon.are	standing	72	0	-	cast	'chill touch' foe	A damned soul turns blue and shivers. // Your chilling touch grazes a damned soul.	-	-
+1798669359	cmd	Astarti	26	40261	dungeon.are	fighting	70	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch grazes a damned soul.	-	-
+1798669362	cmd	Astarti	26	40261	dungeon.are	fighting	70	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch devastates a damned soul!	-	-
+1798669365	cmd	Astarti	26	40261	dungeon.are	fighting	63	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch scratches a damned soul.	-	-
+1798669368	cmd	Astarti	26	40261	dungeon.are	fighting	60	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch hits a damned soul.	-	-
+1798669371	cmd	Astarti	26	40261	dungeon.are	fighting	56	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch hits a damned soul.	-	-
+1798669374	cmd	Astarti	26	40261	dungeon.are	fighting	54	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch injures a damned soul.	-	-
+1798669378	cmd	Astarti	26	40261	dungeon.are	fighting	49	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch grazes a damned soul.	-	-
+1798669381	cmd	Astarti	26	40261	dungeon.are	fighting	48	0	fight	cast	'chill touch'	A damned soul turns blue and shivers. // Your chilling touch devastates a damned soul!	-	-
+1798669381	level	Astarti	27	40261	dungeon.are	26	27	Necro	2	54087	2236	(violence)
+1798669381	got	Astarti	27	40261	dungeon.are	39828	Battleworn armguards	armor	27	275616	autoloot	corpse of a damned soul
+1798669381	coin	Astarti	27	40261	dungeon.are	+1	loot	autoloot	corpse of a damned soul	3278672394
+1798669381	coin	Astarti	27	40261	dungeon.are	+46	loot	(violence)	corpse of a damned soul	3278672440
+1798669384	cmd	Astarti	27	40261	dungeon.are	standing	42	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (16/20 cleared), 135 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +4.1 levels (cap 0), 8108 experience, 418 quest points.	-	+
+1798669384	cmd	Astarti	27	40261	dungeon.are	standing	42	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798669384	cmd	Astarti	27	40261	dungeon.are	standing	42	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         81%  cause serious       80%   // chill touch        100%  butcher             75%  bewitch weapon       1%  	-	+
+1798669384	refused	Astarti	27	40261	dungeon.are	fighting	41	0	fight	north		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
