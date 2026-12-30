@@ -34173,3 +34173,10 @@
 1798596273	moved	-	0	0	-	1627	herb	44	a sprig of aconite	86423	11	4504	dresden_xmas.are	9687	newthalo.are
 1798596273	moved	-	0	0	-	1626	herb	35	a sprig of angelica	86423	5	4423	dresden_xmas.are	4654	dresden_xmas.are
 1798596341	moved	-	0	0	-	1630	component	72	a minotaur's ear	86404	0	19148	rome.are	5263	oldthalo.are
+1798596349	cmd	Astarti	54	40092	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798596350	cmd	Astarti	54	40093	dungeon.are	standing	100	0	-	east		A flooded passage //   Small things dart away through the water at your feet.  The walls are // crusted with barnacles and pale coral.	-	+
+1798596351	cmd	Astarti	54	40109	dungeon.are	standing	100	0	-	north		A forgotten shrine //   The walls are crusted with barnacles and pale coral.  A broken statue // lies on its side, half sunk in silt.  A shrine of pale stone glows	-	+
+1798596353	cmd	Astarti	54	40109	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798596354	cmd	Astarti	54	40109	dungeon.are	standing	100	0	-	kill	foe	The kraken dodges your attack. // Your stab <<< ERADICATES >>> the kraken! // The kraken dodges your attack.	-	-
+1798596357	cmd	Astarti	54	40109	dungeon.are	fighting	97	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip grazes the kraken.	-	-
+1798596363	cmd	Astarti	54	40109	dungeon.are	fighting	97	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
