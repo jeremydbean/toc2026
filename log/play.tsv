@@ -38589,3 +38589,43 @@
 1798651309	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
 1798651310	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	practice		wands                1%   // You have 11 practice sessions left.	-	-
 1798651312	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	practice	wands max	You are now learned at wands.	-	-
+1798651314	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798651317	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	gain	list	group              cost  group              cost  group              cost  // corpse craft       2      // skill              cost  skill              cost  skill              cost 	-	+
+1798651318	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	gain	corpse craft	The Necro Guild Master trains you in the art of corpse craft	-	-
+1798651320	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	practice		armor               75%  embalm               1%  animate parts        1%   // cause light          1%   // You have 9 practice sessions left.	-	-
+1798651322	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	practice	embalm max	You are now learned at embalm.	-	-
+1798651323	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	practice	cause light max	You are now learned at cause light.	-	-
+1798651324	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	practice	animate parts max	You are now learned at animate parts.	-	-
+1798651327	cmd	Astarti	7	4721	dresden_xmas.are	standing	84	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798651334	cmd	Astarti	7	4720	dresden_xmas.are	standing	84	0	-	gain	list	group              cost  group              cost  group              cost  // necro transportation 4      // skill              cost  skill              cost  skill              cost 	-	+
+1798651336	cmd	Astarti	7	4720	dresden_xmas.are	standing	84	0	-	gain	necro transportation	The Undead Spirit trains you in the art of necro transportation	-	-
+1798651337	cmd	Astarti	7	4720	dresden_xmas.are	standing	84	0	-	practice		scrolls             75%   // You have 5 practice sessions left.	-	-
+1798651339	cmd	Astarti	7	4720	dresden_xmas.are	standing	84	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798651343	cmd	Astarti	7	4717	dresden_xmas.are	standing	84	0	-	practice		You have 5 practice sessions left.	-	-
+1798651345	cmd	Astarti	7	4717	dresden_xmas.are	standing	84	0	-	spells		Level  3: armor                16 mana   // Level  4: cause light          20 mana   // Level  5: animate parts        25 mana  	-	+
+1798651345	cmd	Astarti	7	4717	dresden_xmas.are	standing	84	0	-	practice		You have 5 practice sessions left.	-	-
+1798651346	cmd	Astarti	7	4715	dresden_xmas.are	standing	84	0	-	south		End of the Hallway //   You are standing before 3 stone doors, north, east and west. You can hear a strange hissing sort of language coming from the north, and this is where the trail ends. // [Exits: north (east) south (west)]	-	-
+1798651347	cmd	Astarti	7	4714	dresden_xmas.are	standing	84	0	-	south		Narrow Hallway //   You are beginning to feel claustrophobic. The walls seem to be getting closer together... are you sure you want to continue this way? The reptilian trail continues to wind its way north. // [Exits: north south]	-	-
+1798651348	cmd	Astarti	7	4713	dresden_xmas.are	standing	84	0	-	south		Hallway //   You are standing in a dark and putridly stale smelling hallway. The snakelike trail continues to the north. // [Exits: north west down]	-	-
+1798651350	cmd	Astarti	7	4712	dresden_xmas.are	standing	84	0	-	west		Crypt Entrance. //   You are standing in a cobweb filled corridor. It is dark, dank and cold down here. There appears to have been a large serpentlike creature here recently, as it has left a trail to the east. // [Exits: east up]	-	-
+1798651351	cmd	Astarti	7	4708	dresden_xmas.are	standing	84	0	-	up		Abandoned Storeroom //   You are standing in a now unused storeroom. Creates, sacks, and unfamiliar objects are stacked haphazardly in every corner. In the center of the room there is a huge iron ring attached to a thick wooden door. // [E	-	+
+1798651352	cmd	Astarti	7	4707	dresden_xmas.are	standing	84	0	-	west		Southeastern Courtyard //   You are standing in the southeastern part of the courtyard. You hear the eerily thick sounding gurgling of a fountain to the west. // [Exits: north east west]	-	-
+1798651354	cmd	Astarti	7	4701	dresden_xmas.are	standing	84	0	-	west		Southern Courtyard //   You are standing in the southern section of the courtyard. From the north, // you can hear the sound of something thickly bubbling.	-	+
+1798651355	cmd	Astarti	7	4700	dresden_xmas.are	standing	84	0	-	south		Entrance to Dresden Morgue //   You stand before the entrance to Dresden's Morgue. The favorite hangout of // the area's Necromancy class.	-	+
+1798651357	area	Astarti	7	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	60	south
+1798651357	cmd	Astarti	7	2583	limbo_xmas.are	standing	84	0	-	south		Wall Road. //   The darkness begins to fade away as you go farther east.  You feel as though // someone is watching you from the shadows. To the north is the long abandoned	-	+
+1798651358	cmd	Astarti	7	2584	limbo_xmas.are	standing	84	0	-	east		Wall Road. //   The light fights away the last shreds of darkness. // You can see the south gate to the east.	-	+
+1798651359	area	Astarti	7	2431	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	east
+1798651359	cmd	Astarti	7	2431	dresden_xmas.are	standing	84	0	-	east		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798651361	cmd	Astarti	7	2430	dresden_xmas.are	standing	84	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798651362	cmd	Astarti	7	2429	dresden_xmas.are	standing	84	0	-	north		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1798651363	cmd	Astarti	7	2428	dresden_xmas.are	standing	84	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798651365	cmd	Astarti	7	2427	dresden_xmas.are	standing	84	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798651365	coin	Astarti	7	2427	dresden_xmas.are	-362000000	spent	stolen	Santa's elf	3267663820
+1798651366	cmd	Astarti	7	2404	dresden_xmas.are	standing	84	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798651368	cmd	Astarti	7	2401	dresden_xmas.are	standing	84	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798651369	cmd	Astarti	7	4649	dresden_xmas.are	standing	84	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798651370	area	Astarti	7	39800	dungeon.are	dresden_xmas.are	dungeon.are	11	east
+1798651370	cmd	Astarti	7	39800	dungeon.are	standing	84	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798651372	cmd	Astarti	7	39800	dungeon.are	standing	84	0	-	dungeon		You are not in a dungeon.  You may start another in 11 minutes. // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 844 (177 of the 300 a day allows earned today).  Bounties: 3 of 3 done today, th	-	+
+1798651373	cmd	Astarti	7	39800	dungeon.are	standing	84	0	-	sleep		You go to sleep.	-	-
