@@ -34498,3 +34498,13 @@
 1798597113	cmd	Astarti	55	40172	dungeon.are	standing	95	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the kraken! // Your backstab <<< ERADICATES >>> the kraken! // Your backstab <<< ERADICATES >>> the kraken!	-	-
 1798597119	cmd	Astarti	55	40172	dungeon.are	fighting	95	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip scratches the kraken.	-	-
 1798597125	cmd	Astarti	55	40172	dungeon.are	fighting	94	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
+1798597128	got	Astarti	55	40172	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of the kraken
+1798597128	coin	Astarti	55	40172	dungeon.are	+1	loot	autoloot	corpse of the kraken	3038039423
+1798597128	coin	Astarti	55	40172	dungeon.are	+104	loot	(violence)	corpse of the kraken	3038039527
+1798597131	cmd	Astarti	55	40172	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798597131	cmd	Astarti	55	40172	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798597131	cmd	Astarti	55	40172	dungeon.are	standing	91	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (3/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798597131	cmd	Astarti	55	40177	dungeon.are	standing	91	0	-	south		A drowned chapel //   The water here is very still and very black.  Strands of black weed hang // from the ceiling, dripping.	-	+
+1798597137	refused	Astarti	55	40177	dungeon.are	fighting	81	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798597138	cmd	Astarti	55	40177	dungeon.are	fighting	81	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip scratches the carnivorous whale.	-	-
+1798597143	cmd	Astarti	55	40177	dungeon.are	fighting	77	0	fight	dirt		The carnivorous whale is blinded by the dirt in its eyes! // Your kicked dirt scratches the carnivorous whale.	-	-
