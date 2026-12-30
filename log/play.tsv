@@ -31698,3 +31698,12 @@
 1798589918	cmd	Astarti	54	40226	dungeon.are	standing	90	0	-	north		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
 1798589918	cmd	Astarti	54	40226	dungeon.are	standing	90	0	-	kill	foe	The guardian demon parries your attack. // The guardian demon dodges your attack. // The guardian demon parries your attack.	-	-
 1798589921	cmd	Astarti	54	40226	dungeon.are	fighting	90	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798589927	cmd	Astarti	54	40226	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses the guardian demon.	-	-
+1798589932	cmd	Astarti	54	40226	dungeon.are	fighting	90	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798589938	cmd	Astarti	54	40226	dungeon.are	fighting	87	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip grazes the guardian demon.	-	-
+1798589941	coin	Astarti	54	40226	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	2754784780
+1798589941	coin	Astarti	54	40226	dungeon.are	+104	loot	(violence)	corpse of the guardian demon	2754784884
+1798589944	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	dirt		But you aren't in combat!	-	-
+1798589944	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
+1798589944	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (13/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2781 experience, 38 quest points.	-	+
+1798589945	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
