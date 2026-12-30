@@ -34014,3 +34014,16 @@
 1798595637	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	186	walkto
 1798595644	coin	Astarti	54	4208	dresden_xmas.are	-750000	spent	heal	-	2989144043
 1798595644	cmd	Astarti	54	4208	dresden_xmas.are	standing	93	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798595647	moved	-	0	0	-	1469	component	72	a minotaur's ear	86435	0	4033	moria.are	6610	daycare.are
+1798595647	moved	-	0	0	-	1468	herb	46	a juniper berry	86435	0	17238	highland.are	4207	dresden_xmas.are
+1798595648	spotted	Astarti	54	4207	dresden_xmas.are	8887	herb	46	a juniper berry	1	1	moved	arrive
+1798595648	cmd	Astarti	54	4207	dresden_xmas.are	standing	94	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798595649	passed	Astarti	54	4202	dresden_xmas.are	8887	herb	46	a juniper berry	2	1	1	moved	4207	left
+1798595649	cmd	Astarti	54	4202	dresden_xmas.are	standing	94	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798595651	cmd	Astarti	54	4201	dresden_xmas.are	standing	94	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798595652	cmd	Astarti	54	2427	dresden_xmas.are	standing	94	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798595653	cmd	Astarti	54	2404	dresden_xmas.are	standing	94	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798595654	cmd	Astarti	54	2401	dresden_xmas.are	standing	94	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798595656	cmd	Astarti	54	4649	dresden_xmas.are	standing	94	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798595657	area	Astarti	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798595657	cmd	Astarti	54	39800	dungeon.are	standing	94	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
