@@ -32980,3 +32980,21 @@
 1798593484	cmd	Astarti	54	40202	dungeon.are	standing	66	0	-	north		A cramped holding cell //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798593484	cmd	Astarti	54	40201	dungeon.are	standing	66	0	-	north		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
 1798593485	cmd	Astarti	54	40201	dungeon.are	standing	66	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ The bucaneer! // Your backstab does UNSPEAKABLE things to The bucaneer! // Your backstab misses The bucaneer.	-	-
+1798593491	cmd	Astarti	54	40201	dungeon.are	fighting	64	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip scratches The bucaneer.	-	-
+1798593494	got	Astarti	54	40201	dungeon.are	39832	a Fine cuff	armor	54	14601708	autoloot	corpse of The bucaneer
+1798593494	coin	Astarti	54	40201	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	2832374330
+1798593494	coin	Astarti	54	40201	dungeon.are	+104	loot	(violence)	corpse of The bucaneer	2832374434
+1798593496	cmd	Astarti	54	40201	dungeon.are	standing	64	0	-	dirt		But you aren't in combat!	-	-
+1798593497	cmd	Astarti	54	40201	dungeon.are	standing	64	0	-	trip		But you aren't fighting anyone!	-	-
+1798593497	cmd	Astarti	54	40201	dungeon.are	standing	64	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 54 (5/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3031 experience, 16 quest points.	-	+
+1798593497	cmd	Astarti	54	40200	dungeon.are	standing	64	0	-	west		A barracks of filthy cots //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798593497	cmd	Astarti	54	40200	dungeon.are	standing	64	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< A Journeyman Assassin! // Your backstab >>> ANNIHILATES <<< A Journeyman Assassin! // Your backstab >>> ANNIHILATES <<< A Journeyman Assassin!	-	-
+1798593503	cmd	Astarti	54	40200	dungeon.are	fighting	64	0	fight	trip		You trip A Journeyman Assassin and A Journeyman Assassin goes down! // Your trip scratches A Journeyman Assassin.	-	-
+1798593503	got	Astarti	54	40200	dungeon.are	39827	Cracked gloves	armor	54	14601708	autoloot	corpse of A Journeyman Assassin
+1798593503	coin	Astarti	54	40200	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	2832374435
+1798593503	coin	Astarti	54	40200	dungeon.are	+108	loot	(violence)	corpse of A Journeyman Assassin	2832374543
+1798593509	cmd	Astarti	54	40200	dungeon.are	standing	61	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 54 (6/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3187 experience, 16 quest points.	-	+
+1798593509	cmd	Astarti	54	40199	dungeon.are	standing	61	0	-	west		A smugglers' stair going down //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.  A	-	+
+1798593510	cmd	Astarti	54	40199	dungeon.are	standing	61	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ Percival the Long-Toothed! // Your backstab does UNSPEAKABLE things to Percival the Long-Toothed! // Your backstab >>> ANNIHILATES <<< Percival the Long-Toothed!	-	-
+1798593511	moved	-	0	0	-	1196	herb	36	a belladonna plant	86425	0	29056	korzath1.are	4612	dresden_xmas.are
+1798593515	cmd	Astarti	54	40199	dungeon.are	fighting	56	0	fight	trip		You trip Percival the Long-Toothed and Percival the Long-Toothed goes down! // Your trip grazes Percival the Long-Toothed.	-	-
