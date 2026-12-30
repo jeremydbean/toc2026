@@ -39556,3 +39556,22 @@
 1798654220	cmd	Astarti	14	40053	dungeon.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798654223	cmd	Astarti	14	40053	dungeon.are	fighting	100	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch wounds the triton sergeant.	-	-
 1798654225	cmd	Astarti	14	40053	dungeon.are	fighting	99	0	fight	cast	'chill touch'	Your chilling touch scratches the triton sergeant.	-	-
+1798654228	cmd	Astarti	14	40053	dungeon.are	fighting	98	0	fight	cast	'chill touch'	Your chilling touch scratches the triton sergeant.	-	-
+1798654231	cmd	Astarti	14	40053	dungeon.are	fighting	98	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch scratches the triton sergeant.	-	-
+1798654234	skill	Astarti	14	40053	dungeon.are	chill touch	77	78	success	cast
+1798654234	cmd	Astarti	14	40053	dungeon.are	fighting	98	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch injures the triton sergeant. // You have become better at chill touch!	-	-
+1798654238	cmd	Astarti	14	40053	dungeon.are	fighting	97	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch mauls the triton sergeant.	-	-
+1798654241	cmd	Astarti	14	40053	dungeon.are	fighting	97	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654244	got	Astarti	14	40053	dungeon.are	39837	a pale healing draught	potion	14	35728	autoloot	corpse of the triton sergeant
+1798654244	coin	Astarti	14	40053	dungeon.are	+1	loot	autoloot	corpse of the triton sergeant	3268330188
+1798654244	coin	Astarti	14	40053	dungeon.are	+26	loot	cast	corpse of the triton sergeant	3268330214
+1798654244	cmd	Astarti	14	40053	dungeon.are	fighting	96	1	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch wounds the triton sergeant. // The triton sergeant is DEAD!!	-	+
+1798654247	cmd	Astarti	14	40053	dungeon.are	standing	96	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 14 (4/21 cleared), 232 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798654247	cmd	Astarti	14	40054	dungeon.are	standing	96	0	-	east		A drowned chapel //   Cold water swirls about your knees, smelling of salt and rot.  The water // here is very still and very black.	-	+
+1798654247	cmd	Astarti	14	40054	dungeon.are	standing	96	0	-	east		Alas, you cannot go that way.	-	-
+1798654248	cmd	Astarti	14	40054	dungeon.are	standing	96	0	-	cast	'chill touch' foe	You lost your concentration. // The triton soldier's bite misses you.	-	-
+1798654251	cmd	Astarti	14	40054	dungeon.are	fighting	96	0	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch hits the triton soldier.	-	-
+1798654254	cmd	Astarti	14	40054	dungeon.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch grazes the triton soldier.	-	-
+1798654257	cmd	Astarti	14	40054	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch grazes the triton soldier.	-	-
+1798654259	cmd	Astarti	14	40054	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The triton soldier turns blue and shivers. // Your chilling touch scratches the triton soldier.	-	-
+1798654262	cmd	Astarti	14	40054	dungeon.are	fighting	94	0	fight	cast	'chill touch'	You lost your concentration.	-	-
