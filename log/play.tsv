@@ -32944,3 +32944,21 @@
 1798593422	cmd	Astarti	54	40190	dungeon.are	standing	85	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798593423	cmd	Astarti	54	40207	dungeon.are	standing	85	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
 1798593424	cmd	Astarti	54	40207	dungeon.are	standing	85	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the Captain! // Your backstab does UNSPEAKABLE things to the Captain! // Your backstab >>> ANNIHILATES <<< the Captain!	-	-
+1798593430	cmd	Astarti	54	40207	dungeon.are	fighting	85	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798593431	got	Astarti	54	40207	dungeon.are	39830	a Plain mantle	armor	54	14601708	autoloot	corpse of the Captain
+1798593431	coin	Astarti	54	40207	dungeon.are	+1	loot	autoloot	corpse of the Captain	2832373908
+1798593431	coin	Astarti	54	40207	dungeon.are	+104	loot	(violence)	corpse of the Captain	2832374012
+1798593436	cmd	Astarti	54	40207	dungeon.are	standing	85	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 54 (1/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2530 experience, 16 quest points.	-	+
+1798593436	cmd	Astarti	54	40206	dungeon.are	standing	85	0	-	east		A rigged corridor //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.  Tripwires are	-	+
+1798593437	cmd	Astarti	54	40206	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
+1798593438	cmd	Astarti	54	40206	dungeon.are	standing	84	0	-	backstab	foe	Your backstab misses The First Mate. // Your backstab does UNSPEAKABLE things to The First Mate! // Your backstab <<< ERADICATES >>> The First Mate!	-	-
+1798593443	cmd	Astarti	54	40206	dungeon.are	fighting	82	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip scratches The First Mate.	-	-
+1798593449	cmd	Astarti	54	40206	dungeon.are	fighting	82	0	fight	dirt		The First Mate is blinded by the dirt in its eyes! // Your kicked dirt scratches The First Mate.	-	-
+1798593452	moved	-	0	0	-	1185	herb	37	a sprig of catnip	86432	0	7849	valley.are	4014	moria.are
+1798593452	got	Astarti	54	40206	dungeon.are	39833	a Plain signet	armor	54	14601708	autoloot	corpse of The First Mate
+1798593452	coin	Astarti	54	40206	dungeon.are	+1	loot	autoloot	corpse of The First Mate	2832374013
+1798593452	coin	Astarti	54	40206	dungeon.are	+108	loot	(violence)	corpse of The First Mate	2832374121
+1798593455	cmd	Astarti	54	40206	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
+1798593455	cmd	Astarti	54	40206	dungeon.are	standing	79	0	-	dungeon		Fort Ransom, floor 2 of 4 at level 54 (2/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2686 experience, 16 quest points.	-	+
+1798593455	cmd	Astarti	54	40205	dungeon.are	standing	79	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You hit yourself. // A kennel of iron cages	-	+
+1798593456	cmd	Astarti	54	40205	dungeon.are	standing	78	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab <<< ERADICATES >>> an insane lieutenant! // Your backstab does UNSPEAKABLE things to an insane lieutenant!	-	-
