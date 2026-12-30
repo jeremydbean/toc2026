@@ -35706,3 +35706,29 @@
 1798600370	cmd	Astarti	55	40036	dungeon.are	fighting	86	0	fight	trip		Your trip misses The Captain.	-	-
 1798600374	cmd	Astarti	55	40036	dungeon.are	fighting	86	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches The Captain.	-	-
 1798600380	cmd	Astarti	55	40036	dungeon.are	fighting	86	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798600386	cmd	Astarti	55	40036	dungeon.are	fighting	85	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798600390	got	Astarti	55	40036	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of The Captain
+1798600390	got	Astarti	55	40036	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Captain
+1798600390	coin	Astarti	55	40036	dungeon.are	+1	loot	autoloot	corpse of The Captain	3247154091
+1798600390	coin	Astarti	55	40036	dungeon.are	+110	loot	(violence)	corpse of The Captain	3247154201
+1798600391	cmd	Astarti	55	40036	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798600392	cmd	Astarti	55	40036	dungeon.are	standing	85	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (4/17 cleared), 226 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600392	item	Astarti	55	40036	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798600392	cmd	Astarti	55	40036	dungeon.are	standing	85	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 219 silver coins!	-	-
+1798600392	cmd	Astarti	55	40037	dungeon.are	standing	85	0	-	north		A kennel of iron cages //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798600394	cmd	Astarti	55	40037	dungeon.are	standing	85	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a stealthy thief! // Your backstab >>> ANNIHILATES <<< a stealthy thief! // Your backstab >>> ANNIHILATES <<< a stealthy thief!	-	-
+1798600400	cmd	Astarti	55	40037	dungeon.are	fighting	85	0	fight	trip		You trip a stealthy thief and a stealthy thief goes down! // Your trip scratches a stealthy thief.	-	-
+1798600405	cmd	Astarti	55	40037	dungeon.are	fighting	85	0	fight	dirt		A stealthy thief is blinded by the dirt in its eyes! // Your kicked dirt scratches a stealthy thief.	-	-
+1798600408	got	Astarti	55	40037	dungeon.are	39825	Champion's greaves of Branani	armor	55	29744220	autoloot	corpse of a stealthy thief
+1798600408	coin	Astarti	55	40037	dungeon.are	+1	loot	autoloot	corpse of a stealthy thief	3247176102
+1798600408	coin	Astarti	55	40037	dungeon.are	+104	loot	(violence)	corpse of a stealthy thief	3247176206
+1798600411	cmd	Astarti	55	40037	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798600411	cmd	Astarti	55	40037	dungeon.are	standing	85	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (5/17 cleared), 226 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600412	cmd	Astarti	55	40038	dungeon.are	standing	85	0	-	east		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.  Tripwires	-	+
+1798600412	cmd	Astarti	55	40038	dungeon.are	standing	84	0	-	east		Alas, you cannot go that way.	-	-
+1798600413	cmd	Astarti	55	40038	dungeon.are	standing	84	0	-	kill	foe	Your stab maims The Captain! // The Captain parries your attack. // The Captain parries your attack.	-	+
+1798600416	cmd	Astarti	55	40038	dungeon.are	fighting	81	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798600421	cmd	Astarti	55	40038	dungeon.are	fighting	81	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches The Captain.	-	-
+1798600422	moved	-	0	0	-	2038	herb	43	a sprig of hyssop	86416	0	9165	dylan.are	9601	newthalo.are
+1798600422	moved	-	0	0	-	2034	herb	40	a clove	86496	0	7638	ultima.are	19132	rome.are
+1798600427	cmd	Astarti	55	40038	dungeon.are	fighting	80	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
