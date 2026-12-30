@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798651256
+LogO 1798651308
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 7
 Tru  70
-Plyd 149487
+Plyd 149539
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -101,7 +101,7 @@ NoteSeq 79
 SkillDamage 0 14 7
 MeleeRatio 911 14
 Scro 22
-Room 39800
+Room 4710
 Dungeon 0 1798652001 20817 779 455
 DRenown 844 844 0 20817 177 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 6
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  376 450 427 738 407 432
-NewGold 65
+HMV  382 452 433 745 404 432
+NewGold 66
 NewPlat 3629
-NewCopp 459
-NewSilv 64
+NewCopp 20
+NewSilv 38
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -215,9 +215,9 @@ AchCount gems-combined 37
 AchCount dungeon-bounties 8
 AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
-AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 29911 ~
+AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798651256
+LastOut  1798651308
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -260,18 +260,18 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 23
+Prac 21
 Trai 5
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -14
+Save  -15
 Alig  0
-Hit   39
-Dam   45
-ACs -4 -4 -4 -4
+Hit   40
+Dam   46
+ACs -3 -3 -3 -3
 Attr 13 13 13 13 13 9
-AMod 19 25 26 18 25 2
+AMod 20 25 26 18 25 2
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Believer of Sacrifice~
 Pnts 5080
@@ -323,7 +323,7 @@ Sk 15 'whip'
 Sk 1 'dodge'
 Sk 1 'meditation'
 Sk 75 'scrolls'
-Sk 1 'staves'
+Sk 75 'staves'
 Sk 1 'wands'
 Sk 100 'recall'
 Gr 'rom basics'
@@ -332,48 +332,48 @@ Gr 'necro default'
 Gr 'necro maladictions'
 Gr 'necromancy'
 Gr 'necro protective'
-AffD 'luck'   7   5   2  26          0          0
-AffD 'stone skin'   6   9 -16  17          0          0
-AffD 'empower'   1  24  50  16          0          0
-AffD 'empower'   3  24 -100  17          0          0
-AffD 'empower'   1  24  20  19          0          0
-AffD 'empower'   2  24  20  18          0          0
-AffD 'empower'   3  24  15   5          0          0
-AffD 'empower'   3  24  11   2          0          0
-AffD 'empower'   3  24  15   4          0          0
-AffD 'empower'   1  24  15   3          0          0
-AffD 'giant strength'   0  24  15   1          0          0
-AffD 'divine protection'   3  24   0   0          0       4096
-AffD 'fire shield'   2  24   0   0          0          8
-AffD 'protection evil'   2  24   0   0       8192          0
-AffD 'pass door'   3  24   0   0    1048576          0
-AffD 'fly'   3  24   0   0     524288          0
-AffD 'haste'   2  58   4   2    2097152          0
-AffD 'sanctuary'   3  58   0   0        128          0
-AffD 'empower'   2  24   0   0          0          0
-AffD 'shroud'  70  24 -35  17          0          0
-AffD 'power gloves'  70  24  14  19          0          0
-AffD 'detect evil'  69  24   0   0          4          0
-AffD 'detect good'  67  24   0   0          0          2
-AffD 'detect magic'  70  24   0   0         16          0
-AffD 'detect hidden'  69  24   0   0         32          0
-AffD 'detect invis'  69  24   0   0          8          0
-AffD 'infravision'  68  24   0   0        512          0
-AffD 'frenzy'  69  24 110  17          0          0
-AffD 'frenzy'  68  24  11  19          0          0
-AffD 'frenzy'  70  24  11  18          0          0
-AffD 'giant strength'  68  24   4   1          0          0
-AffD 'divine protection'  69  24   0   0          0       4096
-AffD 'fire shield'  68  24   0   0          0          8
-AffD 'protection evil'  70  24   0   0       8192          0
-AffD 'pass door'  69  24   0   0    1048576          0
-AffD 'fly'  70  24   0   0     524288          0
-AffD 'shield'  70  24 -20  17          0          0
-AffD 'bless'  68  24  -8  24          0          0
-AffD 'bless'  68  24   8  18          0          0
-AffD 'armor'   2  24 -20  17          0          0
-AffD 'sanctuary'  29  58   0   0        128          0
-AffD 'haste'  29  58   3   2    2097152          0
+AffD 'luck'   7   4   2  26          0          0
+AffD 'stone skin'   5   8 -16  17          0          0
+AffD 'empower'   1  23  50  16          0          0
+AffD 'empower'   3  23 -100  17          0          0
+AffD 'empower'   1  23  20  19          0          0
+AffD 'empower'   2  23  20  18          0          0
+AffD 'empower'   3  23  15   5          0          0
+AffD 'empower'   3  23  11   2          0          0
+AffD 'empower'   3  23  15   4          0          0
+AffD 'empower'   1  23  15   3          0          0
+AffD 'giant strength'   0  23  15   1          0          0
+AffD 'divine protection'   3  23   0   0          0       4096
+AffD 'fire shield'   2  23   0   0          0          8
+AffD 'protection evil'   2  23   0   0       8192          0
+AffD 'pass door'   3  23   0   0    1048576          0
+AffD 'fly'   2  23   0   0     524288          0
+AffD 'haste'   1  57   4   2    2097152          0
+AffD 'sanctuary'   3  57   0   0        128          0
+AffD 'empower'   2  23   0   0          0          0
+AffD 'shroud'  70  23 -35  17          0          0
+AffD 'power gloves'  70  23  14  19          0          0
+AffD 'detect evil'  69  23   0   0          4          0
+AffD 'detect good'  67  23   0   0          0          2
+AffD 'detect magic'  70  23   0   0         16          0
+AffD 'detect hidden'  69  23   0   0         32          0
+AffD 'detect invis'  69  23   0   0          8          0
+AffD 'infravision'  68  23   0   0        512          0
+AffD 'frenzy'  69  23 110  17          0          0
+AffD 'frenzy'  68  23  11  19          0          0
+AffD 'frenzy'  69  23  11  18          0          0
+AffD 'giant strength'  68  23   4   1          0          0
+AffD 'divine protection'  69  23   0   0          0       4096
+AffD 'fire shield'  68  23   0   0          0          8
+AffD 'protection evil'  70  23   0   0       8192          0
+AffD 'pass door'  69  23   0   0    1048576          0
+AffD 'fly'  70  23   0   0     524288          0
+AffD 'shield'  70  23 -20  17          0          0
+AffD 'bless'  68  23  -8  24          0          0
+AffD 'bless'  68  23   8  18          0          0
+AffD 'armor'   2  23 -20  17          0          0
+AffD 'sanctuary'  29  57   0   0        128          0
+AffD 'haste'  29  57   3   2    2097152          0
 End
 
 #O
@@ -467,7 +467,7 @@ Name embercrown draga helm epic~
 ShD  Embercrown of Draga~
 Desc Embercrown of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 6
 Lev  6
 Cost 3672
 Cond 100
@@ -775,7 +775,7 @@ Name deepdelvers harness set epic~
 ShD  the Deepdelver's harness~
 Desc The Deepdelver's harness lies here.~
 ExtF 192
-Wear -1
+Wear 5
 Lev  4
 Cost 24
 Cond 100
@@ -1168,7 +1168,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 190 0 0
+Val  0 0 189 0 0
 End
 
 #O
@@ -1304,24 +1304,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39830
-Nest 0
-Name sound mantle common~
-ShD  a Sound mantle~
-Desc A Sound mantle lies here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound mantle common provenance~ a Sound mantle, item level 3.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 252), 2026-12-30; serial 1798650940000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1334,23 +1316,6 @@ Cond 100
 Repd 0
 Val  3 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name sound hood common~
-ShD  a Sound hood~
-Desc A Sound hood lies here.~
-Wear 6
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-ExDe sound hood common provenance~ a Sound hood, item level 3.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 252), 2026-12-30; serial 1798650955000.
-~
 End
 
 #O
@@ -1384,24 +1349,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39834
-Nest 0
-Name cracked amulet junk~
-ShD  a Cracked amulet~
-Desc A Cracked amulet lies here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe cracked amulet junk provenance~ a Cracked amulet, item level 3.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 252), 2026-12-30; serial 1798650991000.
-~
-End
-
-#O
 Vnum 39951
 Nest 0
 Wear -1
@@ -1409,24 +1356,6 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed girdle junk~
-ShD  a Frayed girdle~
-Desc A Frayed girdle lies here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe frayed girdle junk provenance~ a Frayed girdle, item level 4.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 252), 2026-12-30; serial 1798650999000.
-~
 End
 
 #O
@@ -1473,25 +1402,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name sleeves branani magic~
-ShD  sleeves of Branani~
-Desc Sleeves of Branani lie here.~
-ExtF 64
-Wear -1
-Lev  4
-Cost 8
-Cond 100
-Repd 0
-Affect -1 4 -1 -1 24 0 0
-ExDe sleeves branani magic provenance~ sleeves of Branani, item level 4.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 252), 2026-12-30; serial 1798651021000.
-~
-End
-
-#O
 Vnum 39833
 Nest 0
 Name superior ring magic~
@@ -1507,24 +1417,6 @@ Val  1 1 1 1 0
 ExDe superior ring magic provenance~ a Superior ring, item level 4.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 2 of Blackrook Hold (run 252), 2026-12-30; serial 1798651039000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn buckler junk~
-ShD  a Battleworn buckler~
-Desc A Battleworn buckler lies here.~
-Wear -1
-Lev  4
-Cost 4
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn buckler junk provenance~ a Battleworn buckler, item level 4.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 252), 2026-12-30; serial 1798651052000.
 ~
 End
 
@@ -1550,7 +1442,7 @@ Name embermail breastplate rare~
 ShD  Embermail, a breastplate~
 Desc Embermail, a breastplate lies here.~
 ExtF 64
-Wear 5
+Wear -1
 Lev  5
 Cost 2040
 Cond 100
@@ -1589,7 +1481,9 @@ Cost 510
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 161 -1 1 13 0 0
+AffD 'socket' 161 -1 -1 24 0 0
+AffD 'socket' 61 -1 4 12 0 0
 ExDe fine sash common provenance~ a Fine sash, item level 5.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651068000.
@@ -1665,79 +1559,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name battleworn vambraces junk~
-ShD  Battleworn vambraces~
-Desc Battleworn vambraces lie here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn vambraces junk provenance~ Battleworn vambraces, item level 5.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651108000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name plain ring common~
-ShD  a Plain ring~
-Desc A Plain ring lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe plain ring common provenance~ a Plain ring, item level 5.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651112000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  5
-Cost 510
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 5.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651118000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound boots common~
-ShD  Sound boots~
-Desc Sound boots lie here.~
-Wear -1
-Lev  6
-Cost 612
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound boots common provenance~ Sound boots, item level 6.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651160000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1767,26 +1588,6 @@ Val  4 4 4 4 0
 ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 6.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651166000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name boots breas magic~
-ShD  boots of Breas~
-Desc Boots of Breas lie here.~
-ExtF 64
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-Affect -1 6 -1 -2 17 0 0
-Affect -1 6 -1 2 13 0 0
-ExDe boots breas magic provenance~ boots of Breas, item level 6.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651199000.
 ~
 End
 
@@ -1840,24 +1641,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39823
-Nest 0
-Name sound hauberk common~
-ShD  a Sound hauberk~
-Desc A Sound hauberk lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sound hauberk common provenance~ a Sound hauberk, item level 7.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Blackrook Hold (run 252), 2026-12-30; serial 1798651236000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1888,56 +1671,6 @@ ExDe frayed gloves junk provenance~ Frayed gloves, item level 7.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 4 of Blackrook Hold (run 252), 2026-12-30; serial 1798651242000.
 ~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name greaves devota magic~
-ShD  greaves of Devota~
-Desc Greaves of Devota lie here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Affect -1 7 -1 5 12 0 0
-Affect -1 7 -1 1 4 0 0
-ExDe greaves devota magic provenance~ greaves of Devota, item level 7.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Blackrook Hold (run 252), 2026-12-30; serial 1798651247000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name stout boots magic~
-ShD  Stout boots~
-Desc Stout boots lie here.~
-ExtF 64
-Wear -1
-Lev  7
-Cost 1428
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-Affect -1 7 -1 6 13 0 0
-ExDe stout boots magic provenance~ Stout boots, item level 7.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Blackrook Hold (run 252), 2026-12-30; serial 1798651256000.
-~
-End
-
-#O
-Vnum 39951
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
 End
 
 #STASH

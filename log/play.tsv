@@ -38539,3 +38539,53 @@
 1798651256	item	Astarti	7	40116	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798651256	cmd	Astarti	7	39800	dungeon.are	standing	83	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1798651256	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798651261	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'stout boots'	A) Stout boots -- Magic, item level 7 // B) Lucky sabatons -- Magic, item level 3 (worn) //                        A            B	-	+
+1798651263	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'greaves devota'	A) greaves of Devota -- Magic, item level 7 // B) greaves of Branani -- Magic, item level 5 (worn) //                        A            B	-	+
+1798651264	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'sound hauberk'	A) a Sound hauberk -- Common, item level 7 // B) Embermail, a breastplate -- Rare, item level 5 (worn) (+1 hidden) //                        A            B	-	+
+1798651266	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'boots breas'	A) boots of Breas -- Magic, item level 6 // B) Lucky sabatons -- Magic, item level 3 (worn) //                        A            B	-	+
+1798651267	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'sound boots'	A) Sound boots -- Common, item level 6 // B) Lucky sabatons -- Magic, item level 3 (worn) //                        A            B	-	+
+1798651269	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'sturdy jerkin'	A) a Sturdy jerkin -- Common, item level 5 // B) Embermail, a breastplate -- Rare, item level 5 (worn) (+1 hidden) //                        A            B	-	+
+1798651271	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 5 // B) a Superior ring -- Magic, item level 4 (worn) //                        A            B	-	+
+1798651272	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'battleworn vambraces'	A) Battleworn vambraces -- Junk, item level 5 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798651274	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'battleworn buckler'	A) a Battleworn buckler -- Junk, item level 4 // B) a Sound kite shield -- Common, item level 3 (worn) //                        A            B	-	+
+1798651276	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'sleeves branani'	A) sleeves of Branani -- Magic, item level 4 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798651278	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'frayed girdle'	A) a Frayed girdle -- Junk, item level 4 // B) a Fine sash -- Common, item level 5 (worn) //                        A            B	-	+
+1798651279	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'cracked amulet'	A) a Cracked amulet -- Junk, item level 3 // B) a Sturdy amulet -- Common, item level 6 (worn) //                        A            B	-	+
+1798651281	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'sound mantle'	A) a Sound mantle -- Common, item level 3 // B) an Arcane cape -- Magic, item level 6 (worn) //                        A            B	-	+
+1798651283	cmd	Astarti	7	39800	dungeon.are	standing	83	1	-	wear	upgrade	You stop using Embermail, a breastplate. // You wear the Deepdelver's harness on your body. // You stop using a Sound hood.	-	+
+1798651283	item	Astarti	7	39800	dungeon.are	39826	Stout boots	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39825	greaves of Devota	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39823	a Sound hauberk	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39826	boots of Breas	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39826	Sound boots	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39833	a Plain ring	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39828	Battleworn vambraces	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39829	a Battleworn buckler	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39828	sleeves of Branani	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39831	a Frayed girdle	type=armor level=4 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39834	a Cracked amulet	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39824	a Sound hood	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	item	Astarti	7	39800	dungeon.are	39830	a Sound mantle	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798651283	coin	Astarti	7	39800	dungeon.are	+6961	other	salvage	-	3629663820
+1798651283	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 14 pieces: 69s 61c.	-	-
+1798651284	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	remove	'fine sash'	You stop using a Fine sash.	-	-
+1798651284	item	Astarti	7	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798651284	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	socket	'flawed gloomstone' 'fine sash'	Mirabel sets a flawed gloomstone with a few quick turns of her pliers. // A Fine sash has 1 socket: //   1) a flawed gloomstone	-	-
+1798651284	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	wear	'fine sash'	You wear a Fine sash about your waist.	-	-
+1798651285	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	compare	'embermail breastplate'	A) Embermail, a breastplate -- Rare, item level 5 (+1 hidden) // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798651287	state	Astarti	7	39800	dungeon.are	lvl=7 hp=376/452 mana=427/745 mv=407/432 align=0 exp=15578 coin=3629663820 bank=0 qp=4097 prac=23 train=5 stash=2/50 remorts=2
+1798651287	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	score		| Name:      Astarti | Level:          7 | Class:     Necromancer | // | Played:   41 hours | Sex:         Male | Guild:           Necro | // | Age:      19 years | Race:       Human | Castle:           None |	-	+
+1798651287	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	practice		animate parts        1%  armor               75%  cause light          1%   // embalm               1%  dagger              81%  whip                15%   // scrolls             75%  staves               1%  wands                1%  	-	+
+1798651290	cmd	Astarti	7	39800	dungeon.are	standing	83	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798651290	area	Astarti	7	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	307	walkto
+1798651296	area	Astarti	7	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798651297	area	Astarti	7	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798651300	cmd	Astarti	7	4702	dresden_xmas.are	standing	83	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 5 training sessions and 23 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798651302	cmd	Astarti	7	4702	dresden_xmas.are	standing	83	0	-	practice		staves               1%   // You have 23 practice sessions left.	-	-
+1798651304	cmd	Astarti	7	4702	dresden_xmas.are	standing	83	0	-	practice	staves max	You are now learned at staves.	-	-
+1798651306	cmd	Astarti	7	4702	dresden_xmas.are	standing	83	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798651308	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798651309	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798651310	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	practice		wands                1%   // You have 11 practice sessions left.	-	-
+1798651312	cmd	Astarti	7	4710	dresden_xmas.are	standing	84	0	-	practice	wands max	You are now learned at wands.	-	-
