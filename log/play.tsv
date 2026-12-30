@@ -44576,3 +44576,21 @@
 1798670841	cmd	Astarti	27	40000	dungeon.are	standing	61	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798670841	cmd	Astarti	27	40000	dungeon.are	standing	61	0	-	look		The edge of the rift //   Sound comes a moment late, as if the air must think about carrying it. // Faint, dying stars drift past far below, too slow to watch.  The way you	-	+
 1798670843	cmd	Astarti	27	40000	dungeon.are	standing	61	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798670845	cmd	Astarti	27	40000	dungeon.are	standing	61	0	-	cast	'shield'	You lost your concentration.	-	-
+1798670851	cmd	Astarti	27	40001	dungeon.are	standing	61	0	-	east		A Healing Room //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.  This is a	-	+
+1798670852	cmd	Astarti	27	40001	dungeon.are	standing	61	0	-	fill	skin spring	Your container is full.	-	-
+1798670853	cmd	Astarti	27	40002	dungeon.are	standing	61	0	-	south		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.  The	-	+
+1798670855	cmd	Astarti	27	40003	dungeon.are	standing	61	0	-	south		You choke and gag on noxious fumes that fill the air. // A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it.	-	+
+1798670856	cmd	Astarti	27	40003	dungeon.are	standing	61	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798670856	cmd	Astarti	27	40003	dungeon.are	standing	61	0	-	kill	foe	The wraith dodges your attack. // The wraith parries your attack. // Your stab scratches the wraith.	-	-
+1798670859	cmd	Astarti	27	40003	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind scratches the wraith.	-	-
+1798670862	cmd	Astarti	27	40003	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the wraith!	-	-
+1798670864	cmd	Astarti	27	40003	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind mauls the wraith.	-	-
+1798670867	cmd	Astarti	27	40003	dungeon.are	fighting	56	0	fight	cast	'dust devil'	Your shrieking wind grazes the wraith.	-	-
+1798670870	cmd	Astarti	27	40003	dungeon.are	fighting	55	0	fight	cast	'dust devil'	Your shrieking wind wounds the wraith.	-	-
+1798670873	cmd	Astarti	27	40003	dungeon.are	fighting	53	0	fight	cast	'dust devil'	Your shrieking wind devastates the wraith!	-	-
+1798670877	cmd	Astarti	27	40003	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind injures the wraith.	-	-
+1798670880	cmd	Astarti	27	40003	dungeon.are	fighting	50	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the wraith!	-	-
+1798670883	coin	Astarti	27	40003	dungeon.are	+1	loot	autoloot	corpse of the wraith	3289472020
+1798670883	coin	Astarti	27	40003	dungeon.are	+52	loot	cast	corpse of the wraith	3289472072
+1798670883	cmd	Astarti	27	40003	dungeon.are	fighting	48	1	fight	cast	'dust devil'	Your shrieking wind injures the wraith. // The wraith is DEAD!! // You receive 100 experience points.	-	+
