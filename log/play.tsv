@@ -38064,3 +38064,30 @@
 1798650681	cmd	Astarti	3	4207	dresden_xmas.are	standing	100	0	-	practice		armor                1%  dagger              80%  scrolls              1%   // recall             100%   // You have 70 practice sessions left.	-	-
 1798650685	cmd	Astarti	3	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
 1798650686	cmd	Astarti	3	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798650687	cmd	Astarti	3	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798650688	cmd	Astarti	3	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798650690	rare-seen	Astarti	3	2401	dresden_xmas.are	hermie	98	1151	arrive
+1798650690	cmd	Astarti	3	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798650691	rare-passed	Astarti	3	4649	dresden_xmas.are	hermie	98	1151	1	left
+1798650691	cmd	Astarti	3	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798650692	area	Astarti	3	39800	dungeon.are	dresden_xmas.are	dungeon.are	11	east
+1798650692	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798650693	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'ironcharm breas'	A) Ironcharm of Breas -- Epic, item level 55 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1798650695	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'runecharm dresden'	A) Runecharm of Dresden -- Epic, item level 25 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1798650697	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'gauntlets iron choir'	A) Gauntlets of the Iron Choir -- Legendary, item level 14 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1798650698	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'deepdelvers harness'	A) the Deepdelver's harness -- Epic, item level 4 // B) a sub issue vest, item level 0 (worn) //                        A            B	-	+
+1798650700	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'girdle oaks root'	A) Girdle of the Oak's Root -- Legendary, item level 53 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1798650702	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'duskmantle wastes'	A) Duskmantle of the Wastes -- Epic, item level 53 // B) nothing -- the slot is empty //                        A            B	-	+
+1798650703	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'oakheart last bough dresden'	A) Oakheart, Last Bough of Dresden -- Legendary, item level 33 (+1 hidden) // B) a sub issue dagger, item level 0 (worn) //                        A            B	-	+
+1798650705	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'deepdelvers leggings'	A) the Deepdelver's leggings -- Epic, item level 30 (+1 hidden) // B) nothing -- the slot is empty //                        A            B	-	+
+1798650707	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'wrathmantle wastes'	A) Wrathmantle of the Wastes -- Epic, item level 22 // B) nothing -- the slot is empty //                        A            B	-	+
+1798650708	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'starless greaves'	A) the Starless greaves -- Epic, item level 9 // B) nothing -- the slot is empty //                        A            B	-	+
+1798650710	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	compare	'embercrown draga'	A) Embercrown of Draga -- Epic, item level 6 // B) nothing -- the slot is empty //                        A            B	-	+
+1798650711	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	hold	diploma	You stop using a scroll of recall. // You hold a mud school diploma in your hands.	-	-
+1798650714	cmd	Astarti	3	39800	dungeon.are	standing	100	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798650714	area	Astarti	3	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	22	walkto
+1798650717	spotted	Astarti	3	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	3097	1	scatter	arrive
+1798650717	passed	Astarti	3	2429	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	3097	0	1	scatter	2428	left
+1798650720	area	Astarti	3	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798650721	area	Astarti	3	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798650724	cmd	Astarti	3	4702	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // dodge              5     meditation         4     staves             2     	-	+
