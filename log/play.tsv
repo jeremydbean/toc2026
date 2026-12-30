@@ -40582,3 +40582,33 @@
 1798656894	cmd	Astarti	17	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798656895	cmd	Astarti	17	40194	dungeon.are	standing	100	0	-	south		A den strewn with gnawed bones //   A crude fire pit holds ashes that are not quite cold.  Pale fungus glows // faintly in the seams of the rock.	-	+
 1798656896	cmd	Astarti	17	40194	dungeon.are	standing	100	0	-	cast	'chill touch' foe	The giant troll turns blue and shivers. // Your chilling touch wounds the giant troll.	-	-
+1798656899	cmd	Astarti	17	40194	dungeon.are	fighting	98	0	fight	cast	'chill touch'	The giant troll turns blue and shivers. // Your chilling touch mauls the giant troll.	-	-
+1798656902	cmd	Astarti	17	40194	dungeon.are	fighting	98	0	fight	cast	'chill touch'	The giant troll turns blue and shivers. // Your chilling touch grazes the giant troll.	-	-
+1798656905	cmd	Astarti	17	40194	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch scratches the giant troll.	-	-
+1798656908	got	Astarti	17	40194	dungeon.are	39823	Ravenmail of Draga	armor	17	520608	autoloot	corpse of the giant troll
+1798656908	coin	Astarti	17	40194	dungeon.are	+1	loot	autoloot	corpse of the giant troll	3269328079
+1798656908	coin	Astarti	17	40194	dungeon.are	+26	loot	cast	corpse of the giant troll	3269328105
+1798656908	cmd	Astarti	17	40194	dungeon.are	fighting	96	2	fight	cast	'chill touch'	The giant troll turns blue and shivers. // Your chilling touch wounds the giant troll. // The giant troll is DEAD!!	-	+
+1798656911	cmd	Astarti	17	40194	dungeon.are	standing	96	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (3/17 cleared), 217 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798656911	got	Astarti	17	40194	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798656911	cmd	Astarti	17	40194	dungeon.are	standing	96	0	-	get	key	You get a tarnished vault key.	-	-
+1798656911	cmd	Astarti	17	40198	dungeon.are	standing	96	0	-	west		A cavern of broken columns //   Pale fungus glows faintly in the seams of the rock.  The rock sweats, and // the air tastes of iron and earth.	-	+
+1798656911	cmd	Astarti	17	40198	dungeon.are	standing	96	0	-	west		The large orc lunges into your path before you can get away! // The large orc's punch misses you. // The large orc's punch scratches you.	-	-
+1798656912	cmd	Astarti	17	40198	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch grazes the large orc.	-	-
+1798656916	cmd	Astarti	17	40198	dungeon.are	fighting	92	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798656919	cmd	Astarti	17	40198	dungeon.are	fighting	89	0	fight	cast	'chill touch'	Your chilling touch grazes the large orc.	-	-
+1798656922	cmd	Astarti	17	40198	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The large orc turns blue and shivers. // Your chilling touch grazes the large orc.	-	-
+1798656925	cmd	Astarti	17	40198	dungeon.are	fighting	85	0	fight	cast	'chill touch'	The large orc turns blue and shivers. // Your chilling touch wounds the large orc.	-	-
+1798656928	cmd	Astarti	17	40198	dungeon.are	fighting	83	0	fight	cast	'chill touch'	The large orc turns blue and shivers. // Your chilling touch grazes the large orc.	-	-
+1798656932	cmd	Astarti	17	40198	dungeon.are	fighting	82	0	fight	cast	'chill touch'	Your chilling touch scratches the large orc.	-	-
+1798656935	cmd	Astarti	17	40198	dungeon.are	fighting	80	0	fight	cast	'chill touch'	The large orc turns blue and shivers. // Your chilling touch hits the large orc.	-	-
+1798656935	coin	Astarti	17	40198	dungeon.are	+1	loot	autoloot	corpse of the large orc	3269328106
+1798656935	coin	Astarti	17	40198	dungeon.are	+32	loot	(violence)	corpse of the large orc	3269328138
+1798656938	cmd	Astarti	17	40198	dungeon.are	standing	78	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (4/17 cleared), 216 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798656938	cmd	Astarti	17	40201	dungeon.are	standing	78	0	-	west		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798656938	cmd	Astarti	17	40201	dungeon.are	standing	78	0	-	cast	'chill touch' foe	A hooded cobra snake turns blue and shivers. // Your chilling touch grazes A hooded cobra snake.	-	-
+1798656941	cmd	Astarti	17	40201	dungeon.are	fighting	76	0	fight	cast	'chill touch'	A hooded cobra snake turns blue and shivers. // Your chilling touch scratches A hooded cobra snake.	-	-
+1798656944	cmd	Astarti	17	40201	dungeon.are	fighting	74	0	fight	cast	'chill touch'	A hooded cobra snake turns blue and shivers. // Your chilling touch injures A hooded cobra snake.	-	-
+1798656947	cmd	Astarti	17	40201	dungeon.are	fighting	72	0	fight	cast	'chill touch'	Your chilling touch hits A hooded cobra snake.	-	-
+1798656949	cmd	Astarti	17	40201	dungeon.are	fighting	70	0	fight	cast	'chill touch'	Your chilling touch scratches A hooded cobra snake.	-	-
+1798656953	cmd	Astarti	17	40201	dungeon.are	fighting	68	0	fight	cast	'chill touch'	Your chilling touch hits A hooded cobra snake.	-	-
