@@ -42953,3 +42953,32 @@
 1798664518	cmd	Astarti	24	40194	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'		-	-
 1798664521	cmd	Astarti	24	40194	dungeon.are	fighting	75	0	fight	time		It is 1 o'clock am, Day of Freedom, 11th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 21:02:01 2026	-	+
 1798664522	cmd	Astarti	24	40194	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798664525	cmd	Astarti	24	40194	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch an animated skeleton and devour his life force. // Your touch injures an animated skeleton.	-	-
+1798664528	cmd	Astarti	24	40194	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch an animated skeleton and devour his life force. // Your touch wounds an animated skeleton.	-	-
+1798664531	cmd	Astarti	24	40194	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798664533	coin	Astarti	24	40194	dungeon.are	+1	loot	autoloot	corpse of an animated skeleton	3276948497
+1798664533	coin	Astarti	24	40194	dungeon.are	+48	loot	(violence)	corpse of an animated skeleton	3276948545
+1798664534	cmd	Astarti	24	40194	dungeon.are	standing	69	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (4/20 cleared), 216 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664535	cmd	Astarti	24	40194	dungeon.are	standing	69	0	-	unlock	chest	*Click*	-	-
+1798664535	cmd	Astarti	24	40194	dungeon.are	standing	69	0	-	open	chest	Ok.	-	-
+1798664535	got	Astarti	24	40194	dungeon.are	39824	a Battleworn helm	armor	24	244992	get	an iron-bound chest
+1798664535	coin	Astarti	24	40194	dungeon.are	+489900	loot	get	an iron-bound chest	3277438445
+1798664535	cmd	Astarti	24	40194	dungeon.are	standing	69	0	-	get	all chest	You get a Battleworn helm from an iron-bound chest. // Not an upgrade: -2% toughness over a helm of the Oak. // You get 4899 silver coins from an iron-bound chest.	-	-
+1798664536	cmd	Astarti	24	40194	dungeon.are	standing	69	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664538	cmd	Astarti	24	40195	dungeon.are	standing	69	0	-	north		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Water drips from // the ceiling and pools between the flagstones.	-	+
+1798664540	cmd	Astarti	24	40195	dungeon.are	standing	69	0	-	cast	'cause serious' foe	Your spell injures an evil wight.	-	-
+1798664542	cmd	Astarti	24	40195	dungeon.are	fighting	69	0	fight	cast	'cause serious'	Your spell wounds an evil wight.	-	-
+1798664545	cmd	Astarti	24	40195	dungeon.are	fighting	67	0	fight	cast	'cause serious'	Your spell wounds an evil wight.	-	-
+1798664548	cmd	Astarti	24	40195	dungeon.are	fighting	66	0	fight	cast	'cause serious'	Your spell wounds an evil wight.	-	-
+1798664551	cmd	Astarti	24	40195	dungeon.are	fighting	65	0	fight	cast	'cause serious'	Your spell scratches an evil wight.	-	-
+1798664554	cmd	Astarti	24	40195	dungeon.are	fighting	63	0	fight	cast	'cause serious'	Your spell injures an evil wight.	-	-
+1798664557	cmd	Astarti	24	40195	dungeon.are	fighting	62	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798664560	cmd	Astarti	24	40195	dungeon.are	fighting	61	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798664563	coin	Astarti	24	40195	dungeon.are	+1	loot	autoloot	corpse of an evil wight	3277438446
+1798664563	coin	Astarti	24	40195	dungeon.are	+40	loot	cast	corpse of an evil wight	3277438486
+1798664563	cmd	Astarti	24	40195	dungeon.are	fighting	59	1	fight	cast	'cause serious'	Your spell wounds an evil wight. // An evil wight is DEAD!! // You receive 100 experience points.	-	+
+1798664566	cmd	Astarti	24	40195	dungeon.are	standing	60	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (5/20 cleared), 216 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664567	cmd	Astarti	24	40196	dungeon.are	standing	60	0	-	east		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  This is a	-	+
+1798664567	cmd	Astarti	24	40196	dungeon.are	standing	60	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664569	cmd	Astarti	24	40196	dungeon.are	standing	60	0	-	fill	skin spring	Your container is full.	-	-
+1798664570	cmd	Astarti	24	40197	dungeon.are	standing	60	0	-	north		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
