@@ -43648,3 +43648,20 @@
 1798667120	cmd	Astarti	25	40235	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'		-	-
 1798667123	cmd	Astarti	25	40235	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'		-	-
 1798667126	cmd	Astarti	25	40235	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch grazes A Smokey Wraith.	-	-
+1798667129	cmd	Astarti	25	40235	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch wounds A Smokey Wraith.	-	-
+1798667133	cmd	Astarti	25	40235	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'		-	-
+1798667136	cmd	Astarti	25	40235	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'		-	-
+1798667139	cmd	Astarti	25	40235	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'		-	-
+1798667142	cmd	Astarti	25	40235	dungeon.are	fighting	66	0	fight	time		It is 8 o'clock pm, Day of the Great Gods, 12th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 21:45:42 2026	-	+
+1798667142	cmd	Astarti	25	40235	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch wounds A Smokey Wraith.	-	-
+1798667145	level	Astarti	26	40235	dungeon.are	25	26	Necro	2	52014	1646	cast
+1798667145	coin	Astarti	26	40235	dungeon.are	+1	loot	autoloot	corpse of A Smokey Wraith	3278664673
+1798667145	coin	Astarti	26	40235	dungeon.are	+48	loot	cast	corpse of A Smokey Wraith	3278664721
+1798667145	cmd	Astarti	26	40235	dungeon.are	fighting	66	38	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch grazes A Smokey Wraith. // A Smokey Wraith is DEAD!!	-	+
+1798667148	cmd	Astarti	26	40235	dungeon.are	standing	65	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 25 (16/19 cleared), 173 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.0 levels (cap 0), 6057 experience, 282 quest points.	-	+
+1798667148	cmd	Astarti	26	40235	dungeon.are	standing	65	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798667148	cmd	Astarti	26	40235	dungeon.are	standing	65	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         79%  cause serious       78%   // chill touch        100%  butcher             75%  bewitch weapon       1%  	-	+
+1798667149	cmd	Astarti	26	40236	dungeon.are	standing	65	0	-	east		A stair going down //   A lid lies broken beside an open coffin, and the coffin is empty.  Faded // paintings of mourners walk in procession along the plaster.  A narrow	-	+
+1798667149	cmd	Astarti	26	40236	dungeon.are	standing	65	0	-	east		Alas, you cannot go that way.	-	-
+1798667150	cmd	Astarti	26	40236	dungeon.are	standing	65	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798667150	cmd	Astarti	26	40236	dungeon.are	standing	65	0	-	kill	foe	Kesh the Forsaken parries your attack. // Your stab misses Kesh the Forsaken. // Kesh the Forsaken dodges your attack.	-	-
