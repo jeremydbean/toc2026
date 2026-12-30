@@ -40644,3 +40644,16 @@
 1798656997	cmd	Astarti	17	40192	dungeon.are	standing	97	0	-	east		A sloping shaft of loose scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
 1798656998	cmd	Astarti	17	40195	dungeon.are	standing	97	0	-	east		A muddy stream bank //   The ceiling drops so low here that you must stoop.  Pale fungus glows // faintly in the seams of the rock.	-	+
 1798656999	cmd	Astarti	17	40195	dungeon.are	standing	97	0	-	cast	'chill touch' foe	Your chilling touch scratches the troll.	-	-
+1798657002	cmd	Astarti	17	40195	dungeon.are	fighting	95	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798657005	cmd	Astarti	17	40195	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch grazes the troll.	-	-
+1798657007	cmd	Astarti	17	40195	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch scratches the troll.	-	-
+1798657010	cmd	Astarti	17	40195	dungeon.are	fighting	93	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798657014	cmd	Astarti	17	40195	dungeon.are	fighting	90	0	fight	cast	'chill touch'	Your chilling touch scratches the troll.	-	-
+1798657017	cmd	Astarti	17	40195	dungeon.are	fighting	90	0	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch hits the troll.	-	-
+1798657020	got	Astarti	17	40195	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the troll
+1798657020	coin	Astarti	17	40195	dungeon.are	+1	loot	autoloot	corpse of the troll	3269328203
+1798657020	coin	Astarti	17	40195	dungeon.are	+28	loot	(violence)	corpse of the troll	3269328231
+1798657020	cmd	Astarti	17	40195	dungeon.are	standing	89	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (7/17 cleared), 215 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798657021	cmd	Astarti	17	40200	dungeon.are	standing	89	0	-	north		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1798657022	cmd	Astarti	17	40203	dungeon.are	standing	89	0	-	north		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
+1798657024	cmd	Astarti	17	40203	dungeon.are	standing	89	0	-	cast	'chill touch' foe	Your chilling touch scratches the yellow crystal spider.	-	-
