@@ -44102,3 +44102,13 @@
 1798669101	cmd	Astarti	26	40256	dungeon.are	standing	57	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
 1798669102	cmd	Astarti	26	40257	dungeon.are	standing	57	0	-	north		You choke and gag on noxious fumes that fill the air. // A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Roots have	-	+
 1798669103	cmd	Astarti	26	40257	dungeon.are	standing	57	0	-	kill	foe	Your stab wounds the dark apparition. // Your stab hits the dark apparition. // Your stab misses the dark apparition.	-	-
+1798669132	skill	Astarti	26	40257	dungeon.are	dodge	2	3	success	(violence)
+1798669138	got	Astarti	26	40257	dungeon.are	39834	a torc of the Ox	armor	26	530816	autoloot	corpse of the dark apparition
+1798669138	coin	Astarti	26	40257	dungeon.are	+1	loot	autoloot	corpse of the dark apparition	3278665443
+1798669138	coin	Astarti	26	40257	dungeon.are	+48	loot	(violence)	corpse of the dark apparition	3278665491
+1798669138	cmd	Astarti	26	40257	dungeon.are	standing	38	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (13/18 cleared), 139 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +3.9 levels (cap 0), 7800 experience, 418 quest points.	-	+
+1798669139	cmd	Astarti	26	40256	dungeon.are	standing	38	0	-	south		A trapped corridor //   Something has gnawed the edges of the burial shelves.  The floor slopes // gently downward, worn smooth by a thousand funerals.  Old pressure plates	-	+
+1798669140	cmd	Astarti	26	40255	dungeon.are	standing	38	0	-	east		You choke and gag on noxious fumes that fill the air. // A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798669142	cmd	Astarti	26	40254	dungeon.are	standing	38	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
+1798669143	cmd	Astarti	26	40253	dungeon.are	standing	38	0	-	north		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798669144	cmd	Astarti	26	40252	dungeon.are	standing	38	0	-	north		A narrow burial passage //   Something has gnawed the edges of the burial shelves.  Roots have pushed // through the ceiling and hang down like grey hair.	-	+
