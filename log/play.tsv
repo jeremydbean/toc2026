@@ -39489,3 +39489,15 @@
 1798654095	cmd	Astarti	13	40014	dungeon.are	fighting	63	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798654099	skill	Astarti	13	40014	dungeon.are	chill touch	75	76	success	cast
 1798654099	cmd	Astarti	13	40014	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch grazes Kesh the Stair-Bound. // You have become better at chill touch!	-	-
+1798654102	cmd	Astarti	13	40014	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch scratches Kesh the Stair-Bound.	-	-
+1798654105	cmd	Astarti	13	40014	dungeon.are	fighting	62	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654108	level	Astarti	14	40014	dungeon.are	13	14	Necro	2	28158	1474	cast
+1798654108	got	Astarti	14	40014	dungeon.are	39832	a Fine armband	armor	14	71456	autoloot	corpse of Kesh the Stair-Bound
+1798654108	coin	Astarti	14	40014	dungeon.are	+1	loot	autoloot	corpse of Kesh the Stair-Bound	3268330092
+1798654108	coin	Astarti	14	40014	dungeon.are	+26	loot	cast	corpse of Kesh the Stair-Bound	3268330118
+1798654108	cmd	Astarti	14	40014	dungeon.are	fighting	62	39	fight	cast	'chill touch'	Kesh the Stair-Bound turns blue and shivers. // Your chilling touch decimates Kesh the Stair-Bound! // Kesh the Stair-Bound is DEAD!!	-	+
+1798654111	cmd	Astarti	14	40014	dungeon.are	standing	60	0	-	dungeon		The Drowned Temple, floor 1 of 4 at level 13 (6/17 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +0.4 levels (cap 0), 745 experience, 49 quest points.	-	+
+1798654111	cmd	Astarti	14	40014	dungeon.are	standing	60	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798654112	cmd	Astarti	14	40014	dungeon.are	standing	60	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // chill touch         76%  butcher             75%  embalm              75%   // fly                 75%  skeletal hands      75%  axe                  8%  	-	+
+1798654112	cmd	Astarti	14	40030	dungeon.are	standing	60	0	-	down		Found for you: a bracer. // About the same as an Arcane cuff. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798654113	cmd	Astarti	14	40030	dungeon.are	standing	60	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
