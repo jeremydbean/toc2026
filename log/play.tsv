@@ -42425,3 +42425,20 @@
 1798663016	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	practice	curse max	You are now learned at curse.	-	-
 1798663018	cmd	Astarti	22	4721	dresden_xmas.are	standing	47	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798663025	cmd	Astarti	22	4720	dresden_xmas.are	standing	47	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse               75%  	-	+
+1798663027	cmd	Astarti	22	4720	dresden_xmas.are	standing	47	0	-	practice	psionic armor max	But there is no one here to teach you!	-	-
+1798663029	cmd	Astarti	22	4720	dresden_xmas.are	standing	47	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798663033	cmd	Astarti	22	4717	dresden_xmas.are	standing	47	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse               75%  	-	+
+1798663034	cmd	Astarti	22	4717	dresden_xmas.are	standing	47	0	-	practice	psionic armor max	But there is no one here to teach you!	-	-
+1798663036	cmd	Astarti	22	4717	dresden_xmas.are	standing	47	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 49 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798663042	area	Astarti	22	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	49	walkto
+1798663050	area	Astarti	22	2438	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	8	walkto
+1798663056	area	Astarti	22	300	plains.are	dresden_xmas.are	plains.are	6	walkto
+1798663057	area	Astarti	22	61	connect.are	plains.are	connect.are	1	walkto
+1798663058	area	Astarti	22	7500	astral.are	connect.are	astral.are	1	walkto
+1798663063	cmd	Astarti	22	7506	astral.are	standing	47	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798663063	cmd	Astarti	22	7506	astral.are	standing	47	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse               75%  	-	+
+1798663064	area	Astarti	22	4207	dresden_xmas.are	astral.are	dresden_xmas.are	6	recall
+1798663064	cmd	Astarti	22	4207	dresden_xmas.are	standing	47	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798663067	cmd	Astarti	22	4202	dresden_xmas.are	standing	50	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798663069	cmd	Astarti	22	4201	dresden_xmas.are	standing	50	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798663070	cmd	Astarti	22	2427	dresden_xmas.are	standing	50	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
