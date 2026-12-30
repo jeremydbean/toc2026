@@ -43103,3 +43103,40 @@
 1798665050	skill	Astarti	24	40206	dungeon.are	cause serious	76	77	success	cast
 1798665050	cmd	Astarti	24	40206	dungeon.are	fighting	61	0	fight	cast	'cause serious'	Your spell injures The vampire. // You have become better at cause serious!	-	-
 1798665053	cmd	Astarti	24	40206	dungeon.are	fighting	59	0	fight	cast	'cause serious'	Your spell wounds The vampire.	-	-
+1798665056	cmd	Astarti	24	40206	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell grazes The vampire.	-	-
+1798665059	got	Astarti	24	40206	dungeon.are	39837	a healing draught	potion	24	122496	autoloot	corpse of The vampire
+1798665059	coin	Astarti	24	40206	dungeon.are	+1	loot	autoloot	corpse of The vampire	3277928741
+1798665059	coin	Astarti	24	40206	dungeon.are	+42	loot	(violence)	corpse of The vampire	3277928783
+1798665059	cmd	Astarti	24	40206	dungeon.are	standing	57	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (14/20 cleared), 207 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798665060	cmd	Astarti	24	40206	dungeon.are	standing	57	0	-	unlock	east	*Click*	-	-
+1798665060	cmd	Astarti	24	40206	dungeon.are	standing	57	0	-	open	east	Ok.	-	-
+1798665061	cmd	Astarti	24	40213	dungeon.are	standing	57	0	-	east		A sealed burial vault //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  An	-	+
+1798665062	cmd	Astarti	24	40213	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1798665062	cmd	Astarti	24	40213	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1798665062	got	Astarti	24	40213	dungeon.are	39823	Bonemail of Branani	armor	24	1469952	get	an iron-bound chest
+1798665062	coin	Astarti	24	40213	dungeon.are	+734900	loot	get	an iron-bound chest	3278663683
+1798665062	cmd	Astarti	24	40213	dungeon.are	standing	57	0	-	get	all chest	You get Bonemail of Branani from an iron-bound chest. // Bonemail of Branani binds itself to you. // Not an upgrade: +1% toughness over the Deepdelver's harness (+1 hidden).	-	+
+1798665064	cmd	Astarti	24	40213	dungeon.are	standing	57	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798665066	cmd	Astarti	24	40206	dungeon.are	standing	57	0	-	west		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1798665067	cmd	Astarti	24	40207	dungeon.are	standing	57	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798665068	cmd	Astarti	24	40208	dungeon.are	standing	57	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798665069	cmd	Astarti	24	40208	dungeon.are	standing	57	0	-	cast	'cause light' foe	Your spell hits a champion wraith.	-	-
+1798665072	cmd	Astarti	24	40208	dungeon.are	fighting	55	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798665075	cmd	Astarti	24	40208	dungeon.are	fighting	54	0	fight	cast	'cause light'	Your spell scratches a champion wraith.	-	-
+1798665078	cmd	Astarti	24	40208	dungeon.are	fighting	52	0	fight	cast	'cause light'	Your spell hits a champion wraith.	-	-
+1798665080	cmd	Astarti	24	40208	dungeon.are	fighting	51	0	fight	cast	'cause light'	Your spell grazes a champion wraith.	-	-
+1798665083	cmd	Astarti	24	40208	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798665087	cmd	Astarti	24	40208	dungeon.are	fighting	80	0	fight	cast	'cause light'	Your spell scratches a champion wraith.	-	-
+1798665090	cmd	Astarti	24	40208	dungeon.are	fighting	78	0	fight	cast	'cause light'	Your spell grazes a champion wraith.	-	-
+1798665093	cmd	Astarti	24	40208	dungeon.are	fighting	77	0	fight	cast	'cause light'	Your spell hits a champion wraith.	-	-
+1798665097	cmd	Astarti	24	40208	dungeon.are	fighting	76	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798665100	cmd	Astarti	24	40208	dungeon.are	fighting	74	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798665103	cmd	Astarti	24	40208	dungeon.are	fighting	72	0	fight	cast	'cause light'	Your spell scratches a champion wraith.	-	-
+1798665106	cmd	Astarti	24	40208	dungeon.are	fighting	71	0	fight	cast	'cause light'	Your spell hits a champion wraith.	-	-
+1798665109	cmd	Astarti	24	40208	dungeon.are	fighting	69	0	fight	cast	'cause light'	Your spell hits a champion wraith.	-	-
+1798665112	cmd	Astarti	24	40208	dungeon.are	fighting	68	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798665115	cmd	Astarti	24	40208	dungeon.are	fighting	67	0	fight	cast	'cause light'	Your spell hits a champion wraith.	-	-
+1798665119	cmd	Astarti	24	40208	dungeon.are	fighting	65	0	fight	time		It is 10 o'clock am, Day of Freedom, 11th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 21:11:59 2026	-	+
+1798665119	cmd	Astarti	24	40208	dungeon.are	fighting	65	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798665122	cmd	Astarti	24	40208	dungeon.are	fighting	65	0	fight	cast	'cause light'	Your spell hits a champion wraith.	-	-
+1798665125	cmd	Astarti	24	40208	dungeon.are	fighting	64	0	fight	cast	'cause light'	Your spell grazes a champion wraith.	-	-
