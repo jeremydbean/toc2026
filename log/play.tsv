@@ -34949,3 +34949,30 @@
 1798598218	cmd	Astarti	55	40241	dungeon.are	standing	56	0	-	west		A flooded corridor //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.  The water here hides sudden	-	+
 1798598218	cmd	Astarti	55	40241	dungeon.are	standing	56	0	-	west		Alas, you cannot go that way.	-	-
 1798598219	cmd	Astarti	55	40241	dungeon.are	standing	56	0	-	shove	foe east	A lacedon resists your efforts to move it.	-	-
+1798598223	cmd	Astarti	55	40241	dungeon.are	standing	56	0	-	shove	foe east	A lacedon resists your efforts to move it.	-	-
+1798598226	refused	Astarti	55	40241	dungeon.are	fighting	56	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798598227	cmd	Astarti	55	40241	dungeon.are	fighting	56	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798598232	cmd	Astarti	55	40241	dungeon.are	fighting	53	0	fight	dirt		Your kicked dirt misses a lacedon.	-	-
+1798598238	cmd	Astarti	55	40241	dungeon.are	fighting	51	0	fight	trip		Your trip misses a lacedon.	-	-
+1798598242	cmd	Astarti	55	40241	dungeon.are	fighting	51	0	fight	trip		You trip a lacedon and a lacedon goes down! // Your trip scratches a lacedon.	-	-
+1798598242	coin	Astarti	55	40241	dungeon.are	+1	loot	autoloot	corpse of a lacedon	3073231799
+1798598242	coin	Astarti	55	40241	dungeon.are	+110	loot	(violence)	corpse of a lacedon	3073231909
+1798598248	cmd	Astarti	55	40241	dungeon.are	fighting	51	0	fight	dirt		A giant squid is blinded by the dirt in its eyes! // Your kicked dirt scratches a giant squid.	-	-
+1798598253	cmd	Astarti	55	40241	dungeon.are	fighting	48	0	fight	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (17/24 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598254	cmd	Astarti	55	40241	dungeon.are	fighting	48	0	fight	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798598254	refused	Astarti	55	40241	dungeon.are	fighting	87	0	fight	east		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798598254	cmd	Astarti	55	40241	dungeon.are	fighting	87	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip grazes a giant squid.	-	-
+1798598257	got	Astarti	55	40241	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of a giant squid
+1798598257	coin	Astarti	55	40241	dungeon.are	+1	loot	autoloot	corpse of a giant squid	3073231910
+1798598257	coin	Astarti	55	40241	dungeon.are	+108	loot	(violence)	corpse of a giant squid	3073232018
+1798598260	cmd	Astarti	55	40241	dungeon.are	standing	87	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (18/24 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598260	cmd	Astarti	55	40242	dungeon.are	standing	87	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You injure yourself. // A narrow water tunnel	-	+
+1798598261	cmd	Astarti	55	40242	dungeon.are	standing	86	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a hopoacinth! // Your backstab does UNSPEAKABLE things to a hopoacinth! // Your backstab >>> ANNIHILATES <<< a hopoacinth!	-	-
+1798598266	cmd	Astarti	55	40242	dungeon.are	fighting	86	0	fight	trip		You trip a hopoacinth and a hopoacinth goes down! // Your trip scratches a hopoacinth.	-	-
+1798598272	cmd	Astarti	55	40242	dungeon.are	fighting	83	0	fight	dirt		A hopoacinth is blinded by the dirt in its eyes! // Your kicked dirt scratches a hopoacinth.	-	-
+1798598272	moved	-	0	0	-	1882	component	67	a beholder's eye	86432	0	4308	dresden_xmas.are	115	smurf.are
+1798598272	moved	-	0	0	-	1881	herb	44	a sprig of aconite	86432	0	5600	tarin.are	10092	glitter.are
+1798598272	moved	-	0	0	-	1880	herb	37	a sprig of catnip	86432	0	5642	tarin.are	24322	chess.are
+1798598272	got	Astarti	55	40242	dungeon.are	39831	a Sound girdle	armor	55	14872110	autoloot	corpse of a hopoacinth
+1798598272	coin	Astarti	55	40242	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	3073232019
+1798598272	coin	Astarti	55	40242	dungeon.are	+104	loot	(violence)	corpse of a hopoacinth	3073232123
