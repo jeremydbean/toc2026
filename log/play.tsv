@@ -39080,3 +39080,51 @@
 1798652507	coin	Astarti	11	40074	dungeon.are	+16	loot	kill	corpse of A dog faced warrior	3267247906
 1798652507	cmd	Astarti	11	40074	dungeon.are	standing	56	2	-	kill	foe	Your stab decimates A dog faced warrior! // Your stab DISEMBOWELS A dog faced warrior! // A dog faced warrior is DEAD!!	-	+
 1798652511	cmd	Astarti	11	40075	dungeon.are	standing	56	0	-	north		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798652513	cmd	Astarti	11	40076	dungeon.are	standing	56	0	-	north		A hall of dice tables //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798652514	cmd	Astarti	11	40076	dungeon.are	standing	56	0	-	cast	'cause light' foe	Your spell grazes a punk.	-	-
+1798652514	coin	Astarti	11	40076	dungeon.are	+1	loot	autoloot	corpse of a punk	3267247907
+1798652514	coin	Astarti	11	40076	dungeon.are	+20	loot	(violence)	corpse of a punk	3267247927
+1798652517	cmd	Astarti	11	40076	dungeon.are	standing	56	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (13/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.6 levels (cap 0), 7830 experience, 257 quest points.	-	+
+1798652517	cmd	Astarti	11	40077	dungeon.are	standing	56	0	-	north		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798652517	cmd	Astarti	11	40078	dungeon.are	standing	56	0	-	north		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798652518	cmd	Astarti	11	40078	dungeon.are	standing	56	0	-	unlock	east	*Click*	-	-
+1798652519	cmd	Astarti	11	40078	dungeon.are	standing	56	0	-	open	east	Ok.	-	-
+1798652519	cmd	Astarti	11	40083	dungeon.are	standing	56	0	-	east		A locked strongroom //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.  An	-	+
+1798652520	cmd	Astarti	11	40083	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798652520	cmd	Astarti	11	40083	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1798652521	got	Astarti	11	40083	dungeon.are	39823	a Sound robe	armor	10	51040	get	an iron-bound chest
+1798652521	coin	Astarti	11	40083	dungeon.are	+153100	loot	get	an iron-bound chest	3267401027
+1798652521	cmd	Astarti	11	40083	dungeon.are	standing	56	0	-	get	all chest	You get a Sound robe from an iron-bound chest. // Not an upgrade: -33% toughness over a Sturdy robe. // You get 1531 silver coins from an iron-bound chest.	-	-
+1798652522	cmd	Astarti	11	40078	dungeon.are	standing	56	0	-	west		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798652523	cmd	Astarti	11	40079	dungeon.are	standing	56	0	-	west		A barracks of filthy cots //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
+1798652524	cmd	Astarti	11	40079	dungeon.are	standing	56	0	-	cast	'cause light' foe	Your spell scratches the gang leader.	-	-
+1798652526	coin	Astarti	11	40079	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3267401028
+1798652526	coin	Astarti	11	40079	dungeon.are	+16	loot	(violence)	corpse of the gang leader	3267401044
+1798652527	cmd	Astarti	11	40079	dungeon.are	standing	56	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652527	cmd	Astarti	11	40079	dungeon.are	standing	56	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (14/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 7980 experience, 257 quest points.	-	+
+1798652528	cmd	Astarti	11	40080	dungeon.are	standing	56	0	-	west		A narrow smugglers' passage //   Dice, bones and empty bottles litter a table scarred with knife marks. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798652529	cmd	Astarti	11	40080	dungeon.are	standing	56	0	-	cast	'cause light' foe	Your spell hits the Warrior.	-	-
+1798652529	coin	Astarti	11	40080	dungeon.are	+1	loot	autoloot	corpse of the Warrior	3267401045
+1798652529	coin	Astarti	11	40080	dungeon.are	+18	loot	(violence)	corpse of the Warrior	3267401063
+1798652532	cmd	Astarti	11	40080	dungeon.are	standing	56	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (15/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.7 levels (cap 0), 8130 experience, 257 quest points.	-	+
+1798652532	cmd	Astarti	11	40081	dungeon.are	standing	56	0	-	west		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798652532	cmd	Astarti	11	40081	dungeon.are	standing	56	0	-	west		A pitbull lunges into your path before you can get away! // A pitbull's chomp misses you.	-	-
+1798652533	cmd	Astarti	11	40081	dungeon.are	fighting	56	0	fight	cast	'cause light'	Your spell scratches a pitbull.	-	-
+1798652535	coin	Astarti	11	40081	dungeon.are	+1	loot	autoloot	corpse of a pitbull	3267401064
+1798652535	coin	Astarti	11	40081	dungeon.are	+12	loot	(violence)	corpse of a pitbull	3267401076
+1798652536	cmd	Astarti	11	40081	dungeon.are	standing	56	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (16/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 8280 experience, 257 quest points.	-	+
+1798652537	cmd	Astarti	11	40082	dungeon.are	standing	56	0	-	west		A smugglers' stair going down //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  A narrow stair winds	-	+
+1798652537	cmd	Astarti	11	40082	dungeon.are	standing	56	0	-	west		Alas, you cannot go that way.	-	-
+1798652538	cmd	Astarti	11	40082	dungeon.are	standing	56	0	-	cast	'cause light' foe	You lost your concentration. // Pyke the Stubborn's bite misses you.	-	-
+1798652541	cmd	Astarti	11	40082	dungeon.are	fighting	56	0	fight	cast	'cause light'	Your spell grazes Pyke the Stubborn.	-	-
+1798652543	cmd	Astarti	11	40082	dungeon.are	fighting	56	0	fight	cast	'cause light'	Your spell grazes Pyke the Stubborn.	-	-
+1798652546	cmd	Astarti	11	40082	dungeon.are	fighting	56	0	fight	cast	'cause light'	Your spell grazes Pyke the Stubborn.	-	-
+1798652547	level	Astarti	12	40082	dungeon.are	11	12	Necro	2	24179	138	(violence)
+1798652547	got	Astarti	12	40082	dungeon.are	39829	a Stout kite shield	armor	12	122496	autoloot	corpse of Pyke the Stubborn
+1798652547	coin	Astarti	12	40082	dungeon.are	+1	loot	autoloot	corpse of Pyke the Stubborn	3267401077
+1798652547	coin	Astarti	12	40082	dungeon.are	+20	loot	(violence)	corpse of Pyke the Stubborn	3267401097
+1798652549	cmd	Astarti	12	40082	dungeon.are	standing	56	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (17/19 cleared), 233 min left. // The stair down is right here: go DOWN. // This run: +2.9 levels (cap 0), 8595 experience, 376 quest points.	-	+
+1798652549	cmd	Astarti	12	40082	dungeon.are	standing	56	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798652550	cmd	Astarti	12	40082	dungeon.are	standing	56	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // chill touch          1%  butcher              1%  embalm              75%   // axe                  8%  dagger              81%  whip                15%  	-	+
+1798652550	cmd	Astarti	12	40090	dungeon.are	standing	56	0	-	down		Found for you: a cloak of Elestair. // About the same as an Arcane cape. // Found for you: a Champion's band.	-	+
+1798652551	cmd	Astarti	12	40090	dungeon.are	standing	56	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
