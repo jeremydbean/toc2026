@@ -37321,3 +37321,14 @@
 1798604465	cmd	Astarti	55	40020	dungeon.are	standing	69	0	-	dirt		But you aren't in combat!	-	-
 1798604465	cmd	Astarti	55	40020	dungeon.are	standing	69	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 55 (15/16 cleared), 235 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
 1798604465	cmd	Astarti	55	40030	dungeon.are	standing	69	0	-	down		Found for you: Sound sleeves. // Not an upgrade: -2% damage per round over Nightbrace vambraces. // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798604466	cmd	Astarti	55	40030	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798604468	cmd	Astarti	55	40031	dungeon.are	standing	69	0	-	east		A cavern of ripe puffballs //   Shelf fungus juts from the rock in tiers like the steps of a stair.  A // bone pokes out of a mound of fungus, half eaten away by the growth.  The	-	+
+1798604469	cmd	Astarti	55	40031	dungeon.are	standing	69	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1798604473	got	Astarti	55	40031	dungeon.are	39824	a hood of the Hawk	armor	55	29744220	autoloot	corpse of A Dwarven Miner
+1798604473	coin	Astarti	55	40031	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3622137019
+1798604473	coin	Astarti	55	40031	dungeon.are	+106	loot	(violence)	corpse of A Dwarven Miner	3622137125
+1798604475	cmd	Astarti	55	40031	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798604475	cmd	Astarti	55	40031	dungeon.are	standing	69	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 55 (1/19 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798604476	cmd	Astarti	55	40032	dungeon.are	standing	69	0	-	east		You choke and gag on noxious fumes that fill the air. // A damp, spore-filled cavern //   The floor is soft and gives underfoot, like walking on a wet sponge.  A	-	+
+1798604476	cmd	Astarti	55	40050	dungeon.are	standing	69	0	-	east		A forest of pale stalks //   Something has been dragged through here, leaving a trail of crushed caps. // The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798604477	cmd	Astarti	55	40050	dungeon.are	standing	69	0	-	kill	foe	Your stab devastates A Dwarven Miner! // Your stab <<< ERADICATES >>> A Dwarven Miner! // Your stab ^^^ DESTROYS ^^^ A Dwarven Miner!	-	+
