@@ -37506,3 +37506,16 @@
 1798605019	cmd	Astarti	55	40047	dungeon.are	fighting	57	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
 1798605024	cmd	Astarti	55	40047	dungeon.are	fighting	54	0	fight	trip		Your trip misses A Dwarven Miner.	-	-
 1798605028	cmd	Astarti	55	40047	dungeon.are	fighting	52	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798605034	cmd	Astarti	55	40047	dungeon.are	fighting	52	0	fight	dirt		He's already been blinded.	-	-
+1798605034	cmd	Astarti	55	40047	dungeon.are	fighting	52	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798605034	coin	Astarti	55	40047	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3627587344
+1798605034	coin	Astarti	55	40047	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	3627587454
+1798605040	cmd	Astarti	55	40047	dungeon.are	standing	52	0	-	dungeon		The Sporewarren, floor 2 of 4 at level 55 (14/19 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798605040	cmd	Astarti	55	40047	dungeon.are	standing	52	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798605041	cmd	Astarti	55	40047	dungeon.are	standing	91	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798605041	cmd	Astarti	55	40037	dungeon.are	standing	100	0	-	south		A sunken mushroom grove //   Pale threads of fungus web the walls and creak softly when touched.  Every // step raises a puff of drifting spores that glitter in the dark.	-	+
+1798605041	cmd	Astarti	55	40037	dungeon.are	standing	100	0	-	south		Alas, you cannot go that way.	-	-
+1798605042	cmd	Astarti	55	40047	dungeon.are	standing	100	0	-	north		A chamber of puffball heaps //   The floor is soft and gives underfoot, like walking on a wet sponge.  The // air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798605043	cmd	Astarti	55	40051	dungeon.are	standing	100	0	-	north		A spore-choked shaft going down //   The floor is soft and gives underfoot, like walking on a wet sponge.  Old // mining timbers have rotted to sponge, bearded with grey mould.  A shaft	-	+
+1798605045	cmd	Astarti	55	40051	dungeon.are	standing	100	0	-	backstab	foe	Your backstab misses Oriel the Gatekeeper.	-	-
+1798605050	cmd	Astarti	55	40051	dungeon.are	fighting	100	0	fight	trip		You trip Oriel the Gatekeeper and Oriel the Gatekeeper goes down! // Your trip scratches Oriel the Gatekeeper.	-	-
