@@ -40551,3 +40551,15 @@
 1798656517	cmd	Astarti	17	40192	dungeon.are	standing	65	0	-	east		A sloping shaft of loose scree //   Stalactites hang from the ceiling like teeth, dripping slowly.  Pale // fungus glows faintly in the seams of the rock.	-	+
 1798656518	cmd	Astarti	17	40192	dungeon.are	standing	65	0	-	cast	'chill touch' foe	The green bat turns blue and shivers. // Your chilling touch scratches the green bat.	-	-
 1798656521	cmd	Astarti	17	40192	dungeon.are	fighting	65	0	fight	cast	'chill touch'	The green bat turns blue and shivers. // Your chilling touch grazes the green bat.	-	-
+1798656524	cmd	Astarti	17	40192	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch grazes the green bat.	-	-
+1798656526	cmd	Astarti	17	40192	dungeon.are	fighting	60	0	fight	cast	'chill touch'	The green bat turns blue and shivers. // Your chilling touch grazes the green bat.	-	-
+1798656529	cmd	Astarti	17	40192	dungeon.are	fighting	59	0	fight	cast	'chill touch'	The green bat turns blue and shivers. // Your chilling touch mauls the green bat.	-	-
+1798656532	cmd	Astarti	17	40192	dungeon.are	fighting	57	0	fight	cast	'chill touch'	Your chilling touch grazes the green bat.	-	-
+1798656535	cmd	Astarti	17	40192	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The green bat turns blue and shivers. // Your chilling touch wounds the green bat.	-	-
+1798656538	cmd	Astarti	17	40192	dungeon.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch grazes the green bat.	-	-
+1798656541	coin	Astarti	17	40192	dungeon.are	+1	loot	autoloot	corpse of the green bat	3269328015
+1798656541	coin	Astarti	17	40192	dungeon.are	+34	loot	cast	corpse of the green bat	3269328049
+1798656541	cmd	Astarti	17	40192	dungeon.are	fighting	54	1	fight	cast	'chill touch'	The green bat turns blue and shivers. // Your chilling touch injures the green bat. // The green bat is DEAD!!	-	+
+1798656544	cmd	Astarti	17	40192	dungeon.are	standing	54	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (1/17 cleared), 223 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798656544	cmd	Astarti	17	40192	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798656545	cmd	Astarti	17	40192	dungeon.are	standing	84	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
