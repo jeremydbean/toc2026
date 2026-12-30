@@ -31451,3 +31451,13 @@
 1798589498	cmd	Astarti	54	40160	dungeon.are	standing	100	25	-	dungeon	start	Found for you: Keen sabatons of the Hawk. // Not an upgrade: -2% damage per round over Grim sabatons of Valhalla. // Found for you: a Plain dagger.	-	+
 1798589501	cmd	Astarti	54	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1798589502	cmd	Astarti	54	40162	dungeon.are	standing	100	0	-	east		A pocket of whispering dark //   Something vast moves in the black beyond the edge, and is gone.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798589504	cmd	Astarti	54	40162	dungeon.are	standing	90	0	-	backstab	foe	Your backstab misses A towering, black scaled demon.	-	-
+1798589510	cmd	Astarti	54	40162	dungeon.are	fighting	90	0	fight	trip		You trip A towering, black scaled demon and A towering, black scaled demon goes down! // Your trip scratches A towering, black scaled demon.	-	-
+1798589515	cmd	Astarti	54	40162	dungeon.are	fighting	90	0	fight	dirt		A towering, black scaled demon is blinded by the dirt in its eyes! // Your kicked dirt scratches A towering, black scaled demon.	-	-
+1798589521	got	Astarti	54	40162	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A towering, black scaled demon
+1798589521	coin	Astarti	54	40162	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	2706911300
+1798589521	coin	Astarti	54	40162	dungeon.are	+104	loot	(violence)	corpse of A towering, black scaled demon	2706911404
+1798589521	cmd	Astarti	54	40162	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1798589521	cmd	Astarti	54	40162	dungeon.are	standing	88	0	-	trip		But you aren't fighting anyone!	-	-
+1798589522	cmd	Astarti	54	40162	dungeon.are	standing	88	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 54 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 105 experience, 0 quest points.	-	+
+1798589522	cmd	Astarti	54	40166	dungeon.are	standing	88	0	-	east		A room that folds in on itself //   Something vast moves in the black beyond the edge, and is gone.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
