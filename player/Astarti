@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798596713
+LogO 1798596761
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 96158
+Plyd 96206
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 1006 1000 55
-MeleeRatio 1832 1000
+SkillDamage 907 1000 55
+MeleeRatio 1797 1000
 Scro 22
 Room 39800
 Dungeon 247 1798595511 20817 418 459
@@ -78,10 +78,10 @@ DMastery frost 7
 DMastery drowned 4
 DMastery forge 1
 DMastery crypt 3
-HMV  1017 1146 2105 2105 565 565
+HMV  829 1146 2105 2105 565 565
 NewGold 7314
 NewPlat 2989
-NewCopp 1737
+NewCopp 1844
 NewSilv 40
 BankCP 0
 IntTime 1798586974
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2541
+AchKills 2542
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -179,7 +179,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798596713
+LastOut  1798596761
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -282,10 +282,10 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'bless'  53   4   4  19          0          0
-AffD 'bless'  52   4   7  18          0          0
-AffD 'haste'  30  41   3   2    2097152          0
-AffD 'sanctuary'  40  41   0   0        128          0
+AffD 'bless'  53   3   4  19          0          0
+AffD 'bless'  52   3   7  18          0          0
+AffD 'haste'  30  40   3   2    2097152          0
+AffD 'sanctuary'  40  40   0   0        128          0
 End
 
 #O
