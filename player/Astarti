@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798652173
+LogO 1798652217
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 8
+Levl 9
 Tru  70
-Plyd 150404
+Plyd 150448
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  408 464 557 830 432 440
+HMV  407 475 437 912 421 448
 NewGold 66
 NewPlat 3267
-NewCopp 110
+NewCopp 202
 NewSilv 75
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2821
+AchKills 2829
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -217,7 +217,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798652173
+LastOut  1798652217
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -229,7 +229,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4097
-Exp  16788
+Exp  18138
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -260,24 +260,24 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 9
-Trai 1
+Prac 13
+Trai 2
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
 Save  -15
 Alig  0
 Hit   40
-Dam   46
+Dam   47
 ACs 13 13 13 13
 Attr 13 13 13 13 13 9
-AMod 20 25 26 18 25 0
+AMod 2 25 26 18 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Consumer of Blood~
+Titl  the Student of Mortism~
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 462 813 440
+HMVP 473 895 448
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -338,6 +338,8 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
+AffD 'giant strength'   8  10   1  19          0          0
+AffD 'giant strength'   8  10   1   1          0          0
 AffD 'empower'   0   8  50  16          0          0
 AffD 'empower'   0   8 -100  17          0          0
 AffD 'empower'   0   8  20  19          0          0
@@ -346,7 +348,6 @@ AffD 'empower'   0   8  15   5          0          0
 AffD 'empower'   1   8  11   2          0          0
 AffD 'empower'   0   8  15   4          0          0
 AffD 'empower'   0   8  15   3          0          0
-AffD 'giant strength'   0   8  15   1          0          0
 AffD 'divine protection'   0   8   0   0          0       4096
 AffD 'fire shield'   0   8   0   0          0          8
 AffD 'protection evil'   0   8   0   0       8192          0
@@ -366,7 +367,6 @@ AffD 'infravision'  66   8   0   0        512          0
 AffD 'frenzy'  64   8 110  17          0          0
 AffD 'frenzy'  66   8  11  19          0          0
 AffD 'frenzy'  67   8  11  18          0          0
-AffD 'giant strength'  63   8   4   1          0          0
 AffD 'divine protection'  63   8   0   0          0       4096
 AffD 'fire shield'  67   8   0   0          0          8
 AffD 'protection evil'  69   8   0   0       8192          0
@@ -1797,6 +1797,125 @@ ExDe arcane cuff magic provenance~ an Arcane cuff, item level 8.
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652166000.
 ~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name frayed jerkin junk~
+ShD  a Frayed jerkin~
+Desc A Frayed jerkin lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 8.
+Quality: junk; made for a warrior.
+Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652175000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name coif branani magic~
+ShD  a coif of Branani~
+Desc A coif of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  8
+Cost 1632
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+Affect -1 8 -1 -1 24 0 0
+ExDe coif branani magic provenance~ a coif of Branani, item level 8.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652178000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a pale healing draught~
+Desc A pale healing draught lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 35 -1 -1 1
+Spell 1 'cure light'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name fine amulet common~
+ShD  a Fine amulet~
+Desc A Fine amulet lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe fine amulet common provenance~ a Fine amulet, item level 8.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652199000.
+~
+End
+
+#O
+Vnum 39824
+Nest 0
+Name frayed circlet junk~
+ShD  a Frayed circlet~
+Desc A Frayed circlet lies here.~
+Wear -1
+Lev  8
+Cost 816
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe frayed circlet junk provenance~ a Frayed circlet, item level 8.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652209000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  8
+Cost 408
+Cond 100
+Repd 0
+Val  8 104 -1 -1 0
+Spell 1 'refresh'
 End
 
 #STASH
