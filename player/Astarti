@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798654712
+LogO 1798654761
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 14
 Tru  70
-Plyd 152943
+Plyd 152992
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 65 39 14
-MeleeRatio 839 39
+SkillDamage 65 40 14
+MeleeRatio 814 40
 Scro 22
 Room 39800
 Dungeon 254 1798654962 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  324 537 426 1310 488 488
+HMV  287 537 673 1310 488 488
 NewGold 32
 NewPlat 3268
-NewCopp 472
+NewCopp 501
 NewSilv 1528
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2898
+AchKills 2899
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798654712
+LastOut  1798654761
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -229,8 +229,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 4675
-Exp  29367
+QuestPnts 4719
+Exp  29612
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -268,9 +268,9 @@ HeraldPamphlet 1
 Save  -5
 Alig  0
 Hit   1
-ACs 54 54 54 54
+ACs 52 52 52 52
 Attr 13 13 13 13 13 9
-AMod 2 10 11 3 10 0
+AMod 2 10 11 1 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Necromatic Worshipper~
 Pnts 5080
@@ -338,10 +338,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  12   8 -20  17          0          0
-AffD 'haste'  27  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'  17  55   0   0        128          0
+AffD 'haste'  14   9   1   2    2097152          0
+AffD 'armor'  12   7 -20  17          0          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'  17  59   0   0        128          0
 End
 
 #O
@@ -674,21 +674,6 @@ Wear -1
 Cost 0
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a pale mana draught~
-Desc A pale mana draught lies here.~
-Wear -1
-Lev  3
-Cost 1
-Cond 100
-Repd 0
-Val  3 107 -1 -1 2
-Spell 1 'restore mana'
 End
 
 #O
@@ -1136,7 +1121,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 132 0 0
+Val  0 0 131 0 0
 End
 
 #O
@@ -1531,7 +1516,7 @@ Nest 0
 Name frayed gloves junk~
 ShD  Frayed gloves~
 Desc Frayed gloves lie here.~
-Wear 9
+Wear -1
 Lev  7
 Cost 714
 Cond 100
@@ -1901,6 +1886,25 @@ Cond 100
 Repd 0
 Val  14 104 -1 -1 0
 Spell 1 'refresh'
+End
+
+#O
+Vnum 39827
+Nest 0
+Name sturdy gloves common~
+ShD  Sturdy gloves~
+Desc Sturdy gloves lie here.~
+Wear 9
+Lev  14
+Cost 71456
+Cond 100
+Repd 0
+Val  3 3 3 3 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy gloves common provenance~ Sturdy gloves, item level 14.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of The Drowned Temple (run 254), 2026-12-30; serial 1798654719000.
+~
 End
 
 #STASH
