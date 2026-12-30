@@ -37153,3 +37153,14 @@
 1798604148	cmd	Astarti	55	40000	dungeon.are	standing	69	10	-	dungeon	start	Found for you: a Fine torc. // Not an upgrade: -3% damage per round over Ironcharm of Breas. // Hollis Vane unlocks the grille.  "The Sporewarren," he says.	-	+
 1798604151	cmd	Astarti	55	40000	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798604153	cmd	Astarti	55	40001	dungeon.are	standing	69	0	-	east		A forgotten shrine //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
+1798604154	cmd	Astarti	55	40001	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798604156	cmd	Astarti	55	40001	dungeon.are	standing	69	0	-	backstab	foe	Your backstab misses A Dwarven Miner. // Your backstab does UNSPEAKABLE things to A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1798604160	coin	Astarti	55	40001	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3577525400
+1798604160	coin	Astarti	55	40001	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	3577525510
+1798604161	cmd	Astarti	55	40001	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798604162	cmd	Astarti	55	40001	dungeon.are	standing	67	0	-	dungeon		The Sporewarren, floor 1 of 4 at level 55 (1/16 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798604162	cmd	Astarti	55	40002	dungeon.are	standing	67	0	-	east		A forest of pale stalks //   Mushrooms as tall as a man crowd the cavern, their caps glowing a faint // blue.  The air is warm and wet, thick with a sweet, rotten smell.	-	+
+1798604162	cmd	Astarti	55	40002	dungeon.are	standing	67	0	-	east		A Dwarven Miner lunges into your path before you can get away! // You parry A Dwarven Miner's attack.	-	-
+1798604163	cmd	Astarti	55	40002	dungeon.are	fighting	67	0	fight	dirt		A Dwarven Miner is blinded by the dirt in its eyes! // Your kicked dirt scratches A Dwarven Miner.	-	-
+1798604169	cmd	Astarti	55	40002	dungeon.are	fighting	67	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798604175	cmd	Astarti	55	40002	dungeon.are	fighting	66	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
