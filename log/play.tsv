@@ -37052,3 +37052,16 @@
 1798604047	cmd	Astarti	55	40270	dungeon.are	fighting	75	0	fight	trip		You trip Smeltgrim Lord of the Slag and Smeltgrim Lord of the Slag goes down! // Your trip scratches Smeltgrim Lord of the Slag.	-	-
 1798604053	cmd	Astarti	55	40270	dungeon.are	fighting	74	0	fight	dirt		Smeltgrim Lord of the Slag is blinded by the dirt in its eyes! // Your kicked dirt scratches Smeltgrim Lord of the Slag.	-	-
 1798604058	cmd	Astarti	55	40270	dungeon.are	fighting	71	0	fight	trip		You trip Smeltgrim Lord of the Slag and Smeltgrim Lord of the Slag goes down! // Your trip scratches Smeltgrim Lord of the Slag.	-	-
+1798604064	cmd	Astarti	55	40270	dungeon.are	fighting	70	0	fight	trip		Your trip misses Smeltgrim Lord of the Slag.	-	-
+1798604068	cmd	Astarti	55	40270	dungeon.are	fighting	70	0	fight	dirt		He's already been blinded.	-	-
+1798604068	cmd	Astarti	55	40270	dungeon.are	fighting	70	0	fight	trip		You trip Smeltgrim Lord of the Slag and Smeltgrim Lord of the Slag goes down! // Your trip grazes Smeltgrim Lord of the Slag.	-	-
+1798604073	got	Astarti	55	40270	dungeon.are	39832	a Fine bracer	armor	55	14872110	autoloot	corpse of Smeltgrim Lord of the Slag
+1798604073	got	Astarti	55	40270	dungeon.are	39915	a perfect emerald	treasure	30	2755080	autoloot	corpse of Smeltgrim Lord of the Slag
+1798604073	coin	Astarti	55	40270	dungeon.are	+2	loot	autoloot	corpse of Smeltgrim Lord of the Slag	3564438669
+1798604073	coin	Astarti	55	40270	dungeon.are	+110	loot	(violence)	corpse of Smeltgrim Lord of the Slag	3564438779
+1798604074	cmd	Astarti	55	40270	dungeon.are	standing	68	0	-	trip		But you aren't fighting anyone!	-	-
+1798604074	cmd	Astarti	55	40270	dungeon.are	standing	68	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 55 (14/23 cleared), 217 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798604074	item	Astarti	55	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=61 cond=100 inside=0	dungeon
+1798604074	item	Astarti	55	40270	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798604074	cmd	Astarti	55	39800	dungeon.are	standing	68	10	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798604075	cmd	Astarti	55	39800	dungeon.are	standing	68	0	-	dungeon	leave	You are not in a dungeon.	-	-
