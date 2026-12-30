@@ -39773,3 +39773,21 @@
 1798654709	cmd	Astarti	14	40080	dungeon.are	fighting	59	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798654712	cmd	Astarti	14	40080	dungeon.are	fighting	60	0	fight	cast	'chill touch'	Wilhelmina the Stonehearted turns blue and shivers. // Your chilling touch wounds Wilhelmina the Stonehearted.	-	-
 1798654715	cmd	Astarti	14	40080	dungeon.are	fighting	60	0	fight	cast	'chill touch'	Your chilling touch scratches Wilhelmina the Stonehearted.	-	-
+1798654719	got	Astarti	14	40080	dungeon.are	39827	Sturdy gloves	armor	14	71456	autoloot	corpse of Wilhelmina the Stonehearted
+1798654719	coin	Astarti	14	40080	dungeon.are	+1	loot	autoloot	corpse of Wilhelmina the Stonehearted	3268473273
+1798654719	coin	Astarti	14	40080	dungeon.are	+28	loot	cast	corpse of Wilhelmina the Stonehearted	3268473301
+1798654719	cmd	Astarti	14	40080	dungeon.are	fighting	59	2	fight	cast	'chill touch'	Wilhelmina the Stonehearted turns blue and shivers. // Your chilling touch grazes Wilhelmina the Stonehearted. // Wilhelmina the Stonehearted is DEAD!!	-	+
+1798654722	cmd	Astarti	14	40080	dungeon.are	standing	59	0	-	dungeon		The Drowned Temple, floor 3 of 4 at level 14 (5/19 cleared), 224 min left. // The stair down is right here: go DOWN. // This run: +1.1 levels (cap 0), 2163 experience, 142 quest points.	-	+
+1798654722	cmd	Astarti	14	40080	dungeon.are	standing	59	0	-	wear	'sturdy gloves'	You stop using Frayed gloves. // You wear Sturdy gloves on your hands.	-	-
+1798654722	cmd	Astarti	14	40080	dungeon.are	standing	59	0	-	wear	'sturdy gloves'	You do not have that item.	-	-
+1798654722	cmd	Astarti	14	40090	dungeon.are	standing	59	0	-	down		Found for you: a Sturdy tower shield. // About the same as a Sturdy kite shield. // Found for you: a Sturdy cloak.	-	+
+1798654723	cmd	Astarti	14	40090	dungeon.are	standing	59	0	-	wear	'sturdy cloak'	You do not have that item.	-	-
+1798654724	cmd	Astarti	14	40090	dungeon.are	standing	59	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798654725	cmd	Astarti	14	40091	dungeon.are	standing	59	0	-	south		A forgotten shrine //   Small things dart away through the water at your feet.  Cold water swirls // about your knees, smelling of salt and rot.  A shrine of pale stone glows	-	+
+1798654727	cmd	Astarti	14	40091	dungeon.are	standing	59	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798654728	cmd	Astarti	14	40091	dungeon.are	standing	59	0	-	cast	'chill touch' foe	The triton shaman turns blue and shivers. // Your chilling touch grazes the triton shaman.	-	-
+1798654731	cmd	Astarti	14	40091	dungeon.are	fighting	59	0	fight	cast	'chill touch'	The triton shaman turns blue and shivers. // Your chilling touch grazes the triton shaman.	-	-
+1798654734	cmd	Astarti	14	40091	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Your chilling touch grazes the triton shaman.	-	-
+1798654737	cmd	Astarti	14	40091	dungeon.are	fighting	58	0	fight	cast	'chill touch'	The triton shaman turns blue and shivers. // Your chilling touch grazes the triton shaman.	-	-
+1798654739	cmd	Astarti	14	40091	dungeon.are	fighting	57	0	fight	cast	'chill touch'	Your chilling touch grazes the triton shaman.	-	-
+1798654742	cmd	Astarti	14	40091	dungeon.are	fighting	56	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
