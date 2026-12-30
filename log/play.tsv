@@ -44798,3 +44798,39 @@
 1798671652	cmd	Astarti	28	40013	dungeon.are	standing	79	0	-	south		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
 1798671652	cmd	Astarti	28	40013	dungeon.are	standing	79	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798671654	cmd	Astarti	28	40013	dungeon.are	standing	79	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798671654	cmd	Astarti	28	40013	dungeon.are	standing	79	0	-	kill	foe	Your stab wounds a Shadow Daemon. // A Shadow Daemon parries your attack. // A Shadow Daemon parries your attack.	-	-
+1798671657	cmd	Astarti	28	40013	dungeon.are	fighting	77	0	fight	cast	'dust devil'	Your shrieking wind hits a Shadow Daemon.	-	-
+1798671660	cmd	Astarti	28	40013	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a Shadow Daemon!	-	-
+1798671662	cmd	Astarti	28	40013	dungeon.are	fighting	75	0	fight	cast	'dust devil'	Your shrieking wind scratches a Shadow Daemon.	-	-
+1798671665	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=1 rare=0 mobs_seen=11 mobs_fought=10 secs=900
+1798671665	cmd	Astarti	28	40013	dungeon.are	fighting	75	0	fight	cast	'dust devil'	Your shrieking wind injures a Shadow Daemon.	-	-
+1798671668	cmd	Astarti	28	40013	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind maims a Shadow Daemon!	-	-
+1798671671	coin	Astarti	28	40013	dungeon.are	+1	loot	autoloot	corpse of a Shadow Daemon	3288722471
+1798671671	coin	Astarti	28	40013	dungeon.are	+52	loot	cast	corpse of a Shadow Daemon	3288722523
+1798671671	cmd	Astarti	28	40013	dungeon.are	fighting	72	1	fight	cast	'dust devil'	Your shrieking wind injures a Shadow Daemon. // A Shadow Daemon is DEAD!! // You receive 100 experience points.	-	+
+1798671674	cmd	Astarti	28	40013	dungeon.are	standing	72	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (10/21 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1003 experience, 0 quest points.	-	+
+1798671675	cmd	Astarti	28	40013	dungeon.are	standing	72	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798671676	cmd	Astarti	28	40014	dungeon.are	standing	72	0	-	south		A narrow bridge over nothing //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798671677	cmd	Astarti	28	40014	dungeon.are	standing	72	0	-	cast	'dust devil' foe	You lost your concentration. // You parry a wraith's attack.	-	-
+1798671680	cmd	Astarti	28	40014	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind devastates a wraith!	-	-
+1798671683	cmd	Astarti	28	40014	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind wounds a wraith.	-	-
+1798671685	cmd	Astarti	28	40014	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a wraith!	-	-
+1798671688	cmd	Astarti	28	40014	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind maims a wraith!	-	-
+1798671691	got	Astarti	28	40014	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a wraith
+1798671691	coin	Astarti	28	40014	dungeon.are	+1	loot	autoloot	corpse of a wraith	3288722524
+1798671691	coin	Astarti	28	40014	dungeon.are	+48	loot	(violence)	corpse of a wraith	3288722572
+1798671691	cmd	Astarti	28	40014	dungeon.are	standing	66	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (11/21 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1103 experience, 0 quest points.	-	+
+1798671692	item	Astarti	28	40014	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798671692	cmd	Astarti	28	40014	dungeon.are	standing	66	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
+1798671693	cmd	Astarti	28	40014	dungeon.are	standing	69	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798671695	cmd	Astarti	28	40015	dungeon.are	standing	69	0	-	east		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798671696	cmd	Astarti	28	40015	dungeon.are	standing	69	0	-	cast	'chill touch' foe	Your chilling touch scratches A hezrou.	-	-
+1798671699	cmd	Astarti	28	40015	dungeon.are	fighting	68	0	fight	cast	'chill touch'	Your chilling touch grazes A hezrou.	-	-
+1798671702	cmd	Astarti	28	40015	dungeon.are	fighting	66	0	fight	cast	'chill touch'	A hezrou turns blue and shivers. // Your chilling touch injures A hezrou.	-	-
+1798671705	cmd	Astarti	28	40015	dungeon.are	fighting	66	0	fight	cast	'chill touch'	A hezrou turns blue and shivers. // Your chilling touch hits A hezrou.	-	-
+1798671708	cmd	Astarti	28	40015	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches A hezrou.	-	-
+1798671711	cmd	Astarti	28	40015	dungeon.are	fighting	63	0	fight	cast	'chill touch'	A hezrou turns blue and shivers. // Your chilling touch hits A hezrou.	-	-
+1798671714	cmd	Astarti	28	40015	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Your chilling touch scratches A hezrou.	-	-
+1798671717	cmd	Astarti	28	40015	dungeon.are	fighting	62	0	fight	cast	'chill touch'	A hezrou turns blue and shivers. // Your chilling touch injures A hezrou.	-	-
+1798671720	cmd	Astarti	28	40015	dungeon.are	fighting	62	0	fight	cast	'chill touch'	A hezrou turns blue and shivers. // Your chilling touch grazes A hezrou.	-	-
+1798671723	cmd	Astarti	28	40015	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Your chilling touch scratches A hezrou.	-	-
