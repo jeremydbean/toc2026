@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798670701
+LogO 1798670760
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 27
 Tru  70
-Plyd 168932
+Plyd 168991
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -101,7 +101,7 @@ NoteSeq 79
 SkillDamage 143 258 27
 MeleeRatio 1041 258
 Scro 22
-Room 39800
+Room 4710
 Dungeon 0 1798664278 20817 779 455
 DRenown 946 946 0 20817 279 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 6
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  424 725 2044 2384 592 592
-NewGold 49
-NewPlat 3276
-NewCopp 3691
-NewSilv 29752
+HMV  431 710 2057 2378 559 592
+NewGold 47
+NewPlat 3289
+NewCopp 19
+NewSilv 20
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -208,19 +208,19 @@ Achv bounty-first 1798501131
 Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
-AchCount repairs 55
+AchCount repairs 63
 AchCount dungeon-runs 55
 AchCount dungeon-floors 111
 AchCount dungeon-bosses 55
 AchCount dungeon-epics 15
 AchCount dungeon-legendaries 5
-AchCount gems-combined 40
+AchCount gems-combined 41
 AchCount dungeon-bounties 8
 AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 1674073230 1721251547 ~
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798670701
+LastOut  1798670760
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -262,18 +262,18 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 24
+Prac 19
 Trai 12
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -9
+Save  -10
 Alig  0
 Hit   4
 Dam   9
-ACs 58 58 58 58
+ACs 57 57 57 57
 Attr 13 13 13 13 13 9
-AMod 4 13 12 3 10 0
+AMod 6 13 12 5 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Teacher of Torture~
 Pnts 5080
@@ -330,7 +330,7 @@ Sk 3 'polearm'
 Sk 7 'spear'
 Sk 3 'sword'
 Sk 15 'whip'
-Sk 3 'dodge'
+Sk 75 'dodge'
 Sk 76 'meditation'
 Sk 1 'scribe'
 Sk 75 'scrolls'
@@ -347,10 +347,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  21   5 -20  17          0          0
-AffD 'haste'   0  14   3   2    2097152          0
-AffD 'sanctuary'   0  14   0   0        128          0
-AffD 'sanctuary'   0  14   0   0        128          0
+AffD 'armor'  20   4 -20  17          0          0
+AffD 'haste'   0  13   3   2    2097152          0
+AffD 'sanctuary'   0  13   0   0        128          0
+AffD 'sanctuary'   0  13   0   0        128          0
 End
 
 #O
@@ -405,8 +405,8 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 82
-Repd 14
+Cond 100
+Repd 15
 End
 
 #O
@@ -444,11 +444,11 @@ Name embercrown draga helm epic~
 ShD  Embercrown of Draga~
 Desc Embercrown of Draga lies here.~
 ExtF 192
-Wear -1
+Wear 6
 Lev  6
 Cost 3672
-Cond 98
-Repd 2
+Cond 100
+Repd 3
 Val  1 1 1 1 0
 AffD 'socket' 11 -1 1 1 0 0
 Affect -1 6 -1 -1 24 0 0
@@ -671,8 +671,8 @@ Vnum 3701
 Nest 0
 Wear -1
 Cost 0
-Cond 96
-Repd 0
+Cond 100
+Repd 1
 End
 
 #O
@@ -685,8 +685,8 @@ ExtF 192
 Wear 5
 Lev  4
 Cost 24
-Cond 91
-Repd 3
+Cond 100
+Repd 4
 Affect -1 4 -1 1 18 0 0
 Affect -1 4 -1 1 19 0 0
 AffD 'set bonus' 3 -1 0 0 0 0
@@ -791,7 +791,7 @@ Name runecharm dresden torc epic~
 ShD  Runecharm of Dresden~
 Desc Runecharm of Dresden lies here.~
 ExtF 192
-Wear -1
+Wear 3
 Lev  25
 Cost 1531200
 Cond 100
@@ -1068,8 +1068,8 @@ ExtF 64
 Wear 8
 Lev  3
 Cost 6
-Cond 83
-Repd 1
+Cond 100
+Repd 2
 Affect -1 3 -1 -1 24 0 0
 ExDe lucky sabatons magic provenance~ Lucky sabatons, item level 3.
 Quality: magic; made for a necromancer.
@@ -1087,8 +1087,8 @@ ExtF 64
 Wear 10
 Lev  3
 Cost 6
-Cond 90
-Repd 1
+Cond 100
+Repd 2
 Affect -1 3 -1 -1 24 0 0
 Affect -1 3 -1 1 4 0 0
 ExDe lucky armguards owl magic provenance~ Lucky armguards of the Owl, item level 3.
@@ -1117,8 +1117,8 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 91
-Repd 0
+Cond 100
+Repd 1
 Val  1 1 1 1 0
 ExDe superior ring magic provenance~ a Superior ring, item level 4.
 Quality: magic; made for a necromancer.
@@ -1210,8 +1210,8 @@ ExtF 64
 Wear 11
 Lev  9
 Cost 3672
-Cond 99
-Repd 0
+Cond 100
+Repd 1
 Affect -1 9 -1 6 13 0 0
 Affect -1 9 -1 1 3 0 0
 Affect -1 9 -1 -1 17 0 0
@@ -1234,25 +1234,6 @@ Cond 100
 Repd 0
 Val  14 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name champions torc elestair magic~
-ShD  a Champion's torc of Elestair~
-Desc A Champion's torc of Elestair lies here.~
-ExtF 64
-Wear 3
-Lev  15
-Cost 153120
-Cond 100
-Repd 0
-Affect -1 15 -1 6 12 0 0
-ExDe champions torc elestair magic provenance~ a Champion's torc of Elestair, item level 15.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of The Drowned Temple (run 254), 2026-12-30; serial 1798654968000.
-~
 End
 
 #O
@@ -1641,26 +1622,6 @@ Repd 0
 End
 
 #O
-Vnum 39824
-Nest 0
-Name helm oak magic~
-ShD  a helm of the Oak~
-Desc A helm of the Oak lies here.~
-ExtF 64
-Wear 6
-Lev  22
-Cost 449152
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 22 -1 15 13 0 0
-ExDe helm oak magic provenance~ a helm of the Oak, item level 22.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Shrine of a Thousand Fangs (run 256), 2026-12-30; serial 1798662682000.
-~
-End
-
-#O
 Vnum 39832
 Nest 0
 Name lucky armband branani magic~
@@ -1684,37 +1645,6 @@ ExDe lucky armband branani magic provenance~ a Lucky armband of Branani, item le
 End
 
 #O
-Vnum 39951
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name kite shield sage magic~
-ShD  a kite shield of the Sage~
-Desc A kite shield of the Sage lies here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 1 3 0 0
-ExDe kite shield sage magic provenance~ a kite shield of the Sage, item level 23.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798663516000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion second wind~
@@ -1727,176 +1657,6 @@ Cond 100
 Repd 0
 Val  23 104 -1 -1 0
 Spell 1 'refresh'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name rusted coif junk~
-ShD  a Rusted coif~
-Desc A Rusted coif lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe rusted coif junk provenance~ a Rusted coif, item level 23.
-Quality: junk; made for a monk.
-Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798663639000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name grim mantle magic~
-ShD  a Grim mantle~
-Desc A Grim mantle lies here.~
-ExtF 64
-Wear -1
-Lev  23
-Cost 469568
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 23 -1 2 19 0 0
-ExDe grim mantle magic provenance~ a Grim mantle, item level 23.
-Quality: magic; made for a cleric.
-Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798663666000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed helm junk~
-ShD  a Frayed helm~
-Desc A Frayed helm lies here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed helm junk provenance~ a Frayed helm, item level 23.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798663717000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name sturdy sleeves common~
-ShD  Sturdy sleeves~
-Desc Sturdy sleeves lie here.~
-Wear -1
-Lev  23
-Cost 234784
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe sturdy sleeves common provenance~ Sturdy sleeves, item level 23.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664044000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name lucky robe fox magic~
-ShD  a Lucky robe of the Fox~
-Desc A Lucky robe of the Fox lies here.~
-ExtF 64
-Wear -1
-Lev  24
-Cost 489984
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 24 -1 -2 24 0 0
-Affect -1 24 -1 1 2 0 0
-ExDe lucky robe fox magic provenance~ a Lucky robe of the Fox, item level 24.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664181000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name frayed sash junk~
-ShD  a Frayed sash~
-Desc A Frayed sash lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed sash junk provenance~ a Frayed sash, item level 24.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664466000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name battleworn helm junk~
-ShD  a Battleworn helm~
-Desc A Battleworn helm lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe battleworn helm junk provenance~ a Battleworn helm, item level 24.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664425002.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name fine jerkin common~
-ShD  a Fine jerkin~
-Desc A Fine jerkin lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine jerkin common provenance~ a Fine jerkin, item level 24.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664602000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name plain pendant common~
-ShD  a Plain pendant~
-Desc A Plain pendant lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe plain pendant common provenance~ a Plain pendant, item level 24.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664972000.
-~
 End
 
 #O
@@ -1924,72 +1684,6 @@ ExDe bonemail branani jerkin epic provenance~ Bonemail of Branani, item level 24
 End
 
 #O
-Vnum 39832
-Nest 0
-Name sturdy cuff common~
-ShD  a Sturdy cuff~
-Desc A Sturdy cuff lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy cuff common provenance~ a Sturdy cuff, item level 24.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665134000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name battleworn tower shield junk~
-ShD  a Battleworn tower shield~
-Desc A Battleworn tower shield lies here.~
-Wear -1
-Lev  24
-Cost 244992
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn tower shield junk provenance~ a Battleworn tower shield, item level 24.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665134001.
-~
-End
-
-#O
-Vnum 39951
-Nest 0
-Wear -1
-Lev  6
-Cost 1224
-Cond 100
-Repd 0
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sturdy tower shield common~
-ShD  a Sturdy tower shield~
-Desc A Sturdy tower shield lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy tower shield common provenance~ a Sturdy tower shield, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665578000.
-~
-End
-
-#O
 Vnum 39941
 Nest 0
 Wear -1
@@ -1997,174 +1691,6 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
-End
-
-#O
-Vnum 39832
-Nest 0
-Name fine armband common~
-ShD  a Fine armband~
-Desc A Fine armband lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe fine armband common provenance~ a Fine armband, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665900000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name sturdy jerkin common~
-ShD  a Sturdy jerkin~
-Desc A Sturdy jerkin lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665933000.
-~
-End
-
-#O
-Vnum 39826
-Nest 0
-Name sound sabatons common~
-ShD  Sound sabatons~
-Desc Sound sabatons lie here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe sound sabatons common provenance~ Sound sabatons, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665981000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name battleworn ring junk~
-ShD  a Battleworn ring~
-Desc A Battleworn ring lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe battleworn ring junk provenance~ a Battleworn ring, item level 25.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798666428000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name plain cape common~
-ShD  a Plain cape~
-Desc A Plain cape lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe plain cape common provenance~ a Plain cape, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798666786000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name arcane jerkin devota magic~
-ShD  an Arcane jerkin of Devota~
-Desc An Arcane jerkin of Devota lies here.~
-ExtF 64
-Wear -1
-Lev  25
-Cost 510400
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 25 -1 17 12 0 0
-Affect -1 25 -1 12 12 0 0
-Affect -1 25 -1 1 4 0 0
-ExDe arcane jerkin devota magic provenance~ an Arcane jerkin of Devota, item level 25.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798667038000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name fine helm common~
-ShD  a Fine helm~
-Desc A Fine helm lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine helm common provenance~ a Fine helm, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798667055000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy belt common~
-ShD  a Sturdy belt~
-Desc A Sturdy belt lies here.~
-Wear -1
-Lev  25
-Cost 255200
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe sturdy belt common provenance~ a Sturdy belt, item level 25.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798667089000.
-~
-End
-
-#O
-Vnum 39830
-Nest 0
-Name fine mantle common~
-ShD  a Fine mantle~
-Desc A Fine mantle lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe fine mantle common provenance~ a Fine mantle, item level 26.
-Quality: common; made for a warrior.
-Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798667683000.
-~
 End
 
 #O
@@ -2193,196 +1719,11 @@ ExDe ravenmarch legguards rare provenance~ Ravenmarch legguards, item level 26.
 End
 
 #O
-Vnum 39827
-Nest 0
-Name rusted gauntlets junk~
-ShD  Rusted gauntlets~
-Desc Rusted gauntlets lie here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted gauntlets junk provenance~ Rusted gauntlets, item level 26.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798668327000.
-~
-End
-
-#O
-Vnum 39833
-Nest 0
-Name frayed band junk~
-ShD  a Frayed band~
-Desc A Frayed band lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe frayed band junk provenance~ a Frayed band, item level 26.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798668976000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name cracked tower shield junk~
-ShD  a Cracked tower shield~
-Desc A Cracked tower shield lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  5 5 5 5 0
-ExDe cracked tower shield junk provenance~ a Cracked tower shield, item level 26.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798669057000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name torc ox magic~
-ShD  a torc of the Ox~
-Desc A torc of the Ox lies here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 26 -1 1 5 0 0
-ExDe torc ox magic provenance~ a torc of the Ox, item level 26.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798669138000.
-~
-End
-
-#O
-Vnum 39831
-Nest 0
-Name sturdy belt common~
-ShD  a Sturdy belt~
-Desc A Sturdy belt lies here.~
-Wear -1
-Lev  26
-Cost 265408
-Cond 100
-Repd 0
-Val  7 7 7 7 0
-ExDe sturdy belt common provenance~ a Sturdy belt, item level 26.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798669326000.
-~
-End
-
-#O
-Vnum 39828
-Nest 0
-Name battleworn armguards junk~
-ShD  Battleworn armguards~
-Desc Battleworn armguards lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-ExDe battleworn armguards junk provenance~ Battleworn armguards, item level 27.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798669381000.
-~
-End
-
-#O
-Vnum 39825
-Nest 0
-Name fine legguards common~
-ShD  Fine legguards~
-Desc Fine legguards lie here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  4 4 4 4 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine legguards common provenance~ Fine legguards, item level 27.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798669855000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name moth-eaten circlet junk~
-ShD  a Moth-eaten circlet~
-Desc A Moth-eaten circlet lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe moth-eaten circlet junk provenance~ a Moth-eaten circlet, item level 27.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798669964000.
-~
-End
-
-#O
-Vnum 39832
-Nest 0
-Name armband elestair magic~
-ShD  an armband of Elestair~
-Desc An armband of Elestair lies here.~
-ExtF 64
-Wear -1
-Lev  26
-Cost 530816
-Cond 100
-Repd 0
-Affect -1 26 -1 9 12 0 0
-ExDe armband elestair magic provenance~ an armband of Elestair, item level 26.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798667991000.
-~
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound buckler common~
-ShD  a Sound buckler~
-Desc A Sound buckler lies here.~
-Wear -1
-Lev  27
-Cost 275616
-Cond 100
-Repd 0
-Val  6 6 6 6 0
-ExDe sound buckler common provenance~ a Sound buckler, item level 27.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 4 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798670664000.
-~
-End
-
-#O
-Vnum 39951
+Vnum 39952
 Nest 0
 Wear -1
-Lev  6
-Cost 1224
+Lev  12
+Cost 183744
 Cond 100
 Repd 0
 End

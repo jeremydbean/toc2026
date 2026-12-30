@@ -44439,3 +44439,102 @@
 1798670701	cmd	Astarti	27	39800	dungeon.are	standing	57	0	-	compare	'sturdy cuff'	A) a Sturdy cuff -- Common, item level 24 // B) Ironcuff, a bracer -- Rare, item level 16 (worn) //                        A            B	-	+
 1798670702	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'bonemail branani'	A) Bonemail of Branani -- Epic, item level 24 (+1 hidden) // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
 1798670704	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'plain pendant'	A) a Plain pendant -- Common, item level 24 // B) an amulet -- Magic, item level 17 (worn) //                        A            B	-	+
+1798670706	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'fine jerkin'	A) a Fine jerkin -- Common, item level 24 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798670707	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'battleworn helm'	A) a Battleworn helm -- Junk, item level 24 // B) a helm of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1798670709	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'frayed sash'	A) a Frayed sash -- Junk, item level 24 // B) a Superior belt of Branani -- Magic, item level 21 (worn) //                        A            B	-	+
+1798670711	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'lucky robe fox'	A) a Lucky robe of the Fox -- Magic, item level 24 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
+1798670712	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'frayed helm'	A) a Frayed helm -- Junk, item level 23 // B) a helm of the Oak -- Magic, item level 22 (worn) //                        A            B	-	+
+1798670714	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'grim mantle'	A) a Grim mantle -- Magic, item level 23 // B) Wrathmantle of the Wastes -- Epic, item level 22 (worn) //                        A            B	-	+
+1798670716	cmd	Astarti	27	39800	dungeon.are	standing	58	0	-	compare	'kite shield sage'	A) a kite shield of the Sage -- Magic, item level 23 // B) Runeward, a tower shield -- Rare, item level 9 (worn) //                        A            B	-	+
+1798670717	cmd	Astarti	27	39800	dungeon.are	standing	58	2	-	wear	upgrade	You stop using a Champion's torc of Elestair. // You wear Runecharm of Dresden around your neck. // You stop using a helm of the Oak.	-	+
+1798670717	item	Astarti	27	39800	dungeon.are	39829	a Sound buckler	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39832	an armband of Elestair	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39824	a Moth-eaten circlet	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39825	Fine legguards	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39828	Battleworn armguards	type=armor level=27 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39831	a Sturdy belt	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39834	a torc of the Ox	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39829	a Cracked tower shield	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39833	a Frayed band	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39827	Rusted gauntlets	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39830	a Fine mantle	type=armor level=26 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39831	a Sturdy belt	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39824	a Fine helm	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39823	an Arcane jerkin of Devota	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39830	a Plain cape	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39833	a Battleworn ring	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39826	Sound sabatons	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39823	a Sturdy jerkin	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39832	a Fine armband	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=25 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39829	a Battleworn tower shield	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39832	a Sturdy cuff	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39834	a Plain pendant	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39823	a Fine jerkin	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39824	a Battleworn helm	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39831	a Frayed sash	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39823	a Lucky robe of the Fox	type=armor level=24 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39828	Sturdy sleeves	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39824	a Frayed helm	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39830	a Grim mantle	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39824	a Rusted coif	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39829	a kite shield of the Sage	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39824	a helm of the Oak	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	item	Astarti	27	39800	dungeon.are	39834	a Champion's torc of Elestair	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798670717	coin	Astarti	27	39800	dungeon.are	+10248832	other	salvage	-	3289717723
+1798670717	cmd	Astarti	27	39800	dungeon.are	standing	59	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 34 pieces: 10p 24g 88s 32c.	-	-
+1798670718	coin	Astarti	27	39800	dungeon.are	-244992	spent	combine	-	3289472731
+1798670718	item	Astarti	27	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798670718	item	Astarti	27	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798670718	item	Astarti	27	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798670718	got	Astarti	27	39800	dungeon.are	39952	a cut gloomstone	treasure	12	183744	combine	-
+1798670718	cmd	Astarti	27	39800	dungeon.are	standing	59	0	-	combine	all gloomstone	You pay Mirabel 24g 49s 92c, and she works down the tray: //   3 flawed gloomstones into a cut gloomstone	-	-
+1798670719	state	Astarti	27	39800	dungeon.are	lvl=27 hp=424/710 mana=2044/2378 mv=592/592 align=0 exp=55146 coin=3289472731 bank=0 qp=6235 prac=24 train=12 stash=2/50 remorts=2
+1798670719	cmd	Astarti	27	39800	dungeon.are	standing	59	0	-	score		| Name:      Astarti | Level:           27 | Class:     Necromancer | // | Played:   46 hours | Sex:           Male | Guild:           Necro | // | Age:      19 years | Race:         Human | Castle:           None |	-	+
+1798670719	cmd	Astarti	27	39800	dungeon.are	standing	59	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         81%  cause serious       80%   // chill touch        100%  butcher             75%  bewitch weapon       1%  	-	+
+1798670722	area	Astarti	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	7367	west
+1798670722	cmd	Astarti	27	4649	dresden_xmas.are	standing	59	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798670723	cmd	Astarti	27	2401	dresden_xmas.are	standing	59	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798670724	cmd	Astarti	27	2402	dresden_xmas.are	standing	59	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798670726	cmd	Astarti	27	2415	dresden_xmas.are	standing	59	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798670727	cmd	Astarti	27	2485	dresden_xmas.are	standing	59	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798670728	cmd	Astarti	27	2494	dresden_xmas.are	standing	59	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-10	spent	repair	-	3289472721
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=91 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=10
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-10	spent	repair	-	3289472711
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=39828 cond=90 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-10	spent	repair	-	3289472701
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=39826 cond=83 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-10	spent	repair	-	3289472691
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=39823 cond=91 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-10	spent	repair	-	3289472681
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=3701 cond=96 ac=2/1/4/11 -> cond=100 ac=2/1/4/11 cost=10
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-10	spent	repair	-	3289472671
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=82 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-265	spent	repair	-	3289472406
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=39824 cond=98 ac=1/1/1/1 -> cond=100 ac=1/1/1/1 cost=265
+1798670730	coin	Astarti	27	2494	dresden_xmas.are	-387	spent	repair	-	3289472019
+1798670730	outcome	Astarti	27	2494	dresden_xmas.are	repair	success	-	-	vnum=39829 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=387
+1798670730	cmd	Astarti	27	2494	dresden_xmas.are	standing	59	0	-	repair	all	The weaponsmith repairs your a Superior ring. // It cost you 10c to repair a Superior ring.  It's been repaired 1 times now. // The weaponsmith repairs your Lucky armguards of the Owl.	success:-	+
+1798670730	cmd	Astarti	27	2494	dresden_xmas.are	standing	59	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798670731	cmd	Astarti	27	2485	dresden_xmas.are	standing	59	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798670732	cmd	Astarti	27	2415	dresden_xmas.are	standing	59	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798670734	cmd	Astarti	27	2402	dresden_xmas.are	standing	59	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798670735	cmd	Astarti	27	2401	dresden_xmas.are	standing	59	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798670736	cmd	Astarti	27	4649	dresden_xmas.are	standing	59	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798670737	area	Astarti	27	39800	dungeon.are	dresden_xmas.are	dungeon.are	15	east
+1798670737	cmd	Astarti	27	39800	dungeon.are	standing	59	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798670740	cmd	Astarti	27	39800	dungeon.are	standing	59	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798670740	area	Astarti	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1798670746	area	Astarti	27	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798670748	area	Astarti	27	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
+1798670750	cmd	Astarti	27	4702	dresden_xmas.are	standing	59	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 12 training sessions and 24 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798670752	cmd	Astarti	27	4702	dresden_xmas.are	standing	59	0	-	practice		dodge                3%  meditation          76%  staves              75%   // You have 24 practice sessions left.	-	-
+1798670753	cmd	Astarti	27	4702	dresden_xmas.are	standing	59	0	-	practice	dodge max	You are now learned at dodge.	-	-
+1798670755	cmd	Astarti	27	4702	dresden_xmas.are	standing	59	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798670758	cmd	Astarti	27	4710	dresden_xmas.are	standing	59	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798670759	cmd	Astarti	27	4710	dresden_xmas.are	standing	59	0	-	gain	undeath	The Soul Trapper tells you 'I do not know that skill.'	-	-
+1798670761	cmd	Astarti	27	4710	dresden_xmas.are	standing	60	0	-	practice		shield               1%  shroud               1%  cancellation        75%   // wands               75%   // You have 19 practice sessions left.	-	-
+1798670763	cmd	Astarti	27	4710	dresden_xmas.are	standing	60	0	-	practice	shield max	You are now learned at shield.	-	-
+1798670764	cmd	Astarti	27	4710	dresden_xmas.are	standing	60	0	-	practice	shroud max	You are now learned at shroud.	-	-
+1798670765	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=1 secs=900
