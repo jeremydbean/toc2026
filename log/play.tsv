@@ -40248,3 +40248,13 @@
 1798655492	cmd	Astarti	16	40160	dungeon.are	standing	55	0	-	wear	'nightmantle mahn-tor'	You do not have that item.	-	-
 1798655495	cmd	Astarti	16	40160	dungeon.are	standing	55	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
 1798655496	cmd	Astarti	16	40161	dungeon.are	standing	55	0	-	east		A treacherous passage //   A cold wind breathes out of a crack too narrow to follow.  The ceiling // drops so low here that you must stoop.  The ledge here is undercut and	-	+
+1798655498	cmd	Astarti	16	40161	dungeon.are	standing	55	0	-	cast	'chill touch' foe	Your chilling touch grazes the carrion crawler.	-	-
+1798655500	cmd	Astarti	16	40161	dungeon.are	fighting	54	0	fight	cast	'chill touch'	The carrion crawler turns blue and shivers. // Your chilling touch wounds the carrion crawler.	-	-
+1798655503	cmd	Astarti	16	40161	dungeon.are	fighting	53	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798655506	cmd	Astarti	16	40161	dungeon.are	fighting	53	0	fight	cast	'chill touch'	The carrion crawler turns blue and shivers. // Your chilling touch grazes the carrion crawler.	-	-
+1798655509	cmd	Astarti	16	40161	dungeon.are	fighting	51	0	fight	cast	'chill touch'	Your chilling touch grazes the carrion crawler.	-	-
+1798655511	cmd	Astarti	16	40161	dungeon.are	fighting	50	0	fight	cast	'chill touch'	The carrion crawler turns blue and shivers. // Your chilling touch scratches the carrion crawler.	-	-
+1798655515	cmd	Astarti	16	40161	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798655518	cmd	Astarti	16	40161	dungeon.are	fighting	80	0	fight	cast	'chill touch'	The carrion crawler turns blue and shivers. // Your chilling touch grazes the carrion crawler.	-	-
+1798655521	cmd	Astarti	16	40161	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Your chilling touch grazes the carrion crawler.	-	-
+1798655524	cmd	Astarti	16	40161	dungeon.are	fighting	77	0	fight	cast	'chill touch'	The carrion crawler turns blue and shivers. // Your chilling touch hits the carrion crawler.	-	-
