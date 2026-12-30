@@ -39022,3 +39022,61 @@
 1798652461	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'frayed circlet'	A) a Frayed circlet -- Junk, item level 8 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
 1798652463	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'fine amulet'	A) a Fine amulet -- Common, item level 8 // B) a Sturdy amulet -- Common, item level 6 (worn) //                        A            B	-	+
 1798652465	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'coif branani'	A) a coif of Branani -- Magic, item level 8 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798652467	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'frayed jerkin'	A) a Frayed jerkin -- Junk, item level 8 // B) a Sturdy robe -- Common, item level 10 (worn) //                        A            B	-	+
+1798652468	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'frayed pendant'	A) a Frayed pendant -- Junk, item level 8 // B) a Sturdy amulet -- Common, item level 6 (worn) //                        A            B	-	+
+1798652470	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'moth-eaten knife'	A) a Moth-eaten knife -- Junk, item level 8 // B) a Rusted stiletto -- Junk, item level 4 (worn) //                        A            B	-	+
+1798652471	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'battleworn circlet'	A) a Battleworn circlet -- Junk, item level 7 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798652473	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	compare	'sound kite shield'	A) a Sound kite shield -- Common, item level 3 // B) Runeward, a tower shield -- Rare, item level 9 (worn) (+1 hidden) //                        A            B	-	+
+1798652475	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	wear	upgrade	You stop using greaves of Branani. // You wear the Starless greaves on your legs.	-	-
+1798652475	item	Astarti	11	39800	dungeon.are	39824	a Cracked circlet	type=armor level=11 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39827	Rusted gauntlets	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39826	Arcane sabatons	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39828	Arcane armguards	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39825	Sturdy leggings	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39825	Plain greaves	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39823	a Plain jerkin	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39829	a Lucky tower shield	type=armor level=9 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39824	a Frayed circlet	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39834	a Fine amulet	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39824	a coif of Branani	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39823	a Frayed jerkin	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39834	a Frayed pendant	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39820	a Moth-eaten knife	type=weapon level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39831	a Fine sash	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39824	a Battleworn circlet	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39825	greaves of Branani	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	item	Astarti	11	39800	dungeon.are	39829	a Sound kite shield	type=armor level=3 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798652475	coin	Astarti	11	39800	dungeon.are	+324199	other	salvage	-	3267997870
+1798652475	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 18 pieces: 32g 41s 99c.	-	-
+1798652476	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798652476	area	Astarti	11	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1106	walkto
+1798652481	spotted	Astarti	11	4208	dresden_xmas.are	1085	herb	52	an asparagus shoot	5859	2	scatter	arrive
+1798652482	coin	Astarti	11	4208	dresden_xmas.are	-750000	spent	heal	-	3267247870
+1798652482	cmd	Astarti	11	4208	dresden_xmas.are	standing	55	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798652486	passed	Astarti	11	4207	dresden_xmas.are	1085	herb	52	an asparagus shoot	5864	5	2	scatter	4208	left
+1798652486	cmd	Astarti	11	4207	dresden_xmas.are	standing	55	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798652487	cmd	Astarti	11	4202	dresden_xmas.are	standing	55	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798652489	cmd	Astarti	11	4201	dresden_xmas.are	standing	55	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798652490	cmd	Astarti	11	2427	dresden_xmas.are	standing	55	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798652491	cmd	Astarti	11	2404	dresden_xmas.are	standing	55	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798652493	cmd	Astarti	11	2401	dresden_xmas.are	standing	55	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798652494	cmd	Astarti	11	4649	dresden_xmas.are	standing	55	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798652495	area	Astarti	11	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798652495	cmd	Astarti	11	39800	dungeon.are	standing	55	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798652496	cmd	Astarti	11	40073	dungeon.are	standing	55	0	-	dungeon	return	You step back through your portal. // A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls	-	+
+1798652499	cmd	Astarti	11	40073	dungeon.are	standing	55	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798652501	cmd	Astarti	11	40073	dungeon.are	standing	55	0	-	cast	'cause light' foe	Your spell grazes A dog faced warrior.	-	-
+1798652502	coin	Astarti	11	40073	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	3267247871
+1798652502	coin	Astarti	11	40073	dungeon.are	+18	loot	(violence)	corpse of A dog faced warrior	3267247889
+1798652504	cmd	Astarti	11	40073	dungeon.are	standing	55	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (11/19 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.5 levels (cap 0), 7530 experience, 257 quest points.	-	+
+1798652504	got	Astarti	11	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798652504	cmd	Astarti	11	40073	dungeon.are	standing	55	0	-	get	key	You get a tarnished vault key.	-	-
+1798652505	got	Astarti	11	40073	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798652505	got	Astarti	11	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798652505	got	Astarti	11	40073	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798652505	cmd	Astarti	11	40073	dungeon.are	standing	55	0	-	get	all	You get a tattered dungeon map. // You get a tarnished vault key. // You get a tarnished vault key.	-	-
+1798652506	cmd	Astarti	11	40074	dungeon.are	standing	55	0	-	west		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798652507	coin	Astarti	11	40074	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	3267247890
+1798652507	coin	Astarti	11	40074	dungeon.are	+16	loot	kill	corpse of A dog faced warrior	3267247906
+1798652507	cmd	Astarti	11	40074	dungeon.are	standing	56	2	-	kill	foe	Your stab decimates A dog faced warrior! // Your stab DISEMBOWELS A dog faced warrior! // A dog faced warrior is DEAD!!	-	+
+1798652511	cmd	Astarti	11	40075	dungeon.are	standing	56	0	-	north		A cramped holding cell //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+

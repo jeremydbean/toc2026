@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798652431
+LogO 1798652507
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 11
 Tru  70
-Plyd 150662
+Plyd 150738
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 3 17 10
-MeleeRatio 821 17
+SkillDamage 4 18 11
+MeleeRatio 791 18
 Scro 22
 Room 39800
 Dungeon 253 1798653321 20817 779 455
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  280 501 506 1074 415 464
-NewGold 66
+HMV  283 501 468 1074 406 464
+NewGold 24
 NewPlat 3267
-NewCopp 616
-NewSilv 130
+NewCopp 89
+NewSilv 78
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2857
+AchKills 2861
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798652431
+LastOut  1798652507
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -230,7 +230,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4354
-Exp  22514
+Exp  23114
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -266,13 +266,13 @@ Trai 5
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -14
+Save  -13
 Alig  0
-Hit   39
+Hit   40
 Dam   46
-ACs 8 8 8 8
+ACs 10 10 10 10
 Attr 13 13 13 13 13 9
-AMod 2 26 26 18 25 0
+AMod 3 26 26 18 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Examiner of Corpses~
 Pnts 5080
@@ -339,46 +339,46 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'giant strength'   8   6   1  19          0          0
-AffD 'giant strength'   8   6   1   1          0          0
-AffD 'empower'   0   4  50  16          0          0
-AffD 'empower'   0   4 -100  17          0          0
-AffD 'empower'   0   4  20  19          0          0
-AffD 'empower'   0   4  20  18          0          0
-AffD 'empower'   0   4  15   5          0          0
-AffD 'empower'   1   4  11   2          0          0
-AffD 'empower'   0   4  15   4          0          0
-AffD 'empower'   0   4  15   3          0          0
-AffD 'divine protection'   0   4   0   0          0       4096
-AffD 'fire shield'   0   4   0   0          0          8
-AffD 'protection evil'   0   4   0   0       8192          0
-AffD 'pass door'   0   4   0   0    1048576          0
-AffD 'fly'   0   4   0   0     524288          0
-AffD 'haste'   0  59   4   2    2097152          0
-AffD 'sanctuary'   1  59   0   0        128          0
-AffD 'empower'   0   4   0   0          0          0
-AffD 'shroud'  66   4 -35  17          0          0
-AffD 'power gloves'  67   4  14  19          0          0
-AffD 'detect evil'  66   4   0   0          4          0
-AffD 'detect good'  64   4   0   0          0          2
-AffD 'detect magic'  61   4   0   0         16          0
-AffD 'detect hidden'  66   4   0   0         32          0
-AffD 'detect invis'  63   4   0   0          8          0
-AffD 'infravision'  65   4   0   0        512          0
-AffD 'frenzy'  63   4 110  17          0          0
-AffD 'frenzy'  66   4  11  19          0          0
-AffD 'frenzy'  67   4  11  18          0          0
-AffD 'divine protection'  63   4   0   0          0       4096
-AffD 'fire shield'  66   4   0   0          0          8
-AffD 'protection evil'  67   4   0   0       8192          0
-AffD 'pass door'  65   4   0   0    1048576          0
-AffD 'fly'  67   4   0   0     524288          0
-AffD 'shield'  66   4 -20  17          0          0
-AffD 'bless'  63   4  -8  24          0          0
-AffD 'bless'  63   4   8  18          0          0
-AffD 'armor'   0   4 -20  17          0          0
-AffD 'sanctuary'  26  59   0   0        128          0
-AffD 'haste'  22  59   3   2    2097152          0
+AffD 'giant strength'   8   5   1  19          0          0
+AffD 'giant strength'   8   5   1   1          0          0
+AffD 'empower'   0   3  50  16          0          0
+AffD 'empower'   0   3 -100  17          0          0
+AffD 'empower'   0   3  20  19          0          0
+AffD 'empower'   0   3  20  18          0          0
+AffD 'empower'   0   3  15   5          0          0
+AffD 'empower'   1   3  11   2          0          0
+AffD 'empower'   0   3  15   4          0          0
+AffD 'empower'   0   3  15   3          0          0
+AffD 'divine protection'   0   3   0   0          0       4096
+AffD 'fire shield'   0   3   0   0          0          8
+AffD 'protection evil'   0   3   0   0       8192          0
+AffD 'pass door'   0   3   0   0    1048576          0
+AffD 'fly'   0   3   0   0     524288          0
+AffD 'haste'   0  58   4   2    2097152          0
+AffD 'sanctuary'   1  58   0   0        128          0
+AffD 'empower'   0   3   0   0          0          0
+AffD 'shroud'  66   3 -35  17          0          0
+AffD 'power gloves'  67   3  14  19          0          0
+AffD 'detect evil'  66   3   0   0          4          0
+AffD 'detect good'  63   3   0   0          0          2
+AffD 'detect magic'  61   3   0   0         16          0
+AffD 'detect hidden'  66   3   0   0         32          0
+AffD 'detect invis'  63   3   0   0          8          0
+AffD 'infravision'  65   3   0   0        512          0
+AffD 'frenzy'  63   3 110  17          0          0
+AffD 'frenzy'  66   3  11  19          0          0
+AffD 'frenzy'  67   3  11  18          0          0
+AffD 'divine protection'  62   3   0   0          0       4096
+AffD 'fire shield'  66   3   0   0          0          8
+AffD 'protection evil'  67   3   0   0       8192          0
+AffD 'pass door'  64   3   0   0    1048576          0
+AffD 'fly'  67   3   0   0     524288          0
+AffD 'shield'  66   3 -20  17          0          0
+AffD 'bless'  63   3  -8  24          0          0
+AffD 'bless'  62   3   8  18          0          0
+AffD 'armor'   0   3 -20  17          0          0
+AffD 'sanctuary'  26  58   0   0        128          0
+AffD 'haste'  22  58   3   2    2097152          0
 End
 
 #O
@@ -523,7 +523,7 @@ Name starless greaves set epic~
 ShD  the Starless greaves~
 Desc The Starless greaves lie here.~
 ExtF 192
-Wear -1
+Wear 7
 Lev  9
 Cost 5508
 Cond 100
@@ -1173,7 +1173,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 170 0 0
+Val  0 0 169 0 0
 End
 
 #O
@@ -1258,24 +1258,6 @@ Cond 100
 Repd 0
 Val  3 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39829
-Nest 0
-Name sound kite shield common~
-ShD  a Sound kite shield~
-Desc A Sound kite shield lies here.~
-Wear -1
-Lev  3
-Cost 3
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe sound kite shield common provenance~ a Sound kite shield, item level 3.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 252), 2026-12-30; serial 1798650916000.
-~
 End
 
 #O
@@ -1529,26 +1511,6 @@ ExDe fine pendant common provenance~ a Fine pendant, item level 5.
 End
 
 #O
-Vnum 39825
-Nest 0
-Name greaves branani magic~
-ShD  greaves of Branani~
-Desc Greaves of Branani lie here.~
-ExtF 64
-Wear 7
-Lev  5
-Cost 1020
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 5 -1 -1 24 0 0
-ExDe greaves branani magic provenance~ greaves of Branani, item level 5.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651064000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1679,24 +1641,6 @@ ExDe frayed gloves junk provenance~ Frayed gloves, item level 7.
 End
 
 #O
-Vnum 39824
-Nest 0
-Name battleworn circlet junk~
-ShD  a Battleworn circlet~
-Desc A Battleworn circlet lies here.~
-Wear -1
-Lev  7
-Cost 714
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe battleworn circlet junk provenance~ a Battleworn circlet, item level 7.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652130000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion mana~
@@ -1712,25 +1656,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39831
-Nest 0
-Name fine sash common~
-ShD  a Fine sash~
-Desc A Fine sash lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe fine sash common provenance~ a Fine sash, item level 8.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652145000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1743,42 +1668,6 @@ Cond 100
 Repd 0
 Val  8 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39820
-Nest 0
-Name moth-eaten knife junk~
-ShD  a Moth-eaten knife~
-Desc A Moth-eaten knife lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  2 1 5 2 0
-ExDe moth-eaten knife junk provenance~ a Moth-eaten knife, item level 8.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652151000.
-~
-End
-
-#O
-Vnum 39834
-Nest 0
-Name frayed pendant junk~
-ShD  a Frayed pendant~
-Desc A Frayed pendant lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed pendant junk provenance~ a Frayed pendant, item level 8.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652157000.
-~
 End
 
 #O
@@ -1801,24 +1690,6 @@ ExDe arcane cuff magic provenance~ an Arcane cuff, item level 8.
 End
 
 #O
-Vnum 39823
-Nest 0
-Name frayed jerkin junk~
-ShD  a Frayed jerkin~
-Desc A Frayed jerkin lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe frayed jerkin junk provenance~ a Frayed jerkin, item level 8.
-Quality: junk; made for a warrior.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652175000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1834,26 +1705,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39824
-Nest 0
-Name coif branani magic~
-ShD  a coif of Branani~
-Desc A coif of Branani lies here.~
-ExtF 64
-Wear -1
-Lev  8
-Cost 1632
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-Affect -1 8 -1 -1 24 0 0
-ExDe coif branani magic provenance~ a coif of Branani, item level 8.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652178000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -1866,42 +1717,6 @@ Cond 100
 Repd 0
 Val  8 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39834
-Nest 0
-Name fine amulet common~
-ShD  a Fine amulet~
-Desc A Fine amulet lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe fine amulet common provenance~ a Fine amulet, item level 8.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652199000.
-~
-End
-
-#O
-Vnum 39824
-Nest 0
-Name frayed circlet junk~
-ShD  a Frayed circlet~
-Desc A Frayed circlet lies here.~
-Wear -1
-Lev  8
-Cost 816
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe frayed circlet junk provenance~ a Frayed circlet, item level 8.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652209000.
-~
 End
 
 #O
@@ -1935,45 +1750,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39829
-Nest 0
-Name lucky tower shield magic~
-ShD  a Lucky tower shield~
-Desc A Lucky tower shield lies here.~
-ExtF 64
-Wear -1
-Lev  9
-Cost 1836
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-Affect -1 9 -1 -1 24 0 0
-ExDe lucky tower shield magic provenance~ a Lucky tower shield, item level 9.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 1 of Blackrook Hold (run 253), 2026-12-30; serial 1798652241000.
-~
-End
-
-#O
-Vnum 39823
-Nest 0
-Name plain jerkin common~
-ShD  a Plain jerkin~
-Desc A Plain jerkin lies here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-AffD 'socket' 0 -1 0 0 0 0
-ExDe plain jerkin common provenance~ a Plain jerkin, item level 9.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 253), 2026-12-30; serial 1798652250000.
-~
-End
-
-#O
 Vnum 29929
 Nest 0
 Wear -1
@@ -1981,24 +1757,6 @@ Cost 1000000
 Cond 100
 Repd 0
 Affect -1 0 -1 4 22 0 0
-End
-
-#O
-Vnum 39825
-Nest 0
-Name plain greaves common~
-ShD  Plain greaves~
-Desc Plain greaves lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe plain greaves common provenance~ Plain greaves, item level 9.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 253), 2026-12-30; serial 1798652277000.
-~
 End
 
 #O
@@ -2014,24 +1772,6 @@ Cond 100
 Repd 0
 Val  9 107 -1 -1 2
 Spell 1 'restore mana'
-End
-
-#O
-Vnum 39825
-Nest 0
-Name sturdy leggings common~
-ShD  Sturdy leggings~
-Desc Sturdy leggings lie here.~
-Wear -1
-Lev  9
-Cost 918
-Cond 100
-Repd 0
-Val  1 1 1 1 0
-ExDe sturdy leggings common provenance~ Sturdy leggings, item level 9.
-Quality: common; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 253), 2026-12-30; serial 1798652284000.
-~
 End
 
 #O
@@ -2086,25 +1826,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39828
-Nest 0
-Name arcane armguards magic~
-ShD  Arcane armguards~
-Desc Arcane armguards lie here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-Affect -1 10 -1 4 12 0 0
-ExDe arcane armguards magic provenance~ Arcane armguards, item level 10.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 2 of Blackrook Hold (run 253), 2026-12-30; serial 1798652327000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2153,43 +1874,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39826
-Nest 0
-Name arcane sabatons magic~
-ShD  Arcane sabatons~
-Desc Arcane sabatons lie here.~
-ExtF 64
-Wear -1
-Lev  10
-Cost 102080
-Cond 100
-Repd 0
-Affect -1 10 -1 6 12 0 0
-ExDe arcane sabatons magic provenance~ Arcane sabatons, item level 10.
-Quality: magic; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 253), 2026-12-30; serial 1798652400000.
-~
-End
-
-#O
-Vnum 39827
-Nest 0
-Name rusted gauntlets junk~
-ShD  Rusted gauntlets~
-Desc Rusted gauntlets lie here.~
-Wear -1
-Lev  10
-Cost 51040
-Cond 100
-Repd 0
-Val  2 2 2 2 0
-ExDe rusted gauntlets junk provenance~ Rusted gauntlets, item level 10.
-Quality: junk; made for a mage.
-Found by Astarti on floor 3 of Blackrook Hold (run 253), 2026-12-30; serial 1798652406000.
-~
-End
-
-#O
 Vnum 39837
 Nest 0
 Name draught potion healing~
@@ -2232,24 +1916,6 @@ Cond 100
 Repd 0
 Val  11 35 -1 -1 1
 Spell 1 'cure light'
-End
-
-#O
-Vnum 39824
-Nest 0
-Name cracked circlet junk~
-ShD  a Cracked circlet~
-Desc A Cracked circlet lies here.~
-Wear -1
-Lev  11
-Cost 56144
-Cond 100
-Repd 0
-Val  3 3 3 3 0
-ExDe cracked circlet junk provenance~ a Cracked circlet, item level 11.
-Quality: junk; made for a necromancer.
-Found by Astarti on floor 3 of Blackrook Hold (run 253), 2026-12-30; serial 1798652424000.
-~
 End
 
 #O
