@@ -44594,3 +44594,26 @@
 1798670883	coin	Astarti	27	40003	dungeon.are	+1	loot	autoloot	corpse of the wraith	3289472020
 1798670883	coin	Astarti	27	40003	dungeon.are	+52	loot	cast	corpse of the wraith	3289472072
 1798670883	cmd	Astarti	27	40003	dungeon.are	fighting	48	1	fight	cast	'dust devil'	Your shrieking wind injures the wraith. // The wraith is DEAD!! // You receive 100 experience points.	-	+
+1798670886	cmd	Astarti	27	40003	dungeon.are	standing	49	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798670886	cmd	Astarti	27	40002	dungeon.are	standing	49	0	-	north		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.  The	-	+
+1798670887	cmd	Astarti	27	40001	dungeon.are	standing	49	0	-	north		You choke and gag on noxious fumes that fill the air. // A Healing Room //   Gravity leans a little to one side, then rights itself.  Beyond the edge	-	+
+1798670888	cmd	Astarti	27	39800	dungeon.are	standing	49	0	-	dungeon	portal	You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798670891	cmd	Astarti	27	39800	dungeon.are	standing	49	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798670891	cmd	Astarti	27	39800	dungeon.are	standing	49	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798670892	cmd	Astarti	27	39800	dungeon.are	standing	49	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798670892	area	Astarti	27	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	56	walkto
+1798670899	coin	Astarti	27	4208	dresden_xmas.are	-750000	spent	heal	-	3288722072
+1798670899	cmd	Astarti	27	4208	dresden_xmas.are	standing	49	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798670903	cmd	Astarti	27	4207	dresden_xmas.are	standing	49	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798670904	cmd	Astarti	27	4202	dresden_xmas.are	standing	49	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798670905	cmd	Astarti	27	4201	dresden_xmas.are	standing	49	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798670907	cmd	Astarti	27	2427	dresden_xmas.are	standing	49	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798670908	cmd	Astarti	27	2404	dresden_xmas.are	standing	49	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798670910	cmd	Astarti	27	2401	dresden_xmas.are	standing	49	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798670911	cmd	Astarti	27	4649	dresden_xmas.are	standing	49	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798670913	area	Astarti	27	39800	dungeon.are	dresden_xmas.are	dungeon.are	21	east
+1798670913	cmd	Astarti	27	39800	dungeon.are	standing	49	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798670914	cmd	Astarti	27	40001	dungeon.are	standing	49	0	-	dungeon	return	You step back through your portal. // A Healing Room //   Gravity leans a little to one side, then rights itself.  Beyond the edge	-	+
+1798670917	cmd	Astarti	27	40001	dungeon.are	standing	49	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798670919	cmd	Astarti	27	40001	dungeon.are	standing	49	0	-	fill	skin spring	Your container is full.	-	-
+1798670920	cmd	Astarti	27	40001	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
