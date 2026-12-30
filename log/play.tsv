@@ -35120,3 +35120,33 @@
 1798598571	cmd	Astarti	55	40260	dungeon.are	standing	70	0	-	kill	foe	The undead captain dodges your attack. // Your stab misses the undead captain. // The undead captain dodges your attack.	-	-
 1798598574	cmd	Astarti	55	40260	dungeon.are	fighting	70	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
 1798598580	cmd	Astarti	55	40260	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses the undead captain.	-	-
+1798598585	cmd	Astarti	55	40260	dungeon.are	fighting	67	0	fight	trip		You trip the undead captain and the undead captain goes down! // Your trip scratches the undead captain.	-	-
+1798598588	coin	Astarti	55	40260	dungeon.are	+1	loot	autoloot	corpse of the undead captain	3117843093
+1798598588	coin	Astarti	55	40260	dungeon.are	+108	loot	(violence)	corpse of the undead captain	3117843201
+1798598591	cmd	Astarti	55	40260	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798598591	cmd	Astarti	55	40260	dungeon.are	standing	67	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (7/20 cleared), 215 min left. // Below waits Mother Brine the Sunken Queen: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798598592	cmd	Astarti	55	40261	dungeon.are	standing	67	0	-	south		A weed-choked corridor //   Carvings of fish-headed figures line the walls, worn smooth by the water. // Cold water swirls about your knees, smelling of salt and rot.	-	+
+1798598593	cmd	Astarti	55	40261	dungeon.are	standing	67	0	-	shove	foe north	A giant eel resists your efforts to move it.	-	-
+1798598602	refused	Astarti	55	40261	dungeon.are	fighting	61	0	fight	shove	foe north	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798598602	refused	Astarti	55	40261	dungeon.are	fighting	61	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798598602	cmd	Astarti	55	40261	dungeon.are	fighting	61	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip scratches a giant squid.	-	-
+1798598606	got	Astarti	55	40261	dungeon.are	39825	Battleworn greaves	armor	55	14872110	autoloot	corpse of a giant squid
+1798598606	coin	Astarti	55	40261	dungeon.are	+1	loot	autoloot	corpse of a giant squid	3117843202
+1798598606	coin	Astarti	55	40261	dungeon.are	+106	loot	(violence)	corpse of a giant squid	3117843308
+1798598608	cmd	Astarti	55	40261	dungeon.are	standing	61	0	-	dirt		But you aren't in combat!	-	-
+1798598608	cmd	Astarti	55	40261	dungeon.are	standing	61	0	-	trip		But you aren't fighting anyone!	-	-
+1798598609	cmd	Astarti	55	40261	dungeon.are	standing	61	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (8/22 cleared), 215 min left. // Below waits Mother Brine the Sunken Queen: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798598609	cmd	Astarti	55	40261	dungeon.are	standing	61	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant eel! // Your backstab >>> ANNIHILATES <<< a giant eel! // Your backstab >>> ANNIHILATES <<< a giant eel!	-	-
+1798598615	cmd	Astarti	55	40261	dungeon.are	fighting	60	0	fight	trip		You trip a giant eel and a giant eel goes down! // Your trip scratches a giant eel.	-	-
+1798598618	got	Astarti	55	40261	dungeon.are	39824	a Sturdy helm	armor	55	14872110	autoloot	corpse of a giant eel
+1798598618	coin	Astarti	55	40261	dungeon.are	+1	loot	autoloot	corpse of a giant eel	3117843309
+1798598618	coin	Astarti	55	40261	dungeon.are	+106	loot	(violence)	corpse of a giant eel	3117843415
+1798598620	cmd	Astarti	55	40261	dungeon.are	standing	58	0	-	dirt		But you aren't in combat!	-	-
+1798598621	cmd	Astarti	55	40261	dungeon.are	standing	58	0	-	dungeon		Halls beneath the Tide, floor 4 of 4 at level 55 (9/22 cleared), 215 min left. // Below waits Mother Brine the Sunken Queen: Vampiric. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798598621	cmd	Astarti	55	40261	dungeon.are	standing	58	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a giant squid! // Your backstab >>> ANNIHILATES <<< a giant squid! // Your backstab does UNSPEAKABLE things to a giant squid!	-	-
+1798598627	cmd	Astarti	55	40261	dungeon.are	fighting	58	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip grazes a giant squid.	-	-
+1798598632	cmd	Astarti	55	40261	dungeon.are	fighting	58	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip scratches a giant squid.	-	-
+1798598632	moved	-	0	0	-	1916	component	79	a glass container of cobwebs	86430	0	7611	ultima.are	676	ofcol.are
+1798598632	moved	-	0	0	-	1915	herb	39	a chervil leaf	86430	0	25145	underdrk.are	18132	icekeep.are
+1798598633	coin	Astarti	55	40261	dungeon.are	+1	loot	autoloot	corpse of a giant squid	3117843416
+1798598633	coin	Astarti	55	40261	dungeon.are	+104	loot	(violence)	corpse of a giant squid	3117843520
