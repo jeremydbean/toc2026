@@ -38635,3 +38635,30 @@
 1798652118	cmd	Astarti	7	39800	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798652119	cmd	Astarti	7	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 844 (177 of the 300 a day allows earned today).  Bount	-	+
 1798652121	cmd	Astarti	7	40000	dungeon.are	standing	100	11	-	dungeon	start	Found for you: a Frayed ring. // About the same as a Superior ring. // Hollis Vane unlocks the grille.  "Blackrook Hold," he says.	-	+
+1798652124	cmd	Astarti	7	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798652126	cmd	Astarti	7	40022	dungeon.are	standing	100	0	-	east		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Arrow slits look out onto nothing but rock and darkness.	-	+
+1798652127	cmd	Astarti	7	40022	dungeon.are	standing	90	0	-	cast	'cause light' foe	Your spell scratches a pitbull.	-	-
+1798652130	skill	Astarti	7	40022	dungeon.are	cause light	75	76	success	cast
+1798652130	cmd	Astarti	7	40022	dungeon.are	fighting	90	0	fight	cast	'cause light'	Your spell scratches a pitbull. // You have become better at cause light!	-	-
+1798652130	got	Astarti	7	40022	dungeon.are	39824	a Battleworn circlet	armor	7	714	autoloot	corpse of a pitbull
+1798652130	coin	Astarti	7	40022	dungeon.are	+1	loot	autoloot	corpse of a pitbull	3267663821
+1798652130	coin	Astarti	7	40022	dungeon.are	+6	loot	(violence)	corpse of a pitbull	3267663827
+1798652133	cmd	Astarti	7	40022	dungeon.are	standing	90	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (1/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 150 experience, 0 quest points.	-	+
+1798652133	cmd	Astarti	7	40015	dungeon.are	standing	90	0	-	north		A cellar of stolen crates //   The smell of stale ale and old sweat hangs heavy in the air.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798652133	cmd	Astarti	7	40015	dungeon.are	standing	90	0	-	north		A gang member lunges into your path before you can get away! // A gang member's punch misses you.	-	-
+1798652134	cmd	Astarti	7	40015	dungeon.are	fighting	90	0	fight	cast	'cause light'	Your spell scratches a gang member.	-	-
+1798652136	got	Astarti	7	40015	dungeon.are	39837	a pale mana draught	potion	7	357	autoloot	corpse of a gang member
+1798652136	coin	Astarti	7	40015	dungeon.are	+1	loot	autoloot	corpse of a gang member	3267663828
+1798652136	coin	Astarti	7	40015	dungeon.are	+8	loot	(violence)	corpse of a gang member	3267663836
+1798652137	cmd	Astarti	7	40015	dungeon.are	standing	90	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (2/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 300 experience, 0 quest points.	-	+
+1798652137	cmd	Astarti	7	40017	dungeon.are	standing	90	0	-	north		A cramped holding cell //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798652138	cmd	Astarti	7	40017	dungeon.are	standing	90	0	-	cast	'cause light' foe	Your spell scratches the warrior.	-	-
+1798652139	level	Astarti	8	40017	dungeon.are	7	8	Necro	2	16038	908	(violence)
+1798652139	coin	Astarti	8	40017	dungeon.are	+1	loot	autoloot	corpse of the warrior	3267663837
+1798652139	coin	Astarti	8	40017	dungeon.are	+14	loot	(violence)	corpse of the warrior	3267663851
+1798652141	cmd	Astarti	8	40017	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (3/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 454 experience, 0 quest points.	-	+
+1798652141	cmd	Astarti	8	40017	dungeon.are	standing	87	0	-	spells		Level  3: armor                14 mana   // Level  4: cause light          16 mana   // Level  5: animate parts        20 mana  	-	+
+1798652141	cmd	Astarti	8	40017	dungeon.are	standing	87	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // embalm              75%  dagger              81%  whip                15%   // meditation           1%  scrolls             75%  staves              75%  	-	+
+1798652141	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	east		A kennel of iron cages //   Dice, bones and empty bottles litter a table scarred with knife marks. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798652142	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	east		Alas, you cannot go that way.	-	-
+1798652143	cmd	Astarti	8	40020	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell scratches the Warrior.	-	-
