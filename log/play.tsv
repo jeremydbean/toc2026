@@ -42512,3 +42512,22 @@
 1798663319	cmd	Astarti	23	40165	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch wounds the zombie.	-	-
 1798663322	skill	Astarti	23	40165	dungeon.are	vampiric touch	75	76	success	cast
 1798663322	cmd	Astarti	23	40165	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You have become better at vampiric touch!	-	-
+1798663326	cmd	Astarti	23	40165	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch grazes the zombie.	-	-
+1798663326	coin	Astarti	23	40165	dungeon.are	+1	loot	autoloot	corpse of the zombie	3276778870
+1798663326	coin	Astarti	23	40165	dungeon.are	+42	loot	(violence)	corpse of the zombie	3276778912
+1798663329	cmd	Astarti	23	40165	dungeon.are	standing	79	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (4/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1798663329	cmd	Astarti	23	40166	dungeon.are	standing	79	0	-	east		A trapped corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  Old	-	+
+1798663329	cmd	Astarti	23	40166	dungeon.are	standing	79	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663331	cmd	Astarti	23	39800	dungeon.are	standing	79	0	-	dungeon	portal	A tattered dungeon map stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798663334	cmd	Astarti	23	39800	dungeon.are	standing	79	0	-	compare	'leggings devota'	A) leggings of Devota -- Magic, item level 23 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798663336	cmd	Astarti	23	39800	dungeon.are	standing	79	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798663336	item	Astarti	23	39800	dungeon.are	39825	leggings of Devota	type=armor level=23 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798663336	coin	Astarti	23	39800	dungeon.are	+469568	other	salvage	-	3277248480
+1798663336	cmd	Astarti	23	39800	dungeon.are	standing	79	0	-	salvage	magic all	Mirabel breaks leggings of Devota down at her bench. // 1 piece: 46g 95s 68c.	-	-
+1798663337	cmd	Astarti	23	39800	dungeon.are	standing	79	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798663337	area	Astarti	23	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	262	walkto
+1798663338	rare-seen	Astarti	23	2401	dresden_xmas.are	hermie	98	2039	arrive
+1798663338	rare-passed	Astarti	23	2404	dresden_xmas.are	hermie	98	2039	0	left
+1798663342	spotted	Astarti	23	4208	dresden_xmas.are	1085	herb	52	an asparagus shoot	16720	3	scatter	arrive
+1798663343	coin	Astarti	23	4208	dresden_xmas.are	-750000	spent	heal	-	3276498480
+1798663343	cmd	Astarti	23	4208	dresden_xmas.are	standing	80	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
