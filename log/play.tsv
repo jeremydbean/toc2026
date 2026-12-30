@@ -43523,3 +43523,27 @@
 1798666730	cmd	Astarti	25	40232	dungeon.are	fighting	70	0	fight	cast	'chill touch'	Your chilling touch scratches the Death Knight.	-	-
 1798666734	cmd	Astarti	25	40232	dungeon.are	fighting	69	0	fight	cast	'chill touch'	The Death Knight turns blue and shivers. // Your chilling touch hits the Death Knight.	-	-
 1798666737	cmd	Astarti	25	40232	dungeon.are	fighting	68	0	fight	cast	'chill touch'	The Death Knight turns blue and shivers. // Your chilling touch hits the Death Knight.	-	-
+1798666740	cmd	Astarti	25	40232	dungeon.are	fighting	67	0	fight	time		It is 1 o'clock pm, Day of the Great Gods, 12th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 21:39:00 2026	-	+
+1798666740	cmd	Astarti	25	40232	dungeon.are	fighting	67	0	fight	cast	'chill touch'	The Death Knight turns blue and shivers. // Your chilling touch wounds the Death Knight.	-	-
+1798666743	cmd	Astarti	25	40232	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch hits the Death Knight.	-	-
+1798666746	coin	Astarti	25	40232	dungeon.are	+1	loot	autoloot	corpse of the Death Knight	3278664434
+1798666746	coin	Astarti	25	40232	dungeon.are	+50	loot	cast	corpse of the Death Knight	3278664484
+1798666746	cmd	Astarti	25	40232	dungeon.are	fighting	64	1	fight	cast	'chill touch'	The Death Knight turns blue and shivers. // Your chilling touch wounds the Death Knight. // The Death Knight is DEAD!!	-	+
+1798666749	cmd	Astarti	25	40232	dungeon.are	standing	64	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 25 (11/19 cleared), 179 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.8 levels (cap 0), 5543 experience, 282 quest points.	-	+
+1798666750	cmd	Astarti	25	40232	dungeon.are	standing	64	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798666750	cmd	Astarti	25	40239	dungeon.are	standing	64	0	-	east		A cold embalming room //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.	-	+
+1798666751	cmd	Astarti	25	40239	dungeon.are	standing	64	0	-	cast	'cause light' foe	Your spell hits an evil wight.	-	-
+1798666754	skill	Astarti	25	40239	dungeon.are	cause light	78	79	success	cast
+1798666754	cmd	Astarti	25	40239	dungeon.are	fighting	62	0	fight	cast	'cause light'	Your spell grazes an evil wight. // You have become better at cause light!	-	-
+1798666757	cmd	Astarti	25	40239	dungeon.are	fighting	60	0	fight	cast	'cause light'	Your spell injures an evil wight.	-	-
+1798666759	cmd	Astarti	25	40239	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell grazes an evil wight.	-	-
+1798666762	cmd	Astarti	25	40239	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell grazes an evil wight.	-	-
+1798666765	cmd	Astarti	25	40239	dungeon.are	fighting	55	0	fight	cast	'cause light'	Your spell hits an evil wight.	-	-
+1798666768	cmd	Astarti	25	40239	dungeon.are	fighting	53	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798666771	skill	Astarti	25	40239	dungeon.are	dagger	92	93	success	(violence)
+1798666772	cmd	Astarti	25	40239	dungeon.are	fighting	52	0	fight	cast	'cause light'	Your spell hits an evil wight.	-	-
+1798666775	cmd	Astarti	25	40239	dungeon.are	fighting	50	0	fight	cast	'cause light'	Your spell hits an evil wight.	-	-
+1798666778	cmd	Astarti	25	40239	dungeon.are	fighting	48	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798666781	cmd	Astarti	25	40239	dungeon.are	fighting	47	0	fight	cast	'cause light'	Your spell grazes an evil wight.	-	-
+1798666784	cmd	Astarti	25	40239	dungeon.are	fighting	45	0	fight	time		It is 2 o'clock pm, Day of the Great Gods, 12th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 21:39:44 2026	-	+
+1798666784	cmd	Astarti	25	40239	dungeon.are	fighting	45	0	fight	cast	'cause light'	Your spell grazes an evil wight.	-	-
