@@ -35898,3 +35898,34 @@
 1798600712	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'cracked ring'	A) a Cracked ring -- Junk, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
 1798600714	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'moth-eaten torc'	A) a Moth-eaten torc -- Junk, item level 55 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
 1798600715	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 55 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
+1798600717	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'sound vambraces'	A) Sound vambraces -- Common, item level 55 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798600719	cmd	Astarti	55	39800	dungeon.are	standing	62	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798600719	item	Astarti	55	39800	dungeon.are	39820	a Fine scourge	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39825	Champion's greaves of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39825	Champion's greaves of Branani	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39820	a Sturdy dagger	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39824	a Plain hood	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39833	a Superior band of Draga	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39830	a cape of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39827	Frayed gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39833	a Cracked ring	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39834	a Moth-eaten torc	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39824	a Sound circlet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	item	Astarti	55	39800	dungeon.are	39828	Sound vambraces	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798600719	coin	Astarti	55	39800	dungeon.are	+11020320	other	salvage	-	3258198036
+1798600719	cmd	Astarti	55	39800	dungeon.are	standing	62	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 11p 2g 3s 20c.	-	-
+1798600720	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798600720	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2562	walkto
+1798600727	coin	Astarti	55	4208	dresden_xmas.are	-750000	spent	heal	-	3257448036
+1798600727	cmd	Astarti	55	4208	dresden_xmas.are	standing	62	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798600731	cmd	Astarti	55	4207	dresden_xmas.are	standing	62	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798600732	cmd	Astarti	55	4202	dresden_xmas.are	standing	62	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798600733	cmd	Astarti	55	4201	dresden_xmas.are	standing	62	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798600734	cmd	Astarti	55	2427	dresden_xmas.are	standing	62	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798600736	cmd	Astarti	55	2404	dresden_xmas.are	standing	62	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798600737	cmd	Astarti	55	2401	dresden_xmas.are	standing	62	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798600738	cmd	Astarti	55	4649	dresden_xmas.are	standing	62	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798600739	area	Astarti	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798600739	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798600741	cmd	Astarti	55	40081	dungeon.are	standing	62	0	-	dungeon	return	You step back through your portal. // A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Rusty	-	+
+1798600744	cmd	Astarti	55	40081	dungeon.are	standing	62	0	-	dungeon	shrine	There is no shrine here.	-	-
