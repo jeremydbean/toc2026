@@ -35518,3 +35518,43 @@
 1798599662	cmd	Astarti	55	40014	dungeon.are	standing	69	0	-	kill	foe	The First Mate dodges your attack. // The First Mate parries your attack. // The First Mate dodges your attack.	-	-
 1798599665	cmd	Astarti	55	40014	dungeon.are	fighting	69	0	fight	kill	foe	You do the best you can!	-	-
 1798599665	cmd	Astarti	55	40014	dungeon.are	fighting	69	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip scratches The First Mate.	-	-
+1798599671	cmd	Astarti	55	40014	dungeon.are	fighting	69	0	fight	dirt		The First Mate is blinded by the dirt in its eyes! // Your kicked dirt scratches The First Mate.	-	-
+1798599677	cmd	Astarti	55	40014	dungeon.are	fighting	67	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip grazes The First Mate.	-	-
+1798599681	coin	Astarti	55	40014	dungeon.are	+1	loot	autoloot	corpse of The First Mate	3172803009
+1798599681	coin	Astarti	55	40014	dungeon.are	+106	loot	(violence)	corpse of The First Mate	3172803115
+1798599683	cmd	Astarti	55	40014	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798599683	cmd	Astarti	55	40014	dungeon.are	standing	67	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 55 (7/22 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798599683	cmd	Astarti	55	40019	dungeon.are	standing	67	0	-	east		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798599683	cmd	Astarti	55	40019	dungeon.are	standing	67	0	-	east		Alas, you cannot go that way.	-	-
+1798599685	cmd	Astarti	55	40019	dungeon.are	standing	67	0	-	kill	foe	Your stab <<< ERADICATES >>> The First Mate! // Your stab === OBLITERATES === The First Mate! // Your stab ^^^ DESTROYS ^^^ The First Mate!	-	+
+1798599687	cmd	Astarti	55	40019	dungeon.are	fighting	67	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip scratches The First Mate.	-	-
+1798599693	cmd	Astarti	55	40019	dungeon.are	fighting	67	0	fight	dirt		The First Mate is blinded by the dirt in its eyes! // Your kicked dirt scratches The First Mate.	-	-
+1798599699	cmd	Astarti	55	40019	dungeon.are	fighting	67	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip scratches The First Mate.	-	-
+1798599702	got	Astarti	55	40019	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of The First Mate
+1798599702	got	Astarti	55	40019	dungeon.are	39837	a draught of second wind	potion	55	7436055	autoloot	corpse of The First Mate
+1798599702	coin	Astarti	55	40019	dungeon.are	+1	loot	autoloot	corpse of The First Mate	3172803116
+1798599702	coin	Astarti	55	40019	dungeon.are	+104	loot	(violence)	corpse of The First Mate	3172803220
+1798599705	cmd	Astarti	55	40019	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798599705	cmd	Astarti	55	40019	dungeon.are	standing	67	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 55 (8/22 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798599705	cmd	Astarti	55	40021	dungeon.are	standing	67	0	-	south		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798599705	cmd	Astarti	55	40021	dungeon.are	standing	67	0	-	south		Alas, you cannot go that way.	-	-
+1798599706	cmd	Astarti	55	40021	dungeon.are	standing	67	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to an insane lieutenant! // Your backstab <<< ERADICATES >>> an insane lieutenant! // Your backstab <<< ERADICATES >>> an insane lieutenant!	-	-
+1798599712	cmd	Astarti	55	40021	dungeon.are	fighting	62	0	fight	trip		You trip an insane lieutenant and an insane lieutenant goes down! // Your trip scratches an insane lieutenant.	-	-
+1798599714	got	Astarti	55	40021	dungeon.are	39827	Frayed gauntlets	armor	55	14872110	autoloot	corpse of an insane lieutenant
+1798599714	coin	Astarti	55	40021	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	3172803221
+1798599714	coin	Astarti	55	40021	dungeon.are	+110	loot	(violence)	corpse of an insane lieutenant	3172803331
+1798599718	cmd	Astarti	55	40021	dungeon.are	standing	62	0	-	dirt		But you aren't in combat!	-	-
+1798599718	cmd	Astarti	55	40021	dungeon.are	standing	62	0	-	trip		But you aren't fighting anyone!	-	-
+1798599718	cmd	Astarti	55	40021	dungeon.are	standing	62	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 55 (9/22 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798599719	cmd	Astarti	55	40021	dungeon.are	standing	62	0	-	unlock	east	*Click*	-	-
+1798599719	cmd	Astarti	55	40021	dungeon.are	standing	62	0	-	open	east	Ok.	-	-
+1798599719	cmd	Astarti	55	40025	dungeon.are	standing	62	0	-	east		A locked strongroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798599719	cmd	Astarti	55	40025	dungeon.are	standing	62	0	-	east		Alas, you cannot go that way.	-	-
+1798599721	cmd	Astarti	55	40025	dungeon.are	standing	62	0	-	unlock	chest	*Click*	-	-
+1798599721	cmd	Astarti	55	40025	dungeon.are	standing	62	0	-	open	chest	Ok.	-	-
+1798599721	got	Astarti	55	40025	dungeon.are	39830	a cape of the Fox	armor	55	29744220	get	an iron-bound chest
+1798599721	coin	Astarti	55	40025	dungeon.are	+44610000	loot	get	an iron-bound chest	3217413331
+1798599721	cmd	Astarti	55	40025	dungeon.are	standing	62	0	-	get	all chest	You get a cape of the Fox from an iron-bound chest. // Not an upgrade: -4% damage per round over Duskmantle of the Wastes. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798599722	cmd	Astarti	55	40021	dungeon.are	standing	62	0	-	west		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798599723	cmd	Astarti	55	40022	dungeon.are	standing	62	0	-	west		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1798599725	cmd	Astarti	55	40022	dungeon.are	standing	62	0	-	shove	foe east	Ansel the Bonecutter resists your efforts to move it. // Ansel the Bonecutter decides it's tired of being shoved around! // Ansel the Bonecutter's chop maims you!	-	-
