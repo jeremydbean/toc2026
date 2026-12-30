@@ -37567,3 +37567,10 @@
 1798605779	cmd	Astarti	55	39800	dungeon.are	standing	71	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it.	-	+
 1798605782	cmd	Astarti	55	39800	dungeon.are	standing	71	0	-	compare	'sandals breas'	A) sandals of Breas -- Magic, item level 55 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
 1798605784	cmd	Astarti	55	39800	dungeon.are	standing	71	0	-	compare	'sound longsword'	A) a Sound longsword -- Common, item level 55 // B) a Grim dagger of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798605786	cmd	Astarti	55	39800	dungeon.are	standing	71	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798605786	item	Astarti	55	39800	dungeon.are	39826	sandals of Breas	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798605786	item	Astarti	55	39800	dungeon.are	39820	a Sound longsword	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798605786	coin	Astarti	55	39800	dungeon.are	+2066310	other	salvage	-	3629653986
+1798605786	cmd	Astarti	55	39800	dungeon.are	standing	71	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 2 pieces: 2p 6g 63s 10c.	-	-
+1798605787	cmd	Astarti	55	39800	dungeon.are	standing	71	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798605787	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1116	walkto
