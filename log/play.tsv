@@ -31550,3 +31550,44 @@
 1798589712	cmd	Astarti	54	40225	dungeon.are	standing	57	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Guardian! // Your backstab does UNSPEAKABLE things to The Guardian! // Your backstab === OBLITERATES === The Guardian!	-	-
 1798589713	coin	Astarti	54	40225	dungeon.are	+1	loot	autoloot	corpse of The Guardian	2706912144
 1798589713	coin	Astarti	54	40225	dungeon.are	+100	loot	(violence)	corpse of The Guardian	2706912244
+1798589718	cmd	Astarti	54	40225	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (1/18 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1412 experience, 38 quest points.	-	+
+1798589718	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	north		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.	-	+
+1798589719	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich!	-	-
+1798589719	coin	Astarti	54	40233	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	2706912245
+1798589719	coin	Astarti	54	40233	dungeon.are	+100	loot	(violence)	corpse of The Demi-Lich	2706912345
+1798589725	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (2/18 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1512 experience, 38 quest points.	-	+
+1798589725	got	Astarti	54	40233	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798589725	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	get	key	You get a tarnished vault key.	-	-
+1798589725	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	unlock	north	*Click*	-	-
+1798589725	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	open	north	Ok.	-	-
+1798589726	cmd	Astarti	54	40235	dungeon.are	standing	57	0	-	north		A sealed starvault //   Something vast moves in the black beyond the edge, and is gone.  Beyond // the edge of the floor there is nothing at all, not even darkness.  An	-	+
+1798589726	cmd	Astarti	54	40235	dungeon.are	standing	57	0	-	north		Alas, you cannot go that way.	-	-
+1798589727	cmd	Astarti	54	40235	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1798589727	cmd	Astarti	54	40235	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1798589727	got	Astarti	54	40235	dungeon.are	39927	a brilliant amethyst	treasure	42	5142816	get	an iron-bound chest
+1798589727	got	Astarti	54	40235	dungeon.are	39834	a Cracked amulet	armor	54	14601708	get	an iron-bound chest
+1798589727	coin	Astarti	54	40235	dungeon.are	+43800000	loot	get	an iron-bound chest	2750712345
+1798589727	cmd	Astarti	54	40235	dungeon.are	standing	57	0	-	get	all chest	You get a brilliant amethyst from an iron-bound chest. // You get a Cracked amulet from an iron-bound chest. // Not an upgrade: -2% damage per round over a torc of Valhalla.	-	+
+1798589728	cmd	Astarti	54	40233	dungeon.are	standing	57	0	-	south		A corridor that goes on too long //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.	-	+
+1798589730	cmd	Astarti	54	40241	dungeon.are	standing	57	0	-	west		A spiral of hanging stones //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798589731	cmd	Astarti	54	40241	dungeon.are	standing	57	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the lost soul! // Your backstab <<< ERADICATES >>> the lost soul! // Your backstab does UNSPEAKABLE things to the lost soul!	-	-
+1798589731	coin	Astarti	54	40241	dungeon.are	+1	loot	autoloot	corpse of the lost soul	2750712346
+1798589731	coin	Astarti	54	40241	dungeon.are	+100	loot	(violence)	corpse of the lost soul	2750712446
+1798589737	cmd	Astarti	54	40241	dungeon.are	standing	57	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (3/18 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1612 experience, 38 quest points.	-	+
+1798589737	cmd	Astarti	54	40237	dungeon.are	standing	57	0	-	west		A chamber with no walls //   Shards of rock hang in the air, turning slowly, never falling.  Light // bends around the corners of the room and pools on the ceiling.	-	+
+1798589737	cmd	Astarti	54	40228	dungeon.are	standing	57	0	-	west		A hall of upside-down pillars //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798589739	cmd	Astarti	54	40228	dungeon.are	standing	57	0	-	kill	foe	The Demi-Lich parries your attack. // The Demi-Lich parries your attack. // Your stab ^^^ DESTROYS ^^^ The Demi-Lich!	-	-
+1798589741	cmd	Astarti	54	40228	dungeon.are	fighting	54	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
+1798589747	cmd	Astarti	54	40228	dungeon.are	fighting	51	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798589749	got	Astarti	54	40228	dungeon.are	39825	Fine leggings	armor	54	14601708	autoloot	corpse of The Demi-Lich
+1798589749	got	Astarti	54	40228	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of The Demi-Lich
+1798589749	coin	Astarti	54	40228	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	2750712447
+1798589749	coin	Astarti	54	40228	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	2750712549
+1798589753	cmd	Astarti	54	40228	dungeon.are	standing	51	0	-	trip		But you aren't fighting anyone!	-	-
+1798589753	cmd	Astarti	54	40228	dungeon.are	standing	51	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (4/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 1712 experience, 38 quest points.	-	+
+1798589753	cmd	Astarti	54	40228	dungeon.are	standing	51	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798589754	cmd	Astarti	54	40228	dungeon.are	standing	91	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798589754	cmd	Astarti	54	40221	dungeon.are	standing	100	0	-	south		A forgotten shrine //   Pale lines of frost trace patterns no hand made on every surface.  Light // bends around the corners of the room and pools on the ceiling.  A shrine	-	+
+1798589755	cmd	Astarti	54	40221	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
+1798589757	cmd	Astarti	54	40221	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Night Gaunt! // Your backstab === OBLITERATES === A Night Gaunt! // Your backstab does UNSPEAKABLE things to A Night Gaunt!	-	-
+1798589762	cmd	Astarti	54	40221	dungeon.are	fighting	98	0	fight	trip		Your trip misses A Night Gaunt.	-	-
