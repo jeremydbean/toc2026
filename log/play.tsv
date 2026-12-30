@@ -44047,3 +44047,19 @@
 1798668985	cmd	Astarti	26	40254	dungeon.are	standing	73	0	-	south		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // air is cold and smells of wet stone and old incense.	-	+
 1798668987	cmd	Astarti	26	40254	dungeon.are	standing	73	0	-	cast	'chill touch' foe	An insubstantial ghost turns blue and shivers. // Your chilling touch decimates An insubstantial ghost!	-	-
 1798668990	cmd	Astarti	26	40254	dungeon.are	fighting	72	0	fight	cast	'chill touch'	An insubstantial ghost turns blue and shivers. // Your chilling touch injures An insubstantial ghost.	-	-
+1798668992	cmd	Astarti	26	40254	dungeon.are	fighting	70	0	fight	cast	'chill touch'	Your chilling touch scratches An insubstantial ghost.	-	-
+1798668995	cmd	Astarti	26	40254	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch grazes An insubstantial ghost.	-	-
+1798668998	cmd	Astarti	26	40254	dungeon.are	fighting	67	0	fight	cast	'chill touch'	Your chilling touch hits An insubstantial ghost.	-	-
+1798669002	cmd	Astarti	26	40254	dungeon.are	fighting	67	0	fight	cast	'chill touch'	Your chilling touch scratches An insubstantial ghost.	-	-
+1798669005	cmd	Astarti	26	40254	dungeon.are	fighting	66	0	fight	cast	'chill touch'	An insubstantial ghost turns blue and shivers. // Your chilling touch wounds An insubstantial ghost.	-	-
+1798669006	coin	Astarti	26	40254	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	3278665296
+1798669006	coin	Astarti	26	40254	dungeon.are	+48	loot	(violence)	corpse of An insubstantial ghost	3278665344
+1798669008	cmd	Astarti	26	40254	dungeon.are	standing	64	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (10/18 cleared), 142 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +3.7 levels (cap 0), 7496 experience, 418 quest points.	-	+
+1798669008	cmd	Astarti	26	40254	dungeon.are	standing	64	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798669009	cmd	Astarti	26	40255	dungeon.are	standing	64	0	-	west		A narrow burial passage //   Roots have pushed through the ceiling and hang down like grey hair. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798669010	cmd	Astarti	26	40255	dungeon.are	standing	64	0	-	kill	foe	Your stab wounds the wight. // The wight dodges your attack. // Your stab misses the wight.	-	-
+1798669013	cmd	Astarti	26	40255	dungeon.are	fighting	62	0	fight	cast	'vampiric touch'	You touch the wight and devour his life force. // Your touch grazes the wight.	-	-
+1798669016	cmd	Astarti	26	40255	dungeon.are	fighting	61	0	fight	cast	'vampiric touch'		-	-
+1798669019	cmd	Astarti	26	40255	dungeon.are	fighting	60	0	fight	cast	'vampiric touch'		-	-
+1798669021	cmd	Astarti	26	40255	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'		-	-
+1798669024	cmd	Astarti	26	40255	dungeon.are	fighting	57	0	fight	cast	'vampiric touch'	You touch the wight and devour his life force. // Your touch scratches the wight.	-	-
