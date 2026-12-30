@@ -44116,3 +44116,14 @@
 1798669147	cmd	Astarti	26	40250	dungeon.are	standing	37	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the stair	-	+
 1798669148	cmd	Astarti	26	40265	dungeon.are	standing	36	0	-	north		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
 1798669149	cmd	Astarti	26	40265	dungeon.are	standing	36	0	-	sleep		You go to sleep.	-	-
+1798669299	cmd	Astarti	26	40265	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798669300	cmd	Astarti	26	40265	dungeon.are	standing	95	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798669302	cmd	Astarti	26	40264	dungeon.are	standing	95	0	-	north		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1798669304	cmd	Astarti	26	40264	dungeon.are	fighting	94	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798669304	cmd	Astarti	26	40264	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind devastates a Lost Soul!	-	-
+1798669307	cmd	Astarti	26	40264	dungeon.are	fighting	92	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798669310	cmd	Astarti	26	40264	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind decimates a Lost Soul!	-	-
+1798669313	cmd	Astarti	26	40264	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind wounds a Lost Soul.	-	-
+1798669316	cmd	Astarti	26	40264	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind decimates a Lost Soul!	-	-
+1798669320	cmd	Astarti	26	40264	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind hits a Lost Soul.	-	-
+1798669323	cmd	Astarti	26	40264	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind mauls a Lost Soul.	-	-
