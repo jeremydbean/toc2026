@@ -45612,3 +45612,29 @@
 1798674441	cmd	Astarti	29	40032	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798674674	cmd	Astarti	29	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798674675	cmd	Astarti	29	40032	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798674677	cmd	Astarti	29	40031	dungeon.are	standing	100	0	-	west		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1798674678	cmd	Astarti	29	40044	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   Faint, dying stars drift past far below, too slow to watch.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798674679	cmd	Astarti	29	40044	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798674680	cmd	Astarti	29	40044	dungeon.are	standing	100	0	-	kill	foe	Your stab scratches An insubstantial ghost. // An insubstantial ghost parries your attack. // An insubstantial ghost parries your attack.	-	-
+1798674682	cmd	Astarti	29	40044	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** An insubstantial ghost!	-	-
+1798674685	cmd	Astarti	29	40044	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind mauls An insubstantial ghost.	-	-
+1798674688	cmd	Astarti	29	40044	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind mauls An insubstantial ghost.	-	-
+1798674691	cmd	Astarti	29	40044	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS An insubstantial ghost!	-	-
+1798674694	coin	Astarti	29	40044	dungeon.are	+1	loot	autoloot	corpse of An insubstantial ghost	3289274988
+1798674694	coin	Astarti	29	40044	dungeon.are	+52	loot	(violence)	corpse of An insubstantial ghost	3289275040
+1798674694	cmd	Astarti	29	40044	dungeon.are	standing	96	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 28 (14/17 cleared), 176 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3727 experience, 145 quest points.	-	+
+1798674695	cmd	Astarti	29	40045	dungeon.are	standing	96	0	-	south		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.  The stones here crumble into the	-	+
+1798674696	cmd	Astarti	29	40045	dungeon.are	standing	95	0	-	cast	'dust devil' foe	Your shrieking wind injures A githyanki protector.	-	-
+1798674699	cmd	Astarti	29	40045	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES A githyanki protector!	-	-
+1798674702	cmd	Astarti	29	40045	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES A githyanki protector!	-	-
+1798674705	cmd	Astarti	29	40045	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A githyanki protector!	-	-
+1798674707	coin	Astarti	29	40045	dungeon.are	+1	loot	autoloot	corpse of A githyanki protector	3289275041
+1798674707	coin	Astarti	29	40045	dungeon.are	+52	loot	cast	corpse of A githyanki protector	3289275093
+1798674707	cmd	Astarti	29	40045	dungeon.are	fighting	95	1	fight	cast	'dust devil'	Your shrieking wind MASSACRES A githyanki protector! // A githyanki protector is DEAD!! // You receive 100 experience points.	-	+
+1798674710	cmd	Astarti	29	40045	dungeon.are	standing	95	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 28 (15/17 cleared), 176 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.9 levels (cap 0), 3827 experience, 145 quest points.	-	+
+1798674711	cmd	Astarti	29	40045	dungeon.are	standing	95	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798674711	cmd	Astarti	29	40046	dungeon.are	standing	95	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A shard of drifting rock	-	+
+1798674712	cmd	Astarti	29	40046	dungeon.are	standing	95	0	-	cast	'vampiric touch' foe	You dodge An invisible stalker's attack.	-	-
+1798674715	cmd	Astarti	29	40046	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch wounds An invisible stalker.	-	-
+1798674718	cmd	Astarti	29	40046	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch grazes An invisible stalker.	-	-
+1798674720	cmd	Astarti	29	40046	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch injures An invisible stalker.	-	-
