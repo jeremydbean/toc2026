@@ -36673,3 +36673,18 @@
 1798603182	cmd	Astarti	55	40200	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake!	-	-
 1798603186	coin	Astarti	55	40200	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	3430605006
 1798603186	coin	Astarti	55	40200	dungeon.are	+110	loot	(violence)	corpse of An Ember Drake	3430605116
+1798603188	cmd	Astarti	55	40200	dungeon.are	standing	97	0	-	trip		But you aren't fighting anyone!	-	-
+1798603188	cmd	Astarti	55	40200	dungeon.are	standing	97	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (8/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603189	cmd	Astarti	55	40201	dungeon.are	standing	97	0	-	north		A scorched tunnel //   The air shimmers with heat, and every breath burns.  Old chains hang from // the walls, their links fused together by heat.	-	+
+1798603189	cmd	Astarti	55	40201	dungeon.are	standing	97	0	-	north		A Scorched Giant lunges into your path before you can get away! // A Scorched Giant's crush decimates you! // Your Flaming Aura injures A Scorched Giant.	-	-
+1798603190	cmd	Astarti	55	40201	dungeon.are	fighting	95	0	fight	trip		You trip A Scorched Giant and A Scorched Giant goes down! // Your trip scratches A Scorched Giant.	-	-
+1798603195	coin	Astarti	55	40201	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	3430605117
+1798603195	coin	Astarti	55	40201	dungeon.are	+108	loot	(violence)	corpse of A Scorched Giant	3430605225
+1798603196	cmd	Astarti	55	40201	dungeon.are	standing	94	0	-	dirt		But you aren't in combat!	-	-
+1798603196	cmd	Astarti	55	40201	dungeon.are	standing	94	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (9/21 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603196	got	Astarti	55	40201	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798603196	cmd	Astarti	55	40201	dungeon.are	standing	94	0	-	get	key	You get a tarnished vault key.	-	-
+1798603197	cmd	Astarti	55	40202	dungeon.are	standing	94	0	-	north		A scorched tunnel //   Black glass crunches underfoot where the rock once ran like water.  A // broken anvil lies half sunk in hardened slag.	-	+
+1798603198	cmd	Astarti	55	40203	dungeon.are	standing	94	0	-	north		A chamber of cracked basalt //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.	-	+
+1798603200	cmd	Astarti	55	40203	dungeon.are	standing	94	0	-	kill	foe	Your stab >>> ANNIHILATES <<< the hellhound! // Your stab >>> ANNIHILATES <<< the hellhound! // Your stab <<< ERADICATES >>> the hellhound!	-	+
+1798603202	cmd	Astarti	55	40203	dungeon.are	fighting	93	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
