@@ -37088,3 +37088,68 @@
 1798604114	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	compare	'keen coif'	A) a Keen coif -- Magic, item level 55 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
 1798604116	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	compare	'sound bracer'	A) a Sound bracer -- Common, item level 55 // B) Ironband, an armband -- Rare, item level 54 (worn) //                        A            B	-	+
 1798604117	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	compare	'plain ring'	A) a Plain ring -- Common, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798604119	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	compare	'sturdy sash'	A) a Sturdy sash -- Common, item level 55 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798604121	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	compare	'gloves fox'	A) gloves of the Fox -- Magic, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798604123	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	compare	'ashhide breas'	A) Ashhide of Breas -- Epic, item level 52 // B) a Grim hauberk of Draga -- Magic, item level 55 (worn) //                        A            B	-	+
+1798604124	cmd	Astarti	55	39800	dungeon.are	standing	69	3	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798604125	item	Astarti	55	39800	dungeon.are	39832	a Fine bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39823	a Frayed jerkin	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39820	a Sound knife	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39834	a Champion's amulet of the Bear	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39831	a sash of Breas	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39823	a Frayed breastplate	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39825	Sound legguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39826	Plain sabatons	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39820	a Stout dagger	type=weapon level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39827	Cracked gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39828	Battleworn sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39834	a torc of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39830	a Frayed mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39829	a Plain kite shield	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39827	Plain gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39828	Warding sleeves of the Hawk	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39831	a Sturdy belt	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39826	boots of the Bear	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39826	Fine boots	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39824	a Keen coif	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39832	a Sound bracer	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39833	a Plain ring	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39831	a Sturdy sash	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39831	a Sound girdle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	item	Astarti	55	39800	dungeon.are	39827	gloves of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	got	Astarti	55	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	salvage	-
+1798604125	item	Astarti	55	39800	dungeon.are	39834	a torc of Valhalla	type=armor level=53 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798604125	coin	Astarti	55	39800	dungeon.are	+24106950	other	salvage	-	3588545729
+1798604125	cmd	Astarti	55	39800	dungeon.are	standing	69	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a perfect emerald. // 26 pieces: 24p 10g 69s 50c.	-	-
+1798604125	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	remove	'ironcharm breas'	You stop using Ironcharm of Breas.	-	-
+1798604125	item	Astarti	55	39800	dungeon.are	39967	a brilliant diamond	type=treasure level=42 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798604125	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	socket	'brilliant diamond' 'ironcharm breas'	Mirabel sets a brilliant diamond with a few quick turns of her pliers. // Ironcharm of Breas has 1 socket: //   1) a brilliant diamond	-	-
+1798604125	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	wear	'ironcharm breas'	You wear Ironcharm of Breas around your neck.	-	-
+1798604126	coin	Astarti	55	39800	dungeon.are	-11020320	spent	combine	-	3577525409
+1798604126	item	Astarti	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798604126	item	Astarti	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798604126	item	Astarti	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798604126	got	Astarti	55	39800	dungeon.are	39916	a radiant emerald	treasure	36	3857112	combine	-
+1798604126	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	combine	all emerald	You pay Mirabel 11p 2g 3s 20c, and she works down the tray: //   3 perfect emeralds into a radiant emerald	-	-
+1798604129	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1454	west
+1798604129	cmd	Astarti	55	4649	dresden_xmas.are	standing	69	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798604130	cmd	Astarti	55	2401	dresden_xmas.are	standing	69	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798604132	cmd	Astarti	55	2402	dresden_xmas.are	standing	69	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798604133	cmd	Astarti	55	2415	dresden_xmas.are	standing	69	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798604134	cmd	Astarti	55	2485	dresden_xmas.are	standing	69	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798604136	cmd	Astarti	55	2494	dresden_xmas.are	standing	69	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798604137	coin	Astarti	55	2494	dresden_xmas.are	-10	spent	repair	-	3577525399
+1798604137	outcome	Astarti	55	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=92 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1798604137	cmd	Astarti	55	2494	dresden_xmas.are	standing	69	0	-	repair	all	The weaponsmith repairs your a scroll of recall. // It cost you 10c to repair a scroll of recall.  It's been repaired 2 times now. // 1 item repaired for 10c in all.	success:-	-
+1798604137	cmd	Astarti	55	2494	dresden_xmas.are	standing	69	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798604139	cmd	Astarti	55	2485	dresden_xmas.are	standing	69	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798604140	cmd	Astarti	55	2415	dresden_xmas.are	standing	69	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798604141	cmd	Astarti	55	2402	dresden_xmas.are	standing	69	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798604143	cmd	Astarti	55	2401	dresden_xmas.are	standing	69	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798604144	cmd	Astarti	55	4649	dresden_xmas.are	standing	69	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798604145	area	Astarti	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	16	east
+1798604145	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798604146	cmd	Astarti	55	39800	dungeon.are	standing	69	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 818 (151 of the 300 a day allows earned today).  Bount	-	+
+1798604148	cmd	Astarti	55	40000	dungeon.are	standing	69	10	-	dungeon	start	Found for you: a Fine torc. // Not an upgrade: -3% damage per round over Ironcharm of Breas. // Hollis Vane unlocks the grille.  "The Sporewarren," he says.	-	+
+1798604151	cmd	Astarti	55	40000	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798604153	cmd	Astarti	55	40001	dungeon.are	standing	69	0	-	east		A forgotten shrine //   Puffballs the size of barrels lean against each other, ready to burst. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
