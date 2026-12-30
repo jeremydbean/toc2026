@@ -31970,3 +31970,27 @@
 1798591376	cmd	Astarti	54	40002	dungeon.are	standing	86	0	-	fill	skin spring	Your container is full.	-	-
 1798591377	cmd	Astarti	54	40001	dungeon.are	standing	86	0	-	east		A ledge above glowing rock //   A channel of molten rock glows sullen red along one wall.  The air // shimmers with heat, and every breath burns.	-	+
 1798591378	cmd	Astarti	54	40006	dungeon.are	standing	86	0	-	east		A cinder-strewn gallery //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.	-	+
+1798591379	cmd	Astarti	54	40007	dungeon.are	standing	86	0	-	south		A cinder-strewn gallery //   Old chains hang from the walls, their links fused together by heat.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1798591381	cmd	Astarti	54	40007	dungeon.are	standing	86	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Lava Horror! // Your backstab does UNSPEAKABLE things to A Lava Horror! // Your backstab >>> ANNIHILATES <<< A Lava Horror!	-	-
+1798591386	cmd	Astarti	54	40007	dungeon.are	fighting	86	0	fight	trip		You trip A Lava Horror and A Lava Horror goes down! // Your trip grazes A Lava Horror.	-	-
+1798591392	coin	Astarti	54	40007	dungeon.are	+1	loot	autoloot	corpse of A Lava Horror	2737567645
+1798591392	coin	Astarti	54	40007	dungeon.are	+102	loot	(violence)	corpse of A Lava Horror	2737567747
+1798591392	cmd	Astarti	54	40007	dungeon.are	standing	85	0	-	dirt		But you aren't in combat!	-	-
+1798591392	cmd	Astarti	54	40007	dungeon.are	standing	85	0	-	trip		But you aren't fighting anyone!	-	-
+1798591393	cmd	Astarti	54	40007	dungeon.are	standing	85	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 54 (5/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 692 experience, 0 quest points.	-	+
+1798591393	cmd	Astarti	54	40008	dungeon.are	standing	85	0	-	south		A scorched tunnel //   The walls are streaked with soot in the shape of reaching hands.  Red // light pulses dimly through cracks in the rock.	-	+
+1798591394	cmd	Astarti	54	40008	dungeon.are	standing	85	0	-	shove	foe north	You shove An Ash Wraith out of the room!	-	-
+1798591399	cmd	Astarti	54	40009	dungeon.are	standing	85	0	-	west		A smoking corridor //   Black glass crunches underfoot where the rock once ran like water.  The // stink of sulphur hangs heavy here.  Vents in the floor hiss with scalding	-	+
+1798591400	cmd	Astarti	54	40009	dungeon.are	standing	84	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab === OBLITERATES === An Ember Drake!	-	-
+1798591406	cmd	Astarti	54	40009	dungeon.are	fighting	84	0	fight	trip		You trip An Ember Drake and An Ember Drake goes down! // Your trip scratches An Ember Drake.	-	-
+1798591407	coin	Astarti	54	40009	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	2737567748
+1798591407	coin	Astarti	54	40009	dungeon.are	+102	loot	(violence)	corpse of An Ember Drake	2737567850
+1798591411	cmd	Astarti	54	40009	dungeon.are	standing	84	0	-	dirt		But you aren't in combat!	-	-
+1798591412	cmd	Astarti	54	40009	dungeon.are	standing	84	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 54 (6/17 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 792 experience, 0 quest points.	-	+
+1798591412	cmd	Astarti	54	40010	dungeon.are	standing	84	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. // A cavern of ash	-	+
+1798591412	cmd	Astarti	54	40010	dungeon.are	standing	84	0	-	west		The hellhound lunges into your path before you can get away! // You parry the hellhound's attack.	-	-
+1798591413	cmd	Astarti	54	40010	dungeon.are	fighting	84	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798591420	cmd	Astarti	54	40010	dungeon.are	fighting	82	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798591420	moved	-	0	0	-	898	herb	41	a sprig of mistletoe	86406	0	25277	mushroom.are	24116	coven.are
+1798591420	moved	-	0	0	-	897	herb	53	a huckleberry	86406	0	25217	mushroom.are	20188	prison.are
+1798591425	cmd	Astarti	54	40010	dungeon.are	fighting	82	0	fight	dirt		The hellhound is blinded by the dirt in its eyes! // Your kicked dirt scratches the hellhound.	-	-
