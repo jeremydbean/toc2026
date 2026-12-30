@@ -45354,3 +45354,21 @@
 1798673534	cmd	Astarti	28	40036	dungeon.are	fighting	82	0	fight	cast	'cause light'	Your spell grazes the wraith.	-	-
 1798673537	cmd	Astarti	28	40036	dungeon.are	fighting	81	0	fight	cast	'cause light'	You lost your concentration.	-	-
 1798673540	cmd	Astarti	28	40036	dungeon.are	fighting	79	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798673543	cmd	Astarti	28	40036	dungeon.are	fighting	79	0	fight	cast	'cause light'	Your spell grazes the wraith.	-	-
+1798673546	cmd	Astarti	28	40036	dungeon.are	fighting	77	0	fight	cast	'cause light'	Your spell scratches the wraith.	-	-
+1798673549	cmd	Astarti	28	40036	dungeon.are	fighting	75	0	fight	cast	'cause light'	Your spell scratches the wraith.	-	-
+1798673552	cmd	Astarti	28	40036	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'		-	-
+1798673555	cmd	Astarti	28	40036	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You touch the wraith and devour his life force. // Your touch mauls the wraith.	-	-
+1798673558	cmd	Astarti	28	40036	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch the wraith and devour his life force. // Your touch scratches the wraith.	-	-
+1798673562	cmd	Astarti	28	40036	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798673565	cmd	Astarti	28	40036	dungeon.are	fighting	70	0	fight	cast	'vampiric touch'	You touch the wraith and devour his life force. // Your touch grazes the wraith.	-	-
+1798673568	cmd	Astarti	28	40036	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'		-	-
+1798673571	skill	Astarti	28	40036	dungeon.are	vampiric touch	89	90	success	cast
+1798673571	cmd	Astarti	28	40036	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'	You touch the wraith and devour his life force. // Your touch MUTILATES the wraith! // You have become better at vampiric touch!	-	-
+1798673574	skill	Astarti	28	40036	dungeon.are	vampiric touch	90	91	success	cast
+1798673574	cmd	Astarti	28	40036	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch the wraith and devour his life force. // Your touch scratches the wraith. // You have become better at vampiric touch!	-	-
+1798673577	got	Astarti	28	40036	dungeon.are	39838	a scroll of plain sight	scroll	28	142912	autoloot	corpse of the wraith
+1798673577	coin	Astarti	28	40036	dungeon.are	+1	loot	autoloot	corpse of the wraith	3289274501
+1798673577	coin	Astarti	28	40036	dungeon.are	+54	loot	(violence)	corpse of the wraith	3289274555
+1798673577	cmd	Astarti	28	40036	dungeon.are	standing	68	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 28 (5/17 cleared), 195 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.4 levels (cap 0), 2779 experience, 145 quest points.	-	+
+1798673578	cmd	Astarti	28	40036	dungeon.are	standing	68	0	-	recite	sight 'hollowguard vambraces'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: -1 save vs spell. // Hollowguard vambraces	-	+
