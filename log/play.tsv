@@ -38836,3 +38836,45 @@
 1798652284	coin	Astarti	9	40051	dungeon.are	+1	loot	autoloot	corpse of a hunter	3267667838
 1798652284	coin	Astarti	9	40051	dungeon.are	+10	loot	kill	corpse of a hunter	3267667848
 1798652284	cmd	Astarti	9	40051	dungeon.are	standing	67	2	-	kill	foe	Your stab MUTILATES a hunter! // Your stab MUTILATES a hunter! // A hunter is DEAD!!	-	+
+1798652290	item	Astarti	9	40051	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798652290	cmd	Astarti	9	40051	dungeon.are	standing	67	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a velvet pouch jingling with 28 silver coins!	-	-
+1798652290	cmd	Astarti	9	40051	dungeon.are	standing	67	0	-	open	1.gift	I see no 1.gift here.	-	-
+1798652290	cmd	Astarti	9	40041	dungeon.are	standing	67	0	-	south		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798652291	cmd	Astarti	9	40039	dungeon.are	standing	67	0	-	south		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798652293	coin	Astarti	9	40039	dungeon.are	+1	loot	autoloot	corpse of a punk	3267670649
+1798652293	coin	Astarti	9	40039	dungeon.are	+10	loot	kill	corpse of a punk	3267670659
+1798652293	cmd	Astarti	9	40039	dungeon.are	standing	67	1	-	kill	foe	Your stab maims a punk! // Your stab maims a punk! // A punk is DEAD!!	-	+
+1798652297	cmd	Astarti	9	40041	dungeon.are	standing	67	0	-	north		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798652299	cmd	Astarti	9	40043	dungeon.are	standing	67	0	-	west		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798652300	got	Astarti	9	40043	dungeon.are	39837	a pale healing draught	potion	9	459	autoloot	corpse of A dog faced warrior
+1798652300	coin	Astarti	9	40043	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	3267670660
+1798652300	coin	Astarti	9	40043	dungeon.are	+12	loot	kill	corpse of A dog faced warrior	3267670672
+1798652300	cmd	Astarti	9	40043	dungeon.are	standing	67	1	-	kill	foe	Your stab maims A dog faced warrior! // Your stab MUTILATES A dog faced warrior! // A dog faced warrior is DEAD!!	-	+
+1798652304	cmd	Astarti	9	40043	dungeon.are	standing	67	0	-	unlock	south	*Click*	-	-
+1798652305	cmd	Astarti	9	40043	dungeon.are	standing	67	0	-	open	south	Ok.	-	-
+1798652305	cmd	Astarti	9	40052	dungeon.are	standing	67	0	-	south		A locked strongroom //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.  An iron-bound	-	+
+1798652306	cmd	Astarti	9	40052	dungeon.are	standing	67	0	-	unlock	chest	*Click*	-	-
+1798652306	cmd	Astarti	9	40052	dungeon.are	standing	67	0	-	open	chest	Ok.	-	-
+1798652307	got	Astarti	9	40052	dungeon.are	39829	Runeward, a tower shield	armor	9	3672	get	an iron-bound chest
+1798652307	coin	Astarti	9	40052	dungeon.are	+2700	loot	get	an iron-bound chest	3267673372
+1798652307	cmd	Astarti	9	40052	dungeon.are	standing	67	0	-	get	all chest	You get Runeward, a tower shield from an iron-bound chest. // About the same as a Lucky tower shield (+1 hidden). // You get 27 silver coins from an iron-bound chest.	-	-
+1798652307	cmd	Astarti	9	40052	dungeon.are	standing	67	0	-	wear	'runeward tower shield'	You stop using a Lucky tower shield. // You wear Runeward, a tower shield as a shield.	-	-
+1798652308	cmd	Astarti	9	40043	dungeon.are	standing	67	0	-	north		A kennel of iron cages //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798652309	cmd	Astarti	9	40041	dungeon.are	standing	67	0	-	east		A rough-cut stair landing //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798652310	cmd	Astarti	9	40039	dungeon.are	standing	67	0	-	south		A torchlit tunnel //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798652312	cmd	Astarti	9	40030	dungeon.are	standing	67	0	-	south		The foot of the hidden stair //   Bedrolls and dirty blankets lie in heaps along the walls.  Stolen crates // are stacked to the ceiling, their markings scraped off.  The trapdoor you	-	+
+1798652313	cmd	Astarti	9	40032	dungeon.are	standing	67	0	-	south		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
+1798652314	cmd	Astarti	9	40032	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
+1798652315	cmd	Astarti	9	40036	dungeon.are	standing	67	0	-	east		A watch post //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798652317	level	Astarti	10	40036	dungeon.are	9	10	Necro	2	20087	100	kill
+1798652317	got	Astarti	10	40036	dungeon.are	39837	a pale healing draught	potion	10	25520	autoloot	corpse of a punk
+1798652317	coin	Astarti	10	40036	dungeon.are	+1	loot	autoloot	corpse of a punk	3267673373
+1798652317	coin	Astarti	10	40036	dungeon.are	+12	loot	kill	corpse of a punk	3267673385
+1798652317	cmd	Astarti	10	40036	dungeon.are	standing	67	39	-	kill	foe	Your stab decimates a punk! // Your stab maims a punk! // A punk is DEAD!!	-	+
+1798652320	cmd	Astarti	10	40036	dungeon.are	standing	65	0	-	spells		Level  3: armor                11 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798652320	cmd	Astarti	10	40036	dungeon.are	standing	65	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // chill touch          1%  butcher              1%  embalm              75%   // dagger              81%  whip                15%  meditation           1%  	-	+
+1798652320	cmd	Astarti	10	40047	dungeon.are	standing	65	0	-	south		A rigged corridor //   Stolen crates are stacked to the ceiling, their markings scraped off. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798652321	got	Astarti	10	40047	dungeon.are	39837	a pale mana draught	potion	10	25520	autoloot	corpse of a hunter
+1798652321	coin	Astarti	10	40047	dungeon.are	+1	loot	autoloot	corpse of a hunter	3267673386
+1798652321	coin	Astarti	10	40047	dungeon.are	+18	loot	kill	corpse of a hunter	3267673404
+1798652321	cmd	Astarti	10	40047	dungeon.are	standing	65	2	-	kill	foe	Your stab maims a hunter! // Your stab maims a hunter! // A hunter is DEAD!!	-	+
