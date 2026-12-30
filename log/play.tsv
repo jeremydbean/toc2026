@@ -36772,3 +36772,14 @@
 1798603322	cmd	Astarti	55	40210	dungeon.are	standing	73	0	-	south		A ledge above glowing rock //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.	-	+
 1798603323	cmd	Astarti	55	40211	dungeon.are	standing	73	0	-	south		A sulphur-choked passage //   A channel of molten rock glows sullen red along one wall.  Embers drift // past on a hot wind from somewhere deeper.	-	+
 1798603324	cmd	Astarti	55	40211	dungeon.are	standing	73	0	-	kill	foe	The hellhound parries your attack. // The hellhound dodges your attack. // The hellhound dodges your attack.	-	+
+1798603326	cmd	Astarti	55	40211	dungeon.are	fighting	73	0	fight	trip		You trip the hellhound and the hellhound goes down! // Your trip scratches the hellhound.	-	-
+1798603332	cmd	Astarti	55	40211	dungeon.are	fighting	73	0	fight	dirt		The hellhound is blinded by the dirt in its eyes! // Your kicked dirt scratches the hellhound.	-	-
+1798603336	coin	Astarti	55	40211	dungeon.are	+1	loot	autoloot	corpse of the hellhound	3475216088
+1798603336	coin	Astarti	55	40211	dungeon.are	+108	loot	(violence)	corpse of the hellhound	3475216196
+1798603338	cmd	Astarti	55	40211	dungeon.are	standing	71	0	-	trip		But you aren't fighting anyone!	-	-
+1798603338	cmd	Astarti	55	40211	dungeon.are	standing	71	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (18/21 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798603338	cmd	Astarti	55	40212	dungeon.are	standing	71	0	-	east		A cinder-strewn gallery //   Embers drift past on a hot wind from somewhere deeper.  The air shimmers // with heat, and every breath burns.	-	+
+1798603339	cmd	Astarti	55	40213	dungeon.are	standing	71	0	-	east		A stair going down //   Red light pulses dimly through cracks in the rock.  A broken anvil lies // half sunk in hardened slag.  Steps of black glass lead down toward a	-	+
+1798603340	cmd	Astarti	55	40213	dungeon.are	standing	71	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Jarnek the Ironbound! // Your backstab does UNSPEAKABLE things to Jarnek the Ironbound! // Your backstab >>> ANNIHILATES <<< Jarnek the Ironbound!	-	-
+1798603345	cmd	Astarti	55	40213	dungeon.are	fighting	69	0	fight	trip		You trip Jarnek the Ironbound and Jarnek the Ironbound goes down! // Your trip scratches Jarnek the Ironbound.	-	-
+1798603351	cmd	Astarti	55	40213	dungeon.are	fighting	69	0	fight	dirt		Jarnek the Ironbound is blinded by the dirt in its eyes! // Your kicked dirt scratches Jarnek the Ironbound.	-	-
