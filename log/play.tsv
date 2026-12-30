@@ -39804,3 +39804,39 @@
 1798654765	cmd	Astarti	14	40091	dungeon.are	standing	53	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798654765	cmd	Astarti	14	40091	dungeon.are	standing	84	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798654766	cmd	Astarti	14	40092	dungeon.are	standing	100	0	-	west		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.  The water here hides sudden	-	+
+1798654767	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
+1798654770	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'sturdy vambraces'	A) Sturdy vambraces -- Common, item level 14 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798654772	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'plain tower shield'	A) a Plain tower shield -- Common, item level 14 // B) a Sturdy kite shield -- Common, item level 13 (worn) //                        A            B	-	+
+1798654773	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'sturdy sash'	A) a Sturdy sash -- Common, item level 14 // B) a Fine sash -- Common, item level 5 (worn) //                        A            B	-	+
+1798654775	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'battleworn gauntlets'	A) Battleworn gauntlets -- Junk, item level 14 // B) Sturdy gloves -- Common, item level 14 (worn) //                        A            B	-	+
+1798654777	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'fine armband'	A) a Fine armband -- Common, item level 14 // B) an Arcane cuff -- Magic, item level 8 (worn) //                        A            B	-	+
+1798654779	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'frayed hood'	A) a Frayed hood -- Junk, item level 13 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798654780	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'runeward tower shield'	A) Runeward, a tower shield -- Rare, item level 9 (+1 hidden) // B) a Sturdy kite shield -- Common, item level 13 (worn) //                        A            B	-	+
+1798654782	cmd	Astarti	14	39800	dungeon.are	standing	100	0	-	compare	'frayed gloves'	A) Frayed gloves -- Junk, item level 7 // B) Sturdy gloves -- Common, item level 14 (worn) //                        A            B	-	+
+1798654784	cmd	Astarti	14	39800	dungeon.are	standing	100	1	-	wear	upgrade	You stop using Sturdy gloves. // You wear Gauntlets of the Iron Choir on your hands. // You stop using a Rusted stiletto.	-	+
+1798654784	item	Astarti	14	39800	dungeon.are	39828	Sturdy vambraces	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39827	Sturdy gloves	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39829	a Plain tower shield	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39831	a Sturdy sash	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39832	a Fine armband	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39824	a Frayed hood	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39829	a Sturdy kite shield	type=armor level=13 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39823	a Sturdy robe	type=armor level=10 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39827	Frayed gloves	type=armor level=7 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798654784	item	Astarti	14	39800	dungeon.are	39820	a Rusted stiletto	type=weapon level=4 worn=0 nested=0 timer=0 cond=99 inside=0	salvage
+1798654784	coin	Astarti	14	39800	dungeon.are	+613198	other	salvage	-	3269086526
+1798654784	cmd	Astarti	14	39800	dungeon.are	standing	99	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 11 pieces: 61g 31s 98c.	-	-
+1798654784	cmd	Astarti	14	39800	dungeon.are	standing	99	0	-	remove	'sturdy gloves'	You do not have that item.	-	-
+1798654784	cmd	Astarti	14	39800	dungeon.are	standing	99	0	-	socket	'flawed gloomstone' 'sturdy gloves'	Mirabel Ashgrove, jewel-wright tells you 'You carry nothing by that name.'	-	-
+1798654785	cmd	Astarti	14	39800	dungeon.are	standing	99	0	-	wear	'sturdy gloves'	You do not have that item.	-	-
+1798654787	cmd	Astarti	14	39800	dungeon.are	standing	99	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798654787	area	Astarti	14	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2005	walkto
+1798654794	coin	Astarti	14	4208	dresden_xmas.are	-750000	spent	heal	-	3268336526
+1798654794	cmd	Astarti	14	4208	dresden_xmas.are	standing	99	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798654798	cmd	Astarti	14	4207	dresden_xmas.are	standing	99	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798654799	cmd	Astarti	14	4202	dresden_xmas.are	standing	99	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798654800	cmd	Astarti	14	4201	dresden_xmas.are	standing	99	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798654802	cmd	Astarti	14	2427	dresden_xmas.are	standing	99	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798654803	cmd	Astarti	14	2404	dresden_xmas.are	standing	99	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798654804	cmd	Astarti	14	2401	dresden_xmas.are	standing	99	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
