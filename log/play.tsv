@@ -38145,3 +38145,17 @@
 1798650801	cmd	Astarti	3	40000	dungeon.are	standing	100	9	-	dungeon	start	Found for you: a Rusted kite shield. // About the same as a sub issue shield. // Found for you: Moth-eaten sleeves.	-	+
 1798650804	cmd	Astarti	3	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
 1798650806	cmd	Astarti	3	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798650811	cmd	Astarti	3	40001	dungeon.are	standing	100	0	-	east		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Somewhere a dog // barks, and somebody curses it into silence.  This is a healing room.	-	+
+1798650812	cmd	Astarti	3	40001	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798650814	cmd	Astarti	3	40002	dungeon.are	standing	100	0	-	east		A cramped holding cell //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798650815	cmd	Astarti	3	40002	dungeon.are	standing	100	0	-	shove	foe west	You must learn this skill to use it.	-	-
+1798650816	cmd	Astarti	3	40002	dungeon.are	standing	100	1	-	kill	foe	Your pierce scratches a pitbull. // Your pierce scratches a pitbull. // Your pierce misses a pitbull.	-	-
+1798650820	coin	Astarti	3	40002	dungeon.are	+1	loot	autoloot	corpse of a pitbull	3629653987
+1798650820	coin	Astarti	3	40002	dungeon.are	+4	loot	(violence)	corpse of a pitbull	3629653991
+1798650820	cmd	Astarti	3	40002	dungeon.are	standing	99	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 3 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 110 experience, 0 quest points.	-	+
+1798650832	got	Astarti	3	40002	dungeon.are	39837	a pale healing draught	potion	3	1	autoloot	corpse of the warrior
+1798650832	coin	Astarti	3	40002	dungeon.are	+1	loot	autoloot	corpse of the warrior	3629653992
+1798650832	coin	Astarti	3	40002	dungeon.are	+6	loot	(violence)	corpse of the warrior	3629653998
+1798650832	cmd	Astarti	3	40002	dungeon.are	standing	98	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 3 (2/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 238 experience, 0 quest points.	-	+
+1798650833	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	east		A drinking den //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798650835	cmd	Astarti	3	40003	dungeon.are	standing	98	0	-	kill	foe	Your pierce scratches the warrior. // Your pierce misses the warrior. // Your pierce scratches the warrior.	-	-
