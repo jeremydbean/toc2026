@@ -45320,3 +45320,29 @@
 1798673343	cmd	Astarti	28	40032	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
 1798673465	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=6 secs=900
 1798673480	cmd	Astarti	28	40032	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798673481	cmd	Astarti	28	40032	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798673484	cmd	Astarti	28	40033	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798673485	cmd	Astarti	28	40034	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1798673486	cmd	Astarti	28	40035	dungeon.are	standing	100	0	-	east		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798673487	cmd	Astarti	28	40035	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798673488	cmd	Astarti	28	40035	dungeon.are	standing	100	0	-	kill	foe	An Orgeem Imp dodges your attack. // An Orgeem Imp dodges your attack. // Your stab misses an Orgeem Imp.	-	-
+1798673490	cmd	Astarti	28	40035	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS an Orgeem Imp!	-	-
+1798673493	skill	Astarti	28	40035	dungeon.are	dodge	76	77	success	(violence)
+1798673493	cmd	Astarti	28	40035	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS an Orgeem Imp!	-	-
+1798673496	cmd	Astarti	28	40035	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS an Orgeem Imp!	-	-
+1798673499	got	Astarti	28	40035	dungeon.are	39837	a mana draught	potion	28	142912	autoloot	corpse of an Orgeem Imp
+1798673499	coin	Astarti	28	40035	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	3289274395
+1798673499	coin	Astarti	28	40035	dungeon.are	+48	loot	cast	corpse of an Orgeem Imp	3289274443
+1798673499	cmd	Astarti	28	40035	dungeon.are	fighting	95	1	fight	cast	'dust devil'	Your shrieking wind injures an Orgeem Imp. // An Orgeem Imp is DEAD!! // You receive 100 experience points.	-	+
+1798673502	cmd	Astarti	28	40035	dungeon.are	fighting	93	0	fight	dungeon		The Hollow Between, floor 2 of 4 at level 28 (3/17 cleared), 196 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2541 experience, 145 quest points.	-	+
+1798673502	cmd	Astarti	28	40035	dungeon.are	fighting	93	0	fight	kill	foe	You do the best you can!	-	-
+1798673502	cmd	Astarti	28	40035	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind mauls A pitch-black nightmare.	-	-
+1798673505	cmd	Astarti	28	40035	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind wounds A pitch-black nightmare.	-	-
+1798673508	cmd	Astarti	28	40035	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind injures A pitch-black nightmare.	-	-
+1798673511	cmd	Astarti	28	40035	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind devastates A pitch-black nightmare!	-	-
+1798673514	cmd	Astarti	28	40035	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A pitch-black nightmare!	-	-
+1798673517	cmd	Astarti	28	40035	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind injures A pitch-black nightmare.	-	-
+1798673521	cmd	Astarti	28	40035	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES A pitch-black nightmare!	-	-
+1798673524	coin	Astarti	28	40035	dungeon.are	+1	loot	autoloot	corpse of A pitch-black nightmare	3289274444
+1798673524	coin	Astarti	28	40035	dungeon.are	+56	loot	cast	corpse of A pitch-black nightmare	3289274500
+1798673524	cmd	Astarti	28	40035	dungeon.are	fighting	85	1	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS A pitch-black nightmare! // A pitch-black nightmare is DEAD!! // You receive 128 experience points.	-	+
