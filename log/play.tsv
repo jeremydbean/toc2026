@@ -38692,3 +38692,23 @@
 1798652159	cmd	Astarti	8	40003	dungeon.are	standing	87	1	-	kill	foe	Your stab MUTILATES the Warrior! // Your stab DISEMBOWELS the Warrior! // The Warrior is DEAD!!	-	+
 1798652163	cmd	Astarti	8	40007	dungeon.are	standing	87	0	-	north		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798652165	cmd	Astarti	8	40007	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell scratches the goblin lieutenant.	-	-
+1798652166	got	Astarti	8	40007	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the goblin lieutenant
+1798652166	got	Astarti	8	40007	dungeon.are	39832	an Arcane cuff	armor	8	1632	autoloot	corpse of the goblin lieutenant
+1798652166	coin	Astarti	8	40007	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	3267667598
+1798652166	coin	Astarti	8	40007	dungeon.are	+12	loot	(violence)	corpse of the goblin lieutenant	3267667610
+1798652168	cmd	Astarti	8	40007	dungeon.are	standing	87	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (8/21 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 1204 experience, 0 quest points.	-	+
+1798652168	cmd	Astarti	8	40007	dungeon.are	standing	87	0	-	wear	'arcane cuff'	You wear an Arcane cuff around your left wrist.	-	-
+1798652168	cmd	Astarti	8	40003	dungeon.are	standing	87	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798652168	cmd	Astarti	8	40002	dungeon.are	standing	87	0	-	south		A Healing Room //   Somewhere a dog barks, and somebody curses it into silence.  Dice, bones // and empty bottles litter a table scarred with knife marks.  This is a	-	+
+1798652169	cmd	Astarti	8	40002	dungeon.are	standing	87	0	-	fill	skin spring	Your container is full.	-	-
+1798652171	cmd	Astarti	8	40006	dungeon.are	standing	87	0	-	south		A narrow smugglers' passage //   The smell of stale ale and old sweat hangs heavy in the air.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798652172	cmd	Astarti	8	40006	dungeon.are	standing	87	0	-	cast	'cause light' foe	Your spell grazes the thief.	-	-
+1798652175	cmd	Astarti	8	40006	dungeon.are	fighting	87	0	fight	cast	'cause light'	Your spell hits the thief.	-	-
+1798652175	got	Astarti	8	40006	dungeon.are	39823	a Frayed jerkin	armor	8	816	autoloot	corpse of the thief
+1798652175	got	Astarti	8	40006	dungeon.are	39837	a pale healing draught	potion	8	408	autoloot	corpse of the thief
+1798652175	coin	Astarti	8	40006	dungeon.are	+1	loot	autoloot	corpse of the thief	3267667611
+1798652175	coin	Astarti	8	40006	dungeon.are	+10	loot	(violence)	corpse of the thief	3267667621
+1798652178	cmd	Astarti	8	40006	dungeon.are	fighting	87	0	fight	cast	'cause light'	Your spell scratches a pitbull.	-	-
+1798652178	got	Astarti	8	40006	dungeon.are	39824	a coif of Branani	armor	8	1632	autoloot	corpse of a pitbull
+1798652178	coin	Astarti	8	40006	dungeon.are	+1	loot	autoloot	corpse of a pitbull	3267667622
+1798652178	coin	Astarti	8	40006	dungeon.are	+14	loot	(violence)	corpse of a pitbull	3267667636
