@@ -36908,3 +36908,40 @@
 1798603621	cmd	Astarti	55	40260	dungeon.are	standing	56	0	-	fill	skin spring	Your container is full.	-	-
 1798603622	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	east		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.	-	+
 1798603623	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake! // Your backstab does UNSPEAKABLE things to An Ember Drake!	-	-
+1798603629	cmd	Astarti	55	40264	dungeon.are	fighting	56	0	fight	trip		You trip An Ember Drake and An Ember Drake goes down! // Your trip scratches An Ember Drake.	-	-
+1798603635	cmd	Astarti	55	40264	dungeon.are	fighting	56	0	fight	dirt		An Ember Drake is blinded by the dirt in its eyes! // Your kicked dirt scratches An Ember Drake.	-	-
+1798603635	coin	Astarti	55	40264	dungeon.are	+1	loot	autoloot	corpse of An Ember Drake	3475217281
+1798603635	coin	Astarti	55	40264	dungeon.are	+104	loot	(violence)	corpse of An Ember Drake	3475217385
+1798603640	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	trip		But you aren't fighting anyone!	-	-
+1798603641	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 55 (2/23 cleared), 224 min left. // Below waits Smeltgrim Lord of the Slag: Fire Enchanted. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798603641	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	unlock	north	*Click*	-	-
+1798603641	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	open	north	Ok.	-	-
+1798603641	cmd	Astarti	55	40272	dungeon.are	standing	56	0	-	north		A sealed ember vault //   A channel of molten rock glows sullen red along one wall.  A broken anvil // lies half sunk in hardened slag.  An iron-bound chest sits here, its	-	+
+1798603643	cmd	Astarti	55	40272	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798603643	cmd	Astarti	55	40272	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1798603643	got	Astarti	55	40272	dungeon.are	39820	a Stout dagger	weapon	55	29744220	get	an iron-bound chest
+1798603643	coin	Astarti	55	40272	dungeon.are	+44610000	loot	get	an iron-bound chest	3519827385
+1798603643	cmd	Astarti	55	40272	dungeon.are	standing	56	0	-	get	all chest	You get a Stout dagger from an iron-bound chest. // Not an upgrade: -4% damage per round over a Grim dagger of the Oak. // You get 4461 gold coins from an iron-bound chest.	-	-
+1798603644	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	south		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.	-	+
+1798603646	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	unlock	south	*Click*	-	-
+1798603646	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	open	south	Ok.	-	-
+1798603646	cmd	Astarti	55	40269	dungeon.are	standing	56	0	-	south		A sealed ember vault //   The stink of sulphur hangs heavy here.  A channel of molten rock glows // sullen red along one wall.  An iron-bound chest sits here, its bands	-	+
+1798603647	cmd	Astarti	55	40269	dungeon.are	standing	56	0	-	unlock	chest	*Click*	-	-
+1798603648	cmd	Astarti	55	40269	dungeon.are	standing	56	0	-	open	chest	Ok.	-	-
+1798603648	got	Astarti	55	40269	dungeon.are	39825	Ironmarch greaves	armor	55	59488440	get	an iron-bound chest
+1798603648	coin	Astarti	55	40269	dungeon.are	+44610000	loot	get	an iron-bound chest	3564437385
+1798603648	cmd	Astarti	55	40269	dungeon.are	standing	56	0	-	get	all chest	You get Ironmarch greaves from an iron-bound chest. // Not an upgrade: -2% damage per round over Gravemarch leggings (+1 hidden). // You get 4461 gold coins from an iron-bound chest.	-	-
+1798603649	cmd	Astarti	55	40264	dungeon.are	standing	56	0	-	north		A scorched tunnel //   Ash drifts down from cracks in the ceiling like grey snow.  The air // shimmers with heat, and every breath burns.	-	+
+1798603650	cmd	Astarti	55	40260	dungeon.are	standing	56	0	-	west		A Healing Room //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.  This is a	-	+
+1798603652	cmd	Astarti	55	40254	dungeon.are	standing	56	0	-	south		A ledge above glowing rock //   Black glass crunches underfoot where the rock once ran like water.  Ash // drifts down from cracks in the ceiling like grey snow.	-	+
+1798603653	cmd	Astarti	55	40254	dungeon.are	standing	56	0	-	backstab	foe	Your backstab misses the Great Red Dragon.	-	-
+1798603659	cmd	Astarti	55	40254	dungeon.are	fighting	56	0	fight	trip		You trip the Great Red Dragon and the Great Red Dragon goes down! // Your trip scratches the Great Red Dragon.	-	-
+1798603664	cmd	Astarti	55	40254	dungeon.are	fighting	52	0	fight	dirt		Your kicked dirt misses the Great Red Dragon.	-	-
+1798603668	got	Astarti	55	40254	dungeon.are	39826	Plain sabatons	armor	55	14872110	autoloot	corpse of the Great Red Dragon
+1798603668	coin	Astarti	55	40254	dungeon.are	+1	loot	autoloot	corpse of the Great Red Dragon	3564437386
+1798603668	coin	Astarti	55	40254	dungeon.are	+102	loot	(violence)	corpse of the Great Red Dragon	3564437488
+1798603670	cmd	Astarti	55	40254	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
+1798603670	cmd	Astarti	55	40254	dungeon.are	standing	53	0	-	trip		But you aren't fighting anyone!	-	-
+1798603671	cmd	Astarti	55	40254	dungeon.are	standing	53	0	-	dungeon		The Ember Deep, floor 4 of 4 at level 55 (3/23 cleared), 224 min left. // Below waits Smeltgrim Lord of the Slag: Fire Enchanted. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798603671	cmd	Astarti	55	40260	dungeon.are	standing	53	0	-	north		A Healing Room //   Old chains hang from the walls, their links fused together by heat.  The // walls are streaked with soot in the shape of reaching hands.  This is a	-	+
+1798603672	cmd	Astarti	55	40260	dungeon.are	standing	53	0	-	sleep		You go to sleep.	-	-
