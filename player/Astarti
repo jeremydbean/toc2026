@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798653762
+LogO 1798653830
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 13
 Tru  70
-Plyd 151993
+Plyd 152061
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 12 23 13
-MeleeRatio 799 23
+SkillDamage 17 24 13
+MeleeRatio 800 24
 Scro 22
 Room 39800
 Dungeon 254 1798654962 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  526 526 1197 1240 480 480
+HMV  507 526 968 1240 480 480
 NewGold 32
 NewPlat 3268
-NewCopp 84
+NewCopp 107
 NewSilv 99
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2882
+AchKills 2883
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798653762
+LastOut  1798653830
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -230,9 +230,9 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4577
-Exp  27405
+Exp  27505
 Act  65788
-AfBy 128
+AfBy 2097280
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -267,9 +267,9 @@ HeraldPamphlet 1
 Save  -5
 Alig  0
 Hit   1
-ACs 75 75 75 75
+ACs 54 54 54 54
 Attr 13 13 13 13 13 9
-AMod 2 11 11 0 10 0
+AMod 2 10 11 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Student of Necromancy~
 Pnts 5080
@@ -337,8 +337,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'sanctuary'   0  40   0   0        128          0
-AffD 'sanctuary'  23  40   0   0        128          0
+AffD 'armor'  13  23 -20  17          0          0
+AffD 'haste'  30  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'  22  59   0   0        128          0
 End
 
 #O
@@ -1133,7 +1135,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 148 0 0
+Val  0 0 147 0 0
 End
 
 #O
@@ -1756,7 +1758,7 @@ Name runeward tower shield rare~
 ShD  Runeward, a tower shield~
 Desc Runeward, a tower shield lies here.~
 ExtF 64
-Wear 11
+Wear -1
 Lev  9
 Cost 3672
 Cond 100
@@ -1881,6 +1883,24 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy kite shield common~
+ShD  a Sturdy kite shield~
+Desc A Sturdy kite shield lies here.~
+Wear 11
+Lev  13
+Cost 66352
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 13.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 1 of The Drowned Temple (run 254), 2026-12-30; serial 1798653799000.
+~
 End
 
 #STASH
