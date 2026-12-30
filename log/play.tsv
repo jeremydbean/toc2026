@@ -43947,3 +43947,23 @@
 1798668617	cmd	Astarti	26	40251	dungeon.are	fighting	89	0	fight	cast	'chill touch'	The skeleton turns blue and shivers. // Your chilling touch wounds the skeleton.	-	-
 1798668620	cmd	Astarti	26	40251	dungeon.are	fighting	88	0	fight	cast	'chill touch'	Your chilling touch scratches the skeleton.	-	-
 1798668624	cmd	Astarti	26	40251	dungeon.are	fighting	86	0	fight	cast	'chill touch'	The skeleton turns blue and shivers. // Your chilling touch devastates the skeleton!	-	-
+1798668627	cmd	Astarti	26	40251	dungeon.are	fighting	84	0	fight	cast	'chill touch'	Your chilling touch scratches the skeleton.	-	-
+1798668627	coin	Astarti	26	40251	dungeon.are	+1	loot	autoloot	corpse of the skeleton	3278665051
+1798668627	coin	Astarti	26	40251	dungeon.are	+48	loot	(violence)	corpse of the skeleton	3278665099
+1798668630	cmd	Astarti	26	40251	dungeon.are	standing	83	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (5/18 cleared), 148 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +3.5 levels (cap 0), 6971 experience, 418 quest points.	-	+
+1798668630	cmd	Astarti	26	40251	dungeon.are	standing	83	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798668631	cmd	Astarti	26	40252	dungeon.are	standing	83	0	-	south		You sweat profusely, and your skin burns. // You graze yourself. // A narrow burial passage	-	+
+1798668632	cmd	Astarti	26	40268	dungeon.are	standing	82	0	-	east		A hall of stone coffins //   Roots have pushed through the ceiling and hang down like grey hair.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798668634	cmd	Astarti	26	40268	dungeon.are	standing	82	0	-	cast	'vampiric touch' foe	You touch the zombie and devour his life force. // Your touch scratches the zombie.	-	-
+1798668636	cmd	Astarti	26	40268	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch scratches the zombie.	-	-
+1798668639	cmd	Astarti	26	40268	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'		-	-
+1798668642	cmd	Astarti	26	40268	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
+1798668645	cmd	Astarti	26	40268	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch mauls the zombie.	-	-
+1798668648	cmd	Astarti	26	40268	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch wounds the zombie.	-	-
+1798668651	cmd	Astarti	26	40268	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'		-	-
+1798668654	cmd	Astarti	26	40268	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'		-	-
+1798668657	cmd	Astarti	26	40268	dungeon.are	fighting	74	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch scratches the zombie.	-	-
+1798668661	skill	Astarti	26	40268	dungeon.are	vampiric touch	84	85	success	cast
+1798668661	cmd	Astarti	26	40268	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You have become better at vampiric touch!	-	-
+1798668664	skill	Astarti	26	40268	dungeon.are	vampiric touch	85	86	success	cast
+1798668664	cmd	Astarti	26	40268	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch the zombie and devour his life force. // Your touch mauls the zombie. // You have become better at vampiric touch!	-	-
