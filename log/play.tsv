@@ -36451,3 +36451,13 @@
 1798602626	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	trip		But you aren't fighting anyone!	-	-
 1798602631	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	dirt		But you aren't in combat!	-	-
 1798602635	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	trip		But you aren't fighting anyone!	-	-
+1798602642	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	trip		But you aren't fighting anyone!	-	-
+1798602647	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	dirt		But you aren't in combat!	-	-
+1798602650	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	trip		But you aren't fighting anyone!	-	-
+1798602658	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	trip		But you aren't fighting anyone!	-	-
+1798602661	cmd	Astarti	55	40109	dungeon.are	standing	33	0	-	dungeon		The Cutthroat Keep, floor 4 of 4 at level 55 (16/16 cleared), 188 min left. // This run: +0.0 levels (cap 0), 0 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798602662	item	Astarti	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798602662	item	Astarti	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=50 cond=100 inside=0	dungeon
+1798602662	item	Astarti	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=34 cond=100 inside=0	dungeon
+1798602662	cmd	Astarti	55	39800	dungeon.are	standing	33	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798602662	cmd	Astarti	55	39800	dungeon.are	standing	33	0	-	compare	'lucky ring'	A) a Lucky ring -- Magic, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
