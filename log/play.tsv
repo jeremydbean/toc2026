@@ -36585,3 +36585,14 @@
 1798602900	cmd	Astarti	55	40191	dungeon.are	standing	88	0	-	south		A forgotten fire shrine //   Black glass crunches underfoot where the rock once ran like water.  Embers // drift past on a hot wind from somewhere deeper.  A shrine of pale stone	-	+
 1798602901	cmd	Astarti	55	40191	dungeon.are	standing	88	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's quick silver light runs through you: you move faster.	-	-
 1798602903	cmd	Astarti	55	40191	dungeon.are	standing	88	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab does UNSPEAKABLE things to An Ash Wraith! // Your backstab <<< ERADICATES >>> An Ash Wraith!	-	-
+1798602909	cmd	Astarti	55	40191	dungeon.are	fighting	89	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798602910	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=13 mobs_fought=12 secs=900
+1798602913	coin	Astarti	55	40191	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	3356254146
+1798602913	coin	Astarti	55	40191	dungeon.are	+104	loot	(violence)	corpse of An Ash Wraith	3356254250
+1798602915	cmd	Astarti	55	40191	dungeon.are	standing	86	0	-	dirt		But you aren't in combat!	-	-
+1798602915	cmd	Astarti	55	40191	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798602915	cmd	Astarti	55	40191	dungeon.are	standing	86	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (1/21 cleared), 237 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798602915	cmd	Astarti	55	40192	dungeon.are	standing	86	0	-	south		A Healing Room //   The walls are streaked with soot in the shape of reaching hands.  The // stone underfoot is warm, and in places hot to the touch.  This is a	-	+
+1798602916	cmd	Astarti	55	40192	dungeon.are	standing	86	0	-	south		Alas, you cannot go that way.	-	-
+1798602917	cmd	Astarti	55	40192	dungeon.are	standing	86	0	-	fill	skin spring	Your container is full.	-	-
+1798602918	cmd	Astarti	55	40193	dungeon.are	standing	86	0	-	west		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
