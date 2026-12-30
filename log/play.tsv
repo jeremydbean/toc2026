@@ -33058,3 +33058,25 @@
 1798593657	cmd	Astarti	54	40226	dungeon.are	standing	87	0	-	east		A hall of dice tables //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
 1798593658	cmd	Astarti	54	40226	dungeon.are	standing	87	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Journeyman Assassin! // Your backstab >>> ANNIHILATES <<< A Journeyman Assassin! // Your backstab <<< ERADICATES >>> A Journeyman Assassin!	-	-
 1798593664	cmd	Astarti	54	40226	dungeon.are	fighting	84	0	fight	trip		You trip A Journeyman Assassin and A Journeyman Assassin goes down! // Your trip scratches A Journeyman Assassin.	-	-
+1798593668	got	Astarti	54	40226	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A Journeyman Assassin
+1798593668	coin	Astarti	54	40226	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	2832374968
+1798593668	coin	Astarti	54	40226	dungeon.are	+102	loot	(violence)	corpse of A Journeyman Assassin	2832375070
+1798593669	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	dirt		But you aren't in combat!	-	-
+1798593670	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	trip		But you aren't fighting anyone!	-	-
+1798593670	cmd	Astarti	54	40226	dungeon.are	standing	84	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 54 (4/19 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3935 experience, 38 quest points.	-	+
+1798593670	cmd	Astarti	54	40229	dungeon.are	standing	84	0	-	north		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798593670	cmd	Astarti	54	40229	dungeon.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
+1798593672	got	Astarti	54	40229	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798593672	cmd	Astarti	54	40229	dungeon.are	standing	84	0	-	get	key	You get a tarnished vault key.	-	-
+1798593673	cmd	Astarti	54	40230	dungeon.are	standing	84	0	-	west		A watch post //   Rusty manacles hang from a ring in the wall above a pile of straw.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798593674	cmd	Astarti	54	40230	dungeon.are	standing	84	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The angry pirate! // Your backstab <<< ERADICATES >>> The angry pirate! // Your backstab does UNSPEAKABLE things to The angry pirate!	-	-
+1798593677	moved	-	0	0	-	1215	component	71	a goblin's finger	86435	0	15156	campus.are	710	camelot.are
+1798593677	moved	-	0	0	-	1214	herb	40	a clove	86435	0	18251	gelidia.are	771	camelot.are
+1798593677	got	Astarti	54	40230	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of The angry pirate
+1798593677	coin	Astarti	54	40230	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	2832375071
+1798593677	coin	Astarti	54	40230	dungeon.are	+102	loot	(violence)	corpse of The angry pirate	2832375173
+1798593680	cmd	Astarti	54	40230	dungeon.are	standing	82	0	-	trip		But you aren't fighting anyone!	-	-
+1798593680	cmd	Astarti	54	40230	dungeon.are	standing	82	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 54 (5/19 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 4035 experience, 38 quest points.	-	+
+1798593680	cmd	Astarti	54	40231	dungeon.are	standing	82	0	-	north		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798593680	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	north		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798593681	cmd	Astarti	54	40232	dungeon.are	standing	82	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The pirate! // Your backstab >>> ANNIHILATES <<< The pirate! // Your backstab === OBLITERATES === The pirate!	-	-
