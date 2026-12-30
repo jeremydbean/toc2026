@@ -40691,3 +40691,44 @@
 1798657080	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // A tarnished vault key stays behind: the portal will not carry it. // A tattered dungeon map stays behind: the portal will not carry it.	-	+
 1798657083	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'ravenmail draga'	A) Ravenmail of Draga -- Epic, item level 17 (+1 hidden) // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
 1798657085	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	bracer	A) a bracer -- Magic, item level 17 // B) an Arcane cuff -- Magic, item level 8 (worn) //                        A            B	-	+
+1798657086	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'sturdy bracer'	A) a Sturdy bracer -- Common, item level 16 // B) an Arcane cuff -- Magic, item level 8 (worn) //                        A            B	-	+
+1798657088	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'battleworn belt'	A) a Battleworn belt -- Junk, item level 16 // B) a Fine sash -- Common, item level 5 (worn) //                        A            B	-	+
+1798657090	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'sturdy sandals'	A) Sturdy sandals -- Common, item level 16 // B) Lucky sabatons -- Magic, item level 3 (worn) //                        A            B	-	+
+1798657092	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'stout sleeves owl'	A) Stout sleeves of the Owl -- Magic, item level 16 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798657093	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'plain gloves'	A) Plain gloves -- Common, item level 16 // B) Gauntlets of the Iron Choir -- Legendary, item level 14 (worn) (+1 hidden) //                        A            B	-	+
+1798657095	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'frayed bracer'	A) a Frayed bracer -- Junk, item level 16 // B) an Arcane cuff -- Magic, item level 8 (worn) //                        A            B	-	+
+1798657097	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'arcane cape'	A) an Arcane cape -- Magic, item level 6 // B) Nightmantle of Mahn-Tor -- Epic, item level 16 (worn) (+1 hidden) //                        A            B	-	+
+1798657099	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	compare	'fine pendant'	A) a Fine pendant -- Common, item level 5 // B) an amulet -- Magic, item level 17 (worn) //                        A            B	-	+
+1798657100	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798657101	item	Astarti	17	39800	dungeon.are	39832	a bracer	type=armor level=17 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39832	a Sturdy bracer	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39831	a Battleworn belt	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39826	Sturdy sandals	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39828	Stout sleeves of the Owl	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39827	Battleworn gauntlets	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39827	Plain gloves	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39832	a Frayed bracer	type=armor level=16 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39830	an Arcane cape	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	item	Astarti	17	39800	dungeon.are	39834	a Fine pendant	type=armor level=5 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798657101	coin	Astarti	17	39800	dungeon.are	+828582	other	salvage	-	3270156877
+1798657101	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 82g 85s 82c.	-	-
+1798657101	coin	Astarti	17	39800	dungeon.are	-246216	spent	combine	-	3269910661
+1798657101	item	Astarti	17	39800	dungeon.are	39950	a chipped gloomstone	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657101	item	Astarti	17	39800	dungeon.are	39950	a chipped gloomstone	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657101	item	Astarti	17	39800	dungeon.are	39950	a chipped gloomstone	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657101	item	Astarti	17	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657101	item	Astarti	17	39800	dungeon.are	39951	a flawed gloomstone	type=treasure level=6 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657101	got	Astarti	17	39800	dungeon.are	39952	a cut gloomstone	treasure	12	183744	combine	-
+1798657101	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	combine	all gloomstone	You pay Mirabel 24g 62s 16c, and she works down the tray: //   3 chipped gloomstones into a flawed gloomstone //   3 flawed gloomstones into a cut gloomstone	-	-
+1798657102	coin	Astarti	17	39800	dungeon.are	-1224	spent	combine	-	3269909437
+1798657102	item	Astarti	17	39800	dungeon.are	39960	a chipped diamond	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657102	item	Astarti	17	39800	dungeon.are	39960	a chipped diamond	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657102	item	Astarti	17	39800	dungeon.are	39960	a chipped diamond	type=treasure level=1 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798657102	got	Astarti	17	39800	dungeon.are	39961	a flawed diamond	treasure	6	1224	combine	-
+1798657102	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	combine	all diamond	You pay Mirabel 12s 24c, and she works down the tray: //   3 chipped diamonds into a flawed diamond	-	-
+1798657104	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	remove	'nightmantle mahn-tor'	You stop using Nightmantle of Mahn-Tor.	-	-
+1798657104	item	Astarti	17	39800	dungeon.are	39952	a cut gloomstone	type=treasure level=12 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798657104	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	socket	'cut gloomstone' 'nightmantle mahn-tor'	Mirabel sets a cut gloomstone with a few quick turns of her pliers. // Nightmantle of Mahn-Tor has 1 socket: //   1) a cut gloomstone	-	-
+1798657104	cmd	Astarti	17	39800	dungeon.are	standing	61	0	-	wear	'nightmantle mahn-tor'	You wear Nightmantle of Mahn-Tor about your body.	-	-
+1798657107	cmd	Astarti	17	39800	dungeon.are	standing	62	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798657107	area	Astarti	17	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1618	walkto
