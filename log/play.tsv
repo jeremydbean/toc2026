@@ -35742,3 +35742,34 @@
 1798600445	cmd	Astarti	55	40038	dungeon.are	standing	71	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (6/17 cleared), 225 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798600445	cmd	Astarti	55	40038	dungeon.are	standing	71	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
 1798600445	cmd	Astarti	55	40038	dungeon.are	standing	71	0	-	open	chest	It's locked.	-	-
+1798600445	cmd	Astarti	55	40038	dungeon.are	standing	71	0	-	get	all chest	The chest is closed.	-	-
+1798600446	cmd	Astarti	55	40039	dungeon.are	standing	71	0	-	north		You sweat profusely, and your skin burns. // You injure yourself. // A narrow smugglers' passage	-	+
+1798600446	cmd	Astarti	55	40039	dungeon.are	standing	70	0	-	north		The bucaneer lunges into your path before you can get away! // You dodge The bucaneer's attack.	-	-
+1798600446	cmd	Astarti	55	40039	dungeon.are	fighting	70	0	fight	open	north	There is no door to the north, just open passage.	-	-
+1798600447	cmd	Astarti	55	40039	dungeon.are	fighting	70	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip scratches The bucaneer.	-	-
+1798600453	cmd	Astarti	55	40039	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses The bucaneer.	-	-
+1798600458	cmd	Astarti	55	40039	dungeon.are	fighting	67	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip grazes The bucaneer.	-	-
+1798600462	got	Astarti	55	40039	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The bucaneer
+1798600462	coin	Astarti	55	40039	dungeon.are	+1	loot	autoloot	corpse of The bucaneer	3247176314
+1798600462	coin	Astarti	55	40039	dungeon.are	+102	loot	(violence)	corpse of The bucaneer	3247176416
+1798600464	cmd	Astarti	55	40039	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798600464	cmd	Astarti	55	40039	dungeon.are	standing	65	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (7/17 cleared), 225 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600465	cmd	Astarti	55	40040	dungeon.are	standing	65	0	-	north		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798600465	cmd	Astarti	55	40041	dungeon.are	standing	65	0	-	north		A torchlit tunnel //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798600466	cmd	Astarti	55	40041	dungeon.are	standing	65	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The angry pirate! // Your backstab === OBLITERATES === The angry pirate! // Your backstab does UNSPEAKABLE things to The angry pirate!	-	-
+1798600472	cmd	Astarti	55	40041	dungeon.are	fighting	63	0	fight	trip		Your trip misses The angry pirate.	-	-
+1798600474	coin	Astarti	55	40041	dungeon.are	+1	loot	autoloot	corpse of The angry pirate	3247176417
+1798600474	coin	Astarti	55	40041	dungeon.are	+104	loot	(violence)	corpse of The angry pirate	3247176521
+1798600475	cmd	Astarti	55	40041	dungeon.are	standing	63	0	-	dirt		But you aren't in combat!	-	-
+1798600476	cmd	Astarti	55	40041	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (8/17 cleared), 225 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600476	cmd	Astarti	55	40042	dungeon.are	standing	63	0	-	north		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798600476	cmd	Astarti	55	40042	dungeon.are	standing	63	0	-	backstab	foe	Your backstab <<< ERADICATES >>> An Assassin! // Your backstab >>> ANNIHILATES <<< An Assassin! // Your backstab >>> ANNIHILATES <<< An Assassin!	-	-
+1798600482	cmd	Astarti	55	40042	dungeon.are	fighting	63	0	fight	trip		You trip An Assassin and An Assassin goes down! // Your trip scratches An Assassin.	-	-
+1798600483	coin	Astarti	55	40042	dungeon.are	+1	loot	autoloot	corpse of An Assassin	3247176522
+1798600483	coin	Astarti	55	40042	dungeon.are	+104	loot	(violence)	corpse of An Assassin	3247176626
+1798600485	moved	-	0	0	-	2044	component	80	a glass encased wing of a fairy	86437	0	17791	landoz.are	18110	icekeep.are
+1798600485	moved	-	0	0	-	2043	herb	53	a huckleberry	86437	0	10050	glitter.are	3614	dkforest.are
+1798600485	moved	-	0	0	-	2042	herb	44	a sprig of aconite	86437	0	10046	glitter.are	5774	mid_ruin.are
+1798600488	cmd	Astarti	55	40042	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (9/17 cleared), 225 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600488	cmd	Astarti	55	40043	dungeon.are	standing	63	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
+1798600488	cmd	Astarti	55	40043	dungeon.are	standing	63	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Journeyman Assassin! // Your backstab >>> ANNIHILATES <<< A Journeyman Assassin! // Your backstab <<< ERADICATES >>> A Journeyman Assassin!	-	-
