@@ -36111,3 +36111,20 @@
 1798601104	cmd	Astarti	55	40087	dungeon.are	standing	79	0	-	trip		But you aren't fighting anyone!	-	-
 1798601104	cmd	Astarti	55	40087	dungeon.are	standing	79	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (21/21 cleared), 214 min left. // The stair down is right here: go DOWN. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
 1798601105	cmd	Astarti	55	40090	dungeon.are	standing	79	0	-	down		Found for you: a Sound band. // Not an upgrade: -2% damage per round over a band of Draga. // Corvin Blackrook the Bandit Lord waits on this floor: Stoneskin.	-	+
+1798601106	cmd	Astarti	55	40090	dungeon.are	standing	79	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798601108	cmd	Astarti	55	40091	dungeon.are	standing	79	0	-	north		A forgotten shrine //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798601109	cmd	Astarti	55	40091	dungeon.are	standing	79	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's red light swells through your arms: you feel mighty.	-	-
+1798601110	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=42 mobs_fought=33 secs=900
+1798601111	cmd	Astarti	55	40091	dungeon.are	standing	79	0	-	backstab	foe	Your backstab === OBLITERATES === The Captain! // Your backstab does UNSPEAKABLE things to The Captain! // Your backstab >>> ANNIHILATES <<< The Captain!	-	-
+1798601116	cmd	Astarti	55	40091	dungeon.are	fighting	76	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798601120	got	Astarti	55	40091	dungeon.are	39827	Battleworn gloves	armor	55	14872110	autoloot	corpse of The Captain
+1798601120	coin	Astarti	55	40091	dungeon.are	+1	loot	autoloot	corpse of The Captain	3302059668
+1798601120	coin	Astarti	55	40091	dungeon.are	+110	loot	(violence)	corpse of The Captain	3302059778
+1798601122	cmd	Astarti	55	40091	dungeon.are	standing	76	0	-	dirt		But you aren't in combat!	-	-
+1798601122	cmd	Astarti	55	40091	dungeon.are	standing	76	0	-	trip		But you aren't fighting anyone!	-	-
+1798601123	cmd	Astarti	55	40091	dungeon.are	standing	76	0	-	dungeon		The Cutthroat Keep, floor 4 of 4 at level 55 (1/16 cleared), 214 min left. // Below waits Corvin Blackrook the Bandit Lord: Stoneskin. // This run: +0.0 levels (cap 0), 0 experience, 65 quest points.	-	+
+1798601123	cmd	Astarti	55	40092	dungeon.are	standing	76	0	-	west		A watch post //   Somewhere a dog barks, and somebody curses it into silence.  Bedrolls and // dirty blankets lie in heaps along the walls.	-	+
+1798601124	cmd	Astarti	55	40092	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses The bucaneer.	-	-
+1798601130	cmd	Astarti	55	40092	dungeon.are	fighting	76	0	fight	trip		You trip The bucaneer and The bucaneer goes down! // Your trip scratches The bucaneer.	-	-
+1798601132	moved	-	0	0	-	2176	component	83	a vial of thessalhydra venom	86405	0	5107	drow1.are	1470	htower.are
+1798601136	cmd	Astarti	55	40092	dungeon.are	fighting	77	0	fight	dirt		The bucaneer is blinded by the dirt in its eyes! // Your kicked dirt scratches The bucaneer.	-	-
