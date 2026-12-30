@@ -40176,3 +40176,48 @@
 1798655395	area	Astarti	16	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	588	west
 1798655395	cmd	Astarti	16	4649	dresden_xmas.are	standing	53	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
 1798655397	cmd	Astarti	16	2401	dresden_xmas.are	standing	53	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798655398	cmd	Astarti	16	2402	dresden_xmas.are	standing	53	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798655399	cmd	Astarti	16	2415	dresden_xmas.are	standing	53	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798655400	cmd	Astarti	16	2485	dresden_xmas.are	standing	53	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798655402	cmd	Astarti	16	2494	dresden_xmas.are	standing	53	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798655403	coin	Astarti	16	2494	dresden_xmas.are	-10	spent	repair	-	3269082598
+1798655403	outcome	Astarti	16	2494	dresden_xmas.are	repair	success	-	-	vnum=39828 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798655403	coin	Astarti	16	2494	dresden_xmas.are	-10	spent	repair	-	3269082588
+1798655403	outcome	Astarti	16	2494	dresden_xmas.are	repair	success	-	-	vnum=39826 cond=98 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798655403	coin	Astarti	16	2494	dresden_xmas.are	-10	spent	repair	-	3269082578
+1798655403	outcome	Astarti	16	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=99 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798655403	cmd	Astarti	16	2494	dresden_xmas.are	standing	53	0	-	repair	all	The weaponsmith repairs your Lucky armguards of the Owl. // It cost you 10c to repair Lucky armguards of the Owl.  It's been repaired 1 times now. // The weaponsmith repairs your Lucky sabatons.	success:-	+
+1798655403	cmd	Astarti	16	2494	dresden_xmas.are	standing	53	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798655405	cmd	Astarti	16	2485	dresden_xmas.are	standing	53	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798655406	cmd	Astarti	16	2415	dresden_xmas.are	standing	53	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798655407	cmd	Astarti	16	2402	dresden_xmas.are	standing	53	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798655409	cmd	Astarti	16	2401	dresden_xmas.are	standing	53	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798655410	cmd	Astarti	16	4649	dresden_xmas.are	standing	53	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798655411	area	Astarti	16	39800	dungeon.are	dresden_xmas.are	dungeon.are	16	east
+1798655411	cmd	Astarti	16	39800	dungeon.are	standing	53	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798655414	cmd	Astarti	16	39800	dungeon.are	standing	53	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798655414	area	Astarti	16	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1798655420	area	Astarti	16	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798655421	area	Astarti	16	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798655424	cmd	Astarti	16	4702	dresden_xmas.are	standing	53	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 20 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798655426	cmd	Astarti	16	4702	dresden_xmas.are	standing	53	0	-	practice		meditation          75%  staves              75%   // You have 20 practice sessions left.	-	-
+1798655428	cmd	Astarti	16	4702	dresden_xmas.are	standing	53	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798655430	cmd	Astarti	16	4710	dresden_xmas.are	standing	53	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798655432	cmd	Astarti	16	4710	dresden_xmas.are	standing	53	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798655433	cmd	Astarti	16	4710	dresden_xmas.are	standing	53	0	-	practice		wands               75%   // You have 10 practice sessions left.	-	-
+1798655435	cmd	Astarti	16	4710	dresden_xmas.are	standing	53	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798655438	cmd	Astarti	16	4721	dresden_xmas.are	standing	53	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 10 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798655439	cmd	Astarti	16	4721	dresden_xmas.are	standing	53	0	-	practice		armor               75%  embalm              75%  skeletal hands      75%   // vampiric touch       1%  animate parts       75%  cause light         76%   // chill touch         90%  butcher             75%  shock sphere         1%  	-	+
+1798655440	cmd	Astarti	16	4721	dresden_xmas.are	standing	53	0	-	practice	shock sphere max	You are now learned at shock sphere.	-	-
+1798655442	cmd	Astarti	16	4721	dresden_xmas.are	standing	53	0	-	practice	vampiric touch max	You are now learned at vampiric touch.	-	-
+1798655443	cmd	Astarti	16	4721	dresden_xmas.are	standing	53	0	-	practice	blindness max	You are now learned at blindness.	-	-
+1798655445	cmd	Astarti	16	4721	dresden_xmas.are	standing	53	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798655452	cmd	Astarti	16	4720	dresden_xmas.are	standing	53	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 4 training sessions and 6 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798655454	cmd	Astarti	16	4720	dresden_xmas.are	standing	53	0	-	practice		fly                 75%  scrolls             75%   // You have 6 practice sessions left.	-	-
+1798655456	cmd	Astarti	16	4720	dresden_xmas.are	standing	53	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798655460	cmd	Astarti	16	4717	dresden_xmas.are	standing	53	0	-	gain	list	group              cost  group              cost  group              cost  // necro elemental    4     necro enhancement  5      // skill              cost  skill              cost  skill              cost 	-	+
+1798655461	cmd	Astarti	16	4717	dresden_xmas.are	standing	53	0	-	gain	necro elemental	Marilith trains you in the art of necro elemental	-	-
+1798655463	cmd	Astarti	16	4717	dresden_xmas.are	standing	55	0	-	practice		You have 6 practice sessions left.	-	-
+1798655465	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=24 mobs_fought=19 secs=900
+1798655465	cmd	Astarti	16	4717	dresden_xmas.are	standing	55	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798655465	cmd	Astarti	16	4717	dresden_xmas.are	standing	55	0	-	practice		You have 6 practice sessions left.	-	-
