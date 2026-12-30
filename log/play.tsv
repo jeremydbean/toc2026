@@ -41575,3 +41575,14 @@
 1798659524	cmd	Astarti	20	40006	dungeon.are	standing	85	0	-	east		A moss-slick tunnel //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
 1798659525	skill	Astarti	20	40006	dungeon.are	dust devil	75	76	success	cast
 1798659525	cmd	Astarti	20	40006	dungeon.are	standing	85	0	-	cast	'dust devil' foe	Your shrieking wind devastates the winged serpent! // You have become better at dust devil!	-	-
+1798659528	cmd	Astarti	20	40006	dungeon.are	fighting	85	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798659531	cmd	Astarti	20	40006	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind wounds the winged serpent.	-	-
+1798659534	cmd	Astarti	20	40006	dungeon.are	fighting	84	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798659537	cmd	Astarti	20	40006	dungeon.are	fighting	83	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798659540	cmd	Astarti	20	40006	dungeon.are	fighting	82	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798659542	got	Astarti	20	40006	dungeon.are	39825	Sound greaves	armor	20	204160	autoloot	corpse of the winged serpent
+1798659542	coin	Astarti	20	40006	dungeon.are	+1	loot	autoloot	corpse of the winged serpent	3272466942
+1798659542	coin	Astarti	20	40006	dungeon.are	+36	loot	(violence)	corpse of the winged serpent	3272466978
+1798659543	cmd	Astarti	20	40006	dungeon.are	standing	81	0	-	dungeon		Shrine of a Thousand Fangs, floor 1 of 4 at level 19 (3/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 308 experience, 0 quest points.	-	+
+1798659544	cmd	Astarti	20	40007	dungeon.are	standing	81	0	-	east		A chamber of fallen idols //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1798659545	cmd	Astarti	20	40007	dungeon.are	standing	81	0	-	cast	'dust devil' foe	You lost your concentration. // The Queen Wasp's bite hits you.	-	-
