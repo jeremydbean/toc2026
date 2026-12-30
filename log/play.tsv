@@ -35479,3 +35479,11 @@
 1798599602	cmd	Astarti	55	40003	dungeon.are	standing	82	0	-	west		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
 1798599604	cmd	Astarti	55	40026	dungeon.are	standing	82	0	-	south		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
 1798599605	cmd	Astarti	55	40026	dungeon.are	standing	82	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Captain! // Your backstab does UNSPEAKABLE things to The Captain! // Your backstab >>> ANNIHILATES <<< The Captain!	-	-
+1798599611	cmd	Astarti	55	40026	dungeon.are	fighting	82	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798599617	cmd	Astarti	55	40026	dungeon.are	fighting	82	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches The Captain.	-	-
+1798599618	got	Astarti	55	40026	dungeon.are	39834	a Moth-eaten torc	armor	55	14872110	autoloot	corpse of The Captain
+1798599618	coin	Astarti	55	40026	dungeon.are	+1	loot	autoloot	corpse of The Captain	3172802692
+1798599618	coin	Astarti	55	40026	dungeon.are	+108	loot	(violence)	corpse of The Captain	3172802800
+1798599618	moved	-	0	0	-	1970	component	68	a gorgon's horn	86409	0	674	ofcol.are	733	camelot.are
+1798599618	moved	-	0	0	-	1969	herb	36	a belladonna plant	86409	0	7427	sewer.are	20588	emerald.are
+1798599618	moved	-	0	0	-	1968	herb	52	an asparagus shoot	86409	0	7010	sewer.are	8744	kerofk.are
