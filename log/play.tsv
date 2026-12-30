@@ -32695,3 +32695,26 @@
 1798593026	cmd	Astarti	54	2401	dresden_xmas.are	standing	70	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
 1798593027	cmd	Astarti	54	2402	dresden_xmas.are	standing	70	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
 1798593029	cmd	Astarti	54	2415	dresden_xmas.are	standing	70	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798593030	cmd	Astarti	54	2485	dresden_xmas.are	standing	70	0	-	east		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798593031	cmd	Astarti	54	2494	dresden_xmas.are	standing	70	0	-	south		Weapons Shop. //   This shop has racks with all sorts of weapons on them.  You see bows and the // like on one of the walls and there is a glass case with a small number of	-	+
+1798593032	coin	Astarti	54	2494	dresden_xmas.are	-10	spent	repair	-	2794398198
+1798593032	outcome	Astarti	54	2494	dresden_xmas.are	repair	success	-	-	vnum=3042 cond=88 ac=20/133/-1/-1 -> cond=100 ac=20/133/-1/-1 cost=10
+1798593032	coin	Astarti	54	2494	dresden_xmas.are	-10	spent	repair	-	2794398188
+1798593032	outcome	Astarti	54	2494	dresden_xmas.are	repair	success	-	-	vnum=3715 cond=93 ac=0/0/0/0 -> cond=100 ac=0/0/0/0 cost=10
+1798593032	coin	Astarti	54	2494	dresden_xmas.are	-5826381	spent	repair	-	2788571807
+1798593032	outcome	Astarti	54	2494	dresden_xmas.are	repair	success	-	-	vnum=39833 cond=99 ac=2/2/2/2 -> cond=100 ac=2/2/2/2 cost=5826381
+1798593032	cmd	Astarti	54	2494	dresden_xmas.are	standing	70	0	-	repair	all	The weaponsmith repairs your a scroll of recall. // It cost you 10c to repair a scroll of recall.  It's been repaired 1 times now. // The weaponsmith repairs your a mud school diploma.	success:-	+
+1798593033	cmd	Astarti	54	2494	dresden_xmas.are	standing	70	3	-	wear	upgrade	You stop using a band of Draga. // You wear Ravencoil, a signet on your left finger. // You stop using Ravencoil, a signet.	-	+
+1798593034	cmd	Astarti	54	2485	dresden_xmas.are	standing	70	0	-	north		Market Plaza. //   The Market Plaza is alive with activity.  There are booths and tents all over // the plaza.  You see people going in and out of the open doorways of all the	-	+
+1798593035	cmd	Astarti	54	2415	dresden_xmas.are	standing	70	0	-	west		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798593036	cmd	Astarti	54	2402	dresden_xmas.are	standing	70	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798593037	moved	-	0	0	-	1124	component	78	a vial of demons blood	86418	0	1703	wyvern.are	6601	daycare.are
+1798593037	moved	-	0	0	-	1123	herb	50	a head of cabbage	86418	0	20515	emerald.are	17132	highland.are
+1798593038	cmd	Astarti	54	2401	dresden_xmas.are	standing	70	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798593039	cmd	Astarti	54	4649	dresden_xmas.are	standing	70	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798593040	area	Astarti	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	15	east
+1798593040	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798593041	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 698 (61 of the 300 a day allows earned today).  Bounti	-	+
+1798593043	cmd	Astarti	54	40160	dungeon.are	standing	70	11	-	dungeon	start	Found for you: a sash of the Bear. // Not an upgrade: -4% damage per round over Girdle of the Oak's Root. // Found for you: a Fine hauberk.	-	+
+1798593046	cmd	Astarti	54	40160	dungeon.are	standing	70	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798593048	cmd	Astarti	54	40165	dungeon.are	standing	70	0	-	east		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  A wanted poster is nailed to the wall, a dozen knives stuck in	-	+
