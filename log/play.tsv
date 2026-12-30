@@ -38044,3 +38044,23 @@
 1798650661	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'ravenwall shield'	A) Ravenwall, a shield -- Rare, item level 53 (+1 hidden) // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
 1798650663	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'ashhide breas'	A) Ashhide of Breas -- Epic, item level 52 // B) a Grim hauberk of Draga -- Magic, item level 55 (worn) //                        A            B	-	+
 1798650664	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'stormcoil band'	A) Stormcoil, a band -- Rare, item level 52 (+1 hidden) // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798650666	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'gloomcoil band'	A) Gloomcoil, a band -- Rare, item level 52 (+1 hidden) // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798650668	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'gravewardens grips'	A) the Gravewarden's grips -- Epic, item level 51 (+1 hidden) // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798650669	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'doommantle mantle'	A) Doommantle, a mantle -- Rare, item level 51 (+1 hidden) // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798650671	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'rimeguards armguards'	A) the Rimeguard's armguards -- Epic, item level 49 (+1 hidden) // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798650672	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'ravencoil signet'	A) Ravencoil, a signet -- Rare, item level 43 (+1 hidden) // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798650674	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'shroud ashen king'	A) Shroud of the Ashen King -- Legendary, item level 42 (+1 hidden) // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798650675	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'duskmail robe'	A) Duskmail, a robe -- Rare, item level 38 (+1 hidden) // B) a Grim hauberk of Draga -- Magic, item level 55 (worn) //                        A            B	-	+
+1798650677	cmd	Astarti	55	39800	dungeon.are	standing	100	9	-	wear	upgrade	You stop using a band of Draga. // You wear Ravencoil, a signet on your left finger. // You stop using Ravencoil, a signet.	-	+
+1798650677	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798650677	cmd	Astarti	55	39800	dungeon.are	standing	100	3	-	remort		(withheld)	-	-
+1798650681	got	Astarti	3	39800	dungeon.are	3716	a war banner	light	0	0	remort	-
+1798650681	area	Astarti	3	4207	dresden_xmas.are	dungeon.are	dresden_xmas.are	1028	remort
+1798650681	achieved	Astarti	3	4207	dresden_xmas.are	two-remorts	25	1050	remort
+1798650681	cmd	Astarti	3	4207	dresden_xmas.are	standing	100	71	-	remort		(withheld)	-	-
+1798650681	cmd	Astarti	3	4207	dresden_xmas.are	standing	100	0	-	spells		Level  3: armor                50 mana   // Level  4: cause light         n/a       // Level  5: animate parts       n/a      	-	+
+1798650681	state	Astarti	3	4207	dresden_xmas.are	lvl=3 hp=400/400 mana=400/400 mv=400/400 align=0 exp=6000 coin=3629653986 bank=0 qp=3644 prac=70 train=13 stash=2/50 remorts=2
+1798650681	cmd	Astarti	3	4207	dresden_xmas.are	standing	100	0	-	score		| Name:      Astarti | Level:          3 | Class:     Necromancer | // | Played:   41 hours | Sex:         Male | Guild:           Necro | // | Age:      19 years | Race:       Human | Castle:           None |	-	+
+1798650681	cmd	Astarti	3	4207	dresden_xmas.are	standing	100	0	-	practice		armor                1%  dagger              80%  scrolls              1%   // recall             100%   // You have 70 practice sessions left.	-	-
+1798650685	cmd	Astarti	3	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798650686	cmd	Astarti	3	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
