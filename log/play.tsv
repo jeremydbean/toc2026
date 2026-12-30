@@ -41313,3 +41313,20 @@
 1798659087	cmd	Astarti	19	40265	dungeon.are	standing	80	0	-	west		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  The rock sweats, // and the air tastes of iron and earth.	-	+
 1798659088	cmd	Astarti	19	40265	dungeon.are	standing	81	0	-	cast	'chill touch' foe	A swamp troll turns blue and shivers. // Your chilling touch scratches a swamp troll.	-	-
 1798659091	cmd	Astarti	19	40265	dungeon.are	fighting	81	0	fight	cast	'chill touch'	A swamp troll turns blue and shivers. // Your chilling touch grazes a swamp troll.	-	-
+1798659094	cmd	Astarti	19	40265	dungeon.are	fighting	81	0	fight	cast	'chill touch'	A swamp troll turns blue and shivers. // Your chilling touch injures a swamp troll.	-	-
+1798659097	got	Astarti	19	40265	dungeon.are	39826	Sound sandals	armor	19	96976	autoloot	corpse of a swamp troll
+1798659097	coin	Astarti	19	40265	dungeon.are	+1	loot	autoloot	corpse of a swamp troll	3269778000
+1798659097	coin	Astarti	19	40265	dungeon.are	+28	loot	cast	corpse of a swamp troll	3269778028
+1798659097	cmd	Astarti	19	40265	dungeon.are	fighting	80	2	fight	cast	'chill touch'	A swamp troll turns blue and shivers. // Your chilling touch decimates a swamp troll! // A swamp troll is DEAD!!	-	+
+1798659100	cmd	Astarti	19	40265	dungeon.are	standing	80	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 18 (15/18 cleared), 180 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +3.3 levels (cap 0), 6666 experience, 431 quest points.	-	+
+1798659100	cmd	Astarti	19	40266	dungeon.are	standing	80	0	-	west		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1798659101	cmd	Astarti	19	40267	dungeon.are	standing	80	0	-	south		A bat-haunted gallery //   Somewhere water runs, loud in the dark and never seen.  The floor is // slick with mud and the droppings of bats.	-	+
+1798659103	cmd	Astarti	19	40267	dungeon.are	standing	80	0	-	kill	foe	Your stab wounds the orc. // The orc dodges your attack. // Your stab scratches the orc.	-	-
+1798659106	cmd	Astarti	19	40267	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The orc turns blue and shivers. // Your chilling touch hits the orc.	-	-
+1798659108	cmd	Astarti	19	40267	dungeon.are	fighting	77	0	fight	cast	'chill touch'	The orc turns blue and shivers. // Your chilling touch scratches the orc.	-	-
+1798659111	skill	Astarti	19	40267	dungeon.are	chill touch	99	100	success	cast
+1798659111	cmd	Astarti	19	40267	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The orc turns blue and shivers. // Your chilling touch grazes the orc. // You have become better at chill touch!	-	-
+1798659114	cmd	Astarti	19	40267	dungeon.are	fighting	75	0	fight	cast	'chill touch'	The orc turns blue and shivers. // Your chilling touch grazes the orc.	-	-
+1798659117	cmd	Astarti	19	40267	dungeon.are	fighting	74	0	fight	cast	'chill touch'	Your chilling touch scratches the orc.	-	-
+1798659120	cmd	Astarti	19	40267	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The orc turns blue and shivers. // Your chilling touch hits the orc.	-	-
+1798659123	cmd	Astarti	19	40267	dungeon.are	fighting	72	0	fight	cast	'chill touch'	The orc turns blue and shivers. // Your chilling touch scratches the orc.	-	-
