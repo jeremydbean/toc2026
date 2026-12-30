@@ -35878,3 +35878,23 @@
 1798600674	cmd	Astarti	55	40082	dungeon.are	standing	61	0	-	east		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
 1798600676	cmd	Astarti	55	40082	dungeon.are	standing	61	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Captain! // Your backstab <<< ERADICATES >>> the Captain! // Your backstab does UNSPEAKABLE things to the Captain!	-	-
 1798600681	cmd	Astarti	55	40082	dungeon.are	fighting	61	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798600687	cmd	Astarti	55	40082	dungeon.are	fighting	61	0	fight	dirt		Your kicked dirt misses the Captain.	-	-
+1798600687	got	Astarti	55	40082	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the Captain
+1798600687	coin	Astarti	55	40082	dungeon.are	+1	loot	autoloot	corpse of the Captain	3247177606
+1798600687	coin	Astarti	55	40082	dungeon.are	+110	loot	(violence)	corpse of the Captain	3247177716
+1798600693	cmd	Astarti	55	40082	dungeon.are	standing	61	0	-	trip		But you aren't fighting anyone!	-	-
+1798600693	cmd	Astarti	55	40082	dungeon.are	standing	61	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (6/21 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600694	cmd	Astarti	55	40081	dungeon.are	standing	61	0	-	south		A rigged corridor //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  Tripwires	-	+
+1798600694	cmd	Astarti	55	40081	dungeon.are	standing	61	0	-	south		Alas, you cannot go that way.	-	-
+1798600695	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798600698	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'fine scourge'	A) a Fine scourge -- Common, item level 55 // B) a Grim dagger of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798600700	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'champions greaves fox'	A) Champion's greaves of the Fox -- Magic, item level 55 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798600702	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'champions greaves branani'	A) Champion's greaves of Branani -- Magic, item level 55 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798600703	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'sturdy dagger'	A) a Sturdy dagger -- Common, item level 55 // B) a Grim dagger of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798600705	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'plain hood'	A) a Plain hood -- Common, item level 55 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
+1798600707	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'superior band draga'	A) a Superior band of Draga -- Magic, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798600709	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'cape fox'	A) a cape of the Fox -- Magic, item level 55 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798600710	cmd	Astarti	55	39800	dungeon.are	standing	61	0	-	compare	'frayed gauntlets'	A) Frayed gauntlets -- Junk, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798600712	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'cracked ring'	A) a Cracked ring -- Junk, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798600714	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'moth-eaten torc'	A) a Moth-eaten torc -- Junk, item level 55 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798600715	cmd	Astarti	55	39800	dungeon.are	standing	62	0	-	compare	'sound circlet'	A) a Sound circlet -- Common, item level 55 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
