@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798610042
+LogO 1798610095
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 109475
+Plyd 109517
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -180,8 +180,8 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798610042
-Rested 0 1
+LastOut  1798610095
+Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798596927
 SesDur   13115
@@ -382,8 +382,8 @@ Cost 3672
 Cond 100
 Repd 2
 Val  1 1 1 1 0
-AffD 'socket' 11 -1 1 1 0 0
 Affect -1 6 -1 -1 24 0 0
+AffD 'socket' 11 -1 1 1 0 0
 ExDe embercrown draga helm epic provenance~ Embercrown of Draga, item level 6.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501392000.
@@ -433,9 +433,9 @@ Cost 5508
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 11 -1 1 1 0 0
-AffD 'set bonus' 19 -1 0 0 0 0
 Affect -1 9 -1 1 18 0 0
+AffD 'set bonus' 19 -1 0 0 0 0
+AffD 'socket' 11 -1 1 1 0 0
 ExDe starless greaves set epic provenance~ the Starless greaves, item level 9.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 2 of The Hollow Between (run 202), 2026-12-29; serial 1798502490000.
@@ -466,11 +466,11 @@ Cost 1347456
 Cond 100
 Repd 3
 Val  1 1 1 1 0
-Affect -1 22 -1 3 19 0 0
-Affect -1 22 -1 2 19 0 0
-Affect -1 22 -1 1 1 0 0
-AffD 'socket' 13 -1 1 1 0 0
 AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
+Affect -1 22 -1 1 1 0 0
+Affect -1 22 -1 2 19 0 0
+Affect -1 22 -1 3 19 0 0
 ExDe wrathmantle wastes cape epic provenance~ Wrathmantle of the Wastes, item level 22.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508771000.
@@ -490,12 +490,12 @@ Cost 2755080
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 30 -1 2 19 0 0
-Affect -1 30 -1 1 18 0 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'set bonus' 3 -1 0 0 0 0
-AffD 'socket' 13 -1 1 1 0 0
 AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
+AffD 'set bonus' 3 -1 0 0 0 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 30 -1 1 18 0 0
+Affect -1 30 -1 2 19 0 0
 ExDe deepdelvers leggings set epic provenance~ the Deepdelver's leggings, item level 30.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 3 of The Grey Warrens (run 209), 2026-12-29; serial 1798510858000.
@@ -525,13 +525,13 @@ Cost 3030588
 Cond 100
 Repd 0
 Val  5 3 16 3 4
-Affect -1 33 -1 3 18 0 0
-Affect -1 33 -1 4 19 0 0
-Affect -1 33 -1 2 2 0 0
-Affect -1 33 -1 0 0 524288 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 301 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 33 -1 0 0 524288 0
+Affect -1 33 -1 2 2 0 0
+Affect -1 33 -1 4 19 0 0
+Affect -1 33 -1 3 18 0 0
 ExDe oakheart last bough dresden axe legendary provenance~ Oakheart, Last Bough of Dresden, item level 33.
   "cut from the great oak before the square was paved."
 Quality: legendary; made for a warrior.
@@ -572,9 +572,9 @@ Cost 85987836
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 53 -1 5 19 0 0
-Affect -1 53 -1 38 13 0 0
 AffD 'socket' 25 -1 1 2 0 0
+Affect -1 53 -1 38 13 0 0
+Affect -1 53 -1 5 19 0 0
 ExDe duskmantle wastes mantle epic provenance~ Duskmantle of the Wastes, item level 53.
 Quality: epic; made for a warrior.
 Found by Astarti on floor 4 of The Frozen Deep (run 221), 2026-12-29; serial 1798538862000.
@@ -593,14 +593,14 @@ Lev  53
 Cost 85987836
 Cond 100
 Repd 0
-Affect -1 53 -1 5 19 0 0
-Affect -1 53 -1 4 18 0 0
-Affect -1 53 -1 0 0 524288 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
+AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
 AffD 'socket' 324 -1 -5 0 0 0
-AffD 'socket' 16 -1 2 1 0 0
-AffD 'socket' 116 -1 2 13 0 0
-AffD 'socket' 16 -1 2 1 0 0
-AffD 'socket' 116 -1 2 13 0 0
+Affect -1 53 -1 0 0 524288 0
+Affect -1 53 -1 4 18 0 0
+Affect -1 53 -1 5 19 0 0
 ExDe girdle oaks root legendary provenance~ Girdle of the Oak's Root, item level 53.
   "it binds as the roots bind the square's stones."
 Quality: legendary; made for a warrior.
@@ -779,12 +779,12 @@ Lev  4
 Cost 24
 Cond 100
 Repd 3
-Affect -1 4 -1 1 18 0 0
-Affect -1 4 -1 1 19 0 0
-AffD 'set bonus' 3 -1 0 0 0 0
-AffD 'socket' 60 -1 4 12 0 0
-AffD 'socket' 160 -1 -1 24 0 0
 AffD 'socket' 160 -1 1 13 0 0
+AffD 'socket' 160 -1 -1 24 0 0
+AffD 'socket' 60 -1 4 12 0 0
+AffD 'set bonus' 3 -1 0 0 0 0
+Affect -1 4 -1 1 19 0 0
+Affect -1 4 -1 1 18 0 0
 ExDe deepdelvers harness set epic provenance~ the Deepdelver's harness, item level 4.
 Quality: epic; made for a thief.
 Found by Astarti on floor 2 of Rootdeep Caverns (run 223), 2026-12-29; serial 1798541069000.
@@ -1104,11 +1104,11 @@ Lev  14
 Cost 428736
 Cond 100
 Repd 1
-Affect -1 14 -1 2 18 0 0
-Affect -1 14 -1 1 19 0 0
-Affect -1 14 -1 2 19 0 0
-AffD 'socket' 302 -1 1 0 0 0
 AffD 'socket' 11 -1 1 1 0 0
+AffD 'socket' 302 -1 1 0 0 0
+Affect -1 14 -1 2 19 0 0
+Affect -1 14 -1 1 19 0 0
+Affect -1 14 -1 2 18 0 0
 ExDe gauntlets iron choir gloves legendary provenance~ Gauntlets of the Iron Choir, item level 14.
   "they sang when they struck."
 Quality: legendary; made for a thief.
@@ -1144,10 +1144,10 @@ Cost 285824
 Cond 100
 Repd 0
 Val  2 2 11 2 4
-Affect -1 14 -1 1 18 0 0
-Affect -1 14 -1 1 2 0 0
-AffD 'socket' 319 -1 1 0 0 0
 AffD 'socket' 21 -1 1 18 0 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 14 -1 1 2 0 0
+Affect -1 14 -1 1 18 0 0
 ExDe wrathfang dagger rare provenance~ Wrathfang, a dagger, item level 14.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of Sunken Crypt (run 226), 2026-12-29; serial 1798545782001.
@@ -1251,11 +1251,11 @@ Lev  17
 Cost 347072
 Cond 100
 Repd 0
-Affect -1 17 -1 1 18 0 0
-Affect -1 17 -1 2 18 0 0
-Affect -1 17 -1 1 2 0 0
-Affect -1 17 -1 1 2 0 0
 AffD 'socket' 313 -1 9 0 0 0
+Affect -1 17 -1 1 2 0 0
+Affect -1 17 -1 1 2 0 0
+Affect -1 17 -1 2 18 0 0
+Affect -1 17 -1 1 18 0 0
 ExDe ironcrown coif rare provenance~ Ironcrown, a coif, item level 17.
 Quality: rare; made for a thief.
 Found by Astarti on floor 3 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798547008000.
@@ -1329,11 +1329,11 @@ Lev  18
 Cost 367488
 Cond 100
 Repd 0
-Affect -1 18 -1 2 18 0 0
-Affect -1 18 -1 1 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 18 -1 1 18 0 0
+Affect -1 18 -1 2 18 0 0
 ExDe wrathcrown circlet rare provenance~ Wrathcrown, a circlet, item level 18.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Rimevault of Mahn-Tor (run 227), 2026-12-29; serial 1798547362000.
@@ -1438,9 +1438,9 @@ Cost 857472
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 21 -1 2 18 0 0
-Affect -1 21 -1 1 18 0 0
 AffD 'socket' 23 -1 1 2 0 0
+Affect -1 21 -1 1 18 0 0
+Affect -1 21 -1 2 18 0 0
 ExDe grimcharm torc rare provenance~ Grimcharm, a torc, item level 21.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Where the Stars Went Out (run 228), 2026-12-29; serial 1798548711000.
@@ -1549,11 +1549,11 @@ Lev  23
 Cost 939136
 Cond 100
 Repd 0
-Affect -1 23 -1 1 1 0 0
-Affect -1 23 -1 8 13 0 0
-Affect -1 23 -1 1 2 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 318 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 23 -1 1 2 0 0
+Affect -1 23 -1 8 13 0 0
+Affect -1 23 -1 1 1 0 0
 ExDe bloodcuff cuff rare provenance~ Bloodcuff, a cuff, item level 23.
 Quality: rare; made for a thief.
 Found by Astarti on floor 3 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550038000.
@@ -1603,10 +1603,10 @@ Cost 1020800
 Cond 100
 Repd 1
 Val  1 1 1 1 0
-Affect -1 25 -1 1 1 0 0
-Affect -1 25 -1 1 2 0 0
-AffD 'socket' 319 -1 1 0 0 0
 AffD 'socket' 22 -1 1 2 0 0
+AffD 'socket' 319 -1 1 0 0 0
+Affect -1 25 -1 1 2 0 0
+Affect -1 25 -1 1 1 0 0
 ExDe wrathcuff armband rare provenance~ Wrathcuff, an armband, item level 25.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Rootdeep Caverns (run 229), 2026-12-29; serial 1798550431000.
@@ -1635,10 +1635,10 @@ Lev  25
 Cost 1531200
 Cond 100
 Repd 0
-Affect -1 25 -1 2 2 0 0
-Affect -1 25 -1 -5 17 0 0
-AffD 'socket' 317 -1 -7 0 0 0
 AffD 'socket' 12 -1 1 1 0 0
+AffD 'socket' 317 -1 -7 0 0 0
+Affect -1 25 -1 -5 17 0 0
+Affect -1 25 -1 2 2 0 0
 ExDe runecharm dresden torc epic provenance~ Runecharm of Dresden, item level 25.
 Quality: epic; made for a thief.
 Found by Astarti on floor 1 of The Hollow Between (run 230), 2026-12-29; serial 1798550621000.
@@ -1682,8 +1682,8 @@ Cost 1061632
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 26 -1 1 18 0 0
 AffD 'socket' 318 -1 1 0 0 0
+Affect -1 26 -1 1 18 0 0
 ExDe runecuff cuff rare provenance~ Runecuff, a cuff, item level 26.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of The Hollow Between (run 230), 2026-12-29; serial 1798551470000.
@@ -1763,9 +1763,9 @@ Cost 1102464
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 27 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 313 -1 13 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 27 -1 2 18 0 0
 ExDe gloomtread boots rare provenance~ Gloomtread boots, item level 27.
 Quality: rare; made for a thief.
 Found by Astarti on floor 3 of The Hollow Between (run 230), 2026-12-29; serial 1798551836000.
@@ -1925,8 +1925,8 @@ Cost 1897944
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 31 -1 3 19 0 0
 AffD 'socket' 319 -1 2 0 0 0
+Affect -1 31 -1 3 19 0 0
 ExDe nightbrace vambraces rare provenance~ Nightbrace vambraces, item level 31.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Rimevault of Mahn-Tor (run 231), 2026-12-29; serial 1798553614000.
@@ -1956,11 +1956,11 @@ Cost 1959168
 Cond 100
 Repd 0
 Val  2 3 14 2 0
-Affect -1 32 -1 -3 24 0 0
-Affect -1 32 -1 2 18 0 0
 Affect -1 32 -1 2 19 0 0
 Affect -1 32 -1 2 2 0 0
 Affect -1 32 -1 2 19 0 0
+Affect -1 32 -1 2 18 0 0
+Affect -1 32 -1 -3 24 0 0
 ExDe ashedge dagger rare provenance~ Ashedge, a dagger, item level 32.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-29; serial 1798554102000.
@@ -2220,11 +2220,11 @@ Cost 2326512
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 38 -1 24 13 0 0
-Affect -1 38 -1 -8 17 0 0
-Affect -1 38 -1 3 18 0 0
-Affect -1 38 -1 -11 17 0 0
 AffD 'socket' 302 -1 1 0 0 0
+Affect -1 38 -1 -11 17 0 0
+Affect -1 38 -1 3 18 0 0
+Affect -1 38 -1 -8 17 0 0
+Affect -1 38 -1 24 13 0 0
 ExDe duskmail robe rare provenance~ Duskmail, a robe, item level 38.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Redhand Stockade (run 233), 2026-12-29; serial 1798557417000.
@@ -2324,9 +2324,9 @@ Cost 1255092
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 41 -1 2 18 0 0
-Affect -1 41 -1 3 19 0 0
 AffD 'socket' 25 -1 1 2 0 0
+Affect -1 41 -1 3 19 0 0
+Affect -1 41 -1 2 18 0 0
 ExDe grim sabatons valhalla magic provenance~ Grim sabatons of Valhalla, item level 41.
 Quality: magic; made for a thief.
 Found by Astarti on floor 3 of The Cutthroat Keep (run 234), 2026-12-29; serial 1798561771000.
@@ -2355,12 +2355,12 @@ Lev  42
 Cost 3857112
 Cond 100
 Repd 0
-Affect -1 42 -1 1 18 0 0
-Affect -1 42 -1 3 18 0 0
-Affect -1 42 -1 0 0 32 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 313 -1 44 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 42 -1 0 0 32 0
+Affect -1 42 -1 3 18 0 0
+Affect -1 42 -1 1 18 0 0
 ExDe shroud ashen king cape legendary provenance~ Shroud of the Ashen King, item level 42.
   "his last cloak, still warm."
 Quality: legendary; made for a thief.
@@ -2470,11 +2470,11 @@ Lev  43
 Cost 2632632
 Cond 100
 Repd 0
-Affect -1 43 -1 -4 24 0 0
-Affect -1 43 -1 11 13 0 0
-Affect -1 43 -1 -9 17 0 0
-Affect -1 43 -1 2 2 0 0
 AffD 'socket' 324 -1 -2 0 0 0
+Affect -1 43 -1 2 2 0 0
+Affect -1 43 -1 -9 17 0 0
+Affect -1 43 -1 11 13 0 0
+Affect -1 43 -1 -4 24 0 0
 ExDe ravencoil signet rare provenance~ Ravencoil, a signet, item level 43.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 2 of Vault of the Jade Serpent (run 235), 2026-12-29; serial 1798564103000.
@@ -2563,10 +2563,10 @@ Lev  47
 Cost 2877528
 Cond 100
 Repd 0
-Affect -1 47 -1 4 19 0 0
-Affect -1 47 -1 4 18 0 0
-Affect -1 47 -1 31 13 0 0
 Affect -1 47 -1 2 18 0 0
+Affect -1 47 -1 31 13 0 0
+Affect -1 47 -1 4 18 0 0
+Affect -1 47 -1 4 19 0 0
 ExDe grimgrip gauntlets rare provenance~ Grimgrip gauntlets, item level 47.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 2 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798565584000.
@@ -2646,10 +2646,10 @@ Cost 4499964
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 49 -1 2 2 0 0
-Affect -1 49 -1 1 1 0 0
-AffD 'socket' 318 -1 4 0 0 0
 AffD 'set bonus' 5 -1 0 0 0 0
+AffD 'socket' 318 -1 4 0 0 0
+Affect -1 49 -1 1 1 0 0
+Affect -1 49 -1 2 2 0 0
 ExDe rimeguards armguards set epic provenance~ the Rimeguard's armguards, item level 49.
 Quality: epic; made for a thief.
 Found by Astarti on floor 3 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566131000.
@@ -2670,11 +2670,11 @@ Cost 54080400
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-Affect -1 50 -1 4 19 0 0
-Affect -1 50 -1 3 18 0 0
-Affect -1 50 -1 3 19 0 0
-Affect -1 50 -1 1 1 0 0
 AffD 'socket' 25 -1 1 2 0 0
+Affect -1 50 -1 1 1 0 0
+Affect -1 50 -1 3 19 0 0
+Affect -1 50 -1 3 18 0 0
+Affect -1 50 -1 4 19 0 0
 ExDe thorncharm pendant rare provenance~ Thorncharm, a pendant, item level 50.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Halls of the Long Winter (run 236), 2026-12-29; serial 1798566212000.
@@ -2762,9 +2762,9 @@ Lev  51
 Cost 55162008
 Cond 100
 Repd 0
-Affect -1 51 -1 3 18 0 0
-Affect -1 51 -1 3 18 0 0
 AffD 'socket' 301 -1 1 0 0 0
+Affect -1 51 -1 3 18 0 0
+Affect -1 51 -1 3 18 0 0
 ExDe doommantle mantle rare provenance~ Doommantle, a mantle, item level 51.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of Charnel Deep (run 237), 2026-12-29; serial 1798568134000.
@@ -2918,12 +2918,12 @@ Lev  51
 Cost 82743012
 Cond 100
 Repd 0
-Affect -1 51 -1 2 2 0 0
-Affect -1 51 -1 4 18 0 0
-Affect -1 51 -1 42 13 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 317 -1 -12 0 0 0
 AffD 'set bonus' 1 -1 0 0 0 0
+AffD 'socket' 317 -1 -12 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 51 -1 42 13 0 0
+Affect -1 51 -1 4 18 0 0
+Affect -1 51 -1 2 2 0 0
 ExDe gravewardens grips set epic provenance~ the Gravewarden's grips, item level 51.
 Quality: epic; made for a thief.
 Found by Astarti on floor 3 of Charnel Deep (run 237), 2026-12-29; serial 1798569619000.
@@ -2988,12 +2988,12 @@ Lev  52
 Cost 56243616
 Cond 100
 Repd 0
-Affect -1 52 -1 4 19 0 0
-Affect -1 52 -1 2 2 0 0
-Affect -1 52 -1 3 18 0 0
-Affect -1 52 -1 -2 17 0 0
-Affect -1 52 -1 2 18 0 0
 AffD 'socket' 25 -1 1 2 0 0
+Affect -1 52 -1 2 18 0 0
+Affect -1 52 -1 -2 17 0 0
+Affect -1 52 -1 3 18 0 0
+Affect -1 52 -1 2 2 0 0
+Affect -1 52 -1 4 19 0 0
 ExDe gravemarch leggings rare provenance~ Gravemarch leggings, item level 52.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Charnel Deep (run 237), 2026-12-29; serial 1798572267000.
@@ -3072,12 +3072,12 @@ Lev  52
 Cost 56243616
 Cond 100
 Repd 0
+AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
+AffD 'socket' 305 -1 1 0 0 0
 Affect -1 52 -1 3 18 0 0
 Affect -1 52 -1 4 19 0 0
 Affect -1 52 -1 3 18 0 0
-AffD 'socket' 305 -1 1 0 0 0
-AffD 'socket' 45 -1 1 4 0 0
-AffD 'socket' 145 -1 4 12 0 0
 ExDe graveward kite shield rare provenance~ Graveward, a kite shield, item level 52.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573498000.
@@ -3111,9 +3111,9 @@ Lev  52
 Cost 56243616
 Cond 100
 Repd 0
-Affect -1 52 -1 11 12 0 0
-Affect -1 52 -1 2 4 0 0
 AffD 'socket' 313 -1 24 0 0 0
+Affect -1 52 -1 2 4 0 0
+Affect -1 52 -1 11 12 0 0
 ExDe gloomcoil band rare provenance~ Gloomcoil, a band, item level 52.
 Quality: rare; made for a mage.
 Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798573765000.
@@ -3223,10 +3223,10 @@ Cost 56243616
 Cond 100
 Repd 1
 Val  2 2 2 2 0
-Affect -1 52 -1 3 18 0 0
-Affect -1 52 -1 2 18 0 0
-AffD 'socket' 318 -1 2 0 0 0
 AffD 'socket' 27 -1 2 2 0 0
+AffD 'socket' 318 -1 2 0 0 0
+Affect -1 52 -1 2 18 0 0
+Affect -1 52 -1 3 18 0 0
 ExDe stormcoil band rare provenance~ Stormcoil, a band, item level 52.
 Quality: rare; made for a thief.
 Found by Astarti on floor 3 of Slag-Pits of the Wastes (run 238), 2026-12-29; serial 1798574354000.
@@ -3321,15 +3321,15 @@ Cost 84365424
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-Affect -1 52 -1 5 18 0 0
-Affect -1 52 -1 2 1 0 0
-Affect -1 52 -1 2 5 0 0
-Affect -1 52 -1 5 19 0 0
-Affect -1 52 -1 2 2 0 0
-AffD 'socket' 35 -1 -2 17 0 0
-AffD 'socket' 135 -1 -1 24 0 0
-AffD 'socket' 45 -1 1 4 0 0
 AffD 'socket' 145 -1 4 12 0 0
+AffD 'socket' 45 -1 1 4 0 0
+AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
+Affect -1 52 -1 2 2 0 0
+Affect -1 52 -1 5 19 0 0
+Affect -1 52 -1 2 5 0 0
+Affect -1 52 -1 2 1 0 0
+Affect -1 52 -1 5 18 0 0
 ExDe ashhide breas robe epic provenance~ Ashhide of Breas, item level 52.
 Quality: epic; made for a thief.
 Made in the warden's hall, 2026-12-29; serial 1798576964000.
@@ -3434,12 +3434,12 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  2 2 2 2 0
-Affect -1 53 -1 2 2 0 0
-Affect -1 53 -1 3 18 0 0
-Affect -1 53 -1 3 18 0 0
-Affect -1 53 -1 1 19 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 53 -1 1 19 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 2 2 0 0
 ExDe ravenwall shield rare provenance~ Ravenwall, a shield, item level 53.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of The Mycelial Deep (run 239), 2026-12-29; serial 1798578184000.
@@ -3579,8 +3579,8 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-Affect -1 53 -1 3 19 0 0
 AffD 'socket' 16 -1 2 1 0 0
+Affect -1 53 -1 3 19 0 0
 ExDe band draga magic provenance~ a band of Draga, item level 53.
 Quality: magic; made for a thief.
 Found by Astarti on floor 1 of The Robbers' Roost (run 241), 2026-12-29; serial 1798582471001.
@@ -3630,13 +3630,13 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  7 7 7 7 0
-Affect -1 53 -1 2 1 0 0
-Affect -1 53 -1 43 13 0 0
-Affect -1 53 -1 4 19 0 0
-Affect -1 53 -1 -8 17 0 0
-AffD 'socket' 26 -1 2 2 0 0
-AffD 'socket' 34 -1 -2 17 0 0
 AffD 'socket' 134 -1 -1 24 0 0
+AffD 'socket' 34 -1 -2 17 0 0
+AffD 'socket' 26 -1 2 2 0 0
+Affect -1 53 -1 -8 17 0 0
+Affect -1 53 -1 4 19 0 0
+Affect -1 53 -1 43 13 0 0
+Affect -1 53 -1 2 1 0 0
 ExDe gloomcrown hood rare provenance~ Gloomcrown, a hood, item level 53.
 Quality: rare; made for a monk.
 Found by Astarti on floor 1 of The Robbers' Roost (run 241), 2026-12-29; serial 1798582743000.
@@ -3984,10 +3984,10 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-Affect -1 54 -1 1 18 0 0
-Affect -1 54 -1 3 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 324 -1 -3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 1 18 0 0
 ExDe rimemantle cloak rare provenance~ Rimemantle, a cloak, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798587222000.
@@ -4007,10 +4007,10 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 4 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 318 -1 3 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 4 18 0 0
+Affect -1 54 -1 2 1 0 0
 ExDe wrathband cuff rare provenance~ Wrathband, a cuff, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798586405000.
@@ -4075,10 +4075,10 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  16 16 16 16 0
-Affect -1 54 -1 -4 24 0 0
-Affect -1 54 -1 4 18 0 0
-Affect -1 54 -1 2 1 0 0
 AffD 'socket' 319 -1 3 0 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 4 18 0 0
+Affect -1 54 -1 -4 24 0 0
 ExDe gloommail hauberk rare provenance~ Gloommail, a hauberk, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of The Hoarfrost Cellars (run 243), 2026-12-29; serial 1798588278000.
@@ -4159,10 +4159,10 @@ Lev  54
 Cost 87610248
 Cond 100
 Repd 0
-Affect -1 54 -1 4 18 0 0
-Affect -1 54 -1 1 2 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 313 -1 39 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 1 2 0 0
+Affect -1 54 -1 4 18 0 0
 ExDe bloodmantle abyss cape epic provenance~ Bloodmantle of the Abyss, item level 54.
 Quality: epic; made for a thief.
 Found by Astarti on floor 2 of The Hollow Between (run 244), 2026-12-30; serial 1798589704000.
@@ -4191,11 +4191,11 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 4 18 0 0
-Affect -1 54 -1 -13 17 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 -13 17 0 0
+Affect -1 54 -1 4 18 0 0
+Affect -1 54 -1 2 1 0 0
 ExDe stormcharm pendant rare provenance~ Stormcharm, a pendant, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 3 of The Hollow Between (run 244), 2026-12-30; serial 1798590013000.
@@ -4300,8 +4300,8 @@ Cost 29203416
 Cond 100
 Repd 0
 Val  2 5 12 2 0
-Affect -1 54 -1 33 13 0 0
 Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 33 13 0 0
 ExDe grim dagger oak magic provenance~ a Grim dagger of the Oak, item level 54.
 Quality: magic; made for a thief.
 Found by Astarti on floor 2 of The Ember Deep (run 245), 2026-12-30; serial 1798591914000.
@@ -4370,12 +4370,12 @@ Lev  54
 Cost 87610248
 Cond 100
 Repd 0
-Affect -1 54 -1 5 18 0 0
-Affect -1 54 -1 0 0 32 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 318 -1 6 0 0 0
 AffD 'set bonus' 7 -1 0 0 0 0
+AffD 'socket' 318 -1 6 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 0 0 32 0
+Affect -1 54 -1 5 18 0 0
 ExDe ashforged greaves set legendary provenance~ the Ashforged greaves, item level 54.
   "they never once stepped back."
 Quality: legendary; made for a thief.
@@ -4522,11 +4522,11 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 54 -1 4 19 0 0
-Affect -1 54 -1 2 1 0 0
-Affect -1 54 -1 2 2 0 0
-Affect -1 54 -1 4 18 0 0
 Affect -1 54 -1 1 2 0 0
+Affect -1 54 -1 4 18 0 0
+Affect -1 54 -1 2 2 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 4 19 0 0
 ExDe ironband armband rare provenance~ Ironband, an armband, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Fort Ransom (run 246), 2026-12-30; serial 1798594164000.
@@ -4590,12 +4590,12 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-Affect -1 54 -1 -3 17 0 0
-Affect -1 54 -1 2 2 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 3 18 0 0
-Affect -1 54 -1 3 19 0 0
 AffD 'socket' 317 -1 -8 0 0 0
+Affect -1 54 -1 3 19 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 2 2 0 0
+Affect -1 54 -1 -3 17 0 0
 ExDe boneward shield rare provenance~ Boneward, a shield, item level 54.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of Tidecaller's Grotto (run 247), 2026-12-30; serial 1798594978000.
@@ -4624,10 +4624,10 @@ Lev  54
 Cost 58406832
 Cond 100
 Repd 0
-Affect -1 54 -1 2 4 0 0
-Affect -1 54 -1 -4 24 0 0
-Affect -1 54 -1 35 12 0 0
 AffD 'socket' 312 -1 25 0 0 0
+Affect -1 54 -1 35 12 0 0
+Affect -1 54 -1 -4 24 0 0
+Affect -1 54 -1 2 4 0 0
 ExDe doombrace armguards rare provenance~ Doombrace armguards, item level 54.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 2 of Tidecaller's Grotto (run 247), 2026-12-30; serial 1798595047000.
@@ -4647,9 +4647,9 @@ Cost 29203416
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-Affect -1 54 -1 3 19 0 0
-Affect -1 54 -1 3 18 0 0
 AffD 'socket' 27 -1 2 2 0 0
+Affect -1 54 -1 3 18 0 0
+Affect -1 54 -1 3 19 0 0
 ExDe keen band draga magic provenance~ a Keen band of Draga, item level 54.
 Quality: magic; made for a thief.
 Found by Astarti on floor 3 of Tidecaller's Grotto (run 247), 2026-12-30; serial 1798595563000.
@@ -4728,9 +4728,9 @@ Lev  55
 Cost 59488440
 Cond 100
 Repd 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 4 19 0 0
 AffD 'socket' 319 -1 3 0 0 0
+Affect -1 55 -1 4 19 0 0
+Affect -1 55 -1 3 18 0 0
 ExDe ashmantle cape rare provenance~ Ashmantle, a cape, item level 55.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Tidecaller's Grotto (run 247), 2026-12-30; serial 1798596771000.
@@ -5025,11 +5025,11 @@ Cost 59488440
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 313 -1 25 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 2 2 0 0
-Affect -1 55 -1 2 19 0 0
 Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 2 19 0 0
+Affect -1 55 -1 2 2 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 25 0 0 0
 ExDe ravenmarch leggings rare provenance~ Ravenmarch leggings, item level 55.
 Quality: rare; made for a thief.
 Found by Astarti on floor 4 of Halls beneath the Tide (run 248), 2026-12-30; serial 1798599501000.
@@ -5234,10 +5234,10 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  15 15 15 15 0
-AffD 'socket' 319 -1 3 0 0 0
-Affect -1 54 -1 -15 17 0 0
-Affect -1 54 -1 2 2 0 0
 Affect -1 54 -1 2 5 0 0
+Affect -1 54 -1 2 2 0 0
+Affect -1 54 -1 -15 17 0 0
+AffD 'socket' 319 -1 3 0 0 0
 ExDe oakbinding belt rare provenance~ Oakbinding, a belt, item level 54.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-30; serial 1798601230000.
@@ -5373,12 +5373,12 @@ Cost 89232660
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 177 -1 -2 24 0 0
-AffD 'socket' 77 -1 4 12 0 0
-AffD 'socket' 319 -1 4 0 0 0
-Affect -1 55 -1 1 1 0 0
-Affect -1 55 -1 5 18 0 0
 Affect -1 55 -1 5 19 0 0
+Affect -1 55 -1 5 18 0 0
+Affect -1 55 -1 1 1 0 0
+AffD 'socket' 319 -1 4 0 0 0
+AffD 'socket' 77 -1 4 12 0 0
+AffD 'socket' 177 -1 -2 24 0 0
 ExDe ironcharm breas amulet epic provenance~ Ironcharm of Breas, item level 55.
 Quality: epic; made for a thief.
 Found by Astarti on floor 3 of The Ember Deep (run 250), 2026-12-30; serial 1798603602000.
@@ -5397,11 +5397,11 @@ Lev  55
 Cost 59488440
 Cond 100
 Repd 0
-AffD 'socket' 313 -1 25 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 2 4 0 0
-Affect -1 55 -1 23 12 0 0
 Affect -1 55 -1 2 1 0 0
+Affect -1 55 -1 23 12 0 0
+Affect -1 55 -1 2 4 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 313 -1 25 0 0 0
 ExDe ironmarch greaves rare provenance~ Ironmarch greaves, item level 55.
 Quality: rare; made for a cleric.
 Found by Astarti on floor 4 of The Ember Deep (run 250), 2026-12-30; serial 1798603609000.
@@ -5485,12 +5485,12 @@ Lev  55
 Cost 59488440
 Cond 100
 Repd 0
-AffD 'socket' 317 -1 -8 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-Affect -1 55 -1 5 18 0 0
-Affect -1 55 -1 3 18 0 0
-Affect -1 55 -1 2 2 0 0
 Affect -1 55 -1 -15 17 0 0
+Affect -1 55 -1 2 2 0 0
+Affect -1 55 -1 3 18 0 0
+Affect -1 55 -1 5 18 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 317 -1 -8 0 0 0
 ExDe grimbrow coif rare provenance~ Grimbrow, a coif, item level 55.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of The Sporewarren (run 251), 2026-12-30; serial 1798604530000.
@@ -5568,9 +5568,9 @@ Cost 58406832
 Cond 100
 Repd 0
 Val  1 5 14 3 0
-Affect -1 54 -1 4 19 0 0
-Affect -1 54 -1 2 1 0 0
 Affect -1 54 -1 25 13 0 0
+Affect -1 54 -1 2 1 0 0
+Affect -1 54 -1 4 19 0 0
 ExDe gloomreaver broadsword rare provenance~ Gloomreaver, a broadsword, item level 54.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Starless Reach (run 222), 2026-12-29; serial 1798539652000.
@@ -5619,10 +5619,10 @@ Lev  53
 Cost 57325224
 Cond 100
 Repd 0
-Affect -1 53 -1 32 13 0 0
-Affect -1 53 -1 4 19 0 0
-Affect -1 53 -1 2 2 0 0
 AffD 'socket' 319 -1 2 0 0 0
+Affect -1 53 -1 2 2 0 0
+Affect -1 53 -1 4 19 0 0
+Affect -1 53 -1 32 13 0 0
 ExDe oakmantle cape rare provenance~ Oakmantle, a cape, item level 53.
 Quality: rare; made for a warrior.
 Made in the warden's hall, 2026-12-29; serial 1798539407000.
@@ -5672,8 +5672,8 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  11 11 11 11 0
-Affect -1 53 -1 -11 17 0 0
 Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 -11 17 0 0
 ExDe warding band draga magic provenance~ a Warding band of Draga, item level 53.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of The Starless Reach (run 222), 2026-12-29; serial 1798539307000.
@@ -5803,10 +5803,10 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 53 -1 4 19 0 0
-Affect -1 53 -1 3 19 0 0
-Affect -1 53 -1 3 18 0 0
 AffD 'socket' 319 -1 2 0 0 0
+Affect -1 53 -1 3 18 0 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 4 19 0 0
 ExDe embercharm amulet rare provenance~ Embercharm, an amulet, item level 53.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798538313000.
@@ -5886,11 +5886,11 @@ Cost 28662612
 Cond 100
 Repd 0
 Val  13 13 13 13 0
-Affect -1 53 -1 1 1 0 0
-Affect -1 53 -1 1 5 0 0
-Affect -1 53 -1 3 19 0 0
-AffD 'socket' 16 -1 2 1 0 0
 AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
+Affect -1 53 -1 3 19 0 0
+Affect -1 53 -1 1 5 0 0
+Affect -1 53 -1 1 1 0 0
 ExDe grim boots boar magic provenance~ Grim boots of the Boar, item level 53.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Frozen Deep (run 221), 2026-12-29; serial 1798537994000.
@@ -5970,11 +5970,11 @@ Cost 57325224
 Cond 100
 Repd 0
 Val  6 6 6 6 0
-Affect -1 53 -1 4 19 0 0
-Affect -1 53 -1 4 18 0 0
-AffD 'socket' 319 -1 2 0 0 0
-AffD 'socket' 16 -1 2 1 0 0
 AffD 'socket' 116 -1 2 13 0 0
+AffD 'socket' 16 -1 2 1 0 0
+AffD 'socket' 319 -1 2 0 0 0
+Affect -1 53 -1 4 18 0 0
+Affect -1 53 -1 4 19 0 0
 ExDe nightbinding belt rare provenance~ Nightbinding, a belt, item level 53.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of Where the Stars Went Out (run 220), 2026-12-29; serial 1798537376000.
@@ -6209,11 +6209,11 @@ Cost 56243616
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 52 -1 -4 24 0 0
-Affect -1 52 -1 2 1 0 0
-Affect -1 52 -1 2 5 0 0
-Affect -1 52 -1 4 19 0 0
 Affect -1 52 -1 2 19 0 0
+Affect -1 52 -1 4 19 0 0
+Affect -1 52 -1 2 5 0 0
+Affect -1 52 -1 2 1 0 0
+Affect -1 52 -1 -4 24 0 0
 ExDe bloodmantle mantle rare provenance~ Bloodmantle, a mantle, item level 52.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of Ossuary of the Drowned Kings (run 218), 2026-12-29; serial 1798531106000.
@@ -6393,9 +6393,9 @@ Cost 27581004
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 51 -1 3 19 0 0
-AffD 'socket' 15 -1 1 1 0 0
 AffD 'socket' 115 -1 1 13 0 0
+AffD 'socket' 15 -1 1 1 0 0
+Affect -1 51 -1 3 19 0 0
 ExDe grim sleeves magic provenance~ Grim sleeves, item level 51.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 1 of Gloomwater Caverns (run 217), 2026-12-29; serial 1798526819000.
@@ -6489,13 +6489,13 @@ Lev  50
 Cost 54080400
 Cond 100
 Repd 0
-Affect -1 50 -1 -14 17 0 0
-Affect -1 50 -1 12 13 0 0
-Affect -1 50 -1 -10 17 0 0
-Affect -1 50 -1 2 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 319 -1 2 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 50 -1 2 1 0 0
+Affect -1 50 -1 -10 17 0 0
+Affect -1 50 -1 12 13 0 0
+Affect -1 50 -1 -14 17 0 0
 ExDe ashbrow circlet rare provenance~ Ashbrow, a circlet, item level 50.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of The Gloamcap Hollows (run 216), 2026-12-29; serial 1798525598000.
@@ -6560,8 +6560,8 @@ Cost 1499988
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 49 -1 3 19 0 0
 AffD 'socket' 16 -1 2 1 0 0
+Affect -1 49 -1 3 19 0 0
 ExDe grim pendant magic provenance~ a Grim pendant, item level 49.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 2 of The Gloamcap Hollows (run 216), 2026-12-29; serial 1798525034000.
@@ -6595,11 +6595,11 @@ Lev  49
 Cost 2999976
 Cond 100
 Repd 0
-Affect -1 49 -1 4 18 0 0
-Affect -1 49 -1 -1 17 0 0
-Affect -1 49 -1 2 1 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 313 -1 23 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 49 -1 2 1 0 0
+Affect -1 49 -1 -1 17 0 0
+Affect -1 49 -1 4 18 0 0
 ExDe embertread sabatons rare provenance~ Embertread sabatons, item level 49.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Anvil Deeps (run 215), 2026-12-29; serial 1798524631000.
@@ -6629,9 +6629,9 @@ Cost 2938752
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 48 -1 3 18 0 0
-Affect -1 48 -1 3 18 0 0
 AffD 'socket' 313 -1 22 0 0 0
+Affect -1 48 -1 3 18 0 0
+Affect -1 48 -1 3 18 0 0
 ExDe rimewall shield rare provenance~ Rimewall, a shield, item level 48.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Anvil Deeps (run 215), 2026-12-29; serial 1798523991000.
@@ -6795,10 +6795,10 @@ Lev  44
 Cost 2693856
 Cond 100
 Repd 0
-Affect -1 44 -1 4 18 0 0
-Affect -1 44 -1 2 19 0 0
-Affect -1 44 -1 2 18 0 0
 AffD 'socket' 15 -1 1 1 0 0
+Affect -1 44 -1 2 18 0 0
+Affect -1 44 -1 2 19 0 0
+Affect -1 44 -1 4 18 0 0
 ExDe grimband armband rare provenance~ Grimband, an armband, item level 44.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of Halls beneath the Tide (run 214), 2026-12-29; serial 1798521045000.
@@ -6878,9 +6878,9 @@ Cost 2510184
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 41 -1 3 19 0 0
-Affect -1 41 -1 3 18 0 0
 Affect -1 41 -1 19 13 0 0
+Affect -1 41 -1 3 18 0 0
+Affect -1 41 -1 3 19 0 0
 ExDe doomguard legguards rare provenance~ Doomguard legguards, item level 41.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Flooded Deep (run 213), 2026-12-29; serial 1798519136000.
@@ -6980,10 +6980,10 @@ Cost 2387736
 Cond 100
 Repd 0
 Val  4 4 10 7 0
-Affect -1 39 -1 3 19 0 0
-Affect -1 39 -1 1 19 0 0
-Affect -1 39 -1 3 18 0 0
 AffD 'socket' 301 -1 1 0 0 0
+Affect -1 39 -1 3 18 0 0
+Affect -1 39 -1 1 19 0 0
+Affect -1 39 -1 3 19 0 0
 ExDe hollowedge mace rare provenance~ Hollowedge, a mace, item level 39.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517874000.
@@ -7075,10 +7075,10 @@ Cost 2265288
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 37 -1 2 19 0 0
-Affect -1 37 -1 18 13 0 0
-AffD 'socket' 35 -1 -2 17 0 0
 AffD 'socket' 135 -1 -1 24 0 0
+AffD 'socket' 35 -1 -2 17 0 0
+Affect -1 37 -1 18 13 0 0
+Affect -1 37 -1 2 19 0 0
 ExDe duskgrip gauntlets rare provenance~ Duskgrip gauntlets, item level 37.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 2 of The Icebound Warrens (run 212), 2026-12-29; serial 1798517030000.
@@ -7137,10 +7137,10 @@ Lev  36
 Cost 2204064
 Cond 100
 Repd 0
-Affect -1 36 -1 1 1 0 0
-Affect -1 36 -1 3 18 0 0
-Affect -1 36 -1 -5 17 0 0
 AffD 'socket' 319 -1 2 0 0 0
+Affect -1 36 -1 -5 17 0 0
+Affect -1 36 -1 3 18 0 0
+Affect -1 36 -1 1 1 0 0
 ExDe raventread boots rare provenance~ Raventread boots, item level 36.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of The Icebound Warrens (run 212), 2026-12-29; serial 1798516652000.
@@ -7175,10 +7175,10 @@ Cost 2142840
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 35 -1 1 1 0 0
-Affect -1 35 -1 1 5 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 302 -1 1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 35 -1 1 5 0 0
+Affect -1 35 -1 1 1 0 0
 ExDe gravecinch belt rare provenance~ Gravecinch, a belt, item level 35.
 Quality: rare; made for a thief.
 Made in the warden's hall, 2026-12-29; serial 1798515089000.
@@ -7238,8 +7238,8 @@ Cost 2020392
 Cond 100
 Repd 0
 Val  3 3 3 3 0
-Affect -1 33 -1 2 19 0 0
 Affect -1 33 -1 1 5 0 0
+Affect -1 33 -1 2 19 0 0
 ExDe gloombrace sleeves rare provenance~ Gloombrace sleeves, item level 33.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of Fort Ransom (run 211), 2026-12-29; serial 1798514069000.
@@ -7259,8 +7259,8 @@ Cost 1959168
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-Affect -1 32 -1 1 18 0 0
 AffD 'socket' 301 -1 1 0 0 0
+Affect -1 32 -1 1 18 0 0
 ExDe grimcinch girdle rare provenance~ Grimcinch, a girdle, item level 32.
 Quality: rare; made for a thief.
 Found by Astarti on floor 2 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798513547000.
@@ -7294,9 +7294,9 @@ Lev  31
 Cost 1897944
 Cond 100
 Repd 0
-Affect -1 31 -1 27 12 0 0
-Affect -1 31 -1 2 4 0 0
 AffD 'socket' 324 -1 -2 0 0 0
+Affect -1 31 -1 2 4 0 0
+Affect -1 31 -1 27 12 0 0
 ExDe ravenguard greaves rare provenance~ Ravenguard greaves, item level 31.
 Quality: rare; made for a mage.
 Found by Astarti on floor 1 of Shrine of a Thousand Fangs (run 210), 2026-12-29; serial 1798511952000.
@@ -7331,10 +7331,10 @@ Cost 948972
 Cond 100
 Repd 0
 Val  4 4 4 4 0
-Affect -1 31 -1 2 18 0 0
-Affect -1 31 -1 2 19 0 0
-Affect -1 31 -1 2 19 0 0
 AffD 'socket' 25 -1 1 2 0 0
+Affect -1 31 -1 2 19 0 0
+Affect -1 31 -1 2 19 0 0
+Affect -1 31 -1 2 18 0 0
 ExDe grim hauberk valhalla magic provenance~ a Grim hauberk of Valhalla, item level 31.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 4 of The Grey Warrens (run 209), 2026-12-29; serial 1798511399000.
@@ -7533,10 +7533,10 @@ Lev  23
 Cost 939136
 Cond 100
 Repd 0
-Affect -1 23 -1 2 19 0 0
-Affect -1 23 -1 2 18 0 0
-Affect -1 23 -1 -1 17 0 0
 Affect -1 23 -1 1 19 0 0
+Affect -1 23 -1 -1 17 0 0
+Affect -1 23 -1 2 18 0 0
+Affect -1 23 -1 2 19 0 0
 ExDe ravencrown circlet rare provenance~ Ravencrown, a circlet, item level 23.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508939000.
@@ -7555,10 +7555,10 @@ Lev  22
 Cost 898304
 Cond 100
 Repd 0
-Affect -1 22 -1 1 19 0 0
-Affect -1 22 -1 1 1 0 0
-AffD 'socket' 13 -1 1 1 0 0
 AffD 'socket' 113 -1 1 13 0 0
+AffD 'socket' 13 -1 1 1 0 0
+Affect -1 22 -1 1 1 0 0
+Affect -1 22 -1 1 19 0 0
 ExDe mirestride sabatons rare provenance~ Mirestride sabatons, item level 22.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of The Hollow Between (run 207), 2026-12-29; serial 1798508840000.
@@ -7607,10 +7607,10 @@ Lev  20
 Cost 816640
 Cond 100
 Repd 0
-Affect -1 20 -1 2 18 0 0
-Affect -1 20 -1 2 18 0 0
-AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 324 -1 -1 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 20 -1 2 18 0 0
+Affect -1 20 -1 2 18 0 0
 ExDe ashmantle mantle rare provenance~ Ashmantle, a mantle, item level 20.
 Quality: rare; made for a thief.
 Found by Astarti on floor 1 of The Hollow Between (run 207), 2026-12-29; serial 1798508251000.
@@ -7644,9 +7644,9 @@ Lev  19
 Cost 387904
 Cond 100
 Repd 0
-Affect -1 19 -1 2 18 0 0
-Affect -1 19 -1 2 19 0 0
 Affect -1 19 -1 1 18 0 0
+Affect -1 19 -1 2 19 0 0
+Affect -1 19 -1 2 18 0 0
 ExDe ironcrown circlet rare provenance~ Ironcrown, a circlet, item level 19.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 4 of Forge of the Ashen King (run 206), 2026-12-29; serial 1798507276000.
@@ -7966,9 +7966,9 @@ Cost 244992
 Cond 100
 Repd 0
 Val  1 1 1 1 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
 AffD 'socket' 301 -1 1 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
-AffD 'socket' 0 -1 0 0 0 0
 ExDe doomcrown coif rare provenance~ Doomcrown, a coif, item level 12.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of The Mycelial Deep (run 203), 2026-12-29; serial 1798503763000.
@@ -8032,8 +8032,8 @@ Lev  11
 Cost 224576
 Cond 100
 Repd 2
-Affect -1 11 -1 7 12 0 0
 Affect -1 11 -1 -3 17 0 0
+Affect -1 11 -1 7 12 0 0
 ExDe ashward buckler rare provenance~ Ashward, a buckler, item level 11.
 Quality: rare; made for a necromancer.
 Found by Astarti on floor 4 of The Hollow Between (run 202), 2026-12-29; serial 1798503126000.
@@ -8127,8 +8127,8 @@ Lev  8
 Cost 3264
 Cond 100
 Repd 0
-Affect -1 8 -1 1 1 0 0
 Affect -1 8 -1 1 19 0 0
+Affect -1 8 -1 1 1 0 0
 ExDe stormbrace vambraces rare provenance~ Stormbrace vambraces, item level 8.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 1 of The Hollow Between (run 202), 2026-12-28; serial 1798502264000.
@@ -8192,8 +8192,8 @@ Lev  6
 Cost 1224
 Cond 98
 Repd 4
-Affect -1 6 -1 1 13 0 0
 Affect -1 6 -1 1 19 0 0
+Affect -1 6 -1 1 13 0 0
 ExDe grim band oak magic provenance~ a Grim band of the Oak, item level 6.
 Quality: magic; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501332000.
@@ -8213,8 +8213,8 @@ Cost 2448
 Cond 100
 Repd 0
 Val  1 1 1 1 0
-AffD 'socket' 318 -1 1 0 0 0
 AffD 'socket' 10 -1 1 1 0 0
+AffD 'socket' 318 -1 1 0 0 0
 ExDe gloombrace armguards rare provenance~ Gloombrace armguards, item level 6.
 Quality: rare; made for a warrior.
 Found by Astarti on floor 3 of The Ember Deep (run 201), 2026-12-28; serial 1798501308000.
