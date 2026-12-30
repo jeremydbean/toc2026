@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798656135
+LogO 1798656192
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 16
 Tru  70
-Plyd 154366
+Plyd 154423
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 73 65 16
-MeleeRatio 805 65
+SkillDamage 72 67 16
+MeleeRatio 817 67
 Scro 22
 Room 39800
 Dungeon 255 1798656692 20817 779 455
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  513 561 1244 1480 504 504
+HMV  475 561 1070 1504 504 504
 NewGold 8
 NewPlat 3269
-NewCopp 256
-NewSilv 25
+NewCopp 316
+NewSilv 2474
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2924
+AchKills 2926
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -210,7 +210,7 @@ AchCount repairs 55
 AchCount dungeon-runs 52
 AchCount dungeon-floors 103
 AchCount dungeon-bosses 52
-AchCount dungeon-epics 12
+AchCount dungeon-epics 13
 AchCount dungeon-legendaries 5
 AchCount gems-combined 37
 AchCount dungeon-bounties 8
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798656135
+LastOut  1798656192
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -230,7 +230,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 4846
-Exp  32751
+Exp  32951
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -264,13 +264,13 @@ Prac 6
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -6
+Save  -8
 Alig  0
 Hit   6
 Dam   6
-ACs 66 66 66 66
+ACs 64 64 64 64
 Attr 13 13 13 13 13 9
-AMod 3 12 11 3 10 0
+AMod 3 12 12 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Harbinger of Life~
 Pnts 5080
@@ -344,10 +344,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  15  23 -20  17          0          0
-AffD 'haste'  29  49   3   2    2097152          0
-AffD 'sanctuary'   0  49   0   0        128          0
-AffD 'sanctuary'  12  49   0   0        128          0
+AffD 'armor'  15  22 -20  17          0          0
+AffD 'haste'  29  48   3   2    2097152          0
+AffD 'sanctuary'   0  48   0   0        128          0
+AffD 'sanctuary'  12  48   0   0        128          0
 End
 
 #O
@@ -1082,7 +1082,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 109 0 0
+Val  0 0 108 0 0
 End
 
 #O
@@ -1408,7 +1408,7 @@ Name arcane cape magic~
 ShD  an Arcane cape~
 Desc An Arcane cape lies here.~
 ExtF 64
-Wear 12
+Wear -1
 Lev  6
 Cost 1224
 Cond 100
@@ -1745,6 +1745,41 @@ Cond 100
 Repd 0
 Val  16 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39960
+Nest 0
+Wear -1
+Lev  1
+Cost 1
+Cond 100
+Repd 0
+End
+
+#O
+Vnum 39830
+Nest 0
+Name nightmantle mahn-tor mantle epic~
+ShD  Nightmantle of Mahn-Tor~
+Desc Nightmantle of Mahn-Tor lies here.~
+ExtF 192
+Wear 12
+Lev  16
+Cost 489984
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+AffD 'socket' 313 -1 13 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 16 -1 -2 24 0 0
+Affect -1 16 -1 17 12 0 0
+Affect -1 16 -1 13 12 0 0
+Affect -1 16 -1 1 4 0 0
+ExDe nightmantle mahn-tor mantle epic provenance~ Nightmantle of Mahn-Tor, item level 16.
+Quality: epic; made for a necromancer.
+Found by Astarti on floor 1 of The Echoing Deep (run 255), 2026-12-30; serial 1798655492001.
+~
 End
 
 #STASH
