@@ -31409,3 +31409,10 @@
 1798589437	cmd	Astarti	54	4532	dresden_xmas.are	standing	43	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
 1798589438	cmd	Astarti	54	4532	dresden_xmas.are	standing	43	0	-	practice	despair max	But there is no one here to teach you!	-	-
 1798589440	cmd	Astarti	54	4532	dresden_xmas.are	standing	43	0	-	walkto	warder	You set off for Warder the nightmaster (House of Thieves), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798589444	cmd	Astarti	54	4519	dresden_xmas.are	standing	43	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 0 training sessions and 49 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798589445	cmd	Astarti	54	4519	dresden_xmas.are	standing	43	0	-	practice		hide                75%  sneak               75%  listen at door      75%   // You have 49 practice sessions left.	-	-
+1798589447	cmd	Astarti	54	4519	dresden_xmas.are	standing	43	0	-	walkto	rakar	You set off for Rakar the weaponsmaster (City of Dresden), about 17 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798589460	cmd	Astarti	54	2405	dresden_xmas.are	standing	100	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798589461	cmd	Astarti	54	2405	dresden_xmas.are	standing	100	0	-	walkto	freddy	You set off for Freddy Krugar (City of Dresden), about 4 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798589463	spotted	Astarti	54	4650	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	77803	6	scatter	arrive
+1798589464	passed	Astarti	54	4652	dresden_xmas.are	1860	component	84	a vial of froghemoth saliva	77804	1	6	scatter	4650	left
