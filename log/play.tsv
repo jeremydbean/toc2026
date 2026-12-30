@@ -40814,3 +40814,22 @@
 1798657220	cmd	Astarti	17	40205	dungeon.are	standing	48	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798657222	cmd	Astarti	17	40205	dungeon.are	standing	81	0	-	cast	'chill touch' foe	You lost your concentration. // The hobgoblin bodyguard scratches you. // The hobgoblin bodyguard grazes you.	-	-
 1798657225	cmd	Astarti	17	40205	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Your chilling touch grazes the hobgoblin bodyguard.	-	-
+1798657227	cmd	Astarti	17	40205	dungeon.are	fighting	76	0	fight	cast	'chill touch'	The hobgoblin bodyguard turns blue and shivers. // Your chilling touch mauls the hobgoblin bodyguard.	-	-
+1798657230	cmd	Astarti	17	40205	dungeon.are	fighting	75	0	fight	cast	'chill touch'	The hobgoblin bodyguard turns blue and shivers. // Your chilling touch scratches the hobgoblin bodyguard.	-	-
+1798657233	got	Astarti	17	40205	dungeon.are	39837	a healing draught	potion	17	43384	autoloot	corpse of the hobgoblin bodyguard
+1798657233	coin	Astarti	17	40205	dungeon.are	+1	loot	autoloot	corpse of the hobgoblin bodyguard	3269419858
+1798657233	coin	Astarti	17	40205	dungeon.are	+32	loot	cast	corpse of the hobgoblin bodyguard	3269419890
+1798657233	cmd	Astarti	17	40205	dungeon.are	fighting	73	1	fight	cast	'chill touch'	The hobgoblin bodyguard turns blue and shivers. // Your chilling touch wounds the hobgoblin bodyguard. // The hobgoblin bodyguard is DEAD!!	-	+
+1798657236	cmd	Astarti	17	40205	dungeon.are	standing	73	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (14/17 cleared), 211 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798657236	cmd	Astarti	17	40209	dungeon.are	standing	73	0	-	west		A muddy stream bank //   Old bones lie in a heap, cracked open for the marrow.  Stalactites hang // from the ceiling like teeth, dripping slowly.	-	+
+1798657237	cmd	Astarti	17	40209	dungeon.are	standing	73	0	-	west		Garrow the Lantern-Eater lunges into your path before you can get away! // Garrow the Lantern-Eater's pierce grazes you.	-	-
+1798657238	cmd	Astarti	17	40209	dungeon.are	fighting	72	0	fight	cast	'chill touch'	Garrow the Lantern-Eater turns blue and shivers. // Your chilling touch hits Garrow the Lantern-Eater.	-	-
+1798657241	cmd	Astarti	17	40209	dungeon.are	fighting	70	0	fight	cast	'chill touch'	Garrow the Lantern-Eater turns blue and shivers. // Your chilling touch mauls Garrow the Lantern-Eater.	-	-
+1798657244	cmd	Astarti	17	40209	dungeon.are	fighting	68	0	fight	cast	'chill touch'	Your chilling touch scratches Garrow the Lantern-Eater.	-	-
+1798657247	cmd	Astarti	17	40209	dungeon.are	fighting	68	0	fight	cast	'chill touch'	Your chilling touch scratches Garrow the Lantern-Eater.	-	-
+1798657250	cmd	Astarti	17	40209	dungeon.are	fighting	66	0	fight	cast	'chill touch'	Your chilling touch scratches Garrow the Lantern-Eater.	-	-
+1798657254	cmd	Astarti	17	40209	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches Garrow the Lantern-Eater.	-	-
+1798657257	cmd	Astarti	17	40209	dungeon.are	fighting	64	0	fight	cast	'chill touch'	Garrow the Lantern-Eater turns blue and shivers. // Your chilling touch scratches Garrow the Lantern-Eater.	-	-
+1798657260	cmd	Astarti	17	40209	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Garrow the Lantern-Eater turns blue and shivers. // Your chilling touch scratches Garrow the Lantern-Eater.	-	-
+1798657263	cmd	Astarti	17	40209	dungeon.are	fighting	61	0	fight	cast	'chill touch'	Your chilling touch grazes Garrow the Lantern-Eater.	-	-
+1798657265	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=20 mobs_fought=17 secs=900
