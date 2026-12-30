@@ -40153,3 +40153,26 @@
 1798655377	item	Astarti	16	40109	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798655377	item	Astarti	16	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798655377	cmd	Astarti	16	39800	dungeon.are	standing	52	10	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
+1798655381	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'sound coif'	A) a Sound coif -- Common, item level 15 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798655383	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'sturdy tower shield'	A) a Sturdy tower shield -- Common, item level 14 // B) Runeward, a tower shield -- Rare, item level 9 (worn) (+1 hidden) //                        A            B	-	+
+1798655384	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'leggings sage'	A) leggings of the Sage -- Magic, item level 15 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798655386	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'cracked boots'	A) Cracked boots -- Junk, item level 15 // B) Lucky sabatons -- Magic, item level 3 (worn) //                        A            B	-	+
+1798655388	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'sound amulet'	A) a Sound amulet -- Common, item level 15 // B) a Fine pendant -- Common, item level 5 (worn) //                        A            B	-	+
+1798655389	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'rusted coif'	A) a Rusted coif -- Junk, item level 14 // B) Embercrown of Draga -- Epic, item level 6 (worn) //                        A            B	-	+
+1798655391	cmd	Astarti	16	39800	dungeon.are	standing	52	0	-	compare	'sturdy amulet'	A) a Sturdy amulet -- Common, item level 6 // B) a Fine pendant -- Common, item level 5 (worn) //                        A            B	-	+
+1798655392	cmd	Astarti	16	39800	dungeon.are	standing	53	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798655393	item	Astarti	16	39800	dungeon.are	39824	a Sound coif	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	item	Astarti	16	39800	dungeon.are	39829	a Sturdy tower shield	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	item	Astarti	16	39800	dungeon.are	39825	leggings of the Sage	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	item	Astarti	16	39800	dungeon.are	39826	Cracked boots	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	item	Astarti	16	39800	dungeon.are	39834	a Sound amulet	type=armor level=15 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	item	Astarti	16	39800	dungeon.are	39824	a Rusted coif	type=armor level=14 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	item	Astarti	16	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=6 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798655393	coin	Astarti	16	39800	dungeon.are	+526324	other	salvage	-	3269082608
+1798655393	cmd	Astarti	16	39800	dungeon.are	standing	53	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 7 pieces: 52g 63s 24c.	-	-
+1798655393	state	Astarti	16	39800	dungeon.are	lvl=16 hp=299/561 mana=610/1480 mv=504/504 align=0 exp=32123 coin=3269082608 bank=0 qp=4846 prac=20 train=3 stash=2/50 remorts=2
+1798655393	cmd	Astarti	16	39800	dungeon.are	standing	53	0	-	score		| Name:      Astarti | Level:          16 | Class:     Necromancer | // | Played:   42 hours | Sex:          Male | Guild:           Necro | // | Age:      19 years | Race:        Human | Castle:           None |	-	+
+1798655393	cmd	Astarti	16	39800	dungeon.are	standing	53	0	-	practice		animate parts       75%  armor               75%  blindness            1%   // cause light         76%  chill touch         90%  butcher             75%   // embalm              75%  fly                 75%  shock sphere         1%  	-	+
+1798655395	area	Astarti	16	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	588	west
+1798655395	cmd	Astarti	16	4649	dresden_xmas.are	standing	53	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798655397	cmd	Astarti	16	2401	dresden_xmas.are	standing	53	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
