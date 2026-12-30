@@ -41810,3 +41810,28 @@
 1798660919	cmd	Astarti	21	40062	dungeon.are	standing	61	0	-	east		The snake lunges into your path before you can get away! // The snake's bite grazes you.	-	-
 1798660920	cmd	Astarti	21	40062	dungeon.are	fighting	60	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
 1798660921	cmd	Astarti	21	40062	dungeon.are	fighting	60	0	fight	cast	'dust devil'	Your shrieking wind maims the snake!	-	-
+1798660924	cmd	Astarti	21	40062	dungeon.are	fighting	59	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798660927	cmd	Astarti	21	40062	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind maims the snake!	-	-
+1798660930	got	Astarti	21	40062	dungeon.are	39837	a healing draught	potion	21	107184	autoloot	corpse of the snake
+1798660930	coin	Astarti	21	40062	dungeon.are	+1	loot	autoloot	corpse of the snake	3272467593
+1798660930	coin	Astarti	21	40062	dungeon.are	+32	loot	cast	corpse of the snake	3272467625
+1798660930	cmd	Astarti	21	40062	dungeon.are	fighting	56	1	fight	cast	'dust devil'	Your shrieking wind maims the snake! // The snake is DEAD!! // You receive 100 experience points.	-	+
+1798660933	cmd	Astarti	21	40062	dungeon.are	standing	56	0	-	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (3/21 cleared), 216 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798660934	got	Astarti	21	40062	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798660934	cmd	Astarti	21	40062	dungeon.are	standing	56	0	-	get	key	You get a tarnished vault key.	-	-
+1798660934	cmd	Astarti	21	40063	dungeon.are	standing	56	0	-	east		A hall of carved serpents //   The stones here are carved with a calendar that ends in a picture of // fangs.  Light falls in green shafts through holes in the broken roof.	-	+
+1798660934	cmd	Astarti	21	40063	dungeon.are	standing	56	0	-	east		The guardian snake lunges into your path before you can get away! // The guardian snake's bite hits you.	-	-
+1798660935	cmd	Astarti	21	40063	dungeon.are	fighting	54	0	fight	cast	'dust devil'	Your shrieking wind maims the guardian snake!	-	-
+1798660938	cmd	Astarti	21	40063	dungeon.are	fighting	53	0	fight	cast	'dust devil'	Your shrieking wind hits the guardian snake.	-	-
+1798660941	cmd	Astarti	21	40063	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind scratches the guardian snake.	-	-
+1798660945	cmd	Astarti	21	40063	dungeon.are	fighting	51	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the guardian snake!	-	-
+1798660948	cmd	Astarti	21	40063	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798660951	cmd	Astarti	21	40063	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind grazes the guardian snake.	-	-
+1798660954	cmd	Astarti	21	40063	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind hits the guardian snake.	-	-
+1798660957	cmd	Astarti	21	40063	dungeon.are	fighting	75	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798660961	cmd	Astarti	21	40063	dungeon.are	fighting	73	0	fight	cast	'dust devil'	Your shrieking wind hits the guardian snake.	-	-
+1798660964	coin	Astarti	21	40063	dungeon.are	+1	loot	autoloot	corpse of the guardian snake	3272467626
+1798660964	coin	Astarti	21	40063	dungeon.are	+40	loot	cast	corpse of the guardian snake	3272467666
+1798660964	cmd	Astarti	21	40063	dungeon.are	fighting	72	1	fight	cast	'dust devil'	Your shrieking wind scratches the guardian snake. // The guardian snake is DEAD!! // You receive 100 experience points.	-	+
+1798660967	cmd	Astarti	21	40063	dungeon.are	fighting	70	0	fight	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (4/21 cleared), 215 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798660967	cmd	Astarti	21	40063	dungeon.are	fighting	70	0	fight	cast	'dust devil' foe	Your shrieking wind decimates the Old Treant!	-	-
