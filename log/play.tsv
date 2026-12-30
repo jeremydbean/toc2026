@@ -40657,3 +40657,23 @@
 1798657021	cmd	Astarti	17	40200	dungeon.are	standing	89	0	-	north		A glittering crystal pocket //   Loose stones shift underfoot, and the sound echoes away.  Pale fungus // glows faintly in the seams of the rock.	-	+
 1798657022	cmd	Astarti	17	40203	dungeon.are	standing	89	0	-	north		A den strewn with gnawed bones //   Loose stones shift underfoot, and the sound echoes away.  The floor is // slick with mud and the droppings of bats.	-	+
 1798657024	cmd	Astarti	17	40203	dungeon.are	standing	89	0	-	cast	'chill touch' foe	Your chilling touch scratches the yellow crystal spider.	-	-
+1798657026	cmd	Astarti	17	40203	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch grazes the yellow crystal spider.	-	-
+1798657029	cmd	Astarti	17	40203	dungeon.are	fighting	85	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798657032	cmd	Astarti	17	40203	dungeon.are	fighting	83	0	fight	cast	'chill touch'	The yellow crystal spider turns blue and shivers. // Your chilling touch hits the yellow crystal spider.	-	-
+1798657035	cmd	Astarti	17	40203	dungeon.are	fighting	83	0	fight	cast	'chill touch'	Your chilling touch scratches the yellow crystal spider.	-	-
+1798657038	cmd	Astarti	17	40203	dungeon.are	fighting	82	0	fight	cast	'chill touch'	Your chilling touch scratches the yellow crystal spider.	-	-
+1798657041	cmd	Astarti	17	40203	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The yellow crystal spider turns blue and shivers. // Your chilling touch wounds the yellow crystal spider.	-	-
+1798657044	cmd	Astarti	17	40203	dungeon.are	fighting	75	0	fight	cast	'chill touch'	Your chilling touch grazes the yellow crystal spider.	-	-
+1798657047	cmd	Astarti	17	40203	dungeon.are	fighting	75	0	fight	cast	'chill touch'	Your chilling touch scratches the yellow crystal spider.	-	-
+1798657050	cmd	Astarti	17	40203	dungeon.are	fighting	72	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798657053	got	Astarti	17	40203	dungeon.are	39834	an amulet	armor	17	173536	autoloot	corpse of the yellow crystal spider
+1798657053	coin	Astarti	17	40203	dungeon.are	+1	loot	autoloot	corpse of the yellow crystal spider	3269328232
+1798657053	coin	Astarti	17	40203	dungeon.are	+32	loot	(violence)	corpse of the yellow crystal spider	3269328264
+1798657053	cmd	Astarti	17	40203	dungeon.are	standing	71	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (8/17 cleared), 214 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798657053	cmd	Astarti	17	40203	dungeon.are	standing	71	0	-	remove	'fine pendant'	You stop using a Fine pendant.	-	-
+1798657054	cmd	Astarti	17	40203	dungeon.are	standing	71	0	-	wear	amulet	You wear an amulet around your neck.	-	-
+1798657054	cmd	Astarti	17	40208	dungeon.are	standing	71	0	-	north		A wide grotto //   Old bones lie in a heap, cracked open for the marrow.  Veins of pale // quartz catch what little light there is.	-	+
+1798657055	cmd	Astarti	17	40208	dungeon.are	standing	71	0	-	cast	'chill touch' foe	Your chilling touch grazes the hobgoblin.	-	-
+1798657058	cmd	Astarti	17	40208	dungeon.are	fighting	70	0	fight	cast	'chill touch'	The hobgoblin turns blue and shivers. // Your chilling touch injures the hobgoblin.	-	-
+1798657061	cmd	Astarti	17	40208	dungeon.are	fighting	67	0	fight	cast	'chill touch'	The hobgoblin turns blue and shivers. // Your chilling touch grazes the hobgoblin.	-	-
+1798657063	cmd	Astarti	17	40208	dungeon.are	fighting	66	0	fight	cast	'chill touch'	Your chilling touch scratches the hobgoblin.	-	-
