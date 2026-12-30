@@ -35690,3 +35690,19 @@
 1798600345	cmd	Astarti	55	40034	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
 1798600347	cmd	Astarti	55	40035	dungeon.are	standing	89	0	-	west		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
 1798600348	cmd	Astarti	55	40035	dungeon.are	standing	89	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Captain! // Your backstab does UNSPEAKABLE things to The Captain! // Your backstab >>> ANNIHILATES <<< The Captain!	-	-
+1798600354	cmd	Astarti	55	40035	dungeon.are	fighting	86	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
+1798600359	cmd	Astarti	55	40035	dungeon.are	fighting	86	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches The Captain.	-	-
+1798600363	got	Astarti	55	40035	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of The Captain
+1798600363	coin	Astarti	55	40035	dungeon.are	+1	loot	autoloot	corpse of The Captain	3247153980
+1798600363	coin	Astarti	55	40035	dungeon.are	+110	loot	(violence)	corpse of The Captain	3247154090
+1798600365	cmd	Astarti	55	40035	dungeon.are	standing	86	0	-	trip		But you aren't fighting anyone!	-	-
+1798600365	cmd	Astarti	55	40035	dungeon.are	standing	86	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (3/17 cleared), 227 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600366	cmd	Astarti	55	40035	dungeon.are	standing	86	0	-	unlock	chest	You lack the key: it takes a tarnished vault key to unlock it.	-	-
+1798600366	cmd	Astarti	55	40035	dungeon.are	standing	86	0	-	open	chest	It's locked.	-	-
+1798600366	cmd	Astarti	55	40035	dungeon.are	standing	86	0	-	get	all chest	The chest is closed.	-	-
+1798600366	cmd	Astarti	55	40036	dungeon.are	standing	86	0	-	north		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798600367	cmd	Astarti	55	40036	dungeon.are	standing	86	0	-	open	north	There is no door to the north, just open passage.	-	-
+1798600367	cmd	Astarti	55	40036	dungeon.are	standing	86	0	-	kill	foe	The Captain dodges your attack. // Your stab === OBLITERATES === The Captain! // The Captain parries your attack.	-	+
+1798600370	cmd	Astarti	55	40036	dungeon.are	fighting	86	0	fight	trip		Your trip misses The Captain.	-	-
+1798600374	cmd	Astarti	55	40036	dungeon.are	fighting	86	0	fight	dirt		The Captain is blinded by the dirt in its eyes! // Your kicked dirt scratches The Captain.	-	-
+1798600380	cmd	Astarti	55	40036	dungeon.are	fighting	86	0	fight	trip		You trip The Captain and The Captain goes down! // Your trip scratches The Captain.	-	-
