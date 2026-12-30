@@ -41835,3 +41835,16 @@
 1798660964	cmd	Astarti	21	40063	dungeon.are	fighting	72	1	fight	cast	'dust devil'	Your shrieking wind scratches the guardian snake. // The guardian snake is DEAD!! // You receive 100 experience points.	-	+
 1798660967	cmd	Astarti	21	40063	dungeon.are	fighting	70	0	fight	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (4/21 cleared), 215 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
 1798660967	cmd	Astarti	21	40063	dungeon.are	fighting	70	0	fight	cast	'dust devil' foe	Your shrieking wind decimates the Old Treant!	-	-
+1798660970	cmd	Astarti	21	40063	dungeon.are	fighting	69	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798660973	skill	Astarti	21	40063	dungeon.are	dust devil	77	80	mistake	cast
+1798660973	cmd	Astarti	21	40063	dungeon.are	fighting	69	0	fight	cast	'dust devil'	You lost your concentration. // You learn from your mistakes, and your dust devil skill improves.	-	-
+1798660975	cmd	Astarti	21	40063	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind maims the Old Treant!	-	-
+1798660978	cmd	Astarti	21	40063	dungeon.are	fighting	66	0	fight	cast	'dust devil'	Your shrieking wind mauls the Old Treant.	-	-
+1798660981	got	Astarti	21	40063	dungeon.are	39834	a Sturdy pendant	armor	21	214368	autoloot	corpse of the Old Treant
+1798660981	got	Astarti	21	40063	dungeon.are	39837	a mana draught	potion	21	107184	autoloot	corpse of the Old Treant
+1798660981	coin	Astarti	21	40063	dungeon.are	+1	loot	autoloot	corpse of the Old Treant	3272467667
+1798660981	coin	Astarti	21	40063	dungeon.are	+38	loot	cast	corpse of the Old Treant	3272467705
+1798660981	cmd	Astarti	21	40063	dungeon.are	fighting	66	2	fight	cast	'dust devil'	Your shrieking wind maims the Old Treant! // The Old Treant is DEAD!! // You receive 100 experience points.	-	+
+1798660984	cmd	Astarti	21	40063	dungeon.are	standing	66	0	-	dungeon		Shrine of a Thousand Fangs, floor 3 of 4 at level 20 (5/21 cleared), 215 min left. // Floor 3 is Bountiful: This floor teems with creatures, and they carry more than usual. // This floor's (Guardian) still holds the stair down.	-	+
+1798660984	cmd	Astarti	21	40064	dungeon.are	standing	66	0	-	east		A narrow priests' stair //   Thick vines hang from the ceiling, and some of them are moving.  Flowers // the size of shields open slowly, breathing out a heavy perfume.  A faint	-	+
+1798660984	cmd	Astarti	21	40064	dungeon.are	standing	66	0	-	cast	'dust devil' foe	Your shrieking wind hits The acolyte.	-	-
