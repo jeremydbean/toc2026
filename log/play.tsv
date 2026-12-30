@@ -33398,3 +33398,15 @@
 1798594311	cmd	Astarti	54	40000	dungeon.are	standing	69	26	-	dungeon	start	Found for you: a Sturdy cuff. // Not an upgrade: -3% damage per round over Ironband, an armband. // Hollis Vane unlocks the grille.  "Tidecaller's Grotto," he says.	-	+
 1798594314	cmd	Astarti	54	40000	dungeon.are	standing	69	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798594315	cmd	Astarti	54	40001	dungeon.are	standing	69	0	-	east		A drowned chapel //   A tide line runs along the wall well above your head.  A broken statue // lies on its side, half sunk in silt.	-	+
+1798594317	cmd	Astarti	54	40001	dungeon.are	standing	69	0	-	backstab	foe	Your backstab <<< ERADICATES >>> the carnivorous whale! // Your backstab <<< ERADICATES >>> the carnivorous whale! // Your backstab does UNSPEAKABLE things to the carnivorous whale!	-	-
+1798594322	cmd	Astarti	54	40001	dungeon.are	fighting	69	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip grazes the carnivorous whale.	-	-
+1798594326	coin	Astarti	54	40001	dungeon.are	+1	loot	autoloot	corpse of the carnivorous whale	2941329044
+1798594326	coin	Astarti	54	40001	dungeon.are	+104	loot	(violence)	corpse of the carnivorous whale	2941329148
+1798594328	cmd	Astarti	54	40001	dungeon.are	standing	69	0	-	dirt		But you aren't in combat!	-	-
+1798594328	cmd	Astarti	54	40001	dungeon.are	standing	69	0	-	trip		But you aren't fighting anyone!	-	-
+1798594329	cmd	Astarti	54	40001	dungeon.are	standing	69	0	-	dungeon		Tidecaller's Grotto, floor 1 of 4 at level 54 (1/19 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 105 experience, 0 quest points.	-	+
+1798594329	cmd	Astarti	54	40002	dungeon.are	standing	69	0	-	east		A weed-choked corridor //   The air is damp and heavy, and every sound echoes.  Somewhere the tide // booms against stone, far off and deep.	-	+
+1798594329	cmd	Astarti	54	40002	dungeon.are	standing	69	0	-	east		A hopoacinth lunges into your path before you can get away! // You parry a hopoacinth's attack.	-	-
+1798594331	cmd	Astarti	54	40002	dungeon.are	fighting	69	0	fight	trip		You trip a hopoacinth and a hopoacinth goes down! // Your trip scratches a hopoacinth.	-	-
+1798594337	cmd	Astarti	54	40002	dungeon.are	fighting	67	0	fight	dirt		Your kicked dirt misses a hopoacinth.	-	-
+1798594337	moved	-	0	0	-	1259	component	69	a basilisks tongue	86476	0	10040	glitter.are	5135	drow1.are
