@@ -34475,3 +34475,26 @@
 1798597078	cmd	Astarti	55	40162	dungeon.are	standing	100	0	-	east		A Healing Room //   The air is damp and heavy, and every sound echoes.  Small things dart // away through the water at your feet.  This is a healing room.  Nothing is	-	+
 1798597079	cmd	Astarti	55	40162	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
 1798597080	cmd	Astarti	55	40165	dungeon.are	standing	100	0	-	east		A dripping grotto //   Cold water swirls about your knees, smelling of salt and rot.  A broken // statue lies on its side, half sunk in silt.	-	+
+1798597081	cmd	Astarti	55	40165	dungeon.are	standing	100	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to a giant crab! // Your backstab does UNSPEAKABLE things to a giant crab! // Your backstab === OBLITERATES === a giant crab!	-	-
+1798597087	cmd	Astarti	55	40165	dungeon.are	fighting	97	0	fight	trip		You trip a giant crab and a giant crab goes down! // Your trip scratches a giant crab.	-	-
+1798597089	got	Astarti	55	40165	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a giant crab
+1798597089	coin	Astarti	55	40165	dungeon.are	+1	loot	autoloot	corpse of a giant crab	3038039215
+1798597089	coin	Astarti	55	40165	dungeon.are	+102	loot	(violence)	corpse of a giant crab	3038039317
+1798597093	cmd	Astarti	55	40165	dungeon.are	standing	95	0	-	dirt		But you aren't in combat!	-	-
+1798597093	cmd	Astarti	55	40165	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798597093	cmd	Astarti	55	40165	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (1/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798597094	got	Astarti	55	40165	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798597094	cmd	Astarti	55	40165	dungeon.are	standing	95	0	-	get	key	You get a tarnished vault key.	-	-
+1798597094	cmd	Astarti	55	40167	dungeon.are	standing	95	0	-	east		A weed-choked corridor //   Cold water swirls about your knees, smelling of salt and rot.  The floor // is slick with green slime.	-	+
+1798597094	cmd	Astarti	55	40167	dungeon.are	standing	95	0	-	east		Alas, you cannot go that way.	-	-
+1798597095	cmd	Astarti	55	40167	dungeon.are	standing	95	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a hopoacinth! // Your backstab does UNSPEAKABLE things to a hopoacinth! // Your backstab <<< ERADICATES >>> a hopoacinth!	-	-
+1798597101	cmd	Astarti	55	40167	dungeon.are	fighting	95	0	fight	trip		You trip a hopoacinth and a hopoacinth goes down! // Your trip scratches a hopoacinth.	-	-
+1798597107	cmd	Astarti	55	40167	dungeon.are	fighting	95	0	fight	dirt		Your kicked dirt misses a hopoacinth.	-	-
+1798597107	coin	Astarti	55	40167	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	3038039318
+1798597107	coin	Astarti	55	40167	dungeon.are	+104	loot	(violence)	corpse of a hopoacinth	3038039422
+1798597113	cmd	Astarti	55	40167	dungeon.are	standing	95	0	-	trip		But you aren't fighting anyone!	-	-
+1798597113	cmd	Astarti	55	40167	dungeon.are	standing	95	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (2/18 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798597113	cmd	Astarti	55	40172	dungeon.are	standing	95	0	-	south		A temple hall knee-deep in water //   The water here is very still and very black.  A tide line runs along the // wall well above your head.	-	+
+1798597113	cmd	Astarti	55	40172	dungeon.are	standing	95	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< the kraken! // Your backstab <<< ERADICATES >>> the kraken! // Your backstab <<< ERADICATES >>> the kraken!	-	-
+1798597119	cmd	Astarti	55	40172	dungeon.are	fighting	95	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip scratches the kraken.	-	-
+1798597125	cmd	Astarti	55	40172	dungeon.are	fighting	94	0	fight	dirt		The kraken is blinded by the dirt in its eyes! // Your kicked dirt scratches the kraken.	-	-
