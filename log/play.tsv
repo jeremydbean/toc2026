@@ -35496,3 +35496,25 @@
 1798599627	cmd	Astarti	55	40002	dungeon.are	standing	83	0	-	fill	skin spring	Your container is full.	-	-
 1798599628	cmd	Astarti	55	40005	dungeon.are	standing	83	0	-	north		A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Arrow slits // look out onto nothing but rock and darkness.	-	+
 1798599629	cmd	Astarti	55	40005	dungeon.are	standing	83	0	-	backstab	foe	Your backstab === OBLITERATES === An Assassin! // Your backstab >>> ANNIHILATES <<< An Assassin! // Your backstab >>> ANNIHILATES <<< An Assassin!	-	-
+1798599635	cmd	Astarti	55	40005	dungeon.are	fighting	83	0	fight	trip		You trip An Assassin and An Assassin goes down! // Your trip scratches An Assassin.	-	-
+1798599636	coin	Astarti	55	40005	dungeon.are	+1	loot	autoloot	corpse of An Assassin	3172802801
+1798599636	coin	Astarti	55	40005	dungeon.are	+104	loot	(violence)	corpse of An Assassin	3172802905
+1798599641	cmd	Astarti	55	40005	dungeon.are	standing	81	0	-	dirt		But you aren't in combat!	-	-
+1798599641	cmd	Astarti	55	40005	dungeon.are	standing	81	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 55 (5/22 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798599641	cmd	Astarti	55	40007	dungeon.are	standing	81	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798599642	cmd	Astarti	55	40007	dungeon.are	standing	81	0	-	north		Alas, you cannot go that way.	-	-
+1798599643	cmd	Astarti	55	40007	dungeon.are	standing	81	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The swashbuckler! // Your backstab does UNSPEAKABLE things to The swashbuckler! // Your backstab <<< ERADICATES >>> The swashbuckler!	-	-
+1798599648	cmd	Astarti	55	40007	dungeon.are	fighting	79	0	fight	trip		You trip The swashbuckler and The swashbuckler goes down! // Your trip scratches The swashbuckler.	-	-
+1798599651	got	Astarti	55	40007	dungeon.are	39833	a Cracked ring	armor	55	14872110	autoloot	corpse of The swashbuckler
+1798599651	got	Astarti	55	40007	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The swashbuckler
+1798599651	coin	Astarti	55	40007	dungeon.are	+1	loot	autoloot	corpse of The swashbuckler	3172802906
+1798599651	coin	Astarti	55	40007	dungeon.are	+102	loot	(violence)	corpse of The swashbuckler	3172803008
+1798599654	cmd	Astarti	55	40007	dungeon.are	standing	79	0	-	dirt		But you aren't in combat!	-	-
+1798599654	cmd	Astarti	55	40007	dungeon.are	standing	79	0	-	dungeon		The Cutthroat Keep, floor 1 of 4 at level 55 (6/22 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798599655	got	Astarti	55	40007	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798599655	cmd	Astarti	55	40007	dungeon.are	standing	79	0	-	get	key	You get a tarnished vault key.	-	-
+1798599655	cmd	Astarti	55	40011	dungeon.are	standing	79	0	-	east		A barracks of filthy cots //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798599655	cmd	Astarti	55	40014	dungeon.are	standing	79	0	-	east		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798599662	cmd	Astarti	55	40014	dungeon.are	standing	69	0	-	kill	foe	The First Mate dodges your attack. // The First Mate parries your attack. // The First Mate dodges your attack.	-	-
+1798599665	cmd	Astarti	55	40014	dungeon.are	fighting	69	0	fight	kill	foe	You do the best you can!	-	-
+1798599665	cmd	Astarti	55	40014	dungeon.are	fighting	69	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip scratches The First Mate.	-	-
