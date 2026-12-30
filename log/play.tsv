@@ -41498,3 +41498,10 @@
 1798659371	cmd	Astarti	19	39800	dungeon.are	standing	42	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798659371	area	Astarti	19	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	2245	walkto
 1798659377	area	Astarti	19	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798659378	area	Astarti	19	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	1	walkto
+1798659381	cmd	Astarti	19	4702	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 3 training sessions and 18 practices (GAIN CONVERT: 10 practices for one s	-	+
+1798659383	cmd	Astarti	19	4702	dresden_xmas.are	standing	100	0	-	practice		meditation          75%  staves              75%   // You have 18 practice sessions left.	-	-
+1798659385	cmd	Astarti	19	4702	dresden_xmas.are	standing	100	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798659387	cmd	Astarti	19	4710	dresden_xmas.are	standing	100	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798659388	cmd	Astarti	19	4710	dresden_xmas.are	standing	100	0	-	gain	convert	The Soul Trapper helps you apply your practice to training	-	-
+1798659390	cmd	Astarti	19	4710	dresden_xmas.are	standing	100	0	-	practice		wands               75%   // You have 8 practice sessions left.	-	-
