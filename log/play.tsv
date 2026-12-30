@@ -37936,3 +37936,30 @@
 1798649194	laid	-	0	0	-	1133	component	85	a vial of crushed tarrasque scale	1581	gnome.are	scatter
 1798649246	laid	-	0	0	-	1134	herb	53	a huckleberry	7713	ultima.are	scatter
 1798649246	laid	-	0	0	-	1135	component	79	a glass container of cobwebs	797	camelot.are	scatter
+1798649493	cmd	Astarti	55	4208	dresden_xmas.are	standing	100	0	-	wake		You are already standing.	-	-
+1798649494	cmd	Astarti	55	4208	dresden_xmas.are	standing	100	0	-	autolist		   action     status // autoassist     ON // autoexit       ON	-	+
+1798649494	cmd	Astarti	55	4208	dresden_xmas.are	standing	100	0	-	spells		You know no spells.	-	-
+1798649494	state	Astarti	55	4208	dresden_xmas.are	lvl=55 hp=1146/1146 mana=2105/2105 mv=565/565 align=0 exp=172042 coin=3629653986 bank=0 qp=3644 prac=51 train=1 stash=1/50 remorts=1
+1798649494	cmd	Astarti	55	4208	dresden_xmas.are	standing	100	0	-	score		| Name:      Astarti | Level:           55 | Class:     Thief | // | Played:   41 hours | Sex:           Male | Guild:     Thief | // | Age:      19 years | Race:         Human | Castle:     None |	-	+
+1798649494	cmd	Astarti	55	4208	dresden_xmas.are	standing	100	0	-	practice		axe                 29%  dagger             100%  flail               75%   // mace                10%  polearm              3%  spear               73%   // sword               15%  whip                20%  aggrostab           76%  	-	+
+1798649495	cmd	Astarti	55	4208	dresden_xmas.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 826 (159 of the 300 a day allows earned today).  Bount	-	+
+1798649496	passed	Astarti	55	4207	dresden_xmas.are	1085	herb	52	an asparagus shoot	2874	2612	1	scatter	4208	left
+1798649496	cmd	Astarti	55	4207	dresden_xmas.are	standing	100	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798649497	cmd	Astarti	55	4202	dresden_xmas.are	standing	100	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798649498	cmd	Astarti	55	4201	dresden_xmas.are	standing	100	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798649500	cmd	Astarti	55	2427	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798649501	cmd	Astarti	55	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798649502	rare-seen	Astarti	55	2401	dresden_xmas.are	hermie	98	1143	arrive
+1798649502	cmd	Astarti	55	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798649504	rare-passed	Astarti	55	4649	dresden_xmas.are	hermie	98	1143	2	left
+1798649504	cmd	Astarti	55	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798649505	area	Astarti	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	2621	east
+1798649505	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798649506	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'grimbrow coif'	A) Grimbrow, a coif -- Rare, item level 55 (+1 hidden) // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
+1798649508	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'ironmarch greaves'	A) Ironmarch greaves -- Rare, item level 55 (+1 hidden) // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798649509	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'oakbinding belt'	A) Oakbinding, a belt -- Rare, item level 54 (+1 hidden) // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798649511	laid	-	0	0	-	1146	component	68	a gorgon's horn	4437	dresden_xmas.are	scatter
+1798649511	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'ravenmarch leggings'	A) Ravenmarch leggings -- Rare, item level 55 (+1 hidden) // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798649512	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'ashmantle cape'	A) Ashmantle, a cape -- Rare, item level 55 (+1 hidden) // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798649514	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'doombrace armguards'	A) Doombrace armguards -- Rare, item level 54 (+1 hidden) // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798649515	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	compare	'boneward shield'	A) Boneward, a shield -- Rare, item level 54 (+1 hidden) // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
