@@ -39911,3 +39911,16 @@
 1798654921	cmd	Astarti	15	40096	dungeon.are	standing	71	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (5/18 cleared), 221 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.3 levels (cap 0), 2667 experience, 142 quest points.	-	+
 1798654921	cmd	Astarti	15	40097	dungeon.are	standing	71	0	-	north		A coral-crusted gallery //   Small things dart away through the water at your feet.  A tide line runs // along the wall well above your head.	-	+
 1798654923	cmd	Astarti	15	40097	dungeon.are	standing	71	0	-	cast	'chill touch' foe	Your chilling touch scratches the triton sergeant.	-	-
+1798654925	cmd	Astarti	15	40097	dungeon.are	fighting	70	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch hits the triton sergeant.	-	-
+1798654928	cmd	Astarti	15	40097	dungeon.are	fighting	70	0	fight	cast	'chill touch'	Your chilling touch hits the triton sergeant.	-	-
+1798654931	cmd	Astarti	15	40097	dungeon.are	fighting	69	0	fight	cast	'chill touch'	Your chilling touch scratches the triton sergeant.	-	-
+1798654934	cmd	Astarti	15	40097	dungeon.are	fighting	68	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654937	cmd	Astarti	15	40097	dungeon.are	fighting	67	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654940	cmd	Astarti	15	40097	dungeon.are	fighting	66	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch mauls the triton sergeant.	-	-
+1798654941	got	Astarti	15	40097	dungeon.are	39837	a healing draught	potion	15	38280	autoloot	corpse of the triton sergeant
+1798654941	coin	Astarti	15	40097	dungeon.are	+1	loot	autoloot	corpse of the triton sergeant	3268336623
+1798654941	coin	Astarti	15	40097	dungeon.are	+28	loot	(violence)	corpse of the triton sergeant	3268336651
+1798654943	cmd	Astarti	15	40097	dungeon.are	standing	65	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (6/18 cleared), 221 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.4 levels (cap 0), 2771 experience, 142 quest points.	-	+
+1798654943	cmd	Astarti	15	40098	dungeon.are	standing	65	0	-	north		A tidal cistern //   The floor is slick with green slime.  The air is damp and heavy, and // every sound echoes.  A faint draught stirs along one wall.	-	+
+1798654945	cmd	Astarti	15	40098	dungeon.are	standing	65	0	-	cast	'chill touch' foe	The triton archer turns blue and shivers. // Your chilling touch hits the triton archer.	-	-
+1798654947	cmd	Astarti	15	40098	dungeon.are	fighting	65	0	fight	cast	'chill touch'	The triton archer turns blue and shivers. // Your chilling touch injures the triton archer.	-	-
