@@ -36031,3 +36031,29 @@
 1798600915	cmd	Astarti	55	40068	dungeon.are	standing	78	0	-	north		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798600916	cmd	Astarti	55	40068	dungeon.are	standing	78	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the warrior-woman! // Your backstab does UNSPEAKABLE things to the warrior-woman! // Your backstab does UNSPEAKABLE things to the warrior-woman!	-	-
 1798600921	cmd	Astarti	55	40068	dungeon.are	fighting	78	0	fight	trip		You trip the warrior-woman and the warrior-woman goes down! // Your trip scratches the warrior-woman.	-	-
+1798600927	cmd	Astarti	55	40068	dungeon.are	fighting	75	0	fight	dirt		The warrior-woman is blinded by the dirt in its eyes! // Your kicked dirt scratches the warrior-woman.	-	-
+1798600930	coin	Astarti	55	40068	dungeon.are	+1	loot	autoloot	corpse of the warrior-woman	3302059006
+1798600930	coin	Astarti	55	40068	dungeon.are	+110	loot	(violence)	corpse of the warrior-woman	3302059116
+1798600933	cmd	Astarti	55	40068	dungeon.are	standing	72	0	-	trip		But you aren't fighting anyone!	-	-
+1798600933	cmd	Astarti	55	40068	dungeon.are	standing	72	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (16/21 cleared), 217 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600933	cmd	Astarti	55	40067	dungeon.are	standing	72	0	-	north		A guardroom //   The smell of stale ale and old sweat hangs heavy in the air.  A crude map // of the trade roads is pinned up, the ambush spots circled.	-	+
+1798600934	cmd	Astarti	55	40067	dungeon.are	standing	72	0	-	north		Alas, you cannot go that way.	-	-
+1798600935	cmd	Astarti	55	40067	dungeon.are	standing	72	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to the Captain! // Your backstab >>> ANNIHILATES <<< the Captain! // Your backstab does UNSPEAKABLE things to the Captain!	-	-
+1798600940	cmd	Astarti	55	40067	dungeon.are	fighting	70	0	fight	trip		You trip the Captain and the Captain goes down! // Your trip scratches the Captain.	-	-
+1798600945	got	Astarti	55	40067	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of the Captain
+1798600945	coin	Astarti	55	40067	dungeon.are	+1	loot	autoloot	corpse of the Captain	3302059117
+1798600945	coin	Astarti	55	40067	dungeon.are	+110	loot	(violence)	corpse of the Captain	3302059227
+1798600946	cmd	Astarti	55	40067	dungeon.are	standing	70	0	-	dirt		But you aren't in combat!	-	-
+1798600946	cmd	Astarti	55	40067	dungeon.are	standing	70	0	-	trip		But you aren't fighting anyone!	-	-
+1798600947	cmd	Astarti	55	40067	dungeon.are	standing	70	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (17/21 cleared), 217 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600947	cmd	Astarti	55	40066	dungeon.are	standing	70	0	-	east		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798600947	cmd	Astarti	55	40075	dungeon.are	standing	70	0	-	east		A narrow smugglers' passage //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798600948	cmd	Astarti	55	40076	dungeon.are	standing	70	0	-	east		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798600950	cmd	Astarti	55	40077	dungeon.are	standing	70	0	-	south		A storeroom of plunder //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798600951	cmd	Astarti	55	40077	dungeon.are	standing	70	0	-	kill	foe	Your stab MANGLES The Master Assassin! // Your stab *** DEVASTATES *** The Master Assassin! // Your stab *** DEVASTATES *** The Master Assassin!	-	-
+1798600954	cmd	Astarti	55	40077	dungeon.are	fighting	68	0	fight	trip		You trip The Master Assassin and The Master Assassin goes down! // Your trip scratches The Master Assassin.	-	-
+1798600960	cmd	Astarti	55	40077	dungeon.are	fighting	68	0	fight	dirt		Your kicked dirt misses The Master Assassin.	-	-
+1798600966	cmd	Astarti	55	40077	dungeon.are	fighting	69	0	fight	trip		You trip The Master Assassin and The Master Assassin goes down! // Your trip scratches The Master Assassin.	-	-
+1798600966	got	Astarti	55	40077	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Master Assassin
+1798600966	coin	Astarti	55	40077	dungeon.are	+1	loot	autoloot	corpse of The Master Assassin	3302059228
+1798600966	coin	Astarti	55	40077	dungeon.are	+106	loot	(violence)	corpse of The Master Assassin	3302059334
