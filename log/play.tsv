@@ -43197,3 +43197,19 @@
 1798665478	cmd	Astarti	24	40210	dungeon.are	standing	93	0	-	cast	'dust devil' foe	Your shrieking wind DISMEMBERS the skeleton!	-	-
 1798665481	cmd	Astarti	24	40210	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind scratches the skeleton.	-	-
 1798665484	cmd	Astarti	24	40210	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind maims the skeleton!	-	-
+1798665486	cmd	Astarti	24	40210	dungeon.are	fighting	88	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798665489	cmd	Astarti	24	40210	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind hits the skeleton.	-	-
+1798665492	cmd	Astarti	24	40210	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the skeleton!	-	-
+1798665496	cmd	Astarti	24	40210	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind mauls the skeleton.	-	-
+1798665499	level	Astarti	25	40210	dungeon.are	24	25	Necro	2	50032	1441	cast
+1798665499	coin	Astarti	25	40210	dungeon.are	+1	loot	autoloot	corpse of the skeleton	3278663821
+1798665499	coin	Astarti	25	40210	dungeon.are	+46	loot	cast	corpse of the skeleton	3278663867
+1798665499	cmd	Astarti	25	40210	dungeon.are	fighting	81	39	fight	cast	'dust devil'	Your shrieking wind MUTILATES the skeleton! // The skeleton is DEAD!! // You receive 100 experience points.	-	+
+1798665502	cmd	Astarti	25	40210	dungeon.are	standing	79	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (18/20 cleared), 200 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798665502	cmd	Astarti	25	40210	dungeon.are	standing	79	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798665502	cmd	Astarti	25	40210	dungeon.are	standing	79	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         78%  cause serious       77%   // chill touch        100%  butcher             75%  bewitch weapon       1%  	-	+
+1798665503	cmd	Astarti	25	40211	dungeon.are	standing	79	0	-	east		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A sunken mourning chapel	-	+
+1798665503	skill	Astarti	25	40211	dungeon.are	meditation	75	76	success	(char)
+1798665503	cmd	Astarti	25	40212	dungeon.are	standing	80	0	-	east		A stair going down //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.  A narrow stair	-	+
+1798665504	cmd	Astarti	25	40212	dungeon.are	standing	80	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798665504	cmd	Astarti	25	40212	dungeon.are	standing	80	0	-	kill	foe	Eamon the Undying dodges your attack. // Eamon the Undying parries your attack. // Your stab misses Eamon the Undying.	-	-
