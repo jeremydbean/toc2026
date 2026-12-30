@@ -42916,3 +42916,40 @@
 1798664450	cmd	Astarti	24	40191	dungeon.are	standing	90	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (1/20 cleared), 218 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798664451	cmd	Astarti	24	40192	dungeon.are	standing	90	0	-	south		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.  Old pressure	-	+
 1798664452	cmd	Astarti	24	40192	dungeon.are	standing	89	0	-	cast	'dust devil' foe	Your shrieking wind mauls a wraith.	-	-
+1798664455	cmd	Astarti	24	40192	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind hits a wraith.	-	-
+1798664457	cmd	Astarti	24	40192	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a wraith!	-	-
+1798664460	cmd	Astarti	24	40192	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES a wraith!	-	-
+1798664463	cmd	Astarti	24	40192	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind wounds a wraith.	-	-
+1798664465	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=12 mobs_fought=12 secs=900
+1798664466	got	Astarti	24	40192	dungeon.are	39831	a Frayed sash	armor	24	244992	autoloot	corpse of a wraith
+1798664466	got	Astarti	24	40192	dungeon.are	39837	a healing draught	potion	24	122496	autoloot	corpse of a wraith
+1798664466	coin	Astarti	24	40192	dungeon.are	+1	loot	autoloot	corpse of a wraith	3276948415
+1798664466	coin	Astarti	24	40192	dungeon.are	+40	loot	cast	corpse of a wraith	3276948455
+1798664466	cmd	Astarti	24	40192	dungeon.are	fighting	86	2	fight	cast	'dust devil'	Your shrieking wind devastates a wraith! // A wraith is DEAD!! // You receive 100 experience points.	-	+
+1798664469	cmd	Astarti	24	40192	dungeon.are	standing	86	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (2/20 cleared), 217 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664470	cmd	Astarti	24	40192	dungeon.are	standing	86	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664470	cmd	Astarti	24	40193	dungeon.are	standing	86	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A crooked stair landing	-	+
+1798664471	cmd	Astarti	24	40193	dungeon.are	standing	85	0	-	cast	'vampiric touch' foe	You touch the fire bat and devour his life force. // Your touch devastates the fire bat!	-	-
+1798664474	cmd	Astarti	24	40193	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'		-	-
+1798664477	cmd	Astarti	24	40193	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch scratches the fire bat.	-	-
+1798664479	cmd	Astarti	24	40193	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch grazes the fire bat.	-	-
+1798664482	cmd	Astarti	24	40193	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch scratches the fire bat.	-	-
+1798664485	cmd	Astarti	24	40193	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch hits the fire bat.	-	-
+1798664485	coin	Astarti	24	40193	dungeon.are	+1	loot	autoloot	corpse of the fire bat	3276948456
+1798664485	coin	Astarti	24	40193	dungeon.are	+40	loot	(violence)	corpse of the fire bat	3276948496
+1798664488	cmd	Astarti	24	40193	dungeon.are	standing	87	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (3/20 cleared), 217 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664488	cmd	Astarti	24	40194	dungeon.are	standing	87	0	-	west		A low vaulted crypt //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.	-	+
+1798664489	cmd	Astarti	24	40194	dungeon.are	standing	87	0	-	cast	'vampiric touch' foe	You touch an animated skeleton and devour his life force. // Your touch scratches an animated skeleton.	-	-
+1798664491	cmd	Astarti	24	40194	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch an animated skeleton and devour his life force. // Your touch decimates an animated skeleton!	-	-
+1798664494	cmd	Astarti	24	40194	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'		-	-
+1798664497	cmd	Astarti	24	40194	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'		-	-
+1798664500	skill	Astarti	24	40194	dungeon.are	vampiric touch	77	78	success	cast
+1798664500	cmd	Astarti	24	40194	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You have become better at vampiric touch!	-	-
+1798664503	cmd	Astarti	24	40194	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'		-	-
+1798664506	cmd	Astarti	24	40194	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch an animated skeleton and devour his life force. // Your touch wounds an animated skeleton.	-	-
+1798664509	cmd	Astarti	24	40194	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch an animated skeleton and devour his life force. // Your touch grazes an animated skeleton.	-	-
+1798664512	cmd	Astarti	24	40194	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'		-	-
+1798664515	cmd	Astarti	24	40194	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798664518	cmd	Astarti	24	40194	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'		-	-
+1798664521	cmd	Astarti	24	40194	dungeon.are	fighting	75	0	fight	time		It is 1 o'clock am, Day of Freedom, 11th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Wed Dec 30 21:02:01 2026	-	+
+1798664522	cmd	Astarti	24	40194	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
