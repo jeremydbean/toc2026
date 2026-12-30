@@ -33800,3 +33800,16 @@
 1798595281	cmd	Astarti	54	40062	dungeon.are	standing	67	0	-	fill	skin spring	Your container is full.	-	-
 1798595282	cmd	Astarti	54	40074	dungeon.are	standing	67	0	-	east		A collapsed sea cave //   The air is damp and heavy, and every sound echoes.  A tide line runs // along the wall well above your head.	-	+
 1798595283	cmd	Astarti	54	40074	dungeon.are	standing	67	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the kraken! // The kraken dodges your attack. // Your stab MASSACRES the kraken!	-	-
+1798595286	cmd	Astarti	54	40074	dungeon.are	fighting	67	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip scratches the kraken.	-	-
+1798595292	cmd	Astarti	54	40074	dungeon.are	fighting	67	0	fight	dirt		Your kicked dirt misses the kraken.	-	-
+1798595293	coin	Astarti	54	40074	dungeon.are	+1	loot	autoloot	corpse of the kraken	2985132523
+1798595293	coin	Astarti	54	40074	dungeon.are	+100	loot	(violence)	corpse of the kraken	2985132623
+1798595297	cmd	Astarti	54	40074	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
+1798595298	cmd	Astarti	54	40074	dungeon.are	standing	67	0	-	dungeon		Tidecaller's Grotto, floor 3 of 4 at level 54 (2/18 cleared), 224 min left. // Floor 3 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798595298	cmd	Astarti	54	40075	dungeon.are	standing	67	0	-	east		A weed-choked corridor //   Strands of black weed hang from the ceiling, dripping.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798595298	cmd	Astarti	54	40075	dungeon.are	standing	67	0	-	east		Alas, you cannot go that way.	-	-
+1798595299	moved	-	0	0	-	1440	component	68	a gorgon's horn	86434	0	3203	school.are	2481	dresden_xmas.are
+1798595299	moved	-	0	0	-	1439	herb	37	a sprig of catnip	86434	0	25272	mushroom.are	1030	uargo.are
+1798595299	moved	-	0	0	-	1438	herb	51	a piece of kelp	86434	0	25258	mushroom.are	24556	abyss.are
+1798595299	cmd	Astarti	54	40075	dungeon.are	standing	68	0	-	kill	foe	The kraken dodges your attack. // Your stab ^^^ DESTROYS ^^^ the kraken! // The kraken parries your attack.	-	+
+1798595302	cmd	Astarti	54	40075	dungeon.are	fighting	68	0	fight	trip		You trip the kraken and the kraken goes down! // Your trip scratches the kraken.	-	-
