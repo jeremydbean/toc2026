@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798650991
+LogO 1798650999
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 3
+Levl 4
 Tru  70
-Plyd 149222
+Plyd 149230
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -103,7 +103,7 @@ MeleeRatio 903 13
 Scro 22
 Room 39800
 Dungeon 252 1798652001 20817 779 459
-DRenown 826 826 0 20817 159 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
+DRenown 830 830 0 20817 163 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  400 400 400 400 400 400
+HMV  400 413 400 484 398 408
 NewGold 65
 NewPlat 3629
-NewCopp 150
+NewCopp 157
 NewSilv 39
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2770
+AchKills 2771
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -206,7 +206,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 52
 AchCount dungeon-runs 49
-AchCount dungeon-floors 96
+AchCount dungeon-floors 97
 AchCount dungeon-bosses 49
 AchCount dungeon-epics 12
 AchCount dungeon-legendaries 5
@@ -216,7 +216,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798650991
+LastOut  1798650999
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -227,10 +227,10 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3644
-Exp  7542
+QuestPnts 3761
+Exp  8059
 Act  65788
-AfBy 3678910
+AfBy 3678908
 AfBy2 4106
 Comm 24576
 Mounted 0
@@ -259,8 +259,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 5
-Trai 1
+Prac 10
+Trai 2
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
@@ -268,15 +268,15 @@ Save  -11
 Alig  0
 Hit   41
 Dam   47
-ACs 27 27 27 30
+ACs 23 23 23 26
 Attr 13 13 13 13 13 9
 AMod 19 25 26 18 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Follower~
+Titl  the Apprentice to the Dead~
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 400 400 400
+HMVP 413 484 408
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -345,12 +345,11 @@ AffD 'fire shield'   3  29   0   0          0          8
 AffD 'protection evil'   3  29   0   0       8192          0
 AffD 'pass door'   3  29   0   0    1048576          0
 AffD 'fly'   3  29   0   0     524288          0
-AffD 'haste'   3  29   4   2    2097152          0
-AffD 'sanctuary'   3  29   0   0        128          0
+AffD 'haste'   3  60   4   2    2097152          0
+AffD 'sanctuary'   3  60   0   0        128          0
 AffD 'empower'   3  29   0   0          0          0
 AffD 'shroud'  70  29 -35  17          0          0
 AffD 'power gloves'  70  29  14  19          0          0
-AffD 'invis'  70  29   0   0          2          0
 AffD 'detect evil'  70  29   0   0          4          0
 AffD 'detect good'  70  29   0   0          0          2
 AffD 'detect magic'  70  29   0   0         16          0
@@ -370,8 +369,8 @@ AffD 'shield'  70  29 -20  17          0          0
 AffD 'bless'  69  29  -8  24          0          0
 AffD 'bless'  70  29   8  18          0          0
 AffD 'armor'   2  29 -20  17          0          0
-AffD 'sanctuary'  30  29   0   0        128          0
-AffD 'haste'  30  29   3   2    2097152          0
+AffD 'sanctuary'  30  60   0   0        128          0
+AffD 'haste'  30  60   3   2    2097152          0
 End
 
 #O
@@ -1379,6 +1378,34 @@ Cond 100
 Repd 0
 Val  3 35 -1 -1 1
 Spell 1 'cure light'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name cracked amulet junk~
+ShD  a Cracked amulet~
+Desc A Cracked amulet lies here.~
+Wear 3
+Lev  3
+Cost 3
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe cracked amulet junk provenance~ a Cracked amulet, item level 3.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 1 of Blackrook Hold (run 252), 2026-12-30; serial 1798650991000.
+~
+End
+
+#O
+Vnum 39951
+Nest 0
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
 End
 
 #STASH
