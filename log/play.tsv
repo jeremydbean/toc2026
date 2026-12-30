@@ -41545,3 +41545,33 @@
 1798659478	cmd	Astarti	19	40002	dungeon.are	fighting	99	0	fight	cast	'chill touch'	A grey cat turns blue and shivers. // Your chilling touch grazes a grey cat.	-	-
 1798659480	cmd	Astarti	19	40002	dungeon.are	fighting	99	0	fight	cast	'chill touch'	A grey cat turns blue and shivers. // Your chilling touch hits a grey cat.	-	-
 1798659483	cmd	Astarti	19	40002	dungeon.are	fighting	99	0	fight	cast	'chill touch'	A grey cat turns blue and shivers. // Your chilling touch grazes a grey cat.	-	-
+1798659486	cmd	Astarti	19	40002	dungeon.are	fighting	98	0	fight	cast	'chill touch'	Your chilling touch grazes a grey cat.	-	-
+1798659489	cmd	Astarti	19	40002	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch scratches a grey cat.	-	-
+1798659492	cmd	Astarti	19	40002	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch hits a grey cat.	-	-
+1798659495	cmd	Astarti	19	40002	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch hits a grey cat.	-	-
+1798659498	cmd	Astarti	19	40002	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch hits a grey cat.	-	-
+1798659502	got	Astarti	19	40002	dungeon.are	39837	a mana draught	potion	19	48488	autoloot	corpse of a grey cat
+1798659502	coin	Astarti	19	40002	dungeon.are	+1	loot	autoloot	corpse of a grey cat	3272466870
+1798659502	coin	Astarti	19	40002	dungeon.are	+32	loot	cast	corpse of a grey cat	3272466902
+1798659502	cmd	Astarti	19	40002	dungeon.are	fighting	94	1	fight	cast	'chill touch'	A grey cat turns blue and shivers. // Your chilling touch hits a grey cat. // A grey cat is DEAD!!	-	+
+1798659505	cmd	Astarti	19	40002	dungeon.are	standing	94	0	-	dungeon		Shrine of a Thousand Fangs, floor 1 of 4 at level 19 (1/20 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798659505	cmd	Astarti	19	40003	dungeon.are	standing	94	0	-	east		A Healing Room //   Flowers the size of shields open slowly, breathing out a heavy perfume. // Water drips everywhere and runs down the steps in little green streams.	-	+
+1798659505	cmd	Astarti	19	40004	dungeon.are	standing	94	0	-	east		A vine-choked corridor //   Roots as thick as a man have split the floor stones apart.  Bright birds // scatter from the shadows, shrieking, and settle again.	-	+
+1798659506	cmd	Astarti	19	40004	dungeon.are	standing	94	0	-	cast	'chill touch' foe	Your chilling touch grazes the Weeping Willow.	-	-
+1798659509	cmd	Astarti	19	40004	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch hits the Weeping Willow.	-	-
+1798659512	cmd	Astarti	19	40004	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The Weeping Willow turns blue and shivers. // Your chilling touch scratches the Weeping Willow.	-	-
+1798659514	cmd	Astarti	19	40004	dungeon.are	fighting	90	0	fight	cast	'chill touch'	The Weeping Willow turns blue and shivers. // Your chilling touch grazes the Weeping Willow.	-	-
+1798659517	cmd	Astarti	19	40004	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES the Weeping Willow!	-	-
+1798659520	level	Astarti	20	40004	dungeon.are	19	20	Necro	2	40006	1056	cast
+1798659520	got	Astarti	20	40004	dungeon.are	39828	Moth-eaten armguards	armor	20	204160	autoloot	corpse of the Weeping Willow
+1798659520	got	Astarti	20	40004	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of the Weeping Willow
+1798659520	coin	Astarti	20	40004	dungeon.are	+1	loot	autoloot	corpse of the Weeping Willow	3272466903
+1798659520	coin	Astarti	20	40004	dungeon.are	+38	loot	cast	corpse of the Weeping Willow	3272466941
+1798659520	cmd	Astarti	20	40004	dungeon.are	fighting	87	51	fight	cast	'dust devil'	Your shrieking wind mauls the Weeping Willow. // The Weeping Willow is DEAD!! // You receive 108 experience points.	-	+
+1798659523	cmd	Astarti	20	40004	dungeon.are	standing	85	0	-	dungeon		Shrine of a Thousand Fangs, floor 1 of 4 at level 19 (2/20 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 208 experience, 0 quest points.	-	+
+1798659524	cmd	Astarti	20	40004	dungeon.are	standing	85	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798659524	cmd	Astarti	20	40004	dungeon.are	standing	85	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation         1%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  dust devil          75%  	-	+
+1798659524	cmd	Astarti	20	40005	dungeon.are	standing	85	0	-	east		A narrow priests' stair //   Water drips everywhere and runs down the steps in little green streams. // Faded paintings show priests feeding something in a pit.	-	+
+1798659524	cmd	Astarti	20	40006	dungeon.are	standing	85	0	-	east		A moss-slick tunnel //   Bright birds scatter from the shadows, shrieking, and settle again. // Carved serpents coil along the walls, their eyes set with dull green	-	+
+1798659525	skill	Astarti	20	40006	dungeon.are	dust devil	75	76	success	cast
+1798659525	cmd	Astarti	20	40006	dungeon.are	standing	85	0	-	cast	'dust devil' foe	Your shrieking wind devastates the winged serpent! // You have become better at dust devil!	-	-
