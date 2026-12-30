@@ -41122,3 +41122,14 @@
 1798658277	cmd	Astarti	18	40256	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Your chilling touch grazes the giant.	-	-
 1798658280	cmd	Astarti	18	40256	dungeon.are	fighting	57	0	fight	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1798658283	cmd	Astarti	18	40256	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The giant turns blue and shivers. // Your chilling touch injures the giant.	-	-
+1798658286	got	Astarti	18	40256	dungeon.are	39838	a scroll of plain sight	scroll	18	45936	autoloot	corpse of the giant
+1798658286	coin	Astarti	18	40256	dungeon.are	+1	loot	autoloot	corpse of the giant	3269593894
+1798658286	coin	Astarti	18	40256	dungeon.are	+32	loot	cast	corpse of the giant	3269593926
+1798658286	cmd	Astarti	18	40256	dungeon.are	fighting	55	1	fight	cast	'chill touch'	The giant turns blue and shivers. // Your chilling touch decimates the giant! // The giant is DEAD!!	-	+
+1798658289	cmd	Astarti	18	40256	dungeon.are	standing	55	0	-	dungeon		The Echoing Deep, floor 4 of 4 at level 18 (5/18 cleared), 194 min left. // Below waits Bogrot Lord of the Dripping Dark. // This run: +2.8 levels (cap 0), 5519 experience, 328 quest points.	-	+
+1798658290	cmd	Astarti	18	40256	dungeon.are	standing	55	0	-	recite	sight 'nightmantle mahn-tor'	You recite a scroll of plain sight. // Identifying it awakens a hidden power: +13 hp. // Nightmantle of Mahn-Tor	-	+
+1798658296	cmd	Astarti	18	40266	dungeon.are	standing	54	0	-	east		A cave of dripping stone //   Somewhere water runs, loud in the dark and never seen.  Old bones lie in // a heap, cracked open for the marrow.	-	+
+1798658296	cmd	Astarti	18	40266	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798658297	cmd	Astarti	18	40266	dungeon.are	standing	87	0	-	cast	'chill touch' foe	The yellow crystal spider turns blue and shivers. // Your chilling touch wounds the yellow crystal spider.	-	-
+1798658300	cmd	Astarti	18	40266	dungeon.are	fighting	86	0	fight	cast	'chill touch'	The yellow crystal spider turns blue and shivers. // Your chilling touch scratches the yellow crystal spider.	-	-
+1798658303	cmd	Astarti	18	40266	dungeon.are	fighting	84	0	fight	cast	'chill touch'	The yellow crystal spider turns blue and shivers. // Your chilling touch scratches the yellow crystal spider.	-	-
