@@ -42025,3 +42025,15 @@
 1798661727	cmd	Astarti	21	40110	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind hits the fanatic priest.	-	-
 1798661730	cmd	Astarti	21	40110	dungeon.are	fighting	49	0	fight	cast	'dust devil'	Your shrieking wind injures the fanatic priest.	-	-
 1798661733	cmd	Astarti	21	40110	dungeon.are	fighting	45	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the fanatic priest!	-	-
+1798661736	level	Astarti	22	40110	dungeon.are	21	22	Necro	2	44016	821	cast
+1798661736	coin	Astarti	22	40110	dungeon.are	+1	loot	autoloot	corpse of the fanatic priest	3272468230
+1798661736	coin	Astarti	22	40110	dungeon.are	+40	loot	cast	corpse of the fanatic priest	3272468270
+1798661736	cmd	Astarti	22	40110	dungeon.are	fighting	41	34	fight	cast	'dust devil'	Your shrieking wind MASSACRES the fanatic priest! // The fanatic priest is DEAD!! // You receive 100 experience points.	-	+
+1798661739	cmd	Astarti	22	40110	dungeon.are	fighting	37	0	fight	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 21 (7/20 cleared), 203 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Old Xochi Keeper of the Jade Idol: Vam	-	+
+1798661739	cmd	Astarti	22	40110	dungeon.are	fighting	37	0	fight	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798661739	cmd	Astarti	22	40110	dungeon.are	fighting	37	0	fight	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation         1%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse                1%  	-	+
+1798661740	refused	Astarti	22	40110	dungeon.are	fighting	37	0	fight	south		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798661744	cmd	Astarti	22	40110	dungeon.are	fighting	36	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798661744	cmd	Astarti	22	40109	dungeon.are	fighting	33	0	fight	flee		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A Healing Room	-	+
+1798661744	cmd	Astarti	22	40109	dungeon.are	standing	33	0	-	dungeon		Shrine of a Thousand Fangs, floor 4 of 4 at level 21 (7/20 cleared), 202 min left. // Floor 4 is Echoing: Every sound carries on this floor: a creature's death cry draws its neighbours. // Below waits Old Xochi Keeper of the Jade Idol: Vam	-	+
+1798661745	cmd	Astarti	22	40109	dungeon.are	standing	33	0	-	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
