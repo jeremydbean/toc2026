@@ -35773,3 +35773,7 @@
 1798600488	cmd	Astarti	55	40042	dungeon.are	standing	63	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (9/17 cleared), 225 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798600488	cmd	Astarti	55	40043	dungeon.are	standing	63	0	-	east		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.	-	+
 1798600488	cmd	Astarti	55	40043	dungeon.are	standing	63	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A Journeyman Assassin! // Your backstab >>> ANNIHILATES <<< A Journeyman Assassin! // Your backstab <<< ERADICATES >>> A Journeyman Assassin!	-	-
+1798600494	cmd	Astarti	55	40043	dungeon.are	fighting	62	0	fight	trip		You trip A Journeyman Assassin and A Journeyman Assassin goes down! // Your trip scratches A Journeyman Assassin.	-	-
+1798600500	cmd	Astarti	55	40043	dungeon.are	fighting	58	0	fight	dirt		A Journeyman Assassin is blinded by the dirt in its eyes! // Your kicked dirt scratches A Journeyman Assassin.	-	-
+1798600504	coin	Astarti	55	40043	dungeon.are	+1	loot	autoloot	corpse of A Journeyman Assassin	3247176627
+1798600504	coin	Astarti	55	40043	dungeon.are	+110	loot	(violence)	corpse of A Journeyman Assassin	3247176737
