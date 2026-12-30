@@ -45638,3 +45638,35 @@
 1798674715	cmd	Astarti	29	40046	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch wounds An invisible stalker.	-	-
 1798674718	cmd	Astarti	29	40046	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch grazes An invisible stalker.	-	-
 1798674720	cmd	Astarti	29	40046	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch injures An invisible stalker.	-	-
+1798674723	cmd	Astarti	29	40046	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch grazes An invisible stalker.	-	-
+1798674726	skill	Astarti	29	40046	dungeon.are	vampiric touch	91	92	success	cast
+1798674726	cmd	Astarti	29	40046	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch injures An invisible stalker. // You have become better at vampiric touch!	-	-
+1798674730	cmd	Astarti	29	40046	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch injures An invisible stalker.	-	-
+1798674733	cmd	Astarti	29	40046	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch An invisible stalker and devour his life force. // Your touch injures An invisible stalker.	-	-
+1798674736	cmd	Astarti	29	40046	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798674739	cmd	Astarti	29	40046	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'		-	-
+1798674742	got	Astarti	29	40046	dungeon.are	39826	Battleworn sabatons	armor	29	296032	autoloot	corpse of An invisible stalker
+1798674742	coin	Astarti	29	40046	dungeon.are	+1	loot	autoloot	corpse of An invisible stalker	3289275094
+1798674742	coin	Astarti	29	40046	dungeon.are	+50	loot	(violence)	corpse of An invisible stalker	3289275144
+1798674742	cmd	Astarti	29	40046	dungeon.are	standing	94	0	-	dungeon		The Hollow Between, floor 2 of 4 at level 28 (16/17 cleared), 175 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 3927 experience, 145 quest points.	-	+
+1798674743	cmd	Astarti	29	40046	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798674745	cmd	Astarti	29	40045	dungeon.are	standing	94	0	-	west		A crumbling causeway //   Gravity leans a little to one side, then rights itself.  The air tastes // of metal and of nothing, both at once.  The stones here crumble into the	-	+
+1798674747	cmd	Astarti	29	40044	dungeon.are	standing	94	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A corridor that goes on too long	-	+
+1798674748	cmd	Astarti	29	40031	dungeon.are	standing	93	0	-	north		A gallery of frozen light //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1798674749	cmd	Astarti	29	40032	dungeon.are	standing	93	0	-	east		A Healing Room //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.  This is a healing room.	-	+
+1798674751	cmd	Astarti	29	40033	dungeon.are	standing	93	0	-	east		A floating causeway of black stone //   Sound comes a moment late, as if the air must think about carrying it.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798674752	cmd	Astarti	29	40034	dungeon.are	standing	93	0	-	east		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  The air tastes of // metal and of nothing, both at once.	-	+
+1798674754	cmd	Astarti	29	40035	dungeon.are	standing	93	0	-	east		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798674755	cmd	Astarti	29	40036	dungeon.are	standing	93	0	-	east		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798674757	cmd	Astarti	29	40037	dungeon.are	standing	93	0	-	east		A spiral of hanging stones //   Sound comes a moment late, as if the air must think about carrying it. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798674758	cmd	Astarti	29	40038	dungeon.are	standing	93	0	-	east		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798674759	cmd	Astarti	29	40039	dungeon.are	standing	93	0	-	south		A stair of floating stones //   Sound comes a moment late, as if the air must think about carrying it. // The air tastes of metal and of nothing, both at once.  Stepping stones	-	+
+1798674760	cmd	Astarti	29	40039	dungeon.are	standing	93	0	-	kill	foe	Wystan the Unyielding parries your attack. // Your stab misses Wystan the Unyielding. // Wystan the Unyielding dodges your attack.	-	-
+1798674763	cmd	Astarti	29	40039	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch grazes Wystan the Unyielding.	-	-
+1798674766	cmd	Astarti	29	40039	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Wystan the Unyielding turns blue and shivers. // Your chilling touch scratches Wystan the Unyielding.	-	-
+1798674769	cmd	Astarti	29	40039	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Wystan the Unyielding turns blue and shivers. // Your chilling touch hits Wystan the Unyielding.	-	-
+1798674771	cmd	Astarti	29	40039	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Wystan the Unyielding turns blue and shivers. // Your chilling touch hits Wystan the Unyielding.	-	-
+1798674775	cmd	Astarti	29	40039	dungeon.are	fighting	89	0	fight	cast	'chill touch'	Your chilling touch grazes Wystan the Unyielding.	-	-
+1798674778	cmd	Astarti	29	40039	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Wystan the Unyielding turns blue and shivers. // Your chilling touch injures Wystan the Unyielding.	-	-
+1798674781	cmd	Astarti	29	40039	dungeon.are	fighting	85	0	fight	cast	'chill touch'	Your chilling touch scratches Wystan the Unyielding.	-	-
+1798674784	cmd	Astarti	29	40039	dungeon.are	fighting	82	0	fight	cast	'chill touch'	Your chilling touch grazes Wystan the Unyielding.	-	-
