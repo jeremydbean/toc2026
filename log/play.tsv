@@ -34313,3 +34313,15 @@
 1798596776	cmd	Astarti	55	40101	dungeon.are	fighting	43	0	fight	trip		Your trip misses a hopoacinth.	-	-
 1798596777	coin	Astarti	55	40101	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	3062145955
 1798596777	coin	Astarti	55	40101	dungeon.are	+104	loot	(violence)	corpse of a hopoacinth	3062146059
+1798596780	cmd	Astarti	55	40101	dungeon.are	standing	39	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (19/20 cleared), 199 min left. // This run: +0.3 levels (cap 0), 7680 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798596780	cmd	Astarti	55	40101	dungeon.are	fighting	34	0	fight	dungeon	leave	Not while you are fighting.	-	-
+1798596783	cmd	Astarti	55	40101	dungeon.are	fighting	34	0	fight	trip		You trip a giant squid and a giant squid goes down! // Your trip scratches a giant squid.	-	-
+1798596783	coin	Astarti	55	40101	dungeon.are	+1	loot	autoloot	corpse of a giant squid	3062146060
+1798596783	coin	Astarti	55	40101	dungeon.are	+104	loot	(violence)	corpse of a giant squid	3062146164
+1798596789	cmd	Astarti	55	40101	dungeon.are	standing	34	0	-	dungeon		Tidecaller's Grotto, floor 4 of 4 at level 54 (19/20 cleared), 199 min left. // This run: +0.3 levels (cap 0), 7680 experience, 97 quest points. // The boss is slain: DUNGEON LEAVE goes home.	-	+
+1798596789	item	Astarti	55	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
+1798596789	item	Astarti	55	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=25 cond=100 inside=0	dungeon
+1798596789	item	Astarti	55	40101	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=27 cond=100 inside=0	dungeon
+1798596789	cmd	Astarti	55	39800	dungeon.are	standing	34	23	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
+1798596789	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798596794	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'ashmantle cape'	A) Ashmantle, a cape -- Rare, item level 55 (+1 hidden) // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
