@@ -42531,3 +42531,29 @@
 1798663342	spotted	Astarti	23	4208	dresden_xmas.are	1085	herb	52	an asparagus shoot	16720	3	scatter	arrive
 1798663343	coin	Astarti	23	4208	dresden_xmas.are	-750000	spent	heal	-	3276498480
 1798663343	cmd	Astarti	23	4208	dresden_xmas.are	standing	80	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
+1798663347	passed	Astarti	23	4207	dresden_xmas.are	1085	herb	52	an asparagus shoot	16725	5	3	scatter	4208	left
+1798663347	cmd	Astarti	23	4207	dresden_xmas.are	standing	80	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798663348	cmd	Astarti	23	4202	dresden_xmas.are	standing	80	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798663349	cmd	Astarti	23	4201	dresden_xmas.are	standing	80	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798663350	cmd	Astarti	23	2427	dresden_xmas.are	standing	80	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798663352	cmd	Astarti	23	2404	dresden_xmas.are	standing	80	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798663353	cmd	Astarti	23	2401	dresden_xmas.are	standing	80	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798663354	cmd	Astarti	23	4649	dresden_xmas.are	standing	80	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798663355	area	Astarti	23	39800	dungeon.are	dresden_xmas.are	dungeon.are	18	east
+1798663355	cmd	Astarti	23	39800	dungeon.are	standing	80	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798663357	cmd	Astarti	23	40166	dungeon.are	standing	80	0	-	dungeon	return	You step back through your portal. // A trapped corridor //   Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798663360	cmd	Astarti	23	40166	dungeon.are	standing	80	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798663361	cmd	Astarti	23	40166	dungeon.are	standing	80	0	-	cast	'cause serious' foe	Your spell injures an evil wight.	-	-
+1798663364	cmd	Astarti	23	40166	dungeon.are	fighting	79	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663367	cmd	Astarti	23	40166	dungeon.are	fighting	79	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798663370	cmd	Astarti	23	40166	dungeon.are	fighting	78	0	fight	cast	'cause serious'	Your spell scratches an evil wight.	-	-
+1798663373	cmd	Astarti	23	40166	dungeon.are	fighting	78	0	fight	cast	'cause serious'	Your spell scratches an evil wight.	-	-
+1798663374	coin	Astarti	23	40166	dungeon.are	+1	loot	autoloot	corpse of an evil wight	3276498481
+1798663374	coin	Astarti	23	40166	dungeon.are	+36	loot	(violence)	corpse of an evil wight	3276498517
+1798663376	cmd	Astarti	23	40166	dungeon.are	standing	77	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (5/22 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 500 experience, 0 quest points.	-	+
+1798663376	got	Astarti	23	40166	dungeon.are	39804	a tattered dungeon map	map	1	0	get	the floor
+1798663376	cmd	Astarti	23	40166	dungeon.are	standing	77	0	-	get	all	You get a tattered dungeon map.	-	-
+1798663377	cmd	Astarti	23	40166	dungeon.are	standing	77	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663379	cmd	Astarti	23	40167	dungeon.are	standing	77	0	-	east		You choke and gag on noxious fumes that fill the air. // A bone-lined gallery //   Names were carved over the niches once; the damp has taken most of them.	-	+
+1798663381	cmd	Astarti	23	40167	dungeon.are	standing	77	0	-	cast	'cause light' foe	Your spell hits the giant zombie.	-	-
+1798663383	cmd	Astarti	23	40167	dungeon.are	fighting	77	0	fight	cast	'cause light'	You lost your concentration.	-	-
