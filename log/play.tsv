@@ -40563,3 +40563,19 @@
 1798656544	cmd	Astarti	17	40192	dungeon.are	standing	54	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (1/17 cleared), 223 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1798656544	cmd	Astarti	17	40192	dungeon.are	standing	54	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
 1798656545	cmd	Astarti	17	40192	dungeon.are	standing	84	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798656545	cmd	Astarti	17	40190	dungeon.are	standing	100	0	-	west		The foot of the scree //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1798656547	cmd	Astarti	17	40193	dungeon.are	standing	100	0	-	north		A sloping shaft of loose scree //   The walls are scored with claw marks, some of them fresh.  Somewhere // water runs, loud in the dark and never seen.	-	+
+1798656548	skill	Astarti	17	40193	dungeon.are	chill touch	90	91	mistake	cast
+1798656548	cmd	Astarti	17	40193	dungeon.are	standing	100	0	-	cast	'chill touch' foe	You lost your concentration. // You learn from your mistakes, and your chill touch skill improves. // The brown bear's claw hits you.	-	+
+1798656551	cmd	Astarti	17	40193	dungeon.are	fighting	97	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798656553	cmd	Astarti	17	40193	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The brown bear turns blue and shivers. // Your chilling touch grazes the brown bear.	-	-
+1798656556	cmd	Astarti	17	40193	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The brown bear turns blue and shivers. // Your chilling touch wounds the brown bear.	-	-
+1798656559	cmd	Astarti	17	40193	dungeon.are	fighting	93	0	fight	cast	'chill touch'	The brown bear turns blue and shivers. // Your chilling touch wounds the brown bear.	-	-
+1798656562	coin	Astarti	17	40193	dungeon.are	+1	loot	autoloot	corpse of the brown bear	3269328050
+1798656562	coin	Astarti	17	40193	dungeon.are	+28	loot	cast	corpse of the brown bear	3269328078
+1798656562	cmd	Astarti	17	40193	dungeon.are	fighting	91	1	fight	cast	'chill touch'	The brown bear turns blue and shivers. // Your chilling touch devastates the brown bear! // The brown bear is DEAD!!	-	+
+1798656565	cmd	Astarti	17	40193	dungeon.are	standing	91	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (2/17 cleared), 223 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798656565	cmd	Astarti	17	40190	dungeon.are	standing	91	0	-	south		The foot of the scree //   A cold wind breathes out of a crack too narrow to follow.  The floor is // slick with mud and the droppings of bats.  The way you came in is a slope	-	+
+1798656566	cmd	Astarti	17	40191	dungeon.are	standing	91	0	-	south		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.  This is a healing room.	-	+
+1798656567	cmd	Astarti	17	40191	dungeon.are	standing	91	0	-	fill	skin spring	Your container is full.	-	-
+1798656568	cmd	Astarti	17	40191	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
