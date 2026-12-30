@@ -44005,3 +44005,28 @@
 1798668732	cmd	Astarti	26	40250	dungeon.are	standing	40	0	-	north		You sweat profusely, and your skin burns. // You scratch yourself. // The foot of the stair	-	+
 1798668734	cmd	Astarti	26	40265	dungeon.are	standing	39	0	-	north		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
 1798668735	cmd	Astarti	26	40265	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
+1798668916	cmd	Astarti	26	40265	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798668917	cmd	Astarti	26	40265	dungeon.are	standing	98	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798668920	cmd	Astarti	26	40250	dungeon.are	standing	98	0	-	south		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.  The stair you came down is gone	-	+
+1798668921	cmd	Astarti	26	40266	dungeon.are	standing	98	0	-	west		A choked tomb corridor //   A lid lies broken beside an open coffin, and the coffin is empty.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1798668922	cmd	Astarti	26	40266	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798668922	cmd	Astarti	26	40266	dungeon.are	standing	98	0	-	kill	foe	A wraith dodges your attack. // A wraith parries your attack. // A wraith dodges your attack.	-	-
+1798668925	cmd	Astarti	26	40266	dungeon.are	fighting	96	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798668928	cmd	Astarti	26	40266	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind hits a wraith.	-	-
+1798668931	cmd	Astarti	26	40266	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind injures a wraith.	-	-
+1798668933	cmd	Astarti	26	40266	dungeon.are	fighting	95	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798668936	cmd	Astarti	26	40266	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind devastates a wraith!	-	-
+1798668940	coin	Astarti	26	40266	dungeon.are	+1	loot	autoloot	corpse of a wraith	3278665198
+1798668940	coin	Astarti	26	40266	dungeon.are	+44	loot	cast	corpse of a wraith	3278665242
+1798668940	cmd	Astarti	26	40266	dungeon.are	fighting	93	1	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS a wraith! // A wraith is DEAD!! // You receive 100 experience points.	-	+
+1798668943	cmd	Astarti	26	40266	dungeon.are	standing	93	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (8/18 cleared), 143 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +3.6 levels (cap 0), 7275 experience, 418 quest points.	-	+
+1798668943	cmd	Astarti	26	40269	dungeon.are	standing	93	0	-	north		A forgotten shrine //   Something has gnawed the edges of the burial shelves.  The air is cold // and smells of wet stone and old incense.  A shrine of pale stone glows	-	+
+1798668944	cmd	Astarti	26	40269	dungeon.are	standing	93	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798668946	cmd	Astarti	26	40269	dungeon.are	standing	93	0	-	cast	'dust devil' foe	Your shrieking wind decimates the Death Knight!	-	-
+1798668949	cmd	Astarti	26	40269	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind hits the Death Knight.	-	-
+1798668951	cmd	Astarti	26	40269	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind decimates the Death Knight!	-	-
+1798668954	cmd	Astarti	26	40269	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind scratches the Death Knight.	-	-
+1798668957	cmd	Astarti	26	40269	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind mauls the Death Knight.	-	-
+1798668961	cmd	Astarti	26	40269	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the Death Knight!	-	-
+1798668964	cmd	Astarti	26	40269	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind injures the Death Knight.	-	-
+1798668965	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=6 mobs_fought=6 secs=900
