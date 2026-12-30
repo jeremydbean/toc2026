@@ -43079,3 +43079,27 @@
 1798664999	coin	Astarti	24	40204	dungeon.are	+40	loot	(violence)	corpse of the carrion crawler	3277928697
 1798665002	cmd	Astarti	24	40204	dungeon.are	standing	79	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (12/20 cleared), 208 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798665002	cmd	Astarti	24	40205	dungeon.are	standing	79	0	-	west		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798665008	refused	Astarti	24	40205	dungeon.are	fighting	68	0	fight	west		No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798665008	cmd	Astarti	24	40205	dungeon.are	fighting	68	0	fight	kill	foe	You do the best you can!	-	-
+1798665008	cmd	Astarti	24	40205	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch hits the fire bat.	-	-
+1798665011	cmd	Astarti	24	40205	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798665014	cmd	Astarti	24	40205	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch scratches the fire bat.	-	-
+1798665017	cmd	Astarti	24	40205	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'		-	-
+1798665020	cmd	Astarti	24	40205	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch grazes the fire bat.	-	-
+1798665023	cmd	Astarti	24	40205	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch scratches the fire bat.	-	-
+1798665026	cmd	Astarti	24	40205	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch grazes the fire bat.	-	-
+1798665029	coin	Astarti	24	40205	dungeon.are	+1	loot	autoloot	corpse of the fire bat	3277928698
+1798665029	coin	Astarti	24	40205	dungeon.are	+42	loot	cast	corpse of the fire bat	3277928740
+1798665029	cmd	Astarti	24	40205	dungeon.are	fighting	64	1	fight	cast	'vampiric touch'	You touch the fire bat and devour his life force. // Your touch scratches the fire bat. // The fire bat is DEAD!!	-	+
+1798665032	cmd	Astarti	24	40205	dungeon.are	standing	64	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (13/20 cleared), 208 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798665032	cmd	Astarti	24	40205	dungeon.are	standing	64	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798665033	cmd	Astarti	24	40206	dungeon.are	standing	64	0	-	south		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1798665034	cmd	Astarti	24	40206	dungeon.are	standing	64	0	-	cast	'cause serious' foe	Your spell scratches The vampire.	-	-
+1798665037	cmd	Astarti	24	40206	dungeon.are	fighting	64	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798665037	cmd	Astarti	24	40206	dungeon.are	fighting	64	0	fight	cast	'cause serious'	Your spell wounds The vampire.	-	-
+1798665040	cmd	Astarti	24	40206	dungeon.are	fighting	63	0	fight	cast	'cause serious'	Your spell grazes The vampire.	-	-
+1798665044	cmd	Astarti	24	40206	dungeon.are	fighting	62	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798665047	cmd	Astarti	24	40206	dungeon.are	fighting	61	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798665050	skill	Astarti	24	40206	dungeon.are	cause serious	76	77	success	cast
+1798665050	cmd	Astarti	24	40206	dungeon.are	fighting	61	0	fight	cast	'cause serious'	Your spell injures The vampire. // You have become better at cause serious!	-	-
+1798665053	cmd	Astarti	24	40206	dungeon.are	fighting	59	0	fight	cast	'cause serious'	Your spell wounds The vampire.	-	-
