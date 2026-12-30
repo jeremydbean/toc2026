@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798658297
+LogO 1798658366
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 18
 Tru  70
-Plyd 156528
+Plyd 156597
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 87 107 18
-MeleeRatio 968 107
+SkillDamage 79 109 18
+MeleeRatio 952 109
 Scro 22
 Room 39800
 Dungeon 255 1798656692 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  530 601 906 1676 520 520
+HMV  467 601 658 1676 520 520
 NewGold 15
 NewPlat 3269
-NewCopp 726
+NewCopp 794
 NewSilv 4432
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2966
+AchKills 2968
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798658297
+LastOut  1798658366
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -230,7 +230,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5174
-Exp  37674
+Exp  37778
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -345,10 +345,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  17  18 -20  17          0          0
-AffD 'haste'  22  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'armor'  17  17 -20  17          0          0
+AffD 'haste'  22  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -1063,7 +1063,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 73 0 0
+Val  0 0 72 0 0
 End
 
 #O
@@ -1118,36 +1118,6 @@ ExDe lucky armguards owl magic provenance~ Lucky armguards of the Owl, item leve
 Quality: magic; made for a necromancer.
 Found by Astarti on floor 1 of Blackrook Hold (run 252), 2026-12-30; serial 1798650880000.
 ~
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  3
-Cost 1
-Cond 100
-Repd 0
-Val  3 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  3
-Cost 1
-Cond 100
-Repd 0
-Val  3 35 -1 -1 1
-Spell 1 'cure light'
 End
 
 #O
