@@ -39705,3 +39705,17 @@
 1798654540	cmd	Astarti	14	40075	dungeon.are	fighting	93	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch wounds the sea-horse.	-	-
 1798654542	skill	Astarti	14	40075	dungeon.are	chill touch	83	84	success	cast
 1798654542	cmd	Astarti	14	40075	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch scratches the sea-horse. // You have become better at chill touch!	-	-
+1798654545	cmd	Astarti	14	40075	dungeon.are	fighting	92	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch wounds the sea-horse.	-	-
+1798654548	cmd	Astarti	14	40075	dungeon.are	fighting	92	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch mauls the sea-horse.	-	-
+1798654551	cmd	Astarti	14	40075	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch grazes the sea-horse.	-	-
+1798654554	got	Astarti	14	40075	dungeon.are	39829	a Plain tower shield	armor	14	71456	autoloot	corpse of the sea-horse
+1798654554	got	Astarti	14	40075	dungeon.are	39837	a draught of second wind	potion	14	35728	autoloot	corpse of the sea-horse
+1798654554	coin	Astarti	14	40075	dungeon.are	+1	loot	autoloot	corpse of the sea-horse	3268473246
+1798654554	coin	Astarti	14	40075	dungeon.are	+26	loot	cast	corpse of the sea-horse	3268473272
+1798654554	cmd	Astarti	14	40075	dungeon.are	fighting	92	2	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch wounds the sea-horse. // The sea-horse is DEAD!!	-	+
+1798654557	cmd	Astarti	14	40075	dungeon.are	standing	92	0	-	dungeon		The Drowned Temple, floor 3 of 4 at level 14 (4/19 cleared), 227 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1918 experience, 98 quest points.	-	+
+1798654557	cmd	Astarti	14	40080	dungeon.are	standing	92	0	-	north		A stair going down //   Small things dart away through the water at your feet.  Shells crunch // underfoot among the bones of drowned things.  Worn steps lead down into	-	+
+1798654557	cmd	Astarti	14	40080	dungeon.are	standing	92	0	-	cast	'chill touch' foe	Your chilling touch hits Wilhelmina the Stonehearted.	-	-
+1798654560	cmd	Astarti	14	40080	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Wilhelmina the Stonehearted turns blue and shivers. // Your chilling touch grazes Wilhelmina the Stonehearted.	-	-
+1798654563	cmd	Astarti	14	40080	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Wilhelmina the Stonehearted turns blue and shivers. // Your chilling touch decimates Wilhelmina the Stonehearted!	-	-
+1798654565	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=18 mobs_fought=17 secs=900
