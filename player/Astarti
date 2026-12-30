@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798589517
+LogO 1798589561
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 88962
+Plyd 89006
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 301 1000 54
-MeleeRatio 1602 1000
+SkillDamage 441 1000 54
+MeleeRatio 1614 1000
 Scro 22
 Room 39800
 Dungeon 244 1798590698 20817 32 459
@@ -78,10 +78,10 @@ DMastery frost 7
 DMastery drowned 4
 DMastery forge 1
 DMastery crypt 3
-HMV  996 1101 2094 2094 558 558
+HMV  855 1101 2094 2094 558 558
 NewGold 91
 NewPlat 2706
-NewCopp 99
+NewCopp 414
 NewSilv 12
 BankCP 0
 IntTime 1798586974
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2339
+AchKills 2342
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -176,7 +176,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798589517
+LastOut  1798589561
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -188,7 +188,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 2842
-Exp  142590
+Exp  142921
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -278,8 +278,8 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'sanctuary'  54  59   0   0        128          0
-AffD 'haste'  54  59   4   2    2097152          0
+AffD 'sanctuary'  54  58   0   0        128          0
+AffD 'haste'  54  58   4   2    2097152          0
 End
 
 #O
@@ -3895,7 +3895,7 @@ Vnum 3042
 Nest 0
 Wear 17
 Cost 9398
-Cond 100
+Cond 97
 Repd 0
 Spell 1 'word of recall'
 End
@@ -4214,6 +4214,55 @@ Cost 10000
 Cond 100
 Repd 0
 Spell 1 'word of recall'
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy kite shield common~
+ShD  a Sturdy kite shield~
+Desc A Sturdy kite shield lies here.~
+Wear -1
+Lev  54
+Cost 14601708
+Cond 100
+Repd 0
+Val  15 15 15 15 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 54.
+Quality: common; made for a thief.
+Found by Astarti on floor 1 of The Hollow Between (run 244), 2026-12-30; serial 1798589530000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  54
+Cost 7300854
+Cond 100
+Repd 0
+Val  54 77 -1 -1 1
+Spell 1 'heal'
 End
 
 #STASH
