@@ -37549,3 +37549,10 @@
 1798605151	cmd	Astarti	55	40060	dungeon.are	standing	77	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
 1798605153	cmd	Astarti	55	40061	dungeon.are	standing	77	0	-	east		A Healing Room //   Old mining timbers have rotted to sponge, bearded with grey mould. // Mushrooms as tall as a man crowd the cavern, their caps glowing a faint	-	+
 1798605154	cmd	Astarti	55	40061	dungeon.are	standing	77	0	-	fill	skin spring	Your container is full.	-	-
+1798605156	cmd	Astarti	55	40062	dungeon.are	standing	77	0	-	east		A cavern of ripe puffballs //   The air is warm and wet, thick with a sweet, rotten smell.  Clusters of // tiny luminous mushrooms make a field of faint green stars.  The puffballs	-	+
+1798605157	cmd	Astarti	55	40062	dungeon.are	standing	77	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Dwarven Miner! // Your backstab >>> ANNIHILATES <<< A Dwarven Miner! // Your backstab does UNSPEAKABLE things to A Dwarven Miner!	-	-
+1798605163	cmd	Astarti	55	40062	dungeon.are	fighting	72	0	fight	trip		You trip A Dwarven Miner and A Dwarven Miner goes down! // Your trip scratches A Dwarven Miner.	-	-
+1798605169	cmd	Astarti	55	40062	dungeon.are	fighting	69	0	fight	dirt		Your kicked dirt misses A Dwarven Miner.	-	-
+1798605170	coin	Astarti	55	40062	dungeon.are	+1	loot	autoloot	corpse of A Dwarven Miner	3627587566
+1798605170	coin	Astarti	55	40062	dungeon.are	+110	loot	(violence)	corpse of A Dwarven Miner	3627587676
+1798605174	cmd	Astarti	55	40062	dungeon.are	standing	67	0	-	trip		But you aren't fighting anyone!	-	-
