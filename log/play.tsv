@@ -33038,3 +33038,23 @@
 1798593625	cmd	Astarti	54	40223	dungeon.are	standing	92	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The Master Assassin! // Your backstab does UNSPEAKABLE things to The Master Assassin! // Your backstab does UNSPEAKABLE things to The Master Assassin!	-	-
 1798593629	coin	Astarti	54	40223	dungeon.are	+1	loot	autoloot	corpse of The Master Assassin	2832374760
 1798593629	coin	Astarti	54	40223	dungeon.are	+102	loot	(violence)	corpse of The Master Assassin	2832374862
+1798593631	cmd	Astarti	54	40223	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798593631	cmd	Astarti	54	40223	dungeon.are	standing	91	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 54 (2/19 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3730 experience, 38 quest points.	-	+
+1798593631	cmd	Astarti	54	40224	dungeon.are	standing	91	0	-	north		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.  Tripwires	-	+
+1798593632	cmd	Astarti	54	40224	dungeon.are	standing	91	0	-	north		Alas, you cannot go that way.	-	-
+1798593633	item	Astarti	54	40224	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798593633	item	Astarti	54	40224	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798593633	cmd	Astarti	54	40224	dungeon.are	standing	91	0	-	backstab	foe	Your backstab misses The Hired Assassin Guard. // Your backstab ^^^ DESTROYS ^^^ The Hired Assassin Guard! // Your backstab >>> ANNIHILATES <<< The Hired Assassin Guard!	-	-
+1798593639	cmd	Astarti	54	40224	dungeon.are	fighting	87	0	fight	trip		You trip The Hired Assassin Guard and The Hired Assassin Guard goes down! // Your trip scratches The Hired Assassin Guard.	-	-
+1798593644	cmd	Astarti	54	40224	dungeon.are	fighting	87	0	fight	dirt		The Hired Assassin Guard is blinded by the dirt in its eyes! // Your kicked dirt scratches The Hired Assassin Guard.	-	-
+1798593650	cmd	Astarti	54	40224	dungeon.are	fighting	87	0	fight	trip		You trip The Hired Assassin Guard and The Hired Assassin Guard goes down! // Your trip scratches The Hired Assassin Guard.	-	-
+1798593650	got	Astarti	54	40224	dungeon.are	39834	a Cracked torc	armor	54	14601708	autoloot	corpse of The Hired Assassin Guard
+1798593650	got	Astarti	54	40224	dungeon.are	39837	a draught of deep mana	potion	54	7300854	autoloot	corpse of The Hired Assassin Guard
+1798593650	coin	Astarti	54	40224	dungeon.are	+1	loot	autoloot	corpse of The Hired Assassin Guard	2832374863
+1798593650	coin	Astarti	54	40224	dungeon.are	+104	loot	(violence)	corpse of The Hired Assassin Guard	2832374967
+1798593656	cmd	Astarti	54	40224	dungeon.are	standing	87	0	-	trip		But you aren't fighting anyone!	-	-
+1798593656	cmd	Astarti	54	40224	dungeon.are	standing	87	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 54 (3/19 cleared), 230 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 3835 experience, 38 quest points.	-	+
+1798593656	cmd	Astarti	54	40225	dungeon.are	standing	87	0	-	east		You sweat profusely, and your skin burns. // You graze yourself. // A rough-cut stair landing	-	+
+1798593657	cmd	Astarti	54	40226	dungeon.are	standing	87	0	-	east		A hall of dice tables //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798593658	cmd	Astarti	54	40226	dungeon.are	standing	87	0	-	backstab	foe	Your backstab <<< ERADICATES >>> A Journeyman Assassin! // Your backstab >>> ANNIHILATES <<< A Journeyman Assassin! // Your backstab <<< ERADICATES >>> A Journeyman Assassin!	-	-
+1798593664	cmd	Astarti	54	40226	dungeon.are	fighting	84	0	fight	trip		You trip A Journeyman Assassin and A Journeyman Assassin goes down! // Your trip scratches A Journeyman Assassin.	-	-
