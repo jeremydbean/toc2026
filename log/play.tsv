@@ -40462,3 +40462,20 @@
 1798656329	cmd	Astarti	16	40176	dungeon.are	standing	60	0	-	south		A bear lunges into your path before you can get away! // A bear's pound grazes you.	-	-
 1798656330	cmd	Astarti	16	40176	dungeon.are	fighting	59	0	fight	cast	'chill touch'	You lost your concentration.	-	-
 1798656333	cmd	Astarti	16	40176	dungeon.are	fighting	59	0	fight	cast	'chill touch'	A bear turns blue and shivers. // Your chilling touch grazes a bear.	-	-
+1798656336	cmd	Astarti	16	40176	dungeon.are	fighting	58	0	fight	cast	'chill touch'	A bear turns blue and shivers. // Your chilling touch grazes a bear.	-	-
+1798656339	cmd	Astarti	16	40176	dungeon.are	fighting	58	0	fight	cast	'chill touch'	A bear turns blue and shivers. // Your chilling touch wounds a bear.	-	-
+1798656342	cmd	Astarti	16	40176	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Your chilling touch grazes a bear.	-	-
+1798656345	got	Astarti	16	40176	dungeon.are	39831	a Battleworn belt	armor	16	81664	autoloot	corpse of a bear
+1798656345	coin	Astarti	16	40176	dungeon.are	+1	loot	autoloot	corpse of a bear	3269327895
+1798656345	coin	Astarti	16	40176	dungeon.are	+24	loot	cast	corpse of a bear	3269327919
+1798656345	cmd	Astarti	16	40176	dungeon.are	fighting	57	1	fight	cast	'chill touch'	Your chilling touch grazes a bear. // A bear is DEAD!! // You receive 100 experience points.	-	+
+1798656348	cmd	Astarti	16	40176	dungeon.are	standing	57	0	-	dungeon		The Echoing Deep, floor 1 of 4 at level 16 (15/19 cleared), 226 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1528 experience, 0 quest points.	-	+
+1798656349	cmd	Astarti	16	40177	dungeon.are	standing	57	0	-	south		A glittering crystal pocket //   The walls are scored with claw marks, some of them fresh.  Pale fungus // glows faintly in the seams of the rock.	-	+
+1798656349	cmd	Astarti	16	40177	dungeon.are	standing	47	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798656350	cmd	Astarti	16	40177	dungeon.are	standing	80	0	-	cast	'chill touch' foe	The troll turns blue and shivers. // Your chilling touch scratches the troll.	-	-
+1798656353	cmd	Astarti	16	40177	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch scratches the troll.	-	-
+1798656356	cmd	Astarti	16	40177	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch wounds the troll.	-	-
+1798656359	cmd	Astarti	16	40177	dungeon.are	fighting	78	0	fight	cast	'chill touch'	The troll turns blue and shivers. // Your chilling touch injures the troll.	-	-
+1798656362	cmd	Astarti	16	40177	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch scratches the troll.	-	-
+1798656365	cmd	Astarti	16	40177	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Your chilling touch grazes the troll.	-	-
+1798656365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=17 mobs_fought=16 secs=900
