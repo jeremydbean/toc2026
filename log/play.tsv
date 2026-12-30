@@ -35986,3 +35986,18 @@
 1798600828	cmd	Astarti	55	40088	dungeon.are	standing	59	0	-	get	all chest	You get Warding gloves of the Bear from an iron-bound chest. // Not an upgrade: -3% damage per round over Grimgrip gauntlets. // You get 4461 gold coins from an iron-bound chest.	-	-
 1798600829	cmd	Astarti	55	40073	dungeon.are	standing	59	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
 1798600830	cmd	Astarti	55	40072	dungeon.are	standing	59	0	-	west		A narrow smugglers' passage //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798600832	cmd	Astarti	55	40072	dungeon.are	standing	49	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798600834	cmd	Astarti	55	40072	dungeon.are	standing	88	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Lookout! // Your backstab does UNSPEAKABLE things to The Lookout! // Your backstab === OBLITERATES === The Lookout!	-	-
+1798600839	cmd	Astarti	55	40072	dungeon.are	fighting	82	0	fight	trip		You trip The Lookout and The Lookout goes down! // Your trip scratches The Lookout.	-	-
+1798600845	cmd	Astarti	55	40072	dungeon.are	fighting	82	0	fight	dirt		The Lookout is blinded by the dirt in its eyes! // Your kicked dirt scratches The Lookout.	-	-
+1798600846	got	Astarti	55	40072	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of The Lookout
+1798600846	coin	Astarti	55	40072	dungeon.are	+1	loot	autoloot	corpse of The Lookout	3302058574
+1798600846	coin	Astarti	55	40072	dungeon.are	+108	loot	(violence)	corpse of The Lookout	3302058682
+1798600851	cmd	Astarti	55	40072	dungeon.are	standing	80	0	-	trip		But you aren't fighting anyone!	-	-
+1798600851	cmd	Astarti	55	40072	dungeon.are	standing	80	0	-	dungeon		The Cutthroat Keep, floor 3 of 4 at level 55 (12/21 cleared), 219 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798600851	cmd	Astarti	55	40071	dungeon.are	standing	80	0	-	south		A kennel of iron cages //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798600852	cmd	Astarti	55	40071	dungeon.are	standing	80	0	-	south		Alas, you cannot go that way.	-	-
+1798600853	cmd	Astarti	55	40071	dungeon.are	standing	80	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The Master Assassin! // Your backstab <<< ERADICATES >>> The Master Assassin! // Your backstab misses The Master Assassin.	-	-
+1798600858	moved	-	0	0	-	2125	component	65	a dragon's scale	86425	0	2221	draconia.are	1517	gnome.are
+1798600858	moved	-	0	0	-	2124	herb	35	a sprig of angelica	86425	0	29443	world.are	1624	wyvern.are
+1798600859	cmd	Astarti	55	40071	dungeon.are	fighting	80	0	fight	trip		You trip The Master Assassin and The Master Assassin goes down! // Your trip scratches The Master Assassin.	-	-
