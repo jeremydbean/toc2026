@@ -33028,3 +33028,13 @@
 1798593610	cmd	Astarti	54	40221	dungeon.are	standing	95	0	-	fill	skin spring	Your container is full.	-	-
 1798593611	cmd	Astarti	54	40222	dungeon.are	standing	95	0	-	east		A kennel of iron cages //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.	-	+
 1798593613	cmd	Astarti	54	40222	dungeon.are	standing	95	0	-	backstab	foe	Your backstab <<< ERADICATES >>> The First Mate! // Your backstab does UNSPEAKABLE things to The First Mate! // Your backstab >>> ANNIHILATES <<< The First Mate!	-	-
+1798593618	cmd	Astarti	54	40222	dungeon.are	fighting	92	0	fight	trip		You trip The First Mate and The First Mate goes down! // Your trip grazes The First Mate.	-	-
+1798593623	coin	Astarti	54	40222	dungeon.are	+1	loot	autoloot	corpse of The First Mate	2832374653
+1798593623	coin	Astarti	54	40222	dungeon.are	+106	loot	(violence)	corpse of The First Mate	2832374759
+1798593624	cmd	Astarti	54	40222	dungeon.are	standing	92	0	-	dirt		But you aren't in combat!	-	-
+1798593624	cmd	Astarti	54	40222	dungeon.are	standing	92	0	-	trip		But you aren't fighting anyone!	-	-
+1798593625	cmd	Astarti	54	40222	dungeon.are	standing	92	0	-	dungeon		Fort Ransom, floor 3 of 4 at level 54 (1/19 cleared), 231 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 3630 experience, 38 quest points.	-	+
+1798593625	cmd	Astarti	54	40223	dungeon.are	standing	92	0	-	east		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798593625	cmd	Astarti	54	40223	dungeon.are	standing	92	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< The Master Assassin! // Your backstab does UNSPEAKABLE things to The Master Assassin! // Your backstab does UNSPEAKABLE things to The Master Assassin!	-	-
+1798593629	coin	Astarti	54	40223	dungeon.are	+1	loot	autoloot	corpse of The Master Assassin	2832374760
+1798593629	coin	Astarti	54	40223	dungeon.are	+102	loot	(violence)	corpse of The Master Assassin	2832374862
