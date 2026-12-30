@@ -44670,3 +44670,16 @@
 1798671183	coin	Astarti	27	40006	dungeon.are	+1	loot	autoloot	corpse of a tortured soul	3288722171
 1798671183	coin	Astarti	27	40006	dungeon.are	+48	loot	cast	corpse of a tortured soul	3288722219
 1798671183	cmd	Astarti	27	40006	dungeon.are	fighting	68	1	fight	cast	'chill touch'	Your chilling touch grazes a tortured soul. // A tortured soul is DEAD!! // You receive 100 experience points.	-	+
+1798671186	cmd	Astarti	27	40006	dungeon.are	standing	68	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (4/21 cleared), 235 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 400 experience, 0 quest points.	-	+
+1798671186	got	Astarti	27	40006	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798671186	cmd	Astarti	27	40006	dungeon.are	standing	68	0	-	get	key	You get a tarnished vault key.	-	-
+1798671186	cmd	Astarti	27	40006	dungeon.are	standing	68	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798671188	cmd	Astarti	27	40007	dungeon.are	standing	68	0	-	west		A narrow bridge over nothing //   A whisper repeats your last words back to you, slightly wrong.  The air // tastes of metal and of nothing, both at once.	-	+
+1798671189	cmd	Astarti	27	40007	dungeon.are	standing	58	0	-	cast	'vampiric touch' foe	You touch A vrock and devour his life force. // Your touch scratches A vrock.	-	-
+1798671192	skill	Astarti	27	40007	dungeon.are	vampiric touch	86	87	mistake	cast
+1798671192	cmd	Astarti	27	40007	dungeon.are	fighting	57	0	fight	cast	'vampiric touch'	You lost your concentration. // You learn from your mistakes, and your vampiric touch skill improves.	-	-
+1798671194	cmd	Astarti	27	40007	dungeon.are	fighting	55	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798671197	cmd	Astarti	27	40007	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'	You touch A vrock and devour his life force. // Your touch scratches A vrock.	-	-
+1798671200	cmd	Astarti	27	40007	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'	You touch A vrock and devour his life force. // Your touch wounds A vrock.	-	-
+1798671204	cmd	Astarti	27	40007	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'	You touch A vrock and devour his life force. // Your touch mauls A vrock.	-	-
+1798671207	cmd	Astarti	27	40007	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'	You touch A vrock and devour his life force. // Your touch mauls A vrock.	-	-
