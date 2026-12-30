@@ -38475,3 +38475,14 @@
 1798651205	cmd	Astarti	6	40082	dungeon.are	standing	83	0	-	wear	'arcane cape'	You stop using a Sound mantle. // You wear an Arcane cape about your body.	-	-
 1798651205	cmd	Astarti	6	40082	dungeon.are	standing	83	0	-	wear	'arcane cape'	You do not have that item.	-	-
 1798651205	cmd	Astarti	6	40090	dungeon.are	standing	83	1	-	down		Found for you: Sound sabatons. // About the same as Lucky sabatons. // Found for you: Sturdy vambraces.	-	+
+1798651206	cmd	Astarti	6	40090	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798651208	cmd	Astarti	6	40091	dungeon.are	standing	83	0	-	south		A forgotten shrine //   A crude map of the trade roads is pinned up, the ambush spots circled. // Stolen crates are stacked to the ceiling, their markings scraped off.  A	-	+
+1798651210	cmd	Astarti	6	40091	dungeon.are	standing	84	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798651212	got	Astarti	6	40091	dungeon.are	39837	a pale mana draught	potion	6	306	autoloot	corpse of A tomb thief
+1798651212	coin	Astarti	6	40091	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	3629656780
+1798651212	coin	Astarti	6	40091	dungeon.are	+10	loot	kill	corpse of A tomb thief	3629656790
+1798651212	cmd	Astarti	6	40091	dungeon.are	standing	84	1	-	kill	foe	Your stab DISEMBOWELS A tomb thief! // A tomb thief is DEAD!! // You receive 100 experience points.	-	+
+1798651216	cmd	Astarti	6	40109	dungeon.are	standing	84	0	-	east		A rough-cut stair landing //   Stolen crates are stacked to the ceiling, their markings scraped off.  The // smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798651217	coin	Astarti	6	40109	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	3629656791
+1798651217	coin	Astarti	6	40109	dungeon.are	+8	loot	kill	corpse of A tomb thief	3629656799
+1798651217	cmd	Astarti	6	40109	dungeon.are	standing	84	1	-	kill	foe	Your stab maims A tomb thief! // A tomb thief is DEAD!! // You receive 100 experience points.	-	+

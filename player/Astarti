@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798651155
+LogO 1798651209
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 6
 Tru  70
-Plyd 149386
+Plyd 149440
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -103,7 +103,7 @@ MeleeRatio 903 13
 Scro 22
 Room 39800
 Dungeon 252 1798652001 20817 779 459
-DRenown 830 830 0 20817 163 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
+DRenown 834 834 0 20817 167 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  412 437 415 650 403 424
+HMV  370 437 421 656 403 424
 NewGold 65
 NewPlat 3629
-NewCopp 324
-NewSilv 54
+NewCopp 379
+NewSilv 64
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2798
+AchKills 2805
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -206,7 +206,7 @@ Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 52
 AchCount dungeon-runs 49
-AchCount dungeon-floors 97
+AchCount dungeon-floors 98
 AchCount dungeon-bosses 49
 AchCount dungeon-epics 12
 AchCount dungeon-legendaries 5
@@ -216,7 +216,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4456 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798651155
+LastOut  1798651209
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -227,8 +227,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 3861
-Exp  12307
+QuestPnts 4007
+Exp  13522
 Act  65788
 AfBy 3678908
 AfBy2 4106
@@ -268,7 +268,7 @@ Save  -14
 Alig  0
 Hit   39
 Dam   45
-ACs 11 11 11 11
+ACs 13 13 13 13
 Attr 13 13 13 13 13 9
 AMod 19 25 26 18 25 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -331,46 +331,46 @@ Gr 'necro default'
 Gr 'necro maladictions'
 Gr 'necromancy'
 Gr 'necro protective'
-AffD 'empower'   1  26  50  16          0          0
-AffD 'empower'   3  26 -100  17          0          0
-AffD 'empower'   2  26  20  19          0          0
-AffD 'empower'   2  26  20  18          0          0
-AffD 'empower'   3  26  15   5          0          0
-AffD 'empower'   3  26  11   2          0          0
-AffD 'empower'   3  26  15   4          0          0
-AffD 'empower'   1  26  15   3          0          0
-AffD 'giant strength'   1  26  15   1          0          0
-AffD 'divine protection'   3  26   0   0          0       4096
-AffD 'fire shield'   2  26   0   0          0          8
-AffD 'protection evil'   3  26   0   0       8192          0
-AffD 'pass door'   3  26   0   0    1048576          0
-AffD 'fly'   3  26   0   0     524288          0
-AffD 'haste'   2  58   4   2    2097152          0
-AffD 'sanctuary'   3  58   0   0        128          0
-AffD 'empower'   2  26   0   0          0          0
-AffD 'shroud'  70  26 -35  17          0          0
-AffD 'power gloves'  70  26  14  19          0          0
-AffD 'detect evil'  70  26   0   0          4          0
-AffD 'detect good'  68  26   0   0          0          2
-AffD 'detect magic'  70  26   0   0         16          0
-AffD 'detect hidden'  69  26   0   0         32          0
-AffD 'detect invis'  70  26   0   0          8          0
-AffD 'infravision'  68  26   0   0        512          0
-AffD 'frenzy'  70  26 110  17          0          0
-AffD 'frenzy'  68  26  11  19          0          0
-AffD 'frenzy'  70  26  11  18          0          0
-AffD 'giant strength'  69  26   4   1          0          0
-AffD 'divine protection'  70  26   0   0          0       4096
-AffD 'fire shield'  69  26   0   0          0          8
-AffD 'protection evil'  70  26   0   0       8192          0
-AffD 'pass door'  70  26   0   0    1048576          0
-AffD 'fly'  70  26   0   0     524288          0
-AffD 'shield'  70  26 -20  17          0          0
-AffD 'bless'  68  26  -8  24          0          0
-AffD 'bless'  68  26   8  18          0          0
-AffD 'armor'   2  26 -20  17          0          0
-AffD 'sanctuary'  29  58   0   0        128          0
-AffD 'haste'  30  58   3   2    2097152          0
+AffD 'empower'   1  25  50  16          0          0
+AffD 'empower'   3  25 -100  17          0          0
+AffD 'empower'   1  25  20  19          0          0
+AffD 'empower'   2  25  20  18          0          0
+AffD 'empower'   3  25  15   5          0          0
+AffD 'empower'   3  25  11   2          0          0
+AffD 'empower'   3  25  15   4          0          0
+AffD 'empower'   1  25  15   3          0          0
+AffD 'giant strength'   0  25  15   1          0          0
+AffD 'divine protection'   3  25   0   0          0       4096
+AffD 'fire shield'   2  25   0   0          0          8
+AffD 'protection evil'   2  25   0   0       8192          0
+AffD 'pass door'   3  25   0   0    1048576          0
+AffD 'fly'   3  25   0   0     524288          0
+AffD 'haste'   2  59   4   2    2097152          0
+AffD 'sanctuary'   3  59   0   0        128          0
+AffD 'empower'   2  25   0   0          0          0
+AffD 'shroud'  70  25 -35  17          0          0
+AffD 'power gloves'  70  25  14  19          0          0
+AffD 'detect evil'  70  25   0   0          4          0
+AffD 'detect good'  68  25   0   0          0          2
+AffD 'detect magic'  70  25   0   0         16          0
+AffD 'detect hidden'  69  25   0   0         32          0
+AffD 'detect invis'  70  25   0   0          8          0
+AffD 'infravision'  68  25   0   0        512          0
+AffD 'frenzy'  69  25 110  17          0          0
+AffD 'frenzy'  68  25  11  19          0          0
+AffD 'frenzy'  70  25  11  18          0          0
+AffD 'giant strength'  69  25   4   1          0          0
+AffD 'divine protection'  70  25   0   0          0       4096
+AffD 'fire shield'  68  25   0   0          0          8
+AffD 'protection evil'  70  25   0   0       8192          0
+AffD 'pass door'  69  25   0   0    1048576          0
+AffD 'fly'  70  25   0   0     524288          0
+AffD 'shield'  70  25 -20  17          0          0
+AffD 'bless'  68  25  -8  24          0          0
+AffD 'bless'  68  25   8  18          0          0
+AffD 'armor'   2  25 -20  17          0          0
+AffD 'sanctuary'  29  59   0   0        128          0
+AffD 'haste'  29  59   3   2    2097152          0
 End
 
 #O
@@ -1165,7 +1165,7 @@ Wear 0
 Cost 0
 Cond 100
 Repd 0
-Val  0 0 192 0 0
+Val  0 0 191 0 0
 End
 
 #O
@@ -1306,7 +1306,7 @@ Nest 0
 Name sound mantle common~
 ShD  a Sound mantle~
 Desc A Sound mantle lies here.~
-Wear 12
+Wear -1
 Lev  3
 Cost 3
 Cond 100
@@ -1386,7 +1386,7 @@ Nest 0
 Name cracked amulet junk~
 ShD  a Cracked amulet~
 Desc A Cracked amulet lies here.~
-Wear 3
+Wear -1
 Lev  3
 Cost 3
 Cond 100
@@ -1713,6 +1713,96 @@ AffD 'socket' 0 -1 0 0 0 0
 ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 5.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651118000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name sound boots common~
+ShD  Sound boots~
+Desc Sound boots lie here.~
+Wear -1
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  1 1 1 1 0
+ExDe sound boots common provenance~ Sound boots, item level 6.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651160000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion second wind~
+ShD  a draught of second wind~
+Desc A draught of second wind lies here.~
+Wear -1
+Lev  6
+Cost 306
+Cond 100
+Repd 0
+Val  6 104 -1 -1 0
+Spell 1 'refresh'
+End
+
+#O
+Vnum 39834
+Nest 0
+Name sturdy amulet common~
+ShD  a Sturdy amulet~
+Desc A Sturdy amulet lies here.~
+Wear 3
+Lev  6
+Cost 612
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+ExDe sturdy amulet common provenance~ a Sturdy amulet, item level 6.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651166000.
+~
+End
+
+#O
+Vnum 39826
+Nest 0
+Name boots breas magic~
+ShD  boots of Breas~
+Desc Boots of Breas lie here.~
+ExtF 64
+Wear -1
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Affect -1 6 -1 -2 17 0 0
+Affect -1 6 -1 2 13 0 0
+ExDe boots breas magic provenance~ boots of Breas, item level 6.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651199000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name arcane cape magic~
+ShD  an Arcane cape~
+Desc An Arcane cape lies here.~
+ExtF 64
+Wear 12
+Lev  6
+Cost 1224
+Cond 100
+Repd 0
+Affect -1 6 -1 6 12 0 0
+ExDe arcane cape magic provenance~ an Arcane cape, item level 6.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 3 of Blackrook Hold (run 252), 2026-12-30; serial 1798651202000.
 ~
 End
 
