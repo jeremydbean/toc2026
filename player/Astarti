@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798665881
+LogO 1798665944
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 164112
+Plyd 164175
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 158 218 25
-MeleeRatio 1117 218
+SkillDamage 139 220 25
+MeleeRatio 1133 220
 Scro 22
 Room 39800
 Dungeon 257 1798664278 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  609 692 2151 2218 573 576
+HMV  422 692 1899 2218 576 576
 NewGold 49
 NewPlat 3276
-NewCopp 1763
+NewCopp 1859
 NewSilv 21722
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3077
+AchKills 3079
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798665881
+LastOut  1798665944
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5958
-Exp  50350
+Exp  50566
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -270,7 +270,7 @@ Save  -9
 Alig  0
 Hit   4
 Dam   9
-ACs 58 58 58 58
+ACs 78 78 78 78
 Attr 13 13 13 13 13 9
 AMod 4 13 12 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -313,7 +313,7 @@ Sk 1 'shroud'
 Sk 75 'shock sphere'
 Sk 75 'skeletal hands'
 Sk 1 'tentacles'
-Sk 78 'vampiric touch'
+Sk 79 'vampiric touch'
 Sk 1 'vortex'
 Sk 75 'weaken'
 Sk 1 'neutrality field'
@@ -346,10 +346,9 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  17   0 -20  17          0          0
-AffD 'haste'  20  59   3   2    2097152          0
-AffD 'sanctuary'   0  59   0   0        128          0
-AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'haste'  19  58   3   2    2097152          0
+AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'sanctuary'   0  58   0   0        128          0
 End
 
 #O
@@ -2011,6 +2010,58 @@ Lev  6
 Cost 1224
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39832
+Nest 0
+Name fine armband common~
+ShD  a Fine armband~
+Desc A Fine armband lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  5 5 5 5 0
+ExDe fine armband common provenance~ a Fine armband, item level 25.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665900000.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name sturdy jerkin common~
+ShD  a Sturdy jerkin~
+Desc A Sturdy jerkin lies here.~
+Wear -1
+Lev  25
+Cost 255200
+Cond 100
+Repd 0
+Val  6 6 6 6 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 25.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665933000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a healing draught~
+Desc A healing draught lies here.~
+Wear -1
+Lev  25
+Cost 127600
+Cond 100
+Repd 0
+Val  25 38 -1 -1 1
+Spell 1 'cure serious'
 End
 
 #STASH
