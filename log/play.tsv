@@ -39981,3 +39981,30 @@
 1798655039	cmd	Astarti	15	40103	dungeon.are	standing	57	0	-	east		A flooded passage //   The floor is slick with green slime.  Carvings of fish-headed figures // line the walls, worn smooth by the water.	-	+
 1798655040	cmd	Astarti	15	40103	dungeon.are	standing	57	0	-	kill	foe	Your pierce grazes the triton sergeant. // Your pierce misses the triton sergeant. // Your pierce scratches the triton sergeant.	-	-
 1798655043	cmd	Astarti	15	40103	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch grazes the triton sergeant.	-	-
+1798655045	cmd	Astarti	15	40103	dungeon.are	fighting	55	0	fight	cast	'chill touch'	Your chilling touch scratches the triton sergeant.	-	-
+1798655048	cmd	Astarti	15	40103	dungeon.are	fighting	54	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798655051	cmd	Astarti	15	40103	dungeon.are	fighting	53	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch hits the triton sergeant.	-	-
+1798655054	cmd	Astarti	15	40103	dungeon.are	fighting	52	0	fight	cast	'chill touch'	The triton sergeant turns blue and shivers. // Your chilling touch hits the triton sergeant.	-	-
+1798655057	cmd	Astarti	15	40103	dungeon.are	fighting	52	0	fight	cast	'chill touch'	Your chilling touch grazes the triton sergeant.	-	-
+1798655060	coin	Astarti	15	40103	dungeon.are	+1	loot	autoloot	corpse of the triton sergeant	3268336775
+1798655060	coin	Astarti	15	40103	dungeon.are	+26	loot	cast	corpse of the triton sergeant	3268336801
+1798655060	cmd	Astarti	15	40103	dungeon.are	fighting	51	1	fight	cast	'chill touch'	Your chilling touch grazes the triton sergeant. // The triton sergeant is DEAD!! // You receive 100 experience points.	-	+
+1798655063	cmd	Astarti	15	40103	dungeon.are	standing	51	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (12/18 cleared), 219 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.7 levels (cap 0), 3375 experience, 142 quest points.	-	+
+1798655063	cmd	Astarti	15	40103	dungeon.are	standing	51	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798655064	cmd	Astarti	15	40103	dungeon.are	standing	83	0	-	quaff	healing	You quaff a pale healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798655065	cmd	Astarti	15	40104	dungeon.are	standing	100	0	-	south		A barnacled stair landing //   Shells crunch underfoot among the bones of drowned things.  Small things // dart away through the water at your feet.	-	+
+1798655066	cmd	Astarti	15	40104	dungeon.are	standing	100	0	-	cast	'chill touch' foe	A killer frog turns blue and shivers. // Your chilling touch grazes a killer frog.	-	-
+1798655069	cmd	Astarti	15	40104	dungeon.are	fighting	98	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798655071	cmd	Astarti	15	40104	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch scratches a killer frog.	-	-
+1798655074	cmd	Astarti	15	40104	dungeon.are	fighting	97	0	fight	cast	'chill touch'	A killer frog turns blue and shivers. // Your chilling touch wounds a killer frog.	-	-
+1798655077	cmd	Astarti	15	40104	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch grazes a killer frog.	-	-
+1798655080	cmd	Astarti	15	40104	dungeon.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch scratches a killer frog.	-	-
+1798655083	coin	Astarti	15	40104	dungeon.are	+1	loot	autoloot	corpse of a killer frog	3268336802
+1798655083	coin	Astarti	15	40104	dungeon.are	+28	loot	cast	corpse of a killer frog	3268336830
+1798655083	cmd	Astarti	15	40104	dungeon.are	fighting	94	1	fight	cast	'chill touch'	A killer frog turns blue and shivers. // Your chilling touch injures a killer frog. // A killer frog is DEAD!!	-	+
+1798655086	cmd	Astarti	15	40104	dungeon.are	standing	96	0	-	dungeon		The Drowned Temple, floor 4 of 4 at level 14 (13/18 cleared), 218 min left. // Below waits Oszrel Voice of the Deep Tide. // This run: +1.7 levels (cap 0), 3479 experience, 142 quest points.	-	+
+1798655086	cmd	Astarti	15	40105	dungeon.are	standing	96	0	-	south		A dripping grotto //   Somewhere the tide booms against stone, far off and deep.  Shells crunch // underfoot among the bones of drowned things.	-	+
+1798655088	cmd	Astarti	15	40105	dungeon.are	standing	96	0	-	cast	'chill touch' foe	The sea-horse turns blue and shivers. // Your chilling touch scratches the sea-horse.	-	-
+1798655090	cmd	Astarti	15	40105	dungeon.are	fighting	95	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch grazes the sea-horse.	-	-
+1798655093	cmd	Astarti	15	40105	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch hits the sea-horse.	-	-
+1798655096	cmd	Astarti	15	40105	dungeon.are	fighting	93	0	fight	cast	'chill touch'	The sea-horse turns blue and shivers. // Your chilling touch hits the sea-horse.	-	-
