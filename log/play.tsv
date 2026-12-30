@@ -43581,3 +43581,16 @@
 1798666981	cmd	Astarti	25	40233	dungeon.are	standing	96	0	-	north		A collapsed ossuary //   Bones are stacked in the walls here, skulls facing out in neat rows.  The // floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1798666982	cmd	Astarti	25	40233	dungeon.are	standing	96	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
 1798666983	cmd	Astarti	25	40233	dungeon.are	standing	96	0	-	kill	foe	Your stab grazes a champion giant zombie. // A champion giant zombie dodges your attack. // A champion giant zombie parries your attack.	-	-
+1798666985	cmd	Astarti	25	40233	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'		-	-
+1798666988	cmd	Astarti	25	40233	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'		-	-
+1798666991	cmd	Astarti	25	40233	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch a champion giant zombie and devour his life force. // Your touch hits a champion giant zombie.	-	-
+1798666994	cmd	Astarti	25	40233	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798666997	cmd	Astarti	25	40233	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'		-	-
+1798667000	skill	Astarti	25	40233	dungeon.are	vampiric touch	79	80	success	cast
+1798667000	cmd	Astarti	25	40233	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch a champion giant zombie and devour his life force. // Your touch wounds a champion giant zombie. // You have become better at vampiric touch!	-	-
+1798667003	cmd	Astarti	25	40233	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind hits a champion giant zombie.	-	-
+1798667007	cmd	Astarti	25	40233	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES a champion giant zombie!	-	-
+1798667010	cmd	Astarti	25	40233	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind decimates a champion giant zombie!	-	-
+1798667013	cmd	Astarti	25	40233	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind wounds a champion giant zombie.	-	-
+1798667016	cmd	Astarti	25	40233	dungeon.are	fighting	84	0	fight	cast	'dust devil'	Your shrieking wind MANGLES a champion giant zombie!	-	-
+1798667019	cmd	Astarti	25	40233	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind injures a champion giant zombie.	-	-
