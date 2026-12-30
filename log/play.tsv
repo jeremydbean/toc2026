@@ -41707,3 +41707,42 @@
 1798659773	cmd	Astarti	20	40036	dungeon.are	standing	26	0	-	sleep		You go to sleep.	-	-
 1798659963	item	Astarti	20	40036	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=64 cond=100 inside=0	obj_update
 1798659965	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=32 mobs_fought=19 secs=900
+1798660749	cmd	Astarti	20	40036	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798660750	cmd	Astarti	20	40037	dungeon.are	standing	100	0	-	east		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1798660751	cmd	Astarti	20	40037	dungeon.are	standing	100	0	-	cast	'dust devil' foe	Your shrieking wind MASSACRES the guardian snake!	-	-
+1798660754	cmd	Astarti	20	40037	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind injures the guardian snake.	-	-
+1798660757	cmd	Astarti	20	40037	dungeon.are	fighting	97	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798660760	cmd	Astarti	20	40037	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the guardian snake!	-	-
+1798660762	got	Astarti	20	40037	dungeon.are	39837	a healing draught	potion	20	102080	autoloot	corpse of the guardian snake
+1798660762	coin	Astarti	20	40037	dungeon.are	+1	loot	autoloot	corpse of the guardian snake	3272467330
+1798660762	coin	Astarti	20	40037	dungeon.are	+38	loot	cast	corpse of the guardian snake	3272467368
+1798660762	cmd	Astarti	20	40037	dungeon.are	fighting	94	1	fight	cast	'dust devil'	Your shrieking wind maims the guardian snake! // The guardian snake is DEAD!! // You receive 110 experience points.	-	+
+1798660765	cmd	Astarti	20	40037	dungeon.are	standing	94	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 20 (7/17 cleared), 219 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1532 experience, 47 quest points.	-	+
+1798660766	cmd	Astarti	20	40038	dungeon.are	standing	94	0	-	east		A narrow priests' stair //   Old offering bowls are stacked by the wall, stained dark at the bottom. // Bright birds scatter from the shadows, shrieking, and settle again.	-	+
+1798660766	cmd	Astarti	20	40038	dungeon.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1798660767	cmd	Astarti	20	40038	dungeon.are	standing	94	0	-	kill	foe	Your stab misses the snake. // Your stab injures the snake. // Your stab mauls the snake.	-	-
+1798660770	cmd	Astarti	20	40038	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind mauls the snake.	-	-
+1798660772	cmd	Astarti	20	40038	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the snake!	-	-
+1798660775	cmd	Astarti	20	40038	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind devastates the snake!	-	-
+1798660777	coin	Astarti	20	40038	dungeon.are	+1	loot	autoloot	corpse of the snake	3272467369
+1798660777	coin	Astarti	20	40038	dungeon.are	+34	loot	(violence)	corpse of the snake	3272467403
+1798660778	cmd	Astarti	20	40038	dungeon.are	standing	90	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 20 (8/17 cleared), 219 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.8 levels (cap 0), 1632 experience, 47 quest points.	-	+
+1798660778	cmd	Astarti	20	40037	dungeon.are	standing	90	0	-	west		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1798660779	cmd	Astarti	20	40036	dungeon.are	standing	90	0	-	west		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  Flowers the // size of shields open slowly, breathing out a heavy perfume.	-	+
+1798660780	cmd	Astarti	20	40043	dungeon.are	standing	90	0	-	south		A hall of carved serpents //   Water drips everywhere and runs down the steps in little green streams. // The stones here are carved with a calendar that ends in a picture of	-	+
+1798660781	cmd	Astarti	20	40043	dungeon.are	standing	90	0	-	cast	'dust devil' foe	Your shrieking wind DISMEMBERS the monstrous snake!	-	-
+1798660784	cmd	Astarti	20	40043	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind decimates the monstrous snake!	-	-
+1798660787	cmd	Astarti	20	40043	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind wounds the monstrous snake.	-	-
+1798660789	coin	Astarti	20	40043	dungeon.are	+1	loot	autoloot	corpse of the monstrous snake	3272467404
+1798660789	coin	Astarti	20	40043	dungeon.are	+36	loot	(violence)	corpse of the monstrous snake	3272467440
+1798660790	cmd	Astarti	20	40043	dungeon.are	standing	88	0	-	dungeon		Shrine of a Thousand Fangs, floor 2 of 4 at level 20 (9/17 cleared), 218 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.9 levels (cap 0), 1732 experience, 47 quest points.	-	+
+1798660790	cmd	Astarti	20	40044	dungeon.are	standing	88	0	-	south		A sunken offering pool //   Roots as thick as a man have split the floor stones apart.  A snake's // shed skin, longer than a rope, lies coiled in the corner.	-	+
+1798660790	cmd	Astarti	20	40044	dungeon.are	standing	88	0	-	south		Alas, you cannot go that way.	-	-
+1798660791	cmd	Astarti	20	40044	dungeon.are	standing	88	0	-	kill	foe	Your stab hits A horrible asp. // Your stab hits A horrible asp. // Your stab scratches A horrible asp.	-	-
+1798660794	cmd	Astarti	20	40044	dungeon.are	fighting	88	0	fight	cast	'dust devil'	Your shrieking wind decimates A horrible asp!	-	-
+1798660797	cmd	Astarti	20	40044	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind devastates A horrible asp!	-	-
+1798660800	cmd	Astarti	20	40044	dungeon.are	fighting	85	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798660802	got	Astarti	20	40044	dungeon.are	39837	a mana draught	potion	20	102080	autoloot	corpse of A horrible asp
+1798660802	coin	Astarti	20	40044	dungeon.are	+1	loot	autoloot	corpse of A horrible asp	3272467441
+1798660802	coin	Astarti	20	40044	dungeon.are	+36	loot	cast	corpse of A horrible asp	3272467477
+1798660802	cmd	Astarti	20	40044	dungeon.are	fighting	83	1	fight	cast	'dust devil'	Your shrieking wind wounds A horrible asp. // A horrible asp is DEAD!! // You receive 100 experience points.	-	+
