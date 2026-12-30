@@ -35407,3 +35407,36 @@
 1798599506	cmd	Astarti	55	39800	dungeon.are	standing	50	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798599506	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798599511	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'ravenmarch leggings'	A) Ravenmarch leggings -- Rare, item level 55 (+1 hidden) // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798599513	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'armguards fox'	A) armguards of the Fox -- Magic, item level 55 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798599515	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'fine leggings'	A) Fine leggings -- Common, item level 55 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798599516	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798599518	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'sound amulet'	A) a Sound amulet -- Common, item level 55 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798599520	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'cracked sleeves'	A) Cracked sleeves -- Junk, item level 55 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798599521	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'sturdy helm'	A) a Sturdy helm -- Common, item level 55 // B) Gloomcrown, a hood -- Rare, item level 53 (worn) //                        A            B	-	+
+1798599523	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'battleworn greaves'	A) Battleworn greaves -- Junk, item level 55 // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798599525	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'sound mantle'	A) a Sound mantle -- Common, item level 55 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798599527	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'fine gloves'	A) Fine gloves -- Common, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798599528	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'hauberk valhalla'	A) a hauberk of Valhalla -- Magic, item level 55 // B) Ashhide of Breas -- Epic, item level 52 (worn) //                        A            B	-	+
+1798599530	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'fine signet'	A) a Fine signet -- Common, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798599531	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'sound girdle'	A) a Sound girdle -- Common, item level 55 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798599533	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	compare	'fine gauntlets'	A) Fine gauntlets -- Common, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798599535	cmd	Astarti	55	39800	dungeon.are	standing	50	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798599535	item	Astarti	55	39800	dungeon.are	39828	armguards of the Fox	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39825	Fine leggings	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39827	Plain gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39834	a Sound amulet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39828	Cracked sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39824	a Sturdy helm	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39825	Battleworn greaves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39830	a Sound mantle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39827	Fine gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39823	a hauberk of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39833	a Fine signet	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39831	a Sound girdle	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	item	Astarti	55	39800	dungeon.are	39827	Fine gauntlets	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798599535	coin	Astarti	55	39800	dungeon.are	+10331550	other	salvage	-	3172802366
+1798599535	cmd	Astarti	55	39800	dungeon.are	standing	50	1	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 13 pieces: 10p 33g 15s 50c.	-	-
+1798599535	cmd	Astarti	55	39800	dungeon.are	standing	50	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 782 (115 of the 300 a day allows earned today).  Bount	-	+
+1798599536	cmd	Astarti	55	40000	dungeon.are	standing	50	10	-	dungeon	start	Found for you: Warding gauntlets of Valhalla. // Not an upgrade: -2% toughness over Grimgrip gauntlets. // Found for you: a cape of the Fox.	-	+
+1798599539	cmd	Astarti	55	40000	dungeon.are	standing	50	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798599541	cmd	Astarti	55	40000	dungeon.are	standing	50	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
