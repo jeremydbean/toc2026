@@ -36596,3 +36596,17 @@
 1798602916	cmd	Astarti	55	40192	dungeon.are	standing	86	0	-	south		Alas, you cannot go that way.	-	-
 1798602917	cmd	Astarti	55	40192	dungeon.are	standing	86	0	-	fill	skin spring	Your container is full.	-	-
 1798602918	cmd	Astarti	55	40193	dungeon.are	standing	86	0	-	west		A cinder-strewn gallery //   A channel of molten rock glows sullen red along one wall.  Red light // pulses dimly through cracks in the rock.	-	+
+1798602919	cmd	Astarti	55	40193	dungeon.are	standing	86	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a hellhound! // Your backstab >>> ANNIHILATES <<< a hellhound! // Your backstab does UNSPEAKABLE things to a hellhound!	-	-
+1798602925	cmd	Astarti	55	40193	dungeon.are	fighting	84	0	fight	trip		You trip a hellhound and a hellhound goes down! // Your trip scratches a hellhound.	-	-
+1798602925	coin	Astarti	55	40193	dungeon.are	+1	loot	autoloot	corpse of a hellhound	3356254251
+1798602925	coin	Astarti	55	40193	dungeon.are	+106	loot	(violence)	corpse of a hellhound	3356254357
+1798602931	cmd	Astarti	55	40193	dungeon.are	standing	84	0	-	dirt		But you aren't in combat!	-	-
+1798602931	cmd	Astarti	55	40193	dungeon.are	standing	84	0	-	dungeon		The Ember Deep, floor 2 of 4 at level 55 (2/21 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 16 quest points.	-	+
+1798602931	cmd	Astarti	55	40194	dungeon.are	standing	84	0	-	west		A ledge above glowing rock //   Old chains hang from the walls, their links fused together by heat.  A // channel of molten rock glows sullen red along one wall.	-	+
+1798602931	cmd	Astarti	55	40194	dungeon.are	standing	84	0	-	west		Belisande the Unbowed lunges into your path before you can get away! // Belisande the Unbowed's flaming bite *** DEMOLISHES *** you! // Your Flaming Aura maims Belisande the Unbowed!	-	-
+1798602933	cmd	Astarti	55	40194	dungeon.are	fighting	79	0	fight	trip		Your trip misses Belisande the Unbowed.	-	-
+1798602938	cmd	Astarti	55	40194	dungeon.are	fighting	74	0	fight	trip		You trip Belisande the Unbowed and Belisande the Unbowed goes down! // Your trip scratches Belisande the Unbowed.	-	-
+1798602944	cmd	Astarti	55	40194	dungeon.are	fighting	70	0	fight	dirt		Your kicked dirt misses Belisande the Unbowed.	-	-
+1798602950	cmd	Astarti	55	40194	dungeon.are	fighting	65	0	fight	trip		You trip Belisande the Unbowed and Belisande the Unbowed goes down! // Your trip scratches Belisande the Unbowed.	-	-
+1798602953	moved	-	0	0	-	2290	component	61	a mummy's wrapping	86428	0	2428	dresden_xmas.are	6404	sea.are
+1798602956	cmd	Astarti	55	40194	dungeon.are	fighting	61	0	fight	trip		You trip Belisande the Unbowed and Belisande the Unbowed goes down! // Your trip scratches Belisande the Unbowed.	-	-
