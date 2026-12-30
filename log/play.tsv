@@ -34508,3 +34508,18 @@
 1798597137	refused	Astarti	55	40177	dungeon.are	fighting	81	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
 1798597138	cmd	Astarti	55	40177	dungeon.are	fighting	81	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip scratches the carnivorous whale.	-	-
 1798597143	cmd	Astarti	55	40177	dungeon.are	fighting	77	0	fight	dirt		The carnivorous whale is blinded by the dirt in its eyes! // Your kicked dirt scratches the carnivorous whale.	-	-
+1798597149	cmd	Astarti	55	40177	dungeon.are	fighting	77	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip scratches the carnivorous whale.	-	-
+1798597155	cmd	Astarti	55	40177	dungeon.are	fighting	77	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip scratches the carnivorous whale.	-	-
+1798597161	cmd	Astarti	55	40177	dungeon.are	fighting	77	0	fight	dirt		He's already been blinded.	-	-
+1798597161	cmd	Astarti	55	40177	dungeon.are	fighting	77	0	fight	trip		You trip the carnivorous whale and the carnivorous whale goes down! // Your trip scratches the carnivorous whale.	-	-
+1798597161	got	Astarti	55	40177	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of the carnivorous whale
+1798597161	coin	Astarti	55	40177	dungeon.are	+1	loot	autoloot	corpse of the carnivorous whale	3038039528
+1798597161	coin	Astarti	55	40177	dungeon.are	+110	loot	(violence)	corpse of the carnivorous whale	3038039638
+1798597167	cmd	Astarti	55	40177	dungeon.are	standing	77	0	-	dungeon		Halls beneath the Tide, floor 1 of 4 at level 55 (4/18 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798597167	cmd	Astarti	55	40179	dungeon.are	standing	77	0	-	south		A stair going down //   Shells crunch underfoot among the bones of drowned things.  Carvings of // fish-headed figures line the walls, worn smooth by the water.  Worn steps	-	+
+1798597167	cmd	Astarti	55	40179	dungeon.are	standing	77	0	-	south		Alas, you cannot go that way.	-	-
+1798597168	cmd	Astarti	55	40179	dungeon.are	standing	77	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< Sabeth the Black Warden! // Your backstab does UNSPEAKABLE things to Sabeth the Black Warden! // Your backstab does UNSPEAKABLE things to Sabeth the Black Warden!	-	-
+1798597171	moved	-	0	0	-	1730	component	85	a vial of crushed tarrasque scale	86400	0	25020	mountain.are	29524	lud.are
+1798597171	moved	-	0	0	-	1729	component	70	a dragon tooth	86446	0	9900	valhalla.are	15216	campus.are
+1798597171	moved	-	0	0	-	1728	herb	42	a marjoram plant	86446	0	2009	catacomb.are	18208	gelidia.are
+1798597174	cmd	Astarti	55	40179	dungeon.are	fighting	78	0	fight	trip		You trip Sabeth the Black Warden and Sabeth the Black Warden goes down! // Your trip scratches Sabeth the Black Warden.	-	-
