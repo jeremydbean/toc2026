@@ -43379,3 +43379,17 @@
 1798666077	cmd	Astarti	25	40221	dungeon.are	standing	31	0	-	sleep		You go to sleep.	-	-
 1798666265	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=10 mobs_fought=9 secs=900
 1798666296	cmd	Astarti	25	40221	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798666297	cmd	Astarti	25	40221	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798666302	cmd	Astarti	25	40221	dungeon.are	standing	100	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798666302	cmd	Astarti	25	40222	dungeon.are	standing	100	0	-	east		A trapped corridor //   Faded paintings of mourners walk in procession along the plaster.  Rusted // iron rings are set into the walls at shoulder height.  Old pressure	-	+
+1798666303	cmd	Astarti	25	40223	dungeon.are	standing	99	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of stone coffins	-	+
+1798666305	cmd	Astarti	25	40224	dungeon.are	standing	98	0	-	west		A trapped corridor //   The floor slopes gently downward, worn smooth by a thousand funerals.  The // air is cold and smells of wet stone and old incense.  Old pressure plates	-	+
+1798666306	cmd	Astarti	25	40225	dungeon.are	standing	98	0	-	west		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A collapsed ossuary	-	+
+1798666307	cmd	Astarti	25	40226	dungeon.are	standing	97	0	-	west		A collapsed ossuary //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
+1798666308	cmd	Astarti	25	40226	dungeon.are	standing	97	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798666309	cmd	Astarti	25	40226	dungeon.are	standing	97	0	-	kill	foe	The shadow parries your attack. // The shadow parries your attack. // Your stab misses the shadow.	-	-
+1798666311	cmd	Astarti	25	40226	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the shadow!	-	-
+1798666314	cmd	Astarti	25	40226	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind scratches the shadow.	-	-
+1798666317	cmd	Astarti	25	40226	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the shadow!	-	-
+1798666320	cmd	Astarti	25	40226	dungeon.are	fighting	92	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798666323	cmd	Astarti	25	40226	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind devastates the shadow!	-	-
