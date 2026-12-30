@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798661136
+LogO 1798661186
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 21
 Tru  70
-Plyd 159367
+Plyd 159417
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 250 153 21
-MeleeRatio 1068 153
+SkillDamage 259 155 21
+MeleeRatio 987 155
 Scro 22
 Room 39800
 Dungeon 256 1798660663 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  383 640 628 1919 544 544
+HMV  465 640 920 1919 544 544
 NewGold 46
 NewPlat 3272
-NewCopp 1168
+NewCopp 1244
 NewSilv 68
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3012
+AchKills 3014
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7505 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798661136
+LastOut  1798661186
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -230,8 +230,8 @@ SesKill  0
 SesPK    0
 SesDead  0
 SesQuest 0
-QuestPnts 5413
-Exp  43102
+QuestPnts 5506
+Exp  43416
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -293,7 +293,7 @@ Sk 1 'cone of cold'
 Sk 75 'butcher'
 Sk 1 'bewitch weapon'
 Sk 1 'curse'
-Sk 82 'dust devil'
+Sk 83 'dust devil'
 Sk 1 'earth travel'
 Sk 75 'embalm'
 Sk 75 'evil eye'
@@ -346,10 +346,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  20  21 -20  17          0          0
-AffD 'haste'  12  55   3   2    2097152          0
-AffD 'sanctuary'   0  55   0   0        128          0
-AffD 'sanctuary'   0  55   0   0        128          0
+AffD 'armor'  20  20 -20  17          0          0
+AffD 'haste'  12  59   3   2    2097152          0
+AffD 'sanctuary'   0  59   0   0        128          0
+AffD 'sanctuary'   0  59   0   0        128          0
 End
 
 #O
@@ -1064,7 +1064,7 @@ Wear 0
 Cost 0
 Cond 99
 Repd 0
-Val  0 0 25 0 0
+Val  0 0 24 0 0
 End
 
 #O
@@ -1765,18 +1765,21 @@ ExDe lucky greaves magic provenance~ Lucky greaves, item level 21.
 End
 
 #O
-Vnum 39837
+Vnum 39830
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name frayed cloak junk~
+ShD  a Frayed cloak~
+Desc A Frayed cloak lies here.~
 Wear -1
 Lev  21
-Cost 107184
+Cost 214368
 Cond 100
 Repd 0
-Val  21 38 -1 -1 1
-Spell 1 'cure serious'
+Val  5 5 5 5 0
+ExDe frayed cloak junk provenance~ a Frayed cloak, item level 21.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 3 of Shrine of a Thousand Fangs (run 256), 2026-12-30; serial 1798661158000.
+~
 End
 
 #STASH
