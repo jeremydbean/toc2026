@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798663498
+LogO 1798663554
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 23
 Tru  70
-Plyd 161729
+Plyd 161785
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 123 184 23
-MeleeRatio 942 184
+SkillDamage 100 186 23
+MeleeRatio 991 186
 Scro 22
 Room 39800
 Dungeon 257 1798664278 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  447 666 1612 2052 288 560
+HMV  537 666 1618 2052 298 560
 NewGold 49
 NewPlat 3276
-NewCopp 279
+NewCopp 359
 NewSilv 84
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3043
+AchKills 3045
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798663498
+LastOut  1798663554
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5676
-Exp  46825
+Exp  47025
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -346,12 +346,12 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'bless'  21   3   2  19          0          0
-AffD 'bless'  22   3   4  18          0          0
-AffD 'haste'  27  53   3   2    2097152          0
-AffD 'armor'  20   9 -20  17          0          0
-AffD 'sanctuary'   0  53   0   0        128          0
-AffD 'sanctuary'   0  53   0   0        128          0
+AffD 'bless'  21   2   2  19          0          0
+AffD 'bless'  22   2   4  18          0          0
+AffD 'haste'  26  52   3   2    2097152          0
+AffD 'armor'  20   8 -20  17          0          0
+AffD 'sanctuary'   0  52   0   0        128          0
+AffD 'sanctuary'   0  52   0   0        128          0
 End
 
 #O
@@ -1118,7 +1118,7 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 96
+Cond 95
 Repd 0
 Val  1 1 1 1 0
 ExDe superior ring magic provenance~ a Superior ring, item level 4.
@@ -1737,6 +1737,27 @@ Cond 100
 Repd 0
 Val  23 38 -1 -1 1
 Spell 1 'cure serious'
+End
+
+#O
+Vnum 39829
+Nest 0
+Name kite shield sage magic~
+ShD  a kite shield of the Sage~
+Desc A kite shield of the Sage lies here.~
+ExtF 64
+Wear -1
+Lev  23
+Cost 469568
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 23 -1 1 3 0 0
+ExDe kite shield sage magic provenance~ a kite shield of the Sage, item level 23.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 1 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798663516000.
+~
 End
 
 #STASH

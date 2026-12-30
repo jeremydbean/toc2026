@@ -42595,3 +42595,22 @@
 1798663474	cmd	Astarti	23	40171	dungeon.are	standing	76	0	-	north		A crooked stair landing //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
 1798663475	cmd	Astarti	23	40171	dungeon.are	standing	76	0	-	kill	foe	Your stab mauls a champion wraith knight. // A champion wraith knight dodges your attack. // Your stab misses a champion wraith knight.	-	-
 1798663489	skill	Astarti	23	40171	dungeon.are	dagger	91	92	success	(violence)
+1798663516	got	Astarti	23	40171	dungeon.are	39829	a kite shield of the Sage	armor	23	469568	autoloot	corpse of a champion wraith knight
+1798663516	coin	Astarti	23	40171	dungeon.are	+1	loot	autoloot	corpse of a champion wraith knight	3276498680
+1798663516	coin	Astarti	23	40171	dungeon.are	+42	loot	(violence)	corpse of a champion wraith knight	3276498722
+1798663516	cmd	Astarti	23	40171	dungeon.are	standing	58	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (10/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1000 experience, 0 quest points.	-	+
+1798663517	cmd	Astarti	23	40171	dungeon.are	standing	58	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798663519	cmd	Astarti	23	40172	dungeon.are	standing	58	0	-	north		A row of empty niches //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1798663520	cmd	Astarti	23	40172	dungeon.are	standing	58	0	-	kill	foe	Your stab misses the spectre. // Your stab injures the spectre. // Your stab mauls the spectre.	-	-
+1798663534	got	Astarti	23	40172	dungeon.are	39837	a healing draught	potion	23	117392	autoloot	corpse of the spectre
+1798663534	coin	Astarti	23	40172	dungeon.are	+1	loot	autoloot	corpse of the spectre	3276498723
+1798663534	coin	Astarti	23	40172	dungeon.are	+36	loot	(violence)	corpse of the spectre	3276498759
+1798663534	cmd	Astarti	23	40172	dungeon.are	standing	54	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (11/22 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1100 experience, 0 quest points.	-	+
+1798663535	cmd	Astarti	23	40172	dungeon.are	standing	54	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798663536	cmd	Astarti	23	40173	dungeon.are	standing	85	0	-	north		A hall of stone coffins //   A lid lies broken beside an open coffin, and the coffin is empty.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798663538	cmd	Astarti	23	40173	dungeon.are	standing	85	0	-	kill	foe	Your stab scratches A mummy. // Your stab hits A mummy. // Your stab scratches A mummy.	-	-
+1798663554	item	Astarti	23	40173	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798663558	coin	Astarti	23	40173	dungeon.are	+1	loot	autoloot	corpse of A mummy	3276498760
+1798663558	coin	Astarti	23	40173	dungeon.are	+38	loot	(violence)	corpse of A mummy	3276498798
+1798663558	cmd	Astarti	23	40173	dungeon.are	standing	78	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (12/22 cleared), 232 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1200 experience, 0 quest points.	-	+
+1798663559	cmd	Astarti	23	40173	dungeon.are	standing	78	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
