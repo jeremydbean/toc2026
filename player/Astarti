@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798664565
+LogO 1798664641
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 24
 Tru  70
-Plyd 162796
+Plyd 162872
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 150 203 24
-MeleeRatio 905 203
+SkillDamage 141 204 24
+MeleeRatio 886 204
 Scro 22
 Room 39800
 Dungeon 257 1798664278 20817 779 455
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  413 678 1576 2134 468 568
+HMV  463 678 1448 2134 476 568
 NewGold 49
 NewPlat 3276
-NewCopp 1086
-NewSilv 9474
+NewCopp 1129
+NewSilv 14373
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3062
+AchKills 3063
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798664565
+LastOut  1798664641
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5825
-Exp  48706
+Exp  48806
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -346,11 +346,11 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'stone skin'  24   7 -34  17          0          0
-AffD 'armor'  24  21 -20  17          0          0
-AffD 'haste'  22  57   3   2    2097152          0
-AffD 'sanctuary'   0  57   0   0        128          0
-AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'stone skin'  24   6 -34  17          0          0
+AffD 'armor'  24  20 -20  17          0          0
+AffD 'haste'  22  56   3   2    2097152          0
+AffD 'sanctuary'   0  56   0   0        128          0
+AffD 'sanctuary'   0  56   0   0        128          0
 End
 
 #O
@@ -405,7 +405,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 88
+Cond 86
 Repd 14
 End
 
@@ -1845,21 +1845,6 @@ ExDe frayed sash junk provenance~ a Frayed sash, item level 24.
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
-Wear -1
-Lev  24
-Cost 122496
-Cond 100
-Repd 0
-Val  24 38 -1 -1 1
-Spell 1 'cure serious'
-End
-
-#O
 Vnum 39824
 Nest 0
 Name battleworn helm junk~
@@ -1874,6 +1859,25 @@ Val  3 3 3 3 0
 ExDe battleworn helm junk provenance~ a Battleworn helm, item level 24.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664425002.
+~
+End
+
+#O
+Vnum 39823
+Nest 0
+Name fine jerkin common~
+ShD  a Fine jerkin~
+Desc A Fine jerkin lies here.~
+Wear -1
+Lev  24
+Cost 244992
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+ExDe fine jerkin common provenance~ a Fine jerkin, item level 24.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 2 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798664602000.
 ~
 End
 

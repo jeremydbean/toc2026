@@ -42982,3 +42982,27 @@
 1798664567	cmd	Astarti	24	40196	dungeon.are	standing	60	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
 1798664569	cmd	Astarti	24	40196	dungeon.are	standing	60	0	-	fill	skin spring	Your container is full.	-	-
 1798664570	cmd	Astarti	24	40197	dungeon.are	standing	60	0	-	north		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1798664571	cmd	Astarti	24	40197	dungeon.are	standing	60	0	-	cast	'cause light' foe	Your spell scratches the giant zombie.	-	-
+1798664574	cmd	Astarti	24	40197	dungeon.are	fighting	59	0	fight	cast	'cause light'	Your spell grazes the giant zombie.	-	-
+1798664577	cmd	Astarti	24	40197	dungeon.are	fighting	58	0	fight	cast	'cause light'	Your spell grazes the giant zombie.	-	-
+1798664579	cmd	Astarti	24	40197	dungeon.are	fighting	57	0	fight	cast	'cause light'	Your spell hits the giant zombie.	-	-
+1798664582	cmd	Astarti	24	40197	dungeon.are	fighting	56	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798664585	cmd	Astarti	24	40197	dungeon.are	fighting	55	0	fight	cast	'cause light'	Your spell scratches the giant zombie.	-	-
+1798664588	cmd	Astarti	24	40197	dungeon.are	fighting	54	0	fight	cast	'cause light'	Your spell grazes the giant zombie.	-	-
+1798664591	cmd	Astarti	24	40197	dungeon.are	fighting	52	0	fight	cast	'cause light'	Your spell grazes the giant zombie.	-	-
+1798664595	cmd	Astarti	24	40197	dungeon.are	fighting	52	0	fight	cast	'cause light'	Your spell grazes the giant zombie.	-	-
+1798664598	cmd	Astarti	24	40197	dungeon.are	fighting	52	0	fight	cast	'cause light'	Your spell hits the giant zombie.	-	-
+1798664601	cmd	Astarti	24	40197	dungeon.are	fighting	51	0	fight	cast	'cause light'	Your spell scratches the giant zombie.	-	-
+1798664602	got	Astarti	24	40197	dungeon.are	39823	a Fine jerkin	armor	24	244992	autoloot	corpse of the giant zombie
+1798664602	coin	Astarti	24	40197	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	3277438487
+1798664602	coin	Astarti	24	40197	dungeon.are	+42	loot	(violence)	corpse of the giant zombie	3277438529
+1798664604	cmd	Astarti	24	40197	dungeon.are	standing	49	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (6/20 cleared), 215 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664604	cmd	Astarti	24	40197	dungeon.are	standing	49	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798664605	cmd	Astarti	24	40197	dungeon.are	standing	82	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664607	cmd	Astarti	24	40198	dungeon.are	standing	82	0	-	north		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798664608	cmd	Astarti	24	40198	dungeon.are	standing	82	0	-	unlock	chest	*Click*	-	-
+1798664609	cmd	Astarti	24	40198	dungeon.are	standing	82	0	-	open	chest	Ok.	-	-
+1798664609	coin	Astarti	24	40198	dungeon.are	+489900	loot	get	an iron-bound chest	3277928429
+1798664609	cmd	Astarti	24	40198	dungeon.are	standing	82	0	-	get	all chest	You get 4899 silver coins from an iron-bound chest.	-	-
+1798664610	cmd	Astarti	24	40199	dungeon.are	standing	82	0	-	east		A row of empty niches //   Roots have pushed through the ceiling and hang down like grey hair.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798664611	cmd	Astarti	24	40199	dungeon.are	standing	82	0	-	kill	foe	Your stab scratches A Smokey Wraith. // Your stab injures A Smokey Wraith. // A Smokey Wraith parries your attack.	-	-
