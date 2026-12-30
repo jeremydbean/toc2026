@@ -43930,3 +43930,14 @@
 1798668379	cmd	Astarti	26	40265	dungeon.are	standing	23	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
 1798668380	cmd	Astarti	26	40265	dungeon.are	standing	23	0	-	sleep		You go to sleep.	-	-
 1798668430	item	Astarti	26	40265	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798668583	cmd	Astarti	26	40265	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798668585	cmd	Astarti	26	40265	dungeon.are	standing	100	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798668587	cmd	Astarti	26	40250	dungeon.are	standing	100	0	-	south		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.  The stair you came down is gone	-	+
+1798668588	cmd	Astarti	26	40251	dungeon.are	standing	100	0	-	south		A trapped corridor //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  Old	-	+
+1798668590	cmd	Astarti	26	40251	dungeon.are	standing	99	0	-	cast	'vampiric touch' foe	You touch the skeleton and devour his life force. // Your touch scratches the skeleton.	-	-
+1798668593	cmd	Astarti	26	40251	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798668595	cmd	Astarti	26	40251	dungeon.are	fighting	96	0	fight	cast	'chill touch'	The skeleton turns blue and shivers. // Your chilling touch hits the skeleton.	-	-
+1798668598	cmd	Astarti	26	40251	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The skeleton turns blue and shivers. // Your chilling touch hits the skeleton.	-	-
+1798668601	cmd	Astarti	26	40251	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch hits the skeleton.	-	-
+1798668605	cmd	Astarti	26	40251	dungeon.are	fighting	92	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798668605	cmd	Astarti	26	40251	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch scratches the skeleton.	-	-
