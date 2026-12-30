@@ -43621,3 +43621,25 @@
 1798667059	cmd	Astarti	25	40234	dungeon.are	standing	65	0	-	east		A cold embalming room //   A draught moves along the floor, though there is no door to let it in. // Rusted iron rings are set into the walls at shoulder height.	-	+
 1798667060	cmd	Astarti	25	40234	dungeon.are	standing	66	0	-	kill	foe	The ghost dodges your attack. // Your stab misses the ghost. // The ghost parries your attack.	-	-
 1798667063	cmd	Astarti	25	40234	dungeon.are	fighting	64	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch hits the ghost.	-	-
+1798667066	cmd	Astarti	25	40234	dungeon.are	fighting	63	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch grazes the ghost.	-	-
+1798667068	cmd	Astarti	25	40234	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch injures the ghost.	-	-
+1798667071	cmd	Astarti	25	40234	dungeon.are	fighting	61	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch grazes the ghost.	-	-
+1798667074	cmd	Astarti	25	40234	dungeon.are	fighting	61	0	fight	cast	'chill touch'	Your chilling touch grazes the ghost.	-	-
+1798667077	cmd	Astarti	25	40234	dungeon.are	fighting	60	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch grazes the ghost.	-	-
+1798667080	cmd	Astarti	25	40234	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Your chilling touch grazes the ghost.	-	-
+1798667083	cmd	Astarti	25	40234	dungeon.are	fighting	58	0	fight	cast	'chill touch'	Your chilling touch hits the ghost.	-	-
+1798667087	cmd	Astarti	25	40234	dungeon.are	fighting	57	0	fight	cast	'chill touch'	The ghost turns blue and shivers. // Your chilling touch scratches the ghost.	-	-
+1798667089	got	Astarti	25	40234	dungeon.are	39831	a Sturdy belt	armor	25	255200	autoloot	corpse of the ghost
+1798667089	coin	Astarti	25	40234	dungeon.are	+1	loot	autoloot	corpse of the ghost	3278664628
+1798667089	coin	Astarti	25	40234	dungeon.are	+44	loot	(violence)	corpse of the ghost	3278664672
+1798667090	cmd	Astarti	25	40234	dungeon.are	standing	56	0	-	dungeon		Barrow of the Nameless, floor 3 of 4 at level 25 (15/19 cleared), 174 min left. // This floor's (Guardian) still holds the stair down. // This run: +3.0 levels (cap 0), 5957 experience, 282 quest points.	-	+
+1798667090	cmd	Astarti	25	40234	dungeon.are	standing	56	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798667092	cmd	Astarti	25	40235	dungeon.are	standing	56	0	-	north		A low vaulted crypt //   A draught moves along the floor, though there is no door to let it in. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798667094	cmd	Astarti	25	40235	dungeon.are	standing	56	0	-	cast	'vampiric touch' foe	A Smokey Wraith's crush hits you.	-	-
+1798667096	cmd	Astarti	25	40235	dungeon.are	fighting	53	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch wounds A Smokey Wraith.	-	-
+1798667099	cmd	Astarti	25	40235	dungeon.are	fighting	53	0	fight	cast	'vampiric touch'		-	-
+1798667102	skill	Astarti	25	40235	dungeon.are	vampiric touch	80	81	mistake	cast
+1798667102	cmd	Astarti	25	40235	dungeon.are	fighting	51	0	fight	cast	'vampiric touch'	You lost your concentration. // You learn from your mistakes, and your vampiric touch skill improves.	-	-
+1798667105	cmd	Astarti	25	40235	dungeon.are	fighting	50	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch hits A Smokey Wraith.	-	-
+1798667108	cmd	Astarti	25	40235	dungeon.are	fighting	49	0	fight	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798667111	cmd	Astarti	25	40235	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'		-	-
