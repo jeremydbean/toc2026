@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798665944
+LogO 1798665995
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 25
 Tru  70
-Plyd 164175
+Plyd 164226
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 139 220 25
-MeleeRatio 1133 220
+SkillDamage 135 221 25
+MeleeRatio 1117 221
 Scro 22
 Room 39800
 Dungeon 257 1798664278 20817 779 455
@@ -114,10 +114,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  422 692 1899 2218 576 576
+HMV  472 692 1701 2218 576 576
 NewGold 49
 NewPlat 3276
-NewCopp 1859
+NewCopp 1910
 NewSilv 21722
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3079
+AchKills 3080
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798665944
+LastOut  1798665995
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5958
-Exp  50566
+Exp  50680
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -346,9 +346,9 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'haste'  19  58   3   2    2097152          0
-AffD 'sanctuary'   0  58   0   0        128          0
-AffD 'sanctuary'   0  58   0   0        128          0
+AffD 'haste'  19  57   3   2    2097152          0
+AffD 'sanctuary'   0  57   0   0        128          0
+AffD 'sanctuary'   0  57   0   0        128          0
 End
 
 #O
@@ -1115,7 +1115,7 @@ ExtF 64
 Wear 1
 Lev  4
 Cost 8
-Cond 93
+Cond 92
 Repd 0
 Val  1 1 1 1 0
 ExDe superior ring magic provenance~ a Superior ring, item level 4.
@@ -2050,18 +2050,21 @@ ExDe sturdy jerkin common provenance~ a Sturdy jerkin, item level 25.
 End
 
 #O
-Vnum 39837
+Vnum 39826
 Nest 0
-Name draught potion healing~
-ShD  a healing draught~
-Desc A healing draught lies here.~
+Name sound sabatons common~
+ShD  Sound sabatons~
+Desc Sound sabatons lie here.~
 Wear -1
 Lev  25
-Cost 127600
+Cost 255200
 Cond 100
 Repd 0
-Val  25 38 -1 -1 1
-Spell 1 'cure serious'
+Val  5 5 5 5 0
+ExDe sound sabatons common provenance~ Sound sabatons, item level 25.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 3 of Barrow of the Nameless (run 257), 2026-12-30; serial 1798665981000.
+~
 End
 
 #STASH
