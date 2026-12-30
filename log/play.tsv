@@ -38777,3 +38777,62 @@
 1798652231	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	south		A smugglers' stair going down //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.  A	-	+
 1798652232	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	cast	'cause light' foe	Your spell scratches Drogo the Ever-Watching.	-	-
 1798652235	cmd	Astarti	9	40018	dungeon.are	fighting	86	0	fight	cast	'cause light'	Your spell scratches Drogo the Ever-Watching.	-	-
+1798652237	cmd	Astarti	9	40018	dungeon.are	fighting	86	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798652240	cmd	Astarti	9	40018	dungeon.are	fighting	86	0	fight	cast	'cause light'	Your spell grazes Drogo the Ever-Watching.	-	-
+1798652241	got	Astarti	9	40018	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Drogo the Ever-Watching
+1798652241	got	Astarti	9	40018	dungeon.are	39829	a Lucky tower shield	armor	9	1836	autoloot	corpse of Drogo the Ever-Watching
+1798652241	coin	Astarti	9	40018	dungeon.are	+1	loot	autoloot	corpse of Drogo the Ever-Watching	3267667729
+1798652241	coin	Astarti	9	40018	dungeon.are	+14	loot	(violence)	corpse of Drogo the Ever-Watching	3267667743
+1798652243	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 1 of 4 at level 7 (19/21 cleared), 238 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 2966 experience, 130 quest points.	-	+
+1798652243	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	wear	'lucky tower shield'	You stop using a Sound kite shield. // You wear a Lucky tower shield as a shield.	-	-
+1798652244	cmd	Astarti	9	40018	dungeon.are	standing	86	0	-	wear	'lucky tower shield'	You do not have that item.	-	-
+1798652244	cmd	Astarti	9	40030	dungeon.are	standing	86	0	-	down		Found for you: Runeward, a tower shield. // About the same as a Lucky tower shield (+1 hidden). // Floor 2 of 4.  There is no way back up.  Slay this floor's (Guardian) and its stair DOWN opens.  DUNGEON LEAVE takes you out to the hall.	-	+
+1798652245	cmd	Astarti	9	40030	dungeon.are	standing	86	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798652247	cmd	Astarti	9	40033	dungeon.are	standing	86	0	-	east		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798652248	cmd	Astarti	9	40033	dungeon.are	standing	86	0	-	cast	'cause light' foe	You lost your concentration. // A punk misses you. // A punk misses you.	-	-
+1798652250	got	Astarti	9	40033	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a punk
+1798652250	got	Astarti	9	40033	dungeon.are	39823	a Plain jerkin	armor	9	918	autoloot	corpse of a punk
+1798652250	coin	Astarti	9	40033	dungeon.are	+1	loot	autoloot	corpse of a punk	3267667744
+1798652250	coin	Astarti	9	40033	dungeon.are	+14	loot	(violence)	corpse of a punk	3267667758
+1798652251	cmd	Astarti	9	40033	dungeon.are	standing	86	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652251	cmd	Astarti	9	40033	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 9 (1/18 cleared), 238 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798652251	item	Astarti	9	40033	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
+1798652251	got	Astarti	9	40033	dungeon.are	29929	a jaunty felt elf hat	armor	0	1000000	open	-
+1798652251	cmd	Astarti	9	40033	dungeon.are	standing	86	0	-	open	1.gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside the wrapping paper you find a jaunty felt elf hat!	-	-
+1798652252	cmd	Astarti	9	40048	dungeon.are	standing	86	0	-	east		A storeroom of plunder //   The smell of stale ale and old sweat hangs heavy in the air.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798652253	cmd	Astarti	9	40048	dungeon.are	standing	86	0	-	cast	'cause light' foe	Your spell scratches the ferocious warg.	-	-
+1798652256	coin	Astarti	9	40048	dungeon.are	+1	loot	autoloot	corpse of the ferocious warg	3267667759
+1798652256	coin	Astarti	9	40048	dungeon.are	+12	loot	(violence)	corpse of the ferocious warg	3267667771
+1798652256	cmd	Astarti	9	40048	dungeon.are	standing	86	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652257	cmd	Astarti	9	40048	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 9 (2/18 cleared), 238 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798652258	cmd	Astarti	9	40053	dungeon.are	standing	86	0	-	north		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798652260	cmd	Astarti	9	40053	dungeon.are	standing	86	0	-	cast	'cause light' foe	Your spell scratches a hunter.	-	-
+1798652262	coin	Astarti	9	40053	dungeon.are	+1	loot	autoloot	corpse of a hunter	3267667772
+1798652262	coin	Astarti	9	40053	dungeon.are	+16	loot	(violence)	corpse of a hunter	3267667788
+1798652262	cmd	Astarti	9	40053	dungeon.are	standing	86	0	-	cast	'cause light'	Cast the spell on whom?	-	-
+1798652263	cmd	Astarti	9	40053	dungeon.are	standing	86	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 9 (3/18 cleared), 238 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798652263	cmd	Astarti	9	40046	dungeon.are	standing	86	0	-	north		A torchlit tunnel //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798652265	cmd	Astarti	9	40046	dungeon.are	standing	76	0	-	cast	'cause light' foe	Your spell scratches a vandal.	-	-
+1798652265	coin	Astarti	9	40046	dungeon.are	+1	loot	autoloot	corpse of a vandal	3267667789
+1798652265	coin	Astarti	9	40046	dungeon.are	+14	loot	(violence)	corpse of a vandal	3267667803
+1798652268	cmd	Astarti	9	40046	dungeon.are	standing	76	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 9 (4/18 cleared), 238 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798652268	cmd	Astarti	9	40042	dungeon.are	standing	76	0	-	west		A guardroom //   Stolen crates are stacked to the ceiling, their markings scraped off. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798652268	cmd	Astarti	9	40042	dungeon.are	standing	76	0	-	west		Alas, you cannot go that way.	-	-
+1798652269	cmd	Astarti	9	40042	dungeon.are	standing	76	0	-	cast	'cause light' foe	You lost your concentration. // The thief's punch misses you. // The thief's punch misses you.	-	-
+1798652272	cmd	Astarti	9	40042	dungeon.are	fighting	76	0	fight	cast	'cause light'	Your spell scratches the thief.	-	-
+1798652274	coin	Astarti	9	40042	dungeon.are	+1	loot	autoloot	corpse of the thief	3267667804
+1798652274	coin	Astarti	9	40042	dungeon.are	+18	loot	(violence)	corpse of the thief	3267667822
+1798652275	cmd	Astarti	9	40042	dungeon.are	standing	76	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 9 (5/18 cleared), 238 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798652275	cmd	Astarti	9	40045	dungeon.are	standing	76	0	-	north		A cramped holding cell //   Someone has chalked a tally of shares on the wall, crossed out many // times.  The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798652276	cmd	Astarti	9	40045	dungeon.are	standing	66	0	-	north		Alas, you cannot go that way.	-	-
+1798652277	cmd	Astarti	9	40045	dungeon.are	standing	66	0	-	cast	'cause light' foe	Your spell scratches A dog faced warrior.	-	-
+1798652277	got	Astarti	9	40045	dungeon.are	39825	Plain greaves	armor	9	918	autoloot	corpse of A dog faced warrior
+1798652277	got	Astarti	9	40045	dungeon.are	39837	a pale mana draught	potion	9	459	autoloot	corpse of A dog faced warrior
+1798652277	coin	Astarti	9	40045	dungeon.are	+1	loot	autoloot	corpse of A dog faced warrior	3267667823
+1798652277	coin	Astarti	9	40045	dungeon.are	+14	loot	(violence)	corpse of A dog faced warrior	3267667837
+1798652281	cmd	Astarti	9	40051	dungeon.are	standing	66	0	-	west		A torchlit tunnel //   Somewhere a dog barks, and somebody curses it into silence.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798652284	got	Astarti	9	40051	dungeon.are	29901	a small wrapped gift	treasure	0	10000	autoloot	corpse of a hunter
+1798652284	got	Astarti	9	40051	dungeon.are	39825	Sturdy leggings	armor	9	918	autoloot	corpse of a hunter
+1798652284	coin	Astarti	9	40051	dungeon.are	+1	loot	autoloot	corpse of a hunter	3267667838
+1798652284	coin	Astarti	9	40051	dungeon.are	+10	loot	kill	corpse of a hunter	3267667848
+1798652284	cmd	Astarti	9	40051	dungeon.are	standing	67	2	-	kill	foe	Your stab MUTILATES a hunter! // Your stab MUTILATES a hunter! // A hunter is DEAD!!	-	+
