@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798662920
+LogO 1798662949
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 22
 Tru  70
-Plyd 161151
+Plyd 161180
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,26 +98,26 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 231 174 22
-MeleeRatio 934 174
+SkillDamage 229 175 22
+MeleeRatio 907 175
 Scro 22
 Room 39800
-Dungeon 256 1798660663 20817 779 455
-DRenown 910 910 0 20817 243 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
+Dungeon 0 1798660663 20817 779 455
+DRenown 920 920 0 20817 253 20817 8 0 0 20817 2974 15 6 1 1 1 6 6 5 1 1 2 150 150 -
 DMastery ember 6
 DMastery void 9
 DMastery fungal 4
 DMastery cave 5
-DMastery jungle 2
+DMastery jungle 3
 DMastery bandit 9
 DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  428 653 1670 2003 552 552
+HMV  300 653 1520 2003 552 552
 NewGold 46
 NewPlat 3272
-NewCopp 1993
+NewCopp 2036
 NewSilv 6499
 BankCP 0
 IntTime 1798586974
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3033
+AchKills 3034
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -208,9 +208,9 @@ Achv top-of-the-board 1798509639
 Achv champion-pack 1798501308
 Achv rare-elite 1798501016
 AchCount repairs 55
-AchCount dungeon-runs 53
+AchCount dungeon-runs 54
 AchCount dungeon-floors 107
-AchCount dungeon-bosses 53
+AchCount dungeon-bosses 54
 AchCount dungeon-epics 14
 AchCount dungeon-legendaries 5
 AchCount gems-combined 40
@@ -219,7 +219,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7505 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798662920
+LastOut  1798662949
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -231,7 +231,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5638
-Exp  45354
+Exp  45915
 Act  65788
 AfBy 128
 Comm 24576
@@ -1066,7 +1066,7 @@ ExtF 64
 Wear 8
 Lev  3
 Cost 6
-Cond 95
+Cond 94
 Repd 1
 Affect -1 3 -1 -1 24 0 0
 ExDe lucky sabatons magic provenance~ Lucky sabatons, item level 3.
@@ -1958,6 +1958,38 @@ Cond 100
 Repd 0
 Val  22 107 -1 -1 2
 Spell 1 'restore mana'
+End
+
+#O
+Vnum 39832
+Nest 0
+Name lucky armband branani magic~
+ShD  a Lucky armband of Branani~
+Desc A Lucky armband of Branani lies here.~
+ExtF 64
+Wear -1
+Lev  22
+Cost 449152
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 22 -1 -2 24 0 0
+Affect -1 22 -1 -2 24 0 0
+ExDe lucky armband branani magic provenance~ a Lucky armband of Branani, item level 22.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 4 of Shrine of a Thousand Fangs (run 256), 2026-12-30; serial 1798662945000.
+~
+End
+
+#O
+Vnum 39943
+Nest 0
+Wear -1
+Lev  18
+Cost 367488
+Cond 100
+Repd 0
 End
 
 #STASH
