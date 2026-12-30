@@ -36535,3 +36535,29 @@
 1798602780	cmd	Astarti	55	40166	dungeon.are	standing	76	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 55 (6/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
 1798602780	cmd	Astarti	55	40167	dungeon.are	standing	76	0	-	east		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  Red light // pulses dimly through cracks in the rock.	-	+
 1798602780	cmd	Astarti	55	40167	dungeon.are	standing	76	0	-	backstab	foe	Your backstab misses An Ash Wraith.	-	-
+1798602786	cmd	Astarti	55	40167	dungeon.are	fighting	76	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798602792	cmd	Astarti	55	40167	dungeon.are	fighting	76	0	fight	trip		You trip An Ash Wraith and An Ash Wraith goes down! // Your trip scratches An Ash Wraith.	-	-
+1798602792	got	Astarti	55	40167	dungeon.are	39832	a Sound bracer	armor	55	14872110	autoloot	corpse of An Ash Wraith
+1798602792	coin	Astarti	55	40167	dungeon.are	+1	loot	autoloot	corpse of An Ash Wraith	3356253702
+1798602792	coin	Astarti	55	40167	dungeon.are	+110	loot	(violence)	corpse of An Ash Wraith	3356253812
+1798602798	cmd	Astarti	55	40167	dungeon.are	standing	76	0	-	dirt		But you aren't in combat!	-	-
+1798602798	cmd	Astarti	55	40167	dungeon.are	standing	76	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 55 (7/23 cleared), 239 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798602798	cmd	Astarti	55	40168	dungeon.are	standing	76	0	-	east		A sulphur-choked passage //   Black glass crunches underfoot where the rock once ran like water.  Old // chains hang from the walls, their links fused together by heat.	-	+
+1798602798	cmd	Astarti	55	40168	dungeon.are	standing	76	0	-	east		Alas, you cannot go that way.	-	-
+1798602799	cmd	Astarti	55	40168	dungeon.are	standing	76	0	-	shove	foe west	A Scorched Giant resists your efforts to move it.	-	-
+1798602807	got	Astarti	55	40168	dungeon.are	39824	a Keen coif	armor	55	29744220	autoloot	corpse of A Scorched Giant
+1798602807	coin	Astarti	55	40168	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	3356253813
+1798602807	coin	Astarti	55	40168	dungeon.are	+110	loot	(violence)	corpse of A Scorched Giant	3356253923
+1798602808	refused	Astarti	55	40168	dungeon.are	fighting	69	0	fight	shove	foe west	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798602809	cmd	Astarti	55	40168	dungeon.are	fighting	69	0	fight	trip		Your trip misses A Scorched Giant.	-	-
+1798602812	cmd	Astarti	55	40168	dungeon.are	fighting	69	0	fight	dirt		Your kicked dirt misses A Scorched Giant.	-	-
+1798602818	cmd	Astarti	55	40168	dungeon.are	fighting	69	0	fight	trip		Your trip misses A Scorched Giant.	-	-
+1798602822	cmd	Astarti	55	40168	dungeon.are	fighting	68	0	fight	trip		You trip A Scorched Giant and A Scorched Giant goes down! // Your trip scratches A Scorched Giant.	-	-
+1798602825	got	Astarti	55	40168	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of A Scorched Giant
+1798602825	coin	Astarti	55	40168	dungeon.are	+1	loot	autoloot	corpse of A Scorched Giant	3356253924
+1798602825	coin	Astarti	55	40168	dungeon.are	+110	loot	(violence)	corpse of A Scorched Giant	3356254034
+1798602828	cmd	Astarti	55	40168	dungeon.are	standing	68	0	-	dirt		But you aren't in combat!	-	-
+1798602828	cmd	Astarti	55	40168	dungeon.are	standing	68	0	-	dungeon		The Ember Deep, floor 1 of 4 at level 55 (9/23 cleared), 238 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 0 quest points.	-	+
+1798602828	cmd	Astarti	55	40171	dungeon.are	standing	68	0	-	north		A stair going down //   The air shimmers with heat, and every breath burns.  A broken anvil lies // half sunk in hardened slag.  Steps of black glass lead down toward a	-	+
+1798602828	cmd	Astarti	55	40171	dungeon.are	standing	68	0	-	backstab	foe	Your backstab <<< ERADICATES >>> Dravna the Faithful! // Your backstab >>> ANNIHILATES <<< Dravna the Faithful! // Your backstab does UNSPEAKABLE things to Dravna the Faithful!	-	-
+1798602834	cmd	Astarti	55	40171	dungeon.are	fighting	67	0	fight	trip		You trip Dravna the Faithful and Dravna the Faithful goes down! // Your trip grazes Dravna the Faithful.	-	-
