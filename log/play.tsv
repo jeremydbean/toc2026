@@ -42451,3 +42451,25 @@
 1798663078	cmd	Astarti	22	40160	dungeon.are	standing	50	11	-	dungeon	start	Found for you: a Rusted breastplate. // Not an upgrade: -2% damage per round over the Deepdelver's harness. // Found for you: a Rusted mantle.	-	+
 1798663081	cmd	Astarti	22	40160	dungeon.are	standing	50	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
 1798663083	cmd	Astarti	22	40161	dungeon.are	standing	50	0	-	south		A forgotten shrine //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  A shrine of pale stone glows	-	+
+1798663084	cmd	Astarti	22	40161	dungeon.are	standing	50	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798663086	cmd	Astarti	22	40160	dungeon.are	standing	50	0	-	north		The foot of the stair //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1798663087	cmd	Astarti	22	40161	dungeon.are	standing	50	0	-	south		A forgotten shrine //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  A shrine of pale stone glows	-	+
+1798663088	cmd	Astarti	22	40160	dungeon.are	standing	50	0	-	north		The foot of the stair //   Rusted iron rings are set into the walls at shoulder height.  Bones are // stacked in the walls here, skulls facing out in neat rows.  The stair you	-	+
+1798663090	cmd	Astarti	22	40161	dungeon.are	standing	50	0	-	south		A forgotten shrine //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.  A shrine of pale stone glows	-	+
+1798663091	cmd	Astarti	22	40161	dungeon.are	standing	50	0	-	north		An evil wight lunges into your path before you can get away! // An evil wight's wrath hits you.	-	-
+1798663091	cmd	Astarti	22	40161	dungeon.are	fighting	48	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798663092	cmd	Astarti	22	40161	dungeon.are	fighting	48	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798663095	cmd	Astarti	22	40161	dungeon.are	fighting	46	0	fight	cast	'dust devil'	Your shrieking wind maims an evil wight!	-	-
+1798663095	skill	Astarti	22	40161	dungeon.are	dagger	90	91	success	(violence)
+1798663098	cmd	Astarti	22	40161	dungeon.are	fighting	45	0	fight	cast	'dust devil'	Your shrieking wind hits an evil wight.	-	-
+1798663101	cmd	Astarti	22	40161	dungeon.are	fighting	44	0	fight	cast	'dust devil'	Your shrieking wind mauls an evil wight.	-	-
+1798663104	level	Astarti	23	40161	dungeon.are	22	23	Necro	2	46019	1368	(violence)
+1798663104	coin	Astarti	23	40161	dungeon.are	+1	loot	autoloot	corpse of an evil wight	3276778751
+1798663104	coin	Astarti	23	40161	dungeon.are	+38	loot	(violence)	corpse of an evil wight	3276778789
+1798663104	cmd	Astarti	23	40161	dungeon.are	standing	41	0	-	cast	'dust devil'	Cast the spell on whom?	-	-
+1798663105	cmd	Astarti	23	40161	dungeon.are	standing	41	0	-	dungeon		Barrow of the Nameless, floor 1 of 4 at level 22 (1/22 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798663105	cmd	Astarti	23	40161	dungeon.are	standing	41	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798663105	cmd	Astarti	23	40161	dungeon.are	standing	41	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse               75%  	-	+
+1798663105	cmd	Astarti	23	40162	dungeon.are	standing	41	0	-	south		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.  This is a healing	-	+
+1798663107	cmd	Astarti	23	40162	dungeon.are	standing	41	0	-	fill	skin spring	Your container is full.	-	-
+1798663108	cmd	Astarti	23	40162	dungeon.are	standing	41	0	-	sleep		You go to sleep.	-	-
