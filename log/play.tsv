@@ -34976,3 +34976,44 @@
 1798598272	got	Astarti	55	40242	dungeon.are	39831	a Sound girdle	armor	55	14872110	autoloot	corpse of a hopoacinth
 1798598272	coin	Astarti	55	40242	dungeon.are	+1	loot	autoloot	corpse of a hopoacinth	3073232019
 1798598272	coin	Astarti	55	40242	dungeon.are	+104	loot	(violence)	corpse of a hopoacinth	3073232123
+1798598278	cmd	Astarti	55	40242	dungeon.are	standing	83	0	-	trip		But you aren't fighting anyone!	-	-
+1798598278	cmd	Astarti	55	40242	dungeon.are	standing	83	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (19/24 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598278	cmd	Astarti	55	40242	dungeon.are	standing	83	0	-	unlock	east	*Click*	-	-
+1798598279	cmd	Astarti	55	40242	dungeon.are	standing	83	0	-	open	east	Ok.	-	-
+1798598279	cmd	Astarti	55	40247	dungeon.are	standing	83	0	-	east		A sealed tide vault //   The walls are crusted with barnacles and pale coral.  The air is damp and // heavy, and every sound echoes.  An iron-bound chest sits on a dry ledge	-	+
+1798598279	cmd	Astarti	55	40247	dungeon.are	standing	83	0	-	east		Alas, you cannot go that way.	-	-
+1798598280	cmd	Astarti	55	40247	dungeon.are	standing	83	0	-	unlock	chest	*Click*	-	-
+1798598281	cmd	Astarti	55	40247	dungeon.are	standing	83	0	-	open	chest	Ok.	-	-
+1798598281	skill	Astarti	55	40247	dungeon.are	sleight of hand	96	97	success	get
+1798598281	got	Astarti	55	40247	dungeon.are	39944	a flawless sapphire	treasure	24	1224960	get	an iron-bound chest
+1798598281	got	Astarti	55	40247	dungeon.are	39833	a Fine signet	armor	55	14872110	get	an iron-bound chest
+1798598281	coin	Astarti	55	40247	dungeon.are	+44610000	loot	get	an iron-bound chest	3117842123
+1798598281	cmd	Astarti	55	40247	dungeon.are	standing	83	0	-	get	all chest	You have become better at sleight of hand! // You get a flawless sapphire from an iron-bound chest. // You get a Fine signet from an iron-bound chest.	-	+
+1798598282	cmd	Astarti	55	40242	dungeon.are	standing	83	0	-	west		A narrow water tunnel //   Cold water swirls about your knees, smelling of salt and rot.  Somewhere // the tide booms against stone, far off and deep.	-	+
+1798598283	cmd	Astarti	55	40243	dungeon.are	standing	83	0	-	west		A coral-crusted gallery //   Strands of black weed hang from the ceiling, dripping.  Somewhere the // tide booms against stone, far off and deep.  A faint draught stirs along	-	+
+1798598284	cmd	Astarti	55	40243	dungeon.are	standing	83	0	-	backstab	foe	Your backstab <<< ERADICATES >>> a morkoth! // Your backstab misses a morkoth. // Your backstab misses a morkoth.	-	-
+1798598290	cmd	Astarti	55	40243	dungeon.are	fighting	81	0	fight	trip		You trip a morkoth and a morkoth goes down! // Your trip scratches a morkoth.	-	-
+1798598296	cmd	Astarti	55	40243	dungeon.are	fighting	81	0	fight	dirt		A morkoth is blinded by the dirt in its eyes! // Your kicked dirt grazes a morkoth.	-	-
+1798598302	cmd	Astarti	55	40243	dungeon.are	fighting	81	0	fight	trip		You trip a morkoth and a morkoth goes down! // Your trip scratches a morkoth.	-	-
+1798598302	got	Astarti	55	40243	dungeon.are	39823	a hauberk of Valhalla	armor	55	29744220	autoloot	corpse of a morkoth
+1798598302	got	Astarti	55	40243	dungeon.are	39837	a draught of deep mana	potion	55	7436055	autoloot	corpse of a morkoth
+1798598302	coin	Astarti	55	40243	dungeon.are	+1	loot	autoloot	corpse of a morkoth	3117842124
+1798598302	coin	Astarti	55	40243	dungeon.are	+104	loot	(violence)	corpse of a morkoth	3117842228
+1798598307	cmd	Astarti	55	40243	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798598308	cmd	Astarti	55	40243	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (20/24 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598308	cmd	Astarti	55	40244	dungeon.are	standing	81	0	-	west		A coral-crusted gallery //   Somewhere the tide booms against stone, far off and deep.  Carvings of // fish-headed figures line the walls, worn smooth by the water.	-	+
+1798598308	cmd	Astarti	55	40244	dungeon.are	standing	81	0	-	west		Alas, you cannot go that way.	-	-
+1798598309	cmd	Astarti	55	40244	dungeon.are	standing	81	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ a giant crab! // Your backstab does UNSPEAKABLE things to a giant crab! // Your backstab does UNSPEAKABLE things to a giant crab!	-	-
+1798598315	cmd	Astarti	55	40244	dungeon.are	fighting	81	0	fight	trip		Your trip misses a giant crab.	-	-
+1798598317	skill	Astarti	55	40244	dungeon.are	dodge	89	90	success	(violence)
+1798598319	cmd	Astarti	55	40244	dungeon.are	fighting	81	0	fight	dirt		Your kicked dirt misses a giant crab.	-	-
+1798598324	coin	Astarti	55	40244	dungeon.are	+1	loot	autoloot	corpse of a giant crab	3117842229
+1798598324	coin	Astarti	55	40244	dungeon.are	+106	loot	(violence)	corpse of a giant crab	3117842335
+1798598325	cmd	Astarti	55	40244	dungeon.are	standing	81	0	-	trip		But you aren't fighting anyone!	-	-
+1798598325	cmd	Astarti	55	40244	dungeon.are	standing	81	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (21/24 cleared), 220 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598325	cmd	Astarti	55	40245	dungeon.are	standing	81	0	-	south		A stair going down //   Strands of black weed hang from the ceiling, dripping.  The walls are // crusted with barnacles and pale coral.  Worn steps lead down into deeper,	-	+
+1798598325	cmd	Astarti	55	40245	dungeon.are	standing	81	0	-	south		Alas, you cannot go that way.	-	-
+1798598326	cmd	Astarti	55	40245	dungeon.are	standing	81	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to Eldrith the Unyielding! // Your backstab does UNSPEAKABLE things to Eldrith the Unyielding! // Your backstab <<< ERADICATES >>> Eldrith the Unyielding!	-	-
+1798598330	moved	-	0	0	-	1893	component	81	a vial of squid ink	86440	0	2602	arena.are	2511	dresden_xmas.are
+1798598330	moved	-	0	0	-	1892	herb	34	an amaranth plant	86440	0	25130	underdrk.are	29358	voyage.are
+1798598332	cmd	Astarti	55	40245	dungeon.are	fighting	75	0	fight	trip		You trip Eldrith the Unyielding and Eldrith the Unyielding goes down! // Your trip scratches Eldrith the Unyielding.	-	-
