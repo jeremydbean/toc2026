@@ -43038,3 +43038,16 @@
 1798664755	cmd	Astarti	24	40196	dungeon.are	standing	35	0	-	sleep		You go to sleep.	-	-
 1798664924	cmd	Astarti	24	40196	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798664926	cmd	Astarti	24	40196	dungeon.are	standing	100	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798664928	cmd	Astarti	24	40197	dungeon.are	standing	100	0	-	north		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1798664929	cmd	Astarti	24	40198	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798664930	cmd	Astarti	24	40203	dungeon.are	standing	100	0	-	north		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798664932	cmd	Astarti	24	40203	dungeon.are	standing	100	0	-	kill	foe	Your stab wounds an evil wight. // An evil wight parries your attack. // Your stab wounds an evil wight.	-	-
+1798664934	cmd	Astarti	24	40203	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES an evil wight!	-	-
+1798664937	cmd	Astarti	24	40203	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind mauls an evil wight.	-	-
+1798664940	coin	Astarti	24	40203	dungeon.are	+1	loot	autoloot	corpse of an evil wight	3277928565
+1798664940	coin	Astarti	24	40203	dungeon.are	+42	loot	cast	corpse of an evil wight	3277928607
+1798664940	cmd	Astarti	24	40203	dungeon.are	fighting	96	2	fight	cast	'dust devil'	Your shrieking wind MUTILATES an evil wight! // An evil wight is DEAD!! // You receive 100 experience points.	-	+
+1798664943	cmd	Astarti	24	40203	dungeon.are	standing	96	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (10/20 cleared), 209 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798664943	cmd	Astarti	24	40202	dungeon.are	standing	96	0	-	north		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798664943	cmd	Astarti	24	40202	dungeon.are	standing	96	0	-	north		Alas, you cannot go that way.	-	-
+1798664944	cmd	Astarti	24	40202	dungeon.are	standing	96	0	-	kill	foe	Your stab hits the giant zombie. // Your stab misses the giant zombie. // The giant zombie dodges your attack.	-	-
