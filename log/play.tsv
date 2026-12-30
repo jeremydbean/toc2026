@@ -35676,3 +35676,17 @@
 1798600320	cmd	Astarti	55	40031	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (1/17 cleared), 227 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798600320	cmd	Astarti	55	40032	dungeon.are	standing	93	0	-	south		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
 1798600321	cmd	Astarti	55	40032	dungeon.are	standing	93	0	-	backstab	foe	Your backstab misses The Master Assassin. // Your backstab <<< ERADICATES >>> The Master Assassin! // Your backstab <<< ERADICATES >>> The Master Assassin!	-	-
+1798600326	cmd	Astarti	55	40032	dungeon.are	fighting	90	0	fight	dirt		The Master Assassin is blinded by the dirt in its eyes! // Your kicked dirt scratches The Master Assassin.	-	-
+1798600332	cmd	Astarti	55	40032	dungeon.are	fighting	90	0	fight	trip		You trip The Master Assassin and The Master Assassin goes down! // Your trip scratches The Master Assassin.	-	-
+1798600338	cmd	Astarti	55	40032	dungeon.are	fighting	90	0	fight	trip		You trip The Master Assassin and The Master Assassin goes down! // Your trip scratches The Master Assassin.	-	-
+1798600342	coin	Astarti	55	40032	dungeon.are	+1	loot	autoloot	corpse of The Master Assassin	3247153871
+1798600342	coin	Astarti	55	40032	dungeon.are	+108	loot	(violence)	corpse of The Master Assassin	3247153979
+1798600344	cmd	Astarti	55	40032	dungeon.are	standing	88	0	-	dirt		But you aren't in combat!	-	-
+1798600344	cmd	Astarti	55	40032	dungeon.are	standing	88	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (2/17 cleared), 227 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600344	cmd	Astarti	55	40033	dungeon.are	standing	88	0	-	west		A narrow smugglers' passage //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798600344	cmd	Astarti	55	40034	dungeon.are	standing	88	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
+1798600345	moved	-	0	0	-	2035	component	76	a vial of dragons blood	86419	0	17147	highland.are	3573	midennir_xmas.are
+1798600345	moved	-	0	0	-	2033	herb	43	a sprig of hyssop	86419	0	7633	ultima.are	7833	valley.are
+1798600345	cmd	Astarti	55	40034	dungeon.are	standing	89	0	-	fill	skin spring	Your container is full.	-	-
+1798600347	cmd	Astarti	55	40035	dungeon.are	standing	89	0	-	west		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  A crude map of // the trade roads is pinned up, the ambush spots circled.	-	+
+1798600348	cmd	Astarti	55	40035	dungeon.are	standing	89	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to The Captain! // Your backstab does UNSPEAKABLE things to The Captain! // Your backstab >>> ANNIHILATES <<< The Captain!	-	-
