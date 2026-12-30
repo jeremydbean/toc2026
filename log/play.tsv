@@ -31651,3 +31651,26 @@
 1798589843	cmd	Astarti	54	4201	dresden_xmas.are	standing	91	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
 1798589844	cmd	Astarti	54	2427	dresden_xmas.are	standing	91	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
 1798589845	cmd	Astarti	54	2404	dresden_xmas.are	standing	91	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798589847	cmd	Astarti	54	2401	dresden_xmas.are	standing	91	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798589848	cmd	Astarti	54	4649	dresden_xmas.are	standing	91	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798589849	area	Astarti	54	39800	dungeon.are	dresden_xmas.are	dungeon.are	20	east
+1798589849	cmd	Astarti	54	39800	dungeon.are	standing	91	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798589850	cmd	Astarti	54	40229	dungeon.are	standing	91	0	-	dungeon	return	You step back through your portal. // A crumbling causeway //   Pale lines of frost trace patterns no hand made on every surface.  The	-	+
+1798589854	cmd	Astarti	54	40229	dungeon.are	standing	91	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798589855	cmd	Astarti	54	40229	dungeon.are	standing	91	0	-	backstab	foe	Your backstab does UNSPEAKABLE things to A towering, black scaled demon! // Your backstab >>> ANNIHILATES <<< A towering, black scaled demon! // Your backstab does UNSPEAKABLE things to A towering, black scaled demon!	-	-
+1798589861	cmd	Astarti	54	40229	dungeon.are	fighting	91	0	fight	trip		Your trip misses A towering, black scaled demon.	-	-
+1798589865	cmd	Astarti	54	40229	dungeon.are	fighting	91	0	fight	dirt		Your kicked dirt misses A towering, black scaled demon.	-	-
+1798589866	got	Astarti	54	40229	dungeon.are	39820	a Cracked dagger	weapon	54	14601708	autoloot	corpse of A towering, black scaled demon
+1798589866	got	Astarti	54	40229	dungeon.are	39837	a draught of deep healing	potion	54	7300854	autoloot	corpse of A towering, black scaled demon
+1798589866	coin	Astarti	54	40229	dungeon.are	+1	loot	autoloot	corpse of A towering, black scaled demon	2754784360
+1798589866	coin	Astarti	54	40229	dungeon.are	+106	loot	(violence)	corpse of A towering, black scaled demon	2754784466
+1798589871	cmd	Astarti	54	40229	dungeon.are	standing	91	0	-	trip		But you aren't fighting anyone!	-	-
+1798589871	cmd	Astarti	54	40229	dungeon.are	standing	91	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (9/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2336 experience, 38 quest points.	-	+
+1798589871	got	Astarti	54	40229	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798589871	cmd	Astarti	54	40229	dungeon.are	standing	91	0	-	get	key	You get a tarnished vault key.	-	-
+1798589871	cmd	Astarti	54	40230	dungeon.are	standing	91	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A crumbling causeway	-	+
+1798589872	cmd	Astarti	54	40230	dungeon.are	standing	90	0	-	south		Alas, you cannot go that way.	-	-
+1798589873	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	west		You choke and gag on noxious fumes that fill the air. // A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Sound	-	+
+1798589874	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
+1798589877	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	backstab	foe	Your backstab MANGLES The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich!	-	-
+1798589883	cmd	Astarti	54	40232	dungeon.are	fighting	90	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
