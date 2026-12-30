@@ -44302,3 +44302,4 @@
 1798669973	cmd	Astarti	27	40265	dungeon.are	standing	18	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
 1798669974	cmd	Astarti	27	40265	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798670057	item	Astarti	27	40265	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798670162	cmd	Astarti	27	40265	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
