@@ -44548,3 +44548,18 @@
 1798670784	cmd	Astarti	27	4720	dresden_xmas.are	standing	60	0	-	practice	psionic armor max	But there is no one here to teach you!	-	-
 1798670786	cmd	Astarti	27	4720	dresden_xmas.are	standing	60	0	-	walkto	marilith	You set off for Marilith (Morgue of Dresden), about 5 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
 1798670790	cmd	Astarti	27	4717	dresden_xmas.are	standing	60	0	-	gain	list	group              cost  group              cost  group              cost  // necro enhancement  5      // skill              cost  skill              cost  skill              cost 	-	+
+1798670791	cmd	Astarti	27	4717	dresden_xmas.are	standing	60	0	-	gain	necro enhancement	Someone trains you in the art of necro enhancement	-	-
+1798670792	cleared	-	0	0	-	982	herb	52	an asparagus shoot	28385	0	scatter	mob 2435	(mobile_update)	0	-
+1798670792	cmd	Astarti	27	4717	dresden_xmas.are	standing	60	0	-	gain	concoct	Someone trains you in the art of concoct.	-	-
+1798670794	cmd	Astarti	27	4717	dresden_xmas.are	standing	60	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         81%  cause serious       80%   // chill touch        100%  butcher             75%  bewitch weapon      75%  	-	+
+1798670795	cmd	Astarti	27	4717	dresden_xmas.are	standing	60	0	-	practice	infravision max	But there is no one here to teach you!	-	-
+1798670797	cmd	Astarti	27	4717	dresden_xmas.are	standing	60	1	-	walkto	salir	You set off for Salir the Monk (The Astral Plane), about 49 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798670803	area	Astarti	27	2583	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	55	walkto
+1798670812	area	Astarti	27	2438	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	9	walkto
+1798670817	area	Astarti	27	300	plains.are	dresden_xmas.are	plains.are	5	walkto
+1798670818	area	Astarti	27	61	connect.are	plains.are	connect.are	1	walkto
+1798670819	area	Astarti	27	7500	astral.are	connect.are	astral.are	1	walkto
+1798670823	cmd	Astarti	27	7505	astral.are	standing	61	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798670824	cmd	Astarti	27	7505	astral.are	standing	61	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation        75%  cause light         81%  cause serious       80%   // chill touch        100%  butcher             75%  bewitch weapon      75%  	-	+
+1798670824	area	Astarti	27	4207	dresden_xmas.are	astral.are	dresden_xmas.are	5	recall
+1798670824	cmd	Astarti	27	4207	dresden_xmas.are	standing	61	0	-	recall		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
