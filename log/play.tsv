@@ -40936,3 +40936,9 @@
 1798657487	cmd	Astarti	18	40222	dungeon.are	standing	91	0	-	east		A Healing Room //   Stalactites hang from the ceiling like teeth, dripping slowly.  The rock // sweats, and the air tastes of iron and earth.  This is a healing room.	-	+
 1798657487	cmd	Astarti	18	40222	dungeon.are	standing	91	0	-	fill	skin spring	Your container is full.	-	-
 1798657488	cmd	Astarti	18	40222	dungeon.are	standing	91	0	-	sleep		You go to sleep.	-	-
+1798657911	cmd	Astarti	18	40222	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798657912	cmd	Astarti	18	40222	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798657917	cmd	Astarti	18	40223	dungeon.are	standing	100	0	-	east		A sloping shaft of loose scree //   The rock sweats, and the air tastes of iron and earth.  The walls are // scored with claw marks, some of them fresh.	-	+
+1798657918	cmd	Astarti	18	40223	dungeon.are	standing	100	0	-	cast	'chill touch' foe	A marsh giant turns blue and shivers. // Your chilling touch scratches a marsh giant.	-	-
+1798657921	cmd	Astarti	18	40223	dungeon.are	fighting	99	0	fight	cast	'chill touch'	A marsh giant turns blue and shivers. // Your chilling touch grazes a marsh giant.	-	-
+1798657923	cmd	Astarti	18	40223	dungeon.are	fighting	99	0	fight	cast	'chill touch'	A marsh giant turns blue and shivers. // Your chilling touch hits a marsh giant.	-	-
