@@ -34325,3 +34325,37 @@
 1798596789	cmd	Astarti	55	39800	dungeon.are	standing	34	23	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798596789	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	dungeon	leave	You are not in a dungeon.	-	-
 1798596794	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'ashmantle cape'	A) Ashmantle, a cape -- Rare, item level 55 (+1 hidden) // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798596796	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'battleworn boots'	A) Battleworn boots -- Junk, item level 55 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798596798	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'champions band valhalla'	A) a Champion's band of Valhalla -- Magic, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798596799	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'warding sash owl'	A) a Warding sash of the Owl -- Magic, item level 54 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798596801	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'cracked sash'	A) a Cracked sash -- Junk, item level 54 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798596802	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'moth-eaten ring'	A) a Moth-eaten ring -- Junk, item level 54 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798596804	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'plain torc'	A) a Plain torc -- Common, item level 54 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798596806	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	compare	'frayed gloves'	A) Frayed gloves -- Junk, item level 54 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798596807	cmd	Astarti	55	39800	dungeon.are	standing	34	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798596808	item	Astarti	55	39800	dungeon.are	39826	Battleworn boots	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	item	Astarti	55	39800	dungeon.are	39833	a Champion's band of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	item	Astarti	55	39800	dungeon.are	39831	a Warding sash of the Owl	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	item	Astarti	55	39800	dungeon.are	39831	a Cracked sash	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	item	Astarti	55	39800	dungeon.are	39833	a Moth-eaten ring	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	item	Astarti	55	39800	dungeon.are	39834	a Plain torc	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	item	Astarti	55	39800	dungeon.are	39827	Frayed gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798596808	coin	Astarti	55	39800	dungeon.are	+6198930	other	salvage	-	3068345094
+1798596808	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 7 pieces: 6p 19g 89s 30c.	-	-
+1798596808	coin	Astarti	55	39800	dungeon.are	-30305880	spent	combine	-	3038039214
+1798596808	item	Astarti	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798596808	item	Astarti	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798596808	item	Astarti	55	39800	dungeon.are	39915	a perfect emerald	type=treasure level=30 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798596808	item	Astarti	55	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798596808	item	Astarti	55	39800	dungeon.are	39916	a radiant emerald	type=treasure level=36 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798596808	got	Astarti	55	39800	dungeon.are	39917	a brilliant emerald	treasure	42	5142816	combine	-
+1798596808	cmd	Astarti	55	39800	dungeon.are	standing	34	0	-	combine	all emerald	You pay Mirabel 30p 30g 58s 80c, and she works down the tray: //   3 perfect emeralds into a radiant emerald //   3 radiant emeralds into a brilliant emerald	-	-
+1798596809	cmd	Astarti	55	39800	dungeon.are	standing	34	3	-	remort		(withheld)	-	-
+1798596813	cmd	Astarti	55	39800	dungeon.are	standing	34	3	-	remort		(withheld)	-	-
+1798596817	cmd	Astarti	55	39800	dungeon.are	standing	34	3	-	remort		(withheld)	-	-
+1798596821	cmd	Astarti	55	39800	dungeon.are	standing	34	3	-	remort		(withheld)	-	-
+1798596825	cmd	Astarti	55	39800	dungeon.are	standing	34	3	-	remort		(withheld)	-	-
+1798596826	moved	-	0	0	-	1637	component	77	a vial of medusa eye fluid	86421	0	24553	abyss.are	698	ofcol.are
+1798596826	moved	-	0	0	-	1636	herb	38	a foxglove flower	86421	0	2066	catacomb.are	13028	lakes.are
+1798596826	moved	-	0	0	-	1635	herb	40	a clove	86421	0	2065	catacomb.are	9177	dylan.are
+1798596829	cmd	Astarti	55	39800	dungeon.are	standing	35	3	-	remort		(withheld)	-	-
