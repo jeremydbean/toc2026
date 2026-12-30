@@ -38958,3 +38958,22 @@
 1798652403	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	south		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
 1798652403	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	south		Alas, you cannot go that way.	-	-
 1798652404	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	cast	'cause light' foe	Your spell scratches a sailor.	-	-
+1798652406	got	Astarti	10	40064	dungeon.are	39827	Rusted gauntlets	armor	10	51040	autoloot	corpse of a sailor
+1798652406	coin	Astarti	10	40064	dungeon.are	+1	loot	autoloot	corpse of a sailor	3267673526
+1798652406	coin	Astarti	10	40064	dungeon.are	+16	loot	(violence)	corpse of a sailor	3267673542
+1798652407	cmd	Astarti	10	40064	dungeon.are	standing	66	0	-	dungeon		Blackrook Hold, floor 3 of 4 at level 10 (3/18 cleared), 236 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.1 levels (cap 0), 6324 experience, 257 quest points.	-	+
+1798652408	cmd	Astarti	10	40065	dungeon.are	standing	66	0	-	east		A hall of dice tables //   Arrow slits look out onto nothing but rock and darkness.  Someone has // chalked a tally of shares on the wall, crossed out many times.	-	+
+1798652408	cmd	Astarti	10	40066	dungeon.are	standing	56	0	-	east		A narrow smugglers' passage //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1798652409	cmd	Astarti	10	40066	dungeon.are	standing	56	0	-	cast	'cause light' foe	Your spell scratches a vandal.	-	-
+1798652409	level	Astarti	11	40066	dungeon.are	10	11	Necro	2	22058	92	(violence)
+1798652409	got	Astarti	11	40066	dungeon.are	39837	a pale healing draught	potion	11	28072	autoloot	corpse of a vandal
+1798652409	coin	Astarti	11	40066	dungeon.are	+1	loot	autoloot	corpse of a vandal	3267673543
+1798652409	coin	Astarti	11	40066	dungeon.are	+14	loot	(violence)	corpse of a vandal	3267673557
+1798652412	cmd	Astarti	11	40066	dungeon.are	standing	55	0	-	spells		Level  3: armor                10 mana   // Level  4: cause light          13 mana   // Level  5: animate parts        15 mana  	-	+
+1798652412	cmd	Astarti	11	40066	dungeon.are	standing	55	0	-	practice		animate parts       75%  armor               75%  cause light         76%   // chill touch          1%  butcher              1%  embalm              75%   // dagger              81%  whip                15%  meditation           1%  	-	+
+1798652412	cmd	Astarti	11	40067	dungeon.are	standing	55	0	-	east		A torchlit tunnel //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798652414	cmd	Astarti	11	40067	dungeon.are	standing	55	0	-	cast	'chill touch' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798652414	got	Astarti	11	40067	dungeon.are	39837	a pale mana draught	potion	11	28072	autoloot	corpse of the hoodlum
+1798652414	coin	Astarti	11	40067	dungeon.are	+1	loot	autoloot	corpse of the hoodlum	3267673558
+1798652414	coin	Astarti	11	40067	dungeon.are	+20	loot	kill	corpse of the hoodlum	3267673578
+1798652414	cmd	Astarti	11	40067	dungeon.are	standing	55	2	-	kill	foe	Your stab maims the hoodlum! // Your stab maims the hoodlum! // Your stab maims the hoodlum!	-	+
