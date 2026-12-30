@@ -34407,3 +34407,9 @@
 1798596947	cmd	Astarti	55	39800	dungeon.are	standing	36	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
 1798596948	cmd	Astarti	55	39800	dungeon.are	standing	36	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
 1798596949	cmd	Astarti	55	39800	dungeon.are	standing	36	0	-	salvage	magic all	Mirabel Ashgrove, jewel-wright tells you 'You carry no magic piece or lesser to break down; worn ones I never touch.'	-	-
+1798596950	cmd	Astarti	55	39800	dungeon.are	standing	36	0	-	walkto	tia	You set off for Ninja master (City of Dresden), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798596950	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3	walkto
+1798596955	cmd	Astarti	55	2442	dresden_xmas.are	standing	36	0	-	gain	list	You can't do that here -- there is no guildmaster or trainer.  WALKTO TRAINERS lists them.	-	-
+1798596958	cmd	Astarti	55	2442	dresden_xmas.are	standing	36	0	-	walkto	quickfingers	You set off for Quickfingers the pickpocket (House of Thieves), about 7 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798596963	cmd	Astarti	55	4504	dresden_xmas.are	standing	36	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 1 training session and 51 practices (GAIN CONVERT: 10 practices for one se	-	+
+1798596965	cmd	Astarti	55	4504	dresden_xmas.are	standing	36	0	-	practice		steal               75%  peek                75%  search              75%   // aggrostab           76%   // You have 51 practice sessions left.	-	-
