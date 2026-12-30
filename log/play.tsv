@@ -43889,3 +43889,19 @@
 1798668301	cmd	Astarti	26	40263	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch grazes a Lost Soul. // You have become better at vampiric touch!	-	-
 1798668304	cmd	Astarti	26	40263	dungeon.are	fighting	91	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
 1798668305	cmd	Astarti	26	40263	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch scratches a Lost Soul.	-	-
+1798668308	skill	Astarti	26	40263	dungeon.are	vampiric touch	82	83	success	cast
+1798668308	cmd	Astarti	26	40263	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'	You have become better at vampiric touch!	-	-
+1798668311	cmd	Astarti	26	40263	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch injures a Lost Soul.	-	-
+1798668314	cmd	Astarti	26	40263	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch mauls a Lost Soul.	-	-
+1798668318	cmd	Astarti	26	40263	dungeon.are	fighting	73	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch hits a Lost Soul.	-	-
+1798668321	skill	Astarti	26	40263	dungeon.are	vampiric touch	83	84	mistake	cast
+1798668321	cmd	Astarti	26	40263	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You lost your concentration. // You learn from your mistakes, and your vampiric touch skill improves.	-	-
+1798668324	cmd	Astarti	26	40263	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'		-	-
+1798668327	got	Astarti	26	40263	dungeon.are	39827	Rusted gauntlets	armor	26	265408	autoloot	corpse of a Lost Soul
+1798668327	coin	Astarti	26	40263	dungeon.are	+1	loot	autoloot	corpse of a Lost Soul	3278664953
+1798668327	coin	Astarti	26	40263	dungeon.are	+50	loot	(violence)	corpse of a Lost Soul	3278665003
+1798668327	cmd	Astarti	26	40263	dungeon.are	standing	56	0	-	cast	'vampiric touch'	Cast the spell on whom?	-	-
+1798668327	cmd	Astarti	26	40263	dungeon.are	standing	56	0	-	dungeon		Barrow of the Nameless, floor 4 of 4 at level 26 (3/18 cleared), 153 min left. // Below waits Corran Ashfell Lord of the Low Vaults: Vampiric. // This run: +3.4 levels (cap 0), 6771 experience, 418 quest points.	-	+
+1798668328	cmd	Astarti	26	40263	dungeon.are	standing	56	0	-	cast	'vampiric touch' foe	You lost your concentration.	-	-
+1798668330	item	Astarti	26	40263	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798668332	cmd	Astarti	26	40263	dungeon.are	fighting	55	0	fight	cast	'vampiric touch' foe	You touch a Lost Soul and devour his life force. // Your touch hits a Lost Soul.	-	-
