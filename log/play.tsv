@@ -39529,3 +39529,17 @@
 1798654165	cmd	Astarti	14	40041	dungeon.are	standing	57	0	-	dungeon		The Drowned Temple, floor 2 of 4 at level 14 (2/21 cleared), 234 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
 1798654165	cmd	Astarti	14	40047	dungeon.are	standing	57	0	-	east		A flooded corridor //   Strands of black weed hang from the ceiling, dripping.  A tide line runs // along the wall well above your head.  The water here hides sudden drops	-	+
 1798654165	cmd	Astarti	14	40047	dungeon.are	standing	57	0	-	cast	'chill touch' foe	You lost your concentration. // The sea-lion's bite misses you.	-	-
+1798654168	skill	Astarti	14	40047	dungeon.are	chill touch	76	77	success	cast
+1798654168	cmd	Astarti	14	40047	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch scratches the sea-lion. // You have become better at chill touch!	-	-
+1798654171	cmd	Astarti	14	40047	dungeon.are	fighting	56	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654174	cmd	Astarti	14	40047	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch mauls the sea-lion.	-	-
+1798654176	cmd	Astarti	14	40047	dungeon.are	fighting	56	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654180	cmd	Astarti	14	40047	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch scratches the sea-lion.	-	-
+1798654183	cmd	Astarti	14	40047	dungeon.are	fighting	56	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch hits the sea-lion.	-	-
+1798654186	cmd	Astarti	14	40047	dungeon.are	fighting	55	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch grazes the sea-lion.	-	-
+1798654189	cmd	Astarti	14	40047	dungeon.are	fighting	55	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch scratches the sea-lion.	-	-
+1798654192	cmd	Astarti	14	40047	dungeon.are	fighting	54	0	fight	cast	'chill touch'	Your chilling touch grazes the sea-lion.	-	-
+1798654195	cmd	Astarti	14	40047	dungeon.are	fighting	54	0	fight	quaff	mana	You quaff a pale mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
+1798654199	cmd	Astarti	14	40047	dungeon.are	fighting	53	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654202	cmd	Astarti	14	40047	dungeon.are	fighting	53	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798654205	cmd	Astarti	14	40047	dungeon.are	fighting	52	0	fight	cast	'chill touch'	The sea-lion turns blue and shivers. // Your chilling touch hits the sea-lion.	-	-
