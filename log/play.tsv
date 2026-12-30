@@ -32681,3 +32681,17 @@
 1798593014	item	Astarti	54	40108	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	dungeon
 1798593014	cmd	Astarti	54	39800	dungeon.are	standing	70	8	-	dungeon	leave	A tattered dungeon map crumbles to dust: it was a map of a place you have left. // You climb the shaft of light, up and out. // The Dungeon Warden's Hall	-	+
 1798593015	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	dungeon	leave	You are not in a dungeon.	-	-
+1798593019	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	compare	'ashforged greaves'	A) the Ashforged greaves -- Legendary, item level 54 (+1 hidden) // B) Gravemarch leggings -- Rare, item level 52 (worn) //                        A            B	-	+
+1798593021	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	compare	'superior buckler'	A) a Superior buckler -- Magic, item level 54 // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
+1798593022	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	compare	'rusted stiletto'	A) a Rusted stiletto -- Junk, item level 54 // B) a Grim dagger of the Oak -- Magic, item level 54 (worn) //                        A            B	-	+
+1798593024	cmd	Astarti	54	39800	dungeon.are	standing	70	3	-	wear	upgrade	You stop using a band of Draga. // You wear Ravencoil, a signet on your left finger. // You stop using Ravencoil, a signet.	-	+
+1798593024	item	Astarti	54	39800	dungeon.are	39829	a Superior buckler	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798593024	item	Astarti	54	39800	dungeon.are	39820	a Rusted stiletto	type=weapon level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798593024	item	Astarti	54	39800	dungeon.are	39834	a Sturdy amulet	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798593024	coin	Astarti	54	39800	dungeon.are	+2755080	other	salvage	-	2794398208
+1798593024	cmd	Astarti	54	39800	dungeon.are	standing	70	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 2p 75g 50s 80c.	-	-
+1798593025	area	Astarti	54	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	359	west
+1798593025	cmd	Astarti	54	4649	dresden_xmas.are	standing	70	0	-	west		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798593026	cmd	Astarti	54	2401	dresden_xmas.are	standing	70	0	-	up		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798593027	cmd	Astarti	54	2402	dresden_xmas.are	standing	70	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798593029	cmd	Astarti	54	2415	dresden_xmas.are	standing	70	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
