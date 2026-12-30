@@ -34865,3 +34865,46 @@
 1798598095	moved	-	0	0	-	1860	component	84	a vial of froghemoth saliva	86435	6	4650	dresden_xmas.are	15039	campus.are
 1798598095	moved	-	0	0	-	1859	herb	37	a sprig of catnip	86435	0	7626	ultima.are	775	camelot.are
 1798598095	moved	-	0	0	-	1858	herb	34	an amaranth plant	86435	0	7697	ultima.are	5914	mid_ruin.are
+1798598101	cmd	Astarti	55	40237	dungeon.are	fighting	68	0	fight	trip		You trip Odile the Hungering and Odile the Hungering goes down! // Your trip scratches Odile the Hungering.	-	-
+1798598101	got	Astarti	55	40237	dungeon.are	39837	a draught of deep healing	potion	55	7436055	autoloot	corpse of Odile the Hungering
+1798598101	got	Astarti	55	40237	dungeon.are	39826	Battleworn boots	armor	55	14872110	autoloot	corpse of Odile the Hungering
+1798598101	got	Astarti	55	40237	dungeon.are	39904	a flawless ruby	treasure	24	1224960	autoloot	corpse of Odile the Hungering
+1798598101	coin	Astarti	55	40237	dungeon.are	+29740000	loot	autoloot	corpse of Odile the Hungering	3067782444
+1798598101	coin	Astarti	55	40237	dungeon.are	+1	loot	autoloot	corpse of Odile the Hungering	3067782445
+1798598101	coin	Astarti	55	40237	dungeon.are	+110	loot	(violence)	corpse of Odile the Hungering	3067782555
+1798598107	cmd	Astarti	55	40237	dungeon.are	fighting	65	0	fight	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (13/24 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598107	refused	Astarti	55	40237	dungeon.are	fighting	65	0	fight	backstab	foe	No way!  You are still fighting!  FLEE to break away.	refusal:position	-
+1798598108	cmd	Astarti	55	40237	dungeon.are	fighting	65	0	fight	trip		You trip a koalinth and a koalinth goes down! // Your trip scratches a koalinth.	-	-
+1798598113	cmd	Astarti	55	40237	dungeon.are	fighting	65	0	fight	dirt		A koalinth is blinded by the dirt in its eyes! // Your kicked dirt scratches a koalinth.	-	-
+1798598116	coin	Astarti	55	40237	dungeon.are	+1	loot	autoloot	corpse of a koalinth	3067782556
+1798598116	coin	Astarti	55	40237	dungeon.are	+102	loot	(violence)	corpse of a koalinth	3067782658
+1798598119	cmd	Astarti	55	40237	dungeon.are	standing	65	0	-	trip		But you aren't fighting anyone!	-	-
+1798598119	cmd	Astarti	55	40237	dungeon.are	standing	65	0	-	dungeon		Halls beneath the Tide, floor 3 of 4 at level 55 (14/24 cleared), 223 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.0 levels (cap 0), 0 experience, 38 quest points.	-	+
+1798598120	cmd	Astarti	55	40238	dungeon.are	standing	65	0	-	west		A flooded corridor //   The air is damp and heavy, and every sound echoes.  A tide line runs // along the wall well above your head.  The water here hides sudden drops	-	+
+1798598120	cmd	Astarti	55	40239	dungeon.are	standing	65	0	-	west		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A half-sunken colonnade	-	+
+1798598121	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	dungeon	portal	A tarnished vault key stays behind: the portal will not carry it. // You trace the way home in the air.  A shimmering portal opens, and you step through. // The Dungeon Warden's Hall	-	+
+1798598124	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'battleworn boots'	A) Battleworn boots -- Junk, item level 55 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798598126	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'sound sleeves'	A) Sound sleeves -- Common, item level 55 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798598127	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'fine cloak'	A) a Fine cloak -- Common, item level 55 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798598129	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'frayed gloves'	A) Frayed gloves -- Junk, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798598131	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'sound cloak'	A) a Sound cloak -- Common, item level 55 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798598132	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'fine sandals'	A) Fine sandals -- Common, item level 55 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798598134	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'fine armguards'	A) Fine armguards -- Common, item level 55 // B) Nightbrace vambraces -- Rare, item level 31 (worn) (+1 hidden) //                        A            B	-	+
+1798598136	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	compare	'superior belt valhalla'	A) a Superior belt of Valhalla -- Magic, item level 55 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798598137	cmd	Astarti	55	39800	dungeon.are	standing	64	1	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798598137	item	Astarti	55	39800	dungeon.are	39826	Battleworn boots	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39828	Sound sleeves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39830	a Fine cloak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39827	Frayed gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39830	a Sound cloak	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39826	Fine sandals	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39828	Fine armguards	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	item	Astarti	55	39800	dungeon.are	39831	a Superior belt of Valhalla	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798598137	coin	Astarti	55	39800	dungeon.are	+6198930	other	salvage	-	3073981588
+1798598137	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 8 pieces: 6p 19g 89s 30c.	-	-
+1798598138	cmd	Astarti	55	39800	dungeon.are	standing	64	0	-	walkto	altar	You set off for Temple Altar, about 8 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798598138	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1108	walkto
+1798598142	moved	-	0	0	-	1862	herb	50	a head of cabbage	86433	0	7536	astral.are	1541	gnome.are
+1798598142	moved	-	0	0	-	1861	herb	34	an amaranth plant	86433	0	7570	astral.are	9668	newthalo.are
+1798598145	coin	Astarti	55	4208	dresden_xmas.are	-750000	spent	heal	-	3073231588
+1798598145	cmd	Astarti	55	4208	dresden_xmas.are	standing	65	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
