@@ -44303,3 +44303,17 @@
 1798669974	cmd	Astarti	27	40265	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798670057	item	Astarti	27	40265	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
 1798670162	cmd	Astarti	27	40265	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798670163	cmd	Astarti	27	40265	dungeon.are	standing	95	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798670165	cmd	Astarti	27	40250	dungeon.are	standing	95	0	-	south		The foot of the stair //   Candle stubs line a ledge, every one burned to the stone.  Something has // gnawed the edges of the burial shelves.  The stair you came down is gone	-	+
+1798670167	cmd	Astarti	27	40251	dungeon.are	standing	95	0	-	south		A trapped corridor //   Roots have pushed through the ceiling and hang down like grey hair.  A // lid lies broken beside an open coffin, and the coffin is empty.  Old	-	+
+1798670168	cmd	Astarti	27	40252	dungeon.are	standing	95	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A narrow burial passage	-	+
+1798670169	cmd	Astarti	27	40253	dungeon.are	standing	94	0	-	south		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798670171	cmd	Astarti	27	40253	dungeon.are	standing	94	0	-	unlock	west	*Click*	-	-
+1798670171	cmd	Astarti	27	40253	dungeon.are	standing	94	0	-	open	west	Ok.	-	-
+1798670171	cmd	Astarti	27	40267	dungeon.are	standing	94	0	-	west		A sealed burial vault //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.  An	-	+
+1798670173	cmd	Astarti	27	40267	dungeon.are	standing	94	0	-	unlock	chest	*Click*	-	-
+1798670173	cmd	Astarti	27	40267	dungeon.are	standing	94	0	-	open	chest	Ok.	-	-
+1798670173	got	Astarti	27	40267	dungeon.are	39832	an armband of Elestair	armor	26	530816	get	an iron-bound chest
+1798670173	coin	Astarti	27	40267	dungeon.are	+796200	loot	get	an iron-bound chest	3279468838
+1798670173	cmd	Astarti	27	40267	dungeon.are	standing	94	0	-	get	all chest	You get an armband of Elestair from an iron-bound chest. // About the same as Ironcuff, a bracer. // You get 7962 silver coins from an iron-bound chest.	-	-
+1798670174	cmd	Astarti	27	40253	dungeon.are	standing	94	0	-	east		A cramped burial cell //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
