@@ -35653,3 +35653,26 @@
 1798600133	moved	-	0	0	-	2020	herb	41	a sprig of mistletoe	86416	0	25040	mountain.are	9549	newthalo.are
 1798600210	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=19 mobs_fought=18 secs=900
 1798600284	cmd	Astarti	55	40002	dungeon.are	sleeping	95	0	-	wake		You wake and stand up.	-	-
+1798600285	cmd	Astarti	55	40005	dungeon.are	standing	95	0	-	north		A barracks of filthy cots //   The smell of stale ale and old sweat hangs heavy in the air.  Arrow slits // look out onto nothing but rock and darkness.	-	+
+1798600287	cmd	Astarti	55	40007	dungeon.are	standing	95	0	-	north		A rough-cut stair landing //   Somewhere a dog barks, and somebody curses it into silence.  Torches // gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798600288	cmd	Astarti	55	40011	dungeon.are	standing	95	0	-	east		A barracks of filthy cots //   Bedrolls and dirty blankets lie in heaps along the walls.  Dice, bones // and empty bottles litter a table scarred with knife marks.	-	+
+1798600289	cmd	Astarti	55	40014	dungeon.are	standing	95	0	-	east		A cramped holding cell //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798600290	cmd	Astarti	55	40019	dungeon.are	standing	95	0	-	east		A barracks of filthy cots //   Rusty manacles hang from a ring in the wall above a pile of straw.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798600292	cmd	Astarti	55	40021	dungeon.are	standing	95	0	-	south		A guardroom //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798600293	cmd	Astarti	55	40022	dungeon.are	standing	95	0	-	west		A watch post //   Bedrolls and dirty blankets lie in heaps along the walls.  Somewhere a // dog barks, and somebody curses it into silence.	-	+
+1798600295	cmd	Astarti	55	40023	dungeon.are	standing	95	0	-	west		A smugglers' stair going down //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A narrow	-	+
+1798600296	cmd	Astarti	55	40030	dungeon.are	standing	95	0	-	down		Found for you: a breastplate of Breas. // Not an upgrade: -4% damage per round over Ashhide of Breas. // Found for you: Plain boots.	-	+
+1798600298	cmd	Astarti	55	40030	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798600299	cmd	Astarti	55	40031	dungeon.are	standing	95	0	-	south		A forgotten shrine //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798600301	cmd	Astarti	55	40031	dungeon.are	standing	95	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // The shrine's blue light hardens over your skin like a shell.	-	-
+1798600302	cmd	Astarti	55	40031	dungeon.are	standing	95	0	-	backstab	foe	Your backstab ^^^ DESTROYS ^^^ an insane lieutenant! // Your backstab <<< ERADICATES >>> an insane lieutenant! // Your backstab >>> ANNIHILATES <<< an insane lieutenant!	-	-
+1798600308	cmd	Astarti	55	40031	dungeon.are	fighting	93	0	fight	trip		You trip an insane lieutenant and an insane lieutenant goes down! // Your trip scratches an insane lieutenant.	-	-
+1798600314	cmd	Astarti	55	40031	dungeon.are	fighting	93	0	fight	dirt		Your kicked dirt misses an insane lieutenant.	-	-
+1798600318	got	Astarti	55	40031	dungeon.are	39820	a Sturdy dagger	weapon	55	14872110	autoloot	corpse of an insane lieutenant
+1798600318	coin	Astarti	55	40031	dungeon.are	+1	loot	autoloot	corpse of an insane lieutenant	3247153768
+1798600318	coin	Astarti	55	40031	dungeon.are	+102	loot	(violence)	corpse of an insane lieutenant	3247153870
+1798600320	cmd	Astarti	55	40031	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798600320	cmd	Astarti	55	40031	dungeon.are	standing	93	0	-	trip		But you aren't fighting anyone!	-	-
+1798600320	cmd	Astarti	55	40031	dungeon.are	standing	93	0	-	dungeon		The Cutthroat Keep, floor 2 of 4 at level 55 (1/17 cleared), 227 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798600320	cmd	Astarti	55	40032	dungeon.are	standing	93	0	-	south		A drinking den //   Dice, bones and empty bottles litter a table scarred with knife marks. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798600321	cmd	Astarti	55	40032	dungeon.are	standing	93	0	-	backstab	foe	Your backstab misses The Master Assassin. // Your backstab <<< ERADICATES >>> The Master Assassin! // Your backstab <<< ERADICATES >>> The Master Assassin!	-	-
