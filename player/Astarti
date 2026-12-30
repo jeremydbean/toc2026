@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798658419
+LogO 1798658464
 Vers 4
 Prom ~
 Race human~
@@ -24,9 +24,9 @@ KitVer 1
 BestVer 2
 AbilRel 30
 Cast none
-Levl 18
+Levl 19
 Tru  70
-Plyd 156650
+Plyd 156695
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -98,8 +98,8 @@ LegacyPct 2 1 'shadow dance'
 LegacyPct 2 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 79 109 18
-MeleeRatio 952 109
+SkillDamage 65 112 18
+MeleeRatio 803 112
 Scro 22
 Room 39800
 Dungeon 255 1798656692 20817 779 455
@@ -114,11 +114,11 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 3
-HMV  370 601 473 1676 520 520
+HMV  404 614 305 1759 520 528
 NewGold 15
 NewPlat 3269
-NewCopp 794
-NewSilv 4432
+NewCopp 864
+NewSilv 6269
 BankCP 0
 IntTime 1798586974
 IntTotal 0
@@ -126,7 +126,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2968
+AchKills 2970
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -218,7 +218,7 @@ AchSet areas 246530360 1098047782 1103516333 1674073230 1721251547 ~
 AchSet rooms 2 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2441-2445 2470-2474 2485-2486 2493-2494 2497 2583-2584 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468 4500 4700 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468 229911 ~
-LastOut  1798658419
+LastOut  1798658464
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -230,7 +230,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 5174
-Exp  37782
+Exp  38007
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -260,8 +260,8 @@ Color 16 6
 Color 17 10
 Color 18 12
 Pos  8
-Prac 14
-Trai 2
+Prac 18
+Trai 3
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
@@ -271,13 +271,13 @@ Hit   4
 Dam   4
 ACs 65 65 65 65
 Attr 13 13 13 13 13 9
-AMod 3 12 12 3 10 0
+AMod 3 12 13 3 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
-Titl  the Hunter of Hearts~
+Titl  the Cremator~
 Pnts 5080
 TSex 1
 LLev 0
-HMVP 585 1624 520
+HMVP 598 1706 528
 Cond 0 -1 -1
 Alias / who~
 Alias ] recall~
@@ -403,7 +403,7 @@ Vnum 3715
 Nest 0
 Wear 17
 Cost 0
-Cond 97
+Cond 96
 Repd 14
 End
 
@@ -1136,21 +1136,6 @@ Spell 1 'cure light'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion healing~
-ShD  a pale healing draught~
-Desc A pale healing draught lies here.~
-Wear -1
-Lev  3
-Cost 1
-Cond 100
-Repd 0
-Val  3 35 -1 -1 1
-Spell 1 'cure light'
-End
-
-#O
 Vnum 39901
 Nest 0
 Wear -1
@@ -1467,7 +1452,7 @@ Name dagger magic~
 ShD  a dagger~
 Desc A dagger lies here.~
 ExtF 64
-Wear 16
+Wear -1
 Lev  17
 Cost 173536
 Cond 100
@@ -1692,6 +1677,45 @@ Val  3 3 3 3 0
 ExDe battleworn sash junk provenance~ a Battleworn sash, item level 18.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 4 of The Echoing Deep (run 255), 2026-12-30; serial 1798658266000.
+~
+End
+
+#O
+Vnum 39834
+Nest 0
+Name battleworn pendant junk~
+ShD  a Battleworn pendant~
+Desc A Battleworn pendant lies here.~
+Wear -1
+Lev  18
+Cost 91872
+Cond 100
+Repd 0
+Val  2 2 2 2 0
+ExDe battleworn pendant junk provenance~ a Battleworn pendant, item level 18.
+Quality: junk; made for a necromancer.
+Found by Astarti on floor 4 of The Echoing Deep (run 255), 2026-12-30; serial 1798658433000.
+~
+End
+
+#O
+Vnum 39820
+Nest 0
+Name champions stiletto devota magic~
+ShD  a Champion's stiletto of Devota~
+Desc A Champion's stiletto of Devota lies here.~
+ExtF 64
+Wear 16
+Lev  18
+Cost 183744
+Cond 100
+Repd 0
+Val  2 2 14 2 0
+Affect -1 18 -1 1 12 0 0
+Affect -1 18 -1 1 4 0 0
+ExDe champions stiletto devota magic provenance~ a Champion's stiletto of Devota, item level 18.
+Quality: magic; made for a necromancer.
+Found by Astarti on floor 4 of The Echoing Deep (run 255), 2026-12-30; serial 1798658433001.
 ~
 End
 
