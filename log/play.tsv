@@ -42377,3 +42377,34 @@
 1798662974	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	compare	'battleworn hauberk'	A) a Battleworn hauberk -- Junk, item level 20 // B) the Deepdelver's harness -- Epic, item level 4 (worn) //                        A            B	-	+
 1798662975	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	compare	'rusted armguards'	A) Rusted armguards -- Junk, item level 20 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
 1798662977	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	compare	'sound greaves'	A) Sound greaves -- Common, item level 20 // B) the Starless greaves -- Epic, item level 9 (worn) //                        A            B	-	+
+1798662979	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	compare	'moth-eaten armguards'	A) Moth-eaten armguards -- Junk, item level 20 // B) Lucky armguards of the Owl -- Magic, item level 3 (worn) //                        A            B	-	+
+1798662980	cmd	Astarti	22	39800	dungeon.are	standing	45	1	-	wear	upgrade	You stop using Nightmantle of Mahn-Tor. // You wear Wrathmantle of the Wastes about your body. // You stop using an Arcane cuff.	-	+
+1798662981	item	Astarti	22	39800	dungeon.are	39823	a Cracked breastplate	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39825	Arcane leggings of Devota	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39831	a Lucky girdle of Devota	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39820	a Champion's knife of the Sage	type=weapon level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39825	Battleworn leggings	type=armor level=22 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39829	a Sturdy shield	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39830	a Frayed cloak	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39825	Lucky greaves	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39834	a Sturdy pendant	type=armor level=21 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39823	a Battleworn hauberk	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39828	Rusted armguards	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39825	Sound greaves	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39828	Moth-eaten armguards	type=armor level=20 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	item	Astarti	22	39800	dungeon.are	39832	an Arcane cuff	type=armor level=8 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798662981	got	Astarti	22	39800	dungeon.are	39951	a flawed gloomstone	treasure	6	1224	salvage	-
+1798662981	item	Astarti	22	39800	dungeon.are	39831	a Fine sash	type=armor level=5 worn=0 nested=0 timer=0 cond=97 inside=0	salvage
+1798662981	coin	Astarti	22	39800	dungeon.are	+3666814	other	salvage	-	3276778750
+1798662981	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // First the stones set in them, back whole: a flawed gloomstone. // 15 pieces: 3p 66g 68s 14c.	-	-
+1798662981	state	Astarti	22	39800	dungeon.are	lvl=22 hp=300/655 mana=1520/1965 mv=552/552 align=0 exp=45915 coin=3276778750 bank=0 qp=5638 prac=13 train=7 stash=2/50 remorts=2
+1798662981	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	score		| Name:      Astarti | Level:           22 | Class:     Necromancer | // | Played:   44 hours | Sex:           Male | Guild:           Necro | // | Age:      19 years | Race:         Human | Castle:           None |	-	+
+1798662981	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	practice		animate parts       75%  armor               75%  blindness           75%   // cancellation         1%  cause light         76%  cause serious       75%   // chill touch        100%  butcher             75%  curse                1%  	-	+
+1798662982	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	remove	'lucky armband branani'	You stop using a Lucky armband of Branani.	-	-
+1798662982	item	Astarti	22	39800	dungeon.are	39943	a clear sapphire	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798662982	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	socket	'clear sapphire' 'lucky armband branani'	Mirabel sets a clear sapphire with a few quick turns of her pliers. // A Lucky armband of Branani has 1 socket: //   1) a clear sapphire	-	-
+1798662982	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	wear	'lucky armband branani'	You wear a Lucky armband of Branani around your left wrist.	-	-
+1798662985	cmd	Astarti	22	39800	dungeon.are	standing	45	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798662985	area	Astarti	22	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	3525	walkto
+1798662988	spotted	Astarti	22	2428	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	15368	3	scatter	arrive
+1798662989	passed	Astarti	22	2429	dresden_xmas.are	1102	herb	45	a sarsaparilla vine	15369	1	3	scatter	2428	left
