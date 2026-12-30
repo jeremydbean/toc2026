@@ -38486,3 +38486,24 @@
 1798651217	coin	Astarti	6	40109	dungeon.are	+1	loot	autoloot	corpse of A tomb thief	3629656791
 1798651217	coin	Astarti	6	40109	dungeon.are	+8	loot	kill	corpse of A tomb thief	3629656799
 1798651217	cmd	Astarti	6	40109	dungeon.are	standing	84	1	-	kill	foe	Your stab maims A tomb thief! // A tomb thief is DEAD!! // You receive 100 experience points.	-	+
+1798651222	cmd	Astarti	6	40108	dungeon.are	standing	84	0	-	east		A Healing Room //   Torches gutter in iron brackets, filling the passage with greasy smoke.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798651223	cmd	Astarti	6	40108	dungeon.are	standing	84	0	-	fill	skin spring	Your container is full.	-	-
+1798651224	cmd	Astarti	6	40111	dungeon.are	standing	84	0	-	north		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798651225	coin	Astarti	6	40111	dungeon.are	+1	loot	autoloot	corpse of the goblin lieutenant	3629656800
+1798651225	coin	Astarti	6	40111	dungeon.are	+8	loot	kill	corpse of the goblin lieutenant	3629656808
+1798651225	cmd	Astarti	6	40111	dungeon.are	standing	84	1	-	kill	foe	Your stab MUTILATES the goblin lieutenant! // The goblin lieutenant is DEAD!! // You receive 100 experience points.	-	+
+1798651230	cmd	Astarti	6	40112	dungeon.are	standing	84	0	-	east		A rough-cut stair landing //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798651231	level	Astarti	7	40112	dungeon.are	6	7	Necro	2	14122	94	kill
+1798651231	got	Astarti	7	40112	dungeon.are	39837	a pale mana draught	potion	7	357	autoloot	corpse of the hoodlum
+1798651231	coin	Astarti	7	40112	dungeon.are	+1	loot	autoloot	corpse of the hoodlum	3629656809
+1798651231	coin	Astarti	7	40112	dungeon.are	+6	loot	kill	corpse of the hoodlum	3629656815
+1798651231	cmd	Astarti	7	40112	dungeon.are	standing	84	40	-	kill	foe	Your stab DISMEMBERS the hoodlum! // The hoodlum is DEAD!! // You receive 100 experience points.	-	+
+1798651234	cmd	Astarti	7	40112	dungeon.are	standing	82	0	-	spells		Level  3: armor                16 mana   // Level  4: cause light          20 mana   // Level  5: animate parts        25 mana  	-	+
+1798651234	cmd	Astarti	7	40112	dungeon.are	standing	82	0	-	practice		animate parts        1%  armor               75%  cause light          1%   // embalm               1%  dagger              81%  whip                15%   // scrolls             75%  staves               1%  wands                1%  	-	+
+1798651234	cmd	Astarti	7	40113	dungeon.are	standing	82	0	-	east		A cellar of stolen crates //   Somewhere a dog barks, and somebody curses it into silence.  Stolen // crates are stacked to the ceiling, their markings scraped off.	-	+
+1798651236	cmd	Astarti	7	40113	dungeon.are	standing	82	0	-	cast	'cause light' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798651236	got	Astarti	7	40113	dungeon.are	39823	a Sound hauberk	armor	7	714	autoloot	corpse of the gang leader
+1798651236	got	Astarti	7	40113	dungeon.are	39837	a pale healing draught	potion	7	357	autoloot	corpse of the gang leader
+1798651236	coin	Astarti	7	40113	dungeon.are	+1	loot	autoloot	corpse of the gang leader	3629656816
+1798651236	coin	Astarti	7	40113	dungeon.are	+12	loot	kill	corpse of the gang leader	3629656828
+1798651236	cmd	Astarti	7	40113	dungeon.are	standing	82	2	-	kill	foe	Your stab MUTILATES the gang leader! // The gang leader is DEAD!! // You receive 100 experience points.	-	+
