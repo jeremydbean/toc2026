@@ -40793,3 +40793,24 @@
 1798657197	cmd	Astarti	17	40196	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches a kobold slave.	-	-
 1798657200	cmd	Astarti	17	40196	dungeon.are	fighting	65	0	fight	cast	'chill touch'	Your chilling touch scratches a kobold slave.	-	-
 1798657203	cmd	Astarti	17	40196	dungeon.are	fighting	63	0	fight	cast	'chill touch'	A kobold slave turns blue and shivers. // Your chilling touch injures a kobold slave.	-	-
+1798657206	cmd	Astarti	17	40196	dungeon.are	fighting	62	0	fight	cast	'chill touch'	Your chilling touch grazes a kobold slave.	-	-
+1798657209	cmd	Astarti	17	40196	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Your chilling touch hits a kobold slave.	-	-
+1798657212	got	Astarti	17	40196	dungeon.are	39827	Sound gauntlets	armor	17	86768	autoloot	corpse of a kobold slave
+1798657212	got	Astarti	17	40196	dungeon.are	39837	a mana draught	potion	17	43384	autoloot	corpse of a kobold slave
+1798657212	coin	Astarti	17	40196	dungeon.are	+1	loot	autoloot	corpse of a kobold slave	3269159525
+1798657212	coin	Astarti	17	40196	dungeon.are	+32	loot	(violence)	corpse of a kobold slave	3269159557
+1798657212	cmd	Astarti	17	40196	dungeon.are	standing	57	0	-	dungeon		The Echoing Deep, floor 2 of 4 at level 17 (13/17 cleared), 212 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798657213	cmd	Astarti	17	40197	dungeon.are	standing	57	0	-	north		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
+1798657214	cmd	Astarti	17	40197	dungeon.are	standing	57	0	-	unlock	east	*Click*	-	-
+1798657215	cmd	Astarti	17	40197	dungeon.are	standing	57	0	-	open	east	Ok.	-	-
+1798657215	cmd	Astarti	17	40204	dungeon.are	standing	57	0	-	east		A sealed hoard-hole //   The rock sweats, and the air tastes of iron and earth.  Loose stones // shift underfoot, and the sound echoes away.  A chest sits on a ledge,	-	+
+1798657216	cmd	Astarti	17	40204	dungeon.are	standing	57	0	-	unlock	chest	*Click*	-	-
+1798657216	cmd	Astarti	17	40204	dungeon.are	standing	57	0	-	open	chest	Ok.	-	-
+1798657217	got	Astarti	17	40204	dungeon.are	39827	Superior gauntlets of the Ox	armor	17	173536	get	an iron-bound chest
+1798657217	coin	Astarti	17	40204	dungeon.are	+260300	loot	get	an iron-bound chest	3269419857
+1798657217	cmd	Astarti	17	40204	dungeon.are	standing	57	0	-	get	all chest	You get Superior gauntlets of the Ox from an iron-bound chest. // Not an upgrade: -5% damage per round over Gauntlets of the Iron Choir. // You get 2603 silver coins from an iron-bound chest.	-	-
+1798657218	cmd	Astarti	17	40197	dungeon.are	standing	57	0	-	west		A cramped side passage //   Stalactites hang from the ceiling like teeth, dripping slowly.  The floor // is slick with mud and the droppings of bats.	-	+
+1798657219	cmd	Astarti	17	40205	dungeon.are	standing	57	0	-	west		A cavern of broken columns //   Stalactites hang from the ceiling like teeth, dripping slowly.  The // ceiling drops so low here that you must stoop.	-	+
+1798657220	cmd	Astarti	17	40205	dungeon.are	standing	48	0	-	quaff	healing	You quaff a healing draught. // Warmth floods through you and your wounds close. // You feel better!	-	-
+1798657222	cmd	Astarti	17	40205	dungeon.are	standing	81	0	-	cast	'chill touch' foe	You lost your concentration. // The hobgoblin bodyguard scratches you. // The hobgoblin bodyguard grazes you.	-	-
+1798657225	cmd	Astarti	17	40205	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Your chilling touch grazes the hobgoblin bodyguard.	-	-
