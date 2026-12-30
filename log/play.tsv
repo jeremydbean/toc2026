@@ -36243,3 +36243,18 @@
 1798601314	coin	Astarti	55	4208	dresden_xmas.are	-750000	spent	heal	-	3308887225
 1798601314	cmd	Astarti	55	4208	dresden_xmas.are	standing	81	0	-	heal	poison	Santa Claus utters the words 'judicandus sausabru'. // You feel less sick. // A warm feeling runs through your body.	-	-
 1798601318	cmd	Astarti	55	4207	dresden_xmas.are	standing	81	0	-	east		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798601320	cmd	Astarti	55	4202	dresden_xmas.are	standing	81	0	-	east		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798601321	cmd	Astarti	55	4201	dresden_xmas.are	standing	81	0	-	east		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798601322	cmd	Astarti	55	2427	dresden_xmas.are	standing	81	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798601323	cmd	Astarti	55	2404	dresden_xmas.are	standing	81	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798601325	cmd	Astarti	55	2401	dresden_xmas.are	standing	81	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798601326	cmd	Astarti	55	4649	dresden_xmas.are	standing	81	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798601327	area	Astarti	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	19	east
+1798601327	cmd	Astarti	55	39800	dungeon.are	standing	81	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798601328	cmd	Astarti	55	40103	dungeon.are	standing	81	0	-	dungeon	return	You step back through your portal. // A rigged corridor //   The smell of stale ale and old sweat hangs heavy in the air.  Someone has	-	+
+1798601332	cmd	Astarti	55	40103	dungeon.are	standing	81	0	-	dungeon	shrine	There is no shrine here.	-	-
+1798601333	cmd	Astarti	55	40103	dungeon.are	standing	81	0	-	backstab	foe	Your backstab >>> ANNIHILATES <<< a goblin captain! // Your backstab >>> ANNIHILATES <<< a goblin captain! // Your backstab does UNSPEAKABLE things to a goblin captain!	-	-
+1798601339	cmd	Astarti	55	40103	dungeon.are	fighting	80	0	fight	trip		Your trip misses a goblin captain.	-	-
+1798601343	cmd	Astarti	55	40103	dungeon.are	fighting	78	0	fight	dirt		A goblin captain is blinded by the dirt in its eyes! // Your kicked dirt scratches a goblin captain.	-	-
+1798601345	coin	Astarti	55	40103	dungeon.are	+1	loot	autoloot	corpse of a goblin captain	3308887226
+1798601345	coin	Astarti	55	40103	dungeon.are	+104	loot	(violence)	corpse of a goblin captain	3308887330
