@@ -39344,3 +39344,10 @@
 1798653762	cmd	Astarti	13	40000	dungeon.are	standing	100	26	-	dungeon	start	Found for you: Superior leggings of Devota. // Not an upgrade: -1% damage per round over the Starless greaves. // Found for you: a cuff.	-	+
 1798653765	cmd	Astarti	13	40000	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // The ward will hold for an hour.  Go carefully.	-	-
 1798653767	cmd	Astarti	13	40000	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798653772	cmd	Astarti	13	40001	dungeon.are	standing	100	0	-	north		A Healing Room //   The air is damp and heavy, and every sound echoes.  The walls are crusted // with barnacles and pale coral.  This is a healing room.  Nothing is	-	+
+1798653773	cmd	Astarti	13	40001	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798653774	cmd	Astarti	13	40002	dungeon.are	standing	100	0	-	east		A coral-crusted gallery //   The floor is slick with green slime.  Shells crunch underfoot among the // bones of drowned things.	-	+
+1798653775	cmd	Astarti	13	40002	dungeon.are	standing	100	0	-	cast	'chill touch' foe	Your chilling touch hits the triton lieutenant.	-	-
+1798653778	cmd	Astarti	13	40002	dungeon.are	fighting	100	0	fight	cast	'chill touch'	You lost your concentration.	-	-
+1798653781	cmd	Astarti	13	40002	dungeon.are	fighting	99	0	fight	cast	'chill touch'	The triton lieutenant turns blue and shivers. // Your chilling touch scratches the triton lieutenant.	-	-
+1798653784	cmd	Astarti	13	40002	dungeon.are	fighting	99	0	fight	cast	'chill touch'	You lost your concentration.	-	-
