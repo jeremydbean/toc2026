@@ -43880,3 +43880,12 @@
 1798668082	cmd	Astarti	26	40264	dungeon.are	standing	33	0	-	quaff	mana	You quaff a mana draught. // Your mind clears as power wells back into you. // A pulse of energy surges through your body.	-	-
 1798668083	cmd	Astarti	26	40265	dungeon.are	standing	33	0	-	south		A Healing Room //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.  This is a healing	-	+
 1798668084	cmd	Astarti	26	40265	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
+1798668292	cmd	Astarti	26	40265	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798668293	cmd	Astarti	26	40265	dungeon.are	standing	100	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798668295	cmd	Astarti	26	40264	dungeon.are	standing	100	0	-	north		A collapsed ossuary //   Something has gnawed the edges of the burial shelves.  Bones are stacked // in the walls here, skulls facing out in neat rows.	-	+
+1798668297	cmd	Astarti	26	40263	dungeon.are	standing	100	0	-	west		A sunken mourning chapel //   Faded paintings of mourners walk in procession along the plaster.  The // air is cold and smells of wet stone and old incense.	-	+
+1798668298	cmd	Astarti	26	40263	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch hits a Lost Soul.	-	-
+1798668301	skill	Astarti	26	40263	dungeon.are	vampiric touch	81	82	success	cast
+1798668301	cmd	Astarti	26	40263	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch grazes a Lost Soul. // You have become better at vampiric touch!	-	-
+1798668304	cmd	Astarti	26	40263	dungeon.are	fighting	91	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798668305	cmd	Astarti	26	40263	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch scratches a Lost Soul.	-	-
