@@ -31674,3 +31674,27 @@
 1798589874	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
 1798589877	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	backstab	foe	Your backstab MANGLES The Demi-Lich! // Your backstab does UNSPEAKABLE things to The Demi-Lich! // Your backstab <<< ERADICATES >>> The Demi-Lich!	-	-
 1798589883	cmd	Astarti	54	40232	dungeon.are	fighting	90	0	fight	trip		You trip The Demi-Lich and The Demi-Lich goes down! // Your trip scratches The Demi-Lich.	-	-
+1798589888	cmd	Astarti	54	40232	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses The Demi-Lich.	-	-
+1798589893	got	Astarti	54	40232	dungeon.are	39825	Sound leggings	armor	54	14601708	autoloot	corpse of The Demi-Lich
+1798589893	coin	Astarti	54	40232	dungeon.are	+1	loot	autoloot	corpse of The Demi-Lich	2754784467
+1798589893	coin	Astarti	54	40232	dungeon.are	+102	loot	(violence)	corpse of The Demi-Lich	2754784569
+1798589894	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798589894	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798589895	cmd	Astarti	54	40232	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (10/18 cleared), 234 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2436 experience, 38 quest points.	-	+
+1798589895	cmd	Astarti	54	40231	dungeon.are	standing	90	0	-	west		A hall of upside-down pillars //   Faint, dying stars drift past far below, too slow to watch.  Shards of // rock hang in the air, turning slowly, never falling.	-	+
+1798589896	cmd	Astarti	54	40236	dungeon.are	standing	90	0	-	south		A hall of upside-down pillars //   The stone underfoot is cold and smooth, and holds no reflection. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798589898	coin	Astarti	54	40236	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	2754784570
+1798589898	coin	Astarti	54	40236	dungeon.are	+102	loot	backstab	corpse of the guardian demon	2754784672
+1798589898	cmd	Astarti	54	40236	dungeon.are	standing	90	1	-	backstab	foe	Your vicious attack has pieced a vital organ, killing the guardian demon instantly!  *FATALITY* // You receive 100 experience points. // You hear the guardian demon's death cry.	-	+
+1798589900	cmd	Astarti	54	40227	dungeon.are	standing	90	0	-	west		A pocket of whispering dark //   Shards of rock hang in the air, turning slowly, never falling.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798589903	cmd	Astarti	54	40227	dungeon.are	standing	90	0	-	kill	foe	Your stab ^^^ DESTROYS ^^^ the guardian demon! // Your stab === OBLITERATES === the guardian demon! // Your stab ^^^ DESTROYS ^^^ the guardian demon!	-	-
+1798589906	cmd	Astarti	54	40227	dungeon.are	fighting	90	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
+1798589912	cmd	Astarti	54	40227	dungeon.are	fighting	90	0	fight	dirt		Your kicked dirt misses the guardian demon.	-	-
+1798589914	coin	Astarti	54	40227	dungeon.are	+1	loot	autoloot	corpse of the guardian demon	2754784673
+1798589914	coin	Astarti	54	40227	dungeon.are	+106	loot	(violence)	corpse of the guardian demon	2754784779
+1798589916	item	Astarti	54	40227	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=57 cond=100 inside=0	obj_update
+1798589917	cmd	Astarti	54	40227	dungeon.are	standing	90	0	-	trip		But you aren't fighting anyone!	-	-
+1798589918	cmd	Astarti	54	40227	dungeon.are	standing	90	0	-	dungeon		The Hollow Between, floor 3 of 4 at level 54 (12/18 cleared), 233 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 2670 experience, 38 quest points.	-	+
+1798589918	cmd	Astarti	54	40226	dungeon.are	standing	90	0	-	north		A pocket of whispering dark //   Light bends around the corners of the room and pools on the ceiling. // Beyond the edge of the floor there is nothing at all, not even darkness.	-	+
+1798589918	cmd	Astarti	54	40226	dungeon.are	standing	90	0	-	kill	foe	The guardian demon parries your attack. // The guardian demon dodges your attack. // The guardian demon parries your attack.	-	-
+1798589921	cmd	Astarti	54	40226	dungeon.are	fighting	90	0	fight	trip		You trip the guardian demon and the guardian demon goes down! // Your trip scratches the guardian demon.	-	-
