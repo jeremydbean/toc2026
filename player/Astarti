@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798595371
+LogO 1798595423
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 54
 Tru  70
-Plyd 94816
+Plyd 94868
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -62,8 +62,8 @@ LegacyPct 1 75 'smite'
 LegacyPct 1 75 'heroism'
 Note 1795983333
 NoteSeq 79
-SkillDamage 742 1000 54
-MeleeRatio 1982 1000
+SkillDamage 669 1000 54
+MeleeRatio 1963 1000
 Scro 22
 Room 39800
 Dungeon 247 1798595511 20817 391 459
@@ -78,10 +78,10 @@ DMastery frost 7
 DMastery drowned 4
 DMastery forge 1
 DMastery crypt 3
-HMV  1093 1134 2094 2094 558 558
+HMV  923 1134 2094 2094 558 558
 NewGold 4412
 NewPlat 2941
-NewCopp 4138
+NewCopp 4354
 NewSilv 90
 BankCP 0
 IntTime 1798586974
@@ -90,7 +90,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2518
+AchKills 2520
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -178,7 +178,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798595371
+LastOut  1798595423
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 0
@@ -190,7 +190,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 3201
-Exp  169227
+Exp  169517
 Act  65788
 AfBy 2621568
 Comm 24576
@@ -280,8 +280,9 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'haste'  34  58   3   2    2097152          0
-AffD 'sanctuary'  43  58   0   0        128          0
+AffD 'poison'  53   1   0   0          0          0
+AffD 'haste'  34  57   3   2    2097152          0
+AffD 'sanctuary'  43  57   0   0        128          0
 End
 
 #O
@@ -4931,6 +4932,27 @@ Val  9 9 9 9 0
 ExDe cracked breastplate junk provenance~ a Cracked breastplate, item level 54.
 Quality: junk; made for a warrior.
 Found by Astarti on floor 3 of Tidecaller's Grotto (run 247), 2026-12-30; serial 1798595371000.
+~
+End
+
+#O
+Vnum 39830
+Nest 0
+Name cloak fox magic~
+ShD  a cloak of the Fox~
+Desc A cloak of the Fox lies here.~
+ExtF 64
+Wear -1
+Lev  54
+Cost 29203416
+Cond 100
+Repd 0
+Val  4 4 4 4 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 54 -1 2 2 0 0
+ExDe cloak fox magic provenance~ a cloak of the Fox, item level 54.
+Quality: magic; made for a thief.
+Found by Astarti on floor 3 of Tidecaller's Grotto (run 247), 2026-12-30; serial 1798595398000.
 ~
 End
 

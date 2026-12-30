@@ -33880,3 +33880,31 @@
 1798595413	cmd	Astarti	54	39800	dungeon.are	standing	80	0	-	compare	'sturdy mantle'	A) a Sturdy mantle -- Common, item level 54 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
 1798595415	cmd	Astarti	54	39800	dungeon.are	standing	80	0	-	compare	'boneward shield'	A) Boneward, a shield -- Rare, item level 54 (+1 hidden) // B) Graveward, a kite shield -- Rare, item level 52 (worn) (+1 hidden) //                        A            B	-	+
 1798595416	cmd	Astarti	54	39800	dungeon.are	standing	80	0	-	compare	'torc hawk'	A) a torc of the Hawk -- Magic, item level 54 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798595418	cmd	Astarti	54	39800	dungeon.are	standing	80	0	-	compare	'battleworn gloves'	A) Battleworn gloves -- Junk, item level 54 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798595420	cmd	Astarti	54	39800	dungeon.are	standing	80	0	-	compare	'cloak hawk'	A) a cloak of the Hawk -- Magic, item level 54 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798595421	cmd	Astarti	54	39800	dungeon.are	standing	80	0	-	compare	'keen mantle'	A) a Keen mantle -- Magic, item level 54 // B) Duskmantle of the Wastes -- Epic, item level 53 (worn) //                        A            B	-	+
+1798595423	moved	-	0	0	-	1445	component	85	a vial of crushed tarrasque scale	86411	0	18065	icekeep.are	7688	ultima.are
+1798595423	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'fine sandals'	A) Fine sandals -- Common, item level 54 // B) Grim sabatons of Valhalla -- Magic, item level 41 (worn) //                        A            B	-	+
+1798595425	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'battleworn belt'	A) a Battleworn belt -- Junk, item level 54 // B) Girdle of the Oak's Root -- Legendary, item level 53 (worn) (+1 hidden) //                        A            B	-	+
+1798595427	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	compare	'keen pendant'	A) a Keen pendant -- Magic, item level 54 // B) a torc of Valhalla -- Magic, item level 53 (worn) //                        A            B	-	+
+1798595428	cmd	Astarti	54	39800	dungeon.are	standing	81	5	-	wear	upgrade	You stop using a band of Draga. // You wear Ravencoil, a signet on your left finger. // You stop using Ravencoil, a signet.	-	+
+1798595429	item	Astarti	54	39800	dungeon.are	39830	a cloak of the Fox	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39823	a Cracked breastplate	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39828	Plain sleeves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39825	Battleworn legguards	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39830	a Sturdy mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39834	a torc of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39827	Battleworn gloves	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39830	a cloak of the Hawk	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39830	a Keen mantle	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39826	Fine sandals	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39831	a Battleworn belt	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	item	Astarti	54	39800	dungeon.are	39834	a Keen pendant	type=armor level=54 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798595429	coin	Astarti	54	39800	dungeon.are	+11709090	other	salvage	-	2996842444
+1798595429	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 12 pieces: 11p 70g 90s 90c.	-	-
+1798595429	coin	Astarti	54	39800	dungeon.are	-6887700	spent	combine	-	2989954744
+1798595429	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798595429	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798595429	item	Astarti	54	39800	dungeon.are	39914	a flawless emerald	type=treasure level=24 worn=0 nested=0 timer=0 cond=100 inside=0	combine
+1798595429	got	Astarti	54	39800	dungeon.are	39915	a perfect emerald	treasure	30	2755080	combine	-
+1798595429	cmd	Astarti	54	39800	dungeon.are	standing	81	0	-	combine	all emerald	You pay Mirabel 6p 88g 77s, and she works down the tray: //   3 flawless emeralds into a perfect emerald	-	-
