@@ -45087,3 +45087,31 @@
 1798672640	cmd	Astarti	28	40021	dungeon.are	standing	59	0	-	cast	'chill touch'	Cast the spell on whom?	-	-
 1798672640	cmd	Astarti	28	40021	dungeon.are	standing	59	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (19/21 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 1903 experience, 0 quest points.	-	+
 1798672640	cmd	Astarti	28	40021	dungeon.are	standing	59	0	-	wear	'hollowguard vambraces'	You stop using Lucky armguards of the Owl. // You wear Hollowguard vambraces on your arms.	-	-
+1798672641	cmd	Astarti	28	40021	dungeon.are	standing	59	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798672643	cmd	Astarti	28	40022	dungeon.are	standing	59	0	-	west		A room that folds in on itself //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798672644	cmd	Astarti	28	40022	dungeon.are	standing	59	0	-	kill	foe	Your stab misses an Orgeem Imp. // Your stab misses an Orgeem Imp. // Your stab wounds an Orgeem Imp.	-	-
+1798672647	cmd	Astarti	28	40022	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your spell mauls an Orgeem Imp.	-	-
+1798672650	cmd	Astarti	28	40022	dungeon.are	fighting	58	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798672653	cmd	Astarti	28	40022	dungeon.are	fighting	58	0	fight	cast	'cause serious'	Your spell injures an Orgeem Imp.	-	-
+1798672655	cmd	Astarti	28	40022	dungeon.are	fighting	56	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798672659	cmd	Astarti	28	40022	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell hits an Orgeem Imp.	-	-
+1798672662	coin	Astarti	28	40022	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	3289274183
+1798672662	coin	Astarti	28	40022	dungeon.are	+48	loot	cast	corpse of an Orgeem Imp	3289274231
+1798672662	cmd	Astarti	28	40022	dungeon.are	fighting	54	1	fight	cast	'cause serious'	Your spell mauls an Orgeem Imp. // An Orgeem Imp is DEAD!! // You receive 100 experience points.	-	+
+1798672665	cmd	Astarti	28	40022	dungeon.are	standing	54	0	-	dungeon		The Hollow Between, floor 1 of 4 at level 27 (20/21 cleared), 210 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2003 experience, 0 quest points.	-	+
+1798672665	cmd	Astarti	28	40021	dungeon.are	standing	54	0	-	east		A chamber of silent bells //   Your shadow stretches the wrong way, toward nothing.  Beyond the edge of // the floor there is nothing at all, not even darkness.	-	+
+1798672665	cmd	Astarti	28	40021	dungeon.are	standing	54	0	-	east		Alas, you cannot go that way.	-	-
+1798672666	cmd	Astarti	28	40020	dungeon.are	standing	54	0	-	south		A spiral of hanging stones //   Gravity leans a little to one side, then rights itself.  Light bends // around the corners of the room and pools on the ceiling.	-	+
+1798672667	cmd	Astarti	28	40019	dungeon.are	standing	54	0	-	west		A spiral of hanging stones //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798672669	cmd	Astarti	28	40018	dungeon.are	standing	54	0	-	west		A narrow bridge over nothing //   Your shadow stretches the wrong way, toward nothing.  The stone underfoot // is cold and smooth, and holds no reflection.	-	+
+1798672670	cmd	Astarti	28	40017	dungeon.are	standing	54	0	-	west		A shard of drifting rock //   Gravity leans a little to one side, then rights itself.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798672671	cmd	Astarti	28	40016	dungeon.are	standing	54	0	-	west		A corridor that goes on too long //   Beyond the edge of the floor there is nothing at all, not even darkness. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798672672	cmd	Astarti	28	40015	dungeon.are	standing	54	0	-	west		A room that folds in on itself //   Pale lines of frost trace patterns no hand made on every surface.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798672674	cmd	Astarti	28	40014	dungeon.are	standing	54	0	-	west		A narrow bridge over nothing //   Sound comes a moment late, as if the air must think about carrying it. // The stone underfoot is cold and smooth, and holds no reflection.	-	+
+1798672675	cmd	Astarti	28	40013	dungeon.are	standing	54	0	-	north		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Shards of rock hang in the air, turning slowly, never falling.	-	+
+1798672676	cmd	Astarti	28	40012	dungeon.are	standing	54	0	-	north		A narrow bridge over nothing //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.	-	+
+1798672678	cmd	Astarti	28	40011	dungeon.are	standing	54	0	-	east		A narrow bridge over nothing //   The air tastes of metal and of nothing, both at once.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798672679	cmd	Astarti	28	40010	dungeon.are	standing	54	0	-	east		A gallery of frozen light //   Your shadow stretches the wrong way, toward nothing.  Something vast // moves in the black beyond the edge, and is gone.	-	+
+1798672681	cmd	Astarti	28	40009	dungeon.are	standing	54	0	-	east		A crumbling causeway //   Beyond the edge of the floor there is nothing at all, not even darkness. // Shards of rock hang in the air, turning slowly, never falling.  The	-	+
+1798672682	cmd	Astarti	28	40008	dungeon.are	standing	54	0	-	north		Poison gas! <cough> <cough> <choke> // Your poison grazes you. // A spiral of hanging stones	-	+
+1798672683	cmd	Astarti	28	40008	dungeon.are	standing	54	0	-	dungeon	portal	You have opened a portal on this floor already: one a floor.	-	-
