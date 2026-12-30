@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798602681
+LogO 1798602718
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 55
 Tru  70
-Plyd 102114
+Plyd 102151
 ListRemorts 3  3 ~
 NumRemorts 1
 LegacyLife 1 1 30
@@ -79,10 +79,10 @@ DMastery frost 7
 DMastery drowned 6
 DMastery forge 1
 DMastery crypt 3
-HMV  1146 1146 2105 2105 563 565
+HMV  1079 1146 2105 2105 565 565
 NewGold 25
 NewPlat 3356
-NewCopp 61
+NewCopp 164
 NewSilv 30
 BankCP 0
 IntTime 1798586974
@@ -91,7 +91,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 2672
+AchKills 2673
 AchQuests 0
 AchDeaths 9
 AchExplore 0
@@ -180,7 +180,7 @@ AchSet areas 246530360 1103516333 1674073230 1721251547 ~
 AchSet rooms 2401-2405 2410-2411 2414-2415 2420-2425 2427 2441-2445 2470-2474 2485-2486 2493-2494 2497 3700 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445 4447-4449 4451 4458-4459 4468 4500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445 204447-204449 204451 204458-204459 204468 229911 ~
-LastOut  1798602681
+LastOut  1798602718
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798504821
@@ -194,7 +194,7 @@ SesQuest 0
 QuestPnts 3509
 Exp  172042
 Act  65788
-AfBy 3678910
+AfBy 3678908
 AfBy2 4106
 Comm 24576
 Mounted 0
@@ -284,47 +284,46 @@ Gr 'rom basics'
 Gr 'thief basics'
 Gr 'thief default'
 Gr 'thief guild'
-AffD 'empower'  55  30  50  16          0          0
-AffD 'empower'  55  30 -100  17          0          0
-AffD 'empower'  55  30  20  19          0          0
-AffD 'empower'  55  30  20  18          0          0
-AffD 'empower'  55  30  15   5          0          0
-AffD 'empower'  55  30  11   2          0          0
-AffD 'empower'  55  30  15   4          0          0
-AffD 'empower'  55  30  15   3          0          0
-AffD 'giant strength'  55  30  15   1          0          0
-AffD 'divine protection'  55  30   0   0          0       4096
-AffD 'fire shield'  55  30   0   0          0          8
-AffD 'protection evil'  55  30   0   0       8192          0
-AffD 'pass door'  55  30   0   0    1048576          0
-AffD 'fly'  55  30   0   0     524288          0
-AffD 'haste'  55  30   4   2    2097152          0
-AffD 'sanctuary'  55  30   0   0        128          0
-AffD 'empower'  55  30   0   0          0          0
-AffD 'shroud'  70  30 -35  17          0          0
-AffD 'power gloves'  70  30  21  19          0          0
-AffD 'invis'  70  30   0   0          2          0
-AffD 'detect evil'  70  30   0   0          4          0
-AffD 'detect good'  70  30   0   0          0          2
-AffD 'detect magic'  70  30   0   0         16          0
-AffD 'detect hidden'  70  30   0   0         32          0
-AffD 'detect invis'  70  30   0   0          8          0
-AffD 'infravision'  70  30   0   0        512          0
-AffD 'frenzy'  70  30 110  17          0          0
-AffD 'frenzy'  70  30  11  19          0          0
-AffD 'frenzy'  70  30  11  18          0          0
-AffD 'giant strength'  70  30   4   1          0          0
-AffD 'divine protection'  70  30   0   0          0       4096
-AffD 'fire shield'  70  30   0   0          0          8
-AffD 'protection evil'  70  30   0   0       8192          0
-AffD 'pass door'  70  30   0   0    1048576          0
-AffD 'stone skin'  70  30 -40  17          0          0
-AffD 'shield'  70  30 -20  17          0          0
-AffD 'bless'  70  30  -8  24          0          0
-AffD 'bless'  70  30   8  18          0          0
-AffD 'armor'  70  30 -20  17          0          0
-AffD 'haste'  49  30   3   2    2097152          0
-AffD 'sanctuary'  18  30   0   0        128          0
+AffD 'empower'  55  29  50  16          0          0
+AffD 'empower'  54  29 -100  17          0          0
+AffD 'empower'  55  29  20  19          0          0
+AffD 'empower'  55  29  20  18          0          0
+AffD 'empower'  54  29  15   5          0          0
+AffD 'empower'  55  29  11   2          0          0
+AffD 'empower'  54  29  15   4          0          0
+AffD 'empower'  55  29  15   3          0          0
+AffD 'giant strength'  55  29  15   1          0          0
+AffD 'divine protection'  55  29   0   0          0       4096
+AffD 'fire shield'  55  29   0   0          0          8
+AffD 'protection evil'  55  29   0   0       8192          0
+AffD 'pass door'  55  29   0   0    1048576          0
+AffD 'fly'  54  29   0   0     524288          0
+AffD 'haste'  55  59   4   2    2097152          0
+AffD 'sanctuary'  55  59   0   0        128          0
+AffD 'empower'  55  29   0   0          0          0
+AffD 'shroud'  70  29 -35  17          0          0
+AffD 'power gloves'  70  29  21  19          0          0
+AffD 'detect evil'  70  29   0   0          4          0
+AffD 'detect good'  70  29   0   0          0          2
+AffD 'detect magic'  70  29   0   0         16          0
+AffD 'detect hidden'  69  29   0   0         32          0
+AffD 'detect invis'  70  29   0   0          8          0
+AffD 'infravision'  70  29   0   0        512          0
+AffD 'frenzy'  70  29 110  17          0          0
+AffD 'frenzy'  70  29  11  19          0          0
+AffD 'frenzy'  70  29  11  18          0          0
+AffD 'giant strength'  69  29   4   1          0          0
+AffD 'divine protection'  70  29   0   0          0       4096
+AffD 'fire shield'  70  29   0   0          0          8
+AffD 'protection evil'  70  29   0   0       8192          0
+AffD 'pass door'  70  29   0   0    1048576          0
+AffD 'stone skin'  70  29 -40  17          0          0
+AffD 'shield'  70  29 -20  17          0          0
+AffD 'bless'  70  29  -8  24          0          0
+AffD 'bless'  70  29   8  18          0          0
+AffD 'armor'  70  29 -20  17          0          0
+AffD 'haste'  48  59   3   2    2097152          0
+AffD 'sanctuary'  18  59   0   0        128          0
 End
 
 #O
@@ -5351,6 +5350,26 @@ Lev  36
 Cost 3857112
 Cond 100
 Repd 0
+End
+
+#O
+Vnum 39827
+Nest 0
+Name gloves fox magic~
+ShD  gloves of the Fox~
+Desc Gloves of the Fox lie here.~
+ExtF 64
+Wear -1
+Lev  55
+Cost 29744220
+Cond 100
+Repd 0
+Val  14 14 14 14 0
+Affect -1 55 -1 2 2 0 0
+ExDe gloves fox magic provenance~ gloves of the Fox, item level 55.
+Quality: magic; made for a thief.
+Found by Astarti on floor 1 of The Ember Deep (run 250), 2026-12-30; serial 1798602687000.
+~
 End
 
 #STASH
