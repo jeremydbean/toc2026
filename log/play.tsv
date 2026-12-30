@@ -36461,3 +36461,24 @@
 1798602662	item	Astarti	55	40109	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=34 cond=100 inside=0	dungeon
 1798602662	cmd	Astarti	55	39800	dungeon.are	standing	33	9	-	dungeon	leave	You climb the shaft of light, up and out. // The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by	-	+
 1798602662	cmd	Astarti	55	39800	dungeon.are	standing	33	0	-	compare	'lucky ring'	A) a Lucky ring -- Magic, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798602664	cmd	Astarti	55	39800	dungeon.are	standing	33	0	-	compare	'sound band'	A) a Sound band -- Common, item level 55 // B) a band of Draga -- Magic, item level 53 (worn) //                        A            B	-	+
+1798602666	cmd	Astarti	55	39800	dungeon.are	standing	33	0	-	compare	'sturdy gloves'	A) Sturdy gloves -- Common, item level 55 // B) Grimgrip gauntlets -- Rare, item level 47 (worn) //                        A            B	-	+
+1798602667	cmd	Astarti	55	39800	dungeon.are	standing	33	2	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798602668	item	Astarti	55	39800	dungeon.are	39833	a Lucky ring	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798602668	item	Astarti	55	39800	dungeon.are	39833	a Sound band	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798602668	item	Astarti	55	39800	dungeon.are	39827	Sturdy gloves	type=armor level=55 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798602668	coin	Astarti	55	39800	dungeon.are	+2755080	other	salvage	-	3356253061
+1798602668	cmd	Astarti	55	39800	dungeon.are	standing	33	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 3 pieces: 2p 75g 50s 80c.	-	-
+1798602668	cmd	Astarti	55	39800	dungeon.are	standing	33	0	-	walkto	hermie	You set off for Hermie, about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798602668	area	Astarti	55	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	1341	walkto
+1798602669	rare-seen	Astarti	55	2401	dresden_xmas.are	hermie	98	9486	arrive
+1798602672	cmd	Astarti	55	2401	dresden_xmas.are	standing	33	0	-	heal	all	Hermie rolls up her sleeves.  'All of it, then.  Hold still.' // You are clothed in mystical armor. // You feel righteous.	-	+
+1798602674	rare-passed	Astarti	55	4649	dresden_xmas.are	hermie	98	9486	5	left
+1798602674	cmd	Astarti	55	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798602675	area	Astarti	55	39800	dungeon.are	dresden_xmas.are	dungeon.are	7	east
+1798602675	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798602677	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	dungeon	return	You are not in a dungeon.	-	-
+1798602680	cmd	Astarti	55	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD). // Dungeon Marks: 804 (137 of the 300 a day allows earned today).  Bount	-	+
+1798602681	cmd	Astarti	55	40160	dungeon.are	standing	100	10	-	dungeon	start	Found for you: a Lucky coif of Valhalla. // Not an upgrade: -4% toughness over Gloomcrown, a hood. // Hollis Vane unlocks the grille.  "The Ember Deep," he says.	-	+
+1798602684	cmd	Astarti	55	40160	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798602686	cmd	Astarti	55	40161	dungeon.are	standing	100	0	-	east		A sulphur-choked passage //   The walls are streaked with soot in the shape of reaching hands.  A // broken anvil lies half sunk in hardened slag.	-	+
