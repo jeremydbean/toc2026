@@ -43173,3 +43173,27 @@
 1798665177	cmd	Astarti	24	40196	dungeon.are	standing	42	0	-	south		A Healing Room //   Water drips from the ceiling and pools between the flagstones.  Faded // paintings of mourners walk in procession along the plaster.  This is a	-	+
 1798665178	cmd	Astarti	24	40196	dungeon.are	standing	42	0	-	sleep		You go to sleep.	-	-
 1798665365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=14 mobs_fought=14 secs=900
+1798665448	cmd	Astarti	24	40196	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798665449	cmd	Astarti	24	40196	dungeon.are	standing	100	0	-	cast	'shield'	Your not skilled enough yet, best go practice some more.	-	-
+1798665451	cmd	Astarti	24	40197	dungeon.are	standing	100	0	-	north		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Names were // carved over the niches once; the damp has taken most of them.	-	+
+1798665452	cmd	Astarti	24	40198	dungeon.are	standing	100	0	-	north		A hall of stone coffins //   Names were carved over the niches once; the damp has taken most of them. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798665454	cmd	Astarti	24	40203	dungeon.are	standing	100	0	-	north		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798665455	cmd	Astarti	24	40204	dungeon.are	standing	100	0	-	west		A dripping catacomb //   Water drips from the ceiling and pools between the flagstones.  Bones are // stacked in the walls here, skulls facing out in neat rows.	-	+
+1798665456	cmd	Astarti	24	40205	dungeon.are	standing	100	0	-	west		A low vaulted crypt //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798665457	cmd	Astarti	24	40206	dungeon.are	standing	100	0	-	south		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // The air is cold and smells of wet stone and old incense.	-	+
+1798665459	cmd	Astarti	24	40207	dungeon.are	standing	100	0	-	west		A choked tomb corridor //   Faded paintings of mourners walk in procession along the plaster.  Names // were carved over the niches once; the damp has taken most of them.	-	+
+1798665460	cmd	Astarti	24	40208	dungeon.are	standing	100	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798665461	cmd	Astarti	24	40209	dungeon.are	standing	100	0	-	west		A hall of stone coffins //   The floor slopes gently downward, worn smooth by a thousand funerals. // Roots have pushed through the ceiling and hang down like grey hair.  A	-	+
+1798665462	cmd	Astarti	24	40209	dungeon.are	standing	100	0	-	kill	foe	Your stab hits the giant zombie. // Your stab mauls the giant zombie. // Your stab misses the giant zombie.	-	-
+1798665465	cmd	Astarti	24	40209	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798665465	cmd	Astarti	24	40209	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind injures the giant zombie.	-	-
+1798665468	cmd	Astarti	24	40209	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind wounds the giant zombie.	-	-
+1798665471	cmd	Astarti	24	40209	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind devastates the giant zombie!	-	-
+1798665475	coin	Astarti	24	40209	dungeon.are	+1	loot	autoloot	corpse of the giant zombie	3278663776
+1798665475	coin	Astarti	24	40209	dungeon.are	+44	loot	cast	corpse of the giant zombie	3278663820
+1798665475	cmd	Astarti	24	40209	dungeon.are	fighting	94	1	fight	cast	'dust devil'	Your shrieking wind MANGLES the giant zombie! // The giant zombie is DEAD!! // You receive 100 experience points.	-	+
+1798665478	cmd	Astarti	24	40209	dungeon.are	standing	94	0	-	dungeon		Barrow of the Nameless, floor 2 of 4 at level 24 (17/20 cleared), 200 min left. // Floor 2 is Treasure-laden: Treasure lies scattered about this floor: look for extra chests. // This floor's (Guardian) still holds the stair down.	-	+
+1798665478	cmd	Astarti	24	40210	dungeon.are	standing	94	0	-	north		A trapped corridor //   Roots have pushed through the ceiling and hang down like grey hair.  The // air is cold and smells of wet stone and old incense.  Old pressure plates	-	+
+1798665478	cmd	Astarti	24	40210	dungeon.are	standing	93	0	-	cast	'dust devil' foe	Your shrieking wind DISMEMBERS the skeleton!	-	-
+1798665481	cmd	Astarti	24	40210	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind scratches the skeleton.	-	-
+1798665484	cmd	Astarti	24	40210	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind maims the skeleton!	-	-
