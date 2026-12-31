@@ -55864,3 +55864,12 @@
 1798718244	cmd	Astarti	41	40042	dungeon.are	standing	70	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A stair of floating stones	-	+
 1798718245	cmd	Astarti	41	40042	dungeon.are	standing	69	0	-	north		Alas, you cannot go that way.	-	-
 1798718246	cmd	Astarti	41	40042	dungeon.are	standing	69	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798718246	cmd	Astarti	41	40042	dungeon.are	standing	69	0	-	kill	foe	Gorrim the Iron Warden parries your attack. // Gorrim the Iron Warden parries your attack. // Your stab hits Gorrim the Iron Warden.	-	-
+1798718249	cmd	Astarti	41	40042	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind hits Gorrim the Iron Warden.	-	-
+1798718252	cmd	Astarti	41	40042	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS Gorrim the Iron Warden!	-	-
+1798718254	cmd	Astarti	41	40042	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS Gorrim the Iron Warden!	-	-
+1798718258	cmd	Astarti	41	40042	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind hits Gorrim the Iron Warden.	-	-
+1798718258	laid	-	0	0	-	1055	herb	35	a sprig of angelica	3632	dkforest.are	scatter
+1798718258	laid	-	0	0	-	1056	herb	46	a juniper berry	3645	dkforest.are	scatter
+1798718258	laid	-	0	0	-	1057	component	86	an inert gelatinous cube	1532	gnome.are	scatter
+1798718261	cmd	Astarti	41	40042	dungeon.are	fighting	65	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Gorrim the Iron Warden!	-	-
