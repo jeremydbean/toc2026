@@ -4461,3 +4461,8 @@
 4461	1798680520	corpse	created	P6b32f0c710975566	Astarti	c6b35afc801f93f	death	-	made in room 40108 holding 114 objects; death snapshot Astarti.20261231_012840.death	fa9f2dc5
 4462	1798680520	request	committed	P6b32f0c710975566	Astarti	death:c6b35afc801f93f	death	-	their save reached the disk	29fcaf35
 4463	1798680808	corpse	archived	P6b249d2c030bb547	Dabottwo	c6b2c90cb0216f0	rotted	(obj_update)	ended (rotted): it rotted away; 2 objects left in it	f8af6204
+4464	1798681591	snapshot	committed	P6b32f0c710975566	Astarti	-	prepenalty	-	Astarti.20261231_014631.prepenalty fnv db04ef13 149124 bytes	22acaae9
+4465	1798681591	snapshot	committed	P6b32f0c710975566	Astarti	-	death	-	Astarti.20261231_014631.death fnv 2957a6df 149124 bytes	e9103119
+4466	1798681591	request	pending	P6b32f0c710975566	Astarti	death:c6b35b3f702bf31	death	(violence_update)	corpse c6b35b3f702bf31 in room 40102	8a562108
+4467	1798681591	corpse	created	P6b32f0c710975566	Astarti	c6b35b3f702bf31	death	-	made in room 40102 holding 114 objects; death snapshot Astarti.20261231_014631.death	83a99a7b
+4468	1798681591	request	committed	P6b32f0c710975566	Astarti	death:c6b35b3f702bf31	death	-	their save reached the disk	977de68b
