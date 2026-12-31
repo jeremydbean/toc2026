@@ -30541,3 +30541,12 @@
 1798743358	cmd	Astarti	45	40069	dungeon.are	fighting	39	0	fight	cast	'chill touch'	The pirate turns blue and shivers. // Your chilling touch grazes The pirate.	-	-
 1798743361	cmd	Astarti	45	40069	dungeon.are	fighting	39	0	fight	cast	'chill touch'	The pirate turns blue and shivers. // Your chilling touch hits The pirate.	-	-
 1798743364	cmd	Astarti	45	40069	dungeon.are	fighting	37	0	fight	cast	'chill touch'	The pirate turns blue and shivers. // Your chilling touch grazes The pirate.	-	-
+1798743366	item	Astarti	45	40069	dungeon.are	39800	a tarnished vault key	type=key level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798743366	item	Astarti	45	40069	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	obj_update
+1798743368	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'frayed cape'	A) a Frayed cape -- Junk, item level 45 // B) a Sound cloak -- Common, item level 43 (worn) //                        A            B	-	+
+1798743369	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'moth-eaten leggings'	A) Moth-eaten leggings -- Junk, item level 44 // B) legguards of Elestair -- Magic, item level 44 (worn) //                        A            B	-	+
+1798743371	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'sturdy ring'	A) a Sturdy ring -- Common, item level 44 // B) a Stout band of Branani -- Magic, item level 43 (worn) //                        A            B	-	+
+1798743373	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'frayed amulet'	A) a Frayed amulet -- Junk, item level 44 // B) a Sound pendant -- Common, item level 43 (worn) //                        A            B	-	+
+1798743374	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 44 // B) a Sound cloak -- Common, item level 43 (worn) //                        A            B	-	+
+1798743376	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 44 // B) Sturdy gauntlets -- Common, item level 43 (worn) //                        A            B	-	+
+1798743378	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'frayed sash'	A) a Frayed sash -- Junk, item level 43 // B) a belt of Devota -- Magic, item level 44 (worn) //                        A            B	-	+
