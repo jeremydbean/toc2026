@@ -47806,3 +47806,32 @@
 1798684764	cmd	Astarti	31	40191	dungeon.are	standing	31	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1798684765	cmd	Astarti	31	40191	dungeon.are	standing	31	0	-	sleep		You go to sleep.	-	-
 1798684975	cmd	Astarti	31	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798684976	cmd	Astarti	31	40191	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798684981	cmd	Astarti	31	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798684981	cmd	Astarti	31	40205	dungeon.are	standing	100	0	-	north		A bone-lined gallery //   The air is cold and smells of wet stone and old incense.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1798684982	cmd	Astarti	31	40205	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798684982	cmd	Astarti	31	40205	dungeon.are	standing	100	0	-	kill	foe	Your stab hits the wraith. // The wraith parries your attack. // The wraith parries your attack.	-	-
+1798684985	cmd	Astarti	31	40205	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the wraith!	-	-
+1798684988	cmd	Astarti	31	40205	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the wraith!	-	-
+1798684991	cmd	Astarti	31	40205	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the wraith!	-	-
+1798684993	cmd	Astarti	31	40205	dungeon.are	fighting	90	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** the wraith!	-	-
+1798684996	cmd	Astarti	31	40205	dungeon.are	fighting	87	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798684999	cmd	Astarti	31	40205	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind wounds the wraith.	-	-
+1798685002	cmd	Astarti	31	40205	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind decimates the wraith!	-	-
+1798685005	cmd	Astarti	31	40205	dungeon.are	fighting	78	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798685008	cmd	Astarti	31	40205	dungeon.are	fighting	76	0	fight	cast	'dust devil'	Your shrieking wind decimates the wraith!	-	-
+1798685011	cmd	Astarti	31	40205	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind maims the wraith!	-	-
+1798685014	cmd	Astarti	31	40205	dungeon.are	fighting	70	0	fight	time		It is 1 o'clock am, Day of Freedom, 25th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 02:43:34 2026	-	+
+1798685014	got	Astarti	31	40205	dungeon.are	39824	a Sound helm	armor	31	474486	autoloot	corpse of the wraith
+1798685014	coin	Astarti	31	40205	dungeon.are	+1	loot	autoloot	corpse of the wraith	3299325372
+1798685014	coin	Astarti	31	40205	dungeon.are	+62	loot	cast	corpse of the wraith	3299325434
+1798685014	cmd	Astarti	31	40205	dungeon.are	fighting	70	2	fight	cast	'dust devil'	Your shrieking wind decimates the wraith! // The wraith is DEAD!! // You receive 121 experience points.	-	+
+1798685017	cmd	Astarti	31	40205	dungeon.are	standing	70	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (3/18 cleared), 195 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798685018	cmd	Astarti	31	40205	dungeon.are	standing	70	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798685018	cmd	Astarti	31	40191	dungeon.are	standing	70	0	-	south		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
+1798685019	cmd	Astarti	31	40192	dungeon.are	standing	70	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798685021	cmd	Astarti	31	40209	dungeon.are	standing	70	2	-	north		A choked tomb corridor //   A draught moves along the floor, though there is no door to let it in. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798685022	cmd	Astarti	31	40209	dungeon.are	standing	70	0	-	kill	foe	Your stab misses the wraith. // Your stab misses the wraith. // The wraith dodges your attack.	-	-
+1798685025	cmd	Astarti	31	40209	dungeon.are	fighting	69	0	fight	cast	'vampiric touch'		-	-
+1798685027	cmd	Astarti	31	40209	dungeon.are	fighting	67	0	fight	cast	'vampiric touch'		-	-
+1798685030	cmd	Astarti	31	40209	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'		-	-
