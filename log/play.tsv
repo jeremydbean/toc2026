@@ -57555,3 +57555,27 @@
 1798728902	cmd	Astarti	42	2471	dresden_xmas.are	standing	100	0	-	west		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
 1798728903	cmd	Astarti	42	2472	dresden_xmas.are	standing	100	0	-	west		Corner of Wizards Way and Magic Street. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
 1798728905	cmd	Astarti	42	2473	dresden_xmas.are	standing	100	0	-	north		Magic Street. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1798728906	cmd	Astarti	42	2474	dresden_xmas.are	standing	100	0	-	west		Bidom's Magic Shop. //   You enter what seems to be a small shop from the outside and are amazed to see // how large it really is.  Every wall has shelving to the ceiling filled with	-	+
+1798728907	coin	Astarti	42	2474	dresden_xmas.are	-10500	spent	buy	the wizard	3347476130
+1798728907	got	Astarti	42	2474	dresden_xmas.are	3042	a scroll of recall	scroll	0	10000	buy	the wizard
+1798728907	cmd	Astarti	42	2474	dresden_xmas.are	standing	100	0	-	buy	recall	You buy a scroll of recall.	-	-
+1798728908	coin	Astarti	42	2474	dresden_xmas.are	-10500	spent	buy	the wizard	3347465630
+1798728908	got	Astarti	42	2474	dresden_xmas.are	3042	a scroll of recall	scroll	0	10000	buy	the wizard
+1798728908	cmd	Astarti	42	2474	dresden_xmas.are	standing	100	0	-	buy	recall	You buy a scroll of recall.	-	-
+1798728910	cmd	Astarti	42	2473	dresden_xmas.are	standing	100	0	-	east		Magic Street. //   You are on an extremely clean cobblestone street, but it does not look normal. // It seems there is a slight glow coming from beneath the stones of the street.	-	+
+1798728911	cmd	Astarti	42	2472	dresden_xmas.are	standing	100	0	-	south		Corner of Wizards Way and Magic Street. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798728912	cmd	Astarti	42	2471	dresden_xmas.are	standing	100	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then.  It also	-	+
+1798728913	cmd	Astarti	42	2470	dresden_xmas.are	standing	100	0	-	east		Wizards Way. //   You are on an extremely clean cobblestone street.  It does not have very much // traffic except for a robed person strolling past every now and then. It also	-	+
+1798728915	cmd	Astarti	42	2415	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798728916	cmd	Astarti	42	2402	dresden_xmas.are	standing	100	0	-	south		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798728917	cmd	Astarti	42	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798728918	cmd	Astarti	42	4649	dresden_xmas.are	standing	100	0	-	down		Entrance to the Hall of Hero's. //   As you reach the end of the staircase you walk into a large chamber. // You notice that the room is several times the size of the tree itself	-	+
+1798728920	area	Astarti	42	39800	dungeon.are	dresden_xmas.are	dungeon.are	24	east
+1798728920	area	Eclipse	70	39800	dungeon.are	dresden_xmas.are	dungeon.are	24	east(another's)
+1798728920	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	east		The Dungeon Warden's Hall //   A long, low hall cut into the bedrock beneath the great oak, lit by // lanterns hung from the roots that break through the ceiling.  Benches line	-	+
+1798728921	cmd	Astarti	42	39800	dungeon.are	standing	100	0	-	dungeon		You are not in a dungeon.  DUNGEON START in Hollis Vane's hall begins one (HELP DUNGEON). // Hero: 7998/5000 quest points (100%). // Best Normal clear: 8 min.  Hard mode is open to you (DUNGEON START HARD).	-	+
+1798728922	cmd	Astarti	42	40000	dungeon.are	standing	100	26	-	dungeon	start	Found for you: Moth-eaten gauntlets. // About the same as an empty slot. // Found for you: a Sturdy band.	-	+
+1798728925	cmd	Astarti	42	40000	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798728926	cmd	Astarti	42	40000	dungeon.are	standing	100	0	-	look		The foot of the hidden stair //   Bedrolls and dirty blankets lie in heaps along the walls.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.  The	-	+
+1798728926	area	Eclipse	70	9988	valhalla.are	dungeon.are	valhalla.are	6	goto
+1798728926	cmd	Eclipse	70	9988	valhalla.are	standing	100	0	-	goto	9988	Eclipse's Seat of Power. // [Room: 9988]     [Sector: Inside]     [Flags: Indoors Imp_Only] //   Before you is the largest skull you've ever seen.  It appears to be	-	+
