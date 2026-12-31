@@ -58818,3 +58818,13 @@
 1798734121	cmd	Astarti	44	40052	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch mauls The sailor.	-	-
 1798734124	cmd	Astarti	44	40052	dungeon.are	fighting	82	0	fight	time		It is 6 o'clock am, Day of Thunder, 24th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 16:22:04 2026	-	+
 1798734125	cmd	Astarti	44	40052	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'		-	-
+1798734127	coin	Astarti	44	40052	dungeon.are	+2	loot	autoloot	corpse of The sailor	3350100798
+1798734127	coin	Astarti	44	40052	dungeon.are	+78	loot	cast	corpse of The sailor	3350100876
+1798734127	cmd	Astarti	44	40052	dungeon.are	fighting	82	1	fight	cast	'vampiric touch'	You touch The sailor and devour his life force. // Your touch devastates The sailor! // The sailor is DEAD!!	-	+
+1798734130	cmd	Astarti	44	40052	dungeon.are	standing	83	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 43 (13/20 cleared), 154 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.5 levels (cap 0), 4023 experience, 116 quest points.	-	+
+1798734131	cmd	Astarti	44	40052	dungeon.are	standing	83	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798734131	cmd	Astarti	44	40034	dungeon.are	standing	83	0	-	south		A cramped holding cell //   Arrow slits look out onto nothing but rock and darkness.  A wanted poster // is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798734132	cmd	Astarti	44	40035	dungeon.are	standing	83	0	-	east		A kennel of iron cages //   Torches gutter in iron brackets, filling the passage with greasy smoke. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798734133	cmd	Astarti	44	40036	dungeon.are	standing	83	0	-	east		A hall of dice tables //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.	-	+
+1798734135	cmd	Astarti	44	40036	dungeon.are	standing	83	0	-	cast	'chill touch' foe	The swashbuckler turns blue and shivers. // Your chilling touch injures The swashbuckler.	-	-
+1798734137	cmd	Astarti	44	40036	dungeon.are	fighting	83	0	fight	cast	'chill touch'	The swashbuckler turns blue and shivers. // Your chilling touch devastates The swashbuckler!	-	-
