@@ -34456,3 +34456,20 @@
 1798760397	cmd	Astarti	49	40225	dungeon.are	fighting	61	0	fight	cast	'cause serious'	Your spell scratches the lost soul. [-1]	-	-
 1798760400	cmd	Astarti	49	40225	dungeon.are	fighting	61	0	fight	cast	'cause serious'	Your spell decimates the lost soul! [-28]	-	-
 1798760403	cmd	Astarti	49	40225	dungeon.are	fighting	61	0	fight	cast	'cause serious'	Your spell hits the lost soul. [-11]	-	-
+1798760406	cmd	Astarti	49	40225	dungeon.are	fighting	61	0	fight	cast	'cause serious'	Your spell devastates the lost soul! [-29]	-	-
+1798760409	coin	Astarti	49	40225	dungeon.are	+2	loot	autoloot	corpse of the lost soul	3378701306
+1798760409	coin	Astarti	49	40225	dungeon.are	+90	loot	cast	corpse of the lost soul	3378701396
+1798760409	cmd	Astarti	49	40225	dungeon.are	fighting	59	1	fight	cast	'cause serious'	Your spell decimates the lost soul! [-28] // The lost soul is DEAD!! // You receive 100 experience points.	-	+
+1798760412	cmd	Astarti	49	40225	dungeon.are	standing	59	0	-	dungeon		Vaults of the Last Vigil, floor 3 of 4 at level 48 (7/18 cleared), 159 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.6 levels (cap 0), 3168 experience, 161 quest points.	-	+
+1798760412	got	Astarti	49	40225	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798760412	cmd	Astarti	49	40225	dungeon.are	standing	59	0	-	get	key	You get a tarnished vault key.	-	-
+1798760413	cmd	Astarti	49	40225	dungeon.are	standing	59	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798760413	cmd	Astarti	49	40227	dungeon.are	standing	59	0	-	north		A cold embalming room //   Faded paintings of mourners walk in procession along the plaster.  Roots // have pushed through the ceiling and hang down like grey hair.	-	+
+1798760415	cmd	Astarti	49	40227	dungeon.are	standing	59	0	-	cast	'skeletal hands' foe	You summon aid from the netherworld. // Your grasping hands DISEMBOWELS An ominous mummy! [-43] // Your grasping hands decimates An ominous mummy! [-26]	-	+
+1798760417	cmd	Astarti	49	40227	dungeon.are	fighting	59	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798760420	cmd	Astarti	49	40227	dungeon.are	fighting	59	0	fight	cast	'energy drain'	Your alignment has lowered by 50. // Wow....what a rush! // Your energy drain wounds An ominous mummy. [-18]	-	-
+1798760423	cmd	Astarti	49	40227	dungeon.are	fighting	60	0	fight	cast	'energy drain'	Your alignment has lowered by 50. // Wow....what a rush! // Your energy drain hits An ominous mummy. [-11]	-	-
+1798760426	cmd	Astarti	49	40227	dungeon.are	fighting	61	0	fight	cast	'energy drain'	Your alignment has lowered by 50. // Your soul darkens: you are now Ruthless. // Wow....what a rush!	-	+
+1798760428	cmd	Astarti	49	40227	dungeon.are	fighting	63	0	fight	cast	'energy drain'		-	-
+1798760431	cmd	Astarti	49	40227	dungeon.are	fighting	60	0	fight	cast	'energy drain'	You lost your concentration.	-	-
+1798760434	cmd	Astarti	49	40227	dungeon.are	fighting	59	0	fight	cast	'chill touch'	Your chilling touch hits An ominous mummy. [-10]	-	-
