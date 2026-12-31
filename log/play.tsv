@@ -32025,3 +32025,38 @@
 1798749534	cmd	Astarti	46	40039	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch decimates The flaming beast from hell!	-	-
 1798749538	cmd	Astarti	46	40039	dungeon.are	fighting	87	0	fight	time		It is 1 o'clock am, Day of the Moon, 35th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 20:38:58 2026	-	+
 1798749538	cmd	Astarti	46	40039	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'		-	-
+1798749541	cmd	Astarti	46	40039	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch decimates The flaming beast from hell!	-	-
+1798749544	cmd	Astarti	46	40039	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch devastates The flaming beast from hell!	-	-
+1798749548	cmd	Astarti	46	40039	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'		-	-
+1798749551	cmd	Astarti	46	40039	dungeon.are	fighting	83	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch devastates The flaming beast from hell!	-	-
+1798749554	cmd	Astarti	46	40039	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch maims The flaming beast from hell!	-	-
+1798749557	cmd	Astarti	46	40039	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch MUTILATES The flaming beast from hell!	-	-
+1798749560	cmd	Astarti	46	40039	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch injures The flaming beast from hell.	-	-
+1798749563	cmd	Astarti	46	40039	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch scratches The flaming beast from hell.	-	-
+1798749566	cmd	Astarti	46	40039	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch MASSACRES The flaming beast from hell!	-	-
+1798749569	cmd	Astarti	46	40039	dungeon.are	fighting	91	0	fight	time		It is 1 o'clock am, Day of the Moon, 35th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 20:39:29 2026	-	+
+1798749570	coin	Astarti	46	40039	dungeon.are	+2	loot	autoloot	corpse of The flaming beast from hell	3362190536
+1798749570	coin	Astarti	46	40039	dungeon.are	+84	loot	cast	corpse of The flaming beast from hell	3362190620
+1798749570	cmd	Astarti	46	40039	dungeon.are	fighting	91	1	fight	cast	'vampiric touch'	You touch The flaming beast from hell and devour his life force. // Your touch maims The flaming beast from hell! // The flaming beast from hell is DEAD!!	-	+
+1798749573	cmd	Astarti	46	40039	dungeon.are	standing	93	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (6/22 cleared), 139 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.3 levels (cap 0), 2543 experience, 128 quest points.	-	+
+1798749573	cmd	Astarti	46	40039	dungeon.are	standing	93	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798749573	cmd	Astarti	46	40039	dungeon.are	standing	93	0	-	unlock	west	*Click*	-	-
+1798749573	cmd	Astarti	46	40039	dungeon.are	standing	93	0	-	open	west	Ok.	-	-
+1798749574	cmd	Astarti	46	40040	dungeon.are	standing	93	0	-	west		A sealed ember vault //   A broken anvil lies half sunk in hardened slag.  The stink of sulphur // hangs heavy here.  An iron-bound chest sits here, its bands blackened by	-	+
+1798749575	cmd	Astarti	46	40040	dungeon.are	standing	93	0	-	unlock	chest	*Click*	-	-
+1798749575	cmd	Astarti	46	40040	dungeon.are	standing	93	0	-	open	chest	Ok.	-	-
+1798749575	got	Astarti	46	40040	dungeon.are	39830	a Fine cape	armor	46	704076	get	an iron-bound chest
+1798749575	coin	Astarti	46	40040	dungeon.are	+2110000	loot	get	an iron-bound chest	3364300620
+1798749575	cmd	Astarti	46	40040	dungeon.are	standing	93	0	-	get	all chest	You get a Fine cape from an iron-bound chest. // About the same as a Sound cloak. // You get 211 gold coins from an iron-bound chest.	-	-
+1798749577	cmd	Astarti	46	40039	dungeon.are	standing	93	0	-	east		A scorched tunnel //   Old chains hang from the walls, their links fused together by heat.  Every // so often the floor trembles, and dust sifts down.	-	+
+1798749578	cmd	Astarti	46	40037	dungeon.are	standing	93	0	-	south		A ruined forge //   Every so often the floor trembles, and dust sifts down.  The stink of // sulphur hangs heavy here.	-	+
+1798749579	cmd	Astarti	46	40036	dungeon.are	standing	93	0	-	west		A ledge above glowing rock //   The stone underfoot is warm, and in places hot to the touch.  Ash drifts // down from cracks in the ceiling like grey snow.	-	+
+1798749580	cmd	Astarti	46	40036	dungeon.are	standing	93	0	-	cast	'chill touch' foe	Your chilling touch hits the Great Red Dragon.	-	-
+1798749583	cmd	Astarti	46	40036	dungeon.are	fighting	93	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch hits the Great Red Dragon.	-	-
+1798749586	cmd	Astarti	46	40036	dungeon.are	fighting	90	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch mauls the Great Red Dragon.	-	-
+1798749589	cmd	Astarti	46	40036	dungeon.are	fighting	90	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch grazes the Great Red Dragon.	-	-
+1798749591	cmd	Astarti	46	40036	dungeon.are	fighting	89	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch scratches the Great Red Dragon.	-	-
+1798749595	cmd	Astarti	46	40036	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch scratches the Great Red Dragon.	-	-
+1798749598	cmd	Astarti	46	40036	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch devastates the Great Red Dragon!	-	-
+1798749601	cmd	Astarti	46	40036	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch hits the Great Red Dragon.	-	-
+1798749604	cmd	Astarti	46	40036	dungeon.are	fighting	85	0	fight	cast	'chill touch'	The Great Red Dragon turns blue and shivers. // Your chilling touch scratches the Great Red Dragon.	-	-
