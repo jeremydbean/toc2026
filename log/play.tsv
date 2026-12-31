@@ -53076,3 +53076,11 @@
 1798705685	cmd	Astarti	37	40037	dungeon.are	standing	27	0	-	dungeon		The Burning Below, floor 2 of 4 at level 36 (3/27 cleared), 196 min left. // Floor 2 is Haunted: This floor is haunted: the restless dead walk among its creatures. // This floor's (Guardian) still holds the stair down.	-	+
 1798705686	cmd	Astarti	37	40037	dungeon.are	standing	27	0	-	sleep		You go to sleep.	-	-
 1798705865	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=3 mobs_fought=3 secs=900
+1798706212	cmd	Astarti	37	40037	dungeon.are	sleeping	79	0	-	restore	self		-	-
+1798706214	cmd	Astarti	37	40037	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798706215	cmd	Astarti	37	40037	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798706221	cmd	Astarti	37	40037	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798706221	cmd	Astarti	37	40034	dungeon.are	standing	100	0	-	west		A scorched tunnel //   The air shimmers with heat, and every breath burns.  Every so often the // floor trembles, and dust sifts down.	-	+
+1798706223	cmd	Astarti	37	40031	dungeon.are	standing	100	0	-	west		A smoking corridor //   Red light pulses dimly through cracks in the rock.  Every so often the // floor trembles, and dust sifts down.  Vents in the floor hiss with	-	+
+1798706224	cmd	Astarti	37	40030	dungeon.are	standing	99	0	-	west		You sweat profusely, and your skin burns. // You hit yourself. // The foot of the cinder stair	-	+
+1798706225	cmd	Astarti	37	40033	dungeon.are	standing	98	0	-	north		A cooling lava tube //   A broken anvil lies half sunk in hardened slag.  Black glass crunches // underfoot where the rock once ran like water.	-	+
