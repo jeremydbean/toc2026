@@ -58339,3 +58339,36 @@
 1798732351	cmd	Astarti	43	40031	dungeon.are	standing	52	0	-	east		A Healing Room //   Arrow slits look out onto nothing but rock and darkness.  Stolen crates // are stacked to the ceiling, their markings scraped off.  This is a	-	+
 1798732352	cmd	Astarti	43	40031	dungeon.are	standing	52	0	-	sleep		You go to sleep.	-	-
 1798732375	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=1 mobs_seen=9 mobs_fought=7 secs=900
+1798732452	cmd	Astarti	43	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798732454	cmd	Astarti	43	40040	dungeon.are	standing	100	0	-	north		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798732455	cmd	Astarti	43	40040	dungeon.are	standing	99	0	-	cast	'dust devil' foe	Your shrieking wind *** DEVASTATES *** The angry pirate!	-	-
+1798732458	cmd	Astarti	43	40040	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The angry pirate!	-	-
+1798732460	cmd	Astarti	43	40040	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind grazes The angry pirate.	-	-
+1798732463	cmd	Astarti	43	40040	dungeon.are	fighting	99	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The angry pirate!	-	-
+1798732467	cmd	Astarti	43	40040	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The angry pirate!	-	-
+1798732470	cmd	Astarti	43	40040	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES The angry pirate!	-	-
+1798732473	cmd	Astarti	43	40040	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The angry pirate!	-	-
+1798732476	cmd	Astarti	43	40040	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The angry pirate!	-	-
+1798732480	cmd	Astarti	43	40040	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind hits The angry pirate.	-	-
+1798732483	cmd	Astarti	43	40040	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The angry pirate!	-	-
+1798732486	coin	Astarti	43	40040	dungeon.are	+2	loot	autoloot	corpse of The angry pirate	3348129870
+1798732486	coin	Astarti	43	40040	dungeon.are	+84	loot	cast	corpse of The angry pirate	3348129954
+1798732486	cmd	Astarti	43	40040	dungeon.are	fighting	92	1	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The angry pirate! // The angry pirate is DEAD!! // You receive 100 experience points.	-	+
+1798732489	cmd	Astarti	43	40040	dungeon.are	standing	92	0	-	dungeon		Blackrook Hold, floor 2 of 4 at level 43 (2/20 cleared), 181 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.0 levels (cap 0), 2387 experience, 116 quest points.	-	+
+1798732489	cmd	Astarti	43	40041	dungeon.are	standing	92	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A barracks of filthy cots	-	+
+1798732489	cmd	Astarti	43	40041	dungeon.are	standing	92	0	-	unlock	east	*Click*	-	-
+1798732490	cmd	Astarti	43	40041	dungeon.are	standing	92	0	-	open	east	Ok.	-	-
+1798732490	cmd	Astarti	43	40042	dungeon.are	standing	92	0	-	east		A locked strongroom //   Dice, bones and empty bottles litter a table scarred with knife marks.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.  An	-	+
+1798732491	cmd	Astarti	43	40042	dungeon.are	standing	92	0	-	unlock	chest	*Click*	-	-
+1798732492	cmd	Astarti	43	40042	dungeon.are	standing	92	0	-	open	chest	Ok.	-	-
+1798732492	got	Astarti	43	40042	dungeon.are	39831	a Frayed sash	armor	43	658158	get	an iron-bound chest
+1798732492	coin	Astarti	43	40042	dungeon.are	+1970000	loot	get	an iron-bound chest	3350099954
+1798732492	cmd	Astarti	43	40042	dungeon.are	standing	92	0	-	get	all chest	You get a Frayed sash from an iron-bound chest. // About the same as an empty slot. // You get 197 gold coins from an iron-bound chest.	-	-
+1798732492	cmd	Astarti	43	40042	dungeon.are	standing	92	0	-	wear	'frayed sash'	You wear a Frayed sash about your waist.	-	-
+1798732493	cmd	Astarti	43	40041	dungeon.are	standing	92	0	-	west		A barracks of filthy cots //   A crude map of the trade roads is pinned up, the ambush spots circled. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798732494	cmd	Astarti	43	40040	dungeon.are	standing	92	0	-	south		A rigged corridor //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798732496	cmd	Astarti	43	40031	dungeon.are	standing	91	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You graze yourself. // A Healing Room	-	+
+1798732497	cmd	Astarti	43	40038	dungeon.are	standing	91	0	-	south		A cramped holding cell //   Stolen crates are stacked to the ceiling, their markings scraped off. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798732499	cmd	Astarti	43	40038	dungeon.are	standing	91	0	-	cast	'dust devil' foe	Your shrieking wind injures The pirate.	-	-
+1798732501	cmd	Astarti	43	40038	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The pirate!	-	-
+1798732504	cmd	Astarti	43	40038	dungeon.are	fighting	86	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The pirate!	-	-
