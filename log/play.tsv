@@ -59918,3 +59918,5 @@
 1798740872	cmd	Astarti	44	40063	dungeon.are	standing	15	0	-	north		You sweat profusely, and your skin burns. // You wound yourself. // You sure are BLEEDING!	-	+
 1798740873	cmd	Astarti	44	40062	dungeon.are	standing	13	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798740874	cmd	Astarti	44	40062	dungeon.are	standing	13	0	-	sleep		You go to sleep.	-	-
+1798741088	cmd	Astarti	44	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798741089	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	cast	'sanctuary'	You lost your concentration.	-	-
