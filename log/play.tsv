@@ -48073,3 +48073,16 @@
 1798686001	cmd	Astarti	32	40207	dungeon.are	standing	4	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (9/18 cleared), 179 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
 1798686003	cmd	Astarti	32	40207	dungeon.are	standing	4	0	-	cast	'cause serious' foe	Your spell grazes the Skeleton Warrior.	-	-
 1798686005	cmd	Astarti	32	40208	dungeon.are	fighting	2	0	fight	flee		A forgotten shrine //   A draught moves along the floor, though there is no door to let it in.  A // lid lies broken beside an open coffin, and the coffin is empty.  A shrine	-	+
+1798686006	cmd	Astarti	32	40208	dungeon.are	standing	2	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (9/18 cleared), 178 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798686007	cmd	Astarti	32	40208	dungeon.are	standing	2	0	-	dungeon	shrine	You lay a hand on a shrine of pale stone.  Its light rises and settles on you. // You feel blessed.	-	-
+1798686009	cmd	Astarti	32	40208	dungeon.are	standing	2	0	-	kill	foe	The wraith dodges your attack. // The wraith parries your attack. // The wraith parries your attack.	-	-
+1798686011	cmd	Astarti	32	40207	dungeon.are	fighting	1	0	fight	flee		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798686012	cmd	Astarti	32	40207	dungeon.are	standing	1	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (9/18 cleared), 178 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798686013	cmd	Astarti	32	40207	dungeon.are	standing	1	0	-	kill	foe	Your stab injures the Skeleton Warrior. // The Skeleton Warrior dodges your attack. // The Skeleton Warrior dodges your attack.	-	-
+1798686015	item	Astarti	32	40207	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	violence_update
+1798686015	death	Astarti	32	40207	dungeon.are	mob 39810 the Skeleton Warrior	killer_lvl=30 last=12 wrath hp_before=-2 from=39810 age=0s big=20 beating from=39810 age=39s max_hp=824 foes=1 wimpy=0 dt_room=0 sanct=1 linkdead=0 burst=26 burst_secs=0 cause=(violence)
+1798686015	area	Astarti	32	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	3734	death
+1798686016	cmd	Astarti	32	4216	dresden_xmas.are	resting	0	0	-	flee		You stand up. // You aren't fighting anyone.	-	-
+1798686019	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798686020	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798686020	cmd	Astarti	32	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
