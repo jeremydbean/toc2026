@@ -50431,3 +50431,29 @@
 1798692933	cmd	Ravagger	23	8918	grove.are	standing	84	0	-	west		The door is closed.	-	-
 1798692934	cmd	Ravagger	23	8918	grove.are	standing	84	0	-	open	w	Ok.	-	-
 1798692935	cmd	Ravagger	23	8919	grove.are	standing	84	0	-	west		The terrace //   You are standing on a sunlit terrace in front of Dragon's mansion. To the // west, there is a splendid view over the field down over the lake. To the north	-	+
+1798692936	cmd	Astarti	34	40050	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind wounds Faust the Cold.	-	-
+1798692939	cmd	Astarti	34	40050	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES Faust the Cold!	-	-
+1798692942	cmd	Ravagger	23	8919	grove.are	standing	84	0	-	open	n	Ok.	-	-
+1798692942	cmd	Astarti	34	40050	dungeon.are	fighting	77	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES Faust the Cold!	-	-
+1798692943	cmd	Ravagger	23	8917	grove.are	standing	84	0	-	north		The greenhouse //   This is Dragons' greenhouse. Green light filters in slantwise through the // plants, giving the room a subtropical ambience. It is not really hot in here,	-	+
+1798692945	cmd	Ravagger	23	8917	grove.are	standing	84	0	-	kill	dr	Your punch hits a druidess. // Your punch decimates a druidess!	-	-
+1798692945	cmd	Astarti	34	40050	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind wounds Faust the Cold.	-	-
+1798692949	cmd	Astarti	34	40050	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS Faust the Cold!	-	-
+1798692949	got	Ravagger	23	8917	grove.are	8918	some orangish herbs	pill	1	16	autoloot	corpse of a druidess
+1798692949	coin	Ravagger	23	8917	grove.are	+100	loot	autoloot	corpse of a druidess	15332833
+1798692949	coin	Ravagger	23	8917	grove.are	+1	loot	autoloot	corpse of a druidess	15332834
+1798692949	coin	Ravagger	23	8917	grove.are	+22	loot	(violence)	corpse of a druidess	15332856
+1798692952	cmd	Astarti	34	40050	dungeon.are	fighting	72	0	fight	cast	'dust devil'	Your shrieking wind *** DEMOLISHES *** Faust the Cold!	-	-
+1798692953	cmd	Ravagger	23	8917	grove.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
+1798692954	cmd	Ravagger	23	8917	grove.are	standing	84	0	-	open	n	I see no door n here.	-	-
+1798692955	cmd	Astarti	34	40050	dungeon.are	fighting	69	0	fight	cast	'dust devil'	Your shrieking wind MANGLES Faust the Cold!	-	-
+1798692955	cmd	Ravagger	23	8917	grove.are	standing	84	0	-	north		Alas, you cannot go that way.	-	-
+1798692957	cmd	Ravagger	23	8917	grove.are	standing	84	0	-	look		The greenhouse //   This is Dragons' greenhouse. Green light filters in slantwise through the // plants, giving the room a subtropical ambience. It is not really hot in here,	-	+
+1798692958	cmd	Astarti	34	40050	dungeon.are	fighting	69	0	fight	time		It is 3 o'clock pm, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 04:55:58 2026	-	+
+1798692958	cmd	Astarti	34	40050	dungeon.are	fighting	69	0	fight	cast	'dust devil'	Your shrieking wind devastates Faust the Cold!	-	-
+1798692959	cmd	Ravagger	23	8916	grove.are	standing	84	0	-	east		The ballroom //   You are standing in the middle of a vast palisander floor. This is where // Dragon entertains large number of guests, but the cloth-covered chairs	-	+
+1798692961	cmd	Astarti	34	40050	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind wounds Faust the Cold.	-	-
+1798692962	cmd	Ravagger	23	8916	grove.are	standing	84	0	-	open	s	Ok.	-	-
+1798692964	cmd	Ravagger	23	8918	grove.are	standing	84	0	-	south		The dining hall //   This is Dragons' dining hall. There is a large long solid oak table, // seating at least 24, with heavy, wooden chairs to match. The oak panel walls	-	+
+1798692964	cmd	Astarti	34	40050	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind MANGLES Faust the Cold!	-	-
+1798692965	cmd	Ravagger	23	8919	grove.are	standing	84	0	-	west		The terrace //   You are standing on a sunlit terrace in front of Dragon's mansion. To the // west, there is a splendid view over the field down over the lake. To the north	-	+
