@@ -59316,3 +59316,23 @@
 1798735975	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
 1798736875	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
 1798737775	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798738504	cmd	Astarti	44	40061	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798738505	cmd	Astarti	44	40061	dungeon.are	standing	100	0	-	cast	'armor'	You lost your concentration.	-	-
+1798738513	cmd	Astarti	44	40061	dungeon.are	standing	100	0	-	cast	'shield'	You lost your concentration.	-	-
+1798738518	cmd	Astarti	44	40061	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798738518	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	north		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
+1798738523	cmd	Astarti	44	40062	dungeon.are	standing	100	0	-	fill	skin spring	Your container is full.	-	-
+1798738524	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798738525	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798738525	cmd	Astarti	44	40063	dungeon.are	standing	100	0	-	kill	foe	The midshipman dodges your attack. // Your punch misses The midshipman. // Your punch misses The midshipman.	-	-
+1798738528	cmd	Astarti	44	40063	dungeon.are	fighting	97	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798738528	cmd	Astarti	44	40063	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch grazes The midshipman.	-	-
+1798738531	cmd	Astarti	44	40063	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798738534	cmd	Astarti	44	40063	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch decimates The midshipman!	-	-
+1798738538	cmd	Astarti	44	40063	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'		-	-
+1798738541	cmd	Astarti	44	40063	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'		-	-
+1798738544	cmd	Astarti	44	40063	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'		-	-
+1798738547	cmd	Astarti	44	40063	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
+1798738551	cmd	Astarti	44	40063	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch mauls The midshipman.	-	-
+1798738554	cmd	Astarti	44	40063	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch injures The midshipman.	-	-
+1798738557	cmd	Astarti	44	40063	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch The midshipman and devour his life force. // Your touch wounds The midshipman.	-	-
