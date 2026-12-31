@@ -32538,3 +32538,26 @@
 1798751898	cmd	Astarti	47	40044	dungeon.are	fighting	27	0	fight	cast	'cause serious'	Your spell hits An Ember Drake.	-	-
 1798751901	cmd	Astarti	47	40044	dungeon.are	fighting	27	0	fight	cast	'cause serious'	Your spell decimates An Ember Drake!	-	-
 1798751904	cmd	Astarti	47	40044	dungeon.are	fighting	27	0	fight	cast	'cause serious'	Your spell injures An Ember Drake.	-	-
+1798751908	cmd	Astarti	47	40044	dungeon.are	fighting	21	0	fight	cast	'cause serious'	Your spell scratches An Ember Drake.	-	-
+1798751911	cmd	Astarti	47	40044	dungeon.are	fighting	21	0	fight	cast	'cause serious'	Your spell scratches An Ember Drake.	-	-
+1798751914	cmd	Astarti	47	40046	dungeon.are	fighting	15	0	fight	flee		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1798751914	cmd	Astarti	47	40046	dungeon.are	standing	15	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (15/22 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3443 experience, 128 quest points.	-	+
+1798751915	cmd	Astarti	47	40046	dungeon.are	standing	15	0	-	kill	foe	Your stab misses an Efreet. // An Efreet dodges your attack. // Your stab injures an Efreet.	-	-
+1798751918	cmd	Astarti	47	40057	dungeon.are	fighting	15	0	fight	flee		A stair going down //   Every so often the floor trembles, and dust sifts down.  Ash drifts down // from cracks in the ceiling like grey snow.  Steps of black glass lead	-	+
+1798751918	cmd	Astarti	47	40057	dungeon.are	standing	15	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (15/22 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3443 experience, 128 quest points.	-	+
+1798751919	cmd	Astarti	47	40057	dungeon.are	standing	15	0	-	cast	'cause serious' foe	Your spell wounds Ivar Bane of Delvers.	-	-
+1798751922	cmd	Astarti	47	40046	dungeon.are	fighting	10	0	fight	flee		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1798751923	cmd	Astarti	47	40044	dungeon.are	fighting	5	0	fight	flee		A ruined forge //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798751923	cmd	Astarti	47	40044	dungeon.are	standing	5	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (15/22 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3443 experience, 128 quest points.	-	+
+1798751924	cmd	Astarti	47	40046	dungeon.are	fighting	0	0	fight	flee		A hall of black glass //   Ash drifts down from cracks in the ceiling like grey snow.  Old chains // hang from the walls, their links fused together by heat.	-	+
+1798751925	cmd	Astarti	47	40046	dungeon.are	standing	0	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (15/22 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3443 experience, 128 quest points.	-	+
+1798751926	cmd	Astarti	47	40046	dungeon.are	standing	0	0	-	kill	foe	Your stab misses an Efreet. // Your stab misses an Efreet. // Your stab misses an Efreet.	-	-
+1798751929	cmd	Astarti	47	40044	dungeon.are	fighting	0	0	fight	flee		A ruined forge //   Embers drift past on a hot wind from somewhere deeper.  A channel of // molten rock glows sullen red along one wall.	-	+
+1798751929	cmd	Astarti	47	40044	dungeon.are	standing	0	0	-	dungeon		The Burning Below, floor 2 of 4 at level 46 (15/22 cleared), 100 min left. // This floor's (Guardian) still holds the stair down. // This run: +1.7 levels (cap 0), 3443 experience, 128 quest points.	-	+
+1798751930	item	Astarti	47	40044	dungeon.are	39804	a tattered dungeon map	type=map level=1 worn=0 nested=0 timer=0 cond=100 inside=0	aggr_update
+1798751930	death	Astarti	47	40044	dungeon.are	mob 39810 An Ember Drake	killer_lvl=45 last=47 flaming bite hp_before=1 from=39810 age=0s big=62 flaming bite from=39810 age=18s max_hp=1062 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=104 burst_secs=6 cause=(aggr)
+1798751930	area	Astarti	47	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	7755	death
+1798751930	cmd	Astarti	47	4216	dresden_xmas.are	resting	0	0	-	east		You stand up. // Alas, you cannot go that way.	-	-
+1798751933	cmd	Astarti	47	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798751934	cmd	Astarti	47	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798751935	cmd	Astarti	47	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-

@@ -4503,3 +4503,8 @@
 4503	1798749243	corpse	archived	P6b249d2c030bb547	DaBotTwo	c6b2d7fa407e86b	rotted	(obj_update)	ended (rotted): it rotted away; 32 objects left in it	06cc694d
 4504	1798751284	corpse	archived	P6b249d2c030bb547	Dabottwo	c6b2dcbb9025c5e	rotted	(obj_update)	ended (rotted): it rotted away; 6 objects left in it	1c91c6a3
 4505	1798751634	snapshot	committed	P6b32f0c710975566	Astarti	-	level	-	Astarti.20261231_211354.level fnv b18892ce 127152 bytes	11298354
+4506	1798751930	snapshot	committed	P6b32f0c710975566	Astarti	-	prepenalty	-	Astarti.20261231_211850.prepenalty fnv cf663f6e 127706 bytes	a6832835
+4507	1798751930	snapshot	committed	P6b32f0c710975566	Astarti	-	death	-	Astarti.20261231_211850.death fnv 626ba3dd 127706 bytes	ad4f0811
+4508	1798751930	request	pending	P6b32f0c710975566	Astarti	death:c6b36c6ba023757	death	(aggr_update)	corpse c6b36c6ba023757 in room 40044	142d8a75
+4509	1798751930	corpse	created	P6b32f0c710975566	Astarti	c6b36c6ba023757	death	-	made in room 40044 holding 36 objects; death snapshot Astarti.20261231_211850.death	97277d88
+4510	1798751930	request	committed	P6b32f0c710975566	Astarti	death:c6b36c6ba023757	death	-	their save reached the disk	04b92e6b
