@@ -48150,3 +48150,21 @@
 1798686326	cmd	Astarti	32	40191	dungeon.are	standing	28	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1798686327	cmd	Astarti	32	40191	dungeon.are	standing	28	0	-	sleep		You go to sleep.	-	-
 1798686443	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798686444	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798686446	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798686448	cmd	Astarti	32	40193	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798686449	cmd	Astarti	32	40194	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798686450	cmd	Astarti	32	40195	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798686452	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798686453	cmd	Astarti	32	40197	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798686454	cmd	Astarti	32	40197	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch decimates A Smokey Wraith!	-	-
+1798686456	skill	Astarti	32	40197	dungeon.are	dodge	80	81	success	(violence)
+1798686458	cmd	Astarti	32	40197	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch hits A Smokey Wraith.	-	-
+1798686461	cmd	Astarti	32	40197	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch grazes A Smokey Wraith.	-	-
+1798686464	cmd	Astarti	32	40197	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch hits A Smokey Wraith.	-	-
+1798686467	cmd	Astarti	32	40197	dungeon.are	fighting	86	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch hits A Smokey Wraith.	-	-
+1798686470	cmd	Astarti	32	40197	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch mauls A Smokey Wraith.	-	-
+1798686473	cmd	Astarti	32	40197	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch scratches A Smokey Wraith.	-	-
+1798686476	cmd	Astarti	32	40197	dungeon.are	fighting	68	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch injures A Smokey Wraith.	-	-
+1798686480	cmd	Astarti	32	40197	dungeon.are	fighting	62	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798686483	cmd	Astarti	32	40197	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'	You touch A Smokey Wraith and devour his life force. // Your touch scratches A Smokey Wraith.	-	-
