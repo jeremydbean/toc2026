@@ -50236,3 +50236,36 @@
 1798692494	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	(social)		*Ding!*  Inspiration!	-	-
 1798692494	cmd	Astarti	34	40043	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'		-	-
 1798692497	cmd	Astarti	34	40043	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch scratches the gangster.	-	-
+1798692501	cmd	Astarti	34	40043	dungeon.are	fighting	66	0	fight	time		It is 7 o'clock am, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 04:48:21 2026	-	+
+1798692501	cmd	Astarti	34	40043	dungeon.are	fighting	66	0	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch mauls the gangster.	-	-
+1798692504	coin	Astarti	34	40043	dungeon.are	+1	loot	autoloot	corpse of the gangster	3311820544
+1798692504	coin	Astarti	34	40043	dungeon.are	+66	loot	cast	corpse of the gangster	3311820610
+1798692504	cmd	Astarti	34	40043	dungeon.are	fighting	65	1	fight	cast	'vampiric touch'	You touch the gangster and devour his life force. // Your touch maims the gangster! // The gangster is DEAD!!	-	+
+1798692507	cmd	Astarti	34	40043	dungeon.are	standing	65	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (17/18 cleared), 173 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1798692507	cmd	Astarti	34	40043	dungeon.are	standing	65	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798692507	cmd	Astarti	34	40043	dungeon.are	standing	65	0	-	unlock	north	*Click*	-	-
+1798692507	cmd	Astarti	34	40043	dungeon.are	standing	65	0	-	open	north	Ok.	-	-
+1798692508	cmd	Astarti	34	40044	dungeon.are	standing	65	0	-	north		A locked strongroom //   Arrow slits look out onto nothing but rock and darkness.  Rusty manacles // hang from a ring in the wall above a pile of straw.  An iron-bound chest	-	+
+1798692509	cmd	Astarti	34	40044	dungeon.are	standing	65	0	-	unlock	chest	*Click*	-	-
+1798692509	cmd	Astarti	34	40044	dungeon.are	standing	65	0	-	open	chest	Ok.	-	-
+1798692509	got	Astarti	34	40044	dungeon.are	39827	Stout gloves of Branani	armor	33	1010196	get	an iron-bound chest
+1798692509	coin	Astarti	34	40044	dungeon.are	+1510000	loot	get	an iron-bound chest	3313330610
+1798692509	cmd	Astarti	34	40044	dungeon.are	standing	65	0	-	get	all chest	You get Stout gloves of Branani from an iron-bound chest. // Not an upgrade: -3% damage per round over Gauntlets of the Iron Choir. // You get 151 gold coins from an iron-bound chest.	-	-
+1798692510	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	(social)		*Ding!*  Inspiration!	-	-
+1798692510	cmd	Astarti	34	40043	dungeon.are	standing	65	0	-	south		A storeroom of plunder //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798692512	cmd	Astarti	34	40040	dungeon.are	standing	65	0	-	south		A kennel of iron cages //   Someone has chalked a tally of shares on the wall, crossed out many // times.  Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798692513	cmd	Astarti	34	40046	dungeon.are	standing	65	0	-	south		A narrow smugglers' passage //   A crude map of the trade roads is pinned up, the ambush spots circled. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798692514	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	inventory		You are carrying: // ( 4) a potion of true sight // (14) a big pot pie	-	+
+1798692515	cmd	Astarti	34	40049	dungeon.are	standing	65	0	-	south		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1798692516	cmd	Astarti	34	40050	dungeon.are	standing	65	0	-	south		A smugglers' stair going down //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  A narrow	-	+
+1798692518	cmd	Astarti	34	40050	dungeon.are	standing	65	0	-	cast	'cause serious' foe	You lost your concentration. // Faust the Cold's beating decimates you!	-	-
+1798692521	cmd	Astarti	34	40050	dungeon.are	fighting	60	0	fight	cast	'cause serious'	Your spell scratches Faust the Cold.	-	-
+1798692523	cmd	Astarti	34	40050	dungeon.are	fighting	57	0	fight	cast	'cause serious'	Your spell wounds Faust the Cold.	-	-
+1798692525	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	wear	lamp	You stop using an oil lamp. // You light an oil lamp and hold it.	-	-
+1798692526	cmd	Astarti	34	40050	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell mauls Faust the Cold.	-	-
+1798692529	cmd	Astarti	34	40050	dungeon.are	fighting	54	0	fight	cast	'cause serious'	Your spell hits Faust the Cold.	-	-
+1798692533	cmd	Astarti	34	40050	dungeon.are	fighting	55	0	fight	cast	'cause serious'	Your spell injures Faust the Cold.	-	-
+1798692534	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	look		The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the // world.  Candles gutter in the corners, their smoke mingling with the sweet	-	+
+1798692535	area	Ravagger	23	2439	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	231	down
+1798692535	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	1	-	down		The world settles gently back around you. // The Oracle closes her eyes and fades from view. // Outside the Western Gates of Dresden.	-	+
+1798692536	cmd	Astarti	34	40050	dungeon.are	fighting	52	0	fight	cast	'cause serious'	Your spell mauls Faust the Cold.	-	-
