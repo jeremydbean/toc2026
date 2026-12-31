@@ -49532,3 +49532,25 @@
 1798690772	cmd	Astarti	33	40031	dungeon.are	standing	49	0	-	west		A Healing Room //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
 1798690773	cmd	Astarti	33	40031	dungeon.are	standing	49	0	-	fill	skin spring	Your container is full.	-	-
 1798690774	cmd	Astarti	33	40031	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1798690932	cmd	Astarti	33	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798690933	cmd	Astarti	33	40031	dungeon.are	standing	100	0	-	cast	'shield'	You lost your concentration.	-	-
+1798690940	cmd	Astarti	33	40031	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798690940	cmd	Astarti	33	40041	dungeon.are	standing	100	0	-	south		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798690941	cmd	Astarti	33	40041	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798690942	cmd	Astarti	33	40041	dungeon.are	standing	100	0	-	kill	foe	The gangster parries your attack. // Your stab misses the gangster. // The gangster dodges your attack.	-	-
+1798690944	cmd	Astarti	33	40041	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch scratches the gangster.	-	-
+1798690947	cmd	Astarti	33	40041	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The gangster turns blue and shivers. // Your chilling touch hits the gangster.	-	-
+1798690950	cmd	Astarti	33	40041	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch grazes the gangster.	-	-
+1798690953	cmd	Astarti	33	40041	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch scratches the gangster.	-	-
+1798690956	cmd	Astarti	33	40041	dungeon.are	fighting	92	0	fight	cast	'chill touch'	Your chilling touch grazes the gangster.	-	-
+1798690959	cmd	Astarti	33	40041	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the gangster!	-	-
+1798690963	cmd	Astarti	33	40041	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES the gangster!	-	-
+1798690966	cmd	Astarti	33	40041	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind wounds the gangster.	-	-
+1798690969	cmd	Astarti	33	40041	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind wounds the gangster.	-	-
+1798690972	cmd	Astarti	33	40041	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind maims the gangster!	-	-
+1798690976	cmd	Astarti	33	40041	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the gangster!	-	-
+1798690979	coin	Astarti	33	40041	dungeon.are	+1	loot	autoloot	corpse of the gangster	3310309713
+1798690979	coin	Astarti	33	40041	dungeon.are	+64	loot	(violence)	corpse of the gangster	3310309777
+1798690979	cmd	Astarti	33	40041	dungeon.are	standing	87	0	-	cast	'dust devil'	Cast the spell on whom?	-	-
+1798690979	cmd	Astarti	33	40041	dungeon.are	standing	87	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (4/18 cleared), 199 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798690980	cmd	Astarti	33	40041	dungeon.are	standing	87	0	-	cast	'shield'	You lost your concentration.	-	-
