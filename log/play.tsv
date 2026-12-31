@@ -50502,3 +50502,11 @@
 1798693020	cmd	Astarti	34	40031	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
 1798693020	cmd	Ravagger	23	8901	grove.are	standing	89	0	-	look		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // can feel a strange sensation of contentedness and relief seeping through You,	-	+
 1798693023	cmd	Ravagger	23	8902	grove.are	standing	89	0	-	east		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // feel unusually happy here, as if great burdens have been lifted from Your	-	+
+1798693026	cmd	Ravagger	23	8903	grove.are	standing	89	0	-	east		A clearing in the woods //   You are standing in a clearing in the light woods. Somehow, this place // seems powerfully DIFFERENT from the rest of the forest, as if something is	-	+
+1798693029	cmd	Ravagger	23	8903	grove.are	standing	89	0	-	up		Alas, you cannot go that way.	-	-
+1798693031	area	Ravagger	23	5378	mirror.are	grove.are	mirror.are	30	north
+1798693031	cmd	Ravagger	23	5378	mirror.are	standing	89	0	-	north		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
+1798693033	cmd	Ravagger	23	5375	mirror.are	standing	89	0	-	up		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
+1798693036	cmd	Ravagger	23	5376	mirror.are	standing	89	0	-	north		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
+1798693038	cmd	Ravagger	23	5376	mirror.are	standing	94	0	-	north		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
+1798693042	cmd	Ravagger	23	5375	mirror.are	standing	94	0	-	east		The Void //   You are standing in the middle of something you cannot explain.  You see // stars yet you cannot see what you are standing on.  You are not standing	-	+
