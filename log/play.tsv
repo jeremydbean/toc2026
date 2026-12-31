@@ -56650,3 +56650,24 @@
 1798721148	cmd	Astarti	41	40066	dungeon.are	standing	85	0	-	north		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
 1798721149	cmd	Astarti	41	40079	dungeon.are	standing	85	0	-	north		A shard of drifting rock //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
 1798721150	cmd	Astarti	41	40079	dungeon.are	standing	85	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798721155	cmd	Astarti	41	40079	dungeon.are	standing	85	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798721155	cmd	Astarti	41	40066	dungeon.are	standing	85	0	-	south		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798721156	cmd	Astarti	41	40067	dungeon.are	standing	85	0	-	east		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798721157	cmd	Astarti	41	40075	dungeon.are	standing	85	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798721159	cmd	Astarti	41	40075	dungeon.are	standing	85	0	-	kill	foe	The wraith dodges your attack. // Your stab misses the wraith. // The wraith parries your attack.	-	-
+1798721165	cmd	Astarti	41	40075	dungeon.are	fighting	84	0	fight	cast	'chill touch'	Your chilling touch hits the wraith.	-	-
+1798721168	cmd	Astarti	41	40075	dungeon.are	fighting	81	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch hits the wraith.	-	-
+1798721172	cmd	Astarti	41	40075	dungeon.are	fighting	79	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798721172	cmd	Astarti	41	40075	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch grazes the wraith.	-	-
+1798721175	cmd	Astarti	41	40075	dungeon.are	fighting	79	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch hits the wraith.	-	-
+1798721179	cmd	Astarti	41	40075	dungeon.are	fighting	74	0	fight	cast	'chill touch'	Your chilling touch wounds the wraith.	-	-
+1798721182	cmd	Astarti	41	40075	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch grazes the wraith.	-	-
+1798721185	cmd	Astarti	41	40075	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch hits the wraith.	-	-
+1798721188	cmd	Astarti	41	40075	dungeon.are	fighting	74	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch decimates the wraith!	-	-
+1798721192	cmd	Astarti	41	40075	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch wounds the wraith.	-	-
+1798721195	cmd	Astarti	41	40075	dungeon.are	fighting	70	0	fight	cast	'chill touch'	Your chilling touch grazes the wraith.	-	-
+1798721198	cmd	Astarti	41	40075	dungeon.are	fighting	69	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch injures the wraith.	-	-
+1798721199	laid	-	0	0	-	1171	herb	48	an alfalfa sprout	19	connect.are	scatter
+1798721199	laid	-	0	0	-	1172	herb	53	a huckleberry	43	connect.are	scatter
+1798721199	laid	-	0	0	-	1173	component	85	a vial of crushed tarrasque scale	1026	uargo.are	scatter
+1798721201	cmd	Astarti	41	40075	dungeon.are	fighting	70	0	fight	cast	'chill touch'	The wraith turns blue and shivers. // Your chilling touch mauls the wraith.	-	-
