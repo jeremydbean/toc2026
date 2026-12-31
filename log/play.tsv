@@ -51166,3 +51166,14 @@
 1798697259	cmd	Astarti	35	40094	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch decimates a rogue noble!	-	-
 1798697262	cmd	Astarti	35	40094	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'		-	-
 1798697265	cmd	Astarti	35	40094	dungeon.are	fighting	94	0	fight	cast	'vampiric touch'		-	-
+1798697268	cmd	Astarti	35	40094	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch a rogue noble and devour his life force. // Your touch hits a rogue noble.	-	-
+1798697270	skill	Astarti	35	40094	dungeon.are	dodge	85	86	success	(violence)
+1798697272	cmd	Astarti	35	40094	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'		-	-
+1798697273	coin	Astarti	35	40094	dungeon.are	+1	loot	autoloot	corpse of a rogue noble	3313331484
+1798697273	coin	Astarti	35	40094	dungeon.are	+64	loot	(violence)	corpse of a rogue noble	3313331548
+1798697275	cmd	Astarti	35	40094	dungeon.are	standing	93	0	-	dungeon		Redhand Stockade, floor 4 of 4 at level 35 (3/21 cleared), 94 min left. // Below waits Ironjaw Brask the Ransom-Taker: Vampiric. // This run: +2.7 levels (cap 0), 5499 experience, 341 quest points.	-	+
+1798697275	cmd	Astarti	35	40094	dungeon.are	standing	93	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798697277	cmd	Astarti	35	40097	dungeon.are	standing	93	0	-	west		A guardroom //   A crude map of the trade roads is pinned up, the ambush spots circled. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798697278	cmd	Astarti	35	40097	dungeon.are	standing	93	0	-	cast	'chill touch' foe	The captain turns blue and shivers. // Your chilling touch decimates the captain!	-	-
+1798697281	cmd	Astarti	35	40097	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch injures the captain.	-	-
+1798697284	cmd	Astarti	35	40097	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch scratches the captain.	-	-
