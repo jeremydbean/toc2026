@@ -50269,3 +50269,53 @@
 1798692535	area	Ravagger	23	2439	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	231	down
 1798692535	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	1	-	down		The world settles gently back around you. // The Oracle closes her eyes and fades from view. // Outside the Western Gates of Dresden.	-	+
 1798692536	cmd	Astarti	34	40050	dungeon.are	fighting	52	0	fight	cast	'cause serious'	Your spell mauls Faust the Cold.	-	-
+1798692539	cmd	Astarti	34	40050	dungeon.are	fighting	52	0	fight	cast	'cause serious'	Your spell scratches Faust the Cold.	-	-
+1798692542	cmd	Astarti	34	40050	dungeon.are	fighting	52	0	fight	cast	'cause serious'	Your spell mauls Faust the Cold.	-	-
+1798692542	area	Ravagger	23	6000	haon.are	dresden_xmas.are	haon.are	7	west
+1798692542	cmd	Ravagger	23	6000	haon.are	standing	100	0	-	west		The edge of the forest //   You are standing at the eastern edge of a big forest.  To the east is the // West Gate of Dresden and to the west is a narrow trail, leading in through	-	+
+1798692545	cmd	Astarti	34	40050	dungeon.are	fighting	49	0	fight	cast	'cause serious'	Your spell wounds Faust the Cold.	-	-
+1798692547	area	Ravagger	23	2439	dresden_xmas.are	haon.are	dresden_xmas.are	5	east
+1798692547	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	east		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798692549	cmd	Ravagger	23	3900	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1798692549	cmd	Astarti	34	40050	dungeon.are	fighting	49	0	fight	cast	'cause serious'	Your spell hits Faust the Cold.	-	-
+1798692550	cmd	Ravagger	23	3901	dresden_xmas.are	standing	100	0	-	north		West trail around Dresden //   You are on a dusty trail following the outside wall of Dresden. // To the east the wall towers over you and to the west you see the	-	+
+1798692551	cmd	Ravagger	23	3902	dresden_xmas.are	standing	100	0	-	north		Northwest corner of dusty trail. //   You are standing outside the northwestern corner of the city wall. // The trail leads east following the north wall and south towards the gate.	-	+
+1798692552	cmd	Astarti	34	40050	dungeon.are	fighting	49	0	fight	time		It is 8 o'clock am, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 04:49:12 2026	-	+
+1798692552	cmd	Ravagger	23	3903	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1798692552	cmd	Astarti	34	40050	dungeon.are	fighting	49	0	fight	cast	'cause serious'	Your spell grazes Faust the Cold.	-	-
+1798692555	cmd	Astarti	34	40050	dungeon.are	fighting	46	0	fight	cast	'cause serious'	Your spell hits Faust the Cold.	-	-
+1798692556	cmd	Ravagger	23	3903	dresden_xmas.are	standing	100	0	-	drop	lamp	You drop an oil lamp.	-	-
+1798692558	cmd	Astarti	34	40050	dungeon.are	fighting	46	0	fight	cast	'cause serious'	Your spell scratches Faust the Cold.	-	-
+1798692559	coin	Ravagger	23	3903	dresden_xmas.are	+2	loot	sacrifice	-	15332455
+1798692559	cmd	Ravagger	23	3903	dresden_xmas.are	standing	100	0	-	sacrifice	lamp	The Gods give you 2 copper coins for your sacrifice.	-	-
+1798692561	cmd	Ravagger	23	3903	dresden_xmas.are	standing	100	0	-	ne		Alas, you cannot go that way.	-	-
+1798692561	cmd	Astarti	34	40050	dungeon.are	fighting	43	0	fight	cast	'cause serious'	Your spell grazes Faust the Cold.	-	-
+1798692563	cmd	Ravagger	23	3904	dresden_xmas.are	standing	100	0	-	east		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1798692564	area	Ravagger	23	300	plains.are	dresden_xmas.are	plains.are	17	north
+1798692564	cmd	Ravagger	23	300	plains.are	standing	100	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798692564	cmd	Astarti	34	40050	dungeon.are	fighting	43	0	fight	cast	'cause serious'	Your spell wounds Faust the Cold.	-	-
+1798692567	area	Ravagger	23	3904	dresden_xmas.are	plains.are	dresden_xmas.are	3	south
+1798692567	cmd	Ravagger	23	3904	dresden_xmas.are	standing	100	0	-	south		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1798692568	cmd	Astarti	34	40050	dungeon.are	fighting	41	0	fight	cast	'cause serious'	Your spell mauls Faust the Cold.	-	-
+1798692570	cmd	Ravagger	23	3905	dresden_xmas.are	standing	100	0	-	east		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1798692571	cmd	Astarti	34	40050	dungeon.are	fighting	39	0	fight	cast	'cause serious'	Your spell injures Faust the Cold.	-	-
+1798692571	cmd	Ravagger	23	3906	dresden_xmas.are	standing	100	0	-	east		Northeast corner of dusty trail. //   You are standing outside the northeastern corner of the city wall. // The trail leads west following the north wall and south towards the gate.	-	+
+1798692573	area	Ravagger	23	56	connect.are	dresden_xmas.are	connect.are	6	east
+1798692573	cmd	Ravagger	23	56	connect.are	standing	100	0	-	east		Peaceful Path //   Immediately upon setting foot on this path, you are filled with a feeling // of peace and tranquility.  The feeling gets stronger towards the east.	-	+
+1798692574	cmd	Astarti	34	40050	dungeon.are	fighting	35	0	fight	cast	'cause serious'	Your spell grazes Faust the Cold.	-	-
+1798692577	cmd	Astarti	34	40050	dungeon.are	fighting	35	0	fight	cast	'cause serious'	Your spell decimates Faust the Cold!	-	-
+1798692578	area	Ravagger	23	8950	grove.are	connect.are	grove.are	5	east
+1798692578	cmd	Ravagger	23	8950	grove.are	standing	100	0	-	east		At the edge of the grove //   You are standing at the entrace of a beautiful grove of trees, and your // heart is filled with pure, peaceful thoughts.  This looks like a safe place	-	+
+1798692579	cmd	Ravagger	23	8951	grove.are	standing	100	0	-	east		Inside the grove //   As you walk among the stately oaks of this grove, you feel at peace and  // in harmony with this beautiful forest.  If only the rest of the lands were	-	+
+1798692581	cmd	Astarti	34	40050	dungeon.are	fighting	35	0	fight	cast	'cause serious'	Your spell hits Faust the Cold.	-	-
+1798692584	cmd	Astarti	34	40050	dungeon.are	fighting	32	0	fight	time		It is 8 o'clock am, Day of Deception, 30th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 04:49:44 2026	-	+
+1798692584	cmd	Astarti	34	40050	dungeon.are	fighting	32	0	fight	cast	'cause serious'	Your spell hits Faust the Cold.	-	-
+1798692585	cmd	Ravagger	23	8951	grove.are	standing	100	0	-	where		Players near you: // There's no one around you.	-	-
+1798692587	cmd	Ravagger	23	8904	grove.are	standing	100	0	-	east		The holy grove //   You are standing amidst the ancient oaks and poplars in the holy grove. You // feel calm and relaxed here, as if great burdens have been lifted from Your	-	+
+1798692587	cmd	Astarti	34	40050	dungeon.are	fighting	32	0	fight	cast	'cause serious'	Your spell injures Faust the Cold.	-	-
+1798692590	cmd	Astarti	34	40050	dungeon.are	fighting	32	0	fight	cast	'cause serious'	Your spell wounds Faust the Cold.	-	-
+1798692592	cmd	Ravagger	23	8904	grove.are	standing	100	0	-	consider	dru	An elder druidess is far below your level. // An elder druidess has about half your hit points. // Blow for blow, you would need about 100 rounds to bring an elder druidess down; she would need about 97 rounds for you.	-	+
+1798692593	cmd	Astarti	34	40050	dungeon.are	fighting	29	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798692596	cmd	Astarti	34	40050	dungeon.are	fighting	26	0	fight	cast	'cause serious'	Your spell injures Faust the Cold.	-	-
+1798692598	cmd	Ravagger	23	8904	grove.are	standing	100	0	-	examine	dru	She looks ageless, as do all druids.  She smiles a beautiful smile at you. // An elder druidess is in excellent condition. // An elder druidess is using:	-	+
+1798692600	cmd	Astarti	34	40050	dungeon.are	fighting	26	0	fight	cast	'cause serious'	Your spell hits Faust the Cold.	-	-
