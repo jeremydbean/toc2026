@@ -56518,3 +56518,31 @@
 1798720857	laid	-	0	0	-	1152	herb	37	a sprig of catnip	5008	eastern.are	scatter
 1798720857	laid	-	0	0	-	1153	component	83	a vial of thessalhydra venom	2228	draconia.are	scatter
 1798720863	cmd	Astarti	41	40061	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798720864	cmd	Astarti	41	40061	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798720866	cmd	Astarti	41	40062	dungeon.are	standing	100	0	-	east		A chamber of silent bells //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798720868	cmd	Astarti	41	40063	dungeon.are	standing	100	0	-	east		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798720869	cmd	Astarti	41	40082	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Sound comes a moment late, as if the air must think about carrying it. // Light bends around the corners of the room and pools on the ceiling.	-	+
+1798720871	cmd	Astarti	41	40082	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798720871	cmd	Astarti	41	40082	dungeon.are	standing	100	0	-	kill	foe	Your stab mauls an Orgeem Imp. // Your stab grazes an Orgeem Imp. // An Orgeem Imp dodges your attack.	-	-
+1798720874	cmd	Astarti	41	40082	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind grazes an Orgeem Imp.	-	-
+1798720876	cmd	Astarti	41	40082	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind MANGLES an Orgeem Imp!	-	-
+1798720879	cmd	Astarti	41	40082	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** an Orgeem Imp!	-	-
+1798720882	cmd	Astarti	41	40082	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind devastates an Orgeem Imp!	-	-
+1798720885	cmd	Astarti	41	40082	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind injures an Orgeem Imp.	-	-
+1798720889	cmd	Astarti	41	40082	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind wounds an Orgeem Imp.	-	-
+1798720892	cmd	Astarti	41	40082	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES an Orgeem Imp!	-	-
+1798720895	cmd	Astarti	41	40082	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** an Orgeem Imp!	-	-
+1798720898	cmd	Astarti	41	40082	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind MANGLES an Orgeem Imp!	-	-
+1798720899	got	Astarti	41	40082	dungeon.are	39837	a strong healing draught	potion	41	313773	autoloot	corpse of an Orgeem Imp
+1798720899	coin	Astarti	41	40082	dungeon.are	+2	loot	autoloot	corpse of an Orgeem Imp	3344978408
+1798720899	coin	Astarti	41	40082	dungeon.are	+76	loot	(violence)	corpse of an Orgeem Imp	3344978484
+1798720901	cmd	Astarti	41	40082	dungeon.are	standing	92	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 41 (11/18 cleared), 127 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4311 experience, 209 quest points.	-	+
+1798720901	cmd	Astarti	41	40082	dungeon.are	standing	92	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798720902	cmd	Astarti	41	40063	dungeon.are	standing	92	0	-	south		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798720904	cmd	Astarti	41	40070	dungeon.are	standing	92	0	-	south		A shard of drifting rock //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798720905	cmd	Astarti	41	40070	dungeon.are	standing	92	0	-	cast	'vampiric touch' foe	You touch The Demi-Lich and devour his life force. // Your touch decimates The Demi-Lich!	-	-
+1798720908	cmd	Astarti	41	40070	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch hits The Demi-Lich.	-	-
+1798720909	laid	-	0	0	-	1157	herb	43	a sprig of hyssop	18123	icekeep.are	scatter
+1798720909	laid	-	0	0	-	1158	herb	37	a sprig of catnip	18123	icekeep.are	scatter
+1798720911	cmd	Astarti	41	40070	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch decimates The Demi-Lich!	-	-
+1798720913	cmd	Astarti	41	40070	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch hits The Demi-Lich.	-	-
