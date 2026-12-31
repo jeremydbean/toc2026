@@ -33849,3 +33849,21 @@
 1798757997	cmd	Astarti	48	40206	dungeon.are	fighting	50	0	fight	cast	'vampiric touch'		-	-
 1798758000	cmd	Astarti	48	40206	dungeon.are	fighting	50	0	fight	cast	'vampiric touch'		-	-
 1798758003	cmd	Astarti	48	40206	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'	You touch the Death knight and devour his life force. // Your touch hits the Death knight. [-11]	-	-
+1798758006	got	Astarti	48	40206	dungeon.are	39837	a draught of deep healing	potion	48	367344	autoloot	corpse of the Death knight
+1798758006	coin	Astarti	48	40206	dungeon.are	+2	loot	autoloot	corpse of the Death knight	3377239608
+1798758006	coin	Astarti	48	40206	dungeon.are	+96	loot	cast	corpse of the Death knight	3377239704
+1798758006	cmd	Astarti	48	40206	dungeon.are	fighting	48	1	fight	cast	'vampiric touch'	You touch the Death knight and devour his life force. // Your touch devastates the Death knight! [-31] // The Death knight is DEAD!!	-	+
+1798758009	cmd	Astarti	48	40206	dungeon.are	standing	49	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 48 (6/20 cleared), 199 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.7 levels (cap 0), 1390 experience, 51 quest points.	-	+
+1798758010	cmd	Astarti	48	40206	dungeon.are	standing	49	0	-	quaff	healing	You quaff a draught of deep healing. // Warmth floods through you and your wounds close. // A warm feeling fills your body.	-	-
+1798758010	cmd	Astarti	48	40192	dungeon.are	standing	88	0	-	west		A cramped burial cell //   The air is cold and smells of wet stone and old incense.  Faded paintings // of mourners walk in procession along the plaster.	-	+
+1798758010	cmd	Astarti	48	40192	dungeon.are	standing	88	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798758012	cmd	Astarti	48	40193	dungeon.are	standing	88	0	-	south		A trapped corridor //   Something has gnawed the edges of the burial shelves.  Names were carved // over the niches once; the damp has taken most of them.  Old pressure	-	+
+1798758013	cmd	Astarti	48	40193	dungeon.are	standing	88	0	-	kill	foe	The Demi-Lich dodges your attack. // Your stab scratches The Demi-Lich. [-3] // The Demi-Lich parries your attack.	-	-
+1798758016	cmd	Astarti	48	40193	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind scratches The Demi-Lich. [-4]	-	-
+1798758019	cmd	Astarti	48	40193	dungeon.are	fighting	83	0	fight	cast	'cause light'	Your spell injures The Demi-Lich. [-16]	-	-
+1798758022	cmd	Astarti	48	40193	dungeon.are	fighting	81	0	fight	cast	'cause light'	Your spell wounds The Demi-Lich. [-17]	-	-
+1798758024	cmd	Astarti	48	40193	dungeon.are	fighting	81	0	fight	cast	'cause light'	Your spell wounds The Demi-Lich. [-18]	-	-
+1798758028	cmd	Astarti	48	40193	dungeon.are	fighting	78	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798758031	cmd	Astarti	48	40193	dungeon.are	fighting	78	0	fight	cast	'cause light'	Your spell wounds The Demi-Lich. [-20]	-	-
+1798758034	cmd	Astarti	48	40193	dungeon.are	fighting	76	0	fight	cast	'cause light'	Your spell mauls The Demi-Lich. [-21]	-	-
+1798758037	cmd	Astarti	48	40193	dungeon.are	fighting	76	0	fight	cast	'cause light'	Your spell mauls The Demi-Lich. [-24]	-	-
