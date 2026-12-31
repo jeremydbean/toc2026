@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798752664
+LogO 1798752704
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 47
 Tru  70
-Plyd 250431
+Plyd 250471
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 223 620 47
-MeleeRatio 1086 553
+SkillDamage 214 621 47
+MeleeRatio 1152 554
 Scro 22
 Room 39800
 Dungeon 264 1798744676 20817 779 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  607 1035 2678 3826 752 752
+HMV  598 1000 2599 3844 752 752
 NewGold 840
 NewPlat 3358
-NewCopp 2686
+NewCopp 2780
 NewSilv 91
 BankCP 0
 IntTime 1798673374
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3479
+AchKills 3480
 AchQuests 0
 AchDeaths 15
 AchExplore 0
@@ -218,7 +218,7 @@ AchCount repairs 63
 AchCount dungeon-runs 55
 AchCount dungeon-floors 125
 AchCount dungeon-bosses 55
-AchCount dungeon-epics 16
+AchCount dungeon-epics 17
 AchCount dungeon-legendaries 5
 AchCount gems-combined 41
 AchCount dungeon-bounties 9
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798752664
+LastOut  1798752704
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,9 +238,8 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8382
-Exp  94557
+Exp  94657
 Act  65788
-AfBy 128
 Comm 24576
 Mounted 0
 On_Quest 0
@@ -273,11 +272,11 @@ Trai 24
 Tutorial 1 1828799
 TutSchool 1
 HeraldPamphlet 1
-Save  -15
+Save  -9
 Alig  0
-ACs -69 -69 -69 -69
+ACs -64 -64 -64 -64
 Attr 13 13 13 13 13 9
-AMod 0 2 0 0 2 0
+AMod 0 2 2 0 4 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Cheater of Death~
 Pnts 5080
@@ -357,9 +356,8 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'sanctuary'  45   0   0   0        128          0
-AffD 'shield'  42  43 -20  17          0          0
-AffD 'armor'  43  11 -20  17          0          0
+AffD 'shield'  42  42 -20  17          0          0
+AffD 'armor'  42  10 -20  17          0          0
 End
 
 #O
@@ -409,7 +407,7 @@ Name rimecrown coif rare~
 ShD  Rimecrown, a coif~
 Desc Rimecrown, a coif lies here.~
 ExtF 64
-Wear 6
+Wear -1
 Lev  42
 Cost 2571408
 Cond 100
@@ -685,21 +683,6 @@ ExDe sound sleeves common provenance~ Sound sleeves, item level 45.
 End
 
 #O
-Vnum 39838
-Nest 0
-Name scroll plain sight~
-ShD  a scroll of plain sight~
-Desc A scroll of plain sight lies here.~
-Wear -1
-Lev  45
-Cost 344385
-Cond 100
-Repd 0
-Val  45 80 -1 -1 0
-Spell 1 'identify'
-End
-
-#O
 Vnum 39820
 Nest 0
 Name plain stiletto common~
@@ -951,6 +934,47 @@ Affect -1 47 -1 2 5 0 0
 ExDe girdle ox magic provenance~ a girdle of the Ox, item level 47.
 Quality: magic; made for a mage.
 Found by Astarti on floor 2 of The Burning Below (run 264), 2026-12-31; serial 1798751700000.
+~
+End
+
+#O
+Vnum 39837
+Nest 0
+Name draught potion healing~
+ShD  a draught of deep healing~
+Desc A draught of deep healing lies here.~
+Wear -1
+Lev  47
+Cost 359691
+Cond 100
+Repd 0
+Val  47 77 -1 -1 1
+Spell 1 'heal'
+End
+
+#O
+Vnum 39824
+Nest 0
+Name cinderweave hood set epic~
+ShD  the Cinderweave hood~
+Desc The Cinderweave hood lies here.~
+ExtF 192
+Wear 6
+Lev  47
+Cost 4316292
+Cond 100
+Repd 0
+AffD 'set bonus' 8 -1 0 0 0 0
+Affect -1 47 -1 2 5 0 0
+AffD 'socket' 0 -1 0 0 0 0
+AffD 'socket' 0 -1 0 0 0 0
+Affect -1 47 -1 2 4 0 0
+Affect -1 47 -1 -11 17 0 0
+Affect -1 47 -1 18 12 0 0
+ExDe cinderweave hood set epic provenance~ the Cinderweave hood, item level 47.
+Quality: epic; made for a necromancer.
+Found by Astarti on floor 2 of The Burning Below (run 264), 2026-12-31; serial 1798752675000.
+One of The Cinderweave Vestments.
 ~
 End
 
