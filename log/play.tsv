@@ -46725,3 +46725,17 @@
 1798681591	refused	Astarti	30	40102	dungeon.are	stunned	0	0	-	west		You are too stunned to do that.	refusal:position	-
 1798681591	death	Astarti	30	40102	dungeon.are	mob 39810 the daemon	killer_lvl=29 last=31 wrath hp_before=0 from=39810 age=0s big=48 magic from=39812 age=15s max_hp=790 foes=1 wimpy=0 dt_room=0 sanct=0 linkdead=0 burst=105 burst_secs=10 cause=(violence)
 1798681591	area	Astarti	30	4216	dresden_xmas.are	dungeon.are	dresden_xmas.are	1053	death
+1798681594	cmd	Astarti	30	4216	dresden_xmas.are	resting	0	0	-	stand		You stand up.	-	-
+1798681596	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798681596	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798681599	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798681599	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798681602	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798681602	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798681605	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798681606	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	tk	astarti	You reach for it and lose your concentration.	-	-
+1798681608	cmd	Astarti	30	4216	dresden_xmas.are	standing	0	0	-	stand		You are already standing.	-	-
+1798681609	area	Astarti	30	40090	dungeon.are	dresden_xmas.are	dungeon.are	18	dungeon
+1798681609	cmd	Astarti	30	40090	dungeon.are	standing	0	0	-	dungeon	return	You make your way back down to your party. // The edge of the rift //   The stone underfoot is cold and smooth, and holds no reflection.  Gravity	-	+
+1798681613	cmd	Astarti	30	40091	dungeon.are	standing	1	0	-	west		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
+1798681615	cmd	Astarti	30	40091	dungeon.are	standing	1	0	-	sleep		You go to sleep.	-	-

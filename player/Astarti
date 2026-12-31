@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798681591
+LogO 1798681609
 Vers 4
 Prom ~
 Race human~
@@ -18,7 +18,7 @@ FeatHint 1961
 ChangesSeen ~
 UpdateSeen 2026-12-dungeons
 WebNotice 3
-Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies restore:death:c6b35b3f702bf31~
+Fixes 20261021-mage-groups 20261021-mage-weapons 20261029-spare-shards 20261030-spare-shards-again 20261112-quest-serial 20261112-hyrule-crumble 20261114-season-area-ids 20261116-wrapped-pools 20261123-hyrule-piece-credit 20261201-shout-ban 20261216-arcane-studies~
 AbilVer 4
 KitVer 1
 BestVer 2
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 30
 Tru  70
-Plyd 179822
+Plyd 179840
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -101,7 +101,7 @@ NoteSeq 79
 SkillDamage 129 319 30
 MeleeRatio 1178 319
 Scro 22
-Room 4216
+Room 39800
 Dungeon 258 1798672038 20817 779 455
 DRenown 954 954 0 20818 0 20817 8 0 0 20818 2974 8 9 4 1 8 1 0 6 1 0 2 150 150 -
 DMastery ember 6
@@ -114,7 +114,7 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  1 744 2265 2618 606 616
+HMV  13 744 2251 2618 616 616
 NewGold 346
 NewPlat 3288
 NewCopp 3294
@@ -222,7 +222,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798681591
+LastOut  1798681609
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -262,7 +262,7 @@ Color 15 6
 Color 16 6
 Color 17 10
 Color 18 12
-Pos  5
+Pos  8
 Prac 27
 Trai 5
 Tutorial 1 1828799
