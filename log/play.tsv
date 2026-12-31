@@ -47292,3 +47292,19 @@
 1798682744	cmd	Astarti	31	40180	dungeon.are	standing	49	0	-	west		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
 1798682746	cmd	Astarti	31	40163	dungeon.are	standing	49	0	-	north		A Healing Room //   Rusted iron rings are set into the walls at shoulder height.  Candle // stubs line a ledge, every one burned to the stone.  This is a healing	-	+
 1798682747	cmd	Astarti	31	40163	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1798682909	cmd	Astarti	31	40163	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798682911	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798682913	cmd	Astarti	31	40164	dungeon.are	standing	100	0	-	east		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.  Old	-	+
+1798682914	cmd	Astarti	31	40165	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A cramped burial cell	-	+
+1798682915	cmd	Astarti	31	40166	dungeon.are	standing	98	0	-	east		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.	-	+
+1798682917	cmd	Astarti	31	40167	dungeon.are	standing	98	0	-	south		A narrow burial passage //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1798682918	cmd	Astarti	31	40167	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798682918	cmd	Astarti	31	40167	dungeon.are	standing	98	0	-	kill	foe	The ghost dodges your attack. // The ghost parries your attack. // Your stab hits the ghost.	-	-
+1798682921	cmd	Astarti	31	40167	dungeon.are	fighting	98	0	fight	cast	'cause light'	Your spell hits the ghost.	-	-
+1798682924	cmd	Astarti	31	40167	dungeon.are	fighting	98	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798682927	cmd	Astarti	31	40167	dungeon.are	fighting	97	0	fight	cast	'cause light'	Your spell wounds the ghost.	-	-
+1798682930	cmd	Astarti	31	40167	dungeon.are	fighting	95	0	fight	cast	'cause light'	Your spell scratches the ghost.	-	-
+1798682933	cmd	Astarti	31	40167	dungeon.are	fighting	94	0	fight	cast	'cause light'	You lost your concentration.	-	-
+1798682936	cmd	Astarti	31	40167	dungeon.are	fighting	94	0	fight	cast	'cause light'	Your spell grazes the ghost.	-	-
+1798682940	cmd	Astarti	31	40167	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind injures the ghost.	-	-
+1798682943	cmd	Astarti	31	40167	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the ghost!	-	-
