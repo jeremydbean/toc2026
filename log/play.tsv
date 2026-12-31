@@ -33628,3 +33628,15 @@
 1798756688	cmd	Astarti	47	40165	dungeon.are	standing	59	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 47 (4/18 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.2 levels (cap 0), 429 experience, 0 quest points.	-	+
 1798756688	cmd	Astarti	47	40165	dungeon.are	standing	59	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798756689	cmd	Astarti	47	40166	dungeon.are	standing	59	0	-	north		A cold embalming room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798756690	cmd	Astarti	47	40168	dungeon.are	standing	59	0	-	east		A crooked stair landing //   Candle stubs line a ledge, every one burned to the stone.  A draught // moves along the floor, though there is no door to let it in.	-	+
+1798756692	cmd	Astarti	47	40168	dungeon.are	standing	59	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle *** DEVASTATES *** a lacedon! [-66]	-	+
+1798756694	cmd	Astarti	47	40168	dungeon.are	fighting	58	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing a lacedon. // Your tentacle injures a lacedon. [-15]	-	+
+1798756697	got	Astarti	47	40168	dungeon.are	39804	a tattered dungeon map	map	1	0	autoloot	corpse of a lacedon
+1798756697	got	Astarti	47	40168	dungeon.are	39838	a scroll of plain sight	scroll	47	359691	autoloot	corpse of a lacedon
+1798756697	coin	Astarti	47	40168	dungeon.are	+2	loot	autoloot	corpse of a lacedon	3377238952
+1798756697	coin	Astarti	47	40168	dungeon.are	+90	loot	cast	corpse of a lacedon	3377239042
+1798756697	cmd	Astarti	47	40168	dungeon.are	fighting	58	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes a lacedon and they jiggle and shake. // Your shock sphere === OBLITERATES === a lacedon! [-145]	-	+
+1798756700	cmd	Astarti	47	40168	dungeon.are	standing	58	0	-	dungeon		Vaults of the Last Vigil, floor 1 of 4 at level 47 (5/18 cleared), 221 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.3 levels (cap 0), 529 experience, 0 quest points.	-	+
+1798756700	cmd	Astarti	47	40171	dungeon.are	standing	58	0	-	north		A stair going down //   Candle stubs line a ledge, every one burned to the stone.  Rusted iron // rings are set into the walls at shoulder height.  A narrow stair winds	-	+
+1798756701	cmd	Astarti	47	40171	dungeon.are	standing	58	0	-	north		Alas, you cannot go that way.	-	-
+1798756702	cmd	Astarti	47	40171	dungeon.are	standing	58	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing Yorick the Stair-Sworn. // Your tentacle decimates Yorick the Stair-Sworn! [-27]	-	+
