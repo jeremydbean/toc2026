@@ -46659,3 +46659,23 @@
 1798681367	cmd	Astarti	30	40092	dungeon.are	standing	15	0	-	east		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
 1798681369	cmd	Astarti	30	40091	dungeon.are	standing	15	0	-	south		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
 1798681370	cmd	Astarti	30	40091	dungeon.are	standing	15	0	-	sleep		You go to sleep.	-	-
+1798681469	cmd	Astarti	30	40091	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798681470	cmd	Astarti	30	40091	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798681472	cmd	Astarti	30	40092	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798681473	cmd	Astarti	30	40093	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1798681475	cmd	Astarti	30	40094	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798681476	cmd	Astarti	30	40095	dungeon.are	standing	100	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Pale lines of // frost trace patterns no hand made on every surface.	-	+
+1798681477	cmd	Astarti	30	40096	dungeon.are	standing	100	0	-	north		A crumbling causeway //   The air tastes of metal and of nothing, both at once.  Something vast // moves in the black beyond the edge, and is gone.  The stones here crumble	-	+
+1798681478	cmd	Astarti	30	40097	dungeon.are	standing	98	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. // A shard of drifting rock	-	+
+1798681480	cmd	Astarti	30	40098	dungeon.are	standing	97	0	-	north		A chamber with no walls //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.	-	+
+1798681481	cmd	Astarti	30	40099	dungeon.are	standing	97	0	-	west		A chamber with no walls //   Something vast moves in the black beyond the edge, and is gone.  Your // shadow stretches the wrong way, toward nothing.	-	+
+1798681482	cmd	Astarti	30	40100	dungeon.are	standing	97	0	-	north		A threshold of broken light //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.  Beyond a ring of cold light	-	+
+1798681483	cmd	Astarti	30	40100	dungeon.are	standing	97	0	-	cast	'chill touch' foe	Your chilling touch scratches Katla the Ever-Watching.	-	-
+1798681486	cmd	Astarti	30	40100	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Katla the Ever-Watching turns blue and shivers. // Your chilling touch injures Katla the Ever-Watching.	-	-
+1798681489	cmd	Astarti	30	40100	dungeon.are	fighting	97	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798681489	cmd	Astarti	30	40100	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Katla the Ever-Watching turns blue and shivers. // Your chilling touch grazes Katla the Ever-Watching.	-	-
+1798681492	cmd	Astarti	30	40100	dungeon.are	fighting	93	0	fight	cast	'chill touch'	Your chilling touch scratches Katla the Ever-Watching.	-	-
+1798681496	cmd	Astarti	30	40100	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch injures Katla the Ever-Watching.	-	-
+1798681499	cmd	Astarti	30	40100	dungeon.are	fighting	82	0	fight	cast	'chill touch'	Your chilling touch scratches Katla the Ever-Watching.	-	-
+1798681502	cmd	Astarti	30	40100	dungeon.are	fighting	77	0	fight	cast	'chill touch'	Katla the Ever-Watching turns blue and shivers. // Your chilling touch injures Katla the Ever-Watching.	-	-
+1798681505	cmd	Astarti	30	40100	dungeon.are	fighting	72	0	fight	cast	'chill touch'	Your chilling touch hits Katla the Ever-Watching.	-	-
