@@ -47690,3 +47690,27 @@
 1798684535	cmd	Astarti	31	40163	dungeon.are	sleeping	35	0	-	restore	self		-	-
 1798684537	cmd	Astarti	31	40163	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798684538	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798684540	cmd	Astarti	31	40164	dungeon.are	standing	100	0	-	east		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.  Old	-	+
+1798684541	cmd	Astarti	31	40165	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A cramped burial cell	-	+
+1798684542	cmd	Astarti	31	40166	dungeon.are	standing	99	0	-	east		A narrow burial passage //   Names were carved over the niches once; the damp has taken most of them. // Something has gnawed the edges of the burial shelves.	-	+
+1798684543	cmd	Astarti	31	40167	dungeon.are	standing	99	0	-	south		A narrow burial passage //   Rusted iron rings are set into the walls at shoulder height.  Something // has gnawed the edges of the burial shelves.	-	+
+1798684545	cmd	Astarti	31	40168	dungeon.are	standing	99	0	-	south		A crooked stair landing //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
+1798684546	cmd	Astarti	31	40169	dungeon.are	standing	99	0	-	south		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
+1798684547	cmd	Astarti	31	40170	dungeon.are	standing	99	0	-	south		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.  Old	-	+
+1798684549	cmd	Astarti	31	40171	dungeon.are	standing	98	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of stone coffins	-	+
+1798684550	cmd	Astarti	31	40172	dungeon.are	standing	98	0	-	south		A stair going down //   Bones are stacked in the walls here, skulls facing out in neat rows.  A // draught moves along the floor, though there is no door to let it in.  A	-	+
+1798684552	cmd	Astarti	31	40172	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798684552	cmd	Astarti	31	40172	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind hits Hestra the Cruel.	-	-
+1798684555	cmd	Astarti	31	40172	dungeon.are	fighting	96	0	fight	skills		Level  1: dagger             100%      recall             100%       // Level  3: scrolls             75%       // Level  5: whip                15%      	-	+
+1798684555	cmd	Astarti	31	40172	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind scratches Hestra the Cruel.	-	-
+1798684558	cmd	Astarti	31	40172	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind MANGLES Hestra the Cruel!	-	-
+1798684561	cmd	Astarti	31	40172	dungeon.are	fighting	94	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798684561	got	Astarti	31	40172	dungeon.are	39800	a tarnished vault key	key	1	0	autoloot	corpse of Hestra the Cruel
+1798684561	got	Astarti	31	40172	dungeon.are	39833	a Champion's ring of the Sage	armor	31	948972	autoloot	corpse of Hestra the Cruel
+1798684561	coin	Astarti	31	40172	dungeon.are	+1	loot	autoloot	corpse of Hestra the Cruel	3299325197
+1798684561	coin	Astarti	31	40172	dungeon.are	+60	loot	(violence)	corpse of Hestra the Cruel	3299325257
+1798684564	cmd	Astarti	31	40172	dungeon.are	standing	94	0	-	dungeon		Sunken Crypt, floor 1 of 4 at level 30 (18/18 cleared), 202 min left. // The stair down is right here: go DOWN. // This run: +1.0 levels (cap 0), 1943 experience, 128 quest points.	-	+
+1798684564	cmd	Astarti	31	40172	dungeon.are	standing	94	0	-	wear	'champions ring sage'	You wear a Champion's ring of the Sage on your right finger.	-	-
+1798684565	cmd	Astarti	31	40172	dungeon.are	standing	94	0	-	wear	'champions ring sage'	You do not have that item.	-	-
+1798684565	cmd	Astarti	31	40190	dungeon.are	standing	94	1	-	down		Found for you: Dusktread boots. // Upgrade: +5% toughness over Lucky sabatons (+1 hidden). // Found for you: Sturdy gauntlets.	-	+
+1798684565	cmd	Astarti	31	40190	dungeon.are	standing	94	0	-	equipment		You are using: // <worn on finger>    a Battleworn signet // <worn on finger>    a Champion's ring of the Sage	-	+
