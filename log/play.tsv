@@ -52059,3 +52059,25 @@
 1798701341	cmd	Astarti	36	40096	dungeon.are	standing	17	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  This is	-	+
 1798701343	cmd	Astarti	36	40096	dungeon.are	standing	17	0	-	sleep		You go to sleep.	-	-
 1798701365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=0 mobs_fought=0 secs=900
+1798701492	cmd	Astarti	36	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798701494	cmd	Astarti	36	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798701496	cmd	Astarti	36	40093	dungeon.are	standing	100	0	-	west		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798701497	cmd	Astarti	36	40090	dungeon.are	standing	100	0	-	west		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798701498	cmd	Astarti	36	40092	dungeon.are	standing	100	0	-	south		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798701500	cmd	Astarti	36	40095	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798701501	cmd	Astarti	36	40099	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1798701502	cmd	Astarti	36	40103	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798701504	cmd	Astarti	36	40109	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798701505	cmd	Astarti	36	40111	dungeon.are	standing	100	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  A faint draught stirs	-	+
+1798701507	cmd	Astarti	36	40113	dungeon.are	standing	100	0	-	east		A fortified gate //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798701508	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A throne	-	+
+1798701510	cmd	Astarti	36	40114	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798701510	cmd	Astarti	36	40114	dungeon.are	fighting	100	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch hits Ironjaw Brask the Ransom-Taker.	-	-
+1798701513	cmd	Astarti	36	40114	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch injures Ironjaw Brask the Ransom-Taker.	-	-
+1798701516	cmd	Astarti	36	40114	dungeon.are	fighting	93	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch injures Ironjaw Brask the Ransom-Taker.	-	-
+1798701519	cmd	Astarti	36	40114	dungeon.are	fighting	92	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch scratches Ironjaw Brask the Ransom-Taker.	-	-
+1798701522	cmd	Astarti	36	40114	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'		-	-
+1798701525	cmd	Astarti	36	40114	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'		-	-
+1798701529	cmd	Astarti	36	40114	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'		-	-
+1798701532	cmd	Astarti	36	40114	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'		-	-
+1798701535	cmd	Astarti	36	40114	dungeon.are	fighting	71	0	fight	cast	'vampiric touch'	You touch Ironjaw Brask the Ransom-Taker and devour his life force. // Your touch scratches Ironjaw Brask the Ransom-Taker.	-	-
