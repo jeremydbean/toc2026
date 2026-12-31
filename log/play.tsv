@@ -49520,3 +49520,15 @@
 1798690756	skill	Astarti	33	40045	dungeon.are	cause serious	88	89	mistake	cast
 1798690756	cmd	Astarti	33	40045	dungeon.are	fighting	54	0	fight	cast	'cause serious'	You lost your concentration. // You learn from your mistakes, and your cause serious skill improves.	-	-
 1798690760	cmd	Astarti	33	40045	dungeon.are	fighting	51	0	fight	cast	'cause serious'	Your spell grazes the thief.	-	-
+1798690763	cmd	Astarti	33	40045	dungeon.are	fighting	49	0	fight	cast	'cause serious'	Your spell injures the thief.	-	-
+1798690766	coin	Astarti	33	40045	dungeon.are	+505000	loot	autoloot	corpse of the thief	3310309649
+1798690766	coin	Astarti	33	40045	dungeon.are	+1	loot	autoloot	corpse of the thief	3310309650
+1798690766	coin	Astarti	33	40045	dungeon.are	+62	loot	cast	corpse of the thief	3310309712
+1798690766	cmd	Astarti	33	40045	dungeon.are	fighting	49	2	fight	cast	'cause serious'	Your spell wounds the thief. // The thief is DEAD!! // You receive 100 experience points.	-	+
+1798690769	cmd	Astarti	33	40045	dungeon.are	standing	49	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (3/18 cleared), 202 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds t	-	+
+1798690769	cmd	Astarti	33	40039	dungeon.are	standing	49	0	-	north		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798690769	cmd	Astarti	33	40035	dungeon.are	standing	49	0	-	north		A hall of dice tables //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798690770	cmd	Astarti	33	40039	dungeon.are	standing	49	0	-	south		A barracks of filthy cots //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798690772	cmd	Astarti	33	40031	dungeon.are	standing	49	0	-	west		A Healing Room //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798690773	cmd	Astarti	33	40031	dungeon.are	standing	49	0	-	fill	skin spring	Your container is full.	-	-
+1798690774	cmd	Astarti	33	40031	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
