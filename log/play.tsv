@@ -50171,3 +50171,11 @@
 1798692225	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: // ( 4) (Magical) a potion of true sight // (14) a big pot pie	-	+
 1798692233	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	compare	cloak	A) a silvery cloak (level 18) // B) brass plate (level 18), worn // Slot: body.  Your damage comes from weapons.	-	+
 1798692244	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	drop	cloak	You drop a silvery cloak.	-	-
+1798692247	coin	Ravagger	23	2439	dresden_xmas.are	+36	loot	sacrifice	-	15332453
+1798692247	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	sacrifice	cloak	The Gods give you 36 copper coins for your sacrifice.	-	-
+1798692249	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	dismount		But....you aren't riding anything!	-	-
+1798692250	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	inventory		You are carrying: // ( 4) (Magical) a potion of true sight // (14) a big pot pie	-	+
+1798692257	cmd	Ravagger	23	3900	dresden_xmas.are	standing	100	0	-	north		It is pitch black ... 	-	-
+1798692260	cmd	Ravagger	23	3900	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     something. // <worn on finger>    something.	-	+
+1798692263	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	south		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798692270	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	help	light	'ELECTRIC SPELLS' 'SHOCKING GRASP' 'LIGHTNING BOLT' 'CHAIN LIGHTNING' 'CALL LIGHTNING' // Syntax: cast 'shocking grasp'   <victim> //         cast 'lightning bolt'   <victim>	-	+
