@@ -46154,3 +46154,41 @@
 1798680072	cmd	Astarti	30	40091	dungeon.are	standing	30	0	-	sleep		You go to sleep.	-	-
 1798680177	cmd	Astarti	30	40091	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798680178	cmd	Astarti	30	40091	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798680180	cmd	Astarti	30	40092	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798680181	cmd	Astarti	30	40093	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1798680182	cmd	Astarti	30	40094	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798680184	cmd	Astarti	30	40111	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798680185	cmd	Astarti	30	40111	dungeon.are	standing	100	0	-	unlock	east	*Click*	-	-
+1798680185	cmd	Astarti	30	40111	dungeon.are	standing	100	0	-	open	east	Ok.	-	-
+1798680185	cmd	Astarti	30	40112	dungeon.are	standing	100	0	-	east		A sealed starvault //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  An	-	+
+1798680187	cmd	Astarti	30	40112	dungeon.are	standing	100	0	-	unlock	chest	*Click*	-	-
+1798680187	cmd	Astarti	30	40112	dungeon.are	standing	100	0	-	open	chest	Ok.	-	-
+1798680187	got	Astarti	30	40112	dungeon.are	39823	Wrathmail, a hauberk	armor	30	1836720	get	an iron-bound chest
+1798680187	coin	Astarti	30	40112	dungeon.are	+1370000	loot	get	an iron-bound chest	3292016205
+1798680187	cmd	Astarti	30	40112	dungeon.are	standing	100	0	-	get	all chest	You get Wrathmail, a hauberk from an iron-bound chest. // About the same as the Deepdelver's harness (+1 hidden). // You get 137 gold coins from an iron-bound chest.	-	-
+1798680188	cmd	Astarti	30	40111	dungeon.are	standing	100	0	-	west		A corridor that goes on too long //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798680190	cmd	Astarti	30	40110	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798680191	cmd	Astarti	30	40110	dungeon.are	standing	100	0	-	kill	foe	Your stab wounds the wraith. // The wraith parries your attack.	-	-
+1798680194	cmd	Astarti	30	40110	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798680194	cmd	Astarti	30	40110	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the wraith!	-	-
+1798680197	cmd	Astarti	30	40110	dungeon.are	fighting	100	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798680200	cmd	Astarti	30	40110	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the wraith!	-	-
+1798680203	cmd	Astarti	30	40110	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind scratches the wraith.	-	-
+1798680207	cmd	Astarti	30	40110	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind wounds the wraith.	-	-
+1798680210	cmd	Astarti	30	40110	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES the wraith!	-	-
+1798680213	cmd	Astarti	30	40110	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the wraith!	-	-
+1798680216	cmd	Astarti	30	40110	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind mauls the wraith.	-	-
+1798680219	got	Astarti	30	40110	dungeon.are	39826	Frayed sandals	armor	30	459180	autoloot	corpse of the wraith
+1798680219	coin	Astarti	30	40110	dungeon.are	+1	loot	autoloot	corpse of the wraith	3292016206
+1798680219	coin	Astarti	30	40110	dungeon.are	+56	loot	cast	corpse of the wraith	3292016262
+1798680219	cmd	Astarti	30	40110	dungeon.are	fighting	84	2	fight	cast	'dust devil'	Your shrieking wind injures the wraith. // The wraith is DEAD!! // You receive 100 experience points.	-	+
+1798680222	cmd	Astarti	30	40110	dungeon.are	standing	84	0	-	dungeon		The Hollow Between, floor 4 of 4 at level 30 (10/20 cleared), 84 min left. // Below waits Xoth Hunger at the Edge: Vampiric. // This run: +3.1 levels (cap 0), 6192 experience, 339 quest points.	-	+
+1798680222	cmd	Astarti	30	40110	dungeon.are	standing	84	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798680223	cmd	Astarti	30	40109	dungeon.are	standing	84	0	-	west		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798680224	cmd	Astarti	30	40109	dungeon.are	standing	84	0	-	kill	foe	Your stab misses a Lost Soul. // A Lost Soul parries your attack.	-	-
+1798680227	cmd	Astarti	30	40109	dungeon.are	fighting	84	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch injures a Lost Soul.	-	-
+1798680229	cmd	Astarti	30	40109	dungeon.are	fighting	85	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch injures a Lost Soul.	-	-
+1798680232	cmd	Astarti	30	40109	dungeon.are	fighting	82	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch injures a Lost Soul.	-	-
+1798680235	cmd	Astarti	30	40109	dungeon.are	fighting	79	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch hits a Lost Soul.	-	-
+1798680238	cmd	Astarti	30	40109	dungeon.are	fighting	81	0	fight	cast	'vampiric touch'		-	-
+1798680241	cmd	Astarti	30	40109	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'	You touch a Lost Soul and devour his life force. // Your touch scratches a Lost Soul.	-	-
