@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798715608
+LogO 1798715681
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 40
 Tru  70
-Plyd 213375
+Plyd 213448
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 149 493 40
-MeleeRatio 1011 489
+SkillDamage 149 494 40
+MeleeRatio 1009 490
 Scro 22
 Room 39800
 Dungeon 262 1798715286 20817 779 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  595 946 2739 3494 696 696
+HMV  471 946 2428 3494 696 696
 NewGold 2
 NewPlat 3336
-NewCopp 972
+NewCopp 1044
 NewSilv 22
 BankCP 0
 IntTime 1798673374
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3352
+AchKills 3353
 AchQuests 0
 AchDeaths 13
 AchExplore 0
@@ -225,7 +225,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798715608
+LastOut  1798715681
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -237,7 +237,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7659
-Exp  80415
+Exp  80523
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -276,9 +276,9 @@ Save  -16
 Alig  0
 Hit   12
 Dam   11
-ACs 18 18 18 18
+ACs 38 38 38 38
 Attr 13 13 13 13 13 9
-AMod 4 14 12 6 10 0
+AMod 4 14 12 7 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
 Titl  the Animator of Death~
 Pnts 5080
@@ -341,7 +341,7 @@ Sk 3 'sword'
 Sk 15 'whip'
 Sk 91 'dodge'
 Sk 1 'concoct'
-Sk 78 'meditation'
+Sk 79 'meditation'
 Sk 1 'scribe'
 Sk 75 'scrolls'
 Sk 75 'staves'
@@ -358,12 +358,11 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  35   3 -20  17          0          0
-AffD 'bless'  32  19  -4  24          0          0
-AffD 'bless'  34  19   4  18          0          0
-AffD 'haste'  19  33   4   2    2097152          0
-AffD 'sanctuary'  18  33   0   0        128          0
-AffD 'shield'  31   0 -20  17          0          0
+AffD 'armor'  35   2 -20  17          0          0
+AffD 'bless'  32  18  -4  24          0          0
+AffD 'bless'  34  18   4  18          0          0
+AffD 'haste'  19  32   4   2    2097152          0
+AffD 'sanctuary'  18  32   0   0        128          0
 End
 
 #O
@@ -776,7 +775,7 @@ Cost 428736
 Cond 97
 Repd 1
 AffD 'socket' 11 -1 1 1 0 0
-AffD 'socket' 302 -1 1 0 0 0
+Affect -1 14 -1 1 2 0 0
 Affect -1 14 -1 2 19 0 0
 Affect -1 14 -1 1 19 0 0
 Affect -1 14 -1 2 18 0 0
