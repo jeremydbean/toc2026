@@ -51363,3 +51363,12 @@
 1798697958	cmd	Astarti	35	40096	dungeon.are	standing	35	0	-	sleep		You go to sleep.	-	-
 1798698167	cmd	Astarti	35	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798698168	cmd	Astarti	35	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798698170	cmd	Astarti	35	40101	dungeon.are	standing	100	0	-	north		A hall of dice tables //   Stolen crates are stacked to the ceiling, their markings scraped off. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798698172	cmd	Astarti	35	40104	dungeon.are	standing	100	0	-	north		A rigged corridor //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Somewhere a dog barks, and somebody curses it into silence.  Tripwires	-	+
+1798698173	cmd	Astarti	35	40107	dungeon.are	standing	99	0	-	north		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A storeroom of plunder	-	+
+1798698174	cmd	Astarti	35	40110	dungeon.are	standing	99	0	-	east		A barracks of filthy cots //   Somewhere a dog barks, and somebody curses it into silence.  A wanted // poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798698176	cmd	Astarti	35	40110	dungeon.are	standing	99	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798698176	cmd	Astarti	35	40110	dungeon.are	standing	99	0	-	kill	foe	Your stab misses The sailor. // Your stab injures The sailor. // Your stab decimates The sailor!	-	-
+1798698179	cmd	Astarti	35	40110	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind scratches The sailor.	-	-
+1798698181	cmd	Astarti	35	40110	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind hits The sailor.	-	-
+1798698184	cmd	Astarti	35	40110	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind devastates The sailor!	-	-
