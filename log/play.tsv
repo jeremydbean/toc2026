@@ -48407,3 +48407,56 @@
 1798686965	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=1 spotted=0 picked=0 passed=0 cleared=1 rare=0 mobs_seen=1 mobs_fought=1 secs=900
 1798687012	stall	-	0	0	-	7153ms	slowest char_update 7147ms	command - 0ms	1 players	0 more since
 1798687139	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798687140	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687143	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798687144	cmd	Astarti	32	40202	dungeon.are	standing	100	0	-	south		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.  Old	-	+
+1798687145	cmd	Astarti	32	40203	dungeon.are	standing	99	0	-	south		You sweat profusely, and your skin burns. // You scratch yourself. // A hall of stone coffins	-	+
+1798687146	skill	Astarti	32	40203	dungeon.are	dodge	81	82	success	(aggr)
+1798687147	cmd	Astarti	32	40203	dungeon.are	fighting	99	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798687147	cmd	Astarti	32	40203	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch grazes the skeleton.	-	-
+1798687150	cmd	Astarti	32	40203	dungeon.are	fighting	95	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch scratches the skeleton.	-	-
+1798687154	cmd	Astarti	32	40203	dungeon.are	fighting	87	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch injures the skeleton.	-	-
+1798687157	cmd	Astarti	32	40203	dungeon.are	fighting	80	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch grazes the skeleton.	-	-
+1798687160	cmd	Astarti	32	40203	dungeon.are	fighting	76	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch injures the skeleton.	-	-
+1798687163	cmd	Astarti	32	40203	dungeon.are	fighting	72	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch grazes the skeleton.	-	-
+1798687166	cmd	Astarti	32	40203	dungeon.are	fighting	65	0	fight	cast	'vampiric touch'		-	-
+1798687170	cmd	Astarti	32	40203	dungeon.are	fighting	61	0	fight	cast	'vampiric touch'		-	-
+1798687173	cmd	Astarti	32	40203	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch injures the skeleton.	-	-
+1798687176	coin	Astarti	32	40203	dungeon.are	+1	loot	autoloot	corpse of the skeleton	3299325960
+1798687176	coin	Astarti	32	40203	dungeon.are	+60	loot	cast	corpse of the skeleton	3299326020
+1798687176	cmd	Astarti	32	40203	dungeon.are	fighting	57	1	fight	cast	'vampiric touch'	You touch the skeleton and devour his life force. // Your touch hits the skeleton. // The skeleton is DEAD!!	-	+
+1798687179	cmd	Astarti	32	40203	dungeon.are	standing	58	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (13/18 cleared), 159 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798687179	got	Astarti	32	40203	dungeon.are	39800	a tarnished vault key	key	1	0	get	the floor
+1798687179	cmd	Astarti	32	40203	dungeon.are	standing	58	0	-	get	key	You get a tarnished vault key.	-	-
+1798687179	cmd	Astarti	32	40203	dungeon.are	standing	58	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687181	cmd	Astarti	32	40202	dungeon.are	standing	58	0	-	north		A trapped corridor //   A draught moves along the floor, though there is no door to let it in. // Faded paintings of mourners walk in procession along the plaster.  Old	-	+
+1798687182	cmd	Astarti	32	40192	dungeon.are	standing	56	0	-	north		You sweat profusely, and your skin burns. // You hit yourself. // A choked tomb corridor	-	+
+1798687183	cmd	Astarti	32	40193	dungeon.are	standing	55	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798687185	cmd	Astarti	32	40194	dungeon.are	standing	55	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687186	cmd	Astarti	32	40194	dungeon.are	standing	55	0	-	unlock	south	*Click*	-	-
+1798687186	cmd	Astarti	32	40194	dungeon.are	standing	55	0	-	open	south	Ok.	-	-
+1798687186	cmd	Astarti	32	40206	dungeon.are	standing	55	0	-	south		A sealed burial vault //   Names were carved over the niches once; the damp has taken most of them. // Water drips from the ceiling and pools between the flagstones.  An	-	+
+1798687188	cmd	Astarti	32	40206	dungeon.are	standing	55	0	-	unlock	chest	*Click*	-	-
+1798687188	cmd	Astarti	32	40206	dungeon.are	standing	55	0	-	open	chest	Ok.	-	-
+1798687188	got	Astarti	32	40206	dungeon.are	39827	Sturdy gauntlets	armor	31	474486	get	an iron-bound chest
+1798687188	coin	Astarti	32	40206	dungeon.are	+1420000	loot	get	an iron-bound chest	3300746020
+1798687188	cmd	Astarti	32	40206	dungeon.are	standing	55	0	-	get	all chest	You get Sturdy gauntlets from an iron-bound chest. // About the same as Fine gauntlets. // You get 142 gold coins from an iron-bound chest.	-	-
+1798687189	cmd	Astarti	32	40194	dungeon.are	standing	55	0	-	north		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687191	cmd	Astarti	32	40195	dungeon.are	standing	55	1	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798687192	cmd	Astarti	32	40196	dungeon.are	standing	55	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798687193	cmd	Astarti	32	40196	dungeon.are	standing	55	0	-	unlock	north	*Click*	-	-
+1798687194	cmd	Astarti	32	40196	dungeon.are	standing	55	0	-	open	north	Ok.	-	-
+1798687194	cmd	Astarti	32	40204	dungeon.are	standing	55	0	-	north		A sealed burial vault //   The air is cold and smells of wet stone and old incense.  Something has // gnawed the edges of the burial shelves.  An iron-bound chest sits in the	-	+
+1798687195	cmd	Astarti	32	40204	dungeon.are	standing	55	0	-	unlock	chest	*Click*	-	-
+1798687195	cmd	Astarti	32	40204	dungeon.are	standing	55	0	-	open	chest	Ok.	-	-
+1798687196	got	Astarti	32	40204	dungeon.are	39826	Dusktread boots	armor	31	1897944	get	an iron-bound chest
+1798687196	coin	Astarti	32	40204	dungeon.are	+1420000	loot	get	an iron-bound chest	3302166020
+1798687196	cmd	Astarti	32	40204	dungeon.are	standing	55	0	-	get	all chest	You get Dusktread boots from an iron-bound chest. // Upgrade: +3% toughness over Rusted sandals (+1 hidden). // You get 142 gold coins from an iron-bound chest.	-	-
+1798687196	cmd	Astarti	32	40204	dungeon.are	standing	55	0	-	wear	'dusktread boots'	You stop using Rusted sandals. // You wear Dusktread boots on your feet.	-	-
+1798687197	cmd	Astarti	32	40196	dungeon.are	standing	54	0	-	south		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798687198	cmd	Astarti	32	40195	dungeon.are	standing	54	0	-	west		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798687200	cmd	Astarti	32	40194	dungeon.are	standing	54	0	-	west		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687201	cmd	Astarti	32	40193	dungeon.are	standing	54	0	-	west		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798687202	cmd	Astarti	32	40192	dungeon.are	standing	54	0	-	west		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798687204	cmd	Astarti	32	40191	dungeon.are	standing	54	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
+1798687205	cmd	Astarti	32	40191	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
