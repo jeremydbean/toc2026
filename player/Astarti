@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798744757
+LogO 1798744801
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 45
 Tru  70
-Plyd 242524
+Plyd 242568
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,8 +100,8 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 283 593 45
-MeleeRatio 1077 526
+SkillDamage 263 594 45
+MeleeRatio 1091 527
 Scro 22
 Room 39800
 Dungeon 264 1798744676 20817 779 455
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  466 1045 1054 3782 736 736
+HMV  383 1045 2059 3782 736 736
 NewGold 6
 NewPlat 3358
-NewCopp 278
+NewCopp 370
 NewSilv 91
 BankCP 0
 IntTime 1798673374
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3452
+AchKills 3453
 AchQuests 0
 AchDeaths 14
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798744757
+LastOut  1798744801
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 8254
-Exp  91768
+Exp  91889
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -357,10 +357,10 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  44  13 -20  17          0          0
-AffD 'haste'  40  37   4   2    2097152          0
-AffD 'sanctuary'  35  37   0   0        128          0
-AffD 'shield'  39  14 -20  17          0          0
+AffD 'armor'  44  12 -20  17          0          0
+AffD 'haste'  40  36   4   2    2097152          0
+AffD 'sanctuary'  35  36   0   0        128          0
+AffD 'shield'  39  13 -20  17          0          0
 End
 
 #O
@@ -681,21 +681,6 @@ Spell 1 'restore mana'
 End
 
 #O
-Vnum 39837
-Nest 0
-Name draught potion mana~
-ShD  a draught of deep mana~
-Desc A draught of deep mana lies here.~
-Wear -1
-Lev  45
-Cost 344385
-Cond 100
-Repd 0
-Val  45 107 -1 -1 2
-Spell 1 'restore mana'
-End
-
-#O
 Vnum 39838
 Nest 0
 Name scroll plain sight~
@@ -743,6 +728,24 @@ Val  9 9 9 9 0
 ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 45.
 Quality: common; made for a necromancer.
 Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798744444000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name moth-eaten kite shield junk~
+ShD  a Moth-eaten kite shield~
+Desc A Moth-eaten kite shield lies here.~
+Wear -1
+Lev  45
+Cost 688770
+Cond 100
+Repd 0
+Val  9 9 9 9 0
+ExDe moth-eaten kite shield junk provenance~ a Moth-eaten kite shield, item level 45.
+Quality: junk; made for a thief.
+Found by Astarti on floor 1 of The Burning Below (run 264), 2026-12-31; serial 1798744795000.
 ~
 End
 
