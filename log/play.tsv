@@ -54878,3 +54878,11 @@
 1798714203	cmd	Astarti	39	40008	dungeon.are	standing	53	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find warm spiced gingerbread and peppermint -- a cozy Winter Veil glow fills you! // You feel less tired.	-	+
 1798714204	cmd	Astarti	39	40008	dungeon.are	standing	55	0	-	open	1.gift	I see no 1.gift here.	-	-
 1798714204	cmd	Astarti	39	40008	dungeon.are	standing	55	0	-	cast	'armor'	You lost your concentration.	-	-
+1798714206	laid	-	0	0	-	897	herb	38	a foxglove flower	7715	ultima.are	scatter
+1798714206	laid	-	0	0	-	898	herb	45	a sarsaparilla vine	7643	ultima.are	scatter
+1798714206	laid	-	0	0	-	899	component	82	a vial of purple worm stinger poison	25136	underdrk.are	scatter
+1798714209	cmd	Astarti	39	40010	dungeon.are	standing	56	0	-	east		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798714210	cmd	Astarti	39	40010	dungeon.are	standing	56	0	-	kill	foe	A Black Guardian dodges your attack. // Your stab scratches A Black Guardian. // Your stab maims A Black Guardian!	-	-
+1798714213	cmd	Astarti	39	40010	dungeon.are	fighting	54	0	fight	cast	'dust devil'	Your shrieking wind scratches A Black Guardian.	-	-
+1798714216	cmd	Astarti	39	40010	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind maims A Black Guardian!	-	-
+1798714219	cmd	Astarti	39	40010	dungeon.are	fighting	52	0	fight	cast	'dust devil'	Your shrieking wind MANGLES A Black Guardian!	-	-
