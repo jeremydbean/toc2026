@@ -46522,3 +46522,13 @@
 1798680876	cmd	Astarti	30	40092	dungeon.are	standing	33	0	-	east		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
 1798680877	cmd	Astarti	30	40091	dungeon.are	standing	33	0	-	south		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  Gravity // leans a little to one side, then rights itself.  This is a healing room.	-	+
 1798680878	cmd	Astarti	30	40091	dungeon.are	standing	33	0	-	sleep		You go to sleep.	-	-
+1798680952	cmd	Astarti	30	40091	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798680953	cmd	Astarti	30	40091	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798680955	cmd	Astarti	30	40092	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798680956	cmd	Astarti	30	40093	dungeon.are	standing	100	0	-	west		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1798680958	cmd	Astarti	30	40094	dungeon.are	standing	100	0	-	south		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798680959	cmd	Astarti	30	40111	dungeon.are	standing	100	0	-	south		A corridor that goes on too long //   A whisper repeats your last words back to you, slightly wrong.  The stone // underfoot is cold and smooth, and holds no reflection.	-	+
+1798680960	cmd	Astarti	30	40110	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Light bends around the corners of the room and pools on the ceiling. // Faint, dying stars drift past far below, too slow to watch.	-	+
+1798680961	cmd	Astarti	30	40109	dungeon.are	standing	100	0	-	west		A cavern lit by dead stars //   Your shadow stretches the wrong way, toward nothing.  Faint, dying stars // drift past far below, too slow to watch.	-	+
+1798680963	cmd	Astarti	30	40108	dungeon.are	standing	100	0	-	north		A cavern lit by dead stars //   Something vast moves in the black beyond the edge, and is gone.  Gravity // leans a little to one side, then rights itself.	-	+
+1798680964	cmd	Astarti	30	40108	dungeon.are	fighting	100	0	fight	cast	'chill touch'	A champion tortured soul turns blue and shivers. // Your chilling touch wounds a champion tortured soul.	-	-
