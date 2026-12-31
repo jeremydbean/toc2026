@@ -50179,3 +50179,7 @@
 1798692260	cmd	Ravagger	23	3900	dresden_xmas.are	standing	100	0	-	equipment		You are using: // <used as light>     something. // <worn on finger>    something.	-	+
 1798692263	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	south		Outside the Western Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
 1798692270	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	help	light	'ELECTRIC SPELLS' 'SHOCKING GRASP' 'LIGHTNING BOLT' 'CHAIN LIGHTNING' 'CALL LIGHTNING' // Syntax: cast 'shocking grasp'   <victim> //         cast 'lightning bolt'   <victim>	-	+
+1798692284	cmd	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	help	dark	No help on that word. // (Tip: Stuck on a question? Type PRAY to visit the Oracle and ask her in plain English (HELP ORACLE).  [HINTS OFF to silence tips])	-	-
+1798692302	refused	Ravagger	23	2439	dresden_xmas.are	standing	100	0	-	(unknown)		Huh? Did you mean PRAY, SAY or PLAY?	refusal:unknown-command	-
+1798692304	area	Ravagger	23	8	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	396	pray
+1798692304	cmd	Ravagger	23	8	limbo_xmas.are	standing	100	0	-	pray		You bow your head in prayer.  The world falls away in a curl of incense, and you open your eyes somewhere else. // The Oracle's Sanctum //   Heavy velvet the colour of a bruised plum shuts out every trace of the	-	+
