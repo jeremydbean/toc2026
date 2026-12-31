@@ -45950,3 +45950,13 @@
 1798676337	got	Astarti	30	40113	dungeon.are	39826	Sound sandals	armor	30	459180	get	an iron-bound chest
 1798676337	coin	Astarti	30	40113	dungeon.are	+1370000	loot	get	an iron-bound chest	3290645749
 1798676337	cmd	Astarti	30	40113	dungeon.are	standing	95	0	-	get	all chest	You get Sound sandals from an iron-bound chest. // About the same as Lucky sabatons. // You get 137 gold coins from an iron-bound chest.	-	-
+1798676338	cmd	Astarti	30	40092	dungeon.are	standing	95	0	-	west		A room that folds in on itself //   The stone underfoot is cold and smooth, and holds no reflection.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
+1798676339	cmd	Astarti	30	40093	dungeon.are	standing	95	0	-	west		A floating causeway of black stone //   Light bends around the corners of the room and pools on the ceiling. // Gravity leans a little to one side, then rights itself.	-	+
+1798676341	cmd	Astarti	30	40094	dungeon.are	standing	95	0	-	south		A cavern lit by dead stars //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798676342	cmd	Astarti	30	40094	dungeon.are	standing	95	0	-	cast	'chill touch' foe	An Orgeem Imp turns blue and shivers. // Your chilling touch scratches an Orgeem Imp.	-	-
+1798676345	cmd	Astarti	30	40094	dungeon.are	fighting	95	0	fight	cast	'chill touch'	An Orgeem Imp turns blue and shivers. // Your chilling touch hits an Orgeem Imp.	-	-
+1798676348	cmd	Astarti	30	40094	dungeon.are	fighting	93	0	fight	cast	'chill touch'	An Orgeem Imp turns blue and shivers. // Your chilling touch scratches an Orgeem Imp.	-	-
+1798676351	cmd	Astarti	30	40094	dungeon.are	fighting	91	0	fight	cast	'chill touch'	An Orgeem Imp turns blue and shivers. // Your chilling touch mauls an Orgeem Imp.	-	-
+1798676385	got	Astarti	30	40094	dungeon.are	39837	a strong healing draught	potion	30	229590	autoloot	corpse of an Orgeem Imp
+1798676385	coin	Astarti	30	40094	dungeon.are	+1	loot	autoloot	corpse of an Orgeem Imp	3290645750
+1798676385	coin	Astarti	30	40094	dungeon.are	+56	loot	(violence)	corpse of an Orgeem Imp	3290645806
