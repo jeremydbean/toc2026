@@ -55613,3 +55613,21 @@
 1798717458	laid	-	0	0	-	1015	herb	38	a foxglove flower	5642	tarin.are	scatter
 1798717458	laid	-	0	0	-	1016	component	55	a unicorn horn	9302	galaxy.are	scatter
 1798717630	laid	-	0	0	-	1017	component	87	a vial of grey ooze	29532	lud.are	scatter
+1798717702	cmd	Astarti	40	40032	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798717703	cmd	Astarti	40	40032	dungeon.are	standing	98	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798717708	cmd	Astarti	40	40032	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798717708	cmd	Astarti	40	40033	dungeon.are	standing	98	0	-	east		A Healing Room //   Pale lines of frost trace patterns no hand made on every surface.  Faint, // dying stars drift past far below, too slow to watch.  This is a healing	-	+
+1798717709	cmd	Astarti	40	40033	dungeon.are	standing	98	0	-	fill	skin spring	Your container is full.	-	-
+1798717710	cmd	Astarti	40	40034	dungeon.are	standing	98	0	-	east		A pocket of whispering dark //   The stone underfoot is cold and smooth, and holds no reflection.  A // whisper repeats your last words back to you, slightly wrong.	-	+
+1798717712	cmd	Astarti	40	40034	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798717712	cmd	Astarti	40	40034	dungeon.are	standing	98	0	-	kill	foe	Your stab wounds The Demi-Lich. // The Demi-Lich dodges your attack. // Your stab misses The Demi-Lich.	-	-
+1798717715	cmd	Astarti	40	40034	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind scratches The Demi-Lich.	-	-
+1798717718	cmd	Astarti	40	40034	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind scratches The Demi-Lich.	-	-
+1798717720	cmd	Astarti	40	40034	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind MANGLES The Demi-Lich!	-	-
+1798717723	cmd	Astarti	40	40034	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS The Demi-Lich!	-	-
+1798717727	cmd	Astarti	40	40034	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind hits The Demi-Lich.	-	-
+1798717730	cmd	Astarti	40	40034	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind grazes The Demi-Lich.	-	-
+1798717733	cmd	Astarti	40	40034	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind MUTILATES The Demi-Lich!	-	-
+1798717736	laid	-	0	0	-	1019	herb	44	a sprig of aconite	6553	dwarves.are	scatter
+1798717736	cmd	Astarti	40	40034	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind devastates The Demi-Lich!	-	-
+1798717739	cmd	Astarti	40	40034	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind mauls The Demi-Lich.	-	-
