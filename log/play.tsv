@@ -50771,3 +50771,5 @@
 1798693407	item	Astarti	34	40077	dungeon.are	29901	a small wrapped gift	type=treasure level=0 worn=0 nested=0 timer=0 cond=75 inside=0	open
 1798693407	cmd	Astarti	34	40077	dungeon.are	standing	25	0	-	open	gift	You pull the golden ribbon and unwrap a small wrapped gift! // Inside you find a gleaming Winter Veil token worth 25 quest points!	-	-
 1798693408	cmd	Astarti	34	40077	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
+1798694146	cmd	Astarti	34	40077	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
+1798694147	cmd	Astarti	34	40077	dungeon.are	standing	98	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
