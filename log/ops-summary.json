@@ -1,53 +1,53 @@
 {
  "checks": {
   "disk": {
-   "free_mb": 32105,
+   "free_mb": 32153,
    "inodes_free_pct": 96,
    "ok": true
   },
   "game": {
    "ok": true,
-   "players": 1,
+   "players": 0,
    "state": "answering"
   },
   "game_archives": {
    "characters": 44,
-   "count": 63,
-   "newest_min": 79,
+   "count": 61,
+   "newest_min": 84,
    "ok": true,
-   "total_mb": 4171,
+   "total_mb": 4077,
    "verified": true
   },
   "mirror": {
-   "commit": "97a0f472f781",
+   "commit": "352e35af3949",
    "configured": true,
-   "last_min": 0,
+   "last_min": 2,
    "ok": true,
-   "public_commit": "97a0f472f781",
-   "reason": "mirror holds 97a0f472f781",
+   "public_commit": "352e35af3949",
+   "reason": "mirror holds 352e35af3949",
    "status": "ok"
   },
   "public_sync": {
-   "kind": "nochange",
-   "last_attempt": "nochange",
+   "kind": "pushed",
+   "last_attempt": "skipped",
    "last_attempt_min": 0,
-   "last_success_min": 0,
+   "last_success_min": 2,
    "ok": true,
-   "reason": "nothing changed; GitHub holds the state",
-   "remote_commit": "97a0f472f781"
+   "reason": "a deploy is running; skipping this sync",
+   "remote_commit": "352e35af3949"
   },
   "recovery": {
    "exit": "0",
    "failed_restarts": 0,
    "last_run_min": 1,
    "ok": true,
-   "said": "started"
+   "said": "a deploy is running; leaving the game to it."
   },
   "units": {
    "ok": true,
    "units": {
     "toc-auto-deploy.service": {
-     "active": "inactive",
+     "active": "activating",
      "enabled": "static",
      "from_shipped_file": true,
      "load": "loaded",
@@ -145,7 +145,7 @@
      "needs_daemon_reload": false
     },
     "toc-web.service": {
-     "active": "active",
+     "active": "inactive",
      "enabled": "enabled",
      "from_shipped_file": true,
      "load": "loaded",
@@ -154,15 +154,17 @@
    }
   },
   "web": {
-   "ok": true
+   "ok": false
   }
  },
- "generated": 1798713180,
- "generated_utc": "2026-12-31T10:33:00Z",
+ "generated": 1798713480,
+ "generated_utc": "2026-12-31T10:38:00Z",
  "heartbeat": {
   "heartbeat": "not-configured"
  },
- "overall": "ok",
- "problems": [],
+ "overall": "degraded",
+ "problems": [
+  "web: the dashboard does not answer"
+ ],
  "schema": 1
 }

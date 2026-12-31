@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798713251
+LogO 1798713474
 Vers 4
 Prom ~
 Race human~
@@ -26,7 +26,7 @@ AbilRel 30
 Cast none
 Levl 39
 Tru  70
-Plyd 211482
+Plyd 211705
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -274,7 +274,7 @@ Save  -12
 Alig  0
 Hit   8
 Dam   11
-ACs 18 18 18 18
+ACs 38 38 38 38
 Attr 13 13 13 13 13 9
 AMod 4 14 12 6 10 0
 Pass $6$PqCsyewuKYF9sTw2$VDeMQWHNewrZ9MSjwgV7QCclJv0oHAC.MirAEWfWJc2p45iUECdW0N2Op549HLslAaniD5OYCUsm2YyELHDnj/~
@@ -356,10 +356,9 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'shield'  35  34 -20  17          0          0
-AffD 'armor'  34   1 -20  17          0          0
-AffD 'sanctuary'  27  36   0   0        128          0
-AffD 'haste'  27  36   4   2    2097152          0
+AffD 'shield'  34  30 -20  17          0          0
+AffD 'sanctuary'  25  32   0   0        128          0
+AffD 'haste'  27  32   4   2    2097152          0
 End
 
 #O
