@@ -48921,3 +48921,31 @@
 1798688463	cmd	Astarti	32	40000	dungeon.are	standing	83	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798688463	cmd	Astarti	32	40000	dungeon.are	standing	83	0	-	look		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
 1798688465	cmd	Astarti	32	40000	dungeon.are	standing	83	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // You feel yourself moving more quickly. // You are surrounded by a white aura.	-	+
+1798688467	cmd	Astarti	32	40001	dungeon.are	standing	83	0	-	west		A rough-cut stair landing //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798688468	cmd	Astarti	32	40002	dungeon.are	standing	83	0	-	north		A Healing Room //   A crude map of the trade roads is pinned up, the ambush spots circled.  A // wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798688470	cmd	Astarti	32	40002	dungeon.are	standing	83	0	-	fill	skin spring	Your container is full.	-	-
+1798688471	cmd	Astarti	32	40005	dungeon.are	standing	83	0	-	north		A cramped holding cell //   Rusty manacles hang from a ring in the wall above a pile of straw.  Arrow // slits look out onto nothing but rock and darkness.	-	+
+1798688472	cmd	Astarti	32	40005	dungeon.are	standing	83	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798688473	cmd	Astarti	32	40005	dungeon.are	standing	83	0	-	kill	foe	Your stab misses the captain. // The captain parries your attack. // The captain parries your attack.	-	-
+1798688476	cmd	Astarti	32	40005	dungeon.are	fighting	83	0	fight	cast	'dust devil'	Your shrieking wind mauls the captain.	-	-
+1798688478	cmd	Astarti	32	40005	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the captain!	-	-
+1798688481	cmd	Astarti	32	40005	dungeon.are	fighting	82	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798688484	cmd	Astarti	32	40005	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind mauls the captain.	-	-
+1798688487	cmd	Astarti	32	40005	dungeon.are	fighting	80	0	fight	cast	'dust devil'	Your shrieking wind injures the captain.	-	-
+1798688490	cmd	Astarti	32	40005	dungeon.are	fighting	79	0	fight	cast	'dust devil'	Your shrieking wind hits the captain.	-	-
+1798688494	cmd	Astarti	32	40005	dungeon.are	fighting	77	0	fight	cast	'dust devil'	Your shrieking wind devastates the captain!	-	-
+1798688497	cmd	Astarti	32	40005	dungeon.are	fighting	77	0	fight	cast	'dust devil'	Your shrieking wind hits the captain.	-	-
+1798688500	coin	Astarti	32	40005	dungeon.are	+1	loot	autoloot	corpse of the captain	3307814065
+1798688500	coin	Astarti	32	40005	dungeon.are	+58	loot	cast	corpse of the captain	3307814123
+1798688500	cmd	Astarti	32	40005	dungeon.are	fighting	76	1	fight	cast	'dust devil'	Your shrieking wind DISMEMBERS the captain! // The captain is DEAD!! // You receive 100 experience points.	-	+
+1798688503	cmd	Astarti	32	40005	dungeon.are	standing	76	0	-	dungeon		Redhand Stockade, floor 1 of 4 at level 32 (1/17 cleared), 240 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.1 levels (cap 0), 100 experience, 0 quest points.	-	+
+1798688503	cmd	Astarti	32	40006	dungeon.are	standing	76	0	-	north		A narrow smugglers' passage //   Somewhere a dog barks, and somebody curses it into silence.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798688503	cmd	Astarti	32	40006	dungeon.are	standing	76	0	-	cast	'dust devil' foe	Your shrieking wind grazes The sleepy pirate.	-	-
+1798688506	skill	Astarti	32	40006	dungeon.are	dust devil	89	90	success	cast
+1798688506	cmd	Astarti	32	40006	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS The sleepy pirate! // You have become better at dust devil!	-	-
+1798688509	cmd	Astarti	32	40006	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The sleepy pirate!	-	-
+1798688512	cmd	Astarti	32	40006	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind devastates The sleepy pirate!	-	-
+1798688515	cmd	Astarti	32	40006	dungeon.are	fighting	74	0	fight	cast	'dust devil'	Your shrieking wind decimates The sleepy pirate!	-	-
+1798688518	cmd	Astarti	32	40006	dungeon.are	fighting	72	0	fight	cast	'dust devil'	Your shrieking wind grazes The sleepy pirate.	-	-
+1798688521	cmd	Astarti	32	40006	dungeon.are	fighting	70	0	fight	cast	'dust devil'	Your shrieking wind grazes The sleepy pirate.	-	-
+1798688524	cmd	Astarti	32	40006	dungeon.are	fighting	68	0	fight	cast	'dust devil'	Your shrieking wind hits The sleepy pirate.	-	-
