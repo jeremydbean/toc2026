@@ -51972,3 +51972,20 @@
 1798700878	cmd	Astarti	36	40096	dungeon.are	standing	19	0	-	east		A Healing Room //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.  This is	-	+
 1798700879	cmd	Astarti	36	40096	dungeon.are	standing	19	0	-	sleep		You go to sleep.	-	-
 1798701033	cmd	Astarti	36	40096	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798701034	cmd	Astarti	36	40096	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798701037	cmd	Astarti	36	40093	dungeon.are	standing	100	0	-	west		A watch post //   Torches gutter in iron brackets, filling the passage with greasy smoke. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798701038	cmd	Astarti	36	40090	dungeon.are	standing	100	0	-	west		The foot of the hidden stair //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798701039	cmd	Astarti	36	40092	dungeon.are	standing	100	0	-	south		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Wagon wheels and harness, taken from some caravan, are piled in a corner.	-	+
+1798701041	cmd	Astarti	36	40095	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A wanted poster is nailed to the wall, a dozen knives stuck in its face.	-	+
+1798701042	cmd	Astarti	36	40099	dungeon.are	standing	100	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.  A faint	-	+
+1798701043	cmd	Astarti	36	40103	dungeon.are	standing	100	0	-	east		A rough-cut stair landing //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.	-	+
+1798701045	cmd	Astarti	36	40109	dungeon.are	standing	100	0	-	south		A cellar of stolen crates //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798701046	cmd	Astarti	36	40111	dungeon.are	standing	100	0	-	east		A watch post //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  A faint draught stirs	-	+
+1798701048	cmd	Astarti	36	40113	dungeon.are	standing	100	0	-	east		A fortified gate //   Dice, bones and empty bottles litter a table scarred with knife marks. // Rusty manacles hang from a ring in the wall above a pile of straw.  A	-	+
+1798701049	cmd	Astarti	36	40114	dungeon.are	standing	100	0	-	east		The bandit lord's hall //   Somewhere a dog barks, and somebody curses it into silence.  Rusty // manacles hang from a ring in the wall above a pile of straw.  A throne	-	+
+1798701050	cmd	Astarti	36	40114	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798701050	cmd	Astarti	36	40114	dungeon.are	fighting	100	0	fight	cast	'chill touch'	Your chilling touch hits Ironjaw Brask the Ransom-Taker.	-	-
+1798701054	cmd	Astarti	36	40114	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Your chilling touch hits Ironjaw Brask the Ransom-Taker.	-	-
+1798701057	cmd	Astarti	36	40114	dungeon.are	fighting	97	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch wounds Ironjaw Brask the Ransom-Taker.	-	-
+1798701060	cmd	Astarti	36	40114	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch scratches Ironjaw Brask the Ransom-Taker.	-	-
+1798701064	cmd	Astarti	36	40114	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Ironjaw Brask the Ransom-Taker turns blue and shivers. // Your chilling touch injures Ironjaw Brask the Ransom-Taker.	-	-
