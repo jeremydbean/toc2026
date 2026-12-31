@@ -50538,3 +50538,23 @@
 1798693084	cmd	Ravagger	23	56	connect.are	standing	94	0	-	west		Peaceful Path //   Immediately upon setting foot on this path, you are filled with a feeling // of peace and tranquility.  The feeling gets stronger towards the east.	-	+
 1798693084	area	Ravagger	23	3906	dresden_xmas.are	connect.are	dresden_xmas.are	0	west
 1798693084	cmd	Ravagger	23	3906	dresden_xmas.are	standing	94	0	-	west		Northeast corner of dusty trail. //   You are standing outside the northeastern corner of the city wall. // The trail leads west following the north wall and south towards the gate.	-	+
+1798693087	cmd	Ravagger	23	3905	dresden_xmas.are	standing	94	0	-	west		Dusty trail along north wall. //   You are walking on the trail following the outside of Dresden's // northern wall.	-	+
+1798693088	cmd	Ravagger	23	3904	dresden_xmas.are	standing	94	0	-	west		The long dusty trail following the north wall. //   You are along the northern wall of Dresden.  You can continue along // the trail to the east or west, or head onwards to the plains of the north	-	+
+1798693089	area	Ravagger	23	300	plains.are	dresden_xmas.are	plains.are	5	north
+1798693089	cmd	Ravagger	23	300	plains.are	standing	94	0	-	north		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798693092	cmd	Ravagger	23	301	plains.are	standing	94	0	-	east		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798693095	cmd	Ravagger	23	302	plains.are	standing	94	0	-	east		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798693096	cmd	Ravagger	23	302	plains.are	standing	94	0	-	east		Alas, you cannot go that way.	-	-
+1798693098	cmd	Ravagger	23	301	plains.are	standing	94	0	-	west		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798693099	cmd	Ravagger	23	300	plains.are	standing	94	0	-	west		Path in the plains //   You are walking on a path situated in the rough plains. // You feel the strong winds blow through your hair as you study	-	+
+1798693101	cmd	Ravagger	23	316	plains.are	standing	94	0	-	west		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. Far to the north you can see the foothills and further on	-	+
+1798693102	cmd	Ravagger	23	318	plains.are	standing	94	0	-	north		Grassy plains //   You walk in the beautiful grassy plains. The wind is strong and rough. // Far to the north you can see the foothills and further on mountain peaks	-	+
+1798693103	cmd	Ravagger	23	319	plains.are	standing	94	0	-	north		Grassy plains //   You walk in the grassy plains among the herbs which grow here. The wind is // strong and rough. To the north you can see the foothills and just behind	-	+
+1798693106	cmd	Ravagger	23	330	plains.are	standing	94	0	-	north		In front of hut in foothills //   You are standing in the foothills. To the west, well hidden among the small // foothills and pines, you see a small hut. To the north you can see	-	+
+1798693107	cmd	Ravagger	23	323	plains.are	standing	94	0	-	north		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
+1798693109	area	Ravagger	23	24	connect.are	plains.are	connect.are	20	west
+1798693109	cmd	Ravagger	23	24	connect.are	standing	94	0	-	west		Crossing the Foothills //   The hills grow steadily steeper as you trudge up the narrow trails.  To the // northwest, the trail degenerates into a narrow series of switchbacks, 	-	+
+1798693111	area	Ravagger	23	323	plains.are	connect.are	plains.are	2	east
+1798693111	cmd	Ravagger	23	323	plains.are	standing	94	0	-	east		The steep foothills //   You walk in the steep foothills. It is rather hard to move here. // To the north you can see a grassy valley with wildflowers. To the west 	-	+
+1798693114	cmd	Ravagger	23	323	plains.are	standing	99	0	-	consider	dr	They're not here.	-	-
+1798693118	cmd	Ravagger	23	323	plains.are	standing	99	0	-	consider	dru	They're not here.	-	-
