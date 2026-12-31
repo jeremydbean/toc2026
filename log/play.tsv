@@ -54572,3 +54572,9 @@
 1798711954	cmd	Astarti	39	40105	dungeon.are	standing	45	0	-	fill	skin spring	Your container is full.	-	-
 1798711956	cmd	Astarti	39	40105	dungeon.are	standing	45	0	-	sleep		You go to sleep.	-	-
 1798712165	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=4 secs=900
+1798712333	cmd	Astarti	39	40105	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798712334	cmd	Astarti	39	40105	dungeon.are	standing	100	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798712341	cmd	Astarti	39	40105	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798712341	cmd	Astarti	39	40104	dungeon.are	standing	100	0	-	north		A hall of black glass //   Old chains hang from the walls, their links fused together by heat. // Embers drift past on a hot wind from somewhere deeper.	-	+
+1798712342	cmd	Astarti	39	40104	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798712343	cmd	Astarti	39	40104	dungeon.are	standing	100	0	-	kill	foe	An Efreet dodges your attack. // An Efreet parries your attack. // An Efreet dodges your attack.	-	-
