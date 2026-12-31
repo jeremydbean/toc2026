@@ -50601,3 +50601,23 @@
 1798693181	cmd	Ravagger	23	4208	dresden_xmas.are	sleeping	99	0	-	inventory		You are carrying: //      some orangish herbs //      some grayish herbs	-	+
 1798693183	cmd	Astarti	34	40031	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798693185	cmd	Astarti	34	40031	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798693187	cmd	Ravagger	23	4208	dresden_xmas.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1798693190	cmd	Astarti	34	40031	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798693190	cmd	Astarti	34	40041	dungeon.are	standing	100	0	-	south		A rough-cut stair landing //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798693191	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	drop	herb	You drop some orangish herbs.	-	-
+1798693191	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	drop	herb	You drop some grayish herbs.	-	-
+1798693191	cmd	Astarti	34	40033	dungeon.are	standing	100	0	-	west		A drinking den //   Arrow slits look out onto nothing but rock and darkness.  The smell of // stale ale and old sweat hangs heavy in the air.	-	+
+1798693193	cmd	Astarti	34	40051	dungeon.are	standing	100	0	-	west		A guardroom //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // A crude map of the trade roads is pinned up, the ambush spots circled.	-	+
+1798693194	cmd	Astarti	34	40049	dungeon.are	standing	100	0	-	west		A cellar of stolen crates //   Rusty manacles hang from a ring in the wall above a pile of straw.  Dice, // bones and empty bottles litter a table scarred with knife marks.	-	+
+1798693195	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	drop	herb	You do not have that item.	-	-
+1798693196	cmd	Astarti	34	40050	dungeon.are	standing	100	0	-	south		A smugglers' stair going down //   A crude map of the trade roads is pinned up, the ambush spots circled. // Somewhere a dog barks, and somebody curses it into silence.  A narrow	-	+
+1798693196	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	slots		You need to be at a slot machine in the casino to play.	-	-
+1798693197	cmd	Astarti	34	40060	dungeon.are	standing	100	0	-	down		Found for you: Sound boots. // Not an upgrade: -4% toughness over Dusktread boots. // Found for you: a Moth-eaten dagger.	-	+
+1798693198	cmd	Astarti	34	40060	dungeon.are	standing	100	0	-	dungeon	shrine	You lay a hand on a warding shrine.  Its light wraps around you. // The ward will hold for an hour.  Go carefully.	-	-
+1798693199	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798693200	cmd	Ravagger	23	4208	dresden_xmas.are	sleeping	100	0	-	inventory		You are carrying: // ( 4) a potion of true sight // (14) a big pot pie	-	+
+1798693200	cmd	Astarti	34	40062	dungeon.are	standing	100	0	-	east		A torchlit tunnel //   Stolen crates are stacked to the ceiling, their markings scraped off. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798693201	cmd	Astarti	34	40062	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798693202	cmd	Astarti	34	40062	dungeon.are	standing	100	0	-	kill	foe	Your stab misses the captain. // The captain parries your attack. // Your stab decimates the captain!	-	-
+1798693204	cmd	Ravagger	23	4208	dresden_xmas.are	sleeping	100	0	-	stand		You wake and stand up.	-	-
+1798693204	cmd	Astarti	34	40062	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch hits the captain.	-	-
