@@ -55342,3 +55342,24 @@
 1798716000	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
 1798716004	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798716004	cmd	Astarti	40	40018	dungeon.are	standing	94	0	-	east		A gallery of frozen light //   The stone underfoot is cold and smooth, and holds no reflection.  Sound // comes a moment late, as if the air must think about carrying it.	-	+
+1798716005	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	west		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1798716007	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	unlock	west	*Click*	-	-
+1798716007	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	open	west	Ok.	-	-
+1798716007	cmd	Astarti	40	40019	dungeon.are	standing	94	0	-	west		A sealed starvault //   The stone underfoot is cold and smooth, and holds no reflection.  Pale // lines of frost trace patterns no hand made on every surface.  An	-	+
+1798716009	cmd	Astarti	40	40019	dungeon.are	standing	94	0	-	unlock	chest	*Click*	-	-
+1798716009	cmd	Astarti	40	40019	dungeon.are	standing	94	0	-	open	chest	Ok.	-	-
+1798716009	got	Astarti	40	40019	dungeon.are	39830	a Champion's cloak	armor	39	1193868	get	an iron-bound chest
+1798716009	coin	Astarti	40	40019	dungeon.are	+1790000	loot	get	an iron-bound chest	3337813394
+1798716009	cmd	Astarti	40	40019	dungeon.are	standing	94	0	-	get	all chest	You get a Champion's cloak from an iron-bound chest. // Not an upgrade: -4% damage per round over Wrathmantle of the Wastes. // You get 179 gold coins from an iron-bound chest.	-	-
+1798716010	cmd	Astarti	40	40014	dungeon.are	standing	94	0	-	east		A corridor that goes on too long //   The air tastes of metal and of nothing, both at once.  Sound comes a // moment late, as if the air must think about carrying it.	-	+
+1798716012	cmd	Astarti	40	40010	dungeon.are	standing	94	0	-	south		A gallery of frozen light //   Light bends around the corners of the room and pools on the ceiling. // Something vast moves in the black beyond the edge, and is gone.	-	+
+1798716013	cmd	Astarti	40	40008	dungeon.are	standing	94	0	-	west		A spiral of hanging stones //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798716015	cmd	Astarti	40	40004	dungeon.are	standing	94	0	-	west		A gallery of frozen light //   The air tastes of metal and of nothing, both at once.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798716016	cmd	Astarti	40	40000	dungeon.are	standing	94	0	-	west		The edge of the rift //   Beyond the edge of the floor there is nothing at all, not even darkness. // Pale lines of frost trace patterns no hand made on every surface.  The	-	+
+1798716018	cmd	Astarti	40	40002	dungeon.are	standing	94	0	-	west		A pocket of whispering dark //   Gravity leans a little to one side, then rights itself.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798716019	cmd	Astarti	40	40006	dungeon.are	standing	94	0	-	west		A pocket of whispering dark //   Your shadow stretches the wrong way, toward nothing.  A whisper repeats // your last words back to you, slightly wrong.	-	+
+1798716021	cmd	Astarti	40	40011	dungeon.are	standing	94	0	-	north		A floating causeway of black stone //   A whisper repeats your last words back to you, slightly wrong.  Pale // lines of frost trace patterns no hand made on every surface.	-	+
+1798716022	cmd	Astarti	40	40013	dungeon.are	standing	94	0	-	north		A hall of upside-down pillars //   Light bends around the corners of the room and pools on the ceiling.  The // air tastes of metal and of nothing, both at once.	-	+
+1798716024	cmd	Astarti	40	40017	dungeon.are	standing	95	0	-	east		A stair of floating stones //   Shards of rock hang in the air, turning slowly, never falling.  Faint, // dying stars drift past far below, too slow to watch.  Stepping stones	-	+
+1798716025	cmd	Astarti	40	40017	dungeon.are	standing	95	0	-	cast	'vampiric touch' foe	You dodge Arnulf the Wrathful's attack.	-	-
+1798716028	cmd	Astarti	40	40017	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
