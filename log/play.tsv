@@ -47401,3 +47401,13 @@
 1798683152	cmd	Astarti	31	40164	dungeon.are	standing	51	0	-	west		A trapped corridor //   Water drips from the ceiling and pools between the flagstones.  Names // were carved over the niches once; the damp has taken most of them.  Old	-	+
 1798683153	cmd	Astarti	31	40163	dungeon.are	standing	50	0	-	west		You sweat profusely, and your skin burns. // You graze yourself. // A Healing Room	-	+
 1798683154	cmd	Astarti	31	40163	dungeon.are	standing	49	0	-	sleep		You go to sleep.	-	-
+1798683350	cmd	Astarti	31	40163	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798683352	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798683357	cmd	Astarti	31	40163	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798683357	cmd	Astarti	31	40180	dungeon.are	standing	100	0	-	south		A low vaulted crypt //   A lid lies broken beside an open coffin, and the coffin is empty.  Bones // are stacked in the walls here, skulls facing out in neat rows.	-	+
+1798683358	cmd	Astarti	31	40179	dungeon.are	standing	100	0	-	east		A narrow burial passage //   The floor slopes gently downward, worn smooth by a thousand funerals. // Names were carved over the niches once; the damp has taken most of them.	-	+
+1798683360	cmd	Astarti	31	40178	dungeon.are	standing	100	0	-	south		A dripping catacomb //   Bones are stacked in the walls here, skulls facing out in neat rows. // Roots have pushed through the ceiling and hang down like grey hair.	-	+
+1798683361	cmd	Astarti	31	40177	dungeon.are	standing	100	0	-	south		A bone-lined gallery //   Faded paintings of mourners walk in procession along the plaster.  Water // drips from the ceiling and pools between the flagstones.	-	+
+1798683363	cmd	Astarti	31	40176	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Bones are stacked in the walls here, skulls facing out in neat rows. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798683364	cmd	Astarti	31	40175	dungeon.are	standing	100	0	-	south		A row of empty niches //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.	-	+
+1798683365	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=11 mobs_fought=10 secs=900
