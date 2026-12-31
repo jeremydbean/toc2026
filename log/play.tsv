@@ -48502,3 +48502,34 @@
 1798687345	cmd	Astarti	32	40192	dungeon.are	standing	12	0	-	west		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1798687346	cmd	Astarti	32	40191	dungeon.are	standing	12	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1798687348	cmd	Astarti	32	40191	dungeon.are	standing	12	0	-	sleep		You go to sleep.	-	-
+1798687505	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798687506	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687508	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798687510	cmd	Astarti	32	40193	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798687511	cmd	Astarti	32	40194	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687512	cmd	Astarti	32	40195	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798687514	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798687515	cmd	Astarti	32	40197	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798687516	cmd	Astarti	32	40207	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798687518	cmd	Astarti	32	40207	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798687518	cmd	Astarti	32	40207	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind scratches the Skeleton Warrior.	-	-
+1798687521	cmd	Astarti	32	40207	dungeon.are	fighting	88	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798687524	cmd	Astarti	32	40207	dungeon.are	fighting	85	0	fight	cast	'dust devil'	Your shrieking wind decimates the Skeleton Warrior!	-	-
+1798687528	cmd	Astarti	32	40207	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the Skeleton Warrior!	-	-
+1798687531	cmd	Astarti	32	40207	dungeon.are	fighting	82	0	fight	cast	'dust devil'	Your shrieking wind MANGLES the Skeleton Warrior!	-	-
+1798687534	cmd	Astarti	32	40207	dungeon.are	fighting	78	0	fight	cast	'dust devil'	Your shrieking wind scratches the Skeleton Warrior.	-	-
+1798687537	cmd	Astarti	32	40207	dungeon.are	fighting	71	0	fight	cast	'dust devil'	You lost your concentration.	-	-
+1798687540	cmd	Astarti	32	40207	dungeon.are	fighting	67	0	fight	cast	'dust devil'	Your shrieking wind DISEMBOWELS the Skeleton Warrior!	-	-
+1798687543	cmd	Astarti	32	40207	dungeon.are	fighting	61	0	fight	cast	'dust devil'	Your shrieking wind hits the Skeleton Warrior.	-	-
+1798687547	cmd	Astarti	32	40207	dungeon.are	fighting	58	0	fight	cast	'dust devil'	Your shrieking wind injures the Skeleton Warrior.	-	-
+1798687550	cmd	Astarti	32	40207	dungeon.are	fighting	55	0	fight	time		It is 7 o'clock pm, Day of the Great Gods, 26th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 03:25:50 2026	-	+
+1798687550	coin	Astarti	32	40207	dungeon.are	+1	loot	autoloot	corpse of the Skeleton Warrior	3302166021
+1798687550	coin	Astarti	32	40207	dungeon.are	+60	loot	cast	corpse of the Skeleton Warrior	3302166081
+1798687550	cmd	Astarti	32	40207	dungeon.are	fighting	55	1	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** the Skeleton Warrior! // The Skeleton Warrior is DEAD!! // You receive 100 experience points.	-	+
+1798687553	cmd	Astarti	32	40207	dungeon.are	standing	55	0	-	dungeon		Sunken Crypt, floor 2 of 4 at level 31 (14/18 cleared), 153 min left. // Floor 2 is Frenzied: A frenzy grips this floor: its creatures move and strike with unnatural speed. // This floor's (Guardian) still holds the stair down.	-	+
+1798687553	cmd	Astarti	32	40207	dungeon.are	standing	55	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687554	cmd	Astarti	32	40197	dungeon.are	standing	55	0	-	north		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798687555	cmd	Astarti	32	40198	dungeon.are	standing	55	0	-	north		A dripping catacomb //   Names were carved over the niches once; the damp has taken most of them. // Candle stubs line a ledge, every one burned to the stone.	-	+
+1798687557	cmd	Astarti	32	40198	dungeon.are	fighting	51	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798687560	cmd	Astarti	32	40198	dungeon.are	fighting	48	0	fight	cast	'vampiric touch'	You touch A Death Knight and devour his life force. // Your touch mauls A Death Knight.	-	-
+1798687563	cmd	Astarti	32	40198	dungeon.are	fighting	41	0	fight	cast	'vampiric touch'	You touch A Death Knight and devour his life force. // Your touch scratches A Death Knight.	-	-
