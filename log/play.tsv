@@ -56860,3 +56860,18 @@
 1798722122	cmd	Astarti	41	40071	dungeon.are	standing	100	0	-	north		A room that folds in on itself //   The air tastes of metal and of nothing, both at once.  Light bends around // the corners of the room and pools on the ceiling.	-	+
 1798722123	cmd	Astarti	41	40065	dungeon.are	standing	100	0	-	north		A shard of drifting rock //   Shards of rock hang in the air, turning slowly, never falling.  Beyond // the edge of the floor there is nothing at all, not even darkness.	-	+
 1798722124	cmd	Astarti	41	40066	dungeon.are	standing	100	0	-	east		A cavern lit by dead stars //   Beyond the edge of the floor there is nothing at all, not even darkness. // Your shadow stretches the wrong way, toward nothing.	-	+
+1798722126	cmd	Astarti	41	40067	dungeon.are	standing	100	0	-	east		A hall of upside-down pillars //   The air tastes of metal and of nothing, both at once.  Your shadow // stretches the wrong way, toward nothing.	-	+
+1798722127	cmd	Astarti	41	40075	dungeon.are	standing	100	0	-	north		A chamber with no walls //   Gravity leans a little to one side, then rights itself.  Beyond the edge // of the floor there is nothing at all, not even darkness.	-	+
+1798722128	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	north		A stair of floating stones //   The air tastes of metal and of nothing, both at once.  Shards of rock // hang in the air, turning slowly, never falling.  Stepping stones hang in	-	+
+1798722130	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798722130	cmd	Astarti	41	40076	dungeon.are	standing	100	0	-	kill	foe	Mirka the Stair-Bound dodges your attack. // Your stab decimates Mirka the Stair-Bound! // Mirka the Stair-Bound dodges your attack.	-	-
+1798722133	cmd	Astarti	41	40076	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind hits Mirka the Stair-Bound.	-	-
+1798722135	cmd	Astarti	41	40076	dungeon.are	fighting	97	0	fight	cast	'dust devil'	Your shrieking wind grazes Mirka the Stair-Bound.	-	-
+1798722138	cmd	Astarti	41	40076	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Mirka the Stair-Bound!	-	-
+1798722141	cmd	Astarti	41	40076	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** Mirka the Stair-Bound!	-	-
+1798722144	cmd	Astarti	41	40076	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind hits Mirka the Stair-Bound.	-	-
+1798722147	laid	-	0	0	-	1200	herb	42	a marjoram plant	1020	uargo.are	scatter
+1798722147	laid	-	0	0	-	1201	herb	36	a belladonna plant	1042	uargo.are	scatter
+1798722147	laid	-	0	0	-	1202	component	79	a glass container of cobwebs	3837	ratslair.are	scatter
+1798722147	cmd	Astarti	41	40076	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind devastates Mirka the Stair-Bound!	-	-
+1798722150	cmd	Astarti	41	40076	dungeon.are	fighting	87	0	fight	cast	'dust devil'	Your shrieking wind wounds Mirka the Stair-Bound.	-	-
