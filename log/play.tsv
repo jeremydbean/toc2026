@@ -50666,3 +50666,58 @@
 1798693255	cmd	Astarti	34	40062	dungeon.are	fighting	77	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch scratches the captain.	-	-
 1798693256	cmd	Ravagger	23	2550	limbo_xmas.are	standing	100	0	-	west		The door is closed.	-	-
 1798693258	cmd	Astarti	34	40062	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch mauls the captain.	-	-
+1798693260	area	Ravagger	23	2430	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	9	east
+1798693260	cmd	Ravagger	23	2430	dresden_xmas.are	standing	100	0	-	east		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693261	cmd	Astarti	34	40062	dungeon.are	fighting	75	0	fight	cast	'vampiric touch'		-	-
+1798693263	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	south		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798693263	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	south		The gate is closed.	-	-
+1798693264	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	south		The gate is closed.	-	-
+1798693264	got	Astarti	34	40062	dungeon.are	39823	a Rusted breastplate	armor	34	520404	autoloot	corpse of the captain
+1798693264	coin	Astarti	34	40062	dungeon.are	+1	loot	autoloot	corpse of the captain	3313330678
+1798693264	coin	Astarti	34	40062	dungeon.are	+66	loot	cast	corpse of the captain	3313330744
+1798693264	cmd	Astarti	34	40062	dungeon.are	fighting	73	2	fight	cast	'vampiric touch'	You touch the captain and devour his life force. // Your touch grazes the captain. // The captain is DEAD!!	-	+
+1798693265	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=2	laid=0 spotted=1 picked=0 passed=1 cleared=0 rare=0 mobs_seen=31 mobs_fought=7 secs=900
+1798693266	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	south		The gate is closed.	-	-
+1798693267	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	open	s	Ok.	-	-
+1798693267	cmd	Astarti	34	40062	dungeon.are	standing	73	0	-	dungeon		Redhand Stockade, floor 3 of 4 at level 34 (1/18 cleared), 160 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.0 levels (cap 0), 4098 experience, 262 quest points.	-	+
+1798693268	cmd	Astarti	34	40062	dungeon.are	standing	73	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798693268	cmd	Astarti	34	40068	dungeon.are	standing	73	0	-	east		A cellar of stolen crates //   Bedrolls and dirty blankets lie in heaps along the walls.  Wagon wheels // and harness, taken from some caravan, are piled in a corner.	-	+
+1798693268	cmd	Ravagger	23	2432	dresden_xmas.are	standing	100	0	-	south		Outside the Southern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798693269	cmd	Astarti	34	40079	dungeon.are	standing	73	0	-	east		A rigged corridor //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.  Tripwires are	-	+
+1798693270	area	Ravagger	23	3505	midennir_xmas.are	dresden_xmas.are	midennir_xmas.are	10	south
+1798693270	cmd	Ravagger	23	3505	midennir_xmas.are	standing	100	0	-	south		It is pitch black ... 	-	-
+1798693270	cmd	Astarti	34	40079	dungeon.are	standing	73	0	-	kill	foe	The captain dodges your attack. // Your stab hits the captain. // The captain parries your attack.	-	-
+1798693272	cmd	Ravagger	23	3506	midennir_xmas.are	standing	100	0	-	east		It is pitch black ...  // You see glowing red eyes watching YOU!	-	-
+1798693273	cmd	Astarti	34	40079	dungeon.are	fighting	73	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch decimates the captain!	-	-
+1798693274	cmd	Ravagger	23	3505	midennir_xmas.are	standing	100	0	-	west		It is pitch black ... 	-	-
+1798693276	area	Ravagger	23	2432	dresden_xmas.are	midennir_xmas.are	dresden_xmas.are	6	north
+1798693276	cmd	Ravagger	23	2432	dresden_xmas.are	standing	100	0	-	north		Outside the Southern Gates of Dresden. //   You are standing before the huge gates that lead into Dresden City of // Adventure!  They are large iron-bound solid oak gates.  There are two guards	-	+
+1798693276	cmd	Astarti	34	40079	dungeon.are	fighting	71	0	fight	cast	'chill touch'	Your chilling touch injures the captain.	-	-
+1798693277	cmd	Ravagger	23	2431	dresden_xmas.are	standing	100	0	-	north		Inside the Southern Gates of Dresden. //   You are standing before the huge gates that lead to the wild lands of Sembia. // They are large iron-bound solid oak gates.  There are two guards armed with	-	+
+1798693277	cmd	Ravagger	23	2430	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693278	cmd	Ravagger	23	2429	dresden_xmas.are	standing	100	0	-	north		Bridge of the Mermaids. //   Once you reach the center of the bridge you understand how it got its name. // On either side of the bridge there is a statue of a mermaid build into the	-	+
+1798693278	cmd	Ravagger	23	2428	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693278	cmd	Ravagger	23	2427	dresden_xmas.are	standing	100	0	-	north		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693278	cmd	Ravagger	23	2404	dresden_xmas.are	standing	100	0	-	north		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798693279	cmd	Ravagger	23	2401	dresden_xmas.are	standing	100	0	-	north		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798693279	cmd	Astarti	34	40079	dungeon.are	fighting	69	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch decimates the captain!	-	-
+1798693280	cmd	Ravagger	23	2402	dresden_xmas.are	standing	100	0	-	north		Northern Christmas Tree Square. //   This is the northern exit from Christmas Tree Square.  Here you can get back on the // Main Processional heading towards the palace to the north.	-	+
+1798693282	cmd	Astarti	34	40079	dungeon.are	fighting	67	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch decimates the captain!	-	-
+1798693284	cmd	Ravagger	23	2401	dresden_xmas.are	standing	100	0	-	south		Center of Christmas Tree Square. //   This is the center of the square.  It is dominated by the trunk of the biggest // Christmas tree you have ever seen.  It must be at least 10 feet in	-	+
+1798693285	cmd	Ravagger	23	2404	dresden_xmas.are	standing	100	0	-	south		Southern Christmas Tree Square. //   This is the Southern exit from Christmas Tree Square.  It connects to the Main // Processional heading to the Southern Gates of the City.	-	+
+1798693285	cmd	Astarti	34	40079	dungeon.are	fighting	66	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch wounds the captain.	-	-
+1798693286	cmd	Ravagger	23	2427	dresden_xmas.are	standing	100	0	-	south		Main Processional. //   You are on a very well made stone road that goes through the center of town. // There is a lot more traffic on this road than on any other you have seen in	-	+
+1798693287	cmd	Ravagger	23	4201	dresden_xmas.are	standing	100	0	-	west		Entrance to the Temple of Devota. //   You are at the top of a broad stone stairway looking up at the entrance to a // beautiful white marble temple.  There is a plaque above the arched entrance.	-	+
+1798693288	cmd	Ravagger	23	4202	dresden_xmas.are	standing	100	0	-	west		Halls of Healing. //   You are in a large domed room that has murals all over the ceiling depicting // picturesque scenery and women in white robes tending the wounds of soldiers	-	+
+1798693288	cmd	Astarti	34	40079	dungeon.are	fighting	66	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch decimates the captain!	-	-
+1798693288	cmd	Ravagger	23	4207	dresden_xmas.are	standing	100	0	-	west		Before the Altar. //   Before you are three steps up to the white marble altar dedicated to Devota, // Goddess of Peace and Healing.	-	+
+1798693289	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	west		Altar of the Temple of Devota. //   The altar is made out of an enormous piece of white marble.  Behind it is a // statue in the likeness of Devota herself looking out into her temple with a	-	+
+1798693292	cmd	Astarti	34	40079	dungeon.are	fighting	66	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch scratches the captain.	-	-
+1798693292	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	west		Alas, you cannot go that way.	-	-
+1798693294	cmd	Ravagger	23	4208	dresden_xmas.are	standing	100	0	-	sleep		You go to sleep.	-	-
+1798693295	cmd	Astarti	34	40079	dungeon.are	fighting	64	0	fight	cast	'chill touch'	The captain turns blue and shivers. // Your chilling touch grazes the captain.	-	-
+1798693296	sightings	Ravagger	23	4208	dresden_xmas.are	mob	4201:1/0/0 4202:1/0/0 4444:1/0/0 4468:2/0/0 2434:11/0/0 4458:8/0/0 2400:1/0/0 39801:1/0/0 39800:1/0/0 2430:3/0/0 52:1/0/0 2432:1/0/0 2433:2/0/0 2427:1/0/0 2424:1/0/0 55:1/0/0 4450:1/0/0 2435:2/0/0 2411:1/0/0 4459:4/0/0 56:1/0/0 51:1/0/0 2422:1/0/0 2401:1/0/0 4451:1/0/0 54:1/0/0 2421:1/0/0 4449:1/0/0 10:1/0/0 4456:2/0/0 97:1/0/0 8903:1/0/0 8901:1/0/0 8902:1/0/0 8906:1/0/0 8904:2/0/0 8900:1/0/0 8908:2/0/0 8905:2/0/0 8909:2/1/0 8910:2/2/0 8907:3/0/0 309:2/0/0 300:1/0/0 4446:1/0/0 58:1/0/0 4473:1/0/0
+1798693296	sightings	Ravagger	23	4208	dresden_xmas.are	item	4446:1/0 4445:1/0 4444:1/0 8905:1/0 8902:1/0 15:1/0 12:1/0 304:2/0 301:1/0 8916:1/0 8918:1/0
+1798693296	session	Ravagger	23	4208	dresden_xmas.are	quit	1913s	+0 levels	+4 exp	-2285881 copper	3 kills	0 deaths	0 quests	530 commands	7 refused	coin: loot 6s 69c, spent 2p 28g 65s 50c	spent on: stolen 2p, buy 28g 65s 50c	exp: kills +4
+1798693298	cmd	Astarti	34	40079	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch wounds the captain.	-	-
+1798693301	cmd	Astarti	34	40079	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch scratches the captain.	-	-
