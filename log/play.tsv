@@ -49916,3 +49916,17 @@
 1798691790	cmd	Ravagger	23	2476	dresden_xmas.are	standing	100	0	-	west		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
 1798691791	spotted	Ravagger	23	2477	dresden_xmas.are	897	herb	34	an amaranth plant	52910	1	scatter	arrive
 1798691791	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	north		Maliki's Wands and Things. //   This very small shop has almost nothing at all in it.  There are 2 cabinets in // the room and a small closet.  Inside one of the glass cabinets you see an	-	+
+1798691792	cmd	Astarti	33	40037	dungeon.are	fighting	44	0	fight	cast	'cause serious'	You lost your concentration.	-	-
+1798691795	cmd	Astarti	33	40037	dungeon.are	fighting	44	0	fight	cast	'cause serious'	Your spell grazes the captain.	-	-
+1798691795	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [11     5g 27s] a grey-silver wand. // [13    13g 94s] a wand of oak.	-	+
+1798691798	cmd	Astarti	33	40037	dungeon.are	fighting	41	0	fight	cast	'cause serious'	Your spell wounds the captain.	-	-
+1798691800	passed	Ravagger	23	2476	dresden_xmas.are	897	herb	34	an amaranth plant	52919	9	1	scatter	2477	left
+1798691800	cmd	Ravagger	23	2476	dresden_xmas.are	standing	100	0	-	south		Fireball Lane. //   The stones making up the street change from a brownish grey to a deep // black.  It looks as if a very fine layer of soot has covered the street,	-	+
+1798691801	coin	Astarti	33	40037	dungeon.are	+1	loot	autoloot	corpse of the captain	3310310170
+1798691801	coin	Astarti	33	40037	dungeon.are	+64	loot	(violence)	corpse of the captain	3310310234
+1798691802	cmd	Astarti	33	40037	dungeon.are	standing	39	0	-	dungeon		Redhand Stockade, floor 2 of 4 at level 33 (11/18 cleared), 185 min left. // Floor 2 is Cursed: A curse lies on this floor: its creatures hit harder and mend their wounds, but its treasure is richer. // This floor's (Guardian) still holds 	-	+
+1798691803	cmd	Astarti	33	40032	dungeon.are	standing	39	0	-	east		A guardroom //   Dice, bones and empty bottles litter a table scarred with knife marks. // Arrow slits look out onto nothing but rock and darkness.	-	+
+1798691804	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	north		Maliki's Wands and Things. //   This very small shop has almost nothing at all in it.  There are 2 cabinets in // the room and a small closet.  Inside one of the glass cabinets you see an	-	+
+1798691804	cmd	Astarti	33	40031	dungeon.are	standing	39	0	-	east		A Healing Room //   Dice, bones and empty bottles litter a table scarred with knife marks. // Stolen crates are stacked to the ceiling, their markings scraped off.	-	+
+1798691806	cmd	Astarti	33	40031	dungeon.are	standing	39	0	-	sleep		You go to sleep.	-	-
+1798691820	cmd	Ravagger	23	2477	dresden_xmas.are	standing	100	0	-	list		[Lv Price] Item // [11     5g 27s] a grey-silver wand. // [13    13g 94s] a wand of oak.	-	+
