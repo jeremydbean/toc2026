@@ -52559,3 +52559,24 @@
 1798703694	cmd	Astarti	36	40003	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
 1798703695	cmd	Astarti	36	40003	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
 1798703697	cmd	Astarti	36	40000	dungeon.are	standing	100	0	-	south		The foot of the cinder stair //   Ash drifts down from cracks in the ceiling like grey snow.  A channel of // molten rock glows sullen red along one wall.  The stair you came down has	-	+
+1798703698	cmd	Astarti	36	40001	dungeon.are	standing	100	0	-	west		A cooling lava tube //   Old chains hang from the walls, their links fused together by heat.  The // stone underfoot is warm, and in places hot to the touch.	-	+
+1798703700	cmd	Astarti	36	40001	dungeon.are	standing	100	0	-	kill	foe	Your stab grazes The enslaved red dragon. // The enslaved red dragon dodges your attack. // Your stab grazes The enslaved red dragon.	-	-
+1798703703	cmd	Astarti	36	40001	dungeon.are	fighting	100	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798703703	cmd	Astarti	36	40001	dungeon.are	fighting	100	0	fight	cast	'dust devil'	Your shrieking wind *** DEVASTATES *** The enslaved red dragon!	-	-
+1798703706	cmd	Astarti	36	40001	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind decimates The enslaved red dragon!	-	-
+1798703709	cmd	Astarti	36	40001	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind MASSACRES The enslaved red dragon!	-	-
+1798703713	cmd	Astarti	36	40001	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind wounds The enslaved red dragon.	-	-
+1798703716	cmd	Astarti	36	40001	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind hits The enslaved red dragon.	-	-
+1798703719	cmd	Astarti	36	40001	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind decimates The enslaved red dragon!	-	-
+1798703722	cmd	Astarti	36	40001	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind MANGLES The enslaved red dragon!	-	-
+1798703725	cmd	Astarti	36	40001	dungeon.are	fighting	93	0	fight	cast	'dust devil'	Your shrieking wind devastates The enslaved red dragon!	-	-
+1798703729	cmd	Astarti	36	40001	dungeon.are	fighting	91	0	fight	cast	'dust devil'	Your shrieking wind mauls The enslaved red dragon.	-	-
+1798703732	cmd	Astarti	36	40001	dungeon.are	fighting	89	0	fight	cast	'dust devil'	Your shrieking wind grazes The enslaved red dragon.	-	-
+1798703735	cmd	Astarti	36	40001	dungeon.are	fighting	86	0	fight	time		It is 4 o'clock am, Day of Thunder, 3rd the Month of the Spring. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 07:55:35 2026	-	+
+1798703735	coin	Astarti	36	40001	dungeon.are	+1	loot	autoloot	corpse of The enslaved red dragon	3325798786
+1798703735	coin	Astarti	36	40001	dungeon.are	+64	loot	cast	corpse of The enslaved red dragon	3325798850
+1798703735	cmd	Astarti	36	40001	dungeon.are	fighting	86	1	fight	cast	'dust devil'	Your shrieking wind MASSACRES The enslaved red dragon! // The enslaved red dragon is DEAD!! // You receive 100 experience points.	-	+
+1798703738	cmd	Astarti	36	40001	dungeon.are	standing	87	0	-	dungeon		The Burning Below, floor 1 of 4 at level 36 (8/16 cleared), 228 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.4 levels (cap 0), 837 experience, 0 quest points.	-	+
+1798703738	cmd	Astarti	36	40001	dungeon.are	standing	87	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798703739	cmd	Astarti	36	40005	dungeon.are	standing	87	0	-	west		A smoking corridor //   Every so often the floor trembles, and dust sifts down.  Black glass // crunches underfoot where the rock once ran like water.  Vents in the	-	+
+1798703740	cmd	Astarti	36	40005	dungeon.are	standing	87	0	-	kill	foe	Your stab grazes the red dragon. // The red dragon parries your attack. // Your stab scratches the red dragon.	-	-
