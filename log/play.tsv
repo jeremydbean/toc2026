@@ -30241,3 +30241,5 @@
 1798742061	cmd	Astarti	45	40062	dungeon.are	standing	59	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798742062	cmd	Astarti	45	40062	dungeon.are	standing	59	0	-	sleep		You go to sleep.	-	-
 1798742275	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=3 secs=900
+1798742402	cmd	Astarti	45	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798742403	cmd	Astarti	45	40062	dungeon.are	standing	100	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
