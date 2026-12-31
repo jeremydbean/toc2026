@@ -56563,3 +56563,14 @@
 1798720958	cmd	Astarti	41	40070	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
 1798720961	cmd	Astarti	41	40070	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch scratches The Demi-Lich.	-	-
 1798720965	cmd	Astarti	41	40070	dungeon.are	fighting	90	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch decimates The Demi-Lich!	-	-
+1798720968	cmd	Astarti	41	40070	dungeon.are	fighting	91	0	fight	cast	'vampiric touch'		-	-
+1798720971	cmd	Astarti	41	40070	dungeon.are	fighting	91	0	fight	time		It is 3 o'clock am, Day of the Bull, 15th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 12:42:51 2026	-	+
+1798720971	cmd	Astarti	41	40070	dungeon.are	fighting	89	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch injures The Demi-Lich.	-	-
+1798720974	cmd	Astarti	41	40070	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch maims The Demi-Lich!	-	-
+1798720978	cmd	Astarti	41	40070	dungeon.are	fighting	88	0	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch decimates The Demi-Lich!	-	-
+1798720981	coin	Astarti	41	40070	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	3344978486
+1798720981	coin	Astarti	41	40070	dungeon.are	+74	loot	cast	corpse of The Demi-Lich	3344978560
+1798720981	cmd	Astarti	41	40070	dungeon.are	fighting	90	1	fight	cast	'vampiric touch'	You touch The Demi-Lich and devour his life force. // Your touch wounds The Demi-Lich. // The Demi-Lich is DEAD!!	-	+
+1798720984	cmd	Astarti	41	40070	dungeon.are	standing	90	0	-	dungeon		Where the Stars Went Out, floor 3 of 4 at level 41 (12/18 cleared), 126 min left. // This floor's (Guardian) still holds the stair down. // This run: +2.2 levels (cap 0), 4411 experience, 209 quest points.	-	+
+1798720984	cmd	Astarti	41	40070	dungeon.are	standing	90	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798720984	cmd	Astarti	41	40063	dungeon.are	standing	90	0	-	north		A floating causeway of black stone //   Something vast moves in the black beyond the edge, and is gone.  Shards // of rock hang in the air, turning slowly, never falling.	-	+
