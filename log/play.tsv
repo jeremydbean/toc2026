@@ -30375,3 +30375,30 @@
 1798742866	cmd	Astarti	45	40063	dungeon.are	standing	51	0	-	north		You sweat profusely, and your skin burns. // You graze yourself. // A watch post	-	+
 1798742867	cmd	Astarti	45	40062	dungeon.are	standing	51	0	-	west		A Healing Room //   The smell of stale ale and old sweat hangs heavy in the air.  Bedrolls // and dirty blankets lie in heaps along the walls.  This is a healing room.	-	+
 1798742868	cmd	Astarti	45	40062	dungeon.are	standing	51	0	-	sleep		You go to sleep.	-	-
+1798742942	cmd	Astarti	45	40062	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798742943	cmd	Astarti	45	40062	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798742946	cmd	Astarti	45	40063	dungeon.are	standing	100	0	-	east		A watch post //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Dice, bones and empty bottles litter a table scarred with knife marks.	-	+
+1798742947	cmd	Astarti	45	40064	dungeon.are	standing	100	0	-	south		A rigged corridor //   Dice, bones and empty bottles litter a table scarred with knife marks. // Torches gutter in iron brackets, filling the passage with greasy smoke.	-	+
+1798742948	cmd	Astarti	45	40065	dungeon.are	standing	99	0	-	east		You sweat profusely, and your skin burns. // You scratch yourself. // A kennel of iron cages	-	+
+1798742949	cmd	Astarti	45	40066	dungeon.are	standing	98	0	-	south		A drinking den //   Rusty manacles hang from a ring in the wall above a pile of straw. // Someone has chalked a tally of shares on the wall, crossed out many	-	+
+1798742951	cmd	Astarti	45	40067	dungeon.are	standing	98	0	-	south		A storeroom of plunder //   A crude map of the trade roads is pinned up, the ambush spots circled. // Bedrolls and dirty blankets lie in heaps along the walls.	-	+
+1798742952	cmd	Astarti	45	40068	dungeon.are	standing	98	0	-	south		A barracks of filthy cots //   A wanted poster is nailed to the wall, a dozen knives stuck in its face. // Rusty manacles hang from a ring in the wall above a pile of straw.	-	+
+1798742953	cmd	Astarti	45	40068	dungeon.are	standing	98	0	-	cast	'chill touch' foe	The sailor turns blue and shivers. // Your chilling touch scratches The sailor.	-	-
+1798742956	cmd	Astarti	45	40068	dungeon.are	fighting	98	0	fight	cast	'chill touch'	Your chilling touch grazes The sailor.	-	-
+1798742959	cmd	Astarti	45	40068	dungeon.are	fighting	98	0	fight	cast	'chill touch'	Your chilling touch injures The sailor.	-	-
+1798742962	cmd	Astarti	45	40068	dungeon.are	fighting	98	0	fight	cast	'chill touch'	Your chilling touch scratches The sailor.	-	-
+1798742964	cmd	Astarti	45	40068	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch injures The sailor.	-	-
+1798742967	cmd	Astarti	45	40068	dungeon.are	fighting	96	0	fight	cast	'chill touch'	Your chilling touch scratches The sailor.	-	-
+1798742970	cmd	Astarti	45	40068	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch decimates The sailor!	-	-
+1798742973	cmd	Astarti	45	40068	dungeon.are	fighting	94	0	fight	cast	'chill touch'	Your chilling touch scratches The sailor.	-	-
+1798742976	cmd	Astarti	45	40068	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch grazes The sailor.	-	-
+1798742979	cmd	Astarti	45	40068	dungeon.are	fighting	94	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch scratches The sailor.	-	-
+1798742982	cmd	Astarti	45	40068	dungeon.are	fighting	92	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch injures The sailor.	-	-
+1798742985	cmd	Astarti	45	40068	dungeon.are	fighting	89	0	fight	time		It is 9 o'clock am, Day of Deception, 30th the Month of the Spring. // TOC started up at Thu Dec 31 10:37:55 2026 // The system time is Thu Dec 31 18:49:45 2026	-	+
+1798742986	cmd	Astarti	45	40068	dungeon.are	fighting	89	0	fight	cast	'chill touch'	Your chilling touch grazes The sailor.	-	-
+1798742989	cmd	Astarti	45	40068	dungeon.are	fighting	89	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch grazes The sailor.	-	-
+1798742992	cmd	Astarti	45	40068	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch devastates The sailor!	-	-
+1798742995	cmd	Astarti	45	40068	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch hits The sailor.	-	-
+1798742998	cmd	Astarti	45	40068	dungeon.are	fighting	87	0	fight	cast	'chill touch'	The sailor turns blue and shivers. // Your chilling touch injures The sailor.	-	-
+1798743001	cmd	Astarti	45	40068	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch scratches The sailor.	-	-
+1798743004	cmd	Astarti	45	40068	dungeon.are	fighting	87	0	fight	cast	'chill touch'	Your chilling touch hits The sailor.	-	-
