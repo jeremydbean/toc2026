@@ -57355,3 +57355,15 @@
 1798727845	cmd	Astarti	42	40091	dungeon.are	fighting	60	0	fight	cast	'vampiric touch'	You touch the guardian and devour his life force. // Your touch maims the guardian!	-	-
 1798727848	cmd	Astarti	42	40091	dungeon.are	fighting	60	0	fight	cast	'vampiric touch'		-	-
 1798727851	cmd	Astarti	42	40091	dungeon.are	fighting	60	0	fight	cast	'vampiric touch'	You touch the guardian and devour his life force. // Your touch wounds the guardian.	-	-
+1798727855	cmd	Astarti	42	40091	dungeon.are	fighting	61	0	fight	cast	'vampiric touch'		-	-
+1798727858	cmd	Astarti	42	40091	dungeon.are	fighting	59	0	fight	cast	'vampiric touch'	You touch the guardian and devour his life force. // Your touch decimates the guardian!	-	-
+1798727861	cmd	Astarti	42	40091	dungeon.are	fighting	58	0	fight	cast	'vampiric touch'		-	-
+1798727864	cmd	Astarti	42	40091	dungeon.are	fighting	56	0	fight	cast	'vampiric touch'	You touch the guardian and devour his life force. // Your touch injures the guardian.	-	-
+1798727867	cmd	Astarti	42	40091	dungeon.are	fighting	54	0	fight	cast	'vampiric touch'		-	-
+1798727871	coin	Astarti	42	40091	dungeon.are	+2	loot	autoloot	corpse of the guardian	3347486544
+1798727871	coin	Astarti	42	40091	dungeon.are	+78	loot	cast	corpse of the guardian	3347486622
+1798727871	cmd	Astarti	42	40091	dungeon.are	fighting	52	1	fight	cast	'vampiric touch'	You touch the guardian and devour his life force. // Your touch devastates the guardian! // The guardian is DEAD!!	-	+
+1798727874	cmd	Astarti	42	40091	dungeon.are	standing	54	0	-	dungeon		Where the Stars Went Out, floor 4 of 4 at level 42 (1/21 cleared), 11 min left. // Below waits Vael the Eye Between Worlds: Summoner. // This run: +2.6 levels (cap 0), 5264 experience, 339 quest points.	-	+
+1798727874	cmd	Astarti	42	40092	dungeon.are	standing	54	0	-	north		A Healing Room //   Beyond the edge of the floor there is nothing at all, not even darkness. // Faint, dying stars drift past far below, too slow to watch.  This is a	-	+
+1798727875	cmd	Astarti	42	40092	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1798727875	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=2 mobs_fought=2 secs=900
