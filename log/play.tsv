@@ -33769,3 +33769,36 @@
 1798757473	cmd	Astarti	48	40191	dungeon.are	standing	18	0	-	sleep		You go to sleep.	-	-
 1798757575	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=5 mobs_fought=5 secs=900
 1798757825	cmd	Astarti	48	40191	dungeon.are	sleeping	99	0	-	wake		You wake and stand up.	-	-
+1798757826	cmd	Astarti	48	40191	dungeon.are	standing	99	0	-	cast	'armor'	You are clothed in mystical armor.	-	-
+1798757831	cmd	Astarti	48	40191	dungeon.are	standing	99	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798757831	cmd	Astarti	48	40203	dungeon.are	standing	99	0	-	north		A bone-lined gallery //   A draught moves along the floor, though there is no door to let it in. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798757832	cmd	Astarti	48	40203	dungeon.are	standing	99	0	-	cast	'tentacles' foe	You lost your concentration.	-	-
+1798757836	cmd	Astarti	48	40203	dungeon.are	fighting	97	0	fight	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing The Demi-Lich. // Your tentacle *** DEVASTATES *** The Demi-Lich! [-79]	-	+
+1798757839	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'tentacles'	You lost your concentration.	-	-
+1798757842	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes The Demi-Lich and they jiggle and shake. // Your shock sphere ^^^ DESTROYS ^^^ The Demi-Lich! [-102]	-	-
+1798757845	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'moonbeam'	Your not skilled enough yet, best go practice some more.	-	-
+1798757845	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands injures The Demi-Lich. [-13] // Your grasping hands grazes The Demi-Lich. [-5]	-	+
+1798757848	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798757849	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'vortex'	Your not skilled enough yet, best go practice some more.	-	-
+1798757849	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'cone of cold'	Your not skilled enough yet, best go practice some more.	-	-
+1798757849	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'dust devil'	Your shrieking wind decimates The Demi-Lich! [-28]	-	-
+1798757853	skill	Astarti	48	40203	dungeon.are	skeletal hands	75	76	success	cast
+1798757853	cmd	Astarti	48	40203	dungeon.are	fighting	95	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands decimates The Demi-Lich! [-27] // Your grasping hands hits The Demi-Lich. [-11]	-	+
+1798757856	coin	Astarti	48	40203	dungeon.are	+2	loot	autoloot	corpse of The Demi-Lich	3377239330
+1798757856	coin	Astarti	48	40203	dungeon.are	+88	loot	cast	corpse of The Demi-Lich	3377239418
+1798757856	cmd	Astarti	48	40203	dungeon.are	fighting	95	1	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands grazes The Demi-Lich. [-5] // Your grasping hands devastates The Demi-Lich! [-29]	-	+
+1798757859	cmd	Astarti	48	40203	dungeon.are	standing	95	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 48 (3/20 cleared), 201 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.5 levels (cap 0), 1082 experience, 51 quest points.	-	+
+1798757859	cmd	Astarti	48	40204	dungeon.are	standing	95	0	-	east		A crooked stair landing //   The floor slopes gently downward, worn smooth by a thousand funerals. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798757860	cmd	Astarti	48	40204	dungeon.are	standing	95	0	-	cast	'tentacles' foe	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the wraith. // Your tentacle injures the wraith. [-16]	-	+
+1798757862	cmd	Astarti	48	40204	dungeon.are	fighting	92	0	fight	cast	'tentacles'	You call forth the power of the earth! // Black tentacles rip out of the ground, flailing the wraith. // Your tentacle *** DEVASTATES *** the wraith! [-65]	-	+
+1798757865	cmd	Astarti	48	40204	dungeon.are	fighting	92	0	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the wraith! [-170]	-	-
+1798757868	skill	Astarti	48	40204	dungeon.are	skeletal hands	76	77	success	cast
+1798757868	cmd	Astarti	48	40204	dungeon.are	fighting	90	0	fight	cast	'skeletal hands'	You summon aid from the netherworld. // Your grasping hands hits the wraith. [-12] // Your grasping hands scratches the wraith. [-3]	-	+
+1798757871	coin	Astarti	48	40204	dungeon.are	+2	loot	autoloot	corpse of the wraith	3377239420
+1798757871	coin	Astarti	48	40204	dungeon.are	+90	loot	cast	corpse of the wraith	3377239510
+1798757871	cmd	Astarti	48	40204	dungeon.are	fighting	90	1	fight	cast	'shock sphere'	A glowing ball of electrical energy flys from your hand! // It strikes the wraith and they jiggle and shake. // Your shock sphere <<< ERADICATES >>> the wraith! [-186]	-	+
+1798757874	cmd	Astarti	48	40204	dungeon.are	standing	90	0	-	dungeon		Vaults of the Last Vigil, floor 2 of 4 at level 48 (4/20 cleared), 201 min left. // This floor's (Guardian) still holds the stair down. // This run: +0.6 levels (cap 0), 1182 experience, 51 quest points.	-	+
+1798757874	cmd	Astarti	48	40204	dungeon.are	standing	90	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798757874	cmd	Astarti	48	40205	dungeon.are	standing	90	0	-	east		A trapped corridor //   Rusted iron rings are set into the walls at shoulder height.  Roots have // pushed through the ceiling and hang down like grey hair.  Old pressure	-	+
+1798757876	cmd	Astarti	48	40205	dungeon.are	standing	89	0	-	kill	foe	Your stab misses The Demi-Lich. [-0] // Your stab misses The Demi-Lich. [-0] // Your stab misses The Demi-Lich. [-0]	-	-
+1798757879	cmd	Astarti	48	40205	dungeon.are	fighting	87	0	fight	cast	'skeletal hands'	You lost your concentration.	-	-
