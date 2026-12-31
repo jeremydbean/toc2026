@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798732400
+LogO 1798732447
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 43
 Tru  70
-Plyd 230167
+Plyd 230214
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -116,7 +116,7 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  836 969 3345 3641 720 720
+HMV  969 969 3641 3641 720 720
 NewGold 10
 NewPlat 3348
 NewCopp 568
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798732400
+LastOut  1798732447
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -360,46 +360,46 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'empower'  41  16  50  16          0          0
-AffD 'empower'  40  16 -100  17          0          0
-AffD 'empower'  39  16  20  19          0          0
-AffD 'empower'  40  16  20  18          0          0
-AffD 'empower'  39  16  15   5          0          0
-AffD 'empower'  38  16  11   2          0          0
-AffD 'empower'  38  16  15   4          0          0
-AffD 'empower'  40  16  15   3          0          0
-AffD 'giant strength'  39  16  15   1          0          0
-AffD 'divine protection'  38  16   0   0          0       4096
-AffD 'fire shield'  40  16   0   0          0          8
-AffD 'protection evil'  39  16   0   0       8192          0
-AffD 'pass door'  41  16   0   0    1048576          0
-AffD 'fly'  39  16   0   0     524288          0
-AffD 'haste'  37  57   4   2    2097152          0
-AffD 'sanctuary'  40  57   0   0        128          0
-AffD 'empower'  40  16   0   0          0          0
-AffD 'shroud'  66  16 -35  17          0          0
-AffD 'power gloves'  68  16  14  19          0          0
-AffD 'detect evil'  67  16   0   0          4          0
-AffD 'detect good'  68  16   0   0          0          2
-AffD 'detect magic'  69  16   0   0         16          0
-AffD 'detect hidden'  69  16   0   0         32          0
-AffD 'detect invis'  69  16   0   0          8          0
-AffD 'infravision'  68  16   0   0        512          0
-AffD 'frenzy'  68  16 110  17          0          0
-AffD 'frenzy'  65  16  11  19          0          0
-AffD 'frenzy'  68  16  11  18          0          0
-AffD 'giant strength'  65  16   4   1          0          0
-AffD 'divine protection'  70  16   0   0          0       4096
-AffD 'fire shield'  69  16   0   0          0          8
-AffD 'protection evil'  67  16   0   0       8192          0
-AffD 'pass door'  67  16   0   0    1048576          0
-AffD 'fly'  65  16   0   0     524288          0
-AffD 'bless'  68  16  -8  24          0          0
-AffD 'bless'  66  16   8  18          0          0
-AffD 'armor'  34  16 -20  17          0          0
-AffD 'shield'  33  16 -20  17          0          0
-AffD 'haste'  24  57   4   2    2097152          0
-AffD 'sanctuary'  18  57   0   0        128          0
+AffD 'empower'  41  15  50  16          0          0
+AffD 'empower'  40  15 -100  17          0          0
+AffD 'empower'  39  15  20  19          0          0
+AffD 'empower'  39  15  20  18          0          0
+AffD 'empower'  38  15  15   5          0          0
+AffD 'empower'  38  15  11   2          0          0
+AffD 'empower'  38  15  15   4          0          0
+AffD 'empower'  40  15  15   3          0          0
+AffD 'giant strength'  39  15  15   1          0          0
+AffD 'divine protection'  37  15   0   0          0       4096
+AffD 'fire shield'  40  15   0   0          0          8
+AffD 'protection evil'  39  15   0   0       8192          0
+AffD 'pass door'  40  15   0   0    1048576          0
+AffD 'fly'  39  15   0   0     524288          0
+AffD 'haste'  37  56   4   2    2097152          0
+AffD 'sanctuary'  39  56   0   0        128          0
+AffD 'empower'  40  15   0   0          0          0
+AffD 'shroud'  66  15 -35  17          0          0
+AffD 'power gloves'  67  15  14  19          0          0
+AffD 'detect evil'  67  15   0   0          4          0
+AffD 'detect good'  67  15   0   0          0          2
+AffD 'detect magic'  69  15   0   0         16          0
+AffD 'detect hidden'  69  15   0   0         32          0
+AffD 'detect invis'  69  15   0   0          8          0
+AffD 'infravision'  68  15   0   0        512          0
+AffD 'frenzy'  68  15 110  17          0          0
+AffD 'frenzy'  65  15  11  19          0          0
+AffD 'frenzy'  68  15  11  18          0          0
+AffD 'giant strength'  64  15   4   1          0          0
+AffD 'divine protection'  70  15   0   0          0       4096
+AffD 'fire shield'  69  15   0   0          0          8
+AffD 'protection evil'  67  15   0   0       8192          0
+AffD 'pass door'  66  15   0   0    1048576          0
+AffD 'fly'  65  15   0   0     524288          0
+AffD 'bless'  68  15  -8  24          0          0
+AffD 'bless'  66  15   8  18          0          0
+AffD 'armor'  34  15 -20  17          0          0
+AffD 'shield'  33  15 -20  17          0          0
+AffD 'haste'  24  56   4   2    2097152          0
+AffD 'sanctuary'  18  56   0   0        128          0
 End
 
 #O
