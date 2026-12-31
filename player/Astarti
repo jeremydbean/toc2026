@@ -2,7 +2,7 @@
 Name Astarti~
 Id   13821
 Serial 5968077
-LogO 1798730082
+LogO 1798730127
 Vers 4
 Prom ~
 Race human~
@@ -27,7 +27,7 @@ AbilRel 30
 Cast none
 Levl 42
 Tru  70
-Plyd 227849
+Plyd 227894
 ListRemorts 3  3  2  2 ~
 NumRemorts 2
 LegacyLife 1 1 30
@@ -100,7 +100,7 @@ LegacyPct 2 75 'heroism'
 LegacyFlags 0 1
 Note 1795983333
 NoteSeq 79
-SkillDamage 255 534 42
+SkillDamage 240 535 42
 MeleeRatio 1106 522
 Scro 22
 Room 39800
@@ -116,10 +116,10 @@ DMastery frost 7
 DMastery drowned 7
 DMastery forge 1
 DMastery crypt 4
-HMV  737 930 2846 3557 698 712
+HMV  544 930 2630 3557 712 712
 NewGold 46
 NewPlat 3347
-NewCopp 430
+NewCopp 514
 NewSilv 56
 BankCP 0
 IntTime 1798673374
@@ -128,7 +128,7 @@ Dcount 0
 SavedOnce 1
 PkRec 0
 PkGiv 0
-AchKills 3393
+AchKills 3394
 AchQuests 0
 AchDeaths 14
 AchExplore 0
@@ -226,7 +226,7 @@ AchSet areas 246530360 539595008 1098047782 1103516333 1255184829 1424519770 167
 AchSet rooms 2 61 300 315 2401-2405 2410-2411 2414-2415 2420-2425 2427-2431 2438-2439 2441-2445 2470-2474 2485-2486 2493-2494 2497 2564-2569 2579-2584 3700 3900-3904 4201-4202 4207-4208 4216 4319 4401-4403 4407 4409-4412 4417 4421-4426 4433-4434 4452 4463-4464 4466-4468 4470 4501-4510 4512 4517-4519 4521 4528 4531-4532 4649-4650 4652 4700-4702 4704 4707-4715 4717 4719-4721 7500-7506 24222 29304 ~
 AchSet bestiary-seen 2425 2430-2435 4300 4400 4445-4449 4451 4456 4458-4459 4468-4469 4500 4700 7500 29911 ~
 AchSet bestiary-holiday-seen 202433-202435 204445-204449 204451 204456 204458-204459 204468-204469 229911 ~
-LastOut  1798730082
+LastOut  1798730127
 Rested 0 0
 Daily 0 0 0 0 0
 SesLogin 1798646884
@@ -238,7 +238,7 @@ SesPK    0
 SesDead  0
 SesQuest 0
 QuestPnts 7998
-Exp  84788
+Exp  84898
 Act  65788
 AfBy 2097280
 Comm 24576
@@ -357,9 +357,9 @@ Gr 'necromancy'
 Gr 'necro protective'
 Gr 'necro transportation'
 Gr 'corpse craft'
-AffD 'armor'  39   5 -20  17          0          0
-AffD 'haste'  33  41   4   2    2097152          0
-AffD 'sanctuary'  26  41   0   0        128          0
+AffD 'armor'  39   4 -20  17          0          0
+AffD 'haste'  33  40   4   2    2097152          0
+AffD 'sanctuary'  26  40   0   0        128          0
 End
 
 #O
@@ -469,6 +469,24 @@ Val  6 6 6 6 0
 ExDe cracked jerkin junk provenance~ a Cracked jerkin, item level 42.
 Quality: junk; made for a necromancer.
 Found by Astarti on floor 1 of Blackrook Hold (run 263), 2026-12-31; serial 1798729040000.
+~
+End
+
+#O
+Vnum 39829
+Nest 0
+Name sturdy kite shield common~
+ShD  a Sturdy kite shield~
+Desc A Sturdy kite shield lies here.~
+Wear -1
+Lev  42
+Cost 642852
+Cond 100
+Repd 0
+Val  8 8 8 8 0
+ExDe sturdy kite shield common provenance~ a Sturdy kite shield, item level 42.
+Quality: common; made for a necromancer.
+Found by Astarti on floor 1 of Blackrook Hold (run 263), 2026-12-31; serial 1798730126000.
 ~
 End
 
