@@ -47576,3 +47576,14 @@
 1798684202	cmd	Astarti	31	40168	dungeon.are	standing	99	0	-	south		A crooked stair landing //   Names were carved over the niches once; the damp has taken most of them. // The floor slopes gently downward, worn smooth by a thousand funerals.	-	+
 1798684203	cmd	Astarti	31	40169	dungeon.are	standing	99	0	-	south		A cramped burial cell //   The floor slopes gently downward, worn smooth by a thousand funerals.  A // draught moves along the floor, though there is no door to let it in.	-	+
 1798684204	cmd	Astarti	31	40170	dungeon.are	standing	99	0	-	south		A trapped corridor //   Bones are stacked in the walls here, skulls facing out in neat rows. // Faded paintings of mourners walk in procession along the plaster.  Old	-	+
+1798684205	cmd	Astarti	31	40171	dungeon.are	standing	98	0	-	south		A metal rod pops out of the floor. // BBBBBZZZZZZZZZTTTTTTTTTTTT!!!!!!!!You scratch yourself. // A hall of stone coffins	-	+
+1798684207	cmd	Astarti	31	40171	dungeon.are	standing	98	0	-	kill	foe	Your stab hits the Skeleton Warrior. // Your stab misses the Skeleton Warrior. // Your stab mauls the Skeleton Warrior.	-	-
+1798684210	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'icicle'	Your not skilled enough yet, best go practice some more.	-	-
+1798684210	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You lost your concentration.	-	-
+1798684213	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch injures the Skeleton Warrior.	-	-
+1798684216	cmd	Astarti	31	40171	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch grazes the Skeleton Warrior.	-	-
+1798684220	cmd	Astarti	31	40171	dungeon.are	fighting	96	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch decimates the Skeleton Warrior!	-	-
+1798684222	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch hits the Skeleton Warrior.	-	-
+1798684226	cmd	Astarti	31	40171	dungeon.are	fighting	98	0	fight	cast	'vampiric touch'		-	-
+1798684229	cmd	Astarti	31	40171	dungeon.are	fighting	97	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch maims the Skeleton Warrior!	-	-
+1798684232	cmd	Astarti	31	40171	dungeon.are	fighting	99	0	fight	cast	'vampiric touch'	You touch the Skeleton Warrior and devour his life force. // Your touch hits the Skeleton Warrior.	-	-
