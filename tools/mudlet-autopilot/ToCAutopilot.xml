@@ -766,7 +766,7 @@ AP_HYRULE = {
 
 AP = {}
 AP.__index = AP
-AP.VERSION = "2026-12-31.2"
+AP.VERSION = "2026-12-31.3"
 
 -- Each room's first step toward the hall (hall_paths.lua, generated from
 -- the area files); the built package defines AP_HALL_PATHS before this.
@@ -1005,6 +1005,10 @@ local function dam_each_linear(lv, start_lv, start_val, step1, mid_lv, mid_val, 
 end
 
 local ATTACK_SPELLS = {
+  ["tentacles"] = {
+    aoe = true,
+    damage = function() return 495 end,
+  },
   ["acid blast"] = {
     damage = function(lv) return 6.5 * lv end,
   },
@@ -1021,6 +1025,24 @@ local ATTACK_SPELLS = {
       local n = (cls == "cleric") and cap or math.floor((cap + 1) / 2)
       return 5.0 * n
     end,
+  },
+  ["shock sphere"] = {
+    damage = function(lv) return 4.0 * lv end,
+  },
+  ["moonbeam"] = {
+    requires = "night",
+    damage = function(lv) return 3.5 * lv end,
+  },
+  ["skeletal hands"] = {
+    damage = function(lv)
+      local h = 1 + (lv &gt;= 20 and 1 or 0) + (lv &gt;= 30 and 1 or 0)
+                  + (lv &gt;= 45 and 1 or 0) + (lv &gt;= 55 and 1 or 0)
+      return h * 2.5 * math.max(1, math.floor(lv / 3))
+    end,
+  },
+  ["cone of cold"] = {
+    aoe = true,
+    damage = function(lv) return 1.75 * lv end,
   },
   ["fireball"] = {
     damage = function(lv) return dam_each_linear(lv, 15, 30, 5, 25, 80, 2) end,
@@ -1152,6 +1174,10 @@ function AP:reset_all()
   self.spells_until = 0     -- SPELLS' rows are read until then
   self.spell_blocked = {}   -- name -&gt; expiry time when a prereq failed
   self.last_cast = nil      -- spell name most recently sent via CAST
+  self.target_name = nil    -- current combat target name from Char.Target
+  self.target_damage = 0    -- cumulative fight meter damage from Char.Target
+  self.pending_spell = nil  -- { name, target, dmg_before, at } awaiting Char.Target delta
+  self.spell_obs = {}       -- target_name -&gt; { [spell] = { avg = N, n = count } }
   self.level = nil          -- character level from Char.Status
   self.has_snack = nil      -- nil=unknown, true/false from Char.Items or refusal
   self.has_jug = nil        -- nil=unknown, true/false from Char.Items or refusal
@@ -2019,7 +2045,26 @@ function AP:gmcp(name, data)
     if self.fighting then
       self.progress_at = self:now()
       if not was then self.fight_started = self:now() end
+      local tname = type(data.name) == "string" and data.name ~= "" and data.name:lower() or self.target_name
+      local tdmg = tonumber(data.damage)
+      if self.pending_spell and tdmg ~= nil and tname and self.pending_spell.target == tname
+          and self:now() - (self.pending_spell.at or 0) &lt;= 10 then
+        local delta = math.max(0, tdmg - (self.pending_spell.dmg_before or 0))
+        self:record_spell_damage(tname, self.pending_spell.name, delta)
+        self.pending_spell = nil
+      end
+      self.target_name = tname
+      if tdmg ~= nil then self.target_damage = tdmg end
     elseif was then
+      if self.pending_spell and type(data.last) == "table" and tonumber(data.last.damage) then
+        local delta = math.max(0, tonumber(data.last.damage) - (self.pending_spell.dmg_before or 0))
+        if delta &gt; 0 then
+          self:record_spell_damage(self.pending_spell.target, self.pending_spell.name, delta)
+        end
+      end
+      self.pending_spell = nil
+      self.target_name = nil
+      self.target_damage = 0
       self:after_fight()
       if self.running and next(self.skill_pct or {}) == nil
           and self:now() - (self.practice_req_at or 0) &gt;= 15 then
@@ -2214,34 +2259,85 @@ function AP:spell_damage(name)
   return def.damage(self:caster_level(), self.class)
 end
 
+function AP:record_spell_damage(target_key, spell, dmg)
+  if not target_key or not spell or dmg == nil then return end
+  self.spell_obs = self.spell_obs or {}
+  local t = self.spell_obs[target_key]
+  if not t then
+    t = {}
+    self.spell_obs[target_key] = t
+  end
+  local rec = t[spell]
+  if not rec then
+    t[spell] = { avg = dmg, n = 1 }
+  else
+    -- Exponential moving average so recent observations stay responsive.
+    rec.n = rec.n + 1
+    rec.avg = (rec.avg * 0.6) + (dmg * 0.4)
+  end
+end
+
 -- The most damaging attack spell known, affordable, and usable now, or nil.
--- When two spells deal virtually identical damage, prefers one with no
--- special prerequisite (water, daylight, hammer), then lower mana cost.
+-- During combat against a named target (Char.Target), explores the top 3
+-- theoretical spells once each to measure actual damage dealt (catching
+-- immunities/resistances/vulnerabilities) and then uses whichever dealt the most.
 function AP:attack_spell()
-  local best, best_dmg, best_req, best_mana
+  local cands = {}
   for name, def in pairs(ATTACK_SPELLS) do
     local s = self.spells[name]
     if s and self:can_cast(name) then
-      local dmg = self:spell_damage(name)
-      local req = def.requires ~= nil
-      local better = false
-      if best == nil then
-        better = true
-      elseif math.abs(dmg - best_dmg) &gt; 0.5 then
-        better = dmg &gt; best_dmg
-      elseif req ~= best_req then
-        better = not req
-      elseif s.mana ~= best_mana then
-        better = s.mana &lt; best_mana
-      else
-        better = name &lt; best
-      end
-      if better then
-        best, best_dmg, best_req, best_mana = name, dmg, req, s.mana
-      end
+      cands[#cands + 1] = {
+        name = name,
+        dmg = self:spell_damage(name),
+        req = def.requires ~= nil,
+        mana = s.mana or 0,
+      }
     end
   end
-  return best
+  if #cands == 0 then return nil end
+  table.sort(cands, function(a, b)
+    if math.abs(a.dmg - b.dmg) &gt; 0.5 then return a.dmg &gt; b.dmg end
+    if a.req ~= b.req then return not a.req end
+    if a.mana ~= b.mana then return a.mana &lt; b.mana end
+    return a.name &lt; b.name
+  end)
+
+  if self.fighting and self.target_name then
+    local obs = self.spell_obs and self.spell_obs[self.target_name]
+    local obs_count = 0
+    local best_avail_obs = 0
+    if obs then
+      for _ in pairs(obs) do obs_count = obs_count + 1 end
+      for _, c in ipairs(cands) do
+        local rec = obs[c.name]
+        if rec and rec.avg &gt; best_avail_obs then best_avail_obs = rec.avg end
+      end
+    end
+    -- Phase 1: try up to 3 top theoretical spells once on this target type
+    -- (or keep probing if every observed castable spell dealt 0 damage).
+    if obs_count &lt; 3 or best_avail_obs &lt;= 0 then
+      local probe_n = math.min(3, #cands)
+      for i = 1, probe_n do
+        local c = cands[i]
+        if not obs or not obs[c.name] then
+          return c.name
+        end
+      end
+    end
+    -- Phase 2: pick whichever observed spell deals the most actual damage here.
+    local best, best_obs, best_mana, best_theo = nil, -1, 9999, -1
+    for _, c in ipairs(cands) do
+      local rec = obs and obs[c.name]
+      local score = rec and rec.avg or c.dmg
+      if score &gt; best_obs + 0.5
+          or (math.abs(score - best_obs) &lt;= 0.5 and (c.mana &lt; best_mana or (c.mana == best_mana and c.dmg &gt; best_theo))) then
+        best, best_obs, best_mana, best_theo = c.name, score, c.mana, c.dmg
+      end
+    end
+    if best then return best end
+  end
+
+  return cands[1].name
 end
 
 function AP:heal_spell()
@@ -3074,6 +3170,9 @@ function AP:line(text)
   elseif has(text, "There isn't enough light to use this spell.") then
     self:block_spell("sunray", 180)
     self:spell_refused()
+  elseif has(text, "There isn't enough moonlight to use this spell.") then
+    self:block_spell("moonbeam", 180)
+    self:spell_refused()
   elseif has(text, "You must be out of doors.") or has(text, "You need bad weather.") then
     self:block_spell(self.last_cast, 180)
     self:spell_refused()
@@ -3844,6 +3943,14 @@ function AP:decide(now)
     elseif self:attack_spell() then
       local sp = self:attack_spell()
       self.last_cast = sp
+      if self.target_name then
+        self.pending_spell = {
+          name = sp,
+          target = self.target_name,
+          dmg_before = self.target_damage or 0,
+          at = now,
+        }
+      end
       self:send("cast '" .. sp .. "'")
       self:wait(self.cfg.combat_every)
     elseif self.cfg.combat_cmd and self.cfg.combat_cmd ~= "" then
