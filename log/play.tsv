@@ -30550,3 +30550,42 @@
 1798743374	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'fine cape'	A) a Fine cape -- Common, item level 44 // B) a Sound cloak -- Common, item level 43 (worn) //                        A            B	-	+
 1798743376	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'plain gauntlets'	A) Plain gauntlets -- Common, item level 44 // B) Sturdy gauntlets -- Common, item level 43 (worn) //                        A            B	-	+
 1798743378	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'frayed sash'	A) a Frayed sash -- Junk, item level 43 // B) a belt of Devota -- Magic, item level 44 (worn) //                        A            B	-	+
+1798743379	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'superior sandals branani'	A) Superior sandals of Branani -- Magic, item level 43 // B) Stout sabatons of the Sage -- Magic, item level 43 (worn) //                        A            B	-	+
+1798743381	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	compare	'band breas'	A) a band of Breas -- Magic, item level 43 // B) a Stout band of Branani -- Magic, item level 43 (worn) //                        A            B	-	+
+1798743382	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	wear	upgrade	You are not carrying any gear upgrades.	-	-
+1798743382	item	Astarti	45	39800	dungeon.are	39830	a Frayed cape	type=armor level=45 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39825	Moth-eaten leggings	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39833	a Sturdy ring	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39834	a Frayed amulet	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39830	a Fine cape	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39827	Plain gauntlets	type=armor level=44 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39830	a Frayed cape	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39831	a Frayed sash	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39826	Superior sandals of Branani	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	item	Astarti	45	39800	dungeon.are	39833	a band of Breas	type=armor level=43 worn=0 nested=0 timer=0 cond=100 inside=0	salvage
+1798743382	coin	Astarti	45	39800	dungeon.are	+8005038	other	salvage	-	3358129746
+1798743382	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	salvage	magic all	Mirabel breaks down a pile of pieces at her bench. // 10 pieces: 8p 50s 38c.	-	-
+1798743383	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	remove	'legguards elestair'	You stop using legguards of Elestair.	-	-
+1798743383	item	Astarti	45	39800	dungeon.are	39953	a clear gloomstone	type=treasure level=18 worn=0 nested=0 timer=0 cond=100 inside=0	socket
+1798743383	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	socket	'clear gloomstone' 'legguards elestair'	Mirabel sets a clear gloomstone with a few quick turns of her pliers. // Legguards of Elestair has 1 socket: //   1) a clear gloomstone	-	-
+1798743383	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	wear	'legguards elestair'	You wear legguards of Elestair on your legs.	-	-
+1798743384	state	Astarti	45	39800	dungeon.are	lvl=45 hp=403/1045 mana=2214/3782 mv=736/736 align=0 exp=90752 coin=3358129746 bank=0 qp=8254 prac=43 train=22 stash=2/50 remorts=2
+1798743384	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	score		| Name:      Astarti | Level:           45 | Class:     Necromancer | // | Played:   66 hours | Sex:           Male | Guild:           Necro | // | Age:      20 years | Race:         Human | Castle:           None |	-	+
+1798743385	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798743387	cmd	Astarti	45	39800	dungeon.are	standing	38	0	-	walkto	necromantic warrior	You set off for Necromantic Warrior (Morgue of Dresden), about 13 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798743387	area	Astarti	45	4649	dresden_xmas.are	dungeon.are	dresden_xmas.are	11753	walkto
+1798743393	area	Astarti	45	2584	limbo_xmas.are	dresden_xmas.are	limbo_xmas.are	6	walkto
+1798743395	area	Astarti	45	4700	dresden_xmas.are	limbo_xmas.are	dresden_xmas.are	2	walkto
+1798743398	cmd	Astarti	45	4702	dresden_xmas.are	standing	38	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 22 training sessions and 43 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798743399	cmd	Astarti	45	4702	dresden_xmas.are	standing	38	0	-	practice		dodge               97%  meditation          82%  staves              75%   // You have 43 practice sessions left.	-	-
+1798743401	cmd	Astarti	45	4702	dresden_xmas.are	standing	38	0	-	walkto	soul trapper	You set off for Soul Trapper (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798743403	cmd	Astarti	45	4710	dresden_xmas.are	standing	38	0	-	gain	list	group              cost  group              cost  group              cost  // life & undeath     7      // skill              cost  skill              cost  skill              cost 	-	+
+1798743405	cmd	Astarti	45	4710	dresden_xmas.are	standing	38	0	-	gain	undeath	The Soul Trapper tells you 'I do not know that skill.'	-	-
+1798743406	cmd	Astarti	45	4710	dresden_xmas.are	standing	38	0	-	practice		shield              75%  shroud              75%  sanctuary           75%   // major globe         75%  rope trick          75%  cancellation        75%   // wands               75%  	-	+
+1798743408	cmd	Astarti	45	4710	dresden_xmas.are	standing	38	0	-	walkto	necro guild master	You set off for Necro Guild Master (Morgue of Dresden), about 2 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798743411	cmd	Astarti	45	4721	dresden_xmas.are	standing	38	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 22 training sessions and 43 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798743412	cmd	Astarti	45	4721	dresden_xmas.are	standing	38	0	-	practice		armor               77%  embalm              75%  skeletal hands      75%   // vampiric touch     100%  evil eye            75%  animate parts       75%   // curse               75%  poison              75%  tentacles           75%  	-	+
+1798743414	cmd	Astarti	45	4721	dresden_xmas.are	standing	38	0	-	walkto	undead spirit	You set off for Undead Spirit (Morgue of Dresden), about 9 rooms away. // WALKTO STOP, or any other command, stops you.	-	-
+1798743422	cmd	Astarti	45	4720	dresden_xmas.are	standing	38	0	-	gain	list	group              cost  group              cost  group              cost  // skill              cost  skill              cost  skill              cost  // You have 22 training sessions and 43 practices (GAIN CONVERT: 10 practices for one 	-	+
+1798743423	cmd	Astarti	45	4720	dresden_xmas.are	standing	38	0	-	practice		animate parts       75%  armor               77%  blindness           75%   // cancellation        75%  cause light         89%  cause serious       95%   // chill touch        100%  cone of cold         1%  butcher             75%  	-	+
+1798743424	cmd	Astarti	45	4720	dresden_xmas.are	standing	38	0	-	practice	infravision max	But there is no one here to teach you!	-	-
