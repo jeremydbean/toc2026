@@ -50773,3 +50773,13 @@
 1798693408	cmd	Astarti	34	40077	dungeon.are	standing	25	0	-	sleep		You go to sleep.	-	-
 1798694146	cmd	Astarti	34	40077	dungeon.are	sleeping	98	0	-	wake		You wake and stand up.	-	-
 1798694147	cmd	Astarti	34	40077	dungeon.are	standing	98	0	-	cast	'shield'	You are surrounded by a force shield.	-	-
+1798694154	cmd	Astarti	34	40077	dungeon.are	standing	98	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798694154	cmd	Astarti	34	40070	dungeon.are	standing	98	0	-	west		A drinking den //   Wagon wheels and harness, taken from some caravan, are piled in a corner. // The smell of stale ale and old sweat hangs heavy in the air.	-	+
+1798694156	cmd	Astarti	34	40070	dungeon.are	standing	98	0	-	cast	'icicle' foe	Your not skilled enough yet, best go practice some more.	-	-
+1798694156	cmd	Astarti	34	40070	dungeon.are	standing	98	0	-	kill	foe	Your stab misses The angry pirate. // Your stab mauls The angry pirate. // The angry pirate dodges your attack.	-	-
+1798694159	cmd	Astarti	34	40070	dungeon.are	fighting	98	0	fight	cast	'dust devil'	Your shrieking wind scratches The angry pirate.	-	-
+1798694161	cmd	Astarti	34	40070	dungeon.are	fighting	96	0	fight	cast	'dust devil'	Your shrieking wind mauls The angry pirate.	-	-
+1798694164	cmd	Astarti	34	40070	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind injures The angry pirate.	-	-
+1798694165	census	-	0	0	-	herbs=150/150 components=100/100 eggs=0 coin_piles=10	herbs_held=0 components_held=0 players=1	laid=0 spotted=0 picked=0 passed=0 cleared=0 rare=0 mobs_seen=4 mobs_fought=3 secs=900
+1798694167	cmd	Astarti	34	40070	dungeon.are	fighting	94	0	fight	cast	'dust devil'	Your shrieking wind injures The angry pirate.	-	-
+1798694170	cmd	Astarti	34	40070	dungeon.are	fighting	92	0	fight	cast	'dust devil'	Your shrieking wind hits The angry pirate.	-	-
