@@ -48460,3 +48460,26 @@
 1798687202	cmd	Astarti	32	40192	dungeon.are	standing	54	0	-	west		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
 1798687204	cmd	Astarti	32	40191	dungeon.are	standing	54	0	-	west		A Healing Room //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.  This is a	-	+
 1798687205	cmd	Astarti	32	40191	dungeon.are	standing	54	0	-	sleep		You go to sleep.	-	-
+1798687255	cmd	Astarti	32	40191	dungeon.are	sleeping	100	0	-	wake		You wake and stand up.	-	-
+1798687257	cmd	Astarti	32	40191	dungeon.are	standing	100	0	-	cast	'infravision'	Your not skilled enough yet, best go practice some more.	-	-
+1798687259	cmd	Astarti	32	40192	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Names were carved over the niches once; the damp has taken most of them. // A lid lies broken beside an open coffin, and the coffin is empty.	-	+
+1798687260	cmd	Astarti	32	40193	dungeon.are	standing	100	0	-	east		A hall of stone coffins //   Bones are stacked in the walls here, skulls facing out in neat rows. // Water drips from the ceiling and pools between the flagstones.	-	+
+1798687262	cmd	Astarti	32	40194	dungeon.are	standing	100	0	-	east		A choked tomb corridor //   Roots have pushed through the ceiling and hang down like grey hair. // Rusted iron rings are set into the walls at shoulder height.	-	+
+1798687263	cmd	Astarti	32	40195	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Water drips from the ceiling and pools between the flagstones.  The air // is cold and smells of wet stone and old incense.  A faint draught stirs	-	+
+1798687265	cmd	Astarti	32	40196	dungeon.are	standing	100	0	-	east		A collapsed ossuary //   Rusted iron rings are set into the walls at shoulder height.  A lid lies // broken beside an open coffin, and the coffin is empty.	-	+
+1798687266	cmd	Astarti	32	40197	dungeon.are	standing	100	0	-	east		A cramped burial cell //   Candle stubs line a ledge, every one burned to the stone.  Water drips // from the ceiling and pools between the flagstones.	-	+
+1798687268	cmd	Astarti	32	40207	dungeon.are	standing	100	0	-	south		A sunken mourning chapel //   Water drips from the ceiling and pools between the flagstones.  Something // has gnawed the edges of the burial shelves.	-	+
+1798687269	cmd	Astarti	32	40207	dungeon.are	standing	100	0	-	kill	foe	Your stab misses the Skeleton Warrior. // The Skeleton Warrior dodges your attack.	-	-
+1798687272	cmd	Astarti	32	40207	dungeon.are	fighting	95	0	fight	cast	'chill touch'	Your chilling touch injures the Skeleton Warrior.	-	-
+1798687275	cmd	Astarti	32	40207	dungeon.are	fighting	91	0	fight	cast	'chill touch'	Your chilling touch hits the Skeleton Warrior.	-	-
+1798687277	cmd	Astarti	32	40207	dungeon.are	fighting	91	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch hits the Skeleton Warrior.	-	-
+1798687281	cmd	Astarti	32	40207	dungeon.are	fighting	78	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch decimates the Skeleton Warrior!	-	-
+1798687284	cmd	Astarti	32	40207	dungeon.are	fighting	78	0	fight	cast	'chill touch'	Your chilling touch hits the Skeleton Warrior.	-	-
+1798687287	cmd	Astarti	32	40207	dungeon.are	fighting	78	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch scratches the Skeleton Warrior.	-	-
+1798687290	cmd	Astarti	32	40207	dungeon.are	fighting	72	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch devastates the Skeleton Warrior!	-	-
+1798687293	cmd	Astarti	32	40207	dungeon.are	fighting	63	0	fight	cast	'chill touch'	Your chilling touch hits the Skeleton Warrior.	-	-
+1798687297	cmd	Astarti	32	40207	dungeon.are	fighting	60	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch hits the Skeleton Warrior.	-	-
+1798687300	cmd	Astarti	32	40207	dungeon.are	fighting	52	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch hits the Skeleton Warrior.	-	-
+1798687303	cmd	Astarti	32	40207	dungeon.are	fighting	49	0	fight	time		It is 4 o'clock pm, Day of the Great Gods, 26th the Month of the Grand Struggle. // TOC started up at Wed Dec 30 13:16:05 2026 // The system time is Thu Dec 31 03:21:43 2026	-	+
+1798687303	cmd	Astarti	32	40207	dungeon.are	fighting	49	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch scratches the Skeleton Warrior.	-	-
+1798687306	cmd	Astarti	32	40207	dungeon.are	fighting	46	0	fight	cast	'chill touch'	The Skeleton Warrior turns blue and shivers. // Your chilling touch grazes the Skeleton Warrior.	-	-
